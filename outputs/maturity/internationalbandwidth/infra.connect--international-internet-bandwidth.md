@@ -200,7 +200,7 @@ Two independent fibre routes abroad by 2026; no cable of more than 100 Tbps is k
 
 Two independent fibre routes abroad by 2021; no cable of more than 100 Tbps is known to carry its traffic.
 
-- ARCT's 2020 ICT indicators report (July 2021) states Burundi has access to submarine cables (EASSy, SEACOM, TEAMS) via partners and cable operators in neighbouring countries, and lists cross-border fibre connection points with Rwanda (Gasenyi, Kanyaru Haut), the DRC (Ruhwa, Gatumba) and Tanzania (Kobero, Mugina/Manyovu); no per-route traffic or in-service dates are given, and no date is stated beyond the report's own (published 2021-07) ([source, 2021-07](https://arct.gov.bi/wp-content/uploads/2024/04/RAPPORT-SUR-LES-INDICATEURS-TIC-2020-VERSION-PUBLIE.pdf)).
+- ARCT's 2020 ICT indicators report (July 2021) states Burundi has access to submarine cables (EASSy, SEACOM, TEAMS) via partners and cable operators in neighbouring countries, and lists cross-border fibre connection points with Rwanda (Gasenyi, Kanyaru Haut), the DRC (Ruhwa, Gatumba) and Tanzania (Kobero, Mugina/Manyovu); no per-route traffic or in-service dates are given, and no date is stated beyond the report's own (published 2021-07) ([source, 2021-07](https://web.archive.org/web/20250503155949/https://arct.gov.bi/wp-content/uploads/2024/04/RAPPORT-SUR-LES-INDICATEURS-TIC-2020-VERSION-PUBLIE.pdf)).
 - TTCL, through the National ICT Broadband Backbone, and Burundi Backbone System agreed to raise connectivity capacity to Burundi from 4Gbps to 10Gbps, so a terrestrial Tanzania-Burundi link was already carrying 4Gbps; reported by Tech Africa News on 9 September 2026 ([source, 2026-09](https://techafricanews.com/2026/09/09/ttcl-bbs-increase-tanzania-burundi-connectivity-capacity-10gbps/)).
 
 ### Cameroon: 3 Established
@@ -329,7 +329,7 @@ Cables at Port Sudan and land links to four neighbours by 2024; no cable of more
 
 Two or more fibre routes abroad by 2025; no source found says whether two are independent of each other.
 
-- Lomé Data Centre states its own direct access to four submarine cables, ACE, 2Africa, WACS and Equiano, with no landing stations named; operator self-description, page dated 2025-09-24 ([source, 2025-09](https://lomedatacentre.tg/en/n-home-page-en/)).
+- Lomé Data Centre states its own direct access to four submarine cables, ACE, 2Africa, WACS and Equiano, with no landing stations named; operator self-description, page dated 2025-09-24 ([source, 2025-09](https://web.archive.org/web/20251116023347/https://lomedatacentre.tg/en/n-home-page-en/)).
 
 ### Uganda: 3 Established
 
