@@ -65,7 +65,7 @@ Gabon's data protection law was published in 2023, its authority is working, and
 
 Ghana's commission registered 2,575 data controllers in 2026 and referred a clinic to police in October; no count of its rulings has been found.
 
-- Ghana's Data Protection Commission ran an enforcement operation on 2026-10-12 and directed Nyaho Medical Centre to report to the Police CID over its expired data protection registration certificate, under the Data Protection Act, 2012 (Act 843), per MyJoyOnline. It is a registration compliance check with no decision stated ([source, 2026-10-12](https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/)).
+- Ghana's Data Protection Commission ran an enforcement operation on 2026-10-12 and directed Nyaho Medical Centre to report to the Police CID over its expired data protection registration certificate, under the Data Protection Act, 2012 (Act 843), per MyJoyOnline. It is a registration compliance check with no decision stated ([source, 2026-10-12](https://web.archive.org/web/20261012160202/https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/)).
 - The Commission said it registered 2,575 data controllers in 2026 and is verifying registration status and running inspections ([source, 2026-10-13](https://gna.org.gh/2026/10/dpc-strengthens-enforcement-after-registering-2575-data-controllers/)).
 - Dr Arnold Kavaarpuo is Executive Director of the Data Protection Commission, which is acting under Act 843 ([source, 2026-10-13](https://gna.org.gh/2026/10/dpc-strengthens-enforcement-after-registering-2575-data-controllers/)).
 
