@@ -23,10 +23,10 @@ The African Charter on the Values and Principles of Public Service and Administr
 | 5 Mature | 18 |
 | 4 Operating | 6 |
 | 3 Established | 8 |
-| 2 Nascent | 11 |
+| 2 Nascent | 12 |
 | 1 Absent | 3 |
 | Unplaced | 4 |
-| No evidence | 4 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -76,7 +76,7 @@ Government staff run, maintain or built three or more of its systems by 2026, no
 Government staff run, maintain or built three or more of its systems by 2026, no contractor named.
 
 - NOSi, the state information-society company, runs the election-results publication system and portal eleicoes.cv with its own staff ([source, 2026-05-17](https://www.anacao.cv/noticia/2026/05/27/legislativas-2026-nosi-diz-que-relatorio-preliminar-aponta-para-causas-de-ordem-tecnica/)).
-- The justice information system, developed and implemented by the state company NOSi, passes for maintenance and development to the Justice Ministry's IMIJ, in coordination with NOSi ([source, 2026-03-17](https://www.governo.cv/nosi-faz-entrega-formal-do-sistema-de-informacao-da-justica-ao-ministerio-da-justica/)).
+- The justice information system, developed and implemented by the state company NOSi, passes for maintenance and development to the Justice Ministry's IMIJ, in coordination with NOSi ([source, 2026-03-17](https://web.archive.org/web/20260317205405/https://www.governo.cv/nosi-faz-entrega-formal-do-sistema-de-informacao-da-justica-ao-ministerio-da-justica/)).
 - NOSi, the government's technology arm, develops and maintains IGRPWeb among its e-government solutions ([source, 2024](https://www.caboverdeexpert.com/cabo-verde-digital-operational-nucleus-for-the-information-society-nosi/)).
 
 ### Chad: 5 Mature
@@ -316,6 +316,12 @@ The health ministry's IT unit ran its health coverage platform in 2026; no gover
 
 - The webinar record says MINSANTE's Cellule Informatique and the national universal health coverage technical cell govern and administer the CSU openIMIS platform, with day-to-day operations mastered and advanced interventions still needing outside support ([source, 2026-05-18](https://openimis.atlassian.net/wiki/spaces/OP/pages/5154603013/Webinaire+Souverainet+Appropriation+des+syst+mes+de+sant+num+riques)).
 
+### DR Congo: 2 Nascent
+
+A ministry's own teams built another ministry's portal in 2025; no body running systems for the rest of government is known.
+
+- The Ministry of Scientific Research and Technological Innovation (MRSIT) technical teams developed the Ministry of Portfolio digital portal with 31 university researchers, officially launched 5 August 2025 ([source, 2025-08-05](https://www.igsc-rdc.net/articles/un-portail-numerique-pour-moderniser-le-ministere-du-portefeuille-linnovation-congolaise-a-lhonneur)).
+
 ### Egypt: 2 Nascent
 
 Government staff run or maintain systems by 2026; no body is known to serve the rest of government.
@@ -420,12 +426,6 @@ Not established: No source found from 2023 or later says government staff run or
 A 2026 framework makes the state digital agency a platform provider, but no source shows government staff running a system, so no stage is set.
 
 Not established: No source found from 2023 or later says government staff run or maintain any of its systems.
-
-### DR Congo: No evidence
-
-Nothing found says who builds or runs the government's systems, so no stage is set.
-
-Not established: Nothing found says who builds or runs the government's computer systems.
 
 ### Eritrea: No evidence
 

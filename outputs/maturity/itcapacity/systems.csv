@@ -5,6 +5,7 @@ AGO,AGT in-house AI system,AGT in-house AI system,staff,machine learning,AGT,,20
 AGO,SIGFE,SIGFE,other,,,,2026-02-11-inteligencia-artificial-coloca-incumpridores-sob-analise-reforcada-da-agt
 AGO,CAPI/CATI census platform,CAPI/CATI census platform,other,computer-assisted interviewing,INE,,2025-11-20-ine-angola-censo-2024-relatorio-sintese-resultados-definitivos
 AGO,SIGD,Sistema Integrado de Gestao Documental (SIGD),staff,,"SETIC-FP, Ministry of Finance",,2026-03-27-ago-setic-fp-lanca-i-lab-para-acelerar-transformacao-digital-das-financas
+AGO,Sistema de Cadastro Mineiro Digital (CMA),CMA,other,,"Ministry of Mineral Resources, Petroleum and Gas",,2025-07-17-ago-cma-simplifica-e-garante-maior-integracao-ao-processo-de-concessao-de
 BDI,Système Intégré de Gestion des Finances Publiques (SIGFP),SIGFP,other,,"Ministère des Finances, du Budget et de l'Économie Numérique",,2026-04-08-mfben-burundi-prepare-mise-en-place-sigfp
 BDI,SETIC,Secrétariat Exécutif des Technologies de l'Information et de la Communication,staff,,Government of Burundi,,2026-10-16-bdi-setic-services-institutions-publiques
 BDI,Portail e-Gouv,Burundi,other,web portal,"Ministry of Finance, Budget and Digital Economy (SETIC)",,2026-10-20-bdi-wb-op00476457-pafen-portail-e-gouv-rfp
@@ -80,11 +81,14 @@ CIV,GUCE CI portal,Cote d'Ivoire,other,,GUCE CI,,2024-07-30-civ-innovation-et-de
 CIV,GUCE Mobile,Cote d'Ivoire,staff,,GUCE CI,,2024-07-30-civ-innovation-et-dematerialisation-dans-lecosysteme-du-commerce-exterieur
 CIV,ANSUT public data centres,Cote d'Ivoire,staff,,ANSUT,,2026-07-16-civ-stockage-de-donnees-les-10-datacenters-en-cote-d-ivoire-pour-un-debut
 CIV,Système d'information du Trésor Public,Treasury information system,staff,,"Direction des systèmes d'information, DGTCP",,2025-10-30-civ-tresor-public-la-direction-des-systemes-d-information-se-dote-de-nouve
+CIV,eConseil,eConseil,staff,,ANSUT,,2024-09-16-civ-cote-d-ivoire-la-plateforme-econseil-2-0-vitrine-de-la-numerisation-de
 CMR,train.patnucelearning.cm,Cameroon,other,online training platform,Ministry of Posts and Telecommunications (PATNUC),,2026-09-24-digitalbusiness-africa-cameroon-patnuc-training-platform
 CMR,Learning Management System (MINFOPRA-KOICA project),Cameroon,other,LMS,MINFOPRA,,2026-08-20-globalinfosnews-smart-campus-minfopra-koica
 CMR,Camtel information systems,Camtel information systems,other,Huawei,Camtel,,2025-08-28-cmr-cameroun-la-chambre-des-comptes-accuse-camtel-d-avoir-brade-son-indepe
 CMR,Pridesoft,Pridesoft (pridesoft.cm),staff,Pridesoft,Agence de Régulation des Marchés Publics (ARMP),,2025-02-19-cmr-appel-a-candidatures-n-00016-ac-armp-2025-du-19-fevrier-2025-relatif-a
 COD,Kinshasa government network (GovNet pilot),Kinshasa government network,other,,,,2025-07-18-worldbank-ptn-rdc-mission-appui-aide-memoire
+COD,LOGIRAD,LOGIRAD,other,,DGRAD,,2026-02-06-cod-remise-officielle-des-codes-sources-du-logiciel-logirad-a-la-dgrad
+COD,Portail numérique du Ministère du Portefeuille,Portail du Ministère du Portefeuille,staff,,MRSIT,,2025-08-05-cod-un-portail-numerique-pour-moderniser-le-ministere-du-portefeuille-linn
 COG,portail e-douanes,e-douanes,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,Déclaration préalable à l'importation (DPI),DPI,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,gouvernement.cg,Congo,other,,Aden,,2024-12-30-cog-adiac-aden-documents-cadres
@@ -269,6 +273,7 @@ LBR,LRA ERP platform,Liberia Revenue Authority ERP,staff,,Liberia Revenue Author
 LBY,electronic archiving system,"Electronic archiving system, Ministry of Technical and Vocational Education",staff,,Ministry of Technical and Vocational Education,,2026-09-23-lby-lana-technical-education-e-archiving
 LBY,Unified digital system of the Agency for Combating Illegal Migration,Migration agency unified system,staff,,Agency for Combating Illegal Migration,,2026-08-20-lby-libya-launches-unified-digital-system-to-monitor-migration-operations
 LBY,Ratibak Lahzi,Ratibak Lahzi,staff,,Central Bank of Libya,,2025-07-31-lby-alwasat-cbl-ratibak-lahzi-in-house-payroll-platform
+LBY,Electronic archiving system,منظومة الأرشفة الإلكترونية,other,,Ministry of Culture,,2026-04-12-lby-culture-ministry-electronic-archiving-171-staff
 LSO,Interim CSIRT,Lesotho,other,,"Ministry of Information, Communications, Science, Technology and Innovation",,2026-08-02-government-launches-interim-csirt-to-guard-lesothos-digital-systems
 LSO,National Security Operations Centre,Lesotho,other,,Government of Lesotho,,2026-08-02-government-launches-interim-csirt-to-guard-lesothos-digital-systems
 LSO,National Computer Security Incident Response Team,Lesotho,other,,"Ministry of Information, Communications, Science, Technology and Innovation",,2026-07-31-lesotho-national-cybersecurity-itweb
@@ -568,6 +573,7 @@ UGA,UG Support,Uganda,staff,,NITA-U,,2026-03-09-uga-nita-u-ug-support-platform
 UGA,NWSC billing system,NWSC billing,staff,,National Water and Sewerage Corporation,,2026-08-15-uga-nwsc-to-replace-imported-financial-management-system-with-in-house-pla
 UGA,NWSC electronic payment system,NWSC e-payment,staff,,National Water and Sewerage Corporation,,2026-08-15-uga-nwsc-to-replace-imported-financial-management-system-with-in-house-pla
 UGA,"NITA-U central data centre, Statistics House",Statistics House data centre,staff,,NITA-U,,2024-11-04-uga-police-probe-nita-over-shs700b-internet-project
+UGA,eDocs+ (EDRMS),eDocs+,other,,Ministry of ICT and National Guidance,,2025-06-01-uga-driving-digital-transformation-through-edrms-trainer-program
 ZAF,Microsoft Sentinel TDR solution,Road Accident Fund,staff,Microsoft Sentinel,Road Accident Fund,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,SAPS incident management solution,SAPS,staff,,SAPS,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,Votaquotes e-procurement,Electoral Commission,other,,Electoral Commission,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb

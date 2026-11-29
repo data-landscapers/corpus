@@ -1,19 +1,19 @@
 {
- "iso3": "COD",
- "cells": [
-  {
-   "sub_indicator": "inhouse",
-   "stage": "no evidence",
-   "inhouse": "",
-   "agency": "",
-   "built": "",
-   "own": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found says who builds or runs the government's computer systems.",
-   "note": "Counted from the four questions by study-ladder-itcapacity.py.",
-   "as_at": "2026-11-27"
-  }
- ]
+  "iso3": "COD",
+  "cells": [
+    {
+      "sub_indicator": "inhouse",
+      "stage": "2",
+      "inhouse": "yes",
+      "agency": "",
+      "built": "live",
+      "own": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "COD-001",
+      "gaps": "No source found from 2023 or later says a government body builds or runs systems for the rest of government.",
+      "note": "Research ministry teams built the Ministry of Portfolio's portal, launched in August 2025, so government staff build systems: 2. No body whose job is the rest of government's systems is found, so not 3.",
+      "as_at": "2026-11-29"
+    }
+  ]
 }
