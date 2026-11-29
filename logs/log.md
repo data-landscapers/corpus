@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-11-29 07:35 · **INDEX** · 9m · research index: 427 added or changed, 0 removed, 7348 chunks, 9.3 min - ok
 2026-11-29 06:53 · **RENDER** · 20m · resumed the 02:14 render at step 6b (killed for low memory); 6b-7 run, R2 already current, deployed 41b4547 - ok
 2026-11-29 02:14 · **RENDER** · 34m · errored at step 6b (r2-sync): killed by Claude Code, system low on memory; steps 2-6a done, nothing committed or deployed - finish with RENDER.md
 2026-11-29 01:37 · **REBUILD** · unclocked · opendatause use: ladder rewritten (rung 4), 54 cells reassessed, 1 moved; 54 searched, 70 staged; 146M tokens - ok
