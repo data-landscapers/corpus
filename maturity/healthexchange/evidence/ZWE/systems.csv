@@ -14,3 +14,5 @@ ZWE,DHIS2,Zimbabwe,other,DHIS2,,,2025-01-01-zwe-integration-and-interoperability
 ZWE,Impilo EHR to DHIS2 FHIR integration,Zimbabwe,exchange,FHIR; OpenHIE,,,2025-01-01-zwe-integration-and-interoperability-of-impilo-electronic-health-record-eh
 ZWE,Health Information Exchange (HIE),Zimbabwe,exchange,core platform with mediators and secure channels,,,2026-11-13-zwe-undp-hie-architecture-core-platform-rfp
 ZWE,Zimbabwe Health Information Exchange,Zimbabwe,exchange,,Ministry of Health and Child Care,,2025-08-30-zwe-impilo-deployed-to-1-200-public-health-centres
+ZWE,National Health Data Warehouse,Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-ingestion-fhir-integration-and-etl-
+ZWE,National Health Data Warehouse (NHDWH),Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics

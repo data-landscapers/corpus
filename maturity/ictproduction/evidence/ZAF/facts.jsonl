@@ -5,3 +5,4 @@
 {"n": 51, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "WDI lines give goods-export shares, not ICT service exports over GDP or a plant.", "claims": {"wdi-80744d6a87": "nothing: ICT goods exports not assessed", "wdi-d4d45e8aba": "nothing: high-tech manufactured exports not assessed"}}
 {"n": 65, "slug": "2026-11-20-zaf-presidency-ramaphosa-silicon-valley-visit-closing-address", "facts": [], "systems": [], "note": "No ICT export figure or plant stated."}
 {"n": 66, "slug": "2026-11-23-zaf-strive-masiyiwa-s-ai-bet-pays-off-as-cassava-factory-hits-full-capacit", "facts": [], "systems": [], "note": "No ICT service export figure or equipment plant stated."}
+{"n": 68, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "R&D and prototyping only."}

@@ -76,3 +76,5 @@
 {"n": 405, "slug": "2026-08-18-rwa-national-language-data-governance-and-digitization-undp-rwa-00409", "facts": [], "systems": [], "note": "The notice states no AI tool in a sector's public system."}
 {"n": 406, "slug": "2026-02-23-rwa-why-rwanda-s-ai-innovators-are-struggling-to-scale", "facts": [], "systems": [], "note": "Document states no AI in a public sector system."}
 {"n": 408, "slug": "2026-11-27-rwanda-tests-ai-education-tool", "facts": [], "systems": [{"system": "Chidi", "country_label": "Chidi", "class": "other", "platform": "ALX Savanna, runs on Anthropic's Claude", "owner": "ALX", "tiers": ""}], "note": "Chidi is ALX's tool; a schools version is only being developed; no public sector system stated using AI."}
+{"n": 409, "slug": "2026-07-10-rwa-rwandaegypte-un-partenariat-sur-lia-et-le-gouvernement", "facts": [], "systems": [], "note": "The document states no delivered thing or rule that answers this study for the country; only plans or a general MoU scope."}
+{"n": 410, "slug": "2025-10-27-rwa-eastern-africa-unites-for-a-connected-future-through-spectrum-harmonis", "facts": [], "systems": [], "note": "No sectoral AI system stated."}

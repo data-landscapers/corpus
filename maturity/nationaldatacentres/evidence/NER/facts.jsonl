@@ -10,3 +10,5 @@
 {"n": 85, "slug": "2025-01-01-ner-consultant-international-en-infrastructure-et-securite-informatique", "facts": [], "systems": [], "note": "The INS data centre is not stated to be for hire."}
 {"n": 91, "slug": "2024-06-06-ner-sante-numerique-vers-l-adoption-d-un-schema-directeur-pour-la-digitali", "facts": [], "systems": [], "note": "Names a health ministry data centre, not stated as for hire."}
 {"n": 100, "slug": "2026-11-24-ner-transformation-numerique-ia-et-souverainete-des-donnees", "facts": [], "systems": [], "note": "No nationally owned data centre for hire is stated."}
+{"n": 102, "slug": "2025-02-27-ner-niger-digitalisation-et-datacenter-les-priorites-du-numerique", "facts": [], "systems": [], "note": "The national data centre is under construction; none in service is stated."}
+{"n": 103, "slug": "2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional", "facts": [], "systems": [{"system": "national data centre for public data", "country_label": "Niger", "class": "other", "platform": "", "owner": "government", "tiers": ""}], "note": "The national data centre is under construction, not in service, and no hosting of state data is stated."}

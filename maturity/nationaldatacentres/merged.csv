@@ -137,6 +137,7 @@ BWA,2026-11-16-gov-bw-shared-digital-services,,2026-11-21
 BWA,2026-11-25-xaf-amini-wants-to-turn-africa-s-paper-archives-into-data-for-ai,,2026-11-26
 CAF,2026-09-04-caf-safe-rca-expert-e-local-e-en-informatique-h-f,,2026-11-12
 CAF,2026-09-29-caf-journaldebangui-touadera-amini-ia-donnees,,2026-10-19
+CAF,2026-10-08-caf-gdf-participants-discuss-african-digital-sovereignty-experiences,,2026-11-29
 CAF,2026-10-08-caf-un-centre-de-donnees-criminelles-pour-renforcer-la-lutte-contre-la-cri,,2026-11-13
 CAF,2026-10-14-caf-acdd-immersion-senum-transformation-numerique,,2026-10-19
 CAF,2026-10-14-tra-senum-hosts-central-african-agency-digital-transformation,,2026-10-19
@@ -190,6 +191,7 @@ CIV,2026-04-30-femua-18-hub-africain-ia-fratmat,,2026-10-19
 CIV,2026-05-03-civ-la-cote-d-ivoire-veut-lancer-sa-propre-ia,,2026-11-28
 CIV,2026-06-15-civ-peering-day-2026-la-rci-vise-des-ports-internet-de-100-gbps,,2026-11-05
 CIV,2026-07-01-civ-fiche-d-opportunite-d-investissement-op-5-03-034-transition-numerique,,2026-11-28
+CIV,2026-07-01-civ-fiche-projet-mise-en-place-d-un-datacenter-national-5-03-025,,2026-11-29
 CIV,2026-07-02-civ-forum-club-sante-2026-la-disd-fixe-le-cap-de-l-intelligence-artificiel,,2026-11-12
 CIV,2026-07-13-raxio-380-million-capital-tanzania-expansion,,2026-10-19
 CIV,2026-07-14 Raxio raises data centre funding,,2026-10-19
@@ -313,6 +315,8 @@ COD,2026-08-03-techtrends-edge-computing-africa,,2026-10-19
 COD,2026-08-20-drc-kinix-internet-exchange-relocates-to-raxio-drc,,2026-10-19
 COD,2026-08-21-cod-kinix-kinshasa-internet-exchange-expands-into-raxio-drc,,2026-11-05
 COD,2026-09-18-xaf-latribune-wiocc-dfc-data-centres-capacity,,2026-10-19
+COD,2026-10-08-caf-gdf-participants-discuss-african-digital-sovereignty-experiences,,2026-11-29
+COD,2026-10-15-cod-clouds-data-centers-la-rdc-a-pied-d-uvre-pour-construire-ses-systemes,,2026-11-29
 COD,2026-10-20-cod-cooperation-rdc-russie-s-e-augustin-kibassa-maliba-mobilise-des-parten,,2026-10-24
 COD,2026-10-22-cod-kongo-central-l-adn-kc-fait-le-point-sur-le-data-center-provincial-et,,2026-10-26
 COD,2026-11-16-xaf-climate-home-ai-data-centres-cop31-pledge-african-endorsers,,2026-11-21
@@ -366,6 +370,8 @@ CPV,2025-06-05-cpv-bo-resolucao-45-2025-microsoft-ddp,,2026-10-19
 CPV,2026-02-17-cpv-balai-data-center-estado-fotovoltaico-40pct,,2026-10-19
 CPV,2026-02-17-cpv-nosi-data-center-praia-sistema-fotovoltaico,,2026-10-19
 DJI,2023-11-14-dji-presidence-cm-ansie-tarification,,2026-10-19
+DJI,2024-02-13-dji-ministere-delegue-charge-de-l-economie-numerique-et-de-l-innovation-at,,2026-11-29
+DJI,2024-02-15-dji-djibouti-les-mesures-de-smart-africa-pour-consolider-la-collaboration,,2026-11-29
 DJI,2024-05-01-dji-vers-un-hub-numerique-mondial,,2026-11-12
 DJI,2024-05-14-dji-the-driving-force-for-digital-transformation,,2026-11-02
 DJI,2024-05-15-dji-paix-data-centres-announces-joint-venture-with-djibouti-sovereign-fund,,2026-11-12
@@ -422,6 +428,7 @@ DZA,2025-10-17 Algeria launches Dzair Services single-window public-services pla
 DZA,2025-10-25-dza-le-data-center-de-la-bnh-une-infrastructure-cle-pour-la-digitalisation,,2026-11-12
 DZA,2025-12-05-dza-aps-convention-sante-hcn-cloud-computing-national,,2026-10-19
 DZA,2025-12-17-dza-le-gouvernement-examine-plusieurs-projets-notamment-la-transformation,,2026-10-26
+DZA,2026-02-09-dza-aljazairalyoum-national-data-governance-system-launch,,2026-11-29
 DZA,2026-02-23-dza-le-mohammadia-datacenter-obtient-la-certification-tier-iii-design-une,,2026-10-28
 DZA,2026-03-12-icosnet-legal-notice-general-authorisation-cloud,,2026-10-19
 DZA,2026-04-09-dza-appel-d-offre-national-et-international-ouvert-n-01-hcn-2026-etude-rea,,2026-11-12
@@ -459,11 +466,13 @@ EGY,2020-02-29-orange-egypt-business-cloud-huawei-alexandria-data-centre,,2026-1
 EGY,2023-05-03-dcd-gpx-cairo-2-expansion-egp-2-7bn,,2026-10-19
 EGY,2023-05-03-gpx-global-systems-egy-2023-cairo-2-expansion-record,,2026-10-19
 EGY,2024-01-01-egy-idsc-digitalization-in-egypt-policy-perspective,,2026-10-19
+EGY,2024-04-28-egy-ahram-sisi-p1-data-centre-data-localised,,2026-11-29
 EGY,2024-04-28-egy-elwatannews-p1-data-centre-30-global-companies,,2026-11-12
 EGY,2024-04-28-egy-president-sisi-inaugurates-egypt-s-1st-government-data-and-cloud-compu,,2026-10-26
 EGY,2024-04-29-dcd-orange-huawei-cloud-services-egypt,,2026-10-19
 EGY,2024-05-23-huawei-cloud-cairo-region,,2026-10-19
 EGY,2024-09-12-dcd-orange-business-grifols-egypt-acud-data-centre,,2026-10-19
+EGY,2024-09-16-egy-youm7-ten-controls-government-cloud-contracts,,2026-11-29
 EGY,2024-12-10-africa50-raya-data-center-2024-equity-record,,2026-10-19
 EGY,2024-12-10-africa50-usd15m-raya-data-center,,2026-10-19
 EGY,2025-01-01-egy-financial-digitization,,2026-11-21
@@ -522,6 +531,7 @@ EGY,2026-11-21-egy-national-data-centre-strategy-consultancy,,2026-11-23
 EGY,2026-11-22-xaf-dirco-moraka-aswan-forum-governing-digital-commons-ai,,2026-11-23
 EGY,2026-11-23-egy-ai-specialists-2030,,2026-11-26
 EGY,2026-11-23-egy-communications-minister-data-centre-investment-youm7,,2026-11-26
+EGY,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 ERI,2022-01-01-eritrea-global-digital-identity-index-govtech,,2026-10-19
 ERI,2026-02-01-afdb-energy-integrated-project-appraisal-grid-reliability,,2026-10-19
 ERI,2026-08-31-eritel-private-cloud-services,,2026-10-19
@@ -574,6 +584,7 @@ ETH,2026-11-08-eth-digital-sovereignty-priority-for-africa-s-future-innovation-t
 ETH,2026-11-10-ethiopia-presses-public-institutions-to-consolidate-infrastructure-und,,2026-11-11
 ETH,2026-11-16-xaf-africa-ai-infrastructure-gap-data-centre-expansion,,2026-11-21
 ETH,2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation,,2026-11-26
+ETH,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw,,2026-11-29
 GAB,2025-06-25-businessincameroon-st-digital-unctad-wir-2025,,2026-10-19
 GAB,2025-07-03-gab-egabon-sis-vers-un-systeme-de-sante-sans-papiers,,2026-11-21
 GAB,2025-07-16-gabon-aninf-st-digital-mou,,2026-10-19
@@ -637,11 +648,13 @@ GHA,2026-01-01-gha-onix-infrastructure-solar-farm-power-water,,2026-10-19
 GHA,2026-01-01-xalam-ghana-data-center-market-briefing,,2026-10-19
 GHA,2026-03-10-public-and-private-sector-key-to-digital-realty-in-west-africa-computer-weekly,,2026-10-19
 GHA,2026-05-21-gha-labari-imani-nita-bill-data-harmonisation-bill-afcfta,,2026-11-11
+GHA,2026-06-04-gha-ghana-seeks-continent-wide-ai-data-rules,,2026-11-29
 GHA,2026-06-11 Can Africa supply it's own digital infrastructure,,2026-10-19
 GHA,2026-06-12-ghana-mocdti-national-data-centre-refresh-upgrade-rfb,,2026-10-19
 GHA,2026-07-01-gha-gnhr-privacy-cookie-policy,,2026-11-10
 GHA,2026-07-30-ghana-10-year-ai-implementation-roadmap,,2026-10-19
 GHA,2026-08-25-gha-muntaka-nia-clears-ghana-card-backlog-registers-418-000-children,,2026-11-10
+GHA,2026-10-02-gha-government-introduces-centralised-review-for-public-sector-ai-acquisit,,2026-11-29
 GHA,2026-10-15-gha-hubtel-ceo-national-data-sharing-framework,,2026-10-23
 GHA,2026-10-16-myjoyonline-bold-ambitions-fragile-foundations-ghana-ai-data-centre-risks,,2026-10-19
 GHA,2026-10-19-gha-imani-africa-missing-plumbing-of-the-state-data-exchange,,2026-10-23
@@ -663,6 +676,7 @@ GHA,2026-11-19-africa-is-arguing-with-itself,,2026-11-21
 GHA,2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation,,2026-11-26
 GHA,2026-11-23-gha-gispa-pushes-policy-reforms-to-boost-digital-infrastructure,,2026-11-26
 GHA,2026-11-25-gha-national-ai-centre-what-does-the-2027-ghana-budget-mean-for-a-young-pe,,2026-11-28
+GHA,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 GIN,2020-10-01-ifc-cpsd-guinea-creating-markets,,2026-10-19
 GIN,2024-07-03-gin-guinea-and-mali-agree-to-interconnect-fibre-networks,,2026-11-10
 GIN,2024-12-05-gin-guineematin-table-ronde-strategie-nationale-digitalisation-etat,,2026-10-19
@@ -683,6 +697,7 @@ GIN,2026-05-23-cloud-souverain-ande-roland-berger-conakry,,2026-10-19
 GIN,2026-07-01-gin-l-ecosysteme-startup-au-cur-de-la-future-strategie-nationale-de-gouver,,2026-11-21
 GIN,2026-07-03-guinea-huawei-deepen-strategic-partnership,,2026-10-19
 GIN,2026-07-16-gin-corex-veut-accompagner-la-mise-en-service-du-data-center-national,,2026-11-12
+GIN,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique,,2026-11-29
 GIN,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-21
 GIN,2026-10-20-gin-la-guinee-a-lheure-de-lia-moderniser-letat-avant-que-la-technologie-ne,,2026-10-24
 GIN,2026-10-27-gin-donnees-passagers-et-frontieres-la-guinee-mise-sur-l-expertise-america,,2026-11-01
@@ -703,6 +718,7 @@ GMB,2026-11-10-ria-bringing-more-voices-into-the-room-africa-igf-2026,,2026-11-1
 GNB,2024-03-29-guine-bissau-japao-financia-construcao-do-itma-mais-afrika,,2026-10-19
 GNB,2025-02-01-gnb-data-center-orange-bissau,,2026-10-29
 GNB,2026-03-14-gnb-pnud-inicia-construcao-do-centro-nacional-de-dados-da-guine-bissau,,2026-11-01
+GNB,2026-11-01-gnb-guinea-bissau-pp-26-policy-statement,,2026-11-29
 GNQ,2025-07-01-gitge-informe-anual,,2026-10-19
 GNQ,2025-08-21-gnq-gitge-drives-fibre-optic-growth-in-equatorial-guinea,,2026-11-12
 GNQ,2025-12-19-banco-mundial-valida-economia-digital-datacenter-reg,,2026-10-19
@@ -825,7 +841,9 @@ KEN,2026-11-23-ken-subseacables-beck-equiano-2africa-daraja-update,,2026-11-26
 KEN,2026-11-24-ken-eu-and-kenya-hold-successful-digital-dialogue,,2026-11-26
 KEN,2026-11-24-ken-eu-kenya-digital-dialogue-joint-communique,,2026-11-28
 KEN,2026-11-25-ken-hurricane-electric-expands-global-network-with-new-point-of-presence-at,,2026-11-28
+KEN,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 KEN,2026-11-26-xaf-wearetech-shadow-ai-souverainete-numerique-afrique,,2026-11-28
+KEN,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw,,2026-11-29
 LBR,2013-11-20-fahnbulleh-engineering-failure-of-libtelco,,2026-10-19
 LBR,2025-02-03-lbr-liberia-how-the-government-cannibalizes-its-resources,,2026-11-12
 LBR,2025-03-24 Liberia launches DPI project (GREAT) with $30M World Bank funding,,2026-11-02
@@ -873,6 +891,7 @@ LSO,2026-08-18-lso-dpm-commends-advancing-digital,,2026-11-28
 LSO,2026-08-18-lso-wb-rfb-it-equipment-recovery-site-identity-systems,,2026-11-13
 LSO,2026-08-24-lso-lesotho-moves-from-ai-policy-to-national-strategy-and-digital-infrastr,,2026-10-23
 LSO,2026-08-29-vodacom-fixed-solutions,,2026-10-19
+LSO,2026-09-22-lso-opening-remarks-by-the-right-honourable-prime-minister-samuel-ntsokoan,,2026-11-29
 LSO,2026-10-14-ifc-53707-wiocc-vii-debt-summary-of-investment,,2026-10-19
 LSO,2026-10-15-lso-2027-2028-budget-strategy-paper-companion,,2026-10-19
 LSO,2026-10-15-shore-africa-ifc-proposes-35m-loan-wiocc,,2026-10-19
@@ -952,8 +971,10 @@ MAR,2026-11-16-hespress-ar-ai-ministry-sovereign-platform,,2026-11-21
 MAR,2026-11-16-xaf-africa-ai-infrastructure-gap-data-centre-expansion,,2026-11-21
 MAR,2026-11-21-mar-data-centers-au-maroc-trois-ministeres-se-concertent,,2026-11-23
 MAR,2026-11-24-mar-pr-sentation-du-projet-de-budget-sectoriel-2027-du-minist-re-de-l-inte,,2026-11-26
+MAR,2026-11-24-mar-souverainete-numerique-ahmed-rahhou-mise-sur-la-commande-publique,,2026-11-29
 MAR,2026-11-25-mar-nexus-core-systems-annonce-le-debut-des-travaux-de-sa-plateforme-d-ia,,2026-11-28
 MAR,2026-11-26-mar-data-centers-leldorado-sous-conditions,,2026-11-28
+MAR,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 MAR,2026-11-27-mar-ai-digital-strategy-ahmed-rahhous-pragmatic-blueprint,,2026-11-28
 MDG,2020-06-09-agenceecofin-madagascar-huawei-exim-state-telecom-network-modernisation,,2026-10-19
 MDG,2022-12-17-teamgasy-mrtam-security-equipment-handover,,2026-10-19
@@ -962,6 +983,7 @@ MDG,2025-08-21-mdg-interview-with-hon-stephanie-delmotte-minister-of-digital-dev
 MDG,2025-12-11-stellarix-colocation-housing-antananarivo,,2026-10-19
 MDG,2026-01-19-mdg-midi-madagasikara-data-center-souverain,,2026-10-19
 MDG,2026-08-13-mdg-commune-urbaine-d-antananarivo-challenge,,2026-11-21
+MDG,2026-10-08-caf-gdf-participants-discuss-african-digital-sovereignty-experiences,,2026-11-29
 MLI,2022-01-01-itu-cadre-icp-gouvernement-mali-centres-de-donnees,,2026-10-19
 MLI,2024-01-01-mli-afribone-a-propos-solar-data-center,,2026-10-19
 MLI,2024-07-03-gin-guinea-and-mali-agree-to-interconnect-fibre-networks,,2026-11-10
@@ -1116,11 +1138,13 @@ NAM,2026-11-18-nam-who-owns-namibias-digital-economy,,2026-11-21
 NER,2022-08-01-bnee-eies-datacenter-pk5-niamey,,2026-10-19
 NER,2024-06-06-ner-sante-numerique-vers-l-adoption-d-un-schema-directeur-pour-la-digitali,,2026-11-21
 NER,2025-01-01-ner-consultant-international-en-infrastructure-et-securite-informatique,,2026-11-12
+NER,2025-02-27-ner-niger-digitalisation-et-datacenter-les-priorites-du-numerique,,2026-11-29
 NER,2025-06-20-ner-conference-de-presse-arcep-operateurs-de-telephonie-la-mauvaise-qualit,,2026-11-12
 NER,2025-08-11-tgo-csquared-west-africa-cross-border-backbone,,2026-10-19
 NER,2025-11-27-ner-le-niger-aborde-une-nouvelle-ere-de-connectivite-avec-la-dorsale-trans,,2026-11-12
 NER,2026-03-10-ner-lesahel-sg-interieur-visite-cni-passeports,,2026-10-19
 NER,2026-03-12-ner-acquisition-of-equipment-which-will-be-installed-at-the-national-datac,,2026-11-12
+NER,2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional,,2026-11-29
 NER,2026-04-25-ner-niger-lancement-officiel-de-la-carte-d-identite-nationale-biometrique,,2026-11-10
 NER,2026-06-13-niger-africadataprotection-suppression-hapdp,,2026-11-02
 NER,2026-10-29-ner-visite-technique-du-chantier-du-datacenter-national,,2026-11-01
@@ -1239,6 +1263,7 @@ NGA,2026-08-14-nga-federal-government-inaugurates-steering-committee-on-digital-
 NGA,2026-08-17-nigeria-national-digital-cloud-policy-fmcide-announcement,,2026-10-19
 NGA,2026-08-18-nigeria-national-digital-cloud-policy,,2026-10-19
 NGA,2026-08-20-dailytrust-cbn-payment-data-localisation-critique,,2026-10-19
+NGA,2026-08-20-nga-nitda-budget-office-inaugurate-multi-agency-technical-committee-to-adv,,2026-11-29
 NGA,2026-08-21-von-nigeria-sovereign-cloud-technical-committee,,2026-10-19
 NGA,2026-08-24-africa-data-sovereignty-ai-race-aws-techcabal,,2026-10-19
 NGA,2026-08-25-nigeria-national-cloud-taskforce-itweb,,2026-10-19
@@ -1293,6 +1318,7 @@ NGA,2026-11-13-nga-ground-segment,,2026-11-21
 NGA,2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation,,2026-11-26
 NGA,2026-11-23-nga-data-localisation-not-enough-nigeria-needs-indigenous-tech-capacity-ai,,2026-11-26
 NGA,2026-11-25-xaf-amini-wants-to-turn-africa-s-paper-archives-into-data-for-ai,,2026-11-26
+NGA,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 NGA,2026-11-26-xaf-wearetech-shadow-ai-souverainete-numerique-afrique,,2026-11-28
 NGA,2026-11-27-nga-nigeria-togo-target-50m-data-parks-to-retain-west-africa-s-digital-eco,,2026-11-28
 RWA,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto,,2026-11-13
@@ -1428,6 +1454,7 @@ SSD,2024-07-23-moz-2024-east-africa-submarine-cable-outage-report,,2026-11-10
 SSD,2025-11-27-ssd-nca-s-new-dg-accede-to-office-commits-to-propel-institution-s-efforts,,2026-11-12
 SSD,2026-01-01-ssd-south-sudan-digital-watch-observatory,,2026-10-23
 SSD,2026-06-01-ssd-mictps-eardip-reoi-data-governance-strategy-interoperability-framework,,2026-11-11
+SSD,2026-06-10-ssd-request-for-expression-of-interest-consulting-service-to-design-and-de,,2026-11-29
 SSD,2026-08-29-trinity-technologies-datacentre-about,,2026-10-19
 SSD,2026-11-03-bayobab-east-west-fibre-south-sudan,,2026-11-04
 SSD,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
@@ -1466,6 +1493,8 @@ TCD,2024-08-22-tcd-another-outage-shows-challenges-facing-chad-s-internet-infras
 TCD,2025-05-23-tcd-chad-and-cameroon-sign-agreement-to-enhance-telecommunications-interco,,2026-11-10
 TCD,2025-12-22-tcd-ecofin-pmice-phase-i-national-data-center,,2026-10-19
 TCD,2025-12-29-tcd-suivi-du-secteur-des-telecommunications-et-de-l-economie-numerique,,2026-11-07
+TCD,2026-02-06-tcd-tchad-un-accord-tripartite-pour-l-audit-du-data-center-signe,,2026-11-29
+TCD,2026-08-07-tcd-le-ministre-presente-le-secteur-des-telecommunications-et-du-numerique,,2026-11-29
 TCD,2026-10-09-tcd-tachad-tchad-le-ministre-des-telecommunications-echange-avec-les-pa,,2026-10-19
 TCD,2026-11-01-tcd-declaration-du-ministre-des-telecommunications-du-tchad-conference-de,,2026-11-28
 TCD,2026-11-11-southwood-chad-landlocked-one-international-fibre-exit,,2026-11-12
@@ -1492,6 +1521,7 @@ TGO,"2026-06-02 SIN, ST Digital to deploy cloud services at Lomé data center",,
 TGO,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-21
 TGO,2026-10-29-tgo-journee-nationale-de-la-protection-des-donnees-personnelles-le-togo-mi,,2026-11-01
 TGO,2026-11-03-tgo-un-supercalculateur-pour-acc-l-rer-l-innovation-technologique-l-intelligence-artificie,,2026-11-05
+TGO,2026-11-27-nga-nigeria-and-togo-sign-mou-twinned-data-park,,2026-11-29
 TGO,2026-11-27-nga-nigeria-togo-target-50m-data-parks-to-retain-west-africa-s-digital-eco,,2026-11-28
 TUN,2010-09-06-kapitalis-tunisie-telecom-data-centre-kasbah,,2026-10-19
 TUN,2013-05-13-meninx-technologies-ouvre-le-premier-data-center-neutre-en-tunisie-wmc,,2026-10-19
@@ -1619,6 +1649,7 @@ UGA,2026-07-02-uga-familiarisation-visit-highlights-nita-u-s-digital-progress,,2
 UGA,2026-07-13-raxio-380-million-capital-tanzania-expansion,,2026-10-19
 UGA,2026-07-14 Raxio raises data centre funding,,2026-10-19
 UGA,2026-07-15 Raxio data-centre capital tops $380m on investor boost,,2026-10-19
+UGA,2026-10-08-caf-gdf-participants-discuss-african-digital-sovereignty-experiences,,2026-11-29
 UGA,2026-10-13-uga-statehouse-museveni-hive-global-ai-hub,,2026-10-19
 UGA,2026-10-14-ifc-53707-wiocc-vii-debt-summary-of-investment,,2026-10-19
 UGA,2026-10-20-uga-newvision-uganda-launches-national-data-strategy,,2026-10-23
@@ -1782,6 +1813,7 @@ ZAF,2026-11-23-ken-subseacables-beck-equiano-2africa-daraja-update,,2026-11-26
 ZAF,2026-11-23-zaf-strive-masiyiwa-s-ai-bet-pays-off-as-cassava-factory-hits-full-capacit,,2026-11-28
 ZAF,2026-11-23-zaf-zaf-silicon-valley-trip-critique,,2026-11-26
 ZAF,2026-11-24-zaf-google-outlines-support-for-south-africas-ai-ambitions-following-ramap,,2026-11-26
+ZAF,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure,,2026-11-29
 ZAF,2026-11-27-zaf-international-relations-committee-welcomes-progress-report-on-digitali,,2026-11-28
 ZMB,2019-01-01-zmb-parliament-ministerial-statement-smart-zambia,,2026-10-19
 ZMB,2021-01-01-ifc-reg-002-liquid-telecom-equity-investment-pan-ssa-data,,2026-10-19

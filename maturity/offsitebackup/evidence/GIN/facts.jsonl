@@ -2,3 +2,4 @@
 {"n": 25, "slug": "2026-10-20-gin-la-guinee-a-lheure-de-lia-moderniser-letat-avant-que-la-technologie-ne", "facts": [], "systems": [], "note": "Opinion piece; states nothing this study asks."}
 {"n": 32, "slug": "2026-11-19-xwa-three-country-plan-regional-payment-system", "facts": [], "systems": [], "note": "Nothing on backup sites."}
 {"n": 33, "slug": "2026-11-21-sle-sierra-leones-president-julius-maada-bio-closes-west-africa-integration-and-inve", "facts": [], "systems": [], "note": "Nothing on a backup site for this country."}
+{"n": 34, "slug": "2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique", "facts": [], "systems": [{"system": "Geo-redundant recovery site", "country_label": "Possible future geo-redundant site at a distant location, no place named, objective only", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Backup site is a future objective with no named place."}

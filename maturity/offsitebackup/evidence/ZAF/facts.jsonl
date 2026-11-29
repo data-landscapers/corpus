@@ -10,3 +10,4 @@
 {"n": 71, "slug": "2026-10-20-legal-aid-sa-resets-all-passwords-after-phishing-attack", "facts": [], "systems": [], "note": "Only a Legal Aid SA tender for disaster recovery services is mentioned; no site in service or place is stated."}
 {"n": 107, "slug": "2026-01-01-zaf-parliamentary-question-na-pq-3793", "facts": [], "systems": [], "note": "SABS disaster-recovery tests of on-premises and Azure servers are stated, but no backup site or place 200 km away is named."}
 {"n": 108, "slug": "2025-04-01-zaf-determination-and-directive-on-ict-service-continuity-in-the-public-se", "facts": [], "systems": [], "note": "The monitoring plan checks that departments have continuity plans and an alternative site, but names no backup site in service or plan covering one."}
+{"n": 133, "slug": "2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities", "facts": [], "systems": [], "note": "NHLS had no cyber continuity plan; no backup site stated."}

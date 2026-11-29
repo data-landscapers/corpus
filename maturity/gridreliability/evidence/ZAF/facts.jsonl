@@ -14,3 +14,4 @@
 {"n": 113, "slug": "2024-01-04-zaf-south-africa-s-home-affairs-taken-offline-by-mainframe-failure", "facts": [], "systems": [], "note": "Power outages are mentioned with no count."}
 {"n": 132, "slug": "2026-11-17-zaf-itweb-teraco-wind-wheeling-sediba-solar", "facts": [], "systems": [], "note": "Document states nothing that answers this study."}
 {"n": 133, "slug": "2026-11-18-zaf-itweb-eskom-nyati-data-centres-surplus-capacity", "facts": [], "systems": [], "note": "No outage frequency figure; only a claim that load-shedding is overcome."}
+{"n": 142, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [{"system": "Outages", "country_label": "localised outages, no count", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Outage story with no count."}

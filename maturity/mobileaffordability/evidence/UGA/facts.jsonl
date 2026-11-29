@@ -19,3 +19,4 @@
 {"n": 96, "slug": "2026-11-11-uga-itu-pp26-policy-statement-uganda", "facts": [], "systems": [], "note": "No data price or income share stated."}
 {"n": 110, "slug": "2026-11-17-uga-uganda-home-internet-costs-too-high-for-most", "facts": [{"sub_indicator": "price", "aspect": "cost", "value": "price:UGX:5000:1", "fact": "The Uganda Communications Commission said in a 2026 study on telecom taxes that mobile data costs about sh5,000 per gigabyte.", "as_of": "2026", "date_precision": "year", "system": "UCC telecom tax study", "class": "price"}], "systems": [], "note": ""}
 {"n": 117, "slug": "2026-11-24-xea-east-africa-aligns-cross-border-policies-on-digital-connectivity", "facts": [], "systems": [], "note": "No price stated."}
+{"n": 119, "slug": "2026-11-27-uga-mtn-uganda-teams-up-with-mogo-to-offer-smartphone-financing-plans", "facts": [], "systems": [], "note": "Handset financing and 3GB free data; no data price stated."}

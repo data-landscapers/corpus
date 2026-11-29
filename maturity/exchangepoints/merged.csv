@@ -37,6 +37,7 @@ BEN,2026-07-22-maroc-telecom-rapport-financier-semestriel-2026,,2026-10-19
 BEN,2026-08-06-ben-hausse-des-tarifs-data-au-benin-la-reponse-de-l-arcep-qui-pose-encore,,2026-11-12
 BEN,2026-11-03-ben-internet-au-b-nin-des-acteurs-du-num-rique-changent-autour-de-l-interc,,2026-11-05
 BEN,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+BEN,2026-11-26-xaf-voices-from-afrisig-2026-africa-doesn-t-lack-principles-it-lacks-checkpoints,,2026-11-29
 BFA,2025-04-11 Local Businesses Benefit from Burkina Faso's Internet Development (BFIX),,2026-10-19
 BFA,2025-12-09 Burkina Faso Targets Online Trust with New Internet Security Measures (DNSSEC),,2026-10-19
 BFA,2025-12-31-bfa-le-burkina-faso-prevoit-109-millions-de-dollars-au-developpement-du-nu,,2026-10-26
@@ -46,6 +47,7 @@ BFA,2026-07-03-abdi-adoption-ipv6-internet-nouvelle-generation,,2026-10-19
 BFA,2026-07-13-isoc-local-peering-africa,,2026-10-19
 BFA,2026-07-22-maroc-telecom-rapport-financier-semestriel-2026,,2026-10-19
 BFA,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+BFA,2026-11-24-bfa-semaine-du-numerique-le-burkina-faso-place-la-souverainete-technologique-au,,2026-11-29
 BWA,2025-01-01-binx-botswana-internet-exchange-pch-directory,,2026-10-19
 BWA,2025-04-16-bofinet-invests-p100m-internet-gateway,,2026-10-19
 BWA,2025-05-13-bwa-how-bofinet-plans-to-transform-botswana-into-southern-africa-s-interne,,2026-11-05
@@ -57,7 +59,10 @@ BWA,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 BWA,2026-10-06-itweb-bofinet-launches-digital-delta-ixp,,2026-10-19
 BWA,2026-10-12-itweb-africa-botswana-invests-in-highway-connectivity,,2026-10-26
 BWA,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+BWA,2026-11-20-bwa-btc-starlink-direct-to-mobile-satellite-service,,2026-11-29
+BWA,2026-11-20-starlink-brings-satellite-to-mobile-to-botswana,,2026-11-29
 CAF,2024-08-20-xca-central-africa-s-improved-peering-landscape-can-benefit-from-local-con,,2026-11-05
+CAF,2026-03-17-starlink-commercial-launch-affordability-agenceecofin,,2026-11-29
 CAF,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 CAF,2026-07-01-caf-menpt-pgnsp-composante-2,,2026-10-19
 CAF,2026-07-22-maroc-telecom-rapport-financier-semestriel-2026,,2026-10-19
@@ -134,7 +139,9 @@ COG,2026-10-17-cog-aci-arpce-livre-blanc-indicateurs-marche,,2026-10-26
 COG,2026-11-01-cog-ixp-tracker-congo,,2026-11-05
 COG,2026-11-09-cod-wacs-cable-repairs-enter-critical-phase,,2026-11-12
 COG,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+COG,2026-11-19-cog-wacs-subsea-cable-returns-online,,2026-11-29
 COG,2026-11-19-xaf-isoc-pulse-beyond-ixp-counts,,2026-11-21
+COG,2026-11-21-cog-aci-patn-ptba-2027-18-milliards,,2026-11-29
 COM,2023-03-23-com-worldbank-rcip4-icr-submarine-cables,,2026-10-19
 COM,2025-09-08-com-comores-cables-angola-cables-atelier-retaj,,2026-10-19
 COM,2026-01-01-comores-cables-technologies,,2026-10-19
@@ -227,8 +234,11 @@ GHA,2026-10-16-myjoyonline-bold-ambitions-fragile-foundations-ghana-ai-data-cent
 GHA,2026-10-19-gha-imani-africa-missing-plumbing-of-the-state-data-exchange,,2026-10-26
 GHA,2026-10-30-xaf-au-ministers-digital-strategies-to-delivery,,2026-11-01
 GHA,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+GHA,2026-11-23-gha-gispa-pushes-policy-reforms-to-boost-digital-infrastructure,,2026-11-29
+GHA,2026-11-24-gha-mahama-to-launch-ghanas-5g-network-before-end-of-2026-sam-george,,2026-11-29
 GIN,2018-01-01-ixp-guinee-objet-et-missions,,2026-10-19
 GIN,2025-08-11-tgo-csquared-west-africa-cross-border-backbone,,2026-10-19
+GIN,2025-08-13-gin-atelier-de-restitution-de-l-etude-de-faisabilite-pour-l-adressage-et-l,,2026-11-29
 GIN,2025-09-01-gnb-wacren-connects-six-new-countries-and-sets-foundation-for-climate-prog,,2026-11-09
 GIN,2025-10-17-zaf-wacren-lagos-cape-town-ren-interconnection-zaoxi,,2026-11-09
 GIN,2026-01-01-gin-mpten-realisations-2025,,2026-10-19
@@ -253,11 +263,13 @@ GNB,2026-03-17-wardip-concurso-internacional-rede-nacional-fibra-optica,,2026-10
 GNB,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau,,2026-10-19
 GNB,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 GNB,2026-08-21-pch-report-on-internet-exchange-point-locations,,2026-10-19
+GNB,2026-11-01-gnb-guinea-bissau-pp-26-policy-statement,,2026-11-29
 GNQ,2017-01-01-pida-pap-equatorial-guinea-internet-exchange-point,,2026-10-19
 GNQ,2024-08-20-xca-central-africa-s-improved-peering-landscape-can-benefit-from-local-con,,2026-11-05
 GNQ,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 GNQ,2026-07-29-ahoraeg-licitacion-tdt-diagnostico,,2026-11-01
 GNQ,2026-10-27-gnq-annobon-without-internet-access-now-gathers-testimonies-and-demands-an,,2026-11-01
+GNQ,2026-11-23-gnq-el-vicepresidente-exige-resultados-inmediatos-para-mejorar-la-red-de-t,,2026-11-29
 KEN,2017-05-16-east-africa-data-centre-receives-tier-iii-certification-liquid-intelligent-techn,,2026-10-19
 KEN,2021-02-11-africa-data-centres-nbo1-nairobi-data-sheet,,2026-10-19
 KEN,2021-10-25-digital-realty-expands-coverage-and-capacity-of-platformdigital-across-africa,,2026-10-19
@@ -283,6 +295,7 @@ KEN,2026-11-02-from-connectivity-to-capability-internet-societys-michuki-mwangi-
 KEN,2026-11-03-bayobab-east-west-fibre-south-sudan,,2026-11-05
 KEN,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 KEN,2026-11-12-kenyan-fixed-internet-outpaces-sa,,2026-11-13
+KEN,2026-11-25-ken-hurricane-electric-expands-global-network-with-new-point-of-presence-at,,2026-11-29
 LBR,2015-08-02-au-setting-up-and-launching-internet-exchange-point-liberia,,2026-10-19
 LBR,2024-01-24-lbr-csquared-350km-backbone-civ-guinea-borders,,2026-10-19
 LBR,2025-02-06-lbr-ccl-acquires-ict-equipment-to-boost-liberia-s-internet-exchange-point,,2026-11-05
@@ -425,6 +438,7 @@ NGA,2025-09-09-techcabal-insights-nigeria-data-centres-ai-future,,2026-10-19
 NGA,2025-10-17-zaf-wacren-lagos-cape-town-ren-interconnection-zaoxi,,2026-11-09
 NGA,2026-02-05-ixpn-traffic-growth-local-peering,,2026-10-19
 NGA,2026-04-21-nga-akamai-joins-ixpn-accelerating-faster-cheaper-and-more-secure-internet,,2026-11-05
+NGA,2026-06-08-nga-ecowas-advances-digital-integration-agenda-with-a-pan-african-roaming,,2026-11-29
 NGA,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 NGA,2026-07-06-nga-nigeria-s-internet-exchange-goes-400g-as-traffic-tops-two-terabits,,2026-11-05
 NGA,2026-07-16 Nigeria - Submarine Networks,,2026-10-19
@@ -484,6 +498,7 @@ SLE,2025-08-16-slixp-feasibility-study-completed,,2026-10-19
 SLE,2025-09-01-gnb-wacren-connects-six-new-countries-and-sets-foundation-for-climate-prog,,2026-11-09
 SLE,2025-10-17-zaf-wacren-lagos-cape-town-ren-interconnection-zaoxi,,2026-11-09
 SLE,2026-06-03-sierra-leone-michcom-ix-peeringdb-exchange-record,,2026-10-19
+SLE,2026-06-08-nga-ecowas-advances-digital-integration-agenda-with-a-pan-african-roaming,,2026-11-29
 SLE,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 SLE,2026-11-18-sle-libertyonlinetv-waiis-2026-outcomes,,2026-11-21
 SLE,2026-11-18-sle-national-cable-consortium-second-cable-sierratel-international,,2026-11-21
@@ -541,6 +556,7 @@ TUN,2025-09-01-data-centers-in-tunisia,,2026-10-19
 TUN,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 TUN,2026-09-03-tunisie-ati-a-propos-tunixp,,2026-10-19
 TUN,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+TUN,2026-11-19-tun-alchourouk-76m-dinars-white-zones-copper-phase-out-2027,,2026-11-29
 TZA,2024-07-23-moz-2024-east-africa-submarine-cable-outage-report,,2026-11-10
 TZA,2025-06-01-tza-wsis-20-country-report-tanzania,,2026-11-01
 TZA,2025-07-20-tza-dailynews-horohoro-fibre-redundancy-route,,2026-10-19
@@ -603,6 +619,7 @@ ZAF,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 ZAF,2026-11-16-zaf-itweb-teraco-ai-innovation-lab,,2026-11-21
 ZAF,2026-11-16-zaf-teraco-dril-johannesburg-ai-innovation-lab,,2026-11-21
 ZAF,2026-11-18-zaf-mybroadband-napafrica-7tbps-800g-ports,,2026-11-21
+ZAF,2026-11-21-xaf-thenational-afrinic-carindal-african-internet-control,,2026-11-29
 ZMB,2023-04-06-connectingafrica-liquid-data-centre-zambia-government-agreement,,2026-10-19
 ZMB,2024-08-02-zambia-lsk-ix-exchange-record,,2026-10-19
 ZMB,2024-09-19-zmb-how-does-zambia-accelerate-its-internet-resilience,,2026-11-05

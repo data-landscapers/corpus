@@ -5,3 +5,4 @@
 {"n": 45, "slug": "2024-11-12-mar-l-acces-a-l-electricite-au-maroc-pratiquement-generalise-dans-le-rural", "facts": [{"sub_indicator": "rural", "aspect": "access", "value": "official:99.88", "fact": "ONEE's annual report puts rural electrification access at 99.88% at end-2023, as reported by Le Matin.", "as_of": "2023-12", "date_precision": "month", "system": "PERG", "class": "ruralpower"}], "systems": [], "note": ""}
 {"n": 61, "slug": "2025-09-29-dza-mena-setbacks-and-persistent-challenges-to-the-right-to-information", "facts": [], "systems": [], "note": "Document states nothing on rural electricity."}
 {"n": 62, "slug": "2024-07-02-mar-morocco-faces-barriers-to-effective-implementation-of-the-right-to-inf", "facts": [], "systems": [], "note": "No rural electricity figure stated."}
+{"n": 63, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "No rural access figure."}

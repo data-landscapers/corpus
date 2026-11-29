@@ -1,3 +1,6 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 DZA,Centre national des services numériques,Algeria,other,,Government of Algeria,"Mohammadia (Alger) centre Tier III Design, Uptime Institute; Blida centre tier not stated",2026-07-05-jeune-independant-centre-national-services-numeriques
 DZA,Blida data centre,Algeria,other,,Haut-commissariat a la numerisation,Tier III Design in preparation,2026-02-23-dza-le-mohammadia-datacenter-obtient-la-certification-tier-iii-design-une
+DZA,Mohammadia data centre (national cloud),Algeria,other,national cloud,High Commission for Digitalisation,Tier III Design (Uptime Institute),2026-06-01-digital-leap-fibre-data-centres-feature-elmoudjahid
+DZA,Constantine data centre,Algeria,other,,,,2026-06-01-digital-leap-fibre-data-centres-feature-elmoudjahid
+DZA,disaster recovery center,Algeria,other,,,,2026-11-19-dza-dzwatch-crcc-huawei-290m-national-data-centre

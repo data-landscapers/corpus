@@ -9,3 +9,4 @@
 {"n": 34, "slug": "2026-06-10-mar-anss-un-an-apres-quel-impact-sur-le-soutien-social", "facts": [], "systems": [], "note": "The document states nothing on this study's matter."}
 {"n": 36, "slug": "2026-08-01-mar-new-civil-procedure-law-introduces-digital-court-procedures-in-morocco", "facts": [], "systems": [], "note": "Document is about court procedure; says nothing on health data."}
 {"n": 41, "slug": "2026-11-17-mar-telquel-draft-law-52-26-health-data", "facts": [], "systems": [], "note": "No national HMIS stated; bill covers shared patient record and interoperability."}
+{"n": 42, "slug": "2025-11-21-mar-lancement-de-la-plateforme-nationale-du-systeme-de-surveillance-des-de", "facts": [], "systems": [{"system": "SSDMAR", "country_label": "SSDMAR", "class": "other", "platform": "", "owner": "Ministry of Health and Social Protection", "tiers": "national, regional"}], "note": "A maternal death surveillance platform, not routine health reporting."}

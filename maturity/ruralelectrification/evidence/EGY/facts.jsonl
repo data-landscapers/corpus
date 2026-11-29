@@ -6,3 +6,4 @@
 {"n": 31, "slug": "2024-09-01-egyptera-electricity-tariff-aug2024", "facts": [], "systems": [], "note": "A tariff table; no rural access figure."}
 {"n": 37, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-12beb0052c": "nothing: national figure, study assesses rural access", "wdi-cf06db2a1e": "nothing: urban figure, study assesses rural access"}}
 {"n": 55, "slug": "2025-09-29-dza-mena-setbacks-and-persistent-challenges-to-the-right-to-information", "facts": [], "systems": [], "note": "Document states nothing on rural electricity."}
+{"n": 56, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "No rural access figure."}

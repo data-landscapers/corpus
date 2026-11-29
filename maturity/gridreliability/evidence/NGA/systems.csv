@@ -1,2 +1,5 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 NGA,Center for Global Development and ONE Campaign survey of Nigerian tech firms,"average tech firm reports 30+ outages a month (93 firms surveyed, 2019); one customer class, not the whole grid",other,,Center for Global Development,,2019-11-12-power-outages-nigerian-tech-entrepreneurs
+NGA,Nigeria General Household Survey Panel Wave 5,"about 7 outages a week, 12 hours each, household-reported",other,,National Bureau of Statistics,,2026-05-01-cod-access-to-electricity-who-remains-without-power
+NGA,NBS household survey,6.7 blackouts a week per household,other,,National Bureau of Statistics,,2026-01-10-nga-can-nigeria-achieve-100-electricity-access-by-2030-as-pledged-in-new-n
+NGA,Outages,"frequent grid blackouts, no count",other,,,,2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure
