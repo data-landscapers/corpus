@@ -6,8 +6,8 @@
 
 **Overseeing a switch.** [The Bank of Uganda runs the Real Time Gross Settlement and Automated Clearing House services](<https://www.bou.or.ug/uploads/Public_Notice_on_RTGS_Temporary_Closure_f3e46d259e.pdf>). On 3 November 2026 it said both would close from 5 to 9 November for an upgrade. It called them part of Uganda's national payments infrastructure.
 
-**Live on PAPSS.** No source found since October 2023 says Ugandan banks send and receive payments through PAPSS. [The bank's annual report shows East African Payment System inflows of UGX 1.3 trillion in 2024/25](<https://ubc.go.ug/2025/10/06/bous-new-payment-system-cuts-delays-and-boosts-e-money-by-28-6>). A regional system does not count.
+**Live on PAPSS.** [PAPSS's June 2026 coverage sheet lists Uganda among countries with live participants that send and receive payments](<https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf>). [The Bank of Uganda's annual report shows East African Payment System inflows of UGX 1.3 trillion in 2024/25](<https://ubc.go.ug/2025/10/06/bous-new-payment-system-cuts-delays-and-boosts-e-money-by-28-6>).
 
 ***Also on file***. [East African Payment System](<https://ubc.go.ug/2025/10/06/bous-new-payment-system-cuts-delays-and-boosts-e-money-by-28-6>), a regional system.
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. Nothing further is asked of this indicator.

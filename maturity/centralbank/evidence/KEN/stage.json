@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "4",
+      "stage": "5",
       "mandate": "licensing",
       "switch": "overseen",
-      "regional": "joined",
+      "regional": "live",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-003;KEN-005;KEN-004",
-      "gaps": "KCB Group and Equity Bank are connected to PAPSS (KEN-007) and PesaLink receives inbound payments through it (November 2026, KEN-008), but no source found says Kenyan banks or payment providers send payments through PAPSS; question 4 asks for send and receive.",
-      "note": "The CBK licenses payment service providers (41 in its November 2025 directory) and regulates Kenswitch, a domestic switch connecting banks, SACCOs, microfinance institutions and mobile money providers, so stage 4. PAPSS payments into Kenya arrive through PesaLink, but none is reported going out, so not 5.",
-      "as_at": "2026-11-21"
+      "stage_sources": "KEN-005;KEN-004;KEN-009",
+      "gaps": "",
+      "note": "The CBK licenses payment service providers and regulates Kenswitch, a domestic switch. PAPSS's June 2026 coverage sheet lists Kenya among countries with live send-and-receive participants, beside KCB and Equity connected and PesaLink receiving inbound payments: stage 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }

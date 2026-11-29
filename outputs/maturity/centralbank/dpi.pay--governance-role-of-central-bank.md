@@ -1,6 +1,6 @@
 # Governance role of central bank: governance role of central bank
 
-*As at 2026-11-10.*
+*As at 2026-11-29.*
 
 ## The norm
 
@@ -13,15 +13,15 @@ The AfCFTA Digital Trade Protocol's annex on digital payments asks central banks
 | 1 No mandate | A source from the past three years says the central bank has no mandate over payment systems or e-money. |
 | 2 Mandate in drafting | Yes to 1 |
 | 3 Licensing providers | Yes to 2 |
-| 4 Overseeing a switch | Yes to 3 |
+| 4 Overseeing a switch | Yes to 3: a switch, an instant payment system or a retail clearing system in service; an RTGS alone does not count |
 | 5 Live on PAPSS | Yes to 4 |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 43 |
+| 5 Mature | 15 |
+| 4 Operating | 35 |
 | 3 Established | 4 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
@@ -29,6 +29,14 @@ The AfCFTA Digital Trade Protocol's annex on digital payments asks central banks
 | No evidence | 0 |
 
 ## Countries
+
+### Burundi: 5 Mature
+
+Burundi's central bank licenses e-money issuers and launched BurundiPay in 2026; PAPSS listed Burundi with live participants in November 2026.
+
+- The Bank of the Republic of Burundi pilots BurundiPay, the national instant payment system, with 17 institutions live on 4 August 2026 (BRB payment systems director Nduwimana Libere) ([source, 2026-08-04](https://www.jimberemag.org/une-revolution-de-leconomie-digitale-au-burundi/)).
+- The BRB launched BurundiPay, the national instant payment system, on 23 April 2026 and is its promoter ([source, 2026-04-23](https://www.brb.bi/node/3303)).
+- PAPSS lists Burundi among countries with live participants that send and receive payments, in its November 2026 coverage sheet ([source, 2026-11](https://papss.com/wp-content/uploads/2026/11/PAPSS-PAYMENTS-NETWORK-COVERAGE_NOVEMBER2026.pdf)).
 
 ### Djibouti: 5 Mature
 
@@ -51,11 +59,35 @@ The Bank of Ghana licensed payment providers, oversaw the national payment switc
 - The Bank of Ghana's head of fintech says the Bank established GhIPSS in 2007 as a neutral, interoperable national payment infrastructure, publicly owned, connecting banks, mobile money operators and other payment service providers ([source, 2026-10-22](https://channelonenewsonline.com/2026/10/22/bank-of-ghana-pushes-for-seamless-african-cross-border-payments/)).
 - Bank of Ghana Governor Asiama said PAPSS has been extended to mobile wallets along the Ghana-Nigeria corridor ([source, 2026-10-13](https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html)).
 
+### Guinea: 5 Mature
+
+Guinea's central bank launched the NimbaPay instant payment system in 2026, and PAPSS listed Guinea with live participants in June 2026.
+
+- AGUIDUTEN congratulated the Banque Centrale de la Republique de Guinee and Guineenne de Monetique on the design and implementation of NimbaPay, the national instant payment platform whose launch it welcomed ([source, 2026-07-26](https://focusguinee.info/2026/07/26/laguiduten-salue-le-lancement-de-nimbapay-la-plateforme-nationale-de-paiement-instantane/)).
+- The document says NimbaPay, Guinea's national instant payment system, was developed under the leadership of the Central Bank of the Republic of Guinea (BCRG), implemented by Guineenne de Monetique, and launched on 23 July 2026 ([source, 2026-07-23](https://www.itnewsafrica.com/2026/07/guinea-launches-nimbapay-opening-a-new-era-of-instant-and-inclusive-digital-payments/)).
+- PAPSS's June 2026 coverage sheet lists Guinea among the countries with live participants, which send and receive payments through PAPSS ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
+
+### Kenya: 5 Mature
+
+Kenya's central bank licenses payment providers and regulates a domestic switch; PAPSS listed Kenya with live participants in June 2026.
+
+- The Central Bank of Kenya's directory as at 6 November 2025 lists 41 authorised payment service providers, including mobile money issuers such as Safaricom, Airtel Money and Telkom Kenya ([source, 2025-11-06](https://web.archive.org/web/20260113134401/https://www.centralbank.go.ke/wp-content/uploads/2025/11/Directory-of-Authorized-Payment-Service-Providers-6-November-2025.pdf)).
+- The Kenswitch release describes Kenswitch as a domestic payment switch regulated by the Central Bank of Kenya, connecting banks, SACCOs, microfinance institutions and mobile money providers ([source, 2026-11-02](https://www.business-standard.com/content/press-releases-ani/kenswitch-partners-with-payu-s-wibmo-to-strengthen-online-card-security-in-kenya-126110200460_1.html)).
+- PAPSS's June 2026 coverage sheet lists Kenya among the countries with live participants, which send and receive payments through PAPSS ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
+
 ### Liberia: 5 Mature
 
 The central bank took part in a regional or continental payment system in 2025.
 
 - The Central Bank of Liberia's Executive Governor said PAPSS was officially launched in Liberia on 27 March 2025, with the central bank as settlement agent ([source, 2025-03-27](https://www.cbl.org.lr/media/features-articles/eg-saamoi-speaks-joint-launch-fined-papss-monrovia)).
+
+### Malawi: 5 Mature
+
+Malawi's central bank supervises the national switch, and PAPSS listed Malawi with live participants in June 2026.
+
+- The deck says National Switch Limited, which integrates all banks and mobile money operators for instant payments, is supervised by the Reserve Bank of Malawi ([source, 2025](https://www.id4africa.com/2025/files/T3-P3-S2-3-Malawi_FINAL.pdf)).
+- The Reserve Bank of Malawi and the Bank of Zambia supervise the COMESA Digital Retail Payments Platform linking the two countries ([source, 2025-10](https://mwnation.com/comesa-payment-system-connects-malawi-zambia)).
+- PAPSS's June 2026 coverage sheet lists Malawi among the countries with live participants, which send and receive payments through PAPSS ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
 
 ### Nigeria: 5 Mature
 
@@ -64,11 +96,40 @@ Nigeria's central bank licenses payment providers, part-owns the NIBSS switch an
 - Bank of Ghana Governor Asiama said PAPSS has been extended to mobile wallets along the Ghana-Nigeria corridor ([source, 2026-10-13](https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html)).
 - PAPSS CEO Mike Ogbalu said Nigeria was the first chair of the PAPSS Governing Council, made up of central bank governors, and continues to lead its rollout ([source, 2026-09](https://nigeriaworks.substack.com/p/papss-notes-from-a-briefing-with)).
 
+### Rwanda: 5 Mature
+
+Rwanda's central bank oversees the eKash instant payment system, launched in 2026, and PAPSS listed Rwanda with live participants in June 2026.
+
+- The National Bank of Rwanda says it monitors the eKash payment and transfer system, launched nationally on 14 July 2026, and works with providers to fix disruptions ([source, 2026-09-02](https://radiotv10.rw/en/rwandas-new-ekash-payment-system-wins-praise-but-users-report-lingering-transfer-glitches/)).
+- Taarifa reports that interoperability runs through the National Bank of Rwanda's eKash platform, rolled out months before July 2026 ([source, 2026-07](https://taarifa.rw/2026/07/31/ekash-was-designed-to-bridge-the-digital-divide-but-airtel-moneys-struggles-risk-leaving-rural-users-behind/)).
+- PAPSS's June 2026 coverage sheet lists Rwanda among the countries with live participants, which send and receive payments through PAPSS ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
+
 ### Sierra Leone: 5 Mature
 
 Sierra Leone's central bank licensed eight fintechs by 2025, runs the national switch, and eight Sierra Leonean banks were live on PAPSS in 2025.
 
 - PAPSS lists eight Sierra Leonean banks (UBA, SLCB, Access, Bloom, Rokel, GTBank, Vista, FBNBank) as live, update May 2025 ([source, 2025-05](https://papss.com/wp-content/uploads/2025/05/PAPSS-LIST-OF-LIVE-COMMERCIAL-BANKS_19052025.pdf)).
+
+### Tanzania: 5 Mature
+
+Tanzania's central bank runs the TIPS instant payment system, and PAPSS listed Tanzania with live participants in June 2026.
+
+- The Bank of Tanzania capped the maximum cost of single transactions in the Tanzania Automated Clearing House and the instant payment system at 2,000/- in 2024 and 2025, with a focus on the Tanzania Instant Payment System (TIPS) ([source, 2025](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/interoperability-costs-cut-while-113-agencies-operate-payments-systems-2026-04-28-111407)).
+- PAPSS's June 2026 coverage sheet lists Tanzania among the countries with live participants, which send and receive payments through PAPSS ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
+
+### Uganda: 5 Mature
+
+The Bank of Uganda licenses payment providers and runs the clearing house; PAPSS listed Uganda with live participants in June 2026.
+
+- The Bank of Uganda notice says its RTGS and ACH services, part of the national payments infrastructure, are in service until a scheduled closure from 5 to 9 November 2026 for an upgrade ([source, 2026-11-03](https://www.bou.or.ug/uploads/Public_Notice_on_RTGS_Temporary_Closure_f3e46d259e.pdf)).
+- PAPSS's June 2026 coverage sheet lists Uganda among the countries with live participants, which send and receive payments through PAPSS ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
+
+### Zambia: 5 Mature
+
+Zambia's central bank oversees the National Financial Switch, and PAPSS listed Zambia with live participants in June 2026.
+
+- The Bank of Zambia says it oversees the national payment systems, including the National Financial Switch, which processed K131.9 billion and 140,496,750 transactions in 2024 with 34 participants live ([source, 2024](https://www.boz.zm/sites/default/files/2026-01/2024NPSAnnualReport_0.pdf)).
+- PAPSS's June 2026 coverage sheet lists Zambia among the countries with live participants, which send and receive payments through PAPSS ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
 
 ### Zimbabwe: 5 Mature
 
@@ -97,13 +158,6 @@ The central bank oversaw a national payment switch in 2026; live participation i
 
 - leFaso.net reports that the BCEAO, which sets the connection deadlines for banks, e-money and payment institutions and microfinance, launched the PI-SPI interoperable instant payment platform on 30 September 2025, with 80 institutions connected by 24 June 2026 ([source, 2026-06-24](https://lefaso.net/spip.php?article147670)).
 - The BCEAO governor launched the interoperable instant payment platform PI-SPI on 30 September 2025, linking banks, e-money issuers, microfinance institutions and payment institutions across the UEMOA ([source, 2025-09-30](https://www.sidwaya.info/espace-uemoa-le-systeme-de-paiement-instantane-pi-spi-de-la-bceao-operationnel/)).
-
-### Burundi: 4 Operating
-
-Burundi's central bank licensed three e-money issuers by 2024 and launched BurundiPay in 2026; it is not yet shown live on PAPSS.
-
-- The Bank of the Republic of Burundi pilots BurundiPay, the national instant payment system, with 17 institutions live on 4 August 2026 (BRB payment systems director Nduwimana Libere) ([source, 2026-08-04](https://www.jimberemag.org/une-revolution-de-leconomie-digitale-au-burundi/)).
-- The BRB launched BurundiPay, the national instant payment system, on 23 April 2026 and is its promoter ([source, 2026-04-23](https://www.brb.bi/node/3303)).
 
 ### Cameroon: 4 Operating
 
@@ -194,27 +248,12 @@ The central bank oversaw a national payment switch in 2026; live participation i
 - BEAC launched the interoperable CEMAC QR code on 29 July 2026 in Douala, with regional interbank operations routed and cleared via GIMAC ([source, 2026-07-29](https://www.gabonreview.com/cemac-moins-de-cash-plus-de-numerique-la-beac-deploie-le-qr-code-interoperable/)).
 - AfricaNenda says BEAC owns 99.2% of GIMACPAY, is its overseer and settlement agent, and the switch serves payment providers in Gabon ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
 
-### Guinea: 4 Operating
-
-The central bank ran or oversaw a national payment switch in 2026; no source found reports a regional link.
-
-- AGUIDUTEN congratulated the Banque Centrale de la Republique de Guinee and Guineenne de Monetique on the design and implementation of NimbaPay, the national instant payment platform whose launch it welcomed ([source, 2026-07-26](https://focusguinee.info/2026/07/26/laguiduten-salue-le-lancement-de-nimbapay-la-plateforme-nationale-de-paiement-instantane/)).
-- The document says NimbaPay, Guinea's national instant payment system, was developed under the leadership of the Central Bank of the Republic of Guinea (BCRG), implemented by Guineenne de Monetique, and launched on 23 July 2026 ([source, 2026-07-23](https://www.itnewsafrica.com/2026/07/guinea-launches-nimbapay-opening-a-new-era-of-instant-and-inclusive-digital-payments/)).
-
 ### Guinea-Bissau: 4 Operating
 
 The central bank oversaw a national payment switch in 2026; live participation in PAPSS is not on record.
 
 - BCEAO runs PI-SPI, the instant payment platform for UEMOA members including Guinea-Bissau, launched 30 September 2025 with 175 connected participants a year later ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
 - The BCEAO list says the BCEAO builds and runs PI-SPI, an instant payment switch serving Guinea-Bissau ([source, 2026-09-30](https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf)).
-
-### Kenya: 4 Operating
-
-The central bank licenses payment providers and regulates a domestic switch; PAPSS payments reach Kenya in 2026, but none is reported going out.
-
-- In a speech published 13 March 2026, the National Bank of Rwanda says the passporting MoU applies to payment service providers licensed by their home supervisory authority, the central bank ([source, 2026-03-13](https://www.bis.org/speeches/20260313-signing-mou-between-central-bank-kenya-and-national-bank-rwanda)).
-- The Central Bank of Kenya's directory as at 6 November 2025 lists 41 authorised payment service providers, including mobile money issuers such as Safaricom, Airtel Money and Telkom Kenya ([source, 2025-11-06](https://web.archive.org/web/20260113134401/https://www.centralbank.go.ke/wp-content/uploads/2025/11/Directory-of-Authorized-Payment-Service-Providers-6-November-2025.pdf)).
-- The Kenswitch release describes Kenswitch as a domestic payment switch regulated by the Central Bank of Kenya, connecting banks, SACCOs, microfinance institutions and mobile money providers ([source, 2026-11-02](https://www.business-standard.com/content/press-releases-ani/kenswitch-partners-with-payu-s-wibmo-to-strengthen-online-card-security-in-kenya-126110200460_1.html)).
 
 ### Lesotho: 4 Operating
 
@@ -230,13 +269,6 @@ The central bank ran or oversaw a national payment switch in 2026; no source fou
 
 - The Central Bank of Libya directed commercial banks by letter of 4 March 2026 to activate the LYPay instant payment system in their banking apps for QR-code purchases at POS devices by 8 March ([source, 2026-03-04](https://libyaherald.com/2026/03/aldabaiba-government-and-cbl-take-further-actions-to-encourage-increased-e-payments-use-cbl-reduces-new-fx-bureaux-commission)).
 - The Central Bank of Libya says it runs the LYPay and OnePay instant payment services, launched in 2024, and will raise their transfer and purchase limits ([source, 2024-12-26](https://cbl.gov.ly/en/instant-payment-services-statistics/)).
-
-### Malawi: 4 Operating
-
-The central bank oversaw a national payment switch in 2025; live participation in PAPSS is not on record.
-
-- The deck says National Switch Limited, which integrates all banks and mobile money operators for instant payments, is supervised by the Reserve Bank of Malawi ([source, 2025](https://www.id4africa.com/2025/files/T3-P3-S2-3-Malawi_FINAL.pdf)).
-- The Reserve Bank of Malawi and the Bank of Zambia supervise the COMESA Digital Retail Payments Platform linking the two countries ([source, 2025-10](https://mwnation.com/comesa-payment-system-connects-malawi-zambia)).
 
 ### Mali: 4 Operating
 
@@ -283,13 +315,6 @@ The central bank oversaw a national payment switch in 2026; live participation i
 
 - BCEAO runs PI-SPI, the instant payment platform for UEMOA members including Niger, launched 30 September 2025 with 175 connected participants a year later ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
 - BCEAO says it set up the PI-SPI instant-payment interoperability platform, allowing account-to-account transfers between different types of accounts across the UMOA, of which Niger is a member ([source, 2026-09-15](https://www.lesahel.org/digitalisation-et-services-financiers-numeriques-de-la-bceao-renforcer-linclusion-financiere-la-modernisation-des-services-financiers-et-la-resilience-du-systeme-financier-de-l/)).
-
-### Rwanda: 4 Operating
-
-The central bank ran or oversaw a national payment switch in 2026; no source found reports a regional link.
-
-- The National Bank of Rwanda says it monitors the eKash payment and transfer system, launched nationally on 14 July 2026, and works with providers to fix disruptions ([source, 2026-09-02](https://radiotv10.rw/en/rwandas-new-ekash-payment-system-wins-praise-but-users-report-lingering-transfer-glitches/)).
-- Taarifa reports that interoperability runs through the National Bank of Rwanda's eKash platform, rolled out months before July 2026 ([source, 2026-07](https://taarifa.rw/2026/07/31/ekash-was-designed-to-bridge-the-digital-divide-but-airtel-moneys-struggles-risk-leaving-rural-users-behind/)).
 
 ### Sao Tome and Principe: 4 Operating
 
@@ -339,12 +364,6 @@ The central bank licensed payment providers in 2026 and supervised the national 
 
 - EBS general manager Saif Barri says EBS operates Sudan's national payments infrastructure under Central Bank of Sudan supervision, including the national switch that connects all Sudanese banks and settlement with the central bank ([source, 2026-10-25](https://hawasmagazine.com/?p=23253)).
 
-### Tanzania: 4 Operating
-
-The central bank ran or oversaw a national payment switch in 2025; no source found reports a regional link.
-
-- The Bank of Tanzania capped the maximum cost of single transactions in the Tanzania Automated Clearing House and the instant payment system at 2,000/- in 2024 and 2025, with a focus on the Tanzania Instant Payment System (TIPS) ([source, 2025](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/interoperability-costs-cut-while-113-agencies-operate-payments-systems-2026-04-28-111407)).
-
 ### Togo: 4 Operating
 
 The central bank oversaw a national payment switch in 2026; live participation in PAPSS is not on record.
@@ -357,18 +376,6 @@ The central bank oversaw a national payment switch in 2026; live participation i
 The central bank oversaw the national interbank clearing system in 2026; no source found says whether Tunisian payments run on a continental payment system.
 
 - The BCT states it manages and supervises the SGMT RTGS (in service since November 2006) and performs surveillance of the SIBTEL clearing system ([source, 2026-09-03](https://www.bct.gov.tn/bct/siteprod/page.jsp?id=96)).
-
-### Uganda: 4 Operating
-
-The Bank of Uganda licensed payment providers in 2025 and runs the RTGS and clearing house; no source found says Uganda is live on PAPSS.
-
-- The Bank of Uganda notice says its RTGS and ACH services, part of the national payments infrastructure, are in service until a scheduled closure from 5 to 9 November 2026 for an upgrade ([source, 2026-11-03](https://www.bou.or.ug/uploads/Public_Notice_on_RTGS_Temporary_Closure_f3e46d259e.pdf)).
-
-### Zambia: 4 Operating
-
-The central bank oversaw a national payment switch in 2024; live participation in PAPSS is not on record.
-
-- The Bank of Zambia says it oversees the national payment systems, including the National Financial Switch, which processed K131.9 billion and 140,496,750 transactions in 2024 with 34 participants live ([source, 2024](https://www.boz.zm/sites/default/files/2026-01/2024NPSAnnualReport_0.pdf)).
 
 ### Algeria: 3 Established
 

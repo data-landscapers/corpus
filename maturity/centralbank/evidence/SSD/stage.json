@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "SSD-004;SSD-005;SSD-002",
       "gaps": "No source found since October 2023 says the country takes part in PAPSS.",
-      "note": "On 24 November 2026 the Bank of South Sudan and the finance ministry launched SSIPSS, an interbank RTGS and automated clearing house, read as a switch it runs, as for Uganda's RTGS and ACH: stage 4. No PAPSS participation has been found, so not 5.",
-      "as_at": "2026-11-26"
+      "note": "On 24 November 2026 the Bank of South Sudan launched an interbank system whose automated clearing house carries low-value payments, a retail clearing system that answers question 3: stage 4. No PAPSS participation has been found, so not 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }

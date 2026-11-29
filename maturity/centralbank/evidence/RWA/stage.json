@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "4",
+      "stage": "5",
       "mandate": "licensing",
       "switch": "overseen",
-      "regional": "",
+      "regional": "live",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-005;RWA-006",
-      "gaps": "No source found since October 2023 says the country is live on PAPSS: a regional payment system, or joining PAPSS, does not count.",
-      "note": "The NBR oversees eKash, the national instant payment system launched nationwide on 14 July 2026. No regional link has been found.",
-      "as_at": "2026-10-24"
+      "stage_sources": "RWA-005;RWA-006;RWA-011",
+      "gaps": "",
+      "note": "The NBR oversees eKash, the national instant payment system launched nationwide on 14 July 2026. PAPSS's June 2026 coverage sheet lists Rwanda among countries with live send-and-receive participants: stage 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }

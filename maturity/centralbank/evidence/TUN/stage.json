@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "TUN-002",
       "gaps": "No source found reports Tunisian payments running on PAPSS: the BCT has belonged since February 2024 and sets how banks join, with no live participation reported.",
-      "note": "The BCT manages the SGMT RTGS and oversees SIBTEL, the interbank clearing system, read as an interoperability arrangement in service. Its PAPSS membership since February 2024 reports no live participation, which the study does not count.",
-      "as_at": "2026-10-24"
+      "note": "The BCT oversees SIBTEL, the interbank retail clearing system, which answers question 3; its SGMT RTGS alone would not. Its PAPSS membership since February 2024 reports no live participation, so not stage 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }

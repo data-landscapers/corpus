@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "4",
+      "stage": "5",
       "mandate": "licensing",
       "switch": "overseen",
-      "regional": "",
+      "regional": "live",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-002",
-      "gaps": "No source found since October 2023 says the country is live on PAPSS.",
-      "note": "Restaged by hand 2026-11-10 (housekeeping 57): NALA's payment licences from the Bank of Uganda (UGA-003) and 17 payment licences approved in a year (UGA-004); its RTGS and ACH answer the switch question.",
-      "as_at": "2026-11-10"
+      "stage_sources": "UGA-002;UGA-007",
+      "gaps": "",
+      "note": "The Bank of Uganda licenses payment providers and runs an automated clearing house beside the RTGS, which answers question 3. PAPSS's June 2026 coverage sheet lists Uganda among countries with live send-and-receive participants: stage 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }

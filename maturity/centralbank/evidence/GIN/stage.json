@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "4",
+      "stage": "5",
       "mandate": "licensing",
       "switch": "overseen",
-      "regional": "",
+      "regional": "live",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-009;GIN-004",
-      "gaps": "No source found since October 2023 says the country is live on PAPSS: a regional payment system, or joining PAPSS, does not count.",
-      "note": "The BCRG led NimbaPay, the national instant payment system launched on 22 July 2026 linking banks, e-money and microfinance institutions. No regional link has been found.",
-      "as_at": "2026-10-24"
+      "stage_sources": "GIN-009;GIN-004;GIN-018",
+      "gaps": "",
+      "note": "The BCRG led NimbaPay, the national instant payment system launched on 22 July 2026. PAPSS's June 2026 coverage sheet lists Guinea among countries with live send-and-receive participants: stage 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }

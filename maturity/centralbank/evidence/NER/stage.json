@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "NER-007;NER-003",
       "gaps": "No source found since October 2023 says the country is live on PAPSS: a regional payment system, or joining PAPSS, does not count.",
-      "note": "Restaged on the rewritten rung 5 (Bill, 2026-10-25): PAPSS fully operational only; a regional payment system, or joining PAPSS, no longer answers it.",
-      "as_at": "2026-10-25"
+      "note": "The BCEAO runs PI-SPI, the union's shared instant payment platform in service since September 2025, which answers question 3 for each member. PI-SPI is a regional system and no live PAPSS participation has been found, so not stage 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }

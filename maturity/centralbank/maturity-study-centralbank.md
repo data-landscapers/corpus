@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-centralbank.md — the central bank's oversight of digital payments, in four questions
-last_reviewed: 2026-10-25
+last_reviewed: 2026-11-29
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -30,7 +30,7 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Is a payments mandate being set up? | A source from the last three years says the central bank's payments mandate or e-money rules are being drafted, or it oversees payments by circular only |
 | 2 | Does the central bank license payment providers? | A source from the last three years says the central bank licenses or authorises mobile money, e-money or payment service providers |
-| 3 | Does it run or oversee a national switch? | A source from the last three years says the central bank runs or oversees a national payment switch or interoperability arrangement in service. An interbank retail clearing system the central bank manages counts *(Bill, 2026-10-25)* |
+| 3 | Does it run or oversee a national switch? | A source from the last three years says the central bank runs or oversees, for the country, a payment switch, an instant payment system or an interbank retail clearing system (automated clearing house, electronic funds transfer or cheque clearing) carrying payments. In a monetary union, the union central bank's shared system counts for each member. A high-value settlement system (RTGS) alone, a link between two countries, or a system announced and not yet carrying payments is not a yes |
 | 4 | Is the country live on PAPSS? | A source from the last three years says the country's banks or payment providers send and receive payments through PAPSS. Joining PAPSS, or a regional payment system, is not a yes |
 
 ## 3. The ladders
@@ -42,10 +42,12 @@ Asked in order. Each is answered with a date and a link.
 | 1 No mandate | A source from the past three years says the central bank has no mandate over payment systems or e-money. |
 | 2 Mandate in drafting | Yes to 1 |
 | 3 Licensing providers | Yes to 2 |
-| 4 Overseeing a switch | Yes to 3 |
+| 4 Overseeing a switch | Yes to 3: a switch, an instant payment system or a retail clearing system in service; an RTGS alone does not count |
 | 5 Live on PAPSS | Yes to 4 |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `mandate` (`licensing`, `drafting`, `none`) for stage 1 and questions 1 and 2, `switch` (`overseen`) for 3 and `regional` (`live`, `joined`, `regional`) for 4, where only `live` is a yes.
+
+**Rung 4 rewritten** *(2026-11-29, R185: the second drafter read RTGS and cheque clearing as no switch where the first read them as one; agreement 55%)*: question 3 now names what answers it, folding in Bill's ruling of 2026-10-25 that an interbank retail clearing system counts, and says that a monetary union's shared system (PI-SPI, GIMACPAY) counts for each member while an RTGS alone does not. Every cell was restaged `--kind ladder`; none moved.
 
 **Rung 5 rewritten** *(Bill, 2026-10-25)*: PAPSS fully operational only; a regional payment system (PI-SPI, GIMACPAY, SADC-RTGS, REPSS, EAPS) no longer answers it, and joining PAPSS does not. The 94 `linked` facts were revalued (`corrections.csv`). Nineteen cells fell from 5 to 4, and Uganda, whose only fact was the East African Payment System, to unplaced. Djibouti, the Gambia, Ghana, Liberia, Nigeria, Sierra Leone and Zimbabwe hold 5 on live PAPSS participation.
 

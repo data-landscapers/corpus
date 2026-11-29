@@ -15,7 +15,7 @@ broadbandstrategy,plan,gov.policy--broadband-strategy,2026-10-23,20,61,149,90,0
 businesspayments,business,dpi.pay--b2b-and-b2g-functionality,2026-10-23,24,60.0,202,90,0
 businessregister,business,dpi.registry--business-register,2026-10-23,23,58.2,225,80,0
 censuses,census,data.statistics--censuses-and-surveys,2026-10-24,22,92.5,293,85,0
-centralbank,centralbank,dpi.pay--governance-role-of-central-bank,2026-10-24,22,92.5,227,55,0
+centralbank,centralbank,dpi.pay--governance-role-of-central-bank,2026-11-29,13,51,103,100,0
 civilregister,civil,dpi.registry--civil-register,2026-10-24,22,92.6,183,95,0
 civilserviceskills,csskills,capacity.literacy--digital-literacy-civil-service,2026-10-25,17,65.9,171,90,0
 cloudstrategy,policy,gov.policy--data-storage-cloud-strategy,2026-10-25,17,65.9,104,88,0
@@ -85,7 +85,7 @@ nationaldatacentres,national,infra.store--local-data-centre-capacity-national-pr
 nonstatefinance,private,finance.new--mobilisation-of-non-state-finance,2026-11-11,21,85,170,70,0
 offsitebackup,backup,infra.store--off-site-backup-capacity,2026-11-11,13,54,82,100,0
 opendatapolicy,policy,gov.policy--open-data-policy,2026-11-12,26,94,94,79,0
-opendatause,use,data.open--use-of-open-data,2026-11-12,26,94,97,60,6
+opendatause,use,data.open--use-of-open-data,2026-11-12,26,94,97,95,0
 opendiscussion,discussion,gov.discourse--open-discussion-of-government-policy,2026-11-12,26,94,305,90,0
 paymentslaw,law,gov.legislate--digital-payments-legislation,2026-11-12,26,94,153,75,0
 paymentsuptake,uptake,dpi.pay--population-uptake,2026-11-12,26,94,74,,4
