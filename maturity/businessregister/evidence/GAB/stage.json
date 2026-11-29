@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "unplaced",
-      "registration": "",
+      "stage": "2",
+      "registration": "underway",
       "shared": "",
       "owners": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether firms can register online.",
-      "note": "First pass: counted from the four questions by study-ladder-businessregister.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "GAB-003",
+      "gaps": "No source found since October 2023 says: can firms register online. IBAGHE is the SME ministry's register, not shown to be the register on which firms are created; the investment one-stop shop's online company creation is last dated June 2023.",
+      "note": "Stage 4c 2026-11-29: the SME ministry and ANINF launched IBAGHE in October 2024, a digitised register on which SMEs file and track registrations online, so a digital register is in service for SMEs. The source does not tie it to company creation, so not 3.",
+      "as_at": "2026-11-29"
     }
   ]
 }

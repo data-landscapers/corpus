@@ -23,9 +23,9 @@ The African Union's Digital Transformation Strategy asks for an electronic busin
 | 5 Mature | 0 |
 | 4 Operating | 4 |
 | 3 Established | 31 |
-| 2 Nascent | 16 |
+| 2 Nascent | 17 |
 | 1 Absent | 0 |
-| Unplaced | 1 |
+| Unplaced | 0 |
 | No evidence | 2 |
 
 ## Countries
@@ -292,6 +292,12 @@ A digital business register was under way in 2024; online registration is not on
 
 - Real Equatorial Guinea reports the commerce minister demanding that the Ventanilla Unica Empresarial, the country's one-stop company-creation counter, cut incorporation to three days at most ([source, 2024-07-20](https://realequatorialguinea.com/destacado/politica/gobierno-muestra-su-descontento-por-la-tardanza-para-crear-una-empresa-en-la-ventanilla-unica-empresarial/)).
 
+### Gabon: 2 Nascent
+
+A digital register for small firms opened in 2024; whether firms can be created online since 2023 is not known.
+
+- ANINF states that on 8 October 2024 the SME ministry and ANINF launched IBAGHE, a public portal on which SMEs submit and track their registration applications online, backed by a digitised SME registry ([source, 2024-10-08](https://aninf.ga/lancement-de-la-plateforme-ibaghe-laninf-au-coeur-de-la-transformation-numerique-des-pme-au-gabon/)).
+
 ### Gambia: 2 Nascent
 
 A digital business register was under way in 2026; online registration is not on record.
@@ -357,12 +363,6 @@ A new business register was being built in 2026; beneficial owners were recorded
 
 - PACRA's Papias Banda said a three-year, GIZ-funded rebuild of the business register began in December 2025, with development of the new register starting in January 2026 ([source, 2026-01](https://www.zambiamonitor.com/pacra-unveils-three-year-plan-to-modernize-zambias-beneficial-ownership-registers-promote-integrity/)).
 - Open Ownership says it has partnered with PACRA and GIZ to build an in-house next-generation system with a form builder and case management to digitise over one hundred PACRA services, starting with name clearance, registration and incorporation including BO declaration ([source, 2026-03-06](https://www.openownership.org/en/blog/beneficial-ownership-and-business-register-reform-in-zambia-announcing-our-new-partnership-with-pacra/)).
-
-### Gabon: Unplaced
-
-Nothing found since 2023 names a digital business register, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether firms can register online.
 
 ### Eritrea: No evidence
 
