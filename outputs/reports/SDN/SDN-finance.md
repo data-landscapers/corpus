@@ -1,6 +1,6 @@
 ---
 title: Sudan: finance
-compiled: 2026-11-15
+compiled: 2026-11-29
 place: SDN
 ---
 
@@ -16,7 +16,7 @@ place: SDN
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">5</td><td class="num">3</td><td class="num">&lt;1</td><td class="num total">8</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">4</td><td class="num">3</td><td class="num">&lt;1</td><td class="num total">8</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
 <a class="btn" href="https://corpus.data-landscapers.io/countries/SDN/all-finance.html">Full table &mdash; 14 rows, all 12 fields &rarr;</a>
@@ -39,10 +39,10 @@ place: SDN
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">5</td><td class="num">3</td><td class="num">&lt;1</td><td class="num total">8</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">4</td><td class="num">3</td><td class="num">&lt;1</td><td class="num total">8</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SDN/finance.html">Full table &mdash; 14 commitments, all 26 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SDN/finance.html">Full table &mdash; 14 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SDN/SDN-nonstate.csv" download>&darr; Download CSV</a>
 </div>

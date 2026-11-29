@@ -1,6 +1,6 @@
 ---
 title: São Tomé and Príncipe: finance
-compiled: 2026-11-12
+compiled: 2026-11-29
 place: STP
 ---
 
@@ -62,6 +62,6 @@ place: STP
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/STP/finance.html">Full table &mdash; 31 commitments, all 26 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/STP/finance.html">Full table &mdash; 31 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/STP/STP-nonstate.csv" download>&darr; Download CSV</a>
 </div>

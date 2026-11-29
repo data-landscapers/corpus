@@ -1,6 +1,6 @@
 ---
 title: Mozambique: finance
-compiled: 2026-11-06
+compiled: 2026-11-29
 place: MOZ
 ---
 
@@ -11,14 +11,14 @@ place: MOZ
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">304</td><td class="num">200</td><td class="num zero"></td><td class="num zero"></td><td class="num">202</td><td class="num zero"></td><td class="num total">707</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">239</td><td class="num zero"></td><td class="num zero"></td><td class="num">15</td><td class="num">16</td><td class="num">12</td><td class="num total">282</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">94</td><td class="num">&lt;1</td><td class="num">60</td><td class="num">8</td><td class="num">6</td><td class="num">7</td><td class="num total">174</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">14</td><td class="num">9</td><td class="num">1</td><td class="num">6</td><td class="num">93</td><td class="num zero"></td><td class="num total">122</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">93</td><td class="num">&lt;1</td><td class="num">60</td><td class="num">8</td><td class="num">6</td><td class="num">7</td><td class="num total">173</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">13</td><td class="num">9</td><td class="num">1</td><td class="num">6</td><td class="num">92</td><td class="num zero"></td><td class="num total">122</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">31</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">19</td><td class="num">7</td><td class="num total">58</td></tr>
-<tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num">24</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num total">32</td></tr>
-<tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num total">6</td></tr>
+<tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num">24</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num total">33</td></tr>
+<tr><th scope="row">Geospatial data</th><td class="num">4</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num total">6</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num">3</td><td class="num">1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">4</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num total">4</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">3</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">3</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">2</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">2</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
@@ -32,7 +32,7 @@ place: MOZ
 <tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Access to services</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">0</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">690</td><td class="num">236</td><td class="num">64</td><td class="num">34</td><td class="num">340</td><td class="num">30</td><td class="num total">1,395</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">688</td><td class="num">235</td><td class="num">65</td><td class="num">35</td><td class="num">340</td><td class="num">30</td><td class="num total">1,393</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
 <a class="btn" href="https://corpus.data-landscapers.io/countries/MOZ/all-finance.html">Full table &mdash; 265 rows, all 12 fields &rarr;</a>
@@ -72,13 +72,13 @@ place: MOZ
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">304</td><td class="num">200</td><td class="num zero"></td><td class="num zero"></td><td class="num">200</td><td class="num zero"></td><td class="num total">704</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">239</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">239</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">94</td><td class="num">&lt;1</td><td class="num">60</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">155</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">14</td><td class="num">9</td><td class="num">1</td><td class="num">6</td><td class="num">92</td><td class="num zero"></td><td class="num total">121</td></tr>
-<tr><th scope="row">Digital Identity and CRVS</th><td class="num">31</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">4</td><td class="num total">35</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">93</td><td class="num">&lt;1</td><td class="num">60</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">154</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">13</td><td class="num">9</td><td class="num">1</td><td class="num">6</td><td class="num">91</td><td class="num zero"></td><td class="num total">120</td></tr>
+<tr><th scope="row">Digital Identity and CRVS</th><td class="num">31</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">3</td><td class="num total">35</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num">24</td><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">26</td></tr>
-<tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">4</td></tr>
+<tr><th scope="row">Geospatial data</th><td class="num">4</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">5</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num">3</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">4</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">3</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">3</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">2</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">2</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
@@ -92,10 +92,10 @@ place: MOZ
 <tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Access to services</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">0</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">690</td><td class="num">236</td><td class="num">64</td><td class="num">9</td><td class="num">292</td><td class="num">4</td><td class="num total">1,294</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">688</td><td class="num">235</td><td class="num">65</td><td class="num">9</td><td class="num">291</td><td class="num">4</td><td class="num total">1,292</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MOZ/finance.html">Full table &mdash; 155 commitments, all 26 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MOZ/finance.html">Full table &mdash; 155 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MOZ/MOZ-nonstate.csv" download>&darr; Download CSV</a>
 </div>

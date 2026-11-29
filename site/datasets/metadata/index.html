@@ -662,7 +662,7 @@
       </tbody>
       </table>
       <h2 id="non-state-finance">Non-state finance</h2>
-      <p>One row per commitment to digital transformation from a financier other than the state. Each is tagged to one country or region only, so totals by place sum without double-counting. Figures are commitments, not disbursements, in millions of US dollars at a rate dated to the year of announcement; a multi-year commitment sits wholly in its start year. A commitment that is only partly digital, or whose scope is unclear, counts at 50% in <code>commitment_usd_m</code>, because its digital part cannot be separated: double it for the amount announced, and <code>scope_basis</code> says why it was judged so. A commitment where digital is incidental to another purpose is left out.</p>
+      <p>One row per commitment to digital transformation from a financier other than the state. Each is tagged to one country or region only, so totals by place sum without double-counting. Figures are commitments, not disbursements, in millions of US dollars at a rate dated to the year of announcement; a multi-year commitment sits wholly in <code>year</code>, the year it was committed, and <code>start_year</code> gives the year the activity starts where the source states one. Amounts are to the thousand dollars. A commitment that is only partly digital, or whose scope is unclear, counts at 50% in <code>commitment_usd_m</code>, because its digital part cannot be separated: double it for the amount announced, and <code>scope_basis</code> says why it was judged so. A commitment where digital is incidental to another purpose is left out.</p>
       <p class="lookup-csv"><a class="btn btn--sm" href="../../metadata/non-state-finance-metadata.csv" download>&darr; CSV</a></p>
 
       <table>
@@ -678,8 +678,12 @@
       <td>The ISO 3166-1 alpha-3 code for the recipient country, or the region code for a commitment to several countries</td>
       </tr>
       <tr>
+      <td>year</td>
+      <td>The year the commitment was made: the commitment year where the source gives one, else the start year, else the year the source was published. The whole amount sits in this year.</td>
+      </tr>
+      <tr>
       <td>start_year</td>
-      <td>The year in which the finance was approved or committed. In some circumstances this may be a planned, rather than actual, start year.</td>
+      <td>The year the financed activity starts, where the source states one</td>
       </tr>
       <tr>
       <td>end_year</td>
@@ -719,7 +723,7 @@
       </tr>
       <tr>
       <td>commitment_usd_m</td>
-      <td>The committed value of  the finance in millions of US dollars. If the commitment was made in a different currency this is reported in the original amount column and has been converted to USD using IMF annual average rates. A commitment whose scope is partial or unclear counts at half its value.</td>
+      <td>The committed value of the finance in millions of US dollars, to the thousand dollars. If the commitment was made in a different currency this is reported in the original amount column and has been converted to USD using IMF annual average rates. A commitment whose scope is partial or unclear counts at half its value.</td>
       </tr>
       <tr>
       <td>amount_basis</td>
@@ -759,7 +763,7 @@
       </tr>
       <tr>
       <td>original_amount</td>
-      <td>The amount and currency of the legal commitment</td>
+      <td>The amount and currency of the legal commitment, as the source states it</td>
       </tr>
       <tr>
       <td>project_id</td>
@@ -1301,7 +1305,7 @@
     <div class="colophon">
       <strong>About this page</strong>
       <dl>
-        <dt>Built</dt><dd class="mono">2026-11-28</dd>
+        <dt>Built</dt><dd class="mono">2026-11-29</dd>
         <dt>Source</dt><dd><code>content/datasets-metadata.md</code> &mdash; the page is that file, converted</dd>
         <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd>
       </dl>

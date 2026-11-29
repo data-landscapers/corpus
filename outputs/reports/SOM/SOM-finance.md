@@ -1,6 +1,6 @@
 ---
 title: Somalia: finance
-compiled: 2026-11-06
+compiled: 2026-11-29
 place: SOM
 ---
 
@@ -11,7 +11,7 @@ place: SOM
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">15</td><td class="num zero"></td><td class="num">79</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num total">98</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num">70</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">70</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">53</td><td class="num">4</td><td class="num zero"></td><td class="num">2</td><td class="num">1</td><td class="num">2</td><td class="num total">63</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">53</td><td class="num">4</td><td class="num zero"></td><td class="num">3</td><td class="num">1</td><td class="num">3</td><td class="num total">64</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">31</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">31</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">25</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">5</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">30</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">5</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num total">9</td></tr>
@@ -22,7 +22,7 @@ place: SOM
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">205</td><td class="num">4</td><td class="num">83</td><td class="num">9</td><td class="num">4</td><td class="num">7</td><td class="num total">313</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">205</td><td class="num">4</td><td class="num">83</td><td class="num">10</td><td class="num">4</td><td class="num">8</td><td class="num total">314</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
 <a class="btn" href="https://corpus.data-landscapers.io/countries/SOM/all-finance.html">Full table &mdash; 55 rows, all 12 fields &rarr;</a>
@@ -58,7 +58,7 @@ place: SOM
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">15</td><td class="num zero"></td><td class="num">79</td><td class="num zero"></td><td class="num zero"></td><td class="num total">94</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num">70</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">70</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">53</td><td class="num">4</td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num total">59</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">53</td><td class="num">4</td><td class="num zero"></td><td class="num">2</td><td class="num">1</td><td class="num total">60</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">31</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">31</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">25</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">5</td><td class="num zero"></td><td class="num total">30</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">5</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num">1</td><td class="num total">9</td></tr>
@@ -67,10 +67,10 @@ place: SOM
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">205</td><td class="num">4</td><td class="num">83</td><td class="num">6</td><td class="num">2</td><td class="num total">300</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">205</td><td class="num">4</td><td class="num">83</td><td class="num">6</td><td class="num">3</td><td class="num total">301</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SOM/finance.html">Full table &mdash; 33 commitments, all 26 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SOM/finance.html">Full table &mdash; 33 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SOM/SOM-nonstate.csv" download>&darr; Download CSV</a>
 </div>

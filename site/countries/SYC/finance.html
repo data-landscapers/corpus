@@ -67,8 +67,13 @@
     },
     {
       "@type": "PropertyValue",
+      "name": "year",
+      "description": "The year the commitment was made: the commitment year where the source gives one, else the start year, else the year the source was published. The whole amount sits in this year."
+    },
+    {
+      "@type": "PropertyValue",
       "name": "start_year",
-      "description": "The year in which the finance was approved or committed. In some circumstances this may be a planned, rather than actual, start year."
+      "description": "The year the financed activity starts, where the source states one"
     },
     {
       "@type": "PropertyValue",
@@ -108,7 +113,7 @@
     {
       "@type": "PropertyValue",
       "name": "commitment_usd_m",
-      "description": "The committed value of  the finance in millions of US dollars. If the commitment was made in a different currency this is reported in the original amount column and has been converted to USD using IMF annual average rates. A commitment whose scope is partial or unclear counts at half its value."
+      "description": "The committed value of the finance in millions of US dollars, to the thousand dollars. If the commitment was made in a different currency this is reported in the original amount column and has been converted to USD using IMF annual average rates. A commitment whose scope is partial or unclear counts at half its value."
     },
     {
       "@type": "PropertyValue",
@@ -158,7 +163,7 @@
     {
       "@type": "PropertyValue",
       "name": "original_amount",
-      "description": "The amount and currency of the legal commitment"
+      "description": "The amount and currency of the legal commitment, as the source states it"
     },
     {
       "@type": "PropertyValue",
@@ -205,7 +210,7 @@
     "value": 4
   },
   "temporalCoverage": "2015/2022",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-11-29",
   "isPartOf": "https://corpus.data-landscapers.io/finance/#dataset"
 }
 </script>
@@ -326,15 +331,15 @@
 </div>
 
     <div class="dl-datatable"
-      data-src="SYC-nonstate.csv?v=21dd46fbfabd"
-      data-cols="start_year, published_date, financier, primary_topic, instrument, commitment_usd_m, status, title, description, recipient_organisation, url"
+      data-src="SYC-nonstate.csv?v=1dd32b1b6f32"
+      data-cols="year, published_date, financier, primary_topic, instrument, commitment_usd_m, status, title, description, recipient_organisation, url"
       data-filters="financier, african, primary_topic, instrument, aid, scope, status, beneficiary_type"
-      data-numeric="start_year, end_year, commitment_usd_m"
+      data-numeric="year, start_year, end_year, commitment_usd_m"
       data-links="url"
-      data-detail="recipient, start_year, end_year, published_date, financier, african, primary_topic, instrument, aid, commitment_usd_m, amount_basis, amount_quality, scope, scope_basis, status, title, description, beneficiary_type, recipient_organisation, original_amount, project_id, iati_activity_id, url, financier_slug, deal_id, record"
+      data-detail="recipient, year, start_year, end_year, published_date, financier, african, primary_topic, instrument, aid, commitment_usd_m, amount_basis, amount_quality, scope, scope_basis, status, title, description, beneficiary_type, recipient_organisation, original_amount, project_id, iati_activity_id, url, financier_slug, deal_id, record"
       data-labels="{&quot;aid&quot;: {&quot;true&quot;: &quot;Aid&quot;, &quot;false&quot;: &quot;Not aid&quot;}}"
       data-filter-all="{&quot;aid&quot;: &quot;Aid and non-aid&quot;, &quot;african&quot;: &quot;African and non-African&quot;}"
-      data-sort="start_year:desc"
+      data-sort="year:desc"
       data-empty="No commitment matches those filters.">
       <div class="dt-controls">
         <span class="dt-title">Seychelles &mdash; non-state finance</span>
@@ -345,7 +350,7 @@
       <noscript>
         <p>Sorting and filters need JavaScript. <a href="SYC-nonstate.csv">Download the CSV</a> for every row and field.</p>
       </noscript>
-      <div class="dt-baked"><table class="data-table" style="width:2349px"><colgroup><col style="width:91px"><col style="width:97px"><col style="width:227px"><col style="width:163px"><col style="width:103px"><col style="width:103px"><col style="width:91px"><col style="width:251px"><col style="width:522px"><col style="width:220px"><col style="width:481px"></colgroup><thead><tr><th class="num sort-desc">start_​year</th><th>published_​date</th><th>financier</th><th>primary_​topic</th><th>instrument</th><th class="num">commitment_​usd_​m</th><th>status</th><th>title</th><th>description</th><th>recipient_​organisation</th><th>url</th></tr></thead>
+      <div class="dt-baked"><table class="data-table" style="width:2349px"><colgroup><col style="width:91px"><col style="width:97px"><col style="width:227px"><col style="width:163px"><col style="width:103px"><col style="width:103px"><col style="width:91px"><col style="width:251px"><col style="width:522px"><col style="width:220px"><col style="width:481px"></colgroup><thead><tr><th class="num sort-desc">year</th><th>published_​date</th><th>financier</th><th>primary_​topic</th><th>instrument</th><th class="num">commitment_​usd_​m</th><th>status</th><th>title</th><th>description</th><th>recipient_​organisation</th><th>url</th></tr></thead>
 <tbody>
 <tr><td class="num"><span class="dt-cell">2022</span></td><td><span class="dt-cell">2026-07-21</span></td><td><span class="dt-cell">Trade and Development Bank</span></td><td><span class="dt-cell">Connectivity</span></td><td><span class="dt-cell">Commercial Loan</span></td><td class="num"><span class="dt-cell">50</span></td><td><span class="dt-cell">Active</span></td><td><span class="dt-cell">Cable &amp; Wireless Seychelles Debt Refinancing and Digital Transformation Facility</span></td><td><span class="dt-cell">TDB provided a USD 50 million funding package to refinance Cable &amp; Wireless Seychelles' outstanding debt of USD 48.1 million from the original 2019 acquisition loan. The package includes bridging and term loan facilities, a USD 5 million convertible note (convertible to CWS equity at time of share listing), and a term loan in Seychelles Rupees. The transaction also supports CWS's digital transformation activities including eBill and self-care platforms, online registrations, and bill payments. CWS is exploring fintech innovations through Nebula Fintech Limited. Following the restructuring, TDB also acquired approximately 2.9% equity stake in CWS via an off-market transaction (December 2022). CWS subsequently listed on MERJ Exchange Seychelles in September 2022.</span></td><td><span class="dt-cell">Cable &amp; Wireless Seychelles Limited (CWS)</span></td><td><a href="https://www.tdbgroup.org/wp-content/uploads/2024/09/TDB-Group-Sustainability-and-Development-Impact-Report-2023.pdf" target="_blank" rel="noopener noreferrer" title="https://www.tdbgroup.org/wp-content/uploads/2024/09/TDB-Group-Sustainability-and-Development-Impact-Report-2023.pdf">www.tdbgroup.org/wp-content/uploads/2024/09/TDB-Group-Sustainab…</a></td></tr>
 <tr><td class="num"><span class="dt-cell">2019</span></td><td><span class="dt-cell">2026-07-21</span></td><td><span class="dt-cell">Trade and Development Bank</span></td><td><span class="dt-cell">Connectivity</span></td><td><span class="dt-cell">Commercial Loan</span></td><td class="num"><span class="dt-cell">50</span></td><td><span class="dt-cell">Active</span></td><td><span class="dt-cell">Cable &amp; Wireless Seychelles Acquisition Financing</span></td><td><span class="dt-cell">TDB served as Mandated Lead Arranger for a USD 70 million syndicated acquisition financing for CWS Investment Ltd (a group of Seychellois entrepreneurs) to acquire Cable &amp; Wireless Seychelles (CWS) from Liberty Latin America. TDB provided USD 50 million of its own balance sheet, with co-lending from Absa Group Limited and ABC Banking Corporation of Mauritius. CWS is Seychelles' leading ICT/telecoms operator, providing fixed-line, mobile, broadband, and FTTH services, placing CWS into 100% local ownership for the first time. The deal was TDB's largest transaction in Seychelles to date.</span></td><td><span class="dt-cell">CWS Investment Ltd / Cable &amp; Wireless Seychelles</span></td><td><a href="https://www.tdbgroup.org/tdb-arranges-seychelles-biggest-private-sector-deal-in-a-decade/" target="_blank" rel="noopener noreferrer" title="https://www.tdbgroup.org/tdb-arranges-seychelles-biggest-private-sector-deal-in-a-decade/">www.tdbgroup.org/tdb-arranges-seychelles-biggest-private-sector…</a></td></tr>
@@ -357,7 +362,7 @@
     <div class="colophon">
       <strong>About this table</strong>
       <dl>
-        <dt>Built</dt><dd class="mono">2026-11-28</dd>
+        <dt>Built</dt><dd class="mono">2026-11-29</dd>
         <dt>This file</dt><dd><a href="SYC-nonstate.csv">SYC-nonstate.csv</a> &mdash; updated as the data changes</dd>
         <dt>Source</dt><dd><code>outputs/non-state-finance/SYC-nonstate.csv</code>, compiled by the finance pass</dd>
         <dt>Fields</dt><dd><a href="../../metadata/non-state-finance-metadata.csv">non-state-finance-metadata.csv</a> &mdash; what each column means. One dictionary for every country&rsquo;s table, not a copy per country</dd>

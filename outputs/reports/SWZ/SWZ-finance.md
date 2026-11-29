@@ -1,6 +1,6 @@
 ---
 title: Eswatini: finance
-compiled: 2026-11-07
+compiled: 2026-11-29
 place: SWZ
 ---
 
@@ -21,7 +21,7 @@ place: SWZ
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">41</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">20</td><td class="num">14</td><td class="num">34</td><td class="num total">110</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">41</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">20</td><td class="num">14</td><td class="num">33</td><td class="num total">109</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
 <a class="btn" href="https://corpus.data-landscapers.io/countries/SWZ/all-finance.html">Full table &mdash; 70 rows, all 12 fields &rarr;</a>
@@ -69,6 +69,6 @@ place: SWZ
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SWZ/finance.html">Full table &mdash; 19 commitments, all 26 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SWZ/finance.html">Full table &mdash; 19 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SWZ/SWZ-nonstate.csv" download>&darr; Download CSV</a>
 </div>

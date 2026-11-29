@@ -1,6 +1,6 @@
 ---
 title: Cape Verde: finance
-compiled: 2026-11-25
+compiled: 2026-11-29
 place: CPV
 ---
 
@@ -10,7 +10,7 @@ place: CPV
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num">2027</th><th class="num total">Total</th></tr></thead>
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">70</td><td class="num zero"></td><td class="num zero"></td><td class="num">40</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num total">114</td></tr>
-<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">28</td><td class="num">12</td><td class="num zero"></td><td class="num">18</td><td class="num">45</td><td class="num">6</td><td class="num">1</td><td class="num total">110</td></tr>
+<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">27</td><td class="num">12</td><td class="num zero"></td><td class="num">18</td><td class="num">45</td><td class="num">6</td><td class="num">1</td><td class="num total">109</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">17</td><td class="num">6</td><td class="num">5</td><td class="num zero"></td><td class="num total">28</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">13</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">11</td><td class="num zero"></td><td class="num total">24</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num zero"></td><td class="num">16</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">16</td></tr>
@@ -24,7 +24,7 @@ place: CPV
 <tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">115</td><td class="num">28</td><td class="num">&lt;1</td><td class="num">82</td><td class="num">61</td><td class="num">30</td><td class="num">2</td><td class="num total">318</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">115</td><td class="num">28</td><td class="num">&lt;1</td><td class="num">82</td><td class="num">61</td><td class="num">29</td><td class="num">2</td><td class="num total">319</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
 <a class="btn" href="https://corpus.data-landscapers.io/countries/CPV/all-finance.html">Full table &mdash; 96 rows, all 12 fields &rarr;</a>
@@ -58,7 +58,7 @@ place: CPV
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">70</td><td class="num zero"></td><td class="num zero"></td><td class="num">40</td><td class="num zero"></td><td class="num zero"></td><td class="num total">110</td></tr>
-<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">28</td><td class="num">12</td><td class="num zero"></td><td class="num">10</td><td class="num">10</td><td class="num zero"></td><td class="num total">60</td></tr>
+<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">27</td><td class="num">12</td><td class="num zero"></td><td class="num">10</td><td class="num">10</td><td class="num zero"></td><td class="num total">59</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">13</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">11</td><td class="num total">24</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num zero"></td><td class="num">16</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">16</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">14</td><td class="num zero"></td><td class="num zero"></td><td class="num total">14</td></tr>
@@ -69,10 +69,10 @@ place: CPV
 <tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">115</td><td class="num">28</td><td class="num">&lt;1</td><td class="num">65</td><td class="num">12</td><td class="num">11</td><td class="num total">231</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">115</td><td class="num">28</td><td class="num">&lt;1</td><td class="num">65</td><td class="num">12</td><td class="num">11</td><td class="num total">232</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CPV/finance.html">Full table &mdash; 58 commitments, all 26 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CPV/finance.html">Full table &mdash; 58 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CPV/CPV-nonstate.csv" download>&darr; Download CSV</a>
 </div>

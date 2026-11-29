@@ -1,6 +1,6 @@
 ---
 title: Mauritius: finance
-compiled: 2026-11-07
+compiled: 2026-11-29
 place: MUS
 ---
 
@@ -84,10 +84,10 @@ place: MUS
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">National statistics</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">75</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">76</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">75</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">77</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MUS/finance.html">Full table &mdash; 14 commitments, all 26 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MUS/finance.html">Full table &mdash; 14 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MUS/MUS-nonstate.csv" download>&darr; Download CSV</a>
 </div>
