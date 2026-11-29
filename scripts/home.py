@@ -343,19 +343,24 @@ TEMPLATE = """<!DOCTYPE html>
         </a>
       </section>
 
-      <section class="col" aria-labelledby="col-reports">
+      <section class="col col--compact" aria-labelledby="col-reports">
         <h2 class="col__title" id="col-reports">Reports</h2>
         <a class="card" href="{base}/reports/AGO/AGO-status.html">
           <span class="card__name">Status</span>
           <span class="card__text">An overall assessment of each country&rsquo;s digital transformation.</span>
         </a>
-        <a class="card" href="{base}/maturity/countries/ben/">
-          <span class="card__name">Maturity</span>
-          <span class="card__text">Where each country stands on each indicator, and what changed in the last twelve months.</span>
-        </a>
         <a class="card" href="{base}/maturity/#gov.policy--digital-transformation-strategy">
-          <span class="card__name">Maturity map</span>
+          <span class="card__name">Maturity Assessment</span>
           <span class="card__text">Every country compared, by topic and indicator.</span>
+        </a>
+        <h2 class="col__title col__title--sub" id="col-indexes">Indexes</h2>
+        <a class="card" href="{base}/catalogue/">
+          <span class="card__name">Catalogue</span>
+          <span class="card__text">A searchable index of over {catalogue_n} news stories and other documents held in Corpus.</span>
+        </a>
+        <a class="card" href="{base}/whos-who/">
+          <span class="card__name">Who&rsquo;s Who</span>
+          <span class="card__text">Who held which position at which organisation, with the source that says so.</span>
         </a>
       </section>
 
@@ -370,18 +375,14 @@ TEMPLATE = """<!DOCTYPE html>
             <a href="{base}/finance/all/">The two combined</a>
           </span>
         </div>
-        <a class="card" href="{base}/catalogue/">
-          <span class="card__name">Catalogue</span>
-          <span class="card__text">A searchable index of over {catalogue_n} news stories and other documents held in Corpus.</span>
+        <a class="card" href="{base}/datasets/data-centres/">
+          <span class="card__name">Data centres</span>
+          <span class="card__text">Data centres across Africa: who operates each one, who controls it, and which hyperscalers are involved.</span>
         </a>
-        <div class="card">
-          <a class="card__name" href="{base}/datasets/">Ad hoc datasets</a>
-          <span class="card__text">Compiled for standalone research projects.</span>
-          <span class="chips">
-            <a href="{base}/datasets/data-centres/">Data centres</a>
-            <a href="{base}/datasets/institution-hosting/">Hosting of state institutions</a>
-          </span>
-        </div>
+        <a class="card" href="{base}/datasets/institution-hosting/">
+          <span class="card__name">Hosting</span>
+          <span class="card__text">Where Africa&rsquo;s state institutions host their websites, email and name servers.</span>
+        </a>
       </section>
 
     </div>

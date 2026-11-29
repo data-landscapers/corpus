@@ -34,6 +34,10 @@ body { background: var(--paper); }
 .col__title { font-family: var(--display); font-weight: 700; color: var(--map-deep); margin: 0 0.2em;
   font-size: clamp(1.05em, 3vh, 1.45em); line-height: 1.1; display: flex; align-items: baseline; gap: 0.5em; }
 .col__title::after { content: ""; flex: 1; border-bottom: 2px solid var(--map-line); transform: translateY(-0.25em); }
+/* The middle column holds two groups, Reports then Indexes, and its boxes keep their own
+   height rather than stretching to the column's (Bill, 2026-11-29). */
+.col--compact .card { flex: 0 0 auto; }
+.col__title--sub { margin-top: clamp(0.3em, 1.2vh, 0.8em); }
 
 .card { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center;
   background: #fff; border: 1px solid var(--map-line); border-left: 4px solid var(--map-mid); border-radius: 10px;
