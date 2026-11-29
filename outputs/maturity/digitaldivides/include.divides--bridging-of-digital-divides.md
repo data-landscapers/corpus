@@ -252,7 +252,7 @@ A programme to bring internet to rural areas was under way in 2026; sites connec
 
 A programme to bring internet to rural areas was under way in 2026; sites connected are not counted.
 
-- ARMD says a World Bank-funded mission (EARDIP-SOP II, implemented by the MC-PT) has delivered a final report, a draft decree, a draft bylaw and an operations guide to establish a Universal Service Fund meant to enhance equitable access to electronic communication services across the whole national territory ([source, 2026-04-20](https://www.armd.dj/en/blog/a-feedback-meeting-of-the-final-report-regarding-the-universal-service-fund-establishment-74)).
+- ARMD says a World Bank-funded mission (EARDIP-SOP II, implemented by the MC-PT) has delivered a final report, a draft decree, a draft bylaw and an operations guide to establish a Universal Service Fund meant to enhance equitable access to electronic communication services across the whole national territory ([source, 2026-04-20](https://web.archive.org/web/20260818063037/https://www.armd.dj/en/blog/a-feedback-meeting-of-the-final-report-regarding-the-universal-service-fund-establishment-74)).
 
 ### Equatorial Guinea: 2 Nascent
 
