@@ -23,10 +23,10 @@ The Malabo Convention's third chapter commits each party to legal measures again
 | 5 Mature | 7 |
 | 4 Operating | 12 |
 | 3 Established | 31 |
-| 2 Nascent | 3 |
+| 2 Nascent | 4 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
-| No evidence | 1 |
+| No evidence | 0 |
 
 ## Countries
 
@@ -238,7 +238,7 @@ A 2021 cybersecurity decree-law is in force; no case under it is known.
 A cybercrime law, Loi 24.002 of February 2024, is in force; a 2026 opinion piece says police and prosecutors use it. No case is known.
 
 - An opinion piece refers to the government's cybercrime law as wielded by the prosecutor's office and police, and says no detailed text of the sanctions it provides had been made public; document gives no event date, so published date used ([source, 2026-08-18](https://corbeaunews-centrafrique.org/cybercriminalite-a-saint-petersbourg-evariste-ngamana-defend-un-combat-perdu-davance-contre-les-reseaux-sociaux/)).
-- ARCEP's official laws index lists Loi 24.002 of 21 February 2024 on cybersecurity and the fight against cybercrime among the country's laws ([source, 2024-02-21](https://www.arcep.cf/fr/index.php/reglementation/lois-et-ordonnances)).
+- ARCEP's official laws index lists Loi 24.002 of 21 February 2024 on cybersecurity and the fight against cybercrime among the country's laws ([source, 2024-02-21](https://web.archive.org/web/20241207122640/https://arcep.cf/fr/index.php/reglementation/lois-et-ordonnances)).
 
 ### Chad: 3 Established
 
@@ -387,6 +387,12 @@ Cybercrime offences in the criminal code, amended 2021, are in force, and offici
 - A POTRAZ official said Zimbabwe's Cybersecurity Act incorporates cybercrime definitions alongside cybersecurity provisions in one piece of legislation ([source, 2026-10-15](https://www.heraldonline.co.zw/potraz-moves-to-tighten-cybersecurity-for-critical-infrastructure/)).
 - POTRAZ's Director General stated on 24 January 2026 that Zimbabwe has no standalone cyber crimes act, and that cybercrime offences (hacking, data interference, cyber-bullying, child abuse material and others, ss.163-168) are in force in Part VIII of the Criminal Law (Codification and Reform) Act [Chapter 9:23], as amended in 2021 ([source, 2026-01-24](https://news.pindula.co.zw/2026/01/25/there-is-no-separate-cyber-crimes-act-in-zimbabwe-potraz/)).
 
+### Guinea-Bissau: 2 Nascent
+
+Cybersecurity and cybercrime laws were being drafted in November 2026; whether a bill has reached parliament is not known.
+
+- The Minister says laws on cybersecurity and cybercrime are being drafted as part of the legal framework for the digital transition ([source, 2026-11](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)).
+
 ### Lesotho: 2 Nascent
 
 Cybercrime and cybersecurity bills were still awaiting Parliament in September 2026; no law in force is known, and no use of one.
@@ -407,9 +413,3 @@ Cybersecurity and cybercrime bills have moved through parliament since 2025; no 
 
 - The Senate held first reading of a six-chapter, 33-article cybersecurity bill on 29 August 2026; it still needs second and third readings before final approval ([source, 2026-08-29](https://www.dawan.africa/news/somalia-senate-holds-first-reading-of-cybersecurity-meteorological-agency-bills)).
 - The article says parliament approved the Cybersecurity Law in January 2026 and that a cybercrime bill was approved in August 2025; it states neither as in force ([source, 2026-01](https://www.wearetech.africa/en/fils-uk/news/public-management/somalia-strengthens-cyber-defenses-with-launch-of-national-incident-response-center)).
-
-### Guinea-Bissau: No evidence
-
-No source found names a cybercrime or cybersecurity law or bill, so no stage is set.
-
-Not established: Nothing found names a cybercrime or cybersecurity law or bill, or says there is none.

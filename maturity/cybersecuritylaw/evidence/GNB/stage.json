@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "no evidence",
-      "standing": "",
+      "stage": "2",
+      "standing": "bill",
       "use": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found names a cybercrime or cybersecurity law or bill, or says there is none.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-10-13"
+      "stage_sources": "GNB-003",
+      "gaps": "No bill is named, and no source found says a cybercrime or cybersecurity law is in force.",
+      "note": "In November 2026 the minister said cybersecurity and cybercrime laws were being drafted, a bill, so stage 2. No law in force is held, so not stage 3.",
+      "as_at": "2026-11-29"
     }
   ]
 }
