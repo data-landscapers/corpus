@@ -303,8 +303,10 @@ South Sudan signed a connectivity memorandum with Kenya and tendered fibre to it
 
 ### Togo: 2 Nascent
 
-A Lagos to Accra fibre route through Togo was agreed with Beninese and Nigerian partners in 2025; no source found says it is in service.
+Togo agreed with Nigeria in November 2026 to develop twinned data parks; no source found says building has started or anything shared is in service.
 
+- Nigeria's and Togo's digital ministers signed an MoU in Lagos to develop twinned, interconnected data parks, Togo's as a backup and disaster-recovery site, through a proposed joint special purpose vehicle (FMCIDE) ([source, 2026-11-26](https://fmcide.gov.ng/nigeria-and-togo-sign-memorandum-of-understanding-to-develop-twinned-data-park/)).
+- Nigeria's and Togo's communications ministers signed an MoU on 26 November 2026 in Lagos to develop interconnected data parks (first phase US$30-50m) through a joint special purpose vehicle, per Leadership ([source, 2026-11-26](https://leadership.ng/nigeria-togo-target-50m-data-parks-to-retain-west-africas-digital-economy/)).
 - CSquared with Phase3 and SBIN announced a new terrestrial fibre route from Lagos to Accra through Ghana, Togo and Benin, configured, activated and tested, with the ready-for-service date not yet announced ([source, 2025-05-06](https://csquared.com/csquared-phase3-and-sbin-commission-lagos-to-accra-terrestrial-fibre-route-strengthening-west-africas-digital-resilience/)).
 
 ### Tunisia: 2 Nascent

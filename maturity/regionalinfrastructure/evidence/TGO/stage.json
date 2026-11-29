@@ -8,10 +8,10 @@
       "service": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-001",
-      "gaps": "No source found says building has started in the last three years.",
-      "note": "Counted from the four questions by study-ladder-regionalinfrastructure.py.",
-      "as_at": "2026-11-08"
+      "stage_sources": "TGO-004;TGO-005;TGO-001",
+      "gaps": "No source found says building of the Nigeria-Togo data parks or of any shared link has started in the last three years.",
+      "note": "Togo's and Nigeria's ministers signed an MoU on 26 November 2026 to develop twinned data parks through a joint company, an agreement, so stage 2. No contract, works or facility in service are held, so not stage 3.",
+      "as_at": "2026-11-29"
     }
   ]
 }
