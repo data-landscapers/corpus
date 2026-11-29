@@ -1,3 +1,4 @@
+- **2026-11-29 12:20** - ok - osint(robocopy=2 bundle=0) corpus(robocopy=3 bundle=0) ffs=0
 - **2026-11-29 11:26** - ok - osint(robocopy=3 bundle=0) corpus(robocopy=3 bundle=0) ffs=0
 - **2026-11-29 07:35** - ok - osint(robocopy=2 bundle=0) corpus(robocopy=3 bundle=0) ffs=0
 - **2026-11-29 06:53** - FAIL - osint(robocopy=3 bundle=0) corpus(robocopy=3 bundle=0) ffs=1
