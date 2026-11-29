@@ -150,7 +150,7 @@ About 30 municipalities record taxpayers in a revenue system in use since 2020 (
 
 Communes issue local tax bills in a national system, in more than 100 large municipalities in August 2025; no source found reports the share recording.
 
-*Centrally collected.*
+*Centrally collected; Regressing.*
 
 - The World Bank mission found the Integrated Revenue Management System for Local Authorities (GIR-CT) operational at the national level, with its functions interfaced with local systems so municipalities manage the whole local taxation chain; verification of the result was still pending ([source, 2025-08-06](https://documents1.worldbank.org/curated/en/099091725093035764/pdf/P169330-2f57d0eb-443d-4f4f-8ece-fd23a0d3699f.pdf)).
 - The World Bank status report says GIR-CT operationalisation is complete in more than 100 large municipalities (target of at least 100 large municipalities), still to be verified; it gives no total of municipalities ([source, 2025-08-06](https://documents1.worldbank.org/curated/en/099091725093035764/pdf/P169330-2f57d0eb-443d-4f4f-8ece-fd23a0d3699f.pdf)).
