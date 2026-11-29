@@ -389,7 +389,7 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 The national ID system was issuing unique numbers in 2025; no source found reports biometric checks.
 
 - About 1.3 million citizens have been enrolled onto the National Registration Information System (INRIS), per the Home Affairs spokesperson ([source, 2025-12-28](https://znbc.co.zm/?p=10211)).
-- The Department of National Registration has opened enrolment into INRIS to upgrade the National Registration Card, with the new card to carry one-to-one biometric validation; card issuance is yet to be detailed ([source, 2023-10](https://dailynationzambia.com/2023/10/govt-digitises-nrcs/)).
+- The Department of National Registration has opened enrolment into INRIS to upgrade the National Registration Card, with the new card to carry one-to-one biometric validation; card issuance is yet to be detailed ([source, 2023-10](https://web.archive.org/web/20231028180019/https://dailynationzambia.com/2023/10/govt-digitises-nrcs/)).
 
 ### Zimbabwe: 3 Established
 

@@ -70,3 +70,6 @@
 {"n": 695, "slug": "2026-11-26-kenya-court-asked-to-block-smartmatic-election-tech-award", "facts": [], "systems": [], "note": "Nothing on the national ID system."}
 {"n": 696, "slug": "2026-11-25-ken-kenya-eu-digital-dialogue-concludes-with-a-joint-communique", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 697, "slug": "2026-11-24-ken-eu-kenya-digital-dialogue-joint-communique", "facts": [], "systems": [], "note": "The communique states nothing that answers this study's questions for Kenya."}
+{"n": 698, "slug": "2026-11-28-ken-ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web", "facts": [], "systems": [], "note": "Nothing stated on the national ID system itself."}
+{"n": 699, "slug": "2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027", "facts": [{"sub_indicator": "robustness", "aspect": "system", "value": "inservice", "fact": "The EAC Chiefs of Immigration meeting in Kampala commended Kenya for progress in issuing electronic national identity cards.", "as_of": "2026-11-26", "date_precision": "day", "system": "electronic national identity card", "class": "idsystem"}], "systems": [], "note": ""}
+{"n": 700, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Not stated."}
