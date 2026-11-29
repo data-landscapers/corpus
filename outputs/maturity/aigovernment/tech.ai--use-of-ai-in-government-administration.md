@@ -133,7 +133,7 @@ The central bank and the infrastructure ministry ran AI agents in 2025; no sourc
 Home Affairs and the public service department ran AI systems in 2026; no source found reports rules for the government's own use of AI.
 
 - Home Affairs' Electronic Travel Authorisation uses machine learning and biometrics to screen applications; the minister says over 203,000 were processed since May and over 5,500 fraudulent ones rejected ([source, 2026-08](https://techcabal.com/2026/08/11/south-africa-machine-learning-border-checks/)).
-- The Department of Public Service and Administration says Minister Buthelezi launched the Batho Pele AI Chatbot, built with Meta and Juicetel, giving citizens and public servants access to public service policy updates, circulars and legislation ([source, 2026-08-01](https://www.dpsa.gov.za/thepublicservant/2026/08/01/innovation-meets-impact-as-minister-buthelezi-launches-batho-pele-ai-chatbot/)).
+- The Department of Public Service and Administration says Minister Buthelezi launched the Batho Pele AI Chatbot, built with Meta and Juicetel, giving citizens and public servants access to public service policy updates, circulars and legislation ([source, 2026-08-01](https://web.archive.org/web/20260813085721/https://www.dpsa.gov.za/thepublicservant/2026/08/01/innovation-meets-impact-as-minister-buthelezi-launches-batho-pele-ai-chatbot/)).
 
 ### Tanzania: 4 Operating
 

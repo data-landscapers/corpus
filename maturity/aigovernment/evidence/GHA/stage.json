@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-001;GHA-003",
-      "gaps": "No source found says the government has issued rules or a register for its own use of AI.",
-      "note": "Stage 4c 2026-11-21: NADMO runs an AI multi-hazard chatbot taken over in May 2026 (GHA-001), and Ghana Statistical Service uses its own machine-learning model to code labour force survey occupations (GHA-003), AI in service in two bodies in different sectors. No rules or register is held, so not 5.",
-      "as_at": "2026-11-21"
+      "gaps": "No source found gives the text of rules for the government's own use of AI or says they were issued; the October 2026 directive on AI purchases is known only from the minister announcing it. No register of the government's AI systems is held.",
+      "note": "Stage 4c 2026-11-29: NADMO's chatbot and the Statistical Service's coding model put AI in service in two bodies in different sectors, so 4. The October 2026 directive on AI purchases is known only from the minister announcing it, which does not plainly show rules issued, so not 5.",
+      "as_at": "2026-11-29"
     }
   ]
 }
