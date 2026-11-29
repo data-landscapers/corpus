@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sovereignty",
-      "stage": "no evidence",
-      "rule": "",
+      "stage": "2",
+      "rule": "underway",
       "hosted": "",
       "terms": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether the state keeps its data and systems under its own control.",
-      "note": "No evidence row on control of state data was found.",
-      "as_at": "2026-11-28"
+      "stage_sources": "GNB-001",
+      "gaps": "No source found since October 2023 says: is a rule on state data in force.",
+      "note": "Stage 4c 2026-11-29: the telecommunications minister said in November 2026 that a national cloud project will centralise national data and services now dispersed among state bodies (GNB-001), so stage 2. No rule on state data is shown in force, so not 3.",
+      "as_at": "2026-11-29"
     }
   ]
 }

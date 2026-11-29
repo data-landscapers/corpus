@@ -36,6 +36,7 @@ CIV,Data Center national,Cote d'Ivoire,other,,"State (builders CYBASTION, BNETD,
 CIV,national sovereign data centre,Cote d'Ivoire,sovereignty,,state,,2025-05-21-civ-la-cote-d-ivoire-prepare-le-lancement-de-son-datacenter-national-souve
 CIV,Dossier Patient Informatise (DPI),DPI,other,,"DISD, Ministry of Health",,2026-07-02-civ-forum-club-sante-2026-la-disd-fixe-le-cap-de-l-intelligence-artificiel
 CIV,Datacenter national de sante,Cote d'Ivoire,sovereignty,,state,,2025-12-01-civ-7-3-millions-de-dossiers-patients-numerises-en-cote-d-ivoire-pour-un-i
+CIV,Datacenter National (DCN),Datacenter National,other,"Tier III data centre, Grand-Bassam",Ministere de la Transition Numerique,Tier III (planned),2026-07-01-civ-fiche-projet-mise-en-place-d-un-datacenter-national-5-03-025
 CMR,Zamengoe Data Centre,Zamengoe Data Centre,other,,CAMTEL,,2026-06-12-camtel-zamengoe-data-centre-sovereignty-sago-techreviewafrica
 CMR,Zamengoé Datacenter,Zamengoé Datacenter,other,,Camtel,government agencies and businesses,2025-12-11-camtel-unveils-performance-of-its-zamengoe-datacenter
 CMR,Zamengoe Datacenter,Zamengoe Datacenter,other,,Camtel,,2025-12-11-camtel-unveils-performance-of-its-zamengoe-datacenter
@@ -117,6 +118,7 @@ GIN,.GN national domain,Guinea,other,,,,2025-09-04-guinee-premier-data-center-na
 GIN,national sovereign cloud,Guinea,sovereignty,,,,2025-12-20-guinee-validation-rapport-national-ia-feuille-de-route
 GIN,national data hub,Guinea,sovereignty,,,,2025-12-20-guinee-validation-rapport-national-ia-feuille-de-route
 GMB,Government Cloud (G-Cloud),Gambia Government Cloud,other,,GICTA (Principal Government Cloud Service Provider),all levels of government and organs of State,2023-06-29-gambia-mocde-government-cloud-policy
+GNB,national cloud project,Guinea-Bissau,sovereignty,,government,,2026-11-01-gnb-guinea-bissau-pp-26-policy-statement
 KEN,Kenya Cloud Policy implementation guidelines,Kenya Cloud Policy implementation guidelines,other,,Ministry of ICT and the Digital Economy,State organs,2026-08-06-search-for-firm-to-host-sensitive-state-data-on-cloud-begins
 KEN,Cloud Adoption Committee,Cloud Adoption Committee,other,,Ministry of ICT and the Digital Economy,State organs,2026-08-06-search-for-firm-to-host-sensitive-state-data-on-cloud-begins
 KEN,"Safaricom cloud data centres (Nairobi, Kisumu)","Safaricom cloud data centres (Nairobi, Kisumu)",other,,Safaricom,,2026-08-06-search-for-firm-to-host-sensitive-state-data-on-cloud-begins
@@ -145,6 +147,7 @@ MAR,cloud national souverain,MAR,sovereignty,,government,,2026-10-25-mar-plf-202
 MAR,Jazari-Root,Morocco,other,,state,,2026-10-25-mar-le-plf-2027-veut-faire-du-cloud-le-choix-par-defaut-des-nouveaux-projets-numeriq
 MAR,Projet de loi de finances 2027,Morocco,sovereignty,,,,2026-11-01-mar-souverainet-num-rique-au-maroc-qui-en-paie-le-prix
 MAR,Décret n° 2-24-921,Morocco,other,,,,2026-11-01-mar-souverainet-num-rique-au-maroc-qui-en-paie-le-prix
+MAR,Jazari-Root,Maroc,other,"sovereign data centre, 50 MW, planned 2027-2029",State,,2026-11-24-mar-souverainete-numerique-ahmed-rahhou-mise-sur-la-commande-publique
 MLI,"National Data Centre (Tier III, Bamako)",National Data Centre,other,,"Ministry of Communication, Digital Economy and Administrative Modernization","state strategic data, e-administration, public digital services",2026-02-02 Mali unveils modern Tier III data centre
 MLI,National Data Centre (Bamako),Centre de données national / National Data Centre,other,,"Government of Mali (Ministry of Communication, Digital Economy and Administrative Modernization)",,2026-02-02 Mali unveils modern Tier III data centre
 MLI,National Data Centre,MLI,other,,,Tier III (stated),2026-02-02 Mali unveils modern Tier III data centre
@@ -186,6 +189,7 @@ NAM,National Data Centre,Namibia,sovereignty,,government,,2026-11-18-nam-who-own
 NER,carte nationale d identite biometrique AES,Niger,other,,Ministere de l Interieur,,2026-05-07-cnib-aes-mass-enrolment-launch-lesahel
 NER,AES-aligned biometric national ID card,Niger,other,,"Ministry of Interior, Security and Territorial Administration",,2026-03-30 Focus on Sahel digital sovereignty gets clearer with Niger's new biometric ID card
 NER,Datacenter National,Datacenter National,sovereignty,,ANSI Niger,,2026-10-29-ner-visite-technique-du-chantier-du-datacenter-national
+NER,national datacenter,datacenter national,other,,state,,2025-02-27-ner-niger-digitalisation-et-datacenter-les-priorites-du-numerique
 NGA,CBN data localisation directive,CBN data localisation directive,other,,Central Bank of Nigeria,national; banks and fintechs,2026-09-29-growthx-by-techeconomy-industry-leaders-identify-infrastructure-trust-as-keys-to
 NGA,NIP (NIBSS Instant Payment),NIP,other,,Nigeria Inter-Bank Settlement System,national; banks,2026-09-29-growthx-by-techeconomy-industry-leaders-identify-infrastructure-trust-as-keys-to
 NGA,CBN data localisation directive,CBN data localisation directive,other,,Central Bank of Nigeria,"national; banks, fintechs, mobile money operators, switches, payment service providers",2026-09-29-nga-businessday-cbn-data-localisation-deadline-too-short
@@ -236,6 +240,7 @@ NGA,Galaxy Backbone,Galaxy Backbone Limited,sovereignty,,Government of Nigeria (
 NGA,"Galaxy platform (Nigerian government cloud, data centres in Abuja and Kano)",Nigeria,other,,Galaxy Backbone Ltd,,2024-10-02-nga-nigerian-government-ensures-data-sovereignty-with-local-cloud-hosting
 NGA,National Sovereign Cloud Initiative,Nigeria,sovereignty,,NITDA with CBN,,2026-11-12-nga-nitda-cbn-national-sovereign-cloud
 NGA,1Gov Cloud,1Gov Cloud,sovereignty,Galaxy Backbone,Federal Government,,2026-08-14-nga-federal-government-inaugurates-steering-committee-on-digital-transform
+NGA,National Sovereign Cloud Initiative,National Sovereign Cloud Initiative (JTC-NSCI),other,,NITDA / Budget Office of the Federation,,2026-08-20-nga-nitda-budget-office-inaugurate-multi-agency-technical-committee-to-adv
 RWA,Africa Data Centres,,other,,,,2025-07-01-data-center-market-brief-rwanda
 RWA,PAIX,,other,,,,2025-07-01-data-center-market-brief-rwanda
 RWA,"Cross-border digital identity pilot (Rwanda, Ghana, Benin)",Rwanda,other,,Smart Africa,,2026-08-11-giz-smart-africa-digital-sovereignty-interview
@@ -266,6 +271,8 @@ SYC,ASP Connect,Seychelles,other,,Agency for Social Protection,,2026-03-05-asp-c
 TCD,Centre National des Données Numériques (Data Center),Chad,sovereignty,,,,2025-01-08-data-center-national-souverainete-numerique
 TCD,Data Center national,Chad,sovereignty,Huawei,,,2026-02-12-adetic-audit-certification-data-center-national
 TCD,National Data Center (PMICE Phase I),Chad,other,,State,,2025-12-22-tcd-ecofin-pmice-phase-i-national-data-center
+TCD,"Data Center principal et secondaire, N'Djamena",Tchad,other,,state,,2026-08-07-tcd-le-ministre-presente-le-secteur-des-telecommunications-et-du-numerique
+TCD,Data center national,Tchad,sovereignty,,ADETIC,,2026-02-06-tcd-tchad-un-accord-tripartite-pour-l-audit-du-data-center-signe
 TUN,CNI sovereign cloud,Tunisia,sovereignty,cloud,Centre national de l'informatique,,2026-01-06-tun-tunisie-le-centre-national-de-l-informatique-celebre-50-ans-au-cur-de
 UGA,existing data center (UDAP-GovNet),Uganda,other,government data center,,,2025-06-27-worldbank-udap-govnet-p171305-restructuring-paper
 UGA,Third national data center,Uganda,other,"planned, removed from project scope",,,2025-06-27-worldbank-udap-govnet-p171305-restructuring-paper

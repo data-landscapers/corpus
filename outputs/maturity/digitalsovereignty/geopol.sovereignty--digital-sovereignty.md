@@ -23,10 +23,10 @@ The AU Data Policy Framework asks for localisation of certain categories of data
 | 5 Mature | 0 |
 | 4 Operating | 8 |
 | 3 Established | 1 |
-| 2 Nascent | 31 |
-| 1 Absent | 1 |
+| 2 Nascent | 33 |
+| 1 Absent | 0 |
 | Unplaced | 9 |
-| No evidence | 4 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -125,6 +125,12 @@ Cameroon hosts government data at Camtel's Zamengoe data centre; no rule in forc
 
 - Le Jour reports that the state, through Camtel, is building the Tier III Zamengoe data centre as a tool for a sovereign digital ecosystem, with the aim of producing and preserving data generated on national territory, as presented by Camtel director general Judith Yah Sunday at SAGO 2026 ([source, 2026-06](https://lejour.cm/stragie-le-cameroun-mise-sur-la-souverainete-numerique/)).
 
+### Central African Republic: 2 Nascent
+
+Keeping state data under national control was a stated goal in 2026; a rule in force is not on record.
+
+- The Central African Republic's digital economy minister said the country is working to establish data centers to store its data on its own servers, with Russian cooperation ([source, 2026-10](https://gdfconf.com/news/na-gtsf-obsudili-opyt-tsifrovogo-suvereniteta-afrikanskikh-stran)).
+
 ### Chad: 2 Nascent
 
 Keeping state data under national control was a stated goal in 2026; a rule in force is not on record.
@@ -177,6 +183,12 @@ Ghana's minister announced a data localisation policy in 2025; no rule on state 
 Guinea plans a sovereign cloud and holds state data in its national data centre; no rule on state data is in force.
 
 - At a 19 December 2025 validation workshop, consultant Emmanuel Elolo said Guinea's AI roadmap proposes a national data hub and a national sovereign cloud because state data are fragmented ([source, 2025-12-19](https://guineematin.com/2025/12/20/intelligence-artificielle-guinee-rapport-national-feuille-de-route/)).
+
+### Guinea-Bissau: 2 Nascent
+
+Keeping state data under national control was a stated goal in 2026; a rule in force is not on record.
+
+- The Minister says a national cloud project will be implemented to centralise national data and services now dispersed among different State entities ([source, 2026-11](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)).
 
 ### Liberia: 2 Nascent
 
@@ -291,12 +303,6 @@ Zimbabwe hosts government platforms nationally and proposed a rule for state dat
 - Minister Mavetera announced a Zimbabwe Government Cloud and proposed a Data Sovereignty Statutory Instrument requiring all critical government data to be hosted within Zimbabwe's borders ([source, 2026-05-07](https://spikedmedia.co.zw/minister-mavetera-issues-five-landmark-directives-at-inaugural-ict-directors-workshop/)).
 - Deputy ICT Minister Dingumuzi Phuti said the government is mooting expansion of the National Data Centre to at least Tier four, framed as keeping Zimbabwean data processed, stored and protected locally ([source, 2025-08](https://www.heraldonline.co.zw/government-to-expand-national-data-centre/)).
 
-### Central African Republic: 1 Absent
-
-A 2024 source says no rule governs where state data is held.
-
-- Paradigm Initiative's Londa 2023 report says the Central African Republic has no stand-alone data protection law or regulation, none specifically on biometric databases and data localisation, and no officially recognised national cybersecurity strategy ([source, 2024-04](https://paradigmhq.org/wp-content/uploads/2024/06/CAR-Londa-Report.pdf)).
-
 ### Cape Verde: Unplaced
 
 Cabo Verde hosts state platforms in its own data centre; no goal or rule on state data is on record.
@@ -352,12 +358,6 @@ Nothing found since 2023 names control of state data, so no stage is set.
 Not established: Nothing found since October 2023 says whether control of state data is a stated goal or a rule.
 
 ### Equatorial Guinea: No evidence
-
-Nothing found names control of state data or says there is none, so no stage is set.
-
-Not established: Nothing found says whether the state keeps its data and systems under its own control.
-
-### Guinea-Bissau: No evidence
 
 Nothing found names control of state data or says there is none, so no stage is set.
 

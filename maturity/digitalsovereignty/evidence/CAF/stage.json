@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sovereignty",
-      "stage": "1",
-      "rule": "none",
+      "stage": "2",
+      "rule": "underway",
       "hosted": "",
       "terms": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-001",
-      "gaps": "No source found since October 2023 says: is control of state data a stated goal.",
-      "note": "Paradigm Initiative's Londa report of April 2024 says the country has no data protection law and no rule on data localisation (CAF-001), so stage 1. Nothing found states a goal of national control, so not 2.",
-      "as_at": "2026-11-28"
+      "stage_sources": "CAF-002",
+      "gaps": "No source found since October 2023 says: is a rule on state data in force.",
+      "note": "Stage 4c 2026-11-29: the digital economy minister said in October 2026 that the country is working to set up data centres to store its data on its own servers (CAF-002), which replaces the 2024 report of no rule (CAF-001), so stage 2. No rule on state data is shown in force, so not 3.",
+      "as_at": "2026-11-29"
     }
   ]
 }
