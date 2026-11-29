@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-27-mwi-reserve-bank-of-malawi-targets-safer-digital-payments-under-2026-2030",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Malawi Interbank Transfer and Settlement System (MITASS)",
+   "country_label": "Malawi",
+   "class": "other",
+   "platform": "",
+   "owner": "Reserve Bank of Malawi",
+   "tiers": ""
+  }
+ ],
+ "note": "Names a payment system, a 2026-2030 strategy and a planned sandbox; no payments law or rules stated."
+}

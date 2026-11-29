@@ -1,0 +1,15 @@
+{
+ "slug": "2026-02-06-tcd-tchad-un-accord-tripartite-pour-l-audit-du-data-center-signe",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Data center national",
+   "country_label": "Tchad",
+   "class": "other",
+   "platform": "",
+   "owner": "ADETIC",
+   "tiers": ""
+  }
+ ],
+ "note": "The state data centre is not yet inaugurated and is not stated to be for hire; no state hosting in service is stated."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Plateforme nationale d'interopérabilité (X-Road)",
+   "country_label": "X-Road platform, no framework stated",
+   "class": "other",
+   "platform": "X-Road",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Exchange platform named with no interoperability framework stated."
+}

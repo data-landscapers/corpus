@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-26-moz-governo-quer-abandonar-sistemas-digitais-isolados-e-apostar-em-infra-estrut",
+ "facts": [],
+ "systems": [
+  {
+   "system": "X-Road",
+   "country_label": "X-Road",
+   "class": "other",
+   "platform": "X-Road",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Names an interoperability platform and a planned DPI Blue Book, but no government interoperability framework adopted or being written."
+}

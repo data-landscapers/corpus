@@ -1,0 +1,15 @@
+{
+ "slug": "2025-11-21-mar-lancement-de-la-plateforme-nationale-du-systeme-de-surveillance-des-de",
+ "facts": [],
+ "systems": [
+  {
+   "system": "SSDMAR",
+   "country_label": "SSDMAR",
+   "class": "other",
+   "platform": "",
+   "owner": "Ministry of Health and Social Protection",
+   "tiers": "national, regional"
+  }
+ ],
+ "note": "A maternal death surveillance platform, not routine health reporting."
+}

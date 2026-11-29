@@ -1,0 +1,15 @@
+{
+ "slug": "2026-06-02 SIN, ST Digital to deploy cloud services at Lomé data center",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Lomé Data Centre",
+   "country_label": "Togo",
+   "class": "other",
+   "platform": "",
+   "owner": "SIN (state-owned)",
+   "tiers": "Tier III"
+  }
+ ],
+ "note": "States a Tier III Lomé Data Centre and a private cloud partnership, but no backup or disaster-recovery site."
+}

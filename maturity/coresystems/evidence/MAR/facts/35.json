@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-26-mar-alraqmana-tujammid-madakhil-aljamaat",
+ "facts": [],
+ "systems": [
+  {
+   "system": "integrated expenditure and revenue management system (Treasury-General)",
+   "country_label": "Treasury-General integrated expenditure and revenue management system",
+   "class": "other",
+   "platform": "",
+   "owner": "Treasury-General",
+   "tiers": "communes"
+  }
+ ],
+ "note": "The system named serves communes, not central government's own finance, tax or payroll."
+}
