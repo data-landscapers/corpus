@@ -12,6 +12,10 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-11-29 01:37 · **REBUILD** · unclocked · opendatause use: ladder rewritten (rung 4), 54 cells reassessed, 1 moved; 54 searched, 70 staged; 146M tokens - ok
+2026-11-29 01:32 · **REBUILD** · unclocked · centralbank centralbank: ladder rewritten (rung 4), 54 cells reassessed, 8 moved (BDI GIN KEN MWI RWA TZA UGA ZMB 4->5); 54 searched, 103 staged; 51M tokens — ok
+2026-11-29 01:27 · **REVIEW** · unclocked · ETH: status 2 sections revised, 1 trimmed, progress 1 cells, finance 0 rows; 0 deals queued, 1 notes for OSINT - ok
+2026-11-29 01:25 · **REVIEW** · 6m · GAB: status 3 sections revised, 6 trimmed, progress 1 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT - ok
 2026-11-29 01:18 · **BUILD** · 1h04m · polled cycle; catalogue 47,278; 54 units, 218 sources: 32 moved, 43 minted; DC 29; budget 2 read, 0 waiting; 4c 1,409 readings, 9 moved; Who's Who 225; bulletin 8; dead links 159; notes 368-370; message 186 - ok
 2026-11-29 00:50 · **BUDGET-EXTRACT** · unclocked · SLE FY2027: 19 lines proposed from the 2027 budget speech's annexes (13 whole, 6 partial), NLe616.4m; 107 votes written
 2026-11-29 00:50 · **BUDGET-EXTRACT** · unclocked · BEN FY2026: nil from the execution report to 30 September 2026 (in-year, programme grain); two rows annotated; the LFR 2026 closed programme 108's special account
