@@ -198,7 +198,7 @@ The regulator asked the public to comment on draft broadcasting and online conte
 
 The information technology agency invited comments on a draft data bill in November 2025; no source found says whether the comments were published.
 
-- NITA invited ministries, assemblies, private sector, academia, civil society, development partners and the public to comment on the draft Data Harmonisation Bill 2025 from 19 to 27 November 2025 ([source, 2025-11-19](https://nita.gov.gh/publicconsultation-3-2-2/)).
+- NITA invited ministries, assemblies, private sector, academia, civil society, development partners and the public to comment on the draft Data Harmonisation Bill 2025 from 19 to 27 November 2025 ([source, 2025-11-19](https://web.archive.org/web/20251024014706/https://nita.gov.gh/publicconsultation-3-2-2/)).
 - The National Information Technology Agency (NITA) put out its draft Data Harmonisation Bill 2025 and invited all stakeholders and the general public, including citizens, academia and the private sector, to make submissions in a public consultation announced on 2025-10-23 and set to run from 2025-11-19 to 2025-11-27 via the consultation document on its website ([source, 2025-10-23](https://www.graphic.com.gh/news/general-news/ghanas-data-harmonisation-bill-2025-to-be-opened-for-public-consultation-from-nov-19-to-27-2025.html)).
 
 ### Guinea: 2 Nascent
