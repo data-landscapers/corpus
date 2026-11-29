@@ -765,6 +765,7 @@ ETH,National Cloud Data Center,Ethiopia,other,,Ministry of Innovation and Techno
 ETH,Wingu Africa,Ethiopia,datacentre,Data Center as a Service,Wingu Africa,,2025-01-26-shega-data-centre-oversight-eca
 ETH,Redfox,Ethiopia,datacentre,Data Center as a Service,Redfox,,2025-01-26-shega-data-centre-oversight-eca
 ETH,Raxio,Ethiopia,datacentre,Data Center as a Service,Raxio,,2025-01-26-shega-data-centre-oversight-eca
+ETH,Safaricom Addis Ababa facilities,Ethiopia,other,,Safaricom,,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw
 GAB,ACE Gabon Carrier Hotel Tier III datacenter,Carrier Hôtel neutre Datacenter Tier III,other,,ACE Gabon SA (state-owned),,2026-07-31-gabon-datacenter-tier-iii-avancement-chantier
 GAB,ST Digital Nkok data center,"first national data center, Nkok",datacentre,,ST Digital,Tier III,2026-07-07-gabon-datacenter-inauguration-figures
 GAB,La Poste SA Charbonnages data site,site de La Poste SA,other,,La Poste SA,,2026-09-16-gab-gabonreview-data-center-ia-administration-publique-chine
@@ -879,6 +880,7 @@ GIN,Data Center national de Guinée,Guinea,datacentre,,"State, operated with Cor
 GIN,Datacenter national,Guinée,other,,,,2025-08-29-gin-emedia-datacenter-backup
 GIN,national data centre TI3 at Koloma,Guinea,other,,state,Tier III (planned),2025-11-05-gin-lancement-en-grande-pompe-du-programme-de-connectivite-de-plus-de-2000
 GIN,Data Center national,Guinea,other,,Ministry of Digital Economy,,2026-07-16-gin-corex-veut-accompagner-la-mise-en-service-du-data-center-national
+GIN,Sovereign Cloud Stack (WARDIP-GN),"Cloud Souverain Guinéen, three availability zones on two data centres, not yet built",other,Sovereign Cloud Stack,WARDIP-GN / MCENI,,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique
 GMB,QGroup,QGroup,other,,QGroup,,2026-05-05-qgroup-data-center-gambia
 GMB,QGroup,QGroup,other,,QGroup,,2026-04-30-barrow-qgroup-house-first-data-centre-thepoint
 GMB,Margins ID Group (PPP with Ministry of Interior),Margins ID Group (PPP with Ministry of Interior),other,,Margins ID Group,,2026-07-06-citinewsroom-gambia-gam-id-national-identity-data-centre-abuko
@@ -1087,6 +1089,7 @@ KEN,National Data Centre at Konza Technopolis,National Data Centre,datacentre,"c
 KEN,Konza Technopolis Data Center,Konza Technopolis Data Center,datacentre,,Ministry of ICT through Konza Technopolis Development Authority,Tier III (as stated),2024-02-08-ken-nakuru-county-explores-partnership-with-konza-technopolis-data-center
 KEN,Konza Data Center,Kenya,datacentre,,Konza Technopolis Development Authority,,2025-07-08-ken-konza-cloud-partners
 KEN,iXAfrica NBOX1,Kenya,datacentre,,iXAfrica,,2026-11-25-ken-hurricane-electric-expands-global-network-with-new-point-of-presence-at
+KEN,iXAfrica NBOX1 Nairobi Campus,Kenya,datacentre,,iXAfrica,,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw
 LBR,Cable Consortium of Liberia Monrovia landing facility,Co-location services,datacentre,,Cable Consortium of Liberia,,2025-04-29-cable-consortium-of-liberia-co-location-services
 LBR,National data center (planned),national data center,other,,Government of Liberia (Ministry of Posts and Telecommunications),,2026-09-30-liberia-national-data-center-investors-power
 LBR,National data center (planned),national data center,other,,Government of Liberia,,2026-07-23-liberia-lta-commissioner-honnah-expanding-digital-access
@@ -1425,6 +1428,7 @@ NER,Tier III national data centre (Trans-Sahara Backbone project),national data 
 NER,"Infrastructure Data Center & Réseau (Lot 1, ANSI/PVI tender 003/2026)",Niger,other,,ANSI,,2026-02-04-nigermarches-ansi-avis-appel-offres-data-center-pvi
 NER,Data Center national,Niger national data centre,other,,"State (Ministry of Communication, Posts and Digital Economy), AfDB-financed",,2025-03-04-minister-raliou-national-data-center-interview-lesahel
 NER,Datacenter National,Datacenter National,other,,Government of Niger,,2026-10-29-ner-visite-technique-du-chantier-du-datacenter-national
+NER,national data centre for public data,Niger,other,,government,,2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional
 NGA,Digital Realty Nigeria,Digital Realty Nigeria,other,,Digital Realty,,2026-09-28-nga-punch-data-centre-capacity-fourfold-tssf
 NGA,"AFRIDATA Nigeria data centres (Lagos, Delta)",AFRIDATA DATACENTER NIGERIA Ltd,other,,Infragora Global Capital SPV,"planned Tier IV (Lagos), Tier III or IV (Delta)",2026-09-15-ustda-afridata-nigeria-data-center-feasibility-study-rfp
 NGA,Nigeria Data Centre 1 (NDC1),"NDC1, Lagos",other,,Digital Parks Africa,"Tier IV constructed-facility assessment engaged, not certified",2026-09-09-digital-parks-africa-nigeria-data-centre-1-lagos
@@ -1886,6 +1890,8 @@ TCD,Farcha secondary data centre,Farcha secondary data centre,other,,Government 
 TCD,"National data centre (PMICE, Huawei EPC)","National data centre (PMICE, Huawei EPC)",other,,Government of Chad,,2019-01-01-eximbank-cn-tcd-001-china-eximbank-provides-rmb-1316-billion
 TCD,National Data Center (PMICE Phase I),Chad,other,,State,,2025-12-22-tcd-ecofin-pmice-phase-i-national-data-center
 TCD,Data Center,Chad,other,,government,,2025-12-29-tcd-suivi-du-secteur-des-telecommunications-et-de-l-economie-numerique
+TCD,Data center national,Tchad,other,,ADETIC,,2026-02-06-tcd-tchad-un-accord-tripartite-pour-l-audit-du-data-center-signe
+TCD,"Data Center principal and secondaire, N'Djamena",Tchad,other,,state,,2026-08-07-tcd-le-ministre-presente-le-secteur-des-telecommunications-et-du-numerique
 TGO,Lomé Data Centre,Lomé Data Centre (LDC),datacentre,,"Société d'Infrastructures Numériques (SIN), state-owned",,"2026-06-02 SIN, ST Digital to deploy cloud services at Lomé data center"
 TGO,Government data centre (Lomé),,datacentre,,Government of Togo,,2024-10-29-togo-top-news-st-digital-launches-its-100-african-cloud-offering
 TGO,cloudstore.africa,Cloud 100% africain,other,VPS,ST Digital,,2024-10-29-togo-top-news-st-digital-launches-its-100-african-cloud-offering
