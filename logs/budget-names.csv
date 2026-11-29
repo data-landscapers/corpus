@@ -209,7 +209,7 @@ CIV,hosting,E-government agency,ict-ministry-egov,Portail du gouvernement (paren
 CIV,hosting,Communications regulator,communications-regulator,Autorité de régulation des télécommunications/TIC (ARTCI),line,civ-2024-334-90098090247
 CIV,hosting,Audit office,,Cour des comptes,no line,
 CIV,hosting,Anti-corruption commission,,Haute autorité pour la bonne gouvernance (HABG),no line,
-CIV,deal-recipient,Unknown,,"CIV; UNDP (extending agency, transaction receiver)",no line,
+CIV,deal-recipient,Multilateral,,"CIV; UNDP (extending agency, transaction receiver)",no line,
 CIV,deal-recipient,Public Sector,,Agence Nationale de la Statistique (ANSTAT),line,civ-2024-325-90033000003
 CIV,deal-recipient,Public Sector,,Republic of Cote d'Ivoire,no line,
 CIV,deal-recipient,Public Sector,,"Ministry of Commerce and Industry, Côte d'Ivoire",line,civ-2024-347-78047100327
@@ -257,6 +257,7 @@ CMR,deal-recipient,Public Sector,,CAMTEL (Cameroon Telecommunications),no line,
 CMR,deal-recipient,Public Sector,,Cameroon Telecommunications (Camtel),line,cmr-2024-45-130
 CMR,deal-recipient,Private Sector,,Paysika,no line,
 CMR,deal-recipient,Public Sector,,Cameroon,no line,
+CMR,deal-recipient,Unknown,,CMR,no line,
 CMR,deal-recipient,Public Sector,,"Ministry of Public Contracts, Cameroon",no line,
 CMR,deal-recipient,NGO,,"West Africa (XWA); recipient organisation not named, recipient unspecified",no line,
 CMR,deal-recipient,Public Sector,,"Cameroon (CMR); recipient organisation not named, recipient unspecified",no line,
@@ -492,6 +493,7 @@ ERI,hosting,Central Bank,,Bank of Eritrea,no line,
 ERI,hosting,State-owned telco / National backbone operator,,Eritrean Telecommunication Services Corporation (EriTel),no line,
 ERI,hosting,E-government agency,ict-ministry-egov,Government of Eritrea (parent zone),no line,
 ERI,hosting,E-government agency,ict-ministry-egov,Ministry of Information,no line,
+ERI,deal-recipient,Public Sector,,National Statistics Office of Eritrea,no line,
 ETH,hosting,Presidency,,Office of the Prime Minister,line,eth-2024-112-01-01-00-003
 ETH,hosting,Parliament,,House of Peoples' Representatives,no line,
 ETH,hosting,Foreign Affairs,,Ministry of Foreign Affairs,no line,
@@ -520,10 +522,11 @@ ETH,hosting,National data centre / Government cloud operator,,Information Networ
 ETH,hosting,Communications regulator,communications-regulator,Ethiopian Communications Authority,line,eth-2024-183-02-01-t
 ETH,hosting,Audit office,,Office of the Federal Auditor General,line,eth-2025-113-01-01-00-001
 ETH,hosting,Anti-corruption commission,,Federal Ethics and Anti-Corruption Commission,no line,
-ETH,deal-recipient,Unknown,,"BlackWaterFoot (East Sussex, United Kingdom; activity in Ethiopia; region served Africa)",no line,
+ETH,deal-recipient,Private Sector,,"BlackWaterFoot (East Sussex, United Kingdom; activity in Ethiopia; region served Africa)",no line,
 ETH,deal-recipient,Public Sector,,Government of Ethiopia,no line,
 ETH,deal-recipient,Public Sector,,Ethiopia (ETH); delivery partner named in the description: Tigray Science and Technology Agency (TSTA),no line,
 ETH,deal-recipient,Public Sector,,Federal Democratic Republic of Ethiopia,no line,
+ETH,deal-recipient,Unknown,,ETH,no line,
 ETH,deal-recipient,Public Sector,,"Ministry of Foreign Affairs, Federal Democratic Republic of Ethiopia",no line,
 ETH,deal-recipient,Public Sector,,Government of Ethiopia / Ministry of Health,line,eth-2024-344-04-04
 ETH,deal-recipient,Public Sector,,Ministry of Labor and Skills,no line,
@@ -606,8 +609,8 @@ GHA,hosting,Cybersecurity agency / National CERT,cybersecurity,Cyber Security Au
 GHA,hosting,Communications regulator,communications-regulator,National Communications Authority,line,gha-2024-026-02604
 GHA,hosting,Audit office,,Ghana Audit Service,no line,
 GHA,hosting,Anti-corruption commission,,Office of the Special Prosecutor,no line,
-GHA,deal-recipient,Unknown,,"GHA; UNDP (extending agency, transaction receiver)",no line,
-GHA,deal-recipient,Unknown,,"GHA; UK-Ghana Chamber of Commerce (UKGCC), named as transaction receiver; description also names Ghana Cyber Security Authority and Lancaster University as partners",no line,
+GHA,deal-recipient,Multilateral,,"GHA; UNDP (extending agency, transaction receiver)",no line,
+GHA,deal-recipient,NGO,,"GHA; UK-Ghana Chamber of Commerce (UKGCC), named as transaction receiver; description also names Ghana Cyber Security Authority and Lancaster University as partners",no line,
 GHA,deal-recipient,Private Sector,,FIDO Microcredits Limited,no line,
 GHA,deal-recipient,NGO,,Tony Blair Institute for Global Change,no line,
 GHA,deal-recipient,Private Sector,,MTN Ghana (Scancom PLC) / Ghana,no line,
@@ -765,6 +768,7 @@ KEN,deal-recipient,Public Sector,,"Government of Kenya, Ministry of Health",line
 KEN,deal-recipient,Public Sector,,Government of Kenya / National Treasury,line,ken-2024-1071-0717040
 KEN,deal-recipient,Private Sector,,"Nxtra data centre, Tatu City",no line,
 KEN,deal-recipient,Public Sector,,"ASAL counties implementing partners, Kenya",no line,
+KEN,deal-recipient,Unknown,,KEN,no line,
 KEN,deal-recipient,NGO,,Mzalendo Trust,no line,
 KEN,deal-recipient,Private Sector,,Safaricom PLC,no line,
 KEN,deal-recipient,Multi-stakeholder,,"KEN; Dedan Kimathi University of Technology; International Development Research Centre, named as transaction receiver",no line,
@@ -1678,7 +1682,7 @@ ZAF,hosting,Anti-corruption commission,,Special Investigating Unit,line,zaf-2024
 ZAF,hosting,Anti-corruption commission,,Public Protector,no line,
 ZAF,deal-recipient,Private Sector,,Vodacom Mpumalanga region network,no line,
 ZAF,deal-recipient,Private Sector,,Vodacom KwaZulu-Natal region network,no line,
-ZAF,deal-recipient,Unknown,,"ZAF; University of the Witwatersrand, Johannesburg (transaction receiver)",no line,
+ZAF,deal-recipient,Research,,"ZAF; University of the Witwatersrand, Johannesburg (transaction receiver)",no line,
 ZAF,deal-recipient,Private Sector,,Vodacom Western Cape region network,no line,
 ZAF,deal-recipient,Research,,"Cenfri NPC (Cape Town, South Africa; region served Africa)",no line,
 ZAF,deal-recipient,Private Sector,,Jem,no line,

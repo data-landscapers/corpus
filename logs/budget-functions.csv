@@ -559,11 +559,11 @@ SEN,land-registry,found,whole,2,sen-2026-43-2037-si-dgid,,rows,,
 SEN,social-registry,absent,,,,,hand,"keyword scan of the 25 ministries' DPPD-PAP 2026-2028 volumes, 21 of which landed on 2026-10-02: no activity names the single national registry or a social registry",2026-10-02
 SEN,population-register,absent,,,,,hand,"keyword scan of the 25 ministries' DPPD-PAP 2026-2028 volumes, 21 of which landed on 2026-10-02: no activity names a population register",2026-10-02
 SEN,data-exchange,absent,,,,,hand,"keyword scan of the 25 ministries' DPPD-PAP 2026-2028 volumes, 21 of which landed on 2026-10-02: interoperability appears in programme text only; no activity funds a data exchange",2026-10-02
-SLE,statistics,found,whole,42,sle-2024-138-1380101-08000000,Statistics Sierra Leone,rows,,
-SLE,civil-registration-id,found,whole,13,sle-2025-203-2030101-1502082204,National Civil Registration Authority,rows,,
-SLE,communications-regulator,found,partial,2,sle-2025-412-4120101-1502031301,National Telecommunications Commission,rows,,
-SLE,ict-ministry-egov,found,whole,23,sle-2024-135-1350101-03000000,Government of Sierra Leone,rows,,
-SLE,cybersecurity,found,whole,11,sle-2024-214-2140101-04000000,,rows,,
+SLE,statistics,found,whole,44,sle-2024-138-1380101-08000000,Statistics Sierra Leone,rows,,
+SLE,civil-registration-id,found,whole,15,sle-2025-203-2030101-1502082204,National Civil Registration Authority,rows,,
+SLE,communications-regulator,found,partial,3,sle-2025-412-4120101-1502031301,National Telecommunications Commission,rows,,
+SLE,ict-ministry-egov,found,whole,26,sle-2024-135-1350101-03000000,Government of Sierra Leone,rows,,
+SLE,cybersecurity,found,whole,13,sle-2024-214-2140101-04000000,,rows,,
 SLE,data-protection,absent,,,,,hand,"keyword scan of the detailed estimates for 2024, 2025 and 2026, read end to end at the sitting of 2026-09-24: no line or head names data protection or a privacy body",2026-10-02
 SLE,revenue-systems,found,whole,2,sle-2024-409-4090901-0306010194,National Revenue Authority,rows,,
 SLE,treasury-fmis,found,whole,16,sle-2024-129-1290103-0404010209,Ministry of Finance,rows,,
