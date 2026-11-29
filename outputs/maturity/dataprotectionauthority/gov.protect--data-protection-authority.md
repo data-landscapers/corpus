@@ -337,7 +337,7 @@ Equatorial Guinea's 2016 law creates an authority, but by 2022 it was not appoin
 Guinea's 2016 law provides for a data protection authority, but none is known to be in place, to have ruled, or to publish figures.
 
 - The CNT reported that on 20 June 2024 its commissions debated a bill to establish the Autorité de Protection des Données à caractère Personnel, an authority the 2016 cybersecurity and personal data protection law provides for, with members' designation and mandates still contested and plenary adoption pending ([source, 2024-06-20](https://cnt.gov.gn/apdp/)).
-- The law defines an Autorité de Protection and gives it functions (declarations and authorisations, transfer approval, investigation, guidelines) but has processing declarations go to the competent authority 'designated by regulation' (Art. 5); it names no constituted body or appointed members (document published 2016-07) ([source, 2016-07](https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en)).
+- The law defines an Autorité de Protection and gives it functions (declarations and authorisations, transfer approval, investigation, guidelines) but has processing declarations go to the competent authority 'designated by regulation' (Art. 5); it names no constituted body or appointed members (document published 2016-07) ([source, 2016-07](https://web.archive.org/web/20250404232702/https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en)).
 
 ### Lesotho: 2 Nascent
 
