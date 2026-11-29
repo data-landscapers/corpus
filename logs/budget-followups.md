@@ -27,3 +27,5 @@ One line per country, worst first, written on 2026-10-02 from checks A to C of t
 ## Queued by the budget poll
 
 One BUDGET-EXTRACT sitting a line (R106). `budget-watch.py followups` writes them; delete a line in the commit that settles it.
+- **BEN FY2026** — implementation-report adds released or actual: [[2026-11-26-ben-rapport-dexecution-au-30-septembre-du-budget-de-letat-gestion-2026-companion]] (queued 2026-11-29).
+- **SLE FY2027** — statement as-stated already held — read it for a revision: [[2026-11-27-sle-budget-speech-november-2026-companion]] (queued 2026-11-29).
