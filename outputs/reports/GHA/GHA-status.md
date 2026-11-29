@@ -1,6 +1,6 @@
 ---
 title: Ghana: status report
-compiled: 2026-11-28
+compiled: 2026-11-29
 place: GHA
 region: XWA
 built_by: STATUS-INIT
@@ -40,7 +40,7 @@ In July 2026 the Bank of Ghana set out that digital credit is licensed [under th
 ### Data protection
 <!-- gov.protect -->
 
-On 12 October 2026 the Data Protection Commission [referred a microfinance company that had not renewed its registration to the police criminal investigations department for possible prosecution](https://www.graphic.com.gh/news/general-news/data-protection-commission-clamps-down-on-organisations-breaching-regulations-microfinance-firm-and-health-facility-referred-to-police-for-prosecution.html). The same day it [directed an Accra hospital to report to the police over an expired registration certificate](https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/). It had [begun spot checks on organisations processing personal data without registering on 5 October](https://gna.org.gh/2026/10/dpc-begins-checks-on-data-protection-compliance/). It [registered 2,575 data controllers in 2026, more than in any earlier year](https://gna.org.gh/2026/10/dpc-strengthens-enforcement-after-registering-2575-data-controllers/). On 20 October it [directed redaction of published records naming 1,964 Ghanaians evacuated from South Africa, and opened a regulatory review](https://www.adomonline.com/data-protection-commission-warns-against-exposure-of-evacuated-ghanaians-personal-information/).
+On 12 October 2026 the Data Protection Commission [referred a microfinance company that had not renewed its registration to the police criminal investigations department for possible prosecution](https://www.graphic.com.gh/news/general-news/data-protection-commission-clamps-down-on-organisations-breaching-regulations-microfinance-firm-and-health-facility-referred-to-police-for-prosecution.html). The same day it [directed an Accra hospital to report to the police over an expired registration certificate](https://web.archive.org/web/20261012160202/https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/). It had [begun spot checks on organisations processing personal data without registering on 5 October](https://gna.org.gh/2026/10/dpc-begins-checks-on-data-protection-compliance/). It [registered 2,575 data controllers in 2026, more than in any earlier year](https://gna.org.gh/2026/10/dpc-strengthens-enforcement-after-registering-2575-data-controllers/). On 20 October it [directed redaction of published records naming 1,964 Ghanaians evacuated from South Africa, and opened a regulatory review](https://www.adomonline.com/data-protection-commission-warns-against-exposure-of-evacuated-ghanaians-personal-information/).
 
 In 2026 the Commission received [no treasury money, its whole GHS 9,720,400 budget coming from internally generated funds](https://mofep.gov.gh/sites/default/files/pbb-estimates/2026/2026-PBB-MOCD.pdf). It has a [staff of 39](https://mofep.gov.gh/sites/default/files/pbb-estimates/2026/2026-PBB-MOCD.pdf). The [cyber regulator on the same programme is funded from the Consolidated Fund](https://mofep.gov.gh/sites/default/files/pbb-estimates/2026/2026-PBB-MOCD.pdf).
 

@@ -1,6 +1,6 @@
 ---
 title: Madagascar: status report
-compiled: 2026-11-26
+compiled: 2026-11-29
 place: MDG
 region: XEA
 built_by: STATUS-INIT
@@ -164,12 +164,12 @@ Three state properties and at least three separate procurement and disclosure ac
 ### Energy
 <!-- infra.energy -->
 
-[In July 2025 JIRAMA put its production cost at about 1,107 Ariary per kWh, against a selling price of about 785](https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf). [It said it did not expect visible improvement in reliability before the end of 2026, and only if its recovery plan is executed](https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf).
+[In July 2025 JIRAMA put its production cost at about 1,107 Ariary per kWh, against a selling price of about 785](https://web.archive.org/web/20251114095825/https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf). [It said it did not expect visible improvement in reliability before the end of 2026, and only if its recovery plan is executed](https://web.archive.org/web/20251114095825/https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf).
 
 <!-- derived -->
 That is a sale at roughly 71% of production cost, a loss of about 322 Ariary on every kilowatt-hour sold (2025).
 
-[Around 30% of what JIRAMA produced was lost to technical faults, fraud, theft and unpaid bills (2025)](https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf). [A shortfall of 40 to 80MW persists on the Antananarivo Interconnected Network](https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf). [Its Plan de Redressement Financier 2025-2028 puts the 2023 operating deficit at roughly 1,080 billion Ariary a year](https://web.archive.org/web/20250704034647/https://www.jirama.mg/wp-content/uploads/2025/06/PLAN-DE-REDRESSEMENT-FINANCIER-2025-2028-JIRAMA.pdf). [The plan relies on renewables, tariff adjustment and debt restructuring](https://web.archive.org/web/20250704034647/https://www.jirama.mg/wp-content/uploads/2025/06/PLAN-DE-REDRESSEMENT-FINANCIER-2025-2028-JIRAMA.pdf).
+[Around 30% of what JIRAMA produced was lost to technical faults, fraud, theft and unpaid bills (2025)](https://web.archive.org/web/20251114095825/https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf). [A shortfall of 40 to 80MW persists on the Antananarivo Interconnected Network](https://web.archive.org/web/20251114095825/https://www.jirama.mg/wp-content/uploads/2025/07/FAQ-JIRAMA.pdf). [Its Plan de Redressement Financier 2025-2028 puts the 2023 operating deficit at roughly 1,080 billion Ariary a year](https://web.archive.org/web/20250704034647/https://www.jirama.mg/wp-content/uploads/2025/06/PLAN-DE-REDRESSEMENT-FINANCIER-2025-2028-JIRAMA.pdf). [The plan relies on renewables, tariff adjustment and debt restructuring](https://web.archive.org/web/20250704034647/https://www.jirama.mg/wp-content/uploads/2025/06/PLAN-DE-REDRESSEMENT-FINANCIER-2025-2028-JIRAMA.pdf).
 
 [Scheduled rotating load-shedding has run since mid-2024, driven by fuel shortages and low water at the Andekaleka dam](https://www.imf.org/-/media/files/publications/selected-issues-papers/2025/english/sipea2025026.pdf). [Daily cuts lengthened from around two hours to three to six by 2025, and fatal nationwide protests followed in September 2025](https://www.imf.org/-/media/files/publications/selected-issues-papers/2025/english/sipea2025026.pdf). [By August 2024 shops in Antananarivo were losing five hours of an eight-hour working day to cuts](https://www.rfi.fr/fr/afrique/20240811-madagascar-la-multiplication-des-coupures-d-%C3%A9lectricit%C3%A9-affecte-les-entreprises). [Rotating cuts returned to the capital in late August 2026 after a fault halted the TAC 1 unit at Ambohimanambola](https://newsmada.com/2026/08/29/tac-1-ambohimanambola-la-jirama-entreprit-des-travaux-durgence/).
 
@@ -405,7 +405,7 @@ Around four in five Malagasy [did not use the internet in 2024](https://www.ecof
 
 [The fourth population and housing census is planned for 2028, its project document presented in May 2026](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4). [No budget, timetable or settled strategy is attached to it](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4).
 
-[In March 2026 an IMF mission welcomed the government-finance-statistics decree and recommended a GFS committee](https://www.imf.org/en/publications/technical-assistance-reports/issues/2026/06/17/republic-of-madagascar-technical-assistance-report-report-on-government-finance-statistics-577006). [The Treasury says coverage extends only to entities it tracks itself, and granularity is too thin for a complete balance sheet](http://www.tresorpublic.mg/?p=38388).
+[In March 2026 an IMF mission welcomed the government-finance-statistics decree and recommended a GFS committee](https://www.imf.org/en/publications/technical-assistance-reports/issues/2026/06/17/republic-of-madagascar-technical-assistance-report-report-on-government-finance-statistics-577006). [The Treasury says coverage extends only to entities it tracks itself, and granularity is too thin for a complete balance sheet](https://web.archive.org/web/20260616213933/http://www.tresorpublic.mg/?p=38388).
 
 <!-- derived -->
 Every major statistical undertaking on the record between August 2025 and June 2026 — the microdata platform, MICS-7, the census project document and the finance-statistics reform — carried external technical or financial support.

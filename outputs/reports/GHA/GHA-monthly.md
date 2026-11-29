@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: GHA
 ledger_rows: 100
 not_held: 9
-record: 3c55f70ae117
+record: df0de93ae834
 ---
 
 # News, Oct – Nov 2026
@@ -210,7 +210,7 @@ Ghana's President John Mahama said the United States has asked to reopen talks o
 
 <div class="bulletin-item" markdown="1">
 
-**[Nyaho Medical Centre referred to CID over allegedly expired data protection registration](https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/)** — MyJoyOnline, 12 October 2026
+**[Nyaho Medical Centre referred to CID over allegedly expired data protection registration](https://web.archive.org/web/20261012160202/https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/)** — MyJoyOnline, 12 October 2026
 
 Ghana's Data Protection Commission directed an Accra hospital to report to the police criminal investigations department over an expired data protection registration certificate, after an enforcement operation on 12 October. How long the registration had lapsed was not stated.
 
@@ -640,7 +640,7 @@ Visiting the Ghana Atomic Energy Commission on 9 October, the science and techno
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National AI computing centre</p>
+<p class="monthly-story__name">National AI Compute Centre</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 

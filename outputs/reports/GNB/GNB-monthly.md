@@ -1,11 +1,11 @@
 ---
 title: Guinea-Bissau — News, Oct – Nov 2026
-compiled: 2026-11-26
-period: 2026-10-01 to 2026-11-26
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: GNB
-ledger_rows: 8
+ledger_rows: 10
 not_held: 2
-record: 40eb6b0e0e03
+record: 18dc19c319f1
 ---
 
 # News, Oct – Nov 2026
@@ -72,6 +72,8 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
 </nav>
 
 ### Connectivity
@@ -85,6 +87,36 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[ARN Lança Consulta Pública sobre Regulamento das Redes e Serviços de Comunicações por Satélite](https://arn.gw/arn-lanca-consulta-publica-sobre-regulamento-das-redes-e-servicos-de-comunicacoes-por-satelite/)** — ARN-TIC, 30 October 2026
 
 Guinea-Bissau's ICT regulator ARN-TIC opened a public consultation on a draft regulation of satellite communications networks and services in October 2026. It sets licensing for satellite networks, gateways, earth stations and terminals, with a decision within 60 working days. Responses are due by 29 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GwIX, Guinea-Bissau internet exchange point</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea-Bissau - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)** — International Telecommunication Union, 1 November 2026
+
+Minister at PP-26: gwIXP nearly done, 2,300 km backbone tender, national cloud to centralise dispersed state data.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cloud</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinea-Bissau - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)** — International Telecommunication Union, 1 November 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 

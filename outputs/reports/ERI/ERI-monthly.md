@@ -1,11 +1,11 @@
 ---
 title: Eritrea — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: ERI
 ledger_rows: 3
 not_held: 22
-record: 08e66862957f
+record: 1afcb2a4b162
 ---
 
 # News, Oct – Nov 2026
@@ -80,7 +80,7 @@ Eritrea scored 0.08 out of 4 on the Africa AI Governance Index 2026, last of 54 
 
 **[Digital 2027: Eritrea](https://datareportal.com/reports/digital-2027-eritrea)** — DataReportal (Kepios), 5 November 2026
 
-933,000 mobile connections (25.2%) and 741,000 internet users (20.0%), late 2026; 22,500 social media identities.
+DataReportal's Digital 2027 report for Eritrea counts 741,000 internet users at the end of 2026, a penetration of 20.0%. It records 933,000 active cellular mobile connections, equal to 25.2% of the population. Social media user identities numbered 22,500 in October 2026, or 0.6% of the population.
 
 </div>
 

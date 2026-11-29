@@ -1,6 +1,6 @@
 ---
 title: Mozambique: status report
-compiled: 2026-11-24
+compiled: 2026-11-29
 place: MOZ
 region: XSA
 built_by: STATUS-INIT
@@ -85,7 +85,7 @@ In March 2026 the communications minister [publicly rejected the suggestion that
 <!-- derived -->
 The domestic-state share of the digital lines of the 2026 budget is 40.0% at the appropriated stage, down from 62.3% in 2025 (FY2026).
 
-[The 2025 budget carried MZN 1.83 billion from internal funds for producing passports and other identity and travel documents (FY2025)](https://www.mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2025/mapas-acompanhantes). [The 2025 budget also carried MZN 133.8 million for identity cards and MZN 55.0 million for leased circuits serving the identification and migration services](https://www.mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2025/mapas-acompanhantes). [The 2026 operating line of CEDSIF, the finance ministry's systems centre, is MZN 657.8 million, 89.2% of it salaries (FY2026)](https://www.mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2026/mapas-pesoe-2026/mapas-finais).
+[The 2025 budget carried MZN 1.83 billion from internal funds for producing passports and other identity and travel documents (FY2025)](https://web.archive.org/web/20251110012812/https://mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2025/mapas-acompanhantes). [The 2025 budget also carried MZN 133.8 million for identity cards and MZN 55.0 million for leased circuits serving the identification and migration services](https://web.archive.org/web/20251110012812/https://mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2025/mapas-acompanhantes). [The 2026 operating line of CEDSIF, the finance ministry's systems centre, is MZN 657.8 million, 89.2% of it salaries (FY2026)](https://www.mef.gov.mz/index.php/publicacoes/politicas/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2026/mapas-pesoe-2026/mapas-finais).
 
 [The General State Account for 2025 records the MZN 500 million domestic public-services modernisation project reduced to nothing in-year and unspent (FY2025)](https://www.mef.gov.mz/index.php/publicacoes/politicas/conta-geral-do-estado-cge/cge-2025). [In 2025 the revitalisation of the government data centre was executed at MZN 25.5 million of MZN 30 million voted](https://www.mef.gov.mz/index.php/publicacoes/politicas/conta-geral-do-estado-cge/cge-2025). [In 2025 the externally financed strengthening of INTIC's certification and PKI services was executed at MZN 5.1 million against a revised MZN 3.03 billion](https://www.mef.gov.mz/index.php/publicacoes/politicas/conta-geral-do-estado-cge/cge-2025).
 

@@ -1,6 +1,6 @@
 ---
 title: Namibia: status report
-compiled: 2026-11-28
+compiled: 2026-11-29
 place: NAM
 region: XSA
 built_by: STATUS-INIT
@@ -90,7 +90,7 @@ There is [no government platform for citizens to lodge complaints, suggestions o
 
 [Namibia's universal service levy, up to 0.5 per cent of every licensee's annual turnover, has been in force since September 2024](https://www.lac.org.na/laws/2024/8455.pdf). [The Universal Service Fund's first accounts cover the 18 months to 31 December 2025](https://www.cran.na/wp-content/uploads/2026/09/USF-Annual-Report-2025.pdf). [They record N$68.0 million of grants received and N$278,153 of revenue from services](https://www.cran.na/wp-content/uploads/2026/09/USF-Annual-Report-2025.pdf) (2025). [Its 2025/26 operating deficit of N$6.5 million was met by a temporary loan from the regulator's reserves](https://www.cran.na/wp-content/uploads/2026/09/USF-Annual-Report-2025.pdf).
 
-[The 2026/27 estimates appropriate N$128.2 million to the Prime Minister's e-governance division](https://economy.com.na/wp-content/uploads/ESTIMATE-OF-REVENUE-AND-EXPENDITURE-2026-2027.pdf), against [N$73.6 million a year earlier (2025/26)](https://economy.com.na/wp-content/uploads/Estimates-of-Revenue-and-Expenditure-2025-26.pdf). The 2026/27 estimates print no financing source against their digital lines (2026/27).
+[The 2026/27 estimates appropriate N$128.2 million to the Prime Minister's e-governance division](https://economy.com.na/wp-content/uploads/ESTIMATE-OF-REVENUE-AND-EXPENDITURE-2026-2027.pdf), against [N$73.6 million a year earlier (2025/26)](https://web.archive.org/web/20260612084048/https://economy.com.na/wp-content/uploads/Estimates-of-Revenue-and-Expenditure-2025-26.pdf). The 2026/27 estimates print no financing source against their digital lines (2026/27).
 
 <!-- derived -->
 Across the fifteen digital lines with a published outturn, unaudited spending in 2024/25 came to N$776.7 million, 90.7% of the N$856.1 million voted (2024/25).

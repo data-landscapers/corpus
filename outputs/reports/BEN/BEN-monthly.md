@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Oct – Nov 2026
-compiled: 2026-11-27
-period: 2026-10-01 to 2026-11-27
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: BEN
-ledger_rows: 52
+ledger_rows: 54
 not_held: 4
-record: 015c79a05c19
+record: a276d0ff2813
 ---
 
 # News, Oct – Nov 2026
@@ -285,6 +285,20 @@ Benin's digital agency ASIN presented a guide for chief information security off
 **[Etude du projet de budget 2027 à l'Assemblée nationale: 11,59 milliards F Cfa pour accélérer la transformation digitale](https://lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-1159-milliards-f-cfa-pour-accelerer-la-transformation-digitale)** — La Nation, 18 November 2026
 
 Benin's digital ministry presented a 2027 draft budget of FCFA 11.59 billion, 29.29 per cent below 2026's FCFA 16.48 billion. The fall follows the exit of the externally financed PITN2R project, which had FCFA 6.5 billion in 2026. Priorities include voice access to public services in national languages and 12 more university sites on RBER.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly budget execution reports (RAPEX)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport d'exécution au 30 septembre du budget de l'État, gestion 2026 (Bénin)](https://budgetbenin.bj/wp-content/uploads/2026/11/RAPPORT-DEXECUTION-AU-30-SEPTEMBRE-DU-BUDGET-DE-LETAT-GESTION-2026.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 26 November 2026
+
+Benin budget execution to 30 September 2026: FCFA 3,315.8bn mobilised, 79.9% of the revised forecast.
 
 </div>
 
@@ -771,6 +785,20 @@ Benin's Ministry of Justice and Legislation is the first ministry to apply the g
 **[Etude du projet de budget 2027 à l'Assemblée nationale: Les grands chantiers pour moderniser l'administration publique](https://www.lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-les-grands-chantiers-pour-moderniser-ladministration-publique)** — La Nation, 18 November 2026
 
 On 17 November 2026 Benin's budget and civil service ministry presented a 2027 draft budget of FCFA 18.61bn to the Assembly's budget committee. This is 51.40% above the 2026 revised finance law. The increase goes to four investment projects, including PCATNAP for digital transformation of public administration and the P3MAP modernisation project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social security fund online employer services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : la CNSS impose les démarches en ligne pour les attestations d’immatriculation et les cotisations](https://fraternite.bj/benin-la-cnss-impose-les-demarches-en-ligne-pour-les-attestations-dimmatriculation-et-les-cotisations/)** — Fraternite, 27 November 2026
+
+Online-only via service-public.bj from 1 December 2026; counters stop taking physical requests.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: MDG
-ledger_rows: 36
+ledger_rows: 37
 not_held: 5
-record: da87e0cd3d61
+record: b8a6c3bc45a5
 ---
 
 # News, Oct – Nov 2026
@@ -505,6 +505,20 @@ Madagascar's Ministry of Higher Education and Scientific Research has put its e-
 **[MOBILITÉ URBAINE – Les citoyens invités à signaler les irrégularités dans le secteur des transports via une plateforme numérique](https://www.2424.mg/mobilite-urbaine-les-citoyens-invites-a-signaler-les-irregularites-dans-le-secteur-des-transports-via-une-plateforme-numerique)** — 2424.mg, 17 November 2026
 
 Madagascar's Ministry of Transport and Meteorology opened a free online platform, reported on 17 November 2026, for citizens to report corruption and irregularities in transport. Reports can be anonymous and carry photo or document evidence. They are tracked by code and routed to oversight bodies including the Cour des comptes and Bianco. The minister said it was built in-house at no cost to the state budget.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated public debt management system (SIG-DP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dette publique : Lancement du SIG-DP pour renforcer la transparence et l’efficacité des dépenses](https://midi-madagasikara.mg/dette-publique-lancement-du-sig-dp-pour-renforcer-la-transparence-et-lefficacite-des-depenses/)** — Midi Madagasikara, 28 November 2026
+
+Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated public-debt management system, on 27 November 2026. Built with African Development Bank support, it brings external-financing and domestic-debt data onto one platform. A draft decree would require public entities and executing agencies to use it.
 
 </div>
 
