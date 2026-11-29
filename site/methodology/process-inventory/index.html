@@ -7,7 +7,7 @@
 <meta name="description" content="Every procedure Corpus runs, in the order the work happens: what each step does, and which instruction file or script does it.">
 <link rel="canonical" href="https://corpus.data-landscapers.io/methodology/process-inventory/">
 <link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
-<link rel="stylesheet" href="../../assets/css/corpus.css?v=a2d93af9">
+<link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
 <link rel="stylesheet" href="../../assets/css/methodology.css?v=a31339b4">
 <link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BF3X4N6YML"></script>
@@ -45,12 +45,6 @@
             <li><a href="https://corpus.data-landscapers.io/">Corpus</a></li>
             <li><a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a></li>
             <li><a href="https://corpus.data-landscapers.io/maturity/">Maturity</a></li>
-            <li><a href="https://corpus.data-landscapers.io/progress/">Progress</a>
-              <ul>
-                <li><a href="https://corpus.data-landscapers.io/progress/">Topics</a></li>
-                <li><a href="https://corpus.data-landscapers.io/progress/countries/">Countries</a></li>
-              </ul>
-            </li>
             <li><a href="https://corpus.data-landscapers.io/countries/">Countries</a></li>
             <li><a href="https://corpus.data-landscapers.io/topics/">Topics</a></li>
             <li><a href="https://corpus.data-landscapers.io/finance/">Finance</a>
@@ -93,7 +87,6 @@
     <div class="corpus-nav__inner">
       <a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a>
       <a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
-      <a href="https://corpus.data-landscapers.io/progress/">Progress</a>
       <a href="https://corpus.data-landscapers.io/countries/">Countries</a>
       <a href="https://corpus.data-landscapers.io/topics/">Topics</a>
       <a href="https://corpus.data-landscapers.io/finance/">Finance</a>
@@ -323,11 +316,6 @@
       <td>Lists the sources a country's ledger has not yet considered — a set difference over identifiers, so an interrupted run resumes cleanly — and reads each against the ledger. Four outcomes: a row moves, a row is minted, a <em>Not held</em> row is settled, or nothing moves. Most sources report activity rather than movement, and nothing moves; that is the normal case.</td>
       </tr>
       <tr>
-      <td><strong>Map it into the fixed frame of questions</strong></td>
-      <td><code>lookups/<wbr>indicators.csv</code> (the frame), <code>outputs/<wbr>reports/<wbr>{unit}/<wbr>indicators.csv</code> (the country's answers)</td>
-      <td>115 indicators asked of every country, so a progress report is shaped by the frame and not by whichever records accumulated. An indicator the country's file does not answer is rendered <em>No evidence</em>. A ledger row that moves without being mapped would leave the progress report stating a position the repository no longer holds.</td>
-      </tr>
-      <tr>
       <td><strong>Ask whether the standing account changed</strong></td>
       <td><code>REPORT-<wbr>UPDATE.md</code> → <em>Maintaining the status baseline</em>, <code>STATUS-<wbr>INIT.md</code></td>
       <td>The status report is the baseline all news is read against, and for most countries it has been authored from sources the repository will never hold. Once authored it is revised in place and never re-rendered from the ledger — a rebuild would destroy it while reporting success. Where borderline evidence conflicts, the section stands: an error in the baseline is invisible and propagates, a gap is visible and gets filled.</td>
@@ -350,7 +338,7 @@
       <tr>
       <td><strong>Review each place's reports whole, about once a month</strong></td>
       <td><code>UNIT-<wbr>REVIEW.md</code>, <code>scripts/<wbr>unit-<wbr>review.py</code></td>
-      <td>The build reads only what is new to a country, so nothing else re-reads its reports as a whole. On each overnight cycle the two countries or regions reviewed longest ago have their status, progress, monthly and non-state finance reports checked against the evidence as it now stands, and what is no longer right is repaired before the site is rebuilt. A rotation file records when each was last reviewed. Regions have no status report.</td>
+      <td>The build reads only what is new to a country, so nothing else re-reads its reports as a whole. On each overnight cycle the two countries or regions reviewed longest ago have their status, monthly and non-state finance reports checked against the evidence as it now stands, and what is no longer right is repaired before the site is rebuilt. A rotation file records when each was last reviewed. Regions have no status report.</td>
       </tr>
       <tr>
       <td><strong>Re-render every report from its ledger</strong></td>
@@ -379,8 +367,8 @@
       </tr>
       <tr>
       <td><strong>Publish the pages</strong></td>
-      <td><code>scripts/<wbr>home.py</code>, <code>country.py</code>, <code>region.py</code>, <code>topic-<wbr>page.py</code>, <code>progress.py</code>, <code>maturity-<wbr>site.py</code>, <code>catalogue.py</code>, <code>alerts.py</code>, <code>finance.py</code>, <code>datasets.py</code>, <code>methodology.py</code></td>
-      <td>The home page, the country and region pages and the topics matrix, the two progress tables, the Maturity Assessment map with its country reports and criteria, the searchable catalogue and its alert sign-up, the finance pages, the datasets and these methodology pages. Counts on every page are drawn from the same catalogue, so they cannot disagree.</td>
+      <td><code>scripts/<wbr>home.py</code>, <code>country.py</code>, <code>region.py</code>, <code>topic-<wbr>page.py</code>, <code>progress-<wbr>forward.py</code>, <code>maturity-<wbr>site.py</code>, <code>catalogue.py</code>, <code>alerts.py</code>, <code>finance.py</code>, <code>datasets.py</code>, <code>methodology.py</code></td>
+      <td>The home page, the country and region pages and the topics matrix, the forwarding of the retired progress pages, the Maturity Assessment map with its country reports and criteria, the searchable catalogue and its alert sign-up, the finance pages, the datasets and these methodology pages. Counts on every page are drawn from the same catalogue, so they cannot disagree.</td>
       </tr>
       <tr>
       <td><strong>Index who held which post</strong></td>
