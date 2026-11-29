@@ -43,7 +43,7 @@ Nigeria's 2026 cloud policy names Galaxy Backbone as government's cloud, and the
 Burkina Faso tells public bodies to host nationally and opened two government cloud data centres in 2026; no source found says which bodies have moved.
 
 - The ministry reported 120 public platforms inventoried for hosting in the country, the two inaugurated data centres being the destination, with repatriation begun and targeted for completion before end-2026; the document counts no body as having moved ([source, 2026-07-25](https://www.queenmafa.net/2026/07/26/chantier-zero-donnee-a-lexterieur-120-plateformes-deja-repertoriees/)).
-- ANPTIC's board chair set as the course for 2026 the repatriation of administrations' and institutions' data to the national data centres inaugurated in January 2026; no body is stated to have moved ([source, 2026-03-24](https://anptic.gov.bf/actualites/lanptic-tient-sa-1ere-session-ordinaire-du-conseil-dadministration-de-lannee-2026/)).
+- ANPTIC's board chair set as the course for 2026 the repatriation of administrations' and institutions' data to the national data centres inaugurated in January 2026; no body is stated to have moved ([source, 2026-03-24](https://web.archive.org/web/20260327220852/https://anptic.gov.bf/actualites/lanptic-tient-sa-1ere-session-ordinaire-du-conseil-dadministration-de-lannee-2026/)).
 - The government's "Zéro donnée à l'extérieur" chantier, one of the twelve digital-transformation chantiers to 2030, aims to host platforms and data on national territory, and the Prime Minister's half-year evaluation of 25 July 2026 reported it as under implementation ([source, 2026-07-25](https://www.queenmafa.net/2026/07/26/chantier-zero-donnee-a-lexterieur-120-plateformes-deja-repertoriees/)).
 
 ### Mauritius: 4 Operating
