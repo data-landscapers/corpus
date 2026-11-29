@@ -186,9 +186,9 @@ Tanzania's Digital Economy Strategic Framework 2024-2034 was launched in 2024 an
 - The document says the 10-year Tanzania Digital Economy Strategy Framework 'has been launched' by the President of Tanzania, Dr. Samia Suluhu Hassan, on 29 July 2024; no cabinet or parliamentary act is named ([source, 2024-07-29](https://dpi.africa.com/wp-content/uploads/2024/11/Tanzania_case_study.pdf)).
 - The catalogue page says the ten-year Tanzania Digital Economy Strategic Framework 2024-2034 was 'launched' on 29 July 2024 and notes a separate document states the President launched it; no cabinet or parliamentary act is named ([source, 2024-07-29](https://ictc.go.tz/storage/44/01J5TJNDHDVTA3AHVQN9CR6BV7.pdf)).
 - The page gives the strategy's period as 2024-2034 (ten years), published by the Ministry of Information, Communication and Information Technology on its ictc.go.tz site, so the stated period has not ended; its imprint carries no month. Text public: yes ([source, 2024](https://ictc.go.tz/storage/44/01J5TJNDHDVTA3AHVQN9CR6BV7.pdf)).
-- The framework's title and the President's statement give its period as 2024-2034, which had not ended in 2024; the document is the text, published by the Ministry of Information, Communication and Information Technology on ictc.go.tz. Text public: yes ([source, 2024](https://www.ictc.go.tz/public/documents/tanzania_digital_economy_strategy.pdf)).
+- The framework's title and the President's statement give its period as 2024-2034, which had not ended in 2024; the document is the text, published by the Ministry of Information, Communication and Information Technology on ictc.go.tz. Text public: yes ([source, 2024](https://web.archive.org/web/20240915175939/https://ictc.go.tz/public/documents/tanzania_digital_economy_strategy.pdf)).
 - The document calls the Tanzania Digital Economy Strategy Framework a '10-year' strategy launched on 29 July 2024, so its period runs to about 2034 and has not ended; it gives no start and end years. Text public: not stated ([source, 2024-07-29](https://dpi.africa.com/wp-content/uploads/2024/11/Tanzania_case_study.pdf)).
-- The framework's title and the President's statement give its period as 2024-2034, which had not ended in 2024; the document is the text, published by the Ministry of Information, Communication and Information Technology on ictc.go.tz. Text public: yes ([source, 2024](https://www.ictc.go.tz/public/documents/tanzania_digital_economy_strategy.pdf)).
+- The framework's title and the President's statement give its period as 2024-2034, which had not ended in 2024; the document is the text, published by the Ministry of Information, Communication and Information Technology on ictc.go.tz. Text public: yes ([source, 2024](https://web.archive.org/web/20240915175939/https://ictc.go.tz/public/documents/tanzania_digital_economy_strategy.pdf)).
 
 ### Uganda: 3 Established
 
@@ -254,7 +254,7 @@ Burundi adopted a National Digital Policy in October 2026; no source found repor
 
 *Advancing.*
 
-- The Burundi Council of Ministers, meeting on 14 October 2026, recorded the adoption of the draft (projet de) National Digital Policy, according to the Primature's communique ([source, 2026-10-14](https://primature.gov.bi/communique-de-presse-n-13-2026-de-la-reunion-du-conseil-des-ministres-du-14-octobre-2026-le-numerique-la-securite-alimentaire-lenergie-et-la-transformation-agricole-au-coeur-du-conse/)).
+- The Burundi Council of Ministers, meeting on 14 October 2026, recorded the adoption of the draft (projet de) National Digital Policy, according to the Primature's communique ([source, 2026-10-14](https://web.archive.org/web/20261020145439/https://primature.gov.bi/communique-de-presse-n-13-2026-de-la-reunion-du-conseil-des-ministres-du-14-octobre-2026-le-numerique-la-securite-alimentaire-lenergie-et-la-transformation-agricole-au-coeur-du-conse/)).
 
 ### Cameroon: 2 Nascent
 
