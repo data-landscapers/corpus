@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "cooperation",
-      "stage": "2",
-      "part": "member",
+      "stage": "3",
+      "part": "active",
       "effect": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-001",
-      "gaps": "No source found dates an agreement signed, a meeting hosted or chaired, or a seat won, in the last three years.",
-      "note": "Counted from the four questions by study-ladder-regionalpolicy.py.",
-      "as_at": "2026-11-28"
+      "stage_sources": "EGY-004;EGY-003;EGY-002",
+      "gaps": "No source found says a thing the country agreed has been put into effect.",
+      "note": "Egypt signed a memorandum on artificial intelligence and digital transformation with Rwanda in July 2026 and chairs the African Union's working group on artificial intelligence, an active part in the last three years. Nothing agreed is reported in effect, so not 4.",
+      "as_at": "2026-11-29"
     }
   ]
 }

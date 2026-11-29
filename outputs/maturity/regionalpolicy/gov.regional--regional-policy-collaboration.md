@@ -22,8 +22,8 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 |---|---|
 | 5 Mature | 7 |
 | 4 Operating | 22 |
-| 3 Established | 15 |
-| 2 Nascent | 9 |
+| 3 Established | 16 |
+| 2 Nascent | 8 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 1 |
@@ -291,6 +291,14 @@ Djibouti hosted an African Union forum in December 2025 that adopted a digital e
 
 - Djibouti hosted the 16th African Union Private Sector Forum on 8-10 December 2025, which adopted the 'Djibouti Declaration' on the digital economy and intra-African trade; the African Union Commission says so (event dated at its close, 10 December) ([source, 2025-12-10](https://au.int/en/pressreleases/20251211/16th-psf-concluded-strong-assertion-digital-economy-transformation)).
 
+### Egypt: 3 Established
+
+Egypt signed an AI memorandum with Rwanda in 2026 and chairs the African Union's AI working group; nothing agreed is known to be in effect.
+
+- Rwanda and Egypt signed a memorandum of understanding on artificial intelligence and digital transformation on 9 July 2026 at WSIS 2026 in Geneva, signed by their ICT ministers, as reported by We Are Tech ([source, 2026-07-09](https://www.wearetech.africa/actualites/fils/actualites/gestion-publique/rwanda-egypte-un-partenariat-sur-l-ia-et-l-e-gouvernement)).
+- Al-Masry Al-Youm says the African Working Group on Artificial Intelligence, created at the 2019 committee session Egypt hosted, is chaired by Egypt ([source, 2026-10-25](https://www.almasryalyoum.com/news/details/4392272)).
+- Al-Masry Al-Youm reports Egypt, through its communications ministry, took part in the 6th session of the African Union's specialised technical committee on communication and ICT in Libreville, 26-30 October 2026 ([source, 2026-10-26](https://www.almasryalyoum.com/news/details/4392272)).
+
 ### Equatorial Guinea: 3 Established
 
 Equatorial Guinea held the rotating presidency of the Central African community in 2026; nothing it agreed is known to be in effect.
@@ -363,12 +371,6 @@ South Africa signed a digital cooperation declaration with Eswatini in 2025; not
 The Central African Republic joined Smart Africa by 2026 and signed Africa's 2025 declaration on artificial intelligence; no agreement of its own is known.
 
 - The Central African Republic is listed among the 49 countries that signed the Africa Declaration on Artificial Intelligence at Kigali on 4 April 2025, alongside the African Union and Smart Africa ([source, 2025-04-04](https://c4ir.rw/docs/Africa-Declaration-on-Artificial-Intelligence.pdf)).
-
-### Egypt: 2 Nascent
-
-Egypt says it contributed to the African Union's artificial intelligence strategy, stated in 2026; no agreement or seat in an African body is known.
-
-- Egypt's assistant foreign minister for African affairs said on 22 September 2026 that Egypt contributed to developing the African Union's continental AI strategy and continues to take part in efforts to deepen African cooperation on AI and digital integration ([source, 2026-09-22](https://english.ahram.org.eg/NewsContent/3/1239/577214/Business/Tech/Egypt-seeks-to-expand-technology-diplomacy,-deepen.aspx)).
 
 ### Guinea-Bissau: 2 Nascent
 
