@@ -176,7 +176,7 @@ Backbone fibre linked the capital to other regions by 2025; no source found says
 
 A national fibre backbone was in service by 2026; no source found says whether it reaches every region.
 
-- ESCCOM's Notice 5/2026 names EPTC as the sole national backbone operator, finds its existing national backbone an essential facility and directs EPTC to share existing connections and fibre topology with ISPs; it names no towns or regions served ([source, 2026-06-01](https://esccom.org.sz/publications/notices/docs/EPTC%20AND%20JENNY%20FINAL%20%20DECISION%20Notice%205.pdf)).
+- ESCCOM's Notice 5/2026 names EPTC as the sole national backbone operator, finds its existing national backbone an essential facility and directs EPTC to share existing connections and fibre topology with ISPs; it names no towns or regions served ([source, 2026-06-01](https://web.archive.org/web/20260711113218/https://esccom.org.sz/publications/notices/docs/EPTC%20AND%20JENNY%20FINAL%20%20DECISION%20Notice%205.pdf)).
 
 ### Ethiopia: 3 Established
 
