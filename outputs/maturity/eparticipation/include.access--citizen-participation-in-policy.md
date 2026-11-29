@@ -60,7 +60,7 @@ Citizens comment online on issues the government posts each month, as of 2025; w
 A government portal takes comments online on draft laws and regulations, as of 2024; whether what was received is published is not known.
 
 - The World Bank blog says Ghana's Business Regulatory Reform unit runs a Public Consultation Portal through which civil society accesses draft laws and regulatory proposals and BRR officials review comments and poll results ([source, 2024-03](https://blogs.worldbank.org/en/africacan/transforming-governance-in-ghana-a-new-regulatory-service-model)).
-- NITA invited the public to comment on the draft NITA Data Harmonisation Bill 2025, posted on its website, from 19 to 27 November 2025, with responses sent by email ([source, 2025-11-19](https://nita.gov.gh/publicconsultation-3-2-2/)).
+- NITA invited the public to comment on the draft NITA Data Harmonisation Bill 2025, posted on its website, from 19 to 27 November 2025, with responses sent by email ([source, 2025-11-19](https://web.archive.org/web/20251024014706/https://nita.gov.gh/publicconsultation-3-2-2/)).
 
 ### Guinea: 3 Established
 
@@ -139,7 +139,7 @@ The telecoms regulator posted a 5G consultation online in 2025, with replies by 
 
 Eswatini's communications regulator posted proposed decisions online for comment by email in 2024 and 2025; a portal taking comments online is not known.
 
-- The Eswatini Communications Commission published on its website a proposed broadcasting licence fee schedule and invited written comments from stakeholders and the public by email until 11 August 2025 ([source, 2025-07-01](https://www.esccom.org.sz/publications/notices/docs/Notice%207%20PROPOSED%20DECISION%20TO%20ISSUE%20BROADCASTING%20FEES%20SCHEDULE.pdf)).
+- The Eswatini Communications Commission published on its website a proposed broadcasting licence fee schedule and invited written comments from stakeholders and the public by email until 11 August 2025 ([source, 2025-07-01](https://web.archive.org/web/20250716012316/https://esccom.org.sz/publications/notices/docs/Notice%207%20PROPOSED%20DECISION%20TO%20ISSUE%20BROADCASTING%20FEES%20SCHEDULE.pdf)).
 - Eswatini's Communications Commission published General Notice 12/2024 with a proposed decision to retire 2G and 3G networks, available on its website, and invited written comments by email to legal@esccom.org.sz by 9 December 2024 ([source, 2024-11-01](https://web.archive.org/web/20241110181421/https://www.esccom.org.sz/publications/notices/docs/Notice%2012%20Proposed%20Decision%20to%20Retire%20Legacy%20Networks.pdf)).
 
 ### Gambia: 2 Nascent
@@ -172,7 +172,7 @@ Mauritius took views online on cannabis policy in 2026; a portal taking comments
 Mozambique posted its draft AI strategy online for comment by email in 2026; a portal taking comments online is not known.
 
 - Africa AI News reports INTIC opened a one-month public consultation on the first version of the draft National AI Strategy, running until 4 June 2026, with the full document on INTIC's website in editable and PDF formats and contributions sought from institutions, academia and citizens ([source, 2026-05](https://www.africaainews.com/p/mozambique-presents-draft-ai-strategy)).
-- INTIC says the first version of the proposed National Artificial Intelligence Strategy is on its official portal in Word and PDF for public consultation from 4 May to 4 June 2026, with comments sent by email ([source, 2026-05-04](https://intic.gov.mz/consulta-publica-da-proposta-da-estrategia-nacional-de-inteligencia-artificial/)).
+- INTIC says the first version of the proposed National Artificial Intelligence Strategy is on its official portal in Word and PDF for public consultation from 4 May to 4 June 2026, with comments sent by email ([source, 2026-05-04](https://web.archive.org/web/20260505152917/https://intic.gov.mz/consulta-publica-da-proposta-da-estrategia-nacional-de-inteligencia-artificial/)).
 
 ### Namibia: 2 Nascent
 
