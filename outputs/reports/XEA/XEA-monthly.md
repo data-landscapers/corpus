@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Oct – Nov 2026
-compiled: 2026-11-27
-period: 2026-10-01 to 2026-11-27
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: XEA
-ledger_rows: 23
+ledger_rows: 24
 not_held: 0
-record: f158c8b402a6
+record: 7cd71f1338b6
 ---
 
 # News, Oct – Nov 2026
@@ -207,6 +207,8 @@ The developer released a 230-million-parameter Kiswahili base model and assistan
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -289,6 +291,22 @@ An East African Communications Organisation working group, meeting in Juba, fina
 **[Digital overhaul targets fraud in Sh3.5bn cross-border motor insurance market](https://www.businessdailyafrica.com/bd/corporate/shipping-logistics/digital-overhaul-targets-fraud-in-sh3.5bn-cross-border-motor-insurance-market-5630538)** — Business Daily (Nation Media Group), 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 COMESA's Yellow Card cross-border motor insurance scheme is piloting online sale of cover in Zambia in 2026 and expanding phone-based certificate verification, now used in eight countries, through data sharing between members, Business Daily reported on 13 October 2026. The scheme issued more than 340,000 cards in 2025, worth about US$27 million (Sh3.5 billion) in premiums.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC travel-document and passport harmonisation (NCIP national-ID travel, EAC e-Passport)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia to Begin Issuing East African Community E-Passport in January 2027](https://www.eac.int/press-releases/148-immigration-and-labour/3632-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027)** — East African Community, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
+
+Somalia will start issuing the East African Community e-Passport in January 2027, its Chief of Immigration said in Kampala on 26 November 2026. The passport will be linked to the national ID system, now required for a passport. Burundi, Kenya, Rwanda, Uganda and Tanzania already issue it.
 
 </div>
 

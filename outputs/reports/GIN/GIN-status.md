@@ -1,12 +1,12 @@
 ---
 title: Guinea: status report
-compiled: 2026-11-28
+compiled: 2026-11-29
 place: GIN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 243
+sources_cited: 244
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -393,7 +393,7 @@ Across the twenty-two 2024 Open Data Inventory categories for which Guinea has a
 
 [Opened in 2025, the national data centre was built to bring home state data hosted abroad at an estimated cost of nearly US$5 million a year](https://presidence.gov.gn/la-guinee-se-dote-de-son-premier-data-center-national-et-du-domaine-gn-une-avancee-majeure-pour-la-souverainete-numerique/). [In September 2026 the prime minister was looking for qualified staff and, if needed, an interim manager to run it](https://guineenews.org/2026/09/14/data-center-national-bah-oury-met-sous-pression-les-cadres-des-telecoms-pour-loperationnalisation-de-cette-linfrastructure-de-dix-millions-usd/). [In July 2026 the digital ministry set up a technical committee to examine COREX group's proposals for operating it](https://horoya.net/2026/07/15/transformation-numerique-le-mceni-accelere-les-projets-de-data-center-national-et-de-technopole-avec-le-groupe-corex/).
 
-[In May 2026 a World Bank-supported study on hosting public data and a sovereign cloud was presented to state bodies](https://guineejet.info/cloud-souverain-lande-et-roland-berger-echangent-a-conakry/). [Drafting of a National Data Governance Strategy began in June 2026](https://www.ecofinagency.com/news/2606-56858-guinea-begins-work-on-national-data-governance-strategy). [The 2016 data protection law allows transfers to non-ECOWAS states only with the Autorité de Protection des Données's authorisation](https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en). [The receiving state's protection must be equivalent or higher](https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en). [That authority has never been established](https://cnt.gov.gn/apdp/).
+[In May 2026 a World Bank-supported study on hosting public data and a sovereign cloud was presented to state bodies](https://guineejet.info/cloud-souverain-lande-et-roland-berger-echangent-a-conakry/). [In September 2026 the regional digital integration project opened early market engagement on a sovereign government cloud across two data centres, to host public services and the national interoperability platform](https://letravail224.com/wp-content/uploads/2026/09/AMI-ENGAGEMENT-PRECOCE_SSD20260921_28.09.2026SPM_Copy.pdf). [Drafting of a National Data Governance Strategy began in June 2026](https://www.ecofinagency.com/news/2606-56858-guinea-begins-work-on-national-data-governance-strategy). [The 2016 data protection law allows transfers to non-ECOWAS states only with the Autorité de Protection des Données's authorisation](https://web.archive.org/web/20250404232702/https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en). [The receiving state's protection must be equivalent or higher](https://web.archive.org/web/20250404232702/https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en). [That authority has never been established](https://cnt.gov.gn/apdp/).
 
 [In July 2026 the digital minister's talks with Huawei in China covered the national fibre network, a national data centre and a sovereign cloud](https://techafricanews.com/2026/07/03/guinea-and-huawei-deepen-strategic-partnership-to-advance-digital-transformation/). [They are to lead to a memorandum and a framework agreement](https://techafricanews.com/2026/07/03/guinea-and-huawei-deepen-strategic-partnership-to-advance-digital-transformation/). [Huawei is the technology partner for the Safe City surveillance network, whose financing Guinea ratified by law in June 2026](https://www.guinee360.com/17/06/2026/guinee-mamadi-doumbouya-donne-le-feu-vert-a-un-vaste-reseau-de-videosurveillance-urbaine/). The terms on which the Safe City network and the July 2026 identity-register memorandum govern data jurisdiction, portability and exit had not been published as at September 2026.
 

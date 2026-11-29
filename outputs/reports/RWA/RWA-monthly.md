@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: RWA
 ledger_rows: 45
 not_held: 7
-record: 4c0eebc927d7
+record: 4b6bd9a71afd
 ---
 
 # News, Oct – Nov 2026
@@ -267,6 +267,14 @@ Rwanda filed a $386 million counterclaim against South Korea's KT Corporation at
 **[Communiqué of the Cabinet Meeting of 26 November 2026](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf)** — Office of the Prime Minister (Rwanda), 26 November 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Market Faces a New Test as Customers Gain Power to Walk Away](https://www.ktpress.rw/2026/11/telecom-market-faces-a-new-test-as-customers-gain-power-to-walk-away/)** — KT Press, 26 November 2026
+
+RURA June 2026: 14.5m subscriptions, MTN 65.8%; 8.9m mobile-money SIMs; no operational date for portability.
 
 </div>
 

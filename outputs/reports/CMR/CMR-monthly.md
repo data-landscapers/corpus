@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: CMR
 ledger_rows: 43
-not_held: 3
-record: 1a1366091317
+not_held: 4
+record: af21a63e6c6e
 ---
 
 # News, Oct – Nov 2026

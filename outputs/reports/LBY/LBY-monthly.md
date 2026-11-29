@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: LBY
-ledger_rows: 31
+ledger_rows: 33
 not_held: 3
-record: d3d553edf7cc
+record: d7aef5dabdb2
 ---
 
 # News, Oct – Nov 2026
@@ -41,6 +41,20 @@ record: d3d553edf7cc
 </nav>
 
 ### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cloud Computing Policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مقترح السياسة الوطنية للحوسبة السحابية لدولة ليبيا 2026-2030](https://www.gia.gov.ly/wp-content/uploads/2026/10/2600106A-Libya-GIA-CC-WEB.pdf)** — الهيئة العامة للمعلومات, 1 October 2026
+
+GIA proposal: cloud first, four-tier data classification, secret and restricted state data kept in Libya.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -81,6 +95,20 @@ A House of Representatives committee on telecommunications and digital-space law
 </div>
 
 ### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya-Tunisia memoranda on telecommunications, radiocommunications and broadcasting</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[هيئة الاتصالات تشارك في الاجتماعات التحضيرية للجنة العليا الليبية التونسية المشتركة](https://lana.gov.ly/post.php?id=370104&lang=ar)** — وكالة الأنباء الليبية, 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+Libya's communications authority joined senior officials' talks in Tunis before the 23rd Libyan-Tunisian Joint Higher Committee. The two sides agreed three draft memoranda of understanding. They cover telecommunications, radiocommunications and broadcasting, for signature at the committee.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

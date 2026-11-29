@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: KEN
-ledger_rows: 130
+ledger_rows: 135
 not_held: 5
-record: 1b546e1eb7a7
+record: 3c2f184a8723
 ---
 
 # News, Oct – Nov 2026
@@ -398,6 +398,48 @@ Kenya's data protection regulator is investigating Meta and two Sama companies o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ODPC Guidance Note on Artificial Intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidance Note on Artificial Intelligence](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
+
+Issued text, Kassait foreword 11 Nov 2026; DPA principles applied to AI training data, profiling, automated decisions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ODPC Guidance Note on Emerging Technologies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidance Note on Emerging Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-EMERGING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
+
+Issued text, Kassait foreword 11 Nov 2026; Data Protection Act duties for emerging technologies, 49 pages.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ODPC Guidance Note on Privacy-Enhancing Technologies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidance Notes on Privacy-Enhancing Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-PRIVACY-ENHANCING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
+
+Issued text, Kassait foreword 11 Nov 2026; anonymisation, pseudonymisation and other PETs under Kenya's DPA, 56 pages.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -728,6 +770,20 @@ Kenya Engineer reported on 6 November 2026 that AMACO Energy and ARISE IIP Kenya
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safaricom data-centre expansion to 35MW</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone to triple Safaricom's data center footprint to 35MW](https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/)** — Data Center Dynamics, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Safaricom at 9.1MW across six sites in Kenya and Ethiopia; two central data centres planned for sovereign AI, GPUaaS.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -841,6 +897,14 @@ On 24 November 2026, ByteToBreach claimed about 600GB of identity documents from
 **[Kenya investigates 740GB breach claim](https://www.itweb.africa/article/kenya-investigates-740gb-breach-claim/KA3WwqdzbEw7rydZ)** — ITWeb Africa, 25 November 2026
 
 Kenya's Ministry of Interior said in November 2026 that it is investigating a hacker's claim, posted on 22 November, to have taken 740GB of data from the eCitizen government portal. The unverified claim includes about 600GB of identity documents and access to eCitizen's single sign-on. The government said eCitizen remained online and urged users to change reused passwords.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[eCitizen hackers begin leaking data of 32 million Kenyans on dark web](https://www.nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214)** — Daily Nation, 28 November 2026
+
+Records of 32,128,394 people: passports, ID numbers, KRA PINs, fingerprints, SHA IDs; access traced to 15 Nov 2026.
 
 </div>
 
@@ -1987,6 +2051,20 @@ Microsoft is winding down its Africa Development Centre in Nairobi, staff were t
 **[Microsoft's Nairobi Development Centre Faces Possible Closure](https://www.kenyans.co.ke/news/127805-microsofts-nairobi-development-centre-faces-possible-closure)** — Kenyans.co.ke, 13 October 2026
 
 Microsoft plans to close the engineering department of its Africa Development Centre in Nairobi after more than seven years, a Kenyan outlet reports. Between 400 and 500 employees could be affected.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government sale of a 15% stake in the largest telco</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026
+
+Safaricom consolidated from 1 July 2026; Court of Appeal status-quo order of 13 Oct 2026; KES 9bn of dividend rights already received.
 
 </div>
 

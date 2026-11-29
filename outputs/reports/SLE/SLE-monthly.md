@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: SLE
-ledger_rows: 34
+ledger_rows: 35
 not_held: 4
-record: aea05bddf0a0
+record: 853dc77759e3
 ---
 
 # News, Oct – Nov 2026
@@ -51,6 +51,20 @@ record: aea05bddf0a0
 **[Information Minister Tables Two Major Bills in Parliament](https://sierraloaded.sl/news/information-tables-data-protection-bills/)** — SierraLoaded, 6 November 2026
 
 Sierra Leone's Minister of Information tabled two bills in Parliament, SierraLoaded reported on 6 November 2026. They are the Data Protection and Right to Access Information Bill, 2026 and the National Records and Archives Bill, 2026. Both have completed Introduction and First Reading and go next to Second Reading.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Governance Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Budget and Statement of Economic and Financial Policies for the Financial Year 2027 (Sierra Leone)](https://mof.gov.sl/wp-content/uploads/2026/11/Budget-Speech-November-2026.pdf)** — Ministry of Finance (Sierra Leone), 27 November 2026
+
+Sierra Leone FY2027 budget: NLe27.1bn domestic revenue, NLe32.7bn spending; Digital Governance Bill due in 2027.
 
 </div>
 

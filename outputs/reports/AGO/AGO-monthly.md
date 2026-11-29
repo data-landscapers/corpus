@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: AGO
-ledger_rows: 36
+ledger_rows: 38
 not_held: 6
-record: 595f56f809f8
+record: 2a0816303186
 ---
 
 # News, Oct – Nov 2026
@@ -20,6 +20,8 @@ record: 595f56f809f8
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -352,6 +354,20 @@ Angola's National Assembly approved in detail on 30 October 2026 two chapters of
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registo Eleitoral Oficioso 2026-2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
+
+Over 5 million adults updated since 15 June; 648 BUAP counters; 16 million target by 31 March 2027.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -525,6 +541,28 @@ Angola's Serviço de Migração e Estrangeiros has made border-visa applications
 **[Parlamento inaugura nova era de proximidade digital](https://www.parlamento.ao/noticias/72506)** — Assembleia Nacional de Angola, 27 November 2026
 
 Angola's National Assembly launched the O Meu Parlamento mobile app and a redesigned web portal on 26 November 2026. Citizens can follow the work of deputies and committees, consult laws and submit petitions, complaints and concerns. Both are available in Portuguese, English and French.
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Benguela prepaid smart water meters</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PR aprova investimento de 88,5 milhões USD para modernizar gestão da água em Benguela com recurso a linha de crédito da Gemcorp](https://www.novojornal.co.ao/politica/detalhe/pr-aprova-investimento-de-885-milhoes-usd-para-modernizar-gestao-da-agua-em-benguela-com-recurso-a-linha-de-credito-da-gemcorp-76310.html)** — Novo Jornal, 26 November 2026
+
+USD 88.4m direct award; about USD 23m for smart prepaid meters; works USD 85.9m, supervision USD 2.5m.
 
 </div>
 

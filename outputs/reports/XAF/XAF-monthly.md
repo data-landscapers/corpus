@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: XAF
-ledger_rows: 115
+ledger_rows: 118
 not_held: 3
-record: 68e5891fd960
+record: 032e61f78cc6
 ---
 
 # News, Oct – Nov 2026
@@ -67,6 +67,14 @@ More than 100 stakeholders from 70 organisations, including health ministries fr
 **[AU Member States Validate African Continental Health Data Governance Framework](https://africacdc.org/news-item/au-member-states-validate-african-continental-health-data-governance-framework/)** — Africa CDC, 22 October 2026
 
 AU member states validated the African Continental Health Data Governance Framework in Addis Ababa on 22 October 2026, the first common continental approach to governing health data, proposing a federated model for sharing across borders. Africa CDC will finalise it with the agreed amendments and take it through AU policy processes, with consideration expected in 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
+
+Rapid outcome document, 27 Nov 2026; health data governance framework launched; 90% digitalised PHC by 2035.
 
 </div>
 
@@ -749,6 +757,28 @@ TechCabal reported on a study by GIZ and Briter Bridges that mapped 311 AI busin
 **[Amini wants to turn Africa’s paper archives into data for AI ](https://techcabal.com/2026/11/25/amini-africa-paper-archives-data-ai/)** — TechCabal, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a>
 
 Amini released Soma-1X Lite, an open-weight model with two billion parameters that converts scanned paper records into machine-readable data, as reported on 25 November 2026. The company is digitising Botswana's geological archives with the Ministry of Minerals and Energy. The Central African Republic is to follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AU Champions Roadmap on AI and Digital Health</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health](https://africacdc.org/news-item/cphia-2026-closes-in-addis-ababa-africa-commits-to-finance-make-and-lead-its-own-health/)** — Africa CDC, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Closing release; Abiy launches AI and digital health roadmap and plans a pan-African AI university.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -1508,6 +1538,20 @@ African Union member states met Africa CDC and partners in Addis Ababa. They val
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Health Governance Framework and Strategy Toolkit</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1557,6 +1601,20 @@ African Union ministers of education, science and technology met in Addis Ababa 
 **[Why Africa's data future depends on NSO leadership](https://www.data4sdgs.org/blog/why-africas-data-future-depends-nso-leadership)** — Global Partnership for Sustainable Development Data, 11 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Heads of national statistics offices at the tenth Statistical Commission for Africa, held in Addis Ababa in October 2026, welcomed a proposed African NSO Leadership Exchange Platform. They agreed to build it into the STATAFRIC and PARIS21 leadership programmes. Ghana Statistical Service reported data-sharing agreements with 25 ministries, departments and agencies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategy for the Harmonisation of Statistics in Africa, next cycle</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Union consultative meeting advances preparations for the next cycle of SHaSA](https://statafric.au.int/en/news/press-releases/2026-11-27/au-consultative-meeting-advances-preparations-next-cycle-shasa)** — African Union Institute for Statistics (STATAFRIC), 27 November 2026
+
+Nairobi, 16-20 Nov 2026; review of SHaSA2 (2017-2026) and inputs to drafting the next strategy cycle.
 
 </div>
 
