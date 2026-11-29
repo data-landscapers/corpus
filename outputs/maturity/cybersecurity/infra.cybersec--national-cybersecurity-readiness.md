@@ -361,7 +361,7 @@ The country had a national cyber body by 2026; no incident response by a nationa
 
 The country had a national cyber body by 2026; no incident response by a national body is known since 2023.
 
-- The Cybersecurity Hub, South Africa's National CSIRT, was established in 2015 by the then Department of Telecommunications and Postal Services, mandated by the National Cybersecurity Policy Framework passed by Cabinet in March 2012, and receives and routes incident reports on weekdays ([source, 2026-08-04](https://www.cybersecurityhub.gov.za/incident-management-process)).
+- The Cybersecurity Hub, South Africa's National CSIRT, was established in 2015 by the then Department of Telecommunications and Postal Services, mandated by the National Cybersecurity Policy Framework passed by Cabinet in March 2012, and receives and routes incident reports on weekdays ([source, 2026-08-04](https://web.archive.org/web/20250528230323/https://www.cybersecurityhub.gov.za/incident-management-process)).
 
 ### South Sudan: 2 Nascent
 
