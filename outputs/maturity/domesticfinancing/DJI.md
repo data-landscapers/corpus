@@ -6,6 +6,6 @@
 
 **A commitment to pay at home, and the act that follows it.** The nearest fact found is that [ANSIE's 2026 revenue is mainly the state subvention](<https://www.presidence.dj/conseil-des-ministres/2025-12-30>).
 
-***Also on file***. [The Universal Service Fund, planned](<https://www.armd.dj/en/blog/a-feedback-meeting-of-the-final-report-regarding-the-universal-service-fund-establishment-74>); [the ARMD ICT observatory, planned for 2026](<https://www.presidence.dj/conseil-des-ministres/2025-12-30>).
+***Also on file***. [The Universal Service Fund, planned](<https://web.archive.org/web/20260818063037/https://www.armd.dj/en/blog/a-feedback-meeting-of-the-final-report-regarding-the-universal-service-fund-establishment-74>); [the ARMD ICT observatory, planned for 2026](<https://www.presidence.dj/conseil-des-ministres/2025-12-30>).
 
 ***Not found***. No fund or levy is shown paying for digital programmes.
