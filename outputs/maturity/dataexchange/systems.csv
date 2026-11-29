@@ -139,6 +139,7 @@ DZA,secure electronic data-exchange platform (CNAS and Algerie Poste),plateforme
 DZA,national interoperability system,Algeria,exchange,,High Commission for Digitalisation,,2026-02-10-dza-numerisation-un-cadre-juridique-avance-et-une-gouvernance-des-donnees
 DZA,IRIES,IRIES sovereign network,other,fibre network outside the internet,Haut-Commissariat à la numérisation,,2025-02-21-dza-le-haut-commissariat-a-la-numerisation-presente-la-premiere-version-du
 DZA,Plateforme nationale d'interopérabilité,National interoperability platform,exchange,,Haut-Commissariat à la numérisation,,2025-02-21-dza-le-haut-commissariat-a-la-numerisation-presente-la-premiere-version-du
+DZA,Irias sovereign network,Algeria,other,,state,,2026-02-09-dza-aljazairalyoum-national-data-governance-system-launch
 EGY,Unified environmental data registry for the industrial sector (سجل البيانات البيئية الموحد),Egypt,other,Green Sustainable Industries (GSI) programme,Egyptian Environmental Affairs Agency,,2026-09-01-egypt-masrawy-environmental-data-registry-protocol
 EGY,المحول الرقمي الحكومي (Government Digital Transformer),Egypt,exchange,,Ministry of Communications and Information Technology,,2026-07-27-almal-tarakhis-almahal-alamma-misr-digital-platform-licensing
 EGY,منصة مصر الرقمية (Digital Egypt platform),Egypt,other,,Ministry of Communications and Information Technology,,2026-07-27-almal-tarakhis-almahal-alamma-misr-digital-platform-licensing
@@ -160,6 +161,7 @@ EGY,national API gateway (MuleSoft Anypoint),Egypt,exchange,MuleSoft Anypoint Pl
 EGY,Comprehensive National Data System,Egypt,other,,Cabinet / IDSC,,2026-11-18-egy-sis-cabinet-comprehensive-national-data-system
 EGY,Libya-Egypt labour ministries electronic link,Egypt,other,,Ministry of Labour,,2026-11-19-lby-libya-egypt-labour-ministries-electronic-link
 EGY,digital hub,Egypt,exchange,,,,2026-11-23-egy-aboheshima-senate-ai-economy-study-data-governance
+EGY,Comprehensive National Data System,Egypt,exchange,six platforms,"Prime Minister's office, committee chaired by the Information and Decision Support Center",,2026-11-27-egy-egypts-comprehensive-national-data-system-how-will-it-integrate-govern
 ERI,ASYCUDA World,Eritrea,other,UNCTAD ASYCUDA World,Government of Eritrea (customs),,2026-01-08 Eritrea launches ASYCUDA World digital customs system
 ETH,national data exchange platform,Ethiopia,exchange,,Government of Ethiopia,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill
 ETH,MESOB,Ethiopia,other,,Federal MESOB service,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill
@@ -200,6 +202,7 @@ GIN,Diama Djigui,Guinea,other,,ONECI,,2026-07-25-mediaguinee-oneci-ng-tech-rnpp
 GIN,e-Services,Guinea,other,,ANDE,,2026-05-07-ande-deploiement-plateforme-nationale-e-services
 GIN,GovStack,Guinea,other,,,,2026-04-08-techreviewafrica-govstack-workshop-wardip
 GIN,X-Road,Guinea,other,X-Road,ANDE,,2026-04-07-gin-wardip-atelier-eservices-interoperabilite
+GIN,Plateforme nationale d'interopérabilité (X-Road),Plateforme Nationale d'Interopérabilité (X-Road),exchange,X-Road,,,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique
 GMB,Education Management Information System (EMIS),Gambia,other,,Ministry of Basic and Secondary Education,,2026-07-01-mobse-health-ministry-data-systems
 GMB,Health Management Information System (HMIS),Gambia,other,,Ministry of Health,,2026-07-01-mobse-health-ministry-data-systems
 GMB,GamSR,The Gambia,other,,,,2025-11-29-worldbank-gambia-rise-project-isr05520
