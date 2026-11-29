@@ -515,6 +515,7 @@ Guinea-Bissau has no data protection law; the cabinet approved a bill with amend
 
 - Guinea-Bissau's national UPR report says the National People's Assembly's inaction blocks key legislation, and that several bills, including one on personal data protection, are awaiting discussion; no date is given, so the document's published date of 18 February 2025 is used ([source, 2025-02-18](https://upr-info.org/sites/default/files/country-document/2025-09/A_HRC_WG.6_49_GNB_1_F.pdf)).
 - The Council of Ministers approved the Data Protection Law with amendments and instructed an interministerial commission (Justice, Transport and Digital Economy, Public Works) to introduce the suggested changes, per a government communique ([source, 2026-05-08](https://forbesafricalusofona.com/guine-bissau-anuncia-inicio-do-recenseamento-geral-da-populacao-e-habitacao-para-junho/)).
+- The Minister says laws on personal data protection are being drafted as part of the legal framework for the digital transition ([source, 2026-11](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)).
 
 ### Libya: 2 Nascent
 

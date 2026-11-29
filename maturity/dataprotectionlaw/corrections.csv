@@ -79,3 +79,9 @@ EGY,018,authority,constituted,removed,"Stage 4c 2026-11-21: its source record is
 EGY,019,application,activity,removed,"Stage 4c 2026-11-21: its source record is no longer held in raw/, so the row cannot be cited"
 TUN,028,authority,constituted,revalued: provided,"Stage 4c: the article says only that the 2004 law is overseen by the INPDP; it names no member and no act, so it shows the authority provided, not constituted"
 SDN,008,standing,passed,"revalued: drafting","Stage 4c 2026-11-28: the piece relays SUNA that laws were 'approved' with no vote, promulgation or gazette named; the only approval on record is the cabinet's of 1 November 2026 (SDN-005), so drafting"
+DZA,061,authority,constituted,removed,"Stage 4c: repeats the ANPDP president and the authority's constitution already held (DZA-012, DZA-060)"
+GHA,083,standing,in-force,removed,Stage 4c: repeats the review of the Act already held (GHA-078)
+GHA,084,standing,in-force,removed,"Stage 4c: a governor citing Act 843, which adds nothing to the law in force already held"
+KEN,086,authority,constituted,removed,"Stage 4c: a newspaper citing the Commissioner's handbook, which adds nothing to the authority already held"
+KEN,087,authority,constituted,removed,"Stage 4c: repeats the enforcement notice to the Business Registration Service already held (KEN-074, KEN-085)"
+KEN,088,application,applied,removed,"Stage 4c: repeats the enforcement notice to the Business Registration Service already held (KEN-074, KEN-085)"

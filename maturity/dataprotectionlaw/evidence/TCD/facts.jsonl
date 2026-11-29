@@ -22,3 +22,5 @@
 {"n": 108, "slug": "2024-10-01-tcd-unesco-sdg-16-10-2-access-to-information-survey-2023-chad", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 110, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Law already held in evidence.csv; breach-notification rules are not an aspect of this study.", "claims": {"dpimap-d400d10b03": "nothing: held as TCD-003", "dpimap-81ef331ce6": "nothing: breach-notification rules not assessed by the study"}}
 {"n": 111, "slug": "2026-11-11-tcd-chad-pp-26-policy-statement", "facts": [], "systems": [], "note": "Only a Digital Code in development is mentioned, with no data protection law stated."}
+{"n": 136, "slug": "2026-11-01-tcd-declaration-du-ministre-des-telecommunications-du-tchad-conference-de", "facts": [], "systems": [], "note": "Document names no data protection law, bill or authority."}
+{"n": 137, "slug": "2026-02-06-tcd-tchad-un-accord-tripartite-pour-l-audit-du-data-center-signe", "facts": [], "systems": [], "note": "No data protection law is stated."}
