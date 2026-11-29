@@ -1,10 +1,10 @@
 ---
 title: EU activities — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: geopol.eu
 places: CPV; EGY; KEN
-record: 9de584661e66
+record: 05b6f8b04c67
 ---
 
 # News, Oct – Nov 2026

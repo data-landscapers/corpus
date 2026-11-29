@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: infra.cybersec
 places: DZA; BEN; BWA; BFA; CMR; CPV; COG; CIV; DJI; COD; GNQ; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: b3f3f8edf718
+record: f629c374d307
 ---
 
 # News, Oct – Nov 2026
@@ -433,6 +433,20 @@ CIPESA marks Global Encryption Day with a commentary on Global Partners Digital'
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattacks recorded by the security agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia must move beyond using technology to creating and owning it – INSA Deputy Director General](https://techreviewafrica.com/news/8559/ethiopia-must-move-beyond-using-technology-to-creating-and-owning-it-insa-deputy-director-general)** — Tech Review Africa, 28 November 2026
+
+Ethiopia's Information Network Security Administration (INSA) and the University of Gondar agreed a partnership in Gondar on 23 November 2026. It covers cybersecurity skills, joint research and domestic technology. INSA said it detected and dealt with over 71,000 cyberattack attempts on Ethiopian institutions last fiscal year.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -634,6 +648,14 @@ On 24 November 2026, ByteToBreach claimed about 600GB of identity documents from
 **[Kenya investigates 740GB breach claim](https://www.itweb.africa/article/kenya-investigates-740gb-breach-claim/KA3WwqdzbEw7rydZ)** — ITWeb Africa, 25 November 2026
 
 Kenya's Ministry of Interior said in November 2026 that it is investigating a hacker's claim, posted on 22 November, to have taken 740GB of data from the eCitizen government portal. The unverified claim includes about 600GB of identity documents and access to eCitizen's single sign-on. The government said eCitizen remained online and urged users to change reused passwords.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[eCitizen hackers begin leaking data of 32 million Kenyans on dark web](https://www.nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214)** — Daily Nation, 28 November 2026
+
+Data stolen from Kenya's eCitizen platform began appearing on the dark web, the Daily Nation reported on 28 November 2026. Files it reviewed hold records of 32,128,394 Kenyans, including passport copies, ID numbers, KRA PINs, fingerprints and Social Health Authority IDs. The group ByteToBreach claimed the attack, and the government said it was investigating.
 
 </div>
 

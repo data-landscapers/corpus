@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: gov.protect
 places: DZA; AGO; BEN; BFA; BDI; CMR; COG; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBY; MWI; MUS; MAR; MOZ; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 37028a0cfdc3
+record: 40ca9aa73022
 ---
 
 # News, Oct – Nov 2026
@@ -346,7 +346,7 @@ Ghana's President John Mahama said the United States has asked to reopen talks o
 
 <div class="bulletin-item" markdown="1">
 
-**[Nyaho Medical Centre referred to CID over allegedly expired data protection registration](https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/)** — MyJoyOnline, 12 October 2026
+**[Nyaho Medical Centre referred to CID over allegedly expired data protection registration](https://web.archive.org/web/20261012160202/https://www.myjoyonline.com/nyaho-medical-centre-referred-to-cid-over-allegedly-expired-data-protection-registration/)** — MyJoyOnline, 12 October 2026
 
 Ghana's Data Protection Commission directed an Accra hospital to report to the police criminal investigations department over an expired data protection registration certificate, after an enforcement operation on 12 October. How long the registration had lapsed was not stated.
 
@@ -539,6 +539,48 @@ Kenya's Data Protection Commissioner closed its own-motion investigation into th
 **[Meta’s privacy scandal leaves Kenya chasing the wrong defendants](https://techcabal.com/2026/11/24/meta-and-sama-privacy-probe-kenya/)** — TechCabal, 24 November 2026
 
 Kenya's data protection regulator is investigating Meta and two Sama companies over footage from Ray-Ban glasses. A witness statement in the case became public on 16 November 2026. Sama's US parent is winding down, with about USD 1 million in assets against USD 17 million in liabilities. Kenyan law caps a penalty at KES 5 million or 1% of turnover, whichever is lower.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ODPC Guidance Note on Artificial Intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidance Note on Artificial Intelligence](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
+
+Kenya's Office of the Data Protection Commissioner issued final Guidance Notes on Artificial Intelligence, Emerging Technologies and Privacy-Enhancing Technologies in November 2026. Each carries a foreword by Data Commissioner Immaculate Kassait dated 11 November 2026. They are the issued versions of drafts put out for comment in July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ODPC Guidance Note on Emerging Technologies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidance Note on Emerging Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-EMERGING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
+
+Kenya's Office of the Data Protection Commissioner issued a Guidance Note on Emerging Technologies in November 2026. It applies the Data Protection Act's principles to new technologies. It has sections on risk classification, children and vulnerable persons, and non-discrimination.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ODPC Guidance Note on Privacy-Enhancing Technologies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidance Notes on Privacy-Enhancing Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-PRIVACY-ENHANCING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
+
+Kenya's Office of the Data Protection Commissioner issued its Guidance Notes on Privacy-Enhancing Technologies in November 2026, one of three notes issued together. They cover anonymisation and pseudonymisation, encryption and differential privacy, including the risk of re-identification.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: include.divides
-places: AGO; BFA; COD; SWZ; ETH; GMB; GHA; LBR; NAM; NGA; ZAF; TZA; ZWE
-record: 4b69efb48d6c
+places: AGO; BFA; COD; ERI; SWZ; ETH; GMB; GHA; LBR; NAM; NGA; ZAF; TZA; ZWE
+record: 1fd22f64c519
 ---
 
 # News, Oct – Nov 2026
@@ -15,6 +15,8 @@ record: 4b69efb48d6c
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eritrea">Eritrea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -102,6 +104,22 @@ Burkina Faso's regulator ARCEP reported about 3,514 white zones with no operator
 **[Connectivité : la RDC explore des solutions abordables pour étendre le réseau](https://www.agenceecofin.com/actualites-numerique/1310-142368-connectivite-la-rdc-explore-des-solutions-abordables-pour-etendre-le-reseau)** — Agence Ecofin, 13 October 2026
 
 DR Congo's posts and telecommunications ministry is promoting solar-powered microsites to extend mobile coverage to rural and peri-urban areas, presented to the universal service fund and four operators. Fifty pilot sites are planned, each said to cost a quarter of a conventional mast.
+
+</div>
+
+</div>
+
+## Eritrea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active mobile connections (DataReportal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital 2027: Eritrea](https://datareportal.com/reports/digital-2027-eritrea)** — DataReportal (Kepios), 5 November 2026
+
+DataReportal's Digital 2027 report for Eritrea counts 741,000 internet users at the end of 2026, a penetration of 20.0%. It records 933,000 active cellular mobile connections, equal to 25.2% of the population. Social media user identities numbered 22,500 in October 2026, or 0.6% of the population.
 
 </div>
 

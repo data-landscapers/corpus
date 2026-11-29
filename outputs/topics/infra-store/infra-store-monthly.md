@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: infra.store
 places: DZA; BWA; BFA; CMR; EGY; SWZ; ETH; GMB; GHA; KEN; LBY; MUS; MAR; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; UGA
-record: 6a0bd9a85afe
+record: b0d8b68993c2
 ---
 
 # News, Oct – Nov 2026
@@ -380,7 +380,7 @@ Visiting the Ghana Atomic Energy Commission on 9 October, the science and techno
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National AI computing centre</p>
+<p class="monthly-story__name">National AI Compute Centre</p>
 
 
 <div class="bulletin-item" markdown="1">
@@ -448,6 +448,20 @@ Kenya's Public Private Partnerships Directorate signed a funding agreement on 23
 **[AMACO and ARISE IIP Advance US$700 Million Power and AI Infrastructure Project in Mombasa](https://www.kenyaengineer.co.ke/amaco-and-arise-iip-advance-us700-million-power-and-ai-infrastructure-project-in-mombasa/)** — Kenya Engineer, 6 November 2026
 
 Kenya Engineer reported on 6 November 2026 that AMACO Energy and ARISE IIP Kenya signed an MoU on HERCULES. It is a proposed power and AI data centre project at Dongo Kundu, Mombasa. AMACO puts the investment at a minimum of US$700 million, with about 250 MW of LNG-based generation rising to 1 GW.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safaricom data-centre expansion to 35MW</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone to triple Safaricom's data center footprint to 35MW](https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/)** — Data Center Dynamics, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-centre capacity from 9.1MW, across six facilities in Kenya and Ethiopia, to 35MW in two central data centres. The capacity is to offer sovereign AI and GPU-as-a-service. Vodafone gave no project details and no split between the two countries.
 
 </div>
 

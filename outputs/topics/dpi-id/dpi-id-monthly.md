@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: dpi.id
 places: DZA; AGO; BEN; BWA; BFA; CMR; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MUS; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 54d7b0f9300c
+record: 8fbd389b94da
 ---
 
 # News, Oct – Nov 2026
@@ -166,6 +166,20 @@ Committees of Angola's National Assembly examined the government's bill on civil
 **[Deputados aprovam regras sobre registo criminal e protecção de dados de menores](https://parlamento.ao/Noticia_72422)** — Assembleia Nacional de Angola, 30 October 2026
 
 Angola's National Assembly approved in detail on 30 October 2026 two chapters of the civil and criminal identification bill. They set purpose-specific criminal record certificates valid for 90 days and a confidential register for minors. The justice minister said access to identification data must serve defined legal purposes, with no open access for the President or the Executive.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registo Eleitoral Oficioso 2026-2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
+
+Over 5 million adults updated since 15 June; 648 BUAP counters; 16 million target by 31 March 2027.
 
 </div>
 
@@ -1137,6 +1151,14 @@ Nigeria's electoral commission scheduled a six-day stress test of its upgraded v
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch](https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/)** — ThisDay, 28 November 2026
+
+Nigeria's electoral commission INEC held a nationwide mock accreditation and electronic result transmission exercise in 17,676 polling units on 28 November 2026. It tested upgraded BVAS devices, the IReV results portal and a new result form, Form eEC8A, with built-in validation rules. INEC says it bought 57,000 new BVAS devices for the elections of 16 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1328,6 +1350,14 @@ Somalia's National Identification and Registration Authority announced in late O
 **[Somalia Unveils New EAC-Aligned Passport In Uganda](https://www.dawan.africa/news/somalia-unveils-new-eac-aligned-passport-in-uganda)** — Dawan Africa, 26 November 2026
 
 Somalia showed samples of its new third-generation electronic passport to EAC immigration heads in Kampala. It is made of polycarbonate to ICAO standards and comes in ordinary, service and diplomatic types. Somalia proposes its ID card as an EAC travel document. No launch date was given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia to Begin Issuing East African Community E-Passport in January 2027](https://www.eac.int/press-releases/148-immigration-and-labour/3632-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027)** — East African Community, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Somalia will start issuing the East African Community e-Passport in January 2027, its Chief of Immigration said in Kampala on 26 November 2026. The passport will be linked to the national ID system, now required for a passport. Burundi, Kenya, Rwanda, Uganda and Tanzania already issue it.
 
 </div>
 

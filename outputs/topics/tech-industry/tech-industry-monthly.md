@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: tech.industry
 places: BEN; EGY; GMB; GIN; KEN; MAR; NGA; SEN; SLE; ZAF; TGO; ZMB
-record: c0b64f2a3af4
+record: e3c2fad5e42b
 ---
 
 # News, Oct – Nov 2026
@@ -168,6 +168,20 @@ Microsoft is winding down its Africa Development Centre in Nairobi, staff were t
 **[Microsoft's Nairobi Development Centre Faces Possible Closure](https://www.kenyans.co.ke/news/127805-microsofts-nairobi-development-centre-faces-possible-closure)** — Kenyans.co.ke, 13 October 2026
 
 Microsoft plans to close the engineering department of its Africa Development Centre in Nairobi after more than seven years, a Kenyan outlet reports. Between 400 and 500 employees could be affected.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government sale of a 15% stake in the largest telco</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026
+
+Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
 
 </div>
 

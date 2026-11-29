@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: gov.policy
 places: AGO; BEN; BWA; CMR; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZMB; ZWE
-record: 3b2ff9cea967
+record: b4eb936850c8
 ---
 
 # News, Oct – Nov 2026
@@ -684,6 +684,20 @@ Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable c
 </div>
 
 ## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cloud Computing Policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مقترح السياسة الوطنية للحوسبة السحابية لدولة ليبيا 2026-2030](https://www.gia.gov.ly/wp-content/uploads/2026/10/2600106A-Libya-GIA-CC-WEB.pdf)** — الهيئة العامة للمعلومات, 1 October 2026
+
+GIA proposal: cloud first, four-tier data classification, secret and restricted state data kept in Libya.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

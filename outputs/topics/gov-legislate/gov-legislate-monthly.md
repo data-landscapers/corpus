@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: gov.legislate
 places: DZA; AGO; BEN; BFA; BDI; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB
-record: 960a126e16da
+record: 12b5ebb65981
 ---
 
 # News, Oct – Nov 2026
@@ -1589,7 +1589,7 @@ Senegal's Law 2026-20 of 10 September 2026 has 55 articles. It sets a regime for
 
 **[Cybersécurité : publication de la loi n° 2026-20 sur la sécurité numérique](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)** — OSIRIS, 27 November 2026
 
-Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers are to be licensed.
+Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers working on critical infrastructure are to be licensed.
 
 </div>
 
@@ -1672,6 +1672,20 @@ Seychelles gazetted a bill on 3 November 2026 that adds section 6(1A) to (1D) to
 **[Information Minister Tables Two Major Bills in Parliament](https://sierraloaded.sl/news/information-tables-data-protection-bills/)** — SierraLoaded, 6 November 2026
 
 Sierra Leone's Minister of Information tabled two bills in Parliament, SierraLoaded reported on 6 November 2026. They are the Data Protection and Right to Access Information Bill, 2026 and the National Records and Archives Bill, 2026. Both have completed Introduction and First Reading and go next to Second Reading.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Governance Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Budget and Statement of Economic and Financial Policies for the Financial Year 2027 (Sierra Leone)](https://mof.gov.sl/wp-content/uploads/2026/11/Budget-Speech-November-2026.pdf)** — Ministry of Finance (Sierra Leone), 27 November 2026
+
+Sierra Leone FY2027 budget: NLe27.1bn domestic revenue, NLe32.7bn spending; Digital Governance Bill due in 2027.
 
 </div>
 

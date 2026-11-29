@@ -1,10 +1,10 @@
 ---
 title: AI — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: tech.ai
 places: DZA; AGO; BEN; BWA; BFA; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e8db3e329f80
+record: f9dfb3b20ec1
 ---
 
 # News, Oct – Nov 2026
@@ -2369,7 +2369,7 @@ UNDP says Togo has had a GPU server at the Lomé Data Centre since July 2026, ru
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Voix du Togo local-language public-services platform</p>
+<p class="monthly-story__name">Voix du Togo national-languages speech and translation platform</p>
 
 <div class="bulletin-item" markdown="1">
 

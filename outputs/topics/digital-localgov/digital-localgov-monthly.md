@@ -1,15 +1,17 @@
 ---
 title: Digitalisation of sub-national government — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: digital.localgov
-places: BEN; BDI; CMR; CPV; TCD; COD; EGY; ETH; GAB; KEN; MLI; MAR; NGA; ZAF; SSD; SDN; TZA; UGA
-record: 9126980cf92e
+places: AGO; BEN; BDI; CMR; CPV; TCD; COD; EGY; ETH; GAB; KEN; MLI; MAR; NGA; ZAF; SSD; SDN; TZA; UGA
+record: 9c6c36735309
 ---
 
 # News, Oct – Nov 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
@@ -46,6 +48,22 @@ record: 9126980cf92e
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Benguela prepaid smart water meters</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PR aprova investimento de 88,5 milhões USD para modernizar gestão da água em Benguela com recurso a linha de crédito da Gemcorp](https://www.novojornal.co.ao/politica/detalhe/pr-aprova-investimento-de-885-milhoes-usd-para-modernizar-gestao-da-agua-em-benguela-com-recurso-a-linha-de-credito-da-gemcorp-76310.html)** — Novo Jornal, 26 November 2026
+
+USD 88.4m direct award; about USD 23m for smart prepaid meters; works USD 85.9m, supervision USD 2.5m.
+
+</div>
+
+</div>
 
 ## Benin
 
@@ -413,6 +431,20 @@ Bamako's Commune IV received UNDP-backed equipment for digitising civil registra
 **[Fez-Meknes summit sets out roadmap for regional digital sovereignty](https://en.le360.ma/economy/fez-meknes-summit-sets-out-roadmap-for-regional-digital-sovereignty_3B2LMR5YIBDU5JURKZ5P4USFFI/)** — Le360, 14 November 2026
 
 A Fez-Meknes summit proposed a regional micro data centre, a digital health lab, a regional security operations centre and an AI lab. Partnership agreements were signed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GIR-CT local-authority revenue management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرقمنة تجمد مداخيل الجماعات](https://assabah.ma/965422.html)** — Assabah, 26 November 2026
+
+Faults in the Treasury-General's integrated expenditure and revenue management system held up revenue collection in Moroccan communes, Assabah reported on 26 November 2026. Commune staff blamed the faults on delays in developing the system's software.
 
 </div>
 

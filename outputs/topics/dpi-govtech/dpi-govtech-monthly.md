@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 0de1dba099ea
+record: 67840017038e
 ---
 
 # News, Oct – Nov 2026
@@ -376,6 +376,20 @@ Benin's Ministry of Justice and Legislation is the first ministry to apply the g
 **[Etude du projet de budget 2027 à l'Assemblée nationale: Les grands chantiers pour moderniser l'administration publique](https://www.lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-les-grands-chantiers-pour-moderniser-ladministration-publique)** — La Nation, 18 November 2026
 
 On 17 November 2026 Benin's budget and civil service ministry presented a 2027 draft budget of FCFA 18.61bn to the Assembly's budget committee. This is 51.40% above the 2026 revised finance law. The increase goes to four investment projects, including PCATNAP for digital transformation of public administration and the P3MAP modernisation project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social security fund online employer services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : la CNSS impose les démarches en ligne pour les attestations d’immatriculation et les cotisations](https://fraternite.bj/benin-la-cnss-impose-les-demarches-en-ligne-pour-les-attestations-dimmatriculation-et-les-cotisations/)** — Fraternite, 27 November 2026
+
+Benin's social security fund, the CNSS, said on 27 November 2026 that it will go online-only from 1 December 2026. Employers must request registration certificates and pay contributions through service-public.bj. Its counters will no longer take paper requests.
 
 </div>
 
@@ -1149,7 +1163,7 @@ Gabon's postal company presented Akiba, an application built and hosted in Gabon
 
 <div class="bulletin-item" markdown="1">
 
-**[Ministère de la Fonction Publique et du Renforcement des Capacités - Accélération des préparatifs de mise en œuvre du Système Intégré de Gestion des Ressources Humaines - Ministère de la Fonction Publique et du Renforcement des Capacités](https://fonction-publique.gouv.ga/2-actualites/3402-acceleration-des-preparatifs-de-mise-en-oeuvre-du-systeme-integre-de-gestion-des-ressources-humaines/)** — Ministère de la Fonction Publique et du Renforcement des Capacités (Gabon), 13 October 2026
+**[Ministère de la Fonction Publique et du Renforcement des Capacités - Accélération des préparatifs de mise en œuvre du Système Intégré de Gestion des Ressources Humaines - Ministère de la Fonction Publique et du Renforcement des Capacités](https://web.archive.org/web/20261013185800/https://fonction-publique.gouv.ga/2-actualites/3402-acceleration-des-preparatifs-de-mise-en-oeuvre-du-systeme-integre-de-gestion-des-ressources-humaines/)** — Ministère de la Fonction Publique et du Renforcement des Capacités (Gabon), 13 October 2026
 
 Gabon's civil-service ministry reviewed technical preparations for an integrated human resources management system and named the procurement tender as the next step. The platform, under a World Bank-supported project, is to hold one register of state employees linked to payroll, budget and national identification.
 
@@ -1957,6 +1971,20 @@ Madagascar's Ministry of Higher Education and Scientific Research has put its e-
 **[MOBILITÉ URBAINE – Les citoyens invités à signaler les irrégularités dans le secteur des transports via une plateforme numérique](https://www.2424.mg/mobilite-urbaine-les-citoyens-invites-a-signaler-les-irregularites-dans-le-secteur-des-transports-via-une-plateforme-numerique)** — 2424.mg, 17 November 2026
 
 Madagascar's Ministry of Transport and Meteorology opened a free online platform, reported on 17 November 2026, for citizens to report corruption and irregularities in transport. Reports can be anonymous and carry photo or document evidence. They are tracked by code and routed to oversight bodies including the Cour des comptes and Bianco. The minister said it was built in-house at no cost to the state budget.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated public debt management system (SIG-DP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dette publique : Lancement du SIG-DP pour renforcer la transparence et l’efficacité des dépenses](https://midi-madagasikara.mg/dette-publique-lancement-du-sig-dp-pour-renforcer-la-transparence-et-lefficacite-des-depenses/)** — Midi Madagasikara, 28 November 2026
+
+Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated public-debt management system, on 27 November 2026. Built with African Development Bank support, it brings external-financing and domestic-debt data onto one platform. A draft decree would require public entities and executing agencies to use it.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: China activities — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: geopol.china
 places: BWA; GAB; LBY; TGO; UGA; ZMB
-record: 0aed09854f96
+record: c2b83eb2e903
 ---
 
 # News, Oct – Nov 2026

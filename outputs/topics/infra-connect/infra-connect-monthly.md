@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
-record: 7e07e62a3535
+record: b836dddbc07a
 ---
 
 # News, Oct – Nov 2026
@@ -1228,6 +1228,20 @@ Guinea-Bissau's ICT regulator ARN-TIC opened a public consultation on a draft re
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GwIX, Guinea-Bissau internet exchange point</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea-Bissau - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)** — International Telecommunication Union, 1 November 2026
+
+Minister at PP-26: gwIXP nearly done, 2,300 km backbone tender, national cloud to centralise dispersed state data.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -2313,6 +2327,21 @@ Rwanda's utilities regulator, RURA, reported ICT statistics for April to June 20
 **[Rwanda Seeks $386 Million From South Korean Telecom Over 4G Dispute](https://www.ktpress.rw/2026/10/rwanda-seeks-386-million-from-south-korean-telecom-over-4g-dispute/)** — KT Press, 28 October 2026
 
 Rwanda filed a $386 million counterclaim against South Korea's KT Corporation at the Permanent Court of Arbitration on 20 October 2026. The dispute concerns their 4G joint venture, KT Rwanda Networks. KT had sought about $152 million in March 2026 to exit the venture. RURA ended the venture's 4G wholesale exclusivity in 2023; neither claim has been decided.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile number portability</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Market Faces a New Test as Customers Gain Power to Walk Away](https://www.ktpress.rw/2026/11/telecom-market-faces-a-new-test-as-customers-gain-power-to-walk-away/)** — KT Press, 26 November 2026
+
+Rwanda's Cabinet decided on 26 November 2026 that subscribers may change operator and keep their number and mobile money account. Under RURA's August 2025 regulation, operators may not charge for the transfer. MTN held 65.8% and Airtel 34.2% of 14.5 million subscriptions in June 2026.
 
 </div>
 

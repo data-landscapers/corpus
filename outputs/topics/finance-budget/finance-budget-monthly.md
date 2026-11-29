@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, October – November 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 subject: finance.budget
 places: BEN; CIV; GAB; LBR; LBY; MLI; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB
-record: be475d59d830
+record: c2e0f787e346
 ---
 
 # News, Oct – Nov 2026
@@ -48,6 +48,20 @@ record: be475d59d830
 **[Etude du projet de budget 2027 à l'Assemblée nationale: 11,59 milliards F Cfa pour accélérer la transformation digitale](https://lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-1159-milliards-f-cfa-pour-accelerer-la-transformation-digitale)** — La Nation, 18 November 2026
 
 Benin's digital ministry presented a 2027 draft budget of FCFA 11.59 billion, 29.29 per cent below 2026's FCFA 16.48 billion. The fall follows the exit of the externally financed PITN2R project, which had FCFA 6.5 billion in 2026. Priorities include voice access to public services in national languages and 12 more university sites on RBER.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly budget execution reports (RAPEX)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport d'exécution au 30 septembre du budget de l'État, gestion 2026 (Bénin)](https://budgetbenin.bj/wp-content/uploads/2026/11/RAPPORT-DEXECUTION-AU-30-SEPTEMBRE-DU-BUDGET-DE-LETAT-GESTION-2026.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 26 November 2026
+
+Benin's Ministry of Economy and Finance published its budget execution report to 30 September 2026 in November 2026. It puts budget revenue and financing resources at FCFA 3,315.8 billion, 79.9% of the revised annual forecast. Spending authorised for payment reached FCFA 2,802.1 billion, 67.5% of the revised forecast.
 
 </div>
 
