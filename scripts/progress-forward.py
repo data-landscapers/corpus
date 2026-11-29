@@ -20,9 +20,7 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from chrome_lib import SITE_BASE  # noqa: E402
-
+SITE_BASE = "https://corpus.data-landscapers.io"   # the site address; these stubs carry no chrome
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 MAP_DATA = SITE / "maturity" / "data" / "maturity.json"
