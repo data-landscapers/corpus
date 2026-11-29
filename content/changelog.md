@@ -1,5 +1,6 @@
 ## 29 November 2026
 
+- The home page's middle column now holds Reports and a new Indexes group, with the Catalogue and Who's Who. Data centres and Hosting each have their own box under Datasets.
 - The Progress reports and tables are retired: each old address now opens the country's maturity report, the topic's indicator on the maturity map, or a region's news, and published PDFs stay available. Each country's maturity report now says what changed in the last twelve months, and regions are not assessed.
 
 ## 28 November 2026
