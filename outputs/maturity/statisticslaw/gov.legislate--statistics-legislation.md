@@ -72,7 +72,7 @@ Gabon's statistics law, amended in 2022, is in force; an August 2024 decree unde
 
 Togo's 2011 statistics law is in force with decrees of 2012 and 2015, and its statistics council met in June 2026.
 
-- INSEED reports that the National Statistics Council, the body the 2011 law sets up, held its 13th ordinary session on 30 June 2026 under its president and adopted the 2023 and 2024 national statistical activity reports ([source, 2026-06-30](https://inseed.tg/conseil-national-de-la-statistique-13e-session-ordinaire-le-togo-adopte-des-orientations-strategiques/)).
+- INSEED reports that the National Statistics Council, the body the 2011 law sets up, held its 13th ordinary session on 30 June 2026 under its president and adopted the 2023 and 2024 national statistical activity reports ([source, 2026-06-30](https://web.archive.org/web/20260707132811/https://inseed.tg/conseil-national-de-la-statistique-13e-session-ordinaire-le-togo-adopte-des-orientations-strategiques/)).
 - The strategy cites Decree No. 2015-020/PR of 24 February 2015 setting the functions, organisation and operating rules of INSEED as an implementing text of the statistics law ([source, 2015-02-24](https://afristat.org/wp-content/uploads/2022/04/22_Togo-SNDS-II_Adopte-CNS-le-27aout20_avant-propos-signe-MPDC.pdf)).
 - INSEED's own page states that law no. 2011-014 sets the fundamental principles and institutional framework of the national statistical system, and that the bill was voted by the National Assembly and promulgated on 3 June 2011 ([source, 2011-06-03](https://inseed.tg/a-propos-de-linseed/)).
 
@@ -80,7 +80,7 @@ Togo's 2011 statistics law is in force with decrees of 2012 and 2015, and its st
 
 Algeria's 1994 legislative decree on statistics is in force with a 1995 decree under it and is under review; no source found reports recent use.
 
-- Executive Decree 95-159 of 3 June 1995 restates the statutes of the ONS, made under Articles 11 and 17 of Legislative Decree 94-01 ([source, 1995-06-03](https://unstats.un.org/unsd/dnss/docViewer.aspx?docID=2193)).
+- Executive Decree 95-159 of 3 June 1995 restates the statutes of the ONS, made under Articles 11 and 17 of Legislative Decree 94-01 ([source, 1995-06-03](https://web.archive.org/web/20090728235000/http://unstats.un.org:80/unsd/dnss/docViewer.aspx?docID=2193)).
 - An ONS presentation of 1 July 2025 states that Legislative Decree 94-01 of 15 January 1994 remains the legal basis of official statistics in Algeria and makes the ONS the central authority, and that the law is under review for Big Data and digital change ([source, 1994](https://unstats.un.org/unsd/methodology/dataquality/meetings/training-wks-Jul2025/Session2_ALGERIA.pdf)).
 
 ### Cameroon: 4 Operating
@@ -167,7 +167,7 @@ Cabo Verde's 2019 statistics law is in force and its statistics institute invoke
 
 Central African Republic's 2001 statistics law is in force, and a replacement draft was validated in April 2026; no source found names rules under it.
 
-- This document is the text of Law No. 01.008 regulating statistical activities, promulgated at Bangui on 16 July 2001 and in force from promulgation (art. 34); it creates the national statistical system, the Conseil National de la Statistique and ICASEES ([source, 2001-07-16](https://unstats.un.org/unsd/dnss/docViewer.aspx?docID=2170)).
+- This document is the text of Law No. 01.008 regulating statistical activities, promulgated at Bangui on 16 July 2001 and in force from promulgation (art. 34); it creates the national statistical system, the Conseil National de la Statistique and ICASEES ([source, 2001-07-16](https://web.archive.org/web/20090802011918/http://unstats.un.org:80/unsd/dnss/docViewer.aspx?docID=2170)).
 
 ### Comoros: 3 Established
 
