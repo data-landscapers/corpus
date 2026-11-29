@@ -8,6 +8,8 @@ status: in force; Corpus-owned
 
 # report-country-skeleton.md — the shape and drafting contract for country reports
 
+*(The progress report retired on 2026-11-29, R164: its pages forward to Maturity, its PDFs stay in R2, and the per-unit `indicators.csv` is frozen.)* What this file says about it is history.
+
 **This is the knob for what a country report looks like.** Section order, front matter, word budget and the instructions given to a drafting agent live here, in one file, so tuning the shape is one edit rather than fifty. **The register is not here** — house style is the Corpus editorial register (`documentation/report-layer.md` → §10 *The register*), in one copy, because a region or topic report is the same kind of document about a different unit and three copies of a style guide drift. `documentation/report-region-skeleton.md` was written from this one and inherits the register rather than restating it.
 
 **Change it, then `python scripts/report-render.py --unit {ISO3} --rerender`** — tables rebuild from `ledger.csv`, narrative blocks carry across by marker id, nothing is re-read from the base. A format change costs a render, not a redraft.

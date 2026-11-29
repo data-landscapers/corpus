@@ -66,8 +66,8 @@ git rev-parse HEAD > BUILT-FROM
 ```bash
 python scripts/finance-report.py      # -> outputs/reports/{ISO3}/{ISO3}-finance.md
 rendered=0; failed=0
-for md in outputs/reports/*/*-status.md outputs/reports/*/*-progress.md outputs/reports/*/*-monthly.md \
-          outputs/reports/*/*-finance.md outputs/topics/*/*-progress.md outputs/topics/*/*-monthly.md; do
+for md in outputs/reports/*/*-status.md outputs/reports/*/*-monthly.md \
+          outputs/reports/*/*-finance.md outputs/topics/*/*-monthly.md; do
   [ -e "$md" ] || continue
   if python scripts/render.py "$md"; then rendered=$((rendered+1)); else echo "RENDER FAIL: $md"; failed=$((failed+1)); fi
 done
@@ -86,12 +86,12 @@ for md in "R&D/Hyperscaler-dependence/scan/"*/*-hosting.md; do
 done
 
 # Coverage assertion: the patterns above must have reached every report document.
-present=$(find outputs/reports outputs/topics outputs/bulletins -name '*.md'           ! -name 'progress-narrative-archive.md' | wc -l)
+present=$(find outputs/reports outputs/topics outputs/bulletins -name '*.md' | wc -l)
 missed=$((present - rendered - failed))
 echo "rendered $rendered of $present report documents ($failed failed, $missed never listed)"
 if [ "$missed" -gt 0 ]; then
   echo "RENDER STOP: $missed document(s) matched no pattern in the loop — do not deploy:"
-  find outputs/reports outputs/topics outputs/bulletins -name '*.md'        ! -name 'progress-narrative-archive.md' | grep -Ev -- '-(status|progress|monthly|bulletin)\.md$'
+  find outputs/reports outputs/topics outputs/bulletins -name '*.md' | grep -Ev -- '-(status|monthly|finance|bulletin)\.md$'
   exit 1
 fi
 if [ "$failed" -gt 0 ]; then
@@ -118,14 +118,6 @@ python scripts/topic-page.py      # every topic   -> site/topics/{slug}/index.ht
 ```
 
 **`topic-page.py` and `region.py` run after Step 2**, whose output they read. The finance CSVs are dated editions, written before the pages that link them by name.
-
-## Step 4a — build the two progress tables
-
-```bash
-python scripts/progress.py        # -> site/progress/ and site/progress/countries/
-```
-
-After Step 2. It writes no edition, so it may run alone after an edit to either `content/progress-*.md`.
 
 ## Step 5 — build the catalogue page
 
@@ -207,9 +199,10 @@ After 6a, before Step 7. Without the R2 key pair both lines print `R2: declined`
 ```bash
 python scripts/methodology.py     # -> site/methodology/ + its four annexes
 python scripts/maturity-site.py   # -> site/maturity/ + site/methodology/maturity/
+python scripts/progress-forward.py  # the retired Progress pages -> maturity (R164)
 ```
 
-`methodology.py` writes no edition. `maturity-site.py` cuts dated maturity PDFs and CSVs when their content moves, so after it runs Step 6b again if `git status` shows one.
+`methodology.py` and `progress-forward.py` write no edition; the second reads the map data `maturity-site.py` just wrote. `maturity-site.py` cuts dated maturity PDFs and CSVs when their content moves, so after it runs Step 6b again if `git status` shows one.
 
 ## Step 6d — the sitemap
 

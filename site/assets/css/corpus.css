@@ -205,8 +205,10 @@ table.pivot tbody tr:hover { background: var(--paper-warm); }
 }
 @media print { .place-switch { display: none; } }
 .report-siblings { margin: 0; }
+/* A region's bar names the report it does not have (R165). */
+.report-siblings__none { font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-faint); }
 /* A bar of sibling pages marks the one the reader is in, in black: report bars,
-   and the finance, progress and hosting views (Bill, 2026-10-20). */
+   and the finance and hosting views (Bill, 2026-10-20). */
 .article-toc a[aria-current] { color: var(--ink); font-weight: 700; }
 /* A topic monthly's places, in green (Bill, 2026-10-20). */
 .topic-places a { color: var(--green); }

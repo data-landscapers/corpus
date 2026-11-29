@@ -23,8 +23,6 @@ last_reviewed: 2026-10-03
 
    **"Nothing moves" is about a position the ledger already holds, not about the source** *(corrected 2026-09-10)*. Where the ledger holds **no** position on the thing a source names, the outcome is *mints a row* with `movement: Baseline not held`. **The test is the row test of `report-layer.md` §1 and nothing else** — could a reader name the thing, and could its position be different next quarter — never "did this change in the window".
 
-   **A row that moves or is minted is then mapped** in `outputs/reports/{ISO3}/indicators.csv`, because the progress report renders from the indicator frame and not from the ledger. `documentation/indicator-mapping-conventions.md` is the procedure; the file is maintained like the ledger, never rebuilt.
-
 3. **Ask the same source the baseline question** — see *Maintaining the status baseline*. Asked of the record already open, independent of step 2.
 
 4. **Mark every slug read**, moved or not: `python scripts/report-scan.py --mark {ISO3} $(python scripts/report-scan.py --slugs {ISO3})` — citing does not shrink the list, and `--mark` records every slug the ledger cites too. (Sources on `origin_status: hold` are left out of `--slugs` until the hold clears.)

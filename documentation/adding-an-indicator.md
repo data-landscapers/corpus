@@ -26,13 +26,13 @@ So a new indicator either sits under an existing subject — preferred, a Corpus
 
 ## 2. The id
 
-**`{subject-slug}--{slug-of-full-indicator-text}`, minted mechanically, never composed by hand, never reissued, never renamed** (`progress-report-redesign.md` §2, carried into the assessment). The slug is the indicator's full text lower-cased with every run of non-alphanumerics collapsed to one hyphen, leading and trailing hyphens dropped: *P2P, P2G and P2B functionality* → `p2p-p2g-and-p2b-functionality`. A sort number is never part of an id. Check `indicators_lib.ids()` for a collision before writing the row; on a collision the text changes, not the id rule.
+**`{subject-slug}--{slug-of-full-indicator-text}`, minted mechanically, never composed by hand, never reissued, never renamed** (`archived/progress-report-redesign.md` §2, carried into the assessment). The slug is the indicator's full text lower-cased with every run of non-alphanumerics collapsed to one hyphen, leading and trailing hyphens dropped: *P2P, P2G and P2B functionality* → `p2p-p2g-and-p2b-functionality`. A sort number is never part of an id. Check `indicators_lib.ids()` for a collision before writing the row; on a collision the text changes, not the id rule.
 
 ## 3. The frame row
 
 One row in `lookups/indicators.csv`, hand-edited, with every column the file already has — `indicator_id, Topic Sort, Indicator Sort, Topic L1, Topic, Topic L2, Progress indicator` — plus the two the assessment adds: `kind` (`instrument | system | measure`) and `assessed` (`1`, or `0` for a row kept for its id and its mapped rows but not staged). `Topic Sort` is the subject's taxonomy sort order and `Indicator Sort` its position within the subject — display order only, so an insertion renumbers only what follows it within the subject. `Progress indicator` is the display text, named so because the scripts read it.
 
-**The frame count must not be hard-coded in logic.** After any frame change, `grep -rn` scripts for the old count and fix every docstring, description and comment stating it; `scripts/test_indicators.py` and `lint-indicators-draft.py` read the file, not the number.
+**The frame count must not be hard-coded in logic.** After any frame change, `grep -rn` scripts for the old count and fix every docstring, description and comment stating it; `scripts/test_indicators.py` reads the file, not the number.
 
 ## 4. The norm
 
@@ -48,9 +48,7 @@ Five rows in `lookups/maturity-rubric.csv`, one per stage, each an *anchor* — 
 
 ## 7. The mapping pass
 
-**Fifty-four ledgers, one new question.** The mapping conventions (`indicator-mapping-conventions.md`) hold unchanged: the indicator a row belongs to is chosen by what the row is; one row may map to several indicators where it answers several, with different prose in each; placeholder *Not held* rows with no source are not mapped. Most new indicators find their first evidence in rows already mapped elsewhere, so the pass re-reads mapped rows against the new rubric before reading anything new. A country with nothing mappable is *No evidence*, and the coverage byproduct (`outputs/reports/indicator-coverage.csv`) then shows the gap for sweep targeting.
-
-**Watch `considered.txt`** (`considered-not-carried.md`): a source marked considered and mapped nowhere may become mappable under a new indicator, so the pass re-reads the considered list for the subject, not only the ledger.
+**Retired with the progress report** *(R164, 2026-11-29)*. The per-unit `indicators.csv` mappings are frozen, so a new indicator is not mapped onto the ledgers; the maturity study reads its own evidence. `archived/indicator-mapping-conventions.md` holds the old procedure.
 
 ## 8. Snapshots
 

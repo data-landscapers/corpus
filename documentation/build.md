@@ -45,7 +45,7 @@ The remit rule is a reading of a body, and a lint cannot read. So `lint-scope.py
 
 The cost of the other reading was **467 false *No evidence* rows across 22 units**, and it is silent: a source read and defaulted leaves no trace anywhere — no row, no mapping, no baseline sentence — and step 4 then marks it so nothing ever reads it again. `considered-not-carried.md` is the defect in full and `REREAD.md` the repair loop.
 
-**Mapping is part of the move, not a separate job.** The progress report renders from `indicators.csv`, so a ledger the build moves and an `indicators.csv` it does not leaves that document stating a position the base no longer holds. Checks I and L test the frame's own consistency, not whether the mapping was done.
+**Mapping is no longer part of the move** *(R164, 2026-11-29)*. The progress report rendered from `indicators.csv` and retired; the file is frozen and the build does not map rows onto it.
 
 **The three authoring rules in step 5 are stated where the writing happens**, because each fails invisibly. A citation on a summary block's opening sentence does not source the three that follow. The window selects rows by the publication date of the newest record they cite, so a July source restating a 2023 measurement puts its row in the window while the measurement belongs in the status report. And a carried narrative sentence describing a period that has moved on **passes every check** — finding it is the point of the revision.
 

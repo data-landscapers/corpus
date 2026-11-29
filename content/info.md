@@ -21,6 +21,8 @@ The number in each box is a count of the number of sources held in the repositor
 
 ## Country news
 
+***News*** says what has been reported since the beginning of last month.
+
 This report collects all sources relating to your selected country that have been published since the beginning of last month; The sources are grouped by chapter, topic and story. Each story links to the original source. 
 
 News is discovered using Exa Search and classified by Claude Code.
@@ -29,13 +31,15 @@ News is discovered using Exa Search and classified by Claude Code.
 
 ## Country status
 
+***Status*** says what is happening in each topic.
+
 This report is an attempt to provide a comprehensive summary of the status of digital transformation in your selected country. It is grouped by chapter and topic.
 
 The report only uses evidence from public sources catalogued in the Corpus repository. Corpus aims to discover and index all evidence that is available from public online sources. Pay-walled, password-protected and unpublished documents are not included. This means that while there should be no 'hallucinations' there may well be gaps.
 
 The report is written by Claude Code and updated nightly whenever new relevant evidence arrives.
 
-Two shorter country reports are also maintained. The ***Progress Report*** tracks developments that have taken place over the past 12 months. The ***Maturity Assessment*** dashboard compares the progress of all 54 countries across {indicators} indicators.
+Two other country reports are maintained. ***News*** says what has been reported since the beginning of last month. ***Maturity*** says where the country stands on each indicator, and what changed in the last twelve months.
 
 ## Finance
 
@@ -54,9 +58,11 @@ The ***All Finance*** dataset combines the above two tables. As far as we are aw
 
 ## Maturity assessment
 
+***Maturity*** says where the country stands on each indicator, and what changed in the last twelve months.
+
 The maturity assessment dashboard compares the progress of all 54 countries across {indicators} indicators. The indicators are grouped into {chapters} chapters and {topics} topics. The criteria for classifying each indicator is derived from a norm or target stated in one of the African Union's foundational instruments. 
 
-Corpus provides country analysis in three separate reports. In addition to this report the ***Status Report*** provides a more detailed summary of all aspects of digital transformation, and the ***Progress Report*** tracks developments that have taken place over the past 12 months.
+Corpus provides country analysis in three reports. ***Status*** says what is happening in each topic. ***News*** says what has been reported since the beginning of last month.
 
 These assessments are updated overnight whenever new relevant evidence arrives. And once a month each indicator is rebuilt entirely.
 
@@ -88,26 +94,11 @@ The methodology section explains the architecture and processes involved in main
 **Statistics** - what the archive holds and how the site is used, month by month. 
 
 
-## Progress
-
-The progress reports looks for evidence impacting on {indicators} indicators over the past twelve months. It is a more granular version of the ***Maturity Assessment***.  
-
-**Movement** means that some form of progress, however minor, has been recorded in the period. 
-
-The <span style="font-variant: small-caps;">COUNTRIES</span> reports tabulate all indicators for your selected country, grouped by topic. The <span style="font-variant: small-caps;">TOPICS</span> reports tabulate a single indicator across all countries.
-
-Click on a country or indicator to access the detailed report.
-
-
 ## Topics
 
-Select a topic and you will be give the option to run:
+Select a topic for its ***News*** report: stories from all countries published since the beginning of last month.
 
-A ***News*** report covering stories from all countries published since the beginning of last month.
-
-or
-
-A ***Progress*** report which looks for evidence impacting on the topic's indicators over the past twelve months. It is a more granular version of the ***Maturity Assessment***. In this report **Movement** means that some form of progress, however minor, has been recorded in the period.
+Where each country stands on the topic's indicators is on the ***Maturity*** map.
 
 The number in each box is a count of the number of sources held in the repository for that topic.
 

@@ -1,3 +1,7 @@
+## 29 November 2026
+
+- The Progress reports and tables are retired: each old address now opens the country's maturity report, the topic's indicator on the maturity map, or a region's news, and published PDFs stay available. Each country's maturity report now says what changed in the last twelve months, and regions are not assessed.
+
 ## 28 November 2026
 
 - The non-state finance download's `start_year` column is now `year`, the year a commitment was made, and a new `start_year` column gives the year the activity starts. Amounts are shown to the thousand dollars, and a source's own dollar amount is now in `original_amount`, so US$1.537m no longer reads as 2.

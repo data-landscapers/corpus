@@ -14,9 +14,9 @@ Change it, then `python scripts/report-render.py --unit {X__} --render --doc all
 
 ---
 
-## Two documents, for now
+## One document
 
-**A region issues a monthly update and a progress report, never a status report** *(monthly added 2026-09-02)*. The renderer refuses `status` for an `X__` unit rather than writing an empty one, so nothing downstream needs a branch: `--doc all` over every unit lets a region yield its own document set, two rather than three.
+**A region issues a monthly update only, never a status report** *(monthly added 2026-09-02; the progress report retired 2026-11-29, R164, and regions are not assessed for maturity)*. What follows on the progress report is history. The renderer refuses `status` for an `X__` unit rather than writing an empty one, so nothing downstream needs a branch: `--doc all` over every unit lets a region yield its own document set, two rather than three.
 
 That is a scope decision, not a claim that a status report is wrong for a region. It is the obvious next one — it needs no new ledger and no new reading, only this file's sections rendered as an inventory. **What a region has that a country does not is a period question**: a convention gains ratifications, a working group meets or does not, a secretariat is funded or is not, and none of that is legible in a single-date snapshot. Start where the unit's own evidence is.
 

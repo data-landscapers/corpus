@@ -2,7 +2,7 @@
 r"""unit-review.py — which place the cycle reviews tonight, and the record of when each was last.
 
     python scripts/unit-review.py next [--poll]   print tonight's units, one a line; exit 1 if none is owed now
-    python scripts/unit-review.py done UNIT --status N --trimmed N --progress N
+    python scripts/unit-review.py done UNIT --status N --trimmed N
                                                   stamp UNIT reviewed today, with what it revised
     python scripts/unit-review.py list            the rotation, most overdue first
 
@@ -29,7 +29,7 @@ either joins the rotation unreviewed on the next call, and a row naming a unit i
 is an error rather than a silent survivor.
 
 **What each review revised** *(strategic review 5, R75)*. `done` records the status sections
-and progress cells the review changed, the counts its log line carries, and prints the mean
+the review changed, the counts its log line carries, and prints the mean
 over the last `ROLLING` reviews. That mean is how much of a report drifted between whole reads:
 under two status sections a unit, BUILD stage 4 is holding. A unit's counts are those of its
 latest review; a `done` without them leaves the counts blank, never zero.
@@ -40,6 +40,9 @@ trimmed to 350 words or brought to the prose sheet. From R123 the two were one c
 review revised a dozen sections or more and the mean could never fall under two: the hold
 could not release. **The mean reads only reviews that record `--trimmed`**, which re-baselines
 it from 2026-10-27 without rewriting the older rows.
+
+**`progress_revised` is history** *(R164, 2026-11-29)*: the progress report retired and the review
+lost its Progress pass. The column keeps the counts already recorded and takes no new ones.
 """
 from __future__ import annotations
 
@@ -55,7 +58,7 @@ ROTATION = os.path.join(ROOT, "logs", "unit-review.csv")
 COUNTRIES = os.path.join(ROOT, "lookups", "countries.csv")
 FIELDS = ["unit", "name", "kind", "last_reviewed", "status_revised", "status_trimmed",
           "progress_revised"]
-COUNTS = ("status_revised", "status_trimmed", "progress_revised")
+COUNTS = ("status_revised", "status_trimmed")
 NIGHT_FROM, NIGHT_TO = 21, 5          # local hours: owed from 21:00 until 04:59
 PER_NIGHT = 2                         # units reviewed per cycle; 62 units -> about a month a round
 ROLLING = 14                          # reviews in the rolling mean: a week at two a night
@@ -124,25 +127,24 @@ def overdue_order(rows: list[dict]) -> list[dict]:
     return sorted(rows, key=lambda r: (r["last_reviewed"] != "", r["last_reviewed"], r["unit"]))
 
 
-def rolling_mean(rows: list[dict], n: int = ROLLING) -> tuple[int, float, float] | None:
-    """`(reviews counted, status mean, progress mean)` over the `n` latest reviews with counts,
-    every one of them, `status_trimmed` included (R142's re-baseline)."""
+def rolling_mean(rows: list[dict], n: int = ROLLING) -> tuple[int, float] | None:
+    """`(reviews counted, status mean)` over the `n` latest reviews with counts, every one of
+    them, `status_trimmed` included (R142's re-baseline)."""
     done = [r for r in rows if r["last_reviewed"] and all(r.get(k) for k in COUNTS)]
     done = sorted(done, key=lambda r: (r["last_reviewed"], r["unit"]))[-n:]
     if not done:
         return None
-    return (len(done), sum(int(r["status_revised"]) for r in done) / len(done),
-            sum(int(r["progress_revised"]) for r in done) / len(done))
+    return len(done), sum(int(r["status_revised"]) for r in done) / len(done)
 
 
 def mean_line(rows: list[dict]) -> str:
     m = rolling_mean(rows)
     if m is None:
         return "rolling mean: no review since the R142 re-baseline has recorded its counts yet"
-    k, st, pr = m
+    k, st = m
     verdict = "stage 4 holding" if st < HOLDING else f"stage 4 not holding (under {HOLDING} is)"
-    return (f"rolling mean over the last {k} reviews: status {st:.1f} sections revised for currency, "
-            f"progress {pr:.1f} cells a unit - {verdict}")
+    return (f"rolling mean over the last {k} reviews: status {st:.1f} sections revised for currency "
+            f"- {verdict}")
 
 
 def owed_now(poll: bool, now: dt.datetime) -> bool:
@@ -159,7 +161,6 @@ def main(argv=None, now: dt.datetime | None = None, path: str = ROTATION,
     d.add_argument("unit")
     d.add_argument("--status", type=int, help="status sections revised because the position moved")
     d.add_argument("--trimmed", type=int, help="status sections changed only for length or the sheet")
-    d.add_argument("--progress", type=int, help="progress cells the review revised")
     sub.add_parser("list")
     a = ap.parse_args(argv)
     now = now or dt.datetime.now()
@@ -187,7 +188,7 @@ def main(argv=None, now: dt.datetime | None = None, path: str = ROTATION,
         hit[0]["last_reviewed"] = now.date().isoformat()
         hit[0]["status_revised"] = "" if a.status is None else str(a.status)
         hit[0]["status_trimmed"] = "" if a.trimmed is None else str(a.trimmed)
-        hit[0]["progress_revised"] = "" if a.progress is None else str(a.progress)
+        hit[0]["progress_revised"] = ""
         save(path, rows)
         print(f"{unit} reviewed {hit[0]['last_reviewed']}")
         print(mean_line(rows))
@@ -195,8 +196,7 @@ def main(argv=None, now: dt.datetime | None = None, path: str = ROTATION,
 
     save(path, rows)
     for r in overdue_order(rows):
-        revised = (f"status {r['status_revised'] or '-':>2}  trimmed {r['status_trimmed'] or '-':>2}  "
-                   f"progress {r['progress_revised'] or '-':>2}"
+        revised = (f"status {r['status_revised'] or '-':>2}  trimmed {r['status_trimmed'] or '-':>2}"
                    if r["last_reviewed"] else "")
         print(f"{r['unit']}  {r['kind']:<7}  {r['last_reviewed'] or 'never':<10}  {r['name']:<26}  {revised}".rstrip())
     print(mean_line(rows))

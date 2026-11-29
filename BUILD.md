@@ -120,7 +120,6 @@ python scripts/topic-render.py --check    # check G over what it wrote
 
 ```bash
 python scripts/report-register-check.py     # no --unit: the default is all 60
-python scripts/lint-considered.py           # every unit; the "No evidence" trap
 python scripts/lint-prose.py --log          # logs/prose.csv
 ```
 

@@ -162,13 +162,12 @@ def box_href(code: str) -> str:
 
 
 def topic_href(slug: str) -> str | None:
-    """Where a topic box goes: **the topic's news page** *(Bill, 2026-10-20)*, its progress
-    report where it issues no news, or nowhere where it issues neither. The topic landing pages
-    are retired (`topic-page.py`)."""
+    """Where a topic box goes: **the topic's news page** *(Bill, 2026-10-20)*, or nowhere where
+    it issues none. The topic landing pages are retired (`topic-page.py`), and so is the topic
+    progress report (R164, 2026-11-29)."""
     s = slug.replace(".", "-")
-    for kind in ("monthly", "progress"):
-        if (OUTPUTS / "topics" / s / f"{s}-{kind}.md").exists():
-            return f"{SITE_BASE}/topics/{s}/{s}-{kind}.html"
+    if (OUTPUTS / "topics" / s / f"{s}-monthly.md").exists():
+        return f"{SITE_BASE}/topics/{s}/{s}-monthly.html"
     return None
 
 
@@ -293,14 +292,15 @@ def topic_grid(by_topic: dict[str, int]) -> str:
 # **The home page is a map of the site** *(Bill, 2026-10-20)*: the masthead, then one screen of
 # rounded boxes, News, Reports and Datasets, each linking to what it names. It replaced the
 # stat bar and the run of section intros; the Corpus nav row stays above it.
-# The sample links (Algeria's news, Angola's status, Benin's progress) are Bill's choice.
+# The sample links (Algeria's news, Angola's status) are Bill's choice; Benin's progress card
+# became Benin's maturity page when Progress retired (R164, 2026-11-29).
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Corpus — Data Landscapers</title>
-<meta name="description" content="Real-time research on African digital transformation: daily news, country and topic reports, maturity and progress assessments, finance and other datasets.">
+<meta name="description" content="Real-time research on African digital transformation: daily news, country and topic reports, maturity assessments, finance and other datasets.">
 <link rel="canonical" href="{base}/">
 {styles}
 <link rel="icon" href="{favicon}" type="image/svg+xml">
@@ -349,13 +349,13 @@ TEMPLATE = """<!DOCTYPE html>
           <span class="card__name">Status</span>
           <span class="card__text">An overall assessment of each country&rsquo;s digital transformation.</span>
         </a>
-        <a class="card" href="{base}/reports/BEN/BEN-progress.html">
-          <span class="card__name">Progress</span>
-          <span class="card__text">For each country and indicator, the progress made over the past twelve months.</span>
+        <a class="card" href="{base}/maturity/countries/ben/">
+          <span class="card__name">Maturity</span>
+          <span class="card__text">Where each country stands on each indicator, and what changed in the last twelve months.</span>
         </a>
         <a class="card" href="{base}/maturity/#gov.policy--digital-transformation-strategy">
-          <span class="card__name">Maturity</span>
-          <span class="card__text">Progress compared across all countries, by topic and indicator.</span>
+          <span class="card__name">Maturity map</span>
+          <span class="card__text">Every country compared, by topic and indicator.</span>
         </a>
       </section>
 

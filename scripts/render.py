@@ -59,7 +59,6 @@ LICENCE, LICENCE_URL = "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0
 KIND_LABEL = {
     "status": "Status report",
     "monthly": "News",               # the monthly update, renamed (Bill, 2026-10-17)
-    "progress": "Progress report",
     # The hyperscaler scan's country fact sheet, published by `hyperscaler-publish.py` from
     # `R&D/Hyperscaler-dependence/scan/{ISO3}/` (Bill, 2026-09-30); renamed from Institution
     # hosting (Bill, 2026-10-17).
@@ -442,10 +441,11 @@ H2 = re.compile(r'<h2 id="([^"]+)">(.*?)</h2>', re.S)
 # in it. Built here rather than in the source, because the status report is authored by hand
 # and every report passes through this file. The other kinds join `FAMILY_PAGES` as their pages
 # are brought into line.
-# In reading order *(Bill, 2026-10-17)*; Progress returned after Status on 2026-10-20 (Bill).
-FAMILY = (("monthly", "News"), ("status", "Status"), ("progress", "Progress"),
+# In reading order *(Bill, 2026-10-17)*. Progress, back after Status on 2026-10-20, retired for
+# good on 2026-11-29 (R164): its pages forward to Maturity.
+FAMILY = (("monthly", "News"), ("status", "Status"),
           ("maturity", "Maturity"), ("finance", "Finance"), ("hosting", "Online hosting"))
-FAMILY_PAGES = {"status", "monthly", "progress", "finance", "hosting"}
+FAMILY_PAGES = {"status", "monthly", "finance", "hosting"}
 
 
 def family_page(unit: str, kind: str) -> tuple[str, Path]:
@@ -479,6 +479,10 @@ def family_bar(unit: str, kind: str) -> str:
         f'<a href="{family_page(unit, k)[0]}"{current if k == kind else ""}>{label}</a>'
         for k, label in FAMILY
         if k == kind or family_page(unit, k)[1].exists())
+    # **Regions are not assessed, and the bar says so** *(R165, 2026-11-29)*: a region lost its
+    # progress report and gained no maturity page, so the gap is named where Maturity would sit.
+    if unit.startswith("X"):
+        links += f'\n{sep}\n<span class="report-siblings__none">Maturity: regions are not assessed</span>'
     return ('<div class="report-family">\n'
             f'<div class="report-family__kicker"><span>{family}: {name}</span>'
             f'{place_switch(unit, kind)}</div>\n'
@@ -517,7 +521,8 @@ def place_switch(unit: str, kind: str) -> str:
 # places or indicators in the body. The chapters and topics are pages, not anchors, so they are
 # built here as chrome and stay out of the source: a topic that starts issuing changes its
 # siblings' bars without moving their material. Each bar links within the reader's own kind.
-TOPIC_KINDS = {"monthly": "News", "progress": "Progress"}
+# Progress left on 2026-11-29 (R164); a topic's indicators are on the maturity map.
+TOPIC_KINDS = {"monthly": "News"}
 
 
 def topic_pages(kind: str = "monthly") -> tuple[list[tuple[str, list[tuple[str, str]]]], dict]:
@@ -713,11 +718,9 @@ BULLETIN_NOTES = copy("document", "bulletin-notes")
 META_KEY = {
     ("reports", "status"):   "meta-status",
     ("reports", "monthly"):  "meta-monthly",
-    ("reports", "progress"): "meta-progress",
     ("reports", "hosting"):  "meta-hosting",
     ("reports", "finance"):  "meta-finance",
     ("topics",  "monthly"):  "meta-topic-monthly",
-    ("topics",  "progress"): "meta-topic-progress",
 }
 
 # The place or subject a report's title opens with: `South Africa: status report`,
@@ -886,13 +889,9 @@ def build_document(md_path: Path, edition: str | None, absolute: bool,
     # a three-tier one, siblings then sections then subjects *(Bill, 2026-10-16)*.
     pre_header = report_family(md_path, kind, meta)
     if pre_header and tree_of(md_path) == "topics":
-        # A topic progress report's indicators sit in the body, where the monthly's places do.
         bars = topic_bar(meta["subject"].strip(), kind)
-        if kind == "progress":
-            bars += contents_bar(html_body).replace(
-                'class="article-toc"', 'class="article-toc monthly-subnav"', 1)
         html_body = after_standfirst(html_body, bars)
-    if kind in ("status", "monthly", "progress", "finance", "hosting") and "monthly-toc" not in html_body:
+    if kind in ("status", "monthly", "finance", "hosting") and "monthly-toc" not in html_body:
         bar = contents_bar(html_body)
         if bar and pre_header:   # under the family heading, the sections hold one line as the monthly's do
             bar = bar.replace('class="article-toc"', 'class="article-toc monthly-toc"', 1)
@@ -906,11 +905,6 @@ def build_document(md_path: Path, edition: str | None, absolute: bool,
     # which has no H1 of its own, is titled by its kind alone. The tab keeps `title`.
     if pre_header and not h1:
         h1 = KIND_LABEL.get(kind) or None
-    # The place or topic is in the kicker, so a progress report is titled as News is:
-    # "Progress, Oct 2025 – Oct 2026" (Bill, 2026-10-20).
-    if pre_header and h1 and kind == "progress":
-        h1 = re.sub(r"^.*?:\s*progress report,\s*", "Progress, ", h1)
-        h1 = re.sub(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]+\b", r"\1", h1)
     # The HTML permalink carries no period *(Bill, 2026-08-13)*: `AGO-monthly.html`,
     # not `AGO-monthly-2026-07.html`. The HTML is always the current document, so a
     # period in its name is a contradiction — it would freeze a permanent URL to one
@@ -1087,13 +1081,11 @@ def build_document(md_path: Path, edition: str | None, absolute: bool,
     fb = feedback(h1 or title, url_html)
     # The ⓘ by the title: one explanation per page type, from content/info.md (Bill, 2026-10-21).
     # News and status are explained as a country's; a region's or a topic's carries none yet.
-    # Progress is one explanation for a country's report and a topic's (Bill, 2026-10-22).
     tree = tree_of(md_path)
     country = tree == "reports" and not md_path.parent.name.upper().startswith("X")
     key = {"bulletin": "Bulletin"}.get(kind) or (
-        {"monthly": "Country news", "status": "Country status", "progress": "Progress",
-         "finance": "Finance"}.get(kind)
-        if country else None) or ("Progress" if kind == "progress" and tree == "topics" else None)
+        {"monthly": "Country news", "status": "Country status", "finance": "Finance"}.get(kind)
+        if country else None)
     info_btn, info_panel = info(key) if key else ("", "")
     if info_panel:
         info_panel = f"        {info_panel}\n"

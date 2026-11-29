@@ -10,7 +10,7 @@ status: in force; Corpus-owned
 
 **One layer, several processes.** Country, region (six `X__` codes, first-class places) and topic reports share everything below; each process owns its unit, outstanding list, section layout, skeleton and initialisation shell.
 
-**A process may issue fewer than three documents.** A region issues a **monthly update and a progress report, never a status**; `scripts/report-render.py` refuses the status for an `X__` unit.
+**A process may issue fewer than three documents.** A region issues a **monthly update only, never a status**; `scripts/report-render.py` refuses the status for an `X__` unit.
 
 ---
 
@@ -48,7 +48,7 @@ status: in force; Corpus-owned
 
 **`since` is what stops a first build reading as a year of upheaval.** A row is baseline-less only when the base genuinely has no position for it before the window opened.
 
-**The three documents are renderings of this file, not drafts.** *Status* renders the current rows, *monthly* the rows whose `published` falls in the window, *progress* compares `position_start` against `position_end`.
+**The documents are renderings of this file, not drafts.** *Status* renders the current rows and *monthly* the rows whose `published` falls in the window. *(The progress report retired on 2026-11-29, R164: its pages forward to Maturity, its PDFs stay in R2, and the per-unit `indicators.csv` is frozen.)*
 
 ## 2. Cadence — the windows slide, and a document changes only when the ledger moves
 
@@ -139,7 +139,7 @@ Checks A–F live in OSINT. G, I, J, L and M are in `report-render.py --check`; 
 - **G. Every link is held.** Each URL in a rendered report must be in `outputs/catalogue/catalogue-internal.csv`, Corpus's catalogue of everything `raw/` holds, with the `slug` a citation resolves by (`build-catalogue.py` → `CSV_COLS`). `report-render.py` refuses a catalogue `raw/` has moved past, counted as well as timed. **Non-optional, and re-run after every edit pass.**
 - **H. A figure in narrative prose has a source.** Reports any narrative block carrying a substantive figure — money, a percentage, a count of a thousand or more — and no citation. **It asks only that a source exists**, per block: provenance, not fact-checking. A person rules. A source is a wikilink to a dated `raw/` slug or an inline URL.
 - **I. Vocabulary.** No status or movement value outside §3; every ***Not held*** row in `gaps.csv`; the document's not-held count equals the ledger's. `kind: measure` rows are skipped.
-- **J. As-of honesty.** A document compiled before the newest `published` on its ledger fails. Every progress report carries its shape check (§7), emitted by `render_progress()`. J also prints, and does not rule on, the lag to the newest evidence.
+- **J. As-of honesty.** A document compiled before the newest `published` on its ledger fails. The shape check (§7) retired with the progress report.
 - **L. No unwritten narrative.** **Fails** on any empty or placeholder narrative block. BUILD owns this.
 - **M. Every piece of evidence has a source, and the source resolves.** Fails on any row that states a position and cites nothing, cites a slug the base does not hold (a ledger mistake), or cites no slug carrying a `url:` (OSINT's to fix, §8) — the two reported apart. ***Not held*** is the only exemption. **Measures are in scope.**
 - **K. Register and budget.** Reads narrative blocks, never tables; reports register terms, any `## Comment` heading, and any document outside its skeleton's word budget. **It reports; a person rules.** The budget is read from the skeleton; the script exits 2 if that line is reworded past it.
@@ -163,13 +163,12 @@ outputs/reports/{unit}/ledger.csv                  # the record layer, maintaine
 outputs/reports/{unit}/gaps.csv                    # not-held rows, with probe dates
 outputs/reports/{unit}/{unit}-status.md            # current position
 outputs/reports/{unit}/{unit}-monthly.md           # the monthly report; `period:` states its window
-outputs/reports/{unit}/{unit}-progress.md          # the progress report; `period:` states its window
 outputs/reports/{unit}/considered.txt              # slugs the ledger has looked at — the set difference §2 works over
 ```
 
 Every document carries `compiled:` and `record:` in its frontmatter, never written by hand.
 
-**There are no issues.** Each unit has one monthly and one progress report whose windows slide; an earlier state is an earlier commit. **No markdown filename carries a period.** RENDER dates the PDF and CSV, which citations point at; the HTML is always current.
+**There are no issues.** Each unit has one monthly whose window slides; an earlier state is an earlier commit. **No markdown filename carries a period.** RENDER dates the PDF and CSV, which citations point at; the HTML is always current.
 
 **Narrative always carries across.** Moving a window on is an **edit** — BUILD removes what has aged out and writes in what has arrived, including any sentence still describing a period that has moved on — never a fresh composition.
 

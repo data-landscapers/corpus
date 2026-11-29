@@ -9,7 +9,6 @@ Corpus is a public good for researchers, analysts, funders and officials working
 
 - **[Country reports](https://corpus.data-landscapers.io/countries/)** for all 54 African countries: a status report, a news page, a maturity assessment against [115 indicators](https://corpus.data-landscapers.io/methodology/lookups/#indicators), and a non-state finance report.
 - **Region and topic reports**: news pages for the five African regions, Sub-Saharan Africa, Africa as a whole and relevant global developments, and for each [topic](https://corpus.data-landscapers.io/methodology/lookups/#topics) in a two-tier taxonomy.
-- **[Progress](https://corpus.data-landscapers.io/progress/)**: movement on every indicator in every country over the past 12 months, however small.
 - **[Finance](https://corpus.data-landscapers.io/finance/)**: an integrated dataset of non-state financing commitments since 2015. National budgets, spend and audit are under development.
 - **[Bulletin](https://corpus.data-landscapers.io/bulletin/)**: what arrived yesterday, filterable by country and topic.
 - **[Catalogue](https://corpus.data-landscapers.io/catalogue/)**: metadata for every document behind every report — over 50,000 of them — so any claim can be traced to the original publication.
@@ -21,7 +20,7 @@ Read the methodology before anything else. It is short, and it sets the rules an
 - **[Methodology](https://corpus.data-landscapers.io/methodology/)** — scope, what qualifies as a source, how dates, figures and currencies are handled, the finance dataset's five-fact test, and how corrections work.
 - **[Document lifecycle](https://corpus.data-landscapers.io/methodology/document-lifecycle/)** — one document followed from a Somali news site to three published reports, including how a contradiction with an earlier record was settled.
 - **[Process inventory](https://corpus.data-landscapers.io/methodology/process-inventory/)** — every step in the pipeline, in the order the work happens.
-- **[Lookups](https://corpus.data-landscapers.io/methodology/lookups/)** — the controlled vocabularies and source lists that drive search and classification: countries, topics, indicators, progress categories, and the journals, newspapers, think tanks and financiers swept.
+- **[Lookups](https://corpus.data-landscapers.io/methodology/lookups/)** — the controlled vocabularies and source lists that drive search and classification: countries, topics, indicators, and the journals, newspapers, think tanks and financiers swept.
 
 In short: two machines. A private one searches, fetches, screens and classifies documents and stores their full text. This one reads the resulting metadata and writes the reports. Both are run by Claude Code working from written procedures, and each checks the other's work. Only primary sources are admitted, every figure carries its date, and nothing is estimated to fill a gap.
 

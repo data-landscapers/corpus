@@ -47,11 +47,11 @@ The "commit anything outstanding" line runs **after** the gate: running it first
 
 `home.py` writes three pages from one set of catalogue counts — home, the country matrix, the taxonomy matrix. The topics page prints `lookups/taxonomy.csv` in its order and wording, so it goes stale when a subject is added there.
 
-**`topic-page.py`, `region.py` and `progress.py` run after Step 2** because each reads what Step 2 actually rendered: the stub forwarding a retired topic page to the topic's news, a region's Reports section, an indicator row's bookmark inside a topic progress report.
+**`topic-page.py` and `region.py` run after Step 2** because each reads what Step 2 actually rendered: the stub forwarding a retired topic page to the topic's news, and a region's Reports section.
 
-**`region.py` reuses `country.py`'s machinery** — report rows, the finance pivot, the catalogue cut. Regions differ in one thing: a region issues a monthly update and a progress report, never a status (`REPORT-REGION.md`). **`site/metadata/non-state-finance-metadata.csv` is one field dictionary for the whole site**, hand-maintained and undated because it describes a shape, not a finding; both builders refuse to build without it.
+**`region.py` reuses `country.py`'s machinery** — report rows, the finance pivot, the catalogue cut. Regions differ in one thing: a region issues a monthly update only, never a status (`REPORT-REGION.md`). **`site/metadata/non-state-finance-metadata.csv` is one field dictionary for the whole site**, hand-maintained and undated because it describes a shape, not a finding; both builders refuse to build without it.
 
-**Progress is one builder and two readings of one grid**: a 54 × 121 frame with a value in every cell, counted down the columns for `/progress/` and down the rows for `/progress/countries/`. The row sums are asserted — a build where one does not has misread a report. **It reads the published reports, not `indicators.csv`**, whose per-country CSV holds only the rows carrying evidence, so *No evidence* stays a number a report states rather than a subtraction. `check_links()` refuses to build on a missing report or a lost `id`: a dead anchor on the most linked-to page is a defect.
+**Progress retired on 2026-11-29 (R164).** `progress-forward.py`, at Step 6c, keeps every old Progress address forwarding: a country's to its maturity page, a region's to its news, a topic's to its first indicator on the map, and the two tables to the map.
 
 ## Step 5 — the catalogue
 

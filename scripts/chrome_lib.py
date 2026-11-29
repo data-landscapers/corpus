@@ -41,14 +41,10 @@ MAIN_SITE = "https://data-landscapers.io"
 # (Bill, 2026-08-19 — before that the last three were home-page anchors too).
 NAV = [
     # Bulletin leads and Maturity, the map, follows it since 2026-10-17 (Bill).
-    # Progress, retired that day, returned after Maturity on 2026-10-20 (Bill): the
-    # maturity assessment compares countries and does not replace the country-level
-    # progress reports. `/progress/` is the indicator table read down the topics;
-    # `/progress/countries/` is the same counts read down the places, and the two
-    # link to each other rather than both sitting in the nav.
+    # Progress returned after Maturity on 2026-10-20 and left for good on 2026-11-29
+    # (R164): each maturity page now says what changed in the last twelve months.
     ("Bulletin", f"{SITE_BASE}/bulletin/"),
     ("Maturity", f"{SITE_BASE}/maturity/"),
-    ("Progress", f"{SITE_BASE}/progress/"),
     # A page of its own since 2026-08-24 (Bill), so the nav points at it rather
     # than at the home page's anchor. `/countries/` used to hold the 54
     # per-country folders and no index, which is why it was one of the three
