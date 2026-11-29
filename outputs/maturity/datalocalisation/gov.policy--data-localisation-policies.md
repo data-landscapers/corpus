@@ -62,8 +62,8 @@ A 2026 Bank of Ghana directive requires sensitive financial data to be kept in G
 
 Libya's central bank circular of 2025 bars banks and payment firms from storing personal or financial data abroad from July 2026, with the bank enforcing.
 
-- The Central Bank of Libya, which issued the regulation, supervises the covered entities, sets a fine of 100,000 LYD per violation, may revoke licences for repeated gross violations, and requires each institution to appoint a Libyan Data Officer as its liaison ([source, 2025-06-01](https://informatics.ly/en/session/personal-data-protection-regulation-session/)).
-- The Central Bank of Libya issued Circular No. 18 (dated 1 June 2025 in this write-up) whose data protection regulation states it is prohibited to store personal, financial, credit or sensitive data outside Libya, binding on banks, foreign bank branches, fintechs, payment providers, exchange and leasing companies from 1 July 2026; the document is an undated workshop write-up, published 2025-01-01 as a year-only placeholder ([source, 2025-06-01](https://informatics.ly/en/session/personal-data-protection-regulation-session/)).
+- The Central Bank of Libya, which issued the regulation, supervises the covered entities, sets a fine of 100,000 LYD per violation, may revoke licences for repeated gross violations, and requires each institution to appoint a Libyan Data Officer as its liaison ([source, 2025-06-01](https://web.archive.org/web/20260811225737/https://informatics.ly/en/session/personal-data-protection-regulation-session/)).
+- The Central Bank of Libya issued Circular No. 18 (dated 1 June 2025 in this write-up) whose data protection regulation states it is prohibited to store personal, financial, credit or sensitive data outside Libya, binding on banks, foreign bank branches, fintechs, payment providers, exchange and leasing companies from 1 July 2026; the document is an undated workshop write-up, published 2025-01-01 as a year-only placeholder ([source, 2025-06-01](https://web.archive.org/web/20260811225737/https://informatics.ly/en/session/personal-data-protection-regulation-session/)).
 
 ### Mozambique: 4 Operating
 
