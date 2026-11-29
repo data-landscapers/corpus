@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "socialmis",
-      "stage": "unplaced",
-      "system": "",
+      "stage": "2",
+      "system": "underway",
       "payments": "",
       "integrated": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether a social programme runs on an information system.",
-      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "GMB-003",
+      "gaps": "No source found since October 2023 says: is a programme run on one.",
+      "note": "Stage 4c 2026-11-29: SSHFC built its informal-sector system in-house and field-tested it in April 2026, with pilots still to launch, so it is under way. No source says a programme is run on it, so not 3.",
+      "as_at": "2026-11-29"
     }
   ]
 }

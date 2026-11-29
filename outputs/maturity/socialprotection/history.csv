@@ -40,3 +40,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-13,TGO,dpi.mis--social-protection,review,unplaced,unplaced,,"Rebuild reassessment: TGO-001 (September 2023) and the 2020 Novissi rows fall outside the three years; stays unplaced, short summary no longer says nothing since 2023."
 2026-11-15,SOM,dpi.mis--social-protection,fact,unplaced,2,SOM-003,"World Bank Nov 2023 ISR says the Baxnaano MIS is in development: question 1 met, stage 2; no source has it in service"
 2026-11-15,ZMB,dpi.mis--social-protection,fact,2,2,ZMB-001,"2026 reports of Social Cash Transfer paid 92% by mobile money or bank name no system in service: payments recorded, stays at 2"
+2026-11-29,GMB,dpi.mis--social-protection,fact,unplaced,2,GMB-003,"In April 2026 the Social Security and Housing Finance Corporation built and field-tested an information system for its informal-sector scheme, with pilots still to launch, so a system is under way."

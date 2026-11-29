@@ -23,9 +23,9 @@ The African Union's Protocol on Social Protection asks for an integrated social 
 | 5 Mature | 1 |
 | 4 Operating | 14 |
 | 3 Established | 14 |
-| 2 Nascent | 5 |
+| 2 Nascent | 6 |
 | 1 Absent | 1 |
-| Unplaced | 8 |
+| Unplaced | 7 |
 | No evidence | 11 |
 
 ## Countries
@@ -224,6 +224,12 @@ A programme management information system was under way in 2025; none in service
 
 - ISSA says INSESO's paperless project to digitise its files has been piloted on family allowance files, cutting processing from two days to 20 minutes ([source, 2025](https://www.issa.int/gp/285301)).
 
+### Gambia: 2 Nascent
+
+A social security scheme's management information system was being built and tested in 2026; none in service is on record.
+
+- The Standard reports that SSHFC built in-house the Informal Sector Management Information System for its Taye Sama informal-sector scheme, presented it to management on 1 April 2026 and field-tested it, with pilots about to launch ([source, 2026-04-01](https://standard.gm/new-in-house-scheme-saves-sshfc-d51-8m-and-builds-gambias-first-informal-sector-social-security-system/)).
+
 ### Somalia: 2 Nascent
 
 A cash transfer system was in development in 2023 and payments go by mobile money; no system in service is known.
@@ -261,12 +267,6 @@ A social protection project made 91% of transfers digitally in 2025, but nothing
 Not established: Nothing found since October 2023 says whether a social programme runs on an information system.
 
 ### DR Congo: Unplaced
-
-Nothing found since 2023 names a social programme management information system, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether a social programme runs on an information system.
-
-### Gambia: Unplaced
 
 Nothing found since 2023 names a social programme management information system, so no stage is set.
 
