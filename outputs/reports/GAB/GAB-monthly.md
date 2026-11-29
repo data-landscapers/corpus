@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: GAB
 ledger_rows: 44
 not_held: 11
-record: e48c2e3f1814
+record: b582b8f7c78d
 ---
 
 # News, Oct – Nov 2026
@@ -568,7 +568,7 @@ Gabon's postal company presented Akiba, an application built and hosted in Gabon
 
 <div class="bulletin-item" markdown="1">
 
-**[Ministère de la Fonction Publique et du Renforcement des Capacités - Accélération des préparatifs de mise en œuvre du Système Intégré de Gestion des Ressources Humaines - Ministère de la Fonction Publique et du Renforcement des Capacités](https://fonction-publique.gouv.ga/2-actualites/3402-acceleration-des-preparatifs-de-mise-en-oeuvre-du-systeme-integre-de-gestion-des-ressources-humaines/)** — Ministère de la Fonction Publique et du Renforcement des Capacités (Gabon), 13 October 2026
+**[Ministère de la Fonction Publique et du Renforcement des Capacités - Accélération des préparatifs de mise en œuvre du Système Intégré de Gestion des Ressources Humaines - Ministère de la Fonction Publique et du Renforcement des Capacités](https://web.archive.org/web/20261013185800/https://fonction-publique.gouv.ga/2-actualites/3402-acceleration-des-preparatifs-de-mise-en-oeuvre-du-systeme-integre-de-gestion-des-ressources-humaines/)** — Ministère de la Fonction Publique et du Renforcement des Capacités (Gabon), 13 October 2026
 
 Gabon's civil-service ministry reviewed technical preparations for an integrated human resources management system and named the procurement tender as the next step. The platform, under a World Bank-supported project, is to hold one register of state employees linked to payroll, budget and national identification.
 

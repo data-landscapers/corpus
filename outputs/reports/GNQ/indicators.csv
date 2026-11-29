@@ -103,7 +103,9 @@ gov.regional--shared-regional-infrastructure,Movement,"[Three accords with Gabon
 
 The July 2026 connectivity plan separately names a zero-roaming arrangement with four neighbours, so the roaming half of the accords has a stated regional extension and no measurement at either end.
 
-2026-06 - the government [reports zero roaming with Gabon in force at national rates](2026-06-01-gab-el-ministerio-de-telecomunicaciones-acelera-el-roaming-cero-en-la-cema), with work with Congo advancing.",GNQ-infra.connect-gabonaccords,3,GNQ-infra.connect-gabonaccords,,,,,,,2026-08-31,0,Gabon backbone link in service; no traffic or capacity figure published
+2026-06 - the government [reports zero roaming with Gabon in force at national rates](2026-06-01-gab-el-ministerio-de-telecomunicaciones-acelera-el-roaming-cero-en-la-cema), with work with Congo advancing.
+
+2021-11-09 - the six CEMAC regulators [signed bilateral roaming protocols at Douala](2021-11-09-caf-itinerance-et-suppression-des-frais-ditinerance-les-etats-de-la-cemac); [two of 213 expected links across the zone were open in April 2024](2024-04-01-caf-termes-de-reference-du-seminaire-free-roaming).",GNQ-infra.connect-gabonaccords|GNQ-gov.regional-cemac-free-roaming,3,GNQ-infra.connect-gabonaccords,,,,,,,2026-08-31,0,Gabon backbone link in service; no traffic or capacity figure published
 gov.regional--cross-border-data-transfers,No change,"A [border-screening connection](2024-01-01 I-CEMAC (INTERPOL border-management project, Central Africa)) runs at ten sites including three airports, with no traffic figure and no successor project.","It was extended under a regional border-management project running to 2024 ([connection](2024-01-01 I-CEMAC (INTERPOL border-management project, Central Africa))).
 
 It is the only cross-border data exchange the repository holds, and no data-protection arrangement, retention rule or oversight applies to it on the record, in a country whose own supervisory body was never constituted.",GNQ-dpi.exchange-icemac,,,,,,,,,2026-08-31,0,Only a border screening connection; no transfer rule on the rows

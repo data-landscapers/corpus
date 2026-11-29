@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Oct – Nov 2026
-compiled: 2026-11-26
-period: 2026-10-01 to 2026-11-26
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: TUN
-ledger_rows: 63
+ledger_rows: 64
 not_held: 4
-record: 55b25b15c252
+record: be501a3e89bf
 ---
 
 # News, Oct – Nov 2026
@@ -38,6 +38,8 @@ record: 55b25b15c252
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -165,6 +167,22 @@ Tunisia's communication technologies minister, Sofiene Hemissi, told parliament 
 **[Ministère de la Famille : 77,7 % d'utilisateurs d'Internet dès 10 ans](https://www.nessma.tv/fr/nationale/actu/ministere-de-la-famille-777-dutilisateurs-dinternet-des-10-ans/597664)** — Nessma / TAP, 5 November 2026
 
 Nessma and the TAP news agency reported on 5 November 2026 that Tunisia's family ministry has started drafting a bill to protect children online. The minister announced it at a national forum. Officials cited internet use of 77.7 per cent among people aged 10 and over. The ministry launched a national pact on children's online safety in November 2025.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications, radiocommunications and broadcasting memoranda with Libya</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[هيئة الاتصالات تشارك في الاجتماعات التحضيرية للجنة العليا الليبية التونسية المشتركة](https://lana.gov.ly/post.php?id=370104&lang=ar)** — وكالة الأنباء الليبية, 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Libya's communications authority joined senior officials' talks in Tunis before the 23rd Libyan-Tunisian Joint Higher Committee. The two sides agreed three draft memoranda of understanding. They cover telecommunications, radiocommunications and broadcasting, for signature at the committee.
 
 </div>
 

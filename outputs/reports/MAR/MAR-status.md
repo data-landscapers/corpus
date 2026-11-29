@@ -1,12 +1,12 @@
 ---
 title: Morocco: status report
-compiled: 2026-11-28
+compiled: 2026-11-29
 place: MAR
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 13
-sources_cited: 287
+sources_cited: 288
 sections_written: 39
 not_established: 1
 acquire_lines: 61
@@ -245,7 +245,7 @@ The consolidation attempt is [Idarati X.0, launched in February 2026](https://ww
 ### Digitalisation of sub-national government
 <!-- digital.localgov -->
 
-[Local-tax declaration and payment opened online to all taxpayers on 1 April 2023, on a treasury platform, after a pilot](https://fr.le360.ma/economie/fiscalite-la-teledeclaration-et-le-telepaiement-des-taxes-locales-entrent-en-vigueur-le-1er-avril-273296/). [A decree of 29 March 2022 and a joint order of 1 April 2022 set its legal basis](https://al3omk.com/1167496.html). [In June 2026 the Interior Minister said the GIR-CT revenue system lets municipal collection offices issue receipts and payment statements electronically](https://al3omk.com/1167496.html). [Local authorities had to prepare and execute their 2025 budgets on the GID expenditure system](https://almaghrebeljadid.ma/archives/37991). [The financial-management system is in use, custom-built, anchored on treasury execution, and covers both central and local government](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) (2025).
+[Local-tax declaration and payment opened online to all taxpayers on 1 April 2023, on a treasury platform, after a pilot](https://fr.le360.ma/economie/fiscalite-la-teledeclaration-et-le-telepaiement-des-taxes-locales-entrent-en-vigueur-le-1er-avril-273296/). [A decree of 29 March 2022 and a joint order of 1 April 2022 set its legal basis](https://al3omk.com/1167496.html). [In June 2026 the Interior Minister said the GIR-CT revenue system lets municipal collection offices issue receipts and payment statements electronically](https://al3omk.com/1167496.html). [In November 2026 collection staff blamed faults in the treasury's integrated expenditure and revenue system for holding up communes' revenue collection](https://assabah.ma/965422.html). [Local authorities had to prepare and execute their 2025 budgets on the GID expenditure system](https://almaghrebeljadid.ma/archives/37991). [The financial-management system is in use, custom-built, anchored on treasury execution, and covers both central and local government](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) (2025).
 
 [In the World Bank's municipal performance programme, the Rokhas permit platform was live in all participating municipalities, covering 16.9 million people, in March 2026](https://documents1.worldbank.org/curated/en/099030926112020747/pdf/P168147-76ebb47f-2ef4-42ba-8d67-88b617eb1f27.pdf). [GIR-CT was running in all of them, and the civil-registry back office in 59 of 97](https://documents1.worldbank.org/curated/en/099030926112020747/pdf/P168147-76ebb47f-2ef4-42ba-8d67-88b617eb1f27.pdf). [The Interior Ministry's 2021 digital strategy for local authorities set 36 initiatives on four axes](https://ampcpp.ma/wp-content/uploads/2021/12/Presentation-STD-15-juillet-VF_compressed.pdf). [By February 2022, 70 of the 150 local procedures it planned had been put online, and 1,590 authorities still lacked adequate computer equipment](https://lematin.ma/express/2022/an-lancement-voici-letat-davancement-strategie-digitalisation-collectivites-territoriales/372048.html). [Addressing data was fragmented across urban planning agencies, the land and cadastre agency, utilities and the postal service](https://thesai.org/Downloads/Volume12No2/Paper_69-Urban_Addressing_Practices_and_Geocoding.pdf) (2021).
 

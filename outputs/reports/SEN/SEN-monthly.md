@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: SEN
 ledger_rows: 72
 not_held: 2
-record: 10dd59cb5e9b
+record: 770f752eab77
 ---
 
 # News, Oct – Nov 2026
@@ -132,7 +132,7 @@ Senegal's Law 2026-20 of 10 September 2026 has 55 articles. It sets a regime for
 
 **[Cybersécurité : publication de la loi n° 2026-20 sur la sécurité numérique](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)** — OSIRIS, 27 November 2026
 
-Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers are to be licensed.
+Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers working on critical infrastructure are to be licensed.
 
 </div>
 

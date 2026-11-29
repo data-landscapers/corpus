@@ -1,12 +1,12 @@
 ---
 title: Chad: status report
-compiled: 2026-11-28
+compiled: 2026-11-29
 place: TCD
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 10
-sources_cited: 213
+sources_cited: 215
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -52,7 +52,7 @@ The general regime is [Act No. 007/PR/2015 of 10 February 2015, implemented by D
 
 [International capacity reaches Chad through a single route to Cameroon](https://www.connectingafrica.com/fiber-networking/chad-tells-operators-to-fast-track-fiber-link-to-cameroon). [ARCEP suspended the route's underpinning memorandum over clauses judged contrary to national digital sovereignty](https://www.connectingafrica.com/fiber-networking/chad-tells-operators-to-fast-track-fiber-link-to-cameroon). [The Trans-Saharan backbone that would open a second path, via Niger to the Mediterranean, was reported 60% complete in February 2026](https://www.ecofinagency.com/news-digital/1302-52879-chad-plans-50-telecom-sites-50-km-of-fiber-in-n-djamena). [On 13 November 2026 Chad and Nigeria asked the World Bank to support an open-access fibre link between their national backbones](https://camerpressagency.com/cooperation-numerique-le-tchad-et-le-nigeria-sollicitent-la-banque-mondiale-pour-une-interconnexion-en-fibre-optique/). [The e-BNFT transport platform was launched on 3 August 2026 in Douala](https://lendjampost.com/transport-une-nouvelle-plateforme-digitale-e-bnft-pour-la-simplification-des-procedures/). [It registers Chad's transport operators where the trade route puts them, rather than on Chad's own territory](https://lendjampost.com/transport-une-nouvelle-plateforme-digitale-e-bnft-pour-la-simplification-des-procedures/). The Central African internet governance forum [closed at N'Djamena on 15 October 2026 with a declaration](https://www.atpe.td/afrique-centrale-des-engagements-pour-un-espace-numerique-inclusif-et-souverain/). [It called for harmonised data-protection, cybercrime and electronic-communications law and cheaper transit](https://www.atpe.td/afrique-centrale-des-engagements-pour-un-espace-numerique-inclusif-et-souverain/). [Its priorities include a regional anti-cyberattack platform by August 2027](https://dari-infos.com/numerique-cloture-de-ledition-2026-du-forum-sur-la-gouvernance-de-linternet-afrique-centrale/). [The government committed to support the forum's three-year action plan](https://hamama-media.com/a-la-une/gouvernance-de-linternet-afrique-centrale-les-participants-appellent-a-renforcer-la-souverainete-numerique/). [At the ITU conference in Doha on 10 November 2026 the telecoms minister asked ADETIC and ARCEP to prepare a study mission to Rwanda](https://www.techreviewafrica.com/news/8254/itu-pp-26-doha-chad-and-rwanda-explore-stronger-digital-cooperation-at-itu-pp-26).
 
-On 13 March 2024 the transitional council [adopted the bill ratifying the African Telecommunications Union's Constitution and Convention](https://www.atpe.td/telecommunications-le-projet-de-loi-relatif-a-luat-adopte/). In July 2025 Chad's and Cameroon's regulators [set 11 August 2025 for bilateral free roaming under the CEMAC roaming regulation](https://www.ecofinagency.com/news-digital/1007-47643-chad-cameroon-target-august-11-for-free-roaming-rollout). No launch has been found.
+On 13 March 2024 the transitional council [adopted the bill ratifying the African Telecommunications Union's Constitution and Convention](https://www.atpe.td/telecommunications-le-projet-de-loi-relatif-a-luat-adopte/). In July 2025 Chad's and Cameroon's regulators [set 11 August 2025 for bilateral free roaming under the CEMAC roaming regulation](https://www.ecofinagency.com/news-digital/1007-47643-chad-cameroon-target-august-11-for-free-roaming-rollout). [In August 2025 Chad's regulator said free roaming with Cameroon was still to take effect](https://www.digitalbusiness.africa/telecoms-l-art-et-larcep-tchad-evaluent-leurs-engagements-bilateraux-a-la-3e-session-extra-de-lartac/). [In June 2026 Gabon's regulator put operator coverage in Chad under the CEMAC roaming regulation at 83 per cent](https://www.arcep.ga/pages/detail_actu/114).
 
 ### Standards
 <!-- gov.standards -->

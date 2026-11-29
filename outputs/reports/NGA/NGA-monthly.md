@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: NGA
-ledger_rows: 152
+ledger_rows: 153
 not_held: 8
-record: a2a974cc2f70
+record: b95d0afeab95
 ---
 
 # News, Oct – Nov 2026
@@ -1332,6 +1332,14 @@ Nigeria's electoral commission scheduled a six-day stress test of its upgraded v
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch](https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/)** — ThisDay, 28 November 2026
+
+Nigeria's electoral commission INEC held a nationwide mock accreditation and electronic result transmission exercise in 17,676 polling units on 28 November 2026. It tested upgraded BVAS devices, the IReV results portal and a new result form, Form eEC8A, with built-in validation rules. INEC says it bought 57,000 new BVAS devices for the elections of 16 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1919,6 +1927,20 @@ Nigeria's state network operator said more than 30 federal ministries, departmen
 **[2027: I've handed everything over to God, says INEC chairman](https://www.vanguardngr.com/2026/10/2027-ive-handed-everything-over-to-god-says-inec-chairman/)** — Vanguard, 14 October 2026
 
 INEC chairman Joash Amupitan told a Yiaga Africa forum on AI and democracy in Abuja that the 2027 election will involve more than 103 million registered voters at 176,846 polling units. He said INEC has received additional BVAS devices, its nomination portal has processed more than 15,000 nominations from 22 parties, and voter registration is now online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INEC Result Viewing (IReV) portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch](https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/)** — ThisDay, 28 November 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 

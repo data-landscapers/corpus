@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: MAR
-ledger_rows: 52
+ledger_rows: 53
 not_held: 13
-record: 6b95f93f0056
+record: b3e3c7a2792a
 ---
 
 # News, Oct – Nov 2026
@@ -773,6 +773,20 @@ On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for
 **[Fez-Meknes summit sets out roadmap for regional digital sovereignty](https://en.le360.ma/economy/fez-meknes-summit-sets-out-roadmap-for-regional-digital-sovereignty_3B2LMR5YIBDU5JURKZ5P4USFFI/)** — Le360, 14 November 2026
 
 A Fez-Meknes summit proposed a regional micro data centre, a digital health lab, a regional security operations centre and an AI lab. Partnership agreements were signed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GIR-CT local-authority revenue management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرقمنة تجمد مداخيل الجماعات](https://assabah.ma/965422.html)** — Assabah, 26 November 2026
+
+Faults in the Treasury-General's integrated expenditure and revenue management system held up revenue collection in Moroccan communes, Assabah reported on 26 November 2026. Commune staff blamed the faults on delays in developing the system's software.
 
 </div>
 

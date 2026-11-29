@@ -1,6 +1,6 @@
 ---
 title: Senegal: status report
-compiled: 2026-11-28
+compiled: 2026-11-29
 place: SEN
 region: XWA
 built_by: STATUS-INIT
@@ -341,7 +341,7 @@ On 29 July 2026 the Council of Ministers [asked for a Fonds national de promotio
 
 Decree 2025-1560, published on 8 November 2025, [created a biometric identity card and travel document for refugees and stateless people, valid five years](https://senlii.org/en/akn/sn/act/decree/2025/1560/fra@2025-11-08). In October 2023 a refugee association said [refugee cards issued by the interior ministry were not recognised for money transfers](https://cridem.org/C_Info.php?article=769520).
 
-[Equal Access to Public Services scored 54.1 out of 100 in 2023, fourteenth of 54 African countries, after falling 11.9 points over 2014–2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sn.pdf). [The 2010 social orientation law covers the access of persons with disabilities to ICT](https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf). [Only two of its fourteen implementing decrees had been signed, and Senegal had not ratified the Marrakesh Treaty](https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf) (2025).
+[Equal Access to Public Services scored 54.1 out of 100 in 2023, fourteenth of 54 African countries, after falling 11.9 points over 2014–2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sn.pdf). [The 2010 social orientation law covers the access of persons with disabilities to ICT](https://web.archive.org/web/20250703001827/https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf). [Only two of its fourteen implementing decrees had been signed, and Senegal had not ratified the Marrakesh Treaty](https://web.archive.org/web/20250703001827/https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf) (2025).
 
 [The New Deal Technologique targets at least 95 per cent quality and affordable connectivity by 2034](https://www.biometricupdate.com/202608/senegal-seeks-to-fully-align-sovereignty-vision-with-dpi-strategy). The state reaches people through [Espaces Sénégal Services, department-level counters that would also deliver universal health cover under a convention announced in July 2026](https://www.seneweb.com/fr/news/Video/sante-et-numerique-senum-sa-et-la-sen-csu-sunissent-pour-faciliter-lacces-a-la-couverture-maladie_n_499241.html). [There is no citizen-facing social protection portal](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) (2025). [Enrolment in the social register and verification for universal health cover both turn on the identity card](https://ipcid.org/sites/default/files/pub/en/PRB63_Institutionalisation_and_expanded_coverage_of_Senegal_s_National_Single_Registry.pdf) (2023).
 

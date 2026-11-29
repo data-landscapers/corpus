@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-29
+period: 2026-10-01 to 2026-11-29
 place: TGO
 ledger_rows: 45
 not_held: 15
-record: bf46534d0e00
+record: 25dc5e0c19d5
 ---
 
 # News, Oct – Nov 2026
@@ -630,7 +630,7 @@ UNDP says Togo has had a GPU server at the Lomé Data Centre since July 2026, ru
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Voix du Togo local-language public-services platform</p>
+<p class="monthly-story__name">Voix du Togo national-languages speech and translation platform</p>
 
 <div class="bulletin-item" markdown="1">
 
