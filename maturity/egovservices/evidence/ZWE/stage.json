@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "unplaced",
-      "services": "",
+      "stage": "2",
+      "services": "underway",
       "gateway": "",
       "usage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether government services can be used online.",
-      "note": "ZimConnect (2016) and the e-passport system (2022) predate the window (ZWE-001, ZWE-002) and set nothing. No dated statement of absence is found, so the cell stays unplaced.",
-      "as_at": "2026-11-03"
+      "stage_sources": "ZWE-003",
+      "gaps": "No source found since October 2023 says ten or more government services can be completed online.",
+      "note": "Stage 4c 2026-11-29: the Zimbabwe Media Commission began pilot testing online media accreditation in November 2026 (ZWE-003), a service piloted online, so stage 2. ZimConnect (2016) and the e-passport system (2022) predate the window (ZWE-001, ZWE-002), and no count of ten or more services is found, so not 3.",
+      "as_at": "2026-11-29"
     }
   ]
 }

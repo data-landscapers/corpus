@@ -125,3 +125,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-21,DZA,dpi.govtech--e-government-services,fact,5,5,DZA-033;DZA-034;DZA-035,"HCN expert's November 2026 figures: 91 services on one account, two million registered users; fills the use gap, 5 holds"
 2026-11-21,LBR,dpi.govtech--e-government-services,fact,2,2,LBR-002;LBR-003;LBR-004,"Consulate payments and mines licensing online; no count of ten services, 2 holds"
 2026-11-21,MWI,dpi.govtech--e-government-services,fact,2,2,MWI-001;MWI-002;MWI-005,"Business re-registration online at CRIPC; no count of ten services, 2 holds"
+2026-11-29,ZWE,dpi.govtech--e-government-services,fact,unplaced,2,ZWE-003,"The Zimbabwe Media Commission began pilot testing online media accreditation in November 2026, a government service piloted online; no count of ten or more online services is found."

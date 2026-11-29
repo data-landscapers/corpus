@@ -90,6 +90,7 @@ BEN,2026-11-14-ben-nouvelletribune-service-public-bj-nouvelle-version,,2026-11-2
 BEN,2026-11-18-ben-lanation-budget-2027-budget-fonction-publique-numerique,,2026-11-21
 BEN,2026-11-20-ben-afrilabs-2026-benin-innovation,,2026-11-21
 BEN,2026-11-24-ben-prix-national-de-la-simplification-administrative-les-travaux-devaluat,,2026-11-26
+BEN,2026-11-27-ben-la-cnss-impose-les-demarches-en-ligne,,2026-11-29
 BFA,2024-01-31-bfa-anptic-g-cloud-projet,,2026-10-19
 BFA,2024-04-02-bfa-dematerialisation-des-procedures-de-l-administration-la-plateforme-ati,,2026-11-12
 BFA,2024-10-04-bfa-digitalmagazine-pki-national-anssi,,2026-10-19
@@ -234,6 +235,7 @@ COD,2026-11-11-cod-dr-congo-requires-foreign-digital-service-providers-to-regist
 COD,2026-11-13-cod-i-impots-dgi-rdc-declarer-et-payer-ses-impots-en-ligne-guide-2026,,2026-11-23
 COD,2026-11-19-cod-acp-e-services-rdc-plateforme-lancement,,2026-11-22
 COD,2026-11-19-cod-acp-tshisekedi-modernisation-administration-e-services,,2026-11-22
+COD,2026-11-26-cod-rdc-le-numerique-doit-renforcer-la-souverainete-nationale-sans-creer-de-nouvelle,,2026-11-29
 COG,2024-02-29-cog-economie-numerique-denis-sassou-n-guesso-connecte-le-congo-au-cable-2a,,2026-11-10
 COG,2024-03-14-cog-wearetech-aden-regalli-portail,,2026-10-19
 COG,2024-05-15-cog-voxcongo-sighre-fonction-publique,,2026-10-19
@@ -359,6 +361,7 @@ EGY,2026-01-01-egy-mcit-ict-strategy-page-publications-en,,2026-11-11
 EGY,2026-04-04-egy-digital-egypt-builders-997-graduates-648-experienced-trainees,,2026-11-01
 EGY,2026-06-04-egy-tafsela-house-budget-committee-mcit-diwan-2026-27,,2026-11-02
 EGY,2026-06-18-egy-alnahar-ministers-national-data-centre-strategy-working-group,,2026-10-26
+EGY,2026-07-10-rwa-rwandaegypte-un-partenariat-sur-lia-et-le-gouvernement,,2026-11-29
 EGY,2026-07-22-egy-265,,2026-11-07
 EGY,2026-07-31-youm7-systems-limited-digital-services-exports-egypt,,2026-10-19
 EGY,2026-08-02-egy-your-guide-to-navigating-egypt-s-online-government-services,,2026-11-03
@@ -411,6 +414,7 @@ ETH,2024-09-18-eth-ethiopia-digital-economy,,2026-11-02
 ETH,2024-11-12-cipit-ethiopia-pdpp-2024-digital-identity,,2026-11-21
 ETH,2024-12-11-eth-addis-ababa-embarking-on-smart-city-transformation,,2026-11-12
 ETH,2024-12-28-eth-atalayar-dt-global-digital-government-strategy,,2026-10-19
+ETH,2025-04-11-eth-ministry-to-advance-digital-transformation-in-transport-and-logistics,,2026-11-29
 ETH,2025-08-11-eth-ena-digital-procurement-308-billion-birr,,2026-10-19
 ETH,2025-08-13-orf-mehta-india-blueprint-africa-dpi,,2026-11-21
 ETH,2026-01-01-eth-ena-unified-mesob-application,,2026-10-19
@@ -418,6 +422,7 @@ ETH,2026-01-01-eth-nidp-mosip-inclusive-identity-at-scale,,2026-10-19
 ETH,2026-03-31-eth-ethio-telecom-launches-telesign-to-transform-document-authentication,,2026-10-22
 ETH,2026-04-24-eth-insa-cybersecurity-standards-approved,,2026-10-19
 ETH,2026-05-01-eth-sovereign-dpi-in-action-the-evolution-of-fayda,,2026-10-23
+ETH,2026-06-10-eth-find-for-me-mobile-application-has-been-officially-launched-to-moderni,,2026-11-29
 ETH,2026-06-30-eth-unesco-ai-ram-country-profile,,2026-10-19
 ETH,2026-07-31-eth-birrmetrics-e-gp-597bn-birr-fy2025-26,,2026-10-26
 ETH,2026-08-06-eth-what-is-faydaverse-the-ethiopian-national-id-program-that-became-a-com,,2026-11-08
@@ -497,6 +502,7 @@ GIN,2026-04-09-gin-wardip-atelier-govstack-e-services-interoperabilite,,2026-11-
 GIN,2026-05-07-ande-deploiement-plateforme-nationale-e-services,,2026-10-19
 GIN,2026-05-18-gin-la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administra,,2026-11-03
 GIN,2026-07-15-gin-faya-francois-bourouno-le-guichet-unique-va-simplifier-toutes-les-dema,,2026-11-03
+GIN,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique,,2026-11-29
 GIN,2026-10-20-gin-la-guinee-a-lheure-de-lia-moderniser-letat-avant-que-la-technologie-ne,,2026-10-24
 GIN,2026-10-21-gin-signature-electronique-de-letat-la-guinee-accelere-sa-marche-vers-le-zero-papier,,2026-10-22
 GIN,2026-10-22-gin-guinee-le-ministere-de-lelevage-lance-ngaynaako-son-guichet-unique-num,,2026-10-24
@@ -620,6 +626,8 @@ KEN,2026-11-10-africa-technology-policy-tracker-2026-11-10,,2026-11-11
 KEN,2026-11-13-ken-data-protection-law-ai-era-test,,2026-11-15
 KEN,2026-11-13-le-kenya-veut-s-associer-a-oracle-pour-former-30-000-personnes-au-nume,,2026-11-21
 KEN,2026-11-23-xea-eac-advances-regional-framework-for-trusted-cross-border-data-flows-and-data-pro,,2026-11-24
+KEN,2026-11-28-ken-ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web,,2026-11-29
+KEN,2026-11-28-ken-state-must-assure-kenyans-that-their-personal-details-are-secure,,2026-11-29
 LBR,2018-08-17-lbr-frontpageafrica-eliberia-national-eportal,,2026-10-19
 LBR,2024-07-07-lbr-lra-real-estate-expansion-project-nets-over-20-000-registered-properti,,2026-11-12
 LBR,2024-10-07-lbr-liberia-announces-e-services-to-improve-administrative-efficiency,,2026-11-03
@@ -856,6 +864,7 @@ MRT,2026-11-10-mrt-mauritania-cybashon-cybersecurity-mou,,2026-11-11
 MRT,2026-11-16-ami-ar-assembly-ratifies-ida-resilience-digital-transformation,,2026-11-21
 MRT,2026-11-18-mrt-cybastion-mou-us-embassy,,2026-11-21
 MRT,2026-11-20-mrt-banque-centrale-mauritanie-hackathon-fintech,,2026-11-22
+MRT,2026-11-27-mrt-digital-zakat-platform-khidmati,,2026-11-29
 MUS,2024-01-01 Mauritius Prime Minister's Office Annual Report on Performance FY2023-2024 (incl. Home Affairs),,2026-10-19
 MUS,2024-01-01-infohighway-leaflet-v12,,2026-10-19
 MUS,2024-01-01-maupass,,2026-10-19
@@ -941,11 +950,13 @@ NER,2025-07-24-ner-lesahel-formation-justice-gestion-electronique-documents,,202
 NER,2025-08-20-ner-inauguration-officielle-du-point-d-echange-internet-ixp-permettre-a-to,,2026-11-05
 NER,2025-12-01-ner-ansi-175-cadres-maec-formes-gec-messagerie,,2026-10-19
 NER,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+NER,2026-01-01-ner-le-marche-de-la-refondation-du-niger-franchit-une-etape-decisive-avec,,2026-11-29
 NER,2026-01-01-numericite-niger-strategie-egov-services-publics,,2026-10-19
 NER,2026-01-25-ner-lancement-officiel-du-projet-hub-de-peering-federe,,2026-11-15
 NER,2026-02-25-ner-lesahel-digitalisation-marches-publics,,2026-10-19
 NER,2026-03-11-anp-pndn-2026-2035-validation,,2026-10-19
 NER,2026-03-13-ner-niger-moves-to-adopt-national-digital-development-policy-for-20262035,,2026-11-15
+NER,2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional,,2026-11-29
 NER,2026-05-01-ner-ansi-pvi-ami-talents-numeriques,,2026-10-19
 NER,2026-08-23-boad-kfw-fonds-transformation-digitale-afrique-ouest,,2026-10-19
 NER,2026-11-06-mli-burkina-mali-niger-l-aes-adopte-sa-feuille-de-route-numerique-commune,,2026-11-09
@@ -1001,6 +1012,7 @@ RWA,2024-05-23-rwa-google-umoja-connectivity-africa,,2026-10-19
 RWA,2024-11-13-rwa-ocp-umucyo-open-contracting-portal,,2026-10-19
 RWA,2025-01-01-irembo-rwandan-government-e-service-portal,,2026-10-19
 RWA,2025-03-12-rwa-dpa-digital-digest-rwanda-2025-edition,,2026-10-21
+RWA,2025-04-29-rwa-kubaka-risa-powers-the-future-of-smart-building-services,,2026-11-29
 RWA,2025-05-22-rwa-built-in-rwanda-built-for-you-ishema-platform-frees-up-time-for-work-t,,2026-11-12
 RWA,2025-05-27-gha-dial-adli-data-exchange-exemplars,,2026-10-19
 RWA,2025-08-13-orf-mehta-india-blueprint-africa-dpi,,2026-11-21
@@ -1013,6 +1025,7 @@ RWA,2026-01-01-rwa-risa-digital-ambassadors-program,,2026-11-11
 RWA,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states,,2026-10-19
 RWA,2026-02-01-rwa-rwanda-s-government-and-proto-partner-to-deploy-integrated-ai-citizen,,2026-10-21
 RWA,2026-05-01-rwa-rwanda-s-journey-to-a-single-digital-identity,,2026-11-08
+RWA,2026-07-10-rwa-rwandaegypte-un-partenariat-sur-lia-et-le-gouvernement,,2026-11-29
 RWA,2026-08-24-rwa-uganda-rwanda-complete-fiber-link-at-mirama-hills-border-as-region-eye,,2026-11-09
 RWA,2026-09-04-internet-society-rwanda-digital-parenting-training-karongi,,2026-10-19
 RWA,2026-09-22-gha-graphic-masterkey-digital-skills-wallet,,2026-10-19
@@ -1088,11 +1101,13 @@ SLE,2024-03-07-sle-communications-ministry-poise-to-address-broadband-connectivi
 SLE,2024-10-01-sle-africa-regional-forum-on-data-governance-and-digital-government,,2026-11-11
 SLE,2025-02-04-sle-sierraloaded-wangov-app-launch,,2026-10-19
 SLE,2025-05-01-sle-building-language-ai-for-sierra-leone-s-indigenous-languages-kuma-rese,,2026-11-26
+SLE,2025-05-16-sle-government-of-sierra-leone-to-introduce-new-digital-unified-e-resident,,2026-11-29
 SLE,2025-06-04-sle-statehouse-digital-innovation-summit-2025,,2026-10-19
 SLE,2025-09-24-sle-ministries-of-information-and-civic-education-and-communication-techno,,2026-11-02
 SLE,2025-10-17-sle-sierraloaded-wangov-guinea-border,,2026-10-19
 SLE,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SLE,2026-01-01-iati-kr-gov-010-kr-gov-051-2026040101723000-sierra-leone-digital-transformation,,2026-10-19
+SLE,2026-03-27-sle-sierra-leone-hosts-20th-ecowas-ministerial-meeting-to-build-west-afric,,2026-11-29
 SLE,2026-05-31-sle-sierraloaded-parliament-obrs-concession,,2026-10-19
 SLE,2026-06-25-sle-sierra-leone-trains-1-000-civil-servants-to-modernize-public-services,,2026-10-26
 SLE,2026-07-30-sle-government-launches-online-portal-for-police-clearance-applications,,2026-11-03
@@ -1124,6 +1139,7 @@ SOM,2026-10-29-som-somalia-parliament-suspends-sessions-for-two-weeks-to-install
 SOM,2026-11-15-som-dawan-45-government-agencies-state-network-2027,,2026-11-21
 SOM,2026-11-18-estdev-eac-estdev-cooperation-agreement-cross-border-e-services,,2026-11-21
 SOM,2026-11-23-xea-eac-advances-regional-framework-for-trusted-cross-border-data-flows-and-data-pro,,2026-11-24
+SOM,2026-11-27-som-somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-sta,,2026-11-29
 SSD,2023-11-09-uga-ministerial-meeting-for-the-ict-infrastructure-development-9th-novembe,,2026-11-09
 SSD,2024-01-01-eservices-account-government-services-south-sudan,,2026-10-19
 SSD,"2024-09-23 South Africa, Mauritius and Tunisia Lead E-Government Progress in Africa (UN EGDI 2024)",,2026-10-19
@@ -1254,6 +1270,7 @@ TGO,2026-11-07-tgo-conseil-des-ministres-du-06-novembre-2026,,2026-11-09
 TGO,2026-11-10-tgo-togo-harc-content-creators-register,,2026-11-11
 TGO,2026-11-20-tgo-cybersecurite-le-togo-organise-son-premier-grand-rendez-vous,,2026-11-22
 TGO,2026-11-26-tgo-urbanisme-deux-nouvelles-demarches-accessibles-en-ligne,,2026-11-28
+TGO,2026-11-27-tgo-commerce-exterieur-les-demandes-d-attestation-et-de-certificat-d-origi,,2026-11-29
 TUN,2023-11-03-tun-arp-commission-administration-audition-e-administration,,2026-10-24
 TUN,2023-11-14-tun-immobilier-vers-la-mise-en-oeuvre-du-projet-tlis-pour-ameliorer-la-ges,,2026-11-12
 TUN,2023-11-14-tun-la-tunisie-va-enfin-se-doter-d-un-systeme-foncier-digitalise,,2026-11-12
@@ -1388,6 +1405,7 @@ ZAF,"2024-09-23 South Africa, Mauritius and Tunisia Lead E-Government Progress i
 ZAF,2024-10-11 South Africa's Significant Improvement in the UN e-Government Index 2024,,2026-10-19
 ZAF,2024-11-05-zaf-google-cloud-and-cybersecurity-solutions-for-the-public-sector-in-sout,,2026-10-26
 ZAF,2025-01-01-nga-transparency-and-accountability-as-trust-builders-in-the-african-data,,2026-11-12
+ZAF,2025-02-11-zaf-home-affairs-digital-platform-for-trusted-tour-operator-scheme-ttos-go,,2026-11-29
 ZAF,2025-05-21-zaf-2025-vote-11-dpsa-egovernment,,2026-10-19
 ZAF,2025-05-21-zaf-dha-identity-regulatory-framework-id4africa-2025,,2026-11-01
 ZAF,2025-06-02-zaf-opening-remarks-by-the-deputy-minister-of-communications-and-digital-t,,2026-11-12
@@ -1458,6 +1476,7 @@ ZMB,2026-11-09-zmb-zambia-national-ict-survey-digital-gap,,2026-11-11
 ZMB,2026-11-16-zmb-ecofin-smart-zambia-mtn-momo-government-payments,,2026-11-21
 ZMB,2026-11-17-zmb-pspf-biometric-life-verification-ictaz-fair,,2026-11-21
 ZMB,2026-11-18-zmb-mwebantu-manual-passport-applications-discontinued,,2026-11-21
+ZMB,2026-11-25-zmb-zambia-accelerates-national-digital-id-plans,,2026-11-29
 ZMB,2026-11-26-zmb-kangwa-directs-e-government-division-to-accelerate-digitalisation-acro,,2026-11-28
 ZWE,2016-03-04-zwe-techzim-zimconnect-online-company-registration,,2026-10-19
 ZWE,2022-03-22-zwe-itweb-e-passport-system-goes-live,,2026-10-19
@@ -1497,3 +1516,4 @@ ZWE,2026-11-19-zwe-zimstat-opens-a-direct-line-to-the-people-as-africa-marks-sta
 ZWE,2026-11-23-zwe-kazembe-calls-for-integrated-digital-systems-to-improve-service-delivery,,2026-11-24
 ZWE,2026-11-25-zwe-government-launches-system-to-improve-labour-market-planning,,2026-11-26
 ZWE,2026-11-26-zwe-zimbabwe-sets-digital-transformation-targets-for-zimpost-including-ai-powered-ro,,2026-11-28
+ZWE,2026-11-26-zwe-zmc-pilots-online-media-accreditation-system-seeks-stakeholder-input,,2026-11-29

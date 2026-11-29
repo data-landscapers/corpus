@@ -23,9 +23,9 @@ The Digital Transformation Strategy asks for a single digital gateway carrying g
 | 5 Mature | 7 |
 | 4 Operating | 5 |
 | 3 Established | 9 |
-| 2 Nascent | 30 |
+| 2 Nascent | 31 |
 | 1 Absent | 0 |
-| Unplaced | 3 |
+| Unplaced | 2 |
 | No evidence | 0 |
 
 ## Countries
@@ -391,6 +391,12 @@ Government services were going online in 2026; ten or more online are not on rec
 - NITA-U launched the U-Learn Platform, developed with the Ministry of Education and Sports, on which over 6,600 teachers from 26 Teacher Training Institutions have enrolled and over 380 users have earned verified digital certificates, as one of 14 e-services being rolled out under UDAP-GovNet ([source, 2026-08-12](https://techafricanews.com/2026/08/12/uganda-launches-two-new-e-services-to-digitise-teacher-training-human-rights-cases/)).
 - Justice Musa Ssekaana said Uganda's Judiciary has rolled ECCMIS out to 42 court stations in and around Kampala, where cases are filed electronically and e-payments are handled on the platform ([source, 2026-04-23](https://nilepost.co.ug/news/337016/justice-ssekaana-leads-judiciary-digital-push-as-eccmis-training-rolls-out-for-judicial-officers)).
 
+### Zimbabwe: 2 Nascent
+
+A government service was piloted online in 2026; whether ten or more services can be completed online is not known.
+
+- The Zimbabwe Media Commission has begun pilot testing an online media accreditation system so journalists can be accredited online, its director of media development said ([source, 2026-11-26](https://hararepost.com/2026/11/26/zmc-pilots-online-media-accreditation-system-seeks-stakeholder-input/)).
+
 ### Djibouti: Unplaced
 
 Nothing found since 2023 names government services online, so no stage is set.
@@ -398,12 +404,6 @@ Nothing found since 2023 names government services online, so no stage is set.
 Not established: Nothing found since October 2023 says whether government services can be used online.
 
 ### Guinea-Bissau: Unplaced
-
-Nothing found since 2023 names government services online, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether government services can be used online.
-
-### Zimbabwe: Unplaced
 
 Nothing found since 2023 names government services online, so no stage is set.
 
