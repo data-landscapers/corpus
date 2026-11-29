@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-opendatause.md — government data published for anyone to reuse, and reused, in four questions
-last_reviewed: 2026-10-25
+last_reviewed: 2026-11-29
 status: run 2026-10-15; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -30,8 +30,8 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Does a public body publish data online for anyone to download? | A source from the last three years shows datasets a public body publishes for download, on a portal or its own site, or reports an open data portal at work |
 | 2 | Is that data published under an open licence? | A source from the last three years states a licence or terms that let anyone reuse the data, such as Creative Commons or the Licence Ouverte, for at least one body's data |
-| 3 | Do several public bodies publish data that way? | A source from the last three years names two or more public bodies publishing data on a portal, or counts the bodies publishing |
-| 4 | Do four or more public bodies publish data that way? | A source from the last two years names four or more public bodies publishing data on a portal, or counts them at four or more |
+| 3 | Do several public bodies publish data for download? | Two or more public bodies publishing data for download, named or counted by one source or each by its own, from the last three years; one body's licence answers question 2 |
+| 4 | Do four or more public bodies publish data for download? | Four or more public bodies publishing data for download, named or counted by one source or each by its own, from the last two years |
 
 ## 3. The ladders
 
@@ -42,10 +42,11 @@ Asked in order. Each is answered with a date and a link.
 | 1 Absent | A source from the last three years says no public body publishes data for anyone to download |
 | 2 Published | Yes to 1: data published for download, no open licence on record |
 | 3 Licensed | Yes to 2: data published under an open licence |
-| 4 Several bodies | Yes to 3: two or more public bodies publish |
-| 5 Four or more bodies | Yes to 4: four or more public bodies publish, on a source from the last two years |
+| 4 Several bodies | Yes to 3: two or more public bodies publish data for download, named together or each by its own source |
+| 5 Four or more bodies | Yes to 4: four or more public bodies publish data for download, named together or each by its own source, every source from the last two years |
 
 - **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: four or more bodies publishing reach stage 5 only where the licence is held.
+- **Rungs 4 and 5 rewritten** *(2026-11-29, R185; messages 128 and 134)*: bodies count across sources, and one body's licence answers rung 3. A body only credited against a dataset does not count.
 - **A statistics office's data portal counts**, and will carry most stage 2 and 3 cells. A portal a development bank or donor runs counts only where a source says the government body publishes on it.
 - **A statement that there is no national portal is not a stage 1**: a statistics office may still publish. Stage 1 needs a source that no body publishes data for download.
 - **Dataset counts and how open the data is are not judged.** A count is given where a source gives one.

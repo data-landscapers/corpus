@@ -48,3 +48,57 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-16,TZA,data.open--use-of-open-data,ruling,3,4,TZA-005;TZA-003;TZA-002,"messages-for-bill 134: separate sources may add up, with 128 any; 3->4"
 2026-11-16,ZAF,data.open--use-of-open-data,ruling,4,5,ZAF-005;ZAF-003;ZAF-007;ZAF-006;ZAF-004,"messages-for-bill 134: separate sources may add up, at rung 5 too; 4->5"
 2026-11-28,MLI,data.open--use-of-open-data,review,3,4,MLI-002;MLI-006,"FAO, November 2026, names INSTAT and CPS/SDR publishing on Mali's national open data portal, so two bodies publish under INSTAT's open licence; 3->4"
+2026-11-29,AGO,data.open--use-of-open-data,ladder,2,2,AGO-001;AGO-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,BDI,data.open--use-of-open-data,ladder,3,3,BDI-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,BEN,data.open--use-of-open-data,ladder,2,2,BEN-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,BFA,data.open--use-of-open-data,ladder,5,5,BFA-007;BFA-005,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,BWA,data.open--use-of-open-data,ladder,2,2,BWA-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,CAF,data.open--use-of-open-data,ladder,4,4,CAF-006;CAF-007;CAF-003,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,CIV,data.open--use-of-open-data,ladder,2,2,CIV-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,CMR,data.open--use-of-open-data,ladder,2,2,CMR-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,COD,data.open--use-of-open-data,ladder,2,2,COD-002;COD-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,COG,data.open--use-of-open-data,ladder,4,4,COG-004;COG-003;COG-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,COM,data.open--use-of-open-data,ladder,2,2,COM-003;COM-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,CPV,data.open--use-of-open-data,ladder,2,2,CPV-003;CPV-001;CPV-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,DJI,data.open--use-of-open-data,ladder,2,2,DJI-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,DZA,data.open--use-of-open-data,ladder,unplaced,unplaced,,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,EGY,data.open--use-of-open-data,ladder,no evidence,no evidence,,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,ERI,data.open--use-of-open-data,ladder,no evidence,no evidence,,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,ETH,data.open--use-of-open-data,ladder,2,2,ETH-005;ETH-003,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,GAB,data.open--use-of-open-data,ladder,2,2,GAB-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,GHA,data.open--use-of-open-data,ladder,2,2,GHA-001;GHA-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,GIN,data.open--use-of-open-data,ladder,2,2,GIN-003,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,GMB,data.open--use-of-open-data,ladder,2,2,GMB-001;GMB-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,GNB,data.open--use-of-open-data,ladder,2,2,GNB-001;GNB-004,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,GNQ,data.open--use-of-open-data,ladder,no evidence,no evidence,,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,KEN,data.open--use-of-open-data,ladder,2,2,KEN-003,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,LBR,data.open--use-of-open-data,ladder,4,5,LBR-007;LBR-002;LBR-003;LBR-008;LBR-009;LBR-004,"Rungs 4 and 5 rewritten: public bodies count across sources; five bodies publish data within two years, so 4 to 5"
+2026-11-29,LBY,data.open--use-of-open-data,ladder,5,5,LBY-006;LBY-002;LBY-004;LBY-005;LBY-003,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,LSO,data.open--use-of-open-data,ladder,2,2,LSO-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,MAR,data.open--use-of-open-data,ladder,2,2,MAR-002;MAR-006;MAR-014,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,MDG,data.open--use-of-open-data,ladder,4,4,MDG-002;MDG-001;MDG-003,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,MLI,data.open--use-of-open-data,ladder,4,4,MLI-002;MLI-006,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,MOZ,data.open--use-of-open-data,ladder,3,3,MOZ-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,MRT,data.open--use-of-open-data,ladder,2,2,MRT-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,MUS,data.open--use-of-open-data,ladder,2,2,MUS-001;MUS-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,MWI,data.open--use-of-open-data,ladder,2,2,MWI-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,NAM,data.open--use-of-open-data,ladder,2,2,NAM-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,NER,data.open--use-of-open-data,ladder,3,3,NER-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,NGA,data.open--use-of-open-data,ladder,2,2,NGA-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,RWA,data.open--use-of-open-data,ladder,2,2,RWA-001;RWA-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,SDN,data.open--use-of-open-data,ladder,2,2,SDN-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,SLE,data.open--use-of-open-data,ladder,2,2,SLE-006,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,SOM,data.open--use-of-open-data,ladder,3,3,SOM-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,SSD,data.open--use-of-open-data,ladder,3,3,SSD-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,STP,data.open--use-of-open-data,ladder,no evidence,no evidence,,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,SWZ,data.open--use-of-open-data,ladder,no evidence,no evidence,,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,SYC,data.open--use-of-open-data,ladder,2,2,SYC-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,TCD,data.open--use-of-open-data,ladder,2,2,TCD-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,TGO,data.open--use-of-open-data,ladder,5,5,TGO-006;TGO-002;TGO-005;TGO-003;TGO-007,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,TUN,data.open--use-of-open-data,ladder,2,2,TUN-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,TZA,data.open--use-of-open-data,ladder,4,4,TZA-005;TZA-003;TZA-002,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,UGA,data.open--use-of-open-data,ladder,4,4,UGA-008;UGA-007;UGA-006,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,ZAF,data.open--use-of-open-data,ladder,5,5,ZAF-005;ZAF-003;ZAF-007;ZAF-006;ZAF-004,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,ZMB,data.open--use-of-open-data,ladder,2,2,ZMB-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,ZWE,data.open--use-of-open-data,ladder,2,2,ZWE-002;ZWE-001,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands
+2026-11-29,SEN,data.open--use-of-open-data,ladder,4,4,SEN-006;SEN-007;SEN-008;SEN-004,Rungs 4 and 5 rewritten: public bodies count across sources; the stage stands

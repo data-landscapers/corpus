@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "COG-004;COG-003;COG-001",
       "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
-      "note": "Restaged under messages-for-bill 134 (separate sources may add up) and 128 (any): the forest ministry's SYNA-MNV publishes datasets under an open licence (COG-003, COG-004, 2024), and the statistics institute's Open Data Portal takes downloads (COG-001, June 2026). No source names four or more bodies, so not 5.",
-      "as_at": "2026-11-16"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: the forest ministry's SYNA-MNV publishes under an open licence (COG-004) and the statistics institute's portal takes downloads (COG-001), two bodies. No other body is shown.",
+      "as_at": "2026-11-29"
     }
   ]
 }

@@ -71,10 +71,10 @@
     "A source from the past three years says no public body publishes data for anyone to download.",
     "A public body publishes data online for anyone to download, on a portal or its own site, in the past three years. A dashboard with nothing to download, or a portal only planned, does not count.",
     "That data is published under an open licence or terms that let anyone reuse it, such as Creative Commons or the Licence Ouverte.",
-    "Two or more public bodies publish data that way, named or counted by a source from the past three years.",
-    "Four or more public bodies publish data that way, named or counted by a source from the past two years."
+    "Two or more public bodies publish data for download, named together or each by its own source from the past three years; the open licence need be shown for one of them only.",
+    "Four or more public bodies publish data for download, named together or each by its own source, every source from the past two years."
    ],
-   "criteria_of": "68a15d23a3b8"
+   "criteria_of": "16fa8704bf2c"
   }
  ],
  "classes": [
@@ -115,9 +115,10 @@
   }
  ],
  "flags": [],
- "searched": "2026-11-12",
+ "searched": "2026-11-29",
  "ladder": {
   "counter": "own",
-  "why": "A bespoke rule in scripts/study-ladder-opendatause.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
- }
+  "why": "Stays code: stage 5 reads the breadth aspect over two years, not three, and its two values answer two rungs, which the question-and-aspect counters cannot hold (R172, decided at the rebuild of 2026-11-29). Bodies counted across separate sources (rungs 4 and 5, messages 128 and 134) enter as corrections.csv revaluations."
+ },
+ "ladder_rewritten": "2026-11-29"
 }

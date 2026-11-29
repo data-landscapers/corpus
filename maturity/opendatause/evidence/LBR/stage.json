@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "4",
+      "stage": "5",
       "access": "licensed",
-      "breadth": "several",
+      "breadth": "many",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-007;LBR-002;LBR-004;LBR-003",
-      "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
-      "note": "Reassessed 2026-11-12, 2 to 4: the LISGIS notice of June 2026 puts its data under CC BY 4.0 (LBR-007), a yes to question 2, and LEITI and the mines ministry publishing (LBR-003) answer 3. No source names four bodies, so not 5.",
-      "as_at": "2026-11-12"
+      "stage_sources": "LBR-007;LBR-002;LBR-003;LBR-008;LBR-009;LBR-004",
+      "gaps": "No source found counts all the public bodies publishing data.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), 4 to 5: bodies now count across sources, and within two years LISGIS (LBR-007, CC BY 4.0), LEITI (LBR-002), the mines ministry (LBR-003), the finance ministry (LBR-008) and the procurement commission (LBR-009) publish data for download, five bodies.",
+      "as_at": "2026-11-29"
     }
   ]
 }

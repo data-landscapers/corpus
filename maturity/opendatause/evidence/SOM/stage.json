@@ -1,16 +1,17 @@
 {
- "iso3": "SOM",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "3",
-   "access": "licensed",
-   "breadth": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SOM-002",
-   "gaps": "No source found since October 2023 names two or more public bodies publishing data.",
-   "note": "Counted from the four questions by study-ladder-opendatause.py."
-  }
- ]
+  "iso3": "SOM",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "3",
+      "access": "licensed",
+      "breadth": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SOM-002",
+      "gaps": "No source found since October 2023 names two or more public bodies publishing data.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 3: SNBS publishes under CC BY 4.0 (SOM-002). The finance ministry's files are reports, not datasets, so no second body publishes data for download.",
+      "as_at": "2026-11-29"
+    }
+  ]
 }

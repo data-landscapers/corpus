@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "CAF-006;CAF-007;CAF-003",
       "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
-      "note": "Rebuild 2026-11-12, 3 to 4: the IMF names ICASEES, the BEAC and the finance ministry on the National Summary Data Page (CAF-006), which answers question 3 as Guinea-Bissau's page does, and ICASEES's CC BY 4.0 files (CAF-007) answer 2. No source names four bodies, so not 5.",
-      "as_at": "2026-11-12"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: ICASEES, the BEAC and the finance ministry publish on the summary data page (CAF-006), and ICASEES's CC BY 4.0 files (CAF-007) answer 2. No fourth body is shown within two years.",
+      "as_at": "2026-11-29"
     }
   ]
 }

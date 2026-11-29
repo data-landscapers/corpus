@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "ZAF-005;ZAF-003;ZAF-007;ZAF-006;ZAF-004",
       "gaps": "No source found counts the public bodies publishing data.",
-      "note": "Restaged under messages-for-bill 134 (separate sources may add up, at rung 5 as at rung 4): within two years National Treasury (ZAF-005, CC BY 4.0), SANBI (ZAF-007), the environment department (ZAF-006) and the public service department's National Data Portal (ZAF-004) publish data, four bodies.",
-      "as_at": "2026-11-16"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: National Treasury (ZAF-005, CC BY 4.0), SANBI (ZAF-007), the environment department (ZAF-006) and the public service department (ZAF-004) publish data within two years, four bodies.",
+      "as_at": "2026-11-29"
     }
   ]
 }

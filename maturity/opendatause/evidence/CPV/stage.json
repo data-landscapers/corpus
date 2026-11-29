@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "CPV-003;CPV-001;CPV-002",
       "gaps": "No source found since October 2023 states an open licence for the data.",
-      "note": "Reassessed 2026-11-13, stays 2: the fisheries directorate publishes fisheries data on its Fisheries Information System from January 2026 (CPV-003), with the maritime institute and the statistics institute among the bodies updating it (CPV-004), but no open licence is on record, and each step must be met, so not 3.",
-      "as_at": "2026-11-13"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 2: data is published for download, but no open licence is on record, and each step must be met.",
+      "as_at": "2026-11-29"
     }
   ]
 }

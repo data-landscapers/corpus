@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "NGA-002",
       "gaps": "No source found since November 2023 states an open licence for the data.",
-      "note": "Rebuild 2026-11-12, unplaced to 2: Anambra State's website of October 2026 gives access to budgets, procurement plans, contract awards and open data (NGA-002), a yes to question 1, read as Cameroon's and Seychelles' are. No licence is on record, so not 3.",
-      "as_at": "2026-11-12"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 2: data is published for download, but no open licence is on record, and each step must be met.",
+      "as_at": "2026-11-29"
     }
   ]
 }

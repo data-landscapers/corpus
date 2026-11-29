@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "TGO-006;TGO-002;TGO-005;TGO-003;TGO-007",
       "gaps": "",
-      "note": "Reassessed 2026-11-12, 2 to 5: the terms of opendata.gouv.tg put its data under an open licence unless marked otherwise (TGO-006), a yes to question 2. The Geoportail carrying data from 23 ministries in January 2025 (TGO-003) answers 3 and 4.",
-      "as_at": "2026-11-12"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: the Geoportail carries data from 23 ministries (TGO-003, January 2025), and the platform's terms put its data under an open licence (TGO-006).",
+      "as_at": "2026-11-29"
     }
   ]
 }

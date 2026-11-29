@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "TUN-002",
       "gaps": "No source found since November 2023 states an open licence for the data.",
-      "note": "Reassessed 2026-11-12, no evidence to 2: the government's OGP notice of March 2025 names the national portal data.gov.tn as working and linked to sector portals (TUN-002), read as a yes to question 1 as Cameroon's and Nigeria's portal facts are. No source states an open licence, so not 3.",
-      "as_at": "2026-11-12"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 2: data is published for download, but no open licence is on record, and each step must be met.",
+      "as_at": "2026-11-29"
     }
   ]
 }

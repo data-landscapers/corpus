@@ -1,6 +1,6 @@
 # Use of open data: use of open data
 
-*As at 2026-11-12.*
+*As at 2026-11-29.*
 
 ## The norm
 
@@ -13,15 +13,15 @@ The African Union's Data Policy Framework (2022) asks states to open government 
 | 1 Absent | A source from the last three years says no public body publishes data for anyone to download |
 | 2 Published | Yes to 1: data published for download, no open licence on record |
 | 3 Licensed | Yes to 2: data published under an open licence |
-| 4 Several bodies | Yes to 3: two or more public bodies publish |
-| 5 Four or more bodies | Yes to 4: four or more public bodies publish, on a source from the last two years |
+| 4 Several bodies | Yes to 3: two or more public bodies publish data for download, named together or each by its own source |
+| 5 Four or more bodies | Yes to 4: four or more public bodies publish data for download, named together or each by its own source, every source from the last two years |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 8 |
+| 5 Mature | 5 |
+| 4 Operating | 7 |
 | 3 Established | 5 |
 | 2 Nascent | 31 |
 | 1 Absent | 0 |
@@ -36,6 +36,17 @@ More than five national agencies published open-licensed data on one portal in 2
 
 - CITADEL says its portal holds more than 145 datasets from more than 5 national agencies and official portals ([source, 2026-06-17](https://data.citadel.bf/)).
 - Burkina Faso's INSD states it grants a worldwide, free, non-exclusive licence to copy, modify and distribute its data, including for commercial use, with attribution, for data on its website and open data portal ([source, 2026-10-16](https://www.insd.bf/fr/licence-data-insd)).
+
+### Liberia: 5 Mature
+
+The statistics office put its data under an open licence in 2026, and five public bodies publish data for download.
+
+- LISGIS notice LISGIS/DG/ODL/2026/001, effective 8 June 2026, names CC BY 4.0 as its licence standard and grants a worldwide royalty-free licence to use and redistribute its data, including data on its open data portal, commercially and non-commercially with attribution ([source, 2026-06-08](https://liberia.opendataforafrica.org/atrwrfc)).
+- The EITI validation report says LEITI's online Data Portal has significantly improved the openness of extractive data, and that the LEITI Data Warehouse provides production and export data disaggregated by company; no dataset count or licence is stated. The date is the report's own (2026-07-23), as it describes the portal at work ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
+- The EITI validation report names two public data sources providing production and export data by company, the LEITI Data Warehouse and the Ministry of Mines and Energy's online cadastre. The date is the report's own (2026-07-23) ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
+- ODI Global says the Liberia Development Dashboard, run by the Ministry of Finance and Development Planning on government servers, has all its data publicly available and downloadable in various formats, with no licence stated ([source, 2025-11-27](https://odi.org/en/insights/improving-development-outcomes-in-liberia-the-liberia-development-dashboard/)).
+- Liberia's Public Procurement and Concessions Commission publishes open contracting data from its e-procurement system, downloadable in JSON, Excel or CSV, per the Open Contracting Partnership registry; no licence is stated in the page text ([source, 2025-08](https://data.open-contracting.org/en/publication/156)).
+- The LISGIS microdata catalogue lists the anonymised Liberia Annual Agricultural Survey 2024 household dataset as a Public Use File accessible to all for statistical and research purposes, released as version 1.0 (record last modified 1 July 2026); redistribution needs LISGIS written agreement, so no open licence is stated ([source, 2026-07-01](https://microdata.lisgislr.org/index.php/catalog/43)).
 
 ### Libya: 5 Mature
 
@@ -83,15 +94,6 @@ The forest ministry published open-licensed datasets in 2024 and the statistics 
 - The SYNA-MNV programme of Congo's forest economy ministry publishes five datasets for download on its open data page, the newest dated 2024 ([source, 2024](https://syna-mnv.cg/donnees-ouvertes)).
 - The director general of the Institut national de la statistique said on 5 June 2026 that the Open Data Portal is at work and anyone can access and download data from it in Excel, PDF and Word formats ([source, 2026-06-05](https://www.vox.cg/le-congo-et-ses-partenaires-signent-un-accord-de-partenariat-pour-capitaliser-les-donnees-statistiques/)).
 
-### Liberia: 4 Operating
-
-The statistics office put its data under an open licence in 2026 and two bodies publish; whether four or more do is not known.
-
-- LISGIS notice LISGIS/DG/ODL/2026/001, effective 8 June 2026, names CC BY 4.0 as its licence standard and grants a worldwide royalty-free licence to use and redistribute its data, including data on its open data portal, commercially and non-commercially with attribution ([source, 2026-06-08](https://liberia.opendataforafrica.org/atrwrfc)).
-- The EITI validation report says LEITI's online Data Portal has significantly improved the openness of extractive data, and that the LEITI Data Warehouse provides production and export data disaggregated by company; no dataset count or licence is stated. The date is the report's own (2026-07-23), as it describes the portal at work ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
-- The LISGIS microdata catalogue lists the anonymised Liberia Annual Agricultural Survey 2024 household dataset as a Public Use File accessible to all for statistical and research purposes, released as version 1.0 (record last modified 1 July 2026); redistribution needs LISGIS written agreement, so no open licence is stated ([source, 2026-07-01](https://microdata.lisgislr.org/index.php/catalog/43)).
-- The EITI validation report names two public data sources providing production and export data by company, the LEITI Data Warehouse and the Ministry of Mines and Energy's online cadastre. The date is the report's own (2026-07-23) ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
-
 ### Madagascar: 4 Operating
 
 The National Assembly published open-licensed data in 2026 and the finance ministry launched a portal in 2025; four or more publishers have not been found.
@@ -109,12 +111,11 @@ Government data is published under INSTAT's open licence, and INSTAT and CPS/SDR
 
 ### Senegal: 4 Operating
 
-The statistics agency put its data under an open licence by 2026 and two bodies publish geodata; whether four or more do is not known.
+The statistics agency put its data under an open licence by 2026, and two bodies publish data; whether four or more do is not known.
 
 - ANSD's open data licence agreement grants a worldwide, free, non-exclusive licence to use, copy, modify, publish and distribute its data for commercial and non-commercial purposes, with prescribed source attribution ([source, 2026-11-11](https://nso-senegal.opendataforafrica.org/hiwidxb)).
-- Senegal launched its national Géoportail (Géo Sénégal), giving the public official base and thematic geospatial data, with consultation and download services for institutions' maps; the article carries no date, so the site's news date is used ([source, 2025-11](https://www.geosenegal.gouv.sn/une-nouvelle-ere-pour-l-information-geospatiale-au-senegal.html)).
-- The EITI country page says Senegal's Ministry of Mines publishes production data on its Statistiques minières web page and a public data portal, Données Ouvertes ITIE Sénégal, is run alongside the national EITI website ([source, 2026-03](https://eiti.org/countries/senegal)).
-- ANSD closed a four-day regional workshop at Louga on 24 June 2026 on operationalising its Open Data Platform (ODP) 2.0, training about thirty regional staff to create and publish datasets on it as the platform is extended to the regions ([source, 2026-06-24](https://aps.sn/louga-lansd-mise-sur-lopen-data-pour-ameliorer-la-qualite-et-laccessibilite-des-statistiques-regionales/)).
+- Senegal's statistics agency ANSD says its Senegal Open Data Platform lets users explore its data and download it in open formats such as CSV and JSON ([source, 2026-09-16](https://fr.linkedin.com/posts/agence-nationale-de-la-statistique-et-de-la-d%C3%A9mographie-ansd_ansd-mefp-opendata-activity-7505966440878047233-vBXE)).
+- FAO says Senegal's agricultural statistics directorate DAPSA released the 2024-25 annual agricultural survey data, with open data tables on the Senegal Data Portal and microdata on the ANADS catalogue ([source, 2026-06-19](https://www.fao.org/in-action/agrisurvey/news/news-detail/senegal-advances-agricultural-statistics-with-release-of-eaa-2024-25-data/en)).
 - The Géoportail carries data from at least two public bodies, the Centre de suivi écologique (bushfire areas 2023) and ANSD (school locations 2023); the article carries no date, so the site's news date is used ([source, 2025-11](https://www.geosenegal.gouv.sn/une-nouvelle-ere-pour-l-information-geospatiale-au-senegal.html)).
 
 ### Tanzania: 4 Operating

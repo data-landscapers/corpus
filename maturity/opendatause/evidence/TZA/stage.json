@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "TZA-005;TZA-003;TZA-002",
       "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
-      "note": "Restaged under messages-for-bill 134 (separate sources may add up) and 128 (any): the procurement authority publishes NeST data under CC BY-SA 4.0 (TZA-003, TZA-005), and the statistics bureau runs the Tanzania Integrated Statistical Portal (TZA-002, August 2026). No source names four or more bodies, so not 5.",
-      "as_at": "2026-11-16"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: the procurement authority publishes under CC BY-SA 4.0 (TZA-005), and the statistics bureau and the Chief Government Statistician's office run TISP (TZA-002), three bodies. No fourth is shown.",
+      "as_at": "2026-11-29"
     }
   ]
 }

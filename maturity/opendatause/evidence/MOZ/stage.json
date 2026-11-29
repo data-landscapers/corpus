@@ -1,16 +1,17 @@
 {
- "iso3": "MOZ",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "3",
-   "access": "licensed",
-   "breadth": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MOZ-002",
-   "gaps": "No source found since October 2023 names two or more public bodies publishing data.",
-   "note": "Counted from the four questions by study-ladder-opendatause.py."
-  }
- ]
+  "iso3": "MOZ",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "3",
+      "access": "licensed",
+      "breadth": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MOZ-002",
+      "gaps": "No source found since October 2023 names two or more public bodies publishing data.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 3: the road fund's portal is under a Creative Commons licence (MOZ-002). No second public body is shown publishing data for download.",
+      "as_at": "2026-11-29"
+    }
+  ]
 }

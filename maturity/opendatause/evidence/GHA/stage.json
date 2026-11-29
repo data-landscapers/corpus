@@ -1,16 +1,17 @@
 {
- "iso3": "GHA",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "2",
-   "access": "published",
-   "breadth": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GHA-001;GHA-002",
-   "gaps": "No source found since October 2023 states an open licence for the data.",
-   "note": "Counted from the four questions by study-ladder-opendatause.py."
-  }
- ]
+  "iso3": "GHA",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "2",
+      "access": "published",
+      "breadth": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GHA-001;GHA-002",
+      "gaps": "No source found since October 2023 states an open licence for the data.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 2: data is published for download, but no open licence is on record, and each step must be met.",
+      "as_at": "2026-11-29"
+    }
+  ]
 }

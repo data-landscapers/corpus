@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "UGA-008;UGA-007;UGA-006",
       "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
-      "note": "Restaged under messages-for-bill 134 (separate sources may add up) and 128 (any): the PPDA publishes open contracting data under an open licence (UGA-007, UGA-008, October 2026), and the statistics bureau hosts the SDG Open Data Portal with downloads (UGA-006, August 2025). No source names four or more bodies, so not 5.",
-      "as_at": "2026-11-16"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: the procurement authority publishes under an open licence (UGA-008), and the statistics bureau hosts the SDG portal (UGA-006), two bodies. No other body is shown within two years.",
+      "as_at": "2026-11-29"
     }
   ]
 }

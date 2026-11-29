@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "BFA-007;BFA-005",
       "gaps": "",
-      "note": "Rebuild 2026-11-12, stays 5: more than five national agencies publish on CITADEL's portal (BFA-007), and INSD's licence (BFA-005) answers question 2, which the sources now name.",
-      "as_at": "2026-11-12"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: CITADEL's portal carries data from more than five national agencies (BFA-007, June 2026), and INSD's licence (BFA-005) answers question 2.",
+      "as_at": "2026-11-29"
     }
   ]
 }

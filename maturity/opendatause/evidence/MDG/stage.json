@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "MDG-002;MDG-001;MDG-003",
       "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
-      "note": "Restaged under messages-for-bill 134 (separate sources may add up) and 128 (any): the National Assembly publishes datasets under Licence Ouverte (MDG-001, MDG-002, 2026), and the finance ministry launched the PortES data portal (MDG-003, February 2025). No source names four or more bodies, so not 5.",
-      "as_at": "2026-11-16"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: the National Assembly publishes under Licence Ouverte (MDG-002) and the finance ministry runs PortES (MDG-003), two bodies. No other body is shown.",
+      "as_at": "2026-11-29"
     }
   ]
 }

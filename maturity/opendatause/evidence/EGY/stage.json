@@ -1,16 +1,17 @@
 {
- "iso3": "EGY",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "no evidence",
-   "access": "",
-   "breadth": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names government data published for download, or says there is none.",
-   "note": "Counted from the four questions by study-ladder-opendatause.py."
-  }
- ]
+  "iso3": "EGY",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "no evidence",
+      "access": "",
+      "breadth": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "",
+      "gaps": "Nothing found names government data published for download, or says there is none.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays no evidence: no fact on data published for download is held.",
+      "as_at": "2026-11-29"
+    }
+  ]
 }

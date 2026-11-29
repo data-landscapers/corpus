@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "ZMB-001",
       "gaps": "No source found since October 2023 states an open licence for the data.",
-      "note": "Counted from the four questions by study-ladder-opendatause.py.",
-      "as_at": "2026-11-09"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 2: data is published for download, but no open licence is on record, and each step must be met.",
+      "as_at": "2026-11-29"
     }
   ]
 }

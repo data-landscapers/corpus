@@ -1,16 +1,17 @@
 {
- "iso3": "DZA",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "unplaced",
-   "access": "",
-   "breadth": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "No government data published for download is on record since October 2023.",
-   "note": "Counted from the four questions by study-ladder-opendatause.py."
-  }
- ]
+  "iso3": "DZA",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "unplaced",
+      "access": "",
+      "breadth": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "",
+      "gaps": "No government data published for download is on record since October 2023.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays unplaced: the one fact (DZA-001, 2016) is outside the three-year window.",
+      "as_at": "2026-11-29"
+    }
+  ]
 }

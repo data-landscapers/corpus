@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "MLI-002;MLI-006",
       "gaps": "No source from the last two years names four or more public bodies publishing.",
-      "note": "Reassessed 2026-11-28, 3 to 4: INSTAT licenses its data openly (MLI-002), and FAO names INSTAT and CPS/SDR publishing on the national portal in November 2026 (MLI-006). Four or more bodies are not on record.",
-      "as_at": "2026-11-28"
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: INSTAT licenses its data openly (MLI-002), and INSTAT and CPS/SDR publish on the national portal (MLI-006), two bodies. No other body is shown.",
+      "as_at": "2026-11-29"
     }
   ]
 }

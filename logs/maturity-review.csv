@@ -85,7 +85,7 @@ nationaldatacentres,national,infra.store--local-data-centre-capacity-national-pr
 nonstatefinance,private,finance.new--mobilisation-of-non-state-finance,2026-11-11,21,85,170,70,0
 offsitebackup,backup,infra.store--off-site-backup-capacity,2026-11-11,13,54,82,100,0
 opendatapolicy,policy,gov.policy--open-data-policy,2026-11-12,26,94,94,79,0
-opendatause,use,data.open--use-of-open-data,2026-11-12,26,94,97,95,0
+opendatause,use,data.open--use-of-open-data,2026-11-29,17,146,70,95,0
 opendiscussion,discussion,gov.discourse--open-discussion-of-government-policy,2026-11-12,26,94,305,90,0
 paymentslaw,law,gov.legislate--digital-payments-legislation,2026-11-12,26,94,153,75,0
 paymentsuptake,uptake,dpi.pay--population-uptake,2026-11-12,26,94,74,,4
