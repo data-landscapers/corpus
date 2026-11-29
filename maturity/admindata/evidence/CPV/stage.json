@@ -5,14 +5,14 @@
       "sub_indicator": "admin",
       "stage": "4",
       "use": "published",
-      "source": "civil-registration",
-      "series": "civil-registration",
+      "source": "civil-registration;justice",
+      "series": "civil-registration;justice",
       "cap": "",
       "flags": "",
-      "stage_sources": "CPV-001;CPV-002",
+      "stage_sources": "CPV-001;CPV-002;CPV-008;CPV-010",
       "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
-      "note": "The fifth vital statistics report, of October 2025, is drawn from the civil registry: one edition dated in a numbered series counts as two. The health report gives no record source, so no three sources and 4.",
-      "as_at": "2026-11-27"
+      "note": "The fifth vital statistics report, of October 2025, from the civil registry, and the MinistÃ©rio PÃºblico's annual justice report of September 2026 each count as published twice: one edition dated in a numbered or annual series counts as two. That is two sources, not three, so 4.",
+      "as_at": "2026-11-29"
     }
   ]
 }

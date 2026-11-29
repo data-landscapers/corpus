@@ -60,10 +60,12 @@ Statistics from health records were published twice in three years, the latest i
 
 ### Cape Verde: 4 Operating
 
-Statistics from civil registration records were published twice in three years, the latest in 2025; no source found reports three sources published twice.
+Statistics from civil registration and justice records are published in yearly series, the latest in 2026; no third source is known to be published twice.
 
 - The Instituto Nacional de Estatistica released its fifth Estatisticas Vitais report on 1 October 2025, covering 2023 (6,760 births, 2,925 deaths, 2,435 marriages), compiled from administrative records of the Registos, Notariado e Identificacao ([source, 2025-10-01](https://expressodasilhas.cv/pais/2025/10/01/estatisticas-vitais-de-2023-registam-queda-na-natalidade-obitos-e-casamentos/99233)).
 - INE released the Estatisticas Vitais 2023 report on 1 October 2025, built on civil register administrative records and covering 2016-2023 ([source, 2025-10-01](https://expressodasilhas.cv/pais/2025/10/01/estatisticas-vitais-de-2023-registam-queda-na-natalidade-obitos-e-casamentos/99233)).
+- The Conselho Superior do Ministério Público delivered its Relatório Anual sobre a Situação da Justiça to the National Assembly on 2026-09-21, reporting 87,710 criminal cases handled in judicial year 2025/26 and a 26.9% resolution rate ([source, 2026-09-21](https://justica.gov.cv/w/crimes-contra-o-patrim%C3%B3nio-representam-mais-de-metade-dos-processos-entrados-no-minist%C3%A9rio-p%C3%BAblico)).
+- The Ministério Público's Relatório Anual sobre a Situação da Justiça is an annual report, the 2025/26 edition delivered 2026-09-21 ([source, 2026-09-21](https://justica.gov.cv/w/crimes-contra-o-patrim%C3%B3nio-representam-mais-de-metade-dos-processos-entrados-no-minist%C3%A9rio-p%C3%BAblico)).
 
 ### Central African Republic: 4 Operating
 
