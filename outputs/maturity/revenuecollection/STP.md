@@ -8,6 +8,6 @@
 
 **Share reported.** No source found since October 2023 gives a figure for revenue paid electronically. The nearest fact found: [customs declarations are paid through participating banks using a 20-digit reference](<https://www.kezir.st/announcements/750389679240511488>).
 
-***Also on file***. [e-fatura](<https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao>).
+***Also on file***. [e-fatura](<https://web.archive.org/web/20220615234443/https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao>).
 
 ***Not found***. No source found since October 2023 says the main taxes and customs duties are filed and paid electronically.
