@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-29
 place: KEN
 ledger_rows: 135
 not_held: 5
-record: 3c2f184a8723
+record: 70f365b15f3f
 ---
 
 # News, Oct – Nov 2026
@@ -406,7 +406,7 @@ Kenya's data protection regulator is investigating Meta and two Sama companies o
 
 **[Guidance Note on Artificial Intelligence](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
 
-Issued text, Kassait foreword 11 Nov 2026; DPA principles applied to AI training data, profiling, automated decisions.
+Kenya's Office of the Data Protection Commissioner issued final Guidance Notes on Artificial Intelligence, Emerging Technologies and Privacy-Enhancing Technologies in November 2026. Each carries a foreword by Data Commissioner Immaculate Kassait dated 11 November 2026. They are the issued versions of drafts put out for comment in July 2026.
 
 </div>
 
@@ -420,7 +420,7 @@ Issued text, Kassait foreword 11 Nov 2026; DPA principles applied to AI training
 
 **[Guidance Note on Emerging Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-EMERGING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
 
-Issued text, Kassait foreword 11 Nov 2026; Data Protection Act duties for emerging technologies, 49 pages.
+Kenya's Office of the Data Protection Commissioner issued a Guidance Note on Emerging Technologies in November 2026. It applies the Data Protection Act's principles to new technologies. It has sections on risk classification, children and vulnerable persons, and non-discrimination.
 
 </div>
 
@@ -434,7 +434,7 @@ Issued text, Kassait foreword 11 Nov 2026; Data Protection Act duties for emergi
 
 **[Guidance Notes on Privacy-Enhancing Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-PRIVACY-ENHANCING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
 
-Issued text, Kassait foreword 11 Nov 2026; anonymisation, pseudonymisation and other PETs under Kenya's DPA, 56 pages.
+Kenya's Office of the Data Protection Commissioner issued its Guidance Notes on Privacy-Enhancing Technologies in November 2026, one of three notes issued together. They cover anonymisation and pseudonymisation, encryption and differential privacy, including the risk of re-identification.
 
 </div>
 
@@ -778,7 +778,7 @@ Kenya Engineer reported on 6 November 2026 that AMACO Energy and ARISE IIP Kenya
 
 **[Vodafone to triple Safaricom's data center footprint to 35MW](https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/)** — Data Center Dynamics, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
-Safaricom at 9.1MW across six sites in Kenya and Ethiopia; two central data centres planned for sovereign AI, GPUaaS.
+Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-centre capacity from 9.1MW, across six facilities in Kenya and Ethiopia, to 35MW in two central data centres. The capacity is to offer sovereign AI and GPU-as-a-service. Vodafone gave no project details and no split between the two countries.
 
 </div>
 
@@ -904,7 +904,7 @@ Kenya's Ministry of Interior said in November 2026 that it is investigating a ha
 
 **[eCitizen hackers begin leaking data of 32 million Kenyans on dark web](https://www.nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214)** — Daily Nation, 28 November 2026
 
-Records of 32,128,394 people: passports, ID numbers, KRA PINs, fingerprints, SHA IDs; access traced to 15 Nov 2026.
+Data stolen from Kenya's eCitizen platform began appearing on the dark web, the Daily Nation reported on 28 November 2026. Files it reviewed hold records of 32,128,394 Kenyans, including passport copies, ID numbers, KRA PINs, fingerprints and Social Health Authority IDs. The group ByteToBreach claimed the attack, and the government said it was investigating.
 
 </div>
 
@@ -2064,7 +2064,7 @@ Microsoft plans to close the engineering department of its Africa Development Ce
 
 **[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026
 
-Safaricom consolidated from 1 July 2026; Court of Appeal status-quo order of 13 Oct 2026; KES 9bn of dividend rights already received.
+Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
 
 </div>
 

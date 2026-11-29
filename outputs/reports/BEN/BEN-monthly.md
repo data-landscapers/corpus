@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-29
 place: BEN
 ledger_rows: 54
 not_held: 4
-record: a276d0ff2813
+record: 74111c01ebba
 ---
 
 # News, Oct – Nov 2026
@@ -298,7 +298,7 @@ Benin's digital ministry presented a 2027 draft budget of FCFA 11.59 billion, 29
 
 **[Rapport d'exécution au 30 septembre du budget de l'État, gestion 2026 (Bénin)](https://budgetbenin.bj/wp-content/uploads/2026/11/RAPPORT-DEXECUTION-AU-30-SEPTEMBRE-DU-BUDGET-DE-LETAT-GESTION-2026.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 26 November 2026
 
-Benin budget execution to 30 September 2026: FCFA 3,315.8bn mobilised, 79.9% of the revised forecast.
+Benin's Ministry of Economy and Finance published its budget execution report to 30 September 2026 in November 2026. It puts budget revenue and financing resources at FCFA 3,315.8 billion, 79.9% of the revised annual forecast. Spending authorised for payment reached FCFA 2,802.1 billion, 67.5% of the revised forecast.
 
 </div>
 
@@ -798,7 +798,7 @@ On 17 November 2026 Benin's budget and civil service ministry presented a 2027 d
 
 **[Bénin : la CNSS impose les démarches en ligne pour les attestations d’immatriculation et les cotisations](https://fraternite.bj/benin-la-cnss-impose-les-demarches-en-ligne-pour-les-attestations-dimmatriculation-et-les-cotisations/)** — Fraternite, 27 November 2026
 
-Online-only via service-public.bj from 1 December 2026; counters stop taking physical requests.
+Benin's social security fund, the CNSS, said on 27 November 2026 that it will go online-only from 1 December 2026. Employers must request registration certificates and pay contributions through service-public.bj. Its counters will no longer take paper requests.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-29
 place: RWA
 ledger_rows: 45
 not_held: 7
-record: 4b6bd9a71afd
+record: ad8a6894668f
 ---
 
 # News, Oct – Nov 2026
@@ -274,7 +274,7 @@ Summarised under [New investments](#new-investments).
 
 **[Telecom Market Faces a New Test as Customers Gain Power to Walk Away](https://www.ktpress.rw/2026/11/telecom-market-faces-a-new-test-as-customers-gain-power-to-walk-away/)** — KT Press, 26 November 2026
 
-RURA June 2026: 14.5m subscriptions, MTN 65.8%; 8.9m mobile-money SIMs; no operational date for portability.
+Rwanda's Cabinet decided on 26 November 2026 that subscribers may change operator and keep their number and mobile money account. Under RURA's August 2025 regulation, operators may not charge for the transfer. MTN held 65.8% and Airtel 34.2% of 14.5 million subscriptions in June 2026.
 
 </div>
 

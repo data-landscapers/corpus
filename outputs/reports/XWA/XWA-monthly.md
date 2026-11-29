@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-29
 place: XWA
 ledger_rows: 43
 not_held: 1
-record: 2367225f6417
+record: 39dd76ae6f31
 ---
 
 # News, Oct – Nov 2026
@@ -140,7 +140,7 @@ Ministers for digital affairs and posts of Burkina Faso, Mali and Niger validate
 
 **[AES : Les ministres du numérique valident une convention-cadre de coopération entre les trois pays](https://lefaso.net/spip.php?article151103=)** — leFaso.net, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-Draft validated, not yet signed: goes via foreign ministries to AES heads of state; joint Starlink negotiation floated.
+The digital ministers of Burkina Faso, Mali and Niger approved a draft digital and postal cooperation agreement in Ouagadougou on 27 November 2026. It covers shared infrastructure, cybersecurity, joint purchasing and joint talks with firms such as Starlink. The Sahel States' heads of state are to sign it.
 
 </div>
 
@@ -148,7 +148,7 @@ Draft validated, not yet signed: goes via foreign ministries to AES heads of sta
 
 **[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-Burkina Faso, Mali and Niger signed a framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
+The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
 
 </div>
 

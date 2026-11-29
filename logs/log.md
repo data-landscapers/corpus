@@ -12,6 +12,9 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-11-29 01:18 · **BUILD** · 1h04m · polled cycle; catalogue 47,278; 54 units, 218 sources: 32 moved, 43 minted; DC 29; budget 2 read, 0 waiting; 4c 1,409 readings, 9 moved; Who's Who 225; bulletin 8; dead links 159; notes 368-370; message 186 - ok
+2026-11-29 00:50 · **BUDGET-EXTRACT** · unclocked · SLE FY2027: 19 lines proposed from the 2027 budget speech's annexes (13 whole, 6 partial), NLe616.4m; 107 votes written
+2026-11-29 00:50 · **BUDGET-EXTRACT** · unclocked · BEN FY2026: nil from the execution report to 30 September 2026 (in-year, programme grain); two rows annotated; the LFR 2026 closed programme 108's special account
 2026-11-28 05:09 · **INDEX** · unclocked · research index: 465 added or changed (317 added, 148 changed), 1 removed, 12176 chunks, 17.9 min - ok
 2026-11-28 04:29 · **RENDER** · 52m · reports+home+countries+catalogue rendered (301/301, 0 failed), deployed 01ef442 — ok
 2026-11-28 03:28 · **REVIEW** · unclocked · EGY: status 6 sections revised, 9 trimmed, progress 1 cells, finance 0 rows; 2 deals queued, 0 notes for OSINT - ok
@@ -323,14 +326,6 @@ title: Corpus process log
 2026-10-29 03:22 · **REBUILD** · 51m · datalocalisation rule: 3 cells reassessed, 0 moved; 54 searched, 71 staged; 87.7M tokens - ok
 2026-10-29 02:27 · **BUILD** · 3h14m · catalogue 35,068; 469 sources, 20 moved, 64 minted, 27 status revised; data centres 42 read, 37 changed; maturity 206 facts, 19 moved; bulletin 32; register 9; prose gate 28 fixed; messages 50-52 - ok
 2026-10-28 23:13 · **ANALYTICS** · unclocked · 2026-10-27 written; 27 Oct: dl.io 34 views / 0 clicks, corpus 155 views / 6 clicks
-2026-10-28 05:48 · **RENDER** · 31m · 301 documents, home, countries, catalogue, finance, datasets, maturity rendered; 182 editions pruned, 6,814 objects to R2; deployed 3883829 - ok
-2026-10-28 05:16 · **REBUILD** · 28m · datagovernance policy: 3 cells reassessed, 1 moved; 54 searched, 29 staged; 55.6M tokens (third of a shared window) - ok
-2026-10-28 05:16 · **REBUILD** · 28m · dataexchange exchange: 53 cells reassessed, 4 moved; 54 searched, 95 staged; 55.6M tokens (third of a shared window) - ok
-2026-10-28 05:16 · **REBUILD** · 28m · datacentres datacentre: 3 cells reassessed, 2 moved; 54 searched, 83 staged; 55.6M tokens (third of a shared window) - ok
-2026-10-28 05:04 · **REVIEW** · unclocked · ERI: status 6 sections revised, 29 trimmed, progress 2 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
-2026-10-28 05:03 · **REVIEW** · 14m · ETH: status 6 sections revised, 32 trimmed, progress 1 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
-2026-10-28 04:42 · **BUILD** · 2h34m · catalogue 34,727; 595 sources, 48 moved, 163 minted, 70 status sections revised, 66 more brought to the sheet; data centres 43, 29 modified, 2 added; maturity 501 facts, 34 stages moved; bulletin 58; register 10; messages 46-49 - ok
-2026-10-28 02:08 · **ANALYTICS** · unclocked · 2026-10-25..2026-10-27 written; 27 Oct: dl.io 33 views / 0 clicks, corpus 154 views / 3 clicks
 2026-10-23 11:26 · **BUDGET** · unclocked · poll 66 libraries, GIN and NAM staged; SYC FY2026 and GHA FY2024 revised; MOZ and SEN nil; votes for 9 countries; 39 waiting, none workable; 75 of 120 minutes — ok
 2026-10-20 09:29 · **MIRROR** · unclocked · flash leg failing: ffs=2 then ffs=3, D: has 0.93 GB free; robocopy legs ok; messages at cap, raised in session
 2026-10-17 10:18 · **MATURITY-UPDATE** · unclocked · stage 4c lifted (Bill) and its backlog worked: 15,617 arrivals over 115 studies, 9,822 closed unread (8,344 instruments, 1,478 pre-window), 1,013 past 20 a country; 810 news stories in 408 Sonnet calls; 954 facts merged, 604 cells reassessed and logged, 253 moved; 7 facts removed at the top-stage check; 41 cells restaged and 276 texts rewritten by brief; all 115 lint clean. 245M tokens (212M agents) — ok
