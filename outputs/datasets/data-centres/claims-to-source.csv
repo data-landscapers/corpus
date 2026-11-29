@@ -850,3 +850,5 @@ DZA-022,facility_name,Algerian Ministry of Finance Data Centre,"site, size and o
 SLE-009,city,Not announced,no site given in the announcement,2026-11-18
 SLE-009,ultimate_parent_company,,"whether Sierra Leone, ECOWAS or both will own the facility is not stated",2026-11-18
 DZA-021,recent_investments,"2026: US$290m contract to build a national data centre and disaster recovery centre, awarded to a CRCC- and Huawei-led consortium",DZ Watch does not name the awarding body or date; confirm the award is the HCN's tender 01/HCN/2026,2026-11-20
+ETH-005,operational_status,Planned,"DCD (27 November 2026), from Vodafone's H1 FY27 results, counts two Safaricom facilities in Addis Ababa among six operating ones totalling 9.1 MW; check whether the IPDC ICT Park centre is now in service",2026-11-29
+TCD-001,operational_status,Operational,"The status rests on press reports of the 7 August 2026 statement; the ministry's own account says only that the centre is built, so commissioning needs a source",2026-11-29
