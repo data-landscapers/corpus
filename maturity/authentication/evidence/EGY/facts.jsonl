@@ -68,3 +68,6 @@
 {"n": 301, "slug": "2026-11-21-egy-national-data-centre-strategy-consultancy", "facts": [], "systems": [], "note": "Only a 2030 plan to offer services with digital identity and e-signatures; nothing delivered."}
 {"n": 303, "slug": "2025-06-01-egy-almasryalyoum-mcit-minister-national-real-estate-number", "facts": [], "systems": [{"system": "National real-estate number", "country_label": "Egypt", "class": "other", "platform": "", "owner": "Ministry of Communications and Information Technology", "tiers": ""}], "note": "The document covers a property identifier, not authentication of people."}
 {"n": 307, "slug": "2026-11-23-egy-sis-cbe-card-tokenisation-android", "facts": [], "systems": [], "note": "Biometric approval of card payments on a phone is a payment app's own login, not a state authentication service."}
+{"n": 311, "slug": "2026-10-25-egy-egypt-joins-au-stc-cict-6-libreville", "facts": [], "systems": [], "note": "The document states nothing on this study's questions for Egypt."}
+{"n": 312, "slug": "2025-01-01-iqor-egy-2025-new-cairo-delivery-centre", "facts": [], "systems": [], "note": "The document is about a private outsourcing centre investment; it states nothing the study asks."}
+{"n": 313, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Not stated."}
