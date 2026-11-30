@@ -1,17 +1,18 @@
 {
- "iso3": "MWI",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "4",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MWI-002",
-   "gaps": "No source found since October 2023 gives a figure for cross-border digital payments.",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "MWI",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "4",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MWI-006;MWI-009;MWI-011",
+      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
+      "note": "MTN MoMo and Revolut send to wallets in Malawi (MWI-006, MWI-009), and nine Malawian institutions took part in SADC-RTGS in December 2025 (MWI-011). The COMESA platform is still a pilot (MWI-008) and no figure has been found, so not 5.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Airtel Money](<https://www.connectingafrica.com/mobile-money/airtel-money-pawapay-enable-remittances-for-seven-african-countries>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No figure for Congo's own cross-border digital payments has been found from a public authority, GIMAC or an international agency; Mobile Money Congo's figure is one operator's.

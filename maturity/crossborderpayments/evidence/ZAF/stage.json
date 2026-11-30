@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "5",
+      "stage": "4",
       "corridor": "inservice",
       "regional": "regional",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-006",
-      "gaps": "",
-      "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "ZAF-012;ZAF-015;ZAF-017",
+      "gaps": "No figure for South Africa's cross-border digital payments from a public authority, a system's operator or an international agency: Standard Bank's R21 billion through CIPS (ZAF-006) is one bank's.",
+      "note": "MTN MoMo's wallet corridors from South Africa (ZAF-012) and the SADC TCIB scheme carrying the South Africa-Zambia corridor (ZAF-015) are in service, and SADC-RTGS carries Common Monetary Area transfers (ZAF-017). Standard Bank's R21 billion through CIPS (ZAF-006) is one bank's own figure, so not 5.",
+      "as_at": "2026-11-30"
     }
   ]
 }

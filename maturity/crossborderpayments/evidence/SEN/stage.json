@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-002;SEN-003",
-      "gaps": "No source found since October 2023 gives a figure for cross-border digital payments.",
-      "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py.",
-      "as_at": "2026-11-09"
+      "stage_sources": "SEN-001;SEN-002",
+      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
+      "note": "Sendwave lets diaspora users cash out through Wave (SEN-001), and Senegal has 43 participants on the BCEAO's PI-SPI (SEN-002), a regional system in service. No figure has been found, so not 5.",
+      "as_at": "2026-11-30"
     }
   ]
 }

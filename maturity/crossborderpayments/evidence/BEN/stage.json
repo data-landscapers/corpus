@@ -1,17 +1,18 @@
 {
- "iso3": "BEN",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "5",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "BEN-005",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "BEN",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "5",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "BEN-010;BEN-003;BEN-005",
+      "gaps": "",
+      "note": "Wallets send across UEMOA through the BCEAO's PI-SPI (BEN-010, BEN-003), a regional system in service. The BCEAO gives Benin's 2024 intra-UEMOA transfers as 8 million operations worth CFA 230 billion (BEN-005), a figure for the country.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

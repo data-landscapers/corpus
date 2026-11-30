@@ -1,17 +1,18 @@
 {
- "iso3": "KEN",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "4",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "KEN-001;KEN-002",
-   "gaps": "No source found since October 2023 gives a figure for cross-border digital payments.",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "KEN",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "4",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "KEN-006;KEN-011;KEN-002;KEN-001",
+      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
+      "note": "M-Pesa Global and PesaLink's PAPSS link carry transfers into and out of Kenya (KEN-006, KEN-011), and KCB and I&M Bank are live on PAPSS (KEN-002, KEN-001). No figure for the country has been found, so not 5.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

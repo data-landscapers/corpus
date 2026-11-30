@@ -10,4 +10,4 @@
 
 ***Also on file***. [MTN MoMo](<https://techcabal.com/2026/09/04/serigne-dioums-mtn-fintech-vision-goes-beyond-mobile-money/>); [PayShap](<https://www.bizcommunity.com/article/massive-payment-change-sarbs-qr-could-simplify-checkout-nationwide-620801a>); [QR+](<https://www.bizcommunity.com/article/massive-payment-change-sarbs-qr-could-simplify-checkout-nationwide-620801a>); [CIPS (Cross-border Interbank Payment System)](<https://www.chinadaily.com.cn/a/202610/22/WS6ad97f1ce4b06d4aa05642ef.html>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No figure for South Africa's cross-border digital payments has been found from a public authority, a system's operator or an international agency; Standard Bank's figure is one bank's.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Remita](<https://thecondia.com/remita-launches-super-app/>); [MoMo PSB wallet](<https://businessday.ng/technology/article/momo-psb-deepens-diaspora-remittance-on-cross-border-transfer-expansion/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No figure for Nigeria's cross-border digital payments has been found from a public authority, PAPSS or an international agency; Fidelity Bank's figure is one bank's.

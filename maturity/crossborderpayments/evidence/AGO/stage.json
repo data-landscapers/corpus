@@ -1,17 +1,18 @@
 {
- "iso3": "AGO",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "5",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "AGO-004",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "AGO",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "5",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "AGO-007;AGO-006;AGO-004",
+      "gaps": "",
+      "note": "Five banks make cross-border payments through SADC-RTGS (AGO-007), where the kwanza settles from July 2026 (AGO-006), and Afrimoney receives transfers from abroad (AGO-008). SADC gives Angola's 2025 transactions with the other SADC states as about US$3.77 billion (AGO-004), a figure for the country.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

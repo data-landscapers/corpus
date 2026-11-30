@@ -1,17 +1,18 @@
 {
- "iso3": "TGO",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "4",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TGO-003;TGO-005",
-   "gaps": "No source found since October 2023 gives a figure for cross-border digital payments.",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "TGO",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "4",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TGO-002;TGO-004;TGO-014",
+      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
+      "note": "Ecobank sends and receives instant transfers through Thunes (TGO-002), and Togo's providers are on the BCEAO's PI-SPI (TGO-004, TGO-014). No figure has been found, so not 5.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

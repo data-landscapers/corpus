@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CAF-001;CAF-005",
-      "gaps": "No source found since October 2023 gives a figure for cross-border digital payments.",
+      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
       "note": "Rebuild: GIMACPAY carries the country's regional payments in service; BEAC's PAPSS membership has its CEMAC institutions onboarded only by end-2026, so it is under way. The GIMACPAY figures are for six states together, so not 5.",
-      "as_at": "2026-10-26"
+      "as_at": "2026-11-30"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-002;MDG-001",
+      "stage_sources": "MDG-002;MDG-003",
       "gaps": "No source found since October 2023 says the country takes part in PAPSS or a regional payment system.",
-      "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py.",
-      "as_at": "2026-10-18"
+      "note": "Orange Money Europe and Revolut send to wallets in Madagascar (MDG-002, MDG-003), so a corridor is in service. No regional system in service has been found, so not 4.",
+      "as_at": "2026-11-30"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "searched": "2026-10-26",
+ "searched": "2026-11-30",
  "id": "crossborderpayments",
  "study_file": "maturity-study-crossborderpayments.md",
  "pass": "first",
@@ -95,7 +95,7 @@
     "A cross-border digital payment corridor is piloted or licensed, or rules for it are being drafted.",
     "Cross-border mobile money or digital remittances through a named corridor are in service.",
     "The country takes part in PAPSS or a regional payment system in service.",
-    "A source from the past three years gives a figure for cross-border digital payments through the country's corridors: volume, value or cost."
+    "A source from the past three years gives a figure for the country's cross-border digital payments, from a public authority, the system's operator or an international agency; one firm's own figure does not count."
    ],
    "criteria_of": "b49b98489626"
   }
@@ -152,7 +152,7 @@
   "counter": "first",
   "sub": "crossborder",
   "gaps": {
-   "4": "No source found since October 2023 gives a figure for cross-border digital payments.",
+   "4": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
    "3": "No source found since October 2023 says the country takes part in PAPSS or a regional payment system.",
    "2": "No source found since October 2023 says: is a corridor in service.",
    "1": "No source found since October 2023 says: is a cross-border corridor under way.",
@@ -160,5 +160,6 @@
   },
   "empty": "Nothing found names a cross-border digital payment channel, or says there is none.",
   "unplaced": "Nothing found since October 2023 says whether a cross-border digital payment channel is in service."
- }
+ },
+ "ladder_rewritten": "2026-11-30"
 }

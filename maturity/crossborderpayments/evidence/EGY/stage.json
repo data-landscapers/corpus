@@ -1,17 +1,18 @@
 {
- "iso3": "EGY",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "5",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "EGY-011",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "EGY",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "3",
+      "corridor": "inservice",
+      "regional": "",
+      "reported": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "EGY-013;EGY-012",
+      "gaps": "No Egyptian bank or wallet is shown live on PAPSS or another regional system: in September and October 2026 six banks were still applying to join PAPSS (EGY-001, EGY-010). The NTRA's wallet figure (EGY-011) waits on that step.",
+      "note": "Mobile wallets receive transfers from abroad (EGY-013, April 2025) and Orange Cash a UAE corridor (EGY-012), so corridors are in service. The Central Bank joined PAPSS in November 2024, but no Egyptian institution is shown live on it, so not 4, as for Ethiopia.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

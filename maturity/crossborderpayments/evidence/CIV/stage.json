@@ -1,17 +1,18 @@
 {
- "iso3": "CIV",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "4",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CIV-003",
-   "gaps": "No source found since October 2023 gives a figure for cross-border digital payments.",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "CIV",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "4",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CIV-007;CIV-008;CIV-005",
+      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
+      "note": "Revolut sends to wallets in Côte d'Ivoire (CIV-007) and Ecobank Ghana's service sends from it to Ghanaian wallets (CIV-008); the country is on the BCEAO's PI-SPI (CIV-005). No figure for the country has been found, so not 5.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

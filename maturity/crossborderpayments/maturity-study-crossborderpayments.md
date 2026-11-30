@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-crossborderpayments.md — digital payments across borders, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-11-30
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -31,9 +31,11 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is a cross-border corridor under way? | A source from the last three years says a cross-border digital payment corridor is piloted or licensed, or rules for it are being drafted |
 | 2 | Is a corridor in service? | A source from the last three years says cross-border mobile money or digital remittances through a named corridor are in service |
 | 3 | Is the country in a regional payment system? | A source from the last three years says the country takes part in PAPSS or a regional payment system in service |
-| 4 | Are cross-border volumes or costs reported? | A source from the last three years gives a figure for cross-border digital payments through the country's corridors or regional link: volume, value or cost |
+| 4 | Are the country's cross-border volumes or costs reported? | A source from the last three years gives a figure for the country: the volume, value or measured cost of its cross-border digital payments, or of all its payments through one corridor or regional system, published by a public authority, the system's operator or an international agency |
 
 **A cost is a measured cost, not a posted fee** *(Bill, 2026-10-27)*: a provider's published transfer fee is a price list, not evidence of payments made, and does not answer question 4.
+
+**One firm's own figure does not answer question 4** *(rewritten 2026-11-30, R185: agreement 60%)*. A bank's or an operator's count of its own transfers is a fact about that firm, as a fact about one facility does not carry a country. A figure for several states together does not answer it either.
 
 ## 3. The ladders
 
@@ -69,6 +71,8 @@ The African Union's Digital Transformation Strategy and the Pan-African Payment 
 - [x] **D1. Read**, 2026-10-16: the batch's shared calls and this study's own, Sonnet drafters; 219 facts after the parent's corrections (`corrections.csv`).
 - [x] **D2. Staged** as at 2026-09-30: 7 at 5, 23 at 4, 5 at 3, 9 at 2; unplaced 1, no evidence 9. Every cell is a first pass; no second drafter.
 - [x] **D3. Written, rendered and linted**, by `study-first-write.py`; on the soft-launch map. Reported to Bill.
+
+- [x] **Ladder rewritten**, 2026-11-30, at the rebuild: question 4 reads as a figure for the country, not one firm's; every cell restaged `--kind ladder`.
 
 **Decided in the run**: GIMACPAY's CEMAC-wide figures read as regional participation, not the country's volumes; PAPSS joined or signed with no live participation removed (DRC, Algeria, Morocco, Tunisia, Zimbabwe); PAPSS's continent-wide saving removed for Algeria.
 

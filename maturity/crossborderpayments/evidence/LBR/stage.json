@@ -1,17 +1,18 @@
 {
- "iso3": "LBR",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "5",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBR-002",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "LBR",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "5",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBR-003;LBR-006;LBR-002",
+      "gaps": "",
+      "note": "Orange Money and MTN MoMo wallets send from Liberia to eight countries (LBR-003, LBR-004), and the country settles through PAPSS (LBR-006). The Executive Governor put 2024 cross-border transactions at $494.5 million (LBR-002), a figure for the country.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

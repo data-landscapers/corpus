@@ -1,17 +1,18 @@
 {
- "iso3": "MOZ",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "5",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MOZ-003",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "MOZ",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "5",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MOZ-004;MOZ-002;MOZ-003",
+      "gaps": "The governor's October 2026 statement that Mozambique joins SADC-RTGS in early 2027 (MOZ-001) is read as the metical's admission; the SARB's tables show Mozambican banks settling now.",
+      "note": "MTN MoMo's South Africa-Mozambique wallet corridor is in service (MOZ-004), and the SARB lists six banks for Mozambique in SADC-RTGS (MOZ-002). Its June 2026 table gives the country 215 settlements worth ZAR 261.79 million (MOZ-003), a figure for the country.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

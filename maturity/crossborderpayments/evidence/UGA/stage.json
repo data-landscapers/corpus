@@ -1,17 +1,18 @@
 {
- "iso3": "UGA",
- "cells": [
-  {
-   "sub_indicator": "crossborder",
-   "stage": "5",
-   "corridor": "inservice",
-   "regional": "regional",
-   "reported": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "UGA-004",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-crossborderpayments.py."
-  }
- ]
+  "iso3": "UGA",
+  "cells": [
+    {
+      "sub_indicator": "crossborder",
+      "stage": "5",
+      "corridor": "inservice",
+      "regional": "regional",
+      "reported": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "UGA-005;UGA-007;UGA-010;UGA-004",
+      "gaps": "",
+      "note": "pawaPay and Airtel Money carry inbound remittances (UGA-005, UGA-007), and Uganda is in the East African Payment System (UGA-010) and on PAPSS (UGA-001). The Bank of Uganda put FY2024/25 EAPS inflows at UGX 1.3 trillion (UGA-004), a figure for the country.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "5",
+      "stage": "4",
       "corridor": "inservice",
       "regional": "regional",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COG-023;COG-022;COG-021",
-      "gaps": "",
-      "note": "GIMACPAY carries Congolese mobile money transfers to the rest of CEMAC (COG-021, COG-022), and Mobile Money Congo reported more than FCFA 6 billion sent to other CEMAC countries in the six months to June 2026 (COG-023): a figure for the country's own corridor, so 5. The earlier GIMACPAY totals were for the six states together.",
+      "stage_sources": "COG-021;COG-022",
+      "gaps": "No figure for the country's cross-border digital payments from a public authority, GIMAC or an international agency: Mobile Money Congo's FCFA 6 billion (COG-023) is one firm's, and GIMACPAY's totals cover six states.",
+      "note": "GIMAC Pay carries Congolese mobile money transfers to the rest of CEMAC (COG-021, COG-022), a regional system in service. The one figure, Mobile Money Congo's FCFA 6 billion to other CEMAC states (COG-023), is one firm's own, so not 5.",
       "as_at": "2026-11-30"
     }
   ]
