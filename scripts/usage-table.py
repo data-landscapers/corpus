@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""usage-table.py — OSINT's and CORPUS's weekly plan usage against budget, one table (Bill, 2026-11-30).
 
-    python scripts/usage-table.py            write the share's documentation/usage-budget.md
+    python scripts/usage-table.py            write the share's usage-budget.md, at its root
     python scripts/usage-table.py --print    print it instead
 
 **Usage** is a side's weekly plan usage, as `/usage` shows it. **Budget** is where it should be
@@ -29,7 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
 CORPUS_LOG = os.path.join(ROOT, "logs", "usage-log.csv")
 OSINT_LOG = os.path.join(SHARE, "documentation", "usage-osint.csv")
-OUT = os.path.join(SHARE, "documentation", "usage-budget.md")
+OUT = os.path.join(SHARE, "usage-budget.md")
 FIRST_DAY = {"OSINT": 6, "CORPUS": 4}   # weekday() of a week's day 1: Sunday, Friday
 DAYS = 14
 
