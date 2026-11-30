@@ -35,3 +35,5 @@
 {"n": 191, "slug": "2026-11-13-mauritanie-691-millions-d-euros-de-financements-de-la-banque-mondiale", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 194, "slug": "2026-11-20-mrt-banque-centrale-mauritanie-hackathon-fintech", "facts": [], "systems": [], "note": "Sandbox and fintech label are named; no licensing of payment providers or switch oversight is stated."}
 {"n": 197, "slug": "2026-11-27-mrt-digital-zakat-platform-khidmati", "facts": [], "systems": [], "note": "The document states nothing on this study's questions for this country."}
+{"n": 198, "slug": "2026-11-28-ben-electricite-internet-mobile-money-les-demandes-des-consommateurs-de-hu", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 199, "slug": "2026-02-10-mrt-mauritania-fintech", "facts": [], "systems": [{"system": "GIMTEL", "country_label": "GIMTEL", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The guide names GIMTEL as the national payments switch (Visa-certified 2025) but does not say the central bank licenses providers, oversees the switch or is live on PAPSS; its CBDC exploration is not a mandate."}

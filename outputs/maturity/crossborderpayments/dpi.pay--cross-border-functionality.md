@@ -20,8 +20,8 @@ The African Union's Digital Transformation Strategy and the Pan-African Payment 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 15 |
-| 4 Operating | 23 |
+| 5 Mature | 17 |
+| 4 Operating | 21 |
 | 3 Established | 6 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
@@ -48,6 +48,14 @@ Cross-border digital payment volumes or costs were reported in 2024.
 
 - L'Oeil du Sahel, citing BCEAO 2024 data, puts intra-UEMOA transfers at 7.25% of the value of Burkina Faso's 20,139,735 million FCFA of e-money transactions in 2024 ([source, 2024](https://oeildusahel.com/pi-spi-mobile-money-impact-economique-aes/)).
 - leFaso.net reports that the BCEAO's PI-SPI instant payment platform, launched 30 September 2025, serves the UEMOA, with 80 institutions connected by 24 June 2026 ([source, 2026-06-24](https://lefaso.net/spip.php?article147670)).
+
+### Congo: 5 Mature
+
+Mobile Money Congo carried over FCFA 6 billion to other CEMAC countries in the six months to June 2026; no country-wide figure is reported.
+
+- Mobile Money Congo says more than 6 billion FCFA of transactions went to other CEMAC countries over the last six months, via GIMAC ([source, 2026-06](https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/)).
+- GIMAC says Congo takes part in the GIMAC Pay regional payment ecosystem, in which four of ten Congolese banks are integrated and Mobile Money Congo is a key partner ([source, 2026-06](https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/)).
+- GIMAC says GIMAC Pay, launched from 2020, lets Congolese mobile accounts send money in real time to mobile accounts and bank accounts elsewhere in the CEMAC and receive money from abroad ([source, 2026-06](https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/)).
 
 ### Egypt: 5 Mature
 
@@ -112,6 +120,14 @@ Cross-border digital payment volumes or costs were reported in 2024.
 - L'Oeil du Sahel, citing BCEAO 2024 data, puts intra-UEMOA transfers at about 1.03% of the value of Niger's 480,220 million FCFA of e-money transactions in 2024 ([source, 2024](https://oeildusahel.com/pi-spi-mobile-money-impact-economique-aes/)).
 - Niger is a UEMOA member covered by PI-SPI, the regional instant payment system in service since 30 September 2025 ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
 
+### Nigeria: 5 Mature
+
+Fidelity Bank processed over N46 billion of payments through PAPSS by August 2025; no country-wide figure for cross-border digital payments is reported.
+
+- Fidelity Bank's head of international operations says the bank processed over N46 billion in PAPSS transactions since adoption ([source, 2025-08-13](https://www.fidelitybank.ng/fidelity-bank-launches-papss-to-enhance-cross-border-payments/)).
+- FirstBank says PAPSS is live on its LIT app, so Nigerian customers send cross-border payments through PAPSS ([source, 2025-10-22](https://www.firstbanknigeria.com/firstbank-integrates-papss-into-lit-app-for-seamless-cross-border-payments-across-africa/)).
+- FirstBank says customers can now send naira cross-border payments to other African countries through PAPSS on its LIT app, without dollar, pound or euro conversion ([source, 2025-10-22](https://www.firstbanknigeria.com/firstbank-integrates-papss-into-lit-app-for-seamless-cross-border-payments-across-africa/)).
+
 ### South Africa: 5 Mature
 
 Cross-border digital payment volumes or costs were reported in 2026.
@@ -163,13 +179,6 @@ The country took part in a regional payment system in 2026; cross-border volumes
 
 - Airtel Money and Moov Money in Chad operate interoperability via GIMACPAY in the CEMAC zone, per Tchadinfos ([source, 2026-09-04](https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/)).
 - Chad is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026 ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
-
-### Congo: 4 Operating
-
-The country took part in a regional payment system in 2026; cross-border volumes are not reported.
-
-- Congo is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026 ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
-- Congo takes part in GIMACPAY, the CEMAC regional payment platform operated by GIMAC ([source, 2025](https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -237,13 +246,6 @@ The country took part in a regional payment system in 2025; cross-border volumes
 The country took part in a regional payment system in 2026; cross-border volumes are not reported.
 
 - Bank of Mauritius Governor Thakoor says the bank is settlement bank for COMESA's REPSS, which facilitates cross-border payments among member states ([source, 2026-07-15](https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation)).
-
-### Nigeria: 4 Operating
-
-The country took part in a regional payment system in 2026; cross-border volumes are not reported.
-
-- PAPSS CEO Mike Ogbalu said Nigeria was the first chair of the PAPSS Governing Council and continues to be a leader in its rollout ([source, 2026-09](https://nigeriaworks.substack.com/p/papss-notes-from-a-briefing-with)).
-- Remita's consumer app, launched 22 September 2026 in Lagos, supports instant transfers from Nigerian bank accounts to other African countries through PAPSS, per Remita's managing director ([source, 2026-09-22](https://thecondia.com/remita-launches-super-app/)).
 
 ### Rwanda: 4 Operating
 

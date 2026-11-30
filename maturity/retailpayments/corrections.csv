@@ -22,3 +22,6 @@ KEN,040,switch,national,revalued: interop:interop,"4c 2026-11-21: Pesalink reach
 NGA,020,service,inservice,removed,"Stage 4c: AfriGO is a domestic bank card scheme, not a mobile money or e-money service"
 SDN,021,interop,interop,removed,Stage 4c: an opinion piece's second-hand reading; Al Arabiya's own report (SDN-019) says NIPS is still to link banks and wallets
 SDN,022,switch,national,removed,"Stage 4c: an opinion piece's second-hand reading; the Central Bank is preparing to launch NIPS, not running it (SDN-019)"
+GIN,039,service,underway,removed,"4c 2026-11-30: a licence decision for one e-money institution says nothing about a service starting; Guinea already has e-money services in service, so underway misstates it"
+NAM,006,interop,interop,removed,"4c 2026-11-30: the law firm's note says users will be able to pay across banks and wallets and that person-to-person transfers are expected over time in a phased rollout; it names no wallet connected, so payments between wallets and banks are not shown in service"
+NAM,007,switch,national,removed,"4c 2026-11-30: the law firm's note says users will be able to pay across banks and wallets and that person-to-person transfers are expected over time in a phased rollout; it names no wallet connected, so payments between wallets and banks are not shown in service"

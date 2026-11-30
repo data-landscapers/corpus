@@ -6,13 +6,13 @@
       "stage": "3",
       "mandate": "licensing",
       "switch": "",
-      "regional": "",
+      "regional": "joined",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-001;DZA-002",
-      "gaps": "No source found since October 2023 names a national switch or retail clearing system the Bank of Algeria runs; the one source on oversight speaks of national payment and clearing systems in general.",
-      "note": "The Bank of Algeria authorised Djezzy Payment Services as a payment service provider in September 2026. An August 2025 report that PSPs must join the national payment and clearing systems it oversees names no switch or retail clearing system, so the switch rung is not met.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found since October 2023 names a national switch or retail clearing system the Bank of Algeria runs; the one source on oversight speaks of national payment and clearing systems in general. Algeria joined PAPSS in August 2025; no source says its banks send or receive payments through it.",
+      "note": "The Bank of Algeria authorised Djezzy Payment Services as a payment service provider in September 2026. No source names a switch or retail clearing system it runs, so the switch rung is not met; joining PAPSS in August 2025 does not answer the PAPSS question.",
+      "as_at": "2026-11-30"
     }
   ]
 }

@@ -81,6 +81,7 @@ COG,Airtel Money,Airtel Money Congo,other,,Airtel Congo,,2025-06-17-cog-airtel-m
 COG,GIMAC Pay,GIMAC Pay,crossborder,,GIMAC,,2025-06-17-cog-airtel-money-elargit-ses-services-au-dela-de-la-cemac-et-connecte-31-p
 COG,GimacPay,Congo,other,GIMAC,GIMAC,,2024-03-27-cog-gimac-sengage-a-accompagner-le-congo-dans-la-mise-en-uvre-de-congopay
 COG,Airtel Money,Congo-Brazzaville,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
+COG,GIMACPAY,Congo,crossborder,GIMAC,GIMAC,,2026-06-06-cog-le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash
 COM,PAPSS,Comoros,crossborder,Pan-African Payment and Settlement System,Afreximbank / African Union,,2024-08-23 Central Bank of Comoros commences PAPSS implementation
 COM,Mvola Comores,Comoros,crossborder,mobile money,Telma Comores,,2024-02-22-com-transfert-d-argent-mvola-comores-lance-de-nouveaux-services
 COM,MVola,Comoros,crossborder,mobile money,Telco Money S.A. (Yas),,2025-01-16-com-mvola-particuliers
@@ -118,6 +119,7 @@ EGY,Vodafone Cash,Egypt,crossborder,mobile wallet,Vodafone Egypt,inbound only,20
 EGY,Etisalat Cash,Egypt,crossborder,mobile wallet,e& Egypt,inbound only,2025-04-06-egy-almezan-cbe-wallet-remittances-inbound-only
 EGY,InstaPay/IPIN,Egypt,other,,,,2026-11-06-dpi-map-2026-11-12
 EGY,Balad,Egypt,crossborder,,First Circle Capital portfolio company,,2026-11-18-first-circle-capital-closes-26-million-african-fintech-fund
+EGY,PAPSS,Egypt,crossborder,Pan-African Payment and Settlement System,Afreximbank,,2025-09-09-egy-masrawy-cbe-approves-eight-banks-for-papss
 ETH,PAPSS,Ethiopia,crossborder,,Afreximbank,,2026-10-04-mobile-money-wallets-set-to-link-with-papss
 ETH,PAPSS,ETH,crossborder,Pan-African Payment and Settlement System,Afreximbank with the African Union,,2026-09-30-eth-fsxbusiness-ethiopia-joins-papss-31st-member
 ETH,National Digital Payment Strategy 2026-2030,Ethiopia,other,,Government of Ethiopia / NBE,,2025-12-09 Ethiopia launches National Digital Payments Strategy 2026-2030
@@ -141,6 +143,7 @@ GAB,Tranglo,Gabon,crossborder,Tranglo payment hub,Tranglo,,2025-07-01-tcd-trangl
 GAB,Moov Money,Moov Money,crossborder,mobile app,Moov Africa Gabon Telecom,,2025-01-17-gab-moov-africa-gabon-telecom-lance-le-transfert-d-argent-international-av
 GAB,GIMAC programme,Named as an ongoing initiative for secure digital payments,other,,,,2026-06-12-gab-gabon-unveils-133m-digital-economy-drive
 GAB,Airtel Money,Gabon,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
+GAB,CEMAC QR code,Gabon,other,GIMAC,GIMAC,deployed in Libreville December 2025,2026-06-06-cog-le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash
 GHA,PAPSS,Ghana,crossborder,,,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,Licence Passporting Framework,Ghana,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,PAPSS,Ghana,crossborder,,Afreximbank,,2026-10-13-gha-gna-bog-cross-border-payment-pilots-rwanda-nigeria
@@ -295,6 +298,8 @@ NGA,Paga-PayPal,Nigeria,crossborder,PayPal,Paga,,2026-11-05-paga-expands-direct-
 NGA,NIBSS Instant Payment (NIP),Nigeria,other,,NIBSS,,2026-11-06-dpi-map-2026-11-12
 NGA,eNaira (CBDC),Nigeria,other,,,,2026-11-06-dpi-map-2026-11-12
 NGA,PAPSS,Nigeria,crossborder,,Afreximbank/PAPSS,,2026-11-12-nga-businessday-papss-cbn-reforms-boost-adoption
+NGA,PAPSS,Nigeria,other,,Afreximbank,,2025-10-22-nga-firstbank-integrates-papss-into-lit-app-for-seamless-cross-border-paym
+NGA,PAPSS,Nigeria,crossborder,Pan-African Payment and Settlement System,PAPSS,,2025-08-13-nga-fidelity-bank-launches-papss-to-enhance-cross-border-payments
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -435,3 +440,4 @@ ZWE,EcoCash,EcoCash,other,mobile wallet,Econet Wireless Zimbabwe,,2024-05-02-zwe
 ZWE,A7,A7 cross-border payment network,other,,A7 (Russia),,2026-11-07-tgo-vladimir-poutine-conseille-aux-pays-africains-de-rejoindre-les-reseaux-de-paiement
 ZWE,Zimswitch Instant Payment Interchange Technology (ZIPIT),Zimbabwe,other,,Zimswitch,,2026-11-06-dpi-map-2026-11-12
 ZWE,SADC-RTGS,Zimbabwe,crossborder,,South African Reserve Bank for SADC central banks,,2026-11-19-nam-namibian-banks-handle-25-of-sadc-payments
+ZWE,SADC RTGS,Zimbabwe,crossborder,regional RTGS,,,2025-05-15-zwe-zb-bank-unveils-revolutionary-digital-payment-solutions-smile-cash-and

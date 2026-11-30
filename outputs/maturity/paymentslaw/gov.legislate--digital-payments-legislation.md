@@ -311,7 +311,7 @@ Central bank decisions from 2015 license non-bank e-money companies; as of 2026 
 
 Kenya's 2011 payment system act and 2014 regulations authorise mobile money operators; a replacement bill was published for comment in September 2026.
 
-- The CBK page states that mobile phone money transfer operators are authorised as Payment Service Providers under the National Payment System Act 2011 and Regulations 2014, in categories including e-money issuer and small money issuer; the page is dated only 2026 (published date used) ([source, 2014](https://www.centralbank.go.ke/national-payments-system/)).
+- The CBK page states that mobile phone money transfer operators are authorised as Payment Service Providers under the National Payment System Act 2011 and Regulations 2014, in categories including e-money issuer and small money issuer; the page is dated only 2026 (published date used) ([source, 2014](https://web.archive.org/web/20260913085804/https://www.centralbank.go.ke/national-payments-system/)).
 - Bowmans describes the National Payment System Act, Cap. 491A as the current Act, which commenced in 2014 and which the 2026 Bill would repeal; it also refers to current regulations under it on suspension and revocation of licences ([source, 2026-09-30](https://bowmanslaw.com/insights/kenya-national-payment-system-bill-2026-proposes-comprehensive-overhaul-of-the-payments-regulatory-framework/)).
 
 ### Libya: 4 Operating

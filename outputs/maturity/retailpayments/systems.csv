@@ -23,6 +23,8 @@ AGO,KWiK,Angola,retail,,,,2025-07-01-ago-bna-electronic-payments-2024-74-trillio
 AGO,Kwik,Angola,retail,instant transfer system,Banco Nacional de Angola,,2025-08-27-ago-kwik-ganha-asas-e-transacciona-214-2-mil-milhoes-kz-em-seis-meses
 AGO,KWiK,Angola,retail,instant payment arrangement,BNA,,2024-08-29-ago-dezasseis-empresas-autorizadas-pelo-bna-a-emitir-moeda-electronica
 AGO,MULTICAIXA Express,MULTICAIXA Express,retail,,EMIS,,2026-11-26-ago-metade-dos-internautas-em-4-prov-ncias-de-angola-j-usa-aplicac-es-banc-rias-e-ca
+AGO,Unitel Money,Angola,retail,,Unitel,,2026-08-24-ago-entre-o-m-pesa-e-o-pix-o-percurso-angolano-dos-pagamentos-digitais
+AGO,Afrimoney,Angola,retail,,Africell,,2026-08-24-ago-entre-o-m-pesa-e-o-pix-o-percurso-angolano-dos-pagamentos-digitais
 BDI,BurundiPay,Burundi,retail,,Bank of the Republic of Burundi,,2026-08-06-burundi-burundipay-instant-payment-uptake-brb
 BDI,BurundiPay,Burundi,retail,"national instant payment system, ISO 20022, USSD",Banque de la Republique du Burundi,"banks, microfinance, payment service providers",2026-04-28-burundipay-real-time-payments-platform-wearetech
 BDI,BurundiPay,Burundi,retail,national instant payments platform,Bank of the Republic of Burundi,"banks, microfinance, mobile money",2026-04-25-burundipay-platform-connects-banks-microfinance-mobile-money
@@ -224,6 +226,7 @@ COG,GimacPay,Congo,other,GIMAC,GIMAC,,2024-03-27-cog-gimac-sengage-a-accompagner
 COG,MTN Mobile Money,COG,retail,USSD *105#,MTN Congo,,2024-11-20-cog-e-pay-for-e-tax-e-douane
 COG,Airtel Money,Congo-Brazzaville,retail,,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
 COG,Airtel Money,Airtel Money,retail,,Airtel,,2026-11-18-cog-congo-107-milliards-fcfa-de-recettes-publiques-collect-es-par-la-nouve
+COG,Mobile Money Congo,Congo,retail,,Mobile Money Congo,,2026-06-06-cog-le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash
 COM,PayLogic interoperable payment switch,Comoros,retail,PayLogic,,,2025-02-20-comoros-paylogic-payment-switch-award-wearetech
 COM,KomorPay (ATS),COM,other,ACH and RTGS,Banque Centrale des Comores,,2026-05-12-bcc-livret-nouveaux-moyens-de-paiement-komorpay-mali-ya-wakazi-komor-switch
 COM,Komor Switch,COM,retail,,Banque Centrale des Comores,,2026-05-12-bcc-livret-nouveaux-moyens-de-paiement-komorpay-mali-ya-wakazi-komor-switch
@@ -327,6 +330,7 @@ EGY,"Payment card tokenisation (Apple Pay since December 2024, Android from 23 N
 EGY,Visa Token Service tap-to-pay via bank apps,Egypt,other,Android,"Visa with NBE, Banque Misr and QNB",,2026-11-24-egy-visa-expands-tokenized-contactless-payments-through-bank-apps-in-egypt
 EGY,InstaPay,Egypt,retail,,,,2026-11-23-egy-aboheshima-senate-ai-economy-study-data-governance
 EGY,"Payment card tokenization (Apple Pay, Android)",Egypt,other,mobile wallet apps,Central Bank of Egypt with banks and fintechs,,2026-11-23-egy-cbe-tokenization-android
+EGY,Instant Payment Network (IPN),Egypt,retail,instant payment network,Central Bank of Egypt,,2025-02-02-egy-instant-payment-network-ipn
 ERI,EriTel-linked mobile wallets,Eritrea,retail,mobile wallet,EriTel,,2026-03-30-eritreas-fintech-ecosystem-2026-financial-inclusion
 ERI,M-Nakfa,Eritrea,retail,"mobile wallet, e-float backed by cash deposits",Himbol Community Financial Services,"individual, merchant and agent accounts",2025-01-01-eri-himbol-customers-partners-guide-m-nakfa
 ERI,M-Nakfa,M-Nakfa,retail,,Himbol Community Financial Services,,2025-11-01-eri-terms-and-conditions-of-service
@@ -399,6 +403,7 @@ GAB,Moov Money,Gabon,retail,mobile money,Moov Africa Gabon Telecom,,2025-07-11-g
 GAB,Airtel Money,Gabon,retail,,Airtel Gabon,,2024-05-01-gab-mobile-money-au-gabon-tr3-arcep-gabon
 GAB,Moov Money,Gabon,retail,,Gabon Telecom,,2024-05-01-gab-mobile-money-au-gabon-tr3-arcep-gabon
 GAB,Airtel Money,Gabon,retail,,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
+GAB,CLIKPAY Money,CLIKPAY Money,retail,,CLIKPAY,,2024-01-25-gab-le-gabon-entend-accelerer-la-digitalisation-de-son-economie
 GHA,Mobile money,Ghana,retail,,,,2026-09-24-gha-myjoyonline-mobile-money-transactions-gh3-8trn
 GHA,Mobile money,Ghana,retail,,,,2026-09-23-gha-bog-summary-economic-financial-data-september-2026
 GHA,Mobile money interoperability,Ghana,retail,,,,2026-09-23-gha-bog-summary-economic-financial-data-september-2026
@@ -454,6 +459,7 @@ GIN,Lengo Pay,Guinea,retail,,Lengo Pay (private),,2026-08-16-gin-startups-en-gui
 GIN,NimbaPay,Guinea,retail,Mojaloop,Guineenne de Monetique (GuiM),"banks, e-money institutions, microfinance institutions",2026-07-22-gin-la-guinee-lance-nimbapay-son-systeme-de-paiement-instantane-et-interop
 GIN,Switch National Monetique et Digital (GuiM),Guinea,retail,national switch,BCRG project with Guineenne de Monetique,,2025-02-28-gin-mise-en-place-du-systeme-de-paiement-instantane-des-dirigeants-de-banq
 GIN,Switch National Monétique et Digital,Guinea,retail,,Guinéenne de Monétique (GuiM) / BCRG,,2025-01-01-gin-la-banque-centrale-de-la-republique-de-guinee-lance-le-switch-monetiqu
+GIN,Switch National Monétique et Digital,Guinée,retail,national switch,Guinéenne de Monétique (GuiM) with BCRG,,2025-01-13-gin-communique-de-presse-lancement-du-switch-national-monetique-et-digital
 GMB,BANTABA 2.0,The Gambia,retail,Mojaloop,Gamswitch,,"2025-12-15 Gambia launches BANTABA 2.0, first real-time interoperable payment system"
 GMB,Wave,Gambia,retail,,Wave Gambia,,2025-06-20-wave-gambia-gtsc-digital-payment-partnership-thepoint
 GMB,Gamswitch,Gambia,retail,"RTGS, ACH",Central Bank of The Gambia,,2024-10-01-dpi-map-gambia-country-profile
@@ -480,6 +486,8 @@ GNB,PI-SPI,GNB,other,instant payment switch,BCEAO,"banks, e-money issuers, payme
 GNB,PI-SPI,UEMOA,retail,Plateforme interopérable du Système de paiement instantané,BCEAO,"banks, e-money, payment and microfinance institutions",2026-08-18-uemoa-pi-spi-104-etablissements-autorises
 GNB,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),,retail,,BCEAO,,2026-11-06-dpi-map-2026-11-12
 GNB,MTN Mobile Money,Guinea-Bissau,retail,mobile money,,,2024-12-31-bfa-list-of-electronic-money-issuing-institutions-as-of-december-31-2024
+GNB,Orange Money,Guinea-Bissau,retail,mobile money,,,2026-11-10-gnb-bceao-duplica-limite-das-carteiras-moveis-para-4-milhoes-de-francos-na
+GNB,MTN Mobile Money,Guinea-Bissau,retail,mobile money,,,2026-11-10-gnb-bceao-duplica-limite-das-carteiras-moveis-para-4-milhoes-de-francos-na
 GNQ,Orange Money,Equatorial Guinea,retail,mobile money,Orange,,2026-03-29-fintech-ecosystem-2026-thefintechtimes
 GNQ,SelBa24,Guiné Equatorial,other,,,,2026-08-18-sapo-guine-equatorial-pretende-fortalecer-capacidades-digitais
 GNQ,Muni Dinero,Equatorial Guinea,retail,mobile wallet,Muni S.A.,,2026-05-28-gnq-paiement-mobile-au-bas-du-classement-en-zone-cemac-la-guinee-equatoria
@@ -720,6 +728,7 @@ MRT,Mechili,Mauritania,retail,,Mattel Money,,2026-11-09-mrt-mattel-lance-commerc
 MRT,mobile payment applications,Mauritania,retail,mobile,,,2024-03-03-mrt-la-bcm-fixe-le-montant-quotidien-autorise-pour-les-transferts-au-nivea
 MRT,approved e-wallets,Mauritania,retail,e-wallet,,,2026-01-20-mrt-ministry-of-finance-remote-tax-filing-and-payment-via-e-wallets
 MRT,digital zakat platform,Mauritania,other,Khidmati,Ministry of Islamic Affairs; Ministry of Digital Transformation,,2026-11-27-mrt-digital-zakat-platform-khidmati
+MRT,GIMTEL,GIMTEL national payments switch,retail,,,,2026-02-10-mrt-mauritania-fintech
 MUS,MAUCAS QR,Mauritius,retail,Juice app,Bank of Mauritius,,2026-01-19-mcb-qr-payments-67pc-growth-lexpress
 MUS,Juice,Mauritius,retail,mobile app,MCB,,2026-01-19-mcb-qr-payments-67pc-growth-lexpress
 MUS,MauCAS,Mauritius,retail,national instant-payment switch,,,2024-01-01 SIIPS 2024 Case Study - MauCAS (Mauritius)
@@ -762,6 +771,9 @@ MWI,Airtel Money,Malawi,retail,Comviva mobiquity Pay,Airtel Money,,2026-11-20-ai
 MWI,Airtel Money,Malawi,retail,,Airtel,,2026-11-25-mwi-government-tells-mobile-money-firms-fix-fees-networks-and-trust
 MWI,Airtel Money,Malawi,retail,,Airtel,,2026-11-25-mwi-rbm-targets-fraud-high-charges-in-digital-payment-reforms
 MWI,Airtel Money,Malawi,retail,,Airtel,,2026-11-26-mwi-malawi-tops-region-in-money-transfer-costs
+MWI,Airtel Money,Malawi,retail,mobile money,,,2026-11-29-mwi-mobile-money-transactions-expensive-in-malawi
+MWI,TNM Mpamba,Malawi,retail,mobile money,,,2026-11-29-mwi-mobile-money-transactions-expensive-in-malawi
+MWI,Airtel Money,Malawi,retail,mobile money,Airtel Malawi,,2026-11-28-mwi-going-cashless-a-good-idea-but
 NAM,NamQR,Namibia,retail,,Payments Association of Namibia,,2026-07-29-namibia-instant-payments-namqr-open-banking
 NAM,Instant Payment Solution (IPS),Namibia,retail,,Bank of Namibia,,2026-07-29-namibia-launches-instant-payments-system
 NAM,Instant Payments Namibia,Namibia,retail,,Bank of Namibia (initiative),,2025-07-01-namibia-weighs-biometrics-instant-payment-biometricupdate
@@ -772,6 +784,7 @@ NAM,United PayPoint,Namibia,retail,mobile wallet and USSD,United Africa Group,,2
 NAM,Nampay,Namibia,retail,,,,2026-11-06-dpi-map-2026-11-12
 NAM,MTC Maris,Namibia,retail,mobile money wallet,MTC (WGA Proprietary Limited),,2024-10-04-nam-mtc-targets-over-50-of-namibians-who-are-unbanked-with-maris-offering
 NAM,UPI (NPCI International agreement),Namibia,other,,Bank of Namibia,,2025-08-13-orf-mehta-india-blueprint-africa-dpi
+NAM,WayaMe,Namibia,retail,Instant Payment Solution,Instant Payments Namibia,,2026-10-07-nam-an-update-on-namibia-s-digital-infrastructure-and-legal-framework
 NER,Bank to Wallet / Wallet to Bank,Niger,retail,,Banque Atlantique Niger and NITA,,2026-06-29-banque-atlantique-nita-bank-to-wallet-interoperability-lesahel
 NER,Airtel Money,Niger,retail,mobile money,Airtel Money Niger SA,,2026-10-02-ner-actuniger-soniloga-airtel-money
 NER,Airtel Money Niger,Niger,retail,e-wallet,Airtel Money Niger SA,,2026-08-25-actuniger-airtel-money-transfert-international
@@ -867,6 +880,7 @@ SDN,USSD banking service,Sudan,retail,USSD,Ministry of Digital Transformation an
 SDN,National Instant Payment System (NIPS),Sudan,other,,Central Bank of Sudan,,2026-11-19-sdn-sudanhorizon-cbos-nips-contract
 SDN,NIPS,Sudan,retail,ISO 20022,Central Bank of Sudan,,2026-11-23-sdn-nips-sudan-national-instant-payment-system-details
 SDN,National Instant Payment System (NIPS),Sudan,retail,,Central Bank of Sudan,,2026-11-23-sdn-sudan-central-bank-plans-national-instant-payment-platform-to-curb-cash-
+SDN,National Instant Payment System (NIPS),Sudan,retail,,Central Bank of Sudan,,2026-11-28-sdn-nips-a-new-payments-infrastructure-and-a-test-of-sudan-s-digital-trans
 SEN,PI-SPI,Senegal,retail,instant payment,BCEAO,banks; e-money institutions; payment institutions,2026-10-01-sen-agenceecofin-wave-rejoint-pi-spi
 SEN,Wave,Senegal,retail,mobile money,Wave Digital Finance,,2026-10-01-sen-agenceecofin-wave-rejoint-pi-spi
 SEN,Orange Money,Senegal,retail,mobile,Orange Finances Mobiles Sénégal,,2024-09-30-bceao-liste-emetteurs-monnaie-electronique-umoa
@@ -922,6 +936,7 @@ SLE,Orange Mobile Money,Sierra Leone,retail,,Orange,,2024-09-01-sle-ministry-of-
 SLE,GovPay Sierra Leone,Sierra Leone,retail,mobile money USSD,GovPay SL,,2025-04-24-sle-bo-district-council-launches-electronic-tax-payment
 SLE,National Payment Switch Instant Payment Service,Sierra Leone,retail,,Bank of Sierra Leone,,2025-02-12-sle-ministry-of-information-and-civic-education-s-press-conference
 SLE,national payment switch,Sierra Leone,retail,,,,2026-11-11-sle-fintech-innovation-lab-fbc-eu
+SLE,Instant Payment Service on the National Switch,Sierra Leone,retail,National Switch,Bank of Sierra Leone,,2025-02-13-sle-sierra-leone-launches-instant-payment-service
 SOM,Somalia Instant Payment System,Somalia,retail,ISO 20022,Central Bank of Somalia,,2026-10-05-som-itweb-mobile-money-silos
 SOM,EVC Plus,Somalia,retail,,Hormuud Telecom,,2026-10-05-som-itweb-mobile-money-silos
 SOM,SIPS,Somalia,retail,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
@@ -1116,6 +1131,7 @@ UGA,Airtel Money,Uganda,retail,,Airtel,,2026-11-18-businessday-africa-cross-bord
 UGA,MTN Mobile Money,MTN Mobile Money,retail,mobile money,MTN Uganda,,2026-11-20-uga-mobile-money-accounts-hit-62m-but-23m-go-three-months-without-trans
 UGA,Airtel Money,Airtel Money,retail,mobile money,Airtel Uganda,,2026-11-20-uga-mobile-money-accounts-hit-62m-but-23m-go-three-months-without-trans
 UGA,Interswitch Switching Network,Uganda,other,card and bank switch,Interswitch,,2026-11-24-uga-interswitch-and-pesapal-expand-payment-interoperability-and-verve-card
+UGA,National Payment Switch,National Payment Switch,other,,Bank of Uganda,,2026-11-27-uga-bou-urges-visa-to-use-payments-data-to-expand-credit-for-small-busines
 ZAF,Scan to Pay,ZAF,retail,Samsung Wallet,EFT Corp,,2026-08-31-itweb-co-za-samsung-digital-wallet
 ZAF,Capitec Pay,South Africa,retail,,Capitec Bank,,2026-08-06-compcom-approves-capitecs-walletdoc-acquisition
 ZAF,PayShap,South Africa,retail,Rapid Payments Programme,,,2026-08-06-compcom-approves-capitecs-walletdoc-acquisition
@@ -1186,3 +1202,5 @@ ZWE,Proposed instant payment system (NPCI International technology),Zimbabwe,ret
 ZWE,mobile money,Zimbabwe,retail,,,,2026-10-29-zwe-30-day-ultimatum-to-tackle-cyber-fraud
 ZWE,OneWallet,Zimbabwe,retail,NetOne,NetOne,,2024-07-02-zwe-cash-transfer-scheme-lacks-transparency
 ZWE,Zimswitch Instant Payment Interchange Technology (ZIPIT),Zimbabwe,retail,,,implemented per DPI Map,2026-11-06-dpi-map-2026-11-12
+ZWE,Smile Cash,Zimbabwe,retail,wallet,ZB Bank,,2025-05-15-zwe-zb-bank-unveils-revolutionary-digital-payment-solutions-smile-cash-and
+ZWE,Smile Pay,Zimbabwe,retail,payment gateway,ZB Bank,,2025-05-15-zwe-zb-bank-unveils-revolutionary-digital-payment-solutions-smile-cash-and

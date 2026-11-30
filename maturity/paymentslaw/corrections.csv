@@ -10,3 +10,4 @@ GNQ,002,reach,non-bank,added,as GNQ-001
 KEN,005,standing,in-force,redated: 2011,the central bank page carries only the year it was captured; the fact is dated to the Act it names
 KEN,006,reach,non-bank,redated: 2014,"as KEN-005, dated to the regulations it names"
 SSD,007,reach,connect,added,"the source states that every digital payment platform must connect to the National Payment System through a licensed switch; the drafter recorded the licensing and missed the connection rule"
+AGO,012,reach,connect,removed,"4c 2026-11-30: the article says the BNA set mandatory joining of KWiK for the system's main participants; it does not say mobile money providers or non-banks are bound, and a rule binding banks only does not reach the stage"
