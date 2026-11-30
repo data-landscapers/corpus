@@ -1,12 +1,12 @@
 ---
 title: Tunisia: status report
-compiled: 2026-11-28
+compiled: 2026-11-30
 place: TUN
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 276
+sources_cited: 277
 sections_written: 39
 not_established: 0
 acquire_lines: 49
@@ -367,7 +367,7 @@ In 2020 the civil register behind vital statistics [digitised only births and de
 ### Open data
 <!-- data.open -->
 
-[A new version of the national open-data portal launched in early March 2023](https://www.opengovpartnership.org/fr/members/tunisia/commitments/TN0053/), and [it listed nine reuse cases in October 2026](https://data.gov.tn/fr/). [In 2025 its catalogue was comprehensive and refreshed weekly or daily, mostly by hand](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Open Data Watch's 2024 scores for social statistics ran from 8 of 10 for population and vital statistics to 2.5 for crime and justice](https://odin.opendatawatch.com/data). [Economic data ran from 7.5 for banking, monetary data and prices to 5 for national accounts and the balance of payments](https://odin.opendatawatch.com/data). [Environmental data ran from 7 for natural resources to 3.5 for pollution](https://odin.opendatawatch.com/data). [The cadastre office runs a public geoportal for land and parcel data (2025)](https://www.otc.nat.tn/geoportail).
+[A new version of the national open-data portal launched in early March 2023](https://www.opengovpartnership.org/fr/members/tunisia/commitments/TN0053/), and [it listed nine reuse cases in October 2026](https://data.gov.tn/fr/). [The transport ministry runs a sectoral open-data catalogue of stops, trips, timetables and fares from national and regional operators, with API access](https://catalogue-data.transport.tn/fr/dataset/) (March 2026). [In 2025 its catalogue was comprehensive and refreshed weekly or daily, mostly by hand](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Open Data Watch's 2024 scores for social statistics ran from 8 of 10 for population and vital statistics to 2.5 for crime and justice](https://odin.opendatawatch.com/data). [Economic data ran from 7.5 for banking, monetary data and prices to 5 for national accounts and the balance of payments](https://odin.opendatawatch.com/data). [Environmental data ran from 7 for natural resources to 3.5 for pollution](https://odin.opendatawatch.com/data). [The cadastre office runs a public geoportal for land and parcel data (2025)](https://www.otc.nat.tn/geoportail).
 
 [Accessibility of public records rose 19.5 points over 2014 to 2023 to 59.6 of 100, 4th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-tn.pdf). [Disclosure of public records gained 6.3 points over the decade to 32.3, 30th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-tn.pdf). [In 2025 the World Bank assessed the right-to-information law as effective, with online publication duties and a monitoring body](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update).
 

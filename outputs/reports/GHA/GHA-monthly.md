@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: GHA
-ledger_rows: 100
+ledger_rows: 103
 not_held: 9
-record: df0de93ae834
+record: 0883d19e8268
 ---
 
 # News, Oct – Nov 2026
@@ -1096,6 +1096,20 @@ The Bank of Ghana said on 5 November 2026 that it and the Monetary Authority of 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Regulatory Framework for Systemically Important Payment Systems and Service Providers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Designation of Systemically Important Payment Systems and Payment Service Providers in Ghana (Notice No. BG/GOV/SEC/2026/41)](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.41-BOG-SEC-GOV-2026-Regulatory-Framework-for-Dedicated-Electronic-Money-Issuers.pdf)** — Bank of Ghana, 5 November 2026
+
+GIS designated a SIPS; GhIPSS and MobileMoney Fintech designated SIPSPs; review at least every two years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">ECOWAS regional payment system, backup site</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1275,6 +1289,20 @@ Ghana's finance minister is overseeing a relaunch of the Integrated Financial Ma
 **[Health Minister directs integration of DHIMS and GHIMS to unify health data systems](https://www.myjoyonline.com/health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-systems/)** — MyJoyOnline, 24 November 2026
 
 Ghana's Health Minister told Parliament on 24 November 2026 that he had ordered DHIMS and GHIMS merged into one health information system. The state now owns its health-information software and middleware, he said. An earlier dispute with the vendor remains under security investigation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Justice Plus electronic filing, authentication and service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Supreme Court and the Court of Appeal go paperless on 2 January](https://3news.com/news/supreme-court-paperless-2027)** — 3News, 28 November 2026
+
+E-Justice Plus filing, fees and service online from 2 Jan 2027; pilot from 22 Nov 2026; High Court to follow.
 
 </div>
 
@@ -1673,6 +1701,20 @@ The ICC-TikTok Digital Commerce Labs were launched in Ghana, reported on 17 Nove
 **[Generation Ghana targets 50,000 jobs for young people in five years](https://www.myjoyonline.com/generation-ghana-targets-50000-jobs-for-young-people-in-five-years/)** — MyJoyOnline, 18 November 2026
 
 Generation Ghana said on 18 November 2026 that it aims to place 50,000 young people in jobs within five years. Its GROW digital-skills programme, run with the Mastercard Foundation, has supported over 2,500 people in three years. It reports 70% placed within 90 days of graduating.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+
+About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Oct – Nov 2026
-compiled: 2026-11-26
-period: 2026-10-01 to 2026-11-26
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: SSD
-ledger_rows: 11
+ledger_rows: 12
 not_held: 7
-record: 651895981d3b
+record: e6db44b97ac2
 ---
 
 # News, Oct – Nov 2026
@@ -24,6 +24,8 @@ record: 651895981d3b
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -259,6 +261,28 @@ The Green and Resilient Economy Business Incubator in South Sudan, led by IFDC, 
 **[South Sudan's first dedicated Media and Information Literacy Centre is creating opportunities for young people](https://www.unesco.org/en/articles/south-sudans-first-dedicated-media-and-information-literacy-centre-creating-opportunities-young)** — UNESCO, 28 October 2026
 
 UNESCO profiled South Sudan's first media and information literacy centre, at Juba Day Secondary School, on 28 October 2026. UNESCO set it up in 2024 with the Central Equatoria education ministry. It offers computers, internet and verification training; the head teacher estimates about 500 users.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#open-data">Open data</a>
+</nav>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry online reports library</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Reports](https://mofp.gov.ss/publications/reports)** — Ministry of Finance and Planning, Republic of South Sudan, 1 November 2026
+
+130 documents; draft budget book FY2025-26, World Bank safeguard plans, public-servant biometric headcount notice.
 
 </div>
 

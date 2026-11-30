@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: BDI
-ledger_rows: 32
+ledger_rows: 33
 not_held: 7
-record: 555ab0cb9275
+record: 8f0e9e40970c
 ---
 
 # News, Oct – Nov 2026
@@ -345,6 +345,20 @@ Summarised under [Data Exchange](#data-exchange).
 **[Regional lawmakers flag unfinished Burundi Payment Systems Work as grant closes](https://www.burunditimes.com/regional-lawmakers-flag-unfinished-burundi-payment-systems-work-as-grant-closes/)** — Burundi Times, 10 October 2026
 
 The East African Legislative Assembly's accounts committee reported that Burundi left parts of the regional payment-systems integration project unfinished when its grant closed in June. It recommends an audit and a costed completion plan; the central bank says it still intends to join the East African Payment System by December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National card switch activity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport annuel sur les systèmes et moyens de paiement et leur surveillance 2025](https://www.brb.bi/sites/default/files/2026-11/RAPPORT%20ANNUEL%20SUR%20LES%20SYSTEMES%20ET%20MOYENS%20DE%20PAIEMENT%20ET%20LEUR%20SURVEILLANCE%202025.pdf)** — Banque de la République du Burundi, 1 November 2026
+
+BRB 2025: national switch volume down 31.7%, 7 of 15 banks connected; ISO 20022 and IPS go-lives set for 2026.
 
 </div>
 

@@ -1,12 +1,12 @@
 ---
 title: Equatorial Guinea: status report
-compiled: 2026-11-26
+compiled: 2026-11-30
 place: GNQ
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 17
-sources_cited: 243
+sources_cited: 244
 sections_written: 39
 not_established: 1
 acquire_lines: 23
@@ -58,7 +58,7 @@ On 24 September 2025 an ECA/ECCAS workshop at Douala drafted [a 2025–2030 regi
 
 [CEMAC Règlement n°01/20 of 3 July 2020](https://bgfibankgabon.bgfi.com/assets/pdf/protection_donnee.pdf) has bound banks, microfinance institutions and payment service providers since 1 January 2021. [It sets fair-treatment, transparency and complaint-handling duties](https://bgfibankgabon.bgfi.com/assets/pdf/protection_donnee.pdf). [Its article 52 obliges Equatorial Guinea to put in place a legal framework for personal-data protection](https://bgfibankgabon.bgfi.com/assets/pdf/protection_donnee.pdf). [The CEMAC additional act of 1 April 2019](https://invest-time.com/2024/09/25/libre-circulation-ouverture-cemac/) exempts nationals of the six states from visas for stays of up to 90 days. [Travellers present a biometric identity card or passport](https://invest-time.com/2024/09/25/libre-circulation-ouverture-cemac/).
 
-Equatorial Guinea and Gabon [launched Roaming Cero CEMAC on 18 November 2025](https://www.guineaecuatorialpress.com/index.php/noticias/guinea_ecuatorial_y_gabon_firman_acuerdos_de_cooperacion_en_telecomunicaciones), removing extra roaming charges between them. [Extending it to Cameroon, Chad and the Central African Republic is an objective of the ministry's July–December 2026 plan](https://www.guineaecuatorialpress.com/noticias/el_ministerio_de_transportes_presenta_su_plan_semestral_para_fortalecer_la_conectividad_terrestre_postal_y_digital). [A digital-transformation agreement with Nigeria](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_y_nigeria_estrechan_lazos_con_un_acuerdo_clave_para_la_transformacion_digital) was signed in February 2026, with both foreign ministers present. In March 2026 INEGE's director-general [spoke for the African Group at the 57th UN Statistical Commission](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_lidera_la_voz_de_africa_para_el_fortalecimiento_de_las_estadisticas_sanitarias_globales). [He pressed for consolidated civil-registration and vital-statistics systems](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_lidera_la_voz_de_africa_para_el_fortalecimiento_de_las_estadisticas_sanitarias_globales).
+Equatorial Guinea and Gabon [launched Roaming Cero CEMAC on 18 November 2025](https://www.guineaecuatorialpress.com/index.php/noticias/guinea_ecuatorial_y_gabon_firman_acuerdos_de_cooperacion_en_telecomunicaciones), removing extra roaming charges between them. [In June 2026 Gabon's regulator put Equatorial Guinea's operator coverage under the CEMAC roaming regulation at 100 per cent](https://www.arcep.ga/pages/detail_actu/114). [Extending it to Cameroon, Chad and the Central African Republic is an objective of the ministry's July–December 2026 plan](https://www.guineaecuatorialpress.com/noticias/el_ministerio_de_transportes_presenta_su_plan_semestral_para_fortalecer_la_conectividad_terrestre_postal_y_digital). [A digital-transformation agreement with Nigeria](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_y_nigeria_estrechan_lazos_con_un_acuerdo_clave_para_la_transformacion_digital) was signed in February 2026, with both foreign ministers present. In March 2026 INEGE's director-general [spoke for the African Group at the 57th UN Statistical Commission](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_lidera_la_voz_de_africa_para_el_fortalecimiento_de_las_estadisticas_sanitarias_globales). [He pressed for consolidated civil-registration and vital-statistics systems](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_lidera_la_voz_de_africa_para_el_fortalecimiento_de_las_estadisticas_sanitarias_globales).
 
 ### Standards
 <!-- gov.standards -->

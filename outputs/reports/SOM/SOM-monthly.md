@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: SOM
-ledger_rows: 31
+ledger_rows: 33
 not_held: 1
-record: ae592f062454
+record: fde8cb4be008
 ---
 
 # News, Oct – Nov 2026
@@ -79,6 +79,42 @@ Somalia's parliament is reviewing a draft Penal Code to replace the 1962 code, a
 **[Somalia’s House of the People Approves the Digital Transactions Bill with 137 Votes in Favour](https://www.africa-newsroom.com/press/somalias-house-of-the-people-approves-the-digital-transactions-bill-with-137-votes-in-favour)** — Ministry of Communications and Technology, Somalia (via Africa Newsroom), 21 October 2026
 
 Somalia's House of the People passed the Digital Transactions Bill on 21 October 2026 with 137 votes in favour, giving a legal framework to digital transactions and mobile money. The bill was drafted by the communications ministry; the release does not mention the Senate stage or assent.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somali Upper House Approves Cybersecurity Bill to Strengthen Digital Security](https://sonna.so/en/article/Somali-Upper-House-Approves-Cybersecurity-Bill-to-Strengthen-Digital-Security)** — Somali National News Agency (SONNA), 28 November 2026
+
+Federal Parliament upper chamber passes bill; minister cites data, systems and critical-infrastructure protection.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somali Upper House Approves Cybersecurity Bill](https://somaliprobe.com/somali-upper-house-approves-cybersecurity-bill/)** — Somali Probe, 29 November 2026
+
+27 for, one abstention, 28 Nov 2026; SOM-CIRT created; final text unpublished; e-governance bill at first reading.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Governance Bill</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Somali Upper House Approves Cybersecurity Bill](https://somaliprobe.com/somali-upper-house-approves-cybersecurity-bill/)** — Somali Probe, 29 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -168,7 +204,7 @@ Minister Mohamed Adan Moallim Ali said on 15 November 2026 that all Somali telec
 
 <div class="bulletin-item" markdown="1">
 
-**[Colocation And Web Hosting Services](https://www.dalkomsomalia.com/managed-national.php?id=187)** — Dalkom Somalia, 16 October 2026
+**[Colocation And Web Hosting Services](https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187)** — Dalkom Somalia, 16 October 2026
 
 Somali operator Dalkom offers colocation and hosting in its own data centres in Mogadishu and Nairobi, connected to a redundant 10 Gbps backbone. The company says it holds stakes in the EASSy cable and WIOCC.
 

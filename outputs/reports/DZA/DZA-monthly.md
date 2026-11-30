@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: DZA
-ledger_rows: 51
+ledger_rows: 53
 not_held: 6
-record: 67ca5ba71e2f
+record: ca4885fd04cb
 ---
 
 # News, Oct – Nov 2026
@@ -673,6 +673,34 @@ Summarised under [Connectivity](#connectivity).
 **[المديرية العامة للجمارك تتدعم بمركز عمليات مخصص للمتابعة الآنية للأنشطة الجمركية](https://news.radioalgerie.dz/ar/node/99005)** — Radio Algérienne, 14 November 2026
 
 Algeria's customs directorate opened an operations centre in Algiers on 14 November 2026 to monitor customs activity in real time. It collects data round the clock from regional operations centres and issues intelligence bulletins to senior officials. An application for tracking customs operational teams was also presented.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electricity and gas consumption information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérisation : l'Algérie prépare des systèmes d'information de suivi de la consommation d'énergie et de carburants](https://www.expressdz.dz/2026/11/27/numerisation-lalgerie-prepare-des-systemes-dinformation-de-suivi-de-la-consommation-denergie-et-de-carburants/)** — L'Express DZ, 27 November 2026
+
+Fuel system to link about 2,650 service stations over sovereign IRIES network; electricity and gas system to follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fuel and petroleum-products supply information system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Numérisation : l'Algérie prépare des systèmes d'information de suivi de la consommation d'énergie et de carburants](https://www.expressdz.dz/2026/11/27/numerisation-lalgerie-prepare-des-systemes-dinformation-de-suivi-de-la-consommation-denergie-et-de-carburants/)** — L'Express DZ, 27 November 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: XAF
-ledger_rows: 118
+ledger_rows: 121
 not_held: 3
-record: 032e61f78cc6
+record: 42e794e02108
 ---
 
 # News, Oct – Nov 2026
@@ -1984,6 +1984,20 @@ The Gates Foundation committed US$1,285,123 in October 2026 to Cenfri in Cape To
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Google Play Indie Games Fund for Africa 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google — Indie Games Fund for Africa, 2026](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — Google Play (Google), 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+Non-dilutive grants of USD 50k-200k to ten studios in Nigeria, South Africa, Ghana and Kenya; announced October 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AI 10 Billion Initiative</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2105,6 +2119,34 @@ Saviu announced on 17 November 2026 the final close of its second fund at EUR 40
 **[Wamkele Mene : « Nous devons considérer l’Afrique comme un seul et même marché numérique » - Digital Business Africa](https://www.digitalbusiness.africa/wamkele-mene-nous-devons-considerer-lafrique-comme-un-seul-et-meme-marche-numerique/)** — Digital Business Africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 AfCFTA Secretariat head Wamkele Mene said in an interview published on 19 November 2026 that the Digital Trade Fund is in its final stage. A board is being formed. He said the Secretariat intervened with governments over a bank's data transfer from Southern to West Africa. He said PAPSS use in Central Africa awaits central-bank authorisation of commercial banks, after BEAC's accession.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Africa Fuzé pre-seed programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Invest & Connect by EMERGING Valley / Sokhna Maimouna Kabir Mbaye : « L’action de Digital Africa se situe en dehors des grands marchés traditionnels africains »](https://www.africapresse.paris/Invest-Connect-by-EMERGING-Valley-Sokhna-Maimouna-Kabir-Mbaye-L-action-de)** — AfricaPresse.Paris, 29 November 2026
+
+Fuzé: about EUR 6m of EUR 10m deployed in 78 startups, 17 countries; Seed Fund closing at EUR 30-50m, launch 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Africa Seed Fund</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Invest & Connect by EMERGING Valley / Sokhna Maimouna Kabir Mbaye : « L’action de Digital Africa se situe en dehors des grands marchés traditionnels africains »](https://www.africapresse.paris/Invest-Connect-by-EMERGING-Valley-Sokhna-Maimouna-Kabir-Mbaye-L-action-de)** — AfricaPresse.Paris, 29 November 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 

@@ -1,6 +1,6 @@
 ---
 title: South Sudan: status report
-compiled: 2026-11-26
+compiled: 2026-11-30
 place: SSD
 region: XEA
 built_by: STATUS-INIT
@@ -75,7 +75,7 @@ In 2025 South Sudan had [no e-participation or public consultation platform, and
 
 [Freedom of expression and belief fell 16.7 points over 2014-2023 to 15.6 of 100, 51st of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ss.pdf). [It is one of South Sudan's ten most deteriorated governance measures](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ss.pdf). [Media freedom scored 30.7 of 100 in 2023, 49th of 54 and down 5.1 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ss.pdf). The country has [never held a national election](https://www.radiotamazuj.org/en/news/article/uncertainty-surrounds-plan-to-start-voter-registration), and nationwide voter registration was still being set up in mid-2026.
 
-At a Juba panel on 2 September 2026, [officials of the national human rights commission rated the country weak on transparency and very weak on accountability](https://www.radiotamazuj.org/en/news/article/rights-officials-accuse-government-of-treating-civil-society-as-enemies). On 31 August 2026 [the information technology minister denied two documents alleging a US$15m influence payment by the firms contracted for e-government](https://www.eyeradio.org/ateny-dismisses-alleged-15-million-dollar-transfer-documents-as-fake/).
+At a Juba panel on 2 September 2026, [officials of the national human rights commission rated the country weak on transparency and very weak on accountability](https://www.radiotamazuj.org/en/news/article/rights-officials-accuse-government-of-treating-civil-society-as-enemies). On 31 August 2026 [the information technology minister denied two documents alleging a US$15m influence payment by the firms contracted for e-government](https://web.archive.org/web/20260831142555/https://www.eyeradio.org/ateny-dismisses-alleged-15-million-dollar-transfer-documents-as-fake/).
 
 ## Finance
 

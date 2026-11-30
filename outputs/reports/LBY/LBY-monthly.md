@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: LBY
-ledger_rows: 33
+ledger_rows: 35
 not_held: 3
-record: d7aef5dabdb2
+record: 221785de120c
 ---
 
 # News, Oct – Nov 2026
@@ -24,6 +24,8 @@ record: d7aef5dabdb2
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -530,6 +532,20 @@ Libya's General Authority for Media Content Monitoring is drafting a guide on AI
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diwan Bot (Audit Bureau AI model)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+Diwan Bot version 2 adapted for Tunisia's Court of Accounts as Sanad; shown at ARABOSAI workshop.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -565,6 +581,28 @@ Libya's Ministry of Social Affairs and the Minister of State for Digital Economy
 **[#اتفاقية_وتعاون](https://www.aonsrt.ly/2026/10/21/%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9_%d9%88%d8%aa%d8%b9%d8%a7%d9%88%d9%86/)** — Libyan Authority for Scientific Research and Technology, 21 October 2026
 
 Libya's Authority for Scientific Research signed a memorandum with the office of the Minister of State for Digital Economy and AI, launching a national programme of Libyan experts and researchers in the digital economy and AI. It also covers a national database of experts, links with the diaspora, an annual forum to review digital transformation plans and a joint implementation team; the signing date is not stated.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital accessibility policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إمكانية الوصول الرقمي لذوي الإعاقة محور ندوة علمية في بنغازي](https://www.lananews.com/ar/?p=516638)** — صحيفة الأنباء الليبية, 28 November 2026
+
+GIA updating the national digital accessibility policy issued around end 2024; WCAG-based recommendations.
 
 </div>
 

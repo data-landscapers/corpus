@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: TUN
-ledger_rows: 64
+ledger_rows: 67
 not_held: 4
-record: be501a3e89bf
+record: 64ebc5b92f31
 ---
 
 # News, Oct – Nov 2026
@@ -355,6 +355,20 @@ Tunisia's interior ministry, answering a deputy's written question, said its pla
 **[Foreign Trade: Ministry Simplifies Procedures Via Electronic Single Window - Tunisia Online News](https://www.tunisiaonlinenews.com/foreign-trade-ministry-simplifies-procedures-via-electronic-single-window/)** — Tunisia Online News, 17 November 2026
 
 Tunisia's trade ministry named a national electronic single window for import, export and transit as a priority under the WTO Trade Facilitation Agreement. It said this at the third meeting of the national monitoring commission, on about 16 November 2026. The ministry called for funding requests to international partners to finance the system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business register and continuing-training centre interoperability link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RNE-CNFCPP : un accord pour renforcer la formation continue en Tunisie](https://www.webmanagercenter.com/2026/11/27/578164/rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie/)** — Webmanagercenter, 27 November 2026
+
+Business registry and training centre convention; planned interoperability link for automated exchange of economic data.
 
 </div>
 
@@ -922,6 +936,20 @@ Tunisia's Court of Audit has approved a strategy for using AI that covers 46 pos
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sanad AI audit platform at the Court of Accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Diwan Bot version 2 adapted for Tunisia's Court of Accounts as Sanad; shown at ARABOSAI workshop.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -947,6 +975,20 @@ The EU-funded hub marked its fifth anniversary on 23 October 2026. It reported s
 **[Tunisie : 356,8 millions $ pour la transformation numérique en 2027 face à des défis persistants](https://www.agenceecofin.com/actualites-numerique/0911-143235-tunisie-356-8-millions-pour-la-transformation-numerique-en-2027-face-a-des-defis-persistants)** — Agence Ecofin, 9 November 2026
 
 Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPTIC employment and ICT start-up project (KOICA and ILO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[75 startups et 11 plans régionaux pour booster l’emploi en Tunisie](https://www.leconomistemaghrebin.com/2026/11/29/75-startups-et-11-plans-regionaux-pour-booster-lemploi-en-tunisie/)** — L’Économiste Maghrébin, 29 November 2026
+
+KOICA-ILO project: 75 ICT startups, 11 regional employment plans, all 24 governorates by end-2027; no amount given.
 
 </div>
 

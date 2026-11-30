@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: SLE
-ledger_rows: 35
+ledger_rows: 37
 not_held: 4
-record: 853dc77759e3
+record: 92417a7d887e
 ---
 
 # News, Oct – Nov 2026
@@ -370,6 +370,20 @@ Sierra Leone's National Communications Authority stepped up a nationwide campaig
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory linking of bank accounts to a TIN or NIN</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government of Sierra Leone to Require Bank Accounts to Be Linked to TIN or National ID Numbers](https://sierraloaded.sl/news/govt-require-bank-accounts-linked-tin-id/)** — Sierraloaded, 28 November 2026
+
+FY2027 budget proposal to cross-check transaction data against tax returns; no deadline or process given.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -581,8 +595,26 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
+
+</div>
+
+</div>
 
 ### Research institutions
 

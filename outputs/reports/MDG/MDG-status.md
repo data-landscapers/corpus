@@ -1,12 +1,12 @@
 ---
 title: Madagascar: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: MDG
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 25
-sources_cited: 283
+sources_cited: 284
 sections_written: 39
 not_established: 1
 acquire_lines: 25
@@ -150,7 +150,7 @@ On those regional figures, three of the four southern regions are covered above 
 ### Data Storage
 <!-- infra.store -->
 
-[PRODIGY safeguard documents of April 2026 place the primary data centre and the identity-card personalisation centre at Tsimbazaza](https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/). [They place the secondary data centre at Iavoloha, and renovate the Unité de Gouvernance Digitale's building at Andafiavaratra](https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/).
+[PRODIGY safeguard documents of April 2026 place the primary data centre and the identity-card personalisation centre at Tsimbazaza](https://web.archive.org/web/20260610031927/https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/). [They place the secondary data centre at Iavoloha, and renovate the Unité de Gouvernance Digitale's building at Andafiavaratra](https://web.archive.org/web/20260610031927/https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/).
 
 [Cooling equipment for the Iavoloha site went to national quotation in August 2025](https://digital.gov.mg/2025/08/28/avis-dc-41-2025-prodigy/). [Five further tenders opened in December 2025, covering biometric-enrolment supplies and the rehabilitation of both sites](https://www.biometricupdate.com/202512/madagascar-launches-several-tenders-to-advance-prodigy-digital-government-project). [Their closing date was moved to 30 June 2026](https://www.biometricupdate.com/202512/madagascar-launches-several-tenders-to-advance-prodigy-digital-government-project). [A three-lot national tender for the data centres' IT infrastructure was opened publicly on 20 March 2026, with delivery set at 90 days](https://digital.gov.mg/2026/02/12/addendum-n01-daoi-cnibiometrique-prodigy-2/). [It requires the winning bidder to disclose its beneficial owners](https://digital.gov.mg/2026/02/12/addendum-n01-daoi-cnibiometrique-prodigy-2/).
 
@@ -403,7 +403,7 @@ Around four in five Malagasy [did not use the internet in 2024](https://www.ecof
 
 [MICS-7, the first such survey since 2018, ran fieldwork from late December 2024 to May 2025 across about 20,000 households](https://instat.mg/p/enquete-par-grappes-a-indicateurs-multiples-mics-7-2025). [It reported in February 2026](https://instat.mg/p/enquete-par-grappes-a-indicateurs-multiples-mics-7-2025). [INSTAT said in February 2026 that it informs about 43% of Madagascar's SDG indicators](https://instat.mg/p/enquete-par-grappes-a-indicateurs-multiples-mics-7-2025). [The round measures 43 indicators across 11 SDGs](https://madagascar.un.org/fr/311176-madagascar-enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-multiples-2025-et-les-objectifs-de). [The health ministry's 26th statistical yearbook, posted in February 2026, is compiled from facilities' monthly reports](https://instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf). [In February 2026 INSTAT published the Livret Genre, its first gender-statistics compendium](https://www.instat.mg/documents/upload/main/Madagascar_Livret_Genre_2026.pdf).
 
-[The fourth population and housing census is planned for 2028, its project document presented in May 2026](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4). [No budget, timetable or settled strategy is attached to it](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4).
+[The fourth population and housing census is planned for 2028, its project document presented in May 2026](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4). [No budget, timetable or settled strategy is attached to it](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4). [In November 2026 INSTAT's census teams trained with the UN Economic Commission for Africa on tablet collection and real-time quality-control dashboards, for what is to be the country's first fully digital census](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4).
 
 [In March 2026 an IMF mission welcomed the government-finance-statistics decree and recommended a GFS committee](https://www.imf.org/en/publications/technical-assistance-reports/issues/2026/06/17/republic-of-madagascar-technical-assistance-report-report-on-government-finance-statistics-577006). [The Treasury says coverage extends only to entities it tracks itself, and granularity is too thin for a complete balance sheet](https://web.archive.org/web/20260616213933/http://www.tresorpublic.mg/?p=38388).
 
@@ -417,7 +417,7 @@ Every major statistical undertaking on the record between August 2025 and June 2
 
 [Décret n° 2025-1526 of 3 December 2025 laid an 88-article text before Parliament](https://pub-7e0d3a35c1b949698a7ced344fa56252.r2.dev/textes/017-2025/PROJET_LAICP___PR_SENT_E_AU.PDF). [It makes accessibility, systematic disclosure and free access principles](https://pub-7e0d3a35c1b949698a7ced344fa56252.r2.dev/textes/017-2025/PROJET_LAICP___PR_SENT_E_AU.PDF). [Its article 4.10 requires progressive digitalisation of public services](https://pub-7e0d3a35c1b949698a7ced344fa56252.r2.dev/textes/017-2025/PROJET_LAICP___PR_SENT_E_AU.PDF).
 
-[Open Data Watch's 2024 inventory scores zero out of ten in five categories](https://odin.opendatawatch.com/data). [They are digital and ICT economic statistics, energy, pollution, crime, and health facilities](https://odin.opendatawatch.com/data). [In 2023 the Ibrahim Index put disclosure of public records at 27.9 out of 100 and accessibility at 29.1](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-mg.pdf). [Two PRODIGY safeguard documents released in April 2026 cannot be downloaded](https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/).
+[Open Data Watch's 2024 inventory scores zero out of ten in five categories](https://odin.opendatawatch.com/data). [They are digital and ICT economic statistics, energy, pollution, crime, and health facilities](https://odin.opendatawatch.com/data). [In 2023 the Ibrahim Index put disclosure of public records at 27.9 out of 100 and accessibility at 29.1](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-mg.pdf). [Two PRODIGY safeguard documents released in April 2026 cannot be downloaded](https://web.archive.org/web/20260610031927/https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/).
 
 [Since August 2025 INSTAT's public microdata platform, financed under the World Bank's STATCAP-II, has opened data from the 2018 census and later household surveys](http://mail.mfb.gov.mg/page_personnalisee/index/news/1673). [In February 2025 the finance ministry launched PortES, an open socio-economic data portal, with UNDP support](https://www.undp.org/fr/madagascar/actualites/portes-transparence-des-donnees-et-informations-socioeconomiques-madagascar). [In 2025 EITI Madagascar built a new extractives data platform with US Embassy support](https://eiti.org/sites/default/files/EITI%20Progress%20Report%202025.pdf). [The Cour de cassation's free online case-law database, launched in May 2025, held 1,003 decisions in October 2026](https://newsmada.com/2026/10/31/justice-595-arrets-selectionnes-pour-enrichir-la-jurisprudence/). [On 29 October 2026 a committee approved 595 more judgments from 2019-2022 for it](https://newsmada.com/2026/10/31/justice-595-arrets-selectionnes-pour-enrichir-la-jurisprudence/).
 
@@ -478,7 +478,7 @@ No Indian government or Indian-financed digital initiative in Madagascar had bee
 ### Digital sovereignty
 <!-- geopol.sovereignty -->
 
-[In May 2025 Madagascar contracted France's IN Groupe for about €8.5 million to supply the identity database management system, with Laxton supplying the enrolment kits](https://www.biometricupdate.com/202505/madagascar-selects-in-groupe-for-e8-5m-digital-id-contract). [The system is to sit in the primary state data centre at Tsimbazaza, with a secondary site at Iavoloha (April 2026)](https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/). No statement on who holds the source code and operating skills had been found as at September 2026. Nor had one on how the state could exit the contract.
+[In May 2025 Madagascar contracted France's IN Groupe for about €8.5 million to supply the identity database management system, with Laxton supplying the enrolment kits](https://www.biometricupdate.com/202505/madagascar-selects-in-groupe-for-e8-5m-digital-id-contract). [The system is to sit in the primary state data centre at Tsimbazaza, with a secondary site at Iavoloha (April 2026)](https://web.archive.org/web/20260610031927/https://digital.gov.mg/en/2026/04/21/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar-2-2/). No statement on who holds the source code and operating skills had been found as at September 2026. Nor had one on how the state could exit the contract.
 
 [In September 2026 the social-protection fund FID was tendering the lease of two cloud servers under World Bank financing](https://www.fid.mg/location-de-deux-02-serveurs-clouds-pour-le-fid-sous-financement-eager-dcot-n01-dc-fid-dg-eager-26-29-09-2026/). No rule fixing where state data is held had been found as at September 2026. The data, portability and exit terms of the Huawei-built government network financed by China Eximbank in 2020 had not been published as at September 2026, nor had those of the IN Groupe contract.
 

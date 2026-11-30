@@ -1,12 +1,12 @@
 ---
 title: Angola: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: AGO
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-04
 intersections_read: 12
-sources_cited: 313
+sources_cited: 314
 sections_written: 39
 not_established: 0
 acquire_lines: 47
@@ -195,7 +195,7 @@ Commercial capacity is thin and sits in Luanda, where [Raxio opened AG1 at Cacua
 ### Digital Identity and CRVS
 <!-- dpi.id -->
 
-[By 24 September 2026, 17,166,000 identity cards had been issued, the registries director said](https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/). [More than 1,100,000 of them were issued in the universalisation campaign](https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/). [The target is a card for every adult in the civil registry by December 2026](https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/). [At the 2024 census reference date, 52.4% of Angolans aged five and over held the Bilhete de Identidade](https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf). [It was 63% in towns and 30.9% in rural areas](https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf) (2024). [A Council of Ministers bill of 29 April 2026 would make the card the sole valid identification document](https://angop.ao/noticias/politica/bi-passa-ser-documento-unico-valido-para-identificacao/). On 30 October 2026 the National Assembly [approved in detail the bill's chapters on the criminal record and a confidential register for minors](https://parlamento.ao/Noticia_72422).
+[By 24 September 2026, 17,166,000 identity cards had been issued, the registries director said](https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/). [More than 1,100,000 of them were issued in the universalisation campaign](https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/). [The target is a card for every adult in the civil registry by December 2026](https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/). [At the 2024 census reference date, 52.4% of Angolans aged five and over held the Bilhete de Identidade](https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf). [It was 63% in towns and 30.9% in rural areas](https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf) (2024). [A Council of Ministers bill of 29 April 2026 would make the card the sole valid identification document](https://angop.ao/noticias/politica/bi-passa-ser-documento-unico-valido-para-identificacao/). On 27 November 2026 the National Assembly [adopted the law unanimously, making the card free on first issue and setting minimisation and traceability rules for the biometric data behind it; it awaited publication in the official gazette](https://fr.allafrica.com/stories/202611280192.html).
 
 [All 21 provinces printed the card locally as at July 2026](https://angop.ao/noticias/politica/impressao-do-bi-abrange-todas-as-provincias-do-pais/). [A home enrolment service started across Luanda province on 28 July 2026](https://angop.ao/noticias/politica/ministerio-da-justica-lanca-servico-de-tratamento-do-bi-ao-domicilio/). [More than 120,000 issued cards sat uncollected in July 2026](https://angop.ao/noticias/politica/mais-de-120-mil-bilhetes-de-identidade-aguardam-levantamento-em-todo-o-pais/).
 

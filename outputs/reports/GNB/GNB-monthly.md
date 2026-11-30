@@ -1,11 +1,11 @@
 ---
 title: Guinea-Bissau — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: GNB
-ledger_rows: 10
+ledger_rows: 11
 not_held: 2
-record: 18dc19c319f1
+record: 39a742adb060
 ---
 
 # News, Oct – Nov 2026
@@ -127,6 +127,8 @@ Summarised under [Connectivity](#connectivity).
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 </nav>
 
@@ -141,6 +143,22 @@ Summarised under [Connectivity](#connectivity).
 **[DGA e missão técnica do BAD avaliam a execução dos projetos de modernização e formação aduaneira](https://alfandegas.mef.gw/dga-e-missao-tecnica-do-bad-avaliam-a-execucao-dos-projetos-de-modernizacao-e-formacao-aduaneira/)** — Alfândegas da Guiné-Bissau, 13 October 2026
 
 Guinea-Bissau's customs directorate and an African Development Bank technical mission reviewed on 8 October 2026 the migration from SYDONIA++ to SYDONIA World, which is more than 80% complete, under the bank's PAGAP public administration project. The mission recommended installing the remaining modules, and supported a customs training centre in partnership with the national administration school.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-money wallet balance and loading limits (BCEAO Instruction 020)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BCEAO duplica limite das carteiras móveis para 4 milhões de francos na UEMOA](https://fintechs.ao/bceao-duplica-limite-carteiras-moeda-electronica-guine-bissau-uemoa/)** — FinTechs, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Wallet ceiling CFAF 2m to 4m from 2 November 2026; Bissau issuers silent on implementation at end-October.
 
 </div>
 

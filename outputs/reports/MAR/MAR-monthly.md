@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: MAR
-ledger_rows: 53
+ledger_rows: 54
 not_held: 13
-record: b3e3c7a2792a
+record: fa2c22d0a6d6
 ---
 
 # News, Oct – Nov 2026
@@ -647,6 +647,20 @@ Samsung Pay launched in Morocco on 5 November 2026 using Mastercard's tokenisati
 **[Morocco is making property paperwork a little less complicated](https://lnt.ma/morocco-is-making-property-paperwork-a-little-less-complicated/)** — La Nouvelle Tribune, 11 November 2026
 
 Morocco's land conservation agency, ANCFCC, has opened an online service for ownership certificates (reported 11 November 2026). Owners of registered property can request and download them without visiting a registry office. The agency says it aims to cut waiting times and protect personal information.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sijil Coop national cooperatives platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق المنصة الوطنية «Sijil Coop» لرقمنة المساطر القانونية للتعاونيات وتعزيز الحكامة الرقمية للقطاع التعاوني بالمغرب](https://mtaess.gov.ma/ar/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-sijil-coop-%D9%84%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3/)** — Ministère délégué chargé de l'Artisanat et de l'Économie sociale et solidaire (Maroc), 28 November 2026
+
+Cooperatives' name approval, court-register entry, annual filings and deregistration online; with justice ministry, ODCO.
 
 </div>
 

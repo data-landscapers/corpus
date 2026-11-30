@@ -1,12 +1,12 @@
 ---
 title: Cape Verde: status report
-compiled: 2026-11-27
+compiled: 2026-11-30
 place: CPV
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 253
+sources_cited: 254
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -355,7 +355,7 @@ Against a state-wide execution rate of 76.5% in 2024 that is the worst of three 
 
 [The finance ministry's published series of Contas Gerais do Estado runs 2005 to 2024](https://www.mf.gov.cv/documents/198414/5884176/Conta+Geral+do+Estado+2024.pdf). [The 2024 account appeared on 30 September 2025](https://www.mf.gov.cv/documents/198414/5884176/Conta+Geral+do+Estado+2024.pdf). [The finest published record of state spending for 2025 and 2026 is therefore the provisional quarterly account](https://www.mf.gov.cv/documents/198414/6576107/Mapas_Contas_1%C2%BA_Trim_%202026_Site.xlsx). [It is an executive self-report, not an audited figure](https://www.mf.gov.cv/documents/198414/6576107/Mapas_Contas_1%C2%BA_Trim_%202026_Site.xlsx).
 
-[An open-data portal was among the 2024 deliverables named under the AEMEAP administrative modernisation strategy](https://www.governo.cv/ministra-edna-oliveira-ouvida-na-1a-comissao-especializada-no-ambito-da-discussao-na-especialidade-oe2024/). [It was a commitment in the 2023-2025 Open Government Partnership action plan](https://www.opengovpartnership.org/members/cabo-verde/commitments/CV0004/). It is also part of what [an African Development Bank programme of 2024-2025 funds](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-CV-K00-019), alongside a transparency portal [put to public consultation in 2025](https://www.governo.cv/portal-da-transparencia-em-consulta-publica/). By 2025 government reported [a portal carrying a comprehensive catalogue, updated on annual, quarterly and monthly cycles](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). On 31 July 2026 the Prime Minister [pledged an open-data policy and a national portal of public documents](https://observador.pt/2026/07/31/primeiro-ministro-cabo-verdiano-anuncia-avaliacao-independente-ao-ine-por-alegada-manipulacao-de-dados/). [Decreto-Lei 45/2026 charges a directorate of the new state-reform ministry with promoting open data and implementing that portal](https://faolex.fao.org/docs/pdf/cvi248337.pdf). No portal is yet live.
+[An open-data portal was among the 2024 deliverables named under the AEMEAP administrative modernisation strategy](https://www.governo.cv/ministra-edna-oliveira-ouvida-na-1a-comissao-especializada-no-ambito-da-discussao-na-especialidade-oe2024/). [It was a commitment in the 2023-2025 Open Government Partnership action plan](https://www.opengovpartnership.org/members/cabo-verde/commitments/CV0004/). [The plan's independent results report of November 2025 found that commitment not started](https://www.opengovpartnership.org/wp-content/uploads/2025/11/Cabo-Verde_Results-Report_2023%E2%80%932025_EN.pdf). It is also part of what [an African Development Bank programme of 2024-2025 funds](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-CV-K00-019), alongside a transparency portal [put to public consultation in 2025](https://www.governo.cv/portal-da-transparencia-em-consulta-publica/). By 2025 government reported [a portal carrying a comprehensive catalogue, updated on annual, quarterly and monthly cycles](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). On 31 July 2026 the Prime Minister [pledged an open-data policy and a national portal of public documents](https://observador.pt/2026/07/31/primeiro-ministro-cabo-verdiano-anuncia-avaliacao-independente-ao-ine-por-alegada-manipulacao-de-dados/). [Decreto-Lei 45/2026 charges a directorate of the new state-reform ministry with promoting open data and implementing that portal](https://faolex.fao.org/docs/pdf/cvi248337.pdf). No portal is yet live.
 
 ### Geospatial data
 <!-- data.geospatial -->

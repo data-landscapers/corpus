@@ -1,12 +1,12 @@
 ---
 title: Guinea-Bissau: status report
-compiled: 2026-11-26
+compiled: 2026-11-30
 place: GNB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-27
 intersections_read: 22
-sources_cited: 183
+sources_cited: 184
 sections_written: 39
 not_established: 2
 acquire_lines: 31
@@ -210,7 +210,7 @@ In March 2026 the UN Development Programme [began building the national data cen
 <!-- derived -->
 That single licence is the joint-smallest payment-institution sector in the monetary union, level with Niger's and set against eleven in Senegal, nine in Côte d'Ivoire and three in Togo.
 
-[Règlement n° 15/2002/CM/UEMOA sets the Union-wide framework for payment systems](https://downloads.bceao.int/sites/default/files/2017-11/8-%20Reglement_n_15_2002_CM_UEMOA_relatif_aux_systemes_de_paiement_dans_les_Etats_membres_de_l_UEMOA.pdf). [Instruction n° 001-01-2024 binds banks, payment institutions, microfinance and e-money institutions alike](https://ns2.bceao.int/sites/default/files/inline-files/Instruction%20N%C2%B0001-01-2024%20relative%20aux%20services%20de%20paiement%20dans%20l%27UMOA%20%20ok.pdf). [The BCEAO oversees the infrastructures and the means of payment itself](https://www.bceao.int/sites/default/files/2021-03/Instruction%20n%C2%B0001-03-2021%20fixant%20les%20modalit%C3%A9s%20de%20surveillance%20des%20IMF%2C%20des%20moyens%20et%20services%20de%20paiement%20%282%29.pdf). [It runs SICA-UEMOA for retail clearing and STAR-UEMOA for gross settlement](https://www.bceao.int/en/content/payment-systems-management). [Opening a bank account requires the national ID card, ECOWAS card or passport](https://www.bceao.int/sites/default/files/2017-11/annexe_a_la_decision_no_26_portant_adoption_du_projet_de_loi_uniforme_lbc_ft.pdf).
+[Règlement n° 15/2002/CM/UEMOA sets the Union-wide framework for payment systems](https://downloads.bceao.int/sites/default/files/2017-11/8-%20Reglement_n_15_2002_CM_UEMOA_relatif_aux_systemes_de_paiement_dans_les_Etats_membres_de_l_UEMOA.pdf). [Instruction n° 001-01-2024 binds banks, payment institutions, microfinance and e-money institutions alike](https://ns2.bceao.int/sites/default/files/inline-files/Instruction%20N%C2%B0001-01-2024%20relative%20aux%20services%20de%20paiement%20dans%20l%27UMOA%20%20ok.pdf). [The BCEAO oversees the infrastructures and the means of payment itself](https://www.bceao.int/sites/default/files/2021-03/Instruction%20n%C2%B0001-03-2021%20fixant%20les%20modalit%C3%A9s%20de%20surveillance%20des%20IMF%2C%20des%20moyens%20et%20services%20de%20paiement%20%282%29.pdf). [It runs SICA-UEMOA for retail clearing and STAR-UEMOA for gross settlement](https://www.bceao.int/en/content/payment-systems-management). [From 2 November 2026 it doubled the ceiling on a customer's e-money balance with one issuer to CFAF 4 million](https://fintechs.ao/bceao-duplica-limite-carteiras-moeda-electronica-guine-bissau-uemoa/). [Opening a bank account requires the national ID card, ECOWAS card or passport](https://www.bceao.int/sites/default/files/2017-11/annexe_a_la_decision_no_26_portant_adoption_du_projet_de_loi_uniforme_lbc_ft.pdf).
 
 [In May 2024 the Ministries of Finance and Public Administration launched a blockchain platform monitoring bank payment of public salaries and pensions in real time](https://www.imf.org/en/news/articles/2024/05/29/pr-24188-guinea-bissau-a-blockchain-platform-to-strengthen-wage-bill-management-goes-live). [The public wage bill fell from 84% of tax revenues in 2020 to 50% by October 2024, against a WAEMU criterion of 35%](https://www.imf.org/en/News/Articles/2024/10/02/cf-guinea-bissau-is-using-blockchain-to-boost-fiscal-transparency). [A UN joint programme paid the first national cash transfer by mobile money from 21 September 2023, three instalments of XOF 40,000 to 1,500 households](https://mptf.undp.org/sites/default/files/documents/2026-05/guinea-bissau_sids_final_report.pdf). [A Treasury Single Account regulation approved in March 2025 requires all public funds to be held in it, at the BCEAO](https://www.mef.gw/noticias/aprovada-o-regulamento-da-conta-unica-do-tesouro-publico-cut). [Tax can be paid from a phone through a bank or mobile operator, without an account or prior declaration](https://kontaktu.mef.gw/api/public_files/ahJL4HsBTtIyVO-stAXo.pdf).
 

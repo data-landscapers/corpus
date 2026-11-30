@@ -1,12 +1,12 @@
 ---
 title: Algeria: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: DZA
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 11
-sources_cited: 277
+sources_cited: 278
 sections_written: 39
 not_established: 2
 acquire_lines: 58
@@ -194,7 +194,7 @@ On 20 September 2026 the Council of Ministers [ordered a presidential decree on 
 
 [Electronic payment through the tax portal Jibayatic is mandatory for taxpayers under the Directorate of Large Enterprises](https://www.echoroukonline.com/bank-cards-and-transfers-introduced-for-tax-payments) (August 2026). [It is optional for the real, simplified-real and flat-rate regimes](https://www.echoroukonline.com/bank-cards-and-transfers-introduced-for-tax-payments). [The AADL3 social-housing programme takes payment by Edahabia or CIB card with no cash route](https://algeriatech.news/algeria-aadl3-egovernment-payment-cascade-digitization-2026/) (2025). [In March 2026 the employment agency was processing 140,000 Minha-platform applications for the DZD 18,000 unemployment allowance](https://lechodalgerie.dz/140-000-demandes-en-traitement-via-minha-lanem-accelere-les-procedures/).
 
-[Règlement 26-01 of 31 May 2026 fixes the composition and working arrangements of the National Payments Committee](https://www.echoroukonline.com/%d8%aa%d8%ad%d8%b1%d9%83-%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a5%d9%86%d9%87%d8%a7%d8%a1-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3). [The committee's main task is to draft a national strategy for developing payment instruments](https://www.echoroukonline.com/%d8%aa%d8%ad%d8%b1%d9%83-%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a5%d9%86%d9%87%d8%a7%d8%a1-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3). [Three security services sit on it](https://www.echoroukonline.com/%d8%aa%d8%ad%d8%b1%d9%83-%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a5%d9%86%d9%87%d8%a7%d8%a1-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3), and it owes an annual report on the state of payment instruments. [Operating rules for payment service providers were issued in August 2025](https://algerie-eco.com/2025/08/19/la-banque-dalgerie-publie-linstruction-sur-les-prestataires-de-services-de-paiement/). [In September 2026 a mobile operator's subsidiary was authorised to constitute itself as one](https://www.bank-of-algeria.dz/stoodroa/2026/09/communique-23-09-2026FR.pdf), with its licence still to be sought.
+[Règlement 26-01 of 31 May 2026 fixes the composition and working arrangements of the National Payments Committee](https://www.echoroukonline.com/%d8%aa%d8%ad%d8%b1%d9%83-%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a5%d9%86%d9%87%d8%a7%d8%a1-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3). [The committee's main task is to draft a national strategy for developing payment instruments](https://www.echoroukonline.com/%d8%aa%d8%ad%d8%b1%d9%83-%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a5%d9%86%d9%87%d8%a7%d8%a1-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3). [Three security services sit on it](https://www.echoroukonline.com/%d8%aa%d8%ad%d8%b1%d9%83-%d8%b1%d8%b3%d9%85%d9%8a-%d9%84%d8%a5%d9%86%d9%87%d8%a7%d8%a1-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%88%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3), and it owes an annual report on the state of payment instruments. [Règlement 25-02 of April 2025 requires a payment service provider to hold DZD 160 million of capital and to host its payment platform in Algeria](https://getsahla.com/sources/bda-reglement-25-02.pdf). [Operating rules for payment service providers were issued in August 2025](https://algerie-eco.com/2025/08/19/la-banque-dalgerie-publie-linstruction-sur-les-prestataires-de-services-de-paiement/). [In September 2026 a mobile operator's subsidiary was authorised to constitute itself as one](https://www.bank-of-algeria.dz/stoodroa/2026/09/communique-23-09-2026FR.pdf), with its licence still to be sought.
 
 ### Registries
 <!-- dpi.registry -->

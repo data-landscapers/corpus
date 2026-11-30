@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: AGO
 ledger_rows: 38
 not_held: 6
-record: 2a0816303186
+record: 4cb1dbd4d9f8
 ---
 
 # News, Oct – Nov 2026
@@ -349,6 +349,14 @@ Committees of Angola's National Assembly examined the government's bill on civil
 **[Deputados aprovam regras sobre registo criminal e protecção de dados de menores](https://parlamento.ao/Noticia_72422)** — Assembleia Nacional de Angola, 30 October 2026
 
 Angola's National Assembly approved in detail on 30 October 2026 two chapters of the civil and criminal identification bill. They set purpose-specific criminal record certificates valid for 90 days and a confidential register for minors. The justice minister said access to identification data must serve defined legal purposes, with no open access for the President or the Executive.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La nouvelle loi sur l'identification civile et criminelle consacre la carte d'identité comme document unique](https://fr.allafrica.com/stories/202611280192.html)** — Angola Press Agency (ANGOP), via AllAfrica, 27 November 2026
+
+Adopted unanimously 27 Nov 2026; first card free; minimisation and traceability rules for biometric data; awaits gazette.
 
 </div>
 

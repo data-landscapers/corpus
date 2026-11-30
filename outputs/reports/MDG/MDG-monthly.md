@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: MDG
-ledger_rows: 37
+ledger_rows: 38
 not_held: 5
-record: b8a6c3bc45a5
+record: d8cacfd60409
 ---
 
 # News, Oct – Nov 2026
@@ -372,7 +372,7 @@ Madagascar's electoral commission has provisionally registered 7,163,714 adults 
 
 <div class="bulletin-item" markdown="1">
 
-**[Immatriculation sur Nifonline — Espace contribuable](https://hetraonline.impots.mg/accueil/papier_inscri)** — Direction Générale des Impôts (Madagascar), 17 October 2026
+**[Immatriculation sur Nifonline — Espace contribuable](https://web.archive.org/web/20260214215556/https://hetraonline.impots.mg/Accueil/papier_inscri)** — Direction Générale des Impôts (Madagascar), 17 October 2026
 
 Madagascar's tax directorate lets taxpayers apply for a tax identification number online through NIFONLINE. The page lists the documents individuals and companies must then present in person.
 
@@ -621,8 +621,26 @@ Madagascar's National Assembly runs an online portal for public consultations on
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fourth general population and housing census (RGPH-4)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
+
+Workshop 16-20 Nov 2026; first fully digital census; CAPI tablets, live QC dashboards, microdata release.
+
+</div>
+
+</div>
 
 ### Open data
 
