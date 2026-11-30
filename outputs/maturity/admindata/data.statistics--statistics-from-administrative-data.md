@@ -200,6 +200,7 @@ Justice records appeared in two publications, the latest in 2026; no other sourc
 
 - INSEED released the revised Annuaire statistique national 2024 in August 2026 (original December 2025), covering 2020 to 2024 and drawing mainly on administrative reports and sectoral information systems of ministries, with chapters on education, health, justice, social security and more; 63 of 67 targeted structures returned data ([source, 2026-08-01](https://web.archive.org/web/20260418122127/https://inseed.tg/download/7668/)).
 - The ministry says the 2022 justice yearbook rests on field collection of data from judicial services, courts, penitentiary establishments and maisons de justice, compiled by its statistics unit ([source, 2023-12-06](https://justice.gouv.tg/atelier-de-validation-de-lannuaire-statistique-et-du-document-danalyse-des-indicateurs-cles-2022-du-secteur-de-la-justice/)).
+- The DPSSE says the data on its portal come from annual collections from schools (Recensement Scolaire Annuel), which feed its statistical yearbooks for 2025-2026 ([source, 2026-08](https://planifeducation.gouv.tg/)).
 
 ### Tunisia: 4 Operating
 
@@ -230,9 +231,10 @@ Statistics from civil registration records were published in 2026; no administra
 
 ### Cameroon: 3 Established
 
-A regional yearbook drawn mainly from administrative records was published in 2024; no administrative source is known to have been published twice since 2023.
+The health ministry published its first report on hospital causes of death, for 2025, in 2026; no record source is known to be published twice.
 
-- The Institut National de la Statistique published the Annuaire Statistique de la Region du Nord-Ouest, Edition 2023, an annual regional compilation whose data it says come generally from local administrative sources and national surveys, without naming the sources ([source, 2024-08-12](https://ins-cameroun.cm/statistique/annuaire-statistique-de-la-region-du-nord-ouest-edition-2023/)).
+- The report gives causes of death certified in hospitals in Cameroon for 2025, published by MINSANTE's health information unit (Cellule des Informations Sanitaires) ([source, 2026-09-10](https://minsante.cm/site/sites/default/files/En-COMMUNIQUE%20DASHBOARD%20PUBLIC%20ET%20RAPPORT%20CMCD%202025.pdf)).
+- Cameroon's Ministry of Public Health announced on 10 September 2026 its first annual report on mortality and certified causes of death in hospitals, covering 2025, with causes of death by sex and age group ([source, 2026-09-10](https://minsante.cm/site/sites/default/files/En-COMMUNIQUE%20DASHBOARD%20PUBLIC%20ET%20RAPPORT%20CMCD%202025.pdf)).
 
 ### Ethiopia: 3 Established
 

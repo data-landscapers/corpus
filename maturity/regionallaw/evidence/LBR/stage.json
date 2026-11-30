@@ -1,16 +1,17 @@
 {
- "iso3": "LBR",
- "cells": [
-  {
-   "sub_indicator": "harmonisation",
-   "stage": "1",
-   "accepted": "none",
-   "effect": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBR-001",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-regionallaw.py."
-  }
- ]
+  "iso3": "LBR",
+  "cells": [
+    {
+      "sub_indicator": "harmonisation",
+      "stage": "2",
+      "accepted": "signed",
+      "effect": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBR-002",
+      "gaps": "No source found dates a ratification or accession. No national law giving effect to the ECOWAS roaming regulation has been found; the regulators' memorandum of August 2025 is not one.",
+      "note": "Stage 4c 2026-11-30: Liberia's regulator signed a free-roaming memorandum with Côte d'Ivoire's in August 2025 under the ECOWAS community regulation on free roaming, so Liberia is bound by a named regional act and question 1 is met. Not signing the Malabo Convention gives way to it; nothing shows ratification, so not 3.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

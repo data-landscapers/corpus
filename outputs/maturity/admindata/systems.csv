@@ -44,6 +44,7 @@ CMR,Fichier national de l'état civil,Fichier national de l'état civil,other,,B
 CMR,Rapport sur les statistiques de l'état civil au Cameroun (2018-2022),Cameroon,vital,,INS with BUNEC and MINSANTE,,2023-08-01-ins-cameroun-rapport-statistiques-etat-civil-2018-2022
 CMR,DHIS2,Cameroon,other,DHIS2,MINSANTE,,2023-08-01-ins-cameroun-rapport-statistiques-etat-civil-2018-2022
 CMR,"Annuaire statistique de la region du Nord-Ouest, edition 2023",Annuaire statistique de la region du Nord-Ouest 2023,admin,,Institut National de la Statistique,,2024-08-12-cmr-annuaire-statistique-de-la-region-du-nord-ouest-edition-2023
+CMR,Public dashboard of health statistics,dashboard.minsante.cm,other,web dashboard,"MINSANTE, Cellule des Informations Sanitaires","national, subnational",2026-09-10-cmr-press-release-public-dashboard-of-health-statistics-and-report-on-mort
 COD,"Fonction Publique en Chiffres, Edition 2025",Fonction Publique en Chiffres 2025,other,,"Cellule de Mise en Oeuvre de la Réforme de l'Administration (CMRAP), Ministère de la Fonction Publique",,2026-05-14-fonction-publique-en-chiffres-2025
 COD,Masina civil registration digitalisation pilot (DHIS2),DR Congo,vital,DHIS2,"UNICEF, BCNUDH, UNHCR, UNFPA with INS and Masina civil registry",commune,2025-08-18-rdc-masina-digitalisation-etat-civil
 COD,"Annuaire statistique de l'enseignement preprimaire, primaire et secondaire 2023-2024",Annuaire statistique scolaire 2023-2024,admin,,Ministry of National Education,,2026-10-03-cod-rdc-lannuaire-statistique-scolaire-2023-2024-desormais-accessible-au-p
@@ -326,6 +327,7 @@ TGO,Annuaire national 2025-2026,Annuaire national 2025-2026,other,,"DPSSE, Minis
 TGO,SIGE,Togo,admin,DHIS2; StatEduc; CSPro,Ministry of Education,national; regional; inspection,2026-05-04-gpe-kix-study-tour-education-data-system
 TGO,StatEduc,Togo,admin,StatEduc; DHIS2,"Ministry of Primary, Secondary, Technical Education",,2024-11-05 Togo - Integrating DHIS2 with existing EMIS systems
 TGO,Annuaire statistique 2022 du secteur de la justice,Annuaire statistique 2022 (justice),admin,yearbook,"Ministère de la Justice, cellule statistique",,2023-12-06-tgo-justice-validation-annuaire-statistique-2022
+TGO,Recensement Scolaire Annuel (RSA),RSA 2025-2026,other,"PDF questionnaires, planifeducation.gouv.tg portal","DPSSE, Ministere de l'Education nationale",,2026-08-01-tgo-direction-de-la-planification-des-statistiques-et-du-suivi-evaluation
 TUN,La protection sociale en Tunisie a travers le RGPH 2024 : etat des lieux,Bulletin protection sociale RGPH 2024 (Sept 2025),admin,PDF bulletin,Institut National de la Statistique,,2025-09-01-ins-protection-sociale-rgph-2024-administrative
 TUN,RGPH 2024,Recensement General de la Population et de l'Habitat 2024,other,,Institut National de la Statistique,,2025-09-01-ins-protection-sociale-rgph-2024-administrative
 TUN,Statistiques issues du Repertoire National des Entreprises 2023,"Statistiques issues du RNE, edition 2024 (data to 2023)",admin,PDF publication,Institut National de la Statistique,,2025-06-03-tunisie-ins-statistiques-repertoire-national-entreprises-2023

@@ -1,17 +1,18 @@
 {
- "iso3": "SWZ",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "3",
-   "census": "taken",
-   "results": "",
-   "survey": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SWZ-001",
-   "gaps": "No source found reports preliminary or final results of the census published.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "SWZ",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "4",
+      "census": "taken",
+      "results": "final",
+      "survey": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SWZ-007;SWZ-001",
+      "gaps": "No source found reports a national household survey with results published in the last three years; the latest on record are MICS5 of 2014 and the 2006-2007 DHS. The release date of the 2017 census's third volume is not given.",
+      "note": "Stage 4c 2026-11-30: the planning ministry's documents page lists the third volume of the 2017 Population and Housing Census, so results of a census counted in the last ten years are out. The page is dated 2026 by year and read as published by the as-at, under the stager brief; no household survey is shown published in three years, so not 5.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

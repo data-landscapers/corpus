@@ -1,19 +1,19 @@
 {
- "iso3": "SWZ",
- "cells": [
-  {
-   "sub_indicator": "inhouse",
-   "stage": "1",
-   "inhouse": "outsourced",
-   "agency": "",
-   "built": "",
-   "own": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SWZ-001",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-itcapacity.py.",
-   "as_at": "2026-11-27"
-  }
- ]
+  "iso3": "SWZ",
+  "cells": [
+    {
+      "sub_indicator": "inhouse",
+      "stage": "2",
+      "inhouse": "yes",
+      "agency": "",
+      "built": "",
+      "own": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SWZ-002",
+      "gaps": "No source found from 2023 or later says a government body builds or runs systems for the rest of government. The central bank's bond platform is not live until April 2027. A May 2026 report found 15 ministries without in-house ICT officers.",
+      "note": "Stage 4c 2026-11-30: the Central Bank of Eswatini built its Retail Bond Programme platform with its own software engineers, reported in November 2026, so government staff built a system and question 1 is met. No body is shown building or running systems for the rest of government, so not 3.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

@@ -20,12 +20,12 @@ The African Union's Data Policy Framework (2022) asks states to open government 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 5 |
+| 5 Mature | 6 |
 | 4 Operating | 7 |
 | 3 Established | 5 |
 | 2 Nascent | 31 |
 | 1 Absent | 0 |
-| Unplaced | 1 |
+| Unplaced | 0 |
 | No evidence | 5 |
 
 ## Countries
@@ -36,6 +36,15 @@ More than five national agencies published open-licensed data on one portal in 2
 
 - CITADEL says its portal holds more than 145 datasets from more than 5 national agencies and official portals ([source, 2026-06-17](https://data.citadel.bf/)).
 - Burkina Faso's INSD states it grants a worldwide, free, non-exclusive licence to copy, modify and distribute its data, including for commercial use, with attribution, for data on its website and open data portal ([source, 2026-10-16](https://www.insd.bf/fr/licence-data-insd)).
+
+### DR Congo: 5 Mature
+
+Four public bodies published data for download by 2026, the environment ministry's under an open licence.
+
+- ITIE-RDC, the DR Congo's extractive industries transparency body, publishes extractive revenue, mining production, mining-rights and contract datasets for download in CSV, Excel and JSON, with a public API ([source, 2026-11-12](https://www.itierdc.net/open-data/)).
+- The Ministry of Environment and Sustainable Development's MNV open-data page publishes the greenhouse gas inventory (1,027 records, 2000-2016) and climate indicators as CSV and a keyless public API under a CC BY 4.0 licence, allowing commercial reuse ([source, 2026-11](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)).
+- The national statistics institute INS of the DR Congo runs a statistical portal offering 15 searchable indicators that users can explore and export, the newest dated February 2026 ([source, 2026-02](https://www.ins.gouv.cd/portail-statistique)).
+- The DRC Ministry of Mines publishes validated mining statistics files for 2017 to 2025 on its statistics page, each stated to be open-access and downloadable, with no licence named ([source, 2025](https://www.mines.gouv.cd/public/statistique/pdf)).
 
 ### Liberia: 5 Mature
 
@@ -64,7 +73,7 @@ Four public bodies, among them National Treasury under an open licence, publishe
 
 - South Africa's National Treasury transparency portal offers monthly eTender procurement data from May 2021 for download in OCDS CSV, JSON and Excel under a Creative Commons BY 4.0 licence, with a JSON API ([source, 2026-11-11](https://data.etenders.gov.za/home/index)).
 - The National Treasury's Office of the Chief Procurement Officer publishes eTenders procurement data from February 2017 to September 2026 for download in JSON, Excel and CSV under the Open Data Commons PDDL licence, with 35,309 tenders and 9,551 awards ([source, 2026-09](https://data.open-contracting.org/en/publication/143)).
-- The South African National Biodiversity Institute publishes its 2025 national species checklist (99,254 accepted names) for download under a CC-BY 4.0 licence ([source, 2025-09-17](https://ipt.sanbi.org.za/resource?r=zanationaltaxon)).
+- The South African National Biodiversity Institute publishes its 2025 national species checklist (99,254 accepted names) for download under a CC-BY 4.0 licence ([source, 2025-09-17](https://web.archive.org/web/20251012074552/https://ipt.sanbi.org.za/resource?r=zanationaltaxon)).
 - South Africa's Department of Forestry, Fisheries and the Environment offers free downloadable geospatial data on its EGIS page, with quarterly releases scheduled for 2026/27 and no licence stated ([source, 2026-05-08](https://www.dffe.gov.za/egis)).
 - Pollicy says South Africa's National Data Portal (data.gov.za), led by the Department of Public Service and Administration, is a government open data portal ([source, 2025](https://pollicy.org/wp-content/uploads/2025/04/Policy-brief-13-Mar.pdf)).
 
@@ -144,7 +153,7 @@ Government data was published under an open licence on the Plateforme de Donnée
 
 Government data was published under an open licence on a government site in 2026; several publishing bodies are not on record.
 
-- The IPDP portal of the Fundo de Estradas states its data is available under a Creative Commons licence with attribution; the page has no date, so the capture date 2026-08-08 is used ([source, 2026-08-08](https://www.dadosinfra.co.mz/)).
+- The IPDP portal of the Fundo de Estradas states its data is available under a Creative Commons licence with attribution; the page has no date, so the capture date 2026-08-08 is used ([source, 2026-08-08](https://web.archive.org/web/20260812175140/https://dadosinfra.co.mz/)).
 
 ### Niger: 3 Established
 
@@ -163,6 +172,12 @@ Government data was published under an open licence on the SNBS Open Data Portal
 Government data was published under an open licence on the NBS Open Data Portal in 2026; several publishing bodies are not on record.
 
 - The NBS page states its Public Data tier is freely available to be accessed, used and shared without restrictions for any purpose; the page is undated, so its 2026-08-29 capture date is used ([source, 2026-08-29](https://www.nbs.gov.ss/resources/Data_Portal.php)).
+
+### Algeria: 2 Nascent
+
+The youth and sports ministry served public map data for download in 2026; no open licence is known.
+
+- A developer writes that Algeria's Ministère de la Jeunesse et des Sports serves two public point layers (5,141 sports facilities and 2,334 youth establishments) from a GeoServer that can be pulled as GeoJSON, while no working data.gov.dz exists ([source, 2026-06-25](https://dev.to/yasserstudio/algeria-has-no-open-data-portal-so-i-built-one-as-npm-packages-42go)).
 
 ### Angola: 2 Nascent
 
@@ -215,13 +230,6 @@ Government data was published for download on the Archive nationale de microdonn
 Government data was published for download on the portail Open Data de la Côte d'Ivoire in 2025; no open licence is on record.
 
 - The 2024-2026 national open government action plan lists the creation of an open data portal among the government's initiatives since joining the OGP and, under commitment 6, speaks of the Côte d'Ivoire Open Data portal as running and to be enriched with datasets; it names no running body and does not tie the portal to an open data policy, and it gives no date for the portal, so the plan's publication date of 2025-01 is used ([source, 2025-01](https://ogp.gouv.ci/wp-content/uploads/2025/01/Plan-dAction-National-2024-2026-VF-signe.pdf)).
-
-### DR Congo: 2 Nascent
-
-Government data was published for download on the Banque Centrale du Congo website in 2026; no open licence is on record.
-
-- The Banque Centrale du Congo launched its new website on 14 August 2026, on which the public can consult exchange rates, inflation, interest rates, statistics and economic indicators, and publications; the document does not say the data can be downloaded or give a licence ([source, 2026-08-14](https://numerico.cd/2026/08/17/la-bcc-a-desormais-un-site-internet-2-0-new-look-plus-fonctionnel)).
-- The Institut National de la Statistique (INS), the national statistics office, officially launched data.gouv.cd on 2026-02-23, described as the national open data platform of the DRC and framed as part of the Government's vision for transparency; the document names no open data policy, strategy or decree behind it, so it does not tie the portal to a policy ([source, 2026-02-23](https://data.rhinocerosoftware.co/posts/lancement-de-la-plateforme-des-donnees-ouvertes-de-la-rdc-1/)).
 
 ### Djibouti: 2 Nascent
 
@@ -363,12 +371,6 @@ Government data was published for download on the ZIMSTAT Open Data Portal (ODP 
 
 - ZIMSTAT's guide for its Open Data Portal (ODP 2.0) describes a public frontend at zw.dbr.afdb.org where published datasets and dashboards are visible, from a workshop of 13-17 October 2025 ([source, 2025-10](https://zimstat.co.zw/odp2-0-tutorial-guide/)).
 - ZIMSTAT (Zimbabwe National Statistics Agency) states that the OpenSDG portal, a hub for national SDG indicators giving the public access to Zimbabwe's SDG progress, was officially launched on 9 July 2025 ([source, 2025-07-09](https://zimstat.co.zw/odp2-0-tutorial-guide/)).
-
-### Algeria: Unplaced
-
-No government data published for download since 2023 is on record, so no stage is set.
-
-Not established: No government data published for download is on record since October 2023.
 
 ### Egypt: No evidence
 

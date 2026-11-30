@@ -5,14 +5,14 @@
       "sub_indicator": "admin",
       "stage": "3",
       "use": "published",
-      "source": "",
+      "source": "health",
       "series": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-004",
-      "gaps": "No source found names the administrative records the regional yearbook draws on, or shows a second edition in the last three years.",
-      "note": "The Nord-Ouest regional yearbook of August 2024, which the statistics institute says draws mainly on local administrative sources, sets stage 3. No second edition is shown, so not 4.",
-      "as_at": "2026-11-28"
+      "stage_sources": "CMR-006;CMR-005",
+      "gaps": "No source found shows statistics from one administrative source published twice in the last three years. The health ministry's mortality report of September 2026 is its first edition.",
+      "note": "Stage 4c 2026-11-30: the health ministry published its first annual report on certified causes of death in hospitals, for 2025, in September 2026, so health records are a named source published once. No source is shown published twice, so not 4.",
+      "as_at": "2026-11-30"
     }
   ]
 }

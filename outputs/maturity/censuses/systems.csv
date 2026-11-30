@@ -328,6 +328,7 @@ LSO,2006 Population Census,Population Census 2006,census,,,national,2013-01-01-l
 LSO,Multiple Indicator Cluster Survey 2018,Lesotho,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 LSO,Expenditure survey/budget survey 2010,Lesotho,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 LSO,2016 population census,Lesotho,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+LSO,Lesotho Population and Housing Census 2026,Census 2026; LFS 2024,census,https://www.bos.gov.ls/,Lesotho Bureau of Statistics,,2026-01-01-lso-lesotho-bureau-of-statistics
 MAR,EMO2026,EMO2026,survey,,HCP,,2026-05-04-emo2026-marche-travail-t1-2026
 MAR,RGPH 2024,RGPH 2024,census,,HCP,,2026-05-04-emo2026-marche-travail-t1-2026
 MAR,ENET 2026-2027,ENET 2026-2027,survey,,HCP,,2026-04-02-hcp-enquete-emploi-du-temps-2026-2027
@@ -358,6 +359,8 @@ MDG,Recensement General de l'Agriculture (RGA),RGA,other,,FAO,,2024-09-30-iati-x
 MDG,Enquete Demographique et de Sante 2021,Madagascar,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 MDG,Priority survey 2012,Madagascar,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 MDG,2018 population census,Madagascar,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+MDG,RGPH-4,RGPH-4,census,"CAPI tablets, real-time quality-control dashboard",INSTAT,,2026-11-29-mdg-appui-de-la-cea-pour-renforcer-l-utilisation-des-outils-numeriques-de
+MDG,INSTAT microdata platform,RGPH-3; EPM 2021-2022,census,https://microdata.instat.mg,INSTAT Madagascar,,2025-08-06-mdg-presentation-de-la-plateforme-de-partage-des-microdonnees-issues-du-rg
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,MICS-ELIM 2010,MICS-ELIM 2009-2010,survey,NADA,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-02-18-instat-mali-session-ordinaire-conseil-national-statistique
@@ -413,6 +416,7 @@ MOZ,Census 2017,Census 2017,census,,,,2024-12-12-moz-mocambique-taxa-de-registo-
 MOZ,DHS 2024,DHS 2024,census,,,,2024-12-12-moz-mocambique-taxa-de-registo-de-nascimento-regista-queda-nos-ultimos-ano
 MOZ,Expenditure survey/budget survey 2014,Mozambique,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 MOZ,Census 2017,Mozambique,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+MOZ,Recenseamento Geral da Populacao e Habitacao 2027,RGPH 2027,census,,INE Mozambique,,2026-11-27-moz-incm-aposta-em-tecnologias-geoespaciais-para-orientar-a-expansao-das-r
 MRT,RGPH-5,RGPH-5,census,"fully digital mapping, collection, processing and analysis",ANSADE,national,2026-08-03-mauritania-census-digitization
 MRT,RGPH 2023,RGPH 2023,census,,ANSADE,national,2026-02-18-nouadhibou-atelier-regional-resultats-definitifs-rgph-2023
 MRT,Land census (Nouakchott first),Land census 2026,other,,Ministry of Domains,,2026-05-04-mrt-atelier-foncier-projet-aakar-entrepot-donnees-foncieres-basira
@@ -680,6 +684,7 @@ UGA,Agricultural surveys (50x2030),Agricultural surveys,other,,World Bank,,2026-
 UGA,National Population and Housing Census 2024 (NPHC 2024),NPHC 2024,census,CAPI on tablets with CSPro,Uganda Bureau of Statistics,national,2025-09-30-ubos-nphc2024-final-report-vol1
 UGA,Post Enumeration Survey 2024,PES 2024,other,,Uganda Bureau of Statistics (independent expert team),,2025-09-30-ubos-nphc2024-final-report-vol1
 UGA,Population and Housing Census 2024,NPHC 2024,census,digital,UBOS,,2025-01-01-uga-gender-data-and-digital-transformation-in-uganda
+UGA,National Population and Housing Census 2024,Census 2024,census,https://www.ubos.org/datasets/,Uganda Bureau of Statistics,,2026-11-09-uga-statistics-uganda-bureau-of-statistics
 ZAF,Census 2022,Census 2022,census,,Statistics South Africa,,2026-10-09-zaf-presidency-keynotes-address-deputy-minister-presidency-nonceba-mhlauli-
 ZAF,Census 2031,Census 2031,census,,Statistics South Africa,,2026-10-09-zaf-presidency-keynotes-address-deputy-minister-presidency-nonceba-mhlauli-
 ZAF,General Household Survey,General Household Survey,survey,,Statistics South Africa,,2026-10-09-zaf-presidency-keynotes-address-deputy-minister-presidency-nonceba-mhlauli-
@@ -690,6 +695,7 @@ ZAF,Quarterly Labour Force Survey,QLFS Q2 2026,survey,,Statistics South Africa,,
 ZAF,Census 2011,Census 2011,census,,Statistics South Africa,,2026-08-11-quarterly-labour-force-survey-q2-2026
 ZAF,Census 2022,Census 2022,census,"CAPI, CAWI and CATI digital collection",Statistics South Africa,national,2023-10-10-census-2022-statistical-release
 ZAF,Census 2022,Census 2022,census,,,,2025-03-07-zaf-question-nw432-to-the-minister-of-electricity-and-energy
+ZAF,Census 2022,Census 2022; QLFS Q3 2026,census,,Stats SA,,2026-11-10-zaf-every-municipality-in-numbers-a-new-mzansidata-tool
 ZMB,Census of Population and Housing,Census 2022,census,,ZamStats,,2026-09-10-mwi-efficacynews-zamstats-nso-census-knowledge-exchange
 ZMB,ZDHS 2024,DHS 2024,survey,,Zambia Statistics Agency,,2025-11-01-zambia-demographic-and-health-survey-2024
 ZMB,2022 Census of Population and Housing,Census 2022,census,,Zambia Statistics Agency,,2024-06-01-zambia-2022-census-population-summary-report-volume-two

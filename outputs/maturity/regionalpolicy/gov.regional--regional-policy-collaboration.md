@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 | Stage | Countries |
 |---|---|
 | 5 Mature | 7 |
-| 4 Operating | 22 |
-| 3 Established | 16 |
+| 4 Operating | 24 |
+| 3 Established | 14 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -121,12 +121,26 @@ Cabo Verde's operators charged West Africa's regional roaming tariffs by 2024; h
 - Praia hosted the 16th meeting of ECOWAS NRA focal points on regional roaming, per ECOWAS ([source, 2024-11-28](https://www.ecowas.int/16th-meeting-of-focal-points-of-ecowas-national-regulatory-authorities-on-the-implementation-of-regional-roaming-concludes-in-praia-cabo-verde/)).
 - The Fifth Board of the Network of African Data Protection Authorities, comprising the authorities of Cabo Verde, Cote d'Ivoire and Zimbabwe, signed a declaration proclaiming 21 September as Africa Data Protection Day on 3 September 2026, so Cabo Verde holds a seat on the board (a Zimbabwe regulator official says so, LinkedIn, 2026-09-04) ([source, 2026-09-03](https://www.linkedin.com/posts/tsitsi-mariwo_dataprotection-togetherwecandomore-activity-7501689491284320257-D6sq)).
 
+### Chad: 4 Operating
+
+Free roaming with Gabon covered 83% of Chad's operators in 2026; no figures of its use are known.
+
+- ARCEP Gabon reported at a June 2026 Lagos workshop that, in Gabon's roll-out of free roaming in the CEMAC zone, 83% of operators in Chad are covered ([source, 2026-06](https://www.arcep.ga/pages/detail_actu/114)).
+- Chad hosted the closing of the 2026 Central Africa Internet Governance Forum in N'Djamena on 15 October 2026, where the Declaration of N'Djamena was adopted with ARTAC regulators taking part, per the Secretary of State for Telecommunications ([source, 2026-10-15](https://dari-infos.com/numerique-cloture-de-ledition-2026-du-forum-sur-la-gouvernance-de-linternet-afrique-centrale/)).
+
 ### Cote d'Ivoire: 4 Operating
 
 Cote d'Ivoire's free roaming with Ghana, launched in 2023, cut charges for its subscribers; no figures of its use are known.
 
 - Smart Africa said its 8th CMICT on 2026-03-24 elected Cote d'Ivoire's minister Djibril Ouattara Vice Chair of the Council for a two-year term ([source, 2026-03-24](https://smartafrica.org/zimbabwe-elected-chair-of-cmict-as-smart-africa-welcomes-new-member-states/)).
 - Ecofin Agency reports on 26 October 2026 that Cote d'Ivoire's regulator says the roaming agreement with Ghana, launched 14 June 2023, cut charges for Ivorian subscribers in Ghana by as much as 90 per cent ([source, 2023-06-14](https://www.ecofinagency.com/news-digital/2610-60121-west-africa-struggles-to-deliver-free-roaming-nearly-nine-years-after-regional-agreement)).
+
+### Equatorial Guinea: 4 Operating
+
+Free roaming with Gabon covered all of Equatorial Guinea's operators in 2026; no figures of its use are known.
+
+- ARCEP Gabon reported at a June 2026 Lagos workshop that, in Gabon's roll-out of free roaming in the CEMAC zone, 100% of operators in Equatorial Guinea are covered ([source, 2026-06](https://www.arcep.ga/pages/detail_actu/114)).
+- Equatorial Guinea currently chairs the rotating ECCAS presidency, and its Director General of Telecommunications, Celedonio Nguema Angono, spoke for it at the 19-20 October 2026 Brazzaville validation of the ECCAS Regional Data Governance Framework ([source, 2026-10-20](https://www.uneca.org/stories/eccas-validates-regional-data-governance-framework-to-advance-digital-integration-in-central)).
 
 ### Gabon: 4 Operating
 
@@ -265,13 +279,6 @@ Angola signed a communications agreement with Mozambique and hosted southern Afr
 - Angola hosted the five-day Third SADC Preparatory Meeting for the ITU World Radiocommunication Conference 2027 in Luanda, which was concluding on 7 August 2026 as SADC members worked on common positions on spectrum, satellite and broadcasting, according to CRASA ([source, 2026-08-07](https://www.linkedin.com/posts/crasa-secretariat-communications-regulators-association-of-southern-africa_sadc-crasa-wrc27-activity-7491456518320721920-81Dp)).
 - Angola hosted in Luanda the third SADC preparatory meeting for the 2027 World Radiocommunication Conference, held 3 to 7 August 2026, supported by its telecommunications ministry; the meeting date is the event date, and the report is dated 6 August ([source, 2026-08-03](https://angop.ao/en/noticias/sociedade/sadc-harmoniza-posicao-para-conferencia-mundial-de-radio/)).
 
-### Chad: 3 Established
-
-Chad hosted a regional internet governance forum in October 2026 and initialled a Nigeria communique; nothing agreed is known to be in effect.
-
-- Chad hosted the closing of the 2026 Central Africa Internet Governance Forum in N'Djamena on 15 October 2026, where the Declaration of N'Djamena was adopted with ARTAC regulators taking part, per the Secretary of State for Telecommunications ([source, 2026-10-15](https://dari-infos.com/numerique-cloture-de-ledition-2026-du-forum-sur-la-gouvernance-de-linternet-afrique-centrale/)).
-- Chad's and Nigeria's communications ministers initialled a final communique outlining the digital cooperation framework between the two countries after talks in N'Djamena on 16 September 2026 ([source, 2026-09-16](https://techafricanews.com/2026/09/17/chad-nigeria-advance-digital-cooperation-fibre-connectivity-ai/)).
-
 ### Comoros: 3 Established
 
 The regulator reported cooperation agreements with four African regulators in 2025; nothing agreed is known to be in effect.
@@ -298,12 +305,6 @@ Egypt signed an AI memorandum with Rwanda in 2026 and chairs the African Union's
 - Rwanda and Egypt signed a memorandum of understanding on artificial intelligence and digital transformation on 9 July 2026 at WSIS 2026 in Geneva, signed by their ICT ministers, as reported by We Are Tech ([source, 2026-07-09](https://www.wearetech.africa/actualites/fils/actualites/gestion-publique/rwanda-egypte-un-partenariat-sur-l-ia-et-l-e-gouvernement)).
 - Al-Masry Al-Youm says the African Working Group on Artificial Intelligence, created at the 2019 committee session Egypt hosted, is chaired by Egypt ([source, 2026-10-25](https://www.almasryalyoum.com/news/details/4392272)).
 - Al-Masry Al-Youm reports Egypt, through its communications ministry, took part in the 6th session of the African Union's specialised technical committee on communication and ICT in Libreville, 26-30 October 2026 ([source, 2026-10-26](https://www.almasryalyoum.com/news/details/4392272)).
-
-### Equatorial Guinea: 3 Established
-
-Equatorial Guinea held the rotating presidency of the Central African community in 2026; nothing it agreed is known to be in effect.
-
-- Equatorial Guinea currently chairs the rotating ECCAS presidency, and its Director General of Telecommunications, Celedonio Nguema Angono, spoke for it at the 19-20 October 2026 Brazzaville validation of the ECCAS Regional Data Governance Framework ([source, 2026-10-20](https://www.uneca.org/stories/eccas-validates-regional-data-governance-framework-to-advance-digital-integration-in-central)).
 
 ### Eswatini: 3 Established
 

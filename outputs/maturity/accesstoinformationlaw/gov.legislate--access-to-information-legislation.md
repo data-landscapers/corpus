@@ -209,7 +209,7 @@ Angola's 2002 law on access to administrative documents is in force; no source f
 
 Botswana's Access to Information Act of 2024 is made and starts on a date set by notice; no source reports that date and any rules.
 
-- The document is the text of the Access to Information Act, Act 16 of 2024, which creates a general right of access to information held by public authorities; it states commencement is on notice, and the document is dated 2024-07-26 ([source, 2024](https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act)).
+- The document is the text of the Access to Information Act, Act 16 of 2024, which creates a general right of access to information held by public authorities; it states commencement is on notice, and the document is dated 2024-07-26 ([source, 2024](https://web.archive.org/web/20260808194639/https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act)).
 
 ### Cape Verde: 3 Established
 
@@ -228,7 +228,7 @@ Ethiopia's 2008 proclamation is in force; parliament passed a replacement in Jun
 
 Guinea's 2020 law on access to public information is in force; no source found says whether its commission has been appointed.
 
-- The document is the text of Loi N° 2020/0027/AN portant droit d'accès à l'information publique, signed in Conakry on 19 December 2020, taking effect on promulgation (Article 54) and creating the autonomous commission d'accès à l'information publique (CAIP); the date is the signature date on the text ([source, 2020-12-19](https://assembleeguinee.org/ndeg-20200027-portant-droit-dacces-linformation-publique-en-republique-de-guinee)).
+- The document is the text of Loi N° 2020/0027/AN portant droit d'accès à l'information publique, signed in Conakry on 19 December 2020, taking effect on promulgation (Article 54) and creating the autonomous commission d'accès à l'information publique (CAIP); the date is the signature date on the text ([source, 2020-12-19](https://web.archive.org/web/20211209000555/https://www.assembleeguinee.org/ndeg-20200027-portant-droit-dacces-linformation-publique-en-republique-de-guinee)).
 
 ### Mali: 3 Established
 

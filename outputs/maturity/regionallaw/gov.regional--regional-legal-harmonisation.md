@@ -23,8 +23,8 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 | 5 Mature | 1 |
 | 4 Operating | 1 |
 | 3 Established | 24 |
-| 2 Nascent | 11 |
-| 1 Absent | 17 |
+| 2 Nascent | 12 |
+| 1 Absent | 16 |
 | Unplaced | 0 |
 | No evidence | 0 |
 
@@ -233,6 +233,12 @@ Guinea-Bissau signed the African Union's cyber security and data protection conv
 
 - The African Union Commission's status list of 02/02/2026 records Guinea-Bissau as having signed the Malabo Convention on 31/01/2015, with no ratification, accession or deposit date entered ([source, 2015-01-31](https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf)).
 
+### Liberia: 2 Nascent
+
+Liberia is bound by the ECOWAS free-roaming regulation, under which its regulator signed an accord in 2025; no ratified African digital law is known.
+
+- Informateur reports Liberia's regulator LTA and Cote d'Ivoire's ARTCI signed a free-roaming memorandum in Monrovia on 6 August 2025 under the ECOWAS community regulation on free roaming ([source, 2025-08-06](https://www.informateur.ci/sur-le-vif/roaming-sous-regional-le-liberia-et-la-cote-divoire-signent-un-accord-ditinerance-gratuite/)).
+
 ### Nigeria: 2 Nascent
 
 Nigeria signed the African Union's cyber security and data protection convention in 2024 and has not ratified it.
@@ -328,12 +334,6 @@ Kenya has not signed the African Union's cyber security and data protection conv
 
 - Citizen Digital reported on 2026-09-08 that Kenya is yet to formally join the Malabo Convention: Cabinet approved it in 2025 but it awaits approval by the National Assembly ([source, 2026-09-08](https://citizen.digital/article/stakeholders-urge-ratification-of-malabo-convention-for-effective-digital-governance-in-kenya-n389789)).
 - The African Union Commission's status list dated 2026-02-02 shows Kenya with no date of signature, ratification or accession, or deposit for the Malabo Convention (20 of 55 states have deposited) ([source, 2026-02-02](https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf)).
-
-### Liberia: 1 Absent
-
-Liberia had not signed the African Union's cyber security and data protection convention by February 2026; no other shared digital law is known.
-
-- The African Union Commission's status list of 02/02/2026 shows Liberia (no. 28) with no date of signature, no date of ratification or accession and no date of deposit for the Malabo Convention; 21 of 55 states have signed and 20 have ratified ([source, 2026-02-02](https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf)).
 
 ### Libya: 1 Absent
 

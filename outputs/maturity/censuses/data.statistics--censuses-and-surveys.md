@@ -21,8 +21,8 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 | Stage | Countries |
 |---|---|
 | 5 Mature | 12 |
-| 4 Operating | 12 |
-| 3 Established | 19 |
+| 4 Operating | 13 |
+| 3 Established | 18 |
 | 2 Nascent | 8 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
@@ -137,6 +137,13 @@ The RGPHAE 2024 was counted in 2024 and its preliminary results published in Mar
 Final results of the RGPH-3 2024 were published in 2026; no household survey published since 2023 is known.
 
 - UNFPA Djibouti lists the 73-page definitive-results report of the third census (RGPH-3) as published; the site's date reads 1 January 2026 and may be a system default ([source, 2026-01](https://djibouti.unfpa.org/fr/publications/le-rapport-des-r%C3%A9sultats-d%C3%A9finitifs-du-troisi%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population)).
+
+### Eswatini: 4 Operating
+
+The 2017 census's third report volume is published; no national household survey with results since 2023 is known.
+
+- The Ministry of Economic Planning and Development's documents page lists 'The 2017 Population and Housing Census Volume 3' among its publications, a report volume of the 2017 census; the page gives no release date, so the page's 2026 date is used ([source, 2026](https://www.gov.sz/index.php/news-and-events-sp-12117351)).
+- The minister said the last population and housing census was conducted in 2017 and was the country's first digital census ([source, 2017](https://times.co.sz/27831/news/ministry-unfpa-launch-population-housing-economic-census/)).
 
 ### Ghana: 4 Operating
 
@@ -260,12 +267,6 @@ A census was counted in 2017 and the next is set for 2028; no release of 2017 re
 
 - The World Bank's WDI lists 2017 as the latest population census for Egypt ([source, 2017](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators)).
 - The World Bank's SPI lists population censuses for Egypt in 1996, 2006 and 2017 within its scoring window; the latest year is used ([source, 2017](https://github.com/worldbank/SPI)).
-
-### Eswatini: 3 Established
-
-The Population and Housing Census 2017 was counted in 2017; no results of it are known to be out.
-
-- The minister said the last population and housing census was conducted in 2017 and was the country's first digital census ([source, 2017](https://times.co.sz/27831/news/ministry-unfpa-launch-population-housing-economic-census/)).
 
 ### Gabon: 3 Established
 

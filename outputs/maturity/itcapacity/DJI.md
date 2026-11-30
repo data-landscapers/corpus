@@ -2,7 +2,7 @@
 
 ## In-house capacity
 
-**Government staff.** [ANSIE, the state information systems agency, is itself building a third version of the E-JO platform](<https://www.presidence.dj/conseil-des-ministres/2025-01-14>). Its 2025 budget also covers support for the PKI and X-Road systems. [Estonia's eGA helped ANSIE set up a data exchange layer in 2022 and 2023](<https://ega.ee/project/djibouti-digital-interoperability-platform/>).
+**Government staff.** [ANSIE, the state information systems agency, is itself building a third version of the E-JO platform](<https://www.presidence.dj/conseil-des-ministres/2025-01-14>). Its 2025 budget also covers support for the PKI and X-Road systems. [Estonia's eGA helped ANSIE set up a data exchange layer in 2022 and 2023](<https://ega.ee/project/djibouti-digital-interoperability-platform/>). [The procurement commission's portal, launched in May 2023, was designed with ANSIE, whose experts also trained contracting authorities in January 2024](<https://cnmp.gouv.dj/actualites/portail-des-marches-publics-trois-ans-de-transparence-en-ligne-et-apres>).
 
 **A technology body for government.** [The Council of Ministers approved ANSIE's 2025 budget of 556.7 million FDJ on 14 January 2025](<https://www.presidence.dj/conseil-des-ministres/2025-01-14>). It pays for work for administrations: the E-JO and E-BALO platforms, archive digitisation, a human-resources system and the social registry.
 

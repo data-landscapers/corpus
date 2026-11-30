@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "2",
-      "access": "published",
-      "breadth": "",
+      "stage": "5",
+      "access": "licensed",
+      "breadth": "many",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-002;COD-001",
-      "gaps": "No source found since October 2023 states an open licence for the data.",
-      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 2: data is published for download, but no open licence is on record, and each step must be met.",
-      "as_at": "2026-11-29"
+      "stage_sources": "COD-004;COD-008;COD-005;COD-007",
+      "gaps": "",
+      "note": "Stage 4c 2026-11-30: the environment ministry's MNV open-data page publishes greenhouse gas data under CC BY 4.0, reported in November 2026, which answers question 2. With the statistics institute, ITIE-RDC and the mines ministry, four public bodies publish data for download within two years, so 5.",
+      "as_at": "2026-11-30"
     }
   ]
 }

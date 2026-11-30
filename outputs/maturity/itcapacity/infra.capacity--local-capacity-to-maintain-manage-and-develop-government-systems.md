@@ -23,8 +23,8 @@ The African Charter on the Values and Principles of Public Service and Administr
 | 5 Mature | 18 |
 | 4 Operating | 6 |
 | 3 Established | 8 |
-| 2 Nascent | 12 |
-| 1 Absent | 3 |
+| 2 Nascent | 13 |
+| 1 Absent | 2 |
 | Unplaced | 4 |
 | No evidence | 3 |
 
@@ -125,7 +125,7 @@ Government staff built or run three or more named systems, among them the financ
 - CABRI's case study says Bajeti Yetu was developed in December 2022 using in-house government ICT talent, avoiding commercial off-the-shelf software; no contractor is named ([source, 2022-12](https://www.cabri-sbo.org/uploads/files/Documents/Kenya-Country-Case-Study.pdf)).
 - CABRI's case study says IFMIS is implemented and managed by an in-house National Treasury department; no contractor is named for its operation ([source, 2024](https://www.cabri-sbo.org/uploads/files/Documents/Kenya-Country-Case-Study.pdf)).
 - Makueni County Government says its in-house ICT team built the Projects Monitoring and Tracking System without external vendors and it was launched in March 2024 ([source, 2024-03](https://umanyi.makueni.go.ke/storage/success_stories/68b949613618a_Success_Story.pdf)).
-- ICT Authority Kenya, a state corporation, says it runs a Network Operation Centre and Cloud Data Centre and designs integrated e-services systems for government ([source, 2026](https://icta.go.ke/faqs)).
+- ICT Authority Kenya, a state corporation, says it runs a Network Operation Centre and Cloud Data Centre and designs integrated e-services systems for government ([source, 2026](https://web.archive.org/web/20260101041152/https://www.icta.go.ke/faqs)).
 
 ### Mali: 5 Mature
 
@@ -328,6 +328,12 @@ Government staff run or maintain systems by 2026; no body is known to serve the 
 
 - NOSI states its own specialists are working round the clock, with the implementing company, the project consultant and the data centre, to fix slow performance in its digital transformation system, live since 24 February 2026 ([source, 2026-04-22](https://www.nosi.gov.eg/ar/News/Pages/2026-04-22.aspx)).
 
+### Eswatini: 2 Nascent
+
+The central bank built its retail bond platform with its own engineers in 2026; no body building systems for the rest of government is known.
+
+- The Eswatini Observer reports that the Central Bank of Eswatini developed the Retail Bond Programme platform using its in-house software engineering capacity, for subscriptions, investments, redemptions and reporting ([source, 2026-11](https://www.eswatiniobserver.com/cbe-retail-bond-programme-investment-e500/)).
+
 ### Gambia: 2 Nascent
 
 The social security fund's staff built an information system in 2026; whether a body runs systems for the rest of government is not known.
@@ -396,12 +402,6 @@ The tax directorate's servers and tax system were run with outside experts and s
 The health insurance system depended heavily on outside developers in 2026; no system run by government staff is known.
 
 - The AMG Comoros SIG lead says the health insurance openIMIS system still depends heavily on external developers, with only two local developers trained and the local firm ETECH not operating ([source, 2026-05-18](https://openimis.atlassian.net/wiki/spaces/OP/pages/5154603013/Webinaire+Souverainet+Appropriation+des+syst+mes+de+sant+num+riques)).
-
-### Eswatini: 1 Absent
-
-A 2026 source says a government body relies on outside suppliers to run its systems.
-
-- Independent News reports the Digital Landscape Assessment Report found 15 ministries have no in-house ICT officers and depend entirely or substantially on RSTP for technical functions, with only 18 dedicated ICT professionals supporting the whole government digital estate assessed ([source, 2026-05-21](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/)).
 
 ### Burundi: Unplaced
 
