@@ -37,7 +37,7 @@ LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/"
 # page here, and the page says so twice already — the masthead and the licence row.
 #
 # **It names Data Landscapers and not the model that writes the reports.** The byline does that
-# — *compiled by Claude Opus from the documents in the Corpus repository* — and that is where
+# — *compiled by Claude from the documents in the Corpus repository* — and that is where
 # the disclosure belongs, in the prose a reader sees. `author` in structured data answers a
 # different question: who is accountable for what this says, and who may be asked about it.
 # Schema.org has no type that would let the byline's answer go here without lying about the

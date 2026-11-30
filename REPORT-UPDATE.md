@@ -11,6 +11,8 @@ last_reviewed: 2026-10-03
 
 ## The update, per unit
 
+**Stage 4 is written on Opus** *(Bill, 2026-11-30)*: a parent not on Opus hands each unit to the `report-writer` agent, one unit a call; a parent on Opus may run it itself.
+
 `documentation/report-layer.md` is the spec. This stage reads only the sources the ledger has **not** yet considered — a set difference over slugs, so **an item already considered is never reopened** (striking its line from the unit's `considered.txt` is the only way to undo a mark). The work order (from `--all`, or `rebuild.py --scan`) lists each initialised unit and its unconsidered count. For **each** unit:
 
 1. **List the new slugs.** `python scripts/report-scan.py --slugs {ISO3}` (from `scripts/.workroot/`). Read each slug's `hub_line`, facets, and body only where the line is not enough.

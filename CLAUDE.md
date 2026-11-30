@@ -82,6 +82,10 @@ The reason is the direction of dependency. The site is a derived view of the wik
 - **Push immediately after committing, never at the end of a session** — in a repository two systems reach through different paths, an unpushed commit is exactly as invisible as an uncommitted edit.
 - **Name OSINT in the subject line when the work is OSINT's** — a shared history that misattributes who said what has lost the one thing it was keeping.
 
+## Models
+
+**Sonnet by default; Opus only where a runbook names an Opus agent** *(Bill, 2026-11-30)*. `.claude/settings.json` sets the default and `scripts/poll-loop.py` names the model on each tab it opens; the cycle tab stays on Opus until housekeeping 105 moves it. The step-ups are the agents in `.claude/agents/` — stage 4's report prose, the unit review and the maturity second drafter — and nothing else: a delegated whole build, cycle or stage never steps up. Bill steps the work tab up with `/model opus`.
+
 ## Editions
 
 **A published file is never revised.** `documentation/design.md` §9 is the full rule and the scripts implement it: the dated CSVs and PDFs under `site/` are citable artefacts, so a rebuild that rewrites one in place has broken something even when the content is identical. `RENDER.md` → *The finance tables* carries the trap this most often springs through — line endings under a Cowork build.

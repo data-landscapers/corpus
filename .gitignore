@@ -7,6 +7,10 @@
 # only automatic thing this repo does (2026-08-20).
 .claude/*
 !.claude/commands/
+# The model policy travels with the procedure: Sonnet by default, Opus only in the named agents
+# (Bill, 2026-11-30).
+!.claude/settings.json
+!.claude/agents/
 
 # FreeFileSync writes one HTML session log per mirror run. Diagnostics, not
 # history — the dated one-liner in logs/mirror_log.md is the record.

@@ -13,7 +13,7 @@ ledger kinds only.
 
 What changes on the way *(Bill, 2026-09-30)*:
 
-- **Byline**: compiled by Claude Opus 5.5, in the frontmatter `subtitle` the renderer prints.
+- **Byline**: compiled by Claude (Bill, 2026-11-30), in the frontmatter `subtitle` the renderer prints.
   The fact sheet's own date-and-author line is dropped.
 - **Title**: "{Country} web and email hosting", with a `place:` that puts the page under the
   country reports' heading, which names the country, so the H1 does not *(Bill, 2026-10-17)*.
@@ -38,7 +38,7 @@ from pathlib import Path
 
 SCAN = Path(__file__).resolve().parent.parent / "R&D" / "Hyperscaler-dependence" / "scan"
 DATASET = "https://corpus.data-landscapers.io/datasets/institution-hosting/"
-BYLINE = "compiled by Claude Opus 5.5 from a scan of public internet records"
+BYLINE = "compiled by Claude from a scan of public internet records"
 # The bar the dataset, methodology and continental analysis pages carry (`datasets.py` →
 # `IH_VIEWS`), so a country report links the same three views (Bill, 2026-09-30).
 VIEWS = """<nav class="article-toc" aria-label="Institution hosting views">

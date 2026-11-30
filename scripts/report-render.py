@@ -1080,7 +1080,7 @@ def render(unit, today):
                 today, unit, len(ledger), not_held) + [
         f"# {name}: status report",
         "",
-        f"*Compiled {today} by Claude Opus from the documents in the Corpus repository, from "
+        f"*Compiled {today} by Claude from the documents in the Corpus repository, from "
         f"`outputs/reports/{unit}/ledger.csv` "
         f"({len(ledger)} systems and instruments, {not_held} of them ***Not held***). Each section opens with "
         f"its ledger; specific events are covered in the monthly updates. Figures are dated because most are "

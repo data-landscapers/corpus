@@ -933,7 +933,7 @@ def build_document(md_path: Path, edition: str | None, absolute: bool,
     # rather than only how much. In the byline it read as a warning about a report nobody had yet
     # opened. The same number came off the country page's report rows in the same edit.
     #
-    # "Compiled by Claude Opus from the documents in the Corpus repository" replaces "compiled from
+    # "Compiled by Claude from the documents in the Corpus repository" replaces "compiled from
     # the Data Landscapers source base", which named a thing a reader cannot inspect and said
     # nothing about how the document came to exist. The new line is the disclosure: a model wrote
     # it, over this repository's own holdings, and the catalogue beside it is the list of those
@@ -943,8 +943,12 @@ def build_document(md_path: Path, edition: str | None, absolute: bool,
     # instruments tracked` opened the monthly and the progress report on a number, where the status
     # report — which carries the same field — already opened on the disclosure. One byline for every
     # document, and the counts stay in the document, where they can be seen rather than asserted.
+    #
+    # **It names Claude, not a model** *(Bill, 2026-11-30)*: Sonnet is the default and Opus a
+    # step-up, so a model name would be false on some page sooner or later. A held page keeps the
+    # byline it was cut with until its material moves.
     subtitle = meta.get("subtitle") or (
-        "compiled by Claude Opus from the documents in the Corpus repository")
+        "compiled by Claude from the documents in the Corpus repository")
 
     # **The colophon names the file, and the byline names the clock** *(Bill, 2026-08-21, second
     # ruling)*. The bulletin's Edition row briefly showed `compiled:` to the minute, so that a

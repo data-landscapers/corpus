@@ -98,14 +98,17 @@ def in_window(now: dt.datetime) -> bool:
     return any(a <= now < b for a, b in (night(now.date() - dt.timedelta(days=1)), night(now.date())))
 
 
-def open_claude(title: str, prompt: str) -> None:
+def open_claude(title: str, prompt: str, model: str = "sonnet") -> None:
     """A new tab in the main Terminal window, running an interactive session on `prompt`.
 
-    The session name carries the start time, so /resume tells one night's cycle from another."""
+    The session name carries the start time, so /resume tells one night's cycle from another.
+    **The model is named on the command line, not left to the account default** *(Bill,
+    2026-11-30)*: Sonnet unless the caller steps up. The cycle tab stays on Opus until
+    housekeeping 105 has compared a week's spend and failures and moved it."""
     name = f"{title.lower()}-{dt.datetime.now():%m%d-%H%M}"
     subprocess.Popen(["wt.exe", "-w", "main", "new-tab", "--title", title, "-d", ROOT,
                       "pwsh", "-NoExit", "-Command",
-                      f"claude -n {name} --dangerously-skip-permissions '{prompt}'"])
+                      f"claude -n {name} --model {model} --dangerously-skip-permissions '{prompt}'"])
 
 
 def alert(kind: str, line: str) -> None:
@@ -160,7 +163,7 @@ def tick() -> tuple[str, bool]:
     code, out = run("scripts/osint-cycle-ready.py", "--claim")
     first = out.splitlines()[0] if out else ""
     if code == 0:
-        open_claude("CORPUS-CYCLE", "/cycle")
+        open_claude("CORPUS-CYCLE", "/cycle", model="opus")
         return f"cycle started in a new tab — {first}{note}", True
     if code == 2:
         alert("critical", out)

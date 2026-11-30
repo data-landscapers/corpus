@@ -12,6 +12,8 @@ last_reviewed: 2026-09-18
 
 **The one-line brief.** *BUILD reads only what is new to a unit, so nothing ever re-reads a unit's reports as a whole; this does, two places a cycle in rotation — the 62 about once a month — and repairs what it finds before the render publishes it.*
 
+**The review runs on Opus** *(Bill, 2026-11-30)*: a parent not on Opus hands each unit to the `unit-reviewer` agent, one unit a call; a parent on Opus may run it itself.
+
 ## Why
 
 **Stage 4 works a set difference, and a set difference never looks back.** A sentence the window has passed, an indicator cell the ledger has overtaken, a baseline section a later source contradicted, a finance row counted twice: each passes every check, because the checks test consistency, not truth. A rotation finds them a unit at a time.
