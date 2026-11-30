@@ -24,7 +24,8 @@ country; `whos-who-orgs.py` and `whos-who-people.py` read them beside the cache.
   gets no default row, since *Author* there reads as staff.
 - **Year** is the source's publication year, tense `holds`. No year, no row.
 - **Skipped and counted:** a source whose domain has no `publications.csv` row, a wikilinked
-  author (Bill's own pieces, bill-notes 147), a name outside 2–6 words.
+  author with no row in Corpus's `lookups/entity-names.csv` (one with a row, `[[bill]]` on Bill's
+  own pieces, is listed under its display name: bill-notes 147), a name outside 2–6 words.
 
 Reads `raw/` only for `author_roles:`, which the catalogue does not carry. Writes
 `build/whos-who/authors.csv` (untracked; rebuilt each night by `rebuild.py` stage 2e).
@@ -41,6 +42,11 @@ import sys
 from pathlib import Path
 
 import whos_who_lib as W
+
+# Corpus's own lookup, by real path: under the workroot `lookups/` is OSINT's (build-catalogue.py).
+ENTITY_DISPLAY = {r["slug"]: r["display"] for r in csv.DictReader(open(
+    os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), "lookups", "entity-names.csv"),
+    encoding="utf-8-sig", newline=""))}
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -161,9 +167,13 @@ def build(dry: bool = False) -> int:
                 slug = W.EV.slugify(org)
             stated.setdefault(W.fold(name), []).append((pos, org, slug))
         for name in names:
-            if "[[" in name:
-                drops["wikilinked author"] += 1
-                continue
+            if "[[" in name:  # Bill's own pieces: listed under the entity's display name (bill-notes 147)
+                link = re.fullmatch(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]", name)
+                target = link.group(1).strip() if link else name
+                if target not in ENTITY_DISPLAY:
+                    drops["wikilinked author with no entity name"] += 1
+                    continue
+                name = ENTITY_DISPLAY[target]
             if not 2 <= len(name.split()) <= 6:
                 drops["name not 2-6 words"] += 1
                 continue

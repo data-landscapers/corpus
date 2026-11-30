@@ -144,6 +144,10 @@ def items(rows):
     # must not (`vault_lib.dewiki`).
     names = entity_names()
     def txt(v):
+        # An unquoted `author: [[bill]]` is YAML for a nested list, [["bill"]]: read it back as
+        # the wikilink it was written as, or Bill's own pieces publish with no author (bill-notes 147).
+        if isinstance(v, list) and len(v) == 1 and isinstance(v[0], list) and len(v[0]) == 1:
+            v = f"[[{v[0][0]}]]"
         return V.dewiki(v, names) if isinstance(v, str) else ""
     artefacts = {r["path"].rsplit("/", 1)[-1]
                  for r in rows if r["d"].get("kind") == "artefact"}
