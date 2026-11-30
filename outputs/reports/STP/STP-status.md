@@ -1,6 +1,6 @@
 ---
 title: Sao Tome and Principe: status report
-compiled: 2026-11-23
+compiled: 2026-11-30
 place: STP
 region: XWA
 built_by: STATUS-INIT
@@ -97,7 +97,7 @@ The digital lines of the 2024 budget come to STN 92.6 million appropriated, of w
 
 On 5 September 2024 China and São Tomé and Príncipe [raised their relationship to a strategic partnership in Beijing](https://www.fmprc.gov.cn/eng/xw/zyxw/202409/t20240907_11487100.html). [The Chinese release states no financial terms, sums or sectoral annexes](https://www.fmprc.gov.cn/eng/xw/zyxw/202409/t20240907_11487100.html). [India's country brief records a 2009 protocol on foreign office consultations, an economic cooperation agreement and a 2018 memorandum on traditional medicines](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). [A framework agreement on space cooperation followed in September 2018](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf).
 
-On 9 February 2026 the tax directorate [signed a memorandum with the tourism directorate to share data on licensed tourism and hospitality businesses](https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao). [The data is used to cross-check registration and tax compliance and to enforce electronic invoicing](https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao). No other data-sharing instrument between agencies has been found.
+On 9 February 2026 the tax directorate [signed a memorandum with the tourism directorate to share data on licensed tourism and hospitality businesses](https://web.archive.org/web/20220615234443/https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao). [The data is used to cross-check registration and tax compliance and to enforce electronic invoicing](https://web.archive.org/web/20220615234443/https://impostos.financas.gov.st/index.php/component/k2/itemlist/category/77-direccao). No other data-sharing instrument between agencies has been found.
 
 In October 2025 the country's consulate in Berlin [said its citizenship and investment unit had signed a contract with Atlas Sovereign Smart Solutions, led by IOPn with Betabytes](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/). [The page says the contract is to raise up to US$10 billion over ten years for a data centre, AI facilities, digital identity, a digital finance ministry and a Web3 free trade zone](https://saotomeprincipe.de/2025/10/13/ki-investitionen-in-sao-tome-e-principe/) (October 2025). No counterparty document, and no record of any of it beginning, has been found.
 
@@ -416,7 +416,7 @@ In October 2017 [the head of the UAE civil aviation authority and the country's 
 
 In March 2026 India's country brief recorded [Ooru Digital's MOSIP-based digital identity and citizen portal work, funded by the World Bank and the Centre for Digital Public Infrastructure](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). [A World Bank mission names Ooru as the integrator on the identity build](https://documents1.worldbank.org/curated/en/099102025185177863/pdf/P177158-d0ebd79d-6646-4e92-b9ae-1183b632c15a.pdf). No Indian financing instrument behind the work has been found.
 
-[The brief records a 2009 protocol on foreign office consultations, and a framework agreement on space cooperation of 8 September 2018](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). [It lists an NTPC 50kW solar installation at the Prime Minister's office and six school buses given in April 2025](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). [India's embassy in São Tomé has operated since 21 September 2020](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). In September 2025 the embassy [held a workshop for the tenth Ayurveda Day with health ministry officers](https://www.eoisaotome.gov.in/event_detail.php?eventid=35).
+[The brief records a 2009 protocol on foreign office consultations, and a framework agreement on space cooperation of 8 September 2018](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). [It lists an NTPC 50kW solar installation at the Prime Minister's office and six school buses given in April 2025](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). [India's embassy in São Tomé has operated since 21 September 2020](https://www.mea.gov.in/Portal/ForeignRelation/India-SaoTome26.pdf). In September 2025 the embassy [held a workshop for the tenth Ayurveda Day with health ministry officers](https://web.archive.org/web/20260211042153/https://www.eoisaotome.gov.in/event_detail.php?eventid=35).
 
 ### Digital sovereignty
 <!-- geopol.sovereignty -->
