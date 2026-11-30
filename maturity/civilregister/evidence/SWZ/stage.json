@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "civil",
-      "stage": "unplaced",
-      "births": "",
-      "deaths": "",
+      "stage": "4",
+      "births": "inservice",
+      "deaths": "digital",
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether births are registered digitally.",
-      "note": "Housekeeping 73: the Central Statistical Office's 61% for 2025 and WDI's 2014 rate are held, so this is not no evidence; national rates not tied to a digital system meet no rung, so no stage is set.",
-      "as_at": "2026-11-13"
+      "stage_sources": "SWZ-003;SWZ-004",
+      "gaps": "No source found since October 2023 puts the share of births registered in the digital system at 90% or more; the 61% for 2025 is a national rate not tied to it.",
+      "note": "The 2023 AfDB and COMESA assessment says every office enters births and deaths electronically into the National Population Register, so births and deaths are digital nationally. The 61% completeness for 2025 is not tied to the digital system, so not 5.",
+      "as_at": "2026-11-30"
     }
   ]
 }

@@ -18,7 +18,7 @@ I16,dpi.pay--g2p-functionality,4,dpi.registry--social-protection-register,3,Paym
 I17,dpi.pay--revenue-collection,4,dpi.mis--tax,3,Digital tax collection runs through a tax system.,kept,2026-11-30
 I18,dpi.mis--tax,4,dpi.registry--tax-register,3,An operating tax system holds a register of taxpayers.,kept,2026-11-30
 I19,dpi.mis--land,3,dpi.registry--land-register,3,A land system holds a land register.,kept,2026-11-30
-I20,digital.rural--digitalisation-of-rural-registry-offices,3,dpi.registry--civil-register,3,Rural offices digitise into a civil register.,kept,2026-11-30
+I20,digital.rural--digitalisation-of-rural-registry-offices,3,dpi.registry--civil-register,2,Offices live in some places answer the register's question 1; its stage 3 asks for births digital nationally.,kept,2026-11-30
 I21,digital.rural--digitalisation-of-rural-health-clinics,3,dpi.mis--health,3,Rural clinics report into a health system.,kept,2026-11-30
 I22,digital.rural--digitalisation-of-rural-primary-schools,3,dpi.mis--education,3,Rural schools report into an education system.,kept,2026-11-30
 I23,digital.localgov--digitalisation-of-local-government-records,4,digital.localgov--ict-infrastructure-for-local-government,3,Digital records need local ICT infrastructure.,kept,2026-11-30
@@ -29,3 +29,4 @@ I27,dpi.pay--consumer-protection,4,gov.legislate--digital-payments-legislation,3
 I28,data.open--use-of-open-data,4,gov.policy--open-data-policy,3,Sustained open data use follows an open data policy.,kept,2026-11-30
 I29,infra.cybersec--national-cybersecurity-readiness,4,gov.legislate--cybersecurity-legislation,3,Operating readiness presumes a cybersecurity law.,kept,2026-11-30
 I30,tech.ai--control-of-ai-abuse,4,gov.legislate--ai-legislation-regulations,3,Controlling AI abuse needs a legal basis.,kept,2026-11-30
+I31,digital.rural--digitalisation-of-rural-registry-offices,4,dpi.registry--civil-register,3,More than half of local offices entering births digitally is births digital nationally.,kept,2026-11-30

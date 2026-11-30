@@ -21,11 +21,11 @@ The African Union's Digital Transformation Strategy and the Africa Programme on 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 10 |
+| 4 Operating | 11 |
 | 3 Established | 5 |
 | 2 Nascent | 31 |
 | 1 Absent | 1 |
-| Unplaced | 4 |
+| Unplaced | 3 |
 | No evidence | 1 |
 
 ## Countries
@@ -65,6 +65,13 @@ Births and deaths were registered digitally in 2026; 90% birth registration is n
 
 - Egypt's FY2026/27 economic and social development plan, reported by Youm7, says the Ministry of Health and Population and partner bodies developed the electronic registration system for births and deaths at national (republic) level ([source, 2026-08-02](https://www.youm7.com/story/2026/8/2/%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-2026-2027-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%89-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9/7497444)).
 - Egypt's FY2026/27 development plan, reported by Youm7, says deaths are registered electronically nationwide alongside births, developed by the Ministry of Health and Population and partner bodies ([source, 2026-08-02](https://www.youm7.com/story/2026/8/2/%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-2026-2027-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%89-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9/7497444)).
+
+### Eswatini: 4 Operating
+
+Every office enters births and deaths electronically into the national register (2023); no share of births registered digitally is published.
+
+- The AfDB and COMESA assessment (answers collected October 2022 to April 2023) says entry of vital events in Eswatini is electronic in every office, with records passed electronically from local offices to regional offices and a central office ([source, 2023](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/Digitalization%20of%20Civil%20Registration%20and%20Vital%20Statistics%20in%20Africa.pdf)).
+- The same assessment says the electronic entry and transfer covers death records as well as births ([source, 2023](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/Digitalization%20of%20Civil%20Registration%20and%20Vital%20Statistics%20in%20Africa.pdf)).
 
 ### Malawi: 4 Operating
 
@@ -376,12 +383,6 @@ A 2026 source says civil registration is on paper with no digital register.
 ### Equatorial Guinea: Unplaced
 
 Nothing found since 2023 names digital civil registration, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether births are registered digitally.
-
-### Eswatini: Unplaced
-
-61% of births were registered in 2025; whether registration is digital is not known, so no stage is set.
 
 Not established: Nothing found since October 2023 says whether births are registered digitally.
 

@@ -116,3 +116,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-13,SWZ,dpi.registry--civil-register,fact,no evidence,unplaced,,Housekeeping 73: CSO's 61% for 2025 and WDI's 2014 rate are held but tied to no digital system; no evidence to unplaced
 2026-11-15,TGO,dpi.registry--civil-register,fact,2,2,TGO-007;TGO-002,"e-Vital pilot of digital birth and death entry in four communes' health facilities (Nov 2026); still a pilot, stays at 2"
 2026-11-15,ZWE,dpi.registry--civil-register,fact,2,2,ZWE-005;ZWE-004,"Herald (Jun 2026) says all provincial, district and 206 sub-offices computerised; newer Jul-Sep 2026 accounts still describe sub-office computerisation under way, stays at 2"
+2026-11-30,SWZ,dpi.registry--civil-register,review,unplaced,4,SWZ-003;SWZ-004,"Housekeeping 102 (rule I20): the 2023 AfDB and COMESA assessment, held under the rural registry study, says every office enters births and deaths electronically; unplaced to 4."
