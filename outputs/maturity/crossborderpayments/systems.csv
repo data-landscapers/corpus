@@ -50,12 +50,17 @@ BWA,SADC-RTGS,Botswana,crossborder,,South African Reserve Bank for SADC central 
 BWA,Mukuru Wallet,Botswana,other,Mukuru,Mukuru,,2026-11-26-bwa-mukuru-partners-paypal-to-enable-direct-withdrawals-to-wallets-in-botswana
 CAF,PAPSS,Central African Republic,crossborder,,Afreximbank,,2026-07-08-beac-joins-papss
 CAF,Tranglo,Central African Republic,crossborder,Tranglo payment hub,Tranglo,,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries
+CAF,GIMACPAY,Central African Republic,crossborder,GIMAC,GIMAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+CAF,SYSTAC,Central African Republic,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+CAF,GIMACPAY,Central African Republic,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+CAF,SYSTAC,Central African Republic,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 CIV,SimoCash,Cote d'Ivoire,crossborder,"mobile app (Android, iOS)",SimoCash,,2026-07-29-avec-simocash-l-ivoirien-wilfried-kouame-interconnecte-les-reseaux-d-argent-mobile
 CIV,PI-SPI,WAEMU,other,interoperable instant payment platform,BCEAO,,2026-10-08-xwa-bceao-communique-connexion-tresors-publics-pi-spi
 CIV,PI-SPI,UEMOA,crossborder,instant payment platform,BCEAO,,2026-05-06-uemoa-interoperabilite-paiements-obligatoire-fratmat
 CIV,WAEMU interoperable instant payment system (PI-SPI),PI-SPI pilot,other,,BCEAO,,2024-08-26-xwa-five-questions-waemu-interoperable-instant-payment-system
 CIV,PI-SPI,Cote d'Ivoire,crossborder,instant payment platform,BCEAO,,2026-11-03-xwa-launchbaseafrica-pi-spi-rocky-start
 CIV,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Cote d'Ivoire,crossborder,,,,2026-11-06-dpi-map-2026-11-12
+CIV,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
 CMR,REasy,Cameroon,crossborder,REasy payment infrastructure (CFA franc to yuan),REasy,,2026-10-06-cmr-businesstechafrica-reasy-agl-pilot-china-imports
 CMR,PAPSS,Cameroon,crossborder,pan-African payment and settlement system,Afreximbank,,2026-08-25-africtelegraph-papss-cemac-cameroun
 CMR,PAPSS,Cameroon,crossborder,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
@@ -66,6 +71,11 @@ CMR,Grey corridor to MTN MoMo and Orange Money,Grey,crossborder,,Grey (Nigerian 
 CMR,Matricule Unique,Cameroon,other,school card platform (carte scolaire),Ministry of Secondary Education (MINESEC),,2024-08-01-cmr-matricule-unique-nouvelle-etape-de-la-digitalisation-de-l-enseignement
 CMR,REasy,Cameroon,crossborder,trade finance app,REasy,,2025-10-09-cmr-cameroon-s-reasy-raises-1-8m-to-fix-how-africa-s-importers-pay-supplie
 CMR,PAPSS,PAPSS,crossborder,,,,2026-11-27-cmr-finance-numerique-un-moteur-pour-linclusion-financiere
+CMR,GIMACPAY,Cameroon,crossborder,GIMAC,GIMAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+CMR,SYSTAC,Cameroon,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+CMR,GIMACPAY,Cameroon,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+CMR,SYSTAC,Cameroon,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+CMR,Mobile Money Corporation Ltd,Cameroon,other,,,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 COD,"Visa, M-PESA Africa and Onafriq stablecoin pilot",DR Congo,crossborder,stablecoin,"Visa, M-PESA Africa, Onafriq",,2026-07-06-visa-mpesa-onafriq-stablecoin-pilot-drc-techafricanews
 COD,Visa Pay,DR Congo,crossborder,Onafriq API,Visa,,2026-07-02 Visa tests stablecoins in DRC for cross-border payments (The EastAfrican)
 COD,PAPSS,Democratic Republic of the Congo,crossborder,,Afreximbank,,2026-09-22-cod-standard-drc-joins-papss
@@ -82,9 +92,18 @@ COG,GIMAC Pay,GIMAC Pay,crossborder,,GIMAC,,2025-06-17-cog-airtel-money-elargit-
 COG,GimacPay,Congo,other,GIMAC,GIMAC,,2024-03-27-cog-gimac-sengage-a-accompagner-le-congo-dans-la-mise-en-uvre-de-congopay
 COG,Airtel Money,Congo-Brazzaville,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
 COG,GIMACPAY,Congo,crossborder,GIMAC,GIMAC,,2026-06-06-cog-le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash
+COG,GIMACPAY,Congo,crossborder,GIMAC,GIMAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+COG,SYSTAC,Congo,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+COG,GIMACPAY,Congo,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+COG,SYSTAC,Congo,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 COM,PAPSS,Comoros,crossborder,Pan-African Payment and Settlement System,Afreximbank / African Union,,2024-08-23 Central Bank of Comoros commences PAPSS implementation
 COM,Mvola Comores,Comoros,crossborder,mobile money,Telma Comores,,2024-02-22-com-transfert-d-argent-mvola-comores-lance-de-nouveaux-services
 COM,MVola,Comoros,crossborder,mobile money,Telco Money S.A. (Yas),,2025-01-16-com-mvola-particuliers
+COM,Mvola,Comoros,other,mobile money,Telco Money,,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Holo,Comoros,other,mobile money,BDC,,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Huri Money,Comoros,other,mobile money,,activity temporarily ceased 2025,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Komor Pay (ATS+),Comoros,other,automated transfer system for credit transfers and cheques,Banque Centrale des Comores,live 13 June 2025,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Komor Switch,Comoros,other,"national payment switch linking banks, e-money issuers, microfinance and fintechs",Banque Centrale des Comores,,2026-01-01-com-bcc-rapport-annuel-2025
 CPV,Makeba,Makeba,other,"mobile app, QR codes",Makeba (US fintech),,2022-01-01-cpv-ifad-remitscope-cabo-verde-diagnostic
 CPV,STII (Sistema de Transferências Imediatas e Inclusivas),Cabo Verde,other,,,,2026-11-06-dpi-map-2026-11-12
 DJI,IGAD payment interoperability regulatory framework,IGAD region,crossborder,,IGAD,,2026-02-11-igad-tor-payments-interoperability-framework
@@ -144,6 +163,11 @@ GAB,Moov Money,Moov Money,crossborder,mobile app,Moov Africa Gabon Telecom,,2025
 GAB,GIMAC programme,Named as an ongoing initiative for secure digital payments,other,,,,2026-06-12-gab-gabon-unveils-133m-digital-economy-drive
 GAB,Airtel Money,Gabon,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
 GAB,CEMAC QR code,Gabon,other,GIMAC,GIMAC,deployed in Libreville December 2025,2026-06-06-cog-le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash
+GAB,GIMACPAY,Gabon,crossborder,GIMAC,GIMAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+GAB,SYSTAC,Gabon,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+GAB,GIMACPAY,Gabon,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+GAB,SYSTAC,Gabon,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+GAB,Clikpay Gabon S.A.,Gabon,other,,,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 GHA,PAPSS,Ghana,crossborder,,,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,Licence Passporting Framework,Ghana,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,PAPSS,Ghana,crossborder,,Afreximbank,,2026-10-13-gha-gna-bog-cross-border-payment-pilots-rwanda-nigeria
@@ -174,10 +198,14 @@ GNB,PI-SPI,GNB,other,instant payment switch,BCEAO,"banks, e-money issuers, payme
 GNB,PI-SPI,GNB,other,instant payment switch,BCEAO,"banks, e-money issuers, payment institutions",2026-09-29-xwa-iafrikan-bceao-pi-spi-deadline
 GNB,PI-SPI,UEMOA,other,Plateforme interopérable du Système de paiement instantané,BCEAO,"banks, e-money, payment and microfinance institutions",2026-08-18-uemoa-pi-spi-104-etablissements-autorises
 GNB,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Guinea-Bissau,crossborder,,,,2026-11-06-dpi-map-2026-11-12
+GNB,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
 GNQ,PAPSS,Equatorial Guinea,crossborder,,Afreximbank,,2026-07-08-beac-joins-papss
 GNQ,BANGE MOBILE GE,Equatorial Guinea,other,mobile app,BANGE,,2026-02-12-bange-mobile-ge-app-reg
 GNQ,G-MAT Pay,CEMAC,crossborder,gateway,,,2026-02-12-bange-mobile-ge-app-reg
 GNQ,Muni Dinero,Muni Dinero,other,mobile app,MUNI S.A. with BANGE,,2026-11-16-gnq-diariorombe-muni-dinero-public-funds-wallet
+GNQ,SYSTAC,Equatorial Guinea,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+GNQ,SYSTAC,Equatorial Guinea,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+GNQ,Muni Dinero,Equatorial Guinea,other,MUNI S.A.,Banco Nacional de Guinea Ecuatorial,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 KEN,PAPSS,Kenya,crossborder,,,,2026-09-20-papss-im-bank-kenya-go-live-techreviewafrica
 KEN,PAPSS,Kenya,crossborder,,Afreximbank,,2026-09-17-ken-tech-ish-papss-growth-pesalink-termination-switch
 KEN,Pesalink,Kenya,other,bank-owned switch,banks,,2026-09-17-ken-tech-ish-papss-growth-pesalink-termination-switch
@@ -300,6 +328,7 @@ NGA,eNaira (CBDC),Nigeria,other,,,,2026-11-06-dpi-map-2026-11-12
 NGA,PAPSS,Nigeria,crossborder,,Afreximbank/PAPSS,,2026-11-12-nga-businessday-papss-cbn-reforms-boost-adoption
 NGA,PAPSS,Nigeria,other,,Afreximbank,,2025-10-22-nga-firstbank-integrates-papss-into-lit-app-for-seamless-cross-border-paym
 NGA,PAPSS,Nigeria,crossborder,Pan-African Payment and Settlement System,PAPSS,,2025-08-13-nga-fidelity-bank-launches-papss-to-enhance-cross-border-payments
+NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,2026-07-01-nga-cbn-annual-report-2025
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -328,6 +357,7 @@ SEN,PI-SPI,Senegal,crossborder,instant payment platform,BCEAO,,2026-11-03-xwa-la
 SEN,PI-SPI,Sénégal,other,,BCEAO,,2026-11-02-sen-lesoleil-bank-to-wallet-suspended-pi-spi
 SEN,PI-SPI,Senegal,crossborder,UEMOA instant payment platform,BCEAO,,2026-11-09-sen-pi-spi-providers-bceao
 SEN,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Senegal,crossborder,,,,2026-11-06-dpi-map-2026-11-12
+SEN,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
 SLE,PAPSS,Sierra Leone,crossborder,continental payment rail,Pan-African Payment and Settlement System,,2025-05-19-papss-list-of-live-commercial-banks-sierra-leone
 SLE,Afrimoney,Sierra Leone,crossborder,Afrimoney,Africell,,2026-06-26-gmb-afrimoney-connects-the-gambia-and-sierra-leone-directly-in-historic-fi
 SLE,Tranglo,Sierra Leone,crossborder,Tranglo payment hub,Tranglo,,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries
@@ -358,6 +388,10 @@ TCD,Konoom,TCD,other,,,,2026-09-04-tchadinfos-monnaie-electronique-frais-concurr
 TCD,Nita,TCD,other,,,,2026-09-04-tchadinfos-monnaie-electronique-frais-concurrence
 TCD,GIMACPAY,TCD,other,,GIMAC,CEMAC,2026-09-04-tchadinfos-monnaie-electronique-frais-concurrence
 TCD,Tranglo,Chad,crossborder,Tranglo payment hub,Tranglo,,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries
+TCD,GIMACPAY,Chad,crossborder,GIMAC,GIMAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+TCD,SYSTAC,Chad,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
+TCD,GIMACPAY,Chad,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+TCD,SYSTAC,Chad,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 TGO,Lideflow,Togo,other,private cross-border payment platform,Lideflow,,2026-08-19-wearetech-lideflow-esso-dong-djafalo-paiements-transfrontaliers
 TGO,Semoa,Togo,crossborder,,Semoa Group,,2026-02-17-techcabal-semoa-bceao-licence
 TGO,PI-SPI,UEMOA,other,,BCEAO,,2026-07-07-bceao-prolonge-delais-pi-spi
@@ -372,6 +406,7 @@ TGO,Thunes Direct Global Network (via Ecobank),Togo,crossborder,Thunes,Ecobank,,
 TGO,WAEMU interoperable instant payment system (PI-SPI),PI-SPI pilot,other,,BCEAO,,2024-08-26-xwa-five-questions-waemu-interoperable-instant-payment-system
 TGO,PI-SPI,PI-SPI,other,,BCEAO,,2026-11-05-tgo-togo-instant-payment-platform-processed-nearly-cfaf-15-billion-in-tran
 TGO,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Togo,crossborder,,,,2026-11-06-dpi-map-2026-11-12
+TGO,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
 TUN,PAPSS,Tunisia,crossborder,,,,2025-02-01-tunisian-banks-urged-to-join-pan-african-papss-system
 TUN,PAPSS,Tunisia,crossborder,,,,2024-05-28-bct-note-2024-77-adhesion-papss
 TUN,PAPSS,Tunisia,crossborder,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026
@@ -388,6 +423,11 @@ TZA,TIPS-RSwitch link,TIPS-RSwitch proof of concept,crossborder,,EAC,,2025-11-11
 TZA,East African Payment System (EAPS),Tanzania,crossborder,RTGS link,EAC central banks,,2026-11-04-uga-uganda-east-african-community-affairs-eac-member-states-plot-to-reduce-dollar-de
 TZA,TIPS (Tanzania Instant Payment System),Tanzania,other,,,,2026-11-06-dpi-map-2026-11-12
 TZA,Airtel Money,Tanzania,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
+TZA,East African Payment System (EAPS),Tanzania,crossborder,,East African Community,,2026-06-02-bot-national-payment-system-annual-report-2025
+TZA,SADC-RTGS,Tanzania,crossborder,,,,2026-06-02-bot-national-payment-system-annual-report-2025
+TZA,Pan-African Payment and Settlement System (PAPSS),Tanzania,crossborder,,,,2026-06-02-bot-national-payment-system-annual-report-2025
+TZA,Tanzania Instant Payment System (TIPS),Tanzania,crossborder,,Bank of Tanzania,,2026-06-02-bot-national-payment-system-annual-report-2025
+TZA,Mobile money cross-border payments,Tanzania,crossborder,"M-Pesa, Mixx by Yas, Airtel Money, Halopesa",,,2026-06-02-bot-national-payment-system-annual-report-2025
 UGA,PAPSS,Uganda,crossborder,Pan-African Payment and Settlement System,PAPSS,participating bank: UBA Uganda,2026-08-03-papss-uba-uganda-joins
 UGA,COMESA Digital Retail Payment Platform,Uganda,crossborder,,COMESA,,2025-03-01-comesa-eu-partnership-shaping-a-digital-future
 UGA,EAPS,Uganda,crossborder,,,,2025-10-06 BoU's New Payment System Cuts Delays and Boosts E-Money by 28.6%
@@ -431,6 +471,15 @@ ZMB,COMESA DRPP,Zambia,crossborder,,COMESA; Zamtel for Zambia,,2025-10-10-zmb-za
 ZMB,National Financial Switch (NFS),Zambia,other,,,,2026-11-06-dpi-map-2026-11-12
 ZMB,Airtel Money,Zambia,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
 ZMB,SADC-RTGS,Zambia,crossborder,,South African Reserve Bank for SADC central banks,,2026-11-19-nam-namibian-banks-handle-25-of-sadc-payments
+ZMB,SADC-RTGS,Zambia,crossborder,SADC regional RTGS,SADC central banks,commercial banks,2026-01-01-zmb-boz-nps-annual-report-2024
+ZMB,COMESA REPSS,Zambia,crossborder,COMESA regional payment and settlement system,COMESA Clearing House,banks,2026-01-01-zmb-boz-nps-annual-report-2024
+ZMB,TCIB,Zambia,crossborder,SADC low-value retail cross-border system,SADC,payment service providers,2026-01-01-zmb-boz-nps-annual-report-2024
+ZMB,PAPSS,Zambia,crossborder,Pan-African Payment and Settlement System,Afreximbank,banks,2026-01-01-zmb-boz-nps-annual-report-2024
+ZMB,Cross-border mobile money,Zambia,crossborder,mobile money operators,,,2026-01-01-zmb-boz-nps-annual-report-2024
+ZMB,Money transfer operators (international remittances),Zambia,other,,,,2026-01-01-zmb-boz-nps-annual-report-2024
+ZMB,SADC-RTGS,Zambia,crossborder,SADC regional RTGS,SADC central banks,commercial banks,2025-04-02-zmb-bank-of-zambia-annual-report-2024
+ZMB,COMESA REPSS,Zambia,crossborder,COMESA regional payment and settlement system,COMESA Clearing House,banks,2025-04-02-zmb-bank-of-zambia-annual-report-2024
+ZMB,Money transfer operators (international remittances),Zambia,other,,,,2025-04-02-zmb-bank-of-zambia-annual-report-2024
 ZWE,PAPSS,Pan-African Payment and Settlement System,crossborder,Afreximbank clearing,Afreximbank,,2026-10-08-zwe-herald-papss-5-8-million-a-month-afreximbank-ceo-roundtable
 ZWE,SADC-RTGS,Zimbabwe,crossborder,RTGS,South African Reserve Bank (operator),,2026-07-29-sadc-rtgs-currencies-centralbanking
 ZWE,PAPSS,Zimbabwe,crossborder,,,,2026-07-24-zimbabwe-digital-payments-surge-but-adoption-lags-topline-survey

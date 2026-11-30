@@ -6,8 +6,8 @@
 
 **Regional system.** [The PAPSS chief executive says Nigeria was the first chair of its Governing Council](<https://nigeriaworks.substack.com/p/papss-notes-from-a-briefing-with>). [He says Nigeria still leads its rollout](<https://nigeriaworks.substack.com/p/papss-notes-from-a-briefing-with>). [Remita's consumer app sends instant transfers from Nigerian bank accounts to other African countries through PAPSS](<https://thecondia.com/remita-launches-super-app/>).
 
-**Volumes reported.** [In August 2025 Fidelity Bank said it had processed over N46 billion in PAPSS transactions since onboarding in September 2024](<https://www.fidelitybank.ng/fidelity-bank-launches-papss-to-enhance-cross-border-payments/>).
+**Volumes reported.** [PAPSS settled 44,088 transactions worth US$143.4 million for Nigerian participants in 2025, the central bank says](<https://www.cbn.gov.ng/Out/2026/CCD/Annual%20Report.pdf>). [That is up from 17,808 worth US$29.2 million in 2024](<https://www.cbn.gov.ng/Out/2026/CCD/Annual%20Report.pdf>).
 
 ***Also on file***. [Remita](<https://thecondia.com/remita-launches-super-app/>); [MoMo PSB wallet](<https://businessday.ng/technology/article/momo-psb-deepens-diaspora-remittance-on-cross-border-transfer-expansion/>).
 
-***Not found***. No figure for Nigeria's cross-border digital payments has been found from a public authority, PAPSS or an international agency; Fidelity Bank's figure is one bank's.
+***Not found***. Nothing further is asked of this indicator.

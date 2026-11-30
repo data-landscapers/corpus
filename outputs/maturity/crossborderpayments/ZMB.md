@@ -6,8 +6,8 @@
 
 **Regional system.** Zambia is on [TCIB, the SADC cross-border scheme](<https://it-online.co.za/2024/03/01/cross-border-payments-now-live-between-sa-and-zambia/>) live since 2021, which carries the South Africa corridor. COMESA [launched its retail payments platform in October 2025](<https://www.lusakatimes.com/2025/10/10/zambias-zamtel-to-pilot-new-comesa-system-for-instant-cross-border-money-transfers/>) with a pilot on the Zambia-Malawi corridor. Ten Zambian institutions [took part in SADC-RTGS in December 2025](<https://www.namibian.com.na/namibian-banks-handle-25-of-sadc-payments/>), the most after Zimbabwe.
 
-**Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact found is the [IT-Online report on the TCIB corridor](<https://it-online.co.za/2024/03/01/cross-border-payments-now-live-between-sa-and-zambia/>), which gives no volumes.
+**Volumes reported.** [Cross-border mobile money in Zambia reached 2.7 million transactions worth K6.1 billion in 2024, the Bank of Zambia says](<https://www.boz.zm/sites/default/files/2026-01/2024NPSAnnualReport_0.pdf>). [Inbound remittances were 86.5% of the value](<https://www.boz.zm/sites/default/files/2026-01/2024NPSAnnualReport_0.pdf>).
 
 ***Also on file***. [TCIB](<https://www.itweb.co.za/article/from-rails-to-routine/dgp45vaB8nQ7X9l8>); [Airtel Money](<https://www.connectingafrica.com/mobile-money/airtel-money-pawapay-enable-remittances-for-seven-african-countries>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. Nothing further is asked of this indicator.

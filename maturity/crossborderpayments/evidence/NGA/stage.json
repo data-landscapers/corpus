@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "4",
+      "stage": "5",
       "corridor": "inservice",
       "regional": "regional",
-      "reported": "",
+      "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "NGA-016;NGA-017;NGA-011",
-      "gaps": "No figure for Nigeria's cross-border digital payments from a public authority, PAPSS or an international agency: Fidelity Bank's N46 billion (NGA-019) is one bank's.",
-      "note": "Nigerian banks send payments to other African countries through PAPSS (NGA-016, NGA-017), with 22 banks onboarded (NGA-011). Fidelity Bank's N46 billion through PAPSS (NGA-019) is one bank's own figure, so not 5.",
+      "stage_sources": "NGA-016;NGA-017;NGA-011;NGA-020",
+      "gaps": "",
+      "note": "Nigerian banks send payments to other African countries through PAPSS (NGA-016, NGA-017), with 22 banks onboarded (NGA-011). The central bank gives PAPSS settlements for Nigerian participants in 2025 as 44,088 transactions worth US$143.4 million (NGA-020), a figure for the country through one regional system.",
       "as_at": "2026-11-30"
     }
   ]

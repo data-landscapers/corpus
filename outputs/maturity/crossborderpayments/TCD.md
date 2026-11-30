@@ -6,8 +6,8 @@
 
 **Regional system.** [Airtel Money and Moov Money in Chad operate interoperability via GIMACPAY in the CEMAC zone, per Tchadinfos](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>). [Chad is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>). [Chad takes part in GIMACPAY, the CEMAC regional payment platform operated by GIMAC](<https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025>).
 
-**Volumes reported.** [AfricaNenda says GIMACPAY carried about 10 million transactions worth $657 million in 2022 across the six CEMAC states](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>). [The figure combines domestic and cross-border payments](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>).
+**Volumes reported.** [Chad made 9,072 international transfers worth CFA 48 billion in 2023, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
 
 ***Also on file***. [Airtel Money](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [Moov Money](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [Konoom](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [Nita](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [GIMACPAY](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. Nothing further is asked of this indicator.

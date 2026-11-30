@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "4",
+      "stage": "5",
       "corridor": "inservice",
       "regional": "regional",
-      "reported": "",
+      "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-007;CIV-008;CIV-005",
-      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
-      "note": "Revolut sends to wallets in Côte d'Ivoire (CIV-007) and Ecobank Ghana's service sends from it to Ghanaian wallets (CIV-008); the country is on the BCEAO's PI-SPI (CIV-005). No figure for the country has been found, so not 5.",
+      "stage_sources": "CIV-007;CIV-008;CIV-005;CIV-009",
+      "gaps": "",
+      "note": "Revolut sends to wallets in Côte d'Ivoire (CIV-007) and Ecobank Ghana's service sends from it to Ghanaian wallets (CIV-008); the country is on the BCEAO's PI-SPI (CIV-005). The BCEAO gives Côte d'Ivoire's 2024 intra-UEMOA transfers as 33 million operations worth CFA 1,925 billion (CIV-009), a figure for the country.",
       "as_at": "2026-11-30"
     }
   ]

@@ -6,8 +6,8 @@
 
 **Regional system.** On 3 November 2026 [Uganda's Minister for East African Community Affairs told Parliament about the East African Payment System](<https://www.africa-newsroom.com/press/uganda-east-african-community-affairs-eac-member-states-plot-to-reduce-dollar-dependence?lang=en>). [It links the national RTGS systems of Uganda, Kenya, Tanzania and Rwanda](<https://www.africa-newsroom.com/press/uganda-east-african-community-affairs-eac-member-states-plot-to-reduce-dollar-dependence?lang=en>), he said. [Banks use it to transfer funds across borders and settle in regional currencies](<https://www.africa-newsroom.com/press/uganda-east-african-community-affairs-eac-member-states-plot-to-reduce-dollar-dependence?lang=en>).
 
-**Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact: [on 7 August 2025 Airtel Money Africa and PawaPay launched inbound remittances into Airtel Money wallets](<https://www.connectingafrica.com/mobile-money/airtel-money-pawapay-enable-remittances-for-seven-african-countries>).
+**Volumes reported.** [Tanzania had 5.73 million incoming and 2.52 million outgoing cross-border mobile money transactions in 2025, the Bank of Tanzania says](<https://www.bot.go.tz/Publications/Regular/Annual%20Report/en/2026060211494565.pdf>).
 
 ***Also on file***. [TIPS](<https://www.thecitizen.co.tz/tanzania/business/eac-advances-tanzania-rwanda-cross-border-digital-payments-integration-5523374>); [RSwitch](<https://www.thecitizen.co.tz/tanzania/business/eac-advances-tanzania-rwanda-cross-border-digital-payments-integration-5523374>); [Pan-African Payment and Settlement System (PAPSS)](<https://dailynews.co.tz/tanzania-to-join-pan-african-payment-system-in-october/>); [Airtel Money](<https://www.connectingafrica.com/mobile-money/airtel-money-pawapay-enable-remittances-for-seven-african-countries>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. Nothing further is asked of this indicator.

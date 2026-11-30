@@ -6,8 +6,8 @@
 
 **Regional system.** [LeFaso.net reports that the BCEAO launched its PI-SPI instant payment platform on 30 September 2025](<https://lefaso.net/spip.php?article147670>). It serves the UEMOA, and 80 institutions were connected by 24 June 2026. [Togo takes part in the platform, which is in service across the eight UEMOA states](<https://www.togofirst.com/fr/finance/1404-18708-mixx-togo-lance-les-paiements-et-virements-instantanes-dans-luemoa-via-la-plateforme-pi-spi>).
 
-**Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact: [by 24 June 2026 80 institutions were connected to the BCEAO's PI-SPI instant payment platform](<https://lefaso.net/spip.php?article147670>).
+**Volumes reported.** [Togo had 5.3 million intra-UEMOA transfers worth CFA 182 billion in 2024, the BCEAO says](<https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf>).
 
 ***Also on file***. [Lideflow](<https://www.wearetech.africa/fr/fils/tech-stars/le-togolais-esso-dong-djafalo-interconnecte-banques-mobile-money-et-cryptos>); [PI-SPI](<https://lefaso.net/spip.php?article147670>); [Mixx](<https://www.togofirst.com/fr/finance/1404-18708-mixx-togo-lance-les-paiements-et-virements-instantanes-dans-luemoa-via-la-plateforme-pi-spi>); [WAEMU interoperable instant payment system (PI-SPI)](<https://www.theafricareport.com/359378/west-africa-five-questions-about-the-regions-new-interoperable-payment-system/>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. Nothing further is asked of this indicator.

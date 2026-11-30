@@ -2,3 +2,8 @@ iso3,system,country_label,class,platform,owner,tiers,sources
 COM,PAPSS,Comoros,crossborder,Pan-African Payment and Settlement System,Afreximbank / African Union,,2024-08-23 Central Bank of Comoros commences PAPSS implementation
 COM,Mvola Comores,Comoros,crossborder,mobile money,Telma Comores,,2024-02-22-com-transfert-d-argent-mvola-comores-lance-de-nouveaux-services
 COM,MVola,Comoros,crossborder,mobile money,Telco Money S.A. (Yas),,2025-01-16-com-mvola-particuliers
+COM,Mvola,Comoros,other,mobile money,Telco Money,,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Holo,Comoros,other,mobile money,BDC,,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Huri Money,Comoros,other,mobile money,,activity temporarily ceased 2025,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Komor Pay (ATS+),Comoros,other,automated transfer system for credit transfers and cheques,Banque Centrale des Comores,live 13 June 2025,2026-01-01-com-bcc-rapport-annuel-2025
+COM,Komor Switch,Comoros,other,"national payment switch linking banks, e-money issuers, microfinance and fintechs",Banque Centrale des Comores,,2026-01-01-com-bcc-rapport-annuel-2025

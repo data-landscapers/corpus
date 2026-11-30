@@ -6,8 +6,8 @@
 
 **Regional system.** The BCEAO [launched PI-SPI, the regional instant payment platform, on 30 September 2025](<https://www.fratmat.info/article/2641755/economie/uemoa-linteroperabilite-des-paiements-devient-obligatoire-des-le-30-juin-2026>), with 80 institutions connected. The BCEAO says [Cote d'Ivoire's Treasury makes regular bulk payments through it](<https://www.bceao.int/fr/communique-presse/connexion-des-tresors-publics-la-plateforme-interoperable-du-systeme-de-paiement>). In November 2026 Wave said [its customers in Cote d'Ivoire can send and receive through PI-SPI](<https://bifinances.com/actualites/wave-precise-lacces-a-pi-spi-au-senegal-et-en-cote-divoire>).
 
-**Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact found is [the count of 80 institutions connected to PI-SPI at launch](<https://www.fratmat.info/article/2641755/economie/uemoa-linteroperabilite-des-paiements-devient-obligatoire-des-le-30-juin-2026>).
+**Volumes reported.** [Cote d'Ivoire had 33 million intra-UEMOA transfers worth CFA 1,925 billion in 2024, the BCEAO says](<https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf>). [It also received 5.6 million transfers worth CFA 480 billion from outside the UEMOA](<https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf>).
 
 ***Also on file***. [PI-SPI](<https://www.bceao.int/fr/communique-presse/connexion-des-tresors-publics-la-plateforme-interoperable-du-systeme-de-paiement>); [WAEMU interoperable instant payment system (PI-SPI)](<https://www.theafricareport.com/359378/west-africa-five-questions-about-the-regions-new-interoperable-payment-system/>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. Nothing further is asked of this indicator.
