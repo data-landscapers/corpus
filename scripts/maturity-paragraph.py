@@ -37,7 +37,7 @@ import os
 import re
 import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.realpath(__file__))  # the workroot has no maturity/ junction
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import maturity_words as mw  # noqa: E402
