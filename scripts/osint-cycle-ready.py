@@ -52,7 +52,9 @@ do it is my responsibility to ensure that i don't interfere with your protocol."
 
 **Under `/poll`, only a critical error stops a cycle** *(Bill, 2026-10-23, after two nights
 lost to a held tree)*. Critical means the trigger cannot judge at all: the mirror absent, the
-manifest unreadable, the watermark unreadable, or no row ever closed. Those exit 2. Everything
+manifest unreadable, the watermark unreadable, or no row ever closed. Those exit 2. A manifest
+naming a commit the mirror does not yet hold exits 1 for `MIDCOPY_HOURS`: a copy still landing
+*(2026-11-30, after it stopped the poll)*. Everything
 that used to hold is now resolved and the cycle runs:
 
 - **Tracked changes in the working tree are committed** by `--claim`, one commit naming the
@@ -99,6 +101,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 
 # The em-dashes below reach a cp1252 console otherwise, and a trigger that dies inside a
 # print is a trigger that fails silently for a night. Same guard as `bulletin.py`.
@@ -147,6 +150,11 @@ TS = "%Y-%m-%d %H:%M"
 # died, not one that is slow.
 LIVE_HOURS = 8
 MAX_RESUMES = 2
+# A manifest naming a commit the mirror does not yet hold is a copy still landing: the
+# manifest arrives before the git objects it names (2026-11-30 03:10, five minutes apart).
+# That waits for the next tick while the manifest is younger than this; older, it is a
+# copy that stopped half-way, and critical.
+MIDCOPY_HOURS = 2
 
 
 class Incoherent(Exception):
@@ -479,6 +487,14 @@ def main() -> int:
             say(f"claimed {facts['end']}")
         return code
     except Incoherent as exc:
+        if "half-copied" in str(exc):
+            try:
+                age = (time.time() - os.path.getmtime(osint_lib.MANIFEST)) / 3600
+            except OSError:
+                age = None
+            if age is not None and age < MIDCOPY_HOURS:
+                say(f"mirror still copying, waiting: {exc}")
+                return 1
         say(f"cannot judge: {exc}")
         return 2
 
