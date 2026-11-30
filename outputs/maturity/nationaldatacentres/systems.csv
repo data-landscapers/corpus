@@ -311,6 +311,8 @@ EGY,three government-owned data centres,Egypt,datacentre,,government,,2025-10-21
 EGY,government data and cloud centre P1,Egypt,datacentre,"government cloud, disaster-recovery role",Government,,2025-07-09-egy-dostor-p1-government-data-centre-disaster-recovery-ramses-fire
 EGY,State main data centre (G-Cloud and B-Cloud),Egypt,datacentre,government cloud and public cloud,"Government of Egypt, MCIT",114 government bodies,2024-04-28-egy-elwatannews-p1-data-centre-30-global-companies
 EGY,state's main data centre at the Strategic Command,Egypt,datacentre,G-cloud and P-cloud,Egyptian state,,2026-04-01-egy-egypt-s-premier-inspects-new-capital-command-centre-managing-middle-ea
+EGY,Raya Data Center,Raya Data Center,datacentre,,"Raya IT 60%, Africa50 40%",,2026-11-29-egy-raya-qabida-targets-20-percent-of-egypt-data-centre-market
+EGY,GPX Egypt,Egypt,datacentre,,GPX Egypt (being acquired by Raya Data Center),,2026-11-29-raya-holding-egy-2026-gpx-egypt-acquisition
 ERI,Eritel Datacenters,Eritel's Datacenters,datacentre,,Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ERI,Eritel Nextcloud,Eritel Private Cloud Services,other,Nextcloud,Eritel Telecom Corporation,Platinum; Gold; Silver,2026-08-31-eritel-private-cloud-services
 ETH,RFETH-MDC01,RFETH-MDC01,datacentre,,Redfox Solutions,,2022-09-20-dcd-safaricom-ethiopia-ict-park-data-center-redfox-live
@@ -508,6 +510,7 @@ KEN,Konza data centre,Kenya,other,,Konza Technopolis,,2025-06-12-ken-budget-cs-m
 KEN,Nxtra data centre (Airtel Kenya),Kenya,other,,Airtel Kenya,,2026-11-02-airtel-kenya-secures-100mhz-5g-spectrum
 KEN,National Data Centre at Konza Technopolis,National Data Centre,datacentre,"cloud-based, tier 3",Government of Kenya,3,2024-06-01-ken-kippra-leveraging-digitalization-public-service-delivery
 KEN,Konza Data Center,Kenya,datacentre,,Konza Technopolis Development Authority,,2025-07-08-ken-konza-cloud-partners
+KEN,iXAfrica NBOX1 Nairobi Campus,Kenya,datacentre,,iXAfrica,,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw
 LBR,LIBTELCO data centre,LIBTELCO data centre,datacentre,,LIBTELCO,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,CBL data centre (Virginia),,other,,Central Bank of Liberia,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,NASSCorp data centre,,other,,NASSCorp,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
@@ -664,6 +667,7 @@ NAM,National Data Centre,NAM,other,,Government of Namibia (MICT),,2026-07-08 Chi
 NAM,National Data Centre,NAM,other,,Government of Namibia (MICT),,2026-07-08-nandi-ndaitwah-pushes-ai-jobs-huawei-talks-namibian
 NAM,National Data Centre,NAM,other,,"Government of Namibia (MICT, OPM)",,2025-09-20-namibia-cabinet-ict-directives-national-data-centre
 NER,"National Datacenter, PK5, Niamey II",NER,other,,Ministere de la Poste et des Nouvelles Technologies de l'Information (project promoter; DTS project),,2022-08-01-bnee-eies-datacenter-pk5-niamey
+NER,national data centre for public data,Niger,other,,government,,2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional
 NGA,Galaxy Cloud Platform (GxCP),GxCP,datacentre,,Galaxy Backbone Limited,"Tier III and Tier IV (Uptime-certified, per article)",2026-05-05-gbb-ondi-subsidised-sovereign-cloud-startups
 NGA,Rack Centre LGS1/LGS2,,datacentre,,Rack Centre,,2026-01-22-dpi-africa-nigeria-data-centre-shortage
 NGA,Sifiso Dabengwa Data Centre,,other,,MTN Nigeria,"Tier III, 4.5 MW, 780 racks; hire to outsiders not stated",2026-01-22-dpi-africa-nigeria-data-centre-shortage
@@ -915,6 +919,7 @@ TCD,"Tigo Chad data centre, N'Djamena",Data center Tigo Tchad,datacentre,,Tigo T
 TCD,centre national de données,National data centre (Chad),other,,,,2026-10-09-tcd-tachad-tchad-le-ministre-des-telecommunications-echange-avec-les-pa
 TCD,National Data Center (PMICE Phase I),Chad,other,,State,,2025-12-22-tcd-ecofin-pmice-phase-i-national-data-center
 TCD,Data Center,Chad,other,,government,,2025-12-29-tcd-suivi-du-secteur-des-telecommunications-et-de-l-economie-numerique
+TCD,Data center national,Tchad,other,,ADETIC,,2026-02-06-tcd-tchad-un-accord-tripartite-pour-l-audit-du-data-center-signe
 TGO,Lomé Data Centre,Lomé Data Centre (LDC),datacentre,,"Société d'Infrastructures Numériques (SIN), state-owned",,"2026-06-02 SIN, ST Digital to deploy cloud services at Lomé data center"
 TGO,Lomé Data Centre,Lomé Data Centre (LDC),datacentre,,"Société d'Infrastructures Numériques (SIN), state-owned",,2026-05-28-st-digital-sin-partenariat-lome-data-centre-cloud-prive
 TGO,Lomé Data Centre,Lomé Data Center,datacentre,,Société d'Infrastructures Numériques (SIN),,2021-07-12-tgo-rfi-lome-data-centre-mise-en-service

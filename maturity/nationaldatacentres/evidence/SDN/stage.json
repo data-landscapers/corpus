@@ -1,17 +1,18 @@
 {
- "iso3": "SDN",
- "cells": [
-  {
-   "sub_indicator": "national",
-   "stage": "3",
-   "centre": "tier3",
-   "owner": "national",
-   "state": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SDN-007",
-   "gaps": "No source found names a second nationally owned data centre for hire at Tier III or above.",
-   "note": "Counted from the four questions by study-ladder-nationaldatacentres.py."
-  }
- ]
+  "iso3": "SDN",
+  "cells": [
+    {
+      "sub_indicator": "national",
+      "stage": "2",
+      "centre": "service",
+      "owner": "national",
+      "state": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SDN-001;SDN-003",
+      "gaps": "No source found says a nationally owned data centre in service is Tier III or above.",
+      "note": "The only Tier rung rests on an undated Sudatel page [SDN-007], and Sudani, its operator, said in January 2026 it lost its Tier-4 data centre. Its restored core centre [SDN-001] and the Khartoum State centre [SDN-003] carry no tier, so stage 2, by judgement.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

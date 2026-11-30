@@ -22,8 +22,8 @@ The African Union's Data Policy Framework (2022), §5.3.1, asks that national pr
 |---|---|
 | 5 Mature | 10 |
 | 4 Operating | 0 |
-| 3 Established | 22 |
-| 2 Nascent | 12 |
+| 3 Established | 21 |
+| 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 7 |
 | No evidence | 3 |
@@ -217,12 +217,6 @@ A nationally owned data centre for hire at Tier III or above by 2026; no second 
 
 - The Ministry of Finance's DFMST page says it operates a Tier III data centre providing co-location services for institutions in the financial sector ([source, 2026-10-16](https://mof.gov.sl/dfmst/)).
 
-### Sudan: 3 Established
-
-A nationally owned data centre for hire at Tier III or above by 2024; no second one held.
-
-- Sudatel itself states, on its operator page and with no certification body named, that the Sudatel Data Center (SDC) is a Tier IV data centre with 99.995% availability; the page has no event date, so the 2024-01-01 published date is used ([source, 2024](https://sudani.sd/en/sdc/)).
-
 ### Tanzania: 3 Established
 
 TTCL's state data centre for hire reached Tier III by its own account in 2026; a second national one at Tier III is not known.
@@ -314,6 +308,13 @@ A nationally owned data centre for hire in service by 2026, none found at Tier I
 A nationally owned data centre for hire in service by 2026, none found at Tier III or above.
 
 - Trinity Technologies Limited operates a Tier 2 datacentre in Hai Malakal, Juba, offering colocation and hosting to business customers; the page is undated, so the 2026-08-29 publication date is used ([source, 2026-08-29](https://trinitytechnologies.tech/about.html)).
+
+### Sudan: 2 Nascent
+
+Nationally owned data centres were back in service in 2025 and 2026; none is shown at Tier III since Sudani lost its Tier-4 centre.
+
+- Sudani's deputy director general says the company restored its core data centre, now fully operational and serving government bodies, private institutions and citizens; the article gives no date of restoration, so as_of is the article date ([source, 2026-01-07](https://newsaf.cgtn.com/news/2026-01-07/Port-Sudan-emerges-as-Sudan-s-digital-lifeline-amid-conflict-1JJT8b4Ofeg/p.html)).
+- Sudan's Minister of Digital Transformation announced the 1,300 sq m state data centre in Khartoum State restored and operating after rehabilitation, equipped for cloud computing and hosting systems for public and private institutions and citizens ([source, 2025-10-09](https://maasader.com/إستعادة-وتشغيل-مركز-بيانات-الدولة-في-الخرطوم)).
 
 ### Uganda: 2 Nascent
 
