@@ -1,6 +1,6 @@
 ---
 title: Ethiopia: finance
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: ETH
 ---
 
@@ -9,7 +9,7 @@ place: ETH
 <div class="table-scroll"><table class="pivot">
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
-<tr><th scope="row">Connectivity</th><td class="num">203</td><td class="num">76</td><td class="num">1,257</td><td class="num">263</td><td class="num">14</td><td class="num">212</td><td class="num total">2,025</td></tr>
+<tr><th scope="row">Connectivity</th><td class="num">203</td><td class="num">76</td><td class="num">1,367</td><td class="num">263</td><td class="num">14</td><td class="num">212</td><td class="num total">2,135</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">24</td><td class="num">1</td><td class="num">350</td><td class="num">57</td><td class="num">52</td><td class="num">91</td><td class="num total">574</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">24</td><td class="num">35</td><td class="num">&lt;1</td><td class="num">58</td><td class="num">21</td><td class="num">63</td><td class="num total">202</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">69</td><td class="num">4</td><td class="num">12</td><td class="num">17</td><td class="num">30</td><td class="num">11</td><td class="num total">143</td></tr>
@@ -36,10 +36,10 @@ place: ETH
 <tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Standards</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">117</td><td class="num">1,635</td><td class="num">514</td><td class="num">164</td><td class="num">448</td><td class="num total">3,295</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">117</td><td class="num">1,745</td><td class="num">514</td><td class="num">164</td><td class="num">448</td><td class="num total">3,405</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/all-finance.html">Full table &mdash; 564 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/all-finance.html">Full table &mdash; 565 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ETH/ETH-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -80,7 +80,7 @@ place: ETH
 <div class="table-scroll"><table class="pivot">
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
-<tr><th scope="row">Connectivity</th><td class="num">203</td><td class="num">76</td><td class="num">1,257</td><td class="num">243</td><td class="num zero"></td><td class="num">174</td><td class="num total">1,955</td></tr>
+<tr><th scope="row">Connectivity</th><td class="num">203</td><td class="num">76</td><td class="num">1,367</td><td class="num">243</td><td class="num zero"></td><td class="num">174</td><td class="num total">2,065</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">24</td><td class="num">1</td><td class="num">350</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">375</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">24</td><td class="num">35</td><td class="num">&lt;1</td><td class="num">36</td><td class="num zero"></td><td class="num">41</td><td class="num total">136</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">69</td><td class="num">4</td><td class="num">12</td><td class="num">8</td><td class="num">19</td><td class="num">1</td><td class="num total">113</td></tr>
@@ -102,10 +102,10 @@ place: ETH
 <tr><th scope="row">Research institutions</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">117</td><td class="num">1,635</td><td class="num">329</td><td class="num">25</td><td class="num">217</td><td class="num total">2,740</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">117</td><td class="num">1,745</td><td class="num">329</td><td class="num">25</td><td class="num">217</td><td class="num total">2,850</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/finance.html">Full table &mdash; 194 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/finance.html">Full table &mdash; 195 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ETH/ETH-nonstate.csv" download>&darr; Download CSV</a>
 </div>

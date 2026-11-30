@@ -1,6 +1,6 @@
 ---
 title: Egypt: finance
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: EGY
 ---
 
@@ -9,7 +9,7 @@ place: EGY
 <div class="table-scroll"><table class="pivot">
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
-<tr><th scope="row">Data Storage</th><td class="num">135</td><td class="num zero"></td><td class="num">337</td><td class="num">315</td><td class="num zero"></td><td class="num">400</td><td class="num total">1,188</td></tr>
+<tr><th scope="row">Data Storage</th><td class="num">135</td><td class="num zero"></td><td class="num">337</td><td class="num">315</td><td class="num zero"></td><td class="num">545</td><td class="num total">1,333</td></tr>
 <tr><th scope="row">Connectivity</th><td class="num zero"></td><td class="num zero"></td><td class="num">100</td><td class="num">210</td><td class="num">197</td><td class="num">230</td><td class="num total">737</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">3</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">12</td><td class="num">43</td><td class="num">72</td><td class="num total">130</td></tr>
 <tr><th scope="row">AI</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">50</td><td class="num">13</td><td class="num total">64</td></tr>
@@ -29,10 +29,10 @@ place: EGY
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Legislation and regulation</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">145</td><td class="num">37</td><td class="num">451</td><td class="num">571</td><td class="num">333</td><td class="num">852</td><td class="num total">2,389</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">145</td><td class="num">37</td><td class="num">451</td><td class="num">571</td><td class="num">333</td><td class="num">997</td><td class="num total">2,534</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/all-finance.html">Full table &mdash; 221 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/all-finance.html">Full table &mdash; 222 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/EGY/EGY-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -63,7 +63,7 @@ place: EGY
 <div class="table-scroll"><table class="pivot">
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
-<tr><th scope="row">Data Storage</th><td class="num">135</td><td class="num zero"></td><td class="num">337</td><td class="num">315</td><td class="num zero"></td><td class="num">400</td><td class="num total">1,188</td></tr>
+<tr><th scope="row">Data Storage</th><td class="num">135</td><td class="num zero"></td><td class="num">337</td><td class="num">315</td><td class="num zero"></td><td class="num">545</td><td class="num total">1,333</td></tr>
 <tr><th scope="row">Connectivity</th><td class="num zero"></td><td class="num zero"></td><td class="num">100</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">100</td></tr>
 <tr><th scope="row">AI</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">50</td><td class="num">13</td><td class="num total">64</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">59</td><td class="num total">59</td></tr>
@@ -80,10 +80,10 @@ place: EGY
 <tr><th scope="row">Legislation and regulation</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">145</td><td class="num">37</td><td class="num">451</td><td class="num">322</td><td class="num">65</td><td class="num">511</td><td class="num total">1,531</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">145</td><td class="num">37</td><td class="num">451</td><td class="num">322</td><td class="num">65</td><td class="num">656</td><td class="num total">1,676</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/finance.html">Full table &mdash; 89 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/finance.html">Full table &mdash; 90 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/EGY/EGY-nonstate.csv" download>&darr; Download CSV</a>
 </div>

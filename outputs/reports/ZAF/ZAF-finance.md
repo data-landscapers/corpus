@@ -1,6 +1,6 @@
 ---
 title: South Africa: finance
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: ZAF
 ---
 
@@ -37,10 +37,10 @@ place: ZAF
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">2,140</td><td class="num">875</td><td class="num">1,878</td><td class="num">1,894</td><td class="num">2,317</td><td class="num">2,691</td><td class="num total">11,796</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">2,140</td><td class="num">875</td><td class="num">1,878</td><td class="num">1,894</td><td class="num">2,317</td><td class="num">2,692</td><td class="num total">11,796</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/all-finance.html">Full table &mdash; 459 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/all-finance.html">Full table &mdash; 460 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZAF/ZAF-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -109,6 +109,6 @@ place: ZAF
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/finance.html">Full table &mdash; 224 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/finance.html">Full table &mdash; 225 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZAF/ZAF-nonstate.csv" download>&darr; Download CSV</a>
 </div>
