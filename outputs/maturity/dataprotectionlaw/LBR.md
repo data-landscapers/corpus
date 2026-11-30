@@ -2,7 +2,7 @@
 
 ## General law
 
-**Authority.** The Act [confers data protection functions on the Independent Information Commissioner](<https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf>). That oversight body was created by the Freedom of Information Act of 2010.
+**Authority.** The Act [confers data protection functions on the Independent Information Commissioner](<https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf>). That oversight body was created by the Freedom of Information Act of 2010. On 25 November 2026 the Independent Information Commission [unveiled the Act as Liberia's designated Data Protection Authority](<https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/>). Information Commissioner Joash T. Hodges said its mandate covers regulations, compliance monitoring, complaints and enforcement.
 
 **Standing.** The Personal Data Protection and Privacy Act of 2024 was [approved on 9 March 2026 and printed on 23 March 2026](<https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf>). It takes effect on publication into handbills, and existing businesses have one year from the effective date to comply. President Boakai's [promulgation of the law was announced on 19 August 2026](<https://www.wearetech.africa/fr/fils/actualites/gestion-publique/le-liberia-adopte-les-lois-sur-la-cybercriminalite-et-la-protection-des-donnees>).
 
@@ -14,4 +14,4 @@
 
 ***Also on file***. [Article 16 of the Constitution of Liberia](<https://africachinareporting.com/liberia-struggles-to-enforce-privacy-and-data-protection-laws/>). A [policy to implement the ECOWAS Data Protection Act](<https://africachinareporting.com/liberia-struggles-to-enforce-privacy-and-data-protection-laws/>) was being drafted in February 2025.
 
-***Not found***. Any regulation issued under the Act, and any decision, sanction or count of decisions under it. Whether the Independent Information Commissioner has begun acting under the Act is not held.
+***Not found***. No regulation issued under the Act has been found, nor any decision, sanction or count of decisions under it.

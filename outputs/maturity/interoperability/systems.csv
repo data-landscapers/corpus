@@ -168,6 +168,7 @@ GIN,NimbaPay,"NimbaPay, Système de Paiement Instantané et Inclusif",other,,BCR
 GIN,GUCEG (Guichet unique du commerce extérieur de Guinée),GUCEG,other,,"Ministry of Economy, Finance and Budget","commercial banks, central bank, customs, Port autonome de Conakry, shipping lines",2026-06-26-guceg-impact-360-revolution-numerique-commerce-exterieur
 GIN,Port Community System (PCS),PCS,other,,,port community,2026-06-26-guceg-impact-360-revolution-numerique-commerce-exterieur
 GIN,Registre National des Personnes Physiques (RNPP),RNPP,other,,ONECI,DGE (electoral roll),2026-01-22-verite224-dge-oneci-convention-fichier-electoral
+GIN,Plateforme nationale d'interopérabilité (X-Road),"X-Road platform, no framework stated",other,X-Road,,,2026-09-28-gin-avis-d-engagement-precoce-du-marche-projet-de-transformation-numerique
 GMB,National Enterprise Architecture,National Enterprise Architecture (GovStack initiative),other,GovStack,"GICTA, with ITU Regional Office for Africa support",,2026-05-22-gambia-validates-national-enterprise-architecture-govstack-techreviewafrica
 GMB,national data bank,national data bank,other,,GICTA,,2019-01-01-gicta-functions-under-gambia-ict-agency-act-2019
 GMB,National Land Administration System (NLAS),National Land Administration System,other,,Ministry of Land and Regional Government,,2026-08-12-gambia-national-land-policy-2026-2035
@@ -274,6 +275,7 @@ MOZ,Plataforma de Interoperabilidade do Governo,Plataforma de Interoperabilidade
 MOZ,Plataforma Nacional de Interoperabilidade,Mozambique,other,,"ATDI, IP",,2026-06-26-moz-atdi-e-bau-alinham-visao-de-servicos-publicos-digitais-integrados-e-ce
 MOZ,Interoperability Framework for Electronic Government Systems (Decree 67/2017),Mozambique,framework,,,,2025-05-27-moz-ict-legal-and-regulatory-framework-for-the-development-of-digital-iden
 MOZ,Quadro de Interoperabilidade do Governo Electronico (Decreto 67/2017),Mozambique,framework,,INTIC,,2025-10-14-moz-interoperabilidade-dos-sistemas-do-governo-electronico-e-fundamental-p
+MOZ,X-Road,X-Road,other,X-Road,,,2026-11-26-moz-governo-quer-abandonar-sistemas-digitais-isolados-e-apostar-em-infra-estrut
 MRT,National government cloud (السحابة الحكومية الوطنية),السحابة الحكومية الوطنية,other,,Ministry of Digital Transformation,national,2026-09-28-mrt-elilam-digital-infrastructure-standards-training
 MRT,National design system (النظام الوطني للتصميم),النظام الوطني للتصميم,other,,Ministry of Digital Transformation,"ministry, to be extended to other sectors",2026-09-28-mrt-elilam-digital-infrastructure-standards-training
 MRT,Digital-Y,Digital-Y,other,,"MTNIMA with GIZ (Germany), EUR 4m, launched January 2025",national,2026-03-27-public-digital-services-standards-framework-techafricanews
@@ -375,6 +377,7 @@ SLE,National Data Exchange Layer (X-Road based pilot),National Data Exchange Lay
 SLE,eKYC platform,electronic Know Your Customer (eKYC) platform,other,,NCRA,integrated with multiple institutions,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,ASYCUDA World,ASYCUDA World,other,ASYCUDA World (web-based; upgraded from ASYCUDA++ in 2017),"National Revenue Authority (Customs Services Department, ASYCUDA Unit)",national customs; Jendema border crossing point rollout pending,2026-10-06-sle-sierraloaded-nra-asycuda-world-jendema-consultations
 SLE,National Monitoring and Evaluation Information System,National Monitoring and Evaluation Information System,other,,National Monitoring and Evaluation Agency (NaMEA),"ministries, departments and agencies (monitoring personnel report into it)",2026-08-14-sierra-leone-namea-monitoring-evaluation-digital-platform
+SLE,Power of Data Initiative Country Implementation Framework 2026-2030 (proposed),Power of Data Initiative Country Implementation Framework 2026-2030,other,,Ministry of Planning and Economic Development,,2026-11-13-moped-seeks-stronger-coordination-to-improve-sierra-leone-s-national-d
 SOM,National Digital Trust System (NDTS),National Digital Trust System,other,cryptographic credential verification layer,Oshen (startup),,2026-04-28-dpi-somalia-risks-repeating-old-mistakes
 SOM,National Enterprise Architecture,National Enterprise Architecture,framework,,Federal Government of Somalia / Ministry of Communications and Technology,"federal; planned, all e-Government applications to follow it, with an Application Architecture document of standards still to be developed",2025-08-01-somalia-egovernment-strategy-implementation-roadmap-2025-2029
 SOM,Data exchange hub,Data exchange hub,other,,Federal Government of Somalia,"federal; planned, for agency e-service platforms to exchange data",2025-08-01-somalia-egovernment-strategy-implementation-roadmap-2025-2029

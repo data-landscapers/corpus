@@ -6,13 +6,13 @@
       "stage": "3",
       "register": "inservice",
       "national": "",
-      "online": "",
+      "online": "online",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-001",
-      "gaps": "No source found since October 2023 says the digital land register covers the whole country. No source found since October 2023 says land can be searched or registered online.",
-      "note": "A July 2026 review of the land reforms says 1.5 million parcels in Bamako, Kati and several towns hold a unique cadastral number, and the digitised-documents module runs at the Bamako and Kati land offices. Nothing says it covers the country, so not 4.",
-      "as_at": "2026-11-12"
+      "stage_sources": "MLI-001;MLI-005",
+      "gaps": "No source found since October 2023 says the digital land register covers the whole country.",
+      "note": "Fact 2026-11-30: the land directorate portal launched on 19 November 2026 lets users search cadastral information and submit applications online (MLI-005), which answers question 4, but the register is shown in Bamako, Kati and several towns only (MLI-001). Each step must be met, so stage 3 until national coverage is shown.",
+      "as_at": "2026-11-30"
     }
   ]
 }

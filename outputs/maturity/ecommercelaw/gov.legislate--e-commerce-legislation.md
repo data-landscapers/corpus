@@ -205,7 +205,7 @@ Cape Verde was said in 2025 to have a law on digital transactions, but no rule m
 
 The Central African Republic's regulator lists a 2022 electronic transactions law among the country's laws; no rules made under it are known.
 
-- ARCEP's official laws index lists Loi 22.002 of 11 January 2022, regulating electronic transactions in the Central African Republic, among the country's laws (index page published 2024-02-21) ([source, 2022-01-11](https://www.arcep.cf/fr/index.php/reglementation/lois-et-ordonnances)).
+- ARCEP's official laws index lists Loi 22.002 of 11 January 2022, regulating electronic transactions in the Central African Republic, among the country's laws (index page published 2024-02-21) ([source, 2022-01-11](https://web.archive.org/web/20241207122640/https://arcep.cf/fr/index.php/reglementation/lois-et-ordonnances)).
 
 ### Chad: 3 Established
 

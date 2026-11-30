@@ -9,10 +9,10 @@
       "public": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-003;GHA-004",
+      "stage_sources": "GHA-003;GHA-004;GHA-006",
       "gaps": "No source found since November 2023 says judgments or case status are open to the public online.",
-      "note": "Reassessed 2026-11-12, 2 to 4: the Judicial Service counted about 75,829 cases filed on e-justice by January 2025 (GHA-003), and lawyers file online through it (GHA-004). The December 2025 rollout report (GHA-001) does not say it stopped, and nothing says the public can look cases up.",
-      "as_at": "2026-11-12"
+      "note": "Fact 2026-11-30: the e-justice guide sets out electronic filing at the Law Court Complex in Accra (GHA-006), and E-Justice Plus went into pilot on 22 November 2026 for the two appellate courts (GHA-005), so stage 4 holds. Case tracking is for lawyers and authorised users; nothing says the public can look cases up, so not 5.",
+      "as_at": "2026-11-30"
     }
   ]
 }

@@ -13,3 +13,4 @@
 {"n": 73, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Both claims state a framework adopted in 2009 that evidence.csv already holds.", "claims": {"gtmi-2d1f8516b1": "nothing: held as GHA-002", "gtmi-d64dc8d45e": "nothing: held as GHA-002"}}
 {"n": 77, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "DPI Map names a coordination unit only; no aspect holds that.", "claims": {"dpimap-2815b29af1": "nothing: coordination unit, not assessed"}}
 {"n": 78, "slug": "2026-11-11-citinewsroom-ghana-infrastructure-resilience-itu-pp26", "facts": [], "systems": [], "note": "Nothing on a government interoperability framework."}
+{"n": 94, "slug": "2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}

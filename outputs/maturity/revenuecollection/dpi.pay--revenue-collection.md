@@ -112,8 +112,8 @@ A figure for revenue paid electronically was reported in 2025.
 
 In 2024 the revenue authority said about 99 percent of its payments, customs included, were made electronically.
 
-- ZRA's Oliver Nzala says about 99 percent of payments were performed electronically, and electronic adoption reached 80 percent after working with all banks and three mobile network providers by 2020 ([source, 2024-02](https://www.dailynationzambia.com/2024/02/zra-adopts-advanced-technology-system-in-income-collection/)).
-- ZRA says that in December 2023 it implemented the Integrated Payment System, introducing customs payments on mobile platforms alongside its tax payment platforms ([source, 2023-12](https://www.dailynationzambia.com/2024/02/zra-adopts-advanced-technology-system-in-income-collection/)).
+- ZRA's Oliver Nzala says about 99 percent of payments were performed electronically, and electronic adoption reached 80 percent after working with all banks and three mobile network providers by 2020 ([source, 2024-02](https://web.archive.org/web/20240207110505/https://dailynationzambia.com/2024/02/zra-adopts-advanced-technology-system-in-income-collection/)).
+- ZRA says that in December 2023 it implemented the Integrated Payment System, introducing customs payments on mobile platforms alongside its tax payment platforms ([source, 2023-12](https://web.archive.org/web/20240207110505/https://dailynationzambia.com/2024/02/zra-adopts-advanced-technology-system-in-income-collection/)).
 - The Office of the Accountant General says Zambia's digital payment and service platforms have collected more than K8.8 billion (US$488 million) ([source, 2026-07-10](https://itweb.africa/article/digital-services-strengthen-zambia-finances/JBwEr7n3zk3M6Db2)).
 
 ### Burkina Faso: 4 Operating

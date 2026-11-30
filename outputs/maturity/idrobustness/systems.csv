@@ -240,6 +240,7 @@ ETH,Fayda,Fayda,idsystem,,National ID Program,,2026-11-15-eth-fayda-digital-id-a
 ETH,Fayda digital ID,Ethiopia,idsystem,,Faydaverse,,2026-11-22-eth-capital-faydapass-government-documents-digital-wallet
 ETH,digital identification card,Ethiopia,idsystem,,Government of Ethiopia,,2026-05-01-eth-state-to-forge-a-knowledge-based-economy-with-ai-university
 ETH,Fayda,Fayda national digital ID,idsystem,,,,2026-11-25-eth-ethiopias-returnee-support-model-emerges-as-regional-benchmark-says-io
+ETH,Fayda digital ID,Ethiopia,idsystem,,,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
 GAB,Carte nationale d'identité électronique (CNIE),Gabon,idsystem,,Ministry of Interior,,2026-06-03-gabon-cnie-enrolment-figures-assembly
 GAB,Gabon national digital ID system,Gabon,idsystem,,Government of Gabon,,2026-09-11-gabon-digital-id-interoperability-implementation
 GAB,National Digital Identity System,Gabon,idsystem,,ANINF,,2026-09-09-techafricanews-gabon-four-digital-projects
@@ -289,6 +290,7 @@ GHA,National Identity Register (NIR),Ghana Card,idsystem,,National Identificatio
 GHA,GhanaCard,Ghana,idsystem,,,,2026-11-06-dpi-map-2026-11-12
 GHA,Ghana Card,Ghana,idsystem,,National Identification Authority,,2025-08-13-iss-ghana-digital-revolution-economic-growth
 GHA,Ghana Card,GHA,idsystem,,,,2026-11-12-xaf-africas-uncollected-national-id-cards-mass-issuance
+GHA,Ghana Card,Ghana,idsystem,,National Identification Authority,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
 GIN,FUGAS,Guinea,other,,Ministry of Labour,,2025-11-30 Guinea Claims $26.9M Saved Since 2024 with Biometric Audit of Public Workforce (FUGAS)
 GIN,Etat civil biometrique,Guinea,idsystem,,,,2026-07-28-guinee-mgg-denonce-racket-etat-civil-biometrique
 GIN,Registre national des personnes physiques (RNPP),Guinea,idsystem,,ONECI / MATD,,2026-03-29-plfi-2026-matd-commission-des-lois-cnt
@@ -498,6 +500,7 @@ NAM,National Population Registration System (NPRS),NAM,other,,"Ministry of Home 
 NAM,e-birth and e-death notification system,NAM,other,,Ministry of Home Affairs and Ministry of Health and Social Services,,2024-07-17-nam-over-94-000-namibians-issued-with-identity-documents
 NAM,e-ID cards,Namibia,idsystem,,Ministry of Home Affairs,,2026-11-04-nam-cabinet-briefs
 NAM,National identity documents / e-ID,Namibia,idsystem,,"Ministry of Home Affairs, Immigration, Safety and Security",,2026-03-16-nam-over-117-000-ids-issued-in-2025
+NAM,national identification records (Ministry of Home Affairs),Namibia,other,,"Ministry of Home Affairs, Immigration, Safety and Security",,2026-11-28-nam-ngurare-directs-security-ministry-to-fortify-cyber-defences
 NER,CNIB,Niger,idsystem,,,,2026-09-16-ner-actuniger-lancement-passeport-biometrique-aes
 NER,CNIB AES,Niger,idsystem,,Police nationale,,2026-09-15-ner-journalduniger-cnib-aes-agadez-enrolement
 NER,Niger new-generation national identity card,Niger,idsystem,Al Itissan Al-Jadeed (production),Government of Niger,,2026-09-11-ner-modernghana-aes-passeport-rupture-cedeao
@@ -557,6 +560,9 @@ NGA,NIMC identity database,NIMC identity database,idsystem,,NIMC,,2024-07-04-nim
 NGA,National Identification Number,Nigeria,idsystem,,NIMC,,2024-06-24-fij-minister-tijani-nin-slip-purchased-online-n100
 NGA,NIN,Nigeria,idsystem,,NIMC,,2023-12-21-bvn-nin-why-they-are-important-for-national-development
 NGA,National Identification Number (NIN) and NIMC database,NIN,idsystem,,National Identity Management Commission,,2026-11-23-nga-nimc-act-2026-preventing-digital-exclusion
+NGA,National Identification Number,Nigeria,idsystem,,,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
+NGA,INEC voter register / BVAS,Nigeria,other,,INEC,,2026-11-28-nga-2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch
+NGA,NIN,National Identification Number,idsystem,,NIMC,,2026-11-27-nga-why-nimc-is-linking-nigerians-identities-across-govt-institutions
 RWA,National digital ID,Rwanda,idsystem,,NIDA,,2026-06-09-accelerates-biometric-enrollment-biometricupdate
 RWA,Single Digital ID (SDID),Rwanda,idsystem,,,,2026-05-26-new-digital-id-you-control-everything-ktpress
 RWA,Single Digital ID (SDID),Rwanda,idsystem,,National Identification Agency (NIDA),"SDIN, token, SDID card",2026-03-26-govt-sets-2027-deadline-digital-id-newtimes

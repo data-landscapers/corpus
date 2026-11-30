@@ -67,7 +67,7 @@ Voter registration, social protection and payroll rested on the national ID in 2
 The social register, voter registration and tax filing used the national ID number by 2026; no figure from matching is reported.
 
 - The National Social Register used for cash transfers requires a NIN, and beneficiaries without one are disqualified, says the minister's media aide ([source, 2023-10](https://punchng.com/cash-transfer-fg-disqualifies-nigerians-without-nin-bvn-cbn-begins-payment/)).
-- NSIPA says NIN is integrated into the NSR database, with 1,628,587 NINs validated by NIMC ([source, 2025](https://nsipa.gov.ng/programmes/nassco.html)).
+- NSIPA says NIN is integrated into the NSR database, with 1,628,587 NINs validated by NIMC ([source, 2025](https://web.archive.org/web/20260511185549/https://nsipa.gov.ng/programmes/nassco.html)).
 - INEC chairman Amupitan says INEC's online voter registration platform is anchored on the NIN as a verification protocol ([source, 2026-07-16](https://thenationonlineng.net/six-months-to-presidential-poll-inec-raises-preparation-tempo/)).
 - Olaniwun Ajayi LP says the NIMC Act 2026 gives statutory basis to requirements, many already in practice, that registering to vote and filing tax returns need a NIN ([source, 2026-06-26](https://oal.law/the-nimc-act-2026-explained-what-nigerias-new-identity-law-means-for-you/)).
 - The Federal Inland Revenue Service said that under the Nigeria Tax Administration Act, due to take effect in January 2026, the National Identification Number automatically serves as the Tax ID for individuals ([source, 2026-01](https://guardian.ng/news/nin-cac-number-to-serve-as-tax-id-firs/)).
@@ -171,7 +171,7 @@ Social grant beneficiaries were checked against the national population register
 The voters' roll and public-service payroll used the national ID by 2026; a third main register is not known.
 
 - The High Commission of Rwanda in Nigeria says everyone aged 18 or over with a Rwandan national ID card is automatically registered on the voters' list ([source, 2024-05-18](https://www.rwandainnigeria.gov.rw/index.php?eID=dumpFile&f=101349&t=f&token=beb4565a7b4f20efef3e58d831d4f6d89bc46150)).
-- The National Electoral Commission chair said all Rwandans aged 18 and over with national identification cards appear on the final voters' list released on 30 June 2024, and voters must show the national ID to vote ([source, 2024-06-30](https://english.news.cn/africa/20240630/d53b82a4596a423cb1b5a72c86614444/c.html)).
+- The National Electoral Commission chair said all Rwandans aged 18 and over with national identification cards appear on the final voters' list released on 30 June 2024, and voters must show the national ID to vote ([source, 2024-06-30](https://web.archive.org/web/20240704050457/https://english.news.cn/africa/20240630/d53b82a4596a423cb1b5a72c86614444/c.html)).
 - The IPPIS Rwanda developer page says its API gives partner systems public-servant identity profiles including NID verification ([source, 2026-10-16](https://www.api.ippis.rw/)).
 
 ### Sierra Leone: 3 Established

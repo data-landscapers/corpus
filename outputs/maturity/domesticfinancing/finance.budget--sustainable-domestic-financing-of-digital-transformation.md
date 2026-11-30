@@ -248,10 +248,11 @@ The digital lines in Zambia's 2026 budget total more than in 2025; no fund or le
 
 ### Zimbabwe: 3 Established
 
-Zimbabwe's ICT ministry budget rises about 3 per cent to 763.5 million Zimbabwe Gold for 2026; no source found reports spending and any fund.
+Zimbabwe's 2027 budget gives the ICT ministry 1.029 billion Zimbabwe Gold, up from 763.5 million in 2026; spending and any fund are not known.
 
+- The document states that the government allocated ZiG1.029 billion to the ICT Ministry in the 2027 national budget; it gives no date for the budget, so its published date is used ([source, 2026-11-29](https://www.newziana.co.zw/zimbabwes-ai-strategy-building-the-framework-as-the-charter-sets-the-rules/)).
+- ICT Minister Tatenda Mavetera said the ICT ministry's proposed 2027 allocation of ZWG1.03 billion is a 34.7 percent increase on its revised 2026 budget, against a bid of ZWG12.72 billion ([source, 2026-10-30](https://www.263chat.com/funding-gaps-could-undermine-digital-transformation-mavetera/)).
 - The document gives the ICT ministry's Vote 23 budget as ZiG763.5 million for 2026 (Budget Statement para 527) against a ZiG741 million allocation for 2025 (Budget Statement Table 21), so the later year is higher by about 3 percent in nominal ZiG ([source, 2025-11-27](https://www.veritaszim.net/sites/veritas_d/files/Appropriation%20Act%202026%2C%20Act%20No.%206%20of%202025.pdf)).
-- The Appropriation (2026) Act, 2025 (Act No. 6 of 2025) appropriates ZiG258,292,000 from the Consolidated Revenue Fund to Programme I, Policy and Administration, of Vote 23, the Ministry of Information Communication Technology, Postal and Courier Services, for 2026; the line also covers the ministry's postal and courier administration ([source, 2025-12-29](https://www.veritaszim.net/sites/veritas_d/files/Appropriation%20Act%202026%2C%20Act%20No.%206%20of%202025.pdf)).
 
 ### Algeria: 2 Nascent
 

@@ -40,3 +40,5 @@
 {"n": 203, "slug": "2026-11-15-nam-namibian-bon-fsr-payment-fraud-h1-2026", "facts": [], "systems": [], "note": "Document gives payment-fraud losses only; it states nothing this study asks."}
 {"n": 204, "slug": "2025-08-13-orf-mehta-india-blueprint-africa-dpi", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 225, "slug": "2026-11-24-nam-cybersecurity-summit-to-focus-on-rising-digital-fraud", "facts": [], "systems": [], "note": "Nothing stated on this study's questions."}
+{"n": 230, "slug": "2026-11-28-nam-ngurare-directs-security-ministry-to-fortify-cyber-defences", "facts": [], "systems": [{"system": "national identification records (Ministry of Home Affairs)", "country_label": "Namibia", "class": "other", "platform": "", "owner": "Ministry of Home Affairs, Immigration, Safety and Security", "tiers": ""}], "note": "Directive on the home affairs ministry's cybersecurity; states nothing on this study's questions."}
+{"n": 231, "slug": "2026-10-07-nam-an-update-on-namibia-s-digital-infrastructure-and-legal-framework", "facts": [], "systems": [], "note": "DigiNam is a PKI, not the national ID register; nothing stated on the ID system."}

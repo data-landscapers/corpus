@@ -87,7 +87,7 @@ The education board broadcast lessons with sign language and audio for deaf and 
 South African law requires accessible electronic communications services, and assistive devices reached 406 special schools in 2025; no audit of public websites is known.
 
 - The Department of Basic Education told Parliament's select committee that, under ICASA obligations, 406 of 461 (88%) public special schools had received ICT equipment, connectivity and assistive devices, with 12,180 learner devices and 1,624 teacher devices distributed ([source, 2025-07-29](https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/ProgressinInclusiveEducation.aspx)).
-- CIPESA's 2025 legal analysis says South Africa's Electronic Communications Act 2005 requires electronic communications network and service providers to provide services that are accessible to persons with disabilities ([source, 2025-06](https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf)).
+- CIPESA's 2025 legal analysis says South Africa's Electronic Communications Act 2005 requires electronic communications network and service providers to provide services that are accessible to persons with disabilities ([source, 2025-06](https://web.archive.org/web/20250703001827/https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf)).
 
 ### Tanzania: 4 Operating
 
@@ -101,7 +101,7 @@ The communications regulator's website and digital skills training are made acce
 Zambian law requires sign language or subtitles in television newscasts, and ZICTA gave screen-reader computers to a special school in 2024; no audit is known.
 
 - ZICTA donated to Chinsali Special School in 2024 15 desktop computers, five with JAWS screen-reading software, plus a braille printer and internet connectivity, for a school of 768 learners including 213 with disabilities ([source, 2024](https://techafricanews.com/2026/06/17/zicta-assesses-uasf-ict-projects-to-expand-digital-inclusion-across-rural-zambia/)).
-- CIPESA's 2025 legal analysis says section 49 of Zambia's Persons with Disabilities Act 2012 requires television stations to provide a sign language inset or subtitles in all newscasts and educational programmes ([source, 2025-06](https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf)).
+- CIPESA's 2025 legal analysis says section 49 of Zambia's Persons with Disabilities Act 2012 requires television stations to provide a sign language inset or subtitles in all newscasts and educational programmes ([source, 2025-06](https://web.archive.org/web/20250703001827/https://cipesa.org/wp-content/files/Legal_Analysis_of_Technology_and_DisabilityinAfrica.pdf)).
 
 ### Zimbabwe: 4 Operating
 
@@ -222,7 +222,7 @@ Work to make information and digital services accessible to persons with disabil
 Sierra Leone's ICT ministry gave assistive devices to disability institutions in 2025; a rule in force requiring accessible public services is not known.
 
 - Sierra Leone's Directorate of Science, Technology and Innovation and the Ministry of Social Welfare validated the UNICEF-sponsored Leh Wi Tok communication app for speech- and hearing-impaired people, with a first phase for school pupils, and the Social Welfare minister plans to present it for cabinet approval ([source, 2026-10-22](https://www.sierraleonepress.com/dsti-and-social-welfare-validate-new-app-for-speech-and-hearing-impaired-in-sierra-leone/)).
-- MoCTI, with World Bank-funded SLDTP support, handed over a second set of assistive devices (computers with NVDA screen-reader software, Braille note takers and embossers, scanners and book readers, braillers, digital recorders) to four disability institutions in Makeni, Kenema and Freetown, after an early 2024 phase to two Freetown schools ([source, 2025-11-12](https://sldtp.gov.sl/2025/11/12/mocti-hands-over-assistive-devices-to-disability-institutions-with-support-from-sldtp/)).
+- MoCTI, with World Bank-funded SLDTP support, handed over a second set of assistive devices (computers with NVDA screen-reader software, Braille note takers and embossers, scanners and book readers, braillers, digital recorders) to four disability institutions in Makeni, Kenema and Freetown, after an early 2024 phase to two Freetown schools ([source, 2025-11-12](https://web.archive.org/web/20260125063637/https://sldtp.gov.sl/2025/11/12/mocti-hands-over-assistive-devices-to-disability-institutions-with-support-from-sldtp/)).
 
 ### Somalia: 2 Nascent
 

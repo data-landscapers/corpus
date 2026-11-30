@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 | Stage | Countries |
 |---|---|
 | 5 Mature | 8 |
-| 4 Operating | 10 |
-| 3 Established | 14 |
+| 4 Operating | 11 |
+| 3 Established | 13 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
 | Unplaced | 9 |
@@ -87,7 +87,7 @@ The central bank barred 69 digital lending apps in 2024 for breaching its consum
 
 A financial mediator took complaints, e-money included, in 2024; no source found reports enforcement figures since 2023.
 
-- The report says decree 2022-1066 of 9 December 2022 created the Observatoire de la qualité des services financiers (OQSF-BF) with financial mediation between providers, including electronic money issuers, and users, and that the UEMOA Banking Commission can also be seized when a complaint is unsatisfied ([source, 2024-12](https://www.finances.gov.bf/fileadmin/user_upload/storage/Etude_diagnostique_mecanismes_de_recours_interne_des_PSF_Rapport_Final.pdf)).
+- The report says decree 2022-1066 of 9 December 2022 created the Observatoire de la qualité des services financiers (OQSF-BF) with financial mediation between providers, including electronic money issuers, and users, and that the UEMOA Banking Commission can also be seized when a complaint is unsatisfied ([source, 2024-12](https://web.archive.org/web/20251018110847/https://www.finances.gov.bf/fileadmin/user_upload/storage/Etude_diagnostique_mecanismes_de_recours_interne_des_PSF_Rapport_Final.pdf)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -136,6 +136,14 @@ Credit rules bound digital lenders and the financial ombud took digital banking 
 - The National Financial Ombud South Africa Banking Division resolved disputes in 2025 and reports that mobile banking and internet banking fraud were the highest complaint generators, 39% of all cases received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
 - The National Financial Ombud Scheme takes consumer complaints about banking fraud, most of it mobile and digital banking, and closed 3,651 fraud cases in 2025, per the ombud ([source, 2025](https://www.citizen.co.za/business/fraud-complaints-at-the-banking-ombud-nearly-double-in-a-year-as-digital-scams-surge/)).
 
+### Sudan: 4 Operating
+
+Sudan's central bank set rules for digital finance in 2026 and takes complaints that banks leave unresolved; no complaint figures are known.
+
+- The Director General of Payment Systems says users unresolved by their bank should escalate complaints to the Central Bank of Sudan through its announced complaint channels ([source, 2026-11-27](https://sudanhorizon.com/cbs-director-general-of-payment-systems-the-war-has-shown-digital-payment-is-no-longer-an-option/)).
+- The Central Bank of Sudan sets the framework and upper limits for service fees and requires banks and providers to display them clearly, and requires strong authentication of wallet providers, says its Director General of Payment Systems ([source, 2026-11-27](https://sudanhorizon.com/cbs-director-general-of-payment-systems-the-war-has-shown-digital-payment-is-no-longer-an-option/)).
+- CBOS Circular 7/2026 sets binding minimum rules for USSD financial services: fee disclosure, no debit on failed transactions, free SMS confirmations, 24-hour support and complaint resolution within 48 hours ([source, 2026-03-31](https://cbos.gov.sd/ar/node/24567/)).
+
 ### Uganda: 4 Operating
 
 Regulators took complaints about mobile money and digital lenders in 2024; no source found reports enforcement on digital financial services.
@@ -153,7 +161,7 @@ The consumer protection commission handled mobile money complaints in 2024; no s
 
 Central bank rules of August 2025 make payment providers ring-fence customer funds and disclose fees; no complaints body has been found.
 
-- Launchbase Africa reports Bank of Algeria Instruction 06-2025 of 17 August 2025 requires payment service providers to hold customer funds in segregated escrow accounts, carry a bank guarantee or liability insurance, and give users contracts setting out fees and dispute resolution procedures ([source, 2025-08-17](https://launchbaseafrica.com/2025/08/19/algeria-opens-for-fintech-new-psp-rules-create-a-playbook-for-payments-startups/)).
+- Launchbase Africa reports Bank of Algeria Instruction 06-2025 of 17 August 2025 requires payment service providers to hold customer funds in segregated escrow accounts, carry a bank guarantee or liability insurance, and give users contracts setting out fees and dispute resolution procedures ([source, 2025-08-17](https://web.archive.org/web/20250819063420/https://launchbaseafrica.com/2025/08/19/algeria-opens-for-fintech-new-psp-rules-create-a-playbook-for-payments-startups/)).
 - The Bank of Algeria's director general of credit and banking regulation says the bank is drafting a regulation to protect consumers of financial services, notably digital ones, to be promulgated before the end of 2024 ([source, 2024-10-09](https://algerie-eco.com/2024/10/09/protection-des-consommateurs-des-services-financiers-un-reglement-sera-promulgue-avant-fin-2024/)).
 
 ### Botswana: 3 Established
@@ -216,12 +224,6 @@ Consumer-protection rules for digital finance were in force in 2026; no source f
 
 - Radio Yei reports that consumer protection rules have taken effect in South Sudan under the amended Electronic Money Regulation, covering banks and non-bank e-money issuers, including availability, user notice of disruptions and record keeping ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
 - The Bank of South Sudan issued a notice covering consumer protection for banks, microfinance institutions and digital financial service providers, requiring clear fee and loan disclosure, complaint contacts and no harassment or fraudulent deductions ([source, 2025-09-29](https://jakony.com/digital-money-operators-face-new-security-and-reporting-rules/)).
-
-### Sudan: 3 Established
-
-Consumer-protection rules for digital finance were in force in 2026; no source found reports a complaints body.
-
-- CBOS Circular 7/2026 sets binding minimum rules for USSD financial services: fee disclosure, no debit on failed transactions, free SMS confirmations, 24-hour support and complaint resolution within 48 hours ([source, 2026-03-31](https://cbos.gov.sd/ar/node/24567/)).
 
 ### Tunisia: 3 Established
 

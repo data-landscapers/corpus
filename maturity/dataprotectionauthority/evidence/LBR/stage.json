@@ -1,16 +1,17 @@
 {
- "iso3": "LBR",
- "cells": [
-  {
-   "sub_indicator": "body",
-   "stage": "2",
-   "standing": "provided",
-   "rulings": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBR-003",
-   "gaps": "No source found says the authority's head or members have been appointed.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
-  }
- ]
+  "iso3": "LBR",
+  "cells": [
+    {
+      "sub_indicator": "body",
+      "stage": "3",
+      "standing": "constituted",
+      "rulings": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBR-005;LBR-003",
+      "gaps": "No ruling of the authority against a named organisation and no published count of its decisions has been found.",
+      "note": "Fact 2026-11-30: on 25 November 2026 the Independent Information Commission, with a named Commissioner and Executive Director, unveiled the Act as the designated Data Protection Authority (LBR-005), so an existing body given the job is doing it. No ruling is on record, so not 4.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

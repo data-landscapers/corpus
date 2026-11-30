@@ -409,7 +409,8 @@ Only a cybercrime bill is known, under consultation in 2026; no law in force is 
 
 ### Somalia: 2 Nascent
 
-Cybersecurity and cybercrime bills have moved through parliament since 2025; no law in force is known, and no use is known.
+Both houses of parliament passed a cybersecurity bill by November 2026; no law in force is known, and no use is known.
 
+- Somalia's Upper House approved the Cybersecurity Bill at third reading on 28 November 2026 (27 for, one abstention), sending it to the presidency after the House of the People passed it on 26 January 2026; the final text is unpublished ([source, 2026-11-28](https://somaliprobe.com/somali-upper-house-approves-cybersecurity-bill/)).
+- The NCA states the House of the People approved the Cybersecurity Law on 26 January 2026; no Senate action, signature or gazetting is stated ([source, 2026-01-26](https://nca.gov.so/somalias-parliament-approves-the-cybersecurity-law/)).
 - The Senate held first reading of a six-chapter, 33-article cybersecurity bill on 29 August 2026; it still needs second and third readings before final approval ([source, 2026-08-29](https://www.dawan.africa/news/somalia-senate-holds-first-reading-of-cybersecurity-meteorological-agency-bills)).
-- The article says parliament approved the Cybersecurity Law in January 2026 and that a cybercrime bill was approved in August 2025; it states neither as in force ([source, 2026-01](https://www.wearetech.africa/en/fils-uk/news/public-management/somalia-strengthens-cyber-defenses-with-launch-of-national-incident-response-center)).

@@ -31,3 +31,4 @@
 {"n": 89, "slug": "2025-01-01-egy-financial-digitization", "facts": [], "systems": [], "note": "The document states nothing this study asks for Egypt."}
 {"n": 91, "slug": "2024-10-06-egy-takaful-karama-enrolment-tablet-registration-and-payout-channels", "facts": [], "systems": [], "note": "Data are checked against the state's unified databases and partner bodies; the national ID is not named."}
 {"n": 112, "slug": "2026-09-14-egy-eta-ai-real-estate-tax-calculation", "facts": [], "systems": [], "note": "No check against the national ID is stated."}
+{"n": 113, "slug": "2026-11-29-egy-fra-approves-two-companies-financial-technology", "facts": [], "systems": [{"system": "Digify Egypt / V-Lens e-KYC", "country_label": "Egypt", "class": "other", "platform": "electronic identification and verification", "owner": "private providers", "tiers": ""}], "note": "Electronic KYC by two providers is named, but no check against the national ID is stated."}

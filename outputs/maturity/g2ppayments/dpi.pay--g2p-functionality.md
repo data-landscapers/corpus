@@ -203,8 +203,8 @@ A government programme paid people digitally in 2025; no source found reports a 
 
 Social transfers went by mobile money to lines matched to the ID card in 2025; whether salaries are paid digitally is not known.
 
-- Kenya's State Department for Social Protection began migrating all Inua Jamii beneficiaries to the eCitizen-M-Pesa payment platform from the January 2025 disbursement, with funds collected from M-Pesa agents through USSD *222# ([source, 2025-01](https://www.socialprotection.go.ke/sites/default/files/Downloads/press%20release/Press%20release%20for%20Inua%20Jamii%20rollout%20-%20JAN.%202025.pdf)).
-- The State Department requires every Inua Jamii beneficiary to hold a registered Safaricom line that matches their ID card to receive funds ([source, 2025-01-23](https://www.socialprotection.go.ke/sites/default/files/Downloads/press%20release/Press%20release%20for%20Inua%20Jamii%20rollout%20-%20JAN.%202025.pdf)).
+- Kenya's State Department for Social Protection began migrating all Inua Jamii beneficiaries to the eCitizen-M-Pesa payment platform from the January 2025 disbursement, with funds collected from M-Pesa agents through USSD *222# ([source, 2025-01](https://web.archive.org/web/20260411061820/https://www.socialprotection.go.ke/sites/default/files/Downloads/press%20release/Press%20release%20for%20Inua%20Jamii%20rollout%20-%20JAN.%202025.pdf)).
+- The State Department requires every Inua Jamii beneficiary to hold a registered Safaricom line that matches their ID card to receive funds ([source, 2025-01-23](https://web.archive.org/web/20260411061820/https://www.socialprotection.go.ke/sites/default/files/Downloads/press%20release/Press%20release%20for%20Inua%20Jamii%20rollout%20-%20JAN.%202025.pdf)).
 
 ### Lesotho: 3 Established
 

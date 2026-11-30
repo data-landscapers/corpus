@@ -1,16 +1,17 @@
 {
- "iso3": "ZWE",
- "cells": [
-  {
-   "sub_indicator": "financing",
-   "stage": "3",
-   "budget": "rose",
-   "commitment": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZWE-003;ZWE-001",
-   "gaps": "No source from the last three years has the government both saying digital transformation must be paid for from the country's own resources and acting on it: no fund, levy or assigned tax is shown created, collecting or paying.",
-   "note": "Counted from the four questions by study-ladder-domesticfinancing.py."
-  }
- ]
+  "iso3": "ZWE",
+  "cells": [
+    {
+      "sub_indicator": "financing",
+      "stage": "3",
+      "budget": "rose",
+      "commitment": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZWE-008;ZWE-006;ZWE-003",
+      "gaps": "No source from the last three years has the government both saying digital transformation must be paid for from the country's own resources and acting on it: no fund, levy or assigned tax is shown created, collecting or paying.",
+      "note": "Fact 2026-11-30: the 2027 budget allocates ZiG1.029 billion to the ICT ministry (ZWE-008), above its 2026 budget of ZiG763.5 million (ZWE-003) and 34.7 per cent above the revised 2026 figure (ZWE-006), so the latest budget rose: stage 3. No fund, levy or assigned tax is shown, so not 4.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

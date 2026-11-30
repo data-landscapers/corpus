@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "protection",
-      "stage": "3",
+      "stage": "4",
       "rules": "inforce",
-      "redress": "",
+      "redress": "redress",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SDN-002",
-      "gaps": "No source found since October 2023 says a financial ombudsman or complaints unit takes complaints.",
-      "note": "Rebuild 2026-10-25: Circular 7/2026 sets binding consumer rules for USSD financial services, with complaints resolved by providers. Al-Asjad's licence was revoked under licensing standards, not these rules, and no regulator's complaints unit is named.",
-      "as_at": "2026-10-25"
+      "stage_sources": "SDN-006;SDN-005;SDN-002",
+      "gaps": "No source found since October 2023 reports a fine, sanction or complaint figures for digital financial services under these rules.",
+      "note": "Fact 2026-11-30: the central bank Director General of Payment Systems said in November 2026 that complaints unresolved by a bank are escalated to the Central Bank of Sudan through its complaint channels (SDN-006), so the regulator takes complaints, on rules in force (SDN-002, SDN-005). No sanction or complaint figure under the rules is held, so not 5.",
+      "as_at": "2026-11-30"
     }
   ]
 }

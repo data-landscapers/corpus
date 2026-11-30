@@ -169,9 +169,10 @@ A digital land register was in service for part of the country in 2024; no sourc
 
 ### Mali: 3 Established
 
-A digital cadastre covered Bamako, Kati and several towns in 2026; no source found reports national coverage.
+Mali opened an online land portal in 2026 and its digital cadastre covers Bamako, Kati and several towns; national coverage is not known.
 
 - The Maliweb review of the Transition's land reforms says a unique cadastral number (NINACAD) has been given to over 1.5 million parcels in Bamako's six communes, Kati cercle and several towns, and the digitised documents module MoDoNum was updated at the land conservatories of Bamako and Kati ([source, 2026-07-21](https://www.maliweb.net/habitationsparcelles/gestion-fonciere-et-domaniale-le-bilan-des-reformes-phares-de-la-transition-3118561.html)).
+- The DGDC portal launched on 19 November 2026 lets users consult land-publicity notices, search public cadastral information and submit and track applications online, per the minister's launch speech ([source, 2026-11-19](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)).
 
 ### Mauritania: 3 Established
 

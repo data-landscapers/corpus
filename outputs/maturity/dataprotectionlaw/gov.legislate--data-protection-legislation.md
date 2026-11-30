@@ -404,7 +404,7 @@ Lesotho has a Data Protection Act of 2011 with no commission appointed; no sourc
 
 ### Liberia: 3 Established
 
-Liberia approved a data protection act in March 2026; it has no recorded decision, and no source found says whether the Commissioner has begun acting.
+Liberia's data protection act was approved in 2026 and its authority unveiled it in November; no decision under it has been found.
 
 *Advancing.*
 

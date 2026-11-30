@@ -21,9 +21,9 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 19 |
+| 4 Operating | 20 |
 | 3 Established | 18 |
-| 2 Nascent | 6 |
+| 2 Nascent | 5 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
 | No evidence | 8 |
@@ -83,7 +83,7 @@ Ghana's disaster agency and statistics service both used AI in service in 2026; 
 
 The tax authority and a government security centre used AI in service in 2026; rules for government use of AI are not known.
 
-- The Kenya Revenue Authority says it has unveiled a WhatsApp tax filing service powered by an AI chatbot, Shuru, through which taxpayers access pre-filled details, file returns, generate invoices and obtain compliance certificates ([source, 2026-04-07](https://www.kra.go.ke/news-center/press-release/2362-kra-surpasses-ksh-2-trillion-revenue-milestone,-records11-4-growth-in-nine-months)).
+- The Kenya Revenue Authority says it has unveiled a WhatsApp tax filing service powered by an AI chatbot, Shuru, through which taxpayers access pre-filled details, file returns, generate invoices and obtain compliance certificates ([source, 2026-04-07](https://web.archive.org/web/20260407181424/https://www.kra.go.ke/news-center/press-release/2362-kra-surpasses-ksh-2-trillion-revenue-milestone,-records11-4-growth-in-nine-months)).
 - The Technopolis Development Authority with the State Department for ICT launched the SecureKE Sovereign SOC, which uses AI-enabled analytics to identify suspicious activity across government networks, servers, endpoints and cloud ([source, 2026-11-10](https://www.kbc.co.ke/kenya-launches-sovereign-cybersecurity-centre-to-shield-govt-systems-from-threats/)).
 
 ### Liberia: 4 Operating
@@ -149,6 +149,15 @@ Togo's digital ministry and procurement control directorate both had AI assistan
 - UNDP Togo says a digital assistant at the Direction nationale du contrôle de la commande publique helps staff search and analyse public procurement information, cutting a task from days to under a day ([source, 2026-11-03](https://www.undp.org/fr/togo/actualites/un-supercalculateur-pour-accelerer-linnovation-technologique-lintelligence-artificielle-et-la-prise-de-decision-strategique-au-togo)).
 - Togo's Ministry of Digital Economy and Digital Transformation has made a conversational AI assistant available to the public on the National Digital Observatory platform, letting users query digital statistics in natural language ([source, 2026-10-28](https://lanouvellerepublique.net/economie/numerique/developpement-numerique-au-togo-un-assistant-ia-permet-desormais-dacceder-rapidement-aux-donnees-officielles/)).
 - YOP L-FRII reports that the new Service Public Togo portal, live from 2 September 2026, lets users call Tɔnam / S'nam, an AI-based virtual assistant that guides them through administrative procedures ([source, 2026-09-02](https://yop.l-frii.com/service-public-togo-lance-sa-nouvelle-plateforme-avec-gouvpay-et-de-nouvelles-fonctionnalites/)).
+
+### Tunisia: 4 Operating
+
+Tunisia's business registry and its Court of Accounts had AI systems in service in 2026; rules for government use of AI are not known.
+
+- Assabah News reports that Tunisia's National Business Registry launched two AI services on 5 November 2026: Nawarni, a chatbot guiding founders through company creation, and a bot to check and reserve trade names, built with HiiL and funded by the Netherlands embassy ([source, 2026-11-05](https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/157289-%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%8A%D8%AF%D8%AE%D9%84-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA)).
+- Tunisia's National Business Register (RNE) launched officially two AI chatbots called Nawwarni on its website, one guiding people creating a company and one for reserving company and trade names, per RNE director general Adel Chouari ([source, 2026-11-06](https://www.lapresse.tn/2026/11/07/pour-accompagner-les-entrepreneurs-dans-leurs-demarches-le-rne-lance-deux-assistants-intelligents-2/)).
+- The document says Diwan Bot was adapted, equipped and installed at Tunisia's Court of Accounts under the name Sanad, under an agreement between the two audit bodies ([source, 2026-11-28](https://lana.gov.ly/post.php?id=371017&lang=ar)).
+- The Libyan Audit Bureau says its AI platform was installed at Tunisia's Court of Accounts under the name Sanad, a government body other than the National Business Registry ([source, 2026-11-28](https://lana.gov.ly/post.php?id=371017&lang=ar)).
 
 ### Uganda: 4 Operating
 
@@ -220,6 +229,13 @@ Lesotho's revenue authority has used AI in customer service since 2025; no sourc
 
 - Newsday reports that Revenue Services Lesotho has incorporated artificial intelligence into its customer service operations, per Commissioner General Mokoko ([source, 2025-10-07](https://newsdayonline.co.ls/lesotho-cautioned-over-reliance-on-foreign-aid/)).
 
+### Libya: 3 Established
+
+Libya's Audit Bureau used its own AI platform in audit work in 2026; no second government body with AI in service is known.
+
+- Libya's Audit Bureau presented the second version of its AI platform Diwan Bot, used in its audit work, at an ARABOSAI workshop in Tunis, with live demonstrations ([source, 2026-11-28](https://lana.gov.ly/post.php?id=371017&lang=ar)).
+- The Audit Bureau head said it launched development of an institutional AI model, Diwan Bot, at the start of 2026 to support auditing and oversight analysis; it is described as in development ([source, 2026](https://lana.gov.ly/post.php?id=358534&lang=en)).
+
 ### Mauritius: 3 Established
 
 The ICT ministry ran a government chatbot it was upgrading as DIVA in 2025; no source found reports AI in service in several bodies.
@@ -264,12 +280,6 @@ Sudan's higher education ministry has run an admissions chatbot since 2026; no s
 
 - Sudan's Ministry of Higher Education and Scientific Research launched, per a ministry communique reported by allAfrica, an automated chatbot assistant on its admission.gov.sd portal giving instant Arabic answers to applicants for the 2026-2027 intake, routing complex or personal-data queries to human agents ([source, 2026-09-25](https://fr.allafrica.com/stories/202609250240.html)).
 
-### Tunisia: 3 Established
-
-Tunisia's business registry put two AI chatbots into service in 2026; no second government body with AI in service is known.
-
-- Assabah News reports that Tunisia's National Business Registry launched two AI services on 5 November 2026: Nawarni, a chatbot guiding founders through company creation, and a bot to check and reserve trade names, built with HiiL and funded by the Netherlands embassy ([source, 2026-11-05](https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/157289-%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%8A%D8%AF%D8%AE%D9%84-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA)).
-
 ### Zambia: 3 Established
 
 Zambia's revenue authority has run an AI chatbot since 2026; no source found reports other bodies have tendered or tested AI, and rules.
@@ -293,13 +303,6 @@ AI for public administration was under way in 2025; none in service is on record
 Eswatini's standards authority was building an AI platform for its own work in 2026; no government AI system in service is known.
 
 - ESWASA, the national standards body, and AICE Africa say ESWASA's EswasaOne AI platform, linking standards information, certification and inspection workflows, is being developed, with planned features still to come ([source, 2026-11-02](https://www.africa-newsroom.com/press/eswatini-standards-authority-and-aice-africa-launch-ai-safety-and-standards-center-of-excellence?lang=en)).
-
-### Libya: 2 Nascent
-
-Two Libyan government bodies were building AI systems in 2026; none is known to be in service.
-
-- The Audit Bureau head said it launched development of an institutional AI model, Diwan Bot, at the start of 2026 to support auditing and oversight analysis; it is described as in development ([source, 2026](https://lana.gov.ly/post.php?id=358534&lang=en)).
-- Libya Observer reports that the Minister of Labour and Rehabilitation, meeting Al-Nasr Information Technology, was told the ministry's integrated digital platform, supported by AI technologies and linking its departments, was about 30% complete, with standards and the system framework finished ([source, 2026-04-14](https://ar.libyaobserver.ly/article/36835)).
 
 ### Malawi: 2 Nascent
 

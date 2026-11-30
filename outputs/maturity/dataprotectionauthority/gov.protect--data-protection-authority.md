@@ -22,8 +22,8 @@ The African Union's Malabo Convention, Articles 11 and 12, commits each party to
 |---|---|
 | 5 Mature | 4 |
 | 4 Operating | 9 |
-| 3 Established | 23 |
-| 2 Nascent | 9 |
+| 3 Established | 24 |
+| 2 Nascent | 8 |
 | 1 Absent | 7 |
 | Unplaced | 2 |
 | No evidence | 0 |
@@ -199,6 +199,13 @@ The Gambia's 2025 law names the Information Commission as its data protection au
 
 - The notice, published 2026-08-17 (no other date given), says the Information Commission of The Gambia is to develop a communication strategy raising awareness of both the Access to Information Act, 2021 and the Personal Data Protection and Privacy Act, 2025, so the Commission acts for the Act ([source, 2026-08-17](https://gambia.unfpa.org/en/vacancies/development-communication-strategy-information-commission-gambia)).
 
+### Liberia: 3 Established
+
+Liberia's information commission took up the data protection authority's role in November 2026; no ruling against an organisation is known.
+
+- The Independent Information Commission, led by Information Commissioner Joash T. Hodges and Executive Director Lorpu P. Page, acts as Liberia's designated Data Protection Authority, with a mandate to develop regulations, monitor compliance, handle complaints and enforce the Personal Data Protection and Privacy Act (GNN Liberia) ([source, 2026-11-25](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/)).
+- The Act (ss.8 and 10) confers data protection functions on the Independent Information Commissioner, the oversight body created by the Freedom of Information Act of 2010; the Act does not state that the Commissioner has begun acting under it ([source, 2026-03-23](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf)).
+
 ### Madagascar: 3 Established
 
 Madagascar's authority, the CMIL, was sworn in during 2025; no ruling against an organisation or published figures are known for 2026.
@@ -344,13 +351,7 @@ Guinea's 2016 law provides for a data protection authority, but none is known to
 Lesotho's 2012 law creates a commission, unappointed in 2025; no ruling against an organisation or published figures are known.
 
 - Cenfri says the Data Protection Commission under Lesotho's Data Protection Act has remained unappointed; no date for the statement is given, so the document's published date of 2026-03-23 is used ([source, 2026-03-23](https://cenfri.org/articles/african-data-governance-reform-in-an-era-of-reform/)).
-- The law firm Z. Mayet and Associates states that the Data Protection Act (Act 5 of 2012) establishes a Data Protection Commission, but that the Commission and its Commissioner have not been appointed, so the regulator does not exist in practice; no event date is given, so this is as at the document's publication date of 2025-10-31 ([source, 2025-10-31](https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/)).
-
-### Liberia: 2 Nascent
-
-Liberia's 2026 Act gives the work to an existing commissioner; no ruling against an organisation or published figures are known.
-
-- The Act (ss.8 and 10) confers data protection functions on the Independent Information Commissioner, the oversight body created by the Freedom of Information Act of 2010; the Act does not state that the Commissioner has begun acting under it ([source, 2026-03-23](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf)).
+- The law firm Z. Mayet and Associates states that the Data Protection Act (Act 5 of 2012) establishes a Data Protection Commission, but that the Commission and its Commissioner have not been appointed, so the regulator does not exist in practice; no event date is given, so this is as at the document's publication date of 2025-10-31 ([source, 2025-10-31](https://web.archive.org/web/20260207105849/https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/)).
 
 ### Eritrea: 1 Absent
 

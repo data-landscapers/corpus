@@ -248,6 +248,7 @@ EGY,Egypt Trusted List for Electronic Signatures and Seal Schemes,Egypt,authenti
 EGY,ITIDA root certification authority,Egypt,authentication,,ITIDA,,2026-11-13-egy-eu-electronic-signature-technical-compatibility
 EGY,Digital Identity app,Egypt,authentication,Digital Egypt,Ministry of Communications and Information Technology,,2026-11-18-egy-sis-eams-online-seafarer-passport-services
 EGY,National real-estate number,Egypt,other,,Ministry of Communications and Information Technology,,2025-06-01-egy-almasryalyoum-mcit-minister-national-real-estate-number
+EGY,Digify Egypt,Egypt,other,electronic customer identification,Digify Egypt (private),,2026-11-29-egy-fra-approves-two-companies-financial-technology
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda (eSignet),Faydaverse,,2026-10-09-eth-biometricupdate-fayda-developer-sandbox
 ETH,Fayda eKYC,Ethiopia,other,Fayda,Ethiopia National ID Program (now Faydaverse),,2026-08-24-fayda-digital-id-49-1m-enrolments-ethiopia-biometricupdate
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda,FaydaVerse,,2026-10-03-banks-baulk-at-a-bill-from-public-id-that-turns-commercial
@@ -302,6 +303,7 @@ ETH,Fayda eSignet,Ethiopia,authentication,OpenID Connect SSO and e-KYC APIs,Nati
 ETH,Fayda,Ethiopia,authentication,,,,2024-11-30-shega-nbe-fayda-deadline-bank-accounts-addis
 ETH,Fayda,Ethiopia,other,,,,2026-11-19-eth-ethswitch-merchant-trust-instant-payments
 ETH,FaydaPass,Ethiopia,authentication,Fayda digital ID,Faydaverse,,2026-11-22-eth-capital-faydapass-government-documents-digital-wallet
+ETH,Fayda digital ID,Ethiopia,other,,,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
 GAB,Declaration unique des salaires (DUS),Gabon,other,Gabon Connect (built with Ika Technology),"DGI, CNSS, CNAMGS",,2026-04-29-gabon-dus-tournant-numerique-transparence-salariale
 GAB,Registre biometrique des personnes physiques (RBPP),Gabon,other,,Government of Gabon (Ministry of Interior),,2025-06-23-gabon-legal-digital-id-three-projects
 GAB,Systeme national d'identite digitale (SNID),Gabon,other,,ANINF / Government of Gabon,,2025-06-23-gabon-legal-digital-id-three-projects
@@ -368,6 +370,8 @@ GHA,NIA verification platform,Ghana,authentication,,National Identification Auth
 GHA,Ghana card,Ghana,other,public-private partnership,National Identification Authority,,2025-05-21-gha-ghana-nigeria-kenya-reveal-revenue-generation-models-from-national-id
 GHA,NIA verification platform,GHA,authentication,,National Identification Authority,,2026-08-25-gha-muntaka-nia-clears-ghana-card-backlog-registers-418-000-children
 GHA,National Identity Register (NIR) biometric verification,NIA biometric verification,authentication,,National Identification Authority,,2026-11-11-gha-national-identification-authority-homepage
+GHA,Ghana Card,Ghana,other,,National Identification Authority,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
+GHA,E-Justice Plus,E-Justice Plus,other,,Judicial Service of Ghana,"Supreme Court, Court of Appeal",2026-11-28-gha-supreme-court-and-court-of-appeal-go-paperless-on-2-january
 GIN,fichier électoral biométrique (DGE),Guinea,other,,DGE,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national des personnes physiques (RNPP),Guinea,other,,ONECI,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national d'identité (RNPP),Guinea,other,,ONECI,,2026-07-25-mediaguinee-oneci-ng-tech-rnpp
@@ -643,6 +647,7 @@ NAM,Mobile ID prototype,NAM,authentication,mobile app,Ministry of Home Affairs,,
 NAM,DigiNam,Namibia,other,,Ministry of Information and Communication Technology,,2026-10-20-nam-digital-infrastructure-investment-a-path-to-new-opportunities-the-vill
 NAM,Public Key Infrastructure (PKI) framework,Namibia,authentication,PKI with root certification authority,CRAN,,2025-11-03-nam-namibia-moves-closer-to-secure-digital-identity-and-online-verificatio
 NAM,Public Key Infrastructure,Namibia,authentication,,MICT,,2026-11-14-nam-techreviewafrica-dpi-financial-sector-pki-eid
+NAM,DigiNam,Namibia,authentication,National Public Key Infrastructure,"Ministry of Home Affairs, Ministry of ICT and CRAN",,2026-10-07-nam-an-update-on-namibia-s-digital-infrastructure-and-legal-framework
 NER,Registre National de la Population (RNP),Niger,other,World Bank WURI project,ANEI,public and private services requiring identification,2026-07-27-lesahel-wuri-niger-restructure-identification-universelle
 NER,Registre National d'Etat Civil (RNEC),Niger,other,,"Direction Générale de l'état civil, des migrations et des réfugiés",,2026-07-27-lesahel-wuri-niger-restructure-identification-universelle
 NER,Registre National des Nationalités (RNN),Niger,other,,Ministère de la justice,,2026-07-27-lesahel-wuri-niger-restructure-identification-universelle
@@ -724,6 +729,7 @@ NGA,NIN,Nigeria,authentication,,NIMC,,2023-12-21-bvn-nin-why-they-are-important-
 NGA,V-Pass,Nigeria,authentication,Verxid; Barnksforte Technologies,FAAN,,2026-11-17-nga-nigeria-sets-december-31-deadline-for-airlines-to-adopt-v-pa
 NGA,National public key infrastructure,Nigeria,authentication,,NIMC,,2026-07-13-nga-fg-revives-digital-postcode-after-20-years-begins-nin-integration
 NGA,NIMC General Multipurpose Card,Nigeria,other,,NIMC,,2025-09-24-nga-afrigopay-afrigo-n70bn-one-million-cards
+NGA,NINAuth,NINAuth mobile application,authentication,mobile app,NIMC,,2026-11-27-nga-why-nimc-is-linking-nigerians-identities-across-govt-institutions
 RWA,Single Digital ID (SDID) authentication system,Rwanda,other,Irembo account and digital wallet,NIDA,,2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,SIM card registration (RURA Regulation 18/2024),Rwanda,other,national-ID database,RURA,,2024-08-09 Regulation Governing SIM Card Registration in Rwanda (RURA No.18-2024)
 RWA,Biometric SIM card registration and verification,Rwanda,other,NIDA database,RURA; telecom operators,,"2024-09-17 Rwanda conducts pilot to implement biometric SIM registration, verification"

@@ -25,3 +25,4 @@
 {"n": 158, "slug": "2024-07-01-strategie-nationale-intelligence-artificielle-ar", "facts": [], "systems": [], "note": "AI strategy passages state no authentication service.", "claims": {"aftech-6ce4ed2af1": "nothing: a policy listing, no authentication service stated"}}
 {"n": 161, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "claims": {"dpimap-701a99301c": "nothing: a database's no", "dpimap-b2be935133": "nothing: a database's no"}, "note": "DPI Map lines give only a 'No' for authentication; a database's no is never a fact."}
 {"n": 174, "slug": "2026-02-21-mrt-taqadoumy-emr-national-id-electronic-payment", "facts": [], "systems": [], "note": "Nothing on an authentication service."}
+{"n": 190, "slug": "2026-02-10-mrt-mauritania-fintech", "facts": [], "systems": [], "note": "Nothing on authentication services."}

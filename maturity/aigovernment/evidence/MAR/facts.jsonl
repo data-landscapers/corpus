@@ -123,3 +123,4 @@
 {"n": 402, "slug": "2026-11-26-mar-data-centers-leldorado-sous-conditions", "facts": [], "systems": [], "note": "Nothing on government use of AI."}
 {"n": 405, "slug": "2026-11-24-mar-souverainete-numerique-ahmed-rahhou-mise-sur-la-commande-publique", "facts": [{"sub_indicator": "govai", "aspect": "use", "value": "underway", "fact": "The ministry of AI is developing a legal assistant to help analyse texts and draft bills and decrees, announced on 16 November 2026, per TelQuel.", "as_of": "2026-11-16", "date_precision": "day", "system": "assistant juridique", "class": "govai"}], "systems": [], "note": ""}
 {"n": 406, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Not stated."}
+{"n": 407, "slug": "2026-11-27-mar-m-ahmed-rahhou-a-ouvert-un-panel-dans-le-cadre-de-la-18e-edition-du-fo", "facts": [], "systems": [], "note": "No government AI system stated."}

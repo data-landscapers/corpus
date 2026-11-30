@@ -337,7 +337,7 @@ A data centre for hire in service by 2025, none found at Tier III or above.
 
 A data centre for hire in service by 2026, none found at Tier III or above.
 
-- Dalkom Somalia says it offers colocation hosting to business customers from its own data centres in Mogadishu and Nairobi ([source, 2026-10-16](https://www.dalkomsomalia.com/managed-national.php?id=187)).
+- Dalkom Somalia says it offers colocation hosting to business customers from its own data centres in Mogadishu and Nairobi ([source, 2026-10-16](https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187)).
 
 ### South Sudan: 2 Nascent
 

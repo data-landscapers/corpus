@@ -8,7 +8,7 @@
 
 **Authority appointed.** The Act provides for a Data Protection Commission. [Cenfri says](<https://cenfri.org/articles/african-data-governance-reform-in-an-era-of-reform/>) it had not been appointed by 23 March 2026. An [article of 27 March 2026](<https://digitalrightsalliance.africa/exploring-the-data-protection-and-data-governance-challenges-and-opportunities-in-lesotho/>) says no independent body exists to enforce the law.
 
-**Implementing and acting.** The law firm Z. Mayet and Associates [states](<https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/>) that the Commission had not been appointed by 31 October 2025. Nor had its Commissioner.
+**Implementing and acting.** The law firm Z. Mayet and Associates [states](<https://web.archive.org/web/20260207105849/https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/>) that the Commission had not been appointed by 31 October 2025. Nor had its Commissioner.
 
 ***Also on file***. [Data Protection Commission](<https://cenfri.org/articles/african-data-governance-reform-in-an-era-of-reform/>).
 

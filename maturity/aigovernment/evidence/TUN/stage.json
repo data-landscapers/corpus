@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "govai",
-      "stage": "3",
+      "stage": "4",
       "use": "inservice",
-      "bodies": "",
+      "bodies": "several",
       "rules": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-003",
-      "gaps": "No source found shows AI in service in a second government body, or rules or a register for the government's own use of AI.",
-      "note": "Fact 2026-11-05: the National Business Registry put the Nawarni chatbot and a trade-name bot into service, so one government body has AI in service; the tax chatbot is still announced, not live, so no second body is found.",
-      "as_at": "2026-11-08"
+      "stage_sources": "TUN-003;TUN-004;TUN-006;TUN-007",
+      "gaps": "No source found shows rules or a register for the government's own use of AI.",
+      "note": "Fact 2026-11-30: the business registry put two AI chatbots into service in November 2026 (TUN-003, TUN-004), and the Court of Accounts had the Libyan Audit Bureau platform installed as Sanad, reported 28 November 2026 (TUN-006), so two bodies have AI in service. No rules or register is held, so not 5.",
+      "as_at": "2026-11-30"
     }
   ]
 }

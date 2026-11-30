@@ -22,3 +22,4 @@
 {"n": 138, "slug": "2025-01-01-mrt-systeme-d-identification-biometrique-des-assures-lors-de-leurs-acces-a", "facts": [], "systems": [], "note": "Biometric matching at insurance use, not enrolment deduplication; the ID system itself is not described."}
 {"n": 151, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Biometric line is a database's no; the planned/piloted status is outranked by held rows showing the system in service.", "claims": {"dpimap-29334208a6": "nothing: a database's no", "dpimap-5fa40a9b8d": "nothing: contradicted by MRT-002"}}
 {"n": 164, "slug": "2026-02-21-mrt-taqadoumy-emr-national-id-electronic-payment", "facts": [], "systems": [], "note": "The ID number is used as a key; nothing on the ID system itself."}
+{"n": 180, "slug": "2026-02-10-mrt-mauritania-fintech", "facts": [], "systems": [], "note": "Nothing on the national ID system."}

@@ -42,7 +42,7 @@ Algerian lawyers filed civil briefs online from 2026, and administrative court p
 
 All courts took filings online from 2024, and anyone can look up when a case is heard.
 
-- The Judiciary launched a Causelist Portal on 11 March 2024 on which anyone, in Kenya or abroad, can find when and where a case is scheduled to be heard ([source, 2024-03-11](https://judiciary.go.ke/judiciary-launches-e-filing-in-all-courts-data-tracking-dashboard-and-causelist-portal-portal/)).
+- The Judiciary launched a Causelist Portal on 11 March 2024 on which anyone, in Kenya or abroad, can find when and where a case is scheduled to be heard ([source, 2024-03-11](https://web.archive.org/web/20240421110532/https://judiciary.go.ke/judiciary-launches-e-filing-in-all-courts-data-tracking-dashboard-and-causelist-portal-portal/)).
 - The Judiciary of Kenya's SOJAR 2023-24 says the e-filing system, piloted in Nairobi courts in July 2020, was rolled out to all courts nationwide in March 2024, letting court users file documents from their computers, with user accounts rising from 7,152 to 51,729 ([source, 2024-03](https://www.judiciary.go.ke/wp-content/uploads/2024/11/POPULAR-VERSION-SOJAR-REPORT-FY-2023_24.pdf)).
 
 ### Morocco: 5 Mature
@@ -65,7 +65,7 @@ All courts ran electronic case management in 2026, and litigants filed and track
 Commercial courts ran cases and online filing, and from 2026 parties could follow cases online.
 
 - The justice ministry says the new online portal of the Tribunal de Grande Instance de Lomé, launched 2 July 2026, lets litigants, lawyers and bailiffs follow the progress of procedures remotely ([source, 2026-07-02](https://justice.gouv.tg/les-services-du-tribunal-de-grande-instance-de-lome-passent-en-mode-paiement-numerique/)).
-- The Lomé commercial court's president states SYSCOM has been open since December 2019 to lawyers, bailiffs and to some extent individuals, with an online module for external users to enrol summonses, submit requests and file pleadings and documents ([source, 2025-02-04](https://tribunaldecommercedelome.tg/actualites/le-tribunal-de-commerce-de-lome-innove-avec-syscom)).
+- The Lomé commercial court's president states SYSCOM has been open since December 2019 to lawyers, bailiffs and to some extent individuals, with an online module for external users to enrol summonses, submit requests and file pleadings and documents ([source, 2025-02-04](https://web.archive.org/web/20250319095710/https://tribunaldecommercedelome.tg/actualites/le-tribunal-de-commerce-de-lome-innove-avec-syscom)).
 
 ### Uganda: 5 Mature
 
@@ -95,6 +95,7 @@ Ghana's e-justice system held about 75,829 cases by 2025 and lawyers filed onlin
 
 - Ghana's e-justice system, a USD 3.3 million part of the World Bank-funded e-Transform project, registers cases, allocates them to courts and judges and manages judges' calendars at court registries, with about 75,829 cases filed as of January 2025 per the Judicial Service, per 3News ([source, 2025-01](https://3news.com/news/e-justice-ghanas-judiciary-leverages-dpi-to-enhance-justice-delivery)).
 - Lawyers file cases and legal processes online through the e-justice platform, with the Ghana Card required, per 3News ([source, 2025-02-19](https://3news.com/news/e-justice-ghanas-judiciary-leverages-dpi-to-enhance-justice-delivery)).
+- 3News says the Judicial Service's e-justice guide already sets out electronic filing, fee payment, case tracking and electronic service at the Law Court Complex in Accra, and that lawyers use it to file ([source, 2026-11-28](https://3news.com/news/supreme-court-paperless-2027)).
 
 ### Mauritius: 4 Operating
 
