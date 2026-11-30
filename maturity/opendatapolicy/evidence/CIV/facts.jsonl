@@ -12,3 +12,4 @@
 {"n": 35, "slug": "2025-01-01-civ-a-feat-achieved-through-the-use-of-sdmx", "facts": [], "systems": [], "note": "Document states no open data policy."}
 {"n": 36, "slug": "2024-07-04-civ-open-data-cote-divoire-la-carte-didentite-des-realisations-du-gouverne", "facts": [], "systems": [], "note": "Portal report only; no open data policy stated."}
 {"n": 38, "slug": "2026-10-20-civ-donnees-portail-officiel-des-donnees-ouvertes", "facts": [], "systems": [{"system": "data.gouv.ci", "country_label": "Portail officiel des donnees ouvertes", "class": "other", "platform": "", "owner": "CICG, Government of Cote d'Ivoire", "tiers": ""}], "note": "The portal lists 211 datasets but the page ties it to no open data policy, so it places nothing."}
+{"n": 42, "slug": "2026-09-22-civ-donnees-ouvertes", "facts": [], "systems": [], "note": "A trade-procedure data page; no open data policy stated."}
