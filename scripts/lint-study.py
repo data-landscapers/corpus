@@ -27,8 +27,7 @@ evidence under `maturity/{id}/evidence/`, and holds them to what the method prom
   URL held in `raw/`. A cell with no stage needs only its section and the closing lines.
 - **The typology.** `systems.csv` has its columns, real countries and classes in the list.
 - **The ids.** Each sub-indicator's id is the row it redraws (`adding-an-indicator.md` §2).
-- **The ladder agrees** (housekeeping 73). Where the study's ladder script counts by
-  `study_first_ladder`, it gives each country the published stage, counted at the cell's own
+- **The ladder agrees** (housekeeping 73, 104). The study's ladder script gives each country the published stage, counted at the cell's own
   as-at, save the cells `LADDER_HELD` names with the ruling they stand on.
 
 Prose quality is not counted here: `house-style.md` and `AI-speak.md` are a reader's job.
@@ -242,14 +241,27 @@ LADDER_HELD = {
     ("disabilityaccess", "SWZ"): "Bill, message 144: a service delivered counts; staged 2 stands",
     ("disabilityaccess", "TUN"): "Bill, message 144: a service delivered counts; staged 2 stands",
     ("revenuecollection", "NAM"): "Bill, message 136: separate sources add up; a main-taxes row also shows some taxes paid electronically",
+    ("aistrategy", "ERI"): "stage 1 needs a source saying none is being written; the one row says only there is none",
+    ("aistrategy", "GNB"): "stage 1 needs a source saying none is being written; the one row says only there is none",
+    ("aistrategy", "MLI"): "stage 1 needs a source saying none is being written; the one row says only there is none",
+    ("cloudstrategy", "MWI"): "stage 1 needs a source saying none is being written; the one row says only that none is enacted",
+    ("publicconsultation", "CAF"): "a workshop of officials, donors and consultants does not reach stage 2",
+    ("datagovernance", "MAR"): "lowered on age, 2026-10-28 (MATURITY-UPDATE step 3)",
+    ("interoperability", "BDI"): "a notice seeking a consultant, no drafting begun, is not a framework being written",
+    ("interoperability", "BEN"): "Bill, message 50: the agency's conditions for connecting answer question 3",
+    ("interoperabilitylaw", "GIN"): "a law for one sector places nothing (rebuild of 2026-11-10)",
+    ("interoperabilitylaw", "MUS"): "a law for one sector places nothing (rebuild of 2026-11-10)",
+    ("paymentslaw", "SOM"): "message 35: a provider licensing regime answers question 3",
+    ("coresystems", "DZA"): "study section 2: questions 1 and 2 ask a source from 2023 or later; the script counts three years from the event",
+    ("coresystems", "KEN"): "study section 2: questions 1 and 2 ask a source from 2023 or later; the script counts three years from the event",
+    ("itcapacity", "KEN"): "study section 2: question 4 asks sources from the last three years; the script counts the event's date",
 }
 
 
 def own_ladder_problems(sid: str, path: str, rows: list[dict]) -> list[str]:
     """The same check for a study whose script counts on its own, one cell a country, through
     `correct(rows, fixes)` and `stage(rows, as_at)` (housekeeping 103: four access to
-    information cells had drifted from it unseen). A script of another shape is not checked.
-    Printed as `drift`, not counted as a breach, until housekeeping 104 closes."""
+    information cells had drifted from it unseen). A script of another shape is not checked."""
     import datetime as dt
     import importlib.util
     import inspect
@@ -303,10 +315,7 @@ def ladder_problems(sid: str, study: dict, rows: list[dict]) -> list[str]:
         except OSError:
             return []
         if "study_first_ladder" not in src:
-            # Listed, not failing, until housekeeping 104 settles the drift it found.
-            for line in own_ladder_problems(sid, path, rows):
-                print(f"lint-study: drift - {line}")
-            return []
+            return own_ladder_problems(sid, path, rows)
         spec = importlib.util.spec_from_file_location("ladder_" + sid, path)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)

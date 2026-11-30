@@ -182,7 +182,7 @@
   "flags": [],
   "searched": "2026-10-30",
  "ladder": {
-  "counter": "own",
-  "why": "A bespoke rule in scripts/study-ladder-datatransfers.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
+  "counter": "hand",
+    "why": "Staged by hand since Bill's ruling of 2026-10-31 replaced the ladder; the script that counted the old one is retired (housekeeping 104)."
  }
 }

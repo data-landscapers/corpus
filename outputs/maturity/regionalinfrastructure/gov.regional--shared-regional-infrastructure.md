@@ -23,10 +23,10 @@ The African Union's Programme for Infrastructure Development in Africa and its D
 | 5 Mature | 0 |
 | 4 Operating | 29 |
 | 3 Established | 5 |
-| 2 Nascent | 9 |
+| 2 Nascent | 10 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
-| No evidence | 8 |
+| No evidence | 7 |
 
 ## Countries
 
@@ -269,6 +269,12 @@ Burundi agreed fibre links with the Democratic Republic of the Congo and Zambia 
 - Burundi's Council of Ministers of 8 May 2024 analysed and adopted the memorandum of understanding on the DRC-Burundi fibre-optic interconnection project, described as a joint initiative, per the government communique reported by ABP ([source, 2024-05-08](https://web.archive.org/web/20240520224713/https://abpinfo.bi/2024/05/15/un-memorandum-dentente-du-projet-dinterconnexion-par-fibre-optique-entre-la-republique-democratique-du-congo-et-le-burundi-a-ete-adopte-au-conseil-des-ministres/)).
 - ITWeb Africa reports that Burundi and Zambia signed an MoU at the Digital Government Africa Summit in Lusaka for a fibre cable under Lake Tanganyika linking Zambia's Northern province to Burundi's Makamba province, with a private firm, not yet named, contracted ([source, 2024-10](https://itweb.africa/article/burundi-zambia-agree-underwater-fibre-connection/kLgB17ezr59M59N4)).
 
+### Cape Verde: 2 Nascent
+
+Cabo Verde joined a six-state ECOWAS consortium for the Amilcar Cabral submarine cable in 2025; no start of building is known.
+
+- Despacho 2/GMED/2025, published in the Boletim Oficial on 1 August 2025, designates Cabo Verde Telecom as Cabo Verde's vehicle in the consortium of six ECOWAS states for the Amilcar Cabral submarine cable under their memorandum of understanding ([source, 2025-04-16](https://boe.incv.cv/Bulletins/DownloadAct?id=86704)).
+
 ### DR Congo: 2 Nascent
 
 The country agreed a fibre link with Burundi in 2024; no source found says shared infrastructure is in service under an agreement.
@@ -332,12 +338,6 @@ Not established: No shared link or facility agreed or being built in the last th
 Zimbabwe's new fibre corridor is a partnership with one company, and no agreement with another country was found, so no stage is set.
 
 Not established: No shared link or facility agreed or being built in the last three years, or in service, is on record, and no source dated in the last three years says the country has none.
-
-### Cape Verde: No evidence
-
-Cabo Verde's 2024 cable loan is from a European lender; no agreement with another African country was found, so no stage is set.
-
-Not established: Nothing found names a digital link or facility the country shares with another African country, or says it has none.
 
 ### Comoros: No evidence
 

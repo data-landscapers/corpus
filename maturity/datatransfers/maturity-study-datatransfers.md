@@ -86,7 +86,7 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 
 ## Rescore, 2026-10-31
 
-**Bill's ruling of 2026-10-31 (messages-for-bill 58)** replaced the ladder (§1 to §3): the indicator now rewards a country that encourages transfers while protecting personal data. 179 facts were carried in from the data localisation and regional law studies; three Sonnet drafters restaged all 54 cells from the facts alone and rewrote every page, and the parent checked each against the ladder. Every cell is staged by hand; `study-ladder-datatransfers.py` counts the 2026-10-13 ladder and is retired for this study.
+**Bill's ruling of 2026-10-31 (messages-for-bill 58)** replaced the ladder (§1 to §3): the indicator now rewards a country that encourages transfers while protecting personal data. 179 facts were carried in from the data localisation and regional law studies; three Sonnet drafters restaged all 54 cells from the facts alone and rewrote every page, and the parent checked each against the ladder. Every cell is staged by hand; The script that counted the 2026-10-13 ladder is deleted (git holds it).
 
 - **Now**: `outputs/maturity/datatransfers/assessment.csv` holds the stages.
 - **What fell**: regimes that make every transfer wait on permission, and those with a general localisation rule beside their transfer rule. Angola, Nigeria and Uganda fell from 5 to 3: open, but no route without asking is published.

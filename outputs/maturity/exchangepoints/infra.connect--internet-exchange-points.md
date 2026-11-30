@@ -21,9 +21,9 @@ The African Union's Digital Transformation Strategy 2020–2030 and its African 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 5 |
-| 4 Operating | 1 |
+| 4 Operating | 2 |
 | 3 Established | 8 |
-| 2 Nascent | 32 |
+| 2 Nascent | 31 |
 | 1 Absent | 5 |
 | Unplaced | 0 |
 | No evidence | 3 |
@@ -77,6 +77,13 @@ An exchange point in service, with a global content network and traffic growing,
 
 - ARTCI says Akamai was integrated into the CIVIX exchange point, in service since October 2013, and that Netflix and PCH now connect there alongside local operators ([source, 2026-06-15](https://fr.apanews.net/technologies/peering-day-2026-la-rci-vise-des-ports-internet-de-100-gbps/)).
 - ARTCI gives CIVIX average daily traffic of 4 Mbps in 2013, 10 Gbps in 2019, 20 Gbps in 2020-2024 and 36 Gbps in 2025-2026 ([source, 2026-06-15](https://fr.apanews.net/technologies/peering-day-2026-la-rci-vise-des-ports-internet-de-100-gbps/)).
+
+### Djibouti: 4 Operating
+
+Content networks serve from Djibouti's exchange, where peak traffic had quadrupled in a year by 2024; no foreign members are known.
+
+- AMS-IX says peak traffic growth at DjIX is attributed to increased traffic by several content delivery networks located at AMS-IX Djibouti, none named ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
+- AMS-IX says DjIX's peak traffic is currently four times that of a year ago ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
 
 ### Angola: 3 Established
 
@@ -162,12 +169,6 @@ An exchange point in service by 2026; no global content network is known to serv
 An exchange point in service by 2022; no global content network is known to serve from it.
 
 - The CGIX portal, run with the regulator ARPCE, reports the Congo internet exchange point in operation with 4 connected members and 1 point of presence; the page is undated and the year 2022 is inferred from its own '9 years of existence' counter ([source, 2022](https://www.cgix.cg/)).
-
-### Djibouti: 2 Nascent
-
-An exchange point in service by 2026; no global content network is known to serve from it.
-
-- Wingu Africa presented to Djibouti's communications minister an internet exchange point (IXP) that is already in service within its data centre in Djibouti, per the Agence Djiboutienne d'Information report of the 28 September 2026 meeting; no member count or city beyond the country is given ([source, 2026-09-28](https://www.adi.dj/article/138942)).
 
 ### Eswatini: 2 Nascent
 

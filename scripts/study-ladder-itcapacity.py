@@ -8,7 +8,7 @@ r"""study-ladder-itcapacity.py — the in-house capacity study's four questions,
 `maturity/documentation/maturity-study-method.md` §7. The ladder is
 `maturity-study-itcapacity.md` §2 and §3:
 
-1. **Staff**: an `inhouse` row of `yes` inside three years.
+1. **Staff**: an `inhouse` row of `yes`, or a `built` row of `live` *(message 133)*, inside three years.
 2. **A technology body**: an `agency` row of `operating` inside three years.
 3. **Built in-house**: a `built` row of `live` inside three years.
 4. **Run wholly in-house**: `own` rows of `entire` naming three or more systems, inside three
@@ -85,6 +85,8 @@ def stage(rows: list[dict], as_at: dt.date) -> dict:
     three = study_lib.months_back(as_at, 36)
     hit = {k: next((r for d, r in live if r["aspect"] == k and r["value"] == v
                     and (not windowed or d >= three)), None) for k, v, windowed in QS}
+    # A system government staff built answers question 1 (Bill, 2026-11-16, message 133).
+    hit["inhouse"] = hit["inhouse"] or hit["built"]
     own = {}
     for d, r in live:
         if r["aspect"] == "own" and r["value"] == "entire" and d >= three:

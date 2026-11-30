@@ -76,7 +76,14 @@ def correct(rows: list[dict], fixes: list[dict]) -> tuple[list[dict], int]:
 
 
 def stage(rows: list[dict], as_at: dt.date) -> dict:
-    live = [(last_day(r["as_of"]), r) for r in rows if last_day(r["as_of"]) <= as_at]
+    def when(r: dict) -> dt.date:
+        # A year or a month from a source published by the as-at is inside it (stager brief).
+        d = last_day(r["as_of"])
+        if (d > as_at and r["date_precision"] != "day" and r["source_slug"][:10] <= as_at.isoformat()
+                and r["as_of"] <= as_at.isoformat()[:len(r["as_of"])]):
+            return as_at
+        return d
+    live = [(when(r), r) for r in rows if when(r) <= as_at]
     live.sort(key=lambda p: (p[0], p[1]["value"] == "ended"), reverse=True)
     three = study_lib.months_back(as_at, 36)
     pick = lambda aspect, values, since=None, n=2: [  # noqa: E731

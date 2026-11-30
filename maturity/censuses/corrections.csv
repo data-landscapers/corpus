@@ -17,3 +17,5 @@ BEN,009,census,taken,removed,"WDI and SPI list the 2023 census as counted, but I
 TZA,008,census,taken,revalued: results:preliminary,"states the census report was released within 45 days of data collection in 2022, which answers question 3; read as the first release"
 RWA,002,census,taken,revalued: results:final,"its source is the RPHC5 Main Indicators Report itself, published February 2023, which answers question 3; it also dates the count, and RWA-007 answers question 2"
 TCD,016,census,preparing,removed,"the INSEED head says PHASAOC support enabled the RGPH-3, counted by August 2026; post-count work is not a census in preparation"
+ETH,008,census,none,removed,"calls the census delayed, not abandoned: rung 1's whole row is not met (housekeeping 104, 2026-11-30)"
+GHA,006,survey,published,removed,"names a survey report without a release date: not plainly published inside the window (housekeeping 104, 2026-11-30)"

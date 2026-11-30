@@ -73,6 +73,8 @@ SAME = {
     "kalaa": "TUN-003 TUN-013 TUN-015",
     "dataxion": "TUN-005 TUN-021",
     "rdh": "EGY-004 EGY-019",
+    "cnsn": "DZA-012 DZA-015 DZA-017",
+    "nkok": "GAB-002 GAB-004 GAB-006 GAB-008 GAB-010 GAB-012 GAB-013 GAB-015 GAB-019",
 }
 SAME_OF = {rid: key for key, ids in SAME.items() for rid in ids.split()}
 

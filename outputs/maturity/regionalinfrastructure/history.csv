@@ -101,3 +101,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-10,BDI,gov.regional--shared-regional-infrastructure,fact,2,2,BDI-001;BDI-002,"BDI-002: Burundi-Zambia memorandum of October 2024 for a Lake Tanganyika cable; an unnamed contractor is not a contract awarded, so stage 2 holds."
 2026-11-13,BFA,gov.regional--shared-regional-infrastructure,fact,no evidence,4,BFA-003,"WACREN (2025): FasoREN partly connected to the regional research backbone, a link in service as GNB's: no evidence to 4"
 2026-11-29,TGO,gov.regional--shared-regional-infrastructure,fact,2,2,TGO-004;TGO-005;TGO-001,"On 26 November 2026 Togo and Nigeria signed an MoU to develop twinned data parks through a joint company; this is an agreement, nothing is built yet, so the stage stays at 2."
+2026-11-30,CPV,gov.regional--shared-regional-infrastructure,review,no evidence,2,CPV-002,The 2025 despatch on the six-state Amilcar Cabral cable consortium was held and not assessed: no evidence to 2.

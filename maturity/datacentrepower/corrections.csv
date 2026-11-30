@@ -1,3 +1,5 @@
 iso3,n,aspect,value,action,why
 ZAF,014,supply,secured,removed,"A photo caption saying a substation feeds the Teraco complex states an ordinary grid connection, not a dedicated substation, two feeds or a plant of its own."
 ZAF,015,water,published,removed,"A third party reports the operator's claim as unverified; the question asks for the operator's own statement, which ZAF-009 holds."
+COG,001,supply,reserved,removed,"neither the solar farm nor the data centre it is built for is in service (housekeeping 104, 2026-11-30)"
+MAR,002,supply,reserved,removed,"the agreement is for a project not yet launched; no data centre in service is on it (housekeeping 104, 2026-11-30)"

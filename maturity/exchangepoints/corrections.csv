@@ -8,3 +8,5 @@ ZWE,002,reach,wider,removed,"PCH (and Quad9) peer at almost every exchange as an
 BDI,003,reach,wider,removed,"PCH (and Quad9) peer at almost every exchange as anycast DNS operators; their membership is not another country's networks peering there; Global content networks registered abroad answer question 2, not question 4"
 CMR,003,reach,wider,removed,"PCH (and Quad9) peer at almost every exchange as anycast DNS operators; their membership is not another country's networks peering there; Global content networks registered abroad answer question 2, not question 4"
 TCD,007,,,removed,its source record is no longer held in raw/; housekeeping 103 2026-11-30
+CIV,006,reach,wider,removed,"Grand-Bassam is beside Abidjan, not a second city (Bill, message 79) (housekeeping 104, 2026-11-30)"
+COD,005,exchange,traffic,revalued: growing,"1 Tbps in August 2026 against 84 Gbps in August 2024 is traffic shown growing (housekeeping 104, 2026-11-30)"
