@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Oct – Nov 2026
-compiled: 2026-11-27
-period: 2026-10-01 to 2026-11-27
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: LBR
-ledger_rows: 34
+ledger_rows: 35
 not_held: 6
-record: be7c8c950f7f
+record: 51bdbfadeca9
 ---
 
 # News, Oct – Nov 2026
@@ -35,6 +35,8 @@ record: be7c8c950f7f
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
@@ -51,6 +53,22 @@ record: be7c8c950f7f
 **[LTA Holds Public Consultation on Draft Infrastructure Regulations](https://www.liberianobserver.com/news/lta-holds-public-consultation-on-draft-infrastructure-regulations/article_f187f32e-dd53-4c5e-8645-7e26476124be.html)** — Liberian Observer, 12 October 2026
 
 Liberia's telecommunications authority consulted internet service providers, mobile operators and licensees on draft regulations for deploying, sharing, managing and decommissioning telecoms infrastructure. The draft text is not held.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Personal Information Act (data protection bill)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Unveils Landmark Data Protection Act](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/)** — Global News Network Liberia, 29 November 2026
+
+IIC unveils the Act as data protection authority, 25 November 2026; World Bank WARDIP-SOP-II support.
 
 </div>
 

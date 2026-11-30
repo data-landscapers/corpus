@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: BEN
-ledger_rows: 54
+ledger_rows: 56
 not_held: 4
-record: 74111c01ebba
+record: 3928124c2688
 ---
 
 # News, Oct – Nov 2026
@@ -785,6 +785,42 @@ Benin's Ministry of Justice and Legislation is the first ministry to apply the g
 **[Etude du projet de budget 2027 à l'Assemblée nationale: Les grands chantiers pour moderniser l'administration publique](https://www.lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-les-grands-chantiers-pour-moderniser-ladministration-publique)** — La Nation, 18 November 2026
 
 On 17 November 2026 Benin's budget and civil service ministry presented a 2027 draft budget of FCFA 18.61bn to the Assembly's budget committee. This is 51.40% above the 2026 revised finance law. The increase goes to four investment projects, including PCATNAP for digital transformation of public administration and the P3MAP modernisation project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online declaration of cash carried by travellers (CUSTOMS WEBB)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Note circulaire n° 181/DGD/DBP/DLC/SP du 26.11.2026 relative à la dématérialisation de la déclaration des espèces transportées par les voyageurs sur la plateforme CUSTOMS WEBB](https://douanes.gouv.bj/wp-content/uploads/2026/11/NOTE-CIRCULAIRE-N°181-DU-26.11.2026-RELATIVE-A-LA-DEMATERIALISATION-DE-LA-DECLARATION-DES-ESPECES-EN-LIGNE-PAR-LES-VOYAGEURS_0001.pdf)** — Direction Générale des Douanes (Bénin), 26 November 2026
+
+Signed text with annexe, platform guide and notice; 5m/10m FCFA thresholds vs guide's single 5m; five-day validation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La douane fait déclarer en ligne les grosses sommes en espèces](https://entreprendre.bj/actu/declaration-especes-voyageurs-customs-webb/)** — Entreprendre.bj, 27 November 2026
+
+From 1 Dec 2026 under circular No. 181; free filing, five-day validation at the border; 5m and 10m FCFA thresholds.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry electronic mail management platform (GEC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nearly zero paper goal: Finance Ministry agents trained in electronic mail management](https://beninwebtv.bj/en/nearly-zero-paper-goal-finance-ministry-agents-trained-in-electronic-mail-management/)** — Bénin Web TV, 27 November 2026
+
+Workshop 24-26 Nov 2026 run by the Directorate of Digital Transformation; tracking documents from receipt to archive.
 
 </div>
 

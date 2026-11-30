@@ -1,6 +1,6 @@
 ---
 title: Seychelles: status report
-compiled: 2026-11-28
+compiled: 2026-11-30
 place: SYC
 region: XEA
 built_by: STATUS-INIT
@@ -47,7 +47,7 @@ In July 2026 Cabinet decided on [amendments to the Foreign Exchange Act 2009 wid
 ### Regional collaboration
 <!-- gov.regional -->
 
-[The Revenue Commission launched a national electronic Certificate of Origin with the COMESA Secretariat on 4 July 2026](https://www.comesa.int/seychelles-national-launch-of-the-e-co-official-statement-by-the-guest-of-honour-the-principal-secretary-for-trade-ms-natalie-edmond/) for trade facilitation and border security. Government [is urging traders to use it to claim the reduced duties their trade agreements allow](https://www.comesa.int/seychelles-national-launch-of-the-e-co-official-statement-by-the-guest-of-honour-the-principal-secretary-for-trade-ms-natalie-edmond/).
+[The Revenue Commission launched a national electronic Certificate of Origin with the COMESA Secretariat on 4 July 2026](https://web.archive.org/web/20260704152101/https://www.comesa.int/seychelles-national-launch-of-the-e-co-official-statement-by-the-guest-of-honour-the-principal-secretary-for-trade-ms-natalie-edmond/) for trade facilitation and border security. Government [is urging traders to use it to claim the reduced duties their trade agreements allow](https://web.archive.org/web/20260704152101/https://www.comesa.int/seychelles-national-launch-of-the-e-co-official-statement-by-the-guest-of-honour-the-principal-secretary-for-trade-ms-natalie-edmond/).
 
 [Seychelles processes cross-border payments on the SADC real-time gross settlement system through the Central Bank (July 2025)](https://www.cbs.sc/Downloads/publications/Speeches/Opening%20Remarks%20by%20Governor%20Caroline%20Abel%20-SADC%20CCBG%20PSS%20and%20PSOC%20meetings.pdf). [Volumes are too thin to give commercial banks a case to join](https://www.cbs.sc/Downloads/publications/Speeches/Opening%20Remarks%20by%20Governor%20Caroline%20Abel%20-SADC%20CCBG%20PSS%20and%20PSOC%20meetings.pdf). [Seychelles appears nowhere in the Pan-African Payment and Settlement System's June 2026 coverage list](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf). [Its own domestic instant payment system is still in development, leaving no rail for a regional scheme to reach](https://www.africanenda.org/uploads/files/siips-2024-mainreport-EN.pdf).
 

@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: KEN
-ledger_rows: 135
+ledger_rows: 137
 not_held: 5
-record: 70f365b15f3f
+record: 12440ec9561d
 ---
 
 # News, Oct – Nov 2026
@@ -2013,6 +2013,34 @@ In November 2026 Kenya's Judiciary reported piloting Mahakama AI, an internal le
 **[Why Does Voice AI Still Struggle With Kenyans' Speech?](https://spectrum.ieee.org/swahili-speech-recognition)** — IEEE Spectrum, 24 November 2026
 
 A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. Models make more errors when Kenyans mix Swahili and English, use Sheng slang or speak amid noise. New datasets cited include African Next Voices, with 9,000 hours, and Google's Waxal, with 11,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government AI Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt admits Kenya has no dedicated AI budget despite growing risks](https://peopledaily.digital/news/govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks)** — People Daily (Kenya), 28 November 2026
+
+No AI line in the 2026/27 budget; AI policy to Cabinet by December 2026, AI Bill work from January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya AI and Other Emerging Technologies Policy 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Govt admits Kenya has no dedicated AI budget despite growing risks](https://peopledaily.digital/news/govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks)** — People Daily (Kenya), 28 November 2026
+
+Summarised under [AI](#ai).
 
 </div>
 

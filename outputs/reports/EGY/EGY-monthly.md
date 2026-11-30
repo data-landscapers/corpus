@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: EGY
-ledger_rows: 88
+ledger_rows: 89
 not_held: 33
-record: ca92545203e2
+record: 5cd4d9f02e1c
 ---
 
 # News, Oct – Nov 2026
@@ -152,6 +152,14 @@ Egypt's Financial Regulatory Authority licensed Souhoola to provide fintech-base
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
+
+Flend gets final SME-finance fintech licence; Lucky temporary consumer-finance one, filed before Decision 43/2026 freeze.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -236,6 +244,14 @@ Egypt's National Council for Human Rights sent a memorandum to the cabinet, the 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[رئيس الوزراء يستعرض مُسودة مشروع قانون تنظيم وإتاحة البيانات وتداول المعلومات](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85-%D8%B3%D9%88%D8%AF%D8%A9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A5%D8%AA%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/)** — State Information Service, 29 November 2026
+
+Prime minister's meeting with ICT, information and justice ministers on the bill; final text being readied for Cabinet.
+
+</div>
+
 </div>
 
 ### Data protection
@@ -263,6 +279,20 @@ Egypt's Personal Data Protection Center opened its electronic portal for accredi
 **[Hyperscalers want clear rules before they build data centers in Egypt](https://enterpriseam.com/ai/2026/11/12/hyperscalers-want-clear-rules-before-they-build-data-centers-in-egypt/)** — Enterprise (EnterpriseAM), 12 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FRA Circular 11 of 2026 on insurance data disclosure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اشتراط الموافقة المسبقة من العميل.. "الرقابة المالية" تلزم الشركات بتعديل وثائق التأمين التزامًا بقانون حماية البيانات الشخصية](https://fra.gov.eg/fra_news/%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%a8%d9%82%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d9%8a%d9%84-%d8%a7%d9%84/)** — Financial Regulatory Authority (Egypt), 29 November 2026
+
+Six months to add a mandated consent clause to policies; disclosure limited to necessary data, marketing use barred.
 
 </div>
 
@@ -574,13 +604,37 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Raya acquisition of an operating Egyptian data centre</p>
+<p class="monthly-story__name">Raya acquisition of GPX Egypt</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[“راية” تطلق ذراعها لرأس المال المخاطر وتستثمر في “Pidima”](https://www.alborsaanews.com/2026/10/27/2002153)** — Al Borsa News, 27 October 2026
 
 Raya Holding conditionally approved up to US$60m to buy an unnamed operating data centre in Egypt, it told the Egyptian Exchange. The money would come through a capital increase at Raya Data Center Services. Al Borsa News reported the disclosure on 27 October 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**["راية القابضة" تستهدف 20% من سوق مراكز البيانات في مصر](https://www.alarabiya.net/aswaq/exclusive/2026/11/29/%D8%B1%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D8%B6%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-20-%D9%85%D9%86-%D8%B3%D9%88%D9%82-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1)** — Al Arabiya Business, 29 November 2026
+
+CEO interview, 29 Nov 2026; market seen at 100 MW; USD 145m GPX deal awaits approvals; digital-bank licence bid.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Raya Holding to acquire GPX Egypt in $145m deal](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Daily News Egypt, 29 November 2026
+
+Up to 7.6 MW carrier-neutral capacity; closing expected H1 2027; Raya board approved up to $60m equity in September 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Raya Holding — acquisition of GPX Egypt, 2026](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Raya Holding for Financial Investments, 29 November 2026
+
+Equity, definitive agreements announced 29 Nov 2026 for 100% of GPX Egypt; with Africa50; closing expected H1 2027.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: MLI
-ledger_rows: 25
+ledger_rows: 27
 not_held: 1
-record: fdc6ac7f4a6e
+record: 7620da886b97
 ---
 
 # News, Oct – Nov 2026
@@ -344,6 +344,20 @@ Mali's Justice Minister, Mamoudou Kassogué, announced that the e-justice platfo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land title and property information system (SITFI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Abdoulaye Imrane Toure  sur la modernisation de l'administration domaniale et foncière : "A travers ce portail électronique, notre ambition est de rapprocher davantage l'Administration foncière des citoyens"](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)** — Maliweb (Aujourd'hui-Mali), 28 November 2026
+
+DGDC portal live 19 Nov 2026; land notices, cadastral search, online filing; SITFI roll-out, archive digitisation.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -369,6 +383,20 @@ Summarised under [New investments](#new-investments).
 **[Digitalisation des Attestations d’importation de Véhicules : La Phase pilote lancée](https://gouvernement.ml/digitalisation-des-attestations-dimportation-de-vehicules-la-phase-pilote-lancee/)** — Information Gouvernementale du Mali, 11 November 2026
 
 Mali's trade directorate, the DGCC, launched the pilot phase of digital import certificates for private vehicles on 9 November 2026. The first certificate, no. 2026000001001, was entered and printed in the new system. Customs, the tax services and licensed customs brokers are taking part before the system is extended.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land and cadastre directorate online user-services portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Abdoulaye Imrane Toure  sur la modernisation de l'administration domaniale et foncière : "A travers ce portail électronique, notre ambition est de rapprocher davantage l'Administration foncière des citoyens"](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)** — Maliweb (Aujourd'hui-Mali), 28 November 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 

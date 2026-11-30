@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: UGA
-ledger_rows: 67
+ledger_rows: 69
 not_held: 11
-record: a5c1c0f60e96
+record: 3b64780ecfa9
 ---
 
 # News, Oct – Nov 2026
@@ -398,6 +398,8 @@ FAO reported a USD 250,000 grant to Uganda in its IATI file, committed on 31 Oct
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -539,6 +541,22 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Blogs: Plan now for infrastructure to power AI](https://www.newvision.co.ug/category/blogs/plan-now-for-infrastructure-to-power-ai-NV_242203_102026)** — New Vision, 10 October 2026
 
 Godfrey Mutabazi, director of Net Studios Africa, argues in a New Vision opinion column that Uganda needs a 10–15-year national compute and data-centre programme. He notes that the national backbone connects more than 1,600 government sites and that the 2025/26–2029/30 strategic plan provides for a third national data centre in Entebbe, with disaster recovery in Jinja.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Recorded cybercrime cases</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BoU Urges Visa to Use Payments Data to Expand Credit for Small Businesses](https://softpower.ug/bou-urges-visa-to-use-payments-data-to-expand-credit-for-small-businesses/)** — SoftPower News, 27 November 2026
+
+Visa Kampala office opens 26 Nov 2026; one small firm in ten has formal credit; cybercrime cases 474 (2024), 412 (2025).
 
 </div>
 
@@ -1269,6 +1287,20 @@ The Uganda Bureau of Statistics launched its Fourth Plan for National Statistica
 **[Uganda: Public Procurement and Disposal of Public Assets Authority (PPDA)](https://data.open-contracting.org/en/publication/130)** — Open Contracting Partnership, OCP Data Registry, 1 October 2026
 
 The Open Contracting Partnership's registry lists Uganda's PPDA procurement data, published monthly from July 2015 to October 2026 under ODC-By. As retrieved on 24 October 2026, it held 71,639 tenders and 142,168 contracts from 210 enrolled entities. A December 2022 review found inconsistent organisation identifiers and some filler dates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics bureau datasets download page</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics - Uganda Bureau of Statistics](https://www.ubos.org/datasets/)** — Uganda Bureau of Statistics, 9 November 2026
+
+Monthly CPI, PPI and CIPI, quarterly GDP and trade series as Excel tables; newest posting 9 Nov 2026.
 
 </div>
 

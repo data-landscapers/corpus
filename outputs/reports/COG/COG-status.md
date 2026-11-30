@@ -1,12 +1,12 @@
 ---
 title: Congo: status report
-compiled: 2026-11-28
+compiled: 2026-11-30
 place: COG
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 207
+sources_cited: 208
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -186,7 +186,7 @@ In July 2025 [the government committed to a legal and institutional framework fo
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
 
-[BEAC owns 99.2 percent of GIMACPAY and acts as its settlement agent](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf) (2023). [It directly operates the SYGMA and SYSTAC systems Congo participates in](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf) (2023). [GIMACPAY's scheme rules are not public](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf) (2023).
+[BEAC owns 99.2 percent of GIMACPAY and acts as its settlement agent](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf) (2023). [It directly operates the SYGMA and SYSTAC systems Congo participates in](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf) (2023). [GIMACPAY's scheme rules are not public](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf) (2023). [In June 2026 Mobile Money Congo said only about 4 of 10 banks were integrated with GIMAC for wallet-to-bank transfers](https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/).
 
 Online payment of duties and taxes began with [E-PAY in October 2019](https://www.finances.gouv.cg/en/articles/launch-first-online-payment-duties-and-taxes-congo). [FOUTA, the national tax payment platform, opened on 3 August 2026](https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/). [Payment follows a declaration filed on E-TAX or, for customs, on SYDONIA](https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/). [Each transaction is routed to the Trésor public and returned as a secured electronic receipt](https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/). [The Compte unique du Trésor at the BEAC, meant to centralise those receipts, was still being finalised, with no opening convention in place](https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/) (August 2026). [By 16 November 2026 FOUTA had collected about FCFA 107 billion through seven banks, against about FCFA 1 billion under its predecessor](https://www.finances.gouv.cg/fr/articles/questions-orales-avec-d%C3%A9bat-AN_171126). [General roll-out to all taxpayers is targeted for the end of 2026](https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/).
 
@@ -334,7 +334,7 @@ In January 2026 [a national statistics dissemination platform, Hiswaca, was laun
 
 The Institut National de la Statistique [counted about 6.1 million people in the 2023 census](https://ins-congo.cg/recensement/). [No business or economic census has been run in the past twenty years](https://www.worldbank.org/en/programs/statistical-performance-indicators). Of the survey rounds registered over the past decade, [two are health surveys and one a household survey, with no labour force or business survey among them](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023). In July 2026 [a quarterly labour-market and informal-sector survey was in preparation with the ILO](https://www.adiac-congo.com/content/statistiques-des-donnees-regulieres-pour-mieux-mesurer-le-marche-du-travail-170792). In 2024 the IMF noted that [the most recent Enterprise Survey data for Congo dates to 2009](https://www.elibrary.imf.org/view/journals/002/2024/252/article-A001-en.xml).
 
-In 2023 the World Bank's Statistical Performance Indicators showed [data services and data sources in the 20-49 per cent band](https://www.worldbank.org/en/programs/statistical-performance-indicators). In 2023 [data use, data products and data infrastructure scored 50-69 per cent](https://www.worldbank.org/en/programs/statistical-performance-indicators). In 2023 [none of the Ibrahim Index's public-perception indicators, which draw on Afrobarometer surveys, carry any data for Congo](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-cg.pdf). On 2 October 2026 [the statistics institute held a workshop to set up a permanent statistical system for informal cross-border trade, with a baseline survey planned for 2027](https://brazzavillois.com/2026/10/06/du-fleuve-au-marche-lins-veut-compter-linformel). The newest national statistical yearbook the institute has posted is [the 2018 edition, with collection tools for departmental yearbooks validated in November 2025](https://ins-congo.cg/annuaire-statistique/). In July 2025 the health ministry issued [a three-year health statistics yearbook for 2021-2023, compiled from DHIS2 and district collection](https://sante.gouv.cg/annuaire-statistique-sanitaire/).
+In 2023 the World Bank's Statistical Performance Indicators showed [data services and data sources in the 20-49 per cent band](https://www.worldbank.org/en/programs/statistical-performance-indicators). In 2023 [data use, data products and data infrastructure scored 50-69 per cent](https://www.worldbank.org/en/programs/statistical-performance-indicators). In 2023 [none of the Ibrahim Index's public-perception indicators, which draw on Afrobarometer surveys, carry any data for Congo](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-cg.pdf). On 2 October 2026 [the statistics institute held a workshop to set up a permanent statistical system for informal cross-border trade, with a baseline survey planned for 2027](https://brazzavillois.com/2026/10/06/du-fleuve-au-marche-lins-veut-compter-linformel). The newest national statistical yearbook the institute has posted is [the 2018 edition, with collection tools for departmental yearbooks validated in November 2025](https://web.archive.org/web/20251207165134/https://ins-congo.cg/annuaire-statistique/). In July 2025 the health ministry issued [a three-year health statistics yearbook for 2021-2023, compiled from DHIS2 and district collection](https://sante.gouv.cg/annuaire-statistique-sanitaire/).
 
 ### Open data
 <!-- data.open -->

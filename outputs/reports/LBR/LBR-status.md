@@ -1,12 +1,12 @@
 ---
 title: Liberia: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: LBR
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 8
-sources_cited: 239
+sources_cited: 240
 sections_written: 39
 not_established: 3
 acquire_lines: 60
@@ -49,7 +49,7 @@ Every deadline in that programme had passed by August 2026.
 
 [The Personal Data Protection and Privacy Act of 2024 was approved on 9 March 2026 and printed on 23 March, taking effect on publication](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf). [The Act gives existing businesses a one-year transition](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf). [A convicted public officer faces up to four years' imprisonment](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf).
 
-[The Act gives an Independent Information Commissioner 24 months from March 2026 to issue implementing rules](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf). [The data governance policy places complaints and remedies with the Independent Information Commission set up under the Freedom of Information Act 2010](https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf). No appointment or rule under the Act has been found. [Liberia has no dedicated data protection authority, and the Telecommunications Authority regulates telecoms data only](https://www.dlapiperdataprotection.com/?c=LR&t=authority). [Liberia has signed the ECOWAS Supplementary Act requiring a national data authority](https://www.dlapiperdataprotection.com/?c=LR&t=authority).
+[The Act gives an Independent Information Commissioner 24 months from March 2026 to issue implementing rules](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf). [The data governance policy places complaints and remedies with the Independent Information Commission set up under the Freedom of Information Act 2010](https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf). [On 25 November 2026 the Commission, as the designated data protection authority, formally presented the Act](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/). [Its Commissioner called for funding and capacity to enforce it](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/). No rule under the Act has been found. [Liberia has signed the ECOWAS Supplementary Act requiring a national data authority](https://www.dlapiperdataprotection.com/?c=LR&t=authority).
 
 [The Cybercrime Act of 2025 requires a breach to be reported to the national CERT within 72 hours](https://mopt.gov.lr/wp-content/uploads/2026/09/Cybercime_Act_of_2025_Printed_Version_20260724_063806.pdf). [Before it, a House probe opened in February 2026 into alleged breaches of data held by the revenue authority, the electricity corporation and the identity registry](https://www.liberianobserver.com/news/house-to-probe-data-breach-6-1m-foya-project/article_20b56386-12e0-4c66-b0d8-51bcbf475890.html).
 

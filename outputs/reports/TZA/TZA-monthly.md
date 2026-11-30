@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: TZA
-ledger_rows: 69
+ledger_rows: 70
 not_held: 4
-record: 023b7f258c49
+record: 65dc7d05fe62
 ---
 
 # News, Oct – Nov 2026
@@ -915,6 +915,28 @@ Tanzania's Public Procurement Regulatory Authority (PPRA) began user acceptance 
 **[FCC banks on its automation digital system to advance efficiency in public service delivery - Daily News](https://dailynews.co.tz/fcc-banks-on-its-automation-digital-system-to-advance-efficiency-in-public-service-delivery/)** — Daily News, 19 November 2026
 
 Tanzania's Fair Competition Commission is running user acceptance testing of FCC Automation, a web system for online registration, merger filings and other applications. Development began about two years ago. The Commission expects to complete the system in June 2027, according to the Daily News of 19 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Posts Corporation digital modernisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt injects 4.3bn/- into TPC digital overhaul](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/govt-injects-43bn-into-tpc-digital-overhaul-2026-11-28-152814)** — The Guardian (Tanzania), 28 November 2026
+
+UCSAF: TSh 2.5bn spent, 1.8bn for 2026/27; 31 rural postal centres under construction; handhelds for remote transactions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MKAMA: TEHAMA NI CHACHU YA KUBORESHA HUDUMA ZA POSTA NCHINI](https://www.mawasiliano.go.tz/news/mkama-tehama-ni-chachu-ya-kuboresha-huduma-za-posta-nchini)** — Ministry of Communication and Information Technology (Tanzania), 28 November 2026
+
+Ministry account of UCSAF ICT handover to Posta, 26 Nov 2026; post office recast as hub for e-government and e-commerce.
 
 </div>
 

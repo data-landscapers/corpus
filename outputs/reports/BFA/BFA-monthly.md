@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: BFA
-ledger_rows: 50
+ledger_rows: 51
 not_held: 6
-record: b33f09abff44
+record: 03f7af63d93e
 ---
 
 # News, Oct – Nov 2026
@@ -343,6 +343,20 @@ Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadoug
 **[JEPPC 2026/Transformation digitale : 10 milliards de francs CFA investis pour les premières « Maisons du citoyen »](https://lefaso.net/spip.php?article149856)** — leFaso.net, 9 October 2026
 
 Burkina Faso's digital-transition minister said 80 citizen service houses have been launched on a FCFA 10 billion envelope, against a target of one in each of 351 communes by 2030. She put the two modular data centres at FCFA 15 billion and a national data centre at an estimated FCFA 20 billion, and said digital identity enrolment was due to start in October.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Moov Africa Burkina data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : La 21e Semaine du Numérique s’ouvre avec un accent sur la transformation digitale sécurisée et inclusive](https://digitalmagazine.bf/2026/11/28/burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la-transformation-digitale-securisee-et-inclusive/)** — Digital Magazine Burkina, 28 November 2026
+
+Moov Africa Burkina pledges in-country data centre, about 800 sites, internet prices cut up to 65%, 20,000 FCFA 4G phone.
 
 </div>
 

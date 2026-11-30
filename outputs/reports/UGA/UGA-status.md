@@ -1,12 +1,12 @@
 ---
 title: Uganda: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: UGA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 13
-sources_cited: 310
+sources_cited: 311
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -163,7 +163,7 @@ In July 2026 the [ICT institute was unable to fully absorb its allocation, after
 ### Cybersecurity
 <!-- infra.cybersec -->
 
-The bankers' association [counted 6,533 cyber and fraud incidents in the financial sector between January and August 2026](https://nilepost.co.ug/news/372865/uganda-records-6533-cyber-and-fraud-incidents-losses-hit-shs24bn). [UGX 24 billion was lost and a further UGX 68 billion estimated at risk](https://nilepost.co.ug/news/372865/uganda-records-6533-cyber-and-fraud-incidents-losses-hit-shs24bn) (2026). In January 2026 [887 cybercrime cases sat with investigators and prosecutors, about twice the number recorded in a year](https://nilepost.co.ug/news/316617/experts-urge-tougher-cybersecurity-as-financial-sector-faces-rising-cyber-threats). Police-recorded cybercrime in 2024 carried [losses of UGX 72.1bn, about US$20 million](https://nilepost.co.ug/news/316617/experts-urge-tougher-cybersecurity-as-financial-sector-faces-rising-cyber-threats). [The mobile-money last mile is the financial sector's point of greatest exposure](https://nilepost.co.ug/news/316617/experts-urge-tougher-cybersecurity-as-financial-sector-faces-rising-cyber-threats).
+The bankers' association [counted 6,533 cyber and fraud incidents in the financial sector between January and August 2026](https://nilepost.co.ug/news/372865/uganda-records-6533-cyber-and-fraud-incidents-losses-hit-shs24bn). [UGX 24 billion was lost and a further UGX 68 billion estimated at risk](https://nilepost.co.ug/news/372865/uganda-records-6533-cyber-and-fraud-incidents-losses-hit-shs24bn) (2026). In January 2026 [887 cybercrime cases sat with investigators and prosecutors, about twice the number recorded in a year](https://nilepost.co.ug/news/316617/experts-urge-tougher-cybersecurity-as-financial-sector-faces-rising-cyber-threats). Police-recorded cybercrime in 2024 carried [losses of UGX 72.1bn, about US$20 million](https://nilepost.co.ug/news/316617/experts-urge-tougher-cybersecurity-as-financial-sector-faces-rising-cyber-threats). [In November 2026 the central bank governor put reported cybercrime cases at 474 in 2024 and 412 in 2025](https://softpower.ug/bou-urges-visa-to-use-payments-data-to-expand-credit-for-small-businesses/). [The mobile-money last mile is the financial sector's point of greatest exposure](https://nilepost.co.ug/news/316617/experts-urge-tougher-cybersecurity-as-financial-sector-faces-rising-cyber-threats).
 
 Uganda [adopted a National Cyber Security Strategy in January 2023](https://web.archive.org/web/20230125075435/https://ict.go.ug/2023/01/24/national-cybersecuritystrategy/). [Its principal cybercrime statute remains the Computer Misuse Act 2011](https://ict.go.ug/wp-content/uploads/2019/12/UGANDA-Computer-Misuse-Act-No.-2-of-2011-1.pdf). In July 2026 the ICT ministry [launched an updated National Information Security Framework](https://itweb.africa/article/uganda-launches-updated-cybersecurity-framework/LPwQ57lboKAqNgkj). [It sets minimum controls across institutions and provisions for critical information infrastructure, and was delivered under the donor-financed Uganda Digital Acceleration Project](https://itweb.africa/article/uganda-launches-updated-cybersecurity-framework/LPwQ57lboKAqNgkj). Government [cited a cyber incident involving the central bank as part of the case for it](https://itweb.africa/article/uganda-launches-updated-cybersecurity-framework/LPwQ57lboKAqNgkj). NITA-U described the task as moving ["from awareness to implementation"](https://itweb.africa/article/uganda-launches-updated-cybersecurity-framework/LPwQ57lboKAqNgkj).
 

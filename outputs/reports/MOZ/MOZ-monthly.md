@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: MOZ
 ledger_rows: 49
 not_held: 17
-record: 27a58c3f0d15
+record: fdbec81b164e
 ---
 
 # News, Oct – Nov 2026
@@ -279,6 +279,14 @@ Mozambique's digital agency is leading a 14-member technical mission to Ethiopia
 **[Mozambique joins SADC Regional Working Group on Data Protection](https://techreviewafrica.com/news/7857/mozambique-joins-sadc-regional-working-group-on-data-protection)** — Tech Review Africa, 22 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Mozambique joined the SADC Regional Working Group on Data Protection through INTIC, naming board chair Lourino Chemane as member and data protection head Rosa Dique as alternate, after SADC ICT ministers meeting in Bulawayo on 26 June 2026 asked states to appoint representatives. The country's personal data protection bill is before the Assembly of the Republic.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique integra Grupo de Trabalho Regional da SADC sobre Protecção de Dados](https://intic.gov.mz/mocambique-integra-grupo-de-trabalho-regional-da-sadc-sobre-proteccao-de-dados/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 27 November 2026
+
+Mauritius chair, Zimbabwe vice-chair; ToR to ministers June 2027; 24 months to domesticate revised model law.
 
 </div>
 

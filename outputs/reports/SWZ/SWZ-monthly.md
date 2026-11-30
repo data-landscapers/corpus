@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Oct – Nov 2026
-compiled: 2026-11-26
-period: 2026-10-01 to 2026-11-26
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: SWZ
-ledger_rows: 42
+ledger_rows: 43
 not_held: 3
-record: 70454c80397b
+record: c7aeb1c64bd8
 ---
 
 # News, Oct – Nov 2026
@@ -415,6 +415,28 @@ Eswatini Bank trained agents and residents in Nhlangano, Shiselweni, on its Shar
 **[ERS targets multiple-income earners ahead of deadline](https://swazidailynews.com/11962/business/ers-targets-multiple-income-earners-ahead-of-deadline/)** — Eswatini Daily News, 10 November 2026
 
 The Eswatini Revenue Service says people with several sources of income must file 2025/26 returns by 30 November 2026. Single-income employees taxed through PAYE generally need not file. Returns go through eFiling, and tax can be paid by mobile money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Bank of Eswatini digital Retail Bond Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBE opens investment door to nation from E500](https://www.eswatiniobserver.com/cbe-retail-bond-programme-investment-e500/)** — Eswatini Observer, 28 November 2026
+
+From E500 on a basic phone, no bank account; in-house CBE platform; go-live 1 April 2027; in development since 2018.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[E500 opens door for emaSwati to invest in govt bonds](https://times.co.sz/49494/business/e500-opens-door-for-emaswati-to-invest-in-govt-bonds/)** — Times of Eswatini, 29 November 2026
+
+Conventional T-bills and bonds need E10 000; retail bonds pay six-monthly coupons; go-live 1 April 2027.
 
 </div>
 
