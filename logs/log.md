@@ -12,6 +12,8 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-11-30 08:30 · **REVIEW** · 8m · GHA: status 2 sections revised, 3 trimmed, finance 0 rows; 1 deal queued, 1 note for OSINT - ok
+2026-11-30 08:29 · **REVIEW** · 6m · GIN: status 1 sections revised, 5 trimmed, finance 0 rows; 1 deal queued, 1 note for OSINT - ok
 2026-11-30 08:18 · **BUILD** · 2h07m · catalogue 47,474; 234 sources, 55 units, 29 moved, 94 minted; data centres 9 changed; maturity 2,577 arrivals, 222 worked, 13 moved; Who's Who 196; bulletin 24; register 3; prose gate 0; notes 373-374; started by hand - ok
 2026-11-29 12:20 · **RENDER** · unclocked · home page regrouped (Bill): Reports + Indexes, data centres and hosting boxed; deployed ba450e9 — ok
 2026-11-29 11:26 · **RENDER** · 14m · R164/R165: Progress retired, 96 pages forward to maturity; redesign render of 208 reports, deployed 3d9a8e0 — ok
