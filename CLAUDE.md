@@ -84,7 +84,7 @@ The reason is the direction of dependency. The site is a derived view of the wik
 
 ## Models
 
-**Sonnet by default; Opus only where a runbook names an Opus agent** *(Bill, 2026-11-30)*. `.claude/settings.json` sets the default and `scripts/poll-loop.py` names the model on each tab it opens; the cycle tab stays on Opus until housekeeping 105 moves it. The step-ups are the agents in `.claude/agents/` — stage 4's report prose, the unit review and the maturity second drafter — and nothing else: a delegated whole build, cycle or stage never steps up. Bill steps the work tab up with `/model opus`.
+**Sonnet by default; Opus only where a runbook names an Opus agent** *(Bill, 2026-11-30)*. `.claude/settings.json` sets the default and `scripts/poll-loop.py` names the model on each tab it opens; the cycle tab stays on Opus until housekeeping 105 moves it. The step-ups are the agents in `.claude/agents/` — stage 4's report prose, the maturity paragraphs, the unit review and the maturity second drafter — and nothing else: a delegated whole build, cycle or stage never steps up. Bill steps the work tab up with `/model opus`.
 
 ## Editions
 

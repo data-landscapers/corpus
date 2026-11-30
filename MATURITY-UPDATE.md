@@ -66,7 +66,7 @@ Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival
    python scripts/lint-prose.py --gate        # a paragraph this run revised, held to the sheet
    ```
 
-   Between them, one Sonnet writer a packet, under `paragraph-brief.md` *(R162)*.
+   Between them, one `paragraph-writer` agent a packet, under `paragraph-brief.md`.
 
    A lint failure is repaired before the commit; a cell that cannot be repaired is restored from git and its arrival left open.
 10. **Commit** `maturity/{id}/evidence/`, `outputs/maturity/{id}/` and nothing else; RENDER builds the pages. The log line counts arrivals, facts, reassessments and stages moved. Then `python scripts/maturity-archive.py _batch` *(R173)*.
