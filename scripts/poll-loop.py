@@ -46,6 +46,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
 MESSAGES = os.path.join(SHARE, "bill-notes.md")
 ALERT = os.path.join(tempfile.gettempdir(), "corpus-poll-alert.txt")
+# **The API fallback** *(Bill, 2026-11-30)*: a Console key, one line, outside every repository.
+# Absent, there is no fallback and a spent week stalls the tab as before.
+API_KEY_FILE = os.path.join(os.path.expanduser("~"), ".claude", "corpus-api-key.txt")
+USAGE_LOG = os.path.join(ROOT, "logs", "usage-log.csv")
+SPENT = 98.0      # percent of the week at which a new tab starts on the key, not the plan
 
 # The window: ticks run from START to STOP, across midnight (Bill, 2026-10-29). Outside it
 # the machine is Bill's, and a close waits for the night. WINDOWS moves one night's hours.
@@ -98,6 +103,18 @@ def in_window(now: dt.datetime) -> bool:
     return any(a <= now < b for a, b in (night(now.date() - dt.timedelta(days=1)), night(now.date())))
 
 
+def week_spent() -> bool:
+    """True when the newest usage reading (`usage-log.py`, logged at every tick) is at `SPENT` or
+    over. Claude Code does not fall back from a plan to a key by itself, so the choice is made
+    here, when a tab opens; a tab that runs out mid-session still stalls, and the next one opens
+    on the key."""
+    try:
+        rows = list(csv.DictReader(open(USAGE_LOG, encoding="utf-8", newline="")))
+        return float(rows[-1]["seven_day"]) >= SPENT
+    except (OSError, IndexError, KeyError, ValueError):
+        return False
+
+
 def open_claude(title: str, prompt: str, model: str = "sonnet") -> None:
     """A new tab in the main Terminal window, running an interactive session on `prompt`.
 
@@ -106,9 +123,15 @@ def open_claude(title: str, prompt: str, model: str = "sonnet") -> None:
     2026-11-30)*: Sonnet unless the caller steps up. The cycle tab stays on Opus until
     housekeeping 105 has compared a week's spend and failures and moved it."""
     name = f"{title.lower()}-{dt.datetime.now():%m%d-%H%M}"
+    # The key is read inside the tab, so it never appears on a command line. `\;` because wt.exe
+    # reads a bare `;` as the end of its own subcommand.
+    key = (f"$env:ANTHROPIC_API_KEY = (Get-Content -Raw '{API_KEY_FILE}').Trim()\\; "
+           if os.path.exists(API_KEY_FILE) and week_spent() else "")
+    if key:
+        name += "-api"
     subprocess.Popen(["wt.exe", "-w", "main", "new-tab", "--title", title, "-d", ROOT,
                       "pwsh", "-NoExit", "-Command",
-                      f"claude -n {name} --model {model} --dangerously-skip-permissions '{prompt}'"])
+                      f"{key}claude -n {name} --model {model} --dangerously-skip-permissions '{prompt}'"])
 
 
 def alert(kind: str, line: str) -> None:
