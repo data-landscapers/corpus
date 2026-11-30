@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-11-30 08:18 · **BUILD** · 2h07m · catalogue 47,474; 234 sources, 55 units, 29 moved, 94 minted; data centres 9 changed; maturity 2,577 arrivals, 222 worked, 13 moved; Who's Who 196; bulletin 24; register 3; prose gate 0; notes 373-374; started by hand - ok
 2026-11-29 12:20 · **RENDER** · unclocked · home page regrouped (Bill): Reports + Indexes, data centres and hosting boxed; deployed ba450e9 — ok
 2026-11-29 11:26 · **RENDER** · 14m · R164/R165: Progress retired, 96 pages forward to maturity; redesign render of 208 reports, deployed 3d9a8e0 — ok
 2026-11-29 07:35 · **INDEX** · 9m · research index: 427 added or changed, 0 removed, 7348 chunks, 9.3 min - ok
@@ -327,13 +328,6 @@ title: Corpus process log
 2026-10-30 02:51 · **REBUILD** · 12m · datatransfers rule: 3 cells reassessed, 3 moved; 54 searched, 56 staged; 55.0M tokens (third of a shared window) - ok
 2026-10-30 02:51 · **REBUILD** · 12m · dataprotectionreadiness system: 2 cells reassessed, 2 moved; 54 searched, 100 staged; 55.0M tokens (third of a shared window) - ok
 2026-10-30 02:32 · **BUILD** · 2h01m · catalogue 35,400; 358 sources, 49 moved, 68 minted, 58 status revised; data centres 40, 11 changed; maturity 659 facts, 22 moved; bulletin 55, monthly 45; register 9; prose gate 38 fixed; messages 55-57 - ok
-2026-10-29 04:11 · **RENDER** · 28m · 301 documents, home, countries, catalogue, finance, datasets, maturity rendered; 84 editions pruned, 6,298 objects to R2; deployed 434025a - ok
-2026-10-29 03:42 · **REVIEW** · unclocked · GHA: status 20 sections revised, 19 trimmed, progress 0 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
-2026-10-29 03:25 · **REVIEW** · unclocked · GAB: status 6 sections revised, 33 trimmed, progress 3 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
-2026-10-29 03:22 · **REBUILD** · 51m · dataprotectionlaw general: 7 cells reassessed, 0 moved; 54 searched, 84 staged; 87.7M tokens - ok
-2026-10-29 03:22 · **REBUILD** · 51m · dataprotectionauthority body: 4 cells reassessed, 0 moved; 54 searched, 146 staged; 87.7M tokens - ok
-2026-10-29 03:22 · **REBUILD** · 51m · datalocalisation rule: 3 cells reassessed, 0 moved; 54 searched, 71 staged; 87.7M tokens - ok
-2026-10-29 02:27 · **BUILD** · 3h14m · catalogue 35,068; 469 sources, 20 moved, 64 minted, 27 status revised; data centres 42 read, 37 changed; maturity 206 facts, 19 moved; bulletin 32; register 9; prose gate 28 fixed; messages 50-52 - ok
 2026-10-28 23:13 · **ANALYTICS** · unclocked · 2026-10-27 written; 27 Oct: dl.io 34 views / 0 clicks, corpus 155 views / 6 clicks
 2026-10-23 11:26 · **BUDGET** · unclocked · poll 66 libraries, GIN and NAM staged; SYC FY2026 and GHA FY2024 revised; MOZ and SEN nil; votes for 9 countries; 39 waiting, none workable; 75 of 120 minutes — ok
 2026-10-20 09:29 · **MIRROR** · unclocked · flash leg failing: ffs=2 then ffs=3, D: has 0.93 GB free; robocopy legs ok; messages at cap, raised in session
