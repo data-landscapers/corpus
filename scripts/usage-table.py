@@ -17,6 +17,12 @@ for the days before readings were logged.
 CORPUS's readings are its own `logs/usage-log.csv` (`usage-log.py`). OSINT's come through the
 share, `documentation/usage-osint.csv`, which OSINT writes; no Corpus script reads OSINT's
 `logs/`. Fourteen days, newest first.
+
+**Both 7d** is the one-account test *(Bill, 2026-11-30: can both sides run a normal week on one
+plan at about 80%?)*: what OSINT and CORPUS each used in the seven days to that morning's 09:00,
+added. A side's use is the sum of its readings' rises, a fall counting as a reset and adding the
+reading itself; what a side used between its last reading and a reset is lost, so it reads low.
+It assumes both accounts are on the same plan, which puts their points on one scale.
 """
 from __future__ import annotations
 
@@ -77,16 +83,35 @@ def cells(side: str, rs, day: dt.date) -> list[str]:
     return [mark, str(b), (tilde + used) if used else ""]
 
 
+def used(rs, a: dt.datetime, b: dt.datetime) -> float | None:
+    """Points a side used from `a` to `b`, from its readings' rises; None unless a reading falls in the
+    day before `a`, since a window not covered from its start would read low."""
+    prior = [v for t, v, _ in rs if a - dt.timedelta(days=1) <= t < a][-1:]
+    span = prior + [v for t, v, _ in rs if a <= t < b]
+    if not prior or len(span) < 2:      # no reading near the start: the window is not covered
+        return None
+    return sum((y - x) if y >= x else y for x, y in zip(span, span[1:]))
+
+
+def both(rs, day: dt.date) -> str:
+    b = dt.datetime.combine(day, dt.time(9, 0))
+    got = [used(rs[s], b - dt.timedelta(days=7), b) for s in ("OSINT", "CORPUS")]
+    if None in got:
+        return ""
+    v = sum(got)
+    return f"**{v:.0f}**" if v > 80 else f"{v:.0f}"
+
+
 def table() -> str:
     today = dt.datetime.now(dt.timezone.utc).date()
     rs = {s: readings(s) for s in ("OSINT", "CORPUS")}
     lines = [
-        "| day | OSINT usage | OSINT budget | OSINT night | CORPUS usage | CORPUS budget | CORPUS night |",
-        "|---|---:|---:|---:|---:|---:|---:|",
+        "| day | OSINT usage | OSINT budget | OSINT night | CORPUS usage | CORPUS budget | CORPUS night | both 7d |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for i in range(DAYS):
         d = today - dt.timedelta(days=i)
-        row = [d.strftime("%a %d %b")] + cells("OSINT", rs["OSINT"], d) + cells("CORPUS", rs["CORPUS"], d)
+        row = [d.strftime("%a %d %b")] + cells("OSINT", rs["OSINT"], d) + cells("CORPUS", rs["CORPUS"], d) + [both(rs, d)]
         lines.append("| " + " | ".join(row) + " |")
     latest = {s: (rs[s][-1] if rs[s] else None) for s in rs}
     now = "; ".join(f"{s} {x[1]:.0f}% at {x[0]:%d %b %H:%M}" for s, x in latest.items() if x)
@@ -96,7 +121,7 @@ def table() -> str:
         "*(Written by Corpus `scripts/usage-table.py` at each cycle; its docstring defines every column. "
         "Usage is the weekly plan usage each morning, in percent; budget is 14 points a day of the side's week, "
         "OSINT's from Sunday and CORPUS's from Friday; night is what the night before used. Bold is over budget; ~ is CORPUS's estimate from its tokens, before it logged readings. "
-        "The two sides are separate accounts.)*\n\n"
+        "The two sides are separate accounts; both 7d is what they used together in the seven days to that morning, bold over 80, the one-account test.)*\n\n"
         f"Latest: {now or 'none'}.\n\n" + "\n".join(lines) + "\n"
     )
 
