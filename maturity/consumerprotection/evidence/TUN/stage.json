@@ -1,17 +1,18 @@
 {
- "iso3": "TUN",
- "cells": [
-  {
-   "sub_indicator": "protection",
-   "stage": "3",
-   "rules": "inforce",
-   "redress": "",
-   "enforced": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TUN-001",
-   "gaps": "No source found since October 2023 says a financial ombudsman or complaints unit takes complaints.",
-   "note": "First pass: counted from the four questions by study-ladder-consumerprotection.py."
-  }
- ]
+  "iso3": "TUN",
+  "cells": [
+    {
+      "sub_indicator": "protection",
+      "stage": "3",
+      "rules": "inforce",
+      "redress": "",
+      "enforced": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TUN-001",
+      "gaps": "No source found since October 2023 says a financial ombudsman or complaints unit takes complaints.",
+      "note": "First pass: counted from the four questions by study-ladder-consumerprotection.py.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

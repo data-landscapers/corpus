@@ -1,17 +1,18 @@
 {
- "iso3": "RWA",
- "cells": [
-  {
-   "sub_indicator": "protection",
-   "stage": "4",
-   "rules": "inforce",
-   "redress": "redress",
-   "enforced": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "RWA-005",
-   "gaps": "No source found since October 2023 reports a fine, sanction or complaint figures.",
-   "note": "First pass: counted from the four questions by study-ladder-consumerprotection.py."
-  }
- ]
+  "iso3": "RWA",
+  "cells": [
+    {
+      "sub_indicator": "protection",
+      "stage": "4",
+      "rules": "inforce",
+      "redress": "redress",
+      "enforced": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "RWA-005",
+      "gaps": "No source found since October 2023 reports a fine, sanction or complaint figures.",
+      "note": "First pass: counted from the four questions by study-ladder-consumerprotection.py.",
+      "as_at": "2026-11-30"
+    }
+  ]
 }

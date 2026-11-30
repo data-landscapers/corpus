@@ -1,6 +1,6 @@
 # Consumer protection: consumer protection
 
-*As at 2026-11-11.*
+*As at 2026-11-30.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 | 2 Drafting | Yes to 1 |
 | 3 Rules in force | Yes to 2 |
 | 4 Complaints handled | Yes to 3 |
-| 5 Enforced | Yes to 4 |
+| 5 Enforced | Yes to 4: a sanction against a digital provider or lender, or complaint figures for digital services; figures across all financial services do not count |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 8 |
-| 4 Operating | 11 |
+| 5 Mature | 9 |
+| 4 Operating | 10 |
 | 3 Established | 13 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
@@ -76,6 +76,14 @@ The central bank published complaint figures for payment service providers for 2
 
 - The Central Bank of Seychelles reports that payment service providers received 25 complaints in 2025 (14 in the first half, 11 in the second) ([source, 2025](https://www.cbs.sc/Downloads/ConsumerProtection/ComplaintsData/Consumer%20Complaints%20Data%20-H1%20and%20H2%202025.pdf)).
 
+### South Africa: 5 Mature
+
+Credit rules bound digital lenders in 2026 and the financial ombud reported digital banking fraud as 39% of 2025 cases; no sanction has been found.
+
+- The National Financial Ombud South Africa Banking Division reports that mobile banking and internet banking fraud were the highest complaint generators in 2025, 39% of all cases it received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
+- The article (Magolego, Financial Regulation Journal, 2026-02-18) states that the National Credit Act affordability assessment, sections 81 and 82 read with Regulation 23A, is a conduct and consumer protection requirement applying to credit providers including digital lenders, with debt review and reckless lending findings as remedies ([source, 2026-02-18](https://financialregulationjournal.co.za/2026/02/18/credit-risk-and-affordability-in-south-african-credit-regulation-distinguishing-two-assessments-in-a-digital-credit-environment/)).
+- The National Financial Ombud South Africa Banking Division resolved disputes in 2025 and reports that mobile banking and internet banking fraud were the highest complaint generators, 39% of all cases received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
+
 ### Tanzania: 5 Mature
 
 The central bank barred 69 digital lending apps in 2024 for breaching its consumer protection guidance.
@@ -127,14 +135,6 @@ Fee caps protect users of instant transfers from 2026 and a mediator takes finan
 
 - Launch Base Africa reports the BCEAO capped PI-SPI transfer fees to protect consumers, free under 8,000 CFA francs a day and 0.8 per cent above, in force from 2 November 2026 and applying in Senegal ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
 - The Observatoire de la qualité des services financiers, under the Ministry of Finance since 2009, handled 475 new disputed files in 2025 (379 in 2024) through mediation, 357 of them banking, microfinance, financial institutions and La Poste ([source, 2025](https://aps.sn/mediation-financiere-475-dossiers-traites-en-2025-contre-379-en-2024-oqsf/)).
-
-### South Africa: 4 Operating
-
-Credit rules bound digital lenders and the financial ombud took digital banking complaints in 2026; no fine or sanction under them is on record.
-
-- The article (Magolego, Financial Regulation Journal, 2026-02-18) states that the National Credit Act affordability assessment, sections 81 and 82 read with Regulation 23A, is a conduct and consumer protection requirement applying to credit providers including digital lenders, with debt review and reckless lending findings as remedies ([source, 2026-02-18](https://financialregulationjournal.co.za/2026/02/18/credit-risk-and-affordability-in-south-african-credit-regulation-distinguishing-two-assessments-in-a-digital-credit-environment/)).
-- The National Financial Ombud South Africa Banking Division resolved disputes in 2025 and reports that mobile banking and internet banking fraud were the highest complaint generators, 39% of all cases received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
-- The National Financial Ombud Scheme takes consumer complaints about banking fraud, most of it mobile and digital banking, and closed 3,651 fraud cases in 2025, per the ombud ([source, 2025](https://www.citizen.co.za/business/fraud-complaints-at-the-banking-ombud-nearly-double-in-a-year-as-digital-scams-surge/)).
 
 ### Sudan: 4 Operating
 

@@ -4,7 +4,7 @@ addressregister,address,dpi.registry--address-register,2026-11-22,11,60,122,95,0
 admindata,admin,data.statistics--statistics-from-administrative-data,2026-11-27,31,84,74,45,0
 agrisatellite,agrisat,data.geospatial--agricultural-use-of-satellite-data,2026-11-23,15,69,168,75,6
 aiabuse,aiharm,tech.ai--control-of-ai-abuse,2026-11-24,18,53.1,101,100,0
-aigovernment,govai,tech.ai--use-of-ai-in-government-administration,2026-11-24,18,53.1,80,90,0
+aigovernment,govai,tech.ai--use-of-ai-in-government-administration,2026-11-24,18,53.1,80,85,0
 ailaw,law,gov.legislate--ai-legislation-regulations,2026-11-25,10,32,28,95,3
 aisectoral,sectorai,tech.ai--use-of-ai-in-sectoral-management-information-systems,2026-11-25,10,33,65,80,26
 aistrategy,strategy,gov.policy--ai-strategy,2026-11-26,12,35,56,80,5
@@ -14,14 +14,14 @@ birthidlink,link,dpi.id--interoperability-of-birth-registration-and-digital-id,2
 broadbandstrategy,plan,gov.policy--broadband-strategy,2026-10-23,20,61,149,90,0
 businesspayments,business,dpi.pay--b2b-and-b2g-functionality,2026-10-23,24,60.0,202,90,0
 businessregister,business,dpi.registry--business-register,2026-10-23,23,58.2,225,80,0
-censuses,census,data.statistics--censuses-and-surveys,2026-10-24,22,92.5,293,85,0
+censuses,census,data.statistics--censuses-and-surveys,2026-10-24,22,92.5,293,80,0
 centralbank,centralbank,dpi.pay--governance-role-of-central-bank,2026-11-29,13,51,103,100,0
 civilregister,civil,dpi.registry--civil-register,2026-10-24,22,92.6,183,95,0
 civilserviceskills,csskills,capacity.literacy--digital-literacy-civil-service,2026-10-25,17,65.9,171,90,0
 cloudstrategy,policy,gov.policy--data-storage-cloud-strategy,2026-10-25,17,65.9,104,88,0
-consumerprotection,protection,dpi.pay--consumer-protection,2026-10-25,17,66.0,151,65,0
+consumerprotection,protection,dpi.pay--consumer-protection,2026-11-30,19,93.9,89,95,0
 coresystems,core,infra.capacity--robustness-of-government-hardware-and-software,2026-10-26,26,72.9,206,65,0
-crossborderpayments,crossborder,dpi.pay--cross-border-functionality,2026-10-26,26,72.9,197,70,0
+crossborderpayments,crossborder,dpi.pay--cross-border-functionality,2026-10-26,26,72.9,197,95,0
 customs,customs,dpi.mis--customs,2026-10-26,26,73.0,235,60,0
 cybersecurity,readiness,infra.cybersec--national-cybersecurity-readiness,2026-10-27,21,70.6,219,75,0
 cybersecuritylaw,law,gov.legislate--cybersecurity-legislation,2026-10-27,21,70.6,249,60,0
@@ -30,7 +30,7 @@ datacentres,datacentre,infra.store--local-data-centre-capacity-all-providers,202
 dataexchange,exchange,dpi.exchange--national-data-exchange-system,2026-10-28,28,55.6,95,,0
 datagovernance,policy,gov.policy--data-governance-policy,2026-10-28,28,55.6,29,80,0
 datalocalisation,rule,gov.policy--data-localisation-policies,2026-10-29,51,87.7,71,85,0
-dataprotectionauthority,body,gov.protect--data-protection-authority,2026-10-29,51,87.7,146,85,0
+dataprotectionauthority,body,gov.protect--data-protection-authority,2026-10-29,51,87.7,146,80,0
 dataprotectionlaw,general,gov.legislate--data-protection-legislation,2026-10-29,51,87.7,84,85,0
 dataprotectionreadiness,system,gov.protect--national-data-protection-readiness,2026-10-30,12,55.0,100,100,0
 datatransfers,rule,gov.regional--cross-border-data-transfers,2026-10-30,12,55.0,56,60,0
@@ -85,7 +85,7 @@ nationaldatacentres,national,infra.store--local-data-centre-capacity-national-pr
 nonstatefinance,private,finance.new--mobilisation-of-non-state-finance,2026-11-11,21,85,170,70,0
 offsitebackup,backup,infra.store--off-site-backup-capacity,2026-11-11,13,54,82,100,0
 opendatapolicy,policy,gov.policy--open-data-policy,2026-11-12,26,94,94,79,0
-opendatause,use,data.open--use-of-open-data,2026-11-29,17,146,70,95,0
+opendatause,use,data.open--use-of-open-data,2026-11-29,17,146,70,90,0
 opendiscussion,discussion,gov.discourse--open-discussion-of-government-policy,2026-11-12,26,94,305,90,0
 paymentslaw,law,gov.legislate--digital-payments-legislation,2026-11-12,26,94,153,75,0
 paymentsuptake,uptake,dpi.pay--population-uptake,2026-11-12,26,94,74,,4
@@ -97,7 +97,7 @@ qualitystandards,standards,gov.standards--national-quality-standards,2026-11-13,
 refugees,displaced,include.access--inclusion-of-refugees-and-idps,2026-11-13,40,95,171,,10
 regionalinfrastructure,shared,gov.regional--shared-regional-infrastructure,2026-11-08,18,66.6,118,45,0
 regionallaw,harmonisation,gov.regional--regional-legal-harmonisation,2026-11-13,45,90,67,90,0
-regionalpolicy,cooperation,gov.regional--regional-policy-collaboration,2026-11-28,10,32,81,100,0
+regionalpolicy,cooperation,gov.regional--regional-policy-collaboration,2026-11-28,10,32,81,95,0
 registry,civil,digital.rural--digitalisation-of-rural-registry-offices,2026-11-13,110,75,76,85,0
 retailpayments,retail,dpi.pay--p2p-p2g-and-p2b-functionality,2026-11-13,120,60,176,85,0
 revenuecollection,revenue,dpi.pay--revenue-collection,2026-11-13,100,60,184,80,2
