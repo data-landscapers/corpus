@@ -212,7 +212,7 @@ The SNDS 2022-2026 is current; no review of its progress since 2023 is known.
 
 The NSDS 2024-2028 is current; no review of its progress since 2023 is known.
 
-- The Federal Government unveiled the National Strategy for the Development of Statistics 2024-2028, the third NSDS, on 15 December 2025, described by the Budget Minister as the blueprint for the national statistical system over four to five years ([source, 2025-12-15](https://nannews.ng/2025/12/15/fg-unveils-strategic-data-initiatives-for-evidence-based-governance-inclusive-development/)).
+- The Federal Government unveiled the National Strategy for the Development of Statistics 2024-2028, the third NSDS, on 15 December 2025, described by the Budget Minister as the blueprint for the national statistical system over four to five years ([source, 2025-12-15](https://web.archive.org/web/20251218235637/https://nannews.ng/2025/12/15/fg-unveils-strategic-data-initiatives-for-evidence-based-governance-inclusive-development/)).
 - The NSDS III text, dated June 2024, estimates the strategy's five-year budget at US$875 million and expects governments at federal, state and local level to fund 51%; it gives no adoption date ([source, 2024-06](https://microdata.nigerianstat.gov.ng/index.php/catalog/174/download/1324/NSDS_III_2025_REPORT.pdf)).
 - PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): NSDS 2024-2028 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
 

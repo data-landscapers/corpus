@@ -73,7 +73,7 @@ Backbone fibre reached every province by 2025, and other operators buy capacity 
 
 Backbone fibre reached every region by 2025, and other operators buy capacity on it.
 
-- The Minister says the backbone links all mainland regional headquarters (also 122 of 139 districts), as of December 2025 ([source, 2025-12](https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf)).
+- The Minister says the backbone links all mainland regional headquarters (also 122 of 139 districts), as of December 2025 ([source, 2025-12](https://web.archive.org/web/20260611224424/https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf)).
 - TTCL, through NICTBB, agreed with Burundi Backbone System to raise capacity to Burundi from 4 Gbps to 10 Gbps, i.e. capacity supplied to another operator; as_of is the article date ([source, 2026-09-09](https://techafricanews.com/2026/09/09/ttcl-bbs-increase-tanzania-burundi-connectivity-capacity-10gbps/)).
 
 ### Angola: 4 Operating

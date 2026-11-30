@@ -8,7 +8,7 @@
 
 **Text.** The policy [was published in a special issue of the Kenya Gazette](<https://cms.icta.go.ke/sites/default/files/2022-04/Kenya%20Digital%20Masterplan%202022-2032%20Online%20Version.pdf>). The September 2026 report [cites it to a page on the ministry's website](<https://researchictafrica.net/research/growing-the-digital-economy-in-kenya-its-structure-and-challenges/>).
 
-**Period.** The draft artificial intelligence policy of July 2026 [lists the National ICT Policy 2019 among the instruments in place](<https://ict.go.ke/sites/default/files/AI%20Policy%20Doc/draft-kenya-ai-and-emerging-technologies-policy-2026.pdf>).
+**Period.** The draft artificial intelligence policy of July 2026 [lists the National ICT Policy 2019 among the instruments in place](<https://web.archive.org/web/20260805060746/https://ict.go.ke/sites/default/files/AI%20Policy%20Doc/draft-kenya-ai-and-emerging-technologies-policy-2026.pdf>).
 
 **Delivery plan.** The Communications Authority published a consultation in September 2026. It says the policy [directs government agencies to promote and license private investment in carrier-neutral data centres](<https://www.ca.go.ke/sites/default/files/2026-09/Public%20Consultation%20on%20Data%20Centres%20September%202026.pdf>).
 

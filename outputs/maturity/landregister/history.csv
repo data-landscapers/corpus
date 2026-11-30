@@ -105,3 +105,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-12,MDG,dpi.registry--land-register,fact,3,3,MDG-003,"Newsmada, January 2026: land records rest on old archives; SIF piloted in five regions; Tana-ville kiosk still holds stage 3"
 2026-11-12,BEN,dpi.registry--land-register,fact,3,3,BEN-007;BEN-001,"ANDF e-services (June 2024) and E-TERRE on the public services portal (July 2026) take land procedures online; not nationwide, stays 3"
 2026-11-30,MLI,dpi.registry--land-register,fact,3,3,MLI-001;MLI-005,"On 19 November 2026 Mali launched an online portal for land searches and applications, but the digital register is not yet shown to cover the whole country, so the stage is unchanged."
+2026-11-30,COG,dpi.registry--land-register,review,2,no evidence,,"The only record held, on a state-land register begun in Brazzaville, is no longer held in the archive, so nothing states how land rights are recorded."

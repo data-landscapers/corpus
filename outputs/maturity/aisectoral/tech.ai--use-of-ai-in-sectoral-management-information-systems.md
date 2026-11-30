@@ -162,7 +162,7 @@ The Gambia had AI in service in tax audits and university timetabling in 2025 an
 
 Namibia had AI in service in TB screening and at a government school in 2025 and 2026; no measured results have been found.
 
-- Health Minister Esperance Luvindao said Namibia has introduced AI-powered digital chest X-ray technology for tuberculosis screening and early diagnosis, and that she was screened with it at a World TB Day event in Omusati ([source, 2025-03-28](https://english.news.cn/africa/20250329/a143c7051c3f442db05e338cfee1f561/c.html)).
+- Health Minister Esperance Luvindao said Namibia has introduced AI-powered digital chest X-ray technology for tuberculosis screening and early diagnosis, and that she was screened with it at a World TB Day event in Omusati ([source, 2025-03-28](https://web.archive.org/web/20250515164926/https://english.news.cn/africa/20250329/a143c7051c3f442db05e338cfee1f561/c.html)).
 - Two AI tutoring labs were launched on 21 September 2026 at Angra Pequena Senior Secondary School, a government school in Luderitz, where all 436 learners can access personalised tutoring and the 20 teachers have teaching-assistant support; YYeni AI says the programme was already operating before the launch, funded by BW Kudu and Namport ([source, 2026-09-21](https://aitsafrika.com/education/namibias-first-ai-tutoring-labs-launched-in-lderitz-nmh018656-3014-22949-22972)).
 
 ### Nigeria: 4 Operating

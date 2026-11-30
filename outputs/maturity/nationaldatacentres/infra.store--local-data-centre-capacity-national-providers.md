@@ -289,7 +289,7 @@ A nationally owned data centre for hire in service by 2026, none found at Tier I
 
 A nationally owned data centre for hire in service by 2026, none found at Tier III or above.
 
-- Data centres dataset: LTC Mobile National Data Centre (Liberia Telecommunications Corporation (LTC Mobile)), colocation/carrier-neutral, in service; this document names it (published 2026-03-01) ([source, 2026-03-01](https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf)).
+- Data centres dataset: LTC Mobile National Data Centre (Liberia Telecommunications Corporation (LTC Mobile)), colocation/carrier-neutral, in service; this document names it (published 2026-03-01) ([source, 2026-03-01](https://web.archive.org/web/20260519193620/https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf)).
 
 ### Madagascar: 2 Nascent
 
@@ -307,7 +307,7 @@ A nationally owned data centre for hire in service by 2025, none found at Tier I
 
 A nationally owned data centre for hire in service by 2026, none found at Tier III or above.
 
-- Dalkom Somalia says it offers colocation hosting to business customers from its own data centre in Mogadishu ([source, 2026-10-16](https://www.dalkomsomalia.com/managed-national.php?id=187)).
+- Dalkom Somalia says it offers colocation hosting to business customers from its own data centre in Mogadishu ([source, 2026-10-16](https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187)).
 
 ### South Sudan: 2 Nascent
 

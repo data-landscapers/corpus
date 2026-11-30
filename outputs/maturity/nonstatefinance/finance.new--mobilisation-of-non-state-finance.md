@@ -68,7 +68,7 @@ About 45,000 shareholders bought Ethio Telecom shares on Ethiopia's own exchange
 
 Moroccan startups raised money in 2025 and 2026, some from Moroccan investors; no source found shows private money in a public digital project.
 
-- Launchbase Africa says Ora's Series A was led by Moroccan VC Azur Innovation Management with three additional Moroccan strategic investors ([source, 2025-07](https://launchbaseafrica.com/2025/07/15/moroccos-ora-technologies-raises-7-5m-series-a-to-expand-superapp-ecosystem/)).
+- Launchbase Africa says Ora's Series A was led by Moroccan VC Azur Innovation Management with three additional Moroccan strategic investors ([source, 2025-07](https://web.archive.org/web/20250716063310/https://launchbaseafrica.com/2025/07/15/moroccos-ora-technologies-raises-7-5m-series-a-to-expand-superapp-ecosystem/)).
 - TechCabal reports Morocco's startups attracted more than USD 25 million in total funding in the first half of 2026, an aggregate across deals with no financier or recipient named ([source, 2026](https://techcabal.com/2026/07/27/african-venture-capital-is-backing-fewer-founders-than-ever/)).
 - The UM6P Morocco Startup Ecosystem Report, as relayed by LesEco.ma, counts $108.44 million raised by Moroccan startups across 48 disclosed deals in 2025, 67.92% of it from foreign funds ([source, 2025](https://leseco.ma/business/startups-au-maroc-un-record-historique-de-1084-millions-de-dollars-leves-en-2025.html)).
 
@@ -228,7 +228,7 @@ Private money of GBP 10 million was committed to a Botswana tech fund in April 2
 
 Lumitel put about USD 5.6 million into a rural 4G contract in 2026; no source found says whether private money came in other years.
 
-- SETIC says Viettel Burundi (Lumitel, a subsidiary of Vietnam's Viettel group) signed a USD 10 million contract with the PAFEN project to extend rural 4G, 56 per cent (about USD 5.6 million) financed by Lumitel itself; the page has no date, so its published date (proxy) is used ([source, 2026-03-03](https://setic.gov.bi/connectivite-numerique-haut-debit-4g-en-milieu-rural/)).
+- SETIC says Viettel Burundi (Lumitel, a subsidiary of Vietnam's Viettel group) signed a USD 10 million contract with the PAFEN project to extend rural 4G, 56 per cent (about USD 5.6 million) financed by Lumitel itself; the page has no date, so its published date (proxy) is used ([source, 2026-03-03](https://web.archive.org/web/20260312220429/https://setic.gov.bi/connectivite-numerique-haut-debit-4g-en-milieu-rural/)).
 
 ### Comoros: 2 Nascent
 

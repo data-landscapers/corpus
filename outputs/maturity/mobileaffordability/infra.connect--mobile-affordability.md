@@ -190,7 +190,7 @@ In 2025, 5 GB of mobile data for a month cost 4 per cent of average monthly inco
 
 In 2025, 5 GB of mobile data for a month cost 3.81 per cent of average monthly income, on a stated price.
 
-- Tanzania's regulator reports the average bundle tariff across operators at 2.08 shillings a megabyte, about 2,080 a gigabyte, for the quarter to September 2025 ([source, 2025-09](https://www.tcra.go.tz/uploads/text-editor/files/Communication%20statistics%20report%20for%20quarter%20one%20ending%20September%202025_1760792820.pdf)).
+- Tanzania's regulator reports the average bundle tariff across operators at 2.08 shillings a megabyte, about 2,080 a gigabyte, for the quarter to September 2025 ([source, 2025-09](https://web.archive.org/web/20251021122624/https://www.tcra.go.tz/uploads/text-editor/files/Communication%20statistics%20report%20for%20quarter%20one%20ending%20September%202025_1760792820.pdf)).
 
 ### Uganda: 3 Established
 

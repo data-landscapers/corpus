@@ -6,6 +6,6 @@
 
 **A commitment to pay at home, and the act that follows it.** On 11 October 2024 [RURA's board set operators' contributions to the Universal Access Fund](<https://www.rura.rw/index.php?eID=dumpFile&f=121635&t=f&token=0e4a689f78dcd1a4fbdf50fe191d4f8d023be3ef>). They are 2% of annual turnover for network infrastructure and network services licensees. They are 0.5% for internet retailers and postal licensees. The decision rests on Presidential Order 025/01 of 2023.
 
-***Also on file***. [The Universal Access and Service Fund collected 5,301,355,698 Rwandan francs in 2020/21](<https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Reports/RURA_ANNUAL_REPORT_2020-2021.pdf>). It spent 3,828,837,334 francs that year.
+***Also on file***. [The Universal Access and Service Fund collected 5,301,355,698 Rwandan francs in 2020/21](<https://web.archive.org/web/20260925084351/https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Reports/RURA_ANNUAL_REPORT_2020-2021.pdf>). It spent 3,828,837,334 francs that year.
 
 ***Not found***. No account of what was spent from the budget or the fund since 2024 has been found.

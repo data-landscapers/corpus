@@ -258,7 +258,7 @@ Cash transfers are paid to accounts and wallets tied to the national ID; no sour
 
 A government programme paid people digitally in 2025; no source found reports a second main stream.
 
-- LODA launched 'My Phone, My Money' on 30 August 2025 so Vision Umurenge Programme recipients receive monthly support into Umurenge SACCO accounts linked to their own SIM cards and access it by phone (*541#) at MTN or Airtel agents; the campaign began 19 August in three districts ([source, 2025-08-30](https://www.loda.gov.rw/updates/news-detail/loda-launches-awareness-campaign-to-help-vup-recipients-access-support-through-digital-payments)).
+- LODA launched 'My Phone, My Money' on 30 August 2025 so Vision Umurenge Programme recipients receive monthly support into Umurenge SACCO accounts linked to their own SIM cards and access it by phone (*541#) at MTN or Airtel agents; the campaign began 19 August in three districts ([source, 2025-08-30](https://web.archive.org/web/20250926215615/https://www.loda.gov.rw/updates/news-detail/loda-launches-awareness-campaign-to-help-vup-recipients-access-support-through-digital-payments)).
 
 ### Sao Tome and Principe: 3 Established
 

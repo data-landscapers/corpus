@@ -201,7 +201,7 @@ A population register was under way in 2026; none in service is on record.
 
 A population register was under way in 2024; none in service is on record.
 
-- PRODIGY's answers to bidders on tender DP n°027/028 state that the register of persons (registre des personnes) falls within the scope of lot 8, the identity management system (IDMS) tender, with bids due by 29 April 2024 ([source, 2024-04-12](https://digital.gov.mg/wp-content/uploads/2024/04/Reponses-aux-demandes-de-clarification-20240412-1505.pdf)).
+- PRODIGY's answers to bidders on tender DP n°027/028 state that the register of persons (registre des personnes) falls within the scope of lot 8, the identity management system (IDMS) tender, with bids due by 29 April 2024 ([source, 2024-04-12](https://web.archive.org/web/20240812085444/https://digital.gov.mg/wp-content/uploads/2024/04/Reponses-aux-demandes-de-clarification-20240412-1505.pdf)).
 
 ### Niger: 2 Nascent
 

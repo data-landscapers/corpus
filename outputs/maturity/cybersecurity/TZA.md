@@ -2,7 +2,7 @@
 
 ## National cyber response
 
-**A strategy or a national body.** [TZ-CERT was set up within TCRA, the communications regulator, under the Electronic and Postal Communications Act, 2010](<https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf>). [The minister says it monitors, detects and responds to cyber threats](<https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf>). [Tanzania launched a National Cybersecurity Strategy for 2023-2028](<https://www.thecitizen.co.tz/tanzania/news/national/experts-back-tanzania-s-cyber-security-push-amid-growing-digital-threats-4998368>).
+**A strategy or a national body.** [TZ-CERT was set up within TCRA, the communications regulator, under the Electronic and Postal Communications Act, 2010](<https://web.archive.org/web/20260611224424/https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf>). [The minister says it monitors, detects and responds to cyber threats](<https://web.archive.org/web/20260611224424/https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf>). [Tanzania launched a National Cybersecurity Strategy for 2023-2028](<https://www.thecitizen.co.tz/tanzania/news/national/experts-back-tanzania-s-cyber-security-push-amid-growing-digital-threats-4998368>).
 
 **Responding to incidents.** No source found says the national body handled an incident or issued a public alert since October 2023. [TZ-CERT reports a steady rise in cyber incidents in the country](<https://www.thecitizen.co.tz/tanzania/news/national/experts-back-tanzania-s-cyber-security-push-amid-growing-digital-threats-4998368>).
 

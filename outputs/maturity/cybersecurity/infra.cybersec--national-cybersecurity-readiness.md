@@ -68,7 +68,7 @@ Morocco's DGSSI issues alerts and publishes yearly figures, and vital-importance
 Critical information infrastructure designated by 2026; the national body publishes no recent account of incidents it dealt with that is known.
 
 - The source states that reporting cyber incidents to ANSSI is a legal obligation for companies, with administrative sanctions for non-declaration; no decree is named ([source, 2026-07](https://digitalmag.ci/cote-divoire-ne-pas-signaler-une-cyberattaque-expose-a-des-poursuites-penales-et-administratives/)).
-- CI-CERT's alert register lists four public security alerts, from 22 January to 15 February 2024, including AnyDesk compromise and a phishing campaign ([source, 2024-02-15](https://www.cicert.ci/)).
+- CI-CERT's alert register lists four public security alerts, from 22 January to 15 February 2024, including AnyDesk compromise and a phishing campaign ([source, 2024-02-15](https://web.archive.org/web/20240128155217/https://www.cicert.ci/)).
 - RFI describes the Agence nationale de la sécurité des systèmes d'information (Anssi) as the authority responsible for securing Côte d'Ivoire's national digital space, which led the Cyber.Ex national drill in Abidjan on 28-29 October 2026 ([source, 2026-10-29](https://www.rfi.fr/fr/afrique/20261029-en-c%C3%B4te-d-ivoire-une-simulation-nationale-pour-apprendre-%C3%A0-r%C3%A9agir-aux-cyberattaques-majeures)).
 
 ### Mozambique: 4 Operating
@@ -76,7 +76,7 @@ Critical information infrastructure designated by 2026; the national body publis
 Critical information infrastructure designated by 2026; the national body publishes no recent account of incidents it dealt with that is known.
 
 - INTIC reports that with Law 13/2026 in force, incident reporting became mandatory for entities in the national cybersecurity ecosystem, including critical infrastructure operators and essential service operators ([source, 2026-09-29](https://intic.gov.mz/mocambique-eleito-para-o-comite-de-gestao-da-anca-cert-em-representacao-da-africa-austral/)).
-- INTIC's national CSIRT (nCSIRT.mz) issued a public alert on 28 September 2025 about fake Facebook and Instagram profiles impersonating senior officials ([source, 2025-09-28](https://ncsirt.mz/wp-content/uploads/2025/09/COMUNICADO-SOBRE-CONTAS-FALSAS-NAS-REDES-SOCIAIS.pdf)).
+- INTIC's national CSIRT (nCSIRT.mz) issued a public alert on 28 September 2025 about fake Facebook and Instagram profiles impersonating senior officials ([source, 2025-09-28](https://web.archive.org/web/20251006195820/https://ncsirt.mz/wp-content/uploads/2025/09/COMUNICADO-SOBRE-CONTAS-FALSAS-NAS-REDES-SOCIAIS.pdf)).
 - INTIC says Law 13/2026 (Cybersecurity Law) formally creates the national-level cyber incident response team and sets its operation at INTIC ([source, 2026](https://intic.gov.mz/seminario-sobre-seguranca-cibernetica-debate-solucoes-para-reforcar-a-proteccao-do-espaco-cibernetico-nacional-2/)).
 
 ### Namibia: 4 Operating
@@ -294,7 +294,7 @@ The country had a national cyber body by 2026; no incident response by a nationa
 
 The country had a cybersecurity strategy by 2026; no incident response by a national body is known since 2023.
 
-- The March 2026 National Data Governance Policy lists the National Cybersecurity Strategy (2024-2029) among the policy instruments Liberia has adopted; no adoption date is given, so as_of is the document's published date (2026-03) ([source, 2026-03](https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf)).
+- The March 2026 National Data Governance Policy lists the National Cybersecurity Strategy (2024-2029) among the policy instruments Liberia has adopted; no adoption date is given, so as_of is the document's published date (2026-03) ([source, 2026-03](https://web.archive.org/web/20260519193620/https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf)).
 
 ### Libya: 2 Nascent
 
@@ -373,7 +373,7 @@ The country had a national cyber body by 2026; no incident response by a nationa
 
 Tanzania has a cybersecurity strategy and a national response team; an incident handled or alert issued since October 2023 is not known.
 
-- The Minister states Tanzania, through TCRA, established TZ-CERT under the Electronic and Postal Communications Act, 2010, and that it monitors, detects and responds to cybersecurity threats ([source, 2026-05-13](https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf)).
+- The Minister states Tanzania, through TCRA, established TZ-CERT under the Electronic and Postal Communications Act, 2010, and that it monitors, detects and responds to cybersecurity threats ([source, 2026-05-13](https://web.archive.org/web/20260611224424/https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf)).
 - The article says Tanzania recently launched a National Cybersecurity Strategy (2023-2028); no launch date is given, so as_of is the document's published date ([source, 2025-04-10](https://www.thecitizen.co.tz/tanzania/news/national/experts-back-tanzania-s-cyber-security-push-amid-growing-digital-threats-4998368)).
 
 ### Zambia: 2 Nascent

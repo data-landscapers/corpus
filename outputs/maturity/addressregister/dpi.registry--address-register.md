@@ -95,8 +95,8 @@ Mbabane and Manzini had implemented the national addressing framework by 2026; i
 
 Digital addresses were in service in 73 cities in 2025; no source found reports national coverage.
 
-- SSGI's Deputy Director General says eDAS is already being practically implemented in 73 cities across Ethiopia ([source, 2025-12-13](https://ssgi.gov.et/edas-for-three-cities/)).
-- SSGI's Deputy Director General says eDAS integrates digital identification (Fayda), postal and parcel delivery services and other digital platforms ([source, 2025-12-13](https://ssgi.gov.et/edas-for-three-cities/)).
+- SSGI's Deputy Director General says eDAS is already being practically implemented in 73 cities across Ethiopia ([source, 2025-12-13](https://web.archive.org/web/20260120234552/https://ssgi.gov.et/edas-for-three-cities/)).
+- SSGI's Deputy Director General says eDAS integrates digital identification (Fayda), postal and parcel delivery services and other digital platforms ([source, 2025-12-13](https://web.archive.org/web/20260120234552/https://ssgi.gov.et/edas-for-three-cities/)).
 
 ### Gambia: 3 Established
 
@@ -227,7 +227,7 @@ An addressing system was under way in 2025; none in service is on record.
 
 An addressing system was under way in 2026; none in service is on record.
 
-- CRAN's Chief Executive Emilia Nghikembua says the development of a National Addressing System, alongside integrating ICT variables into national surveys, will improve service delivery, in the context of the CRAN-NSA data-sharing MoU ([source, 2026-04-27](https://economist.com.na/106279/general-news/communications-regulator-and-nsa-sign-landmark-agreement-to-bolster-national-data-integrity/)).
+- CRAN's Chief Executive Emilia Nghikembua says the development of a National Addressing System, alongside integrating ICT variables into national surveys, will improve service delivery, in the context of the CRAN-NSA data-sharing MoU ([source, 2026-04-27](https://web.archive.org/web/20260428051442/https://economist.com.na/106279/general-news/communications-regulator-and-nsa-sign-landmark-agreement-to-bolster-national-data-integrity/)).
 
 ### Senegal: 2 Nascent
 

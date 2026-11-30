@@ -6,6 +6,6 @@
 
 **A second city or networks from abroad.** Nothing found names a second city or networks from other countries at [the exchange](<https://pulse.internetsociety.org/en/ixp-tracker/ixp/706/>). An exchange reaches beyond one city where a second exchange or point of presence is in service in another city. It also does so where networks from other countries peer there. The anycast DNS operators found at almost every exchange do not count.
 
-***Also on file***. [BDIXP](<https://arct.gov.bi/wp-content/uploads/2022/10/image0013.pdf>).
+***Also on file***. [BDIXP](<https://web.archive.org/web/20230325105541/https://arct.gov.bi/wp-content/uploads/2022/10/image0013.pdf>).
 
 ***Not found***. No source found gives the exchange's traffic at two dates a year apart showing growth.

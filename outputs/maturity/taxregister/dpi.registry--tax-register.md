@@ -219,7 +219,7 @@ Taxpayers were registered on computer in 2026; no source found reports a number 
 
 Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
 
-- The Direction Generale des Impots page says applicants for a NIF (taxpayer identification number) fill in an online registration form on NIFONLINE, get a reference, then present originals at their tax office ([source, 2026-10-17](https://hetraonline.impots.mg/accueil/papier_inscri)).
+- The Direction Generale des Impots page says applicants for a NIF (taxpayer identification number) fill in an online registration form on NIFONLINE, get a reference, then present originals at their tax office ([source, 2026-10-17](https://web.archive.org/web/20260214215556/https://hetraonline.impots.mg/Accueil/papier_inscri)).
 
 ### Malawi: 3 Established
 

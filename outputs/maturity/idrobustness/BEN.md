@@ -8,6 +8,6 @@
 
 **Security certified or audited.** No source found since October 2023 reports a certification, audit or assurance level for the system. The nearest fact: [in September 2026 ANIP let holders start renewing the card online](<https://beninwebtv.com/benin-la-carte-didentite-biometrique-peut-desormais-etre-renouvelee-en-ligne/>).
 
-***Also on file***. [Registre national des personnes physiques (RNPP)](<https://lanationbenin.bj/actualites/interoperabilite-avec-le-registre-national-des-personnes-physiques-des-structures-publiques-et-privees-entretenues-sur-les-avantages>).
+***Also on file***. [Registre national des personnes physiques (RNPP)](<https://web.archive.org/web/20240729122454/https://lanationbenin.bj/actualites/interoperabilite-avec-le-registre-national-des-personnes-physiques-des-structures-publiques-et-privees-entretenues-sur-les-avantages>).
 
 ***Not found***. No source found since October 2023 says the system checks people by biometrics.

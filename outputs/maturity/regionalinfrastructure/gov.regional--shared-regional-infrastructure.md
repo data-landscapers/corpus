@@ -266,14 +266,14 @@ Benin's SBIN agreed a Lagos to Accra fibre route with Nigerian and Ghanaian part
 
 Burundi agreed fibre links with the Democratic Republic of the Congo and Zambia in 2024; no source says building has started.
 
-- Burundi's Council of Ministers of 8 May 2024 analysed and adopted the memorandum of understanding on the DRC-Burundi fibre-optic interconnection project, described as a joint initiative, per the government communique reported by ABP ([source, 2024-05-08](https://abpinfo.bi/2024/05/15/un-memorandum-dentente-du-projet-dinterconnexion-par-fibre-optique-entre-la-republique-democratique-du-congo-et-le-burundi-a-ete-adopte-au-conseil-des-ministres/)).
+- Burundi's Council of Ministers of 8 May 2024 analysed and adopted the memorandum of understanding on the DRC-Burundi fibre-optic interconnection project, described as a joint initiative, per the government communique reported by ABP ([source, 2024-05-08](https://web.archive.org/web/20240520224713/https://abpinfo.bi/2024/05/15/un-memorandum-dentente-du-projet-dinterconnexion-par-fibre-optique-entre-la-republique-democratique-du-congo-et-le-burundi-a-ete-adopte-au-conseil-des-ministres/)).
 - ITWeb Africa reports that Burundi and Zambia signed an MoU at the Digital Government Africa Summit in Lusaka for a fibre cable under Lake Tanganyika linking Zambia's Northern province to Burundi's Makamba province, with a private firm, not yet named, contracted ([source, 2024-10](https://itweb.africa/article/burundi-zambia-agree-underwater-fibre-connection/kLgB17ezr59M59N4)).
 
 ### DR Congo: 2 Nascent
 
 The country agreed a fibre link with Burundi in 2024; no source found says shared infrastructure is in service under an agreement.
 
-- The DRC-Burundi fibre-optic interconnection project, a joint initiative between the two countries, had its memorandum of understanding adopted by Burundi's Council of Ministers on 8 May 2024, per ABP ([source, 2024-05-08](https://abpinfo.bi/2024/05/15/un-memorandum-dentente-du-projet-dinterconnexion-par-fibre-optique-entre-la-republique-democratique-du-congo-et-le-burundi-a-ete-adopte-au-conseil-des-ministres/)).
+- The DRC-Burundi fibre-optic interconnection project, a joint initiative between the two countries, had its memorandum of understanding adopted by Burundi's Council of Ministers on 8 May 2024, per ABP ([source, 2024-05-08](https://web.archive.org/web/20240520224713/https://abpinfo.bi/2024/05/15/un-memorandum-dentente-du-projet-dinterconnexion-par-fibre-optique-entre-la-republique-democratique-du-congo-et-le-burundi-a-ete-adopte-au-conseil-des-ministres/)).
 
 ### Djibouti: 2 Nascent
 

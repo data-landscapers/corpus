@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "land",
-      "stage": "2",
-      "register": "underway",
+      "stage": "no evidence",
+      "register": "",
       "national": "",
       "online": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COG-001",
-      "gaps": "No source found since October 2023 says a digital land register is in service.",
-      "note": "The state-domain directorate said in November 2025 that patrols starting in Brazzaville will feed a national digital register of state land, each parcel geolocated. Nothing says the register is in service, so not 3.",
-      "as_at": "2026-11-12"
+      "stage_sources": "",
+      "gaps": "Nothing found says how land rights are recorded.",
+      "note": "The one record held, a November 2025 report on a state-land register begun in Brazzaville, is no longer held, so nothing states how land rights are recorded.",
+      "as_at": "2026-11-30"
     }
   ]
 }

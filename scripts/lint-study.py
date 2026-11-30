@@ -245,6 +245,45 @@ LADDER_HELD = {
 }
 
 
+def own_ladder_problems(sid: str, path: str, rows: list[dict]) -> list[str]:
+    """The same check for a study whose script counts on its own, one cell a country, through
+    `correct(rows, fixes)` and `stage(rows, as_at)` (housekeeping 103: four access to
+    information cells had drifted from it unseen). A script of another shape is not checked.
+    Printed as `drift`, not counted as a breach, until housekeeping 104 closes."""
+    import datetime as dt
+    import importlib.util
+    import inspect
+    spec = importlib.util.spec_from_file_location("ladder_" + sid, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    fn, fix = getattr(mod, "stage", None), getattr(mod, "correct", None)
+    if not (fn and fix) or len(inspect.signature(fn).parameters) != 2:
+        return []
+    dates = [r["as_at"] for r in rows if r.get("as_at")]
+    if not dates:
+        return []
+    as_at = dt.date.fromisoformat(min(dates))
+    here = study_lib.study_dir(sid)
+    fixes = study_lib.read_csv(os.path.join(here, "corrections.csv"))
+    out = []
+    for iso in sorted(study_lib.countries()):
+        ev, _ = fix(study_lib.read_csv(os.path.join(here, "evidence", iso, "evidence.csv")),
+                    [f for f in fixes if f["iso3"] == iso])
+        sp = os.path.join(here, "evidence", iso, "stage.json")
+        cells = study_lib.held_cells(sp)
+        if len(cells) != 1:
+            continue
+        cell = next(iter(cells.values()))
+        got = str(fn(ev, study_lib.counted_at(sp, as_at))["stage"])
+        pub = str(cell.get("stage", "(none)"))
+        held = LADDER_HELD.get((sid, iso))
+        if got != pub and not held:
+            out.append(f"{iso}: the ladder counts {got}, the page says {pub}")
+        elif got == pub and held:
+            out.append(f"{iso}: held in LADDER_HELD ({held}) but the ladder now agrees; strike it")
+    return out
+
+
 def ladder_problems(sid: str, study: dict, rows: list[dict]) -> list[str]:
     """**The ladder agrees with the page** (housekeeping 73): where the study's ladder counts by
     `study_first_ladder` (its `study.json` → `ladder` names `first`, or an `own` script calls it), its stage for each country, counted at the cell's own as-at, is the
@@ -264,6 +303,9 @@ def ladder_problems(sid: str, study: dict, rows: list[dict]) -> list[str]:
         except OSError:
             return []
         if "study_first_ladder" not in src:
+            # Listed, not failing, until housekeeping 104 settles the drift it found.
+            for line in own_ladder_problems(sid, path, rows):
+                print(f"lint-study: drift - {line}")
             return []
         spec = importlib.util.spec_from_file_location("ladder_" + sid, path)
         mod = importlib.util.module_from_spec(spec)

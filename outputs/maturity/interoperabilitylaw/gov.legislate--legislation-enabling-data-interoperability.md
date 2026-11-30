@@ -175,7 +175,7 @@ The Council of Ministers sent a draft data governance proclamation to parliament
 A data harmonisation bill went to public consultation in November 2025 and a data exchange act is proposed; nothing is in force.
 
 - A representative of the Communications Minister said at the Ghana AI Summit that government was preparing a Data Harmonisation Act (data governance and classification standards across public institutions) and that a proposed Data Exchange Act (a bill, not an act in force) would improve interoperability and facilitate secure data sharing among government agencies ([source, 2026-07-29](https://thechronicle.com.gh/government-rolls-out-10-year-ai-implementation-roadmap-to-drive-jobs-economic-growth/)).
-- NITA put out for public consultation the draft Data Harmonisation Bill 2025, to set a legal framework for data sharing, standardisation and interoperability across public and private institutions through a National Data Exchange Platform ([source, 2025-11-19](https://nita.gov.gh/publicconsultation-3-2-2/)).
+- NITA put out for public consultation the draft Data Harmonisation Bill 2025, to set a legal framework for data sharing, standardisation and interoperability across public and private institutions through a National Data Exchange Platform ([source, 2025-11-19](https://web.archive.org/web/20251024014706/https://nita.gov.gh/publicconsultation-3-2-2/)).
 
 ### Liberia: 2 Nascent
 

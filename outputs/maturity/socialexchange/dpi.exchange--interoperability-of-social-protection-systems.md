@@ -163,7 +163,7 @@ A social protection system exchanged data in 2026; no source found reports a reg
 
 A social protection system exchanged data in 2025; no source found reports a registry shared by programmes.
 
-- NSIPA says NIN and BVN are integrated into the NSR database, with 1,628,587 NINs validated by NIMC ([source, 2025](https://nsipa.gov.ng/programmes/nassco.html)).
+- NSIPA says NIN and BVN are integrated into the NSR database, with 1,628,587 NINs validated by NIMC ([source, 2025](https://web.archive.org/web/20260511185549/https://nsipa.gov.ng/programmes/nassco.html)).
 
 ### Senegal: 3 Established
 

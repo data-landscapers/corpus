@@ -13,10 +13,11 @@ r"""study-ladder-accesstoinformationlaw.py — the access to information law stu
    `draft` does not undo it: a bill beside a law in force is its replacement being written.
 3. **Put to work**: a `reach` of `rules`, of any age: rules made under it, or its oversight
    body set up.
-4. **Applied**: a `reach` of `applied` dated inside three years of the as-at. A rule made
-   under the law in that time is the law applied, and the parent revalues its row to
-   `applied` in `corrections.csv`; an oversight body reported as set up is not, so a
-   recent `rules` does not count of itself.
+   An `applied` row of any age answers it too: a body reporting figures is a body at work.
+4. **Applied**: a `reach` of `applied` dated inside three years of the as-at: a decision,
+   order or penalty on a request, or the oversight body's own figures. A rule made under the
+   law answers question 3 only *(Bill, message 130)*, and an oversight body reported as set
+   up is not applied either, so a recent `rules` does not count of itself.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: a later
 yes no longer answers the earlier ones, and a cell takes the last rung its evidence reaches
@@ -84,7 +85,10 @@ def stage(rows: list[dict], as_at: dt.date) -> dict:
         and (since is None or d >= since)][:n]
     law, draft = pick("standing", ("in-force",)), pick("standing", ("draft",))
     applied = pick("reach", ("applied",), three)
-    rules = pick("reach", ("rules",))
+    # The oversight body's own figures, of any age, show it set up and at work: question 3
+    # (housekeeping 103: Benin's 2022 appeals, Mozambique's Ombudsman counts).
+    rules = pick("reach", ("rules",)) or [r["row_id"] for d, r in live if r["aspect"] == "reach"
+                                          and r["value"] == "applied"][:2]
     none = pick("standing", ("none",), three)
     if not rows:
         return {"stage": "no evidence", "standing": "", "reach": "", "sources": [],

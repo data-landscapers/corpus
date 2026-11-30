@@ -113,7 +113,7 @@ A 2023 digital code governs e-signatures, with a March 2026 order on authorisati
 Egypt's Law 15/2004 on e-signatures is in force and has executive regulations, per 2025 legal guides; no dated licence or penalty is known.
 
 - The ICLG chapter states that Law No. 15/2004 on e-signatures has executive regulations, which require applicants for e-signature services to implement systems securing the confidentiality of information; no date is given, so the publication date is used ([source, 2025-07-21](https://web.archive.org/web/20251004195804/https://iclg.com/practice-areas/data-protection-laws-and-regulations/egypt)).
-- The Chambers guide states that Law No 15/2004 on e-signatures has executive regulations under which applicants for e-signature services must keep a secure system preserving confidentiality of customers' data; no date is given, so the publication date is used ([source, 2025-03-11](https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2025/egypt)).
+- The Chambers guide states that Law No 15/2004 on e-signatures has executive regulations under which applicants for e-signature services must keep a secure system preserving confidentiality of customers' data; no date is given, so the publication date is used ([source, 2025-03-11](https://web.archive.org/web/20250421135322/https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2025/egypt)).
 - Biometric Update states that digitally signed contracts are legally binding in Egypt, without naming the law; no event date is given, so the article's publication date of 2025-08-11 is used ([source, 2025-08-11](https://www.biometricupdate.com/202508/digified-licensed-to-offer-digital-kyc-e-signature-services-in-egypt)).
 
 ### Ethiopia: 4 Operating

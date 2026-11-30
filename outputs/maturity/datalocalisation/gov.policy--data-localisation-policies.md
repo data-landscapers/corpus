@@ -186,7 +186,7 @@ Kenya's cloud policy guidelines, reported in August 2026, require top secret sta
 
 A 2022 UN profile says Malawi requires local storage of health data only, naming no law; no source found says who enforces it.
 
-- The UN Economic Commission for Africa's digital trade regulatory profile of Malawi states that Malawi has local storage requirements only for health-related data, naming no instrument; the document gives no date of its own, so the 2022 publication date is used (its data covers 2014-2021) ([source, 2022](https://www.uneca.org/sites/default/files/ATPC/cp/Digital%20trade%20regulatory%20integration%20-%20Country%20profile%20-%20Malawi-%20ENG.pdf)).
+- The UN Economic Commission for Africa's digital trade regulatory profile of Malawi states that Malawi has local storage requirements only for health-related data, naming no instrument; the document gives no date of its own, so the 2022 publication date is used (its data covers 2014-2021) ([source, 2022](https://web.archive.org/web/20260115082857/https://www.uneca.org/sites/default/files/ATPC/cp/Digital%20trade%20regulatory%20integration%20-%20Country%20profile%20-%20Malawi-%20ENG.pdf)).
 
 ### Morocco: 3 Established
 

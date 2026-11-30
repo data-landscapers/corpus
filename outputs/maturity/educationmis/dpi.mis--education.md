@@ -137,7 +137,7 @@ The ministry's central database produced the 2024/25 statistical yearbook; a rec
 
 The school census was run through an education information system in 2023; a record for each learner is not on record.
 
-- The Ministry of Education's EMIS and ICT Executive Office published the Education Statistics Annual Abstract 2022/2023 (October 2023) and says the EMIS, available at decentralized levels, has been collecting and processing education performance data ([source, 2023-10](https://moe.gov.et/storage/Books/ESAA%202022-23%20Final.pdf)).
+- The Ministry of Education's EMIS and ICT Executive Office published the Education Statistics Annual Abstract 2022/2023 (October 2023) and says the EMIS, available at decentralized levels, has been collecting and processing education performance data ([source, 2023-10](https://web.archive.org/web/20240221013934/https://moe.gov.et/storage/Books/ESAA%202022-23%20Final.pdf)).
 
 ### Ghana: 3 Established
 
@@ -189,7 +189,7 @@ The school census was published through the education information system in 2025
 The school census was run through an education information system in 2024; a record for each learner is not on record.
 
 - GPE says the EMIS, initiated in 2016 by MOECHE, collects and analyzes data from schools on an annual basis, and all primary schools in the Federal Member States and Banaadir are registered in it ([source, 2024-02-01](https://www.globalpartnership.org/blog/somalia-better-data-management-system-improving-education)).
-- The Joint Education Sector Review report of the Ministry of Education says it incorporates quantitative data from the Education Management Information System (EMIS) ([source, 2023-11](https://moe.gov.so/wp-content/uploads/2025/02/Somalia-JRES-Report-2023.pdf)).
+- The Joint Education Sector Review report of the Ministry of Education says it incorporates quantitative data from the Education Management Information System (EMIS) ([source, 2023-11](https://web.archive.org/web/20251207003931/https://moe.gov.so/wp-content/uploads/2025/02/Somalia-JRES-Report-2023.pdf)).
 
 ### Togo: 3 Established
 

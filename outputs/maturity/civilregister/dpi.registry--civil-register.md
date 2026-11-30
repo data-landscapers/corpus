@@ -50,7 +50,7 @@ Cabo Verde registers births and deaths in a computerised national register, and 
 Births and deaths are registered digitally in the national civil status file, said in 2026; no source found reports the share of births registered.
 
 - ANIP says a death declared by a health worker or local authority sets the person's status to deceased in the identification system and is registered automatically in the national civil status file (FNEC), which holds births, deaths and marriages ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
-- ANIP says secure birth certificates are now issued from data in the RNPP and the national civil-status file, per a note signed 5 May 2026 ([source, 2026-05-05](https://lepotentiel.bj/2026/05/06/enrolement-au-rnpp-et-delivrance-des-actes-de-naissance-securises-au-benin-lanip-precise-les-nouvelles-directives/)).
+- ANIP says secure birth certificates are now issued from data in the RNPP and the national civil-status file, per a note signed 5 May 2026 ([source, 2026-05-05](https://web.archive.org/web/20260517155058/https://lepotentiel.bj/2026/05/06/enrolement-au-rnpp-et-delivrance-des-actes-de-naissance-securises-au-benin-lanip-precise-les-nouvelles-directives/)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -168,7 +168,7 @@ Registration was partly automated in 2024 and universal by UNICEF's count; natio
 
 Digital civil registration was under way in 2026; national digital birth registration is not on record.
 
-- The Direction générale de la modernisation de l'état civil trained delegated officers and transcribing agents in Pouni on the VENEEM platform for real-time entry of births, marriages and deaths, funded by PREGOLS for 2026 ([source, 2026-09-02](https://www.aib.media/sanguie-pouni-des-agents-de-letat-civil-outilles-a-lutilisation-de-la-plateforme-veneem/)).
+- The Direction générale de la modernisation de l'état civil trained delegated officers and transcribing agents in Pouni on the VENEEM platform for real-time entry of births, marriages and deaths, funded by PREGOLS for 2026 ([source, 2026-09-02](https://web.archive.org/web/20260904045125/https://www.aib.media/sanguie-pouni-des-agents-de-letat-civil-outilles-a-lutilisation-de-la-plateforme-veneem/)).
 - The Minister of Territorial Administration said 30 communes of Burkina Faso now hold fully digitised civil-status registers, reported by the Primature ([source, 2026-02-02](https://lefaso.net/spip.php?article144154)).
 
 ### Burundi: 2 Nascent
@@ -356,7 +356,7 @@ Digital civil registration was under way in 2026; national digital birth registr
 
 Digital civil registration was under way in 2025; national digital birth registration is not on record.
 
-- INRIS, the civil registration and legal identity information management system, has been rolled out in 79 districts, covering all city and municipal councils, with some district councils pending, per the INRIS deputy project manager ([source, 2023-10](https://dailynationzambia.com/2023/10/govt-digitises-nrcs/)).
+- INRIS, the civil registration and legal identity information management system, has been rolled out in 79 districts, covering all city and municipal councils, with some district councils pending, per the INRIS deputy project manager ([source, 2023-10](https://web.archive.org/web/20231028180019/https://dailynationzambia.com/2023/10/govt-digitises-nrcs/)).
 - The Smart Zambia Institute issued a request for proposals on 3 December 2025, financed by IDA under the Digital Zambia Acceleration Project, to procure a system integrator for the CRVS core modules, backend infrastructure and enrolment kits ([source, 2025-12-03](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00412626)).
 
 ### Zimbabwe: 2 Nascent

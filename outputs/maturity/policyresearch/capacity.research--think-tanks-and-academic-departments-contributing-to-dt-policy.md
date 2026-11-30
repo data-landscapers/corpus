@@ -115,7 +115,7 @@ A local institution published research on digital policy in 2024; a part in a po
 
 A local institution published research on digital policy in 2025; a part in a policy process is not on record.
 
-- The National University of Lesotho published a 2025 thesis by Sephoso on e-commerce legislation, data privacy and cybersecurity in Lesotho ([source, 2025-05-10](https://tml.nul.ls/items/91d7139a-e56f-433c-8e2b-bef2259bf72c)).
+- The National University of Lesotho published a 2025 thesis by Sephoso on e-commerce legislation, data privacy and cybersecurity in Lesotho ([source, 2025-05-10](https://web.archive.org/web/20251113234648/https://tml.nul.ls/items/91d7139a-e56f-433c-8e2b-bef2259bf72c)).
 
 ### Libya: 3 Established
 
@@ -220,7 +220,7 @@ A local research centre ran a digital readiness survey in 2024 and research for 
 
 Research on digital policy had begun in 2024; published research by a local institution is not on record.
 
-- Researchers from the Policy Studies Institute, Addis Ababa University and Ethiopian IT Park presented findings of a research project on IT governance in Ethiopian public sectors on 7 August 2024 ([source, 2024-08-07](https://psi.org.et/index.php/blog/324-it-governance-in-ethiopian-public-sectors-the-need-for-policy-intervention)).
+- Researchers from the Policy Studies Institute, Addis Ababa University and Ethiopian IT Park presented findings of a research project on IT governance in Ethiopian public sectors on 7 August 2024 ([source, 2024-08-07](https://web.archive.org/web/20240907234949/https://psi.org.et/index.php/blog/324-it-governance-in-ethiopian-public-sectors-the-need-for-policy-intervention)).
 
 ### Gabon: 2 Nascent
 

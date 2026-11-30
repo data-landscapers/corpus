@@ -135,7 +135,7 @@ A digital channel for complaints about public services was under way in 2026; on
 
 A digital channel for complaints about public services was under way in 2026; one in service is not on record.
 
-- ARULoS, the urban rehabilitation and social housing agency, runs an online complaints platform (E-DOLÉANCES) that routes recovery problems to the DOCR division and technical problems to the DLS directorate; no case numbers are given ([source, 2026-08-31](https://www.doleances.arulos.dj/)).
+- ARULoS, the urban rehabilitation and social housing agency, runs an online complaints platform (E-DOLÉANCES) that routes recovery problems to the DOCR division and technical problems to the DLS directorate; no case numbers are given ([source, 2026-08-31](https://web.archive.org/web/20260808124521/http://doleances.arulos.dj/)).
 
 ### Eswatini: 2 Nascent
 

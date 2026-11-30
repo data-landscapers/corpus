@@ -230,7 +230,7 @@ A unique number at birth was provided for or piloted in 2026; none given in serv
 
 A unique number at birth was provided for or piloted in 2023; none given in service is on record.
 
-- Persons will be allocated a legal identity number at birth registration, to be their citizenship identifier for life, says the INRIS deputy project manager ([source, 2023-10](https://dailynationzambia.com/2023/10/govt-digitises-nrcs/)).
+- Persons will be allocated a legal identity number at birth registration, to be their citizenship identifier for life, says the INRIS deputy project manager ([source, 2023-10](https://web.archive.org/web/20231028180019/https://dailynationzambia.com/2023/10/govt-digitises-nrcs/)).
 
 ### Comoros: 1 Absent
 

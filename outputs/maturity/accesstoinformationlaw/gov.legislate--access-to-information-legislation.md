@@ -181,7 +181,7 @@ South Sudan's 2013 access to information law is in force and its Information Com
 
 Togo's 2016 law on access to public information is in force with an implementing decree of 2017; nothing done under it since is known.
 
-- Decree No. 2017-104/PR of 10 August 2017, published in the Journal Officiel, is made in application of Law No. 2016-006 of 30 March 2016 on freedom of access to public information and documentation, and sets out the public bodies concerned, the officials responsible, the documents that may be communicated, and the procedure for communicating and publishing them online ([source, 2017-08-10](https://jo.gouv.tg/sites/default/files/JO/JOS_10_08_2017-62e%20ANNEE%20N%C2%B0%2023%20ter.pdf)).
+- Decree No. 2017-104/PR of 10 August 2017, published in the Journal Officiel, is made in application of Law No. 2016-006 of 30 March 2016 on freedom of access to public information and documentation, and sets out the public bodies concerned, the officials responsible, the documents that may be communicated, and the procedure for communicating and publishing them online ([source, 2017-08-10](https://web.archive.org/web/20180329060421/http://jo.gouv.tg:80/sites/default/files/JO/JOS_10_08_2017-62e%20ANNEE%20N%C2%B0%2023%20ter.pdf)).
 - This document is the text of Law No. 2016-006 of 30 March 2016 on freedom of access to public information and documentation, adopted by the National Assembly in plenary on 10 March 2016, which guarantees citizens' right of access to information held by public bodies ([source, 2016-03-30](https://www.rti-rating.org/wp-content/uploads/Togo.pdf)).
 
 ### Tunisia: 4 Operating

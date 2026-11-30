@@ -41,8 +41,8 @@ Mauritius's standards bureau certifies against the national information security
 
 Zimbabwe's standards association was accredited in 2026 to certify against the national information security standard; no certified public body is known.
 
-- SAZ Certification Services, the certifier, states its ZWS ISO/IEC 27001:2022 (ISMS) certification scheme was accredited to ISO/IEC 17021-1:2015 by the Southern African Development Community Accreditation Services (SADCAS) in February 2026; the page names no certified organisation ([source, 2026-02](https://www.saz.org.zw/accreditations-2/)).
-- The Standards Association of Zimbabwe's accreditations page lists ZWS ISO/IEC 27001:2022 (information security management systems) as a Zimbabwe standard (ZWS) with a certification scheme; the page does not state the body's legal basis, and its own date is 2023-03-06 with content updated to February 2026, so February 2026 is the stated event date ([source, 2026-02](https://www.saz.org.zw/accreditations-2/)).
+- SAZ Certification Services, the certifier, states its ZWS ISO/IEC 27001:2022 (ISMS) certification scheme was accredited to ISO/IEC 17021-1:2015 by the Southern African Development Community Accreditation Services (SADCAS) in February 2026; the page names no certified organisation ([source, 2026-02](https://web.archive.org/web/20260112205549/https://www.saz.org.zw/accreditations-2/)).
+- The Standards Association of Zimbabwe's accreditations page lists ZWS ISO/IEC 27001:2022 (information security management systems) as a Zimbabwe standard (ZWS) with a certification scheme; the page does not state the body's legal basis, and its own date is 2023-03-06 with content updated to February 2026, so February 2026 is the stated event date ([source, 2026-02](https://web.archive.org/web/20260112205549/https://www.saz.org.zw/accreditations-2/)).
 
 ### Algeria: 3 Established
 
@@ -153,7 +153,7 @@ Cameroon's standards agency, ANOR, was listed as developing and certifying stand
 
 Cabo Verde's standards institute listed 25 national standards in 2024, none on information technology or data.
 
-- The Instituto de Gestão da Qualidade e da Propriedade Intelectual (IGQPI) publishes the Lista de Normas Cabo-verdianas, a catalogue of national standards (NCV 001:2015 to NCV 025:2023), updated March 2024; the document does not state the law that set the body up ([source, 2024-03](https://igqpi.cv/download/158/acervo-normativo/8119/lista-de-ncv-2.pdf)).
+- The Instituto de Gestão da Qualidade e da Propriedade Intelectual (IGQPI) publishes the Lista de Normas Cabo-verdianas, a catalogue of national standards (NCV 001:2015 to NCV 025:2023), updated March 2024; the document does not state the law that set the body up ([source, 2024-03](https://web.archive.org/web/20250904053337/https://igqpi.cv/download/158/acervo-normativo/8119/lista-de-ncv-2.pdf)).
 
 ### Chad: 2 Nascent
 
@@ -237,7 +237,7 @@ Libya's standards centre, created by a 1990 law, adopted new standards in 2026; 
 Madagascar's standards bureau dates from 1998; a 2025 assessment found no programme of standards on data, and no such national standard is known.
 
 - The UNDP Digital Readiness Assessment states that Madagascar has a national standards body, the Bureau des Normes de Madagascar, a correspondent member of ISO, and that public information shows no specific programme on AI or data-governance standards; the report gives no date for the body's creation, so its published date is used ([source, 2025-12](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf)).
-- The Bureau des Normes de Madagascar (BNM), the national standards body (Organisme National de Normalisation), was created by decree no. 98-944 of 4 November 1998 and is now governed by decree no. 2014-1570 of 30 September 2014; the document names no information technology or data standard ([source, 1998-11-04](https://www.bnm.mg/description-et-activites/)).
+- The Bureau des Normes de Madagascar (BNM), the national standards body (Organisme National de Normalisation), was created by decree no. 98-944 of 4 November 1998 and is now governed by decree no. 2014-1570 of 30 September 2014; the document names no information technology or data standard ([source, 1998-11-04](https://web.archive.org/web/20240722010207/https://www.bnm.mg/description-et-activites/)).
 
 ### Malawi: 2 Nascent
 
@@ -271,7 +271,7 @@ Morocco's standards body, IMANOR, has existed since 2010; no source found report
 Mozambique's standards institute certifies quality management under a 2022 decree; no national standard on information technology or data is known.
 
 - The Ministry of Economy and the Instituto Nacional de Normalizacao e Qualidade (INNOQ, IP) announced on 7 May 2026 that a Certificate of Conformity under the Conformity Assessment Programme of Decree 8/2022 becomes mandatory from 1 June 2026 for listed imports (rice, fortified foods, used vehicles, tyres, construction steel); the document states no IT or data standard ([source, 2026-05-07](https://mznews.co.mz/en/a-importacao-de-arroz-alimentos-veiculos-usados-e-materiais-de-construcao-tera-novas-regras-no-pais/)).
-- The Instituto Nacional de Normalizacao e Qualidade (INNOQ) is named as the national body that awarded an ISO 9001:2015 certificate to the National Institute of Health's finance area on 16 March 2026; the document names no IT or data standard ([source, 2026-03-16](https://ins.gov.mz/area-financeira-do-ins-certificada-com-a-norma-iso-90012015/)).
+- The Instituto Nacional de Normalizacao e Qualidade (INNOQ) is named as the national body that awarded an ISO 9001:2015 certificate to the National Institute of Health's finance area on 16 March 2026; the document names no IT or data standard ([source, 2026-03-16](https://web.archive.org/web/20260318153558/https://ins.gov.mz/area-financeira-do-ins-certificada-com-a-norma-iso-90012015/)).
 
 ### Namibia: 2 Nascent
 

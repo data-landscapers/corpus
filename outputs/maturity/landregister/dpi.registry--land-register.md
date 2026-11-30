@@ -23,10 +23,10 @@ The AU Framework and Guidelines on Land Policy asks for land rights, customary t
 | 5 Mature | 4 |
 | 4 Operating | 2 |
 | 3 Established | 28 |
-| 2 Nascent | 13 |
+| 2 Nascent | 12 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
-| No evidence | 4 |
+| No evidence | 5 |
 
 ## Countries
 
@@ -49,9 +49,9 @@ Land searches or registrations could be made online in 2024.
 
 Land searches or registrations could be made online in 2026.
 
-- The Ministry of Environment says that today every land record is kept in a digital registry, and that the e-Title system issues digital land titles ([source, 2026](https://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system)).
-- The Ministry of Environment says the nationwide land tenure regularisation of 2009-2013 digitised parcels and that today every land record is kept in a digital registry ([source, 2026](https://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system)).
-- The Ministry of Environment says land transactions that need no notary are now fully online via Irembo and e-Titles can be downloaded at landinformation.lands.rw ([source, 2026](https://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system)).
+- The Ministry of Environment says that today every land record is kept in a digital registry, and that the e-Title system issues digital land titles ([source, 2026](https://web.archive.org/web/20250808233757/http://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system/)).
+- The Ministry of Environment says the nationwide land tenure regularisation of 2009-2013 digitised parcels and that today every land record is kept in a digital registry ([source, 2026](https://web.archive.org/web/20250808233757/http://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system/)).
+- The Ministry of Environment says land transactions that need no notary are now fully online via Irembo and e-Titles can be downloaded at landinformation.lands.rw ([source, 2026](https://web.archive.org/web/20250808233757/http://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system/)).
 
 ### Tunisia: 5 Mature
 
@@ -279,12 +279,6 @@ A land information system was being set up in 2026; no source found reports a di
 
 - The head of the Comoros Cartography Unit said a land information system (Systeme d'Information Foncier) is being set up as a national priority, financed by the World Bank through the regional climate resilience project ([source, 2026-04-14](https://fr.linkedin.com/posts/nair-aboubacar-2265a092_un-moment-historique-pour-les-comores-au-activity-7449676142535692288-noIc)).
 
-### Congo: 2 Nascent
-
-Work on a national digital register of state land began in 2025; no source found reports a register in service.
-
-- The state-domain directorate says field patrols starting in Brazzaville will feed a national digital state-domain register, with each parcel geolocated and given a unique identification number ([source, 2025-11](https://congolive11.com/ngouedy-makita-transparence-fonciere-en-marche/)).
-
 ### DR Congo: 2 Nascent
 
 Digital land registration was under way in 2026; none in service is on record.
@@ -363,6 +357,12 @@ Not established: Nothing found since October 2023 says whether land rights are r
 Nothing found since 2023 names a digital land register, so no stage is set.
 
 Not established: Nothing found since October 2023 says whether land rights are registered digitally.
+
+### Congo: No evidence
+
+Nothing found names a digital land register or says there is none, so no stage is set.
+
+Not established: Nothing found says how land rights are recorded.
 
 ### Djibouti: No evidence
 

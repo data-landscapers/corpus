@@ -8,7 +8,7 @@
 
 **Text.** The Ministry [publishes the framework on ictc.go.tz](<https://web.archive.org/web/20240915175939/https://ictc.go.tz/public/documents/tanzania_digital_economy_strategy.pdf>), with a statement from the President.
 
-**Period.** It runs for [ten years, 2024 to 2034](<https://ictc.go.tz/storage/44/01J5TJNDHDVTA3AHVQN9CR6BV7.pdf>). A [ministerial statement of 13 May 2026](<https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf>) cites it as in force.
+**Period.** It runs for [ten years, 2024 to 2034](<https://ictc.go.tz/storage/44/01J5TJNDHDVTA3AHVQN9CR6BV7.pdf>). A [ministerial statement of 13 May 2026](<https://web.archive.org/web/20260611224424/https://www.tcra.go.tz/uploads/text-editor/files/MINISTERS%20STATEMENT%20WITSD%202026_1779118337.pdf>) cites it as in force.
 
 **Delivery plan.** [The Citizen lists its dated targets](<https://www.thecitizen.co.tz/tanzania/news/national/digital-economy-to-contribute-1bn-to-tanzania-s-gdp-by-2034--5334400>), all by 2029. They are ICT at 3% of GDP, 80% broadband and internet penetration and 90% digital literacy.
 

@@ -110,8 +110,8 @@ Taxes could be filed online and paid electronically in 2026; no source found rep
 
 Large and medium taxpayers could file and pay taxes online in 2023; whether filing online is mandatory or most used is not known.
 
-- OBR says taxpayers file returns online on the Umutangakori portal, in use since 1 August 2023 for large and medium taxpayers ([source, 2023-08](https://abpinfo.bi/2023/12/01/lancement-officiel-des-activites-de-celebration-de-la-8eme-edition-de-la-journee-dediee-aux-contribuables/)).
-- OBR says taxes are paid online through the Umutangakori portal, with receipts issued by the same channel ([source, 2023-08](https://abpinfo.bi/2023/12/01/lancement-officiel-des-activites-de-celebration-de-la-8eme-edition-de-la-journee-dediee-aux-contribuables/)).
+- OBR says taxpayers file returns online on the Umutangakori portal, in use since 1 August 2023 for large and medium taxpayers ([source, 2023-08](https://web.archive.org/web/20240423043223/https://abpinfo.bi/2023/12/01/lancement-officiel-des-activites-de-celebration-de-la-8eme-edition-de-la-journee-dediee-aux-contribuables/)).
+- OBR says taxes are paid online through the Umutangakori portal, with receipts issued by the same channel ([source, 2023-08](https://web.archive.org/web/20240423043223/https://abpinfo.bi/2023/12/01/lancement-officiel-des-activites-de-celebration-de-la-8eme-edition-de-la-journee-dediee-aux-contribuables/)).
 
 ### Cameroon: 4 Operating
 
@@ -144,7 +144,7 @@ Taxes could be filed online and paid electronically in 2026; no source found rep
 
 Taxes could be filed online and paid electronically in 2024; no source found reports mandatory or majority online filing.
 
-- Eswatini Positive News reports Tax Ease provides integrated payments and simplified payment referencing for taxpayers ([source, 2024-03-04](https://eswatinipositivenews.com/ers-launches-tax-portal/)).
+- Eswatini Positive News reports Tax Ease provides integrated payments and simplified payment referencing for taxpayers ([source, 2024-03-04](https://web.archive.org/web/20240229123735/https://eswatinipositivenews.com/ers-launches-tax-portal/)).
 
 ### Gabon: 4 Operating
 

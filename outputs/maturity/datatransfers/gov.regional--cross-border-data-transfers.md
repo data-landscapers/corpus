@@ -217,7 +217,7 @@ Amendments adding rules on international transfers were in draft in 2025; Ghana 
 
 Guinea's 2016 law gives the data authority approval over transfers abroad; no source shows which transfers go without approval, and no body is named.
 
-- The law defines an Autorité de Protection and gives it functions (declarations and authorisations, transfer approval, investigation, guidelines) but has processing declarations go to the competent authority 'designated by regulation' (Art. 5); it names no constituted body or appointed members (document published 2016-07) ([source, 2016-07](https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en)).
+- The law defines an Autorité de Protection and gives it functions (declarations and authorisations, transfer approval, investigation, guidelines) but has processing declarations go to the competent authority 'designated by regulation' (Art. 5); it names no constituted body or appointed members (document published 2016-07) ([source, 2016-07](https://web.archive.org/web/20250404232702/https://assembleeguinee.org/loi-ndeg-l-2016-relative-la-cybersecurite-et-la-protection-des-donnees-caractere-personnel-en)).
 
 ### Kenya: 2 Nascent
 
@@ -229,7 +229,7 @@ Kenya's Data Protection Act and the Commissioner's guidance of September 2026 se
 
 Lesotho's Data Protection Act of 2012 sets cross-border transfer rules; no Commissioner is appointed and no source shows which transfers go without permission.
 
-- Z. Mayet and Associates says Lesotho's Data Protection Act (Act No. 5 of 2012) is the law in force and has SADC-model-inspired rules on cross-border data transfers, which it says need modern adequacy tools; no date given for the statement, so the 2025-10-31 publication date is used ([source, 2025-10-31](https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/)).
+- Z. Mayet and Associates says Lesotho's Data Protection Act (Act No. 5 of 2012) is the law in force and has SADC-model-inspired rules on cross-border data transfers, which it says need modern adequacy tools; no date given for the statement, so the 2025-10-31 publication date is used ([source, 2025-10-31](https://web.archive.org/web/20260207105849/https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/)).
 
 ### Mali: 2 Nascent
 

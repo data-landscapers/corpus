@@ -6,6 +6,6 @@
 
 **Portal run and data published.** No source found names a government open data portal in Mozambique, or a ministry that releases its data openly. [The draft sets the duty to publish and has not come into effect](<https://intic.gov.mz/wp-content/uploads/2025/11/Mozambique-Zero-Draft-2-Data-Governance-Policy-1.pdf>).
 
-***Also on file***. [Portal de Divulgação de Dados de Infra-estruturas Públicas (IPDP)](<https://www.dadosinfra.co.mz/>); [Centralized open data portal (planned)](<https://intic.gov.mz/wp-content/uploads/2025/11/Mozambique-Zero-Draft-2-Data-Governance-Policy-1.pdf>).
+***Also on file***. [Portal de Divulgação de Dados de Infra-estruturas Públicas (IPDP)](<https://web.archive.org/web/20260812175140/https://dadosinfra.co.mz/>); [Centralized open data portal (planned)](<https://intic.gov.mz/wp-content/uploads/2025/11/Mozambique-Zero-Draft-2-Data-Governance-Policy-1.pdf>).
 
 ***Not found***. No source found says an open data policy is adopted and still running.

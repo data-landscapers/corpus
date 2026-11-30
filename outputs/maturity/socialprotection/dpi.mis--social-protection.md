@@ -93,7 +93,7 @@ A social programme's system paid beneficiaries electronically in 2025; no source
 A social programme's system paid beneficiaries electronically in 2026; no source found reports one system serving several programmes.
 
 - The Imo State governor welcomed the transition from physical cash disbursement to direct bank account payments under the federal HoPE-CT programme, which the minister said pays verified beneficiaries from the National Social Register linked to NIN ([source, 2026-06-04](https://fmino.gov.ng/fg-disburses-n6-6-billion-to-over-278000-imo-beneficiaries-under-empowerment-programme/)).
-- NSIPA lists digital payments via bank accounts and wallets under the restructuring of NASSP-SU ([source, 2025](https://nsipa.gov.ng/programmes/nassco.html)).
+- NSIPA lists digital payments via bank accounts and wallets under the restructuring of NASSP-SU ([source, 2025](https://web.archive.org/web/20260511185549/https://nsipa.gov.ng/programmes/nassco.html)).
 
 ### Sao Tome and Principe: 4 Operating
 

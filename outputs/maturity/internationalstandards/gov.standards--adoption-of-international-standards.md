@@ -73,7 +73,7 @@ Zimbabwe's standards association is an ISO member body and made ISO/IEC security
 
 - ISO's member page lists the Standards Association of Zimbabwe as Zimbabwe's ISO member body, with 39 participating and 35 observing technical-committee memberships ([source, 2026-11-09](https://www.iso.org/member/308829.html)).
 - The Standards Association of Zimbabwe lists as published in Q1 2026 national standards that are ISO/IEC identicals on information technology, including ZWS ISO/IEC 23894:2023 (AI risk management), 22989:2022 (AI concepts), 27017:2015 (cloud security controls) and 27037:2012 (digital evidence) ([source, 2026](https://www.saz.org.zw/wp-content/uploads/2026/10/Q1-published-standards-2026_-002.pdf)).
-- The Standards Association of Zimbabwe's accreditations page lists ZWS ISO/IEC 27001:2022, on information security management systems, as a Zimbabwe Standard; the page's content is updated to February 2026, which is used as the date ([source, 2026-02](https://www.saz.org.zw/accreditations-2/)).
+- The Standards Association of Zimbabwe's accreditations page lists ZWS ISO/IEC 27001:2022, on information security management systems, as a Zimbabwe Standard; the page's content is updated to February 2026, which is used as the date ([source, 2026-02](https://web.archive.org/web/20260112205549/https://www.saz.org.zw/accreditations-2/)).
 
 ### Angola: 2 Nascent
 

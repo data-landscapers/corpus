@@ -332,7 +332,7 @@ Mobile money or e-money was in service in 2024; no source found reports payments
 
 Mobile money or e-money was in service in 2024; no source found reports payments between providers.
 
-- Djibouti Telecom's D-Money officially launched its new smartphone application on 26 September 2024, open to all Djiboutians since 21 September, for money transfers, bill payment and online purchases of services ([source, 2024-09-26](https://d-money.dj/lancement-de-la-nouvelle-plateforme-d-money/)).
+- Djibouti Telecom's D-Money officially launched its new smartphone application on 26 September 2024, open to all Djiboutians since 21 September, for money transfers, bill payment and online purchases of services ([source, 2024-09-26](https://web.archive.org/web/20250120163821/https://d-money.dj/lancement-de-la-nouvelle-plateforme-d-money/)).
 
 ### Eritrea: 3 Established
 

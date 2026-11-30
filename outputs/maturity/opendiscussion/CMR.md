@@ -8,6 +8,6 @@
 
 **Punishment for speech, and its removal.** No arrest or charge for speech has been found. The nearest fact found is the [2010 cybercrime law, law n°2010/012 of 21 December 2010](<https://lejour.cm/cameroun-quand-les-lois-sur-la-cybercriminalite-menacent-les-libertes/>). Workshop participants said its provisions limit free expression.
 
-***Also on file***. [Law n°2010/012 of 21 December 2010 on cybercrime](<https://lejour.cm/cameroun-quand-les-lois-sur-la-cybercriminalite-menacent-les-libertes/>). Global Voices says [the Anglophone regions lost internet access for more than a year from January 2017](<https://globalvoices.org/2026/10/07/africas-governments-already-treat-the-internet-as-protest-infrastructure-its-courts-have-not-caught-up/>).
+***Also on file***. [Law n°2010/012 of 21 December 2010 on cybercrime](<https://lejour.cm/cameroun-quand-les-lois-sur-la-cybercriminalite-menacent-les-libertes/>). Global Voices says [the Anglophone regions lost internet access for more than a year from January 2017](<https://web.archive.org/web/20261008024541/https://globalvoices.org/2026/10/07/africas-governments-already-treat-the-internet-as-protest-infrastructure-its-courts-have-not-caught-up/>).
 
 ***Not found***. Nothing found names who ordered the 2025 blocks. No source says the government is barred from such cuts.

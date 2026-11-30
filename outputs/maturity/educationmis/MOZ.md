@@ -8,6 +8,6 @@
 
 **Linked.** No source found since October 2023 says learner records are linked to the national ID or another government system. The nearest fact: [in August 2026 an assessment found the EMIS has electronic data platforms and validation processes](<https://www.gpekix.org/news/mozambique-sets-priorities-stronger-education-data-system>).
 
-***Also on file***. [EMIS (Milange District)](<https://education.dhis2.org/milange-emis/>); [MOZDATA](<https://mozdata.ine.gov.mz/index.php/catalog>).
+***Also on file***. [EMIS (Milange District)](<https://education.dhis2.org/milange-emis/>); [MOZDATA](<https://web.archive.org/web/20261109061454/https://mozdata.ine.gov.mz/index.php/catalog>).
 
 ***Not found***. No source found since October 2023 says the system holds a record for each learner.

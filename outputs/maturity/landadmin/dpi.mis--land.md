@@ -63,8 +63,8 @@ The land system was linked to land or property tax in 2026.
 Land transfers ran through a national system joined to mapping, valuation and tax records in 2024; only one source reports the tax link.
 
 - IGAD says Uganda's Land Information System integrates land records with taxation (Uganda Revenue Authority) ([source, 2024-02](https://igad.int/igad-land-governance-twinning-exercise-between-uganda-and-ethiopia/)).
-- The Ministry of Lands says the DeSINLISI national roll-out fully integrated land registration, land administration, surveying and mapping, physical planning and property valuation in the UgNLIS ([source, 2020-02](https://mlhud.go.ug/ugnlis/)).
-- The Ministry of Lands says the UgNLIS, rolled out nationally between February 2015 and February 2020, is a computerized system through 22 Ministry Zonal Offices that reduces the time to check, update and transfer land ([source, 2020-02](https://mlhud.go.ug/ugnlis/)).
+- The Ministry of Lands says the DeSINLISI national roll-out fully integrated land registration, land administration, surveying and mapping, physical planning and property valuation in the UgNLIS ([source, 2020-02](https://web.archive.org/web/20241201183348/https://mlhud.go.ug/ugnlis/)).
+- The Ministry of Lands says the UgNLIS, rolled out nationally between February 2015 and February 2020, is a computerized system through 22 Ministry Zonal Offices that reduces the time to check, update and transfer land ([source, 2020-02](https://web.archive.org/web/20241201183348/https://mlhud.go.ug/ugnlis/)).
 
 ### Algeria: 4 Operating
 

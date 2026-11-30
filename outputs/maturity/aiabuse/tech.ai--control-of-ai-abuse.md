@@ -104,7 +104,7 @@ A rule addressing a harm from AI was in force in 2026; a designated authority is
 
 A 2019 data protection act is reported to regulate automated decisions; an AI Commissioner is only in a 2026 bill a Senate committee opposed.
 
-- The draft strategy's assessment says the Data Protection Act (2019) regulates automated decision-making; it also says Kenya has no specific AI law ([source, 2019](https://ict.go.ke/sites/default/files/2025-01/Kenya%20National%20AI%20Strategy%20%28Draft%29%20for%20Public%20Validation%20%20%5B14-01-2025%5D.pdf)).
+- The draft strategy's assessment says the Data Protection Act (2019) regulates automated decision-making; it also says Kenya has no specific AI law ([source, 2019](https://web.archive.org/web/20250223103530/https://ict.go.ke/sites/default/files/2025-01/Kenya%20National%20AI%20Strategy%20(Draft)%20for%20Public%20Validation%20%20%5B14-01-2025%5D.pdf)).
 - The Star reports the Senate ICT Committee recommended the Senate not proceed with the Artificial Intelligence Bill, 2026, which would create an Office of the AI Commissioner with powers to investigate violations, audit and impose sanctions, with fines up to Sh5 million; the article gives no date for the report, so its publication date is used ([source, 2026-10-15](https://www.the-star.co.ke/news/2026-10-15-senate-committee-shoots-down-nyamus-bill-on-ai)).
 
 ### Mauritius: 3 Established

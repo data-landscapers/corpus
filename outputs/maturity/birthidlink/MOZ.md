@@ -8,6 +8,6 @@
 
 **Exchange reported.** No source found since October 2023 gives a figure for records exchanged between the two. The nearest fact: [in March 2026 the World Bank said a QR code on birth certificates improved data exchange with the ID registry](<https://documents1.worldbank.org/curated/en/099042226205030950/pdf/P172350-ea7be2a4-0727-4372-a851-4df42faaf183.pdf>).
 
-***Also on file***. [e-SIRCEV](<https://civil.registos.gov.mz/crvs/>). [Bilhete de Identidade (BI)](<https://mznews.co.mz/en/governo-alarga-emissao-gratuita-de-bilhetes-de-identidade-ate-2027/>). [Mobile digital ID and e-signature](<https://www.biometricupdate.com/202605/mozambique-seeks-partner-for-mobile-digital-id-e-signature-rollout>).
+***Also on file***. [e-SIRCEV](<https://web.archive.org/web/20241009041719/https://civil.registos.gov.mz/crvs/>). [Bilhete de Identidade (BI)](<https://mznews.co.mz/en/governo-alarga-emissao-gratuita-de-bilhetes-de-identidade-ate-2027/>). [Mobile digital ID and e-signature](<https://www.biometricupdate.com/202605/mozambique-seeks-partner-for-mobile-digital-id-e-signature-rollout>).
 
 ***Not found***. Nothing found says records pass between the two registers beyond the Nacala campaign.
