@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: MRT
-ledger_rows: 25
+ledger_rows: 28
 not_held: 3
-record: 035756cad7a9
+record: 59605a49dd95
 ---
 
 # News, Oct – Nov 2026
@@ -45,6 +45,20 @@ record: 035756cad7a9
 **[Launch of the National E-commerce Strategy of Mauritania](https://unctad.org/meeting/launch-national-e-commerce-strategy-mauritania-0)** — UNCTAD, 12 November 2026
 
 UNCTAD says Mauritania's digital transformation ministry was to launch its National E-commerce Strategy 2026-2030 on 12 November 2026. The strategy builds on a 2023 eTrade Readiness Assessment and was funded by GIZ and UNCTAD's core donors (Australia, Switzerland and the Netherlands). A development partners' roundtable was set for 13 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Electronic Participation Policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
+
+ESCWA aids AI classification and ethics frameworks, gen-AI guidelines, AI strategy 2025-2029, digital strategy review.
 
 </div>
 
@@ -451,6 +465,34 @@ Mauritania scored 0.99 out of 4 on the Africa AI Governance Index 2026, in the N
 **[وكالة «تشغيل»: 3 منصات بالذكاء الاصطناعي و4 برامج للإدماج المهني](https://madar.mr/mauritanie/mauritania-techghil-employment-agency-launches-ai-job-platforms-four-integration-programmes-20261126)** — Madar, 26 November 2026
 
 Mauritania's employment agency Techghil launched three AI-based job-matching platforms on 26 November 2026. It also launched a skills-assessment platform and four professional-integration programmes. The employment minister said human oversight stays in assessment and selection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Frameworks for classifying AI systems and governing their ethical use</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for the safe and responsible use of generative AI</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 

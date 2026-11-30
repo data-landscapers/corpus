@@ -1,12 +1,12 @@
 ---
 title: Sudan: status report
-compiled: 2026-11-28
+compiled: 2026-11-30
 place: SDN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 215
+sources_cited: 216
 sections_written: 39
 not_established: 3
 acquire_lines: 49
@@ -219,7 +219,7 @@ Sudan scored [0.2759 on the UN E-Government Development Index in 2024, below the
 
 [Local government sites in Sudan were at an early stage in 2024, with no integration or interoperability between institutions](https://learning-gate.com/index.php/2576-8484/article/download/3004/1130/4518). [The conflict has further cut sub-national digital capacity](https://learning-gate.com/index.php/2576-8484/article/download/3004/1130/4518). [Khartoum's civil registry has ceased almost entirely](https://smallwarsjournal.com/2026/06/09/sudans-governance-collapse-struggle-for-civil-authority/). [Local government offices and land registries have been looted or turned into barracks](https://smallwarsjournal.com/2026/06/09/sudans-governance-collapse-struggle-for-civil-authority/). [Across vast areas no entity can issue identity papers](https://smallwarsjournal.com/2026/06/09/sudans-governance-collapse-struggle-for-civil-authority/). [The national information centre's structure includes a general directorate charged with coordinating ICT projects and training at state level](https://nic.gov.sd/public/departments).
 
-Khartoum State [put its standard systems back into operation](https://alakhbar-alsudan.com/?p=45974) (2026). [It connected a government fibre network to 36 state units and signed six partnership memoranda](https://alakhbar-alsudan.com/?p=45974) (2026). By 20 October 2026 [about 93% of its data had been recovered and the move of its systems to the cloud had begun](https://abagnews.com/archives/40351). Its localities [are to take all government transactions digital from 1 January 2027](https://alsudantoday.com/sudan-news/sudan-now-news/556933). The Northern State [is restoring its finance ministry's resource-management system](https://www.suna.sd/posts/amyn-aaam-hkom-alshmaly-ybhth-astaaad-anthm-ozar-almaly-otaazyz-althol-alrkmy) (October 2026). [The system was in use from 2017 until the war stopped it in 2023, and the state plans to run its next budget on it](https://www.suna.sd/posts/amyn-aaam-hkom-alshmaly-ybhth-astaaad-anthm-ozar-almaly-otaazyz-althol-alrkmy). [Since May 2026 Khartoum State's localities have taken commercial licence applications fully online through Baladna](https://alnawrs.com/203178).
+Khartoum State [put its standard systems back into operation](https://alakhbar-alsudan.com/?p=45974) (2026). [It connected a government fibre network to 36 state units and signed six partnership memoranda](https://alakhbar-alsudan.com/?p=45974) (2026). By 20 October 2026 [the move of its systems to the cloud had begun](https://abagnews.com/archives/40351). [On 29 November 2026 its governor said the state had restored all its systems and data](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha). Its localities [are to take all government transactions digital from 1 January 2027](https://alsudantoday.com/sudan-news/sudan-now-news/556933). The Northern State [is restoring its finance ministry's resource-management system](https://www.suna.sd/posts/amyn-aaam-hkom-alshmaly-ybhth-astaaad-anthm-ozar-almaly-otaazyz-althol-alrkmy) (October 2026). [The system was in use from 2017 until the war stopped it in 2023, and the state plans to run its next budget on it](https://www.suna.sd/posts/amyn-aaam-hkom-alshmaly-ybhth-astaaad-anthm-ozar-almaly-otaazyz-althol-alrkmy). [Since May 2026 Khartoum State's localities have taken commercial licence applications fully online through Baladna](https://alnawrs.com/203178).
 
 ### Rural digital data capture
 <!-- digital.rural -->

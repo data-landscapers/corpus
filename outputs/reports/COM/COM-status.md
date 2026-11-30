@@ -1,6 +1,6 @@
 ---
 title: Comoros: status report
-compiled: 2026-11-26
+compiled: 2026-11-30
 place: COM
 region: XEA
 built_by: STATUS-INIT
@@ -57,7 +57,7 @@ acquire_lines: 24
 
 [The Banque Centrale des Comores signed the Pan-African Payment and Settlement System membership agreement in July 2024](https://www.afreximbank.com/central-bank-of-comoros-commencement-of-activities-for-the-implementation-of-papss-in-comoros/). [It gathered commercial-bank and microfinance heads for a workshop that August](https://www.afreximbank.com/central-bank-of-comoros-commencement-of-activities-for-the-implementation-of-papss-in-comoros/). [The system's June 2026 coverage map still marks Comoros as live soon](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf).
 
-[The press regulator CNPA and the information ministry organised the EMICn colloquium in Moroni on 5 and 6 May 2026, with RIARC](https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/). [Algorithmic manipulation was among its media-literacy themes, and a Déclaration de Moroni its intended outcome](https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/).
+[The press regulator CNPA and the information ministry organised the EMICn colloquium in Moroni on 5 and 6 May 2026, with RIARC](https://web.archive.org/web/20260613212804/https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/). [Algorithmic manipulation was among its media-literacy themes, and a Déclaration de Moroni its intended outcome](https://web.archive.org/web/20260613212804/https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/).
 
 [Bahrain's e-government authority signed a digital-government cooperation memorandum with ANADEN in June 2026](https://www.bizbahrain.com/bahrain-comoros-sign-mou-to-strengthen-digital-cooperation-share-experience-in-line-with-united-nations-standards/). [It held the first knowledge-exchange session under it in October 2026, on the governance and approval of government technology projects](https://www.iga.gov.bh/en/article/iga-holds-the-first-digital-government-knowledge-exchange-session-with-comoros).
 
@@ -294,7 +294,7 @@ Artificial intelligence reached Comoros from unconnected directions between Janu
 ### Literacy
 <!-- capacity.literacy -->
 
-[In May 2026 the press regulator CNPA and the Ministry of the Promotion of Gender, Solidarity and Information convened the EMICn colloquium in Moroni](https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/). [Some 150 participants came from around twenty African delegations](https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/). [Algorithmic manipulation was on the agenda, and a Déclaration de Moroni its intended outcome](https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/).
+[In May 2026 the press regulator CNPA and the Ministry of the Promotion of Gender, Solidarity and Information convened the EMICn colloquium in Moroni](https://web.archive.org/web/20260613212804/https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/). [Some 150 participants came from around twenty African delegations](https://web.archive.org/web/20260613212804/https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/). [Algorithmic manipulation was on the agenda, and a Déclaration de Moroni its intended outcome](https://web.archive.org/web/20260613212804/https://www.cnpa-comores.org/cnpa-comores-org-emicn-colloque-moroni-2026/).
 
 [Comoros scored 48.9 out of 100 on education in the 2024 Ibrahim Index, 33rd of 54 and up 0.9 points over 2014–2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-km.pdf). [Enrolment scored 49.1, 17th on the continent after a 2.6-point rise](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-km.pdf) (2023). [Education quality fell 2.2 points to 36.8](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-km.pdf) (2023).
 

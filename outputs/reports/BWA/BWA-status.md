@@ -1,6 +1,6 @@
 ---
 title: Botswana: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: BWA
 region: XSA
 built_by: STATUS-INIT
@@ -36,7 +36,7 @@ The Universal Access and Service Fund ran for more than eleven years before it w
 
 [The Value Added Tax (Remote Services) Regulations, Statutory Instrument 74 of 2026, were made on 29 May 2026](https://www.burs.org.bw/images/VAT%20Added%20Tax%20Regulations%202026.pdf). [They set registration, return, remittance and invoicing rules for suppliers of remote and digital services](https://www.burs.org.bw/images/VAT%20Added%20Tax%20Regulations%202026.pdf). [The Value Added Tax Act, 2026, published on 1 July 2026, re-enacts the VAT code with rules for remote-services suppliers](https://www.burs.org.bw/index.php/tax/tax-laws-2026?download=958%3Avalue-added-tax-act-2026).
 
-[Statutory Instruments 149 and 150 of 2025, published on 4 December 2025, brought the Persons With Disability Act, 2024 partly into force](https://www.gov.bw/sites/default/files/2026-02/Vol%20129%20Extraordinary%20Gazette%2028-11-2025%20AGG.pdf). [They define who qualifies as a person with a disability and commence Parts I to VI and IX and section 72](https://www.gov.bw/sites/default/files/2026-02/Vol%20129%20Extraordinary%20Gazette%2028-11-2025%20AGG.pdf). [The Refugees (Recognition and Management) Act commenced on 1 November 2025](https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/Final%20MJCS%20Committee%20of%20Supply%20Speech-2900.pdf). [The Access to Information Act has still to be brought into force](https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act).
+[Statutory Instruments 149 and 150 of 2025, published on 4 December 2025, brought the Persons With Disability Act, 2024 partly into force](https://www.gov.bw/sites/default/files/2026-02/Vol%20129%20Extraordinary%20Gazette%2028-11-2025%20AGG.pdf). [They define who qualifies as a person with a disability and commence Parts I to VI and IX and section 72](https://www.gov.bw/sites/default/files/2026-02/Vol%20129%20Extraordinary%20Gazette%2028-11-2025%20AGG.pdf). [The Refugees (Recognition and Management) Act commenced on 1 November 2025](https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/Final%20MJCS%20Committee%20of%20Supply%20Speech-2900.pdf). [The Access to Information Act has still to be brought into force](https://web.archive.org/web/20260808194639/https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act).
 
 [The Electronic Communications and Transactions Act, 2014 gives electronic signatures legal effect and provides for electronic commerce](https://www.bocra.org.bw/sites/default/files/documents/Electronic-Communications-and-Transactions-Act-2014.pdf). [The National Registration (Amendment) Act 2025 lets a passport or driving licence stand as identification while a lost, damaged or expired Omang is replaced](https://dailynews.gov.bw/news-detail/92439). [In January 2026 the Chief Justice committed to training judges to handle AI-driven cases and deepfake evidence](https://www.mmegi.bw/news/judges-courts-must-embrace-ai-driven-cases-cj/news).
 
@@ -394,7 +394,7 @@ Botswana ranked [87th of 139 economies in WIPO's Global Innovation Index 2025](h
 ### Open data
 <!-- data.open -->
 
-[The Access to Information Act (No. 16 of 2024) was enacted in 2024](https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act). [It had not been brought into force in August 2026, its commencement still on notice](https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act).
+[The Access to Information Act (No. 16 of 2024) was enacted in 2024](https://web.archive.org/web/20260808194639/https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act). [It had not been brought into force in August 2026, its commencement still on notice](https://web.archive.org/web/20260808194639/https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act).
 
 [In 2023 Disclosure of Public Records scored 34.3 out of 100 on the Ibrahim Index, 24th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf). [It had fallen 6.7 points over 2014-2023 and ranks among the country's ten worst-scoring indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf). [Accessibility of Public Records stood at 45.0, 13th of 54 and down 2.4 points](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf).
 

@@ -1,12 +1,12 @@
 ---
 title: Chad: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: TCD
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 10
-sources_cited: 215
+sources_cited: 216
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -340,13 +340,13 @@ In 2024, [829,000 pupils were attending school with no paper attesting their leg
 ### Open data
 <!-- data.open -->
 
-[Disclosure of Public Records is Chad's seventh most improved Ibrahim Index indicator, up 17.4 points over 2014-2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-td.pdf). [It stood at 35.6 out of 100 in 2023, 20th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-td.pdf). [Accessibility of Public Records, whether a citizen can obtain those records in practice, rose 1.9 points over 2014-2023 to 16.5, 42nd of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-td.pdf).
+[Disclosure of Public Records is Chad's seventh most improved Ibrahim Index indicator, up 17.4 points over 2014-2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-td.pdf). [It stood at 35.6 out of 100 in 2023, 20th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-td.pdf). [Accessibility of Public Records rose 1.9 points over 2014-2023 to 16.5, 42nd of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-td.pdf).
 
 [Chad has no government open data portal, and none of the supporting measures such as catalogue coverage and update frequency are recorded (2025)](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [A national data governance strategy was validated on 7 October 2026](https://www.uneca.org/stories/chad-validates-national-data-governance-strategy%2C-marking-a-key-milestone-in-its-digital). [No public dashboard, data-sharing agreement or annual report covers the operation of government data systems](https://documents1.worldbank.org/curated/en/099090624105035738/pdf/BOSIB-1f328ad5-ab39-46eb-8784-edfbfe2299dc.pdf). [The back-office systems that do exist, SIGFiP, the eTax application and ASYCUDA World for customs, are internal to individual ministries](https://documents1.worldbank.org/curated/en/099090624105035738/pdf/BOSIB-1f328ad5-ab39-46eb-8784-edfbfe2299dc.pdf). There is [no right to information law](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) by which anyone could compel disclosure.
 
-[The statistics institute's site lists five diffusion channels](https://www.inseed.td/). [They are an Open Data Portal, a national data summary page, a national statistical data archive, an SDG goal tracker and an indicator tracker for the national development plan](https://www.inseed.td/). The archive's access policy [requires that microdata not be copied or transmitted to anyone without prior written agreement](https://anad.inseed.td/index.php/politique-dacc). [It requires that a prescribed source line be cited, and that two copies of any report produced be supplied to the institute](https://anad.inseed.td/index.php/politique-dacc). The material is published and it is not open. [The customs directorate's public data page posts trade, revenue and activity reports, with 2025 export and import analyses for download](https://douanes.td/douane/donnees-publiques/).
+[The statistics institute's site lists five diffusion channels](https://www.inseed.td/). [They are an Open Data Portal, a national data summary page, a national statistical data archive, an SDG goal tracker and an indicator tracker for the national development plan](https://www.inseed.td/). The archive's access policy [requires that microdata not be copied or transmitted to anyone without prior written agreement](https://anad.inseed.td/index.php/politique-dacc). [It requires that a prescribed source line be cited, and that two copies of any report produced be supplied to the institute](https://anad.inseed.td/index.php/politique-dacc). The material is published and it is not open. [The customs directorate's public data page posts trade, revenue and activity reports, with 2025 export and import analyses for download](https://douanes.td/douane/donnees-publiques/). [In November 2026 the public finance observatory published nine budget, petroleum and mining datasets, for non-commercial reuse only](https://www.observatoire.td/donnees).
 
-[Chad's strongest categories in the 2024 Open Data Inventory are agriculture and health facilities at 7 out of 10](https://odin.opendatawatch.com/data). [Government finance and price statistics score 6.5, and education facilities and poverty 6](https://odin.opendatawatch.com/data). [Population and vital statistics score 5, with education outcomes, gender, reproductive health and crime statistics all at 4.5](https://odin.opendatawatch.com/data). [Economic statistics are weaker still: international trade and labour at 3.5, balance of payments and national accounts at 4, money and banking at 5](https://odin.opendatawatch.com/data). [Three of the 23 categories assessed score zero: energy, pollution, and the digital and communications category itself](https://odin.opendatawatch.com/data). The sector this report describes publishes no open national data about itself.
+[Chad's strongest categories in the 2024 Open Data Inventory are agriculture and health facilities at 7 out of 10](https://odin.opendatawatch.com/data). [Government finance and price statistics score 6.5, and education facilities and poverty 6](https://odin.opendatawatch.com/data). [Population and vital statistics score 5, with education outcomes, gender, reproductive health and crime statistics all at 4.5](https://odin.opendatawatch.com/data). [International trade and labour score 3.5, balance of payments and national accounts 4, and money and banking 5](https://odin.opendatawatch.com/data). [Three of the 23 categories assessed score zero: energy, pollution, and the digital and communications category itself](https://odin.opendatawatch.com/data). The sector this report describes publishes no open national data about itself.
 
 ### Geospatial data
 <!-- data.geospatial -->

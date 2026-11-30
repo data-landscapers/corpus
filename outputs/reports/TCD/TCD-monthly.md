@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: TCD
-ledger_rows: 30
+ledger_rows: 31
 not_held: 23
-record: 1f27f6a6ba1c
+record: 9cddf5de496e
 ---
 
 # News, Oct – Nov 2026
@@ -611,6 +611,20 @@ The World Bank's division director for Chad, Nicola Pontara, visited the statist
 **[Tchad : le CDIG lance des outils numériques pour moderniser la gestion de l’eau](https://lendjampost.com/tchad-le-cdig-lance-des-outils-numeriques-pour-moderniser-la-gestion-de-leau/)** — Le N'Djam Post, 27 October 2026
 
 Chad's Centre de Documentation et d'Information Géographique presented a water-resources geoportal and the SITEAU-APP mobile application on 27 October 2026. The tools are meant to give ministries, projects, NGOs and partners in the water sector a shared data source with checks on data quality. A field test is planned at Bongor in Mayo-Kebbi Est.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public finance observatory open-data platform (OTFIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données ouvertes · Plateforme de l'Observatoire Tchadien des Finances Publiques](https://www.observatoire.td/donnees)** — Observatoire Tchadien des Finances Publiques, 29 November 2026
+
+9 datasets, 600+ records as JSON API, Excel, CSV: budget, oil contracts, mining titles; non-commercial reuse only.
 
 </div>
 

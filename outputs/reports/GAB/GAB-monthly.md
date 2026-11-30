@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: GAB
-ledger_rows: 44
+ledger_rows: 45
 not_held: 11
-record: b582b8f7c78d
+record: 5ef4d716ed3e
 ---
 
 # News, Oct – Nov 2026
@@ -59,6 +59,14 @@ record: b582b8f7c78d
 **[22 défis, 36 recommandations : la feuille de route de l’IA gabonaise prend forme](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/)** — GabonReview, 1 October 2026
 
 Preparatory work for Gabon's national AI strategy closed in Libreville on 30 September with 22 challenges and 36 recommendations from six working groups supported by UNDP. The ministry and UNDP will now draft the strategy, its action plan and financing for government validation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Intelligence artificielle : la Stratégie nationale 2026-2030 entre en phase de consolidation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/)** — Agence Gabonaise de Presse, 28 November 2026
+
+Ministry-UNDP session of 27 Nov 2026 sets adoption timetable; expert review and private-sector consultation next.
 
 </div>
 
@@ -673,6 +681,20 @@ The pensions and family benefits fund CPPF briefed school heads in Koulamoutou o
 **[Le Gabon se dote d’un Guide national de suivi-évaluation des projets de développement](https://www.gabonews.com/fr/actus/infrastructures/article/le-gabon-se-dote-d-un-guide-national-de-suivi)** — Gabonews, 13 November 2026
 
 Gabon's Commissariat général au Plan presented a national monitoring-and-evaluation guide for policies, programmes and projects on 11 November 2026, prepared with UNDP. The guide is to run on SNISE, a module of the SIGIP public-investment management system. Field data would be collected digitally on tablets using KoboToolbox.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">REGULATOUR platform for artisans' procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Digitalisation : « REGULATOUR », une solution numérique pour moderniser le secteur artisanal](https://agpgabon.ga/gabon-digitalisation-regulatour-une-solution-numerique-pour-moderniser-le-secteur-artisanal/)** — Agence Gabonaise de Presse, 28 November 2026
+
+ANINF-built platform for artisans' procedures presented 27 Nov 2026; launch date not yet set.
 
 </div>
 

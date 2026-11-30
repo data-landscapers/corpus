@@ -1,12 +1,12 @@
 ---
 title: Gabon: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: GAB
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 250
+sources_cited: 251
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -263,7 +263,7 @@ In 2023 rural electricity access was far below the [near-universal urban rate](h
 
 [Moov Africa Gabon Telecom presented MIA on 21 August 2026, an assistant that answers spoken questions for anyone dialling 333](https://fr.infosgabon.com/gabon-mia-lintelligence-artificielle-sans-internet/). [It works from an ordinary phone, with no smartphone or internet connection needed](https://fr.infosgabon.com/gabon-mia-lintelligence-artificielle-sans-internet/). [The government launched Missamou on 15 July 2025, a Facebook Messenger assistant answering questions on official news, public services and administrative procedures](https://www.wearetech.africa/fr/fils/actualites/tech/le-gabon-lance-missamou-une-ia-conversationnelle-pour-moderniser-l-administration). [In August 2026 two officials of the forward-planning directorate were trained in Lusaka in using generative AI tools to monitor and report on the African Union's Agenda 2063](https://agpgabon.ga/gabon-planification-la-dgpro-se-forme-a-lia-pour-ameliorer-le-suivi-de-lagenda-2063/).
 
-[Preparatory work for a national AI strategy closed in Libreville on 30 September 2026 with 22 challenges and 36 recommendations](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/). [They came from six working groups supported by the UN development programme](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/). [Drafting is the next step, and no strategy has been adopted](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/). [In October 2026 a provisional UNDP AI landscape assessment presented to the workshop scored Gabon 1.9 of 5, and 1.7 on regulation and ethics](https://techies.ga/article/strategie-nationale-ia-ce-quil-faut-retenir-de-latelier-de-co-creation).
+[Preparatory work for a national AI strategy closed in Libreville on 30 September 2026 with 22 challenges and 36 recommendations](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/). [They came from six working groups supported by the UN development programme](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/). [In October 2026 a provisional UNDP AI landscape assessment presented to the workshop scored Gabon 1.9 of 5, and 1.7 on regulation and ethics](https://techies.ga/article/strategie-nationale-ia-ce-quil-faut-retenir-de-latelier-de-co-creation). [On 27 November 2026 the digital economy ministry and UNDP set the adoption timetable for the resulting 2026-2030 strategy](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/). [Review by experts and administrations and a consultation of the private sector are to follow](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/). No adopted text has been found.
 
 [In January 2026 the telecoms regulator ARCEP ran a national workshop on internet governance and digital sovereignty that covered artificial intelligence and cybersecurity](https://www.gabonreview.com/cybersecurite-ia-souverainete-faire-du-gabon-un-hub-du-soft-power-numerique/). [Its president set the aim of making the country a hub of digital soft power](https://www.gabonreview.com/cybersecurite-ia-souverainete-faire-du-gabon-un-hub-du-soft-power-numerique/). In 2025 the public [Université Numérique du Gabon taught computer science among its disciplines, in person and by distance learning](https://ung.ga/index.html).
 

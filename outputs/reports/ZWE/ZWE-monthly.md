@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: ZWE
-ledger_rows: 52
+ledger_rows: 53
 not_held: 5
-record: 67db771d6614
+record: 0611ea29054a
 ---
 
 # News, Oct – Nov 2026
@@ -499,6 +499,20 @@ Zimbabwe's central bank is negotiating with NPCI International to build a real-t
 **[CEO Africa Roundtable: Zimbabwe processes $5.8 million a month through PAPSS as local currency settlement takes hold](https://www.heraldonline.co.zw/ceo-africa-roundtable-zimbabwe-processes-5-8-million-a-month-through-papss-as-local-currency-settlement-takes-hold/)** — The Herald, 8 October 2026
 
 Afreximbank said Zimbabwe is processing US$5.8 million a month through the pan-African payment and settlement system. Yuan clearing is being brought onto the platform through its link to China's interbank system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PAPSS participation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CEO Africa Roundtable: Zimbabwe processes $5.8 million a month through PAPSS as local currency settlement takes hold](https://www.heraldonline.co.zw/ceo-africa-roundtable-zimbabwe-processes-5-8-million-a-month-through-papss-as-local-currency-settlement-takes-hold/)** — The Herald, 8 October 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 

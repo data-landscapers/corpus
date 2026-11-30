@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: MWI
-ledger_rows: 42
+ledger_rows: 45
 not_held: 28
-record: 37033f1fadd8
+record: 2fdaa60d5c35
 ---
 
 # News, Oct – Nov 2026
@@ -478,6 +478,20 @@ The Reserve Bank of Malawi's upgraded interbank transfer and settlement system, 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active share of registered mobile money wallets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Going cashless a good idea, but…](https://mwnation.com/going-cashless-a-good-idea-but/)** — Nation Online (Malawi), 28 November 2026
+
+Active wallets 44.8% to ~41.7%, merchant share 7.7% to 7.2%; fee cuts meet forex and diesel costs; poverty premium.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -685,8 +699,26 @@ The Reserve Bank of Malawi issued fintech PayChangu payment service provider lic
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MHUB Going Beyond programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
+
+Third cohort; 7,500+ youth reached over three cohorts; seed grants up to USD 500; DOT and Mastercard Foundation.
+
+</div>
+
+</div>
 
 ### Research institutions
 
@@ -730,6 +762,8 @@ Refugees International reviews a UNHCR pilot of parametric drought insurance for
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
@@ -779,6 +813,22 @@ Malawi relaunched the Power of Data initiative and its National Strategy for the
 **[Malawi Just Relaunched Its Power of Data. Here's Why the World Should Pay Attention](https://www.linkedin.com/pulse/malawi-just-relaunched-its-power-data-heres-why-world-ohuruogu-phd-igsjc/)** — LinkedIn (Victor Ohuruogu), 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Energy regulator reports and fuel-import data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Reports](https://mera.mw/reports-presentations/)** — Malawi Energy Regulatory Authority, 8 November 2026
+
+Energy regulator posts annual reports, fuel-import data and highlights; latest November 2026.
 
 </div>
 

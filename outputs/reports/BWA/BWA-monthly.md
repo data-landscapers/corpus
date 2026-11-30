@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: BWA
-ledger_rows: 29
+ledger_rows: 30
 not_held: 5
-record: 59273429afda
+record: d49fbb7358fe
 ---
 
 # News, Oct – Nov 2026
@@ -482,6 +482,8 @@ Amini released Soma-1X Lite, an open-weight model with two billion parameters th
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
@@ -517,6 +519,22 @@ Acting President Ndaba Gaolathe launched Statistics Botswana's 2026–2030 corpo
 **[Botswana positions data as diamonds](https://www.itweb.africa/article/botswana-positions-data-as-diamonds/xnklOqz1Xx3M4Ymz)** — ITWeb Africa, 12 November 2026
 
 Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone, ITWeb reported on 12 November 2026; the launch date is not stated. The plan, themed 'From Data Producer to Data Leader', covers data governance, modernised information systems and the use of AI and machine learning. Vice President and Finance Minister Ndaba Gaolathe launched it.
+
+</div>
+
+</div>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics Botswana interactive statistics dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Statistics are no longer locked away in dense PDF reports](https://www.linkedin.com/posts/statistics-botswana_openaccessweek-costofknowledge-statisticsbotswana-activity-7528040024047693824-8brg)** — Statistics Botswana (LinkedIn), 1 November 2026
+
+Interactive statistics dashboard launched for Open Access Week 2026; data portal active users up 60.8% in a year.
 
 </div>
 

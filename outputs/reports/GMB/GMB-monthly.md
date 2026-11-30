@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: GMB
-ledger_rows: 24
+ledger_rows: 26
 not_held: 2
-record: 7854390c5110
+record: 7b047f515b3b
 ---
 
 # News, Oct – Nov 2026
@@ -491,8 +491,40 @@ Eswatini's ICT ministry and Smart Africa opened a workshop on 7 October to devel
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GBoS Digital Transformation and Data Innovation Strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295)** — World Bank (procurement notice; issuer Gambia Bureau of Statistics), 27 November 2026
+
+HISWACA-financed two-month consultancy; data science lab and GIS roadmap; EOIs due 11 Dec 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GBoS IT needs assessment, data architecture and GIS modernisation consultancy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295)** — World Bank (procurement notice; issuer Gambia Bureau of Statistics), 27 November 2026
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
 
 ### Open data
 

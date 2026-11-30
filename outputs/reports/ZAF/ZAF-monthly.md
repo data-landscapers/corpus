@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: ZAF
-ledger_rows: 139
+ledger_rows: 143
 not_held: 17
-record: d835f1cbc3ef
+record: 67555575f265
 ---
 
 # News, Oct – Nov 2026
@@ -457,6 +457,20 @@ The UK Foreign, Commonwealth and Development Office committed GBP 70,000 on 7 Oc
 **[South Africa’s Yoco Secures $100 Million Credit Facility to Expand SME Financing](https://techafricanews.com/2026/11/10/south-africa-yoco-secures-100-million-credit-facility-sme-financing/)** — Tech Africa News, 10 November 2026
 
 South African fintech Yoco secured a US$100 million credit facility from Victory Park Capital Advisors to expand its Yoco Capital merchant financing, Tech Africa News reported on 10 November 2026. Offers are pre-approved on merchants' sales data and repaid from daily takings. Yoco says it has provided more than R6.5 billion to over 40,000 merchants since 2018.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UK FCDO grant for the AI Institute of South Africa and its hubs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Southern Africa Bilateral - Building Sustainable AI Innovation Hubs](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-400199-413)** — UK FCDO, 11 November 2026
+
+GBP 150,000 FCDO grant to sustain AIISA and its four university AI hubs, at DCDT's request; 2026-2030.
 
 </div>
 
@@ -2348,6 +2362,34 @@ The Western Cape Government and Microsoft launched CAPEability AI on 17 November
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+
+About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Play, Unity and GameUp Academy game-development programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Free five-month Unity course from 15 Jan 2027; follows a fund for ten studios at USD 50k-200k each.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -2479,6 +2521,20 @@ South Africa's deputy minister in the Presidency, Nonceba Mhlauli, marked 30 yea
 </div>
 
 ### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MzansiData municipal statistics pages</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Every municipality in numbers: a new MzansiData tool](https://mzansidata.co.za/posts/municipal-stats-tool)** — MzansiData, 10 November 2026
+
+Pages and CSVs for 257 municipalities; 220 of 240 under 8% repairs norm (2024/25); IEC data kept out of downloads.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

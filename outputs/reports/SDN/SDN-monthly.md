@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: SDN
-ledger_rows: 39
+ledger_rows: 40
 not_held: 5
-record: 42c49de091ed
+record: b13c9242abd7
 ---
 
 # News, Oct – Nov 2026
@@ -532,6 +532,20 @@ The Central Bank of Sudan signed a contract in November 2026 for a national inst
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign decision to move fully to electronic payment by 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
+
+Omdurman, 29 Nov 2026; Baladna and Isali e-collection; sovereign decision for full e-payment by 2027.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -693,6 +707,14 @@ Sudan's Khartoum State government signed six partnership memoranda, including wi
 **[الأمين العام للاستراتيجية والمعلومات يبحث مع هيئة التحول الرقمي الاتحادية تطوير الأنظمة واستعادة البيانات - abagnews.com](https://abagnews.com/archives/40351)** — Abag News, 20 October 2026
 
 The secretary-general of Khartoum State's Supreme Council for Strategy and Information told Sudan's federal digital transformation authority that data recovery is about 93% complete and a move to the cloud has begun. The authority's director promoted its Baladna platform as a single portal for government services that could be used nationally.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 

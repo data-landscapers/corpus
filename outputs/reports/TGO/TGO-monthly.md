@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: TGO
-ledger_rows: 45
+ledger_rows: 46
 not_held: 15
-record: 25dc5e0c19d5
+record: 121b0ecd2ff6
 ---
 
 # News, Oct – Nov 2026
@@ -811,6 +811,20 @@ Summarised under [Data protection](#data-protection).
 **[Conditions Générales d'Utilisation — opendata.gouv.tg](https://opendata.gouv.tg/pages/legal/cgu)** — opendata.gouv.tg — Plateforme ouverte des données publiques togolaises (Agence Togo Digital), 11 November 2026
 
 The terms of use of Togo's open data platform, opendata.gouv.tg, make registration free. Published data is under an open licence unless stated otherwise. The page names no specific licence and carries no date (checked 11 November 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry reform portal document library (togoreformes.gouv.tg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tous les documents](https://togoreformes.gouv.tg/documents)** — SP-PRPF (Secretariat permanent du suivi des politiques de reformes et des programmes financiers), 13 November 2026
+
+642 budget, debt, TOFE and reform documents; 2027 finance bill, green and gender budgets posted Sept-Nov 2026.
 
 </div>
 

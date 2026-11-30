@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 place: NGA
-ledger_rows: 153
+ledger_rows: 159
 not_held: 8
-record: b95d0afeab95
+record: 6ee0496d5d5c
 ---
 
 # News, Oct – Nov 2026
@@ -598,6 +598,20 @@ Nigeria's NITDA began its first IPv6 migration readiness training for federal mi
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Nigeria Government Enterprise Architecture</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigerian Government Enterprise Architecture (NGEA), Version 2.0](https://nitda.gov.ng/wp-content/uploads/2026/11/NIGERIAN-GOVERNMENT-ENTERPRISE-ARCHITECTURE-NGEA_v2_2026.pdf)** — National Information Technology Development Agency (NITDA), 1 November 2026
+
+Replaces v1.0 of 2019; NIN as identity anchor, in-country hosting, IT project clearance, annual compliance checks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">ITU Council seat</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1070,6 +1084,14 @@ USTDA and AFRIDATA signed a US$1.87m grant for a Nigerian data centre feasibilit
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[INFRAGORA picks Lagos Free Zone as site for $1bn data center](https://businessday.ng/news/article/infragora-picks-lagos-free-zone-as-site-for-1bn-data-center/)** — BusinessDay NG, 29 November 2026
+
+Non-binding heads of terms; up to 100 MW with Asaba; first capacity 2028; equity and financing undisclosed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1379,6 +1401,34 @@ Nigeria's aviation ministry unveiled the V-Pass facial-verification system, link
 **[Nigeria targets May for local passport production](https://www.vanguardngr.com/2026/11/nigeria-targets-may-for-local-passport-production/)** — Vanguard, 20 November 2026
 
 Nigeria broke ground on a National Passport Booklet Manufacturing Centre in Abuja on 20 November 2026. The vendor Iris Smart is financing the plant, at about $70m, with no government money. The interior minister said it would make 6 million e-passport booklets a year from May 2027, against national demand of 1.8 to 2 million, and serve ECOWAS.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NIN integration with health insurance records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why NIMC is linking Nigerians' identities across govt institutions](https://thesun.ng/why-nimc-is-linking-nigerians-identities-across-govt-institutions-coker-odusote-dg/)** — The Sun Nigeria, 27 November 2026
+
+DG interview: 147m NHIA numbers linked to NIN; TINs next; WhatsApp pre-enrolment; 34,000+ enrolment agents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jigawa State Residents Identity Management Agency (JISRIMA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jigawa launches database campaign to capture residents' identity](https://thesun.ng/jigawa-launches-database-campaign-to-capture-residents-identity/)** — The Sun Nigeria, 29 November 2026
+
+JISRIMA: 1,742,133 extra NIN enrolments since 2024; 3m+ residents still unenrolled; J-RIN state identity number.
 
 </div>
 
@@ -2477,6 +2527,48 @@ Cross River State will train 2,500 young women in ICT skills under an MoU with t
 **[Mastercard Foundation Opens Free Skills Applications for 30,000 Nigerian Women With Job Opportunities](https://www.nigeriastartupact.ng/mastercard-foundation-opens-free-skills-applications-for-30000-nigerian-women-with-job-opportunities/)** — Nigeria Startup Act, 27 November 2026
 
 Applications opened for the Mastercard Foundation Technology Talent Services programme in Nigeria. It aims to give free skills training to 30,000 women and connect at least 25,000 to jobs. A consortium led by Tech4Dev runs the 18-month pilot in 12 states. Courses include software engineering, customer service, AI and data operations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+
+About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Play, Unity and GameUp Academy game-development programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Free five-month Unity course from 15 Jan 2027; follows a fund for ten studios at USD 50k-200k each.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technology Talent Services (TTS) Nigeria initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger Targets 35,000 Jobs For Vulnerable Groups](https://leadership.ng/niger-targets-35000-jobs-for-vulnerable-groups/)** — Leadership News, 28 November 2026
+
+Niger State, Nigeria: 80% women, 20% disabled, 40% rural; BPO policy framework phase begun with Tech4Dev.
 
 </div>
 

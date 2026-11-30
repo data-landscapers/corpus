@@ -1,6 +1,6 @@
 ---
 title: Ethiopia: status report
-compiled: 2026-11-29
+compiled: 2026-11-30
 place: ETH
 region: XEA
 built_by: STATUS-INIT
@@ -117,7 +117,7 @@ Ethiopia's own money, the treasury's and its agencies' retained revenue, carries
 [MIGA's ten-year, US$1 billion political risk guarantee runs from 2023 to 2033](https://www.miga.org/project/safaricom-telecommunications-ethiopia-1). [It covers the equity of Safaricom Telecommunications Ethiopia's shareholders against expropriation, war and civil disturbance](https://www.miga.org/project/safaricom-telecommunications-ethiopia-1). [The shareholders are Vodafone, Vodacom, Safaricom Kenya and British International Investment](https://www.miga.org/project/safaricom-telecommunications-ethiopia-1). [Since 2023 a US$76 million first-loss layer has come from the IDA20 Private Sector Window](https://www.miga.org/project/safaricom-telecommunications-ethiopia-1).
 
 <!-- derived -->
-Ethiopia's digital estate has drawn 194 distinct external commitments, starting from 2015 on windows closing as late as 2034, worth around US$2.7 billion (November 2026). The guarantee is nearly two-fifths of that money, and three commitments carry no US dollar amount. Thirty-four are active, five approved and not yet operating, two at pipeline stage and 25 completed; the remaining 128 carry no recorded status (November 2026). Ten started in 2025 or later, against 47 in 2023 and 2024.
+Ethiopia's digital estate has drawn 195 distinct external commitments, starting from 2015 on windows closing as late as 2034, worth around US$2.9 billion (November 2026). The guarantee is about a third of that money, and three commitments carry no US dollar amount. Thirty-five are active, five approved and not yet operating, two at pipeline stage and 25 completed; the remaining 128 carry no recorded status (November 2026). Eleven started in 2025 or later, against 48 in 2023 and 2024.
 
 <!-- derived -->
 KOICA is the most frequent financier by count, with 39 commitments, ahead of the Gates Foundation on 28 and USAID on 13; 47 distinct financiers appear in all. By value the order inverts: the World Bank Group's three arms hold about three-quarters of everything recorded. Grants are much the commonest instrument, 171 of the 194, but together carry less than a quarter of the single guarantee. After connectivity, much the largest share, the money goes to digital identity, sector information systems and government systems; training and skills draws the most commitments, 56, but little money.
