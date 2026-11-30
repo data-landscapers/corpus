@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: TGO
 ledger_rows: 46
 not_held: 15
-record: 121b0ecd2ff6
+record: 1dacf67283d8
 ---
 
 # News, Oct – Nov 2026
@@ -824,7 +824,7 @@ The terms of use of Togo's open data platform, opendata.gouv.tg, make registrati
 
 **[Tous les documents](https://togoreformes.gouv.tg/documents)** — SP-PRPF (Secretariat permanent du suivi des politiques de reformes et des programmes financiers), 13 November 2026
 
-642 budget, debt, TOFE and reform documents; 2027 finance bill, green and gender budgets posted Sept-Nov 2026.
+Togo's reform and financial programmes secretariat keeps a library of 642 documents on budgets, debt, government financial operations tables and reforms. The newest posting is dated 13 November 2026. The 2027 finance bill and the green and gender budgets were posted between September and November 2026.
 
 </div>
 

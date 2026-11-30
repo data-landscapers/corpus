@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: GAB
 ledger_rows: 45
 not_held: 11
-record: 5ef4d716ed3e
+record: 103dad0a380b
 ---
 
 # News, Oct – Nov 2026
@@ -66,7 +66,7 @@ Preparatory work for Gabon's national AI strategy closed in Libreville on 30 Sep
 
 **[Gabon/Intelligence artificielle : la Stratégie nationale 2026-2030 entre en phase de consolidation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/)** — Agence Gabonaise de Presse, 28 November 2026
 
-Ministry-UNDP session of 27 Nov 2026 sets adoption timetable; expert review and private-sector consultation next.
+Gabon's digital economy ministry and UNDP held a working session on 27 November 2026 on the National AI Strategy for 2026-2030. They set the timetable for its adoption. Review by experts and administrations, re-reading workshops and consultation of the private sector come next. The strategy has five pillars, from data, compute and security to trust, ethics and regulation.
 
 </div>
 
@@ -694,7 +694,7 @@ Gabon's Commissariat général au Plan presented a national monitoring-and-evalu
 
 **[Gabon/Digitalisation : « REGULATOUR », une solution numérique pour moderniser le secteur artisanal](https://agpgabon.ga/gabon-digitalisation-regulatour-une-solution-numerique-pour-moderniser-le-secteur-artisanal/)** — Agence Gabonaise de Presse, 28 November 2026
 
-ANINF-built platform for artisans' procedures presented 27 Nov 2026; launch date not yet set.
+Gabon's ministers for the digital economy and for tourism and crafts presented REGULATOUR on 27 November 2026. The platform, built by the national digital infrastructure agency, is meant to simplify artisans' administrative procedures. The date and venue of its official launch have not been announced.
 
 </div>
 

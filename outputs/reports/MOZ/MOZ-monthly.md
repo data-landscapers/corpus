@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: MOZ
 ledger_rows: 49
 not_held: 17
-record: fdbec81b164e
+record: 250b9bb5a36f
 ---
 
 # News, Oct – Nov 2026
@@ -286,7 +286,7 @@ Mozambique joined the SADC Regional Working Group on Data Protection through INT
 
 **[Moçambique integra Grupo de Trabalho Regional da SADC sobre Protecção de Dados](https://intic.gov.mz/mocambique-integra-grupo-de-trabalho-regional-da-sadc-sobre-proteccao-de-dados/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 27 November 2026
 
-Mauritius chair, Zimbabwe vice-chair; ToR to ministers June 2027; 24 months to domesticate revised model law.
+The SADC Data Protection Working Group met virtually on 24 November 2026 and chose Mauritius as chair and Zimbabwe as vice-chair. It agreed to draft terms of reference for ministers to approve, expected in June 2027. Mozambique's data protection agency said the country's personal data protection bill is scheduled for the current Assembly session.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: CIV
 ledger_rows: 67
 not_held: 9
-record: d64aabe25743
+record: ea452f53f7c1
 ---
 
 # News, Oct – Nov 2026
@@ -144,7 +144,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Côte d’Ivoire-AIP/ Données personnelles: l’ARTCI passe à la phase des contrôles de terrain en janvier 2027](https://www.aip.ci/cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-controles-de-terrain-en-janvier-2027/)** — Agence Ivoirienne de Presse (AIP), 29 November 2026
 
-On-site inspections from January 2027; inspection reference framework presented to 42 participants from 35 bodies.
+Côte d'Ivoire's regulator ARTCI will start on-site data protection inspections in January 2027, reported on 29 November 2026. It held a workshop in Grand-Bassam from 25 to 27 November on its inspection framework, with 42 participants from 35 bodies. The report also notes the CERTINUM platform, launched on 2 July 2026, for processing authorisation requests.
 
 </div>
 

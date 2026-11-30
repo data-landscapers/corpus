@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: LBY
 ledger_rows: 35
 not_held: 3
-record: 221785de120c
+record: d2394abbd0ef
 ---
 
 # News, Oct – Nov 2026
@@ -52,7 +52,7 @@ record: 221785de120c
 
 **[مقترح السياسة الوطنية للحوسبة السحابية لدولة ليبيا 2026-2030](https://www.gia.gov.ly/wp-content/uploads/2026/10/2600106A-Libya-GIA-CC-WEB.pdf)** — الهيئة العامة للمعلومات, 1 October 2026
 
-GIA proposal: cloud first, four-tier data classification, secret and restricted state data kept in Libya.
+Libya's General Information Authority posted a proposed national cloud computing policy for 2026-2030 in October 2026. The text is a proposal, not an adopted policy. It sets a cloud-first approach and four tiers of data classification, and it keeps secret and restricted state data in Libya.
 
 </div>
 
@@ -540,7 +540,7 @@ Libya's General Authority for Media Content Monitoring is drafting a guide on AI
 
 **[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-Diwan Bot version 2 adapted for Tunisia's Court of Accounts as Sanad; shown at ARABOSAI workshop.
+Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
 
 </div>
 
@@ -602,7 +602,7 @@ Libya's Authority for Scientific Research signed a memorandum with the office of
 
 **[إمكانية الوصول الرقمي لذوي الإعاقة محور ندوة علمية في بنغازي](https://www.lananews.com/ar/?p=516638)** — صحيفة الأنباء الليبية, 28 November 2026
 
-GIA updating the national digital accessibility policy issued around end 2024; WCAG-based recommendations.
+A seminar in Benghazi on 28 November 2026 discussed digital access for people with disabilities. The National Centre for Disability Research organised it with the Arab University of Science and Technology. An official of Libya's General Information Authority said the national digital accessibility policy was issued around the end of 2024. It is being updated. Recommendations included applying the international web accessibility guidelines.
 
 </div>
 

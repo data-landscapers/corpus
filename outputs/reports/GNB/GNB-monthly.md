@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: GNB
 ledger_rows: 11
 not_held: 2
-record: 39a742adb060
+record: b34119bae809
 ---
 
 # News, Oct – Nov 2026
@@ -100,7 +100,7 @@ Guinea-Bissau's ICT regulator ARN-TIC opened a public consultation on a draft re
 
 **[Guinea-Bissau - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)** — International Telecommunication Union, 1 November 2026
 
-Minister at PP-26: gwIXP nearly done, 2,300 km backbone tender, national cloud to centralise dispersed state data.
+Guinea-Bissau's telecommunications minister gave a policy statement at the ITU Plenipotentiary Conference in Doha in November 2026. He said the national internet exchange point is nearly complete and that a tender for a 2,300 km backbone is under way. He also said a national cloud would centralise state data now held in dispersed locations.
 
 </div>
 
@@ -158,7 +158,7 @@ Guinea-Bissau's customs directorate and an African Development Bank technical mi
 
 **[BCEAO duplica limite das carteiras móveis para 4 milhões de francos na UEMOA](https://fintechs.ao/bceao-duplica-limite-carteiras-moeda-electronica-guine-bissau-uemoa/)** — FinTechs, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Wallet ceiling CFAF 2m to 4m from 2 November 2026; Bissau issuers silent on implementation at end-October.
+FinTechs reported on 10 November 2026 that the BCEAO raised the maximum mobile wallet balance per issuer from CFAF 2 million to CFAF 4 million from 2 November. The change applies across the eight WAEMU countries, including Guinea-Bissau. Orange Money and MTN Mobile Money had not said by the end of October how or when they would apply it.
 
 </div>
 

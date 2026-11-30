@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: GHA
 ledger_rows: 103
 not_held: 9
-record: 0883d19e8268
+record: e5eee8064bb6
 ---
 
 # News, Oct – Nov 2026
@@ -1102,7 +1102,7 @@ The Bank of Ghana said on 5 November 2026 that it and the Monetary Authority of 
 
 **[Designation of Systemically Important Payment Systems and Payment Service Providers in Ghana (Notice No. BG/GOV/SEC/2026/41)](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.41-BOG-SEC-GOV-2026-Regulatory-Framework-for-Dedicated-Electronic-Money-Issuers.pdf)** — Bank of Ghana, 5 November 2026
 
-GIS designated a SIPS; GhIPSS and MobileMoney Fintech designated SIPSPs; review at least every two years.
+The Bank of Ghana issued Notice BG/GOV/SEC/2026/41 on 5 November 2026. It designates GIS as a systemically important payment system. It designates GhIPSS and MobileMoney Fintech as systemically important payment service providers. The designations are to be reviewed at least every two years.
 
 </div>
 
@@ -1302,7 +1302,7 @@ Ghana's Health Minister told Parliament on 24 November 2026 that he had ordered 
 
 **[The Supreme Court and the Court of Appeal go paperless on 2 January](https://3news.com/news/supreme-court-paperless-2027)** — 3News, 28 November 2026
 
-E-Justice Plus filing, fees and service online from 2 Jan 2027; pilot from 22 Nov 2026; High Court to follow.
+Ghana's Chief Justice said at the internal launch of the E-Justice Plus software on 26 November 2026 that filing, authentication and service at the Supreme Court and Court of Appeal will be paperless from 2 January 2027. A pilot began on 22 November. The High Court is to follow.
 
 </div>
 
@@ -1714,7 +1714,7 @@ Generation Ghana said on 18 November 2026 that it aims to place 50,000 young peo
 
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
-About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
 
 </div>
 

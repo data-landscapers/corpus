@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: BDI
 ledger_rows: 33
 not_held: 7
-record: 8f0e9e40970c
+record: a67c52738792
 ---
 
 # News, Oct – Nov 2026
@@ -358,7 +358,7 @@ The East African Legislative Assembly's accounts committee reported that Burundi
 
 **[Rapport annuel sur les systèmes et moyens de paiement et leur surveillance 2025](https://www.brb.bi/sites/default/files/2026-11/RAPPORT%20ANNUEL%20SUR%20LES%20SYSTEMES%20ET%20MOYENS%20DE%20PAIEMENT%20ET%20LEUR%20SURVEILLANCE%202025.pdf)** — Banque de la République du Burundi, 1 November 2026
 
-BRB 2025: national switch volume down 31.7%, 7 of 15 banks connected; ISO 20022 and IPS go-lives set for 2026.
+The Bank of the Republic of Burundi posted its annual report on payment systems and their oversight for 2025 in November 2026. It records national switch volume down 31.7% and 7 of 15 banks connected. It lists ISO 20022 and instant-payment go-lives as planned for 2026.
 
 </div>
 

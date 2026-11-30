@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: MUS
 ledger_rows: 49
 not_held: 7
-record: 2ac82e7e4839
+record: ccf7800464fd
 ---
 
 # News, Oct – Nov 2026
@@ -756,7 +756,7 @@ La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Chal
 
 **[Highlights of Cabinet Meeting – Friday 27 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting-%20Friday%2027%20NOVEMBER%20%202026.pdf)** — Prime Minister's Office, Mauritius, 27 November 2026
 
-Free AI courses in English, French and Kreol Morisien on Springboard; foundation course for beginners; some certified.
+Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning Portal under the AI for All Inclusive initiative. The portal offers AI and digital courses in English, French and Kreol Morisien on Springboard. It includes a foundation course for people with no prior AI knowledge, and some courses carry certification.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: TUN
 ledger_rows: 67
 not_held: 4
-record: 64ebc5b92f31
+record: 1974c5cfb9d5
 ---
 
 # News, Oct – Nov 2026
@@ -368,7 +368,7 @@ Tunisia's trade ministry named a national electronic single window for import, e
 
 **[RNE-CNFCPP : un accord pour renforcer la formation continue en Tunisie](https://www.webmanagercenter.com/2026/11/27/578164/rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie/)** — Webmanagercenter, 27 November 2026
 
-Business registry and training centre convention; planned interoperability link for automated exchange of economic data.
+Tunisia's national business registry signed a cooperation agreement with the national continuing-training centre, reported on 27 November 2026. The agreement covers staff training. At the signing the two bodies also discussed an interoperability system for automated exchange of data and economic statistics. The signing date is not stated.
 
 </div>
 
@@ -944,7 +944,7 @@ Tunisia's Court of Audit has approved a strategy for using AI that covers 46 pos
 
 **[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Diwan Bot version 2 adapted for Tunisia's Court of Accounts as Sanad; shown at ARABOSAI workshop.
+Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
 
 </div>
 
@@ -988,7 +988,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[75 startups et 11 plans régionaux pour booster l’emploi en Tunisie](https://www.leconomistemaghrebin.com/2026/11/29/75-startups-et-11-plans-regionaux-pour-booster-lemploi-en-tunisie/)** — L’Économiste Maghrébin, 29 November 2026
 
-KOICA-ILO project: 75 ICT startups, 11 regional employment plans, all 24 governorates by end-2027; no amount given.
+The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-based startups, according to a KOICA statement reported on 29 November 2026. Eleven regional employment plans have been launched, with a target of covering all 24 governorates by the end of 2027. A digital tool is planned to track progress. No funding amount is given.
 
 </div>
 

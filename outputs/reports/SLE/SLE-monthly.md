@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: SLE
 ledger_rows: 37
 not_held: 4
-record: 92417a7d887e
+record: 37bdb40c495b
 ---
 
 # News, Oct – Nov 2026
@@ -64,7 +64,7 @@ Sierra Leone's Minister of Information tabled two bills in Parliament, SierraLoa
 
 **[Government Budget and Statement of Economic and Financial Policies for the Financial Year 2027 (Sierra Leone)](https://mof.gov.sl/wp-content/uploads/2026/11/Budget-Speech-November-2026.pdf)** — Ministry of Finance (Sierra Leone), 27 November 2026
 
-Sierra Leone FY2027 budget: NLe27.1bn domestic revenue, NLe32.7bn spending; Digital Governance Bill due in 2027.
+Sierra Leone's Minister of Finance delivered the Government Budget and Statement of Economic and Financial Policies for FY2027 in Parliament on 27 November 2026. It sets domestic revenue at NLe27.1 billion and spending at NLe32.7 billion. It lists a Digital Governance Bill for 2027.
 
 </div>
 
@@ -378,7 +378,7 @@ Sierra Leone's National Communications Authority stepped up a nationwide campaig
 
 **[Government of Sierra Leone to Require Bank Accounts to Be Linked to TIN or National ID Numbers](https://sierraloaded.sl/news/govt-require-bank-accounts-linked-tin-id/)** — Sierraloaded, 28 November 2026
 
-FY2027 budget proposal to cross-check transaction data against tax returns; no deadline or process given.
+Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to a Taxpayer Identification Number or National Identification Number, reported on 28 November 2026. The aim is to compare transaction data with tax returns. The statement also proposes that e-commerce operators register with the National Revenue Authority. It gives no implementation process or deadline.
 
 </div>
 
@@ -610,7 +610,7 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
 
 </div>
 

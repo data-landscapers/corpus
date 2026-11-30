@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: BWA
 ledger_rows: 30
 not_held: 5
-record: d49fbb7358fe
+record: ca91bfa8d1aa
 ---
 
 # News, Oct – Nov 2026
@@ -534,7 +534,7 @@ Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone,
 
 **[National Statistics are no longer locked away in dense PDF reports](https://www.linkedin.com/posts/statistics-botswana_openaccessweek-costofknowledge-statisticsbotswana-activity-7528040024047693824-8brg)** — Statistics Botswana (LinkedIn), 1 November 2026
 
-Interactive statistics dashboard launched for Open Access Week 2026; data portal active users up 60.8% in a year.
+Statistics Botswana launched an interactive statistics dashboard during Open Access Week 2026, in a LinkedIn post from November 2026. The post says active users of its data portal rose 60.8% in a year.
 
 </div>
 

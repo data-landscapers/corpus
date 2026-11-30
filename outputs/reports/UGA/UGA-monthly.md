@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: UGA
 ledger_rows: 69
 not_held: 11
-record: 3b64780ecfa9
+record: ca93d1b6d552
 ---
 
 # News, Oct – Nov 2026
@@ -556,7 +556,7 @@ Godfrey Mutabazi, director of Net Studios Africa, argues in a New Vision opinion
 
 **[BoU Urges Visa to Use Payments Data to Expand Credit for Small Businesses](https://softpower.ug/bou-urges-visa-to-use-payments-data-to-expand-credit-for-small-businesses/)** — SoftPower News, 27 November 2026
 
-Visa Kampala office opens 26 Nov 2026; one small firm in ten has formal credit; cybercrime cases 474 (2024), 412 (2025).
+Bank of Uganda's governor opened Visa's Kampala office on 26 November 2026. He urged Visa to use payments data to widen credit to small firms, with consent and privacy safeguards. About one small firm in ten has a formal loan. He said the bank is advancing the National Payment Switch. He put reported cybercrime cases at 474 in 2024 and 412 in 2025.
 
 </div>
 
@@ -1300,7 +1300,7 @@ The Open Contracting Partnership's registry lists Uganda's PPDA procurement data
 
 **[Statistics - Uganda Bureau of Statistics](https://www.ubos.org/datasets/)** — Uganda Bureau of Statistics, 9 November 2026
 
-Monthly CPI, PPI and CIPI, quarterly GDP and trade series as Excel tables; newest posting 9 Nov 2026.
+The Uganda Bureau of Statistics offers price indices and quarterly GDP and trade series as Excel tables. The price indices cover consumers, producers and construction, monthly. The newest posting, of 9 November 2026, is the Labour Market Survey report for July to September 2026.
 
 </div>
 

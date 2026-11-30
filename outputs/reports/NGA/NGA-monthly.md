@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: NGA
 ledger_rows: 159
 not_held: 8
-record: 6ee0496d5d5c
+record: a29501b81b5d
 ---
 
 # News, Oct – Nov 2026
@@ -604,7 +604,7 @@ Nigeria's NITDA began its first IPv6 migration readiness training for federal mi
 
 **[Nigerian Government Enterprise Architecture (NGEA), Version 2.0](https://nitda.gov.ng/wp-content/uploads/2026/11/NIGERIAN-GOVERNMENT-ENTERPRISE-ARCHITECTURE-NGEA_v2_2026.pdf)** — National Information Technology Development Agency (NITDA), 1 November 2026
 
-Replaces v1.0 of 2019; NIN as identity anchor, in-country hosting, IT project clearance, annual compliance checks.
+The National Information Technology Development Agency published Version 2.0 of the Nigerian Government Enterprise Architecture in November 2026. It replaces Version 1.0 of March 2019. It uses the National Identification Number as the main identity anchor and requires in-country primary hosting for classified data. It also requires clearance of IT projects and annual compliance checks.
 
 </div>
 
@@ -1088,7 +1088,7 @@ USTDA and AFRIDATA signed a US$1.87m grant for a Nigerian data centre feasibilit
 
 **[INFRAGORA picks Lagos Free Zone as site for $1bn data center](https://businessday.ng/news/article/infragora-picks-lagos-free-zone-as-site-for-1bn-data-center/)** — BusinessDay NG, 29 November 2026
 
-Non-binding heads of terms; up to 100 MW with Asaba; first capacity 2028; equity and financing undisclosed.
+INFRAGORA Global Capital named Lagos Free Zone as the first site for its AFRIDATA Nigeria data centre, under non-binding heads of terms reported on 29 November 2026. It puts the full build, with a second campus in Asaba, at USD 650 million to 1 billion and up to 100 MW. First capacity is targeted for 2028. Equity amounts and financing sources were not disclosed.
 
 </div>
 
@@ -1414,7 +1414,7 @@ Nigeria broke ground on a National Passport Booklet Manufacturing Centre in Abuj
 
 **[Why NIMC is linking Nigerians' identities across govt institutions](https://thesun.ng/why-nimc-is-linking-nigerians-identities-across-govt-institutions-coker-odusote-dg/)** — The Sun Nigeria, 27 November 2026
 
-DG interview: 147m NHIA numbers linked to NIN; TINs next; WhatsApp pre-enrolment; 34,000+ enrolment agents.
+In an interview published on 27 November 2026, the Director-General of Nigeria's National Identity Management Commission said the health insurance numbers of 147 million NIN holders have been linked to their NIN. Tax identification numbers are being linked next. She said WhatsApp pre-enrolment is due the following week and that the commission has over 34,000 enrolment agents.
 
 </div>
 
@@ -1428,7 +1428,7 @@ DG interview: 147m NHIA numbers linked to NIN; TINs next; WhatsApp pre-enrolment
 
 **[Jigawa launches database campaign to capture residents' identity](https://thesun.ng/jigawa-launches-database-campaign-to-capture-residents-identity/)** — The Sun Nigeria, 29 November 2026
 
-JISRIMA: 1,742,133 extra NIN enrolments since 2024; 3m+ residents still unenrolled; J-RIN state identity number.
+Jigawa State in Nigeria launched a 90-day National Identification Number enrolment campaign with the national identity commission, reported on 29 November 2026. The state's residents identity agency says it has recorded 1,742,133 additional enrolments since 2024. The campaign prepares for a state residents registration project.
 
 </div>
 
@@ -2540,7 +2540,7 @@ Applications opened for the Mastercard Foundation Technology Talent Services pro
 
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
-About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
 
 </div>
 
@@ -2554,7 +2554,7 @@ About 1,000 creators in five countries get Gemini and other AI tools; announced 
 
 **[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Free five-month Unity course from 15 Jan 2027; follows a fund for ten studios at USD 50k-200k each.
+Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
 
 </div>
 
@@ -2568,7 +2568,7 @@ Free five-month Unity course from 15 Jan 2027; follows a fund for ten studios at
 
 **[Niger Targets 35,000 Jobs For Vulnerable Groups](https://leadership.ng/niger-targets-35000-jobs-for-vulnerable-groups/)** — Leadership News, 28 November 2026
 
-Niger State, Nigeria: 80% women, 20% disabled, 40% rural; BPO policy framework phase begun with Tech4Dev.
+Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. The TTS Nigeria initiative is led by Tech4Dev with Mastercard Foundation support. Of the jobs, 80 per cent are for women, 20 per cent for people with disabilities and 40 per cent for rural residents. The state IT agency says the first phase, an outsourcing policy framework, has begun.
 
 </div>
 

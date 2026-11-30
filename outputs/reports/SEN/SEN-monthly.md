@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: SEN
 ledger_rows: 73
 not_held: 2
-record: f54a851fc3e2
+record: 09cffe5d3152
 ---
 
 # News, Oct – Nov 2026
@@ -358,7 +358,7 @@ Visa and Senegal's ministry of telecommunications and digital affairs signed a t
 
 **[New Deal technologique : Sonatel annonce 600 milliards de FCFA d'investissements et s'engage sur 16 projets prioritaires](https://www.osiris.sn/new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investissements.html)** — OSIRIS, 27 November 2026
 
-First follow-up committee, 27 Nov 2026; 16 of 63 projects incl. digital ID and X-Road; three-year non-exclusive deal.
+Senegal's telecoms ministry and Sonatel held the first follow-up committee of their three-year New Deal Technologique partnership on 27 November 2026. They selected 16 of the programme's 63 projects, including digital identity, X-Road interoperability and a single window. Sonatel said its network investment will exceed FCFA 600 billion by 2030.
 
 </div>
 

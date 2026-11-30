@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: GMB
 ledger_rows: 26
 not_held: 2
-record: 7b047f515b3b
+record: 8676426374da
 ---
 
 # News, Oct – Nov 2026
@@ -506,7 +506,7 @@ Eswatini's ICT ministry and Smart Africa opened a workshop on 7 October to devel
 
 **[Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295)** — World Bank (procurement notice; issuer Gambia Bureau of Statistics), 27 November 2026
 
-HISWACA-financed two-month consultancy; data science lab and GIS roadmap; EOIs due 11 Dec 2026.
+The Gambia Bureau of Statistics issued a request for expressions of interest on 27 November 2026 from consulting firms. The two-month assignment covers an IT needs assessment, data architecture design, GIS modernisation and a data science strategy, financed under the World Bank HISWACA project. Expressions of interest are due on 11 December 2026.
 
 </div>
 

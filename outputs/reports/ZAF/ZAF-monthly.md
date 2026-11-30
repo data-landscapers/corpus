@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: ZAF
 ledger_rows: 143
 not_held: 17
-record: 67555575f265
+record: 558378cc844a
 ---
 
 # News, Oct – Nov 2026
@@ -470,7 +470,7 @@ South African fintech Yoco secured a US$100 million credit facility from Victory
 
 **[Southern Africa Bilateral - Building Sustainable AI Innovation Hubs](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-400199-413)** — UK FCDO, 11 November 2026
 
-GBP 150,000 FCDO grant to sustain AIISA and its four university AI hubs, at DCDT's request; 2026-2030.
+The UK Foreign, Commonwealth and Development Office reports in its IATI file a commitment of GBP 150,000 for South Africa. The grant sustains the AI Institute of South Africa and its four university AI hubs, at the request of the Department of Communications and Digital Technologies. It covers 2026 to 2030.
 
 </div>
 
@@ -2370,7 +2370,7 @@ The Western Cape Government and Microsoft launched CAPEability AI on 17 November
 
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
-About 1,000 creators in five countries get Gemini and other AI tools; announced at Google's Johannesburg cloud summit.
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
 
 </div>
 
@@ -2384,7 +2384,7 @@ About 1,000 creators in five countries get Gemini and other AI tools; announced 
 
 **[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Free five-month Unity course from 15 Jan 2027; follows a fund for ten studios at USD 50k-200k each.
+Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
 
 </div>
 
@@ -2530,7 +2530,7 @@ South Africa's deputy minister in the Presidency, Nonceba Mhlauli, marked 30 yea
 
 **[Every municipality in numbers: a new MzansiData tool](https://mzansidata.co.za/posts/municipal-stats-tool)** — MzansiData, 10 November 2026
 
-Pages and CSVs for 257 municipalities; 220 of 240 under 8% repairs norm (2024/25); IEC data kept out of downloads.
+MzansiData launched a tool on 10 November 2026 covering each of South Africa's 257 municipalities. Each has a page and downloadable CSV files. In 2024/25, 220 of the 240 municipalities with figures spent less on repairs than the Treasury norm of 8% of asset value. Electoral Commission data is kept out of the downloads.
 
 </div>
 

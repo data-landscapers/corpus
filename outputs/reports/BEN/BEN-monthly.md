@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: BEN
 ledger_rows: 56
 not_held: 4
-record: 3928124c2688
+record: 02c2acf658f0
 ---
 
 # News, Oct – Nov 2026
@@ -798,7 +798,7 @@ On 17 November 2026 Benin's budget and civil service ministry presented a 2027 d
 
 **[Note circulaire n° 181/DGD/DBP/DLC/SP du 26.11.2026 relative à la dématérialisation de la déclaration des espèces transportées par les voyageurs sur la plateforme CUSTOMS WEBB](https://douanes.gouv.bj/wp-content/uploads/2026/11/NOTE-CIRCULAIRE-N°181-DU-26.11.2026-RELATIVE-A-LA-DEMATERIALISATION-DE-LA-DECLARATION-DES-ESPECES-EN-LIGNE-PAR-LES-VOYAGEURS_0001.pdf)** — Direction Générale des Douanes (Bénin), 26 November 2026
 
-Signed text with annexe, platform guide and notice; 5m/10m FCFA thresholds vs guide's single 5m; five-day validation.
+Benin's customs directorate signed Circular Note No. 181 on 26 November 2026. It moves travellers' cash declarations onto the CUSTOMS WEBB platform. The circular sets thresholds of 5 million CFAF for trips outside WAMU and 10 million CFAF within it, while the platform guide gives a single 5 million threshold. A declaration is validated within five days.
 
 </div>
 
@@ -806,7 +806,7 @@ Signed text with annexe, platform guide and notice; 5m/10m FCFA thresholds vs gu
 
 **[La douane fait déclarer en ligne les grosses sommes en espèces](https://entreprendre.bj/actu/declaration-especes-voyageurs-customs-webb/)** — Entreprendre.bj, 27 November 2026
 
-From 1 Dec 2026 under circular No. 181; free filing, five-day validation at the border; 5m and 10m FCFA thresholds.
+Entreprendre.bj reported on 27 November 2026 that from 1 December 2026 travellers entering or leaving Benin with banknotes above the BCEAO threshold must declare them on the CUSTOMS WEBB platform. Filing is free, and the declaration must be validated at the border office within five days. The thresholds are 5 million CFAF outside WAMU and 10 million within it.
 
 </div>
 
@@ -820,7 +820,7 @@ From 1 Dec 2026 under circular No. 181; free filing, five-day validation at the 
 
 **[Nearly zero paper goal: Finance Ministry agents trained in electronic mail management](https://beninwebtv.bj/en/nearly-zero-paper-goal-finance-ministry-agents-trained-in-electronic-mail-management/)** — Bénin Web TV, 27 November 2026
 
-Workshop 24-26 Nov 2026 run by the Directorate of Digital Transformation; tracking documents from receipt to archive.
+Benin's Ministry of Economy and Finance held a training workshop from 24 to 26 November 2026 on its Electronic Mail Management platform. The Directorate of Digital Transformation and Innovation ran it for staff from all the ministry's structures. It supports the stated aim of nearly zero paper.
 
 </div>
 

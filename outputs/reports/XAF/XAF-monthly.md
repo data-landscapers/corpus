@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: XAF
 ledger_rows: 121
 not_held: 3
-record: 42e794e02108
+record: 300acc66af58
 ---
 
 # News, Oct – Nov 2026
@@ -74,7 +74,7 @@ AU member states validated the African Continental Health Data Governance Framew
 
 **[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
 
-Rapid outcome document, 27 Nov 2026; health data governance framework launched; 90% digitalised PHC by 2035.
+Africa CDC published the outcome of its Addis Ababa public health conference on 27 November 2026. It launches the African Continental Health Data Governance Framework, for endorsement at the 2027 African Union Summit. It sets a target of 90% digitalised primary health care facilities by 2035. Forty-two Member States agreed to add a digital health budget line.
 
 </div>
 
@@ -770,7 +770,7 @@ Amini released Soma-1X Lite, an open-weight model with two billion parameters th
 
 **[CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health](https://africacdc.org/news-item/cphia-2026-closes-in-addis-ababa-africa-commits-to-finance-make-and-lead-its-own-health/)** — Africa CDC, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
-Closing release; Abiy launches AI and digital health roadmap and plans a pan-African AI university.
+Africa CDC issued its closing release for the fifth International Conference on Public Health in Africa in Addis Ababa on 27 November 2026. It reports 29,000 participants in person and 270,000 online. It records the Ethiopian prime minister launching an AI and digital health roadmap and announcing a plan for an AI university open to students across Africa.
 
 </div>
 
@@ -1614,7 +1614,7 @@ Heads of national statistics offices at the tenth Statistical Commission for Afr
 
 **[African Union consultative meeting advances preparations for the next cycle of SHaSA](https://statafric.au.int/en/news/press-releases/2026-11-27/au-consultative-meeting-advances-preparations-next-cycle-shasa)** — African Union Institute for Statistics (STATAFRIC), 27 November 2026
 
-Nairobi, 16-20 Nov 2026; review of SHaSA2 (2017-2026) and inputs to drafting the next strategy cycle.
+The African Union Institute for Statistics held a consultative meeting in Nairobi from 16 to 20 November 2026, reported on 27 November. It reviewed the Strategy for the Harmonisation of Statistics in Africa for 2017-2026 and gathered inputs for the next cycle. The press release records no adopted outcome.
 
 </div>
 
@@ -1990,7 +1990,7 @@ The Gates Foundation committed US$1,285,123 in October 2026 to Cenfri in Cape To
 
 **[Google — Indie Games Fund for Africa, 2026](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — Google Play (Google), 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
-Non-dilutive grants of USD 50k-200k to ten studios in Nigeria, South Africa, Ghana and Kenya; announced October 2026.
+Google Play said in October 2026 that ten game studios in Sub-Saharan Africa would share USD 1 million in grants. The grants take no equity and run from USD 50,000 to USD 200,000. Studios in Nigeria, South Africa, Ghana and Kenya also get mentorship and technical help.
 
 </div>
 
@@ -2132,7 +2132,7 @@ AfCFTA Secretariat head Wamkele Mene said in an interview published on 19 Novemb
 
 **[Invest & Connect by EMERGING Valley / Sokhna Maimouna Kabir Mbaye : « L’action de Digital Africa se situe en dehors des grands marchés traditionnels africains »](https://www.africapresse.paris/Invest-Connect-by-EMERGING-Valley-Sokhna-Maimouna-Kabir-Mbaye-L-action-de)** — AfricaPresse.Paris, 29 November 2026
 
-Fuzé: about EUR 6m of EUR 10m deployed in 78 startups, 17 countries; Seed Fund closing at EUR 30-50m, launch 2027.
+A Digital Africa investment associate gave an interview published on 29 November 2026. The Fuzé programme has deployed about EUR 6m of its EUR 10m, across 78 startups in 17 countries. The Seed Fund is closing. A new fund is planned for 2027, targeting EUR 30m and up to EUR 50m.
 
 </div>
 

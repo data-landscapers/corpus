@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: LBR
 ledger_rows: 35
 not_held: 6
-record: 51bdbfadeca9
+record: f23f1cf1d3f5
 ---
 
 # News, Oct – Nov 2026
@@ -68,7 +68,7 @@ Liberia's telecommunications authority consulted internet service providers, mob
 
 **[Liberia Unveils Landmark Data Protection Act](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/)** — Global News Network Liberia, 29 November 2026
 
-IIC unveils the Act as data protection authority, 25 November 2026; World Bank WARDIP-SOP-II support.
+Liberia's Independent Information Commission, the designated data protection authority, formally unveiled the Personal Data Protection and Privacy Act at a ceremony on 25 November 2026, reported on 29 November. The World Bank supported the event through WARDIP-SOP-II. The Commissioner called for government funding, institutional capacity and public awareness to enforce the Act.
 
 </div>
 

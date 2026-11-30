@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: DZA
 ledger_rows: 53
 not_held: 6
-record: ca4885fd04cb
+record: c996b2691e61
 ---
 
 # News, Oct – Nov 2026
@@ -686,7 +686,7 @@ Algeria's customs directorate opened an operations centre in Algiers on 14 Novem
 
 **[Numérisation : l'Algérie prépare des systèmes d'information de suivi de la consommation d'énergie et de carburants](https://www.expressdz.dz/2026/11/27/numerisation-lalgerie-prepare-des-systemes-dinformation-de-suivi-de-la-consommation-denergie-et-de-carburants/)** — L'Express DZ, 27 November 2026
 
-Fuel system to link about 2,650 service stations over sovereign IRIES network; electricity and gas system to follow.
+Algeria's High Commission for Digitalisation and the hydrocarbons and energy ministries held two coordination meetings on 26 November 2026. They began work on national information systems to track fuel, electricity and gas consumption. The fuel system is to link about 2,650 service stations over the IRIES secure network, and a working group will follow the electricity and gas system.
 
 </div>
 

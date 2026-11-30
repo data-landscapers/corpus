@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: SWZ
 ledger_rows: 43
 not_held: 3
-record: c7aeb1c64bd8
+record: edc7091b61bf
 ---
 
 # News, Oct – Nov 2026
@@ -428,7 +428,7 @@ The Eswatini Revenue Service says people with several sources of income must fil
 
 **[CBE opens investment door to nation from E500](https://www.eswatiniobserver.com/cbe-retail-bond-programme-investment-e500/)** — Eswatini Observer, 28 November 2026
 
-From E500 on a basic phone, no bank account; in-house CBE platform; go-live 1 April 2027; in development since 2018.
+The Central Bank of Eswatini launched a Retail Bond Programme on 27 November 2026 that lets citizens buy government securities from E500. The governor said a basic mobile phone is enough, with no smartphone or bank account needed. The platform is linked to the national payment system and is due to go live on 1 April 2027.
 
 </div>
 
@@ -436,7 +436,7 @@ From E500 on a basic phone, no bank account; in-house CBE platform; go-live 1 Ap
 
 **[E500 opens door for emaSwati to invest in govt bonds](https://times.co.sz/49494/business/e500-opens-door-for-emaswati-to-invest-in-govt-bonds/)** — Times of Eswatini, 29 November 2026
 
-Conventional T-bills and bonds need E10 000; retail bonds pay six-monthly coupons; go-live 1 April 2027.
+The Central Bank of Eswatini launched its Retail Bond Programme on 27 November 2026, reported on 29 November. It sets a minimum of E500, against E10,000 for conventional Treasury bills and government bonds. Interest is paid every six months, and the programme goes live on 1 April 2027.
 
 </div>
 

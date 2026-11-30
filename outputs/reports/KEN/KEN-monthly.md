@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: KEN
 ledger_rows: 137
 not_held: 5
-record: 12440ec9561d
+record: 5acce1b03988
 ---
 
 # News, Oct – Nov 2026
@@ -2026,7 +2026,7 @@ A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. 
 
 **[Govt admits Kenya has no dedicated AI budget despite growing risks](https://peopledaily.digital/news/govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks)** — People Daily (Kenya), 28 November 2026
 
-No AI line in the 2026/27 budget; AI policy to Cabinet by December 2026, AI Bill work from January 2027.
+Kenya's ICT ministry told MPs on 27 November 2026 that the 2026/27 national budget has no dedicated allocation for AI. It plans to send the draft AI and Other Emerging Technologies Policy to Cabinet by December 2026. It plans to begin work on an AI Bill with the Attorney-General in January 2027.
 
 </div>
 

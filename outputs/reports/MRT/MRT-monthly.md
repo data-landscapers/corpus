@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: MRT
 ledger_rows: 28
 not_held: 3
-record: 59605a49dd95
+record: e735e637d9b6
 ---
 
 # News, Oct – Nov 2026
@@ -58,7 +58,7 @@ UNCTAD says Mauritania's digital transformation ministry was to launch its Natio
 
 **[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
 
-ESCWA aids AI classification and ethics frameworks, gen-AI guidelines, AI strategy 2025-2029, digital strategy review.
+On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretary restated the commission's support for the country. She said ESCWA is helping the digital transformation ministry with frameworks for classifying AI systems and guidelines on generative AI. It has also supported a review of the 2025-2028 digital strategy and the 2025-2029 AI strategy. The statement also covers financing, renewable energy and social protection.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: EGY
 ledger_rows: 89
 not_held: 33
-record: 5cd4d9f02e1c
+record: f386f2a50517
 ---
 
 # News, Oct – Nov 2026
@@ -156,7 +156,7 @@ Egypt's Financial Regulatory Authority licensed Souhoola to provide fintech-base
 
 **[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
 
-Flend gets final SME-finance fintech licence; Lucky temporary consumer-finance one, filed before Decision 43/2026 freeze.
+Egypt's Financial Regulatory Authority announced on 29 November 2026 that it granted Flend a final licence for fintech-based SME finance and Lucky a temporary licence for fintech-based consumer finance. Lucky applied before Board Decision No. 43 of 2026 stopped new applications of that kind. Both firms handle electronic customer identification and contracting through named providers.
 
 </div>
 
@@ -248,7 +248,7 @@ Egypt's National Council for Human Rights sent a memorandum to the cabinet, the 
 
 **[رئيس الوزراء يستعرض مُسودة مشروع قانون تنظيم وإتاحة البيانات وتداول المعلومات](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85-%D8%B3%D9%88%D8%AF%D8%A9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A5%D8%AA%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/)** — State Information Service, 29 November 2026
 
-Prime minister's meeting with ICT, information and justice ministers on the bill; final text being readied for Cabinet.
+Egypt's Prime Minister Mostafa Madbouly met four ministers on 29 November 2026 to review a draft law on data and information. The law would regulate data and make it available. The cabinet spokesman said ministries are working towards a final text for the Cabinet.
 
 </div>
 
@@ -292,7 +292,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[اشتراط الموافقة المسبقة من العميل.. "الرقابة المالية" تلزم الشركات بتعديل وثائق التأمين التزامًا بقانون حماية البيانات الشخصية](https://fra.gov.eg/fra_news/%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%a8%d9%82%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d9%8a%d9%84-%d8%a7%d9%84/)** — Financial Regulatory Authority (Egypt), 29 November 2026
 
-Six months to add a mandated consent clause to policies; disclosure limited to necessary data, marketing use barred.
+Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced on 29 November 2026. It requires insurers to get customers' prior written consent before disclosing insurance data to insurance bodies and credit-rating or credit-inquiry companies. Insurers have six months to amend policies and applications. Consent may not be used for marketing.
 
 </div>
 
@@ -618,7 +618,7 @@ Raya Holding conditionally approved up to US$60m to buy an unnamed operating dat
 
 **["راية القابضة" تستهدف 20% من سوق مراكز البيانات في مصر](https://www.alarabiya.net/aswaq/exclusive/2026/11/29/%D8%B1%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D8%B6%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-20-%D9%85%D9%86-%D8%B3%D9%88%D9%82-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1)** — Al Arabiya Business, 29 November 2026
 
-CEO interview, 29 Nov 2026; market seen at 100 MW; USD 145m GPX deal awaits approvals; digital-bank licence bid.
+In an interview of 29 November 2026, the chief executive of Raya Holding said the company aims for 20 per cent of Egypt's data centre market by 2030. He expects the market to reach 100 MW. He said the USD 145m GPX Egypt purchase awaits procedural approvals and that about 35 per cent will be bank-financed. He also said Raya is part of a group applying for a digital bank licence.
 
 </div>
 
@@ -626,7 +626,7 @@ CEO interview, 29 Nov 2026; market seen at 100 MW; USD 145m GPX deal awaits appr
 
 **[Raya Holding to acquire GPX Egypt in $145m deal](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Daily News Egypt, 29 November 2026
 
-Up to 7.6 MW carrier-neutral capacity; closing expected H1 2027; Raya board approved up to $60m equity in September 2026.
+Raya Holding said on 29 November 2026 that Raya Data Center will buy all of GPX Egypt for USD 145m, with Africa50. Closing is expected in the first half of 2027, subject to regulators. GPX Egypt runs carrier-neutral data centres with potential capacity of up to 7.6 MW.
 
 </div>
 
@@ -634,7 +634,7 @@ Up to 7.6 MW carrier-neutral capacity; closing expected H1 2027; Raya board appr
 
 **[Raya Holding — acquisition of GPX Egypt, 2026](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Raya Holding for Financial Investments, 29 November 2026
 
-Equity, definitive agreements announced 29 Nov 2026 for 100% of GPX Egypt; with Africa50; closing expected H1 2027.
+Raya Holding, through its Raya Data Center subsidiary, signed definitive agreements to acquire 100 per cent of GPX Egypt in a USD 145m equity transaction, announced on 29 November 2026. Africa50 is a strategic partner, with its contribution not stated. Closing is expected in the first half of 2027.
 
 </div>
 

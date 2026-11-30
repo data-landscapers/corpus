@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: SDN
 ledger_rows: 40
 not_held: 5
-record: b13c9242abd7
+record: a21b5a6f1766
 ---
 
 # News, Oct – Nov 2026
@@ -540,7 +540,7 @@ The Central Bank of Sudan signed a contract in November 2026 for a national inst
 
 **[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
 
-Omdurman, 29 Nov 2026; Baladna and Isali e-collection; sovereign decision for full e-payment by 2027.
+Sudan's Ministry of Federal Governance and Rural Development opened a workshop in Omdurman on 29 November 2026, with the finance and digital transformation ministries, on coordinating digital transformation between the centre and the states. Khartoum's governor cited the Baladna platform and the Isali receipt system. He welcomed a decision to move fully to electronic payment by 2027.
 
 </div>
 

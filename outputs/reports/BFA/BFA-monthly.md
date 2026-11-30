@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: BFA
 ledger_rows: 51
 not_held: 6
-record: 03f7af63d93e
+record: d90f2487b1ce
 ---
 
 # News, Oct – Nov 2026
@@ -356,7 +356,7 @@ Burkina Faso's digital-transition minister said 80 citizen service houses have b
 
 **[Burkina Faso : La 21e Semaine du Numérique s’ouvre avec un accent sur la transformation digitale sécurisée et inclusive](https://digitalmagazine.bf/2026/11/28/burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la-transformation-digitale-securisee-et-inclusive/)** — Digital Magazine Burkina, 28 November 2026
 
-Moov Africa Burkina pledges in-country data centre, about 800 sites, internet prices cut up to 65%, 20,000 FCFA 4G phone.
+Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st Digital Week on 24 November, themed on technological sovereignty. Moov Africa Burkina announced an in-country data centre and about 800 sites. It also announced internet price cuts of up to 65% and a 4G phone at 20,000 FCFA.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: MWI
 ledger_rows: 45
 not_held: 28
-record: 2fdaa60d5c35
+record: 06126fc01f0d
 ---
 
 # News, Oct – Nov 2026
@@ -486,7 +486,7 @@ The Reserve Bank of Malawi's upgraded interbank transfer and settlement system, 
 
 **[Going cashless a good idea, but…](https://mwnation.com/going-cashless-a-good-idea-but/)** — Nation Online (Malawi), 28 November 2026
 
-Active wallets 44.8% to ~41.7%, merchant share 7.7% to 7.2%; fee cuts meet forex and diesel costs; poverty premium.
+An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi gave at its payments conference in Lilongwe. Registered mobile money wallets rose from 19.9 million in 2025 to 22.8 million, while the share active within 30 days fell from 44.8 to about 41.7 per cent. The merchant share of transactions fell from 7.7 to 7.2 per cent. The author doubts that providers can cut fees given their foreign-currency and diesel costs.
 
 </div>
 
@@ -714,7 +714,7 @@ The Reserve Bank of Malawi issued fintech PayChangu payment service provider lic
 
 **[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
 
-Third cohort; 7,500+ youth reached over three cohorts; seed grants up to USD 500; DOT and Mastercard Foundation.
+MHUB graduated 40 youth leaders from the third cohort of its Going Beyond programme, reported on 28 November 2026. Graduates train other young people in digital business skills, with support from Digital Opportunity Trust and the Mastercard Foundation. MHUB says the three cohorts have reached more than 7,500 young people. Competitive seed grants of up to USD 500 are available.
 
 </div>
 
@@ -828,7 +828,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[Reports](https://mera.mw/reports-presentations/)** — Malawi Energy Regulatory Authority, 8 November 2026
 
-Energy regulator posts annual reports, fuel-import data and highlights; latest November 2026.
+The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel import data and other documents. The newest item, dated 8 November 2026, is guidelines for reporting fuel malpractice and for rewards. The page also lists the 2024-2025 fuel imports report from April 2026 and the 2024/25 annual report from February 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: SSD
 ledger_rows: 12
 not_held: 7
-record: e6db44b97ac2
+record: a8d27cba6830
 ---
 
 # News, Oct – Nov 2026
@@ -282,7 +282,7 @@ UNESCO profiled South Sudan's first media and information literacy centre, at Ju
 
 **[Reports](https://mofp.gov.ss/publications/reports)** — Ministry of Finance and Planning, Republic of South Sudan, 1 November 2026
 
-130 documents; draft budget book FY2025-26, World Bank safeguard plans, public-servant biometric headcount notice.
+South Sudan's Ministry of Finance and Planning lists 130 documents on its reports page. The newest is dated 28 November 2026. The first page includes the draft budget book for FY2025-26 and World Bank safeguard plans. It also carries a notice on a biometric headcount of public servants.
 
 </div>
 

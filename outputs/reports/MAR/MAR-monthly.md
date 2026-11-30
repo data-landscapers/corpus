@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: MAR
 ledger_rows: 54
 not_held: 13
-record: fa2c22d0a6d6
+record: 33c23a803948
 ---
 
 # News, Oct – Nov 2026
@@ -660,7 +660,7 @@ Morocco's land conservation agency, ANCFCC, has opened an online service for own
 
 **[إطلاق المنصة الوطنية «Sijil Coop» لرقمنة المساطر القانونية للتعاونيات وتعزيز الحكامة الرقمية للقطاع التعاوني بالمغرب](https://mtaess.gov.ma/ar/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-sijil-coop-%D9%84%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3/)** — Ministère délégué chargé de l'Artisanat et de l'Économie sociale et solidaire (Maroc), 28 November 2026
 
-Cooperatives' name approval, court-register entry, annual filings and deregistration online; with justice ministry, ODCO.
+Morocco launched Sijil Coop on 28 November 2026, a national platform for cooperatives. It moves their legal steps online, from name certification and court registration to year-end filings and deregistration. The crafts and social economy ministry built it with the justice ministry and the Office du Développement de la Coopération. More than 150 people attended the launch.
 
 </div>
 

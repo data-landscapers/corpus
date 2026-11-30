@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: MLI
 ledger_rows: 27
 not_held: 1
-record: 7620da886b97
+record: b8690d0c8573
 ---
 
 # News, Oct – Nov 2026
@@ -352,7 +352,7 @@ Mali's Justice Minister, Mamoudou Kassogué, announced that the e-justice platfo
 
 **[Abdoulaye Imrane Toure  sur la modernisation de l'administration domaniale et foncière : "A travers ce portail électronique, notre ambition est de rapprocher davantage l'Administration foncière des citoyens"](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)** — Maliweb (Aujourd'hui-Mali), 28 November 2026
 
-DGDC portal live 19 Nov 2026; land notices, cadastral search, online filing; SITFI roll-out, archive digitisation.
+Mali's land and cadastre directorate launched a website and an online services portal on 19 November 2026, according to a report of 28 November. The minister for urban planning and land said the portal is meant to bring land administration closer to citizens. The report presents it as one step in a wider land modernisation effort.
 
 </div>
 

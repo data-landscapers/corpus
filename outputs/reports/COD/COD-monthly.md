@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: COD
 ledger_rows: 66
 not_held: 6
-record: 3920c0b84bd1
+record: d232ce69a7f0
 ---
 
 # News, Oct – Nov 2026
@@ -1198,7 +1198,7 @@ Summarised under [Registries](#registries).
 
 **[Données Ouvertes — Émissions GES de la RDC | MNV RDC](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)** — Ministère de l'Environnement et Développement durable, République démocratique du Congo, 1 November 2026
 
-GHG inventory 2000-2016 as CSV and keyless REST API under CC-BY 4.0; 1,027 records, 26 provinces, NDC 3.0 series.
+The Democratic Republic of the Congo's environment ministry runs an open data page for its greenhouse gas inventory. The data covers 2000-2016, under a CC-BY 4.0 licence. It is offered as CSV and through a REST API that needs no key. It holds 1,027 records across 26 provinces, with the NDC 3.0 series.
 
 </div>
 

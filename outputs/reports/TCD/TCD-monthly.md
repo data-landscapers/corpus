@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: TCD
 ledger_rows: 31
 not_held: 23
-record: 9cddf5de496e
+record: f33e8b9cafa3
 ---
 
 # News, Oct – Nov 2026
@@ -624,7 +624,7 @@ Chad's Centre de Documentation et d'Information Géographique presented a water-
 
 **[Données ouvertes · Plateforme de l'Observatoire Tchadien des Finances Publiques](https://www.observatoire.td/donnees)** — Observatoire Tchadien des Finances Publiques, 29 November 2026
 
-9 datasets, 600+ records as JSON API, Excel, CSV: budget, oil contracts, mining titles; non-commercial reuse only.
+The Chad Public Finance Observatory's open data page, last synchronised on 29 November 2026, lists nine datasets with more than 600 records. They cover the state budget, oil contracts and mining titles, and are available as a JSON API, Excel and CSV. Reuse is limited to non-commercial purposes.
 
 </div>
 

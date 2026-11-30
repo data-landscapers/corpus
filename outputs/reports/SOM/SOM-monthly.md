@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: SOM
 ledger_rows: 33
 not_held: 1
-record: fde8cb4be008
+record: f8540d0df36d
 ---
 
 # News, Oct – Nov 2026
@@ -92,7 +92,7 @@ Somalia's House of the People passed the Digital Transactions Bill on 21 October
 
 **[Somali Upper House Approves Cybersecurity Bill to Strengthen Digital Security](https://sonna.so/en/article/Somali-Upper-House-Approves-Cybersecurity-Bill-to-Strengthen-Digital-Security)** — Somali National News Agency (SONNA), 28 November 2026
 
-Federal Parliament upper chamber passes bill; minister cites data, systems and critical-infrastructure protection.
+Somalia's Upper House of the Federal Parliament approved the Cybersecurity Bill, according to a report of 28 November 2026. The communications and technology minister attended the session. He said the bill supports protection of citizens' data, digital systems and critical infrastructure.
 
 </div>
 
@@ -100,7 +100,7 @@ Federal Parliament upper chamber passes bill; minister cites data, systems and c
 
 **[Somali Upper House Approves Cybersecurity Bill](https://somaliprobe.com/somali-upper-house-approves-cybersecurity-bill/)** — Somali Probe, 29 November 2026
 
-27 for, one abstention, 28 Nov 2026; SOM-CIRT created; final text unpublished; e-governance bill at first reading.
+Somalia's Upper House passed the Cybersecurity Bill at third reading on 28 November 2026, with 27 senators in favour and one abstaining, and sent it to the presidency. The law sets roles for the communications ministry and the National Communications Authority and creates an incident response team, SOM-CIRT. The final text has not been published. The same sitting gave an Electronic Governance Bill its first reading.
 
 </div>
 

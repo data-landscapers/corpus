@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: MDG
 ledger_rows: 38
 not_held: 5
-record: d8cacfd60409
+record: 4d211d7dcecd
 ---
 
 # News, Oct – Nov 2026
@@ -636,7 +636,7 @@ Madagascar's National Assembly runs an online portal for public consultations on
 
 **[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
 
-Workshop 16-20 Nov 2026; first fully digital census; CAPI tablets, live QC dashboards, microdata release.
+Madagascar's statistics institute INSTAT held a five-day workshop in Antananarivo from 16 to 20 November 2026, with UNECA technical support and UNFPA funding. It trained census teams on digital tools for the fourth population and housing census, including quality-control dashboards, tablet-based collection and data security. INSTAT says this will be the country's first census run entirely with digital tools.
 
 </div>
 

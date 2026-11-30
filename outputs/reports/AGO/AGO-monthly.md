@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: AGO
 ledger_rows: 38
 not_held: 6
-record: 4cb1dbd4d9f8
+record: 590b255cdd81
 ---
 
 # News, Oct – Nov 2026
@@ -356,7 +356,7 @@ Angola's National Assembly approved in detail on 30 October 2026 two chapters of
 
 **[La nouvelle loi sur l'identification civile et criminelle consacre la carte d'identité comme document unique](https://fr.allafrica.com/stories/202611280192.html)** — Angola Press Agency (ANGOP), via AllAfrica, 27 November 2026
 
-Adopted unanimously 27 Nov 2026; first card free; minimisation and traceability rules for biometric data; awaits gazette.
+Angola's National Assembly adopted the Law on Civil and Criminal Identification unanimously on 27 November 2026. The identity card becomes the single mandatory identification document, free on first issue. The law sets principles of legality, proportionality, minimisation and traceability for data in the identification database. It awaits publication in the official gazette.
 
 </div>
 
@@ -370,7 +370,7 @@ Adopted unanimously 27 Nov 2026; first card free; minimisation and traceability 
 
 **[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
 
-Over 5 million adults updated since 15 June; 648 BUAP counters; 16 million target by 31 March 2027.
+Angola's government began preparing the official electoral registration of citizens abroad on 27 November 2026, at a meeting of heads of diplomatic and consular missions in Luanda. The government says over five million adults have updated their registration since 15 June through 648 one-stop counters. It targets about 16 million by 31 March 2027.
 
 </div>
 
@@ -570,7 +570,7 @@ Angola's National Assembly launched the O Meu Parlamento mobile app and a redesi
 
 **[PR aprova investimento de 88,5 milhões USD para modernizar gestão da água em Benguela com recurso a linha de crédito da Gemcorp](https://www.novojornal.co.ao/politica/detalhe/pr-aprova-investimento-de-885-milhoes-usd-para-modernizar-gestao-da-agua-em-benguela-com-recurso-a-linha-de-credito-da-gemcorp-76310.html)** — Novo Jornal, 26 November 2026
 
-USD 88.4m direct award; about USD 23m for smart prepaid meters; works USD 85.9m, supervision USD 2.5m.
+Novo Jornal reported on 26 November 2026 that Angola's President approved a direct award of USD 88.4 million for the Benguela provincial water utility, using the Gemcorp credit line. Works account for USD 85.9 million and supervision for USD 2.5 million. About USD 23 million is for smart prepaid meters.
 
 </div>
 

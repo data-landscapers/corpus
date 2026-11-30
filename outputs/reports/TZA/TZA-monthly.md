@@ -5,7 +5,7 @@ period: 2026-10-01 to 2026-11-30
 place: TZA
 ledger_rows: 70
 not_held: 4
-record: 65dc7d05fe62
+record: 242836fda781
 ---
 
 # News, Oct – Nov 2026
@@ -928,7 +928,7 @@ Tanzania's Fair Competition Commission is running user acceptance testing of FCC
 
 **[Govt injects 4.3bn/- into TPC digital overhaul](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/govt-injects-43bn-into-tpc-digital-overhaul-2026-11-28-152814)** — The Guardian (Tanzania), 28 November 2026
 
-UCSAF: TSh 2.5bn spent, 1.8bn for 2026/27; 31 rural postal centres under construction; handhelds for remote transactions.
+Tanzania's Universal Communications Service Access Fund has committed TSh 4.3bn to modernising the Tanzania Posts Corporation, reported on 28 November 2026. Of this, TSh 2.5bn was spent on ICT equipment over four years and TSh 1.8bn is allocated for 2026/27. Work has begun on 31 postal service centres in underserved areas, and staff have been issued handheld devices.
 
 </div>
 
@@ -936,7 +936,7 @@ UCSAF: TSh 2.5bn spent, 1.8bn for 2026/27; 31 rural postal centres under constru
 
 **[MKAMA: TEHAMA NI CHACHU YA KUBORESHA HUDUMA ZA POSTA NCHINI](https://www.mawasiliano.go.tz/news/mkama-tehama-ni-chachu-ya-kuboresha-huduma-za-posta-nchini)** — Ministry of Communication and Information Technology (Tanzania), 28 November 2026
 
-Ministry account of UCSAF ICT handover to Posta, 26 Nov 2026; post office recast as hub for e-government and e-commerce.
+Tanzania's Deputy Minister of Communication and Information Technology spoke on 26 November 2026 at the handover of ICT equipment from the Universal Communications Service Access Fund to the Tanzania Posts Corporation. He said postal operators worldwide are becoming hubs for digital services, e-commerce, financial services and e-government. He asked the corporation to use the equipment well.
 
 </div>
 
