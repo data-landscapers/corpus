@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: dpi.mis
 places: DZA; AGO; BEN; BWA; BFA; BDI; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8b640103aa44
+record: 6656de9795d9
 ---
 
 # News, Oct – Nov 2026
@@ -779,6 +779,20 @@ Ghana's finance minister is overseeing a relaunch of the Integrated Financial Ma
 **[Health Minister directs integration of DHIMS and GHIMS to unify health data systems](https://www.myjoyonline.com/health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-systems/)** — MyJoyOnline, 24 November 2026
 
 Ghana's Health Minister told Parliament on 24 November 2026 that he had ordered DHIMS and GHIMS merged into one health information system. The state now owns its health-information software and middleware, he said. An earlier dispute with the vendor remains under security investigation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Justice Plus electronic filing, authentication and service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Supreme Court and the Court of Appeal go paperless on 2 January](https://3news.com/news/supreme-court-paperless-2027)** — 3News, 28 November 2026
+
+Ghana's Chief Justice said at the internal launch of the E-Justice Plus software on 26 November 2026 that filing, authentication and service at the Supreme Court and Court of Appeal will be paperless from 2 January 2027. A pilot began on 22 November. The High Court is to follow.
 
 </div>
 

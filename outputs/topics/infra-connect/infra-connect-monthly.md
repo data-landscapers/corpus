@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
-record: b836dddbc07a
+record: 89014c420980
 ---
 
 # News, Oct – Nov 2026
@@ -1236,7 +1236,7 @@ Guinea-Bissau's ICT regulator ARN-TIC opened a public consultation on a draft re
 
 **[Guinea-Bissau - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)** — International Telecommunication Union, 1 November 2026
 
-Minister at PP-26: gwIXP nearly done, 2,300 km backbone tender, national cloud to centralise dispersed state data.
+Guinea-Bissau's telecommunications minister gave a policy statement at the ITU Plenipotentiary Conference in Doha in November 2026. He said the national internet exchange point is nearly complete and that a tender for a 2,300 km backbone is under way. He also said a national cloud would centralise state data now held in dispersed locations.
 
 </div>
 

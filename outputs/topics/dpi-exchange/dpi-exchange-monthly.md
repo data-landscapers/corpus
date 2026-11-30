@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: dpi.exchange
 places: DZA; AGO; BEN; BFA; BDI; CMR; TCD; CIV; DJI; COD; EGY; GAB; GHA; GIN; GNB; KEN; LSO; LBY; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: f5d67be6a6aa
+record: 999857a5078d
 ---
 
 # News, Oct – Nov 2026
@@ -990,6 +990,20 @@ Tunisia's interior ministry, answering a deputy's written question, said its pla
 **[Foreign Trade: Ministry Simplifies Procedures Via Electronic Single Window - Tunisia Online News](https://www.tunisiaonlinenews.com/foreign-trade-ministry-simplifies-procedures-via-electronic-single-window/)** — Tunisia Online News, 17 November 2026
 
 Tunisia's trade ministry named a national electronic single window for import, export and transit as a priority under the WTO Trade Facilitation Agreement. It said this at the third meeting of the national monitoring commission, on about 16 November 2026. The ministry called for funding requests to international partners to finance the system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business register and continuing-training centre interoperability link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RNE-CNFCPP : un accord pour renforcer la formation continue en Tunisie](https://www.webmanagercenter.com/2026/11/27/578164/rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie/)** — Webmanagercenter, 27 November 2026
+
+Tunisia's national business registry signed a cooperation agreement with the national continuing-training centre, reported on 27 November 2026. The agreement covers staff training. At the signing the two bodies also discussed an interoperability system for automated exchange of data and economic statistics. The signing date is not stated.
 
 </div>
 

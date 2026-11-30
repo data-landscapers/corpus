@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; CPV; CAF; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MUS; MAR; MOZ; NGA; RWA; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
-record: fdad8cd5f9b7
+places: DZA; AGO; BEN; BFA; CPV; CAF; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MUS; MAR; MOZ; NGA; RWA; SLE; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
+record: ccc35bdcbd31
 ---
 
 # News, Oct – Nov 2026
@@ -48,6 +48,8 @@ record: fdad8cd5f9b7
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
@@ -57,6 +59,8 @@ record: fdad8cd5f9b7
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -435,6 +439,20 @@ Generation Ghana said on 18 November 2026 that it aims to place 50,000 young peo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -580,6 +598,22 @@ Libya's Ministry of Social Affairs and the Minister of State for Digital Economy
 **[Madagascar Partners with Orange to Strengthen Digital Skills and Vocational Training](https://techafricanews.com/2026/10/14/madagascar-orange-digital-skills-vocational-training/)** — Tech Africa News, 14 October 2026
 
 Madagascar's Ministry of Technical Education and Vocational Training signed a partnership with Orange Madagascar on 8 October on digital-skills training and matching vocational courses to labour-market demand. No budget or targets were given.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MHUB Going Beyond programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
+
+MHUB graduated 40 youth leaders from the third cohort of its Going Beyond programme, reported on 28 November 2026. Graduates train other young people in digital business skills, with support from Digital Opportunity Trust and the Mastercard Foundation. MHUB says the three cohorts have reached more than 7,500 young people. Competitive seed grants of up to USD 500 are available.
 
 </div>
 
@@ -777,6 +811,48 @@ Applications opened for the Mastercard Foundation Technology Talent Services pro
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Play, Unity and GameUp Academy game-development programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technology Talent Services (TTS) Nigeria initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger Targets 35,000 Jobs For Vulnerable Groups](https://leadership.ng/niger-targets-35000-jobs-for-vulnerable-groups/)** — Leadership News, 28 November 2026
+
+Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. The TTS Nigeria initiative is led by Tech4Dev with Mastercard Foundation support. Of the jobs, 80 per cent are for women, 20 per cent for people with disabilities and 40 per cent for rural residents. The state IT agency says the first phase, an outsourcing policy framework, has begun.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -839,6 +915,22 @@ The Korea International Cooperation Agency and the Rwanda TVET Board held a cere
 **[From Investments to Integration: Building a Resilient Digital Learning System in Rwanda](https://www.worldbank.org/en/news/feature/2026/11/24/building-resilient-digital-learning-system-rwanda-mastercard-fdn)** — World Bank, 24 November 2026
 
 The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board upgraded its Moodle e-learning platform. The new version adds a mobile app and serves English training across 16 Teacher Training Colleges. A pilot in six model schools includes AI literacy training for teachers.
+
+</div>
+
+</div>
+
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
 
 </div>
 
@@ -979,6 +1071,34 @@ The Western Cape Government and Microsoft launched CAPEability AI, a programme o
 **[Western Cape Government partners with Microsoft to prepare residents for the AI economy](https://www.westerncape.gov.za/department-premier/article/western-cape-government-partners-microsoft-prepare-residents-ai-economy)** — Western Cape Government, 19 November 2026
 
 The Western Cape Government and Microsoft launched CAPEability AI on 17 November 2026, with Microsoft Elevate. It offers AI and digital-skills training, job-readiness support and routes to entrepreneurship for residents aged 18 to 35. It will run through 83 provincial eCentres and 375 public library service points.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
+
+Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Play, Unity and GameUp Academy game-development programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
 
 </div>
 

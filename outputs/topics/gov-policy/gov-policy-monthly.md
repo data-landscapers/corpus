@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: gov.policy
 places: AGO; BEN; BWA; CMR; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZMB; ZWE
-record: b4eb936850c8
+record: 3051a5043a93
 ---
 
 # News, Oct – Nov 2026
@@ -539,6 +539,14 @@ Preparatory work for Gabon's national AI strategy closed in Libreville on 30 Sep
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Intelligence artificielle : la Stratégie nationale 2026-2030 entre en phase de consolidation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/)** — Agence Gabonaise de Presse, 28 November 2026
+
+Gabon's digital economy ministry and UNDP held a working session on 27 November 2026 on the National AI Strategy for 2026-2030. They set the timetable for its adoption. Review by experts and administrations, re-reading workshops and consultation of the private sector come next. The strategy has five pillars, from data, compute and security to trust, ethics and regulation.
+
+</div>
+
 </div>
 
 ## Ghana
@@ -693,7 +701,7 @@ Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable c
 
 **[مقترح السياسة الوطنية للحوسبة السحابية لدولة ليبيا 2026-2030](https://www.gia.gov.ly/wp-content/uploads/2026/10/2600106A-Libya-GIA-CC-WEB.pdf)** — الهيئة العامة للمعلومات, 1 October 2026
 
-GIA proposal: cloud first, four-tier data classification, secret and restricted state data kept in Libya.
+Libya's General Information Authority posted a proposed national cloud computing policy for 2026-2030 in October 2026. The text is a proposal, not an adopted policy. It sets a cloud-first approach and four tiers of data classification, and it keeps secret and restricted state data in Libya.
 
 </div>
 
@@ -792,6 +800,20 @@ The Malawi Police Service launched its 2026-2031 Strategic Development Plan in L
 **[Launch of the National E-commerce Strategy of Mauritania](https://unctad.org/meeting/launch-national-e-commerce-strategy-mauritania-0)** — UNCTAD, 12 November 2026
 
 UNCTAD says Mauritania's digital transformation ministry was to launch its National E-commerce Strategy 2026-2030 on 12 November 2026. The strategy builds on a 2023 eTrade Readiness Assessment and was funded by GIZ and UNCTAD's core donors (Australia, Switzerland and the Netherlands). A development partners' roundtable was set for 13 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Electronic Participation Policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
+
+On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretary restated the commission's support for the country. She said ESCWA is helping the digital transformation ministry with frameworks for classifying AI systems and guidelines on generative AI. It has also supported a review of the 2025-2028 digital strategy and the 2025-2029 AI strategy. The statement also covers financing, renewable energy and social protection.
 
 </div>
 

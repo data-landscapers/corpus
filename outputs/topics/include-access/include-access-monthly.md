@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: include.access
-places: AGO; BFA; CPV; CIV; COD; ETH; GAB; GHA; KEN; LBR; MDG; MWI; MUS; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TUN; UGA; ZMB
-record: e753132542d2
+places: AGO; BFA; CPV; CIV; COD; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MWI; MUS; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TUN; UGA; ZMB
+record: 3ff9cdd516de
 ---
 
 # News, Oct – Nov 2026
@@ -29,6 +29,8 @@ record: e753132542d2
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -406,6 +408,22 @@ The Press Union of Liberia's president, Julius Kanubah, asked the government on 
 **[IIC Proposes Regional Hub -Grand Gedeh survey backs decentralized access - Analyst Liberia](https://analystliberiaonline.com/iic-proposes-regional-hub-grand-gedeh-survey-backs-decentralized-access/)** — The Analyst News, 27 October 2026
 
 A survey of 1,875 people in Grand Gedeh County on 14-17 October 2026 found that 87.6% had never heard of the Freedom of Information Act of 2010. Some 85.3% did not know how to file a request. Some 77.6% said they use the internet regularly. The Independent Information Commission recommended a feasibility assessment for a regional freedom of information hub in the county.
+
+</div>
+
+</div>
+
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital accessibility policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إمكانية الوصول الرقمي لذوي الإعاقة محور ندوة علمية في بنغازي](https://www.lananews.com/ar/?p=516638)** — صحيفة الأنباء الليبية, 28 November 2026
+
+A seminar in Benghazi on 28 November 2026 discussed digital access for people with disabilities. The National Centre for Disability Research organised it with the Arab University of Science and Technology. An official of Libya's General Information Authority said the national digital accessibility policy was issued around the end of 2024. It is being updated. Recommendations included applying the international web accessibility guidelines.
 
 </div>
 

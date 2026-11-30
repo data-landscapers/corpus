@@ -1,15 +1,17 @@
 ---
 title: Open data — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: data.open
-places: BFA; CPV; CAF; TCD; CIV; GMB; GNB; KEN; LBY; MDG; MUS; SEN; SLE; SOM; ZAF; TGO; TUN; UGA; ZWE
-record: 4f436b616ab7
+places: BWA; BFA; CPV; CAF; TCD; CIV; COD; GMB; GNB; KEN; LBY; MDG; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; TUN; UGA; ZWE
+record: 6b2f9d8ca156
 ---
 
 # News, Oct – Nov 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
@@ -19,6 +21,8 @@ record: 4f436b616ab7
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -30,6 +34,8 @@ record: 4f436b616ab7
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
@@ -40,6 +46,8 @@ record: 4f436b616ab7
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
@@ -48,6 +56,22 @@ record: 4f436b616ab7
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics Botswana interactive statistics dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Statistics are no longer locked away in dense PDF reports](https://www.linkedin.com/posts/statistics-botswana_openaccessweek-costofknowledge-statisticsbotswana-activity-7528040024047693824-8brg)** — Statistics Botswana (LinkedIn), 1 November 2026
+
+Statistics Botswana launched an interactive statistics dashboard during Open Access Week 2026, in a LinkedIn post from November 2026. The post says active users of its data portal rose 60.8% in a year.
+
+</div>
+
+</div>
 
 ## Burkina Faso
 
@@ -113,6 +137,20 @@ Chad's Centre de Documentation et d'Information Géographique presented a water-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public finance observatory open-data platform (OTFIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données ouvertes · Plateforme de l'Observatoire Tchadien des Finances Publiques](https://www.observatoire.td/donnees)** — Observatoire Tchadien des Finances Publiques, 29 November 2026
+
+The Chad Public Finance Observatory's open data page, last synchronised on 29 November 2026, lists nine datasets with more than 600 records. They cover the state budget, oil contracts and mining titles, and are available as a JSON API, Excel and CSV. Reuse is limited to non-commercial purposes.
+
+</div>
+
+</div>
+
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
@@ -124,6 +162,22 @@ Chad's Centre de Documentation et d'Information Géographique presented a water-
 **[Données - Portail officiel des données ouvertes](https://data.gouv.ci/datasets)** — CICG, Gouvernement de Côte d'Ivoire, 20 October 2026
 
 Côte d'Ivoire's official open data portal, data.gouv.ci, listed 211 datasets when captured on 12 November 2026. Economy led with 73 datasets and society followed with 39; the newest update was dated 20 October 2026.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MNV RDC greenhouse-gas open data and API</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données Ouvertes — Émissions GES de la RDC | MNV RDC](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)** — Ministère de l'Environnement et Développement durable, République démocratique du Congo, 1 November 2026
+
+The Democratic Republic of the Congo's environment ministry runs an open data page for its greenhouse gas inventory. The data covers 2000-2016, under a CC-BY 4.0 licence. It is offered as CSV and through a REST API that needs no key. It holds 1,027 records across 26 provinces, with the NDC 3.0 series.
 
 </div>
 
@@ -245,6 +299,22 @@ Madagascar's Court of Cassation selected 595 of its 3,104 rulings from 2019 to 2
 
 </div>
 
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Energy regulator reports and fuel-import data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Reports](https://mera.mw/reports-presentations/)** — Malawi Energy Regulatory Authority, 8 November 2026
+
+The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel import data and other documents. The newest item, dated 8 November 2026, is guidelines for reporting fuel malpractice and for rewards. The page also lists the 2024-2025 fuel imports report from April 2026 and the 2024/25 annual report from February 2026.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -355,6 +425,20 @@ The Federal Government of Somalia's Ministry of Finance website, captured on 12 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">MzansiData municipal statistics pages</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Every municipality in numbers: a new MzansiData tool](https://mzansidata.co.za/posts/municipal-stats-tool)** — MzansiData, 10 November 2026
+
+MzansiData launched a tool on 10 November 2026 covering each of South Africa's 257 municipalities. Each has a page and downloadable CSV files. In 2024/25, 220 of the 240 municipalities with figures spent less on repairs than the Treasury norm of 8% of asset value. Electoral Commission data is kept out of the downloads.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Treasury eTender transparency portal</p>
 
 <div class="bulletin-item" markdown="1">
@@ -362,6 +446,22 @@ The Federal Government of Somalia's Ministry of Finance website, captured on 12 
 **[Transparency Portal Beta - National Treasury](https://data.etenders.gov.za/home/index)** — National Treasury, 11 November 2026
 
 South Africa's National Treasury runs a beta Transparency Portal of eTender procurement data, last updated on 11 November 2026. It counts 169,559 tenders published, 73,447 awards and 8,366 contracts, a subset of eTender data. Monthly OCDS data from May 2021 is downloadable under a CC BY 4.0 licence, with a REST API.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry online reports library</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Reports](https://mofp.gov.ss/publications/reports)** — Ministry of Finance and Planning, Republic of South Sudan, 1 November 2026
+
+South Sudan's Ministry of Finance and Planning lists 130 documents on its reports page. The newest is dated 28 November 2026. The first page includes the draft budget book for FY2025-26 and World Bank safeguard plans. It also carries a notice on a biometric headcount of public servants.
 
 </div>
 
@@ -378,6 +478,20 @@ South Africa's National Treasury runs a beta Transparency Portal of eTender proc
 **[Conditions Générales d'Utilisation — opendata.gouv.tg](https://opendata.gouv.tg/pages/legal/cgu)** — opendata.gouv.tg — Plateforme ouverte des données publiques togolaises (Agence Togo Digital), 11 November 2026
 
 The terms of use of Togo's open data platform, opendata.gouv.tg, make registration free. Published data is under an open licence unless stated otherwise. The page names no specific licence and carries no date (checked 11 November 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry reform portal document library (togoreformes.gouv.tg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tous les documents](https://togoreformes.gouv.tg/documents)** — SP-PRPF (Secretariat permanent du suivi des politiques de reformes et des programmes financiers), 13 November 2026
+
+Togo's reform and financial programmes secretariat keeps a library of 642 documents on budgets, debt, government financial operations tables and reforms. The newest posting is dated 13 November 2026. The 2027 finance bill and the green and gender budgets were posted between September and November 2026.
 
 </div>
 
@@ -410,6 +524,20 @@ Tunisia's national open data portal lists datasets by theme and publisher, with 
 **[Uganda: Public Procurement and Disposal of Public Assets Authority (PPDA)](https://data.open-contracting.org/en/publication/130)** — Open Contracting Partnership, OCP Data Registry, 1 October 2026
 
 The Open Contracting Partnership's registry lists Uganda's PPDA procurement data, published monthly from July 2015 to October 2026 under ODC-By. As retrieved on 24 October 2026, it held 71,639 tenders and 142,168 contracts from 210 enrolled entities. A December 2022 review found inconsistent organisation identifiers and some filler dates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics bureau datasets download page</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics - Uganda Bureau of Statistics](https://www.ubos.org/datasets/)** — Uganda Bureau of Statistics, 9 November 2026
+
+The Uganda Bureau of Statistics offers price indices and quarterly GDP and trade series as Excel tables. The price indices cover consumers, producers and construction, monthly. The newest posting, of 9 November 2026, is the Labour Market Survey report for July to September 2026.
 
 </div>
 

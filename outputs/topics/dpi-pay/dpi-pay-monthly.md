@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: def36db1255e
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 9cfcb75ca1e6
 ---
 
 # News, Oct – Nov 2026
@@ -49,6 +49,8 @@ record: def36db1255e
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -394,6 +396,20 @@ Burkina Faso's tax directorate (DGI) announced that from 1 January 2027 large an
 **[Regional lawmakers flag unfinished Burundi Payment Systems Work as grant closes](https://www.burunditimes.com/regional-lawmakers-flag-unfinished-burundi-payment-systems-work-as-grant-closes/)** — Burundi Times, 10 October 2026
 
 The East African Legislative Assembly's accounts committee reported that Burundi left parts of the regional payment-systems integration project unfinished when its grant closed in June. It recommends an audit and a costed completion plan; the central bank says it still intends to join the East African Payment System by December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National card switch activity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport annuel sur les systèmes et moyens de paiement et leur surveillance 2025](https://www.brb.bi/sites/default/files/2026-11/RAPPORT%20ANNUEL%20SUR%20LES%20SYSTEMES%20ET%20MOYENS%20DE%20PAIEMENT%20ET%20LEUR%20SURVEILLANCE%202025.pdf)** — Banque de la République du Burundi, 1 November 2026
+
+The Bank of the Republic of Burundi posted its annual report on payment systems and their oversight for 2025 in November 2026. It records national switch volume down 31.7% and 7 of 15 banks connected. It lists ISO 20022 and instant-payment go-lives as planned for 2026.
 
 </div>
 
@@ -873,6 +889,28 @@ The Eswatini Revenue Service says people with several sources of income must fil
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Bank of Eswatini digital Retail Bond Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBE opens investment door to nation from E500](https://www.eswatiniobserver.com/cbe-retail-bond-programme-investment-e500/)** — Eswatini Observer, 28 November 2026
+
+The Central Bank of Eswatini launched a Retail Bond Programme on 27 November 2026 that lets citizens buy government securities from E500. The governor said a basic mobile phone is enough, with no smartphone or bank account needed. The platform is linked to the national payment system and is due to go live on 1 April 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[E500 opens door for emaSwati to invest in govt bonds](https://times.co.sz/49494/business/e500-opens-door-for-emaswati-to-invest-in-govt-bonds/)** — Times of Eswatini, 29 November 2026
+
+The Central Bank of Eswatini launched its Retail Bond Programme on 27 November 2026, reported on 29 November. It sets a minimum of E500, against E10,000 for conventional Treasury bills and government bonds. Interest is paid every six months, and the programme goes live on 1 April 2027.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -1101,6 +1139,20 @@ The Bank of Ghana said on 5 November 2026 that it and the Monetary Authority of 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Regulatory Framework for Systemically Important Payment Systems and Service Providers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Designation of Systemically Important Payment Systems and Payment Service Providers in Ghana (Notice No. BG/GOV/SEC/2026/41)](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.41-BOG-SEC-GOV-2026-Regulatory-Framework-for-Dedicated-Electronic-Money-Issuers.pdf)** — Bank of Ghana, 5 November 2026
+
+The Bank of Ghana issued Notice BG/GOV/SEC/2026/41 on 5 November 2026. It designates GIS as a systemically important payment system. It designates GhIPSS and MobileMoney Fintech as systemically important payment service providers. The designations are to be reviewed at least every two years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">ECOWAS regional payment system, backup site</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1202,6 +1254,22 @@ Guineenne de Monetique shareholders met on 25 November 2026. They heard that Nim
 **[Paiements : la BCRG lance la stratégie nationale 2027-2030 pour faire reculer le cash](https://convergencegn.com/2026/11/26/paiements-la-bcrg-lance-la-strategie-nationale-2027-2030-pour-faire-reculer-le-cash/)** — Convergence Guinée, 26 November 2026
 
 Guinea's central bank began work on its 2027-2030 national payment systems strategy on 24 November 2026, with AfricaNenda as partner. It has five pillars: interoperability, security and resilience, inclusion, innovation and governance. The aim is to reduce cash use.
+
+</div>
+
+</div>
+
+## Guinea-Bissau
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-money wallet balance and loading limits (BCEAO Instruction 020)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BCEAO duplica limite das carteiras móveis para 4 milhões de francos na UEMOA](https://fintechs.ao/bceao-duplica-limite-carteiras-moeda-electronica-guine-bissau-uemoa/)** — FinTechs, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+FinTechs reported on 10 November 2026 that the BCEAO raised the maximum mobile wallet balance per issuer from CFAF 2 million to CFAF 4 million from 2 November. The change applies across the eight WAEMU countries, including Guinea-Bissau. Orange Money and MTN Mobile Money had not said by the end of October how or when they would apply it.
 
 </div>
 
@@ -1625,6 +1693,20 @@ Remittance fees to Malawi run up to 31.5%, the highest in the region according t
 **[Reserve Bank of Malawi Targets Safer Digital Payments Under 2026–2030 Strategy](https://techafricanews.com/2026/11/27/reserve-bank-malawi-targets-safer-digital-payments/)** — Tech Africa News, 27 November 2026
 
 The Reserve Bank of Malawi's upgraded interbank transfer and settlement system, MITASS, went live on 9 November 2026. It adopts ISO 20022 messaging and phases out cheques. The bank's payments director told a stakeholder conference on 25 November that financial inclusion is about 88%. He reported over 22.8 million registered mobile money wallets, more than 13 million of them active.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active share of registered mobile money wallets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Going cashless a good idea, but…](https://mwnation.com/going-cashless-a-good-idea-but/)** — Nation Online (Malawi), 28 November 2026
+
+An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi gave at its payments conference in Lilongwe. Registered mobile money wallets rose from 19.9 million in 2025 to 22.8 million, while the share active within 30 days fell from 44.8 to about 41.7 per cent. The merchant share of transactions fell from 7.7 to 7.2 per cent. The author doubts that providers can cut fees given their foreign-currency and diesel costs.
 
 </div>
 
@@ -2732,6 +2814,20 @@ The Central Bank of Sudan signed a contract in November 2026 for a national inst
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign decision to move fully to electronic payment by 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
+
+Sudan's Ministry of Federal Governance and Rural Development opened a workshop in Omdurman on 29 November 2026, with the finance and digital transformation ministries, on coordinating digital transformation between the centre and the states. Khartoum's governor cited the Baladna platform and the Isali receipt system. He welcomed a decision to move fully to electronic payment by 2027.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -3112,19 +3208,7 @@ Zimbabwe's central bank is negotiating with NPCI International to build a real-t
 
 </div>
 
-<div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Pan-African payment and settlement system participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CEO Africa Roundtable: Zimbabwe processes $5.8 million a month through PAPSS as local currency settlement takes hold](https://www.heraldonline.co.zw/ceo-africa-roundtable-zimbabwe-processes-5-8-million-a-month-through-papss-as-local-currency-settlement-takes-hold/)** — The Herald, 8 October 2026
-
-Afreximbank said Zimbabwe is processing US$5.8 million a month through the pan-African payment and settlement system. Yuan clearing is being brought onto the platform through its link to China's interbank system.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

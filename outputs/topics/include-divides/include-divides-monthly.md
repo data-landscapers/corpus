@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: include.divides
 places: AGO; BFA; COD; ERI; SWZ; ETH; GMB; GHA; LBR; NAM; NGA; ZAF; TZA; ZWE
-record: 1fd22f64c519
+record: e056fb2da661
 ---
 
 # News, Oct – Nov 2026

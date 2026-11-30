@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: capacity.literacy
-places: AGO; CPV; CIV; COD; EGY; GMB; GHA; GIN; LBR; MLI; MAR; NAM; NGA; RWA; SEN; SYC; SSD; SDN; TGO; TUN; UGA
-record: 59b607d4dc41
+places: AGO; CPV; CIV; COD; EGY; GMB; GHA; GIN; LBR; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SSD; SDN; TGO; TUN; UGA
+record: edc3434c4382
 ---
 
 # News, Oct – Nov 2026
@@ -29,6 +29,8 @@ record: 59b607d4dc41
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -254,6 +256,22 @@ Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na
 **[Koutiala : 84 élus et agents de collectivités en formation sur les outils numériques](https://www.studiotamani.org/208761-koutiala-84-elus-et-agents-de-collectivites-en-formation-sur-les-outils-numeriques)** — Studio Tamani, 7 October 2026
 
 Eighty-four councillors and local government staff from 21 communes began a five-day course in office and collaborative software at Koutiala, Mali, on 6 October. The Centre de Formation des Collectivités Territoriales runs it with Koutiala town hall to improve local administration and public service.
+
+</div>
+
+</div>
+
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Learning Portal (AI for All Inclusive initiative)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Highlights of Cabinet Meeting – Friday 27 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting-%20Friday%2027%20NOVEMBER%20%202026.pdf)** — Prime Minister's Office, Mauritius, 27 November 2026
+
+Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning Portal under the AI for All Inclusive initiative. The portal offers AI and digital courses in English, French and Kreol Morisien on Springboard. It includes a foundation course for people with no prior AI knowledge, and some courses carry certification.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: data.statistics
-places: DZA; AGO; BWA; BDI; CAF; TCD; COG; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; KEN; MWI; MLI; MOZ; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TUN; UGA; ZWE
-record: be19c89b6180
+places: DZA; AGO; BWA; BDI; CAF; TCD; COG; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; KEN; MDG; MWI; MLI; MOZ; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TUN; UGA; ZWE
+record: 1c6559e18a64
 ---
 
 # News, Oct – Nov 2026
@@ -39,6 +39,8 @@ record: be19c89b6180
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -434,6 +436,22 @@ Ghana's Government Statistician, writing on the opening of the tenth Statistical
 **[Kenya's second IDC Action Plan expands the country's commitments to inclusive data](https://www.data4sdgs.org/news/kenyas-second-idc-action-plan-expands-countrys-commitments-inclusive-data)** — Global Partnership for Sustainable Development Data, 8 October 2026
 
 Kenya drafted its second Inclusive Data Charter action plan, for 2026 to 2030, at a workshop on 5 to 7 October. It widens the first plan's focus on disability to gender, children and older persons.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fourth general population and housing census (RGPH-4)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
+
+Madagascar's statistics institute INSTAT held a five-day workshop in Antananarivo from 16 to 20 November 2026, with UNECA technical support and UNFPA funding. It trained census teams on digital tools for the fourth population and housing census, including quality-control dashboards, tablet-based collection and data security. INSTAT says this will be the country's first census run entirely with digital tools.
 
 </div>
 

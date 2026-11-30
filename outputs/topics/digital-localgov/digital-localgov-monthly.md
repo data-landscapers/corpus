@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: digital.localgov
 places: AGO; BEN; BDI; CMR; CPV; TCD; COD; EGY; ETH; GAB; KEN; MLI; MAR; NGA; ZAF; SSD; SDN; TZA; UGA
-record: 9c6c36735309
+record: 61c7c865cbe2
 ---
 
 # News, Oct – Nov 2026
@@ -59,7 +59,7 @@ record: 9c6c36735309
 
 **[PR aprova investimento de 88,5 milhões USD para modernizar gestão da água em Benguela com recurso a linha de crédito da Gemcorp](https://www.novojornal.co.ao/politica/detalhe/pr-aprova-investimento-de-885-milhoes-usd-para-modernizar-gestao-da-agua-em-benguela-com-recurso-a-linha-de-credito-da-gemcorp-76310.html)** — Novo Jornal, 26 November 2026
 
-USD 88.4m direct award; about USD 23m for smart prepaid meters; works USD 85.9m, supervision USD 2.5m.
+Novo Jornal reported on 26 November 2026 that Angola's President approved a direct award of USD 88.4 million for the Benguela provincial water utility, using the Gemcorp credit line. Works account for USD 85.9 million and supervision for USD 2.5 million. About USD 23 million is for smart prepaid meters.
 
 </div>
 
@@ -661,6 +661,7 @@ Sudan's Khartoum State government signed six partnership memoranda, including wi
 The secretary-general of Khartoum State's Supreme Council for Strategy and Information told Sudan's federal digital transformation authority that data recovery is about 93% complete and a move to the cloud has begun. The authority's director promoted its Baladna platform as a single portal for government services that could be used nationally.
 
 </div>
+
 
 </div>
 

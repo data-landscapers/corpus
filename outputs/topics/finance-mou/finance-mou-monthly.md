@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: finance.mou
 places: BEN; BWA; BDI; CIV; COD; EGY; ETH; KEN; MUS; MOZ; NGA; SEN; ZAF; SDN; TZA; TUN; UGA
-record: 98f155771767
+record: ba980f3222ef
 ---
 
 # News, Oct – Nov 2026
@@ -326,6 +326,20 @@ Mastercard and Nigeria's small business agency SMEDAN signed an MoU, announced a
 **[Visa et le Sénégal s’allient pour accélérer la transformation numérique et le développement des paiements digitaux](https://visa-inc.africa-newsroom.com/press/visa-and-senegal-join-forces-to-accelerate-digital-transformation-and-the-development-of-digital-payments?lang=fr)** — Visa Inc. / Ministère des Télécommunications et du Numérique, 30 October 2026
 
 Visa and Senegal's ministry of telecommunications and digital affairs signed a two-year memorandum of understanding in October 2026. It covers payments between people and government, financial innovation, cybersecurity and regulation. The release calls it Visa's first partnership framework with a Senegalese government institution.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State-Sonatel New Deal Technologique partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[New Deal technologique : Sonatel annonce 600 milliards de FCFA d'investissements et s'engage sur 16 projets prioritaires](https://www.osiris.sn/new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investissements.html)** — OSIRIS, 27 November 2026
+
+Senegal's telecoms ministry and Sonatel held the first follow-up committee of their three-year New Deal Technologique partnership on 27 November 2026. They selected 16 of the programme's 63 projects, including digital identity, X-Road interoperability and a single window. Sonatel said its network investment will exceed FCFA 600 billion by 2030.
 
 </div>
 

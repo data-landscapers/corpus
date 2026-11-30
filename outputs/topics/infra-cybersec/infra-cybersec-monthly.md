@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: infra.cybersec
-places: DZA; BEN; BWA; BFA; CMR; CPV; COG; CIV; DJI; COD; GNQ; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; ZAF; SSD; SDN; TZA; TGO; ZMB; ZWE
-record: f629c374d307
+places: DZA; BEN; BWA; BFA; CMR; CPV; COG; CIV; DJI; COD; GNQ; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
+record: e57dc2be328f
 ---
 
 # News, Oct – Nov 2026
@@ -81,6 +81,8 @@ record: f629c374d307
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -1351,6 +1353,22 @@ On 18 November 2026 Tanzania's home affairs minister told operators to deactivat
 **[Cybersécurité : le Togo organise son premier grand rendez-vous national](https://www.republiquetogolaise.tg/gestion-publique/2011-12515-cybersecurite-le-togo-organise-son-premier-grand-rendez-vous-national)** — République Togolaise, 20 November 2026
 
 Togo's national cybersecurity agency, ANCy, held the first Togo Cyber Arena in Lomé on 19 and 20 November 2026, supported by GIZ. The programme included a national capture-the-flag final, a demonstration of the national incident response centre and workshops.
+
+</div>
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Recorded cybercrime cases</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BoU Urges Visa to Use Payments Data to Expand Credit for Small Businesses](https://softpower.ug/bou-urges-visa-to-use-payments-data-to-expand-credit-for-small-businesses/)** — SoftPower News, 27 November 2026
+
+Bank of Uganda's governor opened Visa's Kampala office on 26 November 2026. He urged Visa to use payments data to widen credit to small firms, with consent and privacy safeguards. About one small firm in ten has a formal loan. He said the bank is advancing the National Payment Switch. He put reported cybercrime cases at 474 in 2024 and 412 in 2025.
 
 </div>
 

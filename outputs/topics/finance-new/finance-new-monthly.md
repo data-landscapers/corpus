@@ -1,10 +1,10 @@
 ---
 title: New investments — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: finance.new
 places: DZA; AGO; BEN; BWA; COG; CIV; DJI; COD; SWZ; ETH; GMB; GHA; MLI; MRT; MAR; NGA; RWA; SYC; ZAF; SDN; TZA; UGA; ZMB
-record: 63e1da2365c0
+record: 43e3dc41b322
 ---
 
 # News, Oct – Nov 2026
@@ -604,6 +604,20 @@ The UK Foreign, Commonwealth and Development Office committed GBP 70,000 on 7 Oc
 **[South Africa’s Yoco Secures $100 Million Credit Facility to Expand SME Financing](https://techafricanews.com/2026/11/10/south-africa-yoco-secures-100-million-credit-facility-sme-financing/)** — Tech Africa News, 10 November 2026
 
 South African fintech Yoco secured a US$100 million credit facility from Victory Park Capital Advisors to expand its Yoco Capital merchant financing, Tech Africa News reported on 10 November 2026. Offers are pre-approved on merchants' sales data and repaid from daily takings. Yoco says it has provided more than R6.5 billion to over 40,000 merchants since 2018.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UK FCDO grant for the AI Institute of South Africa and its hubs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Southern Africa Bilateral - Building Sustainable AI Innovation Hubs](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-400199-413)** — UK FCDO, 11 November 2026
+
+The UK Foreign, Commonwealth and Development Office reports in its IATI file a commitment of GBP 150,000 for South Africa. The grant sustains the AI Institute of South Africa and its four university AI hubs, at the request of the Department of Communications and Digital Technologies. It covers 2026 to 2030.
 
 </div>
 

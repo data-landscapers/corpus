@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: gov.legislate
 places: DZA; AGO; BEN; BFA; BDI; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB
-record: 12b5ebb65981
+record: 1119f3e4d890
 ---
 
 # News, Oct – Nov 2026
@@ -574,6 +574,14 @@ Egypt's Financial Regulatory Authority licensed Souhoola to provide fintech-base
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
+
+Egypt's Financial Regulatory Authority announced on 29 November 2026 that it granted Flend a final licence for fintech-based SME finance and Lucky a temporary licence for fintech-based consumer finance. Lucky applied before Board Decision No. 43 of 2026 stopped new applications of that kind. Both firms handle electronic customer identification and contracting through named providers.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -655,6 +663,14 @@ Lawyers quoted by Enterprise say Egypt's data rules deter hyperscalers. Each tra
 **[«الحق في الحصول على المعلومات».. تفاصيل مذكرة القومي لحقوق الإنسان إلى الحكومة والبرلمان](https://www.almasryalyoum.com/news/details/4415446)** — المصري اليوم, 20 November 2026
 
 Egypt's National Council for Human Rights sent a memorandum to the cabinet, the information ministry and both parliamentary chambers. It sets out guarantees it says any law on access to information should contain. The council cited Article 68 of the constitution and said the memo followed more than two years of consultation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[رئيس الوزراء يستعرض مُسودة مشروع قانون تنظيم وإتاحة البيانات وتداول المعلومات](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85-%D8%B3%D9%88%D8%AF%D8%A9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A5%D8%AA%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/)** — State Information Service, 29 November 2026
+
+Egypt's Prime Minister Mostafa Madbouly met four ministers on 29 November 2026 to review a draft law on data and information. The law would regulate data and make it available. The cabinet spokesman said ministries are working towards a final text for the Cabinet.
 
 </div>
 
@@ -1685,7 +1701,7 @@ Sierra Leone's Minister of Information tabled two bills in Parliament, SierraLoa
 
 **[Government Budget and Statement of Economic and Financial Policies for the Financial Year 2027 (Sierra Leone)](https://mof.gov.sl/wp-content/uploads/2026/11/Budget-Speech-November-2026.pdf)** — Ministry of Finance (Sierra Leone), 27 November 2026
 
-Sierra Leone FY2027 budget: NLe27.1bn domestic revenue, NLe32.7bn spending; Digital Governance Bill due in 2027.
+Sierra Leone's Minister of Finance delivered the Government Budget and Statement of Economic and Financial Policies for FY2027 in Parliament on 27 November 2026. It sets domestic revenue at NLe27.1 billion and spending at NLe32.7 billion. It lists a Digital Governance Bill for 2027.
 
 </div>
 
@@ -1718,6 +1734,21 @@ Somalia's parliament is reviewing a draft Penal Code to replace the 1962 code, a
 Somalia's House of the People passed the Digital Transactions Bill on 21 October 2026 with 137 votes in favour, giving a legal framework to digital transactions and mobile money. The bill was drafted by the communications ministry; the release does not mention the Senate stage or assent.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somali Upper House Approves Cybersecurity Bill to Strengthen Digital Security](https://sonna.so/en/article/Somali-Upper-House-Approves-Cybersecurity-Bill-to-Strengthen-Digital-Security)** — Somali National News Agency (SONNA), 28 November 2026
+
+Somalia's Upper House of the Federal Parliament approved the Cybersecurity Bill, according to a report of 28 November 2026. The communications and technology minister attended the session. He said the bill supports protection of citizens' data, digital systems and critical infrastructure.
+
+</div>
+
 
 </div>
 

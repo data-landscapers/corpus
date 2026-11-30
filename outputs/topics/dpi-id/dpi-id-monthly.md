@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: dpi.id
 places: DZA; AGO; BEN; BWA; BFA; CMR; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MUS; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 8fbd389b94da
+record: ceec5f6f4b7b
 ---
 
 # News, Oct – Nov 2026
@@ -169,6 +169,14 @@ Angola's National Assembly approved in detail on 30 October 2026 two chapters of
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[La nouvelle loi sur l'identification civile et criminelle consacre la carte d'identité comme document unique](https://fr.allafrica.com/stories/202611280192.html)** — Angola Press Agency (ANGOP), via AllAfrica, 27 November 2026
+
+Angola's National Assembly adopted the Law on Civil and Criminal Identification unanimously on 27 November 2026. The identity card becomes the single mandatory identification document, free on first issue. The law sets principles of legality, proportionality, minimisation and traceability for data in the identification database. It awaits publication in the official gazette.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -179,7 +187,7 @@ Angola's National Assembly approved in detail on 30 October 2026 two chapters of
 
 **[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
 
-Over 5 million adults updated since 15 June; 648 BUAP counters; 16 million target by 31 March 2027.
+Angola's government began preparing the official electoral registration of citizens abroad on 27 November 2026, at a meeting of heads of diplomatic and consular missions in Luanda. The government says over five million adults have updated their registration since 15 June through 648 one-stop counters. It targets about 16 million by 31 March 2027.
 
 </div>
 
@@ -1203,6 +1211,34 @@ Nigeria broke ground on a National Passport Booklet Manufacturing Centre in Abuj
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NIN integration with health insurance records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why NIMC is linking Nigerians' identities across govt institutions](https://thesun.ng/why-nimc-is-linking-nigerians-identities-across-govt-institutions-coker-odusote-dg/)** — The Sun Nigeria, 27 November 2026
+
+In an interview published on 27 November 2026, the Director-General of Nigeria's National Identity Management Commission said the health insurance numbers of 147 million NIN holders have been linked to their NIN. Tax identification numbers are being linked next. She said WhatsApp pre-enrolment is due the following week and that the commission has over 34,000 enrolment agents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jigawa State Residents Identity Management Agency (JISRIMA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jigawa launches database campaign to capture residents' identity](https://thesun.ng/jigawa-launches-database-campaign-to-capture-residents-identity/)** — The Sun Nigeria, 29 November 2026
+
+Jigawa State in Nigeria launched a 90-day National Identification Number enrolment campaign with the national identity commission, reported on 29 November 2026. The state's residents identity agency says it has recorded 1,742,133 additional enrolments since 2024. The campaign prepares for a state residents registration project.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1284,6 +1320,20 @@ Sierra Leone MP Alpha Ben Mansaray, deputy parliamentary spokesman, asked the go
 **[NatCA Boss Intensifies Nationwide NIN–SIM Integration Campaign Ahead of November 1 Deadline](https://thecalabashnewspaper.com/archives/65628)** — The Calabash Newspaper, 23 October 2026
 
 Sierra Leone's National Communications Authority stepped up a nationwide campaign from 20 October 2026 for mobile subscribers to link their SIM cards to their National Identification Numbers before a 1 November deadline. It is working with the National Civil Registration Authority and the mobile operators, and presents the linkage as a defence against SIM fraud and identity theft.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory linking of bank accounts to a TIN or NIN</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government of Sierra Leone to Require Bank Accounts to Be Linked to TIN or National ID Numbers](https://sierraloaded.sl/news/govt-require-bank-accounts-linked-tin-id/)** — Sierraloaded, 28 November 2026
+
+Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to a Taxpayer Identification Number or National Identification Number, reported on 28 November 2026. The aim is to compare transaction data with tax returns. The statement also proposes that e-commerce operators register with the National Revenue Authority. It gives no implementation process or deadline.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Energy — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: infra.energy
 places: BDI; CMR; COG; MOZ; SLE; TZA
-record: b853904cb793
+record: f347679485e6
 ---
 
 # News, Oct – Nov 2026

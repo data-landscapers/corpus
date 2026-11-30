@@ -1,10 +1,10 @@
 ---
 title: Registries — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: dpi.registry
 places: DZA; AGO; BEN; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 851b39b8573a
+record: a7eff68db03d
 ---
 
 # News, Oct – Nov 2026
@@ -949,7 +949,7 @@ Madagascar's electoral commission has provisionally registered 7,163,714 adults 
 
 <div class="bulletin-item" markdown="1">
 
-**[Immatriculation sur Nifonline — Espace contribuable](https://hetraonline.impots.mg/accueil/papier_inscri)** — Direction Générale des Impôts (Madagascar), 17 October 2026
+**[Immatriculation sur Nifonline — Espace contribuable](https://web.archive.org/web/20260214215556/https://hetraonline.impots.mg/Accueil/papier_inscri)** — Direction Générale des Impôts (Madagascar), 17 October 2026
 
 Madagascar's tax directorate lets taxpayers apply for a tax identification number online through NIFONLINE. The page lists the documents individuals and companies must then present in person.
 
@@ -1017,6 +1017,20 @@ Mali's Justice Minister, Mamoudou Kassogué, announced that the e-justice platfo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land title and property information system (SITFI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Abdoulaye Imrane Toure  sur la modernisation de l'administration domaniale et foncière : "A travers ce portail électronique, notre ambition est de rapprocher davantage l'Administration foncière des citoyens"](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)** — Maliweb (Aujourd'hui-Mali), 28 November 2026
+
+Mali's land and cadastre directorate launched a website and an online services portal on 19 November 2026, according to a report of 28 November. The minister for urban planning and land said the portal is meant to bring land administration closer to citizens. The report presents it as one step in a wider land modernisation effort.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -1060,6 +1074,20 @@ Mauritius's Civil Status Division, under the Prime Minister's Office, introduces
 **[Morocco is making property paperwork a little less complicated](https://lnt.ma/morocco-is-making-property-paperwork-a-little-less-complicated/)** — La Nouvelle Tribune, 11 November 2026
 
 Morocco's land conservation agency, ANCFCC, has opened an online service for ownership certificates (reported 11 November 2026). Owners of registered property can request and download them without visiting a registry office. The agency says it aims to cut waiting times and protect personal information.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sijil Coop national cooperatives platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق المنصة الوطنية «Sijil Coop» لرقمنة المساطر القانونية للتعاونيات وتعزيز الحكامة الرقمية للقطاع التعاوني بالمغرب](https://mtaess.gov.ma/ar/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-sijil-coop-%D9%84%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3/)** — Ministère délégué chargé de l'Artisanat et de l'Économie sociale et solidaire (Maroc), 28 November 2026
+
+Morocco launched Sijil Coop on 28 November 2026, a national platform for cooperatives. It moves their legal steps online, from name certification and court registration to year-end filings and deregistration. The crafts and social economy ministry built it with the justice ministry and the Office du Développement de la Coopération. More than 150 people attended the launch.
 
 </div>
 

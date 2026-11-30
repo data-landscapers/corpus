@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: tech.innovate
 places: DZA; AGO; BEN; BFA; BDI; CAF; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NGA; SEN; SLE; ZAF; SSD; TZA; TGO; TUN; ZWE
-record: 1e536606b5a0
+record: 076e6420e3bc
 ---
 
 # News, Oct – Nov 2026
@@ -858,6 +858,21 @@ Togo opened a call on 20 November 2026 for local developers to list software on 
 **[Le hub numérique « The Dot » : 500 startups accompagnées en cinq ans](https://www.lapresse.tn/2026/10/25/le-hub-numerique-the-dot-500-startups-accompagnees-en-cinq-ans/)** — La Presse de Tunisie, 25 October 2026
 
 The EU-funded hub marked its fifth anniversary on 23 October 2026. It reported support for more than 500 startups since 2021, 37 of them founded by diaspora Tunisians. It has incubated 140 startups from ten governorates. It has hosted over 3,000 events.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPTIC employment and ICT start-up project (KOICA and ILO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[75 startups et 11 plans régionaux pour booster l’emploi en Tunisie](https://www.leconomistemaghrebin.com/2026/11/29/75-startups-et-11-plans-regionaux-pour-booster-lemploi-en-tunisie/)** — L’Économiste Maghrébin, 29 November 2026
+
+The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-based startups, according to a KOICA statement reported on 29 November 2026. Eleven regional employment plans have been launched, with a target of covering all 24 governorates by the end of 2027. A digital tool is planned to track progress. No funding amount is given.
 
 </div>
 

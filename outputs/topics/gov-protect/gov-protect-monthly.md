@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: gov.protect
-places: DZA; AGO; BEN; BFA; BDI; CMR; COG; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBY; MWI; MUS; MAR; MOZ; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 40ca9aa73022
+places: DZA; AGO; BEN; BFA; BDI; CMR; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MUS; MAR; MOZ; NGA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 3ec81cca3f36
 ---
 
 # News, Oct – Nov 2026
@@ -24,6 +24,8 @@ record: 40ca9aa73022
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
@@ -37,6 +39,8 @@ record: 40ca9aa73022
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -198,6 +202,22 @@ Opening the National Assembly's budget session on 15 October 2026, its president
 
 </div>
 
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ARTCI on-site data-protection inspections and inspection reference framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Données personnelles: l’ARTCI passe à la phase des contrôles de terrain en janvier 2027](https://www.aip.ci/cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-controles-de-terrain-en-janvier-2027/)** — Agence Ivoirienne de Presse (AIP), 29 November 2026
+
+Côte d'Ivoire's regulator ARTCI will start on-site data protection inspections in January 2027, reported on 29 November 2026. It held a workshop in Grand-Bassam from 25 to 27 November on its inspection framework, with 42 participants from 35 bodies. The report also notes the CERTINUM platform, launched on 2 July 2026, for processing authorisation requests.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -233,6 +253,21 @@ The justice minister spoke at a press briefing. He said several people prosecute
 **[Egypt: Personal Data Protection Law Update](https://www.bakermckenzie.com/en/insight/publications/2026/10/egypt-personal-data-protection-law-update)** — Baker McKenzie, 7 October 2026
 
 Egypt's Personal Data Protection Center opened its electronic portal for accreditation, licence and permit applications in early October, weeks before the data-protection law's compliance grace period ends on 31 October 2026, on a law firm's account. Applying needs a Digital Egypt login tied to an Egyptian national ID, so foreign controllers and processors must act through an authorised local representative.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FRA Circular 11 of 2026 on insurance data disclosure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اشتراط الموافقة المسبقة من العميل.. "الرقابة المالية" تلزم الشركات بتعديل وثائق التأمين التزامًا بقانون حماية البيانات الشخصية](https://fra.gov.eg/fra_news/%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%a8%d9%82%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d9%8a%d9%84-%d8%a7%d9%84/)** — Financial Regulatory Authority (Egypt), 29 November 2026
+
+Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced on 29 November 2026. It requires insurers to get customers' prior written consent before disclosing insurance data to insurance bodies and credit-rating or credit-inquiry companies. Insurers have six months to amend policies and applications. Consent may not be used for marketing.
 
 </div>
 
@@ -581,6 +616,22 @@ Kenya's Office of the Data Protection Commissioner issued a Guidance Note on Eme
 **[Guidance Notes on Privacy-Enhancing Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-PRIVACY-ENHANCING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
 
 Kenya's Office of the Data Protection Commissioner issued its Guidance Notes on Privacy-Enhancing Technologies in November 2026, one of three notes issued together. They cover anonymisation and pseudonymisation, encryption and differential privacy, including the risk of re-identification.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Personal Information Act (data protection bill)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Unveils Landmark Data Protection Act](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/)** — Global News Network Liberia, 29 November 2026
+
+Liberia's Independent Information Commission, the designated data protection authority, formally unveiled the Personal Data Protection and Privacy Act at a ceremony on 25 November 2026, reported on 29 November. The World Bank supported the event through WARDIP-SOP-II. The Commissioner called for government funding, institutional capacity and public awareness to enforce the Act.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Standards — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: gov.standards
 places: DZA; BEN; BWA; BFA; BDI; CMR; TCD; COM; COG; CIV; EGY; SWZ; ETH; GHA; KEN; LBR; MRT; NAM; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: af4ad52e4533
+record: 781bf07c92f4
 ---
 
 # News, Oct – Nov 2026
@@ -594,6 +594,20 @@ Nigeria's Communications Commission urged buyers to check a phone on its Device 
 **[NITDA Moves to Boost Digital Public Services as MDAs Begin IPv6 Migration Training](https://techeconomy.ng/nitda-moves-to-boost-digital-public-services-as-mdas-begin-ipv6-migration-training)** — Techeconomy, 20 October 2026
 
 Nigeria's NITDA began its first IPv6 migration readiness training for federal ministries, departments and agencies, with AFRINIC and the Nigeria IPv6 Council, as reported on 20 October 2026. It runs in two streams, for management and for technical staff, and NITDA is funding certification for the technical staff. The move is tied to online public services and the National Sovereign Cloud Initiative.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Government Enterprise Architecture</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigerian Government Enterprise Architecture (NGEA), Version 2.0](https://nitda.gov.ng/wp-content/uploads/2026/11/NIGERIAN-GOVERNMENT-ENTERPRISE-ARCHITECTURE-NGEA_v2_2026.pdf)** — National Information Technology Development Agency (NITDA), 1 November 2026
+
+The National Information Technology Development Agency published Version 2.0 of the Nigerian Government Enterprise Architecture in November 2026. It replaces Version 1.0 of March 2019. It uses the National Identification Number as the main identity anchor and requires in-country primary hosting for classified data. It also requires clearance of IT projects and annual compliance checks.
 
 </div>
 

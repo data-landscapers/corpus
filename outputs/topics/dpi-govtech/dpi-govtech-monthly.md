@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 67840017038e
+record: a1f8b5a97176
 ---
 
 # News, Oct – Nov 2026
@@ -376,6 +376,42 @@ Benin's Ministry of Justice and Legislation is the first ministry to apply the g
 **[Etude du projet de budget 2027 à l'Assemblée nationale: Les grands chantiers pour moderniser l'administration publique](https://www.lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-les-grands-chantiers-pour-moderniser-ladministration-publique)** — La Nation, 18 November 2026
 
 On 17 November 2026 Benin's budget and civil service ministry presented a 2027 draft budget of FCFA 18.61bn to the Assembly's budget committee. This is 51.40% above the 2026 revised finance law. The increase goes to four investment projects, including PCATNAP for digital transformation of public administration and the P3MAP modernisation project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online declaration of cash carried by travellers (CUSTOMS WEBB)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Note circulaire n° 181/DGD/DBP/DLC/SP du 26.11.2026 relative à la dématérialisation de la déclaration des espèces transportées par les voyageurs sur la plateforme CUSTOMS WEBB](https://douanes.gouv.bj/wp-content/uploads/2026/11/NOTE-CIRCULAIRE-N°181-DU-26.11.2026-RELATIVE-A-LA-DEMATERIALISATION-DE-LA-DECLARATION-DES-ESPECES-EN-LIGNE-PAR-LES-VOYAGEURS_0001.pdf)** — Direction Générale des Douanes (Bénin), 26 November 2026
+
+Benin's customs directorate signed Circular Note No. 181 on 26 November 2026. It moves travellers' cash declarations onto the CUSTOMS WEBB platform. The circular sets thresholds of 5 million CFAF for trips outside WAMU and 10 million CFAF within it, while the platform guide gives a single 5 million threshold. A declaration is validated within five days.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La douane fait déclarer en ligne les grosses sommes en espèces](https://entreprendre.bj/actu/declaration-especes-voyageurs-customs-webb/)** — Entreprendre.bj, 27 November 2026
+
+Entreprendre.bj reported on 27 November 2026 that from 1 December 2026 travellers entering or leaving Benin with banknotes above the BCEAO threshold must declare them on the CUSTOMS WEBB platform. Filing is free, and the declaration must be validated at the border office within five days. The thresholds are 5 million CFAF outside WAMU and 10 million within it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry electronic mail management platform (GEC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nearly zero paper goal: Finance Ministry agents trained in electronic mail management](https://beninwebtv.bj/en/nearly-zero-paper-goal-finance-ministry-agents-trained-in-electronic-mail-management/)** — Bénin Web TV, 27 November 2026
+
+Benin's Ministry of Economy and Finance held a training workshop from 24 to 26 November 2026 on its Electronic Mail Management platform. The Directorate of Digital Transformation and Innovation ran it for staff from all the ministry's structures. It supports the stated aim of nearly zero paper.
 
 </div>
 
@@ -1255,6 +1291,20 @@ The pensions and family benefits fund CPPF briefed school heads in Koulamoutou o
 **[Le Gabon se dote d’un Guide national de suivi-évaluation des projets de développement](https://www.gabonews.com/fr/actus/infrastructures/article/le-gabon-se-dote-d-un-guide-national-de-suivi)** — Gabonews, 13 November 2026
 
 Gabon's Commissariat général au Plan presented a national monitoring-and-evaluation guide for policies, programmes and projects on 11 November 2026, prepared with UNDP. The guide is to run on SNISE, a module of the SIGIP public-investment management system. Field data would be collected digitally on tablets using KoboToolbox.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">REGULATOUR platform for artisans' procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Digitalisation : « REGULATOUR », une solution numérique pour moderniser le secteur artisanal](https://agpgabon.ga/gabon-digitalisation-regulatour-une-solution-numerique-pour-moderniser-le-secteur-artisanal/)** — Agence Gabonaise de Presse, 28 November 2026
+
+Gabon's ministers for the digital economy and for tourism and crafts presented REGULATOUR on 27 November 2026. The platform, built by the national digital infrastructure agency, is meant to simplify artisans' administrative procedures. The date and venue of its official launch have not been announced.
 
 </div>
 
@@ -3111,6 +3161,28 @@ Tanzania's Public Procurement Regulatory Authority (PPRA) began user acceptance 
 **[FCC banks on its automation digital system to advance efficiency in public service delivery - Daily News](https://dailynews.co.tz/fcc-banks-on-its-automation-digital-system-to-advance-efficiency-in-public-service-delivery/)** — Daily News, 19 November 2026
 
 Tanzania's Fair Competition Commission is running user acceptance testing of FCC Automation, a web system for online registration, merger filings and other applications. Development began about two years ago. The Commission expects to complete the system in June 2027, according to the Daily News of 19 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Posts Corporation digital modernisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt injects 4.3bn/- into TPC digital overhaul](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/govt-injects-43bn-into-tpc-digital-overhaul-2026-11-28-152814)** — The Guardian (Tanzania), 28 November 2026
+
+Tanzania's Universal Communications Service Access Fund has committed TSh 4.3bn to modernising the Tanzania Posts Corporation, reported on 28 November 2026. Of this, TSh 2.5bn was spent on ICT equipment over four years and TSh 1.8bn is allocated for 2026/27. Work has begun on 31 postal service centres in underserved areas, and staff have been issued handheld devices.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MKAMA: TEHAMA NI CHACHU YA KUBORESHA HUDUMA ZA POSTA NCHINI](https://www.mawasiliano.go.tz/news/mkama-tehama-ni-chachu-ya-kuboresha-huduma-za-posta-nchini)** — Ministry of Communication and Information Technology (Tanzania), 28 November 2026
+
+Tanzania's Deputy Minister of Communication and Information Technology spoke on 26 November 2026 at the handover of ICT equipment from the Universal Communications Service Access Fund to the Tanzania Posts Corporation. He said postal operators worldwide are becoming hubs for digital services, e-commerce, financial services and e-government. He asked the corporation to use the equipment well.
 
 </div>
 

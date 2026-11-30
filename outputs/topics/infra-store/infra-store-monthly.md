@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, October – November 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+compiled: 2026-11-30
+period: 2026-10-01 to 2026-11-30
 subject: infra.store
 places: DZA; BWA; BFA; CMR; EGY; SWZ; ETH; GMB; GHA; KEN; LBY; MUS; MAR; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; UGA
-record: b0d8b68993c2
+record: ad9250f41325
 ---
 
 # News, Oct – Nov 2026
@@ -151,6 +151,20 @@ Burkina Faso's digital-transition minister said 80 citizen service houses have b
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Moov Africa Burkina data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : La 21e Semaine du Numérique s’ouvre avec un accent sur la transformation digitale sécurisée et inclusive](https://digitalmagazine.bf/2026/11/28/burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la-transformation-digitale-securisee-et-inclusive/)** — Digital Magazine Burkina, 28 November 2026
+
+Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st Digital Week on 24 November, themed on technological sovereignty. Moov Africa Burkina announced an in-country data centre and about 800 sites. It also announced internet price cuts of up to 65% and a 4G phone at 20,000 FCFA.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -272,13 +286,37 @@ Egypt has about 15–20 MW of installed data centre IT capacity, and of 400–50
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Raya acquisition of an operating Egyptian data centre</p>
+<p class="monthly-story__name">Raya acquisition of GPX Egypt</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[“راية” تطلق ذراعها لرأس المال المخاطر وتستثمر في “Pidima”](https://www.alborsaanews.com/2026/10/27/2002153)** — Al Borsa News, 27 October 2026
 
 Raya Holding conditionally approved up to US$60m to buy an unnamed operating data centre in Egypt, it told the Egyptian Exchange. The money would come through a capital increase at Raya Data Center Services. Al Borsa News reported the disclosure on 27 October 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**["راية القابضة" تستهدف 20% من سوق مراكز البيانات في مصر](https://www.alarabiya.net/aswaq/exclusive/2026/11/29/%D8%B1%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D8%B6%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-20-%D9%85%D9%86-%D8%B3%D9%88%D9%82-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1)** — Al Arabiya Business, 29 November 2026
+
+In an interview of 29 November 2026, the chief executive of Raya Holding said the company aims for 20 per cent of Egypt's data centre market by 2030. He expects the market to reach 100 MW. He said the USD 145m GPX Egypt purchase awaits procedural approvals and that about 35 per cent will be bank-financed. He also said Raya is part of a group applying for a digital bank licence.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Raya Holding to acquire GPX Egypt in $145m deal](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Daily News Egypt, 29 November 2026
+
+Raya Holding said on 29 November 2026 that Raya Data Center will buy all of GPX Egypt for USD 145m, with Africa50. Closing is expected in the first half of 2027, subject to regulators. GPX Egypt runs carrier-neutral data centres with potential capacity of up to 7.6 MW.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Raya Holding — acquisition of GPX Egypt, 2026](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Raya Holding for Financial Investments, 29 November 2026
+
+Raya Holding, through its Raya Data Center subsidiary, signed definitive agreements to acquire 100 per cent of GPX Egypt in a USD 145m equity transaction, announced on 29 November 2026. Africa50 is a strategic partner, with its contribution not stated. Closing is expected in the first half of 2027.
 
 </div>
 
@@ -599,6 +637,14 @@ USTDA and AFRIDATA signed a US$1.87m grant for a Nigerian data centre feasibilit
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[INFRAGORA picks Lagos Free Zone as site for $1bn data center](https://businessday.ng/news/article/infragora-picks-lagos-free-zone-as-site-for-1bn-data-center/)** — BusinessDay NG, 29 November 2026
+
+INFRAGORA Global Capital named Lagos Free Zone as the first site for its AFRIDATA Nigeria data centre, under non-binding heads of terms reported on 29 November 2026. It puts the full build, with a second campus in Asaba, at USD 650 million to 1 billion and up to 100 MW. First capacity is targeted for 2028. Equity amounts and financing sources were not disclosed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -746,7 +792,7 @@ Afcom describes its Freetown data centre as a privately owned, carrier-neutral T
 
 <div class="bulletin-item" markdown="1">
 
-**[Colocation And Web Hosting Services](https://www.dalkomsomalia.com/managed-national.php?id=187)** — Dalkom Somalia, 16 October 2026
+**[Colocation And Web Hosting Services](https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187)** — Dalkom Somalia, 16 October 2026
 
 Somali operator Dalkom offers colocation and hosting in its own data centres in Mogadishu and Nairobi, connected to a redundant 10 Gbps backbone. The company says it holds stakes in the EASSy cable and WIOCC.
 
