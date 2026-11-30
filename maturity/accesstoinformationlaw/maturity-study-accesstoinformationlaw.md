@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-accesstoinformationlaw.md — the twenty-sixth maturity study: the access to information law, in four questions
-last_reviewed: 2026-10-13
+last_reviewed: 2026-11-30
 status: run 2026-10-13 on Bill's word; staged as at 2026-09-30, written, rendered and on the soft-launch map; waits for Bill to accept
 ---
 
@@ -66,6 +66,8 @@ Asked in order. Each is answered with a date and a link.
 
 `study.json` holds this as two aspects: `standing` (`in-force`, `draft`, `none`) for questions 1 and 2, and `reach` (`applied`, `rules`, `none`) for 3 and 4.
 
+- **Only the body's own figures** *(Bill, messages 154 and 156)*: a count spoken at an event does not answer question 4, nor do appeals to a body since closed.
+
 ## 4. The norm
 
 The African Commission's Declaration of Principles on Freedom of Expression and Access to Information (2019) sets out a right of access, a duty to publish and an independent oversight body set up by law, and its Model Law on Access to Information (2013) is the template. This study asks whether a law exists, is in force, has been put to work and has been applied; it does not measure the law against either.
@@ -85,14 +87,14 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 
 **Decided in the run**:
 
-- **Stage 5**: Malawi (36,000 requests reported), Nigeria and Uganda (court rulings), South Africa (enforcement notice), Ghana (254 institutions fined); Kenya, Namibia and Zambia on rules made in the last three years.
 - **Namibia is stage 5 on regulations for choosing its commissioner**, the Act's start date not held; the summary says so.
 - **A commission reported as existing was valued `rules` and dated to the story**; the ladder script asks for `applied`, and the parent revalued five rows that are a rule made or a penalty.
 - **Mali is stage 3**: its one source says the right sits in several laws and no single law exists.
 - **Tunisia's stalled oversight body is a yes to question 3. South Sudan is stage 4 on its commission alone.**
 - **Chad is unplaced**: its statement of no law is dated January 2023.
-- **Without evidence**: Benin, the Central African Republic, Djibouti, Algeria, Ethiopia, Mauritius, São Tomé and Príncipe, Eswatini. Laws held only as long texts were not opened.
+- **Laws held only as long texts were not opened.** Today's stages: `assessment.csv`.
 - **Tokens: about 36 million at the map**, ceiling 45 million.
+- [x] **Rulings 154, 156 applied** 2026-11-30: TUN and GMB 5 to 4.
 
 ## Boundary
 

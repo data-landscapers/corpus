@@ -21,8 +21,8 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 20 |
-| 3 Established | 18 |
+| 4 Operating | 21 |
+| 3 Established | 17 |
 | 2 Nascent | 5 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
@@ -57,6 +57,14 @@ The social insurance fund and the state IT centre ran AI systems by 2026; no sou
 
 - The director general of Cameroon's CNPS said it uses AI for biometric identification, automatic customer response and an e-wallet, presented at a Minpostel workshop on 17 February 2026 ([source, 2026-02-17](https://www.digitalbusiness.africa/cameroun-avancees-piliers-et-dangers-de-l-ia-presentes-a-un-atelier-du-minpostel-dedie-aux-administrations-publics/)).
 - CENADI unveiled GOV-AI, an AI integrated into the nGomna platform, available now to public agents to consult regulatory texts and get answers based on official documents, as the Direction Generale du Budget reports ([source, 2025-07-02](https://www.dgb.cm/gov-ai-lintelligence-artificielle-gouvernementale-en-vitrine-au-sago-2025/)).
+
+### Cape Verde: 4 Operating
+
+AI is in service at Cape Verde's labour inspectorate and its elections commission; no rules for the government's own use of AI have been found.
+
+- Cabo Verde's National Elections Commission says it already uses artificial intelligence for several activities, including civic education and content creation ([source, 2024-10-16](https://www.balai.cv/noticias/cne-aponta-esforco-colaborativo-conjunto-de-varias-instituicoes-como-estrategia-para-garantir-integridade-do-sistema-eleitoral/)).
+- Minister Adélsia Almeida said the labour inspectorate (IGT) portal and integrated management system, launched 2026-11-03 and already complete, integrates Artificial Intelligence features for workers and employers ([source, 2026-11-03](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)).
+- The ILO says the General Labour Inspectorate's portal, launched in Praia on 3 November 2026, includes an AI-powered virtual assistant that answers workers' and employers' questions on labour law, including in Kriolu ([source, 2026-11-03](https://www.ilo.org/resource/article/ilo-supports-digital-transformation-cabo-verde%E2%80%99s-general-labour)).
 
 ### Egypt: 4 Operating
 
@@ -179,12 +187,6 @@ The government used AI speech translation in 2026 and presented a legal-text pla
 
 - Digital Magazine Burkina, citing Lefaso.net, says the Burkinabe government already uses CITADEL's French-Moore speech translation system to broadcast information in Moore on the Burkina-en-marche.gov.bf platform ([source, 2026-04-06](https://digitalmagazine.bf/2026/04/06/intelligence-artificielle-le-centre-dexcellence-interdisciplinaire-en-intelligence-artificielle-pour-le-developpement-citadel-au-cours-du-loreslm-2026-lia-burkinabe-parle-desorma/)).
 - The government's secretary general presented LegiChat, a platform that eases access to the country's legislative and regulatory texts, at the national AI campaign launch at Joseph Ki-Zerbo University on 28 October 2025, according to TIC Magazine BF ([source, 2025-10-28](https://ticmagazine.bf/intelligence-artificielle-burkina-faso-2026/)).
-
-### Cape Verde: 3 Established
-
-Cape Verde's labour inspectorate launched a portal with AI features in 2026; no source found shows AI in service in a second government body.
-
-- Minister Adélsia Almeida said the labour inspectorate (IGT) portal and integrated management system, launched 2026-11-03 and already complete, integrates Artificial Intelligence features for workers and employers ([source, 2026-11-03](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)).
 
 ### Congo: 3 Established
 

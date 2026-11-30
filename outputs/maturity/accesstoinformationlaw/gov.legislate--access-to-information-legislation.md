@@ -1,6 +1,6 @@
 # Access to information legislation: access to information law
 
-*As at 2026-10-20.*
+*As at 2026-11-30.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 14 |
-| 4 Operating | 8 |
+| 5 Mature | 12 |
+| 4 Operating | 10 |
 | 3 Established | 10 |
 | 2 Nascent | 14 |
 | 1 Absent | 6 |
@@ -32,19 +32,11 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 
 ### Cote d'Ivoire: 5 Mature
 
-Côte d'Ivoire's 2013 access law is in force, and its commission recorded 45 referrals in 2024.
+Côte d'Ivoire's 2013 access law is in force; its commission received 14 appeals in 2023 and granted 10.
 
-- The CAIDP recorded 45 referrals in 2024, 12 from journalists, and fines of up to 360,000 FCFA can be applied for breaches ([source, 2024](https://pressecotedivoire.fr/22339-acces-a-linformation-publique-lanp-forme-les-journalistes-a-mieux-exercer-leur-droit)).
+- The return reports that the oversight institution received 14 appeals in January-December 2023 (10 granted in full, 4 pending) and that 231,672 formal requests were received, 1,471 denied ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/CotedIvoire_SDG16102_2024.pdf)).
+- The return says the oversight institution (the CAIDP) published an annual report in 2023 and asked public bodies to keep statistics, so the body the law provides for is working ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/CotedIvoire_SDG16102_2024.pdf)).
 - Commissioner Bamba Karamoko of Cote d'Ivoire's CAIDP said law no. 2013-867 of 23 December 2013 guarantees anyone the right to obtain public documents from administrations ([source, 2013-12-23](https://pressecotedivoire.fr/22339-acces-a-linformation-publique-lanp-forme-les-journalistes-a-mieux-exercer-leur-droit)).
-- The Commission d'Accès à l'Information d'Intérêt Public et aux Documents Publics (CAIDP) is in place with a named president, who presented the ACCESS CAIDP programme on 25 July 2025; the document gives no date for the commission's own set-up, so its published date is used ([source, 2025-07-25](https://www.fratmat.info/article/2635603/culture/access-caidp-un-tournant-pour-la-transparence-et-lacces-a-linformation-en-cote-divoire)).
-
-### Gambia: 5 Mature
-
-The Gambia's 2021 Access to Information Act is in force; its commission reported 15 complaints by October 2025, and no decision has been found.
-
-- The Information Commission's chairperson, Neneh MacDouall-Gaye, said in October 2025 that the Commission had received 15 complaints since its establishment ([source, 2025-10-15](https://foroyaa.net/access-to-information-key-to-combating-misinformation-information-commission-chairperson/)).
-- The Information Commission, with Deputy Chairperson John Charles Njie, is in operation and implements the Access to Information Act; dated to publication ([source, 2026-09-25](https://thepoint.gm/africa/gambia/national-news/information-commission-trains-csos-on-access-to-information-data-protection)).
-- The Personal Data Protection and Privacy Act 2025 defines the Information Commission as established under the Access to Information Act, Act No. 10 of 2021 ([source, 2021](https://media2.mofo.com/v3/assets/blt5775cc69c999c255/blt7a10e6071e9d3fad/69d554b553df724b615c685d/personal-data-protection-and-privacy-act-2025.pdf)).
 
 ### Ghana: 5 Mature
 
@@ -118,13 +110,6 @@ The Information Regulator enforced the 2000 access law in May 2026, ordering a m
 - ITWeb reports that the Information Regulator, headed by chairperson Pansy Tlakula, is set up and holds the oversight mandate for the Promotion of Access to Information Act, and held a media briefing at its new headquarters in Woodmead on 31 August 2026 ([source, 2026-08-31](https://www.itweb.co.za/article/inforeg-concerned-by-alarming-rate-of-data-breaches/rxP3jqBE2ZLMA2ye)).
 - The Parliament media statement treats PAIA as the operating law, with existing PAIA court rules that the proposed amended rules would repeal; the document gives no year for the Act, so it is dated to the statement's publication ([source, 2026-09-23](https://www.parliament.gov.za/press-releases/media-statement-justice-committee-approves-publication-proposed-amended-paia-court-rules-enhance-transparency-and-access-justice)).
 
-### Tunisia: 5 Mature
-
-Tunisia's 2016 access law is in force; its oversight body received 7,347 appeals in 2023, and the government closed it in August 2025.
-
-- Tunisia's return to UNESCO's 2024 SDG 16.10.2 survey says a national information commission oversees the law, and reports 7,347 appeals received in January-December 2023 and 6,375 requests received in 2021 ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Tunisia_SDG16102_2024.pdf)).
-- The document is the text of Tunisia's organic law no. 22 of 2016 on the right of access to information, promulgated 24 March 2016, which gives every person a right to ask public bodies for information and takes effect one year after publication ([source, 2016-03-24](https://inai.tn/wp-content/uploads/2016/03/loi-22-inai.pdf)).
-
 ### Uganda: 5 Mature
 
 Uganda's Access to Information Act has had regulations since 2011 and the High Court applied it in 2026; no information commission oversees it.
@@ -154,6 +139,14 @@ Burkina Faso's 2015 access law is in force and existing bodies oversaw it in 202
 
 - Burkina Faso's government told UNESCO's 2024 SDG 16.10.2 survey, for the year 2023, that Law No. 051-2015/CNT on the right of access to public information and administrative documents gives the legal guarantee ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/BurkinaFaso_SDG16102_2024.pdf)).
 - The government told UNESCO that the law's oversight is held by the national data protection commission, the national human rights commission, a ministry or agency and the Conseil Supérieur de la Communication, which in 2023 published an annual report, gave guidance and training, raised awareness and kept statistics on requests or appeals ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/BurkinaFaso_SDG16102_2024.pdf)).
+
+### Gambia: 4 Operating
+
+The Gambia's 2021 Access to Information Act is in force and its commission is at work; no decision on a request has been found.
+
+- A GIZ interview describes the Information Commission of The Gambia as the independent body responsible for promoting and enforcing access to information, with Commissioner Ya Amie Touray in post ([source, 2026-11-25](https://www.giz.de/en/newsroom/stories/interview-africa-investment-climate-data-policy-builds-trust)).
+- The Information Commission, with Deputy Chairperson John Charles Njie, is in operation and implements the Access to Information Act; dated to publication ([source, 2026-09-25](https://thepoint.gm/africa/gambia/national-news/information-commission-trains-csos-on-access-to-information-data-protection)).
+- The Gambia Immigration Department, in a press release reported by Gambiana, reaffirmed its commitment to the Access to Information Act, 2021 ([source, 2026-10-13](https://gambiana.com/gid-denies-losing-access-to-national-id-card-data/)).
 
 ### Morocco: 4 Operating
 
@@ -190,6 +183,14 @@ Togo's 2016 law on access to public information is in force with an implementing
 
 - Decree No. 2017-104/PR of 10 August 2017, published in the Journal Officiel, is made in application of Law No. 2016-006 of 30 March 2016 on freedom of access to public information and documentation, and sets out the public bodies concerned, the officials responsible, the documents that may be communicated, and the procedure for communicating and publishing them online ([source, 2017-08-10](https://jo.gouv.tg/sites/default/files/JO/JOS_10_08_2017-62e%20ANNEE%20N%C2%B0%2023%20ter.pdf)).
 - This document is the text of Law No. 2016-006 of 30 March 2016 on freedom of access to public information and documentation, adopted by the National Assembly in plenary on 10 March 2016, which guarantees citizens' right of access to information held by public bodies ([source, 2016-03-30](https://www.rti-rating.org/wp-content/uploads/Togo.pdf)).
+
+### Tunisia: 4 Operating
+
+Tunisia's 2016 access law is in force; its oversight body was set up in 2017 and closed by the government in August 2025.
+
+- The Presidency of the Government, answering a deputy's written question, said the access to information body INAI, nine members elected by Parliament for six years, has been working without its president and deputy, which has blocked legally valid meetings and suspended staff allowances ([source, 2025-11-30](https://www.lapresse.tn/2025/12/01/donnees-personnelles-et-acces-a-linformation-lexecutif-engage-une-mise-a-jour-urgente-du-cadre-juridique/)).
+- Tunisia's return to UNESCO's 2024 SDG 16.10.2 survey says a national information commission oversees the law, and reports 7,347 appeals received in January-December 2023 and 6,375 requests received in 2021 ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Tunisia_SDG16102_2024.pdf)).
+- Reporters sans frontières refers to Tunisia's organic law no. 22 of 2016 on access to information as the basis on which parliament could still renew the INAI council ([source, 2025-08](https://rsf.org/fr/tunisie-fermeture-de-l-instance-nationale-d-acc%C3%A8s-%C3%A0-l-information-un-nouveau-coup-port%C3%A9-au-droit-%C3%A0)).
 
 ### Zambia: 4 Operating
 

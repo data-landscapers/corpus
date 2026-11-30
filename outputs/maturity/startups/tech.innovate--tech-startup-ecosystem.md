@@ -21,8 +21,8 @@ The Digital Transformation Strategy and the AU Startup Model Law Framework ask f
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 6 |
-| 3 Established | 10 |
+| 4 Operating | 7 |
+| 3 Established | 9 |
 | 2 Nascent | 18 |
 | 1 Absent | 3 |
 | Unplaced | 4 |
@@ -79,6 +79,14 @@ Nigeria's 2022 Startup Act is in force and labels startups; no investment by its
 
 - NITDA inaugurated a Startup Labelling Committee in July 2024 to implement the Nigeria Startup Act, which it says is in force and grants labelled startups its benefits ([source, 2024-07-05](https://nitda.gov.ng/nitda-dg-inaugurates-startup-labelling-committee-for-implementation-of-nigeria-startup-act/8254/)).
 - NAN reports the Startup Consultative Forum's membership includes labelled startups, and that certified startups get access to incentives under the Act ([source, 2025-04-29](https://nannews.ng/nitda-inaugurates-startup-consultative-forum-assures-implementation-of-nsa/)).
+
+### Senegal: 4 Operating
+
+A startup law took effect with its decree in 2025, and over 400 startups had registered under it by June 2026; no public fund under it is on record.
+
+- NovoTech, citing the digital minister's report, says more than 400 start-ups had registered on the Startup Act platform by 30 June 2026 but none was yet labelled, as no steering committee is installed; over 120 files are ready ([source, 2026-06-30](https://novotech.blog/article/budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-milliards-de)).
+- Prime Minister Ousmane Sonko highlighted the implementation of the Startup Act and support measures for tech entrepreneurs ([source, 2026-03-24](https://aps.sn/ousmane-sonko-prone-une-coordination-renforcee-pour-reussir-la-transformation-digitale-de-letat/)).
+- The ministry's director of digital economy says Senegal adopted the Startup Act in 2020, reinforced by implementing decree 2025-270 of 13 February 2025 ([source, 2025-02-13](https://aps.sn/creativite-et-innovation-plusieurs-dispositifs-daccompagnement-de-letat-commencent-a-produire-des-effets-visibles-tutelle/)).
 
 ### Angola: 3 Established
 
@@ -138,14 +146,6 @@ A startup law or strategy was adopted by 2024; startups labelled under it are no
 Cabinet approved a start-ups policy in 2024 and ordered a startup act finalised; no startup has been found labelled under it.
 
 - Cabinet approved the National Informal Economy, Start-ups and Entrepreneurship Development Policy (NIESED) on 26 November 2024 and directed the trade ministry to implement it in full ([source, 2024-11-26](https://neweralive.na/cabinet-briefs-cabinet-decisions-issued-at-the-21st-decision-making-meeting-on-26-november-2024/)).
-
-### Senegal: 3 Established
-
-A startup law took effect with its decree in 2025; over 400 startups had registered on its platform by June 2026, but none was labelled.
-
-- Prime Minister Ousmane Sonko highlighted the implementation of the Startup Act and support measures for tech entrepreneurs ([source, 2026-03-24](https://aps.sn/ousmane-sonko-prone-une-coordination-renforcee-pour-reussir-la-transformation-digitale-de-letat/)).
-- President Faye's speech commits to updating and operationalising Senegal's existing Startup Act, including labelling and an incentive framework ([source, 2025-02-24](https://www.presidence.sn/en/actualites/new-deal-technologique-a-national-ambition-to-make-senegal-a-leader-in-the-digital-economy-in-africa-1/)).
-- NovoTech, citing the digital minister's report, says more than 400 start-ups had registered on the Startup Act platform by 30 June 2026 but none was yet labelled, as no steering committee is installed; over 120 files are ready ([source, 2026-06-30](https://novotech.blog/article/budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-milliards-de)).
 
 ### Burkina Faso: 2 Nascent
 

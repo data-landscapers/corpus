@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-aigovernment.md — AI in use in public administration, in four questions
-last_reviewed: 2026-11-11
+last_reviewed: 2026-11-30
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -53,6 +53,8 @@ Asked in order. Each is answered with a date and a link.
 
 - **A parliament is a government body** *(Bill, 2026-11-11, message 121)*: Angola's National Assembly beside the telecoms regulator, and Algeria's National People's Assembly beside the higher-education ministry, answer question 3. AGO and DZA 3→4.
 
+- **A body's own word is enough** *(Bill, message 168)*: a government body saying it uses AI counts toward question 3 though it names no system.
+
 ## 4. The norm
 
 The Continental AI Strategy asks for AI adopted in the public sector under a governance framework, with innovation-friendly procurement and use cases shared and reported. This study asks the four questions above; it does not measure a country against the norm.
@@ -75,6 +77,7 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 - [x] **D3. Written, rendered and linted**, by `study-first-write.py`; on the soft-launch map. Reported to Bill.
 
 **Decided in the run**: Nothing removed at the top-stage check.
+- [x] **Ruling 168 applied**, 2026-11-30, `--kind ruling`: Cabo Verde 3 to 4.
 
 ## Boundary
 

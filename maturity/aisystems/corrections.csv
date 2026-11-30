@@ -33,3 +33,7 @@ CAF,003,,,removed,Rebuild 2026-11-26 (build:inservice): a model card that does n
 SLE,003,,,removed,"Rebuild 2026-11-26 (build:inservice): an operator's assistant launched in the country, not stated to be built there"
 GMB,002,,,removed,Rebuild 2026-11-26 (build:inservice): a model released by a lab the source does not place in the country
 CIV,012,build,inservice,removed,"Stage 4c 2026-11-26: a ministry director's mention of unnamed plant-disease models built by local teams names no model, builder or release, which question 2 asks"
+GNB,001,,,removed,"Bill's ruling 175, 2026-11-30: a dataset must be built in the country; the Kiriol dataset's record names its authors and no Guinea-Bissau institution"
+MRT,001,,,removed,"Bill's ruling 175, 2026-11-30: a dataset must be built in the country; the repository does not say where the corpus was built or by whom"
+LSO,004,,,removed,"Bill's ruling 175, 2026-11-30: a dataset must be built in the country; the SeSoDa record does not show it was built in Lesotho"
+GNB,002,,,removed,"Bill's ruling 175, 2026-11-30: built in the country is not shown; OKINKA's own site, its only source, says it was developed with Estonia's Goldenseal Group"

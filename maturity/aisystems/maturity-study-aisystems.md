@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-aisystems.md — AI models, datasets and computing built or hosted in the country, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-11-30
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -51,6 +51,8 @@ Asked in order. Each is answered with a date and a link.
 
 - **Use by government bodies is not sharing** *(Bill, 2026-11-09, message 80)*: question 4 needs the system open to researchers, startups or other countries. Togo's UNDP GPU server, used by two government bodies and the lab that runs it, stays at 4.
 
+- **Built in the country** *(Bill, message 175)*: a dataset or model answers question 2 only when a source shows it was built in the country, as already read for Mali and Algeria.
+
 ## 4. The norm
 
 The Continental AI Strategy asks that a country can manage its own data and AI, Local First: sovereign or regional computing, open national datasets and talent, taking part in continental AI infrastructure. This study asks the four questions above; it does not measure a country against the norm.
@@ -73,6 +75,7 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 - [x] **D3. Written, rendered and linted**, by `study-first-write.py`; on the soft-launch map. Reported to Bill.
 
 **Decided in the run**: Removed: funding for computing centres read as computing in service (Namibia, now 2).
+- [x] **Ruling 175 applied**, 2026-11-30, `--kind ruling`: Mauritania and Lesotho 3 to 2, Guinea-Bissau 3 to no evidence.
 
 ## Boundary
 

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "startuppolicy",
-      "stage": "3",
+      "stage": "4",
       "law": "adopted",
-      "labelled": "",
+      "labelled": "labelled",
       "funded": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-004;SEN-003;SEN-007",
-      "gaps": "No startup is shown labelled under the law: more than 400 had registered on its platform by 30 June 2026 but none was labelled, as no steering committee had been installed (SEN-007).",
-      "note": "Law 2020-01 has had its implementing decree since January 2025 and its platform since November 2025. Registration on the platform is read as an application for the label, which no startup had received by June 2026, so 3 holds.",
-      "as_at": "2026-11-26"
+      "stage_sources": "SEN-007;SEN-004;SEN-006",
+      "gaps": "No source found since October 2023 says a public fund under the startup law or strategy has financed startups.",
+      "note": "Law 2020-01 has had its implementing decree since February 2025. More than 400 startups had registered on its platform by 30 June 2026, though none was yet labelled: registration on the platform counts as registered under the act (ruling 174).",
+      "as_at": "2026-11-30"
     }
   ]
 }

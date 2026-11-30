@@ -87,3 +87,5 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-23,NGA,dpi.registry--address-register,fact,4,4,NGA-001;NGA-007;NGA-006,NIMC-NIPOST memorandum of July 2026 describes integration still to come; the cell stays at 4.
 2026-11-23,MWI,dpi.registry--address-register,fact,2,2,MWI-002;MWI-004,"MACRA's August 2026 numbering figures show rollout continuing; no register in service, so the cell stays at 2."
 2026-11-23,SWZ,dpi.registry--address-register,fact,2,2,SWZ-001;SWZ-002;SWZ-005,"National standard launched July 2026 with pilots to come; no register in service, so the cell stays at 2."
+2026-11-30,MWI,dpi.registry--address-register,ruling,2,3,MWI-002;MWI-004,Bill's ruling 152: large-scale physical numbering under a national system is a system in service; 2 to 3.
+2026-11-30,SWZ,dpi.registry--address-register,ruling,2,3,SWZ-005;SWZ-004;SWZ-001,Bill's ruling 152: large-scale physical numbering under a national system is a system in service; 2 to 3.

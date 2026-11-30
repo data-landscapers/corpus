@@ -22,11 +22,11 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 |---|---|
 | 5 Mature | 5 |
 | 4 Operating | 9 |
-| 3 Established | 27 |
-| 2 Nascent | 11 |
+| 3 Established | 24 |
+| 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
-| No evidence | 2 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -220,18 +220,6 @@ An AI model or dataset built in the country was in service in 2026; AI computing
 
 - 224 N'Lambé, a Guinean startup, says it develops a linguistic infrastructure and offers translation APIs between French or English and Pular, Malinké and Soussou for developers and AI uses; no users or usage figures are given ([source, 2026-09-10](https://fr.linkedin.com/posts/ahmed-conscient-bald%C3%A9-655b85177_224-nlamb%C3%A9-api-linfrastructure-linguistique-activity-7503887516295430145-kypq)).
 
-### Guinea-Bissau: 3 Established
-
-An AI model or dataset built in the country was in service in 2025; AI computing is not on record.
-
-- Rowe, Gow-Smith and Hepple introduce a new machine translation dataset for Guinea-Bissau Creole (Kiriol) of around 40 thousand parallel sentences with English and Portuguese, and train transformer models on it ([source, 2025-04-03](https://arxiv.org/abs/2504.02674)).
-
-### Lesotho: 3 Established
-
-An AI model or dataset built in the country was in service in 2025; AI computing is not on record.
-
-- A 2025 DHASA journal paper presents SeSoDa, a dataset of 1,966 Sesotho (Lesotho)-English prompt-completion pairs for fine-tuning language models, and says the dataset, its creation code and a baseline TinyLlama-1.1B model are open-sourced ([source, 2025](https://doi.org/10.55492/v6i02.6742)).
-
 ### Liberia: 3 Established
 
 An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
@@ -251,12 +239,6 @@ An AI model or dataset built in the country was in service in 2025; AI computing
 
 - RobotsMali AI4D Lab in Bamako released 612 hours of transcribed Bambara speech, fine-tuned ASR models (Parakeet and QuartzNet based, deployed in the An Be Kalan app) and the 45-recording Nyana-Eval benchmark, as part of African Next Voices ([source, 2025-11-26](https://robotsmali.org/en/african-next-voices-robotsmali-releases-major-bambara-dataset-models-research-tools/)).
 - RobotsMali AI4D Lab published two open-source Bambara speech-recognition models, Soloni-114M TDT-CTC and QuartzNet-15x5, trained on about 35 hours of Bambara audio, with weights on Hugging Face ([source, 2025-02-13](https://robotsmali.org/en/robotsmali-ai4d-lab-devoile-deux-modeles-open-source-pour-la-reconnaissance-vocale-en-bambara/)).
-
-### Mauritania: 3 Established
-
-An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
-
-- MWiML published an open CC BY 4.0 repository of NLP datasets for Pulaar, Soninke and Hassaniya Arabic (e.g. 991 Pulaar-French pairs, a 708-entry Soninke-French dictionary, 100 Hassaniya stories), with the Wolof folder still empty ([source, 2026-05-16](https://github.com/mwimlmauritania-byte/Open-Data-Mauritania)).
 
 ### Mozambique: 3 Established
 
@@ -339,11 +321,26 @@ A national AI model, dataset or computing facility was under way in 2026; none b
 - LingoAI and Jokkolabs Banjul signed a three-year MoU under which Jokkolabs will mobilise contributors to create curated Mandinka, Wolof and Fula datasets for AI, with LingoAI supplying annotation and corpus methods ([source, 2026-05-24](https://lingoai.io/blog/cmshc4wo600009kgnfjhb3q5u)).
 - The Standard reports that a locally developed CUBE AI Tutor was piloted with 150 students at three secondary schools in May 2026 ([source, 2026-05](https://standard.gm/gambia-to-gain-38m-gdp-boost-if-it-capitalises-on-ai-revolution-report/)).
 
+### Lesotho: 2 Nascent
+
+Work on AI built in the country was under way in 2026; no model, dataset or AI computing in service is on record.
+
+- Minister Moorosi says Phase One (2026 to 2027) of Lesotho's National Compute Roadmap is under way, anchored in the existing national data centre, to give public services and innovators AI capacity ([source, 2026-11](https://pp.itu.int/2026/en/itu_policy_statements/lesotho-2/)).
+- The National University of Lesotho is compiling a Sesotho word bank to train AI systems, in a follow-up meeting with UNDP and the Ministry of Information, Communications, Science, Technology and Innovation ([source, 2026-02-18](https://www.gov.ls/ict/sesotho-word-bank-being-compiled-to-train-artificial-intelligence-systems-in-lesotho/)).
+- A conference paper by authors at the National University of Lesotho and Botho University develops an AI diagnostic model for TB, HIV/AIDS and non-communicable diseases specific to Lesotho, reporting preliminary findings ([source, 2025-12-12](https://www.atlantis-press.com/proceedings/buirc-25/126018805)).
+
 ### Madagascar: 2 Nascent
 
 A national AI model, dataset or computing facility was under way in 2025; none in service is on record.
 
 - LIAM, the Madagascar AI laboratory, states its project is to develop a Malagasy-language large language model to be accessible through an API ([source, 2025](https://liam-ai.org/projets/grand-modele-de-langage-malgache/)).
+
+### Mauritania: 2 Nascent
+
+Work on AI built in the country was under way in 2026; no model, dataset or AI computing in service is on record.
+
+- An arXiv report submitted 13 September 2026 introduces Enemray, a Hassaniya-centred language model trained on a newly assembled Hassaniya and Mauritanian corpus and evaluated against open and proprietary models; the abstract states no release ([source, 2026-09-13](https://arxiv.org/abs/2609.14829)).
+- Sahara Media reports the Mauritanian digital transformation ministry and the World Bank agreed to mobilise additional funds for data infrastructure and data sharing to widen AI use and develop intelligent systems under WARDIP ([source, 2026-06-09](https://saharamedias.net/257839/)).
 
 ### Namibia: 2 Nascent
 
@@ -369,6 +366,12 @@ A national AI model, dataset or computing facility was under way in 2025; none i
 Nothing found names an AI model, dataset or computing facility or says there is none, so no stage is set.
 
 Not established: Nothing found says whether AI is built or hosted in the country.
+
+### Guinea-Bissau: No evidence
+
+Nothing found shows AI built in the country, or says none is, so no stage is set.
+
+Not established: Nothing found says AI is built in the country, or says none is.
 
 ### Sao Tome and Principe: No evidence
 

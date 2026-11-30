@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-startups.md — a startup law or strategy, applied and funded, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-11-30
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -47,6 +47,8 @@ Asked in order. Each is answered with a date and a link.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `law` (`adopted`, `draft`, `none`) for stage 1 and questions 1 and 2, `labelled` (`labelled`) for 3 and `funded` (`funded`) for 4.
 
+- **Registered counts** *(Bill, message 174)*: startups registered on the act's platform answer question 3, labelled or not.
+
 ## 4. The norm
 
 The Digital Transformation Strategy and the AU Startup Model Law Framework ask for a national startup law and strategy across seven areas, an innovation fund and angel networks. This study asks the four questions above; it does not measure a country against the norm.
@@ -69,6 +71,7 @@ The Digital Transformation Strategy and the AU Startup Model Law Framework ask f
 - [x] **D3. Written, rendered and linted**, by `study-first-write.py`; on the soft-launch map. Reported to Bill.
 
 **Decided in the run**: Removed: a blanket tax exemption and a law's provision with measures still drafted read as labelling (DR Congo, now 3); a donor-backed grant programme (Madagascar) and a competition prize (Mauritius) read as a fund under a startup law, both now no evidence.
+- [x] **Ruling 174 applied**, 2026-11-30, `--kind ruling`: Senegal 3 to 4.
 
 ## Boundary
 

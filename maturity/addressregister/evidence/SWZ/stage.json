@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "address",
-      "stage": "2",
-      "addressing": "underway",
+      "stage": "3",
+      "addressing": "inservice",
       "national": "",
       "used": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-001;SWZ-002;SWZ-005",
-      "gaps": "No source found since October 2023 says: is an address register or digital addressing system in service.",
-      "note": "ESCCOM launched the national standard in July 2026 and says Mbabane and Manzini have implemented the framework, with field pilots still to come, so under way. Nothing found says a register is in service.",
-      "as_at": "2026-11-23"
+      "stage_sources": "SWZ-005;SWZ-004;SWZ-001",
+      "gaps": "No source found since October 2023 says the addressing system covers the whole country, rural areas included.",
+      "note": "ESCCOM says Mbabane and Manzini have implemented the national addressing framework, and Matsapha gave each property a formal address: numbering under a national system is a system in service (ruling 152). Field pilots elsewhere are still to come, so not nationwide.",
+      "as_at": "2026-11-30"
     }
   ]
 }

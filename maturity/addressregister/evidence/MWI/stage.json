@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "address",
-      "stage": "2",
-      "addressing": "underway",
+      "stage": "3",
+      "addressing": "inservice",
       "national": "",
       "used": "",
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-002;MWI-004",
-      "gaps": "No source found since October 2023 says an address register or digital addressing system is in service, or that the system covers the whole country.",
-      "note": "MACRA had numbered 472,674 properties and named 11,367 streets by August 2026 and describes the system as still being rolled out, so under way. No source names a register or digital system in service.",
-      "as_at": "2026-11-23"
+      "gaps": "No source found since October 2023 says the addressing system covers the whole country, rural areas included.",
+      "note": "MACRA had numbered 472,674 properties and named 11,367 streets under the National Addressing System by August 2026: large-scale numbering under a national system is a system in service (ruling 152). It is still being rolled out, so not nationwide.",
+      "as_at": "2026-11-30"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says an address register or digital addressing system is in service.
+***Not found***. No source found since October 2023 says the addressing system covers the whole country, rural areas included.

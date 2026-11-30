@@ -22,8 +22,8 @@ The Universal Postal Union's Addressing the World asks every country for a natio
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 2 |
-| 3 Established | 10 |
-| 2 Nascent | 27 |
+| 3 Established | 12 |
+| 2 Nascent | 25 |
 | 1 Absent | 3 |
 | Unplaced | 7 |
 | No evidence | 5 |
@@ -83,6 +83,14 @@ Digital addressing was in effect in two Abidjan zones in 2025; national coverage
 
 - The Direction Generale de l'Economie says the Abidjan addressing project (PADA) has street and unit marking under way in all five zones, over 15,000 street names approved, the Google Maps addressing system effective in zones 1 and 2 and unit plaques completed there ([source, 2025](https://www.economie-ivoirienne.ci/activites-sectorielles/foncier-et-urbanisme.html)).
 
+### Eswatini: 3 Established
+
+Mbabane and Manzini had implemented the national addressing framework by 2026; it does not yet cover the whole country.
+
+- ESCCOM's acting chief executive said the National Addressing Standard (SZN S ISO 19160) was launched in July 2026 as the culmination of the National Addressing and Postcode System Project begun in 2021, with Ezulwini and Matsapha projects at an advanced stage and preparatory work under way with the Tinkhundla ministry to extend addressing to rural communities ([source, 2026-07-16](https://www.finguardmagazine.com/business/national-address-system-set-to-unlock-eswatinis-digital-economy/)).
+- ESCCOM, with the ICT ministry and ESWASA, launched the gazetted Eswatini National Addressing Standard (SZNS ISO 19160) on 16 July 2026, with implementation guidelines and field pilots in urban, rural and informal areas still to come ([source, 2026-07-16](https://eswatinipositivenews.online/every-household-set-to-get-recognised-address-as-eswatini-rolls-out-national-addressing-standard/)).
+- Matsapha became the first municipality to roll out the National Postcode and Addressing Project, giving each property a formal address, with street sign installation due within eight weeks, per ESCCOM and the Matsapha town planner ([source, 2026-09-11](https://eswatinipositivenews.online/matsapha-first-to-roll-out-addressing-system-in-eight-weeks/)).
+
 ### Ethiopia: 3 Established
 
 Digital addresses were in service in 73 cities in 2025; no source found reports national coverage.
@@ -96,6 +104,13 @@ Kanifing's digital addresses were in service in 2026; no source found reports na
 
 - Kanifing Municipal Council's GIS head says its digital address system, using Google Plus Codes displayed on compound gates, is in place across the municipality ([source, 2026-06-29](https://www.kerrfatou.com/kmc-says-digital-address-codes-will-improve-emergency-response-and-property-tax-collection/)).
 - LoGRI says Kanifing Municipality implemented a Plus Code digital addressing system for 500,000 residents, georeferencing 36,000 properties and creating a municipal address database ([source, 2025-12](https://logri.org/publication/implementing-a-comprehensive-digital-addressing-system-a-step-by-step-guide-inspired-by-the-experience-of-kanifing-municipality-the-gambia)).
+
+### Malawi: 3 Established
+
+MACRA had numbered 472,674 properties under the national addressing system by August 2026; it does not yet cover the whole country.
+
+- MACRA says 472,674 properties have been assigned numbers and 11,367 streets officially named under the National Addressing System, which is being rolled out nationwide, with street naming at 90% in Zomba and Blantyre, 80% in Mzuzu and 70% in Lilongwe ([source, 2026-08-29](https://thetruthmw.com/2026/08/29/472674-properties-get-addresses/)).
+- MACRA says it has rolled out a National Addressing System to all districts, which now have postcodes, with street naming being finalised and house numbering to follow ([source, 2025-04-09](https://www.nyasatimes.com/macra-rolls-out-national-addressing-system/)).
 
 ### Niger: 3 Established
 
@@ -147,14 +162,6 @@ Real estate ID numbers were being issued in 2025 while their system was built; n
 
 - Egypt's MCIT said about 19 million national real estate identification numbers had been issued across several governorates, while the digital system to manage them was still being developed ahead of its launch ([source, 2025-06-01](http://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/68471)).
 
-### Eswatini: 2 Nascent
-
-An addressing system was under way in 2026; none in service is on record.
-
-- Matsapha became the first municipality to roll out the National Postcode and Addressing Project, giving each property a formal address, with street sign installation due within eight weeks, per ESCCOM and the Matsapha town planner ([source, 2026-09-11](https://eswatinipositivenews.online/matsapha-first-to-roll-out-addressing-system-in-eight-weeks/)).
-- The Municipal Council of Mbabane says it is leading implementation of the National Street Addressing and House Numbering Programme, a pilot launched by a partnership signed by the Ministers of Housing and Urban Development and of ICT ([source, 2026-07-23](https://www.linkedin.com/posts/municipal-council-of-mbabane_mbabanemycity-mbabanesmartcity-activity-7485998259241594880-9ytq)).
-- ESCCOM's acting chief executive said the National Addressing Standard (SZN S ISO 19160) was launched in July 2026 as the culmination of the National Addressing and Postcode System Project begun in 2021, with Ezulwini and Matsapha projects at an advanced stage and preparatory work under way with the Tinkhundla ministry to extend addressing to rural communities ([source, 2026-07-16](https://www.finguardmagazine.com/business/national-address-system-set-to-unlock-eswatinis-digital-economy/)).
-
 ### Gabon: 2 Nascent
 
 An addressing system was under way in 2025; none in service is on record.
@@ -191,13 +198,6 @@ An addressing system was under way in 2026; none in service is on record.
 Addressing was under way in Antsiranana in 2024; nothing found says an addressing system is in service.
 
 - L'Express reports the DGI training Antsiranana commune staff in setting up addressing and tax census operations, with drones to be used before building the database ([source, 2024-07](https://www.lexpress.mg/2024/07/antsiranana-des-efforts-pour-booster.html)).
-
-### Malawi: 2 Nascent
-
-MACRA had numbered 472,674 properties by August 2026; no address register in service has been found.
-
-- MACRA says 472,674 properties have been assigned numbers and 11,367 streets officially named under the National Addressing System, which is being rolled out nationwide, with street naming at 90% in Zomba and Blantyre, 80% in Mzuzu and 70% in Lilongwe ([source, 2026-08-29](https://thetruthmw.com/2026/08/29/472674-properties-get-addresses/)).
-- MACRA says it has rolled out a National Addressing System to all districts, which now have postcodes, with street naming being finalised and house numbering to follow ([source, 2025-04-09](https://www.nyasatimes.com/macra-rolls-out-national-addressing-system/)).
 
 ### Mali: 2 Nascent
 
