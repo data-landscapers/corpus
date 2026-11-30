@@ -14,7 +14,8 @@ opened only for work, in a new tab:
 
 Each tick also runs `traffic.py pull`, which keeps Cloudflare's request log, and
 `link-check.py run`, a slice of the catalogue's source links, and `osint-backup.py run`, which
-copies OSINT's new git-ignored files to the private bucket; none needs a turn.
+copies OSINT's new git-ignored files to the private bucket, and `usage-log.py run`, CORPUS's plan
+usage every four hours; none needs a turn.
 
 A cycle already running reads as exit 1 while its claim is younger than the trigger's
 `LIVE_HOURS`, so a tick beside it is a quiet one. What the alert prompt needs to quote goes
@@ -150,6 +151,11 @@ def tick() -> tuple[str, bool]:
     _, backup = run("scripts/osint-backup.py", "run", "--quiet", "--minutes", "6")
     if backup:
         note += f" · {backup.splitlines()[-1]}"
+
+    # CORPUS's weekly plan usage, a reading every four hours of the night (usage-log.py). No model turn.
+    _, usage = run("scripts/usage-log.py", "run")
+    if usage:
+        note += f" · {usage.splitlines()[-1]}"
 
     code, out = run("scripts/osint-cycle-ready.py", "--claim")
     first = out.splitlines()[0] if out else ""
