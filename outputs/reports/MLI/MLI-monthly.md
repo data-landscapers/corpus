@@ -1,14 +1,14 @@
 ---
-title: Mali — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Mali — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: MLI
-ledger_rows: 27
+ledger_rows: 19
 not_held: 1
-record: b8690d0c8573
+record: 87bb19651c53
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -23,10 +23,6 @@ record: b8690d0c8573
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
 
@@ -37,20 +33,6 @@ record: b8690d0c8573
 </nav>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation-Togo interconnected customs data systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sahel Confederation, Togo Set January 2027 Deadlines for Customs Data Coordination](https://www.ecofinagency.com/news-services/2110-59979-sahel-confederation-togo-set-january-2027-deadlines-for-customs-data-coordination)** — Ecofin Agency, 21 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Customs directors of Burkina Faso, Mali, Niger and Togo, meeting in Ouagadougou on 15-16 October 2026, set 1 January 2027 for national company lists to support a regional identification code and 31 January for a technical unit to supervise interconnected customs data. Nine of the 18 recommendations from their 2025 meeting have been implemented, six are under way and three are outstanding.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -170,20 +152,6 @@ UNDP handed Mali's Ministry of Justice IT equipment and new penal codes worth US
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Senegal-Mali national backbone interconnection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bakel : inauguration de l’interconnexion des “backbones” du Sénégal et du Mali](https://aps.sn/bakel-inauguration-de-linterconnexion-des-backbones-du-senegal-et-du-mali/)** — APS, 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Senegal's and Mali's state fibre operators inaugurated the interconnection of their national backbones at the Kidira-Diboli border crossing on 5 October, to secure and diversify routes between the two countries. No capacity or cost is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National internet exchange point</p>
 
 <div class="bulletin-item" markdown="1">
@@ -200,21 +168,13 @@ Internet Society Pulse lists one active internet exchange point in Mali in Novem
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Agence nationale de la Securite des Systemes d'Information</p>
+<p class="monthly-story__name">ML-CERT national incident response centre</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Journal officiel de la République du Mali, Soixante-septième Année, Numéro 24 — Ordonnance n°2026-031/PT-RM du 25 septembre 2026 portant création de l'Agence nationale de la Sécurité des Systèmes d'Information](https://sgg-mali.ml/JO/2026/mali-jo-2026-24.pdf)** — Secrétariat général du Gouvernement, 9 October 2026
+**[Le Mali lance une plateforme web pour signaler les incidents de cybersécurité](https://www.wearetech.africa/fr/fils/actualites/tech/le-mali-lance-une-plateforme-web-pour-signaler-les-incidents-de-cybersecurite)** — wearetech.africa, 4 November 2026
 
-Mali's Official Journal of 9 October 2026 published Ordinance 2026-031 of 25 September 2026, creating ANSSI, a public national agency for information-systems security. It takes over ML-CERT and the electronic-certification service. It may suspend vulnerable systems and order compromised ones disconnected.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mali : le CNT ratifie à l’unanimité la création de l’agence de cybersécurité](https://beninwebtv.bj/mali-cnt-ratifie-creation-agence-cybersecurite-anssi-119-voix/)** — Bénin Web TV, 21 November 2026
-
-Mali's National Transitional Council voted on 19 November 2026, by 119 votes in favour, to ratify the ordinance creating the national information-systems security agency (ANSSI). The agency is to protect critical digital infrastructure and coordinate the response to cyberattacks. The responsible committee asked for more staff, technical means and funding for it.
+Mali's computer incident response centre ML-CERT launched a web platform for reporting cyber incidents and sharing threat information. The launch came at the fourth National Cybersecurity Days, held by the regulator AMRTP in Bamako on 26-30 October 2026. The national cybercrime unit recorded 1,338 cases in 2025, of which 1,130 were complaints.
 
 </div>
 
@@ -222,21 +182,13 @@ Mali's National Transitional Council voted on 19 November 2026, by 119 votes in 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ML-CERT national incident response centre</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Journal officiel de la République du Mali, Soixante-septième Année, Numéro 24 — Ordonnance n°2026-031/PT-RM du 25 septembre 2026 portant création de l'Agence nationale de la Sécurité des Systèmes d'Information](https://sgg-mali.ml/JO/2026/mali-jo-2026-24.pdf)** — Secrétariat général du Gouvernement, 9 October 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
+<p class="monthly-story__name">Agence nationale de la Securite des Systemes d'Information</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Le Mali lance une plateforme web pour signaler les incidents de cybersécurité](https://www.wearetech.africa/fr/fils/actualites/tech/le-mali-lance-une-plateforme-web-pour-signaler-les-incidents-de-cybersecurite)** — wearetech.africa, 4 November 2026
+**[Mali : le CNT ratifie à l’unanimité la création de l’agence de cybersécurité](https://beninwebtv.bj/mali-cnt-ratifie-creation-agence-cybersecurite-anssi-119-voix/)** — Bénin Web TV, 21 November 2026
 
-Mali's computer incident response centre ML-CERT launched a web platform for reporting cyber incidents and sharing threat information. The launch came at the fourth National Cybersecurity Days, held by the regulator AMRTP in Bamako on 26-30 October 2026. The national cybercrime unit recorded 1,338 cases in 2025, of which 1,130 were complaints.
+Mali's National Transitional Council voted on 19 November 2026, by 119 votes in favour, to ratify the ordinance creating the national information-systems security agency (ANSSI). The agency is to protect critical digital infrastructure and coordinate the response to cyberattacks. The responsible committee asked for more staff, technical means and funding for it.
 
 </div>
 
@@ -315,20 +267,6 @@ Eight civil registry centres visited in Commune IV of Bamako have been using dig
 </div>
 
 ### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electoral register and its annual revision</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fichier électoral : l'heure du grand nettoyage](https://bamada.net/fichier-electoral-lheure-du-grand-nettoyage)** — Bamada.net, 6 October 2026
-
-Mali's annual revision of the electoral lists runs from 1 October to 31 December 2026, Le Pays reported. Voters apply at town halls, or at embassies and consulates abroad. The territorial administration ministry runs it, with the election management body AIGE supervising. By law the lists are drawn from the biometric civil-status database, with the national identification number (NINA) as each voter's key.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -412,20 +350,6 @@ Summarised under [Registries](#registries).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Commune V digital collection of municipal taxes and fees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Recouvrement digital des taxes et redevances communales : la mairie de la Commune V et Sama Money signent une convention de partenariat](https://malijet.com/actualite_economique_du_mali/312590-recouvrement-digital-des-taxes-et-redevances-communales-la.html)** — Malijet, 30 October 2026
-
-Commune V of Bamako signed an agreement with mobile payment operator Sama Money on 29 October 2026 to collect municipal taxes and fees digitally. Residents can pay through the Sama Money app or a USSD code. The commune says this will make revenue easier to trace.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Civil-registration digitisation set-ups in Bamako Communes IV and V</p>
 
 <div class="bulletin-item" markdown="1">
@@ -438,50 +362,6 @@ Bamako's Commune IV received UNDP-backed equipment for digitising civil registra
 
 </div>
 
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-</nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Mali](https://www.aipolicy.africa/country-profiles/mali)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Mali scored 0.68 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 46 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Regional Integration (1.00) and its weakest is Implementation and Impact (0.10); the profile records no AI strategy, an operating data protection authority and the Malabo Convention unsigned.
-
-</div>
-
-</div>
-
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-</nav>
-
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Office-software training for commune officials</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Koutiala : 84 élus et agents de collectivités en formation sur les outils numériques](https://www.studiotamani.org/208761-koutiala-84-elus-et-agents-de-collectivites-en-formation-sur-les-outils-numeriques)** — Studio Tamani, 7 October 2026
-
-Eighty-four councillors and local government staff from 21 communes began a five-day course in office and collaborative software at Koutiala, Mali, on 6 October. The Centre de Formation des Collectivités Territoriales runs it with Koutiala town hall to improve local administration and public service.
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -489,42 +369,6 @@ Eighty-four councillors and local government staff from 21 communes began a five
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">International merchandise trade yearbook</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Statistiques du commerce extérieur](https://www.instat-mali.org/fr/publications/statistiques-du-commerce-exterieur)** — Institut National de la Statistique (INSTAT), Mali, 5 October 2026
-
-On a page dated 5 October 2026, Mali's statistics institute INSTAT lists quarterly trade bulletins from 2013 to early 2026. Annual trade yearbooks for 2017 to 2025 are also free to download. The list shows no bulletin for the fourth quarter of 2023 or the first quarter of 2020.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fourth Schéma Directeur de la Statistique and its 2026-2030 action plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué du Conseil des Ministres du vendredi 9 octobre 2026 CM N°2026-40/SGG](https://koulouba.ml/communique-du-conseil-des-ministres-du-vendredi-9-octobre-2026-cm-n2026-40-sgg/)** — Secrétariat général du Gouvernement du Mali, 9 October 2026
-
-Mali's Council of Ministers took note on 9 October 2026 of the fourth statistics master plan and its 2026-2030 action plan. The economy and finance minister presented it. It sets four axes: management and capacity of the statistical system, statistical production, and analysis, dissemination and use.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mali : Communiqué du conseil des ministres du vendredi 9 octobre 2026 - CM N°2026-40/SGG](https://icimali.com/mali-communique-du-conseil-des-ministres-du-vendredi-9-octobre-2026-cm-n2026-40-sgg46239-2/)** — Icimali (communiqué du Secrétariat Général du Gouvernement), 10 October 2026
-
-Mali's Council of Ministers on 9 October 2026 took note of the country's fourth statistics master plan and its 2026-2030 action plan, presented by the economy and finance minister. It rests on four axes: managing the national statistical system, building its capacity, statistical production and analysis, and modernised dissemination. No cost is given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
