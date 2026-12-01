@@ -1,14 +1,14 @@
 ---
-title: Egypt — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Egypt — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: EGY
-ledger_rows: 89
+ledger_rows: 56
 not_held: 33
-record: f386f2a50517
+record: 35d7800dd02a
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -21,13 +21,9 @@ record: f386f2a50517
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -49,36 +45,6 @@ record: f386f2a50517
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Egypt service-coverage targets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير الاتصالات يبحث مع لجنة صناعة الاتصالات تعزيز التصنيع المحلي وتطوير مراكز البيانات](https://gate.ahram.org.eg/News/5938370.aspx)** — Ahram Gate (Al-Ahram), 3 October 2026
-
-Egypt's communications minister, Raafat Hendy, met the regulator NTRA's reconstituted Telecom Industry Committee, which recommended expanding local manufacture of telecoms equipment and studying data-centre and cloud development. Hendy said Digital Egypt offers about 250 services, with 270 targeted by end-2026. NTRA said the biometric digital identity system is in trial with the four mobile operators.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt Forum 2026 outlines sweeping development agenda to raise living standards, boost growth](https://www.egypttoday.com/Article/1/150233/Egypt-Forum-2026-outlines-sweeping-development-agenda-to-raise-living)** — EgyptToday, 24 October 2026
-
-Prime Minister Mostafa Madbouly announced the closing recommendations of Egypt Forum 2026, issued as presidential directives with targets running to 2030, covering wages, housing, health, education and industry. On digital government they aim to digitise all public services within three years and to double the Digital Egypt platform's 250 services to 500 by the close of 2026, and basic fixed-internet packages are to go from 50 GB to 100 GB.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[منتدى مصر 2026 يستهدف رفع الخدمات الحكومية على منصة مصر الرقمية إلى 300 خدمة](https://www.youm7.com/story/2026/11/20/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-2026-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7625919)** — Youm7, 20 November 2026
-
-Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300 government services before 30 June 2027. It is costed at about EGP 4.2 billion. The communications ministry and other bodies are to choose services to digitise and link their databases.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -110,57 +76,21 @@ Egypt's ICT ministry has set aside USD 440,000 for a consultant to draft a natio
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Egypt service-coverage targets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[منتدى مصر 2026 يستهدف رفع الخدمات الحكومية على منصة مصر الرقمية إلى 300 خدمة](https://www.youm7.com/story/2026/11/20/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-2026-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7625919)** — Youm7, 20 November 2026
+
+Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300 government services before 30 June 2027. It is costed at about EGP 4.2 billion. The communications ministry and other bodies are to choose services to digitise and link their databases.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Comprehensive digital-safety law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[رئيس اتصالات النواب: قانون السلامة الرقمية أولوية بدور الانعقاد الثاني](https://www.youm7.com/story/2026/10/4/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A3%D9%88%D9%84%D9%88%D9%8A%D8%A9-%D8%A8%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A7%D9%86%D8%B9%D9%82%D8%A7%D8%AF-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A/7566923)** — Youm7, 4 October 2026
-
-Ahmed Badawi, newly elected chair of the Egyptian House of Representatives' ICT committee, said a digital safety law tops the committee's agenda for the new session. He said parliament and government coordinated the bill over nine sessions with 14 ministers and that most of its articles regulate children's use of social media. Amendments to the information technology law are also planned.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital safety bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[اتصالات النواب: الانتهاء من قانون السلامة الرقمية خلال شهر](https://gate.ahram.org.eg/News/5939716.aspx)** — Al-Ahram, 5 October 2026
-
-Egypt's parliamentary ICT committee chair Ahmed Badawi said the committee will open its new session with the digital safety bill and expects it finished within a month. The bill protects children on social media and adds rules for adults on online betting, defamation and disinformation; the committee held six hearings with 14 ministers and agency heads.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Moratorium on new fintech consumer-finance licences (FRA Resolution 43 of 2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s Souhoola Secures FRA Approval for Fintech-Based Consumer Finance](https://techafricanews.com/2026/10/22/egypts-souhoola-secures-fra-approval-for-fintech-based-consumer-finance/)** — Tech Africa News, 22 October 2026
-
-Egypt's Financial Regulatory Authority licensed Souhoola to provide fintech-based consumer finance through V-Lens, covering electronic identification and verification, e-KYC, electronic contracts and digital record-keeping. The application was approved because it predated FRA Resolution No. 43 of February 2026, which suspended new fintech consumer-finance licence applications for a year.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
-
-Egypt's Financial Regulatory Authority announced on 29 November 2026 that it granted Flend a final licence for fintech-based SME finance and Lucky a temporary licence for fintech-based consumer finance. Lucky applied before Board Decision No. 43 of 2026 stopped new applications of that kind. Both firms handle electronic customer identification and contracting through named providers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -254,21 +184,35 @@ Egypt's Prime Minister Mostafa Madbouly met four ministers on 29 November 2026 t
 
 </div>
 
-### Data protection
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Personal Data Protection Center</p>
+<p class="monthly-story__name">Standard consumer-finance contracts</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Egypt: Personal Data Protection Law Update](https://www.bakermckenzie.com/en/insight/publications/2026/10/egypt-personal-data-protection-law-update)** — Baker McKenzie, 7 October 2026
+**[FRA Sets New Standard Consumer Finance Contract](https://fra.gov.eg/en/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a8%d8%b1%d8%a6%d8%a7%d8%b3%d8%a9-%d8%af-%d8%a5%d8%b3%d9%84%d8%a7%d9%85-%d8%b9%d8%b2%d8%a7%d9%85-%d8%aa-7/)** — Financial Regulatory Authority, 22 November 2026
 
-Egypt's Personal Data Protection Center opened its electronic portal for accreditation, licence and permit applications in early October, weeks before the data-protection law's compliance grace period ends on 31 October 2026, on a law firm's account. Applying needs a Digital Egypt login tied to an Egyptian national ID, so foreign controllers and processors must act through an authorised local representative.
+New standard consumer-finance contracts (22 Nov 2026): I-Score checks, 50% income cap, late-fee cap, digital copy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Moratorium on new fintech consumer-finance licences (FRA Resolution 43 of 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
+
+Egypt's Financial Regulatory Authority announced on 29 November 2026 that it granted Flend a final licence for fintech-based SME finance and Lucky a temporary licence for fintech-based consumer finance. Lucky applied before Board Decision No. 43 of 2026 stopped new applications of that kind. Both firms handle electronic customer identification and contracting through named providers.
 
 </div>
 
 </div>
+
+### Data protection
 
 <div class="monthly-story" markdown="1">
 
@@ -302,48 +246,6 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">United Nations Convention against Cybercrime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[«وزارة الاتصالات»: مصر تنفذ أكثر من 760 عملية للدفاع السيبراني خلال 2025](https://www.fintechgate.net/253502)** — بوابة التكنولوجيا المالية, 1 October 2026
-
-Egypt's communications ministry said it carried out more than 760 cyber-defence operations across the country in 2025. It made the statement during Cybersecurity Awareness Month. The statement also describes the national CERT, a youth cybersecurity academy and an awareness drive by the telecoms regulator.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cairo Document for Trust and African Digital Integration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African diplomats in Cairo agree to develop African digital integration roadmap](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=578166)** — Ahram Online, 4 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Representatives of 11 African diplomatic missions in Cairo agreed to draft a joint Cairo Document for Trust and African Digital Integration. It is to set shared priorities on digital investment, digital trade, cybersecurity, data governance and emerging technologies.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Egypt-Uganda memorandum on digital transformation and AI</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt, Uganda discuss cooperation in digital transformation, AI](https://sis.gov.eg/en/media-center/news/egypt-uganda-discuss-cooperation-in-digital-transformation-ai/)** — State Information Service (Egypt), 29 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-Uganda's State Minister for ICT, Joyce Ssebugwawo, held talks in Cairo with Egypt's ICT minister, Raafat Hindi (reported 29 October 2026). They discussed digital transformation, training and Egyptian support for Uganda's national AI strategy. The two sides agreed to sign a memorandum of understanding later.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Six-country digital trade accord</p>
 
 <div class="bulletin-item" markdown="1">
@@ -356,21 +258,21 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 </div>
 
-### Standards
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Regulator's smart and sustainable cities assessment platform</p>
+<p class="monthly-story__name">COMESA regional AI strategy and model regulatory framework</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[تنظيم الاتصالات: منظومة لتقييم المدن الذكية والمستدامة وفق معايير دولية](https://www.youm7.com/story/2026/10/15/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%88%D9%81%D9%82-%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1-%D8%AF%D9%88%D9%84%D9%8A%D8%A9/7580488)** — Youm7, 15 October 2026
+**[مصر تشارك في إعداد استراتيجية إقليمية للذكاء الاصطناعي بدول الكوميسا](https://www.youm7.com/story/2026/11/30/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%8A%D8%B3%D8%A7/7637937)** — Youm7, 30 November 2026
 
-Egypt's telecoms regulator described an online system that scores new cities against its smart and sustainable cities code and issues conformity certificates. It is applied with the housing ministry to cities including the New Administrative Capital and New Alamein.
+COMESA draft regional AI strategy, model policy guidelines and model regulatory framework for Nairobi workshop, 2-4 Dec.
+
+</div>
 
 </div>
 
-</div>
+### Standards
 
 <div class="monthly-story" markdown="1">
 
@@ -430,69 +332,9 @@ Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 t
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#energy">Energy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Egypt's internet exchange points</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EG-IX: strengthening regional connectivity from Cairo](https://www.ams-ix.net/ams/news/eg-ix-strengthening-regional-connectivity-from-cairo)** — AMS-IX, 6 October 2026
-
-AMS-IX reports that the EG-IX exchange in Cairo had 19 connected networks in the third quarter of 2026, against 4 at its launch in April 2022. It lists 37 ports and 3.2 Tb/s of capacity, with traffic peaking at 945 Gb/s. Telecom Egypt hosts the exchange.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Incumbent's international transit capacity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Telecom Egypt expands subsea, terrestrial infrastructure for global traffic](https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/telecom-egypt-expands-subsea-terrestrial-infrastructure-for-global-traffic/134930280)** — ETDatacenters, 14 October 2026
-
-Telecom Egypt chief executive Tamer El Mahdi set out the company's investment in subsea and terrestrial routes, including the 200km Sharm El Sheikh-Taba cable agreed in September and due in service late next year. He said the company has set up a separate entity for its data-centre business and that its transit capacity exceeds 330Tbps.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sharm El Sheikh-Taba subsea cable</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Telecom Egypt expands subsea, terrestrial infrastructure for global traffic](https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/telecom-egypt-expands-subsea-terrestrial-infrastructure-for-global-traffic/134930280)** — ETDatacenters, 14 October 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regulated retail package prices</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The NTRA issues order to double Egypt’s base internet package capacity at no extra cost](https://www.egyptindependent.com/the-ntra-issues-order-to-double-egypts-base-internet-package-capacity-at-no-extra-cost/)** — Egypt Independent, 28 October 2026
-
-Egypt's telecoms regulator ordered fixed-line providers to double the EGP 150 base internet package from 50 GB to 100 GB at no extra charge. The change takes effect on 1 November 2026. The package was introduced in May 2026 for low-use subscribers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -540,79 +382,7 @@ The European Investment Bank announced on 19 November 2026 a EUR 11.1 million EU
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Khazna-Benya hyperscale data centre, Maadi Technology Park</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بيانات المصريين بين أبوظبي والقاهرة (Al-Pheratz investigation, Benya–Khazna Maadi data centre)](https://alpheratzmag.com/reports/%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d9%8a%d9%86/)** — Al-Pheratz Magazine (الفراتس), 2 October 2026
-
-An Al-Pheratz investigation found no documented construction start, operating licence or Egyptian operator for the Benya–Khazna data centre at Maadi. The project was announced in May 2023 at 25 MW and over US$250m. The reporter traced the partners to a holding company registered in the Abu Dhabi Global Market.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[How I Mapped a $250 Million Data Center Across Two Jurisdictions](https://pulitzercenter.org/resource/how-i-mapped-250-million-data-center-across-two-jurisdictions)** — Pulitzer Center, 26 October 2026
-
-The reporter behind the Al-Pheratz investigation into the Benya–Khazna data centre at Maadi described the method for the Pulitzer Center on 26 October 2026. The reporter mapped brand names to legal entities across Egyptian records and Abu Dhabi Global Market filings. The investigation's findings are summarised under the Al-Pheratz entry.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">eFinance, Alibaba Cloud and Nuvexa cloud memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[OPEN// eFinance, Alibaba Cloud bring global cloud services to Egyptian businesses](https://mena.org.eg/en/news/open-efinance-alibaba-cloud-bring-c44faf96-d3bc-4aa1-8ac0-08bee74d4819)** — Middle East News Agency (MENA), 7 October 2026
-
-Egypt's eFinance Investment Group, Alibaba Cloud and Nuvexa signed a memorandum, reported on 7 October 2026, to explore offering Alibaba Cloud services to Egyptian businesses through eFinance's locally hosted infrastructure, with data kept and processed in Egypt. Small businesses, agriculture and digital commerce come first. No sum is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Egypt's total operational data-centre capacity in MW</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[A consortium is forming to take an equity stake in an Egyptian data center, but the sector’s barriers run deep](https://enterpriseam.com/egypt/2026/10/07/a-consortium-is-forming-to-take-an-equity-stake-in-an-egyptian-data-center-but-the-sectors-barriers-run-deep/)** — EnterpriseAM, 7 October 2026
-
-Egypt has about 15–20 MW of installed data centre IT capacity, and of 400–500 MW announced across four large projects only about 20 MW is committed, Post For Investment's chief executive told the EnterpriseAM Egypt Forum on 5 October 2026. He said his firm is forming a consortium to take an equity stake in a data centre; the four projects would need US$4–5bn.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecom Egypt commercial data centres</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Telecom Egypt expands subsea, terrestrial infrastructure for global traffic](https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/telecom-egypt-expands-subsea-terrestrial-infrastructure-for-global-traffic/134930280)** — ETDatacenters, 14 October 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Raya acquisition of GPX Egypt</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[“راية” تطلق ذراعها لرأس المال المخاطر وتستثمر في “Pidima”](https://www.alborsaanews.com/2026/10/27/2002153)** — Al Borsa News, 27 October 2026
-
-Raya Holding conditionally approved up to US$60m to buy an unnamed operating data centre in Egypt, it told the Egyptian Exchange. The money would come through a capital increase at Raya Data Center Services. Al Borsa News reported the disclosure on 27 October 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -640,38 +410,6 @@ Raya Holding, through its Raya Data Center subsidiary, signed definitive agreeme
 
 </div>
 
-### Energy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">El Alamein and Dabaa transformer zones expansion for data centres</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[A consortium is forming to take an equity stake in an Egyptian data center, but the sector’s barriers run deep](https://enterpriseam.com/egypt/2026/10/07/a-consortium-is-forming-to-take-an-equity-stake-in-an-egyptian-data-center-but-the-sectors-barriers-run-deep/)** — EnterpriseAM, 7 October 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-</div>
-
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cyber-defence operations, ministry count</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[«وزارة الاتصالات»: مصر تنفذ أكثر من 760 عملية للدفاع السيبراني خلال 2025](https://www.fintechgate.net/253502)** — بوابة التكنولوجيا المالية, 1 October 2026
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-</div>
-
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -687,34 +425,6 @@ Summarised under [Regional collaboration](#regional-collaboration).
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Planning, finance and National Investment Bank electronic link</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[«التخطيط» تعلن تنفيذ ربط إلكتروني متكامل مع «المالية» وبنك الاستثمار لأول مرة - الوطن](https://www.elwatannews.com/news/details/8384664)** — Al-Watan, 26 October 2026
-
-The planning minister told the Senate about an integrated electronic link. It joins the planning ministry, the finance ministry and the National Investment Bank. It was activated over the past four months, a first. It is meant to tighten monitoring of public investment and the allocation of project funding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Real estate registry network with ministries and survey bodies</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[العدل تواصل تطوير منظومة تسجيل الملكية العقارية بربط شبكى مع الوزارات المعنية](https://www.youm7.com/story/2026/10/28/%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B1%D8%A8%D8%B7-%D8%B4%D8%A8%D9%83%D9%89-%D9%85%D8%B9/7597491)** — Youm7, 28 October 2026
-
-Egypt's Ministry of Justice said it has linked the real estate registry by network to the communications, planning, housing and awqaf ministries and survey bodies (reported October 2026). A unified platform lets owners complete property registration remotely, from application through payment to electronic signature. The ministry gave no launch date.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -764,20 +474,6 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic passport</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Thales, Cyshield join forces on Egypt’s biometric border and passport plans](https://www.biometricupdate.com/202610/thales-cyshield-join-forces-on-egypts-biometric-border-and-passport-plans)** — Biometric Update, 30 October 2026
-
-Thales and the Egyptian firm Cyshield signed a memorandum on biometric border management and electronic passports for Egypt, reported on 30 October 2026. It covers biometric e-gates across more than 32 air, land and sea border points. It also covers issuance systems for a planned national e-passport rollout.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Electronic customer identification checks in non-bank finance</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -799,34 +495,6 @@ Fintechgate reported on 7 November 2026 that the head of Egypt's Financial Regul
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Instant Payment Network and InstaPay</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s IPN records 1.47 bln transactions worth EGP 4.33 tln in 2Q 2026: CBE governor](https://english.ahram.org.eg/News/577944.aspx)** — Ahram Online, 1 October 2026
-
-The Central Bank of Egypt's governor, Hassan Abdalla, told the Council of Arab Central Banks in Abu Dhabi on 29 September 2026 that Egypt's Instant Payment Network had recorded 1.47 billion transactions worth about EGP 4.33tn by the end of the second quarter of 2026, with about 22 million registered customers. The report does not say whether the figures cover the quarter or the network's life to date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UAE-to-Egypt remittances into Orange Cash wallets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Orange Egypt Partners With Botim to Enable UAE-to-Egypt Remittances](https://techafricanews.com/2026/10/20/orange-egypt-botim-uae-egypt-remittances/)** — Tech Africa News, 20 October 2026
-
-Orange Egypt and the UAE fintech Botim announced on 20 October 2026 a UAE-to-Egypt remittance route that pays directly into Orange Cash wallets. It is Botim's first partnership with an Egyptian mobile operator. Botim has more than 2 million Egyptian users and Orange Cash about 10 million.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -879,48 +547,6 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Remote criminal litigation platform for lawyers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[التشريعات الذكية وقانون الإجراءات الجنائية الجديد](https://gate.ahram.org.eg/News/5937174.aspx)** — Al-Ahram, 1 October 2026
-
-Mohamed Hegazy, former head of the legislation committee at Egypt's communications ministry, wrote in Al-Ahram that the proposal by parliament's legislative committee to defer the new Criminal Procedure Law by a year reflects missing impact assessment. He argues the extra year should address the legal standing of electronic notification and remote trials, court and prison infrastructure, and training.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tax Authority e-invoice and e-receipt case-selection platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s Tax Authority Taps eTax to Operate Digital Platform for Electronic Invoice and Receipt Data](https://www.technotime.net/17974)** — Techno Time, 24 October 2026
-
-The Tax Authority contracted eTax to build and run a platform that analyses electronic-invoice and e-receipt data to select cases for examination. The work covers the data warehouse, integration, hosting and security.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric border management system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Thales, Cyshield join forces on Egypt’s biometric border and passport plans](https://www.biometricupdate.com/202610/thales-cyshield-join-forces-on-egypts-biometric-border-and-passport-plans)** — Biometric Update, 30 October 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -982,100 +608,6 @@ Egypt's Ministry of Communications and Information Technology and the National P
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Unified electricity billing platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**["قطاع النظم" يضع الكهرباء فى أزمة بسبب شكاوى المواطنين من توقف الخدمات](https://m2.youm7.com/story/2026/10/4/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%86%D8%B8%D9%85-%D9%8A%D8%B6%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%81%D9%89-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B4%D9%83%D8%A7%D9%88%D9%89-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%85%D9%86/7567255)** — Youm7, 4 October 2026
-
-Egypt's electricity distribution companies lost sight of citizens' service requests after the holding company's systems sector replaced the unified e-services platform with an untested system and switched the old one off, a ministry source told Youm7. The minister ordered the fault fixed and those responsible held to account.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Notarisation and real-estate registry services on Digital Egypt</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[أبرز خدمات الشهر العقاري أونلاين، استخراج التوكيلات والاستعلام عن المعاملات وحجز موعد عبر مصر الرقمية](https://www.vetogate.com/5748525)** — فيتو (Vetogate), 11 October 2026
-
-Egypt's Digital Egypt platform now offers notarisation and real-estate registry services online. Citizens can draft powers of attorney, check the status of computerised transactions, look up registered contracts, book appointments at notary offices and request a mobile notary unit.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[22 خدمة إلكترونية للشهر العقاري، أبرزها التوكيلات والإقرارات](https://www.vetogate.com/5767586)** — بوابة فيتو, 9 November 2026
-
-Vetogate reported on 9 November 2026 that Egypt's Digital Egypt platform offers about 22 notarial and real estate registry services. Of these, 16 are notarisation services and 6 are real estate registry services, including official powers of attorney and declarations. The Ministry of Justice is expanding the mechanisation of these transactions to cut crowding at notary offices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[بصمة الوجه وشهادة توقيع.. آلية التحقق من الهوية عند إصدار التوكيلات عن بُعد](https://www.youm7.com/story/2026/11/11/%D8%A8%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%AC%D9%87-%D9%88%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A2%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%B9%D9%86%D8%AF-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1/7612009)** — Youm7, 11 November 2026
-
-Egypt's remote general power-of-attorney service on the Digital Egypt platform checks a face scan from the digital identity app against state biometric records. It then issues a one-time remote e-signature certificate for each transaction, on infrastructure built by ITIDA, Youm7 reported on 11 November 2026. The launch date has not been stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ration card services on Digital Egypt</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Key Ration Card Services Now Available on Digital Egypt](https://www.scenenow.com/News/Key-Ration-Card-Services-Now-Available-on-Digital-Egypt)** — SceneNow, 12 October 2026
-
-Egypt has put key ration card services on the Digital Egypt platform: heads of household can update card data, replace or activate cards, transfer a file between governorates and add family members. The data-update service is being introduced in Port Said for an initial three months before other governorates.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Egypt users and transactions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[«بدون طوابير».. مساعد وزير الاتصالات يكشف خطة تسهيل الخدمات الحكومية عبر منصة مصر الرقمية](https://www.elwatannews.com/news/details/8381060)** — الوطن, 20 October 2026
-
-Mahmoud Badawi, Egypt's assistant ICT minister for digital transformation, told Egypt Forum 2026 that the Digital Egypt platform had about 13.5 million users. He put growth at about 30% a year, with about 90% of use on mobile phones. He described a digital-vault prototype holding official documents in electronic form, first applied to work contracts. He also set out plans for generative AI help on the platform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Prime Minister Opens the 30th Cairo ICT as Egypt Sets Out Its AI Targets for 2030](https://cairoict.com/news/prime-minister-opens-the-30th-cairo-ict-as-egypt-sets-out-its-ai-targets)** — Cairo ICT 2026 (Tradefairs International), 10 November 2026
-
-Prime Minister Mostafa Madbouly opened Cairo ICT 2026 on 7 November 2026. ICT Minister Raafat Hendy set 2030 targets of 200,000 jobs, 250 AI start-ups and US$12bn in digital exports. Digital Egypt offers 261 services in 29 packages, with 13.7m active users against 10.4m a year earlier. A National Data Centre Strategy is expected before the end of 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Consular services app for Egyptians abroad</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Foreign Ministry launches pilot operation of e-platform for consular services for Egyptians abroad](https://sis.gov.eg/en/media-center/news/foreign-ministry-launches-pilot-operation-of-e-platform-for-consular-services-for-egyptians-abroad/)** — State Information Service (Egypt), 21 October 2026
-
-Egypt's foreign ministry has started piloting a mobile app for consular services for Egyptians abroad, covering 17 embassies and consulates at launch, with more to follow. Users can complete consular transactions in the app and track their progress.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Integrated digital environmental impact assessment system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1104,7 +636,43 @@ Egypt's foreign ministry said on 4 November 2026 that the first phase of the Uni
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Notarisation and real-estate registry services on Digital Egypt</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[22 خدمة إلكترونية للشهر العقاري، أبرزها التوكيلات والإقرارات](https://www.vetogate.com/5767586)** — بوابة فيتو, 9 November 2026
+
+Vetogate reported on 9 November 2026 that Egypt's Digital Egypt platform offers about 22 notarial and real estate registry services. Of these, 16 are notarisation services and 6 are real estate registry services, including official powers of attorney and declarations. The Ministry of Justice is expanding the mechanisation of these transactions to cut crowding at notary offices.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[بصمة الوجه وشهادة توقيع.. آلية التحقق من الهوية عند إصدار التوكيلات عن بُعد](https://www.youm7.com/story/2026/11/11/%D8%A8%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%AC%D9%87-%D9%88%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A2%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%B9%D9%86%D8%AF-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1/7612009)** — Youm7, 11 November 2026
+
+Egypt's remote general power-of-attorney service on the Digital Egypt platform checks a face scan from the digital identity app against state biometric records. It then issues a one-time remote e-signature certificate for each transaction, on infrastructure built by ITIDA, Youm7 reported on 11 November 2026. The launch date has not been stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digital Egypt platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prime Minister Opens the 30th Cairo ICT as Egypt Sets Out Its AI Targets for 2030](https://cairoict.com/news/prime-minister-opens-the-30th-cairo-ict-as-egypt-sets-out-its-ai-targets)** — Cairo ICT 2026 (Tradefairs International), 10 November 2026
+
+Prime Minister Mostafa Madbouly opened Cairo ICT 2026 on 7 November 2026. ICT Minister Raafat Hendy set 2030 targets of 200,000 jobs, 250 AI start-ups and US$12bn in digital exports. Digital Egypt offers 261 services in 29 packages, with 13.7m active users against 10.4m a year earlier. A National Data Centre Strategy is expected before the end of 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Egypt users and transactions</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -1144,23 +712,23 @@ Egypt's investment minister spoke to Turkish investors. He said a single digital
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cairo Governorate digital citizen services and complaints system</p>
+<p class="monthly-story__name">Digital visa-on-arrival system</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Cairo Governor witnesses launch of Citizen Services System Development Program](https://www.cairo.gov.eg/en/news/2026/october/13/c34e40b9a36345c684c21c448d164f79)** — Cairo Governorate, 13 October 2026
+**[Egypt launches digital visa on arrival](https://www.itweb.africa/article/egypt-launches-digital-visa-on-arrival/rW1xL75nkjEMRk6m)** — ITWeb Africa, 30 November 2026
 
-Cairo Governor Ibrahim Saber launched a six-month programme for staff of the governorate's citizen service centres, announced on 13 October 2026, with monthly workshops on handling complaints. It is to produce a unified service guide, a quality checklist and evaluation indicators. Saber listed services already online, including real-estate tax, complaints, building-violation settlements and cemetery and parking bookings.
+Digital visa-on-arrival at Cairo airport: 33 kiosks, 118 eligible countries, USD 36 fee rising to 39 in 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt Sets Airport Rollout Dates for New Digital Visa System](https://techafricanews.com/2026/11/30/egypt-digital-visa-system-airport-rollout-dates/)** — Tech Africa News, 30 November 2026
+
+Digital visa-on-arrival airport rollout dates 2027 and fee rise, per Tourism Ministry circular.
 
 </div>
 
@@ -1177,62 +745,6 @@ Cairo Governor Ibrahim Saber launched a six-month programme for staff of the gov
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Maturity Matrix archetype</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The AI Maturity Matrix 2026: AI Is Transforming How Economies Develop and Compete](https://www.bcg.com/publications/2026/countries-most-ready-for-ai)** — Boston Consulting Group, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The October 2026 report rates more than 75 economies on 33 indicators of exposure to AI and readiness for it. Eleven African economies are rated, and Nigeria moves up to a higher readiness group.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Human Rights Council resolution on artificial intelligence and human rights</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مصر تقود مبادرة لاعتماد أول قرار بمجلس حقوق الإنسان حول الذكاء الاصطناعي](https://www.youm7.com/story/2026/10/6/%D9%85%D8%B5%D8%B1-%D8%AA%D9%82%D9%88%D8%AF-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A3%D9%88%D9%84-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A8%D9%85%D8%AC%D9%84%D8%B3-%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D8%AD%D9%88%D9%84/7570270)** — Youm7, 6 October 2026
-
-Egypt, with Bangladesh and a cross-regional group, led the UN Human Rights Council to adopt by consensus its first resolution on the implications of AI for human rights. It stresses the right to development, decent work, linguistic diversity and technology transfer to developing countries, and mandates a Council meeting and a report on AI, human rights and the capacity gap. The adoption date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chat Egypt rumour-verification platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Launch of “Chat Egypt” platform to monitor, verify rumors](https://cairo.gov.eg/en/news/2026/october/20/5ec07d8962d14d6b92816e5dc9a4ea52)** — Cairo Portal / Cabinet Media Center, 20 October 2026
-
-Egypt's Cabinet Media Center launched "Chat Egypt" at Egypt Forum 2026, an AI platform for monitoring, verifying and answering rumours, with sections for news, awareness, statistics and citizens' questions. Ministries, agencies and governorates each upload their own verified data, and it held more than 21,000 entries at launch.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Consumer Protection Agency AI analytics</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Consumer Protection Agency head: AI used to analyse complaints and detect violation patterns](https://cairo.gov.eg/en/news/2026/october/22/ee7ef990fe2f40609756579de54d9b28)** — Cairo Governorate Electronic Portal, 22 October 2026
-
-The head of Egypt's Consumer Protection Agency, Ibrahim El-Segini, told Egypt Forum 2026 that the agency uses AI on complaints, inspection data, prices, adverts and online stores to spot violation patterns and high-risk sectors. It is also building a unified electronic inspection system tied to a central database and upgrading its complaints system to sort and route reports automatically.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1345,6 +857,14 @@ On 23 November 2026, Senator Ahmed Abou Hashima presented his study on AI in eco
 **[وزير الاتصالات  أمام الشيوخ: الذكاء الاصطناعي يدخل  التنبؤ  بايرادات الدولة ورصد المؤشرات الاقتصادية.. رأفت هندي يكشف 3 تطبيقات ذات أولوية.. وربط 105 جهات حكومية و100 قاعدة بيانات قومية لدعم إدارة الاقتصاد](https://www.youm7.com/story/2026/11/23/وزير-الاتصالات-أمام-الشيوخ-الذكاء-الاصطناعي-يدخل-التنبؤ-بايرادات-الدولة/7629432)** — Youm7, 23 November 2026
 
 Egypt's communications minister, Raafat Hendy, proposed three priority AI applications to the Senate on 23 November 2026. They cover public revenue forecasting, macroeconomic indicator prediction and analysis of deviations in fiscal indicators. He said pilots would run with the finance and planning ministries before any expansion.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الحكماء يرسم مستقبل اقتصاد مصر](https://gate.ahram.org.eg/Massai/News/5993817.aspx)** — Al-Ahram, 29 November 2026
+
+Senate approves AI-economy study, refers to Sisi; govt hub links 105 bodies, 100 databases; 2030: 30,000 AI specialists.
 
 </div>
 
@@ -1507,42 +1027,10 @@ The two ministries opened a hackathon on 25 November 2026. Startups have three w
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
 
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Abtal Al Internet online-safety curriculum in schools</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Helping young minds across MENA to explore the online world safely](https://blog.google/intl/en-mena/company-news/outreach-initiatives/helping-young-minds-across-mena-to-explore-the-online-world-safely/)** — Google (The Keyword, MENA), 23 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-Google announced a US$2.4 million Google.org grant to INJAZ Al-Arab to take its Arabic online-safety curriculum, Abtal Al Internet (Be Internet Awesome), into classrooms in nine Middle East and North African countries over four years, aiming to reach more than 2.3 million students in countries including Egypt, Morocco and Tunisia. The curriculum covers misinformation, scams, cyberbullying and protecting private data; Google also set out default protections for users under 18 on its platforms.
-
-</div>
-
-</div>
-
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Communications and labour ministries' digital development memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communications Minister: Joint efforts to boost youth digital skills](https://sis.gov.eg/en/media-center/news/communications-minister-joint-efforts-to-boost-youth-digital-skills/)** — State Information Service (Egypt), 8 October 2026
-
-Egypt's communications and labour ministries signed a memorandum to digitise the labour ministry's work and run digital-skills programmes for its staff, graduates and job seekers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1553,28 +1041,6 @@ Egypt's communications and labour ministries signed a memorandum to digitise the
 **[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-</nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Population, Housing and Establishments Census (moved to 2028)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Planning Minister reviews preparations for 2028 population census](https://sis.gov.eg/en/media-center/news/planning-minister-reviews-preparations-for-2028-population-census/)** — State Information Service (Egypt), 4 October 2026
-
-Egypt's planning minister Ahmed Rostom met the head of CAPMAS on 4 October 2026 to review preparations for the 2028 general census of population, housing and establishments, and pledged the ministry's logistical and institutional support. The results are to guide the Hayah Karima initiative, the national population strategy and housing policy.
 
 </div>
 
