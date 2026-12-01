@@ -1,6 +1,6 @@
 # Cybersecurity legislation: cybercrime and cybersecurity law
 
-*As at 2026-11-21.*
+*As at 2026-12-01.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The Malabo Convention's third chapter commits each party to legal measures again
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 12 |
+| 5 Mature | 6 |
+| 4 Operating | 13 |
 | 3 Established | 31 |
 | 2 Nascent | 4 |
 | 1 Absent | 0 |
@@ -60,13 +60,6 @@ A cybercrime law is in force and in regular use against journalists, activists a
 - SERAP says authorities continue to use section 24 to arrest and charge journalists, bloggers, activists and ordinary citizens, including over posts in WhatsApp alumni groups; no individual case or date is given, so the published date is used ([source, 2026-08-24](https://blueprint.ng/cybercrimes-serap-nge-seek-reform-media-freedom-cites-ecowas-court-verdicts/)).
 - The DSS is prosecuting activist and presidential candidate Omoyele Sowore under the Cybercrimes Act over his description of the President as a criminal, and its Director-General announced on 30 August 2026 that the prosecution would be suspended until after the 2027 election ([source, 2026-08-30](https://punchng.com/sowore-serap-lawyer-demand-dss-withdraw-charges/)).
 - The Southern Africa Litigation Centre says section 24 of Nigeria's Cybercrimes Act is repeatedly used to arrest journalists for their reporting ([source, 2026-10-15](https://www.southernafricalitigationcentre.org/oral-statement-under-item-3-the-human-rights-situation-in-africa/)).
-
-### South Africa: 5 Mature
-
-A cybercrime law has been in force since 2021; 37 cases under it were on court rolls in November 2024.
-
-- The NPA had 37 cases on court rolls nationally with 88 charges under the Cyber Crimes Act of 2020, per a parliamentary reply of 29 November 2024 ([source, 2024-11-29](https://www.protectionweb.co.za/cyber-security/specialist-police-investigate-cyber-fraud-prosecutions-remain-low/)).
-- The authors Fritz and Limpitlaw state that South Africa's Cybercrimes Act criminalises a range of online wrongdoing and provides investigative powers, evidence preservation and international co-operation ([source, 2026-10-12](https://www.businessday.co.za/lifestyle/2026-10-12-we-regulate-cybercriminals-now-its-time-to-regulate-the-platforms-they-use/)).
 
 ### Sudan: 5 Mature
 
@@ -164,6 +157,13 @@ A cybercrime law has been in force since 2021; people were charged under it in 2
 - Sierraloaded reports a Freetown councillor charged with cyberstalking and cyberbullying under the Cybersecurity and Crime Act 2021, prosecuted at Pademba Road Court, pleading not guilty on a first appearance with bail granted ([source, 2025-11-25](https://sierraloaded.sl/local/councillor-court-alleged-cyber-charges-mp/)).
 - Joseph Sesay was arraigned at Pademba Road Court on 5 August 2025 on two counts of cyberstalking under Section 44(1)(a) of the Cyber Security and Crime Act, 2021, and granted bail ([source, 2025-08-05](https://www.premiermedia-sl.com/man-arraigned-for-alleged-cyberbullying-in-freetown/)).
 - Premier News SL reports a man charged under Section 44(1)(a) of Sierra Leone's Cyber Security and Crime Act, 2021, which the court is applying ([source, 2025-08-05](https://www.premiermedia-sl.com/man-arraigned-for-alleged-cyberbullying-in-freetown/)).
+
+### South Africa: 4 Operating
+
+A cybercrime law has been in force since 2021 and a court convicted under it in June 2025; regular use since 2024 is not known.
+
+- Clyde & Co says the Bellville Specialised Commercial Crimes Court on 3 June 2025 convicted Lucky Erasmus on 17 Cybercrimes Act charges and sentenced him to eight years, three suspended ([source, 2025-06-03](https://connectedworld.clydeco.com/post/102kdeu/cybercrime-crackdown-south-african-court-issues-landmark-sentence)).
+- The Lesotho Times, citing a SADC Parliamentary Forum and Equality Now brief, says South Africa's Cybercrimes Act makes sharing intimate images without consent a crime ([source, 2026-10](https://lestimes.com/?p=91977)).
 
 ### Uganda: 4 Operating
 

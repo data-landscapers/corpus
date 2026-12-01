@@ -1,16 +1,17 @@
 {
- "iso3": "UGA",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "4",
-   "standing": "in-force",
-   "use": "used",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "UGA-003;UGA-009;UGA-002",
-   "gaps": "No source found shows the law in regular use in the last two years.",
-   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py."
-  }
- ]
+  "iso3": "UGA",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "use": "used",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "UGA-003;UGA-009;UGA-002",
+      "gaps": "No source found shows the law in regular use in the last two years.",
+      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+      "as_at": "2026-12-01"
+    }
+  ]
 }

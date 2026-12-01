@@ -1,16 +1,17 @@
 {
- "iso3": "NAM",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "2",
-   "standing": "bill",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "NAM-001;NAM-006",
-   "gaps": "No source found says a cybercrime or cybersecurity law is in force.",
-   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py."
-  }
- ]
+  "iso3": "NAM",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "2",
+      "standing": "bill",
+      "use": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "NAM-001;NAM-006",
+      "gaps": "No source found says a cybercrime or cybersecurity law is in force.",
+      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
+      "as_at": "2026-12-01"
+    }
+  ]
 }

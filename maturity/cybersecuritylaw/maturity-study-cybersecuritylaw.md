@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-cybersecuritylaw.md — the twelfth maturity study: the cybercrime and cybersecurity law, in four questions
-last_reviewed: 2026-10-11
+last_reviewed: 2026-12-01
 status: run on Bill's word of 2026-10-11; staged, written and on the soft-launch map as at 2026-09-30; awaiting Bill's acceptance
 ---
 
@@ -31,11 +31,13 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is there a cybercrime or cybersecurity bill or law? | A bill drafted, before parliament or passed, or a law |
 | 2 | Is the law in force? | A law promulgated and in force, standing alone or as part of a larger code. A bill is not a yes |
 | 3 | Has the law been used in the last three years? | A dated arrest, charge, prosecution or conviction under it, or a penalty or order imposed under it by the body it sets up. The source must name the law or an offence only it creates |
-| 4 | Is the law in regular use? | Sources from the last two years showing it used again and again: a count of cases under it, a run of cases, or a source stating repeated use. Judged case by case; two or three cases are not regular use |
+| 4 | Is the law in regular use? | Sources from the last two years showing it used again and again: four or more separate cases under it, each a different arrest, charge, prosecution or conviction; a count of cases under it from a court, prosecutor, police or regulator; or a court, rights body or press union stating that it is used repeatedly. Two or three cases are not regular use |
 
 **A private criminal complaint is not use of the law** *(Bill, 2026-10-27)*: question 3 needs the state to act, by arrest, charge, prosecution, conviction or penalty. Equatorial Guinea's complaint leaves it at 3.
 
-**A count that does not name the law is not use of it** *(Bill, 2026-10-30)*: a police or cybercrime-unit tally of complaints, cases or arrests is valued `unnamed` and stages nothing. **Stage 5 is regular use, not published figures** *(Bill, 2026-10-30)*: no number of cases is set, and the stager judges each country from all its rows.
+**A count that does not name the law is not use of it** *(Bill, 2026-10-30)*: a police or cybercrime-unit tally of complaints, cases or arrests is valued `unnamed` and stages nothing. **Stage 5 is regular use, not published figures** *(Bill, 2026-10-30)*: the stager judges each country from all its rows, by question 4's three routes.
+
+**Regular use is four cases, a count or a stated pattern** *(rewritten 2026-12-01 at the rebuild, R185)*. Question 4 had been judged case by case with no line drawn: Sudan stood at 5 on four cases and a syndicate's count of complaints, while Niger, Eswatini and Sierra Leone stood at 4 on three cases each. One case reported by several outlets is one case. South Africa falls to 4: its count of cases on court rolls, from November 2024, has passed two years and one case is held since.
 
 ## 3. The ladders
 
@@ -80,6 +82,8 @@ The Malabo Convention's third chapter commits each party to legal measures again
 - [x] **D2. Read**: the 128 `about` stories; then the cited news for the 24 countries those left short; then what was held for six still short; then the cited documents of six countries that had come out below the frame's stage. 200 facts.
 - [x] **D3. Staged**: 10 at stage 4, 36 at 3, 6 at 2, one unplaced, one with no evidence, none at 1 or 5, as at 2026-09-30; three corrections and one fact added by the parent; agreement 20 of 20.
 - [x] **D4. Written, rendered and linted**; on the soft-launch map. **D5. Reported to Bill**, 2026-10-11.
+
+- [x] **Ladder rewritten**, 2026-12-01, at the rebuild: question 4 reads regular use as four or more cases, an official count or a stated pattern; every cell restaged `--kind ladder`.
 
 **Decided in the run**: arrests or files handled by a cybercrime unit count as use of the law where the source does not name the law (Benin, Cote d'Ivoire), and do not count as published figures.
 

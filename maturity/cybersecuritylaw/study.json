@@ -1,6 +1,6 @@
 {
   "id": "cybersecuritylaw",
-  "searched": "2026-10-27",
+  "searched": "2026-12-01",
   "study_file": "maturity-study-cybersecuritylaw.md",
   "subjects": [
     "gov.legislate",
@@ -62,7 +62,7 @@
         "A cybercrime or cybersecurity bill is drafted, before parliament or passed. No law is known to be in force.",
         "A cybercrime or cybersecurity law is in force, as an act of its own or as part of a penal or digital code. No use of it is on record in the past three years.",
         "The law has been used in the past three years: a dated arrest, charge, prosecution or conviction, or a penalty from the body it sets up. Who it was used against is not judged.",
-        "The law is in regular use: sources from the past two years show it used again and again, judged case by case. Two or three cases are not regular use."
+        "The law is in regular use: sources from the past two years show four or more separate cases under it, an official count of cases, or a court, rights body or press union stating that it is used repeatedly. Two or three cases are not regular use."
       ],
       "criteria_of": "3901138037c4"
     }
@@ -113,5 +113,6 @@
  "ladder": {
   "counter": "own",
   "why": "A bespoke rule in scripts/study-ladder-cybersecuritylaw.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
- }
+ },
+ "ladder_rewritten": "2026-12-01"
 }
