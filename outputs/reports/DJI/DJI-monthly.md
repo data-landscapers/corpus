@@ -1,14 +1,14 @@
 ---
-title: Djibouti — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+title: Djibouti — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: DJI
-ledger_rows: 20
+ledger_rows: 12
 not_held: 10
-record: e68b500dc660
+record: 79c8d75bd796
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -21,38 +21,14 @@ record: e68b500dc660
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#legislation-and-regulation">Legislation and regulation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
-
-### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft organic law on finance laws (LOLF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le chef de l’Etat préside les travaux de la 12e séance du Conseil des ministres](https://web.archive.org/web/20261028061335/https://www.adi.dj/article/139039)** — Agence Djiboutienne d'Information (ADI), 27 October 2026
-
-Djibouti's Council of Ministers approved a draft organic law on finance laws with a title on dematerialisation. It provides for an integrated public financial management system, electronic archiving, digital signatures and online publication of budget data.
-
-</div>
-
-</div>
 
 ### Regional collaboration
 
@@ -126,28 +102,6 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Djibouti Digital Foundation and EARDIP domestic fibre rollout</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Deux projets numériques de 30 millions de dollars passés en revue, avec un appel à accélérer](https://www.adi.dj/public/article/139032)** — ADI Djibouti, 25 October 2026
-
-Djibouti's minister Mohamed Abdoulkader Moussa reviewed two IDA-funded digital projects with the regulator ARMD and the state information systems agency ANSIE and called for faster implementation. The US$10 million DFN project has completed 26 of 35 activities, with nearly 80% of funds committed and 56% disbursed, before it closes on 30 June 2027; the US$20 million EARDIP's cross-border links, twelve 4G sites and fibre loops to Dikhil, Tadjourah and Obock still await approval of commercial, environmental and social studies.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibouti étend la fibre optique pour connecter administrations, écoles et hôpitaux](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-etend-la-fibre-optique-pour-connecter-administrations-ecoles-et-hopitaux)** — wearetech.africa, 24 November 2026
-
-Djibouti plans to connect 104 more public sites to fibre by December 2026, among them Peltier hospital, schools and administrative buildings, after a 33-site pilot. The work falls under the IDA-funded US$10m Djibouti Digital Foundations project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Internet users (DataReportal)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -160,21 +114,21 @@ DataReportal published its Digital 2027 report for Djibouti on 5 November 2026. 
 
 </div>
 
-### Cybersecurity
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Vulnerability alerts issued by DJ-CERT</p>
+<p class="monthly-story__name">Djibouti Digital Foundation and EARDIP domestic fibre rollout</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[DJ-CERT - Centre gouvernementale de veille, d'alertes et de réponses aux attaques informatiques (Alertes)](https://cert.gouv.dj/Alertes/)** — DJ-CERT / Autorité Nationale de Cybersécurité, 21 October 2026
+**[Djibouti étend la fibre optique pour connecter administrations, écoles et hôpitaux](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-etend-la-fibre-optique-pour-connecter-administrations-ecoles-et-hopitaux)** — wearetech.africa, 24 November 2026
 
-The alert page lists 511 vulnerability alerts with severity ratings, from 2 January 2023 to 21 October 2026. The newest rows, dated 21 October, rate the PHP2Shell flaws in PHP and a GitLab vulnerability as critical.
+Djibouti plans to connect 104 more public sites to fibre by December 2026, among them Peltier hospital, schools and administrative buildings, after a 33-site pilot. The work falls under the IDA-funded US$10m Djibouti Digital Foundations project.
+
+</div>
 
 </div>
 
-</div>
+### Cybersecurity
 
 <div class="monthly-story" markdown="1">
 
@@ -254,28 +208,6 @@ Djibouti's Council of Ministers heard that gender-based violence cases recorded 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic public procurement portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibouti to Move All Public Procurement Online in Transparency Push](https://www.dawan.africa/news/djibouti-to-move-all-public-procurement-online-in-transparency-push)** — Dawan Africa, 22 October 2026
-
-Djibouti's interim Prime Minister Ali Hassan Bahdon said on 21 October 2026 that all public procurement will move to a digital system, with a tender bulletin and an open-data portal on procurement planned. He gave no timetable, and said the average tendering period fell from 35 days in 2021 to 26 in 2023, with over 71% of contracts going to Djiboutian firms in 2024.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Premier ministre par intérim participe au deuxième Colloque régional](https://rtd.dj/le-premier-ministre-par-interim-participe-au-deuxieme-colloque-regional/)** — RTD / Gouvernement de Djibouti, 22 October 2026
-
-Djibouti's second regional public-procurement colloquium, in Dikhil, heard plans for electronic bid submission, e-signature and digital tracking of payments and guarantees over 2026-2028, and a full e-procurement platform by 2027. The procurement portal launched in May 2023 records 1,300 published tenders and 1,227 awards since 2021.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Court of Accounts information-system modernisation (PAIC-GEP)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -297,104 +229,6 @@ The African Development Bank issued a call for expressions of interest on 2 Nove
 **[Administration numérique : Djibouti mise sur l’expérience de l’Azerbaïdjan](https://www.wearetech.africa/fr/fils/actualites/tech/administration-numerique-djibouti-mise-sur-l-experience-de-l-azerbaidjan)** — wearetech.africa, 9 November 2026
 
 Djibouti's Ministry of Labour signed an MoU with Azerbaijan's ASAN Service in Baku on 5 November 2026 on sharing expertise in digitalising public services on ASAN's one-stop-centre model. It follows a September 2025 study visit and an October 2025 inventory in which Djibouti listed 503 administrative procedures. Of these, 83 were prioritised for first-phase digitalisation.
-
-</div>
-
-</div>
-
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-</nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africa AI Governance Index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Djibouti](https://www.aipolicy.africa/country-profiles/djibouti)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Djibouti scored 0.93 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 35 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillars are Strategy and Vision and Infrastructure and Data (1.20 each) and its weakest is Implementation and Impact (0.10).
-
-</div>
-
-</div>
-
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#training-and-skills">Training and skills</a>
-</nav>
-
-### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">D-CLIC digital-skills training programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibouti et l'OIF ciblent les métiers de la cybersécurité pour insérer la jeunesse](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-et-loif-ciblent-les-metiers-de-la-cybersecurite-pour-inserer-la-jeunesse)** — wearetech.africa, 7 October 2026
-
-The Francophonie organisation and Djibouti's education and vocational training ministry signed an agreement to train 200 young people in web and mobile development and in network infrastructure and cybersecurity. It extends a programme that the organisation says has trained 200 since 2022.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geospatial-data">Geospatial data</a>
-</nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Quarterly labour force survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Implementation Status & Results Report: Economic Management and Statistics Development for Policy Making (P171777)](https://documents1.worldbank.org/curated/en/099101426132022240/pdf/P171777-4c140761-b8a7-4372-9100-f528fd060b61.pdf)** — World Bank, 14 October 2026
-
-The World Bank archived its twelfth progress report on Djibouti's statistics and economic management project on 14 October 2026. Progress towards the objective stayed satisfactory, while overall implementation slipped to moderately satisfactory. The project supported publication of the 2025-2029 statistics strategy and the final results of the third census. Construction of the statistics institute's building has stalled pending a USD 1 million government payment. The project is due to close on 30 December 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Third national statistics development strategy (SNDS-3, 2025-2029)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Implementation Status & Results Report: Economic Management and Statistics Development for Policy Making (P171777)](https://documents1.worldbank.org/curated/en/099101426132022240/pdf/P171777-4c140761-b8a7-4372-9100-f528fd060b61.pdf)** — World Bank, 14 October 2026
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
-
-### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GBON observing network upgrade (SOFF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibouti SOFF Investment Phase Funding Request (pipeline, version 6)](https://www.un-soff.org/wp-content/uploads/2026/10/2699-Djibouti-SOFF-IFR-V6-clean-version-25092026.pdf)** — Systematic Observations Financing Facility, 1 October 2026
-
-Djibouti's weather agency asks SOFF for US$2.01m for 2027 to 2031. Neither of its two required stations meets the global standard. The airport surface station is to be upgraded. A disused upper-air station is to be rebuilt.
 
 </div>
 
