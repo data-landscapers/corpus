@@ -1,14 +1,14 @@
 ---
-title: Sierra Leone — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Sierra Leone — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: SLE
-ledger_rows: 37
+ledger_rows: 20
 not_held: 4
-record: 37bdb40c495b
+record: 2583ad7539bd
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -22,8 +22,6 @@ record: 37bdb40c495b
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -139,42 +137,10 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government wide and local area networks (GWAN and GLANS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IPRP Vindicates MoCTI](http://blacknews.uk/iprp-vindicates-mocti)** — Black News, 8 October 2026
-
-Sierra Leone's procurement review panel dismissed a bidder's complaint over the evaluation of the World Bank-funded government network contract. It directed the ministry to open financial proposals and proceed to award.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regulator's spectrum, quality-of-service and broadcast monitoring systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NatCA Unveils State-of-the-Art Telecommunications Regulatory Equipments | Sierra Leone Monitor](https://www.sierraleonemonitor.com/natca-unveils-telecommunications-equipments/)** — Sierra Leone Monitor, 29 October 2026
-
-Sierra Leone's National Communications Authority unveiled new systems on 28 October 2026 for spectrum monitoring, quality of service, spectrum management and broadcast monitoring. The World Bank funded them under the Sierra Leone Digital Transformation Project.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -198,22 +164,6 @@ The West Africa Integration and Investment Summit closed in Sierra Leone on 18 N
 
 </div>
 
-### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Afcom data centre, Freetown</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Center & Colocation – Afcom](http://afcom.sl/corporate/afcom-data-center-colocation/)** — Afcom, 16 October 2026
-
-Afcom describes its Freetown data centre as a privately owned, carrier-neutral Tier III facility offering rack, cage and cloud hosting. It claims 99.9% availability, with redundant generators able to run for two weeks without refuelling.
-
-</div>
-
-</div>
-
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -225,50 +175,6 @@ Afcom describes its Freetown data centre as a privately owned, carrier-neutral T
 **[Government Announces Partnership to Integrate Energy and Telecommunications Infrastructure, Reduce Connectivity Costs and Expand Digital Access](https://mocti.gov.sl/government-announces-partnership-to-integrate-energy-and-telecommunications-infrastructure-reduce-connectivity-costs-and-expand-digital-access/)** — Ministry of Communication, Technology and Innovation, Sierra Leone, 20 November 2026
 
 Sierra Leone's ministries of energy and of communication, technology and innovation signed a memorandum of understanding with Aton Path LLC, announced at WAIIS 2026 on 20 November 2026. The firm will help draw up a national master plan for energy, telecoms and digital infrastructure. The plan aims to move telecom sites from diesel to grid power.
-
-</div>
-
-</div>
-
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Road safety authority vehicle licensing system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SLRSA Alerts Public On Fake Vehicle Licences After Cyber Attack, 5 Arrested](https://www.sierraleonemonitor.com/slrsa-alerts-public-fake-vehicle-licences/)** — Sierra Leone Monitor, 5 October 2026
-
-The Sierra Leone Road Safety Authority said in a public notice dated 2 October 2026 that an intrusion into its IT systems was used to produce fake vehicle licences. Police arrested five people who are not SLRSA staff. The number of fake licences in circulation was not disclosed, and owners are asked to verify licences at SLRSA offices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National internet domain registry compromise of 25 September 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sierra Leone: Government confirms cyberattack on 44 websites](https://thisdaysl.com/sierra-leone-government-confirms-cyberattack-on-44-websites/)** — This Day (Salone), 9 October 2026
-
-Sierra Leone's communications ministry confirmed that 44 website addresses, one a government institution's, were hit on 25 September through the system that administers the national internet domain. Service was restored the same day; how the attackers got in has not been made public.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Investigation into the cybercrime network raided in Freetown and Kenema</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[18 Arrested, 40 Detained Aftere Security Forces Raid Suspected International Cybercrime Network | Sierra Leone Monitor](https://www.sierraleonemonitor.com/security-forces-raid-cybercrime-network/)** — Sierra Leone Monitor, 27 October 2026
-
-Sierra Leone's security forces and communications regulator raided a suspected international cybercrime network in Freetown and Kenema. They arrested 18 people and seized 1,206 phones, over 500 computers and 301 passports. The information ministry announced the raid on 27 October 2026.
 
 </div>
 
@@ -289,34 +195,6 @@ Sierra Leone's security forces and communications regulator raided a suspected i
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ASYCUDA customs system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NRA Prepares to Launch Digital Customs System at Jendema Border](https://sierraloaded.sl/local/nra-launch-digital-customs-system-jendema/)** — Sierraloaded, 6 October 2026
-
-Sierra Leone's revenue authority has begun consultations with security agencies and local stakeholders at the Jendema border crossing as it prepares to launch the ASYCUDA World customs system there. The system will automate import, export and transit procedures; no launch date is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Consolidated anti-money-laundering database</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Deputy Finance Minister Opens AML/CFT Database Talks](https://a-zsl.com/deputy-finance-minister-opens-aml-cft-database-talks/)** — A-Z Multimedia Corporation, 20 October 2026
-
-Sierra Leone's Financial Intelligence Agency and GIABA opened a three-day consultation on a proposed consolidated anti-money-laundering database that would join financial records now held in separate systems. Deputy finance minister Isata Marah named lawful access, security by design, audit trails and respect for individual rights as safeguards, and asked participants to agree its governance, standards and financing.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -344,34 +222,6 @@ Sierra Leone's planning ministry presented a review at the first Steering Commit
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National identity card issuance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government Must Act on Tripartite Recommendation 15: Make National Identity Cards Affordable for Sierra Leoneans | OWLPRESS](https://owlpress-sl.com/government-must-act-on-tripartite-recommendation-15-make-national-identity-cards-affordable-for-sierra-leoneans/)** — Owlpress, 15 October 2026
-
-Sierra Leone MP Alpha Ben Mansaray, deputy parliamentary spokesman, asked the government on 15 October 2026 to implement the Tripartite Committee's recommendation 15 and subsidise national identity cards. The NCRA raised the standard card fee from NLe 145 to NLe 165 in February 2026; he proposes NLe 50, which he states is his own figure, not policy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIM registration linked to the National Identification Number</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NatCA Boss Intensifies Nationwide NIN–SIM Integration Campaign Ahead of November 1 Deadline](https://thecalabashnewspaper.com/archives/65628)** — The Calabash Newspaper, 23 October 2026
-
-Sierra Leone's National Communications Authority stepped up a nationwide campaign from 20 October 2026 for mobile subscribers to link their SIM cards to their National Identification Numbers before a 1 November deadline. It is working with the National Civil Registration Authority and the mobile operators, and presents the linkage as a defence against SIM fraud and identity theft.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Mandatory linking of bank accounts to a TIN or NIN</p>
 
 <div class="bulletin-item" markdown="1">
@@ -389,14 +239,6 @@ Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Online business registration system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sengeh highlights Bio’s business transformation](https://ayvnews.com/sengeh-highlights-bios-business-transformation/)** — AYV News, 7 October 2026
-
-Sierra Leone's National Investment Board says its online one-stop business platform is nearly finished and should be working by November 2026, cutting company registration from about a day to minutes. The board brings together the corporate registry, the PPP unit, the investment promotion agency and the business-registration office.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -444,20 +286,6 @@ The EU is giving EUR 2 million over two years through WFP for Sierra Leone's sch
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">VISION-SL ministerial performance platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Chief Minister digitises Ministerial performance to strengthen accountability](https://sierraleoneconcordtimes.com/chief-minister-digitises-ministerial-performance-to-strengthen-accountability/)** — Concord Times, 12 October 2026
-
-Sierra Leone's Chief Minister, David Moinina Sengeh, opened a workshop at which ministries and agencies were shown VISION-SL, a digital platform to hold ministerial performance contracts, targets, indicators and quarterly progress reports in one system, reported on 12 October 2026. It is meant to track the national development plan and still awaits validation and testing. No cost or launch date is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Government Website Standardisation Framework</p>
 
 <div class="bulletin-item" markdown="1">
@@ -487,42 +315,10 @@ Sierra Leone's Directorate of Science, Technology and Innovation and the Sierra 
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI roadmap for the justice sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sierra Leone to develop national AI roadmap for justice sector with UNESCO support](https://techreviewafrica.com/news/7565/x)** — Tech Review Africa, 5 October 2026
-
-Sierra Leone's judiciary and the attorney-general's office are to draft a national artificial-intelligence roadmap for the justice sector with UNESCO, beginning with the security sector. Participants at the convening pointed to electronic filing and digital case management; no timetable is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Sierra Leone](https://www.aipolicy.africa/country-profiles/sierra-leone)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Sierra Leone scored 0.72 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 43 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Regional Integration (1.30) and its weakest is Implementation and Impact (0.00).
-
-</div>
-
-</div>
 
 ### ICT Industry
 
@@ -596,8 +392,6 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -616,44 +410,6 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 
 </div>
 
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CIPHER information privacy research centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CIPHER Launched to Promote Data Protection, Cybersecurity and Digital Privacy](https://truthmedia.sl/cipher-launched-to-promote-data-protection-cybersecurity-and-digital-privacy/)** — Truth Media, 9 October 2026
-
-The Center for Information Privacy, Human-Centered Technology and Ethics Research (CIPHER), an independent research body, launched in Freetown, Sierra Leone, on 6 October 2026. Its chief executive, Cyril Foday-Kallie, said it will research mishandling of personal data, train people on data-subject rights and controllers' duties, and supply evidence for data-protection law and policy.
-
-</div>
-
-</div>
-
-## Inclusion
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#access-to-services">Access to services</a>
-</nav>
-
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Leh Wi Tok communication app for speech and hearing-impaired people</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DSTI and Social Welfare Validate New App for Speech and Hearing-Impaired in Sierra Leone](https://www.sierraleonepress.com/dsti-and-social-welfare-validate-new-app-for-speech-and-hearing-impaired-in-sierra-leone/)** — Sierra Leone Press, 22 October 2026
-
-Sierra Leone's Directorate of Science, Technology and Innovation and the Ministry of Social Welfare held a validation exercise for Leh Wi Tok, a communication app for speech- and hearing-impaired people, with members of that community giving feedback. Its first phase is aimed at school pupils with content based on American Sign Language, and Social Welfare minister Melrose Karminty plans to take it to cabinet for approval; the disability commission's chairman urged a codified Sierra Leone Sign Language.
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -663,60 +419,6 @@ Sierra Leone's Directorate of Science, Technology and Innovation and the Ministr
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">2026 Population and Housing Census</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stats SL Completes Mapping, Deploys Digital Systems Ahead of 2026 Census](https://sierraloaded.sl/news/stats-mapping-deploys-digital-system-census/)** — SierraLoaded, 7 October 2026
-
-Statistics Sierra Leone announced on 7 October 2026 that it has deployed the technology for the December census, including 500 tablets for mapping, ArcGIS Pro and satellite imagery. It said the government has spent more than US$20 million on census preparations. Enumerators will collect data on tablets from 2 to 16 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[2026 Census Budget Rises From $7 Million to Nearly $60 Million – Stats SL Boss Andrew Johnny](https://sierraloaded.sl/news/census-budget-million-stats-andrew-johnny/)** — SierraLoaded, 12 October 2026
-
-The budget for Sierra Leone's 2026 Population and Housing Census has risen from an initial US$7 million to nearly US$60 million, Statistics Sierra Leone's Andrew Bob Johnny said at the 50-day countdown event in Freetown. The estimate was revised after nationwide mapping and covers enumeration through dissemination; funding is expected from government, donors and the private sector.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sierra Leone counts down to first fully digital census](https://www.thesierraleonetelegraph.com/sierra-leone-counts-down-to-first-fully-digital-census/)** — The Sierra Leone Telegraph, 13 October 2026
-
-Sierra Leone opened the 50-day countdown to its 2026 Population and Housing Census, its first fully digital enumeration. Census Night is 1 December and nationwide enumeration starts the next day.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Minister of Planning & Economic Development, Statistician-General and UNFPA Country Representative Undertake Joint Monitoring Visit to 2026 Mock Population and Housing Census Area](https://www.statistics.sl/index.php/minister-of-planning-economic-development-statistician-general-and-unfpa-country-representative-undertake-joint-monitoring-visit-to-2026-mock-population-and-housing-census-area.html)** — Statistics Sierra Leone, 19 October 2026
-
-Sierra Leone's planning minister, the Statistician-General and UNFPA's country representative monitored the 2026 mock census enumeration at Hill Station, Freetown, on 19 October 2026. The mock census is testing census methods, the digital data-collection system and quality assurance ahead of the national census scheduled for December 2026, Statistics Sierra Leone said.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNFPA, Stats-SL train 147 master trainers ahead of census](https://sierraleoneconcordtimes.com/unfpa-stats-sl-train-147-master-trainers-ahead-of-census/)** — Concord Times, 20 October 2026
-
-Statistics Sierra Leone and UNFPA began training 147 master trainers and data-quality managers on 14 October 2026 for the digital census, whose census night is 1 December. The Statistician-General said all 29,000 tablets had arrived and about 22,508 enumeration areas had been mapped; Ireland funds UNFPA's support.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[STATS SL Commences Training of Trainers for 2026 Census - A-Z Multimedia Corporation](https://a-zsl.com/stats-sl-commences-training-of-trainers-for-2026-census/)** — A-Z Multimedia Corporation, 27 October 2026
-
-Statistics Sierra Leone began training trainers for the 2026 Population and Housing Census on 26 October 2026. Enumerator training starts on 7 November and census night is 1 December 2026. The Statistician-General said the agency holds 30,000 tablets for digital collection.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -741,20 +443,6 @@ Summarised under [Data Exchange](#data-exchange).
 </div>
 
 ### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Committee for UNESCO's Information for All Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sierra Leone establishes IFAP National Committee during IDUAI 2026, UNESCO celebrates 25 years of Information for All work - Gleaner Newspaper SL](https://gleanersl.com/sierra-leone-establishes-ifap-national-committee-during-iduai-2026-unesco-celebrates-25-years-of-information-for-all-work/)** — Gleaner Newspaper SL, 18 October 2026
-
-Sierra Leone has set up a national committee for UNESCO's Information for All Programme to align national policy with it, the Foreign Ministry announced. A UNESCO-government conference on information integrity held in Freetown on 28 September 2026 drew delegates from 41 countries.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
