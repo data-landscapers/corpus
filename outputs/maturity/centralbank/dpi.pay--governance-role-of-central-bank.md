@@ -235,11 +235,12 @@ The central bank ran or oversaw a national payment switch in 2026; no source fou
 
 ### Ethiopia: 4 Operating
 
-The central bank licenses payment providers and in 2025 mandated an instant payment system; Ethiopia joined PAPSS in 2026, with no live payments found.
+The central bank licenses payment providers and in 2025 mandated an instant payment system; Ethiopia joined PAPSS in 2026, with no bank connected yet.
 
 - The National Bank of Ethiopia licenses ETTA's ZooryaPay as a Payment System Operator, per the Capital newspaper report ([source, 2026-10](https://capitalethiopia.com/2026/10/07/ethiopias-commerce-goes-contactless-with-new-visa-and-etta-infrastructure-agreement/)).
 - Directive 1069/2025 defines payment service providers as those licensed or authorized by the National Bank of Ethiopia to issue payment instruments, and requires federal public bodies to accept payments from all of them ([source, 2025-05-26](https://www.mofed.gov.et/media/filer_public/7e/a5/7ea5bf66-de9b-447d-b34d-8ca9667ddf50/1069_2017_yamanegesete_maseriyaa_beetoce_faqaade_katasathaacawe_yakefeyaa_agalegelote_sachiwoce_kefeyaa_yamiqabalubatene.pdf)).
 - Ethiopian Monitor reports that the National Bank of Ethiopia made interoperability among mobile wallets mandatory and mandated financial institutions to participate in the Ethiopian Instant Payment System (EIPS) ([source, 2025-05](https://ethiopianmonitor.com/2025/05/27/nbe-mandates-interoperability-among-mobile-wallets/)).
+- Fintechbits states EthSwitch, Ethiopia's national payment switch, is owned by the National Bank of Ethiopia with banks, microfinance institutions and payment operators, and its EthioPay-IPS instant payment platform processed over one million transactions in a day (The Reporter, 4 June 2026) ([source, 2026-06](https://www.fintechbits.net/ethswitch-interoperability-national-switches)).
 
 ### Gabon: 4 Operating
 

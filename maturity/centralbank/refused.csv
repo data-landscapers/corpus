@@ -1,3 +1,6 @@
 iso3,n,source_slug,sub_indicator,aspect,value,as_of,system,removed,rule,refused_on
 COD,255,2026-09-18-cod-la-banque-centrale-du-congo-adhere-au-papss,centralbank,regional,linked,2026-09-18,PAPSS,COD-001,system,2026-10-25
+COD,376,2026-10-22-cod-paiements-transfrontaliers-le-papss-lance-l-integration-des-banques-et,centralbank,regional,joined,2026-09-18,PAPSS,COD-012,system,2026-12-01
+COD,377,2026-09-21-cod-dr-congo-targets-cheaper-intra-african-payments-with-papss-membership,centralbank,regional,joined,2026-09-18,PAPSS,COD-012,system,2026-12-01
 KEN,697,2023-11-16-ita-papss-update-ghana,centralbank,regional,linked,2023-11-16,PAPSS,KEN-002,system,2026-10-25
+TUN,216,2025-08-21-tun-papss,centralbank,regional,joined,2025-08-21,PAPSS,TUN-014,system,2026-12-01

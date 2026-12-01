@@ -2,7 +2,7 @@
 
 ## Governance role of central bank
 
-**Licensing providers.** [The Reserve Bank of Zimbabwe's 2024 annual report says it licenses, oversees and supervises payment system providers](<https://www.rbz.co.zw/documents/ar/2024%20ANNUAL%20REPORT.pdf>). It reviewed 52 applications from them in 2024. [The Herald reports it also oversees mobile money by directive](<https://www.heraldonline.co.zw/rbz-closes-loopholes-on-mobile-money-illicit-financial-flows-fraud/>). A 2021 directive enforced one line, one wallet. Operators had to verify their customers by 30 June 2026.
+**Licensing providers.** [The Reserve Bank of Zimbabwe's 2024 annual report says it licenses, oversees and supervises payment system providers](<https://www.rbz.co.zw/documents/ar/2024%20ANNUAL%20REPORT.pdf>). It reviewed 52 applications from them in 2024. [The Herald reports it also oversees mobile money by directive](<https://www.heraldonline.co.zw/rbz-closes-loopholes-on-mobile-money-illicit-financial-flows-fraud/>). A 2021 directive enforced one line, one wallet. Operators had to verify their customers by 30 June 2026. [In February 2026 the Governor said the Bank would revoke the payment-service licence of any mobile network operator that charges for transactions below five dollars](<https://www.heraldonline.co.zw/no-more-shadow-lending-mobile-network-operators-nano-loans-must-be-underwritten-by-banks-says-rbz/>).
 
 **Overseeing a switch.** [AfricaNenda's 2024 case study says ZIPIT, Zimswitch's instant payment system, is licensed by the Reserve Bank](<https://africanenda.org/wp-content/uploads/siips_2024_ZIPIT_CaseStudy_en.pdf>). The Reserve Bank shapes its governance, product approvals and pricing. It requires mobile money operators to join.
 

@@ -9,10 +9,10 @@
       "regional": "joined",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-001;ETH-002;ETH-011",
-      "gaps": "Ethiopia joined PAPSS on 15 October 2026; no source found says its institutions send and receive payments through it.",
-      "note": "The NBE licenses payment system operators and instrument issuers, and in May 2025 mandated financial institutions to take part in the Ethiopian Instant Payment System. PAPSS membership of October 2026 reports no live participation, which the study does not count.",
-      "as_at": "2026-11-29"
+      "stage_sources": "ETH-001;ETH-002;ETH-011;ETH-018",
+      "gaps": "Ethiopia joined PAPSS on 15 October 2026; seven banks were preparing to join in November 2026 and none had completed integration (ETH-020), with first transactions expected in the first quarter of 2027. No source found says its institutions send and receive payments through it.",
+      "note": "The NBE licenses payment system operators and instrument issuers, and in May 2025 mandated financial institutions to take part in the Ethiopian Instant Payment System. PAPSS membership of October 2026 has no bank connected, which the study does not count.",
+      "as_at": "2026-12-01"
     }
   ]
 }

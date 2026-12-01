@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-COG,centralbank,mandate,coverage,licensing,2023-11,COG-004,,
+COG,centralbank,mandate,coverage,licensing,2023-11,COG-004,,nothing dated since 2023-12-01
 COG,centralbank,switch,coverage,overseen,2026-08,COG-005;COG-009,,
 COG,centralbank,regional,coverage,joined,2026-07,COG-003;COG-007;COG-010,COG-001=regional;COG-002=regional;COG-006=regional,

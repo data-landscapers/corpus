@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-UGA,centralbank,mandate,coverage,licensing,2026,UGA-003;UGA-004;UGA-005;UGA-006,,
-UGA,centralbank,switch,coverage,overseen,2026-11-03,UGA-002,,
-UGA,centralbank,regional,coverage,live,2026-06,UGA-007,UGA-001=regional,
+UGA,centralbank,mandate,coverage,licensing,2026,UGA-003;UGA-004;UGA-005;UGA-006;UGA-010,,
+UGA,centralbank,switch,coverage,overseen,2026-11-04,UGA-002;UGA-008,,
+UGA,centralbank,regional,coverage,live,2026-06,UGA-007,UGA-009=regional;UGA-001=regional,
