@@ -1,7 +1,7 @@
 ---
 title: Equatorial Guinea web and email hosting
 place: GNQ
-subtitle: compiled by Claude Opus 5.5 from a scan of public internet records
+subtitle: compiled by Claude from a scan of public internet records
 scan_date: 2026-09-29
 ---
 
