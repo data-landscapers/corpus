@@ -10,8 +10,8 @@ r"""unit-review.py — which place the cycle reviews tonight, and the record of 
 `logs/unit-review.csv` — one row per country and region, with the date each was last
 reviewed — and answers two questions the runbook must not answer by judgement.
 
-**Which units.** The two reviewed longest ago *(Bill, 2026-09-17: two a night, so the 62 come
-round about once a month)*; a unit never reviewed comes before any that
+**Which units.** The one reviewed longest ago *(Bill, 2026-12-01, for usage: one a night, so the
+62 come round about every two months; two from 2026-09-17)*; a unit never reviewed comes before any that
 has been, and a tie goes to the unit code in alphabetical order, so the first pass runs the
 54 countries A to Z and then the eight regions. That puts a region after the countries it
 aggregates, which is the order the reports themselves are built in.
@@ -60,8 +60,8 @@ FIELDS = ["unit", "name", "kind", "last_reviewed", "status_revised", "status_tri
           "progress_revised"]
 COUNTS = ("status_revised", "status_trimmed")
 NIGHT_FROM, NIGHT_TO = 21, 5          # local hours: owed from 21:00 until 04:59
-PER_NIGHT = 2                         # units reviewed per cycle; 62 units -> about a month a round
-ROLLING = 14                          # reviews in the rolling mean: a week at two a night
+PER_NIGHT = 1                         # units reviewed per cycle; 62 units -> about two months a round
+ROLLING = 14                          # reviews in the rolling mean: two weeks at one a night
 HOLDING = 2                           # status sections a unit under which stage 4 is holding
 
 if hasattr(sys.stdout, "reconfigure"):

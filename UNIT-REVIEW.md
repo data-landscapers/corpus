@@ -6,7 +6,7 @@ opened: 2026-09-17
 last_reviewed: 2026-09-18
 ---
 
-# UNIT-REVIEW — two countries or regions a cycle, every report each issues
+# UNIT-REVIEW — one country or region a cycle, every report each issues
 
 *(Commissioned by Bill on 2026-09-17. Run by `CYCLE.md`, between the build and the render, when `scripts/unit-review.py next` names units. OSINT is read-only throughout.)*
 
