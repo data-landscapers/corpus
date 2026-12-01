@@ -21,11 +21,11 @@ The African Union's Digital Transformation Strategy and the Pan-African Payment 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 26 |
-| 4 Operating | 10 |
+| 4 Operating | 11 |
 | 3 Established | 8 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
-| Unplaced | 2 |
+| Unplaced | 1 |
 | No evidence | 3 |
 
 ## Countries
@@ -245,6 +245,13 @@ The country took part in a regional payment system in 2026; cross-border volumes
 - The TCIB scheme operated by PayInc is live into Botswana through First Capital Bank Botswana, which can now receive money instantly from South Africa via SendHome and from Zimbabwe via ZB Bank, per TechAfrica News ([source, 2026-03-02](https://techafricanews.com/2026/03/02/payincs-tcib-unlocks-real-time-cross-border-payments-between-south-africa-and-botswana/)).
 - Botswana is now a live corridor of TCIB, the cross-border scheme PayInc operates as SADC Regional Settlement Operator for the SADC region, per TechAfrica News ([source, 2026-03-02](https://techafricanews.com/2026/03/02/payincs-tcib-unlocks-real-time-cross-border-payments-between-south-africa-and-botswana/)).
 
+### DR Congo: 4 Operating
+
+The country takes part in a regional payment system in 2026, with low use; no figure for its cross-border payments is known.
+
+- An Orange Money RDC manager announced the launch of outbound international wallet-to-wallet transfers from the DRC to Congo-Brazzaville, Tanzania, Zambia, Senegal and Cote d'Ivoire, with a USD 2,500 daily limit ([source, 2025-06-24](https://fr.linkedin.com/posts/eric-kashila-3804133a_orangemoney-transfertinternational-mobilemoney-activity-7343208213359550464-Y6YG)).
+- At a September 2026 workshop with the COMESA Clearing House, the Banque Centrale du Congo's General Manager said REPSS flows remain low and urged DRC banks to use the COMESA Regional Payment and Settlement System more ([source, 2026-09-25](https://www.linkedin.com/posts/comesa-clearing-house_comesa-repss-drpp-activity-7509181598395707392-_JWN)).
+
 ### Djibouti: 4 Operating
 
 The country took part in a regional payment system in 2026; cross-border volumes are not reported.
@@ -323,13 +330,6 @@ A cross-border digital payment corridor was in service in 2024; no source found 
 
 - La Gazette des Comores reports that on 21 February 2024 Mvola Comores launched transfers from Orange Money Europe and Paysend into Mvola Comores and from Mvola Comores to Orange Senegal, adding to existing transfers with Madagascar, Tanzania and Uganda ([source, 2024-02-21](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/transfert-d%E2%80%99argent-mvola-comores-lance-de-nouveaux-services-.html)).
 
-### DR Congo: 3 Established
-
-A cross-border digital payment corridor was in service in 2025; no source found reports a regional payment system link.
-
-- An Orange Money RDC manager announced the launch of outbound international wallet-to-wallet transfers from the DRC to Congo-Brazzaville, Tanzania, Zambia, Senegal and Cote d'Ivoire, with a USD 2,500 daily limit ([source, 2025-06-24](https://fr.linkedin.com/posts/eric-kashila-3804133a_orangemoney-transfertinternational-mobilemoney-activity-7343208213359550464-Y6YG)).
-- MTN's MoMo app opened a wallet corridor from South Africa to the Democratic Republic of Congo, so migrants in South Africa can send money home to wallets there, ITWeb reports ([source, 2024-04-15](https://itweb.africa/article/mtn-momo-increases-remittance-services-to-10-new-countries/lLn147mQr947J6Aa)).
-
 ### Egypt: 3 Established
 
 Mobile wallets received transfers from abroad in 2025 and 2026; no Egyptian bank is yet shown live on a regional payment system.
@@ -339,7 +339,7 @@ Mobile wallets received transfers from abroad in 2025 and 2026; no Egyptian bank
 
 ### Ethiopia: 3 Established
 
-A cross-border digital payment corridor was in service in 2024; no source found reports a regional payment system link.
+A cross-border corridor was in service in 2024; in 2026 a regional system reached Ethiopian banks for incoming payments only.
 
 - Connecting Africa reports Safaricom extended M-Pesa Global to Ethiopia in October 2024, so M-Pesa wallets in Kenya and Ethiopia can make cross-border transfers, with Ethiopian customers receiving from M-Pesa Kenya ([source, 2024-10-14](https://www.connectingafrica.com/mobile-money/safaricom-enables-m-pesa-transfers-between-kenya-ethiopia)).
 - Ethio telecom says its Visa Direct service lets Visa cardholders in over 190 countries send money to telebirr virtual card numbers, and its telebirr Remit app receives remittances from nine named countries (US, Canada, Israel, Saudi Arabia, UAE, UK, South Africa, Italy, Sweden) ([source, 2024-08-19](https://www.ethiotelecom.et/the-first-virtual-visa-card-in-ethiopia-remittance-visa-direct-telebirr-remit/)).
@@ -351,6 +351,12 @@ A cross-border digital payment corridor was in service in 2024; no source found 
 
 - Madagascar Newsroom reports that since mid-January 2024 Orange Money Europe app users in Germany, Belgium, Spain, France, Italy and the Netherlands can send money to MVola accounts in Madagascar via the Thunes aggregator, received instantly in ariary ([source, 2024-01](https://www.madagascarnewsroom.com/2024/02/thunes-partenaire-remittance-mvola.html)).
 - Revolut says that from 28 May 2024 its UK and EEA customers can send money to Orange Money and Airtel Money wallets in Madagascar ([source, 2024-05-28](https://www.finextra.com/pressarticle/100931/revolut-connects-mobile-wallets-to-african-telcos-airtel-orange-money-and-mtn)).
+
+### Mauritania: 3 Established
+
+A US-to-Mauritania digital remittance channel was announced in November 2026; no regional payment system link is known.
+
+- Mauritanian bank BMCI announced on 26 November 2026, through its Masrvi digital service, a partnership with Remitly that lets Mauritanians in the United States send money directly to beneficiaries' accounts in Mauritania ([source, 2026-11-26](https://alakhbar.info/6b08886e43e3f40001c8fdf0/)).
 
 ### Morocco: 3 Established
 
@@ -375,7 +381,7 @@ A cross-border digital payment corridor was under way in 2026; none in service i
 
 ### Seychelles: 2 Nascent
 
-A Mauritius-Seychelles cross-border payment link was announced in 2026; no source found names a mobile money or remittance corridor in service.
+A Mauritius-Seychelles payment link was announced in 2026 and a regional system settled 46 payments in December 2025; no corridor in service is known.
 
 - Mauritius Telecom's CEO announced at the AllMyT Summit the launch of cross-border payment capabilities between Mauritius and Seychelles, in partnership with Seychelles fintech Eboo, as the first of a series of Indian Ocean regional payment announcements ([source, 2026-07-16](https://platformafrica.com/2026/07/16/from-connectivity-to-intelligence-how-mauritius-telecom-is-building-the-intelligent-layer-of-everyday-mauritius/)).
 
@@ -398,12 +404,6 @@ A cross-border digital payment corridor was under way in 2026; none in service i
 - PAPSS lists Tunisia as 'live soon' as a participant country, not yet in service ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
 
 ### Cape Verde: Unplaced
-
-Nothing found since 2023 names a cross-border digital payment channel, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether a cross-border digital payment channel is in service.
-
-### Mauritania: Unplaced
 
 Nothing found since 2023 names a cross-border digital payment channel, so no stage is set.
 

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "unplaced",
-      "corridor": "",
+      "stage": "3",
+      "corridor": "inservice",
       "regional": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether a cross-border digital payment channel is in service.",
-      "note": "The one row, Remitly's transfers to Bankily accounts, is dated August 2023, outside the three years. Nothing inside the window places the cell.",
-      "as_at": "2026-11-30"
+      "stage_sources": "MRT-002",
+      "gaps": "No source found since October 2023 says the country takes part in PAPSS or a regional payment system in service.",
+      "note": "BMCI announced on 26 November 2026 that its Masrvi service with Remitly lets Mauritanians in the United States send money to accounts in Mauritania (MRT-002), a corridor in service. No regional system has been found, so not 4.",
+      "as_at": "2026-12-01"
     }
   ]
 }

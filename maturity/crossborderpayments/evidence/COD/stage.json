@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "3",
+      "stage": "4",
       "corridor": "inservice",
-      "regional": "",
+      "regional": "regional",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-004;COD-005",
-      "gaps": "No source found since October 2023 says the country takes part in PAPSS or a regional payment system in service.",
-      "note": "Orange Money RDC opened outbound wallet transfers to five countries in June 2025, and MTN MoMo a South Africa-DRC wallet corridor in 2024, so a corridor is in service. No regional system has been found, so not 4.",
-      "as_at": "2026-11-30"
+      "stage_sources": "COD-004;COD-006",
+      "gaps": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
+      "note": "Orange Money RDC's outbound wallet transfers (June 2025) put a corridor in service. The central bank said in September 2026 that REPSS flows remain low (COD-006), so the country takes part in a regional system in service. No figure for the country has been found, so not 5.",
+      "as_at": "2026-12-01"
     }
   ]
 }

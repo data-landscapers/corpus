@@ -103,3 +103,4 @@
 {"n": 968, "slug": "2024-01-01-ken-kenya-country-case-digital-pfm", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 969, "slug": "2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 975, "slug": "2026-10-01-google-xss-2026-indie-games-fund-for-africa", "facts": [], "systems": [], "note": "Grant record for game studios; nothing on this topic."}
+{"n": 977, "slug": "2026-11-20-nam-nigerian-exporter-s-namibia-payment-attempt-exposes-papss-coverage-gap", "facts": [{"sub_indicator": "crossborder", "aspect": "regional", "value": "regional", "fact": "Africa Pulse reports a Nigerian exporter has successfully used PAPSS for payments from Kenya.", "as_of": "2026-11-20", "date_precision": "day", "system": "PAPSS", "class": "crossborder"}], "systems": [], "note": ""}
