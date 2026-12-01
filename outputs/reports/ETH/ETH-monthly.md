@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: ETH
 ledger_rows: 27
 not_held: 5
-record: e970b79d1279
+record: 19c94a78902c
 ---
 
 # News, Nov – Dec 2026
@@ -328,7 +328,7 @@ Every returnee passing through the IOM transit centre in Addis Ababa now leaves 
 
 **[PAPSS Sets 80,000 Birr Transaction Limit on Incoming Payments to Ethiopia](https://birrmetrics.com/papss-sets-80000-birr-transaction-limit/)** — Birr Metrics, 27 November 2026
 
-PAPSS cap of ETB 80,000 per incoming payment, lowest of five disclosed; 28 banks reachable (Nov 2026).
+PAPSS's November 2026 coverage report sets a cap of 80,000 birr per incoming payment to Ethiopia. That is the lowest of the five limits disclosed. The report lists 28 banks as reachable.
 
 </div>
 
@@ -336,7 +336,7 @@ PAPSS cap of ETB 80,000 per incoming payment, lowest of five disclosed; 28 banks
 
 **[Seven Banks Queue for Continental Payment, None Connected Yet](https://addisfortune.news/seven-banks-queue-for-continental-payment-none-connected-yet)** — Addis Fortune, 28 November 2026
 
-PAPSS expects first Ethiopian bank transactions in Q1 2027; seven banks queued, none integrated.
+Addis Fortune reported on 28 November 2026 that PAPSS expects its first transactions with Ethiopian banks in the first quarter of 2027. Seven unnamed banks are preparing to join, and none is integrated yet. The National Bank of Ethiopia joined PAPSS on 15 October 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: NGA
 ledger_rows: 92
 not_held: 8
-record: 9d413a971728
+record: 333d8dfc7a00
 ---
 
 # News, Nov – Dec 2026
@@ -246,7 +246,7 @@ SERAP has sued Nigeria's Data Protection Commission and Independent National Ele
 
 **[The Emerging $1 Trillion Economy Bottleneck](https://www.thisdaylive.com/2026/11/30/the-emerging-1-trillion-economy-bottleneck/)** — ThisDay, 30 November 2026
 
-Op-ed argues unclear cross-border data transfer rules hold back Nigeria's digital services exports.
+An opinion piece of 30 November 2026 says unclear rules on cross-border data flows hold back Nigeria's goal of a $1 trillion economy. Delays over customer data protection can cost Nigerian firms export contracts, it argues. It notes that the European Commission and Kenya concluded talks on mutual data adequacy on 16 November 2026.
 
 </div>
 
@@ -364,7 +364,7 @@ Nigeria's Communications Commission urged buyers to check a phone on its Device 
 
 **[Nigeria’s new phone checker flags 1.75 million fake devices](https://techcabal.com/2026/11/30/phone-checker-flags-1-75m-fake-devices/)** — TechCabal, 30 November 2026
 
-NCC says IMEI database flagged about 1.75m fake or cloned phones since 7 Oct 2026.
+Nigeria's NCC Device Checker has flagged about 1.75 million fake or cloned phones since going live on 7 October 2026, the regulator said on 27 November 2026. It is a national IMEI database checked against GSMA records. It targets counterfeit, illegally imported and stolen handsets.
 
 </div>
 

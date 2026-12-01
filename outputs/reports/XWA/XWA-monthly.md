@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: XWA
 ledger_rows: 27
 not_held: 1
-record: 5e706b2d2d5f
+record: 994310cc48eb
 ---
 
 # News, Nov – Dec 2026
@@ -376,7 +376,7 @@ Wave had 25 million active accounts as at November 2026, its regional public pol
 
 **[Fintech : L’interopérabilité à l’épreuve des usages](https://cadreco.media/innovation-technologie/2026/fintech-linteroperabilite-a-lepreuve-des-usages)** — CADRECO, 28 November 2026
 
-BCEAO says PI-SPI grew from 45 to about 175 participants; regional interoperability due 1 June 2027.
+At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown from 45 to about 175 participants. Regional interoperability is expected on 1 June 2027. The rules provide for single-licence passporting, and a central complaints platform is being set up.
 
 </div>
 

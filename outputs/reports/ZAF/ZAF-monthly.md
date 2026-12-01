@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: ZAF
 ledger_rows: 69
 not_held: 17
-record: fddca62b1a26
+record: 31c0e3f448f4
 ---
 
 # News, Nov – Dec 2026
@@ -958,7 +958,7 @@ Summarised under [AI](#ai).
 
 **[Ramaphosa bullish on R1bn AI fund plans](https://www.sundaytimes.timeslive.co.za/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/)** — TimesLIVE (Sunday Times), 28 November 2026
 
-Ramaphosa says AI fund could draw up to R1bn; IDC to provide capital, matching Ngcaba R25m.
+President Ramaphosa said on 28 November 2026 that South Africa's planned AI fund could draw up to 1 billion rand. He named private investors, venture capital and global lenders as sources. The Industrial Development Corporation would provide capital and government would match Andile Ngcaba's 25 million rand.
 
 </div>
 

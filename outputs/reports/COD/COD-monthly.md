@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: COD
 ledger_rows: 28
 not_held: 6
-record: 4605e67a0d5f
+record: b74444974dff
 ---
 
 # News, Nov – Dec 2026
@@ -272,7 +272,7 @@ Actualite.cd reported that an Inspection generale des finances audit of the DR C
 
 **[Congo-Kinshasa: La BCC met en garde contre l'application de crédit numérique « Crédit Rapid », non agréée au pays](https://fr.allafrica.com/stories/202611250475.html)** — Radio Okapi (via allAfrica), 24 November 2026
 
-BCC warns public that digital-credit app Crédit Rapid is unlicensed; notice dated 12 Nov 2026.
+On 24 November 2026 the Central Bank of Congo warned the public about the digital credit app Crédit Rapid. It said the app is not licensed in the country. The warning repeats a public notice dated 12 November 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: BWA
 ledger_rows: 20
 not_held: 5
-record: e7c1dc056700
+record: 02c8c73ee637
 ---
 
 # News, Nov – Dec 2026
@@ -246,7 +246,7 @@ Stanbic Bank Botswana launched direct access to China's Cross-Border Interbank P
 
 **[Launch of the Code of Good Banking Conduct and the Charter](https://bankofbotswana.bw/sites/default/files/speech-documents/Governor%20Speech%20-%20Code%20of%20Good%20Banking%20and%20The%20Charter%202026.pdf)** — Bank of Botswana, 23 November 2026
 
-Governor launches revised banking conduct code and charter covering digital channels; 2011 code replaced, 23 Nov 2026.
+The Bank of Botswana governor launched a revised Code of Good Banking Conduct and a charter on 23 November 2026. The new code covers digital channels. It replaces the 2011 code.
 
 </div>
 

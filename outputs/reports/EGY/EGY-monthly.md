@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: EGY
 ledger_rows: 56
 not_held: 33
-record: 35d7800dd02a
+record: b7ac47c50981
 ---
 
 # News, Nov – Dec 2026
@@ -192,7 +192,7 @@ Egypt's Prime Minister Mostafa Madbouly met four ministers on 29 November 2026 t
 
 **[FRA Sets New Standard Consumer Finance Contract](https://fra.gov.eg/en/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a8%d8%b1%d8%a6%d8%a7%d8%b3%d8%a9-%d8%af-%d8%a5%d8%b3%d9%84%d8%a7%d9%85-%d8%b9%d8%b2%d8%a7%d9%85-%d8%aa-7/)** — Financial Regulatory Authority, 22 November 2026
 
-New standard consumer-finance contracts (22 Nov 2026): I-Score checks, 50% income cap, late-fee cap, digital copy.
+Egypt's Financial Regulatory Authority set a standard consumer finance contract on 22 November 2026. It is mandatory for financing one or several purchases, or a commercial payment card. It sets credit-score checks, a 50% income cap and a late-fee cap, and clients receive a digital copy.
 
 </div>
 
@@ -266,7 +266,7 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 **[مصر تشارك في إعداد استراتيجية إقليمية للذكاء الاصطناعي بدول الكوميسا](https://www.youm7.com/story/2026/11/30/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%8A%D8%B3%D8%A7/7637937)** — Youm7, 30 November 2026
 
-COMESA draft regional AI strategy, model policy guidelines and model regulatory framework for Nairobi workshop, 2-4 Dec.
+Egypt's communications ministry is taking part in a COMESA workshop in Nairobi from 2 to 4 December 2026. It considers a draft regional AI strategy, model policy guidelines and a model regulatory framework. The COMESA Secretariat runs it with the Kenyan government and StrateJAI. The World Bank funds it.
 
 </div>
 
@@ -720,7 +720,7 @@ Egypt's investment minister spoke to Turkish investors. He said a single digital
 
 **[Egypt launches digital visa on arrival](https://www.itweb.africa/article/egypt-launches-digital-visa-on-arrival/rW1xL75nkjEMRk6m)** — ITWeb Africa, 30 November 2026
 
-Digital visa-on-arrival at Cairo airport: 33 kiosks, 118 eligible countries, USD 36 fee rising to 39 in 2027.
+An ITWeb Africa report of 30 November 2026 describes Cairo International Airport's digital visa on arrival. It cites 33 self-service kiosks across three terminals and eligibility for citizens of 118 countries. The standard fee of USD 36 is due to rise to USD 39 in January 2027, and expansion to further airports is planned from March 2027.
 
 </div>
 
@@ -728,7 +728,7 @@ Digital visa-on-arrival at Cairo airport: 33 kiosks, 118 eligible countries, USD
 
 **[Egypt Sets Airport Rollout Dates for New Digital Visa System](https://techafricanews.com/2026/11/30/egypt-digital-visa-system-airport-rollout-dates/)** — Tech Africa News, 30 November 2026
 
-Digital visa-on-arrival airport rollout dates 2027 and fee rise, per Tourism Ministry circular.
+A Tourism Ministry circular reported on 30 November 2026 sets dates for extending Egypt's digital visa on arrival beyond Cairo, where it launched on 1 August 2026. Cairo Sphinx and Alexandria airports follow from 1 March 2027, and Luxor and Aswan from 1 October 2027. A QR code valid for seven days replaces the paper visa sticker.
 
 </div>
 
@@ -864,7 +864,7 @@ Egypt's communications minister, Raafat Hendy, proposed three priority AI applic
 
 **[الحكماء يرسم مستقبل اقتصاد مصر](https://gate.ahram.org.eg/Massai/News/5993817.aspx)** — Al-Ahram, 29 November 2026
 
-Senate approves AI-economy study, refers to Sisi; govt hub links 105 bodies, 100 databases; 2030: 30,000 AI specialists.
+Egypt's Senate approved its committee study on artificial intelligence in managing the economy and public finances, reported on 29 November 2026. The report was referred to President Sisi. The ICT minister said the government hub links 105 bodies and 100 national databases, with 2030 targets of 30,000 AI specialists and 250 startups.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: MRT
 ledger_rows: 18
 not_held: 3
-record: dc8616048517
+record: 30911f2a5eb8
 ---
 
 # News, Nov – Dec 2026
@@ -224,7 +224,7 @@ Mauritania's Ministry of Digital Transformation signed a memorandum of understan
 
 **[شراكة بين "مصرفي" و"Remitly" لتسهيل تحويل الأموال لموريتانيا](https://alakhbar.info/6b08886e43e3f40001c8fdf0/)** — Alakhbar (الأخبار), 26 November 2026
 
-Mauritanian bank's Masrvi app partners Remitly for US-to-Mauritania transfers, Nov 2026.
+Alakhbar reported on 26 November 2026 that a Mauritanian bank's Masrvi app has partnered with Remitly. The partnership lets people send money from the United States to Mauritania.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: TCD
 ledger_rows: 18
 not_held: 23
-record: 920404e3de7a
+record: 96763ce81407
 ---
 
 # News, Nov – Dec 2026
@@ -180,7 +180,7 @@ Chad's telecommunications ministry held a public consultation in N'Djamena on 25
 
 **[Médiation bancaire : Le Tchad toujours en attente](https://www.atpe.td/mediation-bancaire-le-tchad-toujours-en-attente/)** — ATPE, 3 November 2026
 
-Chad has no bank ombudsman yet; Gabon launched its own on 26 Oct 2026 under CEMAC consumer rules.
+Chad has no bank ombudsman yet, according to ATPE on 3 November 2026. Gabon launched its financial mediation on 26 October 2026. Congo began recruiting its mediators on 2 November 2026, under a decree of 28 February 2024.
 
 </div>
 
@@ -194,7 +194,7 @@ Chad has no bank ombudsman yet; Gabon launched its own on 26 Oct 2026 under CEMA
 
 **[Moov Money Tchad lance un service de transfert d’argent vers 27 pays africains et le reste du monde](https://tchadinfos.com/2026/11/25/moov-money-tchad-lance-un-service-de-transfert-dargent-vers-27-pays-africains-et-le-reste-du-monde/)** — Tchadinfos, 25 November 2026
 
-Moov Money Tchad launches transfers to 27 African countries via GIMAC; 5.36% fee (25 Nov 2026).
+Moov Money Chad launched international transfers on 25 November 2026. Customers can send from a phone to mobile money accounts in 27 African countries. Transfers also reach bank accounts in the SEPA zone, Nigeria, Ghana and Kenya, with a 5.36% fee.
 
 </div>
 

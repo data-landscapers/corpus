@@ -1,54 +1,24 @@
 ---
-title: South Sudan — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: South Sudan — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: SSD
-ledger_rows: 12
+ledger_rows: 5
 not_held: 7
-record: a8d27cba6830
+record: 66bfc749f471
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
-<a href="#governance">Governance</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
-
-## Governance
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#legislation-and-regulation">Legislation and regulation</a>
-</nav>
-
-### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Bureau of Statistics Act 2024</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PRESIDENT SALVA KIIR SWEARS IN THE BOARD OF DIRECTORS FOR THE NBS](https://nbs.gov.ss/news-detail.php?id=21)** — National Bureau of Statistics, South Sudan, 2 October 2026
-
-President Salva Kiir swore in the ten-member board of South Sudan's National Bureau of Statistics in Juba. The bureau announced it on 2 October 2026. Dier Tong Ngor chairs the board. The director-general, Augustino Ting Mayai, sits on it ex officio.
-
-</div>
-
-</div>
 
 ## ICT Infrastructure
 
@@ -59,28 +29,6 @@ President Salva Kiir swore in the ten-member board of South Sudan's National Bur
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SSuREN research and education network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Sudan Stakeholders Resolve to Establish National Research and Education Network](https://ubuntunet.net/members/south-sudan-stakeholders-resolve-to-establish-national-research-and-education-network/)** — UbuntuNet Alliance, 1 October 2026
-
-Universities, research institutions and ministries in South Sudan resolved on 14 October 2026 in Juba to set up the South Sudan Research and Education Network (SSuREN), UbuntuNet Alliance reported. The network is to buy connectivity jointly for its members and build shared services. The chief executives of UbuntuNet Alliance and Uganda's RENU attended the two-day meeting.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BUP took part in the launching of a High Level Stakeholders Workshop for establishment of South Sudan Research and Education Network(SSUREN)](https://www.bucp.edu.ss/news/bup-took-part-in-the-launching-of-a-high-level-stakeholders-workshop-for-establishment-of-south-sudan-research-and-education-network-ssuren)** — Bentiu University of Petroleum, 20 October 2026
-
-Bentiu University of Petroleum says its vice chancellor signed the founding document of the South Sudan Research and Education Network (SSUREN) at a workshop in Juba on 13 and 14 October 2026. The higher education and ICT ministries organised the workshop. The university says the World Bank funds the project and the network should be operating in early 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -124,20 +72,6 @@ The Bank of South Sudan and the National Communication Authority signed an updat
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile money services (MTN MoMo, Digitel)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN, Government Discuss Reopening of MoMo Services](https://radioyei.org/news/technology/mtn-government-discuss-reopening-of-momo-services/)** — Access Radio, 8 October 2026
-
-South Sudan's caretaker trade minister Labanya Margaret Mathya held a virtual meeting with MTN's senior management on reopening Mobile Money transactions, connectivity problems and digital banking, and said the government would urgently address the company's difficulties. The report does not say when or why Mobile Money transactions were halted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">South Sudan Interbank Payment and Settlement System (SSIPSS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -169,98 +103,6 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 **[eServices Account: Government Services \[South Sudan\] - Government Ministries & Agencies and their services](https://accounts.eservices.gov.ss/mdas)** — Government of South Sudan (eServices portal), 11 November 2026
 
 South Sudan's eServices portal listed 14 ministries and agencies on 11 November 2026. The National Communication Authority offered 22 online services, including licence and type-approval applications, and the Revenue Authority's customs division offered permit and licence applications.
-
-</div>
-
-</div>
-
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">State or county digital service delivery</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Juba City Council Discusses Digital Revenue Transition](https://radioyei.org/news/states/central-equatoria/juba-city/juba-city-council-discusses-digital-revenue-transition/)** — Access Radio, 8 October 2026
-
-South Sudan's Juba City Council, at its first executive meeting under caretaker Mayor Christopher Sarafino Wani, made the move from manual to digital revenue collection a priority to reduce leakage and fund services. Central Equatoria State had launched a digital revenue collection system and e-services for the council in September 2026. No meeting date, cost or timetable is given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Juba City Council launches digital payment system to improve transparency](https://www.radiotamazuj.org/en/news/article/juba-city-council-launches-digital-payment-system-to-improve-transparency)** — Radio Tamazuj, 31 October 2026
-
-Juba City Council's caretaker mayor said on 30 October 2026 that all revenue collection had moved from paper forms to a digital payment system. The council also launched a website, jccgov.ss, with its budget, tax schedules and bylaws. An investigation had found half of council resources lost to malpractice, and 32 rate collectors were arrested.
-
-</div>
-
-</div>
-
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
-</nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: South Sudan](https://www.aipolicy.africa/country-profiles/south-sudan)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-South Sudan scored 0.75 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 41 of 54 states, in a country profile version 1.2 dated 7 October 2026, with only 48 of 80 indicators scored and many still under review. Its strongest pillar is Regional Integration (3.00); it has no AI strategy or data protection law.
-
-</div>
-
-</div>
-
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Business incubation and startup financing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Welcoming First Cohort to Drive Agribusiness Growth](https://ifdc.org/2026/10/19/grebi-welcomes-first-cohort-to-drive-green-and-resilient-agribusiness-growth/)** — IFDC, 19 October 2026
-
-The Green and Resilient Economy Business Incubator in South Sudan, led by IFDC, took in its first cohort on 30 September 2026. The 22 small businesses come from Juba and Terekeka. The nine-month programme offers training, coaching and help with finance and market access. Many of the firms are led by women and young people.
-
-</div>
-
-</div>
-
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-</nav>
-
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media and Information Literacy Centre, Juba Day Secondary School</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Sudan's first dedicated Media and Information Literacy Centre is creating opportunities for young people](https://www.unesco.org/en/articles/south-sudans-first-dedicated-media-and-information-literacy-centre-creating-opportunities-young)** — UNESCO, 28 October 2026
-
-UNESCO profiled South Sudan's first media and information literacy centre, at Juba Day Secondary School, on 28 October 2026. UNESCO set it up in 2024 with the Central Equatoria education ministry. It offers computers, internet and verification training; the head teacher estimates about 500 users.
 
 </div>
 

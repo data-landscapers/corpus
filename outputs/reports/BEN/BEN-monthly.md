@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: BEN
 ledger_rows: 41
 not_held: 4
-record: 7bb09285d5e0
+record: 24c6690fc22d
 ---
 
 # News, Nov – Dec 2026
@@ -548,7 +548,7 @@ Benin's association of communes, ANCB, counted 35 software applications from 27 
 
 **[DSI Awards 2026 : administrations, entreprises et experts mobilisés pour des territoires connectés](https://fraternite.bj/dsi-awards-2026-administrations-entreprises-et-experts-mobilises-pour-des-territoires-connectes/)** — Fraternite, 29 November 2026
 
-Minister outlines 2026-2028 local-governance roadmap: 77 communes, municipal data observatory, smart communes.
+The sixth DSI Awards opened on 27 November 2026 in Benin. The decentralisation minister outlined a 2026-2028 local-governance roadmap. It covers the 77 communes, a municipal data observatory and smart communes.
 
 </div>
 

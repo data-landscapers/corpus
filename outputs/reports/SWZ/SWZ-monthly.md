@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: SWZ
 ledger_rows: 16
 not_held: 3
-record: 3c460cdf76e7
+record: 87288c206abe
 ---
 
 # News, Nov – Dec 2026
@@ -134,7 +134,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[EmaSwati abroad lose 16.4% when sending money home](https://times.co.sz/47955/news/emaswati-abroad-lose-16-4-when-sending-money-home/)** — Times of Eswatini, 7 November 2026
 
-Eswatini remittance cost 16.4% per GCM progress report (Apr 2026), over five times the 3% SDG target.
+A progress report on the Global Compact for Migration, dated April 2026, puts the cost of sending money to Eswatini at 16.4%. That is over five times the 3% target set in the Sustainable Development Goals. Times of Eswatini reported the figure on 7 November 2026.
 
 </div>
 

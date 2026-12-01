@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: LBR
 ledger_rows: 17
 not_held: 6
-record: cec7ff1f47ea
+record: a9d8b16116b9
 ---
 
 # News, Nov – Dec 2026
@@ -174,7 +174,7 @@ Liberia's House sent a $52 million biometric ID concession with Austria's OeSD I
 
 **[CBL Cracks Down on Cititrust Savings Loans Limited, TipMe](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html)** — Liberian Observer, 1 November 2026
 
-CBL places Cititrust and TipMe under restrictions; forensic probe after withdrawal failures, Nov 2026.
+The Central Bank of Liberia placed Cititrust Savings and Loans and TipMe under restrictions in November 2026. It cited concerns over their finances, governance and internal controls. Cititrust was reported unable to meet withdrawal requests, and the bank commissioned an independent forensic investigation.
 
 </div>
 

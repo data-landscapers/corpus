@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: GHA
 ledger_rows: 62
 not_held: 9
-record: 52dbf37fd931
+record: 30228f51eb46
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ Ghana's Annual Forum for Data Producers, Users and Enhancers met in Accra on 17 
 
 **[Ghana Proposes 15 Bills to Reform Digital Ecosystem Laws](https://techafricanews.com/2026/11/30/ghana-proposes-15-bills-to-reform-digital-ecosystem-laws/)** — Tech Africa News, 30 November 2026
 
-Four-day engagement from 27 Nov 2026; 15 bills on cybersecurity, data protection, e-commerce; 11 sent to Cabinet.
+Ghana's Communications Ministry presented 15 proposed digital-ecosystem bills to Parliament's Select Committee on Information and Communications. The four-day residential engagement opened on 27 November 2026. Eleven of the bills have been submitted to Cabinet, and they cover cybersecurity, data protection, e-commerce, digital infrastructure and regulatory restructuring.
 
 </div>
 
@@ -166,7 +166,7 @@ Ghana's Communications Minister Sam George said on 27 November 2026 that public 
 
 **[6 members of Parliament initiate private bill to tighten protection of Ghana’s health data](https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html)** — Graphic Online, 30 November 2026
 
-Private Members' Bill to amend Acts 843 and 851; bars health-data transfers abroad without Parliament's approval.
+Six MPs on Ghana's Parliamentary Committee on Human Rights initiated a Private Members' Bill on 30 November 2026. It would amend the Data Protection Act, 2012 (Act 843) and the Public Health Act, 2012 (Act 851). Identifiable medical records could not be transferred abroad without parliamentary approval.
 
 </div>
 
@@ -382,7 +382,7 @@ Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Et
 
 **[BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks](https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/)** — MyJoyOnline, 30 November 2026
 
-Governor Asiama at bankers' dinner; fraud-monitoring tools directive, 24-hour cyber team, weekend branch opening.
+Governor Johnson Pandit Asiama said, as reported on 30 November 2026, that the Bank of Ghana directs banks and payment service providers to deploy smart fraud monitoring tools immediately. He announced a 24-hour cyber emergency response team. Branches are allowed to open on Saturdays and Sundays.
 
 </div>
 
@@ -396,7 +396,7 @@ Governor Asiama at bankers' dinner; fraud-monitoring tools directive, 24-hour cy
 
 **[‘We have the situation under control’ – CSA assures public over financial sector cyberattacks](https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/)** — MyJoyOnline, 30 November 2026
 
-CSA, 30 Nov 2026; banks asked to suspend online platforms; banks designated critical information infrastructure.
+Ghana's Cyber Security Authority said on 30 November 2026 that it has the attacks on the financial sector largely under control. It has asked banks to suspend online platforms while teams work internally. It noted that banks are designated critical information infrastructure, bound by audit and penetration-testing directives.
 
 </div>
 
@@ -424,7 +424,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html)** — Graphic Online, 30 November 2026
 
-Presidential directive of 30 Nov 2026; CSA-chaired multi-agency task force, preliminary report within seven days.
+On 30 November 2026 President Mahama directed a multi-agency task force to investigate the cyber attacks on Ghana's financial sector. The Cyber Security Authority chairs it, with members from the Bank of Ghana, GhIPSS, mobile money operators and security agencies. A preliminary report is due within seven days of its constitution.
 
 </div>
 
@@ -538,7 +538,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Notice No. BG/GOV/SEC/2026/40: Unlicensed Digital Credit Services Providers](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.40-BOG-SEC-GOV-2026-UNLICENSED-DIGITAL-CREDIT-SERVICES-PROVIDERS-1.pdf)** — Bank of Ghana, 2 November 2026
 
-Bank of Ghana names unlicensed digital loan apps, 2 Nov 2026, with CyberSecurity Authority.
+On 2 November 2026 the Bank of Ghana issued a notice to licensed financial institutions about unlicensed digital credit providers. The notice names unlicensed digital loan apps. The Cyber Security Authority is involved.
 
 </div>
 
@@ -632,7 +632,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[BoG prepares Open Banking framework to give customers control over financial data](https://www.myjoyonline.com/bog-prepares-open-banking-framework-to-give-customers-control-over-financial-data/)** — MyJoyOnline, 30 November 2026
 
-Open banking framework planned for 2027; Act 1154 virtual-asset rules, Innovation Hub, payment interoperability.
+Governor Asiama told the Governor's Day Bankers Dinner in Accra on 28 November 2026 that the Bank of Ghana is preparing an Open Banking framework. It would let customers share financial data across authorised institutions. He also cited virtual-asset rules under the Virtual Asset Service Providers Act, 2025 (Act 1154) and an Innovation Hub planned for 2027.
 
 </div>
 
@@ -688,7 +688,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Bank of Ghana Cuts Transaction Limits After Cyber Attacks Disrupt Banking Services](https://techafricanews.com/2026/11/30/bank-of-ghana-cuts-transaction-limits-cyber-attacks/)** — Tech Africa News, 30 November 2026
 
-BoG press release of Sunday 29 Nov 2026; temporary daily limit cuts, agent limits, longer bank hours; deposits safe.
+The Bank of Ghana confirmed on 29 November 2026 that cyber attacks had hit financial institutions. It cut daily limits on mobile money wallets and bank accounts at once. It also set limits for mobile money agents and extended bank hours. It said nothing suggested deposits were compromised.
 
 </div>
 
@@ -696,7 +696,7 @@ BoG press release of Sunday 29 Nov 2026; temporary daily limit cuts, agent limit
 
 **[Cyber attacks force Bank of Ghana to cap daily transfers](https://www.itweb.africa/article/cyber-attacks-force-bank-of-ghana-to-cap-daily-transfers/RgeVDvPR2DDMKJN3)** — ITWeb Africa, 30 November 2026
 
-Disruptions from 27 Nov 2026 hit GCB, Fidelity, Stanbic, Access, First Atlantic; CSA 3,876 incidents Jan-Jul 2026.
+ITWeb Africa reported on 30 November 2026 that disruptions began on 27 November and hit GCB, Fidelity, Stanbic, Access and First Atlantic banks. It cites 3,876 incidents recorded by the Cyber Security Authority from January to July 2026, about 47 per cent of them online fraud. The Bank of Ghana says nothing suggests deposits were compromised.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: UGA
 ledger_rows: 44
 not_held: 11
-record: 049cbb1f10d5
+record: 07e129d45954
 ---
 
 # News, Nov – Dec 2026
@@ -120,7 +120,7 @@ Uganda's parliamentary Committee on Foreign Affairs said only Uganda and Rwanda 
 
 **[Regional payments rail carries fewer, larger Ugandan transfers](https://www.ceo.co.ug/regional-payments-rail-carries-fewer-larger-ugandan-transfers/)** — CEO East Africa, 4 November 2026
 
-EAPS payments to and from Uganda fell 12.5% to 21,648 in year to June 2026 while shilling value rose 60.5%.
+In the year to June 2026, payments to and from Uganda on the East African Payment System fell 12.5% to 21,648. Their value in shillings rose 60.5%. The system links the central-bank settlement platforms of Uganda, Kenya, Tanzania and Rwanda, and customers cannot use it directly from a mobile wallet.
 
 </div>
 

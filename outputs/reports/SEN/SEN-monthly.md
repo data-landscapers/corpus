@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: SEN
 ledger_rows: 42
 not_held: 2
-record: cbaf98c32363
+record: 7d0d2312c385
 ---
 
 # News, Nov – Dec 2026
@@ -450,7 +450,7 @@ Bank-to-Wallet and Wallet-to-Bank transfers in Senegal were switched off on 2 No
 
 **[AFIS 2026 : la BCEAO présente ses initiatives pour améliorer les paiements transfrontaliers](https://lemarche.finance/afis-2026-la-bceao-presente-ses-initiatives-pour-ameliorer-les-paiements-transfrontaliers/)** — lemarche.finance, 10 November 2026
 
-BCEAO governor at AFIS 2026 (4 Nov): PI-SPI, PAPSS favourable Council opinion of 2 Oct 2026, crypto-asset talks.
+The BCEAO governor spoke at AFIS 2026 on 4 November. He covered the regional instant-payment platform PI-SPI and a favourable Council opinion on PAPSS dated 2 October 2026. He also mentioned talks on crypto-assets.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: KEN
 ledger_rows: 81
 not_held: 5
-record: eea6b67b013d
+record: d853817fd210
 ---
 
 # News, Nov – Dec 2026
@@ -92,7 +92,7 @@ The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje t
 
 **[Parliament to CBK: Pause new credit rules for mobile digital lenders](https://www.pulse.co.ke/story/parliament-to-cbk-pause-new-credit-rules-for-mobile-digital-lenders-2026111317212276980)** — Pulse Kenya, 13 November 2026
 
-Delegated Legislation committee tells CBK to suspend Legal Notice 191 credit rules, 12 Nov 2026.
+Kenya's parliamentary Committee on Delegated Legislation met on 12 November 2026. It told the Central Bank of Kenya to suspend new digital credit rules and review provisions MPs questioned. The rules, Legal Notice 191 of 29 September 2026, replaced the 2022 regulations and allow penalties up to 2 million Kenyan shillings.
 
 </div>
 
@@ -1204,7 +1204,7 @@ Summarised under [AI](#ai).
 
 **[AI budget gap raises election preparedness fears](https://www.standardmedia.co.ke/national/article/2001563284/ai-budget-gap-raises-election-preparedness-fears)** — The Standard, 29 November 2026
 
-No dedicated AI funding in 2026/27 budget; draft AI policy to Cabinet by Dec 2026, AI Bill work from Jan 2027.
+Kenya's ICT ministry told MPs the 2026/27 budget has no dedicated allocation for AI, The Standard reported on 29 November 2026. The draft AI policy is due at Cabinet by December 2026. Work on an AI Bill is to start in January 2027.
 
 </div>
 

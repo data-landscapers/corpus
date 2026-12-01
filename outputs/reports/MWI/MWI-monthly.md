@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: MWI
 ledger_rows: 30
 not_held: 28
-record: da1cbcb2d0c9
+record: 100e6790530a
 ---
 
 # News, Nov – Dec 2026
@@ -148,7 +148,7 @@ Paratus Group has launched in Malawi, its 16th market in sub-Saharan Africa, Tec
 
 **[Malawi's Telecom Regulator Faces Scrutiny Over Mobile Money Fraud and Network Quality](https://www.ecofinagency.com/news-digital/1611-60854-malawi-s-telecom-regulator-faces-scrutiny-over-mobile-money-fraud-and-network-quality)** — Ecofin Agency, 16 November 2026
 
-Malawi MPs probe MACRA; about $104,000 lost to 27,000 mobile money fraud cases, Jan-Aug 2024.
+Malawian MPs are questioning the telecom regulator MACRA, Ecofin Agency reported on 16 November 2026. The scrutiny covers mobile money fraud and network quality. About 27,000 fraud cases were recorded from January to August 2024.
 
 </div>
 
