@@ -1,14 +1,14 @@
 ---
-title: Cape Verde — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+title: Cape Verde — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: CPV
-ledger_rows: 20
+ledger_rows: 9
 not_held: 22
-record: 59a8df01c2ad
+record: 65033f6c14b5
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -19,17 +19,11 @@ record: 59a8df01c2ad
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -39,34 +33,6 @@ record: 59a8df01c2ad
 </nav>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Decreto-Lei 47/2026, organic law of the infrastructure ministry</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Decreto-Lei n.º 47/2026 de 12 de outubro](https://boe.incv.cv/Bulletins/DownloadAct?id=114033)** — Boletim Oficial de Cabo Verde, 12 October 2026
-
-Cabo Verde's Council of Ministers issued Decree-Law 47/2026 on 12 October 2026. It sets the structure and functions of the Ministry of Infrastructure, Housing and Spatial Planning. The ministry's remit includes land registry, geographic information and, according to the catalogue entry, toponymy and addressing policy. The decree revokes Decree-Law 62/2021.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Aviso 6/2019, minimum capital of payment and electronic-money institutions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Capital mínimo trava novas empresas tecnológicas no setor bancário, diz consultor](https://caboverde24.info/2026/10/14/capital-minimo-trava-novas-empresas-tecnologicas-no-setor-bancario-diz-consultor/)** — Caboverde24, 14 October 2026
-
-On 13 October 2026, Samuel Silva of PD Consult told RTC that minimum capital deters tech firms from banking. Caboverde24 notes that the central bank's 2019 notice sets floors by activity, from 2 million escudos for money transfer alone. E-money institutions need 20 million escudos.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -91,42 +57,6 @@ Cabo Verde's interim President promulgated the third amendment to the decree-law
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic communications market indicators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Assinaturas de internet fixa aumentam 14,7% num ano](https://expressodasilhas.cv/economia/2026/10/22/assinaturas-de-internet-fixa-aumentam-147-num-ano/105202)** — Expresso das Ilhas, 22 October 2026
-
-Cabo Verde's fixed broadband subscriptions grew 14.7% year on year in the second quarter of 2026, according to the regulator ARME, within 500,263 internet access subscriptions in total, 85% of them mobile broadband on phones. CVTelecom held 72.6% of internet subscriptions, Unitel T+ 26.5% and Starlink 0.87%, and mobile SIM penetration stood at 114% in June 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Starlink share of the internet market</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Assinaturas de internet fixa aumentam 14,7% num ano](https://expressodasilhas.cv/economia/2026/10/22/assinaturas-de-internet-fixa-aumentam-147-num-ano/105202)** — Expresso das Ilhas, 22 October 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabo Verde: Starlink Triplica Quota de Tráfego de Internet e já Representa 18% do Total](https://www.diarioeconomico.co.mz/2026/10/24/mundo/africa/cabo-verde-starlink-triplica-quota-de-trafego-de-internet-e-ja-representa-18-do-total)** — Diário Económico, 24 October 2026
-
-Figures from Cabo Verde's regulator ARME, reported by Lusa, show Starlink's share of national internet traffic rising from 6% in the second quarter of 2025 to 18% a year later, although it held only 0.87% of internet subscriptions at the end of June. Over the same period Cabo Verde Telecom's traffic share fell from 89% to 78% and Unitel's from 6% to 4%; the country had 500,263 internet subscriptions, 85% of them mobile broadband.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -175,50 +105,10 @@ A Microsoft service failure from 17:00 on 12 November 2026 disrupted Cabo Verde 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 </nav>
 
-### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SPEED instant transfer system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BCV prevê lançar projecto-piloto do sistema de pagamentos Speed antes do final do ano](https://www.inforpress.cv/en/bcv-preve-lancar-projecto-piloto-do-sistema-de-pagamentos-speed-antes-do-final-do-ano-c-audio-1)** — Inforpress, 23 October 2026
-
-Banco de Cabo Verde governor Óscar Santos said in Mindelo on 23 October 2026 that the central bank plans to pilot its Speed system, which lets people pay by mobile phone even without a balance, on one island or remote locality before the end of the year. The launch still depends on agreement with banks, telecom operators and the regulator over running costs, which the BCV will bear at first; he put the banked share of the population at close to 90%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BCV volta a prometer projecto-piloto de pagamento Speed](https://mindelinsite.com/economia/bcv-volta-a-prometer-projecto-piloto-de-pagamento-speed/)** — Mindel Insite, 24 October 2026
-
-Banco de Cabo Verde governor Óscar Santos again promised a pilot of the Speed mobile payment system before the end of 2026, on one island or remote locality; the system was first announced in December 2025 to start in the first quarter of this year. He said the launch still depends on agreement with banks, telecom operators and the regulator over running costs, which the central bank will cover at first.
-
-</div>
-
-</div>
-
 ### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Land Management, Information and Technology System (LMITS) and the property cadastre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Retoma do cadastro predial no Tarrafal e São Salvador do Mundo](https://www.inforpress.cv/en/article-11888)** — Inforpress, 9 October 2026
-
-Cabo Verde resumed its building cadastre survey in Tarrafal and São Salvador do Mundo on 9 October 2026, Inforpress reported. Infrastructure minister Carlos Tavares said the work covers about 32,000 buildings: roughly 26,000 in Tarrafal and 6,000 in São Salvador do Mundo. Tavares said the cadastre supports legal security of property and land management.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -234,28 +124,6 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Municipal information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Municípios ganham novas ferramentas para arrecadar mais impostos](https://www.inforpress.cv/en/municipios-ganham-novas-ferramentas-para-arrecadar-mais-impostos)** — Inforpress, 28 October 2026
-
-Cabo Verde began applying the Simpol municipal information system in all 22 municipalities from 28 October 2026. The system supports local finance management. It will support assessment and collection under the new Property Tax Code from 2027.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -263,20 +131,6 @@ Cabo Verde began applying the Simpol municipal information system in all 22 muni
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Cape Verde](https://www.aipolicy.africa/country-profiles/cabo-verde)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Cape Verde scored 0.91 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 38 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Strategy and Vision (1.70) and its weakest is Implementation and Impact (0.11).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -309,26 +163,8 @@ Cabo Verde's General Labour Inspectorate launched an online portal and case-mana
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
-
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National digital literacy programme and skills rate</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uni-CV assinala Dia Mundial dos Correios com debate sobre comércio eletrónico](https://unicv.edu.cv/pt/fct/arquivo-fct/6037-uni-cv-assinala-dia-mundial-dos-correios-com-debate-sobre-comercio-eletronico)** — Universidade de Cabo Verde, 9 October 2026
-
-Cabo Verde's economy and digital transition minister, António Baptista, said at a University of Cabo Verde debate on e-commerce in Praia on 9 October 2026 that his ministry will run four national programmes, including digital and financial literacy. He said the Carteira Digital and 5G are in testing and a single government portal is in preparation.
-
-</div>
-
-</div>
 
 ### Training and skills
 
@@ -363,50 +199,6 @@ Cabo Verde's education ministry announced a national programme of citizenship an
 **[Nova plataforma digital da IGT permite apresentar queixas laborais e solicitar serviços on-line – ministra](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)** — Inforpress, 3 November 2026
 
 Cabo Verde launched an online portal for its labour inspectorate on 3 November 2026. Workers and employers can file complaints, request interventions and submit declarations on it. The minister said the portal includes AI features and accessibility tools.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#open-data">Open data</a>
-</nav>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open-data portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Decreto-Lei n.º 45/2026 (Boletim Oficial, I Série, n.º 109)](https://faolex.fao.org/docs/pdf/cvi248337.pdf)** — Boletim Oficial da República de Cabo Verde, 8 October 2026
-
-Cabo Verde's Decreto-Lei 45/2026 of 8 October 2026 sets out the structure of the new state-reform ministry. Its National Directorate for State Modernisation is charged with the digital-services portal, the public-documents portal, open data and the Chave Móvel Digital. A service within it covers data, interoperability and AI in the public sector.
-
-</div>
-
-</div>
-
-## Geopolitics
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
-<a href="#eu-activities">EU activities</a>
-</nav>
-
-### EU activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU special partnership digital pillar and Global Gateway package</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Joint Communique: Fourteenth Ministerial Meeting European Union (EU) – Cabo Verde Special Partnership](https://www.eeas.europa.eu/eeas/joint-communique-fourteenth-ministerial-meeting-european-union-eu-cabo-verde-special-partnership_en)** — European External Action Service, 9 October 2026
-
-The 14th ministerial meeting of the EU–Cabo Verde Special Partnership, held in Brussels on 9 October 2026, reported Global Gateway digital projects in preparation: domestic and international submarine cables, better connections between the islands and access to European digital infrastructure. It also noted progress in EU support for Cabo Verde's national data and AI strategies. No amounts are given.
 
 </div>
 
