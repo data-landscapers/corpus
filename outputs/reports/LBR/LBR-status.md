@@ -1,12 +1,12 @@
 ---
 title: Liberia: status report
-compiled: 2026-11-30
+compiled: 2026-12-01
 place: LBR
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 8
-sources_cited: 240
+sources_cited: 242
 sections_written: 39
 not_established: 3
 acquire_lines: 60
@@ -215,11 +215,13 @@ Civil registration completeness was [about 66 per cent](https://unstats.un.org/u
 [On 16 December 2025 the Central Bank launched Pay Na-Na, a national real-time payment system built on the open-source Mojaloop platform](https://mojaloop.io/central-bank-of-liberia-launches-transformational-inclusive-instant-payments-system-iips-powered-by-mojaloop/). [It links the Lonestar MTN and Orange wallets, which had run as separate silos](https://frontpageafricaonline.com/business/economy/liberia-cbl-launches-inclusive-instant-payment-system-ends-era-of-mobile-money-silos/). [A transfer costs no more than 1.0 per cent of value between US$1 and US$2,000, and no more than US$25 above that](https://www.liberianobserver.com/business/africa-s-digital-payment-revolution-why-liberia-must-move-faster-on-inclusive-instant-payment-systems/article_78def9c4-1c3a-4997-80e5-76002c64d288.html) (August 2026). [In October 2026 the governor put the system at more than 5.3 million transactions since launch](https://www.liberianobserver.com/business/liberia-s-instant-payment-system-crosses-5-3m-transactions/article_b75bc316-97ae-459f-840d-c2822b8e7a84.html).
 
 <!-- derived -->
-The August 2026 schedule turns regressive above its US$2,000 break: the US$25 cap equals 1.25 per cent of a US$2,000 transfer, so the charge rises at the threshold and then falls as a share of value on every larger transfer, becoming cheaper in percentage terms than the 1.0 per cent band from roughly US$2,500 upward.
+The August 2026 schedule turns regressive above its US$2,000 break: the US$25 cap equals 1.25 per cent of a US$2,000 transfer, so the charge rises at the threshold and then falls as a share of value, dropping below the 1.0 per cent band above US$2,500.
 
 [A Central Bank directive of September 2025 routes mobile-money government payments and revenue collections through the national switch](https://cbl.org.lr/sites/default/files/documents/NEPS-IIPS%20Directive%20-%20092325.pdf). [Civil-servant salaries moved from cheques to mobile wallets at launch](https://www.linkedin.com/posts/africanenda_bringing-every-stakeholder-to-the-table-isnt-activity-7494679350248820736--7a1). [Taxpayers can pay taxes and fees for 18 ministries and agencies by phone through a separate Revenue Authority platform](https://revenue.lra.gov.lr/no-more-standing-in-lines-to-pay-taxes-lra-orange-liberia-ecobank-launch-new-platform/). [The person-to-government leg and the National Electronic Payment Switch were still to follow in July 2026](https://www.thenewdawnliberia.com/liberia-expands-digital-finance/). [In September 2026 the finance minister targeted the switch for March 2027](https://www.thenewdawnliberia.com/bet-on-liberia/).
 
-[Operators sit under the Central Bank's Mobile Money Regulations](https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf) and [its 2020 electronic payment regulations, which require a complaints desk with recourse to the Bank](https://www.cbl.org.lr/sites/default/files/documents/Licensing_Operations_E_Payment_1.pdf). [Digital credit guidelines of March 2022 cap a digital loan at US$400](https://cbl.org.lr/sites/default/files/documents/Digital_Credit_Guideline%20_2022.pdf). [The scheme's participation, pricing and technical rules are not published](https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf). [The Bank runs the system as well as regulating it, holding the settlement accounts](https://www.cbl.org.lr/sites/default/files/documents/NEPS-IIPS%20Directive%20-%20092325.pdf).
+[The Pan-African Payment and Settlement System went live on 5 June 2024, with the Central Bank as settlement agent](https://www.cbl.org.lr/sites/default/files/documents/CENTRAL%20BANK%20OF%20LIBERIA%20ANNUAL%20REPORT%20%202024.pdf). [Eight of nine commercial banks had joined by December 2024](https://www.cbl.org.lr/sites/default/files/documents/CENTRAL%20BANK%20OF%20LIBERIA%20ANNUAL%20REPORT%20%202024.pdf).
+
+[Operators sit under the Central Bank's Mobile Money Regulations](https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf) and [its 2020 electronic payment regulations, which require a complaints desk with recourse to the Bank](https://www.cbl.org.lr/sites/default/files/documents/Licensing_Operations_E_Payment_1.pdf). [Digital credit guidelines of March 2022 cap a digital loan at US$400](https://cbl.org.lr/sites/default/files/documents/Digital_Credit_Guideline%20_2022.pdf). [The scheme's participation, pricing and technical rules are not published](https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf). [The Bank runs the system as well as regulating it, holding the settlement accounts](https://www.cbl.org.lr/sites/default/files/documents/NEPS-IIPS%20Directive%20-%20092325.pdf). [In November 2026 the Bank restricted TipMe, a licensed payment service provider, and its sister firm Cititrust](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html). [Cititrust had failed to meet withdrawal requests](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html).
 
 [Account ownership stood at 52 per cent of adults in 2024](https://www.worldbank.org/en/publication/globalfindex). [The Central Bank counted 11.5 million registered and 4.3 million active mobile money subscribers in 2024](https://www.cbl.org.lr/sites/default/files/documents/CENTRAL%20BANK%20OF%20LIBERIA%20%28CBL%29%202024%20ANNUAL%20REPORT.pdf). [No audit of the payment system's security, operations or compliance has been published](https://cbl.org.lr/sites/default/files/documents/CBL%20FS%202024%20-%20SIGNEDPDF%20_2024%20Financial%20Statement.pdf) (2024).
 
