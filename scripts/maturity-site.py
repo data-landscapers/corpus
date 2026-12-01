@@ -557,12 +557,14 @@ def map_page(downloads: dict | None = None, artefacts: str = "") -> str:
     about, panel = info("Maturity assessment")
     body = f"""  <div class="mat-wrap">
     <div class="mat-head">
-      <h1 class="mat-title">Maturity Assessment{about}{uc}</h1>
+      <div class="mat-titlebar">
+        <h1 class="mat-title">Maturity Assessment{about}{uc}</h1>
+        <nav class="mat-tabs"><a href="movement/">Movement</a></nav>
+      </div>
       {panel}
       <div class="mat-buttons">
         {feedback("Maturity Assessment", f"{SITE_BASE}/maturity/")}
         <a class="mat-btn" id="mat-method" href="../methodology/maturity/">Methodology</a>
-        <a class="mat-btn" id="mat-movement" href="movement/">Movement</a>
         {buttons}
       </div>
     </div>
@@ -940,7 +942,10 @@ def movement_page(csv_name: str, n: int, artefacts: str) -> str:
     <header class="article-header">
       <div class="article-header__crumb"><a href="../">Maturity Assessment</a></div>
       {feedback("Maturity Assessment: Movement", f"{SITE_BASE}/maturity/movement/")}
-      <h1 class="article-header__title">Movement{about}</h1>
+      <div class="mat-titlebar">
+        <h1 class="article-header__title">Movement{about}</h1>
+        <nav class="mat-tabs"><a href="../">Map</a></nav>
+      </div>
     </header>
     </div>
     {panel}

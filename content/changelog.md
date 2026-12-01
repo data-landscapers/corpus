@@ -1,3 +1,7 @@
+## 1 December 2026
+
+- The maturity map and the Movement table now link to each other beside their titles. Movement is no longer a button among the downloads.
+
 ## 29 November 2026
 
 - The home page's middle column now holds Reports and a new Indexes group, with the Catalogue and Who's Who. Data centres and Hosting each have their own box under Datasets.
