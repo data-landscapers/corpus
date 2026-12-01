@@ -1,14 +1,14 @@
 ---
-title: Africa — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Africa — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: XAF
-ledger_rows: 121
+ledger_rows: 78
 not_held: 3
-record: 300acc66af58
+record: 175cbd42e50b
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -36,221 +36,13 @@ record: 300acc66af58
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">African Continental Health Data Governance Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa CDC calls for stronger health data governance across Africa](https://techreviewafrica.com/news/7538/africa-cdc-calls-for-stronger-health-data-governance-across-africa)** — Tech Review Africa, 1 October 2026
-
-Africa CDC called on member states to strengthen national health data stewardship and adopt interoperable digital standards, at a consultative session at the Africa HealthTech Summit in Kigali.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa CDC official: Continent lacks infrastructure to run its own health AI](https://www.newtimes.co.rw/article/39420/news/health/africa-cdc-official-continent-lacks-infrastructure-to-run-its-own-health-ai)** — The New Times, 3 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-The head of digital health at the Africa Centres for Disease Control and Prevention said most health AI models presented to her are hosted on a foreign cloud, because the continent lacks the infrastructure to run them. The agency is drafting a continental health data governance framework with more than 40 member states, setting who may access health data, for what purpose and for how long.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Foundations First: Transform Health at the Africa HealthTech Summit 2026](https://transformhealthcoalition.org/foundations-first-transform-health-at-the-africa-healthtech-summit-2026/)** — Transform Health, 13 October 2026
-
-More than 100 stakeholders from 70 organisations, including health ministries from 11 countries, commented on the draft African Continental Health Data Governance Framework at a consultation in Kigali. AU member states are to validate it in Addis Ababa on 21-22 October, ahead of proposed adoption at the AU Summit in early 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AU Member States Validate African Continental Health Data Governance Framework](https://africacdc.org/news-item/au-member-states-validate-african-continental-health-data-governance-framework/)** — Africa CDC, 22 October 2026
-
-AU member states validated the African Continental Health Data Governance Framework in Addis Ababa on 22 October 2026, the first common continental approach to governing health data, proposing a federated model for sharing across borders. Africa CDC will finalise it with the agreed amendments and take it through AU policy processes, with consideration expected in 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
-
-Africa CDC published the outcome of its Addis Ababa public health conference on 27 November 2026. It launches the African Continental Health Data Governance Framework, for endorsement at the 2027 African Union Summit. It sets a target of 90% digitalised primary health care facilities by 2035. Forty-two Member States agreed to add a digital health budget line.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">AFRINIC governance and receivership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC Elections 2026 - Select the next PDP Co-Chair](https://elections.afrinic.net/)** — AFRINIC, 1 October 2026
-
-AFRINIC opened candidate registration for one of its two policy development co-chair seats, closing on 29 October. The seat will be filled at the public policy meeting on 18 November.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC Official Statement on the Inclusion of Cloud Innovation Limited in the Register of Members, Mauritius](https://afrinic.net/afrinic-official-statement-on-the-inclusion-of-cloud-innovation-limited-in-the-register-of-members.html)** — AFRINIC, 31 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
-
-AFRINIC's receiver served a notice on Mauritius's Registrar of Companies on 29 October 2026, demanding that Cloud Innovation be removed from AFRINIC's register of members. AFRINIC relies on a Supreme Court ruling of 19 June 2025. Cloud Innovation cites an order of 11 June 2025 to include it as a member.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
 **[Our four steps against AFRINIC’s Receiver](https://cloudinnovation.org/newsroom/afrinic-receiver-conduct-steps/)** — Cloud Innovation Ltd, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
 Cloud Innovation Ltd says it will act against AfriNIC's Receiver. A legal notice of 29 October 2026 sought its removal from the members' register. It will seek the Receiver's removal, file an insolvency complaint and notify the Registrar of Companies. It will also ask the Prime Minister to investigate more than 2,000 members it says were left off.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cairo Document for Trust and African Digital Integration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African diplomats in Cairo agree to develop African digital integration roadmap](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=578166)** — Ahram Online, 4 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Representatives of 11 African diplomatic missions in Cairo agreed to draft a joint Cairo Document for Trust and African Digital Integration. It is to set shared priorities on digital investment, digital trade, cybersecurity, data governance and emerging technologies.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Guidelines on Public Interest Content in the Digital Era</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CALL FOR CONTRIBUTIONS: Draft Guidelines on Public Interest Content in the Digital Era](https://achpr.au.int/en/news/press-releases/2026-10-13/draft-guidelines-public-interest-content-digital-era)** — African Commission on Human and Peoples' Rights, 8 October 2026
-
-The African Commission on Human and Peoples' Rights invited comments by 8 January 2027 on draft Guidelines on Public Interest Content in the Digital Era, in a call dated 8 October 2026. The draft, prepared by its special rapporteur on freedom of expression under a 2025 resolution, sets out state obligations and responsibilities for technology companies and digital infrastructure services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Primary Health Care Continental Coordination Mechanism (digital health forum)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Primary Health Care Continental Coordination Mechanism (PHC-CCM) Outcome Statement](https://africacdc.org/news-item/primary-health-care-continental-coordination-mechanism-phc-ccm-outcome-statement/)** — Africa CDC, 8 October 2026
-
-African Union member states meeting in Addis Ababa on 4-5 June 2026 endorsed a Primary Health Care Continental Coordination Mechanism convened by Africa CDC, including a digital health forum on interoperability and data governance. They committed to apply the Africa Digital Health Maturity Assessment Tool and build costed digital health investment cases. Africa CDC posted the statement on 8 October 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African common position for the ITU Plenipotentiary Conference 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ATU secures endorsements for 49 African proposals ahead of ITU Plenipotentiary Conference](https://techreviewafrica.com/news/7771/atu-secures-endorsements-for-49-african-proposals-ahead-of-itu-plenipotentiary-conference)** — TechReviewAfrica, 16 October 2026
-
-The African Telecommunications Union says all 49 African Common Proposals for the ITU Plenipotentiary Conference in Doha (9-27 November 2026) now have the more than 15 country endorsements each needs, with Ghana making 23 endorsing states. The proposals cover affordable connectivity, cybersecurity, fair access to satellite orbits, AI for development and protection of submarine cables.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[ITU PP-26 Doha: African Union calls for united African position on digital priorities at ITU Plenipotentiary Conference in Doha](https://www.techreviewafrica.com/news/8276/itu-pp-26-doha-african-union-calls-for-united-african-position-on-digital-priorities-at-itu-plenipotentiary-conference-in-doha)** — TechReviewAfrica, 12 November 2026
-
-African heads of delegation met in Doha during the ITU Plenipotentiary Conference 2026 at a session convened by the African Telecommunications Union. African Union Commissioner Lerato Mataboge called for a united African voice in global digital governance. She cited the Gabon Declaration, which sets priorities on satellite spectrum, undersea cables, digital public infrastructure and artificial intelligence governance.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[ITU PP-26 Doha: African Ministers coordinate common positions ahead of ITU elections at PP-26](https://www.techreviewafrica.com/news/8264/itu-pp-26-doha-african-ministers-coordinate-common-positions-ahead-of-itu-elections-at-pp-26)** — Tech Review Africa, 14 November 2026
-
-More than 15 African ministers and officials met in Doha at the ITU Plenipotentiary Conference to coordinate positions, Tech Review Africa reported on 14 November 2026. Nigeria's communications minister chaired the meeting. Africa submitted 50 common proposals backed by 32 member states, and 19 African countries are contesting 13 ITU Council seats.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[African Telecommunications Union reviews continent’s gains at 2026 ITU Plenipotentiary Conference](https://techreviewafrica.com/news/8543/african-telecommunications-union-reviews-continents-gains-at-2026-itu-plenipotentiary-conference)** — Tech Review Africa, 27 November 2026
-
-The African Telecommunications Union reported agreement on most African priorities at the 2026 ITU Plenipotentiary Conference in Doha. New proposals on cybersecurity and quantum computing still need consensus. Thirteen African states were elected to the ITU Council for 2027-2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yaoundé Declaration on E-Governance and Artificial Intelligence in Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Déclaration de Yaoundé sur l'e-Gouvernance et l'Intelligence Artificielle en Afrique](https://e-gov.africa/wp-content/uploads/2026/10/Declaration-de-Yaounde-EGOVA-2026-OK.pdf)** — E-Gov'A (Smart Click Africa and Digital Business Africa), 17 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
-
-The Yaoundé Declaration, adopted on 17 October 2026 at the close of the E-Gov'A conference, is a non-binding statement by governments, institutions and companies under a "Local First, African First" approach to e-government and AI. It sets an aim of hosting all critical or sovereign public data locally by 2030 and creates an Observatory of e-Government and AI in Africa.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Yaoundé Declaration Targets 100% Local Hosting of Critical Government Data by 2030](https://www.businessincameroon.com/public-management/2310-17029-yaounde-declaration-targets-100-local-hosting-of-critical-government-data-by-2030)** — Business in Cameroon, 23 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
-
-The Yaoundé Declaration on E-Governance and Artificial Intelligence in Africa, adopted when the E-Gov'A conference closed on 17 October 2026, asks African governments to host all classified critical or sovereign public data inside their own borders by 2030, and where domestic capacity is lacking to prefer another African country over providers off the continent. The organisers, Smart Click Africa and Digital Business Africa, are to run an African Observatory for E-Government and AI; the hosting target is a recommendation and binds no government.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC audited accounts for 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC’s 2025 Audit Opinion Does Not Decide Its Litigation Risk](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-audit-opinion-litigation-risk)** — btw.media, 21 October 2026
-
-A BTW Media analysis notes that Forvis Mazars signed an unmodified opinion on AFRINIC's 2025 financial statements on 22 May 2026 but drew attention to Note 22, where directors describe ongoing legal proceedings and explain why no provision was recognised. The piece argues the opinion speaks only to whether the accounts are fairly presented, not to the outcome of the litigation or the effectiveness of internal controls, on which the auditor gave no opinion.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC’s 2025 surplus fell 65% while income rose](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-surplus-income-operating-cash)** — btw.media, 21 October 2026
-
-BTW Media's reading of AFRINIC's audited 2025 accounts finds income up 2.8% to US$6.289 million while total expenses nearly doubled to US$5.114 million, cutting the surplus of income over expenditure by 65.1% to US$1.175 million. Election costs of about US$1.04 million and legal fees of about US$878,000, against US$27,322 a year earlier, account for some 80% of the rise, and cash generated from operations fell 75.2% to US$856,407.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Declaration of the sixth AU ministerial committee on communication and ICT (STC-CICT-6)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana’s Communications Minister confirmed as Chair of AU Committee on Communication and ICT](https://techreviewafrica.com/news/8032/ghanas-communications-minister-confirmed-as-chair-of-au-committee-on-c)** — Tech Review Africa, 29 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Ghana's communications minister, Samuel Nartey George, was confirmed as chair of the AU Specialised Technical Committee on Communication and ICT at its session in Libreville (reported 29 October 2026). George named connectivity, data governance, cybersecurity and AI as priorities for his two-year term. He called on member states to implement the continental frameworks already adopted.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Opening Remarks by H.E. Lerato D. Mataboge, AUC Commissioner for Infrastructure and Energy at the 6th AU STC on Communication and ICT (STC-CICT)](https://au.int/en/speeches/20261029/auc-commissioner-6th-au-stc-communication-and-ict-stc-cict)** — African Union Commission, 29 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
-
-AU Commissioner Lerato Mataboge opened the ministerial session of the AU's 6th technical committee on communication and ICT in Libreville on 29 October 2026. She asked for a common African voice at the ITU's PP-26 conference in Doha. She also presented the Algiers Declaration on digital platforms in Africa.
 
 </div>
 
@@ -279,6 +71,36 @@ The African Commission on Human and Peoples' Rights published its draft Continen
 **[African judiciary pushes for data sovereignty](https://www.itweb.africa/article/african-judiciary-pushes-for-data-sovereignty/mQwkoq6Y556M3r9A)** — ITWeb Africa, 6 November 2026
 
 African judges held their first judicial dialogue on internet governance at the 15th Africa Internet Governance Forum. It was held in Accra and closed on 5 November 2026. Egyptian Court of Cassation vice-president Adel Maged said courts must know where sensitive digital data is stored. He said they must also know who can access it. Participants agreed unanimously to his proposal to develop African guidelines on the use of AI in courts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African common position for the ITU Plenipotentiary Conference 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ITU PP-26 Doha: African Union calls for united African position on digital priorities at ITU Plenipotentiary Conference in Doha](https://www.techreviewafrica.com/news/8276/itu-pp-26-doha-african-union-calls-for-united-african-position-on-digital-priorities-at-itu-plenipotentiary-conference-in-doha)** — TechReviewAfrica, 12 November 2026
+
+African heads of delegation met in Doha during the ITU Plenipotentiary Conference 2026 at a session convened by the African Telecommunications Union. African Union Commissioner Lerato Mataboge called for a united African voice in global digital governance. She cited the Gabon Declaration, which sets priorities on satellite spectrum, undersea cables, digital public infrastructure and artificial intelligence governance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ITU PP-26 Doha: African Ministers coordinate common positions ahead of ITU elections at PP-26](https://www.techreviewafrica.com/news/8264/itu-pp-26-doha-african-ministers-coordinate-common-positions-ahead-of-itu-elections-at-pp-26)** — Tech Review Africa, 14 November 2026
+
+More than 15 African ministers and officials met in Doha at the ITU Plenipotentiary Conference to coordinate positions, Tech Review Africa reported on 14 November 2026. Nigeria's communications minister chaired the meeting. Africa submitted 50 common proposals backed by 32 member states, and 19 African countries are contesting 13 ITU Council seats.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Telecommunications Union reviews continent’s gains at 2026 ITU Plenipotentiary Conference](https://techreviewafrica.com/news/8543/african-telecommunications-union-reviews-continents-gains-at-2026-itu-plenipotentiary-conference)** — Tech Review Africa, 27 November 2026
+
+The African Telecommunications Union reported agreement on most African priorities at the 2026 ITU Plenipotentiary Conference in Doha. New proposals on cybersecurity and quantum computing still need consensus. Thirteen African states were elected to the ITU Council for 2027-2030.
 
 </div>
 
@@ -320,6 +142,34 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Continental Health Data Governance Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
+
+Africa CDC published the outcome of its Addis Ababa public health conference on 27 November 2026. It launches the African Continental Health Data Governance Framework, for endorsement at the 2027 African Union Summit. It sets a target of 90% digitalised primary health care facilities by 2035. Forty-two Member States agreed to add a digital health budget line.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA regional AI strategy and model framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt Participates in Shaping COMESA Regional AI Strategy in Nairobi](https://www.technotime.net/19022)** — Techno Time, 30 November 2026
+
+COMESA will hold a regional workshop in Nairobi from 2 to 4 December 2026. It is to adopt a draft Regional AI Strategy, Model Policy Guidelines and a Model Regulatory Framework. The World Bank funds the work through the Eastern and Southern Africa Inclusive Digitalization Program.
+
+</div>
+
+</div>
+
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
@@ -336,28 +186,6 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Countries taxing non-resident digital services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[VAT in Africa: Digital Services 2026](https://www.pwc.co.za/en/assets/pdf/vat-in-africa-digital-services-2026.pdf)** — PwC Africa, 12 October 2026
-
-PwC's second edition of its guide to VAT on digital services in Africa counts 32 of 54 countries that now tax electronic services sold by non-resident suppliers, against 21 in the 2024 edition. It sets out the rules country by country for 28 jurisdictions where the firm operates.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[32 African markets tax digital services](https://www.itweb.africa/article/32-african-markets-tax-digital-services/mQwkoq6Y5gRM3r9A)** — ITWeb Africa, 21 October 2026
-
-PwC's 2026 report on VAT and digital services in Africa finds 32 of 54 countries now tax electronic services supplied by foreign providers, up from 21 in its 2024 edition. The eleven newcomers include Algeria, Botswana, Malawi, Mauritius, Rwanda and Zanzibar, and Namibia and Mozambique have measures awaiting a start date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">COMESA Competition and Consumer Protection Regulations, 2025</p>
 
 <div class="bulletin-item" markdown="1">
@@ -371,84 +199,6 @@ COMESA's competition commission said on 5 November 2026 that digital mergers wor
 </div>
 
 ### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC IPv4 policy proposal AFPUB-2026-IPv4-001 (soft landing, recovered space and priority)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC ratifies three policies with different implementation clocks](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratifies-three-policies-different-implementation-clocks)** — btw.media, 7 October 2026
-
-AFRINIC's board ratified three internet number-resource policies on 25 September 2026, all listed as awaiting implementation, btw.media reported on 7 October. They cover a quarantine for recovered IPv4 space (about six months to implement), documented exceptions to the 90% utilisation threshold (within 30 days), and hierarchical names for new AS-SETs, which waits on the MyAFRINIC v2 system.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC IPv4 policy proposal AFPUB-2026-IPv4-002 (waiver of the 90% utilisation threshold)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[AFRINIC ratifies three policies with different implementation clocks](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratifies-three-policies-different-implementation-clocks)** — btw.media, 7 October 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC policy proposal AFPUB-2026-GEN-001-DRAFT02 (PDP Working Group guidelines and procedures)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC’s proposed policy petition is a Board-absence mechanism](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-policy-petition-board-absence)** — BTW Media, 11 October 2026
-
-An analysis of the second draft of AFRINIC's policy-process guidelines finds that its petition route, which lets the working group seek ratification of a policy, opens only when no operative Board exists. It needs 15 supporters from three subregions and still depends on a change to the Bylaws.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC policy proposal AFPUB-2026-GEN-005-DRAFT01 (Update of PDP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Update of PDP (AFPUB-2026-GEN-005-DRAFT01, version 4.0)](https://afrinic.net/afpub-2026-gen-005-draft01.html)** — AFRINIC, 14 October 2026
-
-Jordi Palet Martinez of The IPv6 Company submitted version 4.0 of a proposal to update AFRINIC's policy development process on 14 October 2026. It would define rough consensus, require eight weeks of mailing-list discussion and an impact analysis within four weeks, and expire each version after six months. The proposal is under discussion.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC's Policy Draft Has More Clocks Than a Station and No Wall Chart](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-pdp-clock-sequence)** — BTW Media, 27 October 2026
-
-BTW Media reviewed version 4 of AFRINIC's proposal to update its policy development process, submitted on 14 October 2026. It sets separate deadlines for impact analysis, list discussion, the chair's decision, Last Call and expiry. The article says the draft does not state how the decision window and Last Call fit together.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC IPv4 policy proposal AFPUB-2026-IPv4-003 (four pools for recovered space and a post-exhaustion queue)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRINIC’s four-pool IPv4 proposal and its post-exhaustion queue](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-four-ipv4-pools-queue)** — BTW Media, 23 October 2026
-
-A draft AFRINIC policy, AFPUB-2026-IPv4-003-DRAFT01, submitted in June 2026 and under discussion, would sort recovered IPv4 space into four pools by origin, cap ordinary requests and open a first-come queue once the two main pools are empty. It is a proposal, not adopted policy.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -535,140 +285,6 @@ On 22 November 2026 a co-author said IPv6 proposal AFPUB-2026-v6-001-DRAFT03 rea
 </div>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AfriScience-MT parallel science corpus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AfriScience-MT: Towards Decolonizing Science in Africa through Text Translation](https://aclanthology.org/2026.emnlp-main.757.pdf)** — Association for Computational Linguistics, 1 October 2026
-
-An EMNLP 2026 paper introduces AfriScience-MT, a parallel corpus of plain-language science summaries professionally translated into Amharic, Hausa, Luganda, Northern Sotho, Yoruba and isiZulu across 11 domains, with new terms coined where none existed. In its benchmarks closed-source models outperformed every open-source model.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ATLAS Umoja AI policy workstream (AUDA-NEPAD)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AUDA-NEPAD launches ATLAS Umoja AI Policy workstream](https://techreviewafrica.com/news/7542/auda-nepad-launches-atlas-umoja-ai-policy-workstream)** — Tech Review Africa, 1 October 2026
-
-The African Union's development agency launched and chairs an AI policy workstream, ATLAS Umoja, on AI governance and African-language AI. A mobile industry official said at the launch that fewer than 2% of African languages are meaningfully supported by today's AI models.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">World Bank Africa Economic Update, October 2026: Building AI Readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa Economic Update, October 2026: Building AI Readiness](https://www.tralac.org/documents/resources/africa/8051-africa-economic-update-october-2026-world-bank/file.html)** — World Bank, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-The World Bank's Africa Economic Update for October 2026 focuses on readiness for artificial intelligence. It puts Sub-Saharan Africa's share of global data-centre capacity at 0.6%, counts 39 countries with data-protection laws, and scores the region at 41.6 on AI governance against 52.6 globally. It forecasts 2026 growth of 4.3%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[World Bank raises Africa’s 2026 growth forecast, urges AI investments](https://www.cnbcafrica.com/2026/world-bank-raises-africas-2026-growth-forecast-urges-ai-investments)** — Reuters via CNBC Africa, 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-The World Bank's October Africa Economic Update urges Sub-Saharan governments to invest in AI for productivity and jobs, pointing to low-cost applications on affordable devices, shared data centres and stronger data-protection laws. It puts the region's 2026 growth at 4.3%, 0.3 of a point above its April forecast.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Commission study on human and peoples' rights and artificial intelligence (Resolution 473)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paradigm Initiative's Statement to the African Commission on Human and Peoples' Rights on the Human Rights Situation in Africa at the 89th Ordinary Session](https://paradigmhq.org/paradigm-initiatives-statement-to-the-african-commission-on-human-and-peoples-rights-on-the-human-rights-situation-in-africa-at-the-89th-ordinary-session/)** — Paradigm Initiative, 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
-
-Paradigm Initiative, a digital rights organisation, told the African Commission on Human and Peoples' Rights' 89th session that AI is spreading in Africa without adequate law. It cited the use of Zambia's 2025 Cybersecurity and Cybercrime Act against media during the August 2026 elections, and criticised blanket online bans on children such as Gabon's April 2026 under-16 ordinance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">G7 AI Hub for Sustainable Development Compute Accelerator and Infrastructure Builder</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Co-creating With Africa's AI Ecosystem: Infrastructure for Tomorrow, Resources for Today](https://www.undp.org/romecentre/blog/co-creating-africas-ai-ecosystem-infrastructure-tomorrow-resources-today)** — United Nations Development Programme, 20 October 2026
-
-A UNDP blog describes the AI Hub for Sustainable Development, endorsed by the G7 and co-led by Italy and UNDP, and its two programmes for African AI builders: Infrastructure Builder and Compute Accelerator. Partners named include AWS with US$1 million in cloud credits and Microsoft with up to US$150,000 in Azure credits per innovator, across 18 countries in Italy's Mattei Plan.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">World Bank AI Infrastructure and Readiness Initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[World Bank Group Launches First Digital Strategy to Expand Access and Create Jobs](https://www.worldbank.org/en/news/press-release/2026/10/20/world-bank-group-launches-first-digital-strategy-to-expand-access-and-create-jobs)** — World Bank Group, 20 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The World Bank Group launched its first digital strategy in Seoul on 20 October 2026, with four priorities: connectivity, affordable devices and data, digital services and skills, and AI readiness. It also announced an AI Infrastructure and Readiness Initiative that gives emerging-market governments shared pay-as-you-go GPU capacity, starting with Africa and Latin America, with Cassava Technologies and NVIDIA as knowledge partners.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UN-backed call for African AI products for wider use</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African governments become customers for local AI](https://investdesk.africa/2026/10/22/african-governments-become-customers-for-local-ai/)** — Investdesk Africa, 22 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a>
-
-African public agencies are starting to buy locally built AI tools for welfare, health and procurement, partly to keep public data under local control, though tight budgets and limited data access hold startups back. Togo's AI laboratory, which grew out of using phone and satellite data to target Novissi pandemic cash transfers, now works with more than ten agencies on over 70 projects, and Kenya and Rwanda are also looking for local applications. A UN-backed call run with the ITU and Research ICT Africa, which closed on 2 October, is selecting African AI products to present to officials in Accra.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Optimizing African Revenue Authorities for Responsible AI Adoption project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Unblocking Domestic Resource Mobilization through AI Tools: Introducing the Optimizing African Revenue Authorities for Responsible AI Adoption Project](https://web.archive.org/web/20261028171717/https://developmentgateway.org/blog/unblocking-domestic-resource-mobilization-through-ai-tools-introducing-the-optimizing-african-revenue-authorities-for-responsible-ai-adoption-project/)** — Development Gateway, 28 October 2026
-
-The African Tax Administration Forum and Development Gateway launched a 12-month project, backed by the Hewlett Foundation, on responsible use of AI by African revenue authorities. It will survey AI readiness across ATAF's 45 member states to set a continental benchmark. Three selected authorities will get help to draft AI strategies and roadmaps.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Russia-Africa Summit Declaration on cooperation in the civil application of AI</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Декларация о сотрудничестве в области гражданского применения технологий искусственного интеллекта третьего саммита Россия – Африка](http://kremlin.ru/supplement/6589)** — President of Russia (Kremlin), 29 October 2026
-
-Russia and African states adopted an 18-point declaration on civil uses of AI at the third Russia–Africa Summit in Moscow on 29 October 2026. It affirms each state's right to set its own AI rules and calls for non-discriminatory access to data and compute. It also calls for common rules on labelling AI-generated content, and excludes military AI.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -828,48 +444,6 @@ AUDA-NEPAD and the Science for Africa Foundation invited stakeholders, in a noti
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ATU-TESPOK internet exchange point roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[New Roadmap by Africa's Telecom Union and Kenya's Tech Industry Association Targets Cheaper, More Reliable Internet](https://www.linkedin.com/pulse/new-roadmap-africas-telecom-union-kenyas-d88bf/)** — African Telecommunications Union (LinkedIn article), 11 October 2026
-
-The African Telecommunications Union and the Technology Service Providers Association of Kenya (TESPOK) published a joint roadmap to strengthen internet exchange points in Africa. It builds on their assessment counting about 57 operational exchanges in 36 countries as of mid-2025, and proposes a continental coordination body, a model national framework and an IXP development fund. No funding amount is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IPv6 capability across the AFRINIC service region</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[REGIONAL WEBINAR ON “IPv6 NATIONAL IMPLEMENTATION: ACCELERATING PAN-AFRICA TRANSITION AND CONNECTIVITY”](https://atuuat.africa/event/regional-webinar-on-ipv6-national-implementation-accelerating-pan-africa-transition-and-connectivity/)** — African Telecommunications Union, 15 October 2026
-
-The African Telecommunications Union held a regional webinar on national IPv6 implementation on 15 October 2026, the first of four, with AFRINIC, ISOC, GSMA and ITU among the invited partners. Its concept note puts Africa's IPv6 adoption at 6.1% in September 2026, against 41.7% worldwide.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Africa network expansion programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Africa plc, Results for half year ended 30 September 2026](https://www.investegate.co.uk/announcement/rns/airtel-africa--aaf/half-year-report/9849212)** — Airtel Africa plc, 30 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Airtel Africa reported results for the half year to 30 September 2026. Its customer base grew 11.6% to 193.9 million, and mobile money customers grew 22.4% to 60.9 million. The report also records the Kenya 3500 MHz spectrum purchase, 100 MHz for US$65 million over 25 years.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Helios Towers tenancies and sites</p>
 
 <div class="bulletin-item" markdown="1">
@@ -972,34 +546,6 @@ Electron Intelligence forecasts that South African data centres will add 7.77 TW
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">African Network of Cybersecurity Authorities</p>
-
-<div class="bulletin-item" markdown="1">
-
-**['Morocco CyberSecurity Week' Kicks off in Rabat](https://www.maroc.ma/en/news/morocco-cybersecurity-week-kicks-rabat)** — Maroc.ma (MAP), 12 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Morocco's information systems security directorate is hosting a three-day cybersecurity event in Rabat from 12 to 14 October, with an ITU exercise drawing representatives of about thirty countries. The African Network of Cybersecurity Authorities meets on its sidelines.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">INTERPOL-coordinated Operation Serengeti</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybercrime crackdown in Africa nets 1,462 arrests, recovers over USD 105 million](https://www.interpol.int/en/News-and-Events/News/2026/Cybercrime-crackdown-in-Africa-nets-1-462-arrests-recovers-over-USD-105-million)** — INTERPOL, 22 October 2026
-
-INTERPOL's Operation Serengeti III, run by police in 21 countries from 29 June to 31 August 2026, arrested 1,462 suspects, disrupted 10,909 malicious networks and recovered more than USD 105 million, against identified losses above USD 385 million and 65,929 victims. In Uganda alone, 365 foreign nationals were arrested over investment and pension frauds aimed at victims in Asia; the operation was co-funded by the EU-Council of Europe GLACY-e project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Smart Africa-e-Crime Bureau cybersecurity memorandum</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1054,43 +600,21 @@ Airtel Africa has extended its partnership with BICS, reported on 24 November 20
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kaspersky strategic agreement with Smart Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Russian Cyber: Fingers in Many a Foreign Pie](https://cepa.org/article/russian-cyber-fingers-in-many-a-foreign-pie/)** — Center for European Policy Analysis (CEPA), 30 November 2026
+
+CEPA analysts argue in a piece of 30 November 2026 that Russia is using cybersecurity firms to embed its technology and training in African and Asian states. They cite a Kaspersky agreement with Smart Africa. They also cite Kaspersky's place in the African Network of Cybersecurity Authorities, launched in February 2025.
+
+</div>
+
+</div>
+
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SADX (Smart Africa Data Exchange)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Smart Africa moves cross-border digital ID interoperability toward live testing](https://www.biometricupdate.com/202610/smart-africa-moves-cross-border-digital-id-interoperability-toward-live-testing)** — Biometric Update, 19 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-Benin, Ghana and Rwanda have connected their national identity systems through the Smart Africa Data Exchange and are moving toward real-world testing of cross-border ID verification, Biometric Update reported on 19 October 2026. Pilots are planned for Benin-Rwanda air travel and Ghana-Benin land crossings. No date for live testing has been announced.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin, Ghana and Rwanda Take Major Step Towards Africa’s Single Digital Market Through Cross-Border Digital Identity Interoperability](https://smartafrica.org/benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital-market-through-cross-border-digital-identity-interoperability/)** — Smart Africa, 20 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-Benin, Ghana and Rwanda completed Phase 1 of the Smart Africa Data Exchange cross-border digital identity pilot, announced on 20 October 2026. The three national systems were connected and verified identities end to end using synthetic data. Phase 2 prepares a controlled operational pilot for border identity checks, subject to national approvals and security assessments.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA Electronic Certificate of Origin (e-CO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FINAL COMMUNIQUÉ OF THE TWENTY FIFTH SUMMIT OF THE COMESA AUTHORITY OF HEADS OF STATE AND GOVERNMENT](https://www.comesa.int/final-communique-of-the-twenty-fifth-summit-of-the-comesa-authority-of-heads-of-state-and-government/)** — COMESA, 26 October 2026
-
-The 25th COMESA Summit in Harare on 22 October 2026 urged member states to support the Digital Retail Payment Platform after its Malawi-Zambia pilot, and noted the electronic certificate of origin live in six states. It called for faster national single windows and trade portals.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1123,204 +647,6 @@ MTN's Bayobab and Google's Firebase launched carrier-based phone-number authenti
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Money</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Africa plc - Airtel Money announcement of offer price (RNS 1687X)](https://www.tradingview.com/news/reuters.com,2026-10-01:newsml_RSA1687Xa:0-reg-airtel-africa-plc-airtel-money-announcement-of-offer-price/)** — Airtel Africa plc, via the London Stock Exchange Regulatory News Service (Reuters REG feed on TradingView), 1 October 2026
-
-Airtel Africa's regulatory announcement gives the terms of the Airtel Money offer: existing shareholders sell 270 million shares, with up to 27 million more under an over-allotment option, leaving about 16.5% of the company in public hands. Airtel Africa sells only through the over-allotment option.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Money Sets IPO Price at £1.96 Per Share, Valuing Company at £5.3 Billion](https://techafricanews.com/2026/10/01/airtel-money-sets-ipo-price-1-96-per-share-valuing-company-5-3-billion/)** — Tech Africa News, 1 October 2026
-
-Airtel Money set the price of its London share offer at GBP1.96, valuing the company at about GBP5.3 billion. Trading is expected to begin on 14 October.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Money begins trading on London Stock Exchange after an oversubscribed IPO](https://www.financialexpress.com/market/global-markets/airtel-money-begins-trading-on-london-stock-exchange-after-oversubscribed-ipo/4359283/)** — The Financial Express, 12 October 2026
-
-Airtel Money began conditional trading on the London Stock Exchange on 9 October after an oversubscribed offer in which existing shareholders sold 270 million shares, raising about US$703 million. The shares ended just below the offer price on the first day, and unconditional dealings were due on 14 October.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Mobile Commerce N.V., Results for the half year ended 30 September 2026](https://www.investegate.co.uk/announcement/rns/airtel-mobile-commerce-n-v---amc/half-year-financial-results/9839984)** — Airtel Mobile Commerce N.V. (Airtel Money), 26 October 2026
-
-Airtel Money's own results announcement for the half year to 30 September 2026, its first as a listed company, reports 56.7 million customers, mobile money penetration of 42.9% of Airtel's telecom base and annualised processed value of $270 billion. It declared an interim dividend of 6.4 US cents a share.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Money Revenue Rises 34% to $830 Million in First Half of FY2027](https://techafricanews.com/2026/10/26/airtel-money-revenue-rises-34-percent-first-half-fy2027/)** — Tech Africa News, 26 October 2026
-
-Airtel Money reported revenue up 34% to $830 million for the half year to 30 September 2026, its first results as a listed company, with customers up 18.7% to 56.7 million. Annualised processed value reached $270 billion in the second quarter.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Payment Systems Directive for Africa (PSDA)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa needs $120m, AU law to fix cross-border payments – AU](https://thesun.ng/africa-needs-120m-au-law-to-fix-cross-border-payments-au/)** — The Sun Nigeria, 5 October 2026
-
-The African Union Commission and the AfricaNenda Foundation presented a framework in Nairobi on 5 October 2026 to harmonise cross-border payment rules across Africa. It would need a binding AU legal instrument, a supervisory body anchored in the Association of African Central Banks and a US$120m implementation fund. The 10-year plan names five regional blocs as pathfinders and Nigeria–Ghana as a pilot corridor.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa Eyes One Digital Payment Market Without A Single Currency](https://digitnomics.ng/africa-eyes-one-digital-payment-market-without-a-single-currency/)** — Digitnomics, 6 October 2026
-
-The African Union Commission, supported by the AfricaNenda Foundation, is developing a regulatory framework for a single African digital payments market without a common currency. It covers licence passporting, interoperability standards, anti-money-laundering rules, consumer protection and data governance under a proposed ten-year roadmap, with Nigeria and Ghana discussed as a first corridor. The consultation's date is not given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[African Fintechs Seek One Licence For Continent-Wide Expansion](https://digitnomics.ng/african-fintechs-seek-one-licence-for-continent-wide-expansion/)** — Digitnomics, 7 October 2026
-
-African payment companies are pressing for licence passporting, under which a firm licensed in one country could operate in others without starting again. It is part of the African Union Commission's work with AfricaNenda on cross-border payment rules.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AfricaNenda trains Journalists On Inclusive Instant Digital Payments](https://nannews.ng/training-15/)** — News Agency of Nigeria, 7 October 2026
-
-AfricaNenda says its payments regulation initiative with the African Union Commission has moved to implementation after a feasibility study found a harmonised framework workable. The study names eight priority areas, licence passporting and interoperability standards among them, and a phased roadmap.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African take-up of China's Cross-Border Interbank Payment System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ecobank to join China’s CIPS payments platform for yuan settlement](https://www.cnbcafrica.com/2026/ecobank-to-join-chinas-cips-payments-platform-for-yuan-settlement)** — CNBC Africa (Reuters), 9 October 2026
-
-Ecobank, which operates in 34 African countries, said it would sign an agreement in China on 10 October 2026 to join China's CIPS interbank payment system for yuan transactions, chief executive Jeremy Awori told Reuters. It is also in talks with Bank of China to offer yuan settlement jointly. Rwanda's Bank of Kigali has joined CIPS and Angola's BFA plans to.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why Ecobank's new moves in China matter for Africa's cost of capital](https://african.business/2026/10/african-banker/why-ecobanks-new-moves-in-china-matter-for-africas-cost-of-capital)** — African Business, 26 October 2026
-
-African Business analysed Ecobank's October 2026 agreement with China's yuan payment system, CIPS, on 26 October 2026. It reports that CIPS has 9 direct and 112 indirect participants in Africa. It presents the Pan-African Payment and Settlement System as a complement.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA Regional Payment and Settlement System (REPSS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cross-border payments as a necessity for Africa's resilience and economic transformation](https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation)** — Bank for International Settlements (central bankers' speeches); speech by the Bank of Mauritius, 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-The Governor of the Bank of Mauritius, Priscilla Muthoora Thakoor, told a Financial Stability Board workshop in Port Louis on 15 July 2026 that sub-Saharan Africa will miss the G20's 2027 targets for cross-border payments. She described REPSS, SADC-RTGS, TCIB and PAPSS as complementary regional systems and warned that stablecoins could undermine monetary sovereignty. The speech was posted on 13 October.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SADC Real-Time Gross Settlement System (SADC-RTGS)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Cross-border payments as a necessity for Africa's resilience and economic transformation](https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation)** — Bank for International Settlements (central bankers' speeches); speech by the Bank of Mauritius, 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Transactions Cleared on an Immediate Basis (TCIB)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Cross-border payments as a necessity for Africa's resilience and economic transformation](https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation)** — Bank for International Settlements (central bankers' speeches); speech by the Bank of Mauritius, 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Joint renminbi clearing bank for Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Expanding RMB payments, financing in Africa](https://www.chinadaily.com.cn/a/202610/22/WS6ad97f1ce4b06d4aa05642ef.html)** — China Daily, 22 October 2026
-
-ICBC and Standard Bank Group, authorised in June as joint renminbi clearing bank for Africa, announced ten measures in Beijing on 19 October to expand RMB payments, financing and clearing on the continent. They include an interbank financing facility of more than RMB 10 billion for African financial institutions, wider coverage of China's CIPS payment system among African institutions and a guide to using the RMB in 19 African countries; China's central bank said RMB flows tied to China-Africa goods trade rose 40% in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA digital retail payments platform</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[FINAL COMMUNIQUÉ OF THE TWENTY FIFTH SUMMIT OF THE COMESA AUTHORITY OF HEADS OF STATE AND GOVERNMENT](https://www.comesa.int/final-communique-of-the-twenty-fifth-summit-of-the-comesa-authority-of-heads-of-state-and-government/)** — COMESA, 26 October 2026
-
-Summarised under [Data Exchange](#data-exchange).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Central Bank Governors’ Bureau Strengthen Regional Monetary and Payments Institutions](https://www.comesa.int/central-bank-governors-bureau-strengthen-regional-monetary-and-payments-institutions/)** — Common Market for Eastern and Southern Africa (COMESA), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
-
-The bureau of COMESA's central bank governors met in Lilongwe on 11 November 2026 to review revised charters for the COMESA Clearing House and the COMESA Monetary Institute. COMESA said its Digital Retail Payment Platform, a cross-border retail system in local currencies, was nearing user trials. Live transactions are to be piloted between Malawi and Zambia.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Crypto activity in Sub-Saharan Africa (Chainalysis)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Africa Leads Sub-Saharan Africa’s 13.4% Crypto Growth](https://www.chainalysis.com/blog/sub-saharan-africa-crypto-adoption-2026/)** — Chainalysis, 29 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-Chainalysis reported on 29 October 2026 that Sub-Saharan Africa's crypto economy grew 13.4% to USD 101 billion between July 2025 and June 2026. South Africa's grew 52% to USD 39.3 billion, and Nigeria recorded USD 38.1 billion, down 3%. The two countries account for more than three-quarters of regional activity.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1410,6 +736,20 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">COMESA digital retail payments platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central Bank Governors’ Bureau Strengthen Regional Monetary and Payments Institutions](https://www.comesa.int/central-bank-governors-bureau-strengthen-regional-monetary-and-payments-institutions/)** — Common Market for Eastern and Southern Africa (COMESA), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+The bureau of COMESA's central bank governors met in Lilongwe on 11 November 2026 to review revised charters for the COMESA Clearing House and the COMESA Monetary Institute. COMESA said its Digital Retail Payment Platform, a cross-border retail system in local currencies, was nearing user trials. Live transactions are to be piloted between Malawi and Zambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Clea US dollar payment routes to Mainland China and Hong Kong</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1479,20 +819,6 @@ Afreximbank's Haytham Elmaayergi announced at the PAPSS COWRY Summit in Addis Ab
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fiscal management systems in the CABRI budget practices survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Budget Practices and Procedures (03) - From budget transparency to accountability: Where the chain breaks down in Africa](https://www.cabri-sbo.org/en/publications/budget-practices-and-procedures-03-from-budget-transparency-to-accountability-where-the-chain-breaks-down-in-africa)** — CABRI (Collaborative Africa Budget Reform Initiative), 12 October 2026
-
-CABRI published a policy brief on its 2025 budget practices survey of 18 African countries. It reports a functional integrated financial management information system in 15 countries, e-audit tools in 7 and open fiscal data portals in 9.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1576,6 +902,20 @@ The UN Department of Economic and Social Affairs published the full 2026 E-Gover
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECA report on digital public infrastructure in Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Public Infrastructure in Africa: Harnessing Digitalization for a Sustainable and Equitable Future](https://www.uneca.org/digital-public-infrastructure-africa-harnessing-digitalization-sustainable-and-equitable-future)** — UN Economic Commission for Africa, 30 November 2026
+
+UNECA held a webinar on 30 November 2026 on its draft report on digital public infrastructure in Africa. The report covers digital identity, connectivity, interoperability, AI, data governance and financing. It cites 36 per cent internet use and about 542 million people without official ID, both undated in the source.
+
+</div>
+
+</div>
+
 ### National statistics
 
 <div class="monthly-story" markdown="1">
@@ -1641,8 +981,6 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 <nav class="article-toc monthly-subnav" aria-label="Topics under Coordination and collaboration">
 <a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
@@ -1659,22 +997,6 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 **[African Union Concludes 6th Ordinary Session of the Specialized Technical Committee on Education, Science and Technology](https://au.int/en/pressreleases/20261109/african-union-concludes-6th-ordinary-session-specialized-technical-committee)** — African Union Commission, 9 November 2026
 
 Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
-
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Certification and benchmarking framework for timbuktoo incubators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNDP and EBN partner to strengthen quality standards for Africa’s incubators](https://www.undp.org/africa/press-releases/undp-and-ebn-partner-strengthen-quality-standards-africas-incubators)** — United Nations Development Programme, 27 October 2026
-
-UNDP and the European Business and Innovation Centre Network agreed a partnership to build certification and benchmarking frameworks for incubators in UNDP's timbuktoo Pan-African Incubation Network. The frameworks draw on the network's EU|BIC quality standard. Terms and funding are not stated.
 
 </div>
 
@@ -1720,59 +1042,31 @@ Germany's CDU/CSU-SPD coalition put a motion to the Bundestag asking the governm
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AU-EU Human Rights Dialogue</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AU and EU agree on 7 initiatives on digital rights and AI](https://dig.watch/updates/au-and-eu-7-initiatives-digital-rights-and-ai)** — Digital Watch, 30 November 2026
+
+The African Union and the European Union agreed seven joint initiatives at their 21st Human Rights Dialogue in Addis Ababa on 24 November 2026. They cover digital rights, global AI governance and the Global Digital Compact. A communiqué of 26 November names AI, data protection, surveillance and internet shutdowns as concerns. The next dialogue is due in Brussels in 2027.
+
+</div>
+
+</div>
+
 ## Capacity and inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity and inclusion">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#access-to-services">Access to services</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
 
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African Union Media and Information Literacy Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AU Media and Information Literacy Framework to harmonize fragmented standards](https://www.connectingafrica.com/regulation/au-media-and-information-literacy-framework-to-harmonize-fragmented-standards)** — Connecting Africa, 29 October 2026
-
-The African Union Commission's Media and Information Literacy Framework was reported at validation stage on 29 October 2026. Begun in 2025 with UNESCO support, it would set a continental standard for teaching media, information and AI literacy. A Zimbabwean official said about nine of 54 African states include such literacy in national curricula.
-
-</div>
-
-</div>
-
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">iPRIS regulatory capacity programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African telecom regulators convene in Nairobi to strengthen cooperation on emerging digital challenges](https://ipris.digital/african-telecom-regulators-convene-in-nairobi-to-strengthen-cooperation-on-emerging-digital-challenges/)** — iPRIS, 5 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-A European-funded regulatory capacity programme is holding its eighth cohort in Nairobi from 5 to 9 October. Regulators from Liberia, Mauritius, Namibia, Sierra Leone, Tanzania and Zimbabwe are taking part with three regional regulators' associations.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[The iPRIS project marks three years and launches its tenth cohort](https://ipris.digital/the-ipris-project-marks-three-years-and-launches-its-tenth-cohort/)** — iPRIS / SPIDER Center, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-The iPRIS project opened its tenth cohort in Sweden on 9 November 2026, for regulators from six African countries. In three years it has involved 34 African countries and 56 country-led change initiatives. Five lusophone countries are due to join in February 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1816,6 +1110,20 @@ The AfCFTA Secretariat closed phase 1 of its Digital Inclusion and Entrepreneurs
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iPRIS regulatory capacity programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The iPRIS project marks three years and launches its tenth cohort](https://ipris.digital/the-ipris-project-marks-three-years-and-launches-its-tenth-cohort/)** — iPRIS / SPIDER Center, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+The iPRIS project opened its tenth cohort in Sweden on 9 November 2026, for regulators from six African countries. In three years it has involved 34 African countries and 56 country-led change initiatives. Five lusophone countries are due to join in February 2027.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -1841,22 +1149,6 @@ Invest in Open Infrastructure reported on 20 November 2026 on UbuntuNet CONNECT,
 **[Shaping digital horizons together: IOI at UbuntuNet CONNECT 2026 in Malawi](https://investinopen.org/blog/shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi/)** — Invest in Open Infrastructure, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
 Summarised under [Research institutions](#research-institutions).
-
-</div>
-
-</div>
-
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AU community of practice on technology-facilitated violence against women</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African Union InnoFest '26 unveils continental coalition and Youth HackLab to combat digital abuse across Africa](https://www.spotlightinitiative.org/latest/news/african-union-innofest-26-unveils-continental-coalition-and-youth-hacklab-combat)** — Spotlight Initiative, 19 October 2026
-
-The African Union Commission convened the first African Community of Practice on Technology-Facilitated Violence Against Women and Girls and launched the SafeTech Africa HackLab for innovators aged 18 to 35. Both took place at AU InnoFest'26 in Addis Ababa on 29 and 30 September 2026, with UNDP, UNFPA, UN Women and the Spotlight Initiative.
 
 </div>
 
@@ -1912,34 +1204,6 @@ Omdia reported that African smartphone shipments fell 40% year on year in the th
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AU Commission-Russian Federation Action Plan 2027-2029</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AUC Chairperson & H.E. Sergey Lavrov signed the AU Commission–Russian Federation Action Plan 2027–2029](https://www.au.int/en/pressreleases/20261028/signature-au-commission-russian-federation-action-plan-2027-2029)** — African Union Commission, 28 October 2026
-
-The AU Commission and Russia signed a non-binding Action Plan for 2027-2029 in Moscow on 28 October 2026, at the third Russia-Africa Summit. It spans 19 areas of cooperation. Its science and technology priorities include AI, digital transformation, cybersecurity and space technology, with joint work on AI-based early-warning systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Russia-Africa Partnership Forum Action Plan 2027-2029</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[План действий Форума партнерства Россия – Африка на 2027–2029 годы](http://kremlin.ru/supplement/6590)** — President of Russia (Kremlin), 29 October 2026
-
-Russia and African states adopted the Russia–Africa Partnership Forum Action Plan for 2027–2029 at the third Russia–Africa Summit in Moscow on 29 October 2026. Its ICT and security chapters cover personal and biometric data protection, an AI capacity programme, compute and data-centre infrastructure, and sovereign communications platforms. The plan states what the parties intend to do.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">AfDB-AFD partnership memorandum 2026-2031</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1967,84 +1231,6 @@ The Korean firm Elice Group said on 16 November 2026 that it has joined the Afri
 </div>
 
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Gates Foundation grant to Cenfri (digital merchant payments measurement)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cenfri NPC Grant](https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-087035)** — Gates Foundation, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-The Gates Foundation committed US$1,285,123 in October 2026 to Cenfri in Cape Town. The grant runs over 36 months. It funds a tool for central banks and financial providers that identifies arbitrage transactions. The aim is to improve the measurement of digital merchant payments and the accuracy of credit scores.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google Play Indie Games Fund for Africa 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google — Indie Games Fund for Africa, 2026](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — Google Play (Google), 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
-
-Google Play said in October 2026 that ten game studios in Sub-Saharan Africa would share USD 1 million in grants. The grants take no equity and run from USD 50,000 to USD 200,000. Studios in Nigeria, South Africa, Ghana and Kenya also get mentorship and technical help.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI 10 Billion Initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African Development Bank and UNDP Advance AI 10 Billion Initiative to Turn Africa’s AI Potential into Productivity](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-undp-advance-ai-10-97520)** — African Development Bank, 14 October 2026
-
-The African Development Bank and UNDP said the AI 10 Billion Initiative has moved to delivery after a UNDP mission to the Bank in Abidjan. It is to start in five countries and reach 20 by the end of 2027, arranging US$1 billion a year for ten years; no country, contributor or committed sum is named.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IFC sustainability-linked loan to WIOCC (WIOCC VII)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[53707 - WIOCC VII Debt (IFC Summary of Investment Information)](https://disclosures.ifc.org/project-detail/SII/53707/wiocc-vii-debt)** — International Finance Corporation (IFC), 14 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The IFC disclosed on 14 October 2026 a proposed sustainability-linked senior loan of up to US$35 million to West Indian Ocean Cable Company, pending approval with a projected board date of 13 November 2026. The money would buy more subsea cable capacity, extend terrestrial fibre in southern and West Africa, add data-centre capacity and expand WIOCC's Open Access Metro fibre business in Lagos and other Nigerian states.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IFC loan to the Cauris Third Wave fintech lending fund</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IFC Summary of Investment Information, project 51853: Cauris Third Wave DFS Fund](https://disclosures.ifc.org/project-detail/SII/51853/cauris-third-wave-dfs-fund)** — International Finance Corporation, 15 October 2026
-
-IFC disclosed a proposed loan of up to US$7.5 million, capped at 10% of fund size, in the senior tranche of Cauris Finance's Third Wave Fund, a debt fund targeting US$75 million (hard cap US$100 million) that will lend to tech-enabled lenders in Africa's mobility and small-business markets. The loan is pending approval, with a board date projected for 30 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[IFC Eyes $7.5M for $100M African Fintech Lending Fund](https://techsoma.africa/african-fintech-lending-fund-ifc-investment/)** — TechSoma, 20 October 2026
-
-TechSoma reports IFC's proposed senior loan of up to US$7.5 million to Cauris Finance's Third Wave Fund, which targets US$75 million and may raise up to US$100 million to lend to African fintech lenders. About 60% would go to lenders serving small businesses and 40% to vehicle-finance fintechs; the loan is not yet approved, with a board decision expected on 30 November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
