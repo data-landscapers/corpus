@@ -1,14 +1,14 @@
 ---
-title: West Africa — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+title: West Africa — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: XWA
-ledger_rows: 43
+ledger_rows: 27
 not_held: 1
-record: 39dd76ae6f31
+record: 5e706b2d2d5f
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -31,70 +31,6 @@ record: 39dd76ae6f31
 </nav>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">West African Backbone Managers Network (ROA-BN)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Souveraineté numérique : Les pays ouest-africains connectent leurs stratégies](https://lesoleil.sn/actualites/technologie/souverinete-numerique-les-pays-ouest-africains-connectent-leurs-strategies/)** — Le Soleil, 9 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Ten member states held the founding interministerial meeting of the West African Network of National Backbones, ROA-BN, in Dakar on 8 October 2026. Its founding texts, a 2026–2030 strategic plan and its bodies are still to be adopted. Senegal's telecoms minister Samba Diouf called for common rules on cross-border fibre and keeping West African data in transit within the region.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AES customs union and confederal origin regime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AUDIENCE DU PRÉSIDENT DU FASO Les Directeurs généraux des Douanes de la Confédération AES et du Togo rendent compte de leurs travaux au Chef de l’État(Présidence du Faso)](https://afrikactu.net/index.php/burkina-faso/economie/douanes-aes-togo-presidence/)** — Afrikactu (Presidence du Faso), 18 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Customs chiefs of the Sahel states confederation (Burkina Faso, Mali, Niger) and Togo's revenue office met in Ouagadougou on 15 October 2026 to review progress on interconnecting their customs IT systems and validated a draft decision on certifying confederal origin. They reported to Captain Ibrahim Traoré the next day while finishing the text to create a customs union.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sahel Confederation, Togo Set January 2027 Deadlines for Customs Data Coordination](https://www.ecofinagency.com/news-services/2110-59979-sahel-confederation-togo-set-january-2027-deadlines-for-customs-data-coordination)** — Ecofin Agency, 21 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Customs directors of Burkina Faso, Mali, Niger and Togo, meeting in Ouagadougou on 15-16 October 2026, set 1 January 2027 for national company lists to support a regional identification code and 31 January for a technical unit to supervise interconnected customs data. Nine of the 18 recommendations from their 2025 meeting have been implemented, six are under way and three are outstanding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ECOWAS Information Integrity Roadmap 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[THE COMMUNICATIONS DIRECTORATE OF THE ECOWAS COMMISSION ORGANISED THE SECOND MEETING OF ITS DISINFORMATION WORKING GROUP TO DRAW UP A WORK PLAN ON INFORMATION INTEGRITY IN WEST AFRICA](https://www.ecowas.int/the-communications-directorate-of-the-ecowas-commission-organised-the-second-meeting-of-its-disinformation-working-group-to-draw-up-a-work-plan-on-information-integrity-in-west-africa/)** — ECOWAS, 19 October 2026
-
-The ECOWAS Commission's Communications Directorate held the second meeting of its Disinformation Working Group in Accra, Ghana, on 15 and 16 October 2026. The meeting brought together ECOWAS institutions and partners to plan a coordinated regional response to information integrity challenges.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UEMOA committee of national digital regulators (CRNN)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso : Les régulateurs du numérique de l’UEMOA réunis à Ouagadougou pour renforcer leur coopération](https://lefaso.net/spip.php?article150075=)** — leFaso.net, 20 October 2026
-
-The second session of the UEMOA national digital regulators' committee (CRNN) opened in Ouagadougou on 20 October 2026 and runs until 22 October. The agenda covers regulation of digital financial services, sharing of telecoms infrastructure and community roaming. Burkina Faso currently chairs the committee, and the first session was held in Cotonou from 28 to 31 October 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -157,42 +93,10 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ai">AI</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ECOWAS E-Commerce Strategy 2023-2027</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ECOWAS moves to boost intra-regional trade to 35% with inclusive e-commerce strategy](https://thenationonlineng.net/ecowas-moves-to-boost-intra-regional-trade-to-35-with-inclusive-e-commerce-strategy/)** — The Nation Newspaper, 27 October 2026
-
-ECOWAS opened an E-Commerce Community Forum and the second meeting of its Regional E-Commerce Committee in Abuja to review its E-Commerce Strategy 2023-2027. Delegates are to validate an updated action plan and form an expert group on e-commerce intelligence. Intra-regional trade is below 15% of the bloc's trade, against targets rising towards 35%.
-
-</div>
-
-</div>
-
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ECONEC guidelines on artificial intelligence in electoral processes</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INEC moves to implement AI guidelines for elections](https://dailytrust.com/inec-moves-to-implement-ai-guidelines-for-elections/)** — Daily Trust, 14 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The ECOWAS Network of Electoral Commissions (ECONEC) has adopted guidelines on the use of AI in elections, validated at meetings on 12 and 13 October, its permanent secretary Serigne Mamadou Ka said during a visit to INEC in Abuja. The visit concerned implementing them across West African election bodies; the text has not been published.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -215,8 +119,6 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
@@ -233,28 +135,6 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Community roaming regulation implementation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Signature des accords bilatéraux de roaming entre les États membres de l’UEMOA](https://www.uemoa.int/actualites/signature-des-accords-bilateraux-de-roaming-entre-les-etats-membres-de-luemoa)** — UEMOA Commission, 23 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Burkina Faso signed bilateral roaming agreements with Benin, Côte d'Ivoire and Senegal in Ouagadougou on 23 October 2026, after a meeting of WAEMU's committee of national digital regulators. The minister, Aminata Zerbo/Sabane, called for close follow-up so the agreements are put into effect.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa Struggles to Deliver Free Roaming Nearly Nine Years After Regional Agreement - Ecofin Agency](https://www.ecofinagency.com/news-digital/2610-60121-west-africa-struggles-to-deliver-free-roaming-nearly-nine-years-after-regional-agreement)** — Ecofin Agency, 26 October 2026
-
-Burkina Faso's roaming agreements with Benin, Côte d'Ivoire and Senegal need about three months of operator work before they take effect, nearly nine years after ECOWAS adopted regional roaming rules. WATRA had counted 13 bilateral agreements across eight countries by August 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -324,51 +204,7 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 
 </div>
 
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BCEAO unified cybersecurity incident detection and response platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Résultats de l'appel d'offres AO/Z00/DBA/054/2026 : plateforme unifiée de détection, d'analyse et de réponse aux incidents de cybersécurité à la BCEAO](https://ns2.bceao.int/sites/default/files/2026-10/R%C3%A9sultats%20-%20AO_Z00_DBA_054_2026%20-%20Fourniture%20et%20d%C3%A9ploiement%20d%E2%80%99une%20plateforme%20unifi%C3%A9e%20de%20d%C3%A9tection%2C%20d%E2%80%99analyse%20et%20de%20r%C3%A9ponse%20aux%20incidents%20de%20cybers%C3%A9curit%C3%A9%20%C3%A0%20la%20BCEAO.pdf)** — BCEAO, 7 October 2026
-
-The Central Bank of West African States (BCEAO) announced on 7 October 2026 that it had awarded its tender for the supply and deployment of a unified platform for detecting, analysing and responding to cybersecurity incidents to the Groupement Neurones Technologies. The call ran from 19 March to 29 May 2026. No contract value is given.
-
-</div>
-
-</div>
-
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UEMOA credit information bureau (BIC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Crédits et gestion du risque : l’engagement et la responsabilité des acteurs pour des données fiables au centre de la 8e Rencontre annuelle du BIC-UEMOA](https://cfinance.news/article/credits-et-gestion-du-risque-lengagement-et-la-responsabilite-des-acteurs-pour-des-donnees-fiables-au-centre-de-la-8e-rencontre-annuelle-du-bic-uemoa/)** — C'Finance, 16 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
-
-At the 8th annual meeting of the UEMOA credit information bureau, speakers said most microfinance institutions fall outside the duty to report to the bureau: in Burkina Faso, 20 of 120 licensed institutions met the FCFA 2bn threshold at the end of 2025. Panellists called for reporting by all microfinance institutions and wider use of client consent, which a banker said is now required for bureau access across the eight UEMOA states.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AES and Togo customs IT interconnection</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Sahel Confederation, Togo Set January 2027 Deadlines for Customs Data Coordination](https://www.ecofinagency.com/news-services/2110-59979-sahel-confederation-togo-set-january-2027-deadlines-for-customs-data-coordination)** — Ecofin Agency, 21 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -392,14 +228,6 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 
 <div class="bulletin-item" markdown="1">
 
-**[ECOWAS pushes biometric ID toward region-wide border acceptance by December](https://www.biometricupdate.com/202610/ecowas-pushes-biometric-id-toward-region-wide-border-acceptance-by-december)** — Biometric Update, 5 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-ECOWAS is running public campaigns in Ghana and Nigeria ahead of its December 2026 target for all member states to accept its biometric identity card at air, land and sea borders. Seven member states have issued the card so far.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[ECOWAS Heads of Immigration sign Freetown Declaration to mandate ENBIC acceptance by January 1, 2027](https://www.ecowas.int/ecowas-heads-of-immigration-sign-freetown-declaration-to-mandate-enbic-acceptance-by-january-1-2027/)** — ECOWAS Commission, 9 November 2026
 
 ECOWAS Heads of Immigration adopted the Freetown Declaration on 4 November 2026. Member states commit to accept any valid ECOWAS National Biometric Identity Card at official border crossings from 1 January 2027, whether or not the issuing state has started its own rollout. National rollout plans are due to the Commission by December 2030.
@@ -412,105 +240,7 @@ ECOWAS Heads of Immigration adopted the Freetown Declaration on 4 November 2026.
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">BCEAO accession to the Pan-African Payment and Settlement System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué de presse de la session ordinaire du Conseil des Ministres de l'Union, Dakar, le 2 octobre 2026](https://www.bceao.int/sites/default/files/2026-10/Communiqu%C3%A9%20de%20presse%20-%20Conseil%20des%20Ministres%20du%202%20octobre%202026.pdf)** — UEMOA Conseil des Ministres (published by BCEAO), 2 October 2026
-
-The WAEMU Council of Ministers, meeting in Dakar on 2 October 2026, gave a favourable opinion on the BCEAO and the union's commercial banks joining PAPSS, the Pan-African Payment and Settlement System.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Troisième session ordinaire du Conseil des Ministres de l'Union au titre de l'année 2026](https://downloads.bceao.int/fr/communique-presse/troisieme-session-ordinaire-du-conseil-des-ministres-de-lunion-au-titre-de-lannee)** — BCEAO, 2 October 2026
-
-The WAEMU Council of Ministers, meeting in Dakar on 2 October 2026, gave an opinion on the participation of the BCEAO and the union's commercial banks in the Pan-African Payment and Settlement System (PAPSS); the communiqué does not say what the opinion was. The council also adopted a public procurement directive and a 2026-2035 regional social protection strategy.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[SIIPS 2026 : le PI-SPI dépasse les 4 millions de transactions en un an dans l’UEMOA | Financial Afrik](https://www.financialafrik.com/2026/11/20/siips-2026-le-pi-spi-depasse-les-4-millions-de-transactions-en-un-an-dans-luemoa/)** — Financial Afrik, 20 November 2026
-
-The BCEAO's PI-SPI lead said on 19 November 2026 that the WAEMU instant payment platform had 175 connected institutions after one year. By then 60 million people had access. It had carried over 4 million transactions worth over FCFA 300 billion. Volunteer WAEMU banks have piloted a link to PAPSS since October 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PI-SPI (UEMOA interoperable instant-payment platform)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transactions de monnaie électronique entre personnes physiques par l'intermédiaire de la Plateforme Interopérable du Système de Paiement Instantané (PI-SPI) de l'UEMOA](https://www.bceao.int/sites/default/files/2026-10/Communiqu%C3%A9%20du%202%20octobre%202026.pdf)** — BCEAO, 2 October 2026
-
-The West African central bank BCEAO revised fees for person-to-person e-money transfers on its instant payment platform PI-SPI from 2 November 2026. National transfers up to FCFA 8,000 a day are free, larger ones may cost up to 0.8%, and receiving is free; cross-border transfers within WAEMU get the same terms from 1 June 2027. PI-SPI has 175 connected participants.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Connexion des Trésors Publics à la Plateforme Interopérable du Système de Paiement Instantané (PI-SPI) de l'Union Economique et Monétaire Ouest Africaine](https://www.bceao.int/fr/communique-presse/connexion-des-tresors-publics-la-plateforme-interoperable-du-systeme-de-paiement)** — BCEAO, 8 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-The Central Bank of West African States announced on 8 October 2026 that WAEMU public treasuries are being connected to its PI-SPI instant payment platform, to send and receive salaries, grants, subsidies and taxes whatever the counterpart's account. Côte d'Ivoire's treasury already makes regular bulk payments through it; the others are being integrated progressively.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Users connected to PI-SPI</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Transactions de monnaie électronique entre personnes physiques par l'intermédiaire de la Plateforme Interopérable du Système de Paiement Instantané (PI-SPI) de l'UEMOA](https://www.bceao.int/sites/default/files/2026-10/Communiqu%C3%A9%20du%202%20octobre%202026.pdf)** — BCEAO, 2 October 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’intelligence artificielle au cœur du débat monétique](https://lesoleil.sn/actualites/lintelligence-artificielle-au-coeur-du-debat-monetique/)** — Le Soleil, 20 November 2026
-
-The 9th regional payments fair of GIM-UEMOA opened in Dakar on 19 November 2026. The BCEAO's secretary general said its instant payment platform, launched on 30 September 2025, had 165 connected participants at 31 October 2026 and reached over 50 million people. The interim GIM-UEMOA director general said AI can both detect fraud and be turned to malicious use.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[SIIPS 2026 : le PI-SPI dépasse les 4 millions de transactions en un an dans l’UEMOA | Financial Afrik](https://www.financialafrik.com/2026/11/20/siips-2026-le-pi-spi-depasse-les-4-millions-de-transactions-en-un-an-dans-luemoa/)** — Financial Afrik, 20 November 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">BCEAO connection obligation for instant-payment participants</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BCEAO makes PI-SPI mandatory, revises its fees, and finally raises the question of new financial services linked to the platform](https://www.financialafrik.com/en/2026/10/04/bceao-makes-pi-spi-mandatory-revises-its-fees-and-finally-raises-the-question-of-new-financial-services-linked-to-the-platform/)** — Financial Afrik, 4 October 2026
-
-The Central Bank of West African States said on 2 October 2026 that its PI-SPI instant payment platform becomes mandatory for all interoperable e-money transactions in the eight WAEMU countries from 2 November. Domestic transfers of XOF 8,000 or less a day per user become free; cross-border transfers follow from 1 June 2027. Economist Youssaou Koanda notes the bank names new uses as an aim for the first time.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Wave Joins PI-SPI as BCEAO Rewrites Instant Payment Fee Rules](https://www.ecofinagency.com/news/0510-59462-wave-joins-pi-spi-as-bceao-rewrites-instant-payment-fee-rules)** — Ecofin Agency, 5 October 2026
-
-The West African central bank (BCEAO) is changing fees on its PI-SPI instant payment system from 2 November 2026: sending electronic money stays free up to 8,000 CFA francs a day, with fees above that capped at 0.8%, and receiving stays free. Previously receipts were free only for the first 30 operations a month. The mobile money operator Wave has joined the system.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -533,58 +263,6 @@ PressAfrik reported failed bank-to-wallet transfers as mandatory PI-SPI routing 
 **[West Africa’s Unified Payments Network Is Off to a Rocky Start](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)** — Launch Base Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 From 2 November 2026 the BCEAO required interoperable e-money transfers across WAEMU to route through its PI-SPI platform. In the first days, users in Senegal and Côte d'Ivoire reported Orange Money-to-Wave transfers debited but not credited, and alias conflicts. Wave added a 1% cash-withdrawal fee, outside the BCEAO's transfer-fee cap; the BCEAO had not commented.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UEMOA electronic-money issuer instruction (008-05-2015)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Instruction n° 020 portant modification de l'Instruction n° 008-05-2015 du 21 mai 2015 régissant les conditions et modalités d'exercice des activités des émetteurs de monnaie électronique dans les Etats membres de l'Union Monétaire Ouest Africaine (UMOA)](https://www.bceao.int/sites/default/files/2026-10/Instruction_plafonds_EME.pdf)** — BCEAO, 8 October 2026
-
-The Central Bank of West African States (BCEAO) issued Instruction No. 020 on 8 October 2026, in force from 2 November, capping the e-money one identified client may hold with one issuer at FCFA 4 million and monthly reloads at FCFA 15 million, unless the BCEAO authorises more. Issuers must keep at least 65% of the e-money float in demand deposits.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UMOA : la BCEAO double le plafond des avoirs en monnaie électronique à 4 millions de FCFA](https://www.financialafrik.com/2026/10/09/umoa-la-bceao-double-le-plafond-des-avoirs-en-monnaie-electronique-a-4-millions-de-fcfa/)** — Financial Afrik, 9 October 2026
-
-The West African central bank doubled the ceiling on electronic money one client may hold at one issuer to FCFA 4 million and raised monthly reloads from FCFA 10 million to FCFA 15 million. Issuers may go beyond them only with its prior authorisation.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BCEAO to Double Mobile Money Account Limit to CFAF 4 Million](https://www.togofirst.com/en/finance/1210-20312-bceao-to-double-mobile-money-account-limit-to-cfaf-4-million)** — Togo First, 12 October 2026
-
-The West African central bank's new instruction doubles the cap on electronic money one client may hold at one issuer to FCFA 4 million, from a limit set in 2015. Issuers must now keep at least 65% of their float in demand deposits, down from 75%.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BCEAO Financial Innovation Laboratory (LIF-BCEAO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guide du Candidat au Laboratoire d’Innovation Financière de la BCEAO (LIF-BCEAO)](https://www.bceao.int/sites/default/files/inline-files/Guide_du_candidat_au_LIF-BCEAO.pdf)** — Banque Centrale des États de l’Afrique de l’Ouest (BCEAO), 14 October 2026
-
-The BCEAO's candidate guide for its Financial Innovation Laboratory (LIF-BCEAO) sets out which projects and applicants are eligible, the application file and the scoring grids. Tests run for three to six months, extendable to two years, and the BCEAO has 90 days to check an application against the criteria; the guide also covers consumer protection, cybersecurity and exit rules.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[The BCEAO opens its tests to fintechs, applications expected before November 30.](https://beninwebtv.com/en/the-bceao-opens-its-tests-to-fintechs-applications-expected-before-november-30/)** — Benin Web TV, 16 October 2026
-
-The BCEAO opened applications for the first cohort of its Financial Innovation Laboratory, a regulatory sandbox set up on 8 April 2025, in a call published on 14 October 2026. UEMOA fintechs and licensed institutions can apply until 30 November 2026 for supervised tests of three to six months; crypto-asset projects are excluded and a successful test does not confer a licence.
 
 </div>
 
@@ -642,6 +320,42 @@ A consultant to the ECOWAS regional payment initiative has proposed that Nigeria
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">BCEAO accession to the Pan-African Payment and Settlement System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIIPS 2026 : le PI-SPI dépasse les 4 millions de transactions en un an dans l’UEMOA | Financial Afrik](https://www.financialafrik.com/2026/11/20/siips-2026-le-pi-spi-depasse-les-4-millions-de-transactions-en-un-an-dans-luemoa/)** — Financial Afrik, 20 November 2026
+
+The BCEAO's PI-SPI lead said on 19 November 2026 that the WAEMU instant payment platform had 175 connected institutions after one year. By then 60 million people had access. It had carried over 4 million transactions worth over FCFA 300 billion. Volunteer WAEMU banks have piloted a link to PAPSS since October 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Users connected to PI-SPI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’intelligence artificielle au cœur du débat monétique](https://lesoleil.sn/actualites/lintelligence-artificielle-au-coeur-du-debat-monetique/)** — Le Soleil, 20 November 2026
+
+The 9th regional payments fair of GIM-UEMOA opened in Dakar on 19 November 2026. The BCEAO's secretary general said its instant payment platform, launched on 30 September 2025, had 165 connected participants at 31 October 2026 and reached over 50 million people. The interim GIM-UEMOA director general said AI can both detect fraud and be turned to malicious use.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SIIPS 2026 : le PI-SPI dépasse les 4 millions de transactions en un an dans l’UEMOA | Financial Afrik](https://www.financialafrik.com/2026/11/20/siips-2026-le-pi-spi-depasse-les-4-millions-de-transactions-en-un-an-dans-luemoa/)** — Financial Afrik, 20 November 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Wave active mobile money accounts</p>
 
 <div class="bulletin-item" markdown="1">
@@ -649,6 +363,20 @@ A consultant to the ECOWAS regional payment initiative has proposed that Nigeria
 **[Wave’s 25 million-user blueprint: How low fees disrupted Francophone West Africa’s mobile money ‘cartels’](https://techcabal.com/2026/11/25/wave-in-waemu-region/)** — TechCabal, 25 November 2026
 
 Wave had 25 million active accounts as at November 2026, its regional public policy lead, Awa Gueye, told TechCabal. She said its low flat fees pushed rival WAEMU operators to cut charges. She called for tiered, risk-based KYC. National rules on tax, telecoms and data protection still differ across WAEMU states, she said.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank platform for reporting customer complaints</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fintech : L’interopérabilité à l’épreuve des usages](https://cadreco.media/innovation-technologie/2026/fintech-linteroperabilite-a-lepreuve-des-usages)** — CADRECO, 28 November 2026
+
+BCEAO says PI-SPI grew from 45 to about 175 participants; regional interoperability due 1 June 2027.
 
 </div>
 
@@ -674,20 +402,6 @@ The ECOWAS Community Court of Justice is to hold its 2026 Judicial Retreat from 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ECOWAS Community Development Programme tracking platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ECOWAS launches platform for tracking regional projects](https://apanews.net/ecowas-launches-platform-for-tracking-regional-projects/)** — APAnews, 15 October 2026
-
-The ECOWAS Commission launched an automated platform in Abuja to plan, coordinate and monitor projects under its Community Development Programme. It did not say what the platform does, how the public can use it or how results will be measured.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ECOVISA regional visa portal</p>
 
 <div class="bulletin-item" markdown="1">
@@ -701,20 +415,6 @@ ECOWAS member-state immigration, visa and IT officials reviewed the prototype EC
 </div>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ECOWAS leadership and statistical management training for national statistical systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia: LISGIS Boss Cautions Against Inadequate Usage of AI for Data Collection](https://frontpageafricaonline.com/liberia/liberia-lisgis-boss-cautions-against-inadequate-usage-of-ai-for-data-collection/)** — FrontPage Africa, 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
-
-A week-long ECOWAS training for managers of member states' national statistical systems opened in Monrovia on 5 October. The head of Liberia's statistics office said statisticians need training to use AI in data collection properly, and warned that it can harm the data as well as help.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -830,20 +530,6 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">COYWA programme (Creating Opportunities for Youth and Women in Africa)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Accra Welcomes the Second Cohort of the COYWA Programme to Strengthen the Digital and Financial Skills of Young People and Women Entrepreneurs](https://www.ecowas.int/accra-welcomes-the-second-cohort-of-the-coywa-programme-to-strengthen-the-digital-and-financial-skills-of-young-people-and-women-entrepreneurs/)** — ECOWAS Commission, 30 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-ECOWAS, AUDA-NEPAD and the Spanish development agency AECID held the second COYWA training session in Accra from 26 to 30 October 2026. Young and women entrepreneurs were trained in digital tools, online security, financial skills and the use of AI. The session followed an online phase that began on 23 September.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ECOWAS Women in Cybersecurity programme and network</p>
 
 <div class="bulletin-item" markdown="1">
@@ -857,20 +543,6 @@ Morocco's information systems security directorate said Rabat will host the ECOW
 </div>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UEMOA financial inclusion indicators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Evolution des indicateurs de suivi de l'inclusion financière dans l'UEMOA au titre de l'année 2025](https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20suivi%20des%20indicateurs%20d%27inclusion%20financi%C3%A8re%20dans%20l%27UEMOA%20%C3%A0%20fin%20d%C3%A9c%202025.pdf)** — Banque Centrale des Etats de l'Afrique de l'Ouest (BCEAO), 20 October 2026
-
-The BCEAO's report on financial inclusion in the WAEMU for 2025 gives each member state's access, usage and affordability indicators to the end of December 2025, with series from 2015 and a composite inclusion index. Across the union the broad account-ownership rate including microfinance and e-money stands at about 50 per cent of adults, ranging from under 15 per cent in Guinea-Bissau to over 90 per cent in Benin.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
