@@ -60,7 +60,7 @@ dpi.pay--revenue-collection,3,ZWE-dpi.pay-radio-frequency-toll-tag-express|ZWE-d
 dpi.pay--b2b-and-b2g-functionality,,,,,,,,,2026-07-31,0,Unplaced: only a digital capital-market venue; e-procurement evidence sits under e-government services,
 dpi.pay--p2p-p2g-and-p2b-functionality,3,ZWE-dpi.pay-instant-payment-interchange|ZWE-dpi.pay-mobile-wallet-cash-out-at,,,,,,,2026-07-31,0,Bank-wallet instant interchange in service; merchant QR still rolling out and agent networks not reported,
 dpi.pay--population-uptake,2,,49.5216,% of adults 15+,2024,ref:findex-account-ownership@2026-07-13,,,2026-07-31,0,survey figure; no primary in the base,
-dpi.pay--cross-border-functionality,2,ZWE-dpi.pay-pan-african-payment-settlement-system,,,,,,,2026-07-31,0,PAPSS participation company-reported; central bank enrolment and volumes not on record,
+dpi.pay--cross-border-functionality,2,ZWE-dpi.pay-papss,,,,,,,2026-07-31,0,PAPSS participation company-reported; central bank enrolment and volumes not on record,
 dpi.pay--consumer-protection,2,ZWE-dpi.pay-bank-charge-caps,,,,,,,2026-07-31,0,Central bank charge caps by directive; no conduct rules or redress body on record,
 dpi.registry--population-register,3,ZWE-gov.legislate-national-registration-act|ZWE-dpi.id-population-registry-system-modernisation,,,,,,,2026-07-31,0,"Register of residents under the Act, modernisation under way; vital-event updating not on record",
 dpi.registry--civil-register,3,ZWE-dpi.registry-civil-registration-office-computerisation|ZWE-dpi.registry-vital-statistics-report,,,,,,,2026-07-31,0,Provincial and district offices computerised; under a tenth of sub-offices; birth registration below target,
