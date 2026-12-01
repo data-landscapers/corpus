@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-12-01 06:11 · **INDEX** · 23m · research index: 457 added or changed, 1 removed, 14521 chunks, 22.8 min - ok
 2026-12-01 05:32 · **RENDER** · 46m · reports+home+countries+catalogue rendered, 208 of 208; R2 7,086 objects; 3 editions pruned; deployed - ok
 2026-12-01 04:45 · **REBUILD** · 9m · cybersecuritylaw law: ladder rewritten (Q4 reads regular use as four cases, an official count or a stated pattern); 54 cells reassessed, 1 moved (ZAF 5->4); draw 20 of 20; 54 searched, 168 staged; 59.1M tokens - ok
 2026-12-01 04:36 · **REBUILD** · 13m · customs customs: ladder rewritten (Q3 takes a single window named as in service); 54 cells reassessed, 1 moved (MOZ 3->4); draw 20 of 20; 54 searched, 161 staged; 72.1M tokens - ok
