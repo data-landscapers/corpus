@@ -6,7 +6,7 @@ region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 13
-sources_cited: 290
+sources_cited: 289
 sections_written: 39
 not_established: 1
 acquire_lines: 61
