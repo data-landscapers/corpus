@@ -1,14 +1,14 @@
 ---
-title: Algeria — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Algeria — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: DZA
-ledger_rows: 53
+ledger_rows: 26
 not_held: 6
-record: c996b2691e61
+record: e0058f9a3ac3
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -35,50 +35,10 @@ record: c996b2691e61
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft 2027 finance law, e-payment and digital-platform provisions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Projet de loi de finances 2027: Des avantages fiscaux pour booster le E-paiement](https://lechodalgerie.dz/projet-de-loi-de-finances-2027-des-avantages-fiscaux-pour-booster-le-e-paiement/)** — L'Echo d'Algérie, 11 October 2026
-
-Algeria's draft 2027 finance law proposes a 10% tax reduction until the end of 2028 for flat-rate and professional taxpayers who take at least half their receipts electronically. It would also require resident and non-resident e-commerce platforms to register with the tax authority and declare transactions yearly, on pain of a DA 1 million fine. The bill is not yet adopted.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’Algérie prévoit de soumettre les plateformes numériques étrangères à de nouvelles obligations de TVA en 2027](https://algerian-business.com/tva-plateformes-numeriques-algerie-plf-2027/)** — Algerian Business, 12 October 2026
-
-Algeria's draft 2027 finance law proposes that foreign digital platforms selling services to customers in Algeria register with the tax authority, keep records for ten years and declare and pay VAT quarterly. Non-compliance would carry a fine of 5 million dinars after 30 days' notice and possible suspension of access to the platform. The provision is a draft, not yet adopted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">General authorisation regime for cloud services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué — retrait définitif de l’autorisation de cloud computing de DATAGIX](https://www.arpce.dz/fr/pub/h9v7b0)** — Autorité de régulation de la poste et des communications électroniques (ARPCE), 22 October 2026
-
-Algeria's telecoms regulator ARPCE definitively withdrew, from 22 October 2026, the general authorisation it issued to DATAGIX in February 2024 to provide cloud hosting and data storage. The regulator cited breaches of the rules in force and told the company to contact it without delay.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -110,44 +70,6 @@ Algeria's data protection authority, the ANPDP, announced its deliberation numbe
 
 </div>
 
-### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Trans-Saharan integration projects with Niger</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'Algérie et le Niger lancent l'exploitation de la dorsale transsaharienne à fibre optique](https://algerie-eco.com/2026/10/06/lalgerie-et-le-niger-lancent-lexploitation-de-la-dorsale-transsaharienne-a-fibre-optique/)** — Algérie Eco (reporting Algérie Presse Service), 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-The Algerian account of the Assamaka ceremony, summarised above, says the link was built by Algerie Telecom and Niger Telecom, starts at 100 Gbps and can be expanded as traffic grows.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Niger-Algérie : lancement à Assamaka de l'exploitation de la dorsale transsaharienne à fibre optique](https://anp.ne/niger-algerie-lancement-a-assamaka-de-lexploitation-de-la-dorsale-transsaharienne-a-fibre-optique/)** — Agence Nigérienne de Presse, 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-Niger and Algeria launched operation of the fibre link between In Guezzam and the Arlit-Agadez region at a ceremony at Assamaka, on the border, on 6 October, chaired by the two communications ministers. Algeria's account gives a starting capacity of 100 Gbps.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft Arab agreement on personal data protection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[General Secretariat holds fourth meeting of joint committee to consider the Draft Arab Agreement on Personal Data Protection](http://www.leagueofarabstates.net/en/news/Pages/NewsDetails.aspx?RID=4160)** — League of Arab States, 25 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
-
-The League of Arab States held the fourth meeting of a joint expert committee on a Draft Arab Agreement on Personal Data Protection on 25 and 26 October 2026. The draft stems from an Algerian proposal approved by the Council of Arab Ministers of Justice. The results go to that council's session in Algeria in November 2026.
-
-</div>
-
-</div>
-
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -159,22 +81,6 @@ The League of Arab States held the fourth meeting of a joint expert committee on
 **[ISO - IANOR - Institut Algérien de Normalisation](https://www.iso.org/member/1499.html)** — International Organization for Standardization, 9 November 2026
 
 The ISO membership page, on file under 9 November 2026, lists the Institut Algérien de Normalisation as a member body. It sets out the institute's tasks, including national standards development, the WTO TBT information point and the Algerian conformity mark. It shows participation in 27 technical committees and observer status in 50.
-
-</div>
-
-</div>
-
-### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Internet shutdowns during the baccalaureate</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[#NoExamShutdown: One step forward, another step back](https://www.accessnow.org/noexamshutdown-one-step-forward-another-step-back/)** — Access Now, 27 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-Access Now reviewed exam-related internet shutdowns in the Middle East and North Africa in 2026. Algeria confined restrictions to exam centres, and Syria held exams with no recorded shutdown. Tunisia restricted mobile messaging apps during both baccalaureate sessions in June and July, a first in the campaign's tracking. Sudan ordered 10 shutdowns between 13 and 23 April.
 
 </div>
 
@@ -205,8 +111,6 @@ Algeria is in advanced talks with the World Bank on a start-up financing initiat
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
-<a href="#connectivity">Connectivity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
@@ -214,79 +118,7 @@ Algeria is in advanced talks with the World Bank on a start-up financing initiat
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
-### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Algiers in the global gigabit-city index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gigacity 2026 : Alger, première ville africaine du très haut débit](https://lasentinelle.dz/index.php/2026/10/01/gigacity-2026-alger-premiere-ville-africaine-du-tres-haut-debit/)** — La Sentinelle, 1 October 2026
-
-Algeria's Ministry of Post and Telecommunications said on 30 September 2026 that Algiers ranked first in Africa and 34th of 50 cities worldwide in Omdia's Gigacity Index 2026, with 36 points, 11 places ahead of Cape Town. The ministry cited fibre-to-the-home coverage of nearly 100% in the capital and 90% of subscribers on speeds above 100 Mbps.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Algérie Télécom national fibre network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[fibre optique en l’Algérie: 4 millions de foyers raccordés](https://lechodalgerie.dz/fibre-optique-en-lalgerie-4-millions-de-foyers-raccordes/)** — L’Echo d’Algérie, 11 October 2026
-
-The paper reports that 4 million Algerian homes are now connected to fibre. Algérie Télécom has laid about 300,000 km of cable, and the target is full fibre coverage by 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">"All Fiber" national fibre programme (copper phase-out)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Algérie : la fibre optique dépasse 4 millions d'abonnements, les tarifs chutent de 76 %](https://www.agenceecofin.com/actualites-numerique/1210-142333-algerie-la-fibre-optique-depasse-4-millions-d-abonnements-les-tarifs-chutent-de-76)** — Agence Ecofin, 12 October 2026
-
-Algeria's fibre-to-the-home subscriptions passed 4 million in early October, from 53,000 in June 2020, on the posts minister's figures. The monthly price of an offer of 100 Mbit/s or more has fallen 76%, and the target is more than 4.4 million by the end of the year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health facilities connected to fibre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérisation du secteur de la santé : Plus de 2.355 structures raccordées à la fibre optique (ministre)](https://lavoiedalgerie.dz/numerisation-du-secteur-de-la-sante-plus-de-2-355-structures-raccordees-a-la-fibre-optique-ministre/2026/29/00/)** — La voix de l’Algérie, 29 October 2026
-
-Algeria's health ministry said on 28 October 2026 that more than 2,355 health facilities had been connected to fibre, working with Algérie Télécom. It said all university hospital centres are due to be digitised by 15 November 2026. A national telemedicine system and teleradiology are being rolled out with the electronic medical record.
-
-</div>
-
-</div>
-
 ### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">I-Cloud data centre, Akbou</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Akbou Inaugurates Nation’s First 100% Sovereign Data Center](https://dzwatch.dz/akbou-inaugurates-nations-first-100-sovereign-data-center/)** — DZWatch, 4 October 2026
-
-Algeria inaugurated I-Cloud, described as its first wholly sovereign data centre, in the Akbou industrial zone in Bejaia. The knowledge economy minister presided, and agreements were signed with local industrialists and Algeria Venture on small firms' access to it; the inauguration date and capacity are not stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -386,14 +218,6 @@ Aida Mecheri, Algeria's national delegate for child protection, announced on 19 
 
 <div class="bulletin-item" markdown="1">
 
-**[Algérie: Elaboration d'une base de données unifiée pour le suivi des prix et la régulation du marché](https://fr.allafrica.com/stories/202610210791.html)** — Algeria Press Service (via allAfrica), 21 October 2026
-
-Algeria's Ministry of Internal Trade is building a unified price database that links the ministry's platforms to flag unusual price rises early and show which wilayas a supply problem affects, a central director said on national radio. It follows a Council of Ministers instruction for the Interior and Trade ministries and the High Commission for Digitalisation to set up a price-alert mechanism.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[إطلاق منصة رقمية لمتابعة أسعار المواد الاستهلاكية ووفرتها](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af)** — Echorouk El Yawmi, 5 November 2026
 
 Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to track the daily prices and availability of basic goods in every wilaya. It is meant to trace goods along the national supply chain. He announced it to the walis by videoconference.
@@ -403,48 +227,6 @@ Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to tra
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Issuance times for biometric driving licences and passports</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Permis et passeports biométriques : les délais de délivrance pénalisent les citoyens](https://maghrebemergent.news/fr/permis-et-passeports-biometriques-les-delais-de-delivrance-penalisent-les-citoyens/)** — Maghreb Émergent, 1 October 2026
-
-Applicants in Algiers and Béjaïa reported waiting at least three months, and in some cases five to six, for biometric driving licences, and six to eight weeks for biometric passports. The interior ministry says applicants are notified by SMS when a licence is ready and can track requests online. No official explanation for the delays has been published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unified national digital identity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الكشف عن تفاصيل تقنية جديدة حول منظومة الهوية الرقمية وحماية البيانات](https://news.prixalgerie.com/identite-numerique-algerie-gouvernance-donnees/)** — PrixAlgerie News, 9 October 2026
-
-Algeria's digitalisation commission set out how the national digital identity is obtained: registration and an appointment at the commune, activation, then verification against biometric data. It also said a national data-governance system that classifies data sources against one reference is under way.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic signature of social-security payment-centre documents (CNAS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La CNAS examine l'intégration de la certification électronique dans le traitement des documents](https://algerie-eco.com/2026/10/22/la-cnas-examine-lintegration-de-la-certification-electronique-dans-le-traitement-des-documents/)** — Algérie Eco, 22 October 2026
-
-The acting director-general of Algeria's salaried workers' social insurance fund (CNAS) met the head of the government electronic certification authority (AGCE) to work out the technical and organisational steps for bringing electronic signatures into document handling. The project is meant to move the fund's payment centres gradually from paper to electronic processing, guard against forgery and fraud, and prepare a wider rollout of electronic document management and archiving.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -461,84 +243,6 @@ Summarised under [Data Storage](#data-storage).
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Interbank card payments and the terminal estate (CIB, Edahabia)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paiement électronique en Algérie : 23 millions de cartes et 126 000 TPE jusqu’en août 2026](https://algerie-eco.com/2026/10/01/paiement-electronique-en-algerie-23-millions-de-cartes-et-126-000-tpe-a-aout-2026/)** — Algérie Eco, 1 October 2026
-
-Algeria's interbank card body, GIE Monétique, said on 1 October 2026 that about 23 million payment cards were in circulation at the end of August 2026, including 19 million Algérie Poste Edahabia cards, with over 62% active. Payment terminals rose from 78,000 in December 2025 to 126,000, and active online merchants from 644 to 1,034.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[نشر 180 ألف جهاز للدفع الإلكتروني عبر الوطن](https://www.echoroukonline.com/%d9%86%d8%b4%d8%b1-180-%d8%a3%d9%84%d9%81-%d8%ac%d9%87%d8%a7%d8%b2-%d9%84%d9%84%d8%af%d9%81%d8%b9-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d9%88)** — Echorouk El Yawmi, 22 November 2026
-
-Algeria's finance ministry said on 22 November 2026 that the minister has ordered 180,000 electronic payment terminals deployed across the wilayas. They are to be in service by 22 January 2027. The public banks' networks will deploy them with the banks' association, ABEF. Progress will be checked weekly.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Web merchants accepting electronic payment</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Paiement électronique en Algérie : 23 millions de cartes et 126 000 TPE jusqu’en août 2026](https://algerie-eco.com/2026/10/01/paiement-electronique-en-algerie-23-millions-de-cartes-et-126-000-tpe-a-aout-2026/)** — Algérie Eco, 1 October 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CCP Business Cashless merchant payment service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بريد الجزائر وغرفة التجارة والصناعة الجزائرية يعزّزان شراكتهما - الشعب أونلاين](https://www.echaab.dz/2026/10/21/%D8%A8%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%BA%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7/)** — Ech-Chaab Online, 21 October 2026
-
-Algérie Poste signed a framework agreement with the Algerian Chamber of Commerce and Industry on 21 October 2026 to offer artisans and traders its CCP Business Cashless service and other e-payment products. The two will run joint awareness and training sessions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic payments to the housing agency AADL</p>
-
-<div class="bulletin-item" markdown="1">
-
-**["عدل 3".. الدفع الإلكتروني حقق معاملات بأكثر من 338 مليار دج - الشعب أونلاين](https://www.echaab.dz/2026/10/22/%D8%B9%D8%AF%D9%84-3-%D8%A7%D9%84%D8%AF%D9%81%D8%B9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%AD%D9%82%D9%82-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D8%A3%D9%83/)** — Ech-Chaab Online, 22 October 2026
-
-Algeria's housing minister told the National Assembly's finance committee that electronic payments for the first two price tranches of the AADL 3 rent-to-buy programme exceeded DZD 338 billion. AADL rent collected electronically reached DZD 14.02 billion, against DZD 3.46 billion in 2022.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Onshore card personalisation and processing by SATIM</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Visa et Mastercard : l’encaissement international reste coûteux pour les webmarchands algériens](https://twala.info/fr/fil-actualite/visa-mastercard-algerie-webmarchands-paiement-international-cout/)** — Twala, 29 October 2026
-
-Algeria's card operator SATIM received Visa and Mastercard certification to personalise and process their cards locally in October 2026. A pilot with two public banks aims to cut card issuance from weeks to 48 hours. Online merchants accepting international cards through BDL still pay 1.01 million dinars in fixed fees in year one, plus 5% a transaction.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -584,6 +288,20 @@ On 18 November 2026 Algeria's government reviewed its roadmap for modernising el
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Interbank card payments and the terminal estate (CIB, Edahabia)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[نشر 180 ألف جهاز للدفع الإلكتروني عبر الوطن](https://www.echoroukonline.com/%d9%86%d8%b4%d8%b1-180-%d8%a3%d9%84%d9%81-%d8%ac%d9%87%d8%a7%d8%b2-%d9%84%d9%84%d8%af%d9%81%d8%b9-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d9%88)** — Echorouk El Yawmi, 22 November 2026
+
+Algeria's finance ministry said on 22 November 2026 that the minister has ordered 180,000 electronic payment terminals deployed across the wilayas. They are to be in service by 22 January 2027. The public banks' networks will deploy them with the banks' association, ABEF. Progress will be checked weekly.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Social-insurance benefit transfers to postal accounts (CNAS and Algérie Poste)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -600,42 +318,6 @@ Algeria's social insurance fund CNAS and Algerie Poste signed a framework agreem
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National address register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[في يوم دراسي بوهران: الكشف عن إحصاء 1.5 مليون عنوان رسمي موحد قابل للتحديد الجيومكاني](https://arabe.capdz.dz/archives/144046)** — Cap DZ (arabe.capdz.dz), 12 October 2026
-
-Algeria's interior ministry told a study day in Oran that 1.5 million official, geolocated addresses have been recorded across 12 provinces. The aim is to cover all 69 provinces by 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Company-creation single portal (commercial register centre)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Acceuil — Portail de création d'entreprise en Algérie](https://sidjilcom-entreprise.cnrc.dz/acceuil)** — Centre National du Registre du Commerce (CNRC), 17 October 2026
-
-Algeria's commercial register runs a single online portal for creating a company. One registration there covers every administration involved and issues a common identification number.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Création d'entreprise : Personne morale](https://sidjilcom-entreprise.cnrc.dz/creation-d-entreprise-personne-morale)** — Centre National du Registre du Commerce (CNRC), 17 October 2026
-
-Algeria's commercial register (CNRC) sets out the steps to create each type of company online, from reserving a name to registration. For a single-member limited company, it notes that the owner is liable only up to the share capital.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fadaeldjazair land and property geoportal</p>
 
 <div class="bulletin-item" markdown="1">
@@ -649,20 +331,6 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National telemedicine and teleradiology system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Numérisation du secteur de la santé : Plus de 2.355 structures raccordées à la fibre optique (ministre)](https://lavoiedalgerie.dz/numerisation-du-secteur-de-la-sante-plus-de-2-355-structures-raccordees-a-la-fibre-optique-ministre/2026/29/00/)** — La voix de l’Algérie, 29 October 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -707,48 +375,6 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Solidarity sector investment-project tracking platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Solidarité nationale : lancement d'une plateforme numérique de suivi des opérations d'investissement](https://algerie54.dz/solidarite-nationale-lancement-d-une-plateforme-numerique-de-suivi-des-operations-d-investissement)** — Algérie54, 20 October 2026
-
-Algeria's Ministry of National Solidarity launched a digital platform on 20 October 2026 that tracks the progress and spending of the sector's investment projects nationwide through a dashboard for the central administration. For 2027 it plans an AI-built national map of persons with special needs and an AI system to detect fraud in solidarity schemes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pension fund remote services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La CNR lance le projet du guichet numérique unique](https://algeriebrevesnews.dz/la-cnr-lance-le-projet-du-guichet-numerique-unique/)** — Algérie Brèves News, 23 October 2026
-
-Algeria's national pension fund, the CNR, launched "Takaoudi All in One", a single digital desk in every local agency where a staff member helps retirees and beneficiaries install the Takaoudi app, open accounts and use online services. The fund has more than 19 e-services and plans more in the last quarter of 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tawassol consumer reporting portal (internal trade ministry)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Plateforme Tawassol : comment signaler un commerçant qui n’affiche pas ses prix ou dépasse les plafonds ?](https://www.algerie360.com/plateforme-tawassol-signalement-commercant-prix/)** — Algérie360, 26 October 2026
-
-The Ministry of Internal Trade opened an online consumer portal at tawassol.commerce.gov.dz. Consumers can report unpriced goods, breaches of capped prices, hygiene failures and stock-outs. A mobile app is announced to follow.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -814,57 +440,7 @@ Algeria's High Commission for Digitalization put 14 CASNOS services on the Dzair
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI Maturity Matrix archetype</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The AI Maturity Matrix 2026: AI Is Transforming How Economies Develop and Compete](https://www.bcg.com/publications/2026/countries-most-ready-for-ai)** — Boston Consulting Group, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The October 2026 report rates more than 75 economies on 33 indicators of exposure to AI and readiness for it. Eleven African economies are rated, and Nigeria moves up to a higher readiness group.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National high-performance computing and AI programme to 2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le ministre de l'Enseignement supérieur et de la Recherche scientifique préside une séance de travail consacrée à la mobilisation des financements nationaux et au développement des infrastructures de calcul haute performance et d'intelligence artificielle](https://www.mesrs.dz/fr/2026/10/le-ministre-de-lenseignement-superieur-et-de-la-recherche-scientifique-preside-une-seance-de-travail-consacree-a-la-mobilisation-des-financements-nationaux-et-au-developpement-des-infrastruct/)** — Ministère de l'Enseignement supérieur et de la Recherche scientifique (Algérie), 19 October 2026
-
-Algeria's higher-education ministry agreed on 19 October 2026 with public and private companies to set up a joint framework for drafting a 2030 roadmap to finance GPU-based high-performance computing and AI research capacity. Its four aims are company co-funding of GPUs, research steered to economic needs, a stronger national AI and data centre, and recruiting diaspora talent.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI-based tax management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[M. Kamel Baddari préside la cinquième réunion multisectorielle consacrée au suivi de la mise en œuvre de la stratégie nationale de l'intelligence artificielle](https://www.mesrs.dz/fr/2026/10/m-kamel-baddari-preside-la-cinquieme-reunion-multisectorielle-consacree-au-suivi-de-la-mise-en-oeuvre-de-la-strategie-nationale-de-lintelligence-artificielle-2/)** — Ministère de l'Enseignement supérieur et de la Recherche scientifique (Algeria), 20 October 2026
-
-Algeria's fifth cross-ministry meeting on its national AI strategy, chaired by higher-education minister Kamel Baddari on 20 October 2026, gave four months to deliver a large language model on Algerian tax law, built with the tax directorate. It also made first estimates of public money for AI infrastructure towards a joint financing fund and proposed a national AI doctoral school with 102 places.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National AI Strategy</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[M. Kamel Baddari préside la cinquième réunion multisectorielle consacrée au suivi de la mise en œuvre de la stratégie nationale de l'intelligence artificielle](https://www.mesrs.dz/fr/2026/10/m-kamel-baddari-preside-la-cinquieme-reunion-multisectorielle-consacree-au-suivi-de-la-mise-en-oeuvre-de-la-strategie-nationale-de-lintelligence-artificielle-2/)** — Ministère de l'Enseignement supérieur et de la Recherche scientifique (Algeria), 20 October 2026
-
-Summarised under [AI](#ai).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -877,20 +453,6 @@ At the sixth follow-up meeting on Algeria's national AI strategy, the higher edu
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Structured video-game and e-sports industry plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Algeria reaches preliminary partnership agreement with Roblox to train video game developers](https://techreviewafrica.com/news/7752/algeria-reaches-preliminary-partnership-agreement-with-roblox-to-train-video-game-developers)** — Tech Review Africa, 16 October 2026
-
-Algeria has reached a preliminary agreement with Roblox on a programme to train Algerian video game developers, announced by Sid Ali Zerrouki. It comes with child-protection conditions: wider parental controls, fast-track reporting channels, and the platform's chat feature kept switched off in Algeria until safeguards are judged sufficient.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
