@@ -21,8 +21,8 @@ Article 15 of the AfCFTA Digital Trade Protocol and its Annex on Cross-Border Di
 | Stage | Countries |
 |---|---|
 | 5 Mature | 18 |
-| 4 Operating | 30 |
-| 3 Established | 5 |
+| 4 Operating | 31 |
+| 3 Established | 4 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -55,7 +55,7 @@ Côte d'Ivoire is under the regional central bank's 2024 payment rules, with ten
 - The article states that, by a BCEAO communique of 2 April 2026, from 30 June 2026 all UEMOA financial institutions (banks, microfinance institutions, e-money institutions and payment institutions) must be connected to the PI-SPI instant payment platform; 80 institutions were already connected ([source, 2026-06-30](https://www.fratmat.info/article/2641755/economie/uemoa-linteroperabilite-des-paiements-devient-obligatoire-des-le-30-juin-2026)).
 - BCEAO decision published 25 June 2026 set 30 September 2026 as the deadline for banks, e-money institutions and payment institutions of the WAEMU, which includes Cote d'Ivoire, to complete connection to PI-SPI and open services to the public (Agence Ecofin, 1 Oct 2026) ([source, 2026-06-25](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)).
 - The article states that, per the BCEAO list published 8 October 2026, Cote d'Ivoire had ten licensed payment institutions at 31 August 2026 (of 34 in the Union); the date is the list's as-of date ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
-- The BCEAO list states that payment institutions are licensed in the UMOA under Instruction n°001-01-2024 on payment services in the UMOA, which applies to Cote d'Ivoire as a member ([source, 2024](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- BCEAO Instruction No. 001-01-2024 of 23 January 2024 governs payment services across UMOA and requires providers to be licensed, with the compliance deadline extended to 31 August 2025, per Agence Ecofin ([source, 2025-05-27](https://www.agenceecofin.com/actualites-finance/0206-128873-services-de-paiement-umoa-les-fintech-ont-jusqu-au-31-aout-pour-se-regulariser)).
 
 ### DR Congo: 5 Mature
 
@@ -69,8 +69,9 @@ DR Congo's 2018 payments law is in force, the central bank approves non-bank e-m
 
 Eswatini's 2023 payment system act licenses mobile money providers, and since December 2024 all providers must join the national payment switch.
 
+- The directive sets a regulator deadline of 31 March 2027 for payment service providers to migrate low-value CMA cross-border transfers from SADC-RTGS to the TCIB scheme ([source, 2025-03-31](https://www.centralbank.org.sz/wp-content/uploads/2025/04/Eswatini-CMA-Retail-EFT-Payment-Directive-v1.pdf)).
 - The Central Bank of Eswatini Governor said, at the 11 December 2024 launch of Fast Payments on the Eswatini Payment Switch, that participation is mandated for all payment service providers offering local payments, with the remaining participants expected to be live by the end of January 2025 (BIS Review published the speech 2025-01-14) ([source, 2024-12-11](https://www.bis.org/review/r250114f.htm)).
-- The article names three mobile money operators, including MTN MoMo and Instacash, in the interoperable system and the central bank says a new mobile money provider must go through its licensing process, with non-bank providers driving most financial inclusion gains ([source, 2025-11](https://techcabal.com/2025/11/13/how-a-small-country-is-tackling-big-payments-challenges/)).
+- Eswatini Observer reports that DeltaPay has secured a full Mobile Money Service Provider licence from the Central Bank of Eswatini ([source, 2026-05](https://www.eswatiniobserver.com/deltapay-full-mobile-money-licence-eswatini/)).
 - The Central Bank of Eswatini's payments deputy director said the National Payment Systems Act of 2023 sets the bank's powers and the obligations of payment system providers and participants, and that licensing runs now under the bank's mobile money guidelines while detailed regulations are being finalised ([source, 2025-11](https://techcabal.com/2025/11/13/how-a-small-country-is-tackling-big-payments-challenges/)).
 
 ### Ethiopia: 5 Mature
@@ -197,7 +198,7 @@ Algeria's 2023 banking law and 2025 regulation license payment providers that ar
 Angola's 2020 payment system law is in force and since 2022 lets non-bank companies be authorised; no rule to connect providers is known.
 
 - Aviso n.º 1/26 of 28 January 2026 provides that only payment service companies authorised by the Banco Nacional de Angola under Lei n.º 40/20 may act as non-bank acquirers of payment terminals (TPA) and ATMs ([source, 2026-01-28](https://lex.ao/docs/banco-nacional-de-angola/2026/aviso-n-o-1-26-de-28-de-janeiro/)).
-- Aviso n.º 2/22 of 2 February 2022 lets non-bank financial institutions based in Angola provide payment services and defines a payment service company as a non-bank financial institution authorised by the Banco Nacional de Angola, with e-money issuance among the permitted services ([source, 2022-02-02](https://lex.ao/docs/banco-nacional-de-angola/2022/aviso-n-o-2-22-de-02-de-fevereiro/)).
+- Expansão reports that 16 payment service providers, including telecom operators Africell and Unitel, are authorised by BNA to issue e-money ([source, 2024-08](https://www.expansao.co.ao/empresas/detalhe/dezasseis-empresas-autorizadas-pelo-bna-a-emitir-moeda-electronica-62475.html)).
 - Banco Nacional de Angola Aviso n.º 1/26 of 28 January 2026, made under article 6 of Lei n.º 40/20 of 16 December 2020 (Lei do Sistema de Pagamentos de Angola), enters into force on publication and repeals Aviso n.º 15/22 on non-bank acquirers and sub-acquirers ([source, 2026-01-28](https://lex.ao/docs/banco-nacional-de-angola/2026/aviso-n-o-1-26-de-28-de-janeiro/)).
 
 ### Botswana: 4 Operating
@@ -212,6 +213,7 @@ Botswana's electronic payment regulations, amended in April 2026, license paymen
 
 Burundi's 2018 payment system law is in force, and a 2024 regulation licenses non-bank payment institutions; no rule to connect providers is known.
 
+- The central bank's register shows licensed payment institutions that are not banks, including e-money issuers Lumicash, Ecocash and Cashtel, with licence numbers and approval dates ([source, 2026-02-09](https://www.brb.bi/en/node/2928)).
 - Under Règlement n°002/2024 the central bank licenses payment institutions (établissements de paiement), which the framework lists apart from commercial banks and microfinance institutions as operators of e-money platforms, and it requires every licensed payment service provider to be inspected on site at least every two years ([source, 2024](https://www.brb.bi/sites/default/files/2025-11/CADRE%20DE%20SURVEILLANCE%20DE%20SYSTEME%20DE%20PAIEMENT%20%2020%20NOV%202025.pdf)).
 - The framework cites Règlement n°002/2024, revising Règlement n°001/2017 on payment services and payment institutions, which says no one may provide payment services without the central bank's licence; its date within 2024 is not given ([source, 2024](https://www.brb.bi/sites/default/files/2025-11/CADRE%20DE%20SURVEILLANCE%20DE%20SYSTEME%20DE%20PAIEMENT%20%2020%20NOV%202025.pdf)).
 
@@ -227,9 +229,9 @@ Cameroon licenses payment institutions that are not banks under regional rules, 
 
 Cabo Verde's 2018 decree-laws on payments are in force and let the central bank authorise non-bank institutions; no rule to connect providers is known.
 
-- The page states that payment institutions and e-money institutions, financial institutions distinct from banks, are authorised by the Banco de Cabo Verde under Decreto-legislativo n.º 9/2018, and that Correios de Cabo Verde may also issue e-money; it names no licensee and gives the page date 2025-01-01 only as its published date ([source, 2018-11-28](https://www.bcv.cv/pt/SistemadePagamentos/Paginas/SistemadePagamentos.aspx)).
-- The same bulletin's index lists Decreto-legislativo n.º 9/2018, the regime governing access to the activity of payment institutions and electronic money institutions, published 28 November 2018 (its text is not in the part held, so the date is the bulletin's publication date) ([source, 2018-11-28](https://boe.incv.cv/Bulletins/Download/2610)).
-- Decreto-legislativo n.º 7/2018 of 28 November 2018, promulgated 25 November 2018, sets the legal regime for the regulation, management and operation of the Cabo Verdean payment system, requires authorisation by the Banco de Cabo Verde to provide payment services or operate a system (art. 15), and enters into force thirty days after publication ([source, 2018-12](https://boe.incv.cv/Bulletins/Download/2610)).
+- Banco de Cabo Verde's notice describes Decreto-Legislativo 9/2018 of 28 November as the regime governing access to the activity of payment institutions and e-money institutions ([source, 2025-10-09](https://www.bcv.cv/pt/O%20Banco/Sala%20de%20Imprensa/Arquivo/Paginas/Consulta-14-08-2025.aspx)).
+- Aviso n.6/2019 sets minimum capital for payment institutions (2 million escudos for remittance only, 5 million for one service, 10 million for others) and 20 million for e-money institutions ([source, 2019-07-18](https://caboverde24.info/2026/10/14/capital-minimo-trava-novas-empresas-tecnologicas-no-setor-bancario-diz-consultor/)).
+- Banco de Cabo Verde's notice describes Decreto-Legislativo 8/2018 of 28 November as the legal regime for payment services and the issue, distribution and redemption of e-money in Cabo Verde ([source, 2025-10-09](https://www.bcv.cv/pt/O%20Banco/Sala%20de%20Imprensa/Arquivo/Paginas/Consulta-14-08-2025.aspx)).
 
 ### Central African Republic: 4 Operating
 
@@ -311,8 +313,17 @@ Central bank decisions from 2015 license non-bank e-money companies; as of 2026 
 
 Kenya's 2011 payment system act and 2014 regulations authorise mobile money operators; a replacement bill was published for comment in September 2026.
 
+- In a speech published 13 March 2026, the National Bank of Rwanda says the passporting MoU covers payment service providers licensed by the Central Bank of Kenya as home supervisor ([source, 2026-03-13](https://www.bis.org/speeches/20260313-signing-mou-between-central-bank-kenya-and-national-bank-rwanda)).
 - The CBK page states that mobile phone money transfer operators are authorised as Payment Service Providers under the National Payment System Act 2011 and Regulations 2014, in categories including e-money issuer and small money issuer; the page is dated only 2026 (published date used) ([source, 2014](https://web.archive.org/web/20260913085804/https://www.centralbank.go.ke/national-payments-system/)).
 - Bowmans describes the National Payment System Act, Cap. 491A as the current Act, which commenced in 2014 and which the 2026 Bill would repeal; it also refers to current regulations under it on suspension and revocation of licences ([source, 2026-09-30](https://bowmanslaw.com/insights/kenya-national-payment-system-bill-2026-proposes-comprehensive-overhaul-of-the-payments-regulatory-framework/)).
+
+### Liberia: 4 Operating
+
+Liberia's 2014 payment systems act is in force and licensed a non-bank provider by 2026; no rule requiring connection is known.
+
+- The Central Bank of Liberia's Mobile Money Regulations are described as the regulatory framework governing electronic money and mobile-money operators in Liberia, with more than 11 million mobile wallets operating; the document gives no date for the regulations, so its 2024 published date (a year-level proxy) is used ([source, 2024](https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf)).
+- The Central Bank of Liberia enforced its November 2026 restrictions under the National Payment Systems Act of 2014 ([source, 2026-11](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html)).
+- The Central Bank of Liberia describes TipMe Liberia Limited, a non-bank, as a licensed payment service provider subject to the National Payment Systems Act of 2014 ([source, 2026-11](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html)).
 
 ### Libya: 4 Operating
 
@@ -336,7 +347,7 @@ Mauritania's 2021 electronic payments law and 2022 instruction license payment i
 
 - Instruction no. 03/GR/2022 (31 March 2022) defines payment institutions as legal entities licensed by the BCM other than credit institutions, and requires prior BCM licensing (minimum capital and guarantee deposit of 20 million MRU each) for anyone providing payment services in Mauritania ([source, 2022-03-31](https://fintech.bcm.mr/download/instruction_03_gr_2022-2%20Portant%20reglementation%20des%20%C3%A9tablissements%20de%20paiement.pdf)).
 - Loi n°2021-014 (2021) bars anyone except banks from habitual payment-institution activity or e-money issuance and distribution without prior licensing by the Banque Centrale de Mauritanie, so non-bank payment institutions and e-money institutions can be licensed (art. 65, 80; defined art. 64, 75) ([source, 2021-07-05](https://www.droit-afrique.com/uploads/Mauritanie-Loi-2021-14-services-moyens-paiement-electronique.pdf)).
-- The Banque Centrale de Mauritanie issued Instruction no. 03/GR/2022 of 31 March 2022 regulating payment institutions, made under law no. 2021-014 of 5 July 2021 on electronic payment services and instruments ([source, 2022-03-31](https://fintech.bcm.mr/download/instruction_03_gr_2022-2%20Portant%20reglementation%20des%20%C3%A9tablissements%20de%20paiement.pdf)).
+- The Central Bank of Mauritania adopted decisions organising electronic payment services and means, setting daily transfer, withdrawal and balance limits for mobile payment accounts and due-diligence duties on providers ([source, 2024-03-03](https://cridem.org/C_Info.php?article=772923)).
 
 ### Mauritius: 4 Operating
 
@@ -374,8 +385,8 @@ São Tomé and Príncipe's 2018 payment system law lets the central bank license
 Seychelles' 2014 payment system act and 2022 e-money regulations license issuers that are not banks; no rule requiring providers to connect is known.
 
 - The 2025 amendment to regulation 9 sets the conditions on which the Central Bank may license a payment service provider, any company incorporated under the Companies Act, while regulation 17 as amended exempts banks and credit unions only from annual fees, and regulation 20(d) as amended refers to electronic money institutions safeguarding holders' funds at licensed banks ([source, 2025-12-15](https://www.gazette.sc/sites/default/files/2025-12/SI%2099%202025%20No%202%20-%20National%20Payment%20System%20%28Licensing%20and%20Authorisation%29%20%28Amendment%29%20Regulations%202025.pdf)).
-- The 2022 e-money regulations set capital (SCR 1,000,000 initial) and liquidity rules for electronic money issuers other than banks, and treat issuers that are banks, credit unions or other issuers as separate cases, so non-bank issuers operate under them ([source, 2022-12-12](https://www.gazette.sc/sites/default/files/2023-01/SI%20128%202022%20-%20National%20Payment%20System%20%28Electronic%20Money%29%20Regulations%2C%202022.pdf)).
-- The Central Bank of Seychelles made the National Payment System (Licensing and Authorisation) (Amendment) Regulations, 2025 (S.I. 99 of 2025) on 15 December 2025 under the National Payment System Act, 2014 (Act 14 of 2014), amending the 2014 licensing regulations; they take effect on the 30th day after Gazette publication ([source, 2025-12-15](https://www.gazette.sc/sites/default/files/2025-12/SI%2099%202025%20No%202%20-%20National%20Payment%20System%20%28Licensing%20and%20Authorisation%29%20%28Amendment%29%20Regulations%202025.pdf)).
+- The governor says Nebula Fintech Limited, a new non-bank payment service provider, entered the market under the 2022 E-Money Regulations ([source, 2024-01-30](https://www.bis.org/speeches/20240130-launch-nebula-fintech-limited)).
+- The Central Bank of Seychelles framework refers to payment services providers and operators of payment, clearing or settlement systems as operating under the National Payment System Act, which it treats as existing law ([source, 2026-05](https://www.cbs.sc/Downloads/Financial/Regulation%20and%20Supervision/Frameworks/Market%20Conduct%20Supervision%20Framework.pdf)).
 
 ### Somalia: 4 Operating
 
@@ -420,12 +431,6 @@ Lesotho's 2014 payment systems act is in force; a bill to replace it and license
 
 - The Payment Systems Act, 2014 (Act No. 11 of 2014) was published in the Government Gazette on 2014-09-12 and came into operation on publication; it frames interbank payment systems and the issuance and use of payment instruments, defined to include electronic money and electronic payments ([source, 2014-09-12](https://centralbank.org.ls/wp-content/uploads/Payment-Systems-Act-2014-1.pdf)).
 
-### Liberia: 3 Established
-
-Liberia's central bank mobile money regulations were in force in 2024; no source found says whether they license companies that are not banks.
-
-- The Central Bank of Liberia's Mobile Money Regulations are described as the regulatory framework governing electronic money and mobile-money operators in Liberia, with more than 11 million mobile wallets operating; the document gives no date for the regulations, so its 2024 published date (a year-level proxy) is used ([source, 2024](https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf)).
-
 ### Tanzania: 3 Established
 
 Tanzania's 2015 National Payment Systems Act is in force and covers electronic money; no source found says whether non-banks are licensed under it.
@@ -436,8 +441,8 @@ Tanzania's 2015 National Payment Systems Act is in force and covers electronic m
 
 Zambia's 2007 National Payment Systems Act is in force; no source found says whether it licenses companies that are not banks.
 
+- UNDP IRFF lists the National Payment Systems Act among the laws in Zambia's regulatory framework ([source, 2026-06-03](https://irff.undp.org/blog/zambias-digital-approach-crop-index-insurance-and-mobile-payouts)).
 - The Bank of Zambia issued binding directives on 14 September 2024 on charges and fees for electronic money services, with penalties for Electronic Money Institutions that violate them, Zambia Monitor reports ([source, 2024-09-14](https://www.zambiamonitor.com/bank-of-zambia-cracks-down-on-unwarranted-charges-for-electronic-money-services/)).
-- The Bank of Zambia's 2024 e-money charges directives, issued under the National Payment Systems Act 2007 and the Bank of Zambia Act 2022 and binding on all e-money institutions, banks and financial institutions from 2 August 2024, set prohibited and capped e-money fees ([source, 2024-08-02](https://regalert.today/document/directives-on-unwarranted-charges-and-fees-on-electronic-money-services-bca3f339-2d82-4256-967c-905e4917c5f1)).
 
 ### Zimbabwe: 3 Established
 

@@ -8,7 +8,7 @@
    "reach": "non-bank",
    "cap": "",
    "flags": "",
-   "stage_sources": "KEN-006;KEN-002",
+   "stage_sources": "KEN-008;KEN-006;KEN-002",
    "gaps": "No rule held requires mobile money providers and banks to connect to each other or to a national or regional switch.",
    "note": "Counted from the four questions by study-ladder-paymentslaw.py."
   }

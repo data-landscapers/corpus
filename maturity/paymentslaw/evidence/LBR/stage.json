@@ -1,16 +1,17 @@
 {
- "iso3": "LBR",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "3",
-   "standing": "in-force",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBR-001",
-   "gaps": "No source found says the law or rules in force license payment providers or e-money issuers that are not banks, or names one licensed under them.",
-   "note": "Counted from the four questions by study-ladder-paymentslaw.py."
-  }
- ]
+  "iso3": "LBR",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "reach": "non-bank",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBR-001;LBR-003;LBR-004",
+      "gaps": "No rule requiring mobile money providers and banks to connect to each other or to a switch has been found.",
+      "note": "The National Payment Systems Act of 2014 is in force and the Central Bank of Liberia described TipMe Liberia Limited, a non-bank, as a licensed payment service provider in November 2026 (LBR-004), so stage 4. Stage 5 needs a rule requiring connection, and none is held.",
+      "as_at": "2026-12-01"
+    }
+  ]
 }

@@ -8,7 +8,7 @@
    "reach": "non-bank",
    "cap": "",
    "flags": "",
-   "stage_sources": "SYC-005;SYC-003;SYC-004",
+   "stage_sources": "SYC-005;SYC-008;SYC-009",
    "gaps": "No rule held requires mobile money providers and banks to connect to each other or to a national or regional switch.",
    "note": "Counted from the four questions by study-ladder-paymentslaw.py."
   }
