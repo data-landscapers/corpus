@@ -1,14 +1,14 @@
 ---
-title: Guinea-Bissau — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Guinea-Bissau — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: GNB
-ledger_rows: 11
+ledger_rows: 6
 not_held: 2
-record: b34119bae809
+record: 2f0a761b1c04
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -18,8 +18,6 @@ record: b34119bae809
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -80,20 +78,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Regulation of satellite communications networks and services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ARN Lança Consulta Pública sobre Regulamento das Redes e Serviços de Comunicações por Satélite](https://arn.gw/arn-lanca-consulta-publica-sobre-regulamento-das-redes-e-servicos-de-comunicacoes-por-satelite/)** — ARN-TIC, 30 October 2026
-
-Guinea-Bissau's ICT regulator ARN-TIC opened a public consultation on a draft regulation of satellite communications networks and services in October 2026. It sets licensing for satellite networks, gateways, earth stations and terminals, with a decision within 60 working days. Responses are due by 29 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">GwIX, Guinea-Bissau internet exchange point</p>
 
 <div class="bulletin-item" markdown="1">
@@ -125,28 +109,8 @@ Summarised under [Connectivity](#connectivity).
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#data-exchange">Data Exchange</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 </nav>
-
-### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ASYCUDAWorld customs management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DGA e missão técnica do BAD avaliam a execução dos projetos de modernização e formação aduaneira](https://alfandegas.mef.gw/dga-e-missao-tecnica-do-bad-avaliam-a-execucao-dos-projetos-de-modernizacao-e-formacao-aduaneira/)** — Alfândegas da Guiné-Bissau, 13 October 2026
-
-Guinea-Bissau's customs directorate and an African Development Bank technical mission reviewed on 8 October 2026 the migration from SYDONIA++ to SYDONIA World, which is more than 80% complete, under the bank's PAGAP public administration project. The mission recommended installing the remaining modules, and supported a customs training centre in partnership with the national administration school.
-
-</div>
-
-</div>
 
 ### Digital Payments and Fintech
 
@@ -164,44 +128,6 @@ FinTechs reported on 10 November 2026 that the BCEAO raised the maximum mobile w
 
 </div>
 
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health information system (DHIS2)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[HISP to help strengthen Guinea-Bissau's national DHIS2-based health management information system](https://dhis2.org/hisp-to-strengthen-guinea-bissaus-national-dhis2-system/)** — DHIS2, 6 October 2026
-
-The HISP Centre at the University of Oslo and Saudigitus (HISP Mozambique) signed an agreement, announced on 6 October 2026, to help Guinea-Bissau's National Institute of Public Health (INASA) strengthen its DHIS2-based national health information system. The work, coordinated by the UN Development Programme and financed by the Global Fund, covers data quality, dashboards and new HIV and tuberculosis patient-tracking tools. No amount or duration is given.
-
-</div>
-
-</div>
-
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-</nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africa AI Governance Index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Guinea-Bissau](https://www.aipolicy.africa/country-profiles/guinea-bissau)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Guinea-Bissau scored 0.53 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 49 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Regional Integration (1.30) and its weakest is Strategy and Vision (0.10).
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -209,20 +135,6 @@ Guinea-Bissau scored 0.53 out of 4 on the Africa AI Governance Index 2026, in th
 </nav>
 
 ### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Plans and Projects Information System (SIPP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[26 técnicos capacitados para reforçar o acompanhamento dos projetos de desenvolvimento na Guiné-Bissau](https://www.imvf.org/2026/10/20/26-tecnicos-capacitados-para-reforcar-o-acompanhamento-dos-projetos-de-desenvolvimento-na-guine-bissau/)** — Instituto Marquês de Valle Flôr (IMVF), 20 October 2026
-
-The Boa Governação project trained 26 regional planning delegates, regional secretaries and civil-society staff in Bissau on 1-3 September 2026 to enter and update data in Guinea-Bissau's Plans and Projects Information System (SIPP). Anyone can consult the system's public side to see regional development plans, ongoing projects and who runs them.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
