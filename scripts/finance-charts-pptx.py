@@ -25,6 +25,8 @@ row's `source_kind` through `outputs/non-state-finance/all-nonstate.csv` (deal t
 7. The same two measures on one bivariate map.
 8. National budgets (2026-12-01): what states budget for, by topic and year; which ministries hold it,
    sector by topic; which states budget most, with per head and share of GDP.
+9. The sectors digital finance leaves behind: social protection, agriculture, local government and the
+   environment against all digital finance, all sources (2026-12-01).
 
 Default output: `Claude outputs/all-finance-deck-{today}.pptx`. Needs `python-pptx`. The subtitles
 carry fixed claims: the script prints a WARNING when the data no longer supports one.
@@ -946,8 +948,72 @@ for i, c in enumerate(ctop):
         text(s, COLX[k] + tw + 0.06, y, 0.6, RH3, fmt(d[c]), 11, color=INK if hi else INK2, bold=hi, anchor=MSO_ANCHOR.MIDDLE)
 print("budgets: thin", THIN, "| top", [(c, round(avg[c])) for c in ctop[:5]], "| per head", lead_h, "| GDP", lead_g)
 
+# --- B4: the sectors digital finance leaves behind (Bill, 2026-12-01): all sources, against the whole ---
+NEG = [("Social protection", "Social protection", "8A8A80"), ("Agriculture, fisheries and rural development", "Agriculture", "5C5C55"),
+       ("Local and territorial government", "Local government", "2E2E2A"), ("Environment", "Environment", ACCENT)]
+st_ = collections.defaultdict(lambda: collections.defaultdict(float))
+for r in INYEARS: st_[r["sector"]][r["type"]] += usd(r)
+ALL = sum(sum(d.values()) for d in st_.values())
+negv = {k: sum(st_[k].values()) for k, _, _ in NEG}
+negp = sum(negv.values()) / ALL
+bud_c = {k: len({c for c in bcy if any(r["sector"] == k for r in BUD if r["country"] == c)}) for k, _, _ in NEG}
+env_b = st_["Environment"]["budget"]
+if negp > 0.02:
+    print(f"WARNING: neglected-sectors slide subtitle: share {negp:.1%}, environment budget {env_b:,.0f}")
+s = prs.slides.add_slide(BLANK)
+frame(s, "The sectors digital finance leaves behind",
+      f"Social protection, agriculture, local government and the environment together get {100 * negp:.1f}% of digital "
+      f"finance. States budget US${env_b:,.0f} million for the environment's digital needs, across three years and all of Africa.",
+      f"All sources, {YEARS[0]} to {YEARS[-1]}, as recorded to {AS_AT}; commitments, not disbursements. Sector: the "
+      "ministry or agency a budget line sits with, or the sector a commitment serves.")
+# left: 1,000 squares, each a thousandth of all digital finance; the four sectors last, in their own colours
+GCOL, GROW, SQ, GAP = 40, 25, 0.13, 0.025
+GX0, GY0 = 0.6, 2.05
+counts = [max(1, round(1000 * negv[k] / ALL)) for k, _, _ in NEG]
+cols = ["D8D5CC"] * (1000 - sum(counts))
+for (k, _, col), n_ in zip(NEG, counts): cols += [col] * n_
+for i, col in enumerate(cols):
+    r_, c_ = divmod(i, GCOL)
+    q = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(GX0 + c_ * (SQ + GAP)), Inches(GY0 + r_ * (SQ + GAP)), Inches(SQ), Inches(SQ))
+    q.fill.solid(); q.fill.fore_color.rgb = rgb(col); q.line.fill.background(); q.shadow.inherit = False
+text(s, GX0, GY0 + GROW * (SQ + GAP) + 0.05, 4.2, 0.3,
+     f"Each square: a thousandth of all digital finance, US${ALL / 1000:,.0f} million", 11, color=FAINT)
+text(s, GX0 + GCOL * (SQ + GAP) - 2.6, GY0 + GROW * (SQ + GAP) + 0.03, 2.6, 0.3,
+     f"These four: {sum(counts)} squares", 12, color=ACCENT, bold=True, align=PP_ALIGN.RIGHT)
+# right: each sector, its total by source, and how many states budget for it at all
+RX0, RY0, RW_ = 7.15, 2.05, 3.3
+text(s, RX0, RY0 - 0.02, 3.0, 0.28, "US$ millions, 2024 to 2026", 11, color=FAINT, bold=True)
+text(s, 11.2, RY0 - 0.02, 1.55, 0.28, "States budgeting", 11, color=FAINT, bold=True, align=PP_ALIGN.RIGHT)
+nmax = max(negv.values())
+src4 = ["budget", "aid", "other African finance", "other non-African finance"]
+for i, (k, lbl, col) in enumerate(NEG):
+    y = RY0 + 0.45 + i * 0.95
+    sw = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(RX0), Inches(y + 0.06), Inches(0.2), Inches(0.2))
+    sw.fill.solid(); sw.fill.fore_color.rgb = rgb(col); sw.line.fill.background(); sw.shadow.inherit = False
+    env = k == "Environment"
+    text(s, RX0 + 0.3, y, 3.5, 0.32, lbl, 16, color=ACCENT if env else INK, bold=True)
+    text(s, 11.2, y, 1.55, 0.32, [(f"{bud_c[k]}", {"bold": True, "size": 16}), (f" of {len(bcy)}", {"color": FAINT})],
+         13, align=PP_ALIGN.RIGHT)
+    x = RX0 + 0.3
+    for t in src4:
+        v = st_[k][t]
+        if v < 0.5: continue
+        w = RW_ * v / nmax
+        b_ = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y + 0.4), Inches(w), Inches(0.26))
+        b_.fill.solid(); b_.fill.fore_color.rgb = rgb(SRC_COL[t]); b_.line.color.rgb = rgb(PAPER); b_.line.width = Pt(1)
+        b_.shadow.inherit = False
+        x += w
+    text(s, x + 0.08, y + 0.38, 1.0, 0.3, f"{negv[k]:,.0f}", 13, color=INK, bold=True)
+x = RX0 + 0.3; y = RY0 + 0.45 + 4 * 0.95 + 0.02                    # source key, only those present
+for t in [t for t in src4 if any(st_[k][t] >= 0.5 for k, _, _ in NEG)]:
+    sw = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y + 0.05), Inches(0.16), Inches(0.16))
+    sw.fill.solid(); sw.fill.fore_color.rgb = rgb(SRC_COL[t]); sw.line.fill.background(); sw.shadow.inherit = False
+    lb = NAMES[t].replace("National budgets", "Budgets")
+    text(s, x + 0.22, y, 1.4, 0.26, lb, 10.5, color=INK2); x += 0.22 + 0.068 * len(lb) + 0.2
+print("neglected:", {l: round(negv[k]) for k, l, _ in NEG}, f"{negp:.2%}", "| budgeting states", bud_c, "| squares", counts)
+
 # Bill's running order (2026-11-24; sources before uses, v3 of 2026-11-25): the whole picture, then the rise and its reality check
-ORDER = ["Corpus joins up", "Where the data comes from", "Where the money comes from", "Who the money comes from", "Where the money goes", "Who pays for what", "The foundations", "The rise of African finance", "But the rise", "Where the money lands", "What states budget for", "Digital budgets sit across government", "Which states budget most"]
+ORDER = ["Corpus joins up", "Where the data comes from", "Where the money comes from", "Who the money comes from", "Where the money goes", "Who pays for what", "The foundations", "The rise of African finance", "But the rise", "Where the money lands", "What states budget for", "Digital budgets sit across government", "Which states budget most", "The sectors digital finance leaves behind"]
 lst = prs.slides._sldIdLst
 rank = [next((i for i, t in enumerate(ORDER) if sl.shapes[0].text_frame.text.startswith(t)), 99) for sl in prs.slides]
 ids = list(lst)
