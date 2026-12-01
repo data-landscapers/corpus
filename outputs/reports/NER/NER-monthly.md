@@ -1,14 +1,14 @@
 ---
-title: Niger — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+title: Niger — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: NER
-ledger_rows: 16
+ledger_rows: 8
 not_held: 1
-record: cf0b9b94cb72
+record: 31cfc31b6814
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -18,8 +18,6 @@ record: cf0b9b94cb72
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -36,20 +34,6 @@ record: cf0b9b94cb72
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National e-commerce strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lancement de l'atelier sur le commerce électronique](https://www.commerce-industrie.gouv.ne/?p=3463)** — Ministère du Commerce et de l'Industrie (Niger), 27 October 2026
-
-Niger's Ministry of Commerce and Industry opened a three-day pre-validation workshop on 26 October 2026. The workshop concerns its national e-commerce strategy. The strategy aims to use digital means to support financial and social inclusion. It also aims to make Niger a major West African e-commerce actor by 2035.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital transformation, AI and data sovereignty programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -63,20 +47,6 @@ Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million,
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AES-Togo customs data exchange</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sahel Confederation, Togo Set January 2027 Deadlines for Customs Data Coordination](https://www.ecofinagency.com/news-services/2110-59979-sahel-confederation-togo-set-january-2027-deadlines-for-customs-data-coordination)** — Ecofin Agency, 21 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Customs directors of Burkina Faso, Mali, Niger and Togo, meeting in Ouagadougou on 15-16 October 2026, set 1 January 2027 for national company lists to support a regional identification code and 31 January for a technical unit to supervise interconnected customs data. Nine of the 18 recommendations from their 2025 meeting have been implemented, six are under way and three are outstanding.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -125,60 +95,8 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
-<a href="#connectivity">Connectivity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
-
-### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">In Guezzam to Arlit-Agadez fibre link with Algeria</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Coopération Niger-Algérie : arrivée du ministre Hamani Kargné à Agadez pour le lancement des travaux d'interconnexion par fibre optique](https://mcnti.gouv.ne/cooperation-niger-algerie-arrivee-du-ministre-hamani-kargne-a-agadez-pour-le-lancement-des-travaux-dinterconnexion-par-fibre-optique/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Niger's communications ministry reported its minister's arrival at Agadez on 5 October with an Algerian delegation, describing the mission as the launch of fibre interconnection works between the two countries; the ceremony itself is summarised above.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'Algérie et le Niger lancent l'exploitation de la dorsale transsaharienne à fibre optique](https://algerie-eco.com/2026/10/06/lalgerie-et-le-niger-lancent-lexploitation-de-la-dorsale-transsaharienne-a-fibre-optique/)** — Algérie Eco (reporting Algérie Presse Service), 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-The Algerian account of the Assamaka ceremony, summarised above, says the link was built by Algerie Telecom and Niger Telecom, starts at 100 Gbps and can be expanded as traffic grows.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Niger-Algérie : lancement à Assamaka de l'exploitation de la dorsale transsaharienne à fibre optique](https://anp.ne/niger-algerie-lancement-a-assamaka-de-lexploitation-de-la-dorsale-transsaharienne-a-fibre-optique/)** — Agence Nigérienne de Presse, 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
-
-Niger and Algeria launched operation of the fibre link between In Guezzam and the Arlit-Agadez region at a ceremony at Assamaka, on the border, on 6 October, chaired by the two communications ministers. Algeria's account gives a starting capacity of 100 Gbps.
-
-</div>
-
-</div>
-
-### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tier III national data centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Visite technique du chantier du datacenter national](https://ansi.ne/?p=1698)** — Agence Nationale pour la Société de l'Information, 29 October 2026
-
-Niger's national information society agency ANSI inspected the site of the national data centre on 29 October 2026, which was still under construction. ANSI says the centre will host and secure the public administration's data and applications. No completion date, cost or contractor was published.
-
-</div>
-
-</div>
 
 ### Cybersecurity
 
@@ -199,54 +117,10 @@ A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the com
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 </nav>
 
-### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National identity card holders</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sensibilisation en matière de l'état civil et d'identification des personnes : La Caravane nationale fait halte à Niamey pour clôturer sa campagne](https://www.lesahel.org/sensibilisation-en-matiere-de-letat-civil-et-didentification-des-personnes-la-caravane-nationale-fait-halte-a-niamey-pour-cloturer-sa-campagne/)** — Le Sahel, 7 October 2026
-
-The national civil registration and identification awareness caravan ended in Niamey on 6 and 7 October 2026. It closed with a workshop run by the World Bank-funded WURI programme. The director general of territorial administration said fewer than 3 million people hold a national identity card. About 13 million are obliged to have one.
-
-</div>
-
-</div>
-
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile-money payment at the vehicle one-stop shop</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guichet Unique Automobile: SONILOGA ouvre le paiement de ses prestations à Airtel Money](https://www.actuniger.com/societe/22417-guichet-unique-automobile-soniloga-ouvre-le-paiement-de-ses-prestations-a-airtel-money)** — ActuNiger, 2 October 2026
-
-The operator of Niger's vehicle one-stop shop began accepting Airtel Money for some of its services on 1 October, through an app or an offline USSD code. The transport ministry presented it as a way to trace public revenue.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitalisation des services : SONILOGA s’associe à Amana pour élargir les options de paiement numérique au GUAN](https://actuniger.com/societe/digitalisation-des-services-soniloga-sassocie-a-amana-pour-elargir-les-options-de-paiement-numerique-au-guan.html)** — Actu Niger, 13 November 2026
-
-Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 November 2026. Users of the Guichet unique automobile (GUAN) can now pay its fees remotely through the AmanaTa app. SONILOGA says this traces payments and secures state revenue from vehicle import, clearance and registration.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -262,55 +136,15 @@ iFUTUR announced that its iMoney services have been connected to the BCEAO insta
 
 </div>
 
-### Registries
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Niamey addressing geoportal</p>
+<p class="monthly-story__name">Mobile-money payment at the vehicle one-stop shop</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[À propos - Géoportail de Niamey](http://www.modernisation-villes.ne/geoportail/pages/about.html)** — Agence de Modernisation des Villes (AMV), Niger, 17 October 2026
+**[Digitalisation des services : SONILOGA s’associe à Amana pour élargir les options de paiement numérique au GUAN](https://actuniger.com/societe/digitalisation-des-services-soniloga-sassocie-a-amana-pour-elargir-les-options-de-paiement-numerique-au-guan.html)** — Actu Niger, 13 November 2026
 
-Niger's urban modernisation agency runs an online addressing geoportal for Niamey. It is meant to give the capital a modern street-address system that residents, visitors and public services can all use.
-
-</div>
-
-</div>
-
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">DUNE-RH education human resources platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Niger : Ministère de l'Éducation Nationale : Niamey](https://wassika.com/niger-ministere-de-leducation-nationale/)** — Wassika, 15 October 2026
-
-Niger's education minister Élisabeth Shérif chaired a meeting on 14 October 2026 that reviewed the ministry's digital platforms, including the DUNE-RH human-resources system and online training tools, and its draft 2025-2026 statistical yearbook. Data security was also discussed.
-
-</div>
-
-</div>
-
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-</nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Niger](https://www.aipolicy.africa/country-profiles/niger)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Niger scored 0.73 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 42 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Regional Integration (1.11) and its weakest is Implementation and Impact (0.10); the profile records no AI strategy and the data protection authority dissolved in June 2026.
+Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 November 2026. Users of the Guichet unique automobile (GUAN) can now pay its fees remotely through the AmanaTa app. SONILOGA says this traces payments and secures state revenue from vehicle import, clearance and registration.
 
 </div>
 
