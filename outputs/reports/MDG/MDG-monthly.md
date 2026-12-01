@@ -1,14 +1,14 @@
 ---
-title: Madagascar — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Madagascar — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: MDG
-ledger_rows: 38
+ledger_rows: 20
 not_held: 5
-record: 4d211d7dcecd
+record: 8ef4cf62f9fa
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -22,8 +22,6 @@ record: 4d211d7dcecd
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -39,20 +37,6 @@ record: 4d211d7dcecd
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open Government Partnership readhesion</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gouvernement ouvert : Madagascar à trois points du seuil requis](https://midi-madagasikara.mg/gouvernement-ouvert-madagascar-a-trois-points-du-seuil-requis/)** — Midi Madagasikara, 9 October 2026
-
-Madagascar scores 9 of 16 points against the 12 it needs to rejoin the Open Government Partnership, which it first joined in 2016. A colloquium is drafting commitments for a national action plan for 2026 to 2030.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -94,23 +78,21 @@ Madagascar's Conseil d'État said a preliminary study on simplifying administrat
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Access to information bill (projet de loi n 017/2025)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Accès à l'information publique : le ministère de la Communication peine toujours à convaincre – Madagascar-Tribune.com](https://www.madagascar-tribune.com/Acces-a-l-information-publique-le-ministere-de-la-Communication-peine-toujours.html)** — Madagascar-Tribune, 14 November 2026
+
+Madagascar's National Assembly put off the vote on access-to-public-information bill 17/2025, set for 13 November 2026, with no new date. A parliamentary source said some provisions still need discussion. Civil society has sought the law since 2008.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Bill on electronic communications and digital infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Madagascar Has 80% 4G Coverage, Yet Mobile Internet Remains Out of Reach for Most](https://www.ecofinagency.com/news/0210-59411-madagascar-has-80-4g-coverage-yet-mobile-internet-remains-out-of-reach-for-most)** — Ecofin Agency, 2 October 2026
-
-Madagascar's bill on electronic communications and digital infrastructure, submitted on 28 August, still waits for examination by the National Assembly. The article sets it against a market where 4G covers about 80 per cent of the population while mobile internet use stays low.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[ACCÈS À INTERNET - Une nouvelle législation en faveur des investissements](https://www.lexpress.mg/2026/10/acces-internet-une-nouvelle-legislation.html)** — L'Express de Madagascar, 27 October 2026
-
-Madagascar's government filed bill 040/2026 on electronic communications and digital infrastructure on 28 August 2026. Its vote was adjourned in the previous session, and it was not yet on the National Assembly's agenda for the new session. Article 111 would guarantee operators stable legal, tax, customs and financial regimes for the term of their licence.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -126,33 +108,11 @@ Madagascar's government withdrew bill 040/2026 on electronic communications from
 
 <p class="monthly-story__name">Cybercrime bill overhauling the 2014 law</p>
 
-<div class="bulletin-item" markdown="1">
-
-**[Lutte contre la cybercriminalité: les Parlementaires réexaminent le projet de loi](https://newsmada.com/2026/10/24/lutte-contre-la-cybercriminalite-les-parlementaires-reexaminent-le-projet-de-loi/)** — Newsmada, 24 October 2026
-
-Madagascar's 96-article cybercrime bill n° 042/2026, which would replace the 2014 law and was postponed at September's extraordinary session, returns to committee in the National Assembly on 2 November. Contested provisions include article 75, giving a new digital investigation unit (UPIN) permanent direct access to operators' systems with fines of 100 to 500 million ariary for refusal, and article 52 on criminal liability for administrators of pages and groups; the access-to-public-information bill n° 017/2025 is also on the session's agenda.
-
-</div>
-
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[TÉLÉCOMMUNICATIONS - Le gouvernement réexamine le projet de loi sur le numérique](https://www.lexpress.mg/2026/11/telecommunications-le-gouvernement.html)** — L’Express de Madagascar, 24 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Access to information bill (projet de loi n 017/2025)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Accès à l'information publique : le ministère de la Communication peine toujours à convaincre – Madagascar-Tribune.com](https://www.madagascar-tribune.com/Acces-a-l-information-publique-le-ministere-de-la-Communication-peine-toujours.html)** — Madagascar-Tribune, 14 November 2026
-
-Madagascar's National Assembly put off the vote on access-to-public-information bill 17/2025, set for 13 November 2026, with no new date. A parliamentary source said some provisions still need discussion. Civil society has sought the law since 2008.
 
 </div>
 
@@ -176,47 +136,9 @@ Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unique mobile internet penetration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GSMA: Digital Reforms Could Connect 1.12 million More People in Madagascar and Add MGA 4.1 trillion to GDP by 2031](https://www.gsma.com/newsroom/press-release/gsma-digital-reforms-could-connect-1-12-million-more-people-in-madagascar-and-add-mga-4-1-trillion-to-gdp-by-2031/)** — GSMA, 16 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-A GSMA report launched in Antananarivo says four reforms could bring about 1.13 million more people in Madagascar onto mobile internet and add MGA 4.1 trillion to GDP by 2031: cheaper smartphones through lower levies and duties, a costed rural connectivity plan, lower sector taxes, and voice services in Malagasy. Unique mobile internet penetration was 14.3% in 2025. A companion GSMA report finds spectrum pricing and licensing reform across Africa could add more than US$120 billion to GDP between 2026 and 2035.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Taxes on entry smartphones and mobile services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Obstacles à l'accès à internet - 47% du coût d'un smartphone sont constitués de taxes](https://fr.allafrica.com/stories/202610170043.html)** — Midi Madagasikara (via allAfrica), 17 October 2026
-
-At the launch of a GSMA report on Madagascar's digital economy, operators said taxes make up 47% of the cost of an entry-level smartphone, including a 6% copyright duty. Mobile services also carry an 8% excise duty.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[TECHNOLOGIE - Deux Malgaches sur dix connectés à Internet](https://www.lexpress.mg/2026/10/technologie-deux-malgaches-sur-dix.html)** — L'Express de Madagascar, 17 October 2026
-
-Only about two in ten people in Madagascar use the internet, although 3G and 4G networks cover more than 80% of the population. Operators blame the cost of handsets, and the 2026 finance law keeps the taxes on them.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -246,28 +168,10 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 </div>
 
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Centre de lutte contre la cybercriminalite (CLCC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SENSIBILISATION - La prévention de la cybercriminalité se renforce](https://www.lexpress.mg/2026/10/sensibilisation-la-prevention-de-la.html)** — L'Express de Madagascar, 22 October 2026
-
-Madagascar's digital development ministry handed computers on 21 October 2026 to the Centre de lutte contre la cybercriminalité, which resumed work in June 2026 after an interruption, for its teams in all 24 regions. Under a responsible cyber-citizenship programme, regional staff are to be trained to detect offences on social media; the centre's coordinator said awareness comes first, with sanctions possible for those who persist.
-
-</div>
-
-</div>
-
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -292,61 +196,17 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 
 </div>
 
-### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MVola mobile money platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INCLUSION FINANCIÈRE - La digitalisation et les services financiers à démocratiser](https://www.lexpress.mg/2026/10/inclusion-financiere-la-digitalisation.html)** — L'Express de Madagascar, 3 October 2026
-
-Madagascar's Mvola has made merchant payments free for customers, with the merchant bearing the fee. The mobile money operator reports close to 4 million users, more than 60,000 cashpoints and more than 50,000 merchants accepting payment.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Antananarivo market fee digitalisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Madagascar: Commune Urbaine d'Antananarivo - Coup d'envoi de la digitalisation des marchés](https://fr.allafrica.com/stories/202610080562.html)** — Midi Madagasikara (allAfrica), 8 October 2026
-
-Antananarivo's urban commune began digitalising its markets: traders are registered on tablet and issued chip and QR cards debited by collectors' payment terminals in place of paper tickets. Markets bring the commune MGA 7 to 9 billion a year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Development fund cash-transfer payments by mobile money and QR code</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La sélection des prestataires de services de transfert monétaires par mobile money](https://www.fid.mg/la-selection-des-prestataires-de-services-de-transfert-monetaires-par-mobile-money-n05-2026-aon-fid-dg-eager-26-03-11-2026/)** — Fonds d'Intervention pour le Développement (FID), 9 October 2026
-
-Madagascar's development intervention fund FID is tendering for mobile-money providers to pay social cash transfers, in seven lots, under World Bank procurement rules. Bids close on 3 November 2026.
-
-</div>
-
-</div>
-
 ### Registries
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Registre Social Unique (RSU)</p>
+<p class="monthly-story__name">Civil status and education project (OIF)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Recrutement d'un cabinet pour la conception, le développement et l'accompagnement du système d'information du Registre Social Unique – MIS RSU](https://calloffre.com/ao/recrutement-d-un-cabinet-pour-le-developpement-mis-du-rsu-1f8490a0-9624-4ba1-808f-03f2d408e19e)** — Ministère de la Population et des Solidarités (via Calloffre), 15 October 2026
+**[Enregistrement des naissances : L’inscription scolaire comme levier](https://midi-madagasikara.mg/enregistrement-des-naissances-linscription-scolaire-comme-levier/)** — Midi Madagasikara, 30 November 2026
 
-Madagascar's Ministry of Population and Solidarity sought a firm on 15 October 2026 to design and build the information system for its single social registry. The work is funded by an IDA credit under the social safety nets and resilience project. Expressions of interest closed on 29 October 2026.
+A report of 30 November 2026 describes an OIF project in Madagascar for 2026-2027. It would use school enrolment to register children whose births were never recorded. The education ministry says a missing birth certificate blocks entry to exam classes. The report also notes a mapping of digital civil-registration initiatives.
 
 </div>
 
@@ -354,61 +214,27 @@ Madagascar's Ministry of Population and Solidarity sought a firm on 15 October 2
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electoral roll reconstitution</p>
+<p class="monthly-story__name">Mapping of civil-registry digitisation initiatives</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Enregistrement des naissances : L’inscription scolaire comme levier](https://midi-madagasikara.mg/enregistrement-des-naissances-linscription-scolaire-comme-levier/)** — Midi Madagasikara, 30 November 2026
+
+Summarised under [Registries](#registries).
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
-**[REFONTE DE LA LISTE ÉLECTORALE - Plus de sept millions d’électeurs inscrits](https://www.lexpress.mg/2026/10/refonte-de-la-liste-electorale-plus-de.html)** — L'Express de Madagascar, 17 October 2026
+**[IDENTITÉ - L’état civil numérique face au défi de la coordination](https://www.lexpress.mg/2026/11/identite-letat-civil-numerique-face-au.html)** — L'Express de Madagascar, 30 November 2026
 
-Madagascar's electoral commission has provisionally registered 7,163,714 adults on its rebuilt electoral roll, 93% of them through door-to-door visits. Missing identity cards and birth certificates are slowing enrolment, and the roll is due to be final by the end of April 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Taxpayer register and NIFonline</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Immatriculation sur Nifonline — Espace contribuable](https://web.archive.org/web/20260214215556/https://hetraonline.impots.mg/Accueil/papier_inscri)** — Direction Générale des Impôts (Madagascar), 17 October 2026
-
-Madagascar's tax directorate lets taxpayers apply for a tax identification number online through NIFONLINE. The page lists the documents individuals and companies must then present in person.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric electoral list</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liste électorale biométrique: la Ceni et ses partenaires préparent le terrain](https://newsmada.com/2026/10/24/liste-electorale-biometrique-la-ceni-et-ses-partenaires-preparent-le-terrain/)** — Newsmada, 24 October 2026
-
-Madagascar's electoral commission (CENI) received IT equipment worth US$750,000 from Japan and UNDP on 23 October 2026. The kit is for processing and securing voter data ahead of a biometric roll. The roll now being rebuilt is still alphanumeric; over 7.16 million citizens had registered against a target of 14 million. Five local radio stations also received equipment for civic education.
+Madagascar's national civil-registration and identity centre (CNECI) and its data-protection commission (CMIL) launched a mapping of digital civil-registration initiatives on 27 November 2026. The mapping, supported by the OIF, runs to March 2027 and addresses initiatives that are not coordinated. A separate OIF project for 2026-2027 registers unregistered children when they enrol at school.
 
 </div>
 
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MPIANATRA school management platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Du contenu à la gestion : Madagascar accélère la numérisation de son système éducatif](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/du-contenu-a-la-gestion-madagascar-accelere-la-numerisation-de-son-systeme-educatif)** — wearetech.africa, 26 October 2026
-
-Madagascar's digital development ministry launched MPIANATRA, a school-management platform for tracking pupils' progress, on 24 October 2026; its deployment in public schools is still to be studied. It follows the NUIS single pupil identifier, piloted with about 180,000 pupils since May.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -425,48 +251,6 @@ Madagascar's Ministry of Water, Sanitation and Hygiene launched a monitoring and
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Torohy tax-administration corruption reporting platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LUTTE CONTRE LA CORRUPTION - Le colonel Randrianirina appelle le fisc à sévir](https://www.lexpress.mg/2026/10/lutte-contre-la-corruption-le-colonel.html)** — L'Express de Madagascar, 10 October 2026
-
-Madagascar's tax directorate launched Torohy on 9 October, a platform for the public to report corruption in the tax administration. The head of state asked for the same at customs and the treasury.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Pasipaoro online passport application portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ADMINISTRATION – Le site de demande de passeport en ligne en cours de test, selon le ministère en charge du Développement numérique](https://www.2424.mg/administration-le-site-de-demande-de-passeport-en-ligne-en-cours-de-test-selon-le-ministere-en-charge-du-developpement-numerique/)** — 2424.mg, 11 October 2026
-
-Madagascar's digital ministry said its online passport application portal is being tested. Applicants will be able to file, pay and track a first application, renewal or replacement online, while biometric capture and signature remain in person; no launch date was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">i-Fanagna asset declaration platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lutte contre la corruption: le Bianco lance i-Fanagna, une plateforme numérique de déclaration de patrimoine](https://www.2424.mg/news/lutte-contre-la-corruption-le-bianco-lance-i-fanagna-une-plateforme-numerique-de-declaration-de-patrimoine)** — 2424.mg, 31 October 2026
-
-Madagascar's anti-corruption bureau BIANCO launched i-Fanagna, a platform for filing asset and economic-interest declarations remotely (reported October 2026). BIANCO will also use it to track illicit financial flows. The African Development Bank financed it through the PREGODI governance-by-digitalisation project.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -534,34 +318,6 @@ Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated publ
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Madagascar](https://www.aipolicy.africa/country-profiles/madagascar)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Madagascar scored 0.63 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 47 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Infrastructure and Data (1.11) and its weakest is Implementation and Impact (0.00); it takes top marks for its data protection law and Malabo Convention ratification but has no AI strategy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Anonymisation tool for magistrates' use of AI</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[JUSTICE – Un logiciel d’anonymisation pour permettre aux magistrats d’utiliser l’IA sans exposer les données des justiciables](https://www.2424.mg/justice-un-logiciel-danonymisation-pour-permettre-aux-magistrats-dutiliser-lia-sans-exposer-les-donnees-des-justiciables/)** — 2424.mg, 17 October 2026
-
-Madagascar's Conseil d'État has given all magistrates software that removes litigants' personal data from case files before any AI tool is used, presented at an AI workshop at the Cour suprême on 15-16 October 2026. Built without public money, it is the first step of a Conseil d'État and ENMG programme training magistrates to use consumer AI tools, under the personal data protection law.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Customs e-Tariff platform and chatbot</p>
 
 <div class="bulletin-item" markdown="1">
@@ -584,35 +340,13 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Vocational training ministry and Orange digital-skills partnership</p>
+<p class="monthly-story__name">Regional Digital Centers (DECIM)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Madagascar Partners with Orange to Strengthen Digital Skills and Vocational Training](https://techafricanews.com/2026/10/14/madagascar-orange-digital-skills-vocational-training/)** — Tech Africa News, 14 October 2026
+**[Madagascar mise sur les Digital Centers pour renforcer les compétences numériques des jeunes](https://www.wearetech.africa/fr/fils/actualites/tech/madagascar-mise-sur-les-digital-centers-pour-renforcer-les-competences-numeriques-des-jeunes)** — wearetech.africa, 30 November 2026
 
-Madagascar's Ministry of Technical Education and Vocational Training signed a partnership with Orange Madagascar on 8 October on digital-skills training and matching vocational courses to labour-market demand. No budget or targets were given.
-
-</div>
-
-</div>
-
-## Inclusion
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#access-to-services">Access to services</a>
-</nav>
-
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Assembly online public consultations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Consultations Publiques](https://parlement.mg/consultations/)** — Assemblée nationale de Madagascar, 17 October 2026
-
-Madagascar's National Assembly runs an online portal for public consultations on bills. Past consultations include the 2026 electoral code reform, an environment bill and national budget priorities for 2026.
+Construction of a Digital Center funded by the World Bank's DECIM project began in Antsiranana on 28 November 2026, two weeks after Mahajanga. Four more centres are in preparation. The report cites the World Bank estimate that 230 million jobs in Africa will need digital skills by 2030.
 
 </div>
 
@@ -622,8 +356,6 @@ Madagascar's National Assembly runs an online portal for public consultations on
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
@@ -637,36 +369,6 @@ Madagascar's National Assembly runs an online portal for public consultations on
 **[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
 
 Madagascar's statistics institute INSTAT held a five-day workshop in Antananarivo from 16 to 20 November 2026, with UNECA technical support and UNFPA funding. It trained census teams on digital tools for the fourth population and housing census, including quality-control dashboards, tablet-based collection and data security. INSTAT says this will be the country's first census run entirely with digital tools.
-
-</div>
-
-</div>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Publication of budget information</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FINANCES PUBLIQUES - Les informations budgétaires accessibles au public](https://www.lexpress.mg/2026/10/finances-publiques-les-informations.html)** — L'Express de Madagascar, 8 October 2026
-
-Madagascar's economy and finance ministry plans to publish more budget information and widen citizen participation after an International Budget Partnership assessment of 2024-2025 scored the country below 61 out of 100. The Court of Audit says it will resume publishing the budget settlement law document in 2027, interrupted since 2020. The exact score is not given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cour de cassation online case-law database</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Justice: 595 arrêts sélectionnés pour enrichir la jurisprudence](https://newsmada.com/2026/10/31/justice-595-arrets-selectionnes-pour-enrichir-la-jurisprudence/)** — Newsmada, 31 October 2026
-
-Madagascar's Court of Cassation selected 595 of its 3,104 rulings from 2019 to 2022 for its online case-law platform, on 29 October 2026. The work was supported by UNDP. The platform, jurisprudence.justice.gov.mg, has held 1,003 rulings since its launch on 30 May 2025.
 
 </div>
 
