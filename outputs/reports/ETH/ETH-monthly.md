@@ -1,14 +1,14 @@
 ---
-title: Ethiopia — News, Oct – Nov 2026
-compiled: 2026-11-29
-period: 2026-10-01 to 2026-11-29
+title: Ethiopia — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: ETH
-ledger_rows: 47
+ledger_rows: 27
 not_held: 5
-record: 7550b98989e9
+record: e970b79d1279
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -35,34 +35,14 @@ record: 7550b98989e9
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
-
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Financial Inclusion Strategy III (2026-2030)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[High Digital Transaction Costs, Fraud Gaps Threaten Ethiopia’s Financial Inclusion Targets: Report](https://www.thereporterethiopia.com/53174/)** — The Reporter, 3 October 2026
-
-An assessment of Ethiopia's second financial inclusion strategy found adult account ownership at 66 per cent in 2025 against a 70 per cent target, with some banks charging up to 11 per cent for transfers to mobile wallets. Only 29.56 per cent of 157.6 million mobile money accounts were active in June 2026; a third strategy, for 2026 to 2030, was launched alongside it.
-
-</div>
-
-</div>
 
 ### Legislation and regulation
 
@@ -72,31 +52,9 @@ An assessment of Ethiopia's second financial inclusion strategy found adult acco
 
 <div class="bulletin-item" markdown="1">
 
-**[የአዲስ አበባ ከተማ አስተዳር የመንግስት የግዥ አፈፃፀም መመሪያ ቁጥር 197/2019 (Addis Ababa City Administration Government Procurement Implementation Directive No. 197/2019)](https://justice.gov.et/wp-content/uploads/2026/11/197_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%8C%8D%E1%8B%A5_%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_197_2019.pdf)** — Addis Ababa City Administration Bureau of Finance (registered with and posted by the Federal Ministry of Justice), 11 October 2026
-
-The Addis Ababa City Administration Finance Bureau issued the directive in October 2026. City procurement must run on the government electronic procurement system. Former bid officials face a one-year cooling-off period, and bidders must disclose beneficial owners. It repeals Directive No. 3/2002.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Addis Ababa Bars Former Bid Officials From Public Tenders](https://birrmetrics.com/addis-ababa-bars-former-bid-officials-from-public-tenders/)** — Birr Metrics, 17 November 2026
 
 The directive bars anyone involved in preparing a bid from taking part in that tender. Other former employees of the procuring office must wait more than one year. It requires paperless procurement and beneficial-owner disclosure. The city plans to cover all its administrative structures within five years.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Replacement postal legislation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia Orders Telecom Regulator to Prioritise Service Quality and Affordability](https://techafricanews.com/2026/10/28/ethiopia-telecom-regulator-service-quality-affordability/)** — Tech Africa News, 28 October 2026
-
-Ethiopia's Minister of Innovation and Technology, Frehiwot Tamru, told the Ethiopian Communications Authority on 27 October 2026 to judge its work by service quality, affordability, consumer protection and access. The ministry asked for measurable rural connectivity targets, firmer spectrum management and enforcement of quality-of-service rules. New postal legislation is to replace a proclamation of 1958 in the Ethiopian calendar.
 
 </div>
 
@@ -150,22 +108,6 @@ Africa CDC and Ethiopia opened the Fifth International Conference on Public Heal
 
 </div>
 
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mandatory scannable digital product marks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Authorities' Bid for Digital Quality Sparks Fury Among Cash-strapped Businesses](https://addisfortune.news/authorities-bid-for-digital-quality-sparks-fury-among-cash-strapped-businesses)** — Addis Fortune, 31 October 2026
-
-The Institute of Ethiopian Standards is building scannable digital marks, with the Ethiopian Artificial Intelligence Institute, to replace manual watermarks on essential products. The marks will become mandatory for those products. Revised fees reach up to 0.5% of revenue, and businesses have pushed back.
-
-</div>
-
-</div>
-
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -185,26 +127,8 @@ Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely 
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
-
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Faydaverse memorandum with DSRV on blockchain-based financial and public services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DSRV Signs MOU with Ethiopian State-Owned Enterprise: "Blockchain-Based Financial and Public Services Cooperation"](https://www.asiae.co.kr/en/article/2026102909031800756)** — The Asia Business Daily, 29 October 2026
-
-Faydaverse, the state enterprise created from Ethiopia's national digital ID programme, signed a memorandum with South Korean blockchain firm DSRV on 26 October 2026. A joint working group will study turning its digital wallet into a verifiable-credentials wallet with a blockchain layer. The two also plan to explore public assistance based on digital ID, such as e-vouchers.
-
-</div>
-
-</div>
 
 ### New investments
 
@@ -276,14 +200,6 @@ Ethiopia and the World Bank agreed a joint review of the Eastern Africa Regional
 
 <div class="bulletin-item" markdown="1">
 
-**[Ethio Telecom Extends 4G LTE Coverage to 80 More Towns](https://techafricanews.com/2026/10/26/ethio-telecom-extends-4g-lte-coverage-80-towns/)** — Tech Africa News, 26 October 2026
-
-Ethio telecom extended 4G LTE to 80 more Ethiopian towns. Its 2026/27 plan targets 4G population coverage of 95%, from 82.23%, across 1,500 towns.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Ethio telecom and ZTE Deploy Ethiopia’s First Pre-Commercial AI RAN Solution](https://techafricanews.com/2026/11/05/ethio-telecom-zte-deploy-ethiopias-first-pre-commercial-ai-ran-solution/)** — Tech Africa News, 5 November 2026
 
 Ethio telecom and ZTE announced on 5 November 2026 a pre-commercial AI-driven radio access network in Ethiopia, which they describe as the first. They report 11% more 4G capacity and 40% higher peak-hour user throughput than the conventional solution. The deployment date was not stated.
@@ -334,20 +250,6 @@ Ethiopia's Innovation and Technology Minister, Frehiwot Tamru, ordered faster co
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Licensing of encryption products and services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Encryption As a Digital Rights Safeguard](https://cipesa.org/2026/10/encryption-as-a-digital-rights-safeguard/)** — Collaboration on International ICT Policy for East and Southern Africa (CIPESA), 21 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-CIPESA marks Global Encryption Day with a commentary on Global Partners Digital's relaunched World Map of Encryption Laws and Policies, which now covers 100 countries, 40 of them under a new assessment framework. On the map, Ethiopia rates severe for encryption restrictions and weak on safeguards, requiring licences for encryption providers and security clearance for importers of cryptographic hardware and software, while Zimbabwe and Nigeria rate severe for legislative and policy threats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Cyberattacks recorded by the security agency</p>
 
 <div class="bulletin-item" markdown="1">
@@ -367,8 +269,6 @@ Ethiopia's Information Network Security Administration (INSA) and the University
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -378,29 +278,7 @@ Ethiopia's Information Network Security Administration (INSA) and the University
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Faydaverse digital public infrastructure enterprise</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banks Baulk at a Bill from Public ID That Turns Commercial](https://addisfortune.news/banks-baulk-at-a-bill-from-public-id-that-turns-commercial)** — Addis Fortune, 3 October 2026
-
-FaydaVerse, the new state enterprise running Ethiopia's Fayda digital ID, has begun charging banks for identity checks they once got free: 10 to 20 birr per KYC record retrieval and 20 to 40 birr per biometric authentication, by volume. Its contract bars banks from passing the cost to customers and bills failed attempts; the Ethiopian Bankers Association has asked for a joint consultation with the central bank.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fayda national digital identity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia launches developer sandbox to support Fayda digital ID innovation, integration](https://www.biometricupdate.com/202610/ethiopia-launches-developer-sandbox-to-support-fayda-digital-id-innovation-integration)** — Biometric Update, 9 October 2026
-
-Ethiopia opened a public sandbox where developers and startups can test the Fayda digital identity's authentication interfaces before going live. Fayda counted more than 52 million registrations, 150 integrated partners and 208 million electronic verifications.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -444,185 +322,27 @@ Every returnee passing through the IOM transit centre in Addis Ababa now leaves 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Unified government payment platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EthSwitch Unveils Unified Government Payment Platform](https://techafricanews.com/2026/10/01/ethswitch-unified-government-payment-platform/)** — Tech Africa News, 1 October 2026
-
-Ethiopia's national payment switch presented a unified government payment platform at the Ethiopia Finance Forum. It would give government bill payments one interoperable route across mobile apps, ATMs, USSD, branches and agents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Value of digital financial transactions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital Finance Surge Marks Turning Point for Ethiopian Banking Sector: NBE](https://www.ena.et/web/eng/w/eng_9654453)** — Ethiopian News Agency, 1 October 2026
-
-Ethiopia recorded digital financial transactions worth 33 trillion birr in the 2025/26 fiscal year, Gemechis Dugasa, regulation and licensing director at the National Bank of Ethiopia, told the Ethiopia Finance Forum on 30 September 2026. He linked the growth to mobile money and digital banking and called for stronger cybersecurity, data protection and governance.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[High Digital Transaction Costs, Fraud Gaps Threaten Ethiopia’s Financial Inclusion Targets: Report](https://www.thereporterethiopia.com/53174/)** — The Reporter, 3 October 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money wallets opened against adults holding an account</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[High Digital Transaction Costs, Fraud Gaps Threaten Ethiopia’s Financial Inclusion Targets: Report](https://www.thereporterethiopia.com/53174/)** — The Reporter, 3 October 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Pan-African Payment and Settlement System membership</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Mobile money wallets set to link with PAPSS, opening access to African markets](https://capitalethiopia.com/2026/10/04/mobile-money-wallets-set-to-link-with-papss-opening-access-to-african-markets/)** — Capital Newspaper, 4 October 2026
+**[PAPSS Sets 80,000 Birr Transaction Limit on Incoming Payments to Ethiopia](https://birrmetrics.com/papss-sets-80000-birr-transaction-limit/)** — Birr Metrics, 27 November 2026
 
-Ethiopia's non-bank mobile-money operators and payment-service providers are preparing to connect to the Pan-African Payment and Settlement System. Each needs a letter of no objection from the National Bank of Ethiopia first, and operators are weighing a direct connection against routing through EthSwitch or partner banks.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia Joins PAPSS Network as National Bank of Ethiopia and PAPSS Announce the 2nd Edition of COWRY in Addis Ababa](https://www.afreximbank.com/ethiopia-joins-papss-network-as-national-bank-of-ethiopia-and-papss-announce-the-2nd-edition-of-cowry-in-addis-ababa/)** — African Export-Import Bank (Afreximbank), 15 October 2026
-
-Ethiopia has joined the Pan-African Payment and Settlement System, the National Bank of Ethiopia and PAPSS announced in Addis Ababa on 15 October 2026, letting Ethiopian financial institutions make cross-border payments through the network. Addis Ababa will also host the PAPSS COWRY payments conference on 26-27 November.
+PAPSS cap of ETB 80,000 per incoming payment, lowest of five disclosed; 28 banks reachable (Nov 2026).
 
 </div>
 
 <div class="bulletin-item" markdown="1">
 
-**[Ethiopia modernises cross-border payments via PAPSS](https://www.itweb.africa/article/ethiopia-modernises-cross-border-payments-via-papss/RgeVDMPR3w9vKJN3)** — ITWeb Africa, 16 October 2026
+**[Seven Banks Queue for Continental Payment, None Connected Yet](https://addisfortune.news/seven-banks-queue-for-continental-payment-none-connected-yet)** — Addis Fortune, 28 November 2026
 
-Ethiopia has joined the Pan-African Payment and Settlement System, letting its financial institutions make instant cross-border payments in local currencies with counterparts elsewhere in Africa. The National Bank of Ethiopia reports that digital transaction volumes grew by 146% a year from 2020 to 2025, and the country received $8.2 billion in remittances in 2025/26.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Visa and ETTA contactless acceptance device rollout</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia’s commerce goes contactless with new Visa and ETTA infrastructure agreement](https://capitalethiopia.com/2026/10/07/ethiopias-commerce-goes-contactless-with-new-visa-and-etta-infrastructure-agreement/)** — Capital Newspaper (Ethiopia), 7 October 2026
-
-ETTA Solutions and Visa signed a framework agreement to roll out 148,000 contactless payment devices to Ethiopian merchants, jointly financed by both companies. The devices connect to ETTA's ZooryaPay platform, licensed by the National Bank of Ethiopia, and are certified by the tax authority as cash registers and e-receipt terminals. Merchant transaction data feed credit profiles built by Optasia. No sum is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">International payment card issuance by domestic banks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banks Race to Launch International Payment Cards as Forex Reforms Open New Market](https://birrmetrics.com/banks-race-to-launch-international-payment-cards-as-forex-reforms-open-new-market/)** — Birr Metrics, 9 October 2026
-
-Ethiopia's Awash Bank, with Mastercard, and Oromia Bank, with Visa, launched eight internationally accepted payment cards between them on 8 October 2026. The launches follow the National Bank of Ethiopia's February 2026 rule change allowing banks to issue such cards to foreign-currency account holders. Awash said it processed over US$60 million in card foreign exchange last fiscal year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kacha-Mastercard card issuance agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kacha, Mastercard Ink Deal To Expand Card Issuance In Ethiopia](https://www.thereporterethiopia.com/53689/)** — The Reporter Ethiopia, 27 October 2026
-
-Kacha Digital Financial Service signed a five-year agreement with Mastercard. It is the first privately owned payment-instrument issuer licensed by Ethiopia's central bank. It will issue cards to its customers. It will also offer issuing to banks, microfinance institutions and fintechs. All of this is subject to regulatory approval.
-
-</div>
-
-</div>
-
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Beneficial-ownership regulation and register (Regulation 592/2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[No Disclosure, No Licence: Ethiopia's Beneficial Ownership Deadlines Are Here](https://www.dentons.com/en/insights/articles/2026/october/12/no-disclosure-no-licence-ethiopias-beneficial-ownership-deadlines-are-here)** — Dentons, 12 October 2026
-
-A Dentons alert explains Ethiopia's Regulation No. 592/2026, under which no business registration, licence or investment permit can be issued or renewed unless the holder's beneficial owners are recorded with the Ministry of Trade and Regional Integration. Existing entities had to identify their owners by 13 October 2026 and must file by 11 January 2027, with fines up to ETB 500,000, exclusion from public tenders and up to five years in prison for failing to keep the information.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Business registration and licensing services delivered online</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia Delivers Over 1 million Digital Business Registration, Licensing Services](https://www.ena.et/web/eng/w/eng_9819771)** — Ethiopian News Agency (ENA), 26 October 2026
-
-The trade ministry reported 1,088,787 business registration and licensing services delivered online over three months. Trade name clearance led with 579,785, and new business registrations numbered 60,409. Oromia accounted for 441,550.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital addressing system (eDAS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia Prioritises National Geospatial Data Infrastructure in New Strategy](https://techafricanews.com/2026/10/27/ethiopia-national-geospatial-data-infrastructure-strategy/)** — TechAfrica News, 27 October 2026
-
-Ethiopia's Minister of Innovation and Technology told the Space Science and Geospatial Institute to build an integrated national geospatial data foundation and extend digital addressing, so far started in selected cities, nationwide. The work feeds the next five-year plan. A study of a national communications satellite has not yet been done.
+PAPSS expects first Ethiopian bank transactions in Q1 2027; seven banks queued, none integrated.
 
 </div>
 
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Tax Administration System (ITAS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Re-advertisement: Request for Expressions of Interest - Selection of Technical Lead/Chief Architect for the Integrated Tax Administration System (ITAS)](https://www.getchereta.com/tender/85995)** — Ministry of Revenue (Ethiopia), via Get Chereta, 8 October 2026
-
-Ethiopia's Ministry of Revenue re-advertised on 8 October 2026 for an individual consultant to serve as Technical Lead and Chief Architect for its Integrated Tax Administration System, funded by the World Bank's Governance Modernization project (Credit 7619 ET). The role covers system architecture, vendor oversight and integration with the ministry's data warehouse and e-invoicing systems. Expressions of interest are due on 29 October 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -706,34 +426,6 @@ Ethiopia's Agricultural Transformation Institute has enrolled nearly one million
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI Maturity Matrix archetype</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The AI Maturity Matrix 2026: AI Is Transforming How Economies Develop and Compete](https://www.bcg.com/publications/2026/countries-most-ready-for-ai)** — Boston Consulting Group, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The October 2026 report rates more than 75 economies on 33 indicators of exposure to AI and readiness for it. Eleven African economies are rated, and Nigeria moves up to a higher readiness group.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Ethiopia](https://www.aipolicy.africa/country-profiles/ethiopia)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Ethiopia scored 2.12 out of 4 on the Africa AI Governance Index 2026, in the Developing tier and ranked 11 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Strategy and Vision (3.70) and its weakest is Innovation and Ecosystem (1.00).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Addis AI speech and language models</p>
 
 <div class="bulletin-item" markdown="1">
@@ -810,20 +502,6 @@ Ethiopia's AI Institute opened a residency for 51 AI start-up founders from 12 A
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ombudsman online complaint and information-request portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopian Institution of the Ombudsman](https://web.archive.org/web/20260604073843/http://www.ethombudsman.gov.et/)** — Ethiopian Institution of the Ombudsman, 17 October 2026
-
-The Ethiopian Institution of the Ombudsman's website says it has resolved more than 48,500 complaints of maladministration through 14 regional offices. It also reports 1.5 million public enquiries and a 96.4% compliance rate by institutions; the figures carry no date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Mobile connections and internet penetration</p>
 
 <div class="bulletin-item" markdown="1">
@@ -837,20 +515,6 @@ DataReportal published its Digital 2027 report for Ethiopia on 5 November 2026. 
 </div>
 
 ### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Human rights commission digital inclusion monitoring toolkit</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Strengthening Digital Rights for Persons with Disabilities and Older Persons](https://cipesa.org/2026/10/strengthening-digital-rights-for-persons-with-disabilities-and-older-persons/)** — Collaboration on International ICT Policy for East and Southern Africa (CIPESA), 23 October 2026
-
-The Ethiopian Human Rights Commission is adding the digital rights of persons with disabilities and older persons to its monitoring mandate. It presented a draft digital-inclusion monitoring toolkit at a CIPESA-facilitated staff workshop on 21-22 September 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
