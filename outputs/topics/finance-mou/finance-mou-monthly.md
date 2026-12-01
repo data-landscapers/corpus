@@ -1,13 +1,13 @@
 ---
-title: MoUs and other agreements — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: MoUs and other agreements — News, November – December 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 subject: finance.mou
-places: BEN; BWA; BDI; CIV; COD; EGY; ETH; KEN; MUS; MOZ; NGA; SEN; ZAF; SDN; TZA; TUN; UGA
-record: ba980f3222ef
+places: BEN; BWA; BDI; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN
+record: 627f365960c0
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
@@ -22,8 +22,6 @@ record: ba980f3222ef
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ethiopia">Ethiopia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
@@ -36,13 +34,9 @@ record: ba980f3222ef
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sudan">Sudan</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#uganda">Uganda</a>
 </nav>
 
 ## Benin
@@ -100,20 +94,6 @@ Botswana Fibre Networks signed a memorandum with EIMC on 11 November 2026 to dig
 </div>
 
 ## Burundi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital identity cooperation talks with the Republic of Korea</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi: Bujumbura Seeks South Korean Support for Digital Identity Infrastructure](https://www.wearetech.africa/en/fils-uk/news/tech/burundi-bujumbura-seeks-south-korean-support-for-digital-identity-infrastructure)** — We are Tech, 21 October 2026
-
-Burundi's finance and digital economy minister met South Korea's science and ICT ministry in Seoul in October 2026. They discussed cooperation on digital identity, data centres, secure hosting of public data and links between government agencies. Financing through KOICA and Korea's EDCF fund was explored, with training and cybersecurity support.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -186,22 +166,6 @@ DR Congo's digital economy minister, Augustin Kibassa, closed a meeting of state
 **[Minister of Communications Attends Graduation of 20 Startups under “WE Innovate Star” Program](https://egyptinnovate.com/en/news/minister-of-communications-attends-graduation-of-20-startups-under-we-innovate-star-program)** — EgyptInnovate, 8 November 2026
 
 Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 to 10 November. It covers joint telecoms, cloud and digital services for government and companies. At the same event, 20 cybersecurity and AI startups graduated from Telecom Egypt's WE Innovate Star programme. The programme is run with the telecoms regulator's EG-CERT.
-
-</div>
-
-</div>
-
-## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Faydaverse memorandum with DSRV on blockchain-based financial and public services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DSRV Signs MOU with Ethiopian State-Owned Enterprise: "Blockchain-Based Financial and Public Services Cooperation"](https://www.asiae.co.kr/en/article/2026102909031800756)** — The Asia Business Daily, 29 October 2026
-
-Faydaverse, the state enterprise created from Ethiopia's national digital ID programme, signed a memorandum with South Korean blockchain firm DSRV on 26 October 2026. A joint working group will study turning its digital wallet into a verifiable-credentials wallet with a blockchain layer. The two also plan to explore public assistance based on digital ID, such as e-vouchers.
 
 </div>
 
@@ -289,20 +253,6 @@ Mozambique's parliament and Portugal's parliament signed a cooperation memorandu
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank memorandum with the Global Finance & Technology Network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN, Singapore's GFTN sign MoU to boost financial innovation](https://www.thestar.ng/cbn-singapores-gftn-sign-mou-to-boost-financial-innovation/)** — The Star Nigeria, 9 October 2026
-
-The Central Bank of Nigeria signed a memorandum of understanding with the Global Finance & Technology Network in Singapore to set a framework for cooperation between the two countries' financial-innovation sectors. It was signed during Governor Olayemi Cardoso's talks with the Monetary Authority of Singapore. The signing date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">SMEDAN and Mastercard memorandum on small-business digitalisation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -319,20 +269,6 @@ Mastercard and Nigeria's small business agency SMEDAN signed an MoU, announced a
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Visa digital payments memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Visa et le Sénégal s’allient pour accélérer la transformation numérique et le développement des paiements digitaux](https://visa-inc.africa-newsroom.com/press/visa-and-senegal-join-forces-to-accelerate-digital-transformation-and-the-development-of-digital-payments?lang=fr)** — Visa Inc. / Ministère des Télécommunications et du Numérique, 30 October 2026
-
-Visa and Senegal's ministry of telecommunications and digital affairs signed a two-year memorandum of understanding in October 2026. It covers payments between people and government, financial innovation, cybersecurity and regulation. The release calls it Visa's first partnership framework with a Senegalese government institution.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">State-Sonatel New Deal Technologique partnership</p>
 
 <div class="bulletin-item" markdown="1">
@@ -340,6 +276,14 @@ Visa and Senegal's ministry of telecommunications and digital affairs signed a t
 **[New Deal technologique : Sonatel annonce 600 milliards de FCFA d'investissements et s'engage sur 16 projets prioritaires](https://www.osiris.sn/new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investissements.html)** — OSIRIS, 27 November 2026
 
 Senegal's telecoms ministry and Sonatel held the first follow-up committee of their three-year New Deal Technologique partnership on 27 November 2026. They selected 16 of the programme's 63 projects, including digital identity, X-Road interoperability and a single window. Sonatel said its network investment will exceed FCFA 600 billion by 2030.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénégal : Sonatel renforce son implication dans le New Deal Technologique](https://www.wearetech.africa/fr/fils/actualites/tech/senegal-sonatel-renforce-son-implication-dans-le-new-deal-technologique)** — wearetech.africa, 30 November 2026
+
+Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed a three-year memorandum of understanding on 27 November 2026. It covers the four strategic axes of the New Deal Technologique and a fifth on valorising public digital assets. Sonatel is to help mobilise financing.
 
 </div>
 
@@ -369,37 +313,7 @@ Cassava Technologies and Mauritius Telecom signed an MoU at Africa Tech Festival
 
 </div>
 
-## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Arab Monetary Fund digital-transformation technical assistance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير المالية يبحث مع المدير العام لصندوق النقد العربي تعزيز الدعم الفني وتوسيع برامج بناء القدرات والتحول الرقمي للسودان](https://www.suna.sd/posts/ozyr-284)** — Sudan News Agency (SUNA), 17 October 2026
-
-The Arab Monetary Fund agreed to include Sudan in its technical assistance on digital transformation in 2027. It will also support Sudan on securities and sukuk and offer more training places.
-
-</div>
-
-</div>
-
 ## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Angola-Tanzania ICT and telecommunications memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania expresses interest in using Angola’s ANGOSAT-2 satellite services](https://techreviewafrica.com/news/8072/tanzania-expresses-interest-in-using-angolas-angosat-2-satellite-services)** — Tech Review Africa, 31 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Angola and Tanzania signed a memorandum of understanding on telecommunications and ICT in Dar es Salaam during Angolan President João Lourenço's state visit (reported October 2026). Tanzania seeks access to ANGOSAT-2 satellite services and to Angolan Earth-observation and geospatial applications for mining, agriculture and logistics. No value was published.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -426,22 +340,6 @@ Tanzania and Estonia agreed on 17 November 2026 to deepen cooperation on e-servi
 **[Tunisie-Indonésie : la télémédecine et la fabrication de médicaments au cœur des discussions](https://www.lapresse.tn/2026/11/20/tunisie-indonesie-la-telemedecine-et-la-fabrication-de-medicaments-au-coeur-des-discussions/)** — La Presse de Tunisie, 20 November 2026
 
 Tunisia's health minister met Indonesia's ambassador on 20 November 2026 to discuss telemedicine, the digital hospital, health records, health AI, vaccines and medical devices. The two sides said they would continue preparing a memorandum of understanding. No agreement was signed.
-
-</div>
-
-</div>
-
-## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uganda-Denmark statistical cooperation memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda, Denmark sign deal to strengthen national statistical production](https://www.independent.co.ug/uganda-denmark-sign-deal-to-strengthen-national-statistical-production/)** — The Independent (Uganda), 22 October 2026
-
-The Uganda Bureau of Statistics signed a memorandum with Statistics Denmark and the Danish Embassy to modernise Uganda's national statistical system, including green-transition statistics and work with the finance ministry on statistics for macroeconomic modelling. Denmark's foreign ministry funds the cooperation through its Strategic Sector Cooperation programme; no amount is stated.
 
 </div>
 

@@ -1,13 +1,13 @@
 ---
-title: Research institutions — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Research institutions — News, November – December 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 subject: capacity.research
-places: BFA; CAF; ETH; KEN; LBY; MWI; MRT; SEN; SLE; ZAF; UGA
-record: 63149084c636
+places: BFA; CAF; ETH; KEN; MWI; MRT; ZAF; UGA
+record: 65eca6c27818
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burkina-faso">Burkina Faso</a>
@@ -18,15 +18,9 @@ record: 63149084c636
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#libya">Libya</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#senegal">Senegal</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -97,22 +91,6 @@ Rongo University was awarded a UNESCO Chair on Ethical Artificial Intelligence f
 
 </div>
 
-## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National programme of Libyan experts in the digital economy and AI</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[#اتفاقية_وتعاون](https://www.aonsrt.ly/2026/10/21/%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9_%d9%88%d8%aa%d8%b9%d8%a7%d9%88%d9%86/)** — Libyan Authority for Scientific Research and Technology, 21 October 2026
-
-Libya's Authority for Scientific Research signed a memorandum with the office of the Minister of State for Digital Economy and AI, launching a national programme of Libyan experts and researchers in the digital economy and AI. It also covers a national database of experts, links with the diaspora, an annual forum to review digital transformation plans and a joint implementation team; the signing date is not stated.
-
-</div>
-
-</div>
-
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -140,38 +118,6 @@ The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a
 **[Mauritanie : l’enseignement supérieur accélère sa transformation numérique](https://www.agenceecofin.com/actualites-numerique/1611-143447-mauritanie-l-enseignement-superieur-accelere-sa-transformation-numerique)** — Agence Ecofin, 16 November 2026
 
 The University of Nouakchott and the operator Moov Mauritel signed a framework partnership agreement on 12 November 2026. It covers very-high-speed internet and fibre on campus, 5G, a smart campus with IoT services, and support for doctoral research and internships. No cost or timeline was reported.
-
-</div>
-
-</div>
-
-## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National digital-policy research agenda</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Avant le Forum régional de Dakar, une journée pour poser les bonnes questions](https://fr.linkedin.com/posts/laspad-ugb_laspad-gdn-crdi-activity-7518645942200369152-maiW)** — LASPAD UGB, 21 October 2026
-
-The Global Development Network held a workshop in Dakar on 19 October 2026 to draft a national digital-policy research agenda. The Ministry of Telecommunications and Digital Affairs was a partner and IDRC gave support, LASPAD UGB reports. The workshop opened a regional forum on research in francophone Africa, held 20 to 23 October.
-
-</div>
-
-</div>
-
-## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CIPHER information privacy research centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CIPHER Launched to Promote Data Protection, Cybersecurity and Digital Privacy](https://truthmedia.sl/cipher-launched-to-promote-data-protection-cybersecurity-and-digital-privacy/)** — Truth Media, 9 October 2026
-
-The Center for Information Privacy, Human-Centered Technology and Ethics Research (CIPHER), an independent research body, launched in Freetown, Sierra Leone, on 6 October 2026. Its chief executive, Cyril Foday-Kallie, said it will research mishandling of personal data, train people on data-subject rights and controllers' duties, and supply evidence for data-protection law and policy.
 
 </div>
 

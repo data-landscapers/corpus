@@ -1,24 +1,18 @@
 ---
-title: Domestic budget appropriations and expenditure — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Domestic budget appropriations and expenditure — News, November – December 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 subject: finance.budget
-places: BEN; CIV; GAB; LBR; LBY; MLI; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB
-record: a9e5314a944b
+places: BEN; CIV; MLI; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB
+record: b4f1d4406241
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gabon">Gabon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#liberia">Liberia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -97,54 +91,6 @@ The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivo
 
 </div>
 
-## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital economy ministry 2027 budget request</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Loi de finances 2027 : les budgets de la Communication et de l’Économie numérique examinés à l’Assemblée nationale](https://agpgabon.ga/gabon-loi-de-finances-2027-les-budgets-de-la-communication-et-de-leconomie-numerique-examines-a-lassemblee-nationale/)** — Agence Gabonaise de Presse, 25 October 2026
-
-Gabon's National Assembly examined the 2027 budget requests of the communication and digital economy ministries on 25 October. The digital economy ministry asks for FCFA 37.2 billion in 2027, down about FCFA 16.5 billion from FCFA 53.7 billion in 2026, for connectivity, digital sovereignty and modernising the administration, while the communication ministry's request rises to FCFA 21.5 billion from FCFA 17.5 billion.
-
-</div>
-
-</div>
-
-## Liberia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal Access Fund (LTA-REG-0006)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécoms : le Liberia identifie les zones mal desservies pour étendre son réseau](https://www.wearetech.africa/fr/fils/actualites/telecom/telecoms-le-liberia-identifie-les-zones-mal-desservies-pour-etendre-son-reseau)** — wearetech.africa, 28 October 2026
-
-The Liberia Telecommunications Authority said on 26 October 2026 that it had chosen sites for 15 new towers under the Universal Access Fund. It had reviewed coverage gaps in 14 of the 15 counties. The fund already supports 15 towers. 4G covered 93% of the population in 2025.
-
-</div>
-
-</div>
-
-## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public budget allocation to digital government</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بيان الإيراد والانفاق لشهر سبتمبر – 2026](https://cbl.gov.ly/micifaf/2026/10/%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D9%84%D8%B4%D9%87%D8%B1-%D8%B3%D9%8A%D8%AA%D9%85%D8%A8%D8%B1-2026.pdf)** — مصرف ليبيا المركزي (Central Bank of Libya), 8 October 2026
-
-The Central Bank of Libya's statement of state revenue and spending for January to September 2026, issued on 8 October, puts revenue at LYD 114.5bn, mostly from oil, and spending at LYD 88.6bn, of which LYD 1.6bn was development spending. Telecommunications brought in LYD 31.1m, and the General Authority for Communications spent about LYD 31.7m. It also lists electronic payment indicators.
-
-</div>
-
-</div>
-
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -162,20 +108,6 @@ Mali's universal access fund agency, AGEFAU, adopted a 2027 budget of FCFA 58.75
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital ministry investment appropriation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PLF 2027 : l'État branché sur l'IA](https://telquel.ma/2026/10/30/plf-2027-letat-branche-sur-lia_2015907)** — TelQuel, 30 October 2026
-
-The presentation note to Morocco's 2027 draft finance bill gives the AI ministry MAD 1.34bn, MAD 1.08bn for investment. It names GemMaroc and IsMa language models and a 50-megawatt sovereign data centre, Jazari Root, for 2027-2029. The tax directorate plans AI models to target complex fraud schemes.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -259,14 +191,6 @@ Senegal's FCFA 64.97 billion 2027 digital ministry budget cannot go to its 27 No
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Domestic-state digital-transformation budget line</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Seychelles targets 2027 start for digital system to modernise public service](https://www.seychellesnewsagency.com/public/articles/22565/seychelles-targets-2027-start-for-digital-system-to-modernise-public-service)** — Seychelles News Agency, 19 October 2026
-
-Seychelles plans to begin implementing a digital human resource management system in 2027, Vice-President Sebastien Pillay announced after meeting Canadian vendor FreeBalance at State House on 14 October 2026. The system would cover employee records, payroll, performance management and workforce analytics. Pillay said technology alone would not improve efficiency unless administrative procedures are also reviewed.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 

@@ -1,13 +1,13 @@
 ---
-title: Digital Payments and Fintech — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Digital Payments and Fintech — News, November – December 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9cfcb75ca1e6
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GHA; GIN; GNB; KEN; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 571fe9910eca
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -23,10 +23,6 @@ record: 9cfcb75ca1e6
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cape-verde">Cape Verde</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -44,8 +40,6 @@ record: 9cfcb75ca1e6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gabon">Gabon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
@@ -58,13 +52,11 @@ record: 9cfcb75ca1e6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#madagascar">Madagascar</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritius">Mauritius</a>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -100,64 +92,6 @@ record: 9cfcb75ca1e6
 </nav>
 
 ## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Interbank card payments and the terminal estate (CIB, Edahabia)</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[نشر 180 ألف جهاز للدفع الإلكتروني عبر الوطن](https://www.echoroukonline.com/%d9%86%d8%b4%d8%b1-180-%d8%a3%d9%84%d9%81-%d8%ac%d9%87%d8%a7%d8%b2-%d9%84%d9%84%d8%af%d9%81%d8%b9-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d9%88)** — Echorouk El Yawmi, 22 November 2026
-
-Algeria's finance ministry said on 22 November 2026 that the minister has ordered 180,000 electronic payment terminals deployed across the wilayas. They are to be in service by 22 January 2027. The public banks' networks will deploy them with the banks' association, ABEF. Progress will be checked weekly.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CCP Business Cashless merchant payment service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بريد الجزائر وغرفة التجارة والصناعة الجزائرية يعزّزان شراكتهما - الشعب أونلاين](https://www.echaab.dz/2026/10/21/%D8%A8%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%BA%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7/)** — Ech-Chaab Online, 21 October 2026
-
-Algérie Poste signed a framework agreement with the Algerian Chamber of Commerce and Industry on 21 October 2026 to offer artisans and traders its CCP Business Cashless service and other e-payment products. The two will run joint awareness and training sessions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic payments to the housing agency AADL</p>
-
-<div class="bulletin-item" markdown="1">
-
-**["عدل 3".. الدفع الإلكتروني حقق معاملات بأكثر من 338 مليار دج - الشعب أونلاين](https://www.echaab.dz/2026/10/22/%D8%B9%D8%AF%D9%84-3-%D8%A7%D9%84%D8%AF%D9%81%D8%B9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%AD%D9%82%D9%82-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D8%A3%D9%83/)** — Ech-Chaab Online, 22 October 2026
-
-Algeria's housing minister told the National Assembly's finance committee that electronic payments for the first two price tranches of the AADL 3 rent-to-buy programme exceeded DZD 338 billion. AADL rent collected electronically reached DZD 14.02 billion, against DZD 3.46 billion in 2022.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Onshore card personalisation and processing by SATIM</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Visa et Mastercard : l’encaissement international reste coûteux pour les webmarchands algériens](https://twala.info/fr/fil-actualite/visa-mastercard-algerie-webmarchands-paiement-international-cout/)** — Twala, 29 October 2026
-
-Algeria's card operator SATIM received Visa and Mastercard certification to personalise and process their cards locally in October 2026. A pilot with two public banks aims to cut card issuance from weeks to 48 hours. Online merchants accepting international cards through BDL still pay 1.01 million dinars in fixed fees in year one, plus 5% a transaction.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -203,6 +137,20 @@ On 18 November 2026 Algeria's government reviewed its roadmap for modernising el
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Interbank card payments and the terminal estate (CIB, Edahabia)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[نشر 180 ألف جهاز للدفع الإلكتروني عبر الوطن](https://www.echoroukonline.com/%d9%86%d8%b4%d8%b1-180-%d8%a3%d9%84%d9%81-%d8%ac%d9%87%d8%a7%d8%b2-%d9%84%d9%84%d8%af%d9%81%d8%b9-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d9%88)** — Echorouk El Yawmi, 22 November 2026
+
+Algeria's finance ministry said on 22 November 2026 that the minister has ordered 180,000 electronic payment terminals deployed across the wilayas. They are to be in service by 22 January 2027. The public banks' networks will deploy them with the banks' association, ABEF. Progress will be checked weekly.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Social-insurance benefit transfers to postal accounts (CNAS and Algérie Poste)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -216,20 +164,6 @@ Algeria's social insurance fund CNAS and Algerie Poste signed a framework agreem
 </div>
 
 ## Angola
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Instant payment scheme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[África já tem 36 sistemas de pagamentos instantâneos, o próximo desafio é fazê-los conversar](https://fintechs.ao/africa-ja-tem-36-sistemas-de-pagamentos-instantaneos-o-proximo-desafio-e-faze-los-conversar/)** — FinTechs, 8 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Africa has 36 active instant payment systems in 31 countries, which processed more than 64 billion transactions worth nearly US$2 trillion in 2024, according to an AfricaNenda, World Bank and UN Economic Commission for Africa report cited by FinTechs. Angola's KWiK service processed 4.48 million transfers worth 123.85 billion kwanzas in August 2026, up 53.3% in a year.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -254,34 +188,6 @@ A MIRA Audiencias study published on 24 November 2026 covers Luanda, Benguela, H
 </div>
 
 ## Benin
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SEMO official-missions system and electronic payment of mission expenses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SEMO+ : La preuve de mission entre dans l’ère du numérique !](https://www.gouv.bj/article/3685/semo-preuve-mission-entre-dans-numerique-/)** — Gouvernement de la République du Bénin, 3 October 2026
-
-Benin's government announced on 3 October 2026 that public servants on official missions now prove their presence through the SEMO+ mobile app. They log in with their personal identification number, select the mission, share their location and confirm by fingerprint; biometric kiosks in some public places offer an alternative.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mandatory electronic payment of court and chancellery fees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tarification des actes : Les coûts des actes délivrés par les juridictions fixés par arrêté interministériel](https://fraternite.bj/tarification-des-actes-les-couts-des-actes-delivres-par-les-juridictions-fixes-par-arrete-interministeriel/)** — Fraternité, 16 October 2026
-
-Benin's finance and justice ministers set fees for 109 documents issued by the courts and the justice ministry, now payable only online. A criminal-record extract costs FCFA 1,900 and a naturalisation application FCFA 50,000.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -343,6 +249,20 @@ Stanbic Bank Botswana launched direct access to China's Cross-Border Interbank P
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Code of Good Banking Conduct and Banking Charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Launch of the Code of Good Banking Conduct and the Charter](https://bankofbotswana.bw/sites/default/files/speech-documents/Governor%20Speech%20-%20Code%20of%20Good%20Banking%20and%20The%20Charter%202026.pdf)** — Bank of Botswana, 23 November 2026
+
+The Bank of Botswana governor launched a revised Code of Good Banking Conduct and a charter on 23 November 2026. The new code covers digital channels. It replaces the 2011 code.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">PayPal withdrawals to Mukuru Wallet</p>
 
 <div class="bulletin-item" markdown="1">
@@ -356,20 +276,6 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 </div>
 
 ## Burkina Faso
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial-services quality observatory (OQSF-BF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Protection des consommateurs : « La saisine de l'Observatoire de la qualité des services financiers est totalement gratuite », Sahouba Kabré](https://lefaso.net/spip.php?article149951=)** — leFaso.net, 13 October 2026
-
-In an interview, Sahouba Kabré of Burkina Faso's Observatoire de la qualité des services financiers (OQSF-BF) said the body, housed within the national inclusive-finance agency ANPFI under a BCEAO approach shared across UEMOA, mediates free of charge in disputes between customers and banks, microfinance institutions, insurers and electronic-money operators. He said more than 220 cases have been handled, about 92% settled amicably, and urged the public to learn about the service.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -389,20 +295,6 @@ Burkina Faso's tax directorate (DGI) announced that from 1 January 2027 large an
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC Regional Cross-Border Payment System Master Plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regional lawmakers flag unfinished Burundi Payment Systems Work as grant closes](https://www.burunditimes.com/regional-lawmakers-flag-unfinished-burundi-payment-systems-work-as-grant-closes/)** — Burundi Times, 10 October 2026
-
-The East African Legislative Assembly's accounts committee reported that Burundi left parts of the regional payment-systems integration project unfinished when its grant closed in June. It recommends an audit and a costed completion plan; the central bank says it still intends to join the East African Payment System by December.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National card switch activity</p>
 
 <div class="bulletin-item" markdown="1">
@@ -419,20 +311,6 @@ The Bank of the Republic of Burundi posted its annual report on payment systems 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">REasy and AGL payment and logistics pilot for imports from China</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cameroon’s REasy and AGL Pilot Digital Payment and Logistics Service for China Imports](https://www.businesstechafrica.co.za/article/cameroon-s-reasy-and-agl-pilot-digital-payment-and-logistics-service-for-china-imports)** — Business Tech Africa, 6 October 2026
-
-Cameroonian fintech REasy and Africa Global Logistics presented to Douala traders on 1 October 2026 a pilot service for small businesses importing from China. REasy converts CFA francs to yuan to pay suppliers through Alipay, WeChat Pay or Chinese bank accounts, while AGL consolidates and ships goods. The first shared container reached Douala on 29 April; no pricing has been published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fixed FCFA 4 charge on money transfers and digital bank transactions</p>
 
 <div class="bulletin-item" markdown="1">
@@ -445,99 +323,37 @@ UBA Cameroun told customers it now applies a special charge of FCFA 4 per transa
 
 </div>
 
-## Cape Verde
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SPEED instant transfer system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BCV prevê lançar projecto-piloto do sistema de pagamentos Speed antes do final do ano](https://www.inforpress.cv/en/bcv-preve-lancar-projecto-piloto-do-sistema-de-pagamentos-speed-antes-do-final-do-ano-c-audio-1)** — Inforpress, 23 October 2026
-
-Banco de Cabo Verde governor Óscar Santos said in Mindelo on 23 October 2026 that the central bank plans to pilot its Speed system, which lets people pay by mobile phone even without a balance, on one island or remote locality before the end of the year. The launch still depends on agreement with banks, telecom operators and the regulator over running costs, which the BCV will bear at first; he put the banked share of the population at close to 90%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BCV volta a prometer projecto-piloto de pagamento Speed](https://mindelinsite.com/economia/bcv-volta-a-prometer-projecto-piloto-de-pagamento-speed/)** — Mindel Insite, 24 October 2026
-
-Banco de Cabo Verde governor Óscar Santos again promised a pilot of the Speed mobile payment system before the end of 2026, on one island or remote locality; the system was first announced in December 2025 to start in the first quarter of this year. He said the launch still depends on agreement with banks, telecom operators and the regulator over running costs, which the central bank will cover at first.
-
-</div>
-
-</div>
-
-## Central African Republic
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money service points in interior localities (digital governance project)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Avis d'appel d'offres N°015/MFB/PGNSP/COORDO/SPM/26 — Appui au développement des points de services mobile money dans les localités de l'intérieur de la République Centrafricaine (World Bank notice OP00475730)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475730)** — World Bank (procurement notice, borrower: Ministère des Finances et du Budget, République Centrafricaine), 16 October 2026
-
-A World Bank procurement notice dated 16 October 2026 invites bids for kits to set up mobile-money agent points in the interior of the Central African Republic. The goods tender, under the Public Sector Digital Governance Project, has an estimated value of USD 200,000 and a bid deadline of 13 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Open tender — CAR- Public Sector Digital Governance Project: Acquisition des Kits pour la mise en place d'agent de monnaie mobile — for Central African Republic by WB in ICT & Telecommunications sector —](https://www.developmentaid.org/tenders/view/1732706/car-public-sector-digital-governance-project-acquisition-des-kits-pour-la-mise-en-place-dagent-de-mo)** — DevelopmentAid, 19 October 2026
-
-The Central African Republic opened an invitation for bids on 19 October 2026 for goods: kits to set up mobile money agents. The tender falls under the World Bank-financed Public Sector Digital Governance Project. No budget is stated and no award has been made.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">POST CASH national fintech platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ELABORATION DU CAHIER DE CHARGE FONCTIONNEL ET TECHNIQUE PLATE FORME FINTEC](https://www.ungm.org/Public/Notice/318521)** — United Nations Development Programme (UNDP) via UNGM, 16 October 2026
-
-UNDP in the Central African Republic is seeking an individual consultant to write the functional and technical specification for POST CASH, a national fintech platform. The contract is 30 working days over two months in Bangui, and bids close on 25 October 2026.
-
-</div>
-
-</div>
-
 ## Chad
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">State postal operator transformation (postal bank and payment platform)</p>
+<p class="monthly-story__name">National banking and financial mediation scheme</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Tchad : Haliki Choua Mahamat dévoile les grands chantiers de la poste](https://lendjampost.com/tchad-haliki-choua-mahamat-devoile-les-grands-chantiers-de-la-poste/)** — Le N'Djam Post, 9 October 2026
+**[Médiation bancaire : Le Tchad toujours en attente](https://www.atpe.td/mediation-bancaire-le-tchad-toujours-en-attente/)** — ATPE, 3 November 2026
 
-Chad's telecoms minister set out a transformation of the state postal operator: a postal bank in the medium term, an integrated payment platform and post offices as one-stop counters. Its virtual-operator and internet-provider licences are to be put to use; no budget or date was given.
+Chad has no bank ombudsman yet, according to ATPE on 3 November 2026. Gabon launched its financial mediation on 26 October 2026. Congo began recruiting its mediators on 2 November 2026, under a decree of 28 February 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Moov Money international transfers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moov Money Tchad lance un service de transfert d’argent vers 27 pays africains et le reste du monde](https://tchadinfos.com/2026/11/25/moov-money-tchad-lance-un-service-de-transfert-dargent-vers-27-pays-africains-et-le-reste-du-monde/)** — Tchadinfos, 25 November 2026
+
+Moov Money Chad launched international transfers on 25 November 2026. Customers can send from a phone to mobile money accounts in 27 African countries. Transfers also reach bank accounts in the SEPA zone, Nigeria, Ghana and Kenya, with a 5.36% fee.
 
 </div>
 
 </div>
 
 ## Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MoMo payments in the pharmaceutical supply chain (UbiPharm)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MoMo and UbiPharm partner to digitise pharmaceutical payments in Congo](https://techreviewafrica.com/news/8034/momo-and-ubipharm-partner-to-digitise-pharmaceutical-payments-in-congo)** — Tech Review Africa, 29 October 2026
-
-MTN Congo's mobile money service MoMo signed a partnership with drug distributor UbiPharm in Pointe-Noire (reported October 2026). Pharmacies can pay UbiPharm, and customers can pay pharmacies, by mobile money. No volumes, fees or number of pharmacies were published.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -576,34 +392,6 @@ The Congolese agency ACSI reported to the National Assembly's economy and financ
 </div>
 
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Treasury payments platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Connexion des Trésors Publics à la Plateforme Interopérable du Système de Paiement Instantané (PI-SPI) de l'Union Economique et Monétaire Ouest Africaine](https://www.bceao.int/fr/communique-presse/connexion-des-tresors-publics-la-plateforme-interoperable-du-systeme-de-paiement)** — BCEAO, 8 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Central Bank of West African States announced on 8 October 2026 that WAEMU public treasuries are being connected to its PI-SPI instant payment platform, to send and receive salaries, grants, subsidies and taxes whatever the counterpart's account. Côte d'Ivoire's treasury already makes regular bulk payments through it; the others are being integrated progressively.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PUSH payments platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RCI : PUSH veut digitaliser 3 000 Mds F de flux financiers](https://fr.apanews.net/cote-divoire/rci-push-veut-digitaliser-3-000-mds-f-de-flux-financiers/)** — APAnews, 15 October 2026
-
-Ivorian fintech PUSH announced in Abidjan on 15 October 2026 a plan to digitalise up to CFAF 3,000 billion of financial flows. It signed agreements with BNI, Ecobank and Versus Bank to track agricultural value-chain credit, and an interoperability and merchant-payment deal with Orange Money. PUSH reports more than 700,000 individual accounts and over 20 million transactions worth more than CFAF 600 billion.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -661,20 +449,6 @@ Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National consumer complaints platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué de presse N°163/2026 : le Ministère de l'Économie Nationale lance « LOBA », une plateforme numérique dédiée à la protection des consommateurs](https://economie.gouv.cd/communique/95)** — Ministère de l'Économie Nationale (RDC), Cellule de communication, 5 October 2026
-
-The Democratic Republic of the Congo's Ministry of National Economy launched LOBA, a national consumer-protection platform, from 6 October 2026. Run through the Competition Commission (COMCO) with sector regulators covering telecoms, banking, insurance, electricity and health, it lets consumers report abuses, learn their rights and track complaints via a WhatsApp chatbot and a mobile app.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Card-and-wallet interoperability service</p>
 
 <div class="bulletin-item" markdown="1">
@@ -723,35 +497,21 @@ Actualite.cd reported that an Inspection generale des finances audit of the DR C
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank action against unlicensed digital lenders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo-Kinshasa: La BCC met en garde contre l'application de crédit numérique « Crédit Rapid », non agréée au pays](https://fr.allafrica.com/stories/202611250475.html)** — Radio Okapi (via allAfrica), 24 November 2026
+
+On 24 November 2026 the Central Bank of Congo warned the public about the digital credit app Crédit Rapid. It said the app is not licensed in the country. The warning repeats a public notice dated 12 November 2026.
+
+</div>
+
+</div>
+
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Instant Payment Network and InstaPay</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s IPN records 1.47 bln transactions worth EGP 4.33 tln in 2Q 2026: CBE governor](https://english.ahram.org.eg/News/577944.aspx)** — Ahram Online, 1 October 2026
-
-The Central Bank of Egypt's governor, Hassan Abdalla, told the Council of Arab Central Banks in Abu Dhabi on 29 September 2026 that Egypt's Instant Payment Network had recorded 1.47 billion transactions worth about EGP 4.33tn by the end of the second quarter of 2026, with about 22 million registered customers. The report does not say whether the figures cover the quarter or the network's life to date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UAE-to-Egypt remittances into Orange Cash wallets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Orange Egypt Partners With Botim to Enable UAE-to-Egypt Remittances](https://techafricanews.com/2026/10/20/orange-egypt-botim-uae-egypt-remittances/)** — Tech Africa News, 20 October 2026
-
-Orange Egypt and the UAE fintech Botim announced on 20 October 2026 a UAE-to-Egypt remittance route that pays directly into Orange Cash wallets. It is Botim's first partnership with an Egyptian mobile operator. Botim has more than 2 million Egyptian users and Orange Cash about 10 million.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -807,69 +567,13 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Unayo mobile banking platform</p>
+<p class="monthly-story__name">Cost of sending remittances to Eswatini</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[STANDARD BANK REVIVES INSTANT MONEY AS UNAYO EXITS](https://eswatinipositivenews.online/standard-bank-revives-instant-money-as-unayo-exits/)** — Eswatini Positive News, 4 October 2026
+**[EmaSwati abroad lose 16.4% when sending money home](https://times.co.sz/47955/news/emaswati-abroad-lose-16-4-when-sending-money-home/)** — Times of Eswatini, 7 November 2026
 
-Standard Bank Eswatini has told customers by SMS that its Instant Money service will return as it prepares to close the Unayo digital platform on 31 December 2026. No relaunch date, fees or limits had been announced as of 4 October. Unayo users were advised to withdraw stored funds before the closure.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Provident fund digitisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ENPF cuts claims processing from days to three hours](https://times.co.sz/45780/news/enpf-cuts-claims-processing-from-days-to-three-hours/)** — Times of Eswatini, 7 October 2026
-
-The Eswatini National Provident Fund launched Express Claims on 6 October 2026, promising payment within three hours for claims of up to E5,000 from members who have completed identity checks, as a pilot. It also launched a debit-card payment gateway for contributions on its portal. Government reporting had put average claim processing at about 1.6 days.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Post offices as government payment points</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GOVT TO USE POST OFFICES AS COMMUNITY DIGITAL CENTRES – PS PRINCE MASHISHIMBA](https://eswatinipositivenews.online/govt-to-use-post-offices-as-community-digital-centres-ps-prince-mashishimba/)** — Eswatini Positive News, 9 October 2026
-
-Eswatini's ICT principal secretary, Prince Mashishimba Andreas Dlamini, said on 9 October 2026, World Post Day, that the government plans to use post offices as community digital centres for public services. Eswatini Post would be brought into e-government work, supporting citizen authentication, document verification and digital payments in rural and underserved areas. No timetable or cost is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Eswatini Payment Switch</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DELTAPAY BRINGS INSTANT PAYMENTS CLOSER TO HOME](https://eswatinipositivenews.online/deltapay-brings-instant-payments-closer-to-home/)** — Eswatini Positive News, 12 October 2026
-
-DeltaPay has gone live on the Eswatini Payment Switch, the Central Bank of Eswatini's national switch, letting its wallet users send money within seconds at any time, including weekends, to customers of participating banks and wallets. No go-live date or fees are given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ShareSha digital wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ShareSha users can send money to any mobile number](https://times.co.sz/47252/news/sharesha-users-can-send-money-to-any-mobile-number/)** — Times of Eswatini, 27 October 2026
-
-Eswatini Bank trained agents and residents in Nhlangano, Shiselweni, on its ShareSha digital wallet. The wallet lets users send money to any mobile number, including recipients not registered on the platform. Sign-up is by national ID, through the app, USSD or a branch, and no bank account is needed.
+A progress report on the Global Compact for Migration, dated April 2026, puts the cost of sending money to Eswatini at 16.4%. That is over five times the 3% target set in the Sustainable Development Goals. Times of Eswatini reported the figure on 7 November 2026.
 
 </div>
 
@@ -915,145 +619,21 @@ The Central Bank of Eswatini launched its Retail Bond Programme on 27 November 2
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Unified government payment platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EthSwitch Unveils Unified Government Payment Platform](https://techafricanews.com/2026/10/01/ethswitch-unified-government-payment-platform/)** — Tech Africa News, 1 October 2026
-
-Ethiopia's national payment switch presented a unified government payment platform at the Ethiopia Finance Forum. It would give government bill payments one interoperable route across mobile apps, ATMs, USSD, branches and agents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Value of digital financial transactions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital Finance Surge Marks Turning Point for Ethiopian Banking Sector: NBE](https://www.ena.et/web/eng/w/eng_9654453)** — Ethiopian News Agency, 1 October 2026
-
-Ethiopia recorded digital financial transactions worth 33 trillion birr in the 2025/26 fiscal year, Gemechis Dugasa, regulation and licensing director at the National Bank of Ethiopia, told the Ethiopia Finance Forum on 30 September 2026. He linked the growth to mobile money and digital banking and called for stronger cybersecurity, data protection and governance.
-
-</div>
-
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Pan-African Payment and Settlement System membership</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Mobile money wallets set to link with PAPSS, opening access to African markets](https://capitalethiopia.com/2026/10/04/mobile-money-wallets-set-to-link-with-papss-opening-access-to-african-markets/)** — Capital Newspaper, 4 October 2026
+**[PAPSS Sets 80,000 Birr Transaction Limit on Incoming Payments to Ethiopia](https://birrmetrics.com/papss-sets-80000-birr-transaction-limit/)** — Birr Metrics, 27 November 2026
 
-Ethiopia's non-bank mobile-money operators and payment-service providers are preparing to connect to the Pan-African Payment and Settlement System. Each needs a letter of no objection from the National Bank of Ethiopia first, and operators are weighing a direct connection against routing through EthSwitch or partner banks.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia Joins PAPSS Network as National Bank of Ethiopia and PAPSS Announce the 2nd Edition of COWRY in Addis Ababa](https://www.afreximbank.com/ethiopia-joins-papss-network-as-national-bank-of-ethiopia-and-papss-announce-the-2nd-edition-of-cowry-in-addis-ababa/)** — African Export-Import Bank (Afreximbank), 15 October 2026
-
-Ethiopia has joined the Pan-African Payment and Settlement System, the National Bank of Ethiopia and PAPSS announced in Addis Ababa on 15 October 2026, letting Ethiopian financial institutions make cross-border payments through the network. Addis Ababa will also host the PAPSS COWRY payments conference on 26-27 November.
+PAPSS's November 2026 coverage report sets a cap of 80,000 birr per incoming payment to Ethiopia. That is the lowest of the five limits disclosed. The report lists 28 banks as reachable.
 
 </div>
 
 <div class="bulletin-item" markdown="1">
 
-**[Ethiopia modernises cross-border payments via PAPSS](https://www.itweb.africa/article/ethiopia-modernises-cross-border-payments-via-papss/RgeVDMPR3w9vKJN3)** — ITWeb Africa, 16 October 2026
+**[Seven Banks Queue for Continental Payment, None Connected Yet](https://addisfortune.news/seven-banks-queue-for-continental-payment-none-connected-yet)** — Addis Fortune, 28 November 2026
 
-Ethiopia has joined the Pan-African Payment and Settlement System, letting its financial institutions make instant cross-border payments in local currencies with counterparts elsewhere in Africa. The National Bank of Ethiopia reports that digital transaction volumes grew by 146% a year from 2020 to 2025, and the country received $8.2 billion in remittances in 2025/26.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Visa and ETTA contactless acceptance device rollout</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia’s commerce goes contactless with new Visa and ETTA infrastructure agreement](https://capitalethiopia.com/2026/10/07/ethiopias-commerce-goes-contactless-with-new-visa-and-etta-infrastructure-agreement/)** — Capital Newspaper (Ethiopia), 7 October 2026
-
-ETTA Solutions and Visa signed a framework agreement to roll out 148,000 contactless payment devices to Ethiopian merchants, jointly financed by both companies. The devices connect to ETTA's ZooryaPay platform, licensed by the National Bank of Ethiopia, and are certified by the tax authority as cash registers and e-receipt terminals. Merchant transaction data feed credit profiles built by Optasia. No sum is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">International payment card issuance by domestic banks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banks Race to Launch International Payment Cards as Forex Reforms Open New Market](https://birrmetrics.com/banks-race-to-launch-international-payment-cards-as-forex-reforms-open-new-market/)** — Birr Metrics, 9 October 2026
-
-Ethiopia's Awash Bank, with Mastercard, and Oromia Bank, with Visa, launched eight internationally accepted payment cards between them on 8 October 2026. The launches follow the National Bank of Ethiopia's February 2026 rule change allowing banks to issue such cards to foreign-currency account holders. Awash said it processed over US$60 million in card foreign exchange last fiscal year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kacha-Mastercard card issuance agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kacha, Mastercard Ink Deal To Expand Card Issuance In Ethiopia](https://www.thereporterethiopia.com/53689/)** — The Reporter Ethiopia, 27 October 2026
-
-Kacha Digital Financial Service signed a five-year agreement with Mastercard. It is the first privately owned payment-instrument issuer licensed by Ethiopia's central bank. It will issue cards to its customers. It will also offer issuing to banks, microfinance institutions and fintechs. All of this is subject to regulatory approval.
-
-</div>
-
-</div>
-
-## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ordonnance 0002/PR/2026 on digital payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué final du Conseil des Ministres du 08 octobre 2026](https://www.journaldugabon.com/communique-final-du-conseil-des-ministres-du-08-octobre-2026/)** — Journal du Gabon (government communiqué), 8 October 2026
-
-Gabon's Council of Ministers adopted a bill on 8 October 2026 ratifying and amending the ordinance of 26 February 2026 on digital payments. The text aligns the national framework with CEMAC payment rules, regulates payment-solution providers, promotes interoperability with regional and international systems and provides for the gradual dematerialisation of public and private payments.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MaDigiPaie</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon updates digital payment laws to support regional interoperability](https://www.biometricupdate.com/202610/gabon-updates-digital-payment-laws-to-support-regional-interoperability)** — Biometric Update, 12 October 2026
-
-An account of Gabon's bill ratifying its digital payments ordinance ties it to the regional central bank's interoperability rules. It puts the national merchant QR scheme at more than 3,273 merchants and 1,382 GIMAC QR codes as of July.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial mediation mechanism for bank and payment disputes</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Médiation financière : le Gabon lance officiellement son dispositif le 26 octobre](https://www.echosdeleco.com/articles/mediation-financiere-le-gabon-lance-officiellement-son-dispositif-le-26-octobre)** — Échos de l'Éco, 19 October 2026
-
-Gabon's Comité national économique et financier (CNEF) was to launch financial mediation in Libreville on 26 October 2026, giving customers of banks, microfinance institutions and payment providers a free, confidential route to settle disputes, with agreements enforceable. The mechanism rests on a 2020 CEMAC consumer-protection regulation, a 2024 decree and two orders of January 2025; a complaint to the institution must come first, and Axcèle Saturnin Kissangou-Mouele was named mediator in June for a three-year term.
+Addis Fortune reported on 28 November 2026 that PAPSS expects its first transactions with Ethiopian banks in the first quarter of 2027. Seven unnamed banks are preparing to join, and none is integrated yet. The National Bank of Ethiopia joined PAPSS on 15 October 2026.
 
 </div>
 
@@ -1067,17 +647,9 @@ Gabon's Comité national économique et financier (CNEF) was to launch financial
 
 <div class="bulletin-item" markdown="1">
 
-**[Bank of Ghana Notice No. BG/GOV/SEC/2026/36: Unlicensed Digital Credit Services Providers](https://www.bog.gov.gh/wp-content/uploads/2026/10/Notice-No.36-BOG-SEC-GOV-2026-Notice-UNLICENSED-DIGITAL-CREDIT-SERVICES-PROVIDERS.pdf)** — Bank of Ghana, 6 October 2026
+**[Notice No. BG/GOV/SEC/2026/40: Unlicensed Digital Credit Services Providers](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.40-BOG-SEC-GOV-2026-UNLICENSED-DIGITAL-CREDIT-SERVICES-PROVIDERS-1.pdf)** — Bank of Ghana, 2 November 2026
 
-The Bank of Ghana named 20 mobile loan apps, including Agile Loan, KudiNow, SikaNow and Susu Loan, operating without its licence in a notice dated 6 October 2026. It said they breach its September 2025 directive on digital credit providers and customers' data privacy, and warned banks and payment service providers not to process their transactions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoG cautions public against 20 unlicensed mobile loan apps](https://www.myjoyonline.com/bog-cautions-public-against-20-unlicensed-mobile-loan-apps-2/)** — MyJoyOnline, 8 October 2026
-
-The Bank of Ghana warned the public against 20 mobile loan apps operating without its licence, including Agile Loan, KudiNow, SikaNow and Zatuloan, saying they breach the Directive for Digital Credit Service Providers. It cited risks to customer data privacy and consumer protection and said it is working with state agencies on enforcement.
+On 2 November 2026 the Bank of Ghana issued a notice to licensed financial institutions about unlicensed digital credit providers. The notice names unlicensed digital loan apps. The Cyber Security Authority is involved.
 
 </div>
 
@@ -1086,24 +658,6 @@ The Bank of Ghana warned the public against 20 mobile loan apps operating withou
 **[Bank of Ghana Notice No. BG/GOV/SEC/2026/45: Unlicensed Digital Credit Services Providers](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.45-BOG-SEC-GOV-2026-Notice-PUBLICATION-OF-UNLICENSED-DIGITAL-CREDIT-SERVICE-PROVIDERS-ON-THE-BANKS-WEBSITE-SOCIAL-MEDIA-PLATFORMS-AND-OTHER-COMM-CHANNELS-1.pdf)** — Bank of Ghana, 17 November 2026
 
 On 17 November 2026 the Bank of Ghana named 19 more unlicensed mobile loan apps, among them Cedi Trust, SikaPadi and SoarCredit. The notice was issued with the Cyber Security Authority. It says the apps breach the September 2025 digital credit directive. It cautions banks and payment providers against processing their transactions.
-
-</div>
-
-</div>
-
-
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bank-led stablecoin settlement for importers' payments to Asia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stanbic Ghana explores stablecoin trade settlement](https://itweb.africa/article/stanbic-ghana-explores-stablecoin-trade-settlement/xnklOvz1Pj4q4Ymz)** — ITWeb Africa, 20 October 2026
-
-Stanbic Bank Ghana and Hong Kong-based RD Technologies said, as reported on 20 October 2026, that they are exploring a stablecoin-backed cross-border settlement service for Ghanaian importers paying Asian suppliers. Stanbic would handle onboarding, KYC and local-currency settlement, and RD Technologies the digital-asset rails. Next steps are regulatory engagement, technical validation and a controlled pilot, all subject to regulatory no-objection.
 
 </div>
 
@@ -1177,6 +731,15 @@ Bank of Ghana Governor Johnson Pandit Asiama told the Invest Ghana Summit on 17 
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[BoG prepares Open Banking framework to give customers control over financial data](https://www.myjoyonline.com/bog-prepares-open-banking-framework-to-give-customers-control-over-financial-data/)** — MyJoyOnline, 30 November 2026
+
+Governor Asiama told the Governor's Day Bankers Dinner in Accra on 28 November 2026 that the Bank of Ghana is preparing an Open Banking framework. It would let customers share financial data across authorised institutions. He also cited virtual-asset rules under the Virtual Asset Service Providers Act, 2025 (Act 1154) and an Innovation Hub planned for 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1207,17 +770,41 @@ Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service o
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Temporary transaction limits after the November 2026 cyber attacks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Ghana Cuts Transaction Limits After Cyber Attacks Disrupt Banking Services](https://techafricanews.com/2026/11/30/bank-of-ghana-cuts-transaction-limits-cyber-attacks/)** — Tech Africa News, 30 November 2026
+
+The Bank of Ghana confirmed on 29 November 2026 that cyber attacks had hit financial institutions. It cut daily limits on mobile money wallets and bank accounts at once. It also set limits for mobile money agents and extended bank hours. It said nothing suggested deposits were compromised.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyber attacks force Bank of Ghana to cap daily transfers](https://www.itweb.africa/article/cyber-attacks-force-bank-of-ghana-to-cap-daily-transfers/RgeVDvPR2DDMKJN3)** — ITWeb Africa, 30 November 2026
+
+ITWeb Africa reported on 30 November 2026 that disruptions began on 27 November and hit GCB, Fidelity, Stanbic, Access and First Atlantic banks. It cites 3,876 incidents recorded by the Cyber Security Authority from January to July 2026, about 47 per cent of them online fraud. The Bank of Ghana says nothing suggests deposits were compromised.
+
+</div>
+
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National payment switch</p>
+<p class="monthly-story__name">National Payment Systems and Instruments Strategy 2027-2030</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Appel à manifestation d'intérêt pour le recrutement d'un cabinet pour la conception et la mise en œuvre d'un scheme national de paiement (SNP) en République de Guinée](https://letravail224.com/appel-a-manifestation-dinteret-pour-le-recrutement-dun-cabinet-pour-la-conception-et-la-mise-en-oeuvre-dun-schema-national-de-paiement-snp-en-republique-de-guinee/)** — WARDIP-Guinée (MCENI), via Le Travail 224, 1 October 2026
+**[Paiements : la BCRG lance la stratégie nationale 2027-2030 pour faire reculer le cash](https://convergencegn.com/2026/11/26/paiements-la-bcrg-lance-la-strategie-nationale-2027-2030-pour-faire-reculer-le-cash/)** — Convergence Guinée, 26 November 2026
 
-Guinea's WARDIP project, under the digital economy ministry, invited expressions of interest on 1 October 2026, due by 23 October, from firms to design and implement a national payment scheme. The nine-month assignment supports the national switch GuiM and the central bank, BCRG, on governance, rules, security and a business model through to a pilot. It is paid from a US$60 million IDA financing.
+Guinea's central bank began work on its 2027-2030 national payment systems strategy on 24 November 2026, with AfricaNenda as partner. It has five pillars: interoperability, security and resilience, inclusion, innovation and governance. The aim is to reduce cash use.
 
 </div>
 
@@ -1229,31 +816,9 @@ Guinea's WARDIP project, under the digital economy ministry, invited expressions
 
 <div class="bulletin-item" markdown="1">
 
-**[Guinée : NimbaPay traite 7,6 millions $ de transactions et connecte 7 établissements en 4 mois](https://www.agenceecofin.com/actualites/2610-142742-guinee-nimbapay-traite-7-6-millions-de-transactions-et-connecte-7-etablissements-en-4-mois)** — Agence Ecofin, 26 October 2026
-
-Guinea's central bank said on 22 October 2026 that its instant payment system NimbaPay had seven connected institutions by 15 October. It had handled about 67,000 transactions worth over GNF 68bn. The bank is also drafting a payment-systems bill and a 2027–2030 payments strategy with World Bank support.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Paiement numérique et inclusion financière : la GuiM accélère avec NimbaPay et fixe le cap vers Simandou 2040](https://www.africaguinee.com/paiement-numerique-et-inclusion-financiere-la-guim-accelere-avec-nimbapay-et-fixe-le-cap-vers-simandou-2040/)** — Africa Guinée, 26 November 2026
 
 Guineenne de Monetique shareholders met on 25 November 2026. They heard that NimbaPay processed over GNF 100 billion in its first four months. The national card switch handled 139,934 transactions in 2025, up from 29,419 in 2024, with seven banks live.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Payment Systems and Instruments Strategy 2027-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paiements : la BCRG lance la stratégie nationale 2027-2030 pour faire reculer le cash](https://convergencegn.com/2026/11/26/paiements-la-bcrg-lance-la-strategie-nationale-2027-2030-pour-faire-reculer-le-cash/)** — Convergence Guinée, 26 November 2026
-
-Guinea's central bank began work on its 2027-2030 national payment systems strategy on 24 November 2026, with AfricaNenda as partner. It has five pillars: interoperability, security and resilience, inclusion, innovation and governance. The aim is to reduce cash use.
 
 </div>
 
@@ -1276,79 +841,6 @@ FinTechs reported on 10 November 2026 that the BCEAO raised the maximum mobile w
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-PESA tap-to-pay and QR on Pesapal terminals</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom taps Pesapal’s 30,000 POS terminals to take M-PESA contactless](https://techcabal.com/2026/10/01/safaricom-taps-pesapals-30000-pos-terminals-to-take-m-pesa-contactless/)** — TechCabal, 1 October 2026
-
-Safaricom and Pesapal put M-PESA tap-to-pay and QR payment on Pesapal's 30,000 point-of-sale terminals in Kenya, with no extra fee. Safaricom says scan-to-pay is live at more than 60,000 merchant outlets and targets 500,000 within a year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open finance policy and guidance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[International Bank for Reconstruction and Development Grant](https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-110666)** — Gates Foundation, 1 October 2026
-
-The Gates Foundation committed US$50,000 in October 2026 to the World Bank's lending arm. The nine-month grant supports Kenya in drafting open-finance policy and guidance on data sharing, consumer protection and inclusive access to financial services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EMMA wallet (Finserve Africa)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The strategy behind Equity Bank’s new digital wallet](https://techcabal.com/2026/10/06/why-equity-bank-is-building-a-neo-wallet-for-everyday-cash/)** — TechCabal, 6 October 2026
-
-Equity Bank's fintech arm, Finserve Africa, has launched a wallet called EMMA, reached by Android application, short code or the Equitel SIM toolkit and opened with an identity document and a facial check. Users can send money to M-PESA merchants, Airtel Money and bank accounts; the analysis reads it as the bank's bid to keep everyday payments, and the data behind them, on its own platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PesaLink ID account alias</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PesaLink’s New ID Makes Bank Transfers Easier. The Bigger Question Is Who Owns the Rail.](https://www.linkedin.com/pulse/pesalinks-new-id-makes-bank-transfers-easier-bin1f)** — Fintech Association of Kenya (LinkedIn), 8 October 2026
-
-Kenya's bank-owned instant payment switch says a portable identifier is ready, so a sender need not know the recipient's bank, and institutions must now map customers to it. A fintech association asks who will own the rail as the alias takes hold.
-
-</div>
-
-</div>
-
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MoovnPay wallet agreement with Mastercard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mastercard and Moovn sign five-year deal to expand digital payments across East Africa](https://techafricanews.com/2026/10/19/mastercard-and-moovn-sign-five-year-deal-to-expand-digital-payments-across-east-africa/)** — TechAfrica News, 19 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Mastercard and Moovn Technologies signed a five-year agreement, announced on 19 October 2026, to add Mastercard prepaid cards, tokenisation, online acceptance, Pay Local and cross-border transfers to the MoovnPay wallet. Pay Local is to expand across Kenya and Tanzania, and the Shooga prepaid Mastercard portfolio is to launch next.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1504,13 +996,13 @@ Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as a
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Pay Na-Na inclusive instant payment system</p>
+<p class="monthly-story__name">Central bank restrictions on Cititrust Savings and Loans and TipMe</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Liberia’s Instant Payment System Crosses 5.3M Transactions](https://www.liberianobserver.com/business/liberia-s-instant-payment-system-crosses-5-3m-transactions/article_b75bc316-97ae-459f-840d-c2822b8e7a84.html)** — Liberian Observer, 1 October 2026
+**[CBL Cracks Down on Cititrust Savings Loans Limited, TipMe](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html)** — Liberian Observer, 1 November 2026
 
-Liberia's instant payment system has processed more than 5.3 million transactions between the two mobile money operators since its December 2025 launch, the central bank governor said. About 4.2 million were in Liberian dollars and 1.1 million in US dollars.
+The Central Bank of Liberia placed Cititrust Savings and Loans and TipMe under restrictions in November 2026. It cited concerns over their finances, governance and internal controls. Cititrust was reported unable to meet withdrawal requests, and the bank commissioned an independent forensic investigation.
 
 </div>
 
@@ -1534,20 +1026,6 @@ A consultant to the ECOWAS regional payment initiative has proposed that Nigeria
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Gross value of electronic payment operations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Electronic transactions reached 865 billion Libyan dinars by end of September 2026: CBL](https://libyaherald.com/2026/10/electronic-transactions-reached-865-billion-libyan-dinars-by-end-of-september-2026-cbl/)** — Libya Herald, 5 October 2026
-
-Libya's central bank said electronic transactions reached about 865 billion dinars by the end of September 2026. The figure came from a meeting between the governor, commercial bank heads and the state payments company on cash liquidity, wider electronic payment and cyber-risk readiness.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Wahda Bank digital banking platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1555,50 +1033,6 @@ Libya's central bank said electronic transactions reached about 865 billion dina
 **[Wahda Bank picks Backbase for digital banking](https://www.thepaypers.com/fintech/news/wahda-bank-selects-backbase-for-digital-banking-platform-in-libya)** — The Paypers, 5 November 2026
 
 Libya's Wahda Bank selected Backbase to build its digital banking platform, reported on 5 November 2026. Business banking goes live first in 2027, with online account opening by electronic identity verification. Retail banking for more than 500,000 customers follows, with links to the LYPay and OnePay instant payment systems.
-
-</div>
-
-</div>
-
-## Madagascar
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MVola mobile money platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INCLUSION FINANCIÈRE - La digitalisation et les services financiers à démocratiser](https://www.lexpress.mg/2026/10/inclusion-financiere-la-digitalisation.html)** — L'Express de Madagascar, 3 October 2026
-
-Madagascar's Mvola has made merchant payments free for customers, with the merchant bearing the fee. The mobile money operator reports close to 4 million users, more than 60,000 cashpoints and more than 50,000 merchants accepting payment.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Antananarivo market fee digitalisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Madagascar: Commune Urbaine d'Antananarivo - Coup d'envoi de la digitalisation des marchés](https://fr.allafrica.com/stories/202610080562.html)** — Midi Madagasikara (allAfrica), 8 October 2026
-
-Antananarivo's urban commune began digitalising its markets: traders are registered on tablet and issued chip and QR cards debited by collectors' payment terminals in place of paper tickets. Markets bring the commune MGA 7 to 9 billion a year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Development fund cash-transfer payments by mobile money and QR code</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La sélection des prestataires de services de transfert monétaires par mobile money](https://www.fid.mg/la-selection-des-prestataires-de-services-de-transfert-monetaires-par-mobile-money-n05-2026-aon-fid-dg-eager-26-03-11-2026/)** — Fonds d'Intervention pour le Développement (FID), 9 October 2026
-
-Madagascar's development intervention fund FID is tendering for mobile-money providers to pay social cash transfers, in seven lots, under World Bank procurement rules. Bids close on 3 November 2026.
 
 </div>
 
@@ -1756,126 +1190,23 @@ Eight civil registry centres visited in Commune IV of Bamako have been using dig
 
 </div>
 
-## Mauritius
+## Mauritania
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">COMESA Regional Payment and Settlement System (REPSS) settlement bank</p>
+<p class="monthly-story__name">International remittances into Masrvi accounts (BMCI)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Cross-border payments as a necessity for Africa's resilience and economic transformation](https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation)** — Bank for International Settlements (central bankers' speeches); speech by the Bank of Mauritius, 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+**[شراكة بين "مصرفي" و"Remitly" لتسهيل تحويل الأموال لموريتانيا](https://alakhbar.info/6b08886e43e3f40001c8fdf0/)** — Alakhbar (الأخبار), 26 November 2026
 
-The Governor of the Bank of Mauritius, Priscilla Muthoora Thakoor, told a Financial Stability Board workshop in Port Louis on 15 July 2026 that sub-Saharan Africa will miss the G20's 2027 targets for cross-border payments. She described REPSS, SADC-RTGS, TCIB and PAPSS as complementary regional systems and warned that stablecoins could undermine monetary sovereignty. The speech was posted on 13 October.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Payment Systems (Authorisation and Licensing) Regulations 2021, amended 2024</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[List of Licensees](https://www.bom.mu/payment-systems/licensing/list-licensees)** — Bank of Mauritius, 15 October 2026
-
-The Bank of Mauritius lists six payment service licensees. They include CIM Financial Services, Emtel MFS, Cellplus Mobile Communications, EZ Dash and NanoSAIO. Their licences, issued from November 2021 to September 2025, cover payment initiation, transfers and acquiring.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cashless Electronic Ticketing System (buses)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PQ : Paiement électronique dans les bus : Trois offres reçues](https://lexpress.mu/node/563934)** — L'Express (Maurice), 22 October 2026
-
-Mauritius received three bids for consultancy on a cashless electronic ticketing system for buses, using a smart card and mobile app and possibly extended to Metro Express and taxis, the land transport minister told parliament. Bids opened on 17 September are being evaluated for award by the end of October, for a six-month assignment; a clearing house is a precondition and no launch date is set.
+Alakhbar reported on 26 November 2026 that a Mauritanian bank's Masrvi app has partnered with Remitly. The partnership lets people send money from the United States to Mauritania.
 
 </div>
 
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Direct social support (ASD) transfer payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital payment: The failed revolution against the reign of cash](https://telquel.ma/2026/10/02/digital-payment-the-failed-revolution-against-the-reign-of-cash_2008499)** — TelQuel, 2 October 2026
-
-TelQuel reports that Moroccan social assistance paid into payment accounts is withdrawn as cash within hours. Currency in circulation reached 540 billion dirhams by July 2026. In 2024, withdrawals made up 68% of card transactions, and merchants took 8% of wallet transactions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Memorandum with the UAE central bank on interlinking payment systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBUAE, Bank Al-Maghrib sign two MoUs to strengthen supervisory cooperation, Islamic finance](https://www.eyeofriyadh.com/news/details/cbuae-bank-al-maghrib-sign-two-mous-to-strengthen-supervisory-cooperation-islamic-finance)** — Eye of Riyadh, 4 October 2026
-
-Bank Al-Maghrib and the Central Bank of the UAE signed two memoranda in Abu Dhabi. One covers supervisory information exchange and Islamic finance; the other is to explore linking the two countries' instant payment platforms, card switches and financial messaging systems, and to exchange expertise on central bank digital currencies.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Retail central bank digital currency (research and proof of concept)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[A DSGE Model for a Small Open Economy with a CBDC Option (Bank Al-Maghrib Working Paper)](https://www.bkam.ma/content/download/852056/9193626/file/DSGE_FV_Oct2026.pdf)** — Bank Al-Maghrib, 7 October 2026
-
-A Bank Al-Maghrib working paper dated 7 October 2026, by Michael Kumhof, Mohammed Mikou and Yassine Slaoui, builds an economic model calibrated on Morocco with banked and unbanked households, which can be run with or without a retail central bank digital currency. Under its baseline assumptions, introducing the currency brings modest output gains and modestly better resilience to financial shocks.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Monnaie Digitale de Banque Centrale : Enjeux et enseignements pour le Maroc (Document de travail)](https://www.bkam.ma/content/download/852055/9193624/file/MDBC_VF_Oct2026.pdf)** — Bank Al-Maghrib, 7 October 2026
-
-A Bank Al-Maghrib working paper on central bank digital currency says a proof of concept built with the IMF and World Bank confirmed that a retail CBDC is technically feasible in Morocco. It reports a cross-border CBDC experiment under way with the Central Bank of Egypt and treats any issuance as long-term and gradual. The views are the authors', not the bank's.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[بنك المغرب يصدر وثيقتي عمل حول العملة الرقمية للبنك المركزي](https://assabah.ma/955001.html)** — Assabah, 9 October 2026
-
-Morocco's central bank published two research working papers on a central bank digital currency, one on the stakes and lessons for Morocco and one a modelling exercise. It presents them as its researchers' work, shared for debate.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cash in circulation and card use</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[زحف "الكاش" يمتحن نجاعة خطط "بنك المغرب" لتوسيع الأداء الرقمي](https://www.hespress.com/%d8%b2%d8%ad%d9%81-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d9%86%d8%ac%d8%a7%d8%b9%d8%a9-%d8%ae%d8%b7%d8%b7-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1821861.html)** — Hespress, 13 October 2026
-
-Cash in circulation in Morocco reached 550.3 billion dirhams at the end of August 2026, up 12.1% since the end of 2025, according to Bank Al-Maghrib data. Cash withdrawals made up 85% of the value of card transactions in 2025, even as bank cards rose 7.7% to 23.5 million. The central bank is expanding merchant acceptance, a unified QR payment platform and digital public payments.
-
-</div>
-
-</div>
-
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1892,56 +1223,6 @@ Samsung Pay launched in Morocco on 5 November 2026 using Mastercard's tokenisati
 </div>
 
 ## Mozambique
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Participation in the regional real-time gross settlement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mozambique to Join SADC Real-Time Payments System in Q1 2027](https://360mozambique.com/economy/banking/mozambique-to-join-sadc-real-time-payments-system-in-q1-2027/)** — 360 Mozambique, 1 October 2026
-
-Mozambique plans to join the SADC RTGS regional payment system, hosted by the South African Reserve Bank, in the first quarter of 2027, Banco de Moçambique governor Felisberto Navalha said after the Monetary Policy Committee meeting. Customers would settle South African invoices directly from metical accounts; the system already carries the rand and, since July, Angola's kwanza.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Metical poderá ser usado em pagamentos na SADC a partir de Janeiro de 2027](https://timesdetodos.com/2026/10/metical-podera-ser-usado-em-pagamentos-na-sadc-a-partir-de-janeiro-de-2027/)** — Times de Todos, 7 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-Mozambique's central bank governor said the metical could be used for payments between Southern African countries from January 2027 through the regional real-time settlement system, which is hosted at South Africa's central bank.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PawaPay payment service provider licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PawaPay becomes one of the first licensed PSPs in Mozambique](https://panafricanvisions.com/2026/10/pawapay-becomes-one-of-the-first-licensed-psps-in-mozambique/)** — Pan African Visions, 8 October 2026
-
-The Bank of Mozambique licensed payments aggregator PawaPay as a payment service provider through its local subsidiary, among the first such licences. It can now onboard merchants directly across the country's three mobile money operators.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">METIX daily transfers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governor Felisberto Navalha delivers opening address at 51st Banco de Moçambique Advisory Board Meeting in Tete](https://www.bancomoc.mz/en/media/highlights/governor-felisberto-navalha-delivers-opening-address-at-51st-banco-de-mocambique-advisory-board-meeting-in-tete/)** — Banco de Moçambique, 28 October 2026
-
-The governor of Banco de Moçambique said on 28 October 2026 that the METIX instant payment system handles about 12,000 transactions a day. It handled about 3,000 a day at its launch in March 2026. He also said a central foreign-exchange platform will operate by December 2026, alongside a digital transformation strategy and an internal AI policy.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2027,28 +1308,6 @@ Namibia's Ministry of Finance told the Namibia Fraud & Cybersecurity Summit on 2
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile-money payment at the vehicle one-stop shop</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guichet Unique Automobile: SONILOGA ouvre le paiement de ses prestations à Airtel Money](https://www.actuniger.com/societe/22417-guichet-unique-automobile-soniloga-ouvre-le-paiement-de-ses-prestations-a-airtel-money)** — ActuNiger, 2 October 2026
-
-The operator of Niger's vehicle one-stop shop began accepting Airtel Money for some of its services on 1 October, through an app or an offline USSD code. The transport ministry presented it as a way to trace public revenue.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitalisation des services : SONILOGA s’associe à Amana pour élargir les options de paiement numérique au GUAN](https://actuniger.com/societe/digitalisation-des-services-soniloga-sassocie-a-amana-pour-elargir-les-options-de-paiement-numerique-au-guan.html)** — Actu Niger, 13 November 2026
-
-Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 November 2026. Users of the Guichet unique automobile (GUAN) can now pay its fees remotely through the AmanaTa app. SONILOGA says this traces payments and secures state revenue from vehicle import, clearance and registration.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">PI-SPI interoperable instant payment platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2061,136 +1320,21 @@ iFUTUR announced that its iMoney services have been connected to the BCEAO insta
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money payment at the vehicle one-stop shop</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation des services : SONILOGA s’associe à Amana pour élargir les options de paiement numérique au GUAN](https://actuniger.com/societe/digitalisation-des-services-soniloga-sassocie-a-amana-pour-elargir-les-options-de-paiement-numerique-au-guan.html)** — Actu Niger, 13 November 2026
+
+Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 November 2026. Users of the Guichet unique automobile (GUAN) can now pay its fees remotely through the AmanaTa app. SONILOGA says this traces payments and secures state revenue from vehicle import, clearance and registration.
+
+</div>
+
+</div>
+
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National social safety-net cash transfer (NASSP scale-up)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Development Update, October 2026 — Beyond the Federal Purse: How Higher Revenues Shaped State Priorities](https://documents1.worldbank.org/curated/en/099100726183025290/pdf/P513192-9694adf7-8564-447a-8518-63636f20d2c6.pdf)** — World Bank, 1 October 2026
-
-The World Bank published its Nigeria Development Update for October 2026, subtitled on how higher revenues shaped state priorities. It states that Nigeria had made N658.9 billion in direct cash transfers by September 2026, reaching 10.46 million households.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SmartCash payment service bank ownership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why Airtel Money’s $7bn IPO doesn’t include its Nigerian fintech business](https://techcabal.com/2026/10/06/airtel-money-ipo-nigeria-smartcash/)** — TechCabal, 6 October 2026
-
-Airtel Money's London listing leaves out its Nigerian business. Its prospectus, as reported, says a Central Bank of Nigeria directive required it to transfer its 25% stake in SmartCash back to Airtel's Nigerian network company, for US$3 million; Nigeria made up 1.24% of the unit's quarterly revenue and 6.02% of its customers at June 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Baxi agent banking network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Onafriq shuts down its Nigerian agent banking business after five years](https://techcabal.com/2026/10/16/onafriq-shuts-down-nigeria-agent-banking/)** — TechCabal, 16 October 2026
-
-Onafriq said on 16 October 2026 that it is closing Baxi, its Nigerian agent-banking business, after five years, citing inflation, naira depreciation, rising costs and the growth of instant account-to-account transfers. Baxi agents have been moved to another principal bank, and Onafriq will stay in Nigeria for payments and card issuing.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Onafriq tried to sell its Nigerian agent banking business before shutdown](https://techcabal.com/2026/10/19/onafriq-baxi-shutdown/)** — TechCabal, 19 October 2026
-
-Onafriq had been negotiating the sale of Baxi, its Nigerian agent-banking business, before it announced a shutdown on 16 October 2026, according to UK-filed accounts approved on 29 July 2026. The accounts record a non-binding memorandum of terms for a full divestment, agency services revenue down 56% to $13.4 million in 2024, and ₦19.9 billion in overdrafts owed to Zenith Bank and Stanbic IBTC.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cowry contactless transit card, Lagos</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The hurdles facing contactless payment adoption across Nigeria](https://techcabal.com/2026/10/16/hurdles-facing-contactless-payments/)** — TechCabal, 16 October 2026
-
-This TechCabal feature asks why tap-to-pay has not caught on in Nigeria although electronic payments are widespread, starting from CashAfrica's 13 October rollout of mobile tap-to-pay across more than 350 Chicken Republic outlets. It sets that against earlier attempts such as PayAttitude in 2015 and Access Bank's Tap to Phone in 2025, and against the Lagos transport Cowry card, which works because tapping is built into boarding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">OPay Direct Debit for international merchants</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EBANX Integrates OPay Direct Debit for Global Subscription Payments in Nigeria](https://techafricanews.com/2026/10/26/ebanx-opay-direct-debit-global-subscription-payments-nigeria/)** — Tech Africa News, 26 October 2026
-
-EBANX became the first international payments provider to offer OPay Direct Debit, so global subscription merchants can collect recurring payments from Nigerian consumers through the OPay wallet. OPay claims 40 million monthly active users.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial institutions' readiness for payments data localisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[22 Financial institutions yet to begin data localisation — NITDA survey](https://www.vanguardngr.com/2026/10/22-financial-institutions-yet-to-begin-data-localisation-nitda-survey/)** — Vanguard, 28 October 2026
-
-A NITDA survey of 44 financial institutions found 22 had not begun meeting Nigeria's payment data localisation rules. The deadline is 1 January 2027. The survey was presented at a NITDA-CBN dialogue in Lagos. On their own answers, 59% of firms were on track and 34% at risk. Most asked for a definition of payment transaction data.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN warns banks on cybersecurity risks as cloud dependence grows](https://businessday.ng/news/article/cbn-warns-banks-on-cybersecurity-risks-as-cloud-dependence-grows/)** — BusinessDay Nigeria, 28 October 2026
-
-CBN deputy governor Lamido Abubakar Yuguda spoke at a CBN-NITDA dialogue in Lagos on the National Sovereign Cloud Initiative. He told banks that keeping data in Nigeria does not by itself make it secure. Regulated institutions stay responsible for risks from cloud providers. They must hold critical payment data in Nigeria by 1 January 2027.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google Pay contactless card payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tap, pay, go: Mastercard and Interswitch bring Google Pay to Nigeria](https://techcabal.com/2026/10/28/mastercard-interswitch-launch-google-pay/)** — TechCabal, 28 October 2026
-
-Mastercard and Interswitch launched Google Pay contactless payments for eligible Mastercard holders in Nigeria, using Mastercard tokenisation and Interswitch links to issuing banks. Supported cards include those of FirstBank, GTBank, UBA and Zenith. On 26 October 2026 Interswitch announced tap-to-pay tokenisation with five banks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Verve card scheme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Verve plans phone tap-to-pay and AI agent payments, CEO says](https://techcabal.com/2026/10/31/verve-ai-payment/)** — TechCabal, 31 October 2026
-
-Verve, Nigeria's largest card scheme, plans phone tap-to-pay and later payments made by AI assistants, its chief executive said on 29 October 2026. He said Verve now has 130 million cards. No launch date was given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2272,6 +1416,7 @@ Redtech, a Nigerian payments company, plans a payments link between Nigeria and 
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">cNGN naira stablecoin</p>
@@ -2332,70 +1477,6 @@ AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital agricultural lending platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda is Testing Digital Platform to Get Small Farmers Loans in 48 Hours - KT PRESS](https://www.ktpress.rw/2026/10/rwanda-is-testing-digital-platform-to-get-small-farmers-loans-in-48-hours/)** — KT Press, 8 October 2026
-
-Rwanda's central bank is piloting a digital agricultural lending platform meant to cut farmers' wait for a loan from five to seven weeks to under 48 hours. The six-month pilot began in September 2026 with two microfinance institutions and two banks; a national rollout is planned for 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">eKash instant transfer service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BNR Moves to Tackle Delayed eKash Transfers](https://www.ktpress.rw/2026/10/bnr-moves-to-tackle-delayed-ekash-transfers/)** — KT Press, 9 October 2026
-
-Rwanda's central bank said it is working with financial institutions on delayed and failed transfers on the national payment switch, with rejections below 2% by September. Active accounts rose from 2.03 million to 10.3 million in a year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana-Rwanda cross-border payment interoperability pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Ghana pilots digital cross-border payments with Rwanda, Nigeria](https://gna.org.gh/2026/10/bank-of-ghana-pilots-digital-cross-border-payments-with-rwanda-nigeria/)** — Ghana News Agency, 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The Bank of Ghana is testing cross-border payments using central bank digital currencies, stablecoins, bank accounts and mobile wallets in its corridors with Rwanda and Nigeria, Governor Johnson Asiama said at the IMF and World Bank annual meetings in Bangkok on 13 October 2026. It has also opened the Pan-African Payment and Settlement System to mobile wallets in the Ghana-Nigeria corridor.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana, Rwanda, Nigeria test new cross-border digital payment systems](https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html)** — Graphic Online, 14 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Bank of Ghana Governor Johnson Asiama said on 13 October that the bank is testing cross-border payment interoperability with Rwanda and Nigeria across CBDCs, stablecoins, bank accounts and mobile wallets, with the aim of moving to live services on rails such as PAPSS. He said Ghana's mobile money transactions passed one billion in a month for the first time in August 2026, worth GH¢519 billion, and reported fraud cases rose 48% in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National instant payment system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda’s eKash Instant Payment System Sees Explosive Growth](https://gfmag.com/transaction-banking/rwandas-ekash-instant-payment-system-growth/)** — Global Finance Magazine, 15 October 2026
-
-The National Bank of Rwanda's governor told the IMF-World Bank annual meetings that Rwanda made all person-to-person transfers go through its eKash instant payment system and capped their fee at 20 Rwandan francs. Payments within the EAC go through the regional payment system and those beyond it through PAPSS, and a pilot linking eKash to Tanzania's TIPS is under way. The article's monthly transaction figures disagree with the central bank's own.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">eKash-Bakong remittance link with Cambodia</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2424,14 +1505,6 @@ The National Bank of Rwanda and the National Bank of Cambodia launched a proof-o
 
 <div class="bulletin-item" markdown="1">
 
-**[Wave rejoint la plateforme de paiement instantané de la BCEAO, un an après son lancement](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)** — Agence Ecofin, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Mobile money operator Wave Digital Finance appears on the BCEAO's list of participants in its PI-SPI instant payment platform updated on 30 September 2026, authorised to offer the service in Senegal. Wave was absent when the platform launched a year earlier with 45 participants; the list now has 175 across the eight WAEMU states. The central bank had set 30 September 2026 as the connection deadline.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Bank to Wallet et Wallet to Bank : la BCEAO chamboule les règles du jeu](https://lesoleil.sn/actualites/economie/bank-to-wallet-et-wallet-to-bank-la-bceao-chamboule-les-regles-du-jeu/)** — Le Soleil, 2 November 2026
 
 Banks in Senegal stopped their bank-to-wallet and wallet-to-bank services from 2 November 2026, Le Soleil reported. They sent customers to the BCEAO's PI-SPI instead; the Launch Base Africa entry covers the rollout. Customers, told a few days ahead, said no reason was given. Using PI-SPI requires an updated banking app and an alias. Its transfers are instant and cannot be reversed.
@@ -2454,105 +1527,45 @@ Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoi
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[PI-SPI: Des usagers réclament le droit de choisir](https://lesoleil.sn/actualites/economie/pi-spi-des-usagers-reclament-le-droit-de-choisir/)** — Le Soleil, 30 November 2026
+
+Bank-to-Wallet and Wallet-to-Bank transfers in Senegal were switched off on 2 November 2026 in favour of PI-SPI. One month later, bank customers reported failed transfers, unclear complaint channels and a return to cash withdrawals, according to Le Soleil on 30 November 2026. They called for the old transfers to run alongside the new platform.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Financial inclusion rate</p>
+<p class="monthly-story__name">Union participation in the Pan-African Payment and Settlement System (PAPSS)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Inclusion financière : le Sénégal parmi les pays les plus avancés de l’UEMOA en 2025](https://lesoleil.sn/actualites/economie/inclusion-financiere-le-senegal-parmi-les-pays-les-plus-avances-de-luemoa-en-2025/)** — Le Soleil, 21 October 2026
+**[AFIS 2026 : la BCEAO présente ses initiatives pour améliorer les paiements transfrontaliers](https://lemarche.finance/afis-2026-la-bceao-presente-ses-initiatives-pour-ameliorer-les-paiements-transfrontaliers/)** — lemarche.finance, 10 November 2026
 
-Le Soleil reports from the BCEAO's 2025 financial inclusion report that Senegal's composite index is 0.651 against a WAEMU average of 0.616. Senegal has 150 service points per 10,000 adults, almost all of them e-money outlets; its strict banking rate is 27.42 per cent, its broad rate 67.13 per cent, and 39.71 per cent of adults use microfinance.
+The BCEAO governor spoke at AFIS 2026 on 4 November. He covered the regional instant-payment platform PI-SPI and a favourable Council opinion on PAPSS dated 2 October 2026. He also mentioned talks on crypto-assets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PosteFinances digital banking app (PaySky)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal’s PosteFinances Selects PaySky to Build Digital Banking Platform](https://techafricanews.com/2026/11/30/senegal-postefinances-selects-paysky-digital-banking-platform/)** — Tech Africa News, 30 November 2026
+
+PosteFinances Senegal selected PaySky to build a single digital banking app, according to a report of 30 November 2026. The app is to cover payments, transfers, savings, micro-insurance and micro-investment, and to reach customers through branches in all 45 departments. No contract value or launch date was stated.
 
 </div>
 
 </div>
 
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Third-party payment provider public register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[TPPP Public Register](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation/public-lists/public-list-tppp-13-10-2026.pdf)** — South African Reserve Bank, 13 October 2026
-
-The South African Reserve Bank's register of third-party payment providers, dated 13 October 2026, lists 554 numbered entries. Each entry names the sponsoring bank and the payment streams the provider may use, such as EFT, card and DebiCheck.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Postbank authorisation as a bank</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Question to the Minister of Communications and Digital Technologies - NW5143](https://pmg.org.za/committee-question/41351/)** — Parliamentary Monitoring Group, 15 October 2026
-
-In a written reply dated 15 October 2026, South Africa's Communications Minister said Postbank has been directed by the Prudential Authority to submit a new bank authorisation application, with no submission date set. The reply said Postbank paid grants to about 1.9 million beneficiaries as at September 2026, and that its SASSA agreement remains in force under Constitutional Court directions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Postbank full-service banking licence still miles off](https://www.itweb.co.za/article/postbank-full-service-banking-licence-still-miles-off/rxP3jMBEGAG7A2ye)** — ITWeb South Africa, 20 October 2026
-
-Communications Minister Solly Malatsi told Parliament, as reported on 20 October 2026, that South Africa's Postbank has been directed to submit a new application to establish a bank under section 12 of the Banks Act and has not yet done so. Outstanding items are recapitalisation, which is with National Treasury, banking-system modernisation and a Bank Controlling Company. Postbank paid social grants to about 1.9 million beneficiaries in September 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Wise foreign exchange authorisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Afrique du Sud : la société financière Wise agréée par la Banque centrale](https://www.wearetech.africa/fr/fils/breves/breves-simple/afrique-du-sud-la-societe-financiere-wise-agreee-par-la-banque-centrale)** — wearetech.africa, 16 October 2026
-
-UK money-transfer firm Wise has received category 2 authorisation from the South African Reserve Bank to deal in foreign exchange and send money abroad under regulation. The approval date is not given; Wise already partners with Capitec.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SARS tax and customs payment channels</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guide to SARS Payment Rules](https://www.sars.gov.za/guide-to-sars-payment-rules/)** — South African Revenue Service, 17 October 2026
-
-South Africa's revenue service sets out the rules taxpayers must follow when paying it, by each payment channel, so that payments are allocated correctly. It warns that payments that do not follow the rules may be rejected.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PEMKey payment credential ecosystem</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Africa's digital ID could change how you pay](https://techcentral.co.za/south-africas-digital-id-could-change-how-you-pay/287578/)** — TechCentral, 22 October 2026
-
-DIDx, a South African digital identity firm with a commercial stake in the outcome, told TechCentral that a credential from home affairs' MyMzansi digital ID app could seed a payment credential under the Reserve Bank's PEMKey programme, sparing users a second onboarding. The Reserve Bank has not said whether MyMzansi credentials will be accepted or published the PEMKey sandbox participants.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2614,20 +1627,6 @@ The South African Reserve Bank updated its National Payment System Framework and
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile money services (MTN MoMo, Digitel)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN, Government Discuss Reopening of MoMo Services](https://radioyei.org/news/technology/mtn-government-discuss-reopening-of-momo-services/)** — Access Radio, 8 October 2026
-
-South Sudan's caretaker trade minister Labanya Margaret Mathya held a virtual meeting with MTN's senior management on reopening Mobile Money transactions, connectivity problems and digital banking, and said the government would urgently address the company's difficulties. The report does not say when or why Mobile Money transactions were halted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">South Sudan Interbank Payment and Settlement System (SSIPSS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2652,120 +1651,6 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Isali / Eisali (electronic government-collection system)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Finance Ministry Signs SMS Service Agreement with Zain Telecommunications](https://sudanhorizon.com/finance-ministry-signs-sms-service-agreement-with-zain-telecommunications/)** — Sudan Horizon, 4 October 2026
-
-Sudan's finance ministry signed an agreement with Zain in Khartoum on 4 October for text-message services on Eisali, the state electronic collection and payment system. Users are to be told the status of each transaction as it is registered, updated or completed.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[المالية وسوداني يوقعان عقد خدمة الرسائل النصية القصيرة - السودان اليوم](https://alsudantoday.com/sudan-news/sudan-now-news/552741)** — السودان اليوم, 8 October 2026
-
-Sudan's Ministry of Finance signed a contract with Sudani Telecom on 8 October 2026 for SMS services supporting Eesaly, the government's electronic collection and payment system, according to the Sudan News Agency. No value or duration is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Baladna Bibasata USSD banking service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مصرف البلد يطلق “بلدنا ببساطة” بالتعاون مع MTN .. خدمة مصرفية بلا إنترنت](https://alwijha24.com/83548)** — Al-Wijha 24, 6 October 2026
-
-Sudan's Albalad Bank launched "Baladna Bibasata" in Khartoum, a USSD banking service built with MTN Sudan that needs neither internet nor a smartphone. It is aimed in particular at letting humanitarian organisations pay beneficiaries. Its technical partner, Smart Solutions, said it is the first step towards a services platform modelled on M-Pesa. The launch date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Outage of the dominant mobile payment application</p>
-
-<div class="bulletin-item" markdown="1">
-
-**["لا وصول للأموال".. عندما يتعطل أهم تطبيق "بنكي" بالسودان](https://www.alarabiya.net/arab-and-world/sudan/2026/10/09/%D9%84%D8%A7-%D9%88%D8%B5%D9%88%D9%84-%D9%84%D9%84%D8%A7%D9%85%D9%88%D8%A7%D9%84-%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D9%8A%D8%AA%D8%B9%D8%B7%D9%84-%D8%A7%D9%87%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A8%D9%86%D9%83%D9%8A-%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86)** — Al Arabiya, 9 October 2026
-
-Outages of Bank of Khartoum's Bankak app left Sudanese customers unable to reach or transfer money during cash and fuel shortages, Al Arabiya reported on 9 October 2026. Sudan's energy and oil ministry blamed fuel-station queues partly on slow banking apps, and a speaker warned of losses to government collection through the Eesaly system. The bank apologised and said its teams were working round the clock.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bankak (Bank of Khartoum mobile money)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بنكك من تعثر التطبيق إلى التحويل م̷ـــِْن دون إنترنت.. هل ينجح في احتواء الأزمة؟](https://alroya.news/84589)** — الرؤية نيوز, 10 October 2026
-
-Bank of Khartoum has opened a USSD transfer service on MTN lines, so customers can move money without a smartphone or a data connection. It comes as complaints about outages of the bank's app continue; the bank says more services will follow on the same channel.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan traders ‘missing millions’ as hackers target Bankak app](https://www.dabangasudan.org/en/all-news/article/sudan-traders-missing-millions-as-hackers-target-bankak-app)** — Dabanga Radio TV Online, 12 November 2026
-
-More than 50 Bank of Khartoum customers in Kordofan say thieves took money through the Bankak app, Radio Dabanga reported on 12 November 2026. The Dar Hamar Emergency Rooms put losses at SDG 18-45 million each, from thefts on 14 October and 3 November. The group accuses the bank of not freezing accounts and is preparing legal action.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bede digital wallet (Zain)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bede Sudan Launches BBAN Service to Strengthen Banking Integration and Expand Digital Transaction](https://sudanhorizon.com/bede-sudan-launches-bban-service-to-strengthen-banking-integration-and-expand-digital-transaction/)** — Sudan Horizon, 13 October 2026
-
-Bede Sudan, a mobile operator's fintech arm, launched a bank account number service that links its digital wallet to the banking system, with a commercial bank and central bank approval. Wallet users can send and receive funds across all Sudanese banks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SDPay payments joint venture</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EdfaPay and GoPravo Launch SDPay to Expand Digital Payments in Sudan](https://techafricanews.com/2026/10/21/edfapay-gopravo-launch-sdpay-digital-payments-sudan/)** — Tech Africa News, 21 October 2026
-
-Saudi payments firm EdfaPay and Sudanese IT company GoPravo launched SDPay, an equally owned joint venture based in Khartoum, to run payments infrastructure in Sudan. It plans merchant QR and card-terminal acceptance, wallets, card issuing, government collections, payroll and remittances, with digital ID and eKYC integration.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BBAN account-to-account transfer service (EBS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المدير العام لشركة الخدمات المصرفية الإلكترونية EBS في حوار خاص مع "حواس"](https://hawasmagazine.com/?p=23253)** — Hawas Magazine, 25 October 2026
-
-The general manager of the national payments operator said the account-to-account transfer service has passed 376 million transactions, at about 10 million a month and up 12% in 2026. Operations moved to secured sites outside Khartoum during the war. The next project is an instant payment system with a single national QR code.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Interbank electronic clearing</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2787,6 +1672,20 @@ The Central Bank of Sudan resumed interbank electronic clearing every day of the
 **[Sudanese CBS Director General of Policies: Restoring Banking Systems was the Biggest Challenge](https://sudanhorizon.com/sudanese-cbs-director-general-of-policies-restoring-banking-systems-was-the-biggest-challenge/)** — Sudan Horizon, 9 November 2026
 
 The Central Bank of Sudan's director general of policies spoke to Sudan Horizon on 9 November 2026. He said payments were restored by reactivating the Siraj RTGS and partly reinstating the national switch. He put inflation at 28.3% in September 2026, against 68% in December 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bankak (Bank of Khartoum mobile money)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudan traders ‘missing millions’ as hackers target Bankak app](https://www.dabangasudan.org/en/all-news/article/sudan-traders-missing-millions-as-hackers-target-bankak-app)** — Dabanga Radio TV Online, 12 November 2026
+
+More than 50 Bank of Khartoum customers in Kordofan say thieves took money through the Bankak app, Radio Dabanga reported on 12 November 2026. The Dar Hamar Emergency Rooms put losses at SDG 18-45 million each, from thefts on 14 October and 3 November. The group accuses the bank of not freezing accounts and is preparing legal action.
 
 </div>
 
@@ -2829,77 +1728,6 @@ Sudan's Ministry of Federal Governance and Rural Development opened a workshop i
 </div>
 
 ## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zanzibar Health Service Fund enrolment and collection memorandum with a bank</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[KCB, Zanzibar health fund expand healthcare access](https://ippmedia.co.tz/the-guardian/news/local-news/read/kcb-zanzibar-health-fund-expand-healthcare-access-2026-10-05-145433)** — The Guardian (Tanzania), 5 October 2026
-
-KCB Bank Tanzania and the Zanzibar Health Service Fund signed a memorandum of understanding on 5 October 2026. It covers member registration and enrolment, payment collection, banking and settlement services, and technology integration for the fund. No financial terms are given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital channels in savings and credit cooperatives</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PM calls for digital shift as women’s representation in SACCOS rises - Daily News](https://dailynews.co.tz/mwigulu-calls-for-digital-shift-as-womens-representation-in-saccos-rises)** — Daily News, 15 October 2026
-
-Opening the SACCA Congress in Dar es Salaam on 15 October 2026, Prime Minister Mwigulu Nchemba said Tanzania's SACCOS run 231 mobile-money agency arrangements and five offer mobile apps, with about 119,000 app and USSD users and 3.5 million transactions. He said only just over one in four SACCOS has a core banking system, and cited 72% adult mobile-money use from the 2023 financial inclusion report.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PAPSS access through a commercial bank</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UBA launches pan-African payment system to ease cross-border transactions](https://www.thecitizen.co.tz/tanzania/news/national/uba-launches-pan-african-payment-system-to-ease-cross-border-transactions-5634430)** — The Citizen (Mwananchi Communications), 16 October 2026
-
-UBA Tanzania has launched cross-border payments over the Pan-African Payment and Settlement System and says it is the first bank in Tanzania to sign up. Its customers can pay into other participating countries from shilling accounts at branches or through WhatsApp and Facebook, for a 2.5% fee capped at US$20, up to US$5,000 a transfer and US$10,000 a day.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MoovnPay wallet acceptance through Mastercard Pay Local</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mastercard and Moovn sign five-year deal to expand digital payments across East Africa](https://techafricanews.com/2026/10/19/mastercard-and-moovn-sign-five-year-deal-to-expand-digital-payments-across-east-africa/)** — TechAfrica News, 19 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Mastercard and Moovn Technologies signed a five-year agreement, announced on 19 October 2026, to add Mastercard prepaid cards, tokenisation, online acceptance, Pay Local and cross-border transfers to the MoovnPay wallet. Pay Local is to expand across Kenya and Tanzania, and the Shooga prepaid Mastercard portfolio is to launch next.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money transaction limits</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania ponders reviewing Sh5 million mobile money transaction limit](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-ponders-reviewing-sh5-million-mobile-money-transaction-limit-5650372)** — The Citizen (Tanzania), 30 October 2026
-
-Tanzania's deputy finance minister told Parliament on 29 October 2026 that the Bank of Tanzania is assessing whether to raise mobile money transaction limits. An MP had said the daily limit of Sh5 million is too low. The minister said the central bank sets limits by customer category and risk, and warned against raising them without safeguards.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -2949,20 +1777,6 @@ Mixx Togo had 3.12 million accounts at the end of June 2026, 56% of the mobile m
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Free digital wallets for school and university registration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérisation : La Poste Tunisienne valide plus de 1,8 million d’inscriptions scolaires et universitaires en ligne - La Presse de Tunisie](https://www.lapresse.tn/2026/10/09/numerisation-la-poste-tunisienne-valide-plus-de-18-million-dinscriptions-scolaires-et-universitaires-en-ligne/)** — La Presse de Tunisie, 9 October 2026
-
-La Poste Tunisienne said about 1.57 million pupils, some 75%, and about 287,300 university students, some 76%, paid their 2026–2027 registration fees online using its free e-Dinar wallets. The post office also brought a new integrated ERP system into operation and launched the Universal Postal Union's Ecom@africa e-commerce exchange platform at Tunis-Carthage airport.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Active digital wallet count</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3009,20 +1823,6 @@ Tunisia's communication technologies minister told parliament on 19 November 202
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Payment Switch</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Can Uganda’s National Payment Switch Bring Down Digital Transaction Costs?](https://www.ceo.co.ug/can-ugandas-national-payment-switch-bring-down-digital-transaction-costs/)** — CEO East Africa, 31 October 2026
-
-CEO East Africa asks whether the Bank of Uganda's planned National Payment Switch can cut transaction costs. A UGX100,000 transfer from a bank to a wallet and out at an agent costs UGX5,070 today. The central bank's 2025/26 report calls the switch a project still under consultation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">East African Payment System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3034,6 +1834,7 @@ Uganda's EAC Affairs minister Rebecca Kadaga told Parliament on 3 November 2026 
 </div>
 
 </div>
+
 
 
 <div class="monthly-story" markdown="1">
@@ -3110,20 +1911,6 @@ Pesapal joined the Interswitch switching network in Uganda, announced on 24 Nove
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ZamPay and the Government Electronic Payment Gateway</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zamportal revenue crosses $500m mark](https://itweb.africa/article/zamportal-revenue-crosses-500m-mark/Pero3MZ361bqQb6m)** — ITWeb Africa, 1 October 2026
-
-Zambia's finance minister said the national services portal has collected about K9.8 billion across 572 services and 52 providers since 2019. The 2027-2029 budget call circular names the Government Service Bus and payment gateway as the state's centralised revenue-collection system.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Electronic Farmer Input Support Programme (e-FISP)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3193,36 +1980,6 @@ Zambia's Ministry of Finance and National Planning said it is exploring digital 
 </div>
 
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Real-time payments system on India's UPI technology</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zimbabwe eyes India’s UPI tech for national payments network; NPCI talks may wrap by October 31](https://www.moneycontrol.com/news/business/zimbabwe-eyes-india-s-upi-tech-for-national-payments-network-npci-talks-may-wrap-by-october-31-14045247.html)** — Moneycontrol, 6 October 2026
-
-Zimbabwe's central bank is negotiating with NPCI International to build a real-time payments system on India's UPI technology, linking banks, mobile-money operators and fintechs. The governor told Bloomberg an agreement is possible by 31 October 2026; cross-border payments and remittances are not part of the first deployment.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Roads administration multi-currency e-wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZINARA rolls out multi-currency e-wallet platform](https://www.heraldonline.co.zw/zinara-rolls-out-multi-currency-e-wallet-platform/)** — The Herald (Zimbabwe), 24 October 2026
-
-The road authority launched a self-service e-wallet that takes toll fees, vehicle licensing, radio licences and third-party insurance payments in several currencies. It runs on iOS, Android, web and USSD, and full access requires uploading an identity document.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

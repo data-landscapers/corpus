@@ -1,13 +1,13 @@
 ---
-title: ICT Industry — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: ICT Industry — News, November – December 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 subject: tech.industry
-places: BEN; EGY; GMB; GIN; KEN; MAR; NGA; SEN; SLE; ZAF; TGO; ZMB
-record: b0ff8717ed94
+places: BEN; EGY; GMB; GIN; KEN; MAR; SLE; ZAF; TGO; ZMB
+record: 10a3e1e818ba
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
@@ -21,10 +21,6 @@ record: b0ff8717ed94
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#nigeria">Nigeria</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -139,42 +135,6 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">M-KOPA acquisition of a device-locking software company</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[M-KOPA acquires Finnish device-locking company KilpiTek Oy for $8 million](https://techcabal.com/2026/10/07/m-kopa-acquires-finnish-device-locking/)** — TechCabal, 7 October 2026
-
-M-KOPA's financial statements show it completed the US$8m acquisition of a Finnish device-locking software company on 26 March 2026, US$2.67m of it in cash. The purchase brings in-house the technology that restricts financed smartphones when customers fall behind.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Microsoft Africa Development Centre, Nairobi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Microsoft to shut Nairobi engineering centre, putting hundreds of jobs at risk](https://techcabal.com/2026/10/13/mircosoft-close-adc-nairobi-kenya/)** — TechCabal, 13 October 2026
-
-Microsoft is winding down its Africa Development Centre in Nairobi, staff were told on 12 October, putting nearly 400 jobs at risk with fewer than 10 expected to remain. The company confirmed only proposed changes to its engineering operations; Kenya's ICT Cabinet Secretary, briefed the same day, agreed a joint action plan with it.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Microsoft's Nairobi Development Centre Faces Possible Closure](https://www.kenyans.co.ke/news/127805-microsofts-nairobi-development-centre-faces-possible-closure)** — Kenyans.co.ke, 13 October 2026
-
-Microsoft plans to close the engineering department of its Africa Development Centre in Nairobi after more than seven years, a Kenyan outlet reports. Between 400 and 500 employees could be affected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Government sale of a 15% stake in the largest telco</p>
 
 <div class="bulletin-item" markdown="1">
@@ -203,68 +163,6 @@ On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget
 
 </div>
 
-## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">OPay New York listing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[OPay Limited — Form F-1 Registration Statement under the Securities Act of 1933 (filed 9 October 2026)](https://www.sec.gov/Archives/edgar/data/2103076/000119312526418812/d56487df1.htm)** — OPay Limited, filed with the U.S. Securities and Exchange Commission (EDGAR), 9 October 2026
-
-OPay Limited, the Nigerian-operated payments company registered in the Cayman Islands with offices in Singapore, filed for an initial public offering with the US Securities and Exchange Commission on 9 October 2026, seeking to list American depositary shares on the New York Stock Exchange as OPAY. It reports 50.1 million monthly active users at 31 July 2026. A Standard Bank Group company has agreed to buy shares in a concurrent private placement of up to US$200 million.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Standard Bank to take up to $200-million stake in OPay](https://techcentral.co.za/standard-bank-opay-stake-ipo/287154/)** — TechCentral, 9 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-OPay, the Nigeria-focused fintech, filed on 9 October 2026 to list in New York; its registration statement shows Standard Bank's Stanbic Africa Holdings will buy up to $200 million of shares in a private placement alongside the IPO, with a 12-month lock-up. OPay reported 50.1 million monthly active users and $339.1 billion of transactions in the first half of 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Standard Bank signs OPay investment deal tied to planned US listing](https://theafricanchronicle.com/standard-bank-signs-opay-investment-deal-tied-to-planned-us-listing/)** — The African Chronicle, 10 October 2026
-
-Standard Bank Group has agreed to invest in the payments company OPay, which has filed for a New York listing. The amount is not disclosed, and closing depends on the listing and on regulatory approval.
-
-</div>
-
-</div>
-
-## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sénégal Digital Factory pooled procurement for local assembly</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[New Deal Technologique : Le Sénégal parie sur la fabrication et l'assemblage locaux](https://www.seneweb.com/fr/news/Technologie/new-deal-technologique-le-senegal-parie-sur-la-fabrication-et-lassemblage-locaux_n_505809.html)** — Seneweb, 1 October 2026
-
-A delegation from Senegal's telecoms and digital ministry visited SunuCorp's computer assembly plant at Keur Ndiaye Lo on 1 October 2026 under Sénégal Digital Factory, part of the New Deal Technologique, which pools state equipment purchases for local assemblers. The ministry cites 97% 4G coverage but 54% of people without devices; the plant can make about 7,500 computers a year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Senegal Digital Factory partnership convention</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Un partenariat de près de 88 milliards FCFA pour développer la production locale de solutions technologiques](https://aps.sn/un-partenariat-de-pres-de-88-milliards-fcfa-pour-developper-la-production-locale-de-solutions-technologiques/)** — APS, 6 October 2026
-
-Senegal's telecommunications ministry signed a US$150 million partnership convention, nearly CFA 88 billion, with an Africa investment council and the Indian firm Blue Cloud Softech Solutions under the Senegal Digital Factory project. It covers local assembly of electronic devices, quality control, certification and intellectual property; the ministry puts computer hardware imports at CFA 419 billion a year.
-
-</div>
-
-</div>
-
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -283,20 +181,6 @@ Sierra Leone's communications ministry signed an MoU with The Gambia's Unique Gr
 </div>
 
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Standard Bank investment in OPay</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Standard Bank Group announces strategic investment in OPay and a partnership to advance financial services access in Africa](https://www.standardbank.com/sbg/standard-bank-group/newsroom/press-releases/standard-bank-group-announces-strategic-investment-in-opay-and-a-partnership-to-advance-financial-services-access-in-africa)** — Standard Bank Group, 9 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Standard Bank Group signed a subscription agreement to invest in Nigerian fintech OPay, to close with or shortly after OPay's proposed New York Stock Exchange listing, for which OPay filed with the US SEC on 9 October 2026. The two also plan to explore digital banking, merchant acquiring, lending and remittances. The release states no amount.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

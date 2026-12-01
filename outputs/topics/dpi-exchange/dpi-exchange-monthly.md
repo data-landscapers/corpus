@@ -1,22 +1,16 @@
 ---
-title: Data Exchange — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Data Exchange — News, November – December 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 subject: dpi.exchange
-places: DZA; AGO; BEN; BFA; BDI; CMR; TCD; CIV; DJI; COD; EGY; GAB; GHA; GIN; GNB; KEN; LSO; LBY; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 999857a5078d
+places: DZA; BDI; CMR; TCD; CIV; DJI; EGY; GHA; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: 4b23930e292a
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#angola">Angola</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#benin">Benin</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -28,33 +22,17 @@ record: 999857a5078d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#dr-congo">DR Congo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gabon">Gabon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#guinea">Guinea</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#guinea-bissau">Guinea-Bissau</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#kenya">Kenya</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritania">Mauritania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -68,17 +46,11 @@ record: 999857a5078d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#somalia">Somalia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -93,65 +65,9 @@ record: 999857a5078d
 
 <div class="bulletin-item" markdown="1">
 
-**[Algérie: Elaboration d'une base de données unifiée pour le suivi des prix et la régulation du marché](https://fr.allafrica.com/stories/202610210791.html)** — Algeria Press Service (via allAfrica), 21 October 2026
-
-Algeria's Ministry of Internal Trade is building a unified price database that links the ministry's platforms to flag unusual price rises early and show which wilayas a supply problem affects, a central director said on national radio. It follows a Council of Ministers instruction for the Interior and Trade ministries and the High Commission for Digitalisation to set up a price-alert mechanism.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[إطلاق منصة رقمية لمتابعة أسعار المواد الاستهلاكية ووفرتها](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af)** — Echorouk El Yawmi, 5 November 2026
 
 Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to track the daily prices and availability of basic goods in every wilaya. It is meant to trace goods along the national supply chain. He announced it to the walis by videoconference.
-
-</div>
-
-</div>
-
-## Angola
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Direct reporting and QR verification of higher-education qualifications</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ensino: estudantes passam a comprovar diplomas por código QR sem deslocar-se ao INAAREES](https://pti.ao/ensino-estudantes-passam-a-comprovar-diplomas-por-codigo-qr-sem-deslocar-se-ao-inaarees/)** — Portal de T.I, 29 October 2026
-
-Angola's Council of Ministers assessed a presidential decree on recognising higher-education studies on 27 October 2026. Institutions would send records directly to the accreditation institute INAAREES, and diplomas would carry a verification QR code. Earlier graduates keep the current procedure through the SEPE portal for a three-year transition.
-
-</div>
-
-</div>
-
-## Benin
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs systems interconnection at Seme-Krake</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Customs, Afreximbank plan Nigeria-Benin, Cameroon border upgrade](https://www.vanguardngr.com/2026/10/customs-afreximbank-plan-nigeria-benin-cameroon-border-upgrade/amp/)** — Vanguard News, 18 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
-
-Nigeria Customs Service opened talks with Afreximbank on modernising the Sèmè–Kraké and Mfum–Ekok border corridors with Benin and Cameroon. The plans include a system for exchanging customs declarations between the three countries on a common data model; no cost or loan has been agreed.
-
-</div>
-
-</div>
-
-## Burkina Faso
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BIC-UEMOA credit information bureau</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Crédits et gestion du risque : l’engagement et la responsabilité des acteurs pour des données fiables au centre de la 8e Rencontre annuelle du BIC-UEMOA](https://cfinance.news/article/credits-et-gestion-du-risque-lengagement-et-la-responsabilite-des-acteurs-pour-des-donnees-fiables-au-centre-de-la-8e-rencontre-annuelle-du-bic-uemoa/)** — C'Finance, 16 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-At the 8th annual meeting of the UEMOA credit information bureau, speakers said most microfinance institutions fall outside the duty to report to the bureau: in Burkina Faso, 20 of 120 licensed institutions met the FCFA 2bn threshold at the end of 2025. Panellists called for reporting by all microfinance institutions and wider use of client consent, which a banker said is now required for bureau access across the eight UEMOA states.
 
 </div>
 
@@ -188,34 +104,6 @@ The World Bank published an invitation for bids on 18 November 2026 under the Bu
 </div>
 
 ## Cameroon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic certificate of origin for exports to China</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Exportations vers la Chine : La CCIMA prépare les exportateurs camerounais au certificat d’origine électronique](https://leconomie.info/article/exportations-vers-la-chine-la-ccima-prepare-les-exportateurs-camerounais-au-certificat-dorigine-electronique)** — Le quotidien L'Economie, 2 October 2026
-
-Cameroon's chamber of commerce (CCIMA) trained its staff and trade bodies in Douala on 29 September 2026, with China's embassy and customs administration, on China's electronic platform for preferential certificates of origin. Exporters apply online, the chamber issues the certificate and it is sent to Chinese customs, a condition of the zero-duty access China has granted 53 African states since 1 May 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Trilateral customs steering committee</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Customs, Afreximbank plan Nigeria-Benin, Cameroon border upgrade](https://www.vanguardngr.com/2026/10/customs-afreximbank-plan-nigeria-benin-cameroon-border-upgrade/amp/)** — Vanguard News, 18 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
-
-Nigeria Customs Service opened talks with Afreximbank on modernising the Sèmè–Kraké and Mfum–Ekok border corridors with Benin and Cameroon. The plans include a system for exchanging customs declarations between the three countries on a common data model; no cost or loan has been agreed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -293,65 +181,7 @@ Djibouti's customs administration and its partners are to review the consultatio
 
 </div>
 
-## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National health data platform and its integrations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa CDC Deploys Digital Tools, CHEWs To Strengthen Ebola Response In DRC](https://sciencenigeria.com/africa-cdc-deploys-digital-tools-chews-to-strengthen-ebola-response-in-drc/)** — Science Nigeria, 2 October 2026
-
-Africa CDC said more than 150 internet devices, including Starlink systems, have been deployed to Ebola-affected health zones in the Democratic Republic of Congo to replace paper-based reporting, with 142 more due within two weeks and 600 being procured. Outbreak data run on DHIS2, and a second response plan mobilises 71,000 community health workers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National electronic certification authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : Serge Kaozi Lubamba nommé à la tête des missions de l'ANCE](https://numerico.cd/fr/article/rdc-serge-kaozi-lubamba-nomme-a-la-tete-des-missions-de-l-ance)** — Numerico.cd, 22 October 2026
-
-DR Congo's digital economy minister Augustin Kibassa Maliba appointed Serge Kaozi Lubamba, with Tommy Tumba Muana as deputy, to lead the missions of the national electronic certification authority (ANCE) by an order signed on 19 October 2026. The authority was provided for in the 2023 Digital Code but never set up, and its missions had been given to the telecoms regulator ARPTC in August 2024.
-
-</div>
-
-</div>
-
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Planning, finance and National Investment Bank electronic link</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[«التخطيط» تعلن تنفيذ ربط إلكتروني متكامل مع «المالية» وبنك الاستثمار لأول مرة - الوطن](https://www.elwatannews.com/news/details/8384664)** — Al-Watan, 26 October 2026
-
-The planning minister told the Senate about an integrated electronic link. It joins the planning ministry, the finance ministry and the National Investment Bank. It was activated over the past four months, a first. It is meant to tighten monitoring of public investment and the allocation of project funding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Real estate registry network with ministries and survey bodies</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[العدل تواصل تطوير منظومة تسجيل الملكية العقارية بربط شبكى مع الوزارات المعنية](https://www.youm7.com/story/2026/10/28/%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B1%D8%A8%D8%B7-%D8%B4%D8%A8%D9%83%D9%89-%D9%85%D8%B9/7597491)** — Youm7, 28 October 2026
-
-Egypt's Ministry of Justice said it has linked the real estate registry by network to the communications, planning, housing and awqaf ministries and survey bodies (reported October 2026). A unified platform lets owners complete property registration remotely, from application through payment to electronic signature. The ministry gave no launch date.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -397,44 +227,6 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 </div>
 
-## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">API/PNR advance passenger and passenger-name-record system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon : La frontière entre dans l’ère des données](https://fr.infosgabon.com/gabon-la-frontiere-entre-dans-lere-des-donnees/)** — InfosGabon, 13 October 2026
-
-Gabon's transport minister visited a United States operator's installations at Libreville airport to speed the commissioning of a passenger-data screening system, insisting that trained national staff run it. No go-live date or cost was given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aviation : le Gabon déploie un système numérique d’analyse anticipée des passagers](https://www.wearetech.africa/fr/fils/actualites/tech/aviation-le-gabon-deploie-un-systeme-numerique-danalyse-anticipee-des-passagers)** — wearetech.africa, 14 October 2026
-
-Gabon's transport minister Ulrich Manfoumbi Manfoumbi visited Securiport LLC's installation at Libreville's Léon-Mba airport on 12 October to speed up the start of an API-PNR passenger data system. The US firm holds a concession signed in May 2026 for Libreville, Port-Gentil and Mvengué airports, funded by a USD 30 levy per international passenger set in June.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Single payroll declaration across three administrations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon Connect : TrésorPay, DUS… le Gabon mise sur le numérique pour mieux encaisser](https://www.gabonreview.com/gabon-connect-tresorpay-dus-le-gabon-mise-sur-le-numerique-pour-mieux-encaisser/)** — GabonReview, 22 October 2026
-
-Gabon's vice-president of the government, Hermann Immongault, presented the next phase of the Gabon Connect single digital window in Libreville on 22 October 2026, deploying the single salary declaration (DUS) and TrésorPay portals. The platform groups eTax, eEmployeur, TrésorPay for non-tax and local-government revenue, eDouane and ePropriété, with full deployment due by December 2027.
-
-</div>
-
-</div>
-
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -446,70 +238,6 @@ Gabon's vice-president of the government, Hermann Immongault, presented the next
 **[Turn GH¢4.99trn MoMo data into credit for informal sector – BoG](https://gna.org.gh/2026/11/turn-gh%c2%a24-99trn-momo-data-into-credit-for-informal-sector-bog-2/)** — Ghana News Agency, 25 November 2026
 
 Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion in October 2026. The Bank of Ghana asked credit data providers to design products for informal traders. Credit bureau coverage rose from 33.2% in 2019 to 60% in December 2025.
-
-</div>
-
-</div>
-
-## Guinea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">API/PNR passenger-data system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Données passagers et frontières : la Guinée mise sur l'expertise américaine pour bâtir son dispositif API/PNR](https://newsaero.info/fr/article/institutions/guinee-api-pnr-donnees-passagers-washington)** — NewsAero, 27 October 2026
-
-Guinea's transport minister and civil aviation authority held talks in Washington on 17–23 October 2026 on a national passenger-data system. The talks included the border-technology firm Securiport. An order of 25 June 2026 requires airlines to send passenger data, hosted in a state-approved data centre and kept six months before anonymisation.
-
-</div>
-
-</div>
-
-## Guinea-Bissau
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ASYCUDAWorld customs management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DGA e missão técnica do BAD avaliam a execução dos projetos de modernização e formação aduaneira](https://alfandegas.mef.gw/dga-e-missao-tecnica-do-bad-avaliam-a-execucao-dos-projetos-de-modernizacao-e-formacao-aduaneira/)** — Alfândegas da Guiné-Bissau, 13 October 2026
-
-Guinea-Bissau's customs directorate and an African Development Bank technical mission reviewed on 8 October 2026 the migration from SYDONIA++ to SYDONIA World, which is more than 80% complete, under the bank's PAGAP public administration project. The mission recommended installing the remaining modules, and supported a customs training centre in partnership with the national administration school.
-
-</div>
-
-</div>
-
-## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Voter register verification against the civil identity register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IEBC turns to ID data to meet voter targets](https://nation.africa/kenya/news/politics/iebc-turns-to-id-data-to-meet-voter-targets-5623352)** — Daily Nation, 8 October 2026
-
-Kenya's electoral commission IEBC is moving its voter registration targets from census estimates of the voting-age population to National Registration Bureau and immigration data on issued ID cards and passports, according to a parliamentary committee report adopted by the National Assembly. Its target of 6.3 million new voters for 2027 was set under the old census model.
-
-</div>
-
-</div>
-
-## Lesotho
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">X-Road government interoperability platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Government of Lesotho Remains Committed to Strengthening Secure Data Exchange Across Government Institutions and Enhancing Service Delivery for Basotho](https://www.africa-newsroom.com/press/the-government-of-lesotho-remains-committed-to-strengthening-secure-data-exchange-across-government-institutions-and-enhancing-service-delivery-for-basotho?lang=en)** — Government of Lesotho (via APO Group), 21 October 2026
-
-Lesotho's ICT ministry and UNICEF held a workshop in Berea on 20-23 October 2026 to plan an X-Road pilot for the National Data Exchange. It assessed ministries' readiness, picked priority uses for child-focused services and set a roadmap with data-protection and child-rights safeguards.
 
 </div>
 
@@ -555,43 +283,11 @@ Mali's Directorate of Pharmacy and Medicines held a workshop in Koulikoro on 17 
 
 </div>
 
-## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National health interoperability framework (DIGISANTE MRT)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Health system interoperability: early lessons in governance and technical design](https://www.bluesquarehub.com/health-system-interoperability-governance-technical-lessons/)** — Bluesquare, 13 October 2026
-
-Bluesquare reported on 13 October 2026 that Mauritania's DIGISANTE MRT programme recommended OpenClinic GA as the shared open-source primary-care record. Of 21 health centres assessed in Nouakchott, Trarza and Brakna, 12 were confirmed as pilot sites, starting with Dar Naim. The programme rests on HL7 FHIR R4, a national patient identifier and harmonised terminologies. Its steering unit first met in July 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[How many systems is your national health program really connecting?](https://www.linkedin.com/posts/bluesquarehub_interoperability-digitalhealth-hl7fhir-activity-7520863636727316481-egWC)** — Bluesquare, 27 October 2026
-
-Bluesquare said on 27 October 2026 that the DIGISANTE MRT programme in Mauritania brings together the health and digital ministries, the population registry authority and professional bodies. It listed early lessons. Data access splits into four decisions, and response time drives architecture. A national trust bus such as X-Road suits only a country that has or requires one.
-
-</div>
-
-</div>
-
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Education system data infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bidding Document (Single-Stage) for the Analysis, Design, Implementation and Commissioning of a Higher Education Data Lake, IFB No: HEC/ONB/03/10/2026](https://publicprocurement.govmu.org/publicprocurement/wp-content/uploads/2026/10/OAB_Data_Lake_Project_FINAL-12-Oct-2026.docx)** — Higher Education Commission, Mauritius, 13 October 2026
-
-Mauritius's Higher Education Commission issued a single-stage bidding document on 13 October 2026 for a higher education data lake. It covers 45 institutions, 10 public and 35 private, which submit data through a platform or APIs. The contractor has nine months from the contract's effective date.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -614,36 +310,6 @@ The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November
 **[Protection sociale : la CMR et trois mutuelles s’allient pour simplifier les démarches des bénéficiaires](https://lenew.ma/protection-sociale-cmr-mutuelles-simplification-demarches/)** — LeNew.ma, 26 November 2026
 
 Morocco's civil pension fund CMR signed agreements with three mutual insurers under ACAPS supervision. Beneficiary data will pass directly between them, so members no longer need to supply a pension certificate. Services start in March 2027.
-
-</div>
-
-</div>
-
-## Mozambique
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">X-Road interoperability platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Moçambique reforça integração digital do Estado através da tecnologia X-Road](https://mznews.co.mz/mocambique-reforca-integracao-digital-do-estado-atraves-da-tecnologia-x-road/)** — MZNews, 9 October 2026
-
-Mozambique's digital transformation agency trained 25 technicians from nine public bodies on the X-Road data-exchange layer, among them civil identification, migration and tax. Estonian experts led the four days, under a World Bank project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mozambique Transport and Trade Observatory for the Beira Corridor</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CSM Tech bags TMA mandate to build digital trade observatory for Mozambique’s Beira Corridor](https://techdisruptormedia.com/featured/csm-tech-bags-tma-mandate-to-build-digital-trade-observatory-for-mozambiques-beira-corridor/)** — Tech Disruptor Media, 10 October 2026
-
-TradeMark Africa awarded India's CSM Tech a US$174,000 contract to build a Transport and Trade Observatory for Mozambique's Beira Corridor. The platform will combine port, road, rail and customs data into dashboards showing cargo movement and delays, be hosted in Mozambican data centres and run for about 18 months, starting with the Beira–Machipanda route.
 
 </div>
 
@@ -680,34 +346,6 @@ Namibia's business registrar BIPA and the financial regulator NAMFISA signed an 
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integration of the identity register with other government databases</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria's identity agency says its database is locally hosted and managed by staff](https://techcabal.com/2026/10/14/nimc-identity-database-locally-hosted/)** — TechCabal, 14 October 2026
-
-Nigeria's identity agency NIMC said the national identity database is hosted wholly in Nigeria, not in the cloud, and run by its own staff. It said about 63 government agencies have integrated with the database and 142 million people held a NIN in September 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Centralised Interior Management and Administration System (CMAS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigerian Government Integrates Over 15 Million Migration Records - Voice of Nigeria](https://von.gov.ng/nigerian-government-integrates-over-15-million-migration-records/)** — Voice of Nigeria, 17 October 2026
-
-Nigeria's Border Control and Immigration Management System now holds more than 15 million migration records after integrating the earlier MIDAS system, Interior Minister Olubunmi Tunji-Ojo and Immigration Comptroller-General Kemi Nandap said in Abuja. They also described a system linking data across interior agencies and a data centre of more than eight petabytes.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -803,34 +441,6 @@ Seychelles' environment, climate and energy ministry and the National Bureau of 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ASYCUDA customs system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NRA Prepares to Launch Digital Customs System at Jendema Border](https://sierraloaded.sl/local/nra-launch-digital-customs-system-jendema/)** — Sierraloaded, 6 October 2026
-
-Sierra Leone's revenue authority has begun consultations with security agencies and local stakeholders at the Jendema border crossing as it prepares to launch the ASYCUDA World customs system there. The system will automate import, export and transit procedures; no launch date is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Consolidated anti-money-laundering database</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Deputy Finance Minister Opens AML/CFT Database Talks](https://a-zsl.com/deputy-finance-minister-opens-aml-cft-database-talks/)** — A-Z Multimedia Corporation, 20 October 2026
-
-Sierra Leone's Financial Intelligence Agency and GIABA opened a three-day consultation on a proposed consolidated anti-money-laundering database that would join financial records now held in separate systems. Deputy finance minister Isata Marah named lawful access, security by design, audit trails and respect for individual rights as safeguards, and asked participants to agree its governance, standards and financing.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Share of national data systems exchanging data</p>
 
 <div class="bulletin-item" markdown="1">
@@ -851,59 +461,7 @@ Sierra Leone's planning ministry presented a review at the first Steering Commit
 
 </div>
 
-## Somalia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government API gateway, single sign-on and national digital government portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Request for Expressions of Interest SO-MOCT-FGS-576851-CS-QCBS — Design, Deployment and Operationalization of the Government API Gateway, Government Single Sign-On (SSO) and National Digital Government Portal (World Bank notice OP00475480)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475480)** — World Bank (procurement notice, borrower: Ministry of Communications and Technology, Federal Republic of Somalia), 16 October 2026
-
-Somalia's Ministry of Communications and Technology is seeking expressions of interest from consulting firms to design and run a government API gateway, single sign-on and national digital government portal. The World Bank notice of 16 October 2026 falls under the Eastern Africa Regional Digital Integration Project, with responses due 29 October 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Open tender — Eastern Africa Regional Digital Integration Project: Design, Deployment and Operationalization of the Government API Gateway, Government Single Sign-On (SSO) and National Digital Government Portal — for Somalia by WB in Public Sector Governance, ICT & Telecommunications sectors —](https://www.developmentaid.org/tenders/view/1732699/eastern-africa-regional-digital-integration-project-design-deployment-and-operationalization-of-the)** — DevelopmentAid, 19 October 2026
-
-Somalia invited expressions of interest on 19 October 2026 for the design, deployment and operation of a government API gateway, a government single sign-on system and a national digital government portal. The work falls under the World Bank-financed Eastern Africa Regional Digital Integration Project.
-
-</div>
-
-</div>
-
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">One-stop border posts and digitised border systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mozambique–South Africa: Works under way at Ressano Garcia for future one-stop border post](https://clubofmozambique.com/news/mozambique-south-africa-works-under-way-at-ressano-garcia-for-future-one-stop-border-post/)** — Club of Mozambique, 23 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
-
-Works have begun on a one-stop border post at Ressano Garcia on the Mozambique-South Africa border, at about 980m meticais, with six lanes, joint immigration and customs controls and integrated, automated border systems. The target is to cut transit for mineral trucks from up to an hour to about five minutes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MzansiXchange data exchange</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Operation Vulindlela implementation continues to make strides](https://www.sanews.gov.za/south-africa/operation-vulindlela-implementation-continues-make-strides)** — SAnews (South African Government News Agency), 30 October 2026
-
-Operation Vulindlela's progress report for the second quarter of 2026, released on 30 October, put South Africa's MyMzansi digital ID at a working prototype in testing. The Gov.za shared website platform opened for departmental testing. The MzansiXchange data-sharing pilot is due to finish in December 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -914,36 +472,6 @@ Operation Vulindlela's progress report for the second quarter of 2026, released 
 **[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
-
-</div>
-
-</div>
-
-## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Credit reference data system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IFC and BOT Sign Agreement to Expand SME Credit Access](https://www.tanzaniainvest.com/finance/banking/ifc-bot-agreement-credit-reporting-sme-financing)** — TanzaniaInvest, 5 October 2026
-
-The International Finance Corporation and the Bank of Tanzania signed an agreement to strengthen Tanzania's credit reporting system, reported on 5 October 2026. IFC will give technical help on credit information systems and the use of alternative data in credit assessment, to widen lending to small businesses. No signing date or value is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Courier tracking integration with the Communication Monitoring System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Serikali yawataka wasafirishaji kuunganisha mifumo ya ufuatiliaji wa vifurushi](https://www.mawasiliano.go.tz/news/serikali-yawataka-wasafirishaji-kuunganisha-mifumo-ya-ufuatiliaji-wa-vifurushi-2)** — Ministry of Communications and Information Technology (Tanzania), 10 October 2026
-
-Tanzania's Deputy Minister for Communication and IT, Switbert Mkama, called on parcel and express courier companies on 10 October 2026, World Post Day, to register and connect their tracking systems to national tracking and information-exchange systems. He commended couriers already linking to the Communication Monitoring System overseen by the regulator TCRA.
 
 </div>
 
@@ -966,20 +494,6 @@ Officials met in Lomé on 5 and 6 November 2026 to validate the tools of the e-V
 </div>
 
 ## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Criminal-record extract (B3) digitisation and interconnection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[B3 : le ministère de l’Intérieur dévoile sa nouvelle stratégie](https://www.tuniscope.com/article/441753/actualites/societe/b3-le-ministere-de-l-interieur-devoile-sa-nouvelle-strategie-242211)** — Tuniscope, 6 October 2026
-
-Tunisia's interior ministry, answering a deputy's written question, said its plan for the criminal-record extract rests on digitising the record through interconnection with the justice ministry, to update judgments, and the finance ministry, to enter fines automatically. The aim is faster issue of the extract.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1009,37 +523,7 @@ Tunisia's national business registry signed a cooperation agreement with the nat
 
 </div>
 
-## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UGHub</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[News: NIRA to register learners, correct identity errors in December](https://www.newvision.co.ug/category/news/nira-to-register-learners-correct-identity-er-NV_241639_102026)** — New Vision, 1 October 2026
-
-Uganda's National Identification and Registration Authority announced on 1 October 2026 a nationwide exercise in December, run at local council level, to register schoolchildren without National Identification Numbers and correct errors in identity records. At the same event the national IT authority said its UGHub links NIRA's register to more than 150 government bodies, banks and telecoms for real-time verification.
-
-</div>
-
-</div>
-
 ## Zambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA Yellow Card online sale pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital overhaul targets fraud in Sh3.5bn cross-border motor insurance market](https://www.businessdailyafrica.com/bd/corporate/shipping-logistics/digital-overhaul-targets-fraud-in-sh3.5bn-cross-border-motor-insurance-market-5630538)** — Business Daily (Nation Media Group), 13 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-COMESA's Yellow Card cross-border motor insurance scheme is piloting online sale of cover in Zambia in 2026 and expanding phone-based certificate verification, now used in eight countries, through data sharing between members, Business Daily reported on 13 October 2026. The scheme issued more than 340,000 cards in 2025, worth about US$27 million (Sh3.5 billion) in premiums.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

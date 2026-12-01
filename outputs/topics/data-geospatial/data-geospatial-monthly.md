@@ -1,38 +1,24 @@
 ---
-title: Geospatial data — News, October – November 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Geospatial data — News, November – December 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 subject: data.geospatial
-places: BDI; COM; CIV; DJI; COD; KEN; LSO; LBR; NGA; SYC; TGO; ZWE
-record: a5d4f64b6491
+places: BDI; KEN; LBR; NGA; SYC
+record: baee4355ce2f
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#comoros">Comoros</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cote-divoire">Cote d'Ivoire</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#djibouti">Djibouti</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#dr-congo">DR Congo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#togo">Togo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Burundi
@@ -46,84 +32,6 @@ record: a5d4f64b6491
 **[Alertes](https://www.igebu.bi/alerte/)** — Institut Géographique du Burundi (IGEBU), 4 November 2026
 
 Burundi's meteorological institute, IGEBU, issued a moderate-severity heavy rain alert on 4 November 2026 for parts of the country, including Mugamba and Buyenzi. It had issued a similar alert on 27 October 2026. Both appear on its page as expired.
-
-</div>
-
-</div>
-
-## Comoros
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Census cartography capability at the statistics institute</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cartographie numérique : Les Comores passent à la cartographie numérique](https://www.lagazettedescomores.com/société/cartographie-numérique-les-comores-passent-à-la-cartographie-numérique-.html)** — La Gazette des Comores, 13 October 2026
-
-Comoros's statistics institute INSEED has set up a digital mapping laboratory ahead of the fifth population census, with GIS software bought under a World Bank statistics project. The pilot census covers 50 enumeration areas, and the government has yet to fund the public awareness campaign.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Meteorological observation and forecasting capability</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alertes](https://meteocomores.km/alertes/)** — Météo Comores (ANACM), 27 October 2026
-
-Météo Comores, run by ANACM, listed no active weather alert on 27 October 2026. Its most recent alerts were moderate-severity wind warnings issued that day for north-east winds on 28 October. Earlier expired alerts date from July and August 2026.
-
-</div>
-
-</div>
-
-## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Environment ministry memorandum with TerraKora AI on land-use and carbon monitoring</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire, TerraKora AI sign agreement to enhance ecosystem monitoring](https://techreviewafrica.com/news/7588/x)** — Tech Review Africa, 7 October 2026
-
-Cote d'Ivoire's environment ministry signed a framework memorandum with an Ivorian company to map land use, monitor environmental change and estimate carbon stocks from satellite data, field observation and AI. The 2021 forest inventory put forest cover at 2.97 million hectares, 9.2% of the territory.
-
-</div>
-
-</div>
-
-## Djibouti
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GBON observing network upgrade (SOFF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibouti SOFF Investment Phase Funding Request (pipeline, version 6)](https://www.un-soff.org/wp-content/uploads/2026/10/2699-Djibouti-SOFF-IFR-V6-clean-version-25092026.pdf)** — Systematic Observations Financing Facility, 1 October 2026
-
-Djibouti's weather agency asks SOFF for US$2.01m for 2027 to 2031. Neither of its two required stations meets the global standard. The airport surface station is to be upgraded. A disused upper-air station is to be rebuilt.
-
-</div>
-
-</div>
-
-## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Agricultural climate index insurance under the national agricultural programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DR Congo Compensates 17,180 Farmers Under Climate Insurance Scheme](https://www.ecofinagency.com/news/2210-60021-dr-congo-compensates-17-180-farmers-under-climate-insurance-scheme)** — Ecofin Agency, 22 October 2026
-
-Ecofin Agency reported that the DR Congo agricultural development programme began paying out on 14 October 2026. Payments go to farmers in Kasai-Central under a World Bank-backed parametric insurance scheme.
 
 </div>
 
@@ -145,37 +53,7 @@ Expertise France's project page describes its part in the Data Governance in Afr
 
 </div>
 
-## Lesotho
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Satellite weather-index crop insurance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Beyond the harvest: can agricultural insurance protect Lesotho's smallholders?](https://www.thereporter.co.ls/2026/10/16/beyond-the-harvest-can-agricultural-insurance-protect-lesothos-smallholders/)** — The Reporter Lesotho, 16 October 2026
-
-The Reporter, on 16 October 2026, covered a weather-index agricultural insurance pilot in Lesotho during the 2025/2026 season, run by the agriculture ministry's SADP II with the World Food Programme, LNIG Hollard and African Risk Capacity. It covered maize and beans in Mafeteng, Mohale's Hoek and Quthing, with more than US$1.2 million in insured value reported.
-
-</div>
-
-</div>
-
 ## Liberia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Common Alerting Protocol warnings and impact-based forecasts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IMPACT BASE FORECAST](https://meteoliberia.com/products/impact-base-forecast/)** — Liberia Meteorological Service, 26 October 2026
-
-The Liberia Meteorological Service publishes an impact-based forecast that states expected weather and its likely effects on people and infrastructure. Entries listed in October 2026, including those of 7 and 11 October, expected light rainfall across most of the country. The service says the product also gives safety advice for communities and agencies.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -255,20 +133,6 @@ Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS E
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">GBON observing network upgrade (SOFF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Investment Phase pipeline – Seychelles](https://www.un-soff.org/wp-content/uploads/2026/10/Seychelles-IFR-FINAL.pdf)** — Systematic Observations Financing Facility, 2 October 2026
-
-A World Bank-led request asks SOFF for US$3.3m for 2027 to 2031. It rebuilds the surface and upper-air stations at Mahé airport. It also restores the automatic stations on the outer islands. An upper-air station on Aldabra waits for a second phase.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ISO 9001 certification of the Meteorological Authority for aviation services</p>
 
 <div class="bulletin-item" markdown="1">
@@ -276,38 +140,6 @@ A World Bank-led request asks SOFF for US$3.3m for 2027 to 2031. It rebuilds the
 **[SMA Successfully Passes Surveillance Audit, Setting the Stage for Broader ISO Certification](https://www.meteo.sc/news/sma-successfully-passes-surveillance-audit-setting-the-stage-for-broader-iso-certification/)** — Seychelles Meteorological Authority, 4 November 2026
 
 The Seychelles Meteorological Authority said on 4 November 2026 that it passed an annual surveillance audit by the British Standards Institution, held on 3 and 4 November. The audit confirms its ISO 9001:2015 certification for aeronautical meteorological services. The authority plans to extend certification to its non-aviation services.
-
-</div>
-
-</div>
-
-## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Earth-observation cooperation with Kyrgyzstan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Technologies spatiales : Le Togo et le Kirghizistan lancent une coopération](https://togopresse.tg/technologies-spatiales-le-togo-et-le-kirghizistan-lancent-une-cooperation/)** — Togo-Presse, 4 October 2026
-
-Togo's digital minister Cina Lawson announced on 1 October 2026 a space cooperation with Kyrgyzstan, which is to supply earth-observation data for agriculture, strategic-minerals exploration and green energy, train local staff and transfer the technology to use it. Joint development and launch of future spacecraft is under consideration. No cost or timetable is given.
-
-</div>
-
-</div>
-
-## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Third national satellite</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zim to launch a third satellite](https://newsday.co.zw/article/zim-to-launch-a-third-satellite)** — NewsDay, 28 October 2026
-
-Zimbabwe is preparing to launch a third satellite, said Fanuel Tagwira, permanent secretary of the higher education, innovation, science and technology ministry. He spoke at the AARSE International Conference in Harare, which opened on 26 October 2026. No launch date was given.
 
 </div>
 
