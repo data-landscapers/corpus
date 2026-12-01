@@ -1,27 +1,23 @@
 ---
-title: Liberia — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Liberia — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: LBR
-ledger_rows: 35
+ledger_rows: 17
 not_held: 6
-record: f23f1cf1d3f5
+record: cec7ff1f47ea
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#finance">Finance</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -33,30 +29,12 @@ record: f23f1cf1d3f5
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#legislation-and-regulation">Legislation and regulation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
-
-### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft Infrastructure Regulations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LTA Holds Public Consultation on Draft Infrastructure Regulations](https://www.liberianobserver.com/news/lta-holds-public-consultation-on-draft-infrastructure-regulations/article_f187f32e-dd53-4c5e-8645-7e26476124be.html)** — Liberian Observer, 12 October 2026
-
-Liberia's telecommunications authority consulted internet service providers, mobile operators and licensees on draft regulations for deploying, sharing, managing and decommissioning telecoms infrastructure. The draft text is not held.
-
-</div>
-
-</div>
 
 ### Data protection
 
@@ -75,64 +53,6 @@ Liberia's Independent Information Commission, the designated data protection aut
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank memorandum with the Bank of Ghana on payment systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Ghana and Liberia central bank strengthen partnership on payment systems](https://www.ghanaguardian.com/bank-of-ghana-and-liberia-central-bank-strengthen-partnership-on-payment-systems/)** — Ghana Guardian, 3 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-A Central Bank of Liberia delegation led by Executive Governor Henry Saamoi visited the Bank of Ghana in Accra on 1 October 2026 to learn how Ghana set up its interbank payment and settlement system, GhIPSS, to inform Liberia's own payment-systems work. The visit falls under a capacity-building memorandum the two central banks signed earlier in 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia Studies Ghana’s Payment Switch as It Expands Instant Transfers](https://newsghana.com.gh/liberia-studies-ghanas-payment-switch-as-it-expands-instant-transfers/)** — NewsGhana, 4 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-The governor of the Central Bank of Liberia led a delegation to the Bank of Ghana on 1 October to study how Ghana set up its interbank payment and settlement company. Liberia is working to connect its banks to the instant payment system it switched on in December 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Liberia-Morocco cybersecurity memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia Deepens Cybersecurity Ties With Morocco, Secures Membership In African Digital Security Networks](https://frontpageafricaonline.com/liberia-deepens-cybersecurity-ties-with-morocco-secures-membership-in-african-digital-security-networks/)** — FrontPage Africa, 16 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Liberia was admitted to the African Network of Cybersecurity Authorities and SMART Africa, together with Malawi, Lesotho, Mali and Egypt, during Morocco Cyber Security Week in Rabat. Liberia's telecoms minister and the head of Morocco's DGSSI also agreed to pursue a memorandum of understanding on cybersecurity capacity building and technical help.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Membership of the African Network of Cybersecurity Authorities and Smart Africa</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Liberia Deepens Cybersecurity Ties With Morocco, Secures Membership In African Digital Security Networks](https://frontpageafricaonline.com/liberia-deepens-cybersecurity-ties-with-morocco-secures-membership-in-african-digital-security-networks/)** — FrontPage Africa, 16 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[LIBERIA JOINS SMART AFRICA ALLIANCE AS 43RD MEMBER, ADVANCING PRESIDENT BOAKAI’S DIGITAL TRANSFORMATION AGENDA](https://emansion.gov.lr/index.php/media/press-release/liberia-joins-smart-africa-alliance-43rd-member-advancing-president-boakais)** — The Executive Mansion, Liberia, 22 October 2026
-
-Liberia became the 43rd member of the Smart Africa Alliance, the admission completed by a delegation led by Minister of State for Presidential Affairs Samuel Stevquoah on the margins of the Global AI and Digital Summit in Seoul. The Executive Mansion presented it as part of President Boakai's digital agenda, pointing to training through the Smart Africa Digital Academy.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -164,51 +84,13 @@ The International Organization for Standardization lists the Liberia Standards A
 
 </div>
 
-## Finance
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
-</nav>
-
-### Domestic budget appropriations and expenditure
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal Access Fund (LTA-REG-0006)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécoms : le Liberia identifie les zones mal desservies pour étendre son réseau](https://www.wearetech.africa/fr/fils/actualites/telecom/telecoms-le-liberia-identifie-les-zones-mal-desservies-pour-etendre-son-reseau)** — wearetech.africa, 28 October 2026
-
-The Liberia Telecommunications Authority said on 26 October 2026 that it had chosen sites for 15 new towers under the Universal Access Fund. It had reviewed coverage gaps in 14 of the 15 counties. The fund already supports 15 towers. 4G covered 93% of the population in 2025.
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">5G network services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Orange Liberia Launches 5G as Liberia’s First Provider](https://techafricanews.com/2026/10/23/orange-liberia-launches-5g-as-liberias-first-provider/)** — Tech Africa News, 23 October 2026
-
-Orange Liberia launched 5G and presented itself as the country's first 5G provider. It gave no coverage areas, service packages or rollout scale.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -224,30 +106,12 @@ Liberia has regained its voting rights in the African Telecommunications Union, 
 
 </div>
 
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime Act 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senator Dopoh Accuses Executive of Prematurely Enforcing Cybercrime Law, Demands Key Safeguards](https://liberianinvestigator.com/dopoh-liberia-cybercrime-law-enforcement-safeguards/)** — The Liberian Investigator, 16 October 2026
-
-Liberian Senator Francis Dopoh, chair of the Senate Committee on Posts and Telecommunications, told the Senate on 15 October 2026 that the Executive is enforcing the new Cybercrime Law before setting up the Cybersecurity Council and specialised cybercrime team it requires. He asked the Senate to notify the Executive and demand corrective measures, following the reported arrest of a man accused of posting AI-generated images of the Vice President.
-
-</div>
-
-</div>
-
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -258,55 +122,21 @@ Liberian Senator Francis Dopoh, chair of the Senate Committee on Posts and Telec
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Biometric registration of undocumented migrants in four counties</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: LRRRC Sets November 4 For Launch Of Biometric Registration For Burkinabe Migrants in Four Counties - FrontPageAfrica](https://frontpageafricaonline.com/liberia-lrrrc-sets-november-4-for-launch-of-biometric-registration-for-burkinabe-migrants-in-four-counties/)** — FrontPageAfrica, 2 November 2026
+
+Liberia's refugee commission, the National Identification Registry and Immigration Service will register undocumented migrants, mainly Burkinabe nationals, in four counties. A launch ceremony is set for 4 November 2026, and registration runs from 5 November to 31 December. Enrolment is into the national biometric ID system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National identification system concession</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[House Begins Review of Boakai’s Proposed National Digital ID Overhaul](https://www.liberianobserver.com/politics/house-begins-review-of-boakai-s-proposed-national-digital-id-overhaul/article_0c964a7e-9e8c-4c1e-9e05-46bfae096890.html)** — Liberian Observer, 16 October 2026
-
-Liberia's House of Representatives referred President Boakai's proposed concession with OeSD International for a combined national ID and civil registration system to a joint committee, with 14 days to report; the referral is not ratification. Under the build-operate-transfer deal, OeSD would build and run a system issuing biometric ID numbers and cards and recording births, deaths and marriages, then hand it to the government.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[House Scrutinizes US$52M National ID Deal](https://www.thenewdawnliberia.com/house-scrutinizes-us52m-national-id-deal/)** — The New Dawn, 16 October 2026
-
-Liberia's House of Representatives has sent a proposed US$52 million concession with OeSD International for a national ID and digital civil registry to a joint committee, which has two weeks to report. This account dates the President's communication to plenary on 15 October 2026 and says the build-operate-transfer system would hold demographic and biometric data on up to 10 million people.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia: Naymote Urges Legislature to Tighten US$52M National ID Deal, Cites Cost, Electoral and Data Protection Concerns](https://frontpageafricaonline.com/liberia-naymote-urges-legislature-to-tighten-us52m-national-id-deal-cites-cost-electoral-and-data-protection-concerns/)** — FrontPage Africa, 16 October 2026
-
-Liberian civil society group Naymote, in a statement of 15 October 2026, urged the Legislature to tighten the proposed national ID agreement, which it values at US$52 million. It asks for full disclosure of financing, fees and contract terms, an independent value-for-money review, government ownership of identity data, free first-time enrolment and public hearings, and says the electoral commission must keep control of the voters' roll.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberian Senate Orders Review of US$52 Million Digital Identity Concession Agreement - Liberia Public Radio](https://liberiapublicradio.com/2026/10/16/liberian-senate-orders-review-of-us52-million-digital-identity-concession-agreement/)** — Liberia Public Radio, 16 October 2026
-
-Liberia's Senate sent President Boakai's proposed US$52 million build-operate-transfer concession with Germany's OeSD International for a national ID, civil registry and vital statistics system (NIDCRVS) to three committees. They are to report to plenary within two weeks, before any vote on ratification.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberian MPs begin scrutinizing PPP concession deal for new national ID](https://www.biometricupdate.com/202610/liberian-mps-begin-scrutinizing-ppp-concession-deal-for-new-national-id)** — Biometric Update, 19 October 2026
-
-Liberia's House of Representatives referred a proposed $52 million build-operate-transfer concession for a national ID and civil registration system to a joint committee on 16 October 2026, giving it two weeks to report. The system would hold records for up to 10 million people, and civil society groups are asking for scrutiny of the financial terms and data protection. The National Identification Registry says fewer than 800,000 people hold a national ID.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[House Halts Review of US$52M National ID Deal Over Missing Signatures, No-Show Agencies](https://liberianinvestigator.com/liberia-national-id-concession-house-review-paused/)** — The Liberian Investigator, 30 October 2026
-
-A committee of Liberia's House suspended its review of a US$52 million concession with OeSD International for a national digital ID and civil registry system on 28 October 2026. The agreement before it lacked the signatures of OeSD's chief executive and the telecoms regulator's chairman. Three government agencies sent no one, and the hearing moved to 4 November.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -334,31 +164,17 @@ Liberia's House sent a $52 million biometric ID concession with Austria's OeSD I
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric registration of undocumented migrants in four counties</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia: LRRRC Sets November 4 For Launch Of Biometric Registration For Burkinabe Migrants in Four Counties - FrontPageAfrica](https://frontpageafricaonline.com/liberia-lrrrc-sets-november-4-for-launch-of-biometric-registration-for-burkinabe-migrants-in-four-counties/)** — FrontPageAfrica, 2 November 2026
-
-Liberia's refugee commission, the National Identification Registry and Immigration Service will register undocumented migrants, mainly Burkinabe nationals, in four counties. A launch ceremony is set for 4 November 2026, and registration runs from 5 November to 31 December. Enrolment is into the national biometric ID system.
-
-</div>
-
-</div>
-
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Pay Na-Na inclusive instant payment system</p>
+<p class="monthly-story__name">Central bank restrictions on Cititrust Savings and Loans and TipMe</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Liberia’s Instant Payment System Crosses 5.3M Transactions](https://www.liberianobserver.com/business/liberia-s-instant-payment-system-crosses-5-3m-transactions/article_b75bc316-97ae-459f-840d-c2822b8e7a84.html)** — Liberian Observer, 1 October 2026
+**[CBL Cracks Down on Cititrust Savings Loans Limited, TipMe](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html)** — Liberian Observer, 1 November 2026
 
-Liberia's instant payment system has processed more than 5.3 million transactions between the two mobile money operators since its December 2025 launch, the central bank governor said. About 4.2 million were in Liberian dollars and 1.1 million in US dollars.
+CBL places Cititrust and TipMe under restrictions; forensic probe after withdrawal failures, Nov 2026.
 
 </div>
 
@@ -378,51 +194,7 @@ A consultant to the ECOWAS regional payment initiative has proposed that Nigeria
 
 </div>
 
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric voter register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NEC Seeks US$72M for 2029 Elections](https://www.thenewdawnliberia.com/nec-seeks-us72m-for-2029-elections/)** — The New Dawn, 22 October 2026
-
-Liberia's National Elections Commission chair, Jonathan Weedor, said on 21 October 2026 that the commission would propose a 2029 election budget of over US$72 million. The proposal was due to the government by 31 October. It includes a fresh biometric voter registration in January–March 2028. That replaces plans to verify and update the 2023 final registration roll. He also asked donors to invest in Liberian staff over foreign consultants.
-
-</div>
-
-</div>
-
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Gender-Based Violence Information Management System (GBVIMS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gov't Launches Upgraded GBV Information System to Strengthen Survivor Services](https://www.liberianobserver.com/news/govt-launches-upgraded-gbv-information-system-to-strengthen-survivor-services/article_95c91077-4acf-47df-9300-fb0810de1998.html)** — Liberian Observer, 14 October 2026
-
-Liberia's Ministry of Gender, Children and Social Protection launched an upgraded Gender-Based Violence Information Management System with UNFPA support under the EU-backed Spotlight Initiative 2.0. It covers incident reporting, survivor case management and referrals; UNFPA handed over 40 tablets, a server and four laptops.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WASH Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Louisville group helps Liberia track and restore water access](https://spectrumnews1.com/ky/louisville/news/2026/10/30/waterstep-liberia-app)** — Spectrum News 1, 30 October 2026
-
-Liberia's national water, sanitation and hygiene commission signed a memorandum with US nonprofit WaterStep and the Kijani Group in October 2026. They will build a management information system cataloguing the country's water points and the ministries responsible for them. WaterStep's pump diagnosis app will feed data from several agencies into one national system.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -439,34 +211,6 @@ Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 N
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online police clearance platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Police Online Clearance Generates US$200K](https://www.thenewdawnliberia.com/police-online-clearance-generates-us200k/)** — The New Dawn Liberia, 8 October 2026
-
-Liberia's online police clearance system has generated more than US$200,000 since May 2026, the deputy information minister said. No figure for the manual system it replaced was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Liberia one-stop portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia to Digitalize 16 Key Government Services with World Bank Support](https://frontpageafricaonline.com/liberia-to-digitalize-16-key-government-services-with-world-bank-support/)** — FrontPage Africa, 20 October 2026
-
-Liberia's Office of the Chief Information Officer met ministries and agencies on 17 and 18 October 2026 to validate 16 priority government services for digitalisation with World Bank support. They assessed readiness and procurement for an e-Liberia one-stop portal, a Government Service Bus for real-time data sharing, National Data Center upgrades and digitised County Service Centers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -524,28 +268,6 @@ The Ministry of Mines and Energy says its online mining licence and permit syste
 
 </div>
 
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-</nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Policy 2027-2032</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ministry of Posts and Telecommunications Establishes National AI Policy Development Committee to Lead Liberia's AI Transformation](https://www.govserv.org/LR/Monrovia/611768712185175/Ministry-of-Posts-%26-Telecommunications%2C-Republic-of-Liberia)** — Republic of Liberia, Ministry of Posts and Telecommunications, 10 October 2026
-
-The ministry set up an 11-member committee on 18 September 2026. It has six months to draft Liberia's first National AI Policy, covering 2027 to 2032. The Minister chairs it, with Dr Darren Wilkins as technical lead.
-
-</div>
-
-</div>
-
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -577,62 +299,6 @@ Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Information Commission ruling against the Environmental Protection Agency</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia: Daylight Wins Transparency Battle Against Epa](https://allafrica.com/stories/202610130246.html)** — Liberian Observer via allAfrica, 13 October 2026
-
-Liberia's Independent Information Commission ruled for the newspaper The DayLight in its complaint against the Environmental Protection Agency. It ordered the agency to release environmental reports, audits and permits the paper had requested. The commission rejected the agency's blanket withholding of the records. The paper filed the complaint in April 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Civil Service Agency confidentiality and non-disclosure agreement for civil servants</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PUL Condemns Government’s Assault on Freedom of Information and Transparency; Calls for Immediate Withdrawal of Confidentiality Policy Undermining the FOI Act - Liberia Public Radio](https://liberiapublicradio.com/2026/10/24/pul-condemns-governments-assault-on-freedom-of-information-and-transparency-calls-for-immediate-withdrawal-of-confidentiality-policy-undermining-the-foi-act/)** — Liberia Public Radio, 24 October 2026
-
-At a Governance Commission policy dialogue, the Press Union of Liberia called for the immediate withdrawal of a confidentiality and non-disclosure agreement the Civil Service Agency has introduced for civil servants, saying it overturns the Freedom of Information Act and strips the Independent Information Commission, which opposed it, of its authority. The union also said most agencies the commission assessed had not appointed public information officers and that Liberia lacks an enforceable data-protection framework.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public bodies with designated public information officers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PUL Accuses Boakai GoL - Says CSA pact upends FOI, demands NDA rescission](https://analystliberiaonline.com/pul-accuses-boakai-gol-says-csa-pact-upends-foi-demands-nda-rescission/)** — Analyst Liberia, 26 October 2026
-
-The Press Union of Liberia's president, Julius Kanubah, asked the government on 23 October 2026 to withdraw a non-disclosure agreement imposed on civil servants. He said it overrides the Freedom of Information Act and the Independent Information Commission, which opposed it. He cited 78 of 103 assessed agencies without information officers, and no Data Authority.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Freedom of Information Act awareness, Grand Gedeh survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IIC Proposes Regional Hub -Grand Gedeh survey backs decentralized access - Analyst Liberia](https://analystliberiaonline.com/iic-proposes-regional-hub-grand-gedeh-survey-backs-decentralized-access/)** — The Analyst News, 27 October 2026
-
-A survey of 1,875 people in Grand Gedeh County on 14-17 October 2026 found that 87.6% had never heard of the Freedom of Information Act of 2010. Some 85.3% did not know how to file a request. Some 77.6% said they use the internet regularly. The Independent Information Commission recommended a feasibility assessment for a regional freedom of information hub in the county.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -671,20 +337,6 @@ DataReportal published its Digital 2027 report for Liberia on 5 November 2026. I
 </nav>
 
 ### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Common Alerting Protocol warnings and impact-based forecasts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IMPACT BASE FORECAST](https://meteoliberia.com/products/impact-base-forecast/)** — Liberia Meteorological Service, 26 October 2026
-
-The Liberia Meteorological Service publishes an impact-based forecast that states expected weather and its likely effects on people and infrastructure. Entries listed in October 2026, including those of 7 and 11 October, expected light rainfall across most of the country. The service says the product also gives safety advice for communities and agencies.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
