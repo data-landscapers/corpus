@@ -1,0 +1,15 @@
+{
+ "slug": "2026-01-30-mus-speech-by-dr-priscilla-muthoora-thakoor-governor-of-the-bank-of-maurit",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Central KYC system",
+   "country_label": "Mauritius",
+   "class": "other",
+   "platform": "",
+   "owner": "Bank of Mauritius",
+   "tiers": ""
+  }
+ ],
+ "note": "Central KYC is described as a bridge to source databases; the national ID is not named."
+}
