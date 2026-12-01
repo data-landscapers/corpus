@@ -1,14 +1,14 @@
 ---
-title: Cote d'Ivoire — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Cote d'Ivoire — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: CIV
-ledger_rows: 67
+ledger_rows: 35
 not_held: 9
-record: ea452f53f7c1
+record: 1aa508f2f57c
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -26,8 +26,6 @@ record: ea452f53f7c1
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -77,20 +75,6 @@ The digital-transition ministry ran an AI session for Côte d'Ivoire's senators 
 </div>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Revision of the 2013 Postal Code (Loi 2013-702)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ L’ARTCI mise sur l’innovation pour transformer le réseau postal en levier de développement](https://www.aip.ci/cote-divoire-aip-lartci-mise-sur-linnovation-pour-transformer-le-reseau-postal-en-levier-de-developpement/)** — Agence Ivoirienne de Presse (AIP), 9 October 2026
-
-The director general of Côte d'Ivoire's telecoms regulator, ARTCI, Lakoun Ouattara, said on World Post Day, 9 October 2026, that the postal network should adapt to e-commerce, digital addressing and last-mile delivery. He said the 2013 Postal Code, law 2013-702, is being revised to cover new uses and operators. No timetable for the revision is given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -154,20 +138,6 @@ Côte d'Ivoire's regulator ARTCI will start on-site data protection inspections 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Bilateral roaming agreement with Burkina Faso</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UEMOA/Télécommunications : le Burkina Faso signe trois accords de roaming avec le Bénin, la Côte d’Ivoire et le Sénégal](https://www.cfinance.news/article/uemoatelecommunications-le-burkina-faso-signe-trois-accords-de-roaming-avec-le-benin-la-cote-divoire-et-le-senegal/)** — C'Finance, 23 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Burkina Faso's telecoms regulator signed bilateral roaming agreements with its counterparts in Benin, Côte d'Ivoire and Senegal in Ouagadougou on 23 October 2026, under the WAEMU framework. The WAEMU Commission and the regulators called for the commitments to be put into effect so users get cheaper, clearer roaming terms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Candidacy for the ITU Council</p>
 
 <div class="bulletin-item" markdown="1">
@@ -175,6 +145,20 @@ Burkina Faso's telecoms regulator signed bilateral roaming agreements with its c
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Network of African Data Protection Authorities membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
 
 </div>
 
@@ -218,8 +202,6 @@ Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -282,22 +264,6 @@ Côte d'Ivoire and the EBRD signed a digital-cooperation memorandum in Abidjan o
 
 </div>
 
-### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Italy-Africa Digital Flagship feasibility studies</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Feasibility Studies executive document on Climate-Resilient Agriculture and Digital Innovation in Côte d'Ivoire](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-6-4-013528-01-0)** — AICS - Italian Agency for Cooperation and Development, 14 October 2026
-
-Italy's development agency AICS disbursed EUR 2.695 million through UNDP on 14 October 2026 for feasibility studies in Côte d'Ivoire. The studies cover artificial intelligence and climate-smart irrigated rice under Italy's Mattei Plan for Africa. They are to produce investment-ready designs by June 2027.
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -307,62 +273,6 @@ Italy's development agency AICS disbursed EUR 2.695 million through UNDP on 14 O
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Displayed retail mobile data tariffs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Forfait internet Côte d'Ivoire : Orange, MTN, Moov (prix)](https://tech-toolsafrique.com/meilleur-forfait-internet-cote-divoire/)** — tech-toolsafrique.com, 1 October 2026
-
-Tech-Tools Afrique published a price comparison of mobile and home internet plans in Côte d'Ivoire on 1 October 2026. Moov plans cost about 250 FCFA per gigabyte. MTN monthly packs start at 2,000 FCFA for 3 GB. Orange or Moov fibre starts at 15,000 FCFA a month. The site says offers change and prices need checking.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">5G commercial launch</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AIP/ Transition numérique en Côte d’Ivoire : le gouvernement adopte un décret clé pour encadrer la libération des fréquences de la 5G](https://www.aip.ci/aip-transition-numerique-en-cote-divoire-le-gouvernement-adopte-un-decret-cle-pour-encadrer-la-liberation-des-frequences-de-la-5g)** — Agence Ivoirienne de Presse (AIP), 14 October 2026
-
-Côte d'Ivoire's Council of Ministers adopted a decree on 14 October 2026 setting the financial terms for clearing the 3300-3600 MHz band for 5G, including state compensation for current holders of 3.5 GHz assignments. It also fixes the band factor used to calculate frequency fees. The decree's number and text were not published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Deployed optical fibre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Statistiques du marché des télécommunications en Côte d'Ivoire - 3ème trimestre 2026](https://artci.ci/wp-content/uploads/2026/10/RAPPORT-ARTCI-T3-2026_31.10.26.pdf)** — ARTCI (Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire), 31 October 2026
-
-The regulator ARTCI published Côte d'Ivoire's telecoms market statistics for the third quarter of 2026. Fixed internet subscriptions passed 1 million, up 59.9%. Mobile internet stood at 41.4 million subscriptions and active mobile money accounts at 32.5 million. Starlink was licensed in July 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecoms market subscriptions (regulator quarterly)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Statistiques du marché des télécommunications en Côte d'Ivoire - 3ème trimestre 2026](https://artci.ci/wp-content/uploads/2026/10/RAPPORT-ARTCI-T3-2026_31.10.26.pdf)** — ARTCI (Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire), 31 October 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -379,78 +289,6 @@ Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agenc
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CYBER.EX national cyber-crisis simulation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : la Côte d’Ivoire organise sa première simulation nationale de crise cyber - Abidjan.net News](https://news.abidjan.net/articles/749590/cybersecurite-la-cote-divoire-organise-sa-premiere-simulation-nationale-de-crise-cyber)** — Abidjan.net, 13 October 2026
-
-Côte d'Ivoire's information-systems security agency will run a first national cyber-crisis simulation in Abidjan on 28 and 29 October 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CYBER.EX 2026 : l’ANSSI veut préparer la Côte d’Ivoire aux crises numériques](https://www.linfodrome.com/societe/126972-cyber-ex-2026-l-anssi-veut-preparer-la-cote-d-ivoire-aux-crises-numeriques)** — Linfodrome, 28 October 2026
-
-Côte d'Ivoire's cybersecurity agency ANSSI opened CYBER.EX 2026, the country's first national cyber-crisis exercise, on 28 October 2026. It tests how government bodies, companies and the defence and security forces respond to a simulated cyberattack and work together.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[La Côte d'Ivoire teste sa réponse à une cyberattaque lors d'un premier exercice national](https://news.abidjan.net/articles/749802/la-cote-divoire-teste-sa-reponse-a-une-cyberattaque-lors-dun-premier-exercice-national)** — Abidjan.net News (AFP), 30 October 2026
-
-Côte d'Ivoire held its first national cyber-crisis exercise, CYBER.EX 2026, in Abidjan over two days in October 2026. The scenario was an attack on energy, telecommunications and payment systems at once. The head of the national security agency, ANSSI-CI, named AI-assisted ransomware as a main threat.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime complaints and losses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybercriminalité en Côte d’Ivoire : plus de 14 700 plaintes et 23 milliards FCFA de pertes en 2025](https://www.ivoirematin.com/fr/news/Economie/cybercriminalite-en-cote-divoire-plus-de-14-700-plaintes-et-23-milliards-fcfa-de-pertes-en-2025_n_126144.html)** — Ivoirematin, 27 October 2026
-
-Côte d'Ivoire's national cybersecurity agency recorded more than 14,700 cybercrime complaints in 2025, according to the digital minister. Losses came to nearly FCFA 23 billion. His Cybersecurity Month statement places security in the 2026-2028 digital roadmap of seven pillars and 40 projects. It also tells firms to comply with the national security framework.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National cybercrime report</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Cybercriminalité en Côte d’Ivoire : plus de 14 700 plaintes et 23 milliards FCFA de pertes en 2025](https://www.ivoirematin.com/fr/news/Economie/cybercriminalite-en-cote-divoire-plus-de-14-700-plaintes-et-23-milliards-fcfa-de-pertes-en-2025_n_126144.html)** — Ivoirematin, 27 October 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Major vulnerabilities recorded by the national cyber-security agency</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[En Côte d’Ivoire, une simulation nationale pour «apprendre à réagir» aux cyberattaques majeures](https://www.rfi.fr/fr/afrique/20261029-en-c%C3%B4te-d-ivoire-une-simulation-nationale-pour-apprendre-%C3%A0-r%C3%A9agir-aux-cyberattaques-majeures)** — RFI, 29 October 2026
-
-Côte d'Ivoire's information-systems security agency, ANSSI, ran a national cyberattack simulation, Cyber.Ex, in Abidjan on 28–29 October 2026. ANSSI names energy, finance and telecommunications as the most targeted sectors. It says it has recorded 147 major vulnerabilities since January 2026, leading to data leaks, outages and ransom demands.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -475,10 +313,6 @@ Cybastion and Cisco inaugurated a Security Operations Centre in Abidjan on 5 Nov
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -499,42 +333,6 @@ Côte d'Ivoire's trade ministry launched online issuance of prior export authori
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National authentication platform and digital identity wallet feasibility study</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire-AIP/ Le Gouvernement mise sur le PARAE pour renforcer la confiance dans les services publics numériques](https://www.aip.ci/cote-divoire-aip-le-gouvernement-mise-sur-le-parae-pour-renforcer-la-confiance-dans-les-services-publics-numeriques/)** — AIP - Agence Ivoirienne de Presse, 5 October 2026
-
-Côte d'Ivoire launched a feasibility study on 5 October 2026 for a national digital authentication platform and digital identity access point, under the e-administration support project PARAE, co-financed by the African Development Bank. The national identity office, ONECI, carries the project on the basis of the national population register. The study is due by January 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[La Côte d’Ivoire prépare une plateforme nationale d’authentification et un portefeuille d’identité numérique](https://startupmedias.africa/articles/cote-ivoire-plateforme-nationale-authentification-identite-numerique)** — Startup Medias, 5 October 2026
-
-Côte d'Ivoire launched a feasibility study in Abidjan on 5 October 2026 for a national authentication platform and digital identity wallet, run by the PARAE project with African Development Bank support. The study will first assess existing assets, including the national population register and ONECI systems, and may extend to verifying digital credentials such as diplomas and permits. No cost or timetable is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Identity card enrolment at the embassy in the United States</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ONECI se déploie aux États-Unis](https://www.oneci.ci/actualites/1793360607)** — ONECI, 30 October 2026
-
-Côte d'Ivoire's identification office ONECI began a pilot of national identity card enrolment at the Ivorian embassy in the United States on 30 October 2026. It installed equipment and trained embassy staff first. The aim is to serve the diaspora.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -565,34 +363,6 @@ Cote d'Ivoire's civil registration and identification office, ONECI, now enrols 
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Treasury payments platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Connexion des Trésors Publics à la Plateforme Interopérable du Système de Paiement Instantané (PI-SPI) de l'Union Economique et Monétaire Ouest Africaine](https://www.bceao.int/fr/communique-presse/connexion-des-tresors-publics-la-plateforme-interoperable-du-systeme-de-paiement)** — BCEAO, 8 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Central Bank of West African States announced on 8 October 2026 that WAEMU public treasuries are being connected to its PI-SPI instant payment platform, to send and receive salaries, grants, subsidies and taxes whatever the counterpart's account. Côte d'Ivoire's treasury already makes regular bulk payments through it; the others are being integrated progressively.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PUSH payments platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RCI : PUSH veut digitaliser 3 000 Mds F de flux financiers](https://fr.apanews.net/cote-divoire/rci-push-veut-digitaliser-3-000-mds-f-de-flux-financiers/)** — APAnews, 15 October 2026
-
-Ivorian fintech PUSH announced in Abidjan on 15 October 2026 a plan to digitalise up to CFAF 3,000 billion of financial flows. It signed agreements with BNI, Ecobank and Versus Bank to track agricultural value-chain credit, and an interoperability and merchant-payment deal with Orange Money. PUSH reports more than 700,000 individual accounts and over 20 million transactions worth more than CFAF 600 billion.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -630,144 +400,6 @@ Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service o
 
 </div>
 
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic livestock identification system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire : Identification du bétail, attaqué sur sa convention avec Vet'tronic, le MIRAH contre-attaque et promet que les données resteront sous contrôle ivoirien - KOACI](https://www.koaci.com/article/2026/10/07/cote-divoire/societe/cote-divoire-identification-du-betail-attaque-sur-sa-convention-avec-vettronic-le-mirah-contre-attaque-et-promet-que-les-donnees-resteront-sous-controle-ivoirien_201385.html)** — Koaci, 7 October 2026
-
-Côte d'Ivoire's animal and fisheries ministry said on 7 October 2026 that data from a planned electronic livestock identification system with French firm Vet'tronic will be hosted and secured in the country, replying to press criticism of the agreement. It says hosting and security were referred to the state IT agencies SNDI and ANSUT, and a 12-month pilot at Vet'tronic's cost will cover 20,000 farm animals and 5,000 pets.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Cadastre platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire : Journées foncières, le cadastre numérique au cœur de la réforme fiscale](https://www.koaci.com/article/2026/10/09/cote-divoire/societe/cote-divoire-journees-foncieres-le-cadastre-numerique-au-coeur-de-la-reforme-fiscale_201459.html)** — Koaci, 9 October 2026
-
-Côte d'Ivoire's cadastre director, Bahi Apollinaire Boua, said at the Abidjan land days of 5–7 October 2026 that widening the property tax base is now a priority of the tax directorate. He cited the e-Cadastre platform as part of moving land procedures online to improve access to land information and tax collection.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digitisation of civil-status registers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : L’ONECI instruit les officiers d’état civil sur la Plateforme digitale de demande et d’obtention en ligne des actes d’état civil](https://digitalmag.ci/cote-divoire-loneci-instruit-les-officiers-detat-civil-sur-la-plateforme-digitale-de-demande-et-dobtention-en-ligne-des-actes-detat-civil/)** — Digital Mag Côte d'Ivoire, 23 October 2026
-
-Côte d'Ivoire's civil registration and identification office, ONECI, is training municipal civil registrars in Yamoussoukro from 22 to 24 October on its new platform for requesting and obtaining birth, marriage and death certificates online. Its director general told registrars the platform does not replace their legal role.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitalisation : Trois outils de modernisation de l’état civil](https://digitalmag.ci/digitalisation-trois-outils-de-modernisation-de-letat-civil/)** — Digital Mag Côte d’Ivoire, 27 October 2026
-
-Côte d'Ivoire's civil identification office has archived the registers of 505 civil-registry centres. It has begun digitising them in 14, about 3.8 million records so far. Up to 62.5% of centres in Moronou were inactive. Network coverage limits nearly 35% of centres. An online platform for requesting civil-status acts was shown to registrars on 22-24 October 2026. It has EU and World Bank backing.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online civil-status certificate request platform</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Côte d’Ivoire : L’ONECI instruit les officiers d’état civil sur la Plateforme digitale de demande et d’obtention en ligne des actes d’état civil](https://digitalmag.ci/cote-divoire-loneci-instruit-les-officiers-detat-civil-sur-la-plateforme-digitale-de-demande-et-dobtention-en-ligne-des-actes-detat-civil/)** — Digital Mag Côte d'Ivoire, 23 October 2026
-
-Summarised under [Registries](#registries).
-
-</div>
-
-</div>
-
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CIV Sante citizen health platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé Numérique : Comment l'interopérabilité du système de santé se met en place en Côte d'Ivoire ?](https://digitalmag.ci/sante-numerique-vers-une-interoperabilite-dans-le-systeme-de-sante-en-cote-divoire/)** — Digital Mag Côte d'Ivoire, 14 October 2026
-
-Digital Mag reported on 14 October 2026, citing officials of the health informatics directorate, that more than 390 Ivorian health facilities use a hospital information system. Another 258 use an electronic patient record. The officials named interoperability between these systems as the next step.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health-product logistics information system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Santé Numérique : Comment l'interopérabilité du système de santé se met en place en Côte d'Ivoire ?](https://digitalmag.ci/sante-numerique-vers-une-interoperabilite-dans-le-systeme-de-sante-en-cote-divoire/)** — Digital Mag Côte d'Ivoire, 14 October 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Hospital information system and computerised patient record (SIH and DPI)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Santé Numérique : Comment l'interopérabilité du système de santé se met en place en Côte d'Ivoire ?](https://digitalmag.ci/sante-numerique-vers-une-interoperabilite-dans-le-systeme-de-sante-en-cote-divoire/)** — Digital Mag Côte d'Ivoire, 14 October 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">OpenELIS laboratory information system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Santé Numérique : Comment l'interopérabilité du système de santé se met en place en Côte d'Ivoire ?](https://digitalmag.ci/sante-numerique-vers-une-interoperabilite-dans-le-systeme-de-sante-en-cote-divoire/)** — Digital Mag Côte d'Ivoire, 14 October 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIMT labour market information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué du conseil des ministres 14 octobre 2026](https://www.fratmat.info/article/2645204/politique/communique-du-conseil-des-ministres-14-octobre-2026)** — Fraternite Matin, 15 October 2026
-
-Côte d'Ivoire's Council of Ministers adopted the decree on clearing the 3.3–3.6 GHz band for 5G and ratified a EUR 189.6 million IDA loan. Part of the loan will make the employment observatory's labour-market data platform operational.
-
-</div>
-
-</div>
-
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -776,31 +408,9 @@ Côte d'Ivoire's Council of Ministers adopted the decree on clearing the 3.3–3
 
 <div class="bulletin-item" markdown="1">
 
-**[Yamoussoukro : Le Sénat modernise sa 2e session, le vote électronique activé](https://www.linfodrome.com/politique/126379-yamoussoukro-le-senat-modernise-sa-2e-session-le-vote-electronique-active)** — Linfodrome, 12 October 2026
-
-Côte d'Ivoire's Senate opened its second ordinary session of 2026 with attendance recorded in real time instead of a roll call, amendments filed online and proceedings archived automatically. Electronic voting was trialled the same day, with training for senators on 13 to 16 October.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Côte d’Ivoire-AIP/ Le vote électronique fait ses premiers pas au Sénat - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-le-vote-electronique-fait-ses-premiers-pas-au-senat/)** — Agence Ivoirienne de Presse (AIP), 5 November 2026
 
 Côte d'Ivoire's Senate voted electronically for the first time on 5 November 2026, on four bills in Yamoussoukro. Digital attendance and tallying replaced the roll call, and results were declared in under three minutes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PAGDS service-delivery governance project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire | Administration : Ouattara fixe le cap d'une économie numérique d'ici 2029](https://afrimag.net/cote-divoire-administration-ouattara-fixe-le-cap-dune-economie-numerique-dici-2029/)** — Afrimag, 16 October 2026
-
-Afrimag reported on Côte d'Ivoire's digital administration plans to 2029. It cites a USD 195 million government digital services programme with 23 platforms, whose first phase closed in June 2026, and health information systems in 268 facilities. The figures are the outlet's own and are not sourced.
 
 </div>
 
@@ -832,56 +442,6 @@ Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop sho
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Côte d'Ivoire](https://www.aipolicy.africa/country-profiles/cote-d-ivoire)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Côte d'Ivoire scored 2.03 out of 4 on the Africa AI Governance Index 2026, in the Developing tier and ranked 14 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Strategy and Vision (3.20) and its weakest is Implementation and Impact (0.89); the profile records the SNIA 2030 strategy as adopted, no AI Act, and an AI agency only planned.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">mHealth One AI layer for community health</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La Côte d'Ivoire déploie mHealth One, la version de mHealth intégrant l'intelligence artificielle](https://www.mhealth-africa.org/en/actualites/la-cote-divoire-deploie-mhealth-one-la-version-de-mhealth-integrant-lintelligence-artificielle/)** — Plateforme de digitalisation de santé communautaire (mHealth), 16 October 2026
-
-Côte d'Ivoire has deployed mHealth One, an AI version of its community health platform, in the five health districts of the Gontougo region, with UNICEF support; community health workers have used it since 5 October 2026. It gives workers offline treatment guidance, flags inconsistent data and inactive agents for supervisors, and lets officials query data in plain French.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">YIRI national-language AI platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire promotes national languages in AI development through YIRI digital community](https://techreviewafrica.com/news/7883/c-te-d-ivoire-promotes-national-languages-in-ai-development-through-yiri-digital-community)** — Tech Review Africa, 22 October 2026
-
-A second account of the YIRI launch, adding that it aims to build a voice and text language model for Ivorian languages and that digital transition minister Djibril Ouattara called for national languages to be central to AI development.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Intelligence artificielle : La plateforme YIRI entend faciliter l’accès au numérique grâce aux langues locales](https://www.linfodrome.com/societe/126771-intelligence-artificielle-la-plateforme-yiri-entend-faciliter-l-acces-au-numerique-grace-aux-langues-locales)** — Linfodrome, 22 October 2026
-
-FuturAfric launched YIRI in Abidjan on 15 October 2026, an AI-based social network and online marketplace working in Ivorian languages, with six covered so far and Baoulé and Dioula 70% complete. Its locally hosted corpus holds about 50,000 translated sentences and 300 annotated audio files, the founders aim to reach 80% of West Africa within three years, and the digital transition ministry was asked to back it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National AI and innovation centre feasibility study</p>
 
 <div class="bulletin-item" markdown="1">
@@ -903,48 +463,6 @@ UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run l
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fintech Sector Support Project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire Seeks to Diversify Fintech Sector Beyond Digital Payments](https://www.ecofinagency.com/news-finances/0910-59598-cote-d-ivoire-seeks-to-diversify-fintech-sector-beyond-digital-payments)** — Ecofin Agency, 9 October 2026
-
-Côte d'Ivoire's finance ministry launched a Fintech Sector Support Project in Abidjan on 6 October 2026 through its financial inclusion agency APIF, with African Development Bank funding under a business-climate programme. It aims to build fintech firms' capacity and encourage services beyond payments; mobile money use reached 84.2% in 2024. The project's own budget is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Blockchain centre of excellence at the VITIB technology park</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire Welcomes Economic Innovation Through Blockchain and Digital Assets](https://cryptoafrica.news/cote-divoire-welcomes-economic-innovation-through-blockchain-and-digital-assets/)** — Crypto Africa, 23 October 2026
-
-An international seminar on blockchain and digital assets in Abidjan, co-organised by the VITIB technology zone and Valoores Africor and attended by digital transition minister Djibril Ouattara, discussed how the technology could support Côte d'Ivoire's economy. The minister said the government aims both to enable innovation and to build supervisory mechanisms and trust frameworks, and VITIB's director-general said it plans a blockchain centre of excellence to train and assist the state and businesses.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AEDIB investment-readiness programme for tech start-ups</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Call for Tenders: Design and Delivery of an Investment Readiness Programme for Tech and Tech-Enabled Startups in Cote d'Ivoire](https://tenders-afd.dgmarket.com/tender/116742536)** — Agence Française de Développement (via dgMarket), 27 October 2026
-
-Expertise France opened a tender on 27 October 2026 for an investment readiness programme for tech startups in Côte d'Ivoire. The programme falls under the Africa-Europe Digital Innovation Bridge. It would support four support organisations and 16 startups, at least five women-led, for 17 months from February 2027; bids close on 23 November.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1038,15 +556,35 @@ Ivana Valera founded Faba Finance in Abidjan in 2025. Its mobile application let
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI training for public decision-makers</p>
+<p class="monthly-story__name">MTN QG Digital university centres</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Côte d'Ivoire : Assemblée nationale, Patrick Achi ouvre la voie à l'intelligence artificielle dans le travail parlementaire](https://www.koaci.com/article/2026/10/12/cote-divoire/politique/cote-divoire-assemblee-nationale-patrick-achi-ouvre-la-voie-a-lintelligence-artificielle-dans-le-travail-parlementaire_201534.html)** — KOACI, 12 October 2026
+**[MTN Côte d’Ivoire inaugure un centre numérique à l’Université Félix Houphouët-Boigny](https://intellivoire.net/mtn-ci-inaugure-centre-numerique-universite-fhb/)** — Intellivoire, 4 November 2026
 
-Côte d'Ivoire's National Assembly held an AI training session for MPs on 12 October 2026. Its president, Patrick Achi, said AI can help research but must not replace members' judgement. The digital minister, Djibril Ouattara, said the programme aims to train over 2,000 officials in AI by the end of 2027. The session showed a WhatsApp assistant that replies in Baoulé or Malinké.
+MTN Côte d'Ivoire opened its first QG Digital centre at Université Félix Houphouët-Boigny on 30 October 2026. It is the first of the digital spaces planned at 20 Ivorian universities under a FCFA 500 million programme.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI training for public decision-makers</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1069,34 +607,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Côte d’Ivoire : Le ministre Djibril Ouattara veut former plus de 3 830 décideurs et élus à l’intelligence artificielle](https://www.koaci.com/article/2026/11/27/cote-divoire/technologie/cote-divoire-le-ministre-djibril-ouattara-veut-former-plus-de-3-830-decideurs-et-elus-a-lintelligence-artificielle_203124.html)** — KOACI, 27 November 2026
 
 Cote d'Ivoire's digital-transition ministry trained the heads and boards of its supervised bodies in AI in Abidjan on 26 November 2026. The session belongs to a national leaders' AI programme run with aivancity. The programme aims to reach more than 3,830 decision-makers and elected officials. It sits within the 2026-2028 digital roadmap.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MTN QG Digital university centres</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Côte d’Ivoire inaugure un centre numérique à l’Université Félix Houphouët-Boigny](https://intellivoire.net/mtn-ci-inaugure-centre-numerique-universite-fhb/)** — Intellivoire, 4 November 2026
-
-MTN Côte d'Ivoire opened its first QG Digital centre at Université Félix Houphouët-Boigny on 30 October 2026. It is the first of the digital spaces planned at 20 Ivorian universities under a FCFA 500 million programme.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
 
 </div>
 
@@ -1171,46 +681,6 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
 
 The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geospatial-data">Geospatial data</a>
-</nav>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open Data Cote d'Ivoire initiative and data.gouv.ci</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Données - Portail officiel des données ouvertes](https://data.gouv.ci/datasets)** — CICG, Gouvernement de Côte d'Ivoire, 20 October 2026
-
-Côte d'Ivoire's official open data portal, data.gouv.ci, listed 211 datasets when captured on 12 November 2026. Economy led with 73 datasets and society followed with 39; the newest update was dated 20 October 2026.
-
-</div>
-
-</div>
-
-### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Environment ministry memorandum with TerraKora AI on land-use and carbon monitoring</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire, TerraKora AI sign agreement to enhance ecosystem monitoring](https://techreviewafrica.com/news/7588/x)** — Tech Review Africa, 7 October 2026
-
-Cote d'Ivoire's environment ministry signed a framework memorandum with an Ivorian company to map land use, monitor environmental change and estimate carbon stocks from satellite data, field observation and AI. The 2021 forest inventory put forest cover at 2.97 million hectares, 9.2% of the territory.
 
 </div>
 
