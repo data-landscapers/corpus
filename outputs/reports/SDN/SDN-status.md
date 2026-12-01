@@ -1,12 +1,12 @@
 ---
 title: Sudan: status report
-compiled: 2026-11-30
+compiled: 2026-12-01
 place: SDN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 216
+sources_cited: 219
 sections_written: 39
 not_established: 3
 acquire_lines: 49
@@ -170,6 +170,8 @@ Bank of Khartoum's Bankak had [around 7 million users in February 2024, with act
 [Customs duties have been taken electronically since at least 2025](https://sudanevents.com/index.php/2025/04/10/sudanese-customs-electronic-payment-a-major-step-toward-digital-transformation-and-financial-inclusion/). Since April 2026 the finance ministry's [My Payment service lets individuals pay some government dues through banking apps and authorised service points](https://sudanhorizon.com/ministry-of-finance-and-workers-bank-sign-contract-on-my-payment-service/). [The ministry signed with Sudani on 8 October 2026 for text-message services supporting its collection system, its third such agreement with a mobile operator](https://alsudantoday.com/sudan-news/sudan-now-news/552741).
 
 [In 2021, 11 per cent of adults used mobile money and 2 per cent were formally registered users](https://documents1.worldbank.org/curated/en/099052625083516656/pdf/P505963-583e32dc-66c6-474f-8862-1d452b2a7d7a.pdf). [Fifteen per cent were banked](https://documents1.worldbank.org/curated/en/099062724163528803/pdf/P171371-b16fcc1b-668c-4b48-9a13-0b32a10f69ce.pdf).
+
+[Sending US$200 from the United Arab Emirates cost an average 25.58 per cent of the amount in the third quarter of 2025](https://remittanceprices.worldbank.org/corridor/United%20Arab%20Emirates/Sudan?order=field_cc1_fee&sort=asc). [Sending US$500 cost 23.93 per cent in the same quarter of 2025, the exchange-rate margin making up 22.24 points of each](https://remittanceprices.worldbank.org/corridor/United%20Arab%20Emirates/Sudan?order=field_cc1_fee&sort=asc). [In February 2026 the central bank ordered Bank of Khartoum to refund unexplained Bankak deductions within 48 hours, after repeated customer complaints](https://www.onsudan.com/article/4489/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%8A%D9%84%D8%B2%D9%85-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AE%D8%B5%D9%88%D9%85%D8%A7%D8%AA-%D8%A8%D9%86%D9%83%D9%83). [A UNDP assessment of November 2026 found consumer support and recourse the weakest part of the digital-finance system](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/dfl.pdf). [Users turned mainly to agents and merchants when problems arose, and often kept no transaction record to support a complaint](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/dfl.pdf).
 
 ### Registries
 <!-- dpi.registry -->
