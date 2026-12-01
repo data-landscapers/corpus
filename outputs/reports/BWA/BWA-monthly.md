@@ -1,14 +1,14 @@
 ---
-title: Botswana — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Botswana — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: BWA
-ledger_rows: 30
+ledger_rows: 20
 not_held: 5
-record: ca91bfa8d1aa
+record: e7c1dc056700
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -24,8 +24,6 @@ record: ca91bfa8d1aa
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -80,8 +78,6 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#new-investments">New investments</a>
 </nav>
 
 ### MoUs and other agreements
@@ -122,77 +118,15 @@ Botswana Fibre Networks signed a memorandum with EIMC on 11 November 2026 to dig
 
 </div>
 
-### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Botswana Tech Fund</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana Tech Fund Announces First Cohort of Accelerator Program](https://www.bwtechzone.com/2026/10/botswana-tech-fund-announces-first.html)** — BW TechZone, 7 October 2026
-
-The Botswana Tech Fund named seven startups for the first cohort of its accelerator in October 2026: three from Botswana and one each from Namibia, Zambia, South Africa and Zimbabwe. Each startup can receive up to £100,000, with £25,000 on entry and £75,000 on meeting agreed targets. The three-month programme runs partly in Gaborone and partly online.
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#energy">Energy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Delta IX</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoFiNet launches Digital Delta IXP](https://itweb.africa/article/bofinet-launches-digital-delta-ixp/8OKdWMDXL9VMbznQ)** — ITWeb Africa, 6 October 2026
-
-Botswana's state fibre operator BoFiNet announced the launch of the Digital Delta Internet Exchange Point, where service providers, mobile operators and content and cloud providers can exchange local traffic inside the country. It builds on the operator's Tier III-certified data centre.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal fund broadband expansion along the Trans-Kalahari Highway</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana invests in highway connectivity](https://itweb.africa/article/botswana-invests-in-highway-connectivity/8OKdWqDXOgQqbznQ)** — ITWeb Africa, 12 October 2026
-
-Botswana's universal service fund, working with one mobile operator, has deployed 12 mobile broadband and voice sites along the 1,900km Trans-Kalahari Highway at a cost of P34.5 million, the communications minister said. Infrastructure sharing with the other two operators is to extend coverage by the end of the next financial year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ATU IPv6 testbed</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ATU advances IPv6 testbed preparations in Botswana](https://techreviewafrica.com/news/7904/atu-advances-ipv6-testbed-preparations-in-botswana)** — Tech Review Africa, 24 October 2026
-
-The African Telecommunications Union moved its IPv6 testbed for Botswana forward after a due-diligence visit to the regulator BOCRA, which has picked a university by tender to host it. The testbed is part of an ICANN-funded ATU programme under which 52 specialists from 26 African countries have been trained; the visit coincided with a Smart Africa and CRASA workshop in Gaborone on 20 to 22 October on cutting roaming costs in southern Africa.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -211,38 +145,6 @@ Botswana Telecommunications Corporation announced on 20 November 2026 a partners
 **[Starlink brings satellite-to-mobile to Botswana](https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V)** — ITWeb Africa, 20 November 2026
 
 Botswana Telecommunications Corporation and Starlink plan to launch a satellite-to-mobile service, BTC Satellite, commercially in early 2027, ITWeb Africa reported on 20 November 2026. The company says it will cover the whole country for standard 4G smartphones. The Democratic Republic of the Congo launched a similar service after an August 2026 partnership between Airtel Africa and SpaceX.
-
-</div>
-
-</div>
-
-### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kala Data Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tlou weighs Kala data centre expansion](https://www.itweb.africa/article/tlou-weighs-kala-data-centre-expansion/lwrKx73Yy6Dqmg1o)** — ITWeb Africa, 5 October 2026
-
-Tlou Energy's annual report says Botswana's gas-powered Kala Data Centre ran well below its design of about 1MW in the year to June 2026, for lack of gas from the one connected well. The company has begun planning a pipeline from a second well, and any expansion depends on gas supply and funding.
-
-</div>
-
-</div>
-
-### Energy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kala hybrid gas and solar generation</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Tlou weighs Kala data centre expansion](https://www.itweb.africa/article/tlou-weighs-kala-data-centre-expansion/lwrKx73Yy6Dqmg1o)** — ITWeb Africa, 5 October 2026
-
-Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -283,8 +185,6 @@ Botswana's communications regulator is drafting Child Online Protection Guidelin
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -303,22 +203,6 @@ Botswana's communications regulator is drafting Child Online Protection Guidelin
 **[Botswana moves to establish National Data Exchange Hub](https://dailynews.gov.bw/news-detail/94332)** — Botswana Press Agency (BOPA) / Daily News, 26 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Omang card production and replacement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt moves to clear Omang backlog](https://dailynews.gov.bw/news-detail/93807)** — Daily News (BOPA), 24 October 2026
-
-Botswana's labour and home affairs minister Pius Mokgware said the backlog of Omang national identity cards should be cleared within two to three weeks, with nearly half of the 45,000 cards needed already produced. That would bring back the normal 14-day wait after a shortage of blank cards and staff held production up; applicants notified by SMS were urged to collect their cards.
 
 </div>
 
@@ -356,6 +240,20 @@ Stanbic Bank Botswana launched direct access to China's Cross-Border Interbank P
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Code of Good Banking Conduct and Banking Charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Launch of the Code of Good Banking Conduct and the Charter](https://bankofbotswana.bw/sites/default/files/speech-documents/Governor%20Speech%20-%20Code%20of%20Good%20Banking%20and%20The%20Charter%202026.pdf)** — Bank of Botswana, 23 November 2026
+
+Governor launches revised banking conduct code and charter covering digital channels; 2011 code replaced, 23 Nov 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">PayPal withdrawals to Mukuru Wallet</p>
 
 <div class="bulletin-item" markdown="1">
@@ -369,20 +267,6 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Insurance integrated patient information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana explores AI integration into National Health Insurance](https://www.mmegi.bw/ampArticle/124451)** — Mmegi, 21 October 2026
-
-A consultant to Botswana's planned National Health Insurance scheme said authorities are considering digital and AI tools to coordinate public and private providers, now that Parliament has approved the NHI policy and a financing model is being prepared to accompany the bill. The government has allocated P77.8m this year to set up the scheme.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -402,13 +286,13 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Road transport and safety licensing systems</p>
+<p class="monthly-story__name">LEA-CEDA joint SMME digital portal</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[The system is down, not the road traffic act](https://www.sundaystandard.info/the-system-is-down-not-the-road-traffic-act/)** — Sunday Standard, 5 October 2026
+**[LEA, CEDA launch single digital portal to unlock 10,000 jobs for struggling SMMEs](https://www.sundaystandard.info/lea-ceda-launch-single-digital-portal-to-unlock-10000-jobs-for-struggling-smmes/)** — Sunday Standard, 30 November 2026
 
-Botswana's Ministry of Transport and Infrastructure announced interim manual measures on 29 September 2026 after a government systems outage at the Department of Road Transport and Safety. Expired transport permits are extended by hand with an official stamp, and vehicles with expired roadworthiness certificates are tested and given manual receipts, which police will accept until systems are restored.
+Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop portal for citizen-owned small, medium and micro enterprises, reported on 30 November 2026. One shared digital profile is to replace separate applications. The target is 10,000 jobs by 2029.
 
 </div>
 
@@ -421,20 +305,6 @@ Botswana's Ministry of Transport and Infrastructure announced interim manual mea
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Botswana](https://www.aipolicy.africa/country-profiles/botswana)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Botswana scored 1.11 out of 4 on the Africa AI Governance Index 2026, in the Emerging tier and ranked joint 29 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its pillar scores are assigned values, and its strongest are Strategy and Vision and Ethics and Inclusion (1.40 each).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -535,42 +405,6 @@ Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone,
 **[National Statistics are no longer locked away in dense PDF reports](https://www.linkedin.com/posts/statistics-botswana_openaccessweek-costofknowledge-statisticsbotswana-activity-7528040024047693824-8brg)** — Statistics Botswana (LinkedIn), 1 November 2026
 
 Statistics Botswana launched an interactive statistics dashboard during Open Access Week 2026, in a LinkedIn post from November 2026. The post says active users of its data portal rose 60.8% in a year.
-
-</div>
-
-</div>
-
-## Geopolitics
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
-<a href="#china-activities">China activities</a>
-</nav>
-
-### China activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">China-Botswana comprehensive strategic partnership joint statement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[中华人民共和国和博茨瓦纳共和国关于建立全面战略合作伙伴关系的联合声明](https://tz.china-embassy.gov.cn/chn/zgyw/202610/t20261013_12039645.htm)** — Embassy of the People's Republic of China in Tanzania (republishing the China-Botswana joint statement), 13 October 2026
-
-China and Botswana raised relations to a comprehensive strategic partnership in a joint statement issued during President Duma Boko's state visit. It affirms digital sovereignty and each state's right to choose its own path on artificial intelligence; Botswana joins China's digital economy trade-cooperation initiative and will consider joining the World AI Cooperation Organization.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Huawei cooperation agreement on digital transformation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Huawei critical partner in digital transformation](https://dailynews.gov.bw/news-detail/93668)** — Botswana Daily News (BOPA), 14 October 2026
-
-Botswana signed a cooperation agreement on digital transformation with Huawei at the company's Beijing Research Institute on 13 October 2026, during President Duma Boko's state visit to China. It covers cloud hosting of government data, smart education, telemedicine and AI-powered public security for the police. No value is stated.
 
 </div>
 
