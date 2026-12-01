@@ -1,14 +1,14 @@
 ---
-title: Burkina Faso — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Burkina Faso — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: BFA
-ledger_rows: 51
+ledger_rows: 20
 not_held: 6
-record: d90f2487b1ce
+record: 0abe33a012ce
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -19,110 +19,26 @@ record: d90f2487b1ce
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
 </nav>
 
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#legislation-and-regulation">Legislation and regulation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
-
-### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Enforcement decrees under the 2021 law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso : le droit des données personnelles change de visage](https://jupiterinfo.bj/2026/10/04/burkina-faso-protection-donnees-personnelles-arcod/)** — Jupiter Info, 4 October 2026
-
-Burkina Faso adopted two data protection laws on 3 August 2026, Jupiter Info reported. Organic law 038-2026/ALP, promulgated on 22 September, creates a joint media and data regulator, ARCOD. Law 037-2026/ALP repeals the 2021 law, adds impact assessments and data protection officers, and gives controllers six months to comply.
-
-</div>
-
-</div>
 
 ### Data protection
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data protection commission</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina Faso : le droit des données personnelles change de visage](https://jupiterinfo.bj/2026/10/04/burkina-faso-protection-donnees-personnelles-arcod/)** — Jupiter Info, 4 October 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection law of 2021</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina Faso : le droit des données personnelles change de visage](https://jupiterinfo.bj/2026/10/04/burkina-faso-protection-donnees-personnelles-arcod/)** — Jupiter Info, 4 October 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection law of 2026</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina Faso : le droit des données personnelles change de visage](https://jupiterinfo.bj/2026/10/04/burkina-faso-protection-donnees-personnelles-arcod/)** — Jupiter Info, 4 October 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Merged communication and data-protection authority</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina Faso : le droit des données personnelles change de visage](https://jupiterinfo.bj/2026/10/04/burkina-faso-protection-donnees-personnelles-arcod/)** — Jupiter Info, 4 October 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Autorité de Régulation de la communication et du traitement des données à caractère personnel : W. Louis Modeste Ouédraogo nommé président](https://lefaso.net/spip.php?article150089)** — leFaso.net, 20 October 2026
-
-Burkina Faso appointed W. Louis Modeste Ouédraogo, previously president of the Conseil supérieur de la communication, to head the new regulator formed by merging that council with the data-protection commission CIL. The decree is dated 16 October 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -135,34 +51,6 @@ Burkina Faso's Council of Ministers named the ten councillors of the first colle
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation-Togo interconnected customs data systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sahel Confederation, Togo Set January 2027 Deadlines for Customs Data Coordination](https://www.ecofinagency.com/news-services/2110-59979-sahel-confederation-togo-set-january-2027-deadlines-for-customs-data-coordination)** — Ecofin Agency, 21 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Customs directors of Burkina Faso, Mali, Niger and Togo, meeting in Ouagadougou on 15-16 October 2026, set 1 January 2027 for national company lists to support a regional identification code and 31 January for a technical unit to supervise interconnected customs data. Nine of the 18 recommendations from their 2025 meeting have been implemented, six are under way and three are outstanding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bilateral roaming agreements with Benin, Côte d'Ivoire and Senegal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UEMOA/Télécommunications : le Burkina Faso signe trois accords de roaming avec le Bénin, la Côte d’Ivoire et le Sénégal](https://www.cfinance.news/article/uemoatelecommunications-le-burkina-faso-signe-trois-accords-de-roaming-avec-le-benin-la-cote-divoire-et-le-senegal/)** — C'Finance, 23 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Burkina Faso's telecoms regulator signed bilateral roaming agreements with its counterparts in Benin, Côte d'Ivoire and Senegal in Ouagadougou on 23 October 2026, under the WAEMU framework. The WAEMU Commission and the regulators called for the commitments to be put into effect so users get cheaper, clearer roaming terms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -230,38 +118,6 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National standardisation, metrology and quality agency</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ISO - ABNORM - Agence Burkinabé de Normalisation, de Métrologie et de la Qualité](https://www.iso.org/member/269997.html)** — International Organization for Standardization, 16 October 2026
-
-ISO lists ABNORM as Burkina Faso's member body and sole national standards developer. It participates in 9 ISO technical committees and observes 5.
-
-</div>
-
-</div>
-
-### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Broadcasting regulator</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina Faso : le droit des données personnelles change de visage](https://jupiterinfo.bj/2026/10/04/burkina-faso-protection-donnees-personnelles-arcod/)** — Jupiter Info, 4 October 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -276,37 +132,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">800-tower white-zone connectivity plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[« Zéro zone blanche» : Plus de 25 milliards FCFA mobilisés pour accompagner la couverture de 1 500 localités](https://www.moussonews.com/zero-zone-blanche-plus-de-25-milliards-fcfa-mobilises-pour-accompagner-la-couverture-des-1-500-localites/)** — Mousso News, 8 October 2026
-
-Burkina Faso's digital transition minister, Aminata Zerbo/Sabané, said on 8 October 2026 that more than FCFA 25 billion has been mobilised to bring mobile coverage to 1,500 localities without a network, with 750 villages to be connected by the end of 2026 and no uncovered areas by 2030. She presented the figures at a government exhibition in Ouagadougou.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécommunications : 750 villages burkinabè sortiront bientôt des zones blanches](https://refletinfo.net/telecommunications-750-villages-burkinabe-sortiront-bientot-des-zones-blanches/)** — Reflet Info, 9 October 2026
-
-Burkina Faso's digital transition minister, Aminata Zerbo, said on 8 October 2026 that 750 villages without network coverage will get calls, internet and mobile money by the end of 2026, and 750 more by 2028, with 25 billion FCFA mobilised by the state. She said 3,140 government buildings are now connected and the administration's bandwidth has risen from 9 to 20 Gbps.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">New public-administration network</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[« Zéro zone blanche» : Plus de 25 milliards FCFA mobilisés pour accompagner la couverture de 1 500 localités](https://www.moussonews.com/zero-zone-blanche-plus-de-25-milliards-fcfa-mobilises-pour-accompagner-la-couverture-des-1-500-localites/)** — Mousso News, 8 October 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -336,20 +162,6 @@ Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadoug
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National big data centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[JEPPC 2026/Transformation digitale : 10 milliards de francs CFA investis pour les premières « Maisons du citoyen »](https://lefaso.net/spip.php?article149856)** — leFaso.net, 9 October 2026
-
-Burkina Faso's digital-transition minister said 80 citizen service houses have been launched on a FCFA 10 billion envelope, against a target of one in each of 351 communes by 2030. She put the two modular data centres at FCFA 15 billion and a national data centre at an estimated FCFA 20 billion, and said digital identity enrolment was due to start in October.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Moov Africa Burkina data centre</p>
 
 <div class="bulletin-item" markdown="1">
@@ -363,34 +175,6 @@ Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Reported financial loss to cybercrime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Faso Digital 2026 : L’adjudant-chef de gendarmerie Isaac Bouda dévoile les pièges des cyberescrocs et les moyens de s’en protéger](https://lefaso.net/spip.php?article150132=)** — leFaso.net, 22 October 2026
-
-Burkina Faso's central cybercrime brigade recorded 6,477 complaints and FCFA 2.23 billion in losses in the first nine months of 2026, more than in all of 2025, an investigator told the Le Faso Digital fair on 21 October. Complaints have risen from 556 in the brigade's first year, 2020, and mobile-money fraud and fake investment platforms are among the six scam types he named.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National network of information-security officers and cyber focal points</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Sécurité numérique : L'Agence nationale de sécurité des systèmes d'information a lancé officiellement le Réseau national des RSSI et points focaux cyber](https://lefaso.net/spip.php?article150183=)** — LeFaso.net, 23 October 2026
-
-Burkina Faso's information systems security agency ANSSI launched a national network of information systems security officers (RSSI) and cyber focal points in Ouagadougou on 23 October 2026. The network is meant to give ministries and public institutions a standing framework for coordination, information sharing and capacity building on cyber risks and incidents, and institutions were asked to designate security officers and give them resources.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -423,48 +207,32 @@ Burkina Faso's Ministry of Security said cybercrime caused 956 victims and losse
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#data-exchange">Data Exchange</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
-
-### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BIC-UEMOA credit information bureau</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Crédits et gestion du risque : l’engagement et la responsabilité des acteurs pour des données fiables au centre de la 8e Rencontre annuelle du BIC-UEMOA](https://cfinance.news/article/credits-et-gestion-du-risque-lengagement-et-la-responsabilite-des-acteurs-pour-des-donnees-fiables-au-centre-de-la-8e-rencontre-annuelle-du-bic-uemoa/)** — C'Finance, 16 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-At the 8th annual meeting of the UEMOA credit information bureau, speakers said most microfinance institutions fall outside the duty to report to the bureau: in Burkina Faso, 20 of 120 licensed institutions met the FCFA 2bn threshold at the end of 2025. Panellists called for reporting by all microfinance institutions and wider use of client consent, which a banker said is now required for bureau access across the eight UEMOA states.
-
-</div>
-
-</div>
 
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Unique electronic identifier</p>
+<p class="monthly-story__name">Loi 027-2024 on unique identification and its enrolment decree</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[JEPPC 2026/Transformation digitale : 10 milliards de francs CFA investis pour les premières « Maisons du citoyen »](https://lefaso.net/spip.php?article149856)** — leFaso.net, 9 October 2026
+**[Compte rendu du Conseil des ministres du jeudi 5 novembre 2026](https://burkina24.com/2026/11/05/compte-rendu-du-conseil-des-ministres-du-jeudi-5-novembre-2026/)** — Burkina24, 5 November 2026
 
-Summarised under [Data Storage](#data-storage).
+Summarised under [Connectivity](#connectivity).
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unique electronic identifier</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -500,77 +268,7 @@ Burkina Faso's digital transition ministry began training 1,449 volunteers on 19
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AES biometric passport</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Passeports biométriques : le centre d'enrôlement de Ziniaré opérationnel](https://www.sidwaya.info/2026/10/14/passeports-biometriques-le-centre-denrolement-de-ziniare-operationnel/)** — Sidwaya, 14 October 2026
-
-Burkina Faso's Security Ministry opened biometric passport enrolment at the regional police directorate in Ziniaré on 13 October, part of extending mobile enrolment kits to every region. Applicants no longer need to travel to Ouagadougou or Bobo-Dioulasso; the AES passport costs 50,000 FCFA and takes two weeks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AES biometric identity card issuance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso : Désormais, la Gendarmerie nationale produit les CIB-AES et légalise les documents administratifs](https://aconews.net/burkina-faso-desormais-la-gendarmerie-nationale-produit-les-cib-aes-et-legalise-les-documents-administratifs/)** — Aconews, 16 October 2026
-
-Burkina Faso's territorial gendarmerie brigades may now issue the AES biometric identity card (CIB-AES) and certify administrative documents. Enrolment still requires a birth-certificate extract or nationality certificate.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Code des personnes et de la famille of 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Compte rendu du Conseil des ministres (PP-G N°030-2026)](https://www.minute.bf/wp-content/uploads/2026/10/CONSEIL-DES-MINISTRES-N%C2%B030-DU-22-OCTOBRE-2026.pdf)** — Primature du Burkina Faso, 22 October 2026
-
-Burkina Faso's Council of Ministers adopted a decree on 22 October 2026 on computerised processing of civil-status data, a civil-status identifier and the interoperability of the civil-status system with other systems. Applying the 2025 Persons and Family Code, it provides for electronic archiving of registers and online delivery of certificates, with the identifier as the base of a national digital register.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Loi 027-2024 on unique identification and its enrolment decree</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Compte rendu du Conseil des ministres du jeudi 5 novembre 2026](https://burkina24.com/2026/11/05/compte-rendu-du-conseil-des-ministres-du-jeudi-5-novembre-2026/)** — Burkina24, 5 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial-services quality observatory (OQSF-BF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Protection des consommateurs : « La saisine de l'Observatoire de la qualité des services financiers est totalement gratuite », Sahouba Kabré](https://lefaso.net/spip.php?article149951=)** — leFaso.net, 13 October 2026
-
-In an interview, Sahouba Kabré of Burkina Faso's Observatoire de la qualité des services financiers (OQSF-BF) said the body, housed within the national inclusive-finance agency ANPFI under a BCEAO approach shared across UEMOA, mediates free of charge in disputes between customers and banks, microfinance institutions, insurers and electronic-money operators. He said more than 220 cases have been handled, about 92% settled amicably, and urged the public to learn about the service.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -587,20 +285,6 @@ Burkina Faso's tax directorate (DGI) announced that from 1 January 2027 large an
 </div>
 
 ### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Single social register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso : Plus de 433 000 ménages recensés dans le Registre social unique](https://aesinsider.com/burkina-faso-plus-de-433-000-menages-recenses-dans-le-registre-social-unique/)** — AES Insider, 27 October 2026
-
-AES Insider reported that Burkina Faso's social registry committee met on 27 October 2026 in Ouagadougou. The family and solidarity minister, Pélagie Kaboré, said the registry held 433,888 households at 30 June 2026, over 2 million people in 110 communes. She put this at 30% of the target and called for faster expansion and links to other systems.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -638,139 +322,13 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 
 </div>
 
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Computerised police occurrence book (main courante informatisée)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[JEPPC 2026 : Le ministre Sana présente les acquis dans la modernisation de son département](https://www.minute.bf/jeppc-2026-le-ministre-sana-presente-les-acquis-dans-la-modernisation-de-son-departement/)** — Minute.bf, 3 October 2026
-
-Burkina Faso's security minister, Mahamadou Sana, presented his ministry's record for 2022–2026 at a government exhibition on 2 October 2026. Alongside recruitment and new specialised units, he cited digitised police occurrence records, regional offices of the anti-cybercrime unit and electronic traffic fines. He put the ratio of officers to population at one per 537 people in June 2026.
-
-</div>
-
-</div>
-
-### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Administrative procedures live online</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso/Transformation digitale : 222 procédures de dématérialisation engagées au premier trimestre 2026](https://cfinance.news/article/burkina-fasotransformation-digitale-222-procedures-de-dematerialisation-engagees-au-premier-trimestre-2026/)** — C'Finance, 6 October 2026
-
-Burkina Faso's digital ministry reports 46.70% average physical execution of its minister's 20-action objectives contract at 30 June 2026. In the half year it described 222 administrative procedures for moving online, connected 10 more sites to the government network, counted 120 official platforms hosted abroad for repatriation and drafted nine implementing texts for the information-systems security law.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic government procurement system (e-GP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina : 75,9 % des marchés publics par procédures exceptionnelles en 2025](https://ouaganews.net/burkina-759-des-marches-publics-par-procedures-exceptionnelles-en-2025/)** — OuagaNews, 14 October 2026
-
-Burkina Faso's 2025 public-finance report puts direct awards and restricted tenders at 75.9% of the value of ministries' contracts, up from 59.8% in 2024 against a ceiling of 15%, with open tenders down to 24.1%. Average payment time fell from 61 to 47 days, and the procurement-planning module of the e-Burkindi platform has been piloted with ministries.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Share of contract value awarded by exceptional procedures</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina : 75,9 % des marchés publics par procédures exceptionnelles en 2025](https://ouaganews.net/burkina-759-des-marches-publics-par-procedures-exceptionnelles-en-2025/)** — OuagaNews, 14 October 2026
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-</div>
-
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Maison du citoyen (first site)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[JEPPC 2026/Transformation digitale : 10 milliards de francs CFA investis pour les premières « Maisons du citoyen »](https://lefaso.net/spip.php?article149856)** — leFaso.net, 9 October 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Burkina Faso](https://www.aipolicy.africa/country-profiles/burkina-faso)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Burkina Faso scored 1.10 out of 4 on the Africa AI Governance Index 2026, in the Emerging tier and ranked 31 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Governance and Regulation (1.40) and its weakest is Implementation and Impact (0.60).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">L'Essentiel.bf AI news platform (French and Moore)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’Essentiel.bf : Une nouvelle plateforme numérique pour s’informer en français et en mooré](https://lefaso.net/spip.php?article149991)** — leFaso.net, 15 October 2026
-
-Burkina Faso's AI centre of excellence, CITADEL, and its Data Lab launched L'Essentiel.bf, a free web and mobile service. It uses AI to summarise four national news outlets every 15 minutes in French and Mooré, as text and audio.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI roadmap 2026 to 2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Intelligence artificielle : Une feuille de route de 30 milliards de FCFA pour créer 5 000 emplois spécialisés d’ici à 2030](https://lefaso.net/?id_article=150234&page=impression)** — LeFaso.net, 25 October 2026
-
-The 2026-2030 national AI roadmap was validated on 19 June 2026 but has not been officially published. A ministry official presented it on 23 October with a projected budget of FCFA 30 billion, 23 proofs of concept, 500 experts and 5,000 specialised jobs by 2030. It targets hosting at least 80% of the data concerned inside the country.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -781,50 +339,6 @@ The 2026-2030 national AI roadmap was validated on 19 June 2026 but has not been
 **[Burkina Faso’s Sahal Tech Partners with Old Rock Group to Develop African Language AI](https://techafricanews.com/2026/11/06/burkina-fasos-sahal-tech-partners-with-old-rock-group-to-develop-african-language-ai/)** — Tech Africa News, 6 November 2026
 
 Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Group in Ouagadougou on 2 November 2026 to build the Sahal African Language Data Platform. It starts with datasets and AI for Mooré, Dioula, Fulfuldé and Bambara. Old Rock is to support project structuring, infrastructure and training.
-
-</div>
-
-</div>
-
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Le Faso Digital</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Faso Digital 2026 : 201 solutions innovantes pour bâtir la souveraineté et l’inclusion numérique au Burkina Faso](https://digitalmagazine.bf/2026/10/18/le-faso-digital-2026-201-solutions-innovantes-pour-batir-la-souverainete-et-linclusion-numerique-au-burkina-faso/)** — Digital Magazine BF, 18 October 2026
-
-Burkina Faso's virtual Faso Digital 2026 fair opened on 17 October 2026 with 201 solutions, selected from 208 entries in its innovation competition. Rwanda is guest of honour, according to Digital Magazine BF.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital startup support fund</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso : vers la création d'un fonds de soutien aux startups numériques ?](https://digitalmagazine.bf/2026/10/25/burkina-faso-vers-la-creation-dun-fonds-de-soutien-aux-startups-numeriques/)** — Digital Magazine Burkina, 25 October 2026
-
-Burkina Faso's digital transition ministry met startups, SMEs, incubators, universities and partners in Ouagadougou on 21 October 2026 to gather their expectations for two projects in preparation: the services of a planned Mini-Technopôle TIC de Ouagadougou and a support fund for digital startups. The fund's amounts, eligibility rules and timetable are still to be set once the consultation ends.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ouagadougou ICT mini-technopole</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina Faso : vers la création d'un fonds de soutien aux startups numériques ?](https://digitalmagazine.bf/2026/10/25/burkina-faso-vers-la-creation-dun-fonds-de-soutien-aux-startups-numeriques/)** — Digital Magazine Burkina, 25 October 2026
-
-Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
@@ -874,33 +388,9 @@ A four-year research project on the digital transition of university work in Bur
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial inclusion rate</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Inclusion financière : avec 79,7 % à fin 2024, le Burkina en avance de 6,1 points sur le taux global de l'UEMOA](https://cfinance.news/article/inclusion-financiere-avec-797-a-fin-2024-le-burkina-en-avance-de-61-points-sur-le-taux-global-de-luemoa/)** — C'Finance, 21 October 2026
-
-At a talk reported by C'Finance on 21 October 2026, expert Corinne Nikièma put Burkina Faso's financial inclusion at 79.7% at end 2024. That is 6.1 points above the UEMOA rate, while strict bank account ownership stood at 23.4%. Nikièma said half of those included through e-money do not use their accounts.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina : 44,2 milliards de FCFA mobilisés pour atteindre 90 % d'inclusion financière en 2031](https://lefaso.net/spip.php?article150583=)** — leFaso.net, 6 November 2026
-
-Burkina Faso's draft second national inclusive finance strategy, for 2027 to 2031, went to a validation workshop in Ouagadougou on 6 November 2026. It is costed at 44.2 billion CFA francs and targets 90% financial inclusion by 2031. ANPFI says inclusion reached 79.04% in 2023, above the 75% first target, and 81.8% at end 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -918,6 +408,20 @@ Burkina Faso's Ministry of Health has launched Lafiako, a digital platform for c
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Financial inclusion rate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina : 44,2 milliards de FCFA mobilisés pour atteindre 90 % d'inclusion financière en 2031](https://lefaso.net/spip.php?article150583=)** — leFaso.net, 6 November 2026
+
+Burkina Faso's draft second national inclusive finance strategy, for 2027 to 2031, went to a validation workshop in Ouagadougou on 6 November 2026. It is costed at 44.2 billion CFA francs and targets 90% financial inclusion by 2031. ANPFI says inclusion reached 79.04% in 2023, above the 75% first target, and 81.8% at end 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Second national inclusive finance strategy 2027-2031</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -925,44 +429,6 @@ Burkina Faso's Ministry of Health has launched Lafiako, a digital platform for c
 **[Burkina : 44,2 milliards de FCFA mobilisés pour atteindre 90 % d'inclusion financière en 2031](https://lefaso.net/spip.php?article150583=)** — leFaso.net, 6 November 2026
 
 Summarised under [Access to services](#access-to-services).
-
-</div>
-
-</div>
-
-### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Localities without network coverage</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Faso Digital 2026 : L'ARCEP expose les défis d'un numérique accessible à tous les Burkinabè](https://lefaso.net/spip.php?article150068)** — leFaso.net, 19 October 2026
-
-Burkina Faso's regulator ARCEP reported about 3,514 white zones with no operator, nearly 40% of localities and some 4.7 million people, at the Le Faso Digital conference on 19 October 2026. Its figures at 30 June 2026 show about 30 million mobile subscriptions, nearly 20 million mobile-internet and 328,764 fixed-internet subscriptions.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#open-data">Open data</a>
-</nav>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics institute open data licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Licence de données ouvertes](https://www.insd.bf/fr/licence-data-insd)** — INSD, 16 October 2026
-
-Burkina Faso's national statistics institute, INSD, publishes an open data licence granting free, worldwide, non-exclusive reuse of its data, commercial use included. Users must credit INSD, and the licence is governed by Burkinabè law.
 
 </div>
 
