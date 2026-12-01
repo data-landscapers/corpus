@@ -1,14 +1,14 @@
 ---
-title: Namibia — News, Oct – Nov 2026
-compiled: 2026-11-28
-period: 2026-10-01 to 2026-11-28
+title: Namibia — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: NAM
-ledger_rows: 36
+ledger_rows: 21
 not_held: 8
-record: 836029675b10
+record: d530c3548e78
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -20,8 +20,6 @@ record: 836029675b10
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -36,8 +34,6 @@ record: 836029675b10
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -76,20 +72,6 @@ Namibia's Communications Regulatory Authority is developing a regulatory sandbox
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AfCFTA Digital Trade Regulatory Assessment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia reviews digital trade framework for AfCFTA protocol implementation](https://techreviewafrica.com/news/7567/x)** — Tech Review Africa, 5 October 2026
-
-Namibia's assessment of its laws and institutions against the African free-trade area's Protocol on Digital Trade went to a validation workshop in Windhoek. It will feed a National Digital Trade Action Plan; no findings are published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Chair of the Regional Centre for Mapping of Resources for Development Governing Council</p>
 
 <div class="bulletin-item" markdown="1">
@@ -102,47 +84,15 @@ Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial 
 
 </div>
 
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Membership of the international standards organisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ISO - NSI - Namibian Standards Institution](https://www.iso.org/member/1569.html)** — International Organization for Standardization, 16 October 2026
-
-ISO lists the Namibian Standards Institution, set up under the Standards Act 2005, as Namibia's member body. As of October 2026 it participates in 21 technical committees and observes 23.
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#energy">Energy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Low earth orbit satellite broadband service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paratus Namibia launches Eutelsat’s OneWeb LEO connectivity](https://www.itweb.africa/article/paratus-namibia-launches-eutelsats-oneweb-leo-connectivity/dgp45qaBnYVvX9l8)** — ITWeb Africa, 7 October 2026
-
-Paratus Namibia launched Eutelsat's OneWeb low-earth-orbit satellite internet service across Namibia on 7 October 2026, with capped and uncapped packages for homes and businesses. It follows a November 2025 agreement between Paratus and Eutelsat covering South Africa, Angola, Namibia, Botswana and Zambia. No prices are given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -172,65 +122,7 @@ PowerCom's chief executive told a GIPF investment symposium in Windhoek on 12 No
 
 </div>
 
-### Energy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Household electricity access</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Amutse sets 80% electricity access target](https://neweralive.na/amutse-sets-80-electricity-access-target/)** — New Era, 21 October 2026
-
-Namibia's energy minister, Modestus Amutse, said in October 2026 that the country can reach 80% electricity access by 2030. The government's official target is 70% by 2030. The 2023 census put access at just under 60%, and more than 300,000 households still lack power.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ministerial 80% electricity access target for 2030</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Amutse sets 80% electricity access target](https://neweralive.na/amutse-sets-80-electricity-access-target/)** — New Era, 21 October 2026
-
-Summarised under [Energy](#energy).
-
-</div>
-
-</div>
-
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National computer security incident response team</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CRAN appoints Cornelia Shipindo to lead Namibia's cyber incident response](https://technews.com.na/2026/10/03/cran-appoints-cornelia-shipindo-to-lead-namibias-cyber-incident-response/)** — TechNews Namibia, 3 October 2026
-
-Cornelia Shipindo became Executive of the Namibia Cyber Security Incident Response Team on 1 October 2026, the Communications Regulatory Authority of Namibia, which houses the team, announced. She will lead national incident response, threat preparedness and protection of critical information infrastructure.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National public key infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia strengthens digital trust](http://marketwatch.com.na/market-watch/namibia-strengthens-digital-trust-nmh017323-3015-21284)** — Market Watch (Namibia Media Holdings), 4 October 2026
-
-Namibia's communications regulator launched DigiNam in Windhoek on 31 August as the public face of the national public key infrastructure, for which the regulator is root certification authority. It is meant to support electronic signatures, digital identity and authenticated online transactions under the Electronic Transactions Act of 2019.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -283,10 +175,6 @@ The Bank of Namibia says N$50.3 million was reported lost to fraud from January 
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -325,22 +213,6 @@ Namibia's business registrar BIPA and the financial regulator NAMFISA signed an 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National electronic identity card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government briefs lawmakers on new digital e-ID card](https://economist.com.na/government-briefs-lawmakers-on-new-digital-e-id-card/)** — Namibia Economist, 6 October 2026
-
-Namibia's home affairs and ICT ministries briefed members of parliament on the rollout of a new electronic identity card. MPs asked about system security, cyberattacks, backups and who owns and controls the technology where private providers are involved, and about a proposed Resident Identity Card for long-term foreign residents. The briefing date is not given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia MPs press government on security, access and reach of planned digital ID | Biometric Update](https://www.biometricupdate.com/202610/namibia-mps-press-government-on-security-access-and-reach-of-planned-digital-id)** — Biometric Update, 8 October 2026
-
-Namibian MPs questioned the planned digital ID on rural reach, cost, data ownership and cybersecurity at a briefing by two ministries. The rollout planned for September was delayed because the legal framework had not been finalised.
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -418,75 +290,7 @@ Namibia's Ministry of Finance told the Namibia Fraud & Cybersecurity Summit on 2
 
 </div>
 
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Marriage records digitalisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Home affairs minister Iipumbu urges married couples to ensure they are registered](https://www.namibian.com.na/home-affairs-minister-iipumbu-urges-married-couples-to-ensure-they-are-registered/)** — The Namibian, 10 October 2026
-
-Namibia's home affairs minister, Lucia Iipumbu, told the National Assembly that some marriages remain unregistered because registers held by churches and magistrates' courts reach the ministry late or never. The gap came to light during records digitisation begun in 2021; the system relies on paper submission and does not track delivery, and some historical records are still in South Africa. Couples are urged to check their registration.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Child-grant payments to ineligible and deceased recipients</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Audit finds N$28.8m in duplicate child grant payments](https://www.namibian.com.na/audit-finds-n28-8m-in-duplicate-child-grant-payments/)** — The Namibian, 13 October 2026
-
-Namibia's Auditor-General found that the ministry responsible for child grants kept paying 32,890 beneficiaries aged 19 to 21, at N$250m a year, in 2024/25, reported on 13 October 2026. The audit also found 3,350 duplicate child records, with N$28.8m paid twice, and more than N$43m paid to deceased recipients, nearly 4,000 of them over two months after their deaths were registered.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[N$44m paid to 'ghost' grant beneficiaries](https://neweralive.na/n44m-paid-to-ghost-grant-beneficiaries/)** — New Era, 15 October 2026
-
-New Era reported on 15 October 2026 that Namibia's auditor general found N$43.83 million paid to 3,922 social grant beneficiaries confirmed dead in 2024/25. The audit also found 3,350 duplicate child records, with N$28.79 million in duplicate payments. In the population register match, 8,099 of 488,753 beneficiaries could not be matched.
-
-</div>
-
-</div>
-
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-Policing system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NamPol pushes for digital investment ….ICT overhaul to modernise services](https://neweralive.na/nampol-pushes-for-digital-investment-ict-overhaul-to-modernise-services/)** — New Era, 16 October 2026
-
-The Namibian Police has begun overhauling its E-Policing System after slow processing and intermittent interruptions, Acting Inspector-General Anne-Marie Nainda told New Era. The system, in use since 2014, spans 11 national databases including the N-ABIS fingerprint system, and no budget or timetable has been disclosed.
-
-</div>
-
-</div>
-
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Standardised reporting template for online government services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet directs MICT to standardise online service reporting](https://www.nampa.org/text/23034916)** — NAMPA, 8 October 2026
-
-Namibia's Cabinet directed the ICT ministry to develop a standard template for reporting which government services are available online.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -506,39 +310,9 @@ Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Namibia](https://www.aipolicy.africa/country-profiles/namibia)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Namibia scored 1.11 out of 4 on the Africa AI Governance Index 2026, in the Emerging tier and joint 29th of 54 states, in a country profile version 1.2 dated 7 October 2026. Its pillar scores are fellow-assigned, strongest Strategy and Vision (2.20) and weakest Implementation and Impact (0.30); the AI strategy is at validation and AI and data protection bills are in draft.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Internal policy on civil servants' use of AI</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government directs AI policy for civil servants as ICT Summit opens in Ongwediva](https://economist.com.na/government-directs-ai-policy-for-civil-servants-as-ict-summit-opens-in-ongwediva/)** — Namibia Economist, 13 October 2026
-
-Namibia's Cabinet has directed the Office of the Prime Minister and the ICT ministry to develop an internal policy on civil servants' use of artificial intelligence, the ICT minister announced at the National ICT Summit. No timeline or draft was given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -549,44 +323,6 @@ Namibia's Cabinet has directed the Office of the Prime Minister and the ICT mini
 **[Namibia Could Gain US$219 Million from AI, but Youth Face Readiness Challenges - Namibia Daily News](https://namibiadailynews.info/namibia-could-gain-us219-million-from-ai-but-youth-face-readiness-challenges/)** — Namibia Daily News, 10 November 2026
 
 The Ayre Think Tank's 2026 Commonwealth Youth AI Readiness Index ranks Namibia 36th of 56 countries, with 42.7 out of 100, Namibia Daily News reported on 10 November 2026. The index estimates AI could add US$219m to GDP over ten years in a moderate scenario. It records youth unemployment of 47% and electricity access of 59.3%.
-
-</div>
-
-</div>
-
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bank of Namibia FinTech Youth Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Namibia Targets Youth-led Fintech Businesses to Drive Jobs](https://businesspulse360.com/article/namibia-s-youth-led-fintech-startups-could-unlock-new-economic-opportunities)** — Business Pulse 360°, 14 October 2026
-
-At NAMFISA's FinTech Square conference in Windhoek on 14 October 2026, a Bank of Namibia innovation hub officer described the bank's FinTech Youth Programme. It trains young entrepreneurs in financial technology, digital services, regulatory requirements and market access so they can bring products to market.
-
-</div>
-
-</div>
-
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-</nav>
-
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI tutoring labs in government schools</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia's first AI tutoring labs launched in Lüderitz](https://aitsafrika.com/education/namibias-first-ai-tutoring-labs-launched-in-lderitz-nmh018656-3014-22949-22972)** — Aitsa, 21 October 2026
-
-Two AI tutoring labs, the first in a Namibian government school, opened at Angra Pequena Senior Secondary School in Lüderitz on 21 September 2026, funded with N$1.15 million from BW Kudu and Namport. Run by YYeni AI, they serve the school's 436 learners and 20 teachers, with six more schools in the ||Kharas region due to get labs in 2027.
 
 </div>
 
