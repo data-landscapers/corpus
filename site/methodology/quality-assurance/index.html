@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Methodology — quality assurance — Data Landscapers</title>
+<meta name="description" content="How Corpus keeps hallucinations and fake news off the site: published, open sources for every claim, screened origins, checks before and after publishing, nightly claim checking and human rulings.">
+<link rel="canonical" href="https://corpus.data-landscapers.io/methodology/quality-assurance/">
+<link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
+<link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
+<link rel="stylesheet" href="../../assets/css/methodology.css?v=a31339b4">
+<link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF3X4N6YML"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BF3X4N6YML');
+</script>
+</head>
+<body>
+<div class="site-wrap">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="https://data-landscapers.io/" class="site-logo">
+        <img src="../../assets/logo.png" alt="Data Landscapers" class="site-logo__img">
+        <span class="site-logo__text">Data Landscapers
+          <span class="site-logo__sub">Mapping Africa&rsquo;s data landscape</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="https://corpus.data-landscapers.io/" class="active">Corpus</a>
+        <a href="https://data-landscapers.io/writing/">Work in progress</a>
+        <a href="https://data-landscapers.io/portfolio/">Portfolio</a>
+        <a href="https://data-landscapers.io/about/">About</a>
+      </nav>
+      <details class="site-menu" id="site-menu">
+        <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+        <nav class="site-menu__panel" aria-label="Site menu">
+          <ul>
+            <li><a href="https://data-landscapers.io/writing/">Work in progress</a></li>
+            <li><a href="https://data-landscapers.io/portfolio/">Portfolio</a></li>
+            <li><a href="https://data-landscapers.io/about/">About</a></li>
+            <li><a href="https://corpus.data-landscapers.io/">Corpus</a></li>
+            <li><a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a></li>
+            <li><a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/maturity/">Map</a></li>
+                <li><a href="https://corpus.data-landscapers.io/maturity/movement/">Movement</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/countries/">Countries</a></li>
+            <li><a href="https://corpus.data-landscapers.io/topics/">Topics</a></li>
+            <li><a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/finance/">Non-state finance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/budgets/">Budgets</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/all/">All finance</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/datasets/">Datasets</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data Centres</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
+            <li><a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a></li>
+            <li><a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/methodology/document-lifecycle/">Document Lifecycle</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/quality-assurance/">Quality Assurance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/process-inventory/">Process Inventory</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/lookups/">Process Lookups</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/maturity/">Maturity Assessment</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/statistics/">Statistics</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/changelog/">Change Log</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <script>
+        (function () {
+          var m = document.getElementById('site-menu');
+          document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) { m.open = false; } });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+        })();
+      </script>
+    </div>
+  </header>
+
+  <nav class="corpus-nav" aria-label="Corpus navigation">
+    <div class="corpus-nav__inner">
+      <a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a>
+      <a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+      <a href="https://corpus.data-landscapers.io/countries/">Countries</a>
+      <a href="https://corpus.data-landscapers.io/topics/">Topics</a>
+      <a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+      <a href="https://corpus.data-landscapers.io/whos-who/">Who's Who</a>
+      <a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a>
+      <a href="https://corpus.data-landscapers.io/methodology/" class="active">Methodology</a>
+    </div>
+  </nav>
+
+  <main id="main">
+  <div class="container">
+    <!-- The title and the page bars pin under the site chrome, as a country report's head does
+         (Bill, 2026-10-22): `report-head.js` measures the chrome and adds the class. -->
+    <div class="report-head report-head--page">
+    <header class="article-header">
+      <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Methodology%20%E2%80%94%20quality%20assurance&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/methodology/quality-assurance/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+      <h1 class="article-header__title">Quality assurance<button type="button" class="info-btn" popovertarget="info-methodology" aria-label="About this page">i</button></h1>
+    </header>
+    <div class="info-pop" id="info-methodology" popover>
+<button type="button" class="info-pop__close" popovertarget="info-methodology" popovertargetaction="hide" aria-label="Close">&times;</button>
+<p>The methodology section explains the architecture and processes involved in maintaining the Corpus repository:</p>
+<p><strong>Methodology</strong> - provides a largely non-technical explanation for analysts.</p>
+<p><strong>Document lifecycle</strong> - explains the processes, checks and balances by tracing the journey of a single news story.</p>
+<p><strong>Process inventory</strong> - maps for developers the array of objects deployed from search through to render.</p>
+<p><strong>Change log</strong> - an audit of ongoing improvements being implemented.</p>
+<p><strong>Process lookups</strong> - taxonomies, and lists that can be configured to alter the behaviour of the repository.</p>
+<p><strong>Maturity assessment</strong> - the criteria used to 'score' each indicator in the maturity assessment.</p>
+<p><strong>Table metadata</strong> - column definitions for downloadable datasets.</p>
+<p><strong>Statistics</strong> - what the archive holds and how the site is used, month by month.</p>
+</div>
+      <nav class="article-toc" aria-label="Pages in this section">
+      <a href="../../methodology/">Methodology</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/document-lifecycle/">Document Lifecycle</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="./" aria-current="true">Quality Assurance</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/process-inventory/">Process Inventory</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/changelog/">Change Log</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/statistics/">Statistics</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/lookups/">Process Lookups</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/maturity/">Maturity Assessment</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../datasets/metadata/">Table Metadata</a>
+      </nav>
+      <nav class="article-toc" aria-label="Sections of this page">
+      <a href="#introduction">Introduction</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#every-claim-has-a-published-source">Every claim has a published source</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#how-we-keep-out-fake-news">How we keep out fake news</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#how-we-keep-out-hallucinations">How we keep out hallucinations</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#claim-checking">Claim checking</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#human-judgement">Human judgement</a>
+      </nav>
+    </div>
+
+    <article class="article-body">
+      <h2 id="introduction">Introduction</h2>
+      <p>Corpus is written by AI models (Claude), working to fixed rules. A model can state something no source supports, and the web carries fabricated and recycled stories. This page sets out how we keep both off the site: every claim must rest on a published source, the sources themselves are screened, the work is checked before and after it is published, and the hard calls go to a person.</p>
+      <h2 id="every-claim-has-a-published-source">Every claim has a published source</h2>
+      <ul>
+      <li><strong>Each statement links to the source it rests on.</strong> A sentence in a report, a maturity stage, a bulletin summary, a finance row or a Who's Who entry cites a document in the <a href="../../catalogue/">Catalogue</a>. Where we cannot find a source for something, the report says <em>Not held</em> rather than filling the gap.</li>
+      <li><strong>Anyone can open the source.</strong> We use only what a reader can open without paying or signing in. Where a publisher shows a free opening and paywalls the rest, only the free part is used.</li>
+      <li><strong>Sources are first-hand.</strong> Official announcements, laws, filings, court records, company statements, datasets, on-the-record reporting and published research. AI-generated summaries and aggregator digests are used only to find the documents they cite; they are never cited themselves.</li>
+      <li><strong>The full text is kept.</strong> We store the exact words of every source when it is collected, so any claim can be checked against what the source said. The text is kept privately for copyright reasons; the site publishes the link, the classification and our summary.</li>
+      <li><strong>A link that dies is not a lost source.</strong> We check every link regularly and replace a dead one with an archived copy where one exists. <a href="../../catalogue/dead-links/">Dead links</a> explains how.</li>
+      </ul>
+      <h2 id="how-we-keep-out-fake-news">How we keep out fake news</h2>
+      <ul>
+      <li><strong>Bad origins are refused.</strong> Websites found fabricating stories, rewriting others' work without credit or posing as news outlets go on a drop list and are never collected again, however plausible a story from them looks.</li>
+      <li><strong>Promotion is not evidence.</strong> Paid placements, awards publicity and vendor marketing are discarded.</li>
+      <li><strong>Disagreements are settled from the primary source.</strong> When two sources disagree, we look for the gazette, regulator's notice or filing that settles it. Where nothing does, the page says what is not established.</li>
+      <li><strong>Money has to pass a test.</strong> A finance figure is counted only with a named funder, a named recipient country, a committed amount (not a target or an "up to"), the date of the commitment and a clear purpose. One that fails is kept as context and left out of every total.</li>
+      <li><strong>Dates are the event's, not the article's.</strong> An old announcement re-reported today is dated to when it happened, and every figure that changes over time carries its year.</li>
+      </ul>
+      <h2 id="how-we-keep-out-hallucinations">How we keep out hallucinations</h2>
+      <ul>
+      <li><strong>Claims are written with the source open.</strong> Each document's one-sentence summary is written once, from its full text, when it is collected. Reports are updated by reading each new source against what the report already says.</li>
+      <li><strong>Nothing publishes with a broken citation.</strong> Before a page is built, a script checks that every link resolves to a document in the catalogue, that every position cites a source, and that every status word is from the fixed list. A position without a source becomes <em>Not held</em>.</li>
+      <li><strong>Each place is re-read whole.</strong> About once a month, each country's reports are checked from start to finish against the evidence as it now stands, and what is no longer right is corrected.</li>
+      <li><strong>Maturity stages are drafted twice.</strong> For each indicator, a second model restages a sample of countries without seeing the first model's answers. If they agree on fewer than 16 of 20, the question that split them is reworded and every country is staged again.</li>
+      <li><strong>Related stages must agree.</strong> Some maturity indicators depend on others: a country cannot be advanced on one while the one it depends on lags. A check lists every such break for correction or for a ruling.</li>
+      </ul>
+      <h2 id="claim-checking">Claim checking</h2>
+      <p>Every night a random sample of published claims is checked by a fresh model that sees only the claim and the text of the source it cites, with no other knowledge and no web access. It answers one of four things: <strong>supported</strong>, <strong>overstated</strong>, <strong>unsupported</strong> or <strong>wrong figure</strong>.</p>
+      <ul>
+      <li><strong>The sample covers everything we publish</strong>: Status reports, maturity paragraphs, bulletin summaries, finance rows, Who's Who entries and budget lines, in equal shares. Sources in French, Portuguese and Arabic are drawn more often than their share, so errors in those languages can be measured too.</li>
+      <li><strong>Every failure is corrected the same night</strong>, before the site is rebuilt, and its cause is recorded: the source says less, a wrong date, a miscopied figure, an inference stated as fact, and so on.</li>
+      <li><strong>A second check uses no model.</strong> It looks for every figure and date in every linked sentence in the source that sentence cites, and lists any it cannot find for a person to review.</li>
+      </ul>
+      <p>The first audit, in November 2026, read 500 claims and corrected 22 sentences and six Who's Who rows. Error rates by type of document will go on the <a href="../statistics/">Statistics</a> page after thirty nights.</p>
+      <h2 id="human-judgement">Human judgement</h2>
+      <p>The models do not settle questions of judgement. Where the evidence could be read two ways, or a rule does not fit a country's case, the question goes to the editor as a plain choice. Until the editor answers, the more cautious reading is applied, and the decision is recorded once it is made.</p>
+    </article>
+
+    <div class="colophon">
+      <strong>About this page</strong>
+      <dl>
+        <dt>Built</dt><dd class="mono">2026-12-01</dd>
+        <dt>Source</dt><dd><code>content/quality-assurance.md</code> &mdash; the page is that file, converted</dd>
+        <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd>
+      </dl>
+    </div>
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy"><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 2026 Data Landscapers Ltd &nbsp;·&nbsp; Registered in the UK · Co. No. 16040544</p>
+    </div>
+  </footer>
+
+</div>
+<script src="../../assets/js/report-head.js?v=0441905f"></script>
+</body>
+</html>

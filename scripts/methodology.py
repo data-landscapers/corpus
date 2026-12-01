@@ -370,6 +370,14 @@ PAGES = [
          description=("One document's journey through Corpus, from a Somali news "
                       "site to three published reports: how it was found, screened, "
                       "classified, stored, and turned into a dated claim.")),
+    # Plain English on how claims are kept true: sources, screening, the checks, the claim audit
+    # and the editor's rulings (Bill, 2026-12-01).
+    dict(source="quality-assurance.md", slug="quality-assurance",
+         h1="Quality assurance", title="Methodology — quality assurance",
+         nav="Quality Assurance", strip=True, body="", tables=False,
+         description=("How Corpus keeps hallucinations and fake news off the site: published, "
+                      "open sources for every claim, screened origins, checks before and after "
+                      "publishing, nightly claim checking and human rulings.")),
     dict(source="process-inventory.md", slug="process-inventory",
          h1="Process inventory", title="Methodology — process inventory",
          nav="Process Inventory", strip=False, tables=False,

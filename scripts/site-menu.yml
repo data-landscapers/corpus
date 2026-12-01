@@ -51,6 +51,8 @@
   children:
     - label: Document Lifecycle
       url: https://corpus.data-landscapers.io/methodology/document-lifecycle/
+    - label: Quality Assurance
+      url: https://corpus.data-landscapers.io/methodology/quality-assurance/
     - label: Process Inventory
       url: https://corpus.data-landscapers.io/methodology/process-inventory/
     - label: Process Lookups
