@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-01
 place: MDG
 ledger_rows: 20
 not_held: 5
-record: 8ef4cf62f9fa
+record: c95efb9eeba7
 ---
 
 # News, Nov – Dec 2026
@@ -228,7 +228,7 @@ Summarised under [Registries](#registries).
 
 **[IDENTITÉ - L’état civil numérique face au défi de la coordination](https://www.lexpress.mg/2026/11/identite-letat-civil-numerique-face-au.html)** — L'Express de Madagascar, 30 November 2026
 
-Madagascar's national civil-registration and identity centre (CNECI) and its data-protection commission (CMIL) launched a mapping of digital civil-registration initiatives on 27 November 2026. The mapping, supported by the OIF, runs to March 2027 and addresses initiatives that are not coordinated. A separate OIF project for 2026-2027 registers unregistered children when they enrol at school.
+Madagascar's civil-registration and identity centre (CNECI) and data-protection commission (CMIL) began mapping digital civil-registration initiatives on 27 November 2026. The OIF supports the work, which runs to March 2027. It covers initiatives that are not coordinated.
 
 </div>
 

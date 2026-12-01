@@ -4,7 +4,7 @@ compiled: 2026-12-01
 period: 2026-11-01 to 2026-12-01
 subject: dpi.registry
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZWE
-record: 62bc2498e268
+record: 3c38897eb722
 ---
 
 # News, Nov – Dec 2026
@@ -454,7 +454,7 @@ Libya's Ministry of Economy and Trade announced on 14 November 2026 a pilot of o
 
 **[IDENTITÉ - L’état civil numérique face au défi de la coordination](https://www.lexpress.mg/2026/11/identite-letat-civil-numerique-face-au.html)** — L'Express de Madagascar, 30 November 2026
 
-Madagascar's national civil-registration and identity centre (CNECI) and its data-protection commission (CMIL) launched a mapping of digital civil-registration initiatives on 27 November 2026. The mapping, supported by the OIF, runs to March 2027 and addresses initiatives that are not coordinated. A separate OIF project for 2026-2027 registers unregistered children when they enrol at school.
+Madagascar's civil-registration and identity centre (CNECI) and data-protection commission (CMIL) began mapping digital civil-registration initiatives on 27 November 2026. The OIF supports the work, which runs to March 2027. It covers initiatives that are not coordinated.
 
 </div>
 
