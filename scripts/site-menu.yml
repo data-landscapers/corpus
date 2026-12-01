@@ -14,6 +14,11 @@
   url: https://corpus.data-landscapers.io/bulletin/
 - label: Maturity
   url: https://corpus.data-landscapers.io/maturity/
+  children:
+    - label: Map
+      url: https://corpus.data-landscapers.io/maturity/
+    - label: Movement
+      url: https://corpus.data-landscapers.io/maturity/movement/
 - label: Countries
   url: https://corpus.data-landscapers.io/countries/
 - label: Topics
@@ -50,5 +55,9 @@
       url: https://corpus.data-landscapers.io/methodology/process-inventory/
     - label: Process Lookups
       url: https://corpus.data-landscapers.io/methodology/lookups/
+    - label: Maturity Assessment
+      url: https://corpus.data-landscapers.io/methodology/maturity/
+    - label: Statistics
+      url: https://corpus.data-landscapers.io/methodology/statistics/
     - label: Change Log
       url: https://corpus.data-landscapers.io/methodology/changelog/

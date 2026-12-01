@@ -1,5 +1,6 @@
 ## 1 December 2026
 
+- The menu now lists the maturity map and Movement table under Maturity, and the Maturity Assessment and Statistics pages under Methodology. Every page is one click from the menu.
 - The maturity map and the Movement table now link to each other beside their titles. Movement is no longer a button among the downloads.
 
 ## 29 November 2026

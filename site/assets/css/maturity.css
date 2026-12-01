@@ -376,6 +376,12 @@
 .mat-move-wrap > :not(.dl-datatable) { max-width: calc(1440px - 2.5rem); margin-left: auto; margin-right: auto; }
 .mat-movement-page .mat-move-head { margin-bottom: 0; padding: .75rem 0 0; }
 .mat-movement-page .mat-move-head .mat-head { margin: .5rem 0 .75rem; }
+/* The map's root is 15px on a laptop (below); this head is zoomed to match, so the titles agree. */
+@media (min-width: 961px) and (max-width: 1600px) {
+  .mat-move-wrap { padding: 0 1.0417rem; }
+  .mat-movement-page .mat-move-head { padding-top: .625rem; }
+  .mat-movement-page .mat-move-head .mat-head { zoom: .8333; }
+}
 .mat-movement-page .dl-datatable { margin-top: 0; }
 /* Paper the full window width: the table beneath breaks out wider than the title. */
 .report-head-sticky .mat-movement-page .mat-move-head {
