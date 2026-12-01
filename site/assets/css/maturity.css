@@ -68,7 +68,7 @@
 .mat-title { font-family: var(--display); font-size: 1.6rem; margin: 0; }
 /* Map and Movement cross-link beside the title, in the Corpus nav's type (Bill, 2026-12-01). */
 .mat-titlebar { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.5rem; }
-.mat-tabs a { font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-light); border: none; }
+.mat-tabs a { font-family: var(--mono); font-size: 0.95rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-light); border: none; }
 .mat-tabs a:hover { color: var(--accent); border: none; }
 .mat-title__uc {
   margin-left: .6rem;
