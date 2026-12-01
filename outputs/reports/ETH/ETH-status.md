@@ -1,12 +1,12 @@
 ---
 title: Ethiopia: status report
-compiled: 2026-11-30
+compiled: 2026-12-01
 place: ETH
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 267
+sources_cited: 269
 sections_written: 39
 not_established: 0
 acquire_lines: 67
@@ -55,11 +55,11 @@ On 26 August 2026 [Proclamation No. 1427/2026 on access to information was gazet
 ### Regional collaboration
 <!-- gov.regional -->
 
+[Ethiopia joined the Pan-African Payment and Settlement System as its 31st member, reported on 30 September 2026](https://www.fsxbusiness.com/ethiopia-joins-papss). [Membership had been delayed by the government's concern that financial data would be exposed to other members](https://www.fsxbusiness.com/ethiopia-joins-papss). [The central bank governor and the system's chief executive announced the membership jointly on 15 October 2026](https://www.afreximbank.com/ethiopia-joins-papss-network-as-national-bank-of-ethiopia-and-papss-announce-the-2nd-edition-of-cowry-in-addis-ababa/). [In November 2026 the system listed 28 Ethiopian banks and one fintech able to receive payments only, through intermediaries, capped at 80,000 birr a payment](https://birrmetrics.com/papss-sets-80000-birr-transaction-limit/). [On 28 November 2026 seven Ethiopian banks were preparing to join directly and none was connected; the operator expected their first transactions in the first quarter of 2027](https://addisfortune.news/seven-banks-queue-for-continental-payment-none-connected-yet). [In November 2025 the national switch was integrating with the UAE's Aani system](https://capitalethiopia.com/2025/11/30/ethswitch-unveils-ambitious-15-year-digital-payment-vision-in-strategic-overhaul/). [Vodacom's move to take control of Safaricom, which leads the consortium behind Ethiopia's second operator, needed Ethiopian approval](https://www.connectingafrica.com/investment/vodacom-group-to-take-controlling-stake-in-safaricom).
+
 [In the 2024 Ibrahim Index, regional integration is Ethiopia's second most improved indicator of the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf). [It rose 33.8 points over 2014–2023 to 49.1 out of 100, 23rd of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf).
 
 [The Horizon Fiber agreement between Ethio Telecom, Djibouti Telecom and Sudatel became binding in February 2026](https://www.connectingafrica.com/partnerships/east-african-telcos-ink-cross-border-fiber-network-deal). [It commits the three to a terrestrial fibre corridor from Djibouti's cable landings through Ethiopia to Sudan's](https://www.connectingafrica.com/partnerships/east-african-telcos-ink-cross-border-fiber-network-deal). [The corridor entered active deployment in August 2026, its route extended to Jeddah](https://techafricanews.com/2026/08/20/ethio-telecom-active-deployment-africa-middle-east-fibre-corridor/). [On 7 September 2026 the three operators presented it in Addis Ababa to Google, Meta, Microsoft, Amazon, carriers and vendors](https://www.lanation.dj/projet-de-fibre-optique-horizon-une-nouvelle-autoroute-numerique-pour-la-corne-de-lafrique/). [Djibouti Telecom began building a fibre link to Ethiopia in August 2007](https://international.djiboutitelecom.dj/ethiopia/). [A private group launched a route of more than 1,000 km from Nairobi to Mega in September 2023](https://liquid.tech/about-us/news/liquid-intelligent-technologies-announces-two-new-cross-border-fibre-routes/). [In June 2025 Ethiopia and Kenya committed to complete cross-border fibre connectivity](https://igad.int/joint-communique-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-kenya-on-the-horn-of-africa-gateway-development-project-hoagdp-convened-under-the-auspices-of-the-intergovern/).
-
-[Ethiopia joined the Pan-African Payment and Settlement System as its 31st member, reported on 30 September 2026](https://www.fsxbusiness.com/ethiopia-joins-papss). [Membership had been delayed by the government's concern that financial data would be exposed to other members](https://www.fsxbusiness.com/ethiopia-joins-papss). [Four Ethiopian banks were awaiting central bank no-objection letters before they could transact](https://www.fsxbusiness.com/ethiopia-joins-papss). [The central bank governor and the system's chief executive announced the membership jointly on 15 October 2026](https://www.afreximbank.com/ethiopia-joins-papss-network-as-national-bank-of-ethiopia-and-papss-announce-the-2nd-edition-of-cowry-in-addis-ababa/). [In November 2025 the national switch was integrating with the UAE's Aani system](https://capitalethiopia.com/2025/11/30/ethswitch-unveils-ambitious-15-year-digital-payment-vision-in-strategic-overhaul/). [Vodacom's move to take control of Safaricom, which leads the consortium behind Ethiopia's second operator, needed Ethiopian approval](https://www.connectingafrica.com/investment/vodacom-group-to-take-controlling-stake-in-safaricom).
 
 [The FaydaPass identity wallet was launched in 2025, as the programme adopted international wallet specifications](https://www.biometricupdate.com/202506/ethiopias-digital-id-chief-lays-out-roadmap-for-reaching-90m-enrollments-by-2027). [The programme argued for cross-border recognition of national IDs](https://www.biometricupdate.com/202506/ethiopias-digital-id-chief-lays-out-roadmap-for-reaching-90m-enrollments-by-2027).
 
