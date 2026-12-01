@@ -1,12 +1,12 @@
 ---
 title: Zimbabwe: status report
-compiled: 2026-11-28
+compiled: 2026-12-01
 place: ZWE
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 7
-sources_cited: 232
+sources_cited: 233
 sections_written: 39
 not_established: 1
 acquire_lines: 37
@@ -203,7 +203,7 @@ Zimbabwe carried [511.1 million electronic transactions worth ZiG1.37 trillion i
 
 [ZIPIT, launched in 2011, links bank accounts and mobile wallets including EcoCash nationwide](https://africanenda.org/wp-content/uploads/siips_2024_ZIPIT_CaseStudy_en.pdf). It [settles over the central bank's RTGS rail on a deferred net T+1 basis](https://www.africanenda.org/uploads/files/siips_2024_ZIPIT_CaseStudy_en.pdf). [The Reserve Bank shapes the scheme's appointments, product approvals and pricing](https://www.africanenda.org/uploads/files/siips_2024_ZIPIT_CaseStudy_en.pdf). [It took a 15% stake in Zimswitch in 2020](https://www.africanenda.org/uploads/files/siips_2024_ZIPIT_CaseStudy_en.pdf). ZIPIT carries no [cross-border transactions](https://www.africanenda.org/uploads/files/siips_2024_ZIPIT_CaseStudy_en.pdf) and no [government-to-person payments, which route instead through ZEEPAY and take around ten minutes](https://africanenda.org/wp-content/uploads/siips_2024_ZIPIT_CaseStudy_en.pdf). [Its scheme rules are unpublished](https://www.africanenda.org/uploads/files/siips_2024_ZIPIT_CaseStudy_en.pdf).
 
-[Econet opened zero-fee inbound corridors from the United Kingdom and South Africa into EcoCash on 2 May 2024](https://www.econet.co.zw/zimbabwe-econet-opens-first-free-remittance-corridors-to-zimbabwe/). It opened [outbound transfers to about a dozen countries in May 2025](https://www.newsday.co.zw/southerneye/business/article/200041920/ecocash-launches-international-money-transfers-from-zimbabwe-to-other-countries). [Sending money from South Africa cost 12.7% on average in the first quarter of 2024, four times the G20 target](https://www.imf.org/-/media/files/publications/tar/2025/english/tarea2025093-source-pdf.pdf).
+[Econet opened zero-fee inbound corridors from the United Kingdom and South Africa into EcoCash on 2 May 2024](https://www.econet.co.zw/zimbabwe-econet-opens-first-free-remittance-corridors-to-zimbabwe/). It opened [outbound transfers to about a dozen countries in May 2025](https://www.newsday.co.zw/southerneye/business/article/200041920/ecocash-launches-international-money-transfers-from-zimbabwe-to-other-countries). [Sending about US$200 from South Africa cost 11.91% on average in the first quarter of 2025](https://remittanceprices.worldbank.org/corridor/South-Africa/Zimbabwe), [against the G20 target of 3% by 2030](https://www.imf.org/-/media/files/publications/tar/2025/english/tarea2025093-source-pdf.pdf).
 
 [EcoCash has wired cash withdrawals into TN CyberTech Bank's ATM network](https://www.equityaxis.net/post/19212/2026/7/the-o-mari-effect-zimbabwe-s-mobile-money-war-goes-physical-as-netone-remains-idle) (July 2026). State-owned NetOne's [One Wallet remains unactivated](https://www.equityaxis.net/post/19212/2026/7/the-o-mari-effect-zimbabwe-s-mobile-money-war-goes-physical-as-netone-remains-idle).
 
