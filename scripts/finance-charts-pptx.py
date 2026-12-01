@@ -23,6 +23,8 @@ row's `source_kind` through `outputs/non-state-finance/all-nonstate.csv` (deal t
 6. Where the money lands: connectivity per km² beside all digital finance per head (deliberately
    all finance; Bill, 2026-11-24). Regional codes and countries under SMALL_KM2 are left out.
 7. The same two measures on one bivariate map.
+8. National budgets (2026-12-01): what states budget for, by topic and year; which ministries hold it,
+   sector by topic; which states budget most, with per head and share of GDP.
 
 Default output: `Claude outputs/all-finance-deck-{today}.pptx`. Needs `python-pptx`. The subtitles
 carry fixed claims: the script prints a WARNING when the data no longer supports one.
@@ -786,8 +788,166 @@ rowlabel(y, NAMES["budget"], sum(bud_n.values()))
 bar(y, [(l, bud_n[l], c) for l, c, _ in BUD_KINDS])
 print("sources:", {NAMES[t]: dict(sk_n[t]) for t in sk_n}, dict(bud_n))
 
+# ---------- National budgets: three slides (Bill, 2026-12-01) ----------
+# Budget rows only. A country's latest year is "thin" when it holds under half the mean of its other years: usually
+# a year not yet fully recorded (Morocco 2026 at the time of writing). It is marked, and left out of the average.
+BUD = [r for r in INYEARS if r["type"] == "budget"]
+GOLD = ["F6E7C4", "EBCB86", "D9A23A", "B07E1F", "8A5F12"]
+bcy = collections.defaultdict(lambda: collections.defaultdict(float))
+for r in BUD: bcy[r["country"]][r["year"]] += usd(r)
+FULL = {c for c, d in bcy.items() if all(d.get(y, 0) > 0 for y in YEARS)}
+def thin(c, y):
+    oth = [bcy[c][x] for x in YEARS if x != y and bcy[c].get(x)]
+    return bool(oth) and bcy[c].get(y, 0) < 0.5 * sum(oth) / len(oth)
+THIN = sorted((c, YEARS[-1]) for c in bcy if bcy[c].get(YEARS[-1]) and thin(c, YEARS[-1]))   # the latest year only
+def cname(c): return {"COD": "DR Congo", "CAF": "Central African Rep."}.get(c, REF.get(c, {}).get("Country Name", c))
+BFOOT = (f"Lines identified in published budget documents, {YEARS[0]} to {YEARS[-1]}, as recorded to {AS_AT}; "
+         "coverage of each budget varies. ")
+
+# --- B1: what states budget for, by topic and year (countries with all three years) ---
+bt = collections.defaultdict(lambda: collections.defaultdict(float))
+for r in BUD:
+    if r["country"] in FULL: bt[r["primary_topic"]][r["year"]] += usd(r)
+btop = sorted(bt, key=lambda k: -sum(bt[k].values()))[:10]
+ball = sum(sum(d.values()) for d in bt.values())
+top3 = sum(sum(bt[k].values()) for k in btop[:3]) / ball
+cy_ = bt["Cybersecurity"]; cyx = cy_["2026"] / cy_["2024"] if cy_["2024"] else 0
+if set(btop[:3]) != {"Other GovTech and e-Gov", "Digital Identity and CRVS", "Connectivity"} or cyx < 2:
+    print(f"WARNING: budget topics slide subtitle: top three {btop[:3]}, cybersecurity x{cyx:.1f}")
+s = prs.slides.add_slide(BLANK)
+frame(s, "What states budget for",
+      f"E-government, digital identity and connectivity take {100 * top3:.0f}% of what African states budget for "
+      f"digital. Cybersecurity is the riser: {cyx:.1f} times its 2024 level by 2026.  US$ millions a year",
+      BFOOT + f"The {len(FULL)} countries with budget lines in all three years. Topics: the ten largest.")
+LX0, LX1, Y0, RH_ = 4.1, 11.3, 2.35, 0.4
+vmax = max(max(bt[k].values()) for k in btop) * 1.05
+def xv(v): return LX0 + (LX1 - LX0) * v / vmax
+for i, yr in enumerate(YEARS):                                    # key
+    d = s.shapes.add_shape(MSO_SHAPE.OVAL, Inches(LX0 + i * 0.95), Inches(1.95), Inches(0.18), Inches(0.18))
+    d.fill.solid(); d.fill.fore_color.rgb = rgb(GOLD[2 * i]); d.line.color.rgb = rgb(GOLD[4]); d.line.width = Pt(0.75); d.shadow.inherit = False
+    text(s, LX0 + i * 0.95 + 0.25, 1.9, 0.7, 0.28, yr, 12, color=INK2)
+text(s, 11.45, 1.9, 1.3, 0.28, f"{YEARS[-1]}", 12, color=FAINT, bold=True, align=PP_ALIGN.RIGHT)
+for g in range(0, int(vmax) + 1, 250):                             # gridlines
+    ln = s.shapes.add_connector(1, Inches(xv(g)), Inches(Y0 - 0.1), Inches(xv(g)), Inches(Y0 + 10 * RH_ - 0.05))
+    ln.line.color.rgb = rgb(RULE); ln.line.width = Pt(0.5)
+    text(s, xv(g) - 0.4, Y0 + 10 * RH_, 0.8, 0.22, f"{g:,}", 10, color=FAINT, align=PP_ALIGN.CENTER)
+for j, k in enumerate(btop):
+    y = Y0 + j * RH_ + RH_ / 2
+    vs = [bt[k][yr] for yr in YEARS]
+    text(s, 0.6, y - 0.15, 3.35, 0.3, TOPIC.get(k, k), 13, color=INK, align=PP_ALIGN.RIGHT)
+    ln = s.shapes.add_connector(1, Inches(xv(min(vs))), Inches(y), Inches(xv(max(vs))), Inches(y))
+    ln.line.color.rgb = rgb(GOLD[1]); ln.line.width = Pt(3)
+    for i, v in enumerate(vs):
+        d = s.shapes.add_shape(MSO_SHAPE.OVAL, Inches(xv(v) - 0.1), Inches(y - 0.1), Inches(0.2), Inches(0.2))
+        d.fill.solid(); d.fill.fore_color.rgb = rgb(GOLD[2 * i]); d.line.color.rgb = rgb(GOLD[4]); d.line.width = Pt(0.75)
+        d.shadow.inherit = False
+    text(s, 11.45, y - 0.15, 1.28, 0.3, f"{vs[2]:,.0f}", 13, bold=True, align=PP_ALIGN.RIGHT)
+
+# --- B2: who holds it, sector by topic ---
+SEC_SHORT = {"Digital, ICT and telecoms": "ICT ministries", "Home affairs, identity and immigration": "Home affairs and identity",
+             "Finance, revenue and financial services": "Finance and revenue", "National statistics office": "Statistics offices",
+             "Executive and legislature": "Presidency and parliament", "Justice, police and security": "Justice and police",
+             "Culture, sport, youth and media": "Culture, youth and media", "Public service and administration": "Public service",
+             "Housing, land, water and urban development": "Land, housing and water", "Science and research": "Science and research"}
+TOP_SHORT = {"Other GovTech and e-Gov": "E-gov", "Digital Identity and CRVS": "Identity and CRVS", "Connectivity": "Connectivity",
+             "National statistics": "Statistics", "Sectoral management information systems": "Sector MIS",
+             "Strategies, plans and policies": "Strategy and policy", "Registries": "Registries", "Cybersecurity": "Cybersecurity"}
+sm = collections.defaultdict(lambda: collections.defaultdict(float))
+for r in BUD: sm[r["sector"]][r["primary_topic"]] += usd(r)
+secs = sorted(sm, key=lambda k: -sum(sm[k].values()))
+tops = sorted({t for d in sm.values() for t in d}, key=lambda t: -sum(sm[s_][t] for s_ in sm))
+ROWS_, COLS_ = secs[:9], tops[:8]
+def cellv(sec, top):
+    ss = secs[9:] if sec == "Other" else [sec]; tt_ = tops[8:] if top == "Other" else [top]
+    return sum(sm[a][b] for a in ss for b in tt_)
+btot = sum(sum(d.values()) for d in sm.values())
+ict = sum(sm["Digital, ICT and telecoms"].values()) / btot
+idh = sm["Home affairs, identity and immigration"]["Digital Identity and CRVS"] / sum(sm[a]["Digital Identity and CRVS"] for a in sm)
+fin_top = max(sm["Finance, revenue and financial services"], key=sm["Finance, revenue and financial services"].get)
+if ict > 0.4 or idh < 0.5 or fin_top != "Other GovTech and e-Gov":
+    print(f"WARNING: budget sectors slide subtitle: ICT {ict:.0%}, identity in home affairs {idh:.0%}, finance's top {fin_top}")
+s = prs.slides.add_slide(BLANK)
+frame(s, "Digital budgets sit across government",
+      f"ICT ministries hold only {100 * ict:.0f}% of what states budget for digital. Home affairs carries "
+      f"{100 * idh:.0f}% of identity spending; finance ministries run the e-government of tax and treasury.  US$ millions",
+      BFOOT + "Rows: the budget's ministry or agency, by sector. Columns: the line's primary topic. Shade: share of the whole.")
+GX0, GY0, CW, CH_ = 3.55, 2.35, 0.84, 0.37
+rows_ = ROWS_ + ["Other"]; cols_ = COLS_ + ["Other"]
+cmax = max(cellv(a, b) for a in rows_ for b in cols_)
+for j, b in enumerate(cols_):
+    text(s, GX0 + j * CW, 1.8, CW, 0.52, TOP_SHORT.get(b, b), 9.5, color=INK2, bold=True,
+         align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.BOTTOM)
+text(s, GX0 + len(cols_) * CW + 0.15, 1.8, 1.5, 0.52, "Total", 10.5, color=INK2, bold=True, anchor=MSO_ANCHOR.BOTTOM)
+rmax = max(sum(cellv(a, b) for b in cols_) for a in rows_)
+for i, a in enumerate(rows_):
+    y = GY0 + i * CH_
+    text(s, 0.6, y, 2.85, CH_, SEC_SHORT.get(a, a), 12, color=INK, align=PP_ALIGN.RIGHT, anchor=MSO_ANCHOR.MIDDLE)
+    for j, b in enumerate(cols_):
+        v = cellv(a, b); sh_ = v / cmax
+        col = PAPER if v < 1 else GOLD[min(4, int(sh_ ** 0.5 * 5))]
+        c = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(GX0 + j * CW), Inches(y), Inches(CW), Inches(CH_))
+        c.fill.solid(); c.fill.fore_color.rgb = rgb(col if v >= 1 else "EFECE5"); c.line.color.rgb = rgb(PAPER); c.line.width = Pt(1.5)
+        c.shadow.inherit = False
+        if v >= 10:
+            text(s, GX0 + j * CW, y, CW, CH_, f"{v:,.0f}", 11, color="FFFFFF" if col in GOLD[3:] else INK,
+                 bold=v >= 500, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+    rt = sum(cellv(a, b) for b in cols_)
+    bx = GX0 + len(cols_) * CW + 0.15
+    bw = 1.05 * rt / rmax
+    br = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(bx), Inches(y + 0.08), Inches(bw), Inches(CH_ - 0.16))
+    br.fill.solid(); br.fill.fore_color.rgb = rgb(SRC_COL["budget"]); br.line.fill.background(); br.shadow.inherit = False
+    text(s, bx + bw + 0.06, y, 0.8, CH_, f"{rt:,.0f}", 11, color=INK2, anchor=MSO_ANCHOR.MIDDLE)
+
+# --- B3: which states budget most: average a year, the three years, per head, share of GDP ---
+def held(c): return [v for y, v in bcy[c].items() if v and (c, y) not in THIN]
+avg = {c: sum(held(c)) / len(held(c)) for c in bcy if held(c)}
+pop = {k: float(r["Population"]) for k, r in REF.items() if r["Population"]}
+gdp = {k: float(r["GDP (current US$)"]) for k, r in REF.items() if r["GDP (current US$)"]}
+ctop = sorted(avg, key=lambda c: -avg[c])[:15]
+ph = {c: avg[c] * 1e6 / pop[c] for c in ctop if c in pop}
+pg = {c: 100 * avg[c] * 1e6 / gdp[c] for c in ctop if c in gdp}
+lead_h = max(ph, key=ph.get); lead_g = max(pg, key=pg.get)
+s = prs.slides.add_slide(BLANK)
+frame(s, "Which states budget most for digital",
+      f"{cname(ctop[0])} budgets the most, {avg[ctop[0]]:,.0f} million dollars a year. Among the top fifteen, "
+      + (f"{cname(lead_h)} spends the most both per head and as a share of its economy." if lead_h == lead_g else
+       f"{cname(lead_h)} spends the most per head and {cname(lead_g)} the largest share of its economy."),
+      BFOOT + "Average a year over the years recorded, less any pale year. "
+      + (f"Pale bar: a {YEARS[-1]} under half the country's other years, likely not yet fully recorded. " if THIN else "")
+      + "Population and GDP: World Bank, latest year.")
+CY0, RH3 = 2.25, 0.278
+COLX = {"name": 0.6, "bar": 2.75, "yrs": 7.55, "ph": 9.35, "pg": 11.15}
+for k, lbl in (("bar", "Average a year, US$ millions"), ("yrs", " ".join(YEARS)), ("ph", "US$ per head"), ("pg", "% of GDP")):
+    text(s, COLX[k], 1.9, 2.6, 0.28, lbl, 11, color=FAINT, bold=True)
+amax = avg[ctop[0]]
+phx, pgx = max(ph.values()), max(pg.values())
+for i, c in enumerate(ctop):
+    y = CY0 + i * RH3
+    text(s, COLX["name"], y, 2.05, RH3, cname(c), 12, color=INK, align=PP_ALIGN.RIGHT, anchor=MSO_ANCHOR.MIDDLE)
+    bw = 4.0 * avg[c] / amax
+    br = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(COLX["bar"]), Inches(y + 0.04), Inches(bw), Inches(RH3 - 0.08))
+    br.fill.solid(); br.fill.fore_color.rgb = rgb(SRC_COL["budget"]); br.line.fill.background(); br.shadow.inherit = False
+    text(s, COLX["bar"] + bw + 0.06, y, 0.7, RH3, f"{avg[c]:,.0f}", 11, color=INK2, anchor=MSO_ANCHOR.MIDDLE)
+    ym = max(bcy[c].values())                                     # three small bars, the country's own scale
+    for j, yr in enumerate(YEARS):
+        v = bcy[c].get(yr, 0)
+        if not v: continue
+        h = (RH3 - 0.06) * v / ym
+        b_ = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(COLX["yrs"] + 0.12 + j * 0.42), Inches(y + RH3 - 0.03 - h),
+                                Inches(0.3), Inches(h))
+        b_.fill.solid(); b_.fill.fore_color.rgb = rgb(GOLD[0] if (c, yr) in THIN else GOLD[2 + (j == 2)])
+        b_.line.fill.background(); b_.shadow.inherit = False
+    for k, d, mx, fmt in (("ph", ph, phx, lambda v: f"{v:,.2f}" if v < 10 else f"{v:,.1f}"), ("pg", pg, pgx, lambda v: f"{v:.2f}")):
+        if c not in d: continue
+        hi = c == max(d, key=d.get)
+        tw = 1.1 * d[c] / mx
+        tr = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(COLX[k]), Inches(y + 0.1), Inches(max(tw, 0.02)), Inches(RH3 - 0.2))
+        tr.fill.solid(); tr.fill.fore_color.rgb = rgb(ACCENT if hi else "B5B1A8"); tr.line.fill.background(); tr.shadow.inherit = False
+        text(s, COLX[k] + tw + 0.06, y, 0.6, RH3, fmt(d[c]), 11, color=INK if hi else INK2, bold=hi, anchor=MSO_ANCHOR.MIDDLE)
+print("budgets: thin", THIN, "| top", [(c, round(avg[c])) for c in ctop[:5]], "| per head", lead_h, "| GDP", lead_g)
+
 # Bill's running order (2026-11-24; sources before uses, v3 of 2026-11-25): the whole picture, then the rise and its reality check
-ORDER = ["Corpus joins up", "Where the data comes from", "Where the money comes from", "Who the money comes from", "Where the money goes", "Who pays for what", "The foundations", "The rise of African finance", "But the rise", "Where the money lands"]
+ORDER = ["Corpus joins up", "Where the data comes from", "Where the money comes from", "Who the money comes from", "Where the money goes", "Who pays for what", "The foundations", "The rise of African finance", "But the rise", "Where the money lands", "What states budget for", "Digital budgets sit across government", "Which states budget most"]
 lst = prs.slides._sldIdLst
 rank = [next((i for i, t in enumerate(ORDER) if sl.shapes[0].text_frame.text.startswith(t)), 99) for sl in prs.slides]
 ids = list(lst)
