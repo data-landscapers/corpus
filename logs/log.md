@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-12-01 04:20 · **BUILD** · 2h59m · polled cycle; catalogue 47,724; 53 units, 267 sources: 46 moved, 165 minted; DC 15; 9 deals judged; 4c 1,636 readings, 247 worked, 7 moved; Who's Who 259; bulletin 52; dead links 177; note 379; messages 201-203 - ok
 2026-11-30 09:51 · **INDEX** · 7m · research index: 373 added or changed, 1 removed, 6822 chunks, 7.2 min - ok
 2026-11-30 09:33 · **RENDER** · 44m · 208 documents, home, countries, catalogue, maturity (crossborder and consumer protection ladders) rendered; 14 editions pruned; R2 5,765 objects; deployed 798133f - ok
 2026-11-30 08:48 · **REBUILD** · unclocked · crossborderpayments crossborder: ladder rewritten (Q4 needs a country figure, not one firm's); 54 cells reassessed, 5 moved; 54 searched, 100 staged; 81.8M tokens — ok
@@ -321,19 +322,6 @@ title: Corpus process log
 2026-10-31 01:18 · **REBUILD** · 46m · digitalidlaw law: 54 cells reassessed, 0 moved; 54 searched, 76 staged; 47.4M tokens (third of a shared window) - ok
 2026-10-31 01:15 · **REVIEW** · 44m · GNB: status 0 sections revised, 37 trimmed, progress 5 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
 2026-10-31 00:31 · **BUILD** · 1h01m · catalogue 35,462; 68 sources, 7 moved, 20 minted, 6 status revised; data centres 1 changed; maturity 47 facts, 4 moved; bulletin 26; finance 0 waiting; register 9; prose gate 5 fixed - ok
-2026-10-30 16:34 · **RENDER** · 18m · 301 documents, home, countries, catalogue, finance, datasets, maturity rendered; FY2027 GMB, CPV, MAR on the Finance page; prune declined on a 401 from the download record, all editions kept; 89 objects to R2; deployed fccd609 - ok
-2026-10-30 16:15 · **BUDGET-EXTRACT** · unclocked · FY2027 GMB 28 lines (NA estimates), CPV 3 (Anexo Informativo), MAR 4 (PLF Tableaux E and G); all six drafts online now published - ok
-2026-10-30 13:44 · **BUDGET-EXTRACT** · unclocked · FY2027: SEN 2 programmes and TUN 2 lines from their bills; GMB and CPV nil at the held grain, their line volumes staged (housekeeping 45)
-2026-10-30 13:30 · **RENDER** · 22m · reports+home+countries+catalogue rendered, deployed — ok; 301/301 documents, 0 failed, 4 finance editions cut (COD GHA GMB ZAF); COD FY2027 182 lines live
-2026-10-30 13:07 · **BUDGET-EXTRACT** · unclocked · COD FY2027: 182 lines from the PLF 2027 Doc. n°6 at the proposed stage, the first FY2027 country (housekeeping 45); CDF 556.5bn whole, 103.8bn partial
-2026-10-30 03:40 · **INDEX** · 6m · research index: 348 added or changed, 0 removed, 4596 chunks, 6.0 min - ok
-2026-10-30 03:27 · **RENDER** · 30m · 301 documents, home, countries, catalogue, finance, datasets, maturity rendered; 1 edition pruned, 5,946 objects to R2; deployed ee8a7be - ok
-2026-10-30 02:57 · **REVIEW** · 18m · GMB: status 12 sections revised, 25 trimmed, progress 1 cells, finance 0 rows; 0 deals queued, 1 notes for OSINT — ok
-2026-10-30 02:53 · **REVIEW** · 14m · GIN: status 8 sections revised, 30 trimmed, progress 0 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
-2026-10-30 02:51 · **REBUILD** · 12m · digitaldivides ruralaccess: 53 cells reassessed, 2 moved; 54 searched, 152 staged; 55.0M tokens (third of a shared window) - ok
-2026-10-30 02:51 · **REBUILD** · 12m · datatransfers rule: 3 cells reassessed, 3 moved; 54 searched, 56 staged; 55.0M tokens (third of a shared window) - ok
-2026-10-30 02:51 · **REBUILD** · 12m · dataprotectionreadiness system: 2 cells reassessed, 2 moved; 54 searched, 100 staged; 55.0M tokens (third of a shared window) - ok
-2026-10-30 02:32 · **BUILD** · 2h01m · catalogue 35,400; 358 sources, 49 moved, 68 minted, 58 status revised; data centres 40, 11 changed; maturity 659 facts, 22 moved; bulletin 55, monthly 45; register 9; prose gate 38 fixed; messages 55-57 - ok
 2026-10-28 23:13 · **ANALYTICS** · unclocked · 2026-10-27 written; 27 Oct: dl.io 34 views / 0 clicks, corpus 155 views / 6 clicks
 2026-10-23 11:26 · **BUDGET** · unclocked · poll 66 libraries, GIN and NAM staged; SYC FY2026 and GHA FY2024 revised; MOZ and SEN nil; votes for 9 countries; 39 waiting, none workable; 75 of 120 minutes — ok
 2026-10-20 09:29 · **MIRROR** · unclocked · flash leg failing: ffs=2 then ffs=3, D: has 0.93 GB free; robocopy legs ok; messages at cap, raised in session
