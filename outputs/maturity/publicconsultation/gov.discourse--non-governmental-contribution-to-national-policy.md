@@ -132,7 +132,7 @@ In June 2026 a workshop with business, universities and civil society reviewed t
 
 Government met companies and civil society in 2025 on its national data governance strategy; no source found says what they said.
 
-- The UN Economic Commission for Africa page says a nationwide Stakeholder Engagement Workshop on 18 April 2025 brought together public, private and civil society actors to identify Burundi's data governance priorities for the National Data Governance Strategy, validated on 7 November 2025 by a workshop presided over by the Vice-Minister of Finance, Budget and Digital Economy, with private sector, academia and civil society participating in the process ([source, 2025-04-18](https://www.uneca.org/eca-events/burundi-validates-its-first-national-data-governance-strategy)).
+- The UN Economic Commission for Africa page says a nationwide Stakeholder Engagement Workshop on 18 April 2025 brought together public, private and civil society actors to identify Burundi's data governance priorities for the National Data Governance Strategy, validated on 7 November 2025 by a workshop presided over by the Vice-Minister of Finance, Budget and Digital Economy, with private sector, academia and civil society participating in the process ([source, 2025-04-18](https://web.archive.org/web/20260115063330/https://www.uneca.org/eca-events/burundi-validates-its-first-national-data-governance-strategy)).
 
 ### Cameroon: 2 Nascent
 

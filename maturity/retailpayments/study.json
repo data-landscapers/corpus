@@ -90,9 +90,9 @@
     "A mobile money or e-money service is licensed or piloted, with none yet in service.",
     "A mobile money or e-money service is in service.",
     "Payments between different mobile money providers, or between wallets and banks, are in service.",
-    "A national switch connects mobile money wallets and bank accounts, in service."
+    "A national switch, or a fully functional regional switch serving the country, connects mobile money wallets and bank accounts, in service."
    ],
-   "criteria_of": "c77c38f6057c"
+   "criteria_of": "baa4ab6e305c"
   }
  ],
  "classes": [

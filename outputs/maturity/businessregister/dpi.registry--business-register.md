@@ -130,7 +130,7 @@ Firms could register online in 2025; no source found reports a number shared wit
 Guinea-Bissau's one-stop centre took company files online in 2026, with payment at the counter; no source found reports a shared firm number.
 
 - The Centro de Formalização de Empresas' official platform lets founders submit company-creation files online or through an agent, with validation and payment at the counter, and counts over 7,666 firms created ([source, 2026](https://cfegb.com/)).
-- The Centro de Formalização de Empresas is described as an autonomous public one-stop shop (guiché único) under the Ministry of Economy for company creation and registration formalities, with online company registration still only planned ([source, 2026](https://cfe.gw/sobre-nos/)).
+- The Centro de Formalização de Empresas is described as an autonomous public one-stop shop (guiché único) under the Ministry of Economy for company creation and registration formalities, with online company registration still only planned ([source, 2026](https://web.archive.org/web/20251216050647/https://cfe.gw/sobre-nos/)).
 
 ### Kenya: 3 Established
 

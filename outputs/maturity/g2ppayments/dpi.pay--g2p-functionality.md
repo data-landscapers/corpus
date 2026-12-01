@@ -337,7 +337,7 @@ Digital government payments to people were under way in 2026; none in service is
 
 Digital government payments to people were under way in 2025; none in service is on record.
 
-- The Fonds d'Intervention pour le Développement, under the World Bank-financed Projet Filets de Sécurité et de Résilience, opened a consultation on 30 July 2025 (bids due 19 August 2025) for payment services for the FSP cash transfers by QR code on the PGP platform, in two lots covering six communes of Benenitra district ([source, 2025-07-30](https://www.fid.mg/services-pour-le-paiement-des-transferts-monetaires-du-programme-fsp-par-qr-code-sur-la-plateforme-pgp-n03-dc-fid-dru-fsr-25-19-08-2025/)).
+- The Fonds d'Intervention pour le Développement, under the World Bank-financed Projet Filets de Sécurité et de Résilience, opened a consultation on 30 July 2025 (bids due 19 August 2025) for payment services for the FSP cash transfers by QR code on the PGP platform, in two lots covering six communes of Benenitra district ([source, 2025-07-30](https://web.archive.org/web/20250810133338/https://www.fid.mg/services-pour-le-paiement-des-transferts-monetaires-du-programme-fsp-par-qr-code-sur-la-plateforme-pgp-n03-dc-fid-dru-fsr-25-19-08-2025/)).
 
 ### South Sudan: 2 Nascent
 

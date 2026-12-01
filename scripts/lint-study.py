@@ -255,6 +255,10 @@ LADDER_HELD = {
     ("coresystems", "DZA"): "study section 2: questions 1 and 2 ask a source from 2023 or later; the script counts three years from the event",
     ("coresystems", "KEN"): "study section 2: questions 1 and 2 ask a source from 2023 or later; the script counts three years from the event",
     ("itcapacity", "KEN"): "study section 2: question 4 asks sources from the last three years; the script counts the event's date",
+    ("idrobustness", "COG"): "Bill, message 198: stage 4 needs a law in force for the ID",
+    ("idrobustness", "KEN"): "Bill, message 198: stage 4 needs a law in force for the ID",
+    ("idrobustness", "MDG"): "Bill, message 198: stage 4 needs a law in force for the ID",
+    ("idrobustness", "NER"): "Bill, message 198: stage 4 needs a law in force for the ID",
 }
 
 

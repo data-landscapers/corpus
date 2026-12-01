@@ -210,8 +210,8 @@ Liberia's information commission took up the data protection authority's role in
 
 Madagascar's authority, the CMIL, was sworn in during 2025; no ruling against an organisation or published figures are known for 2026.
 
-- The Unité de Gouvernance Digitale announcement says the Commission Malagasy de l'Informatique et des Libertés (CMIL) is now effectively in place after years in which no fully operational authority existed despite the legal framework; the announcement is dated 2026-03-27 and gives no event date ([source, 2026-03-27](https://digital.gov.mg/en/2026/03/27/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar/)).
-- The UGD announcement states that the Commission Malagasy de l'Informatique et des Libertés (CMIL) has been put in place effectively, after years in which no fully operational authority existed; the document's published date is used as no event date is given ([source, 2026-03-27](https://digital.gov.mg/2026/03/27/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar/)).
+- The Unité de Gouvernance Digitale announcement says the Commission Malagasy de l'Informatique et des Libertés (CMIL) is now effectively in place after years in which no fully operational authority existed despite the legal framework; the announcement is dated 2026-03-27 and gives no event date ([source, 2026-03-27](https://web.archive.org/web/20260720222259/https://digital.gov.mg/en/2026/03/27/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar/)).
+- The UGD announcement states that the Commission Malagasy de l'Informatique et des Libertés (CMIL) has been put in place effectively, after years in which no fully operational authority existed; the document's published date is used as no event date is given ([source, 2026-03-27](https://web.archive.org/web/20260417032447/https://digital.gov.mg/2026/03/27/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar/)).
 
 ### Malawi: 3 Established
 

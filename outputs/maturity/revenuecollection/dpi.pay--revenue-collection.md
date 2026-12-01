@@ -106,7 +106,7 @@ In 2025, 91.4% of tax revenue was paid electronically; whether customs duties ar
 
 A figure for revenue paid electronically was reported in 2025.
 
-- OTR publishes electronic declaration and payment rates by directorate for 2020 to 2025, with telepaiement at 24% for DCIG/DOFAN/DOFR in 2025, up from 13% in 2024 ([source, 2025](https://www.otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
+- OTR publishes electronic declaration and payment rates by directorate for 2020 to 2025, with telepaiement at 24% for DCIG/DOFAN/DOFR in 2025, up from 13% in 2024 ([source, 2025](https://web.archive.org/web/20260210160443/https://otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
 
 ### Zambia: 5 Mature
 

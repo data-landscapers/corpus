@@ -55,12 +55,13 @@ Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival
 ### Close and publish
 
 8. **Close every arrival**: `python scripts/study-update.py close {id} {ISO3} {slug} --outcome nothing|fact|reassessed`.
-9. **Fold and check**, from the workroot, once for the night:
+9. **Fold and check**, from the workroot, nightly:
 
    ```bash
    python scripts/study-assess.py {id} --as-at {the study's as-at}   # a logged cell keeps its own
    python scripts/study-render.py {id}
    python scripts/lint-study.py {id}
+   python scripts/lint-maturity.py --estate
    python scripts/maturity-paragraph.py packet --study {id} --out {dir}
    python scripts/maturity-paragraph.py apply {dir}/{id}.out.json
    python scripts/lint-prose.py --gate        # a paragraph this run revised, held to the sheet

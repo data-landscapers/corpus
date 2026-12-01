@@ -268,7 +268,7 @@ Congo licenses non-bank payment institutions under the 2018 regional payment ser
 
 Djibouti's 2016 payment law is in force and the central bank has licensed two non-bank e-money issuers; no rule requiring providers to connect is known.
 
-- The Banque Centrale de Djibouti's register of licensed institutions lists two e-money issuers, D-Money (licensed 2020) and WAAFI (licensed 2022), beside banks ([source, 2025](https://banque-centrale.dj/les-etablissements-agrees/)).
+- The Banque Centrale de Djibouti's register of licensed institutions lists two e-money issuers, D-Money (licensed 2020) and WAAFI (licensed 2022), beside banks ([source, 2025](https://web.archive.org/web/20241213194710/https://banque-centrale.dj/les-etablissements-agrees/)).
 - Loi n° 118/AN/15/7ème L of 2016 creating the National Payment System ('Loi sur le Système de Paiement National') was adopted by the National Assembly and promulgated, applying across Djibouti to every payment service and system operated there in whole or part; document published 2016-07-16 and no earlier date is given for entry into force ([source, 2016-07-16](https://www.journalofficiel.dj/texte-juridique/loi-n118-an-15-7eme-l-portant-creation-dun-systeme-de-paiement-national-sa-reglementation-et-sa-surveillance/)).
 
 ### Egypt: 4 Operating

@@ -253,7 +253,7 @@ A digital channel for complaints about public services was under way in 2025; on
 A digital channel for complaints about public services was under way in 2026; one in service is not on record.
 
 - The national health insurance institute INAM announced on 27 March 2026 the launch of an online platform, plaintes.inam.tg, for insured people and partners to file and track complaints, beside counters and a toll-free line 8220; no case count is given ([source, 2026-03-27](https://auxnouvelles.tg/2026/03/27/sante-inam-lance-une-plateforme-numerique/)).
-- The Ministry of Security launched an online platform on the national public-services portal for citizens to report abuses by security forces, with complainants told of follow-up; no case count is given ([source, 2025-01-09](https://www.republiquetogolaise.com/securite/0901-10169-une-plateforme-en-ligne-desormais-pour-denoncer-les-abus-des-forces-de-l-ordre)).
+- The Ministry of Security launched an online platform on the national public-services portal for citizens to report abuses by security forces, with complainants told of follow-up; no case count is given ([source, 2025-01-09](https://web.archive.org/web/20250109145534/https://www.republiquetogolaise.com/securite/0901-10169-une-plateforme-en-ligne-desormais-pour-denoncer-les-abus-des-forces-de-l-ordre)).
 
 ### Tunisia: 2 Nascent
 

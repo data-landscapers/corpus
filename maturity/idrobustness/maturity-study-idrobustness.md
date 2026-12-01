@@ -49,6 +49,7 @@ Asked in order. Each is answered with a date and a link.
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **Settled as worded** *(Bill, 2026-10-23)*: a minister's statement that an audit was done is not a published audit, so it is no yes to question 4. `study.json` holds this as three aspects: `system` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `biometric` (`checked`) for 3 and `assurance` (`certified`) for 4.
 
 - **Rung 5 needs the whole population** *(Bill, 2026-11-09, message 108)*: the certified or audited ID must also be issued to all or nearly all the population, which question 5 asks. A count with no share, a share of enrolments, a target or a right to enrol does not answer it, and nor does a credential launched or in trials; question 5 is read from the text of the `system` facts and has no aspect of its own. So a level of assurance set for a digital-ID layer counts only where that layer itself reaches the whole population, and a yes to 4 without a yes to 5 answers no earlier question: Libya and Sudan fall to 3, and Nigeria, 121 million numbers issued with no share stated, to 4.
+- **Stage 4 needs a law in force for the ID** *(Bill, 2026-12-01, message 198: legislation is essential to be robust)*: where the identity law study (`digitalidlaw`) stands below 3, a system with biometric checks stays at 3. Congo, Kenya, Madagascar and Niger fall to 3; their cells are held by hand in `lint-study.py`'s `LADDER_HELD`.
 
 ## 4. The norm
 

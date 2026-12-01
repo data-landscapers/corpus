@@ -183,7 +183,7 @@ The investment board put 66 business services online in 2026; whether one sign-i
 
 South Africa's national portal carried 134 services in 2024; sign-in by national ID or one shared account is not known.
 
-- DCDT says the National e-Government Portal currently allows access to 134 e-Services, including licensing, e-recruitment and exam queries, out of 255 services identified for digitisation ([source, 2024-10-11](https://www.dcdt.gov.za/media-statements-releases/532-south-africa-s-significant-improvement-in-the-united-nations-e-government-index-2024.html)).
+- DCDT says the National e-Government Portal currently allows access to 134 e-Services, including licensing, e-recruitment and exam queries, out of 255 services identified for digitisation ([source, 2024-10-11](https://web.archive.org/web/20250522114845/https://www.dcdt.gov.za/media-statements-releases/532-south-africa-s-significant-improvement-in-the-united-nations-e-government-index-2024.html)).
 - The minister says the National e-Government Portal developed through SITA carries 92 digitised government services ([source, 2024-04-05](https://www.sanews.gov.za/index.php/south-africa/government-accelerates-programme-connect-citizens-internet)).
 
 ### Angola: 2 Nascent

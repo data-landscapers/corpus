@@ -41,7 +41,7 @@ Algeria's decree of December 2025 makes a national interoperability system the o
 
 Mozambique's 2017 decree binds all public bodies to its interoperability framework, with the ICT regulator enforcing; no source found says which bodies comply.
 
-- The decree applies to all public administration bodies (central, local, autarquias), obliges them to use a single interoperability platform and integrate their systems, and charges INTIC with inspecting compliance and sanctioning breaches; as_of is the publication date ([source, 2017-12-01](https://www.intic.gov.mz/wp-content/uploads/2021/04/BR_188_I_SERIE_2017.pdf)).
+- The decree applies to all public administration bodies (central, local, autarquias), obliges them to use a single interoperability platform and integrate their systems, and charges INTIC with inspecting compliance and sanctioning breaches; as_of is the publication date ([source, 2017-12-01](https://web.archive.org/web/20211209034307/https://www.intic.gov.mz/wp-content/uploads/2021/04/BR_188_I_SERIE_2017.pdf)).
 - INTIC chairman Lourino Chemane said Mozambique has completed a thorough review of the Electronic Government Systems Interoperability Regulation, which sets standards for integrating and managing public information systems; the report is dated 2025-12-05 and gives no other date ([source, 2025-12-05](https://techafricanews.com/2025/12/05/mozambique-prioritizes-data-governance-as-cornerstone-of-digital-sovereignty/)).
 
 ### Benin: 3 Established

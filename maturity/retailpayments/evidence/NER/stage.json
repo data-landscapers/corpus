@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "4",
+      "stage": "5",
       "service": "inservice",
       "interop": "interop",
-      "switch": "",
+      "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-008;NER-004",
-      "gaps": "No source found since October 2023 says a national switch connects wallets and bank accounts.",
-      "note": "First pass: counted from the four questions by study-ladder-retailpayments.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "NER-013;NER-008;NER-004",
+      "gaps": "",
+      "note": "Ruling 201 (Bill, 2026-12-01): a fully functional regional switch is the country's switch. PI-SPI, the BCEAO's instant payment platform, connects banks and e-money wallets across the WAEMU (NER-013), and from 2 November 2026 interoperable e-money transfers must route through it.",
+      "as_at": "2026-12-01"
     }
   ]
 }

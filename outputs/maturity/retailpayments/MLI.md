@@ -6,8 +6,8 @@
 
 **Between providers.** [BCEAO says interoperable e-money transactions in UEMOA, which includes Mali, go through PI-SPI, with 175 connected participants including banks, e-money issuers and payment institutions](<https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout>). [The BCEAO list shows banks and mobile money providers in Mali authorised together on PI-SPI](<https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf>).
 
-**National switch.** No source found since October 2023 says a national switch connects wallets and bank accounts. The nearest fact: [from November 2026 Mali's wallet-to-bank and wallet-to-wallet transfers ran through the BCEAO's PI-SPI](<https://fr.apanews.net/business/mali-nouvelles-regles-pour-les-transferts-numeriques/>).
+**National switch.** PI-SPI, the BCEAO's regional switch for the eight WAEMU states, [has carried Mali's wallet-to-bank and wallet-to-wallet transfers since 2 November 2026](<https://fr.apanews.net/business/mali-nouvelles-regles-pour-les-transferts-numeriques/>). A fully functional regional switch counts as the country's own.
 
 ***Also on file***. [PI-SPI](<https://www.bceao.int/sites/default/files/2026-04/Liste-des-participants_PI-SPI_2%20avril_2026.pdf>); [TerraPay network](<https://www.finextra.com/pressarticle/105780/terrapay-enables-cross-border-remittances-for-wave-mobile-money-users-in-mali>); [Télépaiement (DGI tax e-payment platform)](<https://www.maliweb.net/interview/hamadou-fall-dianka-dg-des-impots-le-montant-des-recettes-electroniques-a-atteint-300-milliards-de-fcfa-en-2024-3111560.html>).
 
-***Not found***. No source found since October 2023 says a national switch connects wallets and bank accounts.
+***Not found***. Nothing further is asked of this indicator.

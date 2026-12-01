@@ -40,3 +40,11 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-15,SDN,dpi.pay--p2p-p2g-and-p2b-functionality,fact,4,4,SDN-013;SDN-005,"EBS switch read as joining banks, 2021 figures, no wallet named, new switch still to launch; stays 4. USSD bank-app row removed"
 2026-11-21,LBR,dpi.pay--p2p-p2g-and-p2b-functionality,fact,5,4,LBR-002;LBR-027;LBR-028,"The central bank governor said in November 2026 that banks and fintechs are still joining Pay Na-Na, with a national switch for banks, fintechs and mobile networks due in early 2027, so no national switch is in service yet."
 2026-11-21,KEN,dpi.pay--p2p-p2g-and-p2b-functionality,fact,4,4,KEN-010;KEN-013;KEN-028,"Pesalink reaches all banks, took in Airtel Money, P2M live (Nov 2026); M-PESA and P2G not shown, two switches, stays 4"
+2026-12-01,SEN,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,SEN-020;SEN-001;SEN-006,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-01,TGO,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,TGO-022;TGO-001;TGO-003,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-01,CIV,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,CIV-017;CIV-002;CIV-008,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-01,BEN,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,BEN-022;BEN-003;BEN-005,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-01,BFA,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,BFA-005;BFA-002;BFA-004,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-01,MLI,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,MLI-019;MLI-009;MLI-011,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-01,NER,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,NER-013;NER-008;NER-004,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-01,GNB,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,GNB-006;GNB-003,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU

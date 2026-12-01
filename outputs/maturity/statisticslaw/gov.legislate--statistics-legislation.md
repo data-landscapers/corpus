@@ -281,7 +281,7 @@ Mauritius's Statistics Act of 2000 is in force and was amended in 2025 and Augus
 Morocco promulgated a new statistics law in July 2026, starting when its statistics council first meets; the 1968 decree-law applies meanwhile; rules not known.
 
 - Law 046.26 on official statistics was promulgated by dahir of 28 July 2026 and published in the Bulletin officiel of 10 August 2026, but per Medias24 as relayed by Canal212 it enters into force only at the first meeting of the deliberative organ of the future Conseil national de l'information statistique ([source, 2026-08-10](https://canal212.ma/hcp-statistiques-gouvernance-reforme-maroc/)).
-- This is the text of Royal Decree-Law no. 370-67 of 5 August 1968 on statistical studies, published in Bulletin Officiel no. 2911 of 14 August 1968 and in force from 15 August 1968 ([source, 1968-08-05](https://unstats.un.org/unsd/dnss/docViewer.aspx?docID=46)).
+- This is the text of Royal Decree-Law no. 370-67 of 5 August 1968 on statistical studies, published in Bulletin Officiel no. 2911 of 14 August 1968 and in force from 15 August 1968 ([source, 1968-08-05](https://web.archive.org/web/20130825025454/http://unstats.un.org/unsd/dnss/docViewer.aspx?docID=46)).
 
 ### Mozambique: 3 Established
 

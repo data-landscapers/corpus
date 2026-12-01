@@ -21,8 +21,8 @@ The African Union's interoperability framework asks that a national ID system ha
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 17 |
-| 3 Established | 35 |
+| 4 Operating | 13 |
+| 3 Established | 39 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -53,13 +53,6 @@ The national ID system issued each number after biometric deduplication in 2026;
 - SIGPTS assigns a unique National Identification Number to registered individuals after enrolment and deduplication, per We are Tech ([source, 2026-09-24](https://www.wearetech.africa/en/fils-uk/news/tech/chad-n-djamena-launches-civil-registry-digitization-drive)).
 - The system launched in 2020 able to deduplicate biometrics against a database of 15 million people within 10 seconds, per ChadInfos ([source, 2020](https://www.biometricupdate.com/202505/chad-issues-biometric-ids-to-thousands-of-refugees-with-idemia-tech-unhcrs-help)).
 
-### Congo: 4 Operating
-
-The national ID system took iris and fingerprints to stop duplicates in 2025; no certification or audit is known.
-
-- The ministry says enrolment in the new NIU takes iris and fingerprint data in person, and the finance minister says the aim is to limit duplicates and fraud ([source, 2025-10-23](https://www.finances.gouv.cg/en/node/4803)).
-- The finance ministry says the modernised biometric NIU launched in August 2020 is issued to residents from age 6, with a database of over 600,000 natural persons, and card production relaunched in September 2025 ([source, 2025-10-23](https://www.finances.gouv.cg/en/node/4803)).
-
 ### Djibouti: 4 Operating
 
 The national ID system checked people by biometrics in 2026; no certification or audit is known.
@@ -86,28 +79,6 @@ The national ID system checked people by biometrics in 2024; no certification or
 
 - Semlex says the identity card system is based on biometric enrolment and a deduplication system that assigns a unique identity number ([source, 2024-07-01](https://www.semlex.com/en/2024/07/01/nouveau-centre-denrolement-a-bissau/)).
 - Semlex says Guinea-Bissau's identity card system issues a unique identity number to each citizen through biometric enrolment, with cards delivered in 48 hours in the capital and 7 days elsewhere ([source, 2024-07-01](https://www.semlex.com/en/2024/07/01/nouveau-centre-denrolement-a-bissau/)).
-
-### Kenya: 4 Operating
-
-The national ID system checked people by biometrics in 2026; no certification or audit is known.
-
-- The Elephant says AFIS confirms fingerprint biometrics and detects duplicate or fraudulent registrations when ID applications are processed; an upgrade to ABIS adding face and iris is under way ([source, 2026-05](https://www.theelephant.info/investigations/2026/05/28/project-profile-the-in-between-lives-of-the-double-registered/)).
-- The deck lists AFIS deduplication infrastructure and biometric enrolment in the identity lifecycle, with two fingerprints held on the card chip ([source, 2026-05](https://id4africa.com/2026/files/T1-1-3-Kenya-FINAL.pdf)).
-- National Registration Bureau secretary Gilbert Kitiyo said over 600,000 people without IDs have been registered since extra vetting in border counties ended, with first-time applications free ([source, 2026-09-17](https://radiogeneration.co.ke/news/114038/600000-secure-ids-after-government-drops-extra-vetting-in-border-counties)).
-
-### Madagascar: 4 Operating
-
-The national ID system checked people by biometrics in 2026; no certification or audit is known.
-
-- The World Bank says teams collect fingerprints and iris scans, and identity is confirmed against a de-duplicated biometric database ([source, 2026-06-10](https://www.worldbank.org/en/news/feature/2026/07/01/no-longer-invisible-unlocking-legal-identity-for-millions-in-madagascar)).
-- The programme captures fingerprints, facial recognition and iris scans to ensure the uniqueness of each record and eliminate duplicate identities, TechAfrica News reports ([source, 2026-01-27](https://techafricanews.com/2026/01/30/national-biometric-enrolment-begins-paving-way-for-digital-inclusion-in-madagascar/)).
-
-### Niger: 4 Operating
-
-The national ID system checked people by biometrics in 2026; no certification or audit is known.
-
-- Enrolment captures fingerprints, face, voice and iris to build a digital model that the authorities say prevents identity theft and guarantees each citizen's uniqueness ([source, 2026-04-25](https://anp.ne/niger-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-niamey/)).
-- Niger opened enrolment for the biometric national identity card CNIB AES in Agadez, collecting fingerprints and biometrics locally and sending files to Niamey for printing, with a five-year validity, per the Journal du Niger ([source, 2026-09-15](https://www.journalduniger.com/agadez-lancement-enrolement-carte-identite-biometrique-cnib-aes/)).
 
 ### Nigeria: 4 Operating
 
@@ -199,6 +170,13 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 - Al-Watwan reports that GenKey took over production of Comorian biometric documents, passports and national identity cards, on 31 March 2026 after Semlex held the concession from 2007 ([source, 2026-03-31](https://alwatwan.net/societe/production-de-documents-biom%C3%A9triques-genkey-succ%C3%A8de-officiellement-%C3%A0-semlex.html)).
 - Biometric Update reports Comoros selected GenKey to produce biometric passports and national ID cards, replacing Semlex, which produced biometric IDs from 2007; issuance suspended until 26 March 2026 during the change ([source, 2026-03](https://www.biometricupdate.com/202603/genkey-takes-over-biometric-passport-national-id-card-production-in-comoros)).
 
+### Congo: 3 Established
+
+The national ID system checked people by biometrics in 2026 but rests on no law in force.
+
+- The ministry says enrolment in the new NIU takes iris and fingerprint data in person, and the finance minister says the aim is to limit duplicates and fraud ([source, 2025-10-23](https://www.finances.gouv.cg/en/node/4803)).
+- The finance ministry says the modernised biometric NIU launched in August 2020 is issued to residents from age 6, with a database of over 600,000 natural persons, and card production relaunched in September 2025 ([source, 2025-10-23](https://www.finances.gouv.cg/en/node/4803)).
+
 ### Cote d'Ivoire: 3 Established
 
 The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
@@ -255,11 +233,19 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 - Enrolment centres of the biometric civil status reform are operating in Guinea, with MGG as the state's technical partner, and users are being enrolled for biometric documents, which the authorities announced as free, per MGG ([source, 2026-07](https://www.infosbruts.com/etat-civil-biometrique-en-guinee-mgg-denonce-des-pratiques-de-racket-et-appelle-a-une-reaction-des-autorites/)).
 - ID Tech Wire reports that biometric national ID card enrolment, free for first-time applicants aged 16 and over, began in Sanoyah commune on MOSIP and TECH5 infrastructure ([source, 2026-03-02](https://idtechwire.com/guinea-launches-biometric-birth-certificates-in-sanoyah-in-civil-registry-modernization-push)).
 
+### Kenya: 3 Established
+
+The national ID system checked people by biometrics in 2026 but rests on no law in force.
+
+- The Elephant says AFIS confirms fingerprint biometrics and detects duplicate or fraudulent registrations when ID applications are processed; an upgrade to ABIS adding face and iris is under way ([source, 2026-05](https://www.theelephant.info/investigations/2026/05/28/project-profile-the-in-between-lives-of-the-double-registered/)).
+- The deck lists AFIS deduplication infrastructure and biometric enrolment in the identity lifecycle, with two fingerprints held on the card chip ([source, 2026-05](https://id4africa.com/2026/files/T1-1-3-Kenya-FINAL.pdf)).
+- National Registration Bureau secretary Gilbert Kitiyo said over 600,000 people without IDs have been registered since extra vetting in border counties ended, with first-time applications free ([source, 2026-09-17](https://radiogeneration.co.ke/news/114038/600000-secure-ids-after-government-drops-extra-vetting-in-border-counties)).
+
 ### Lesotho: 3 Established
 
 The national ID system was issuing unique numbers in 2025; no source found reports biometric checks.
 
-- The Post reports that Lesotho's national ID is valid for ten years, with IDs issued in 2014 due for renewal and the government producing IDs for new applicants ([source, 2024-10-31](https://www.thepost.co.ls/news/bid-to-make-ids-valid-for-life/)).
+- The Post reports that Lesotho's national ID is valid for ten years, with IDs issued in 2014 due for renewal and the government producing IDs for new applicants ([source, 2024-10-31](https://web.archive.org/web/20241101122602/https://www.thepost.co.ls/news/bid-to-make-ids-valid-for-life/)).
 - UNDP reports Home Affairs says it has registered 95% of targeted citizens, approaching 1.4 million, capturing ten fingerprints and a photo, with charge-free ID issuance and continuous data update ([source, 2023-12-21](https://www.undp.org/sites/g/files/zskgke326/files/2024-01/web-site_article_on_vr_conference.pdf)).
 
 ### Liberia: 3 Established
@@ -277,6 +263,13 @@ Libya's national number is issued to all nationals; no biometric deduplication i
 - The Civil Registry Authority issues a unique National ID Number to all Libyan nationals, needed for a SIM, passport, bank account or vote; the Libya Herald also recalls a leaked estimate of 250,000-700,000 fake numbers ([source, 2024-09-06](https://libyaherald.com/2024/09/pm-aldabaiba-follows-up-on-intilaqa-project-for-matching-civil-registry-electronic-data-with-paper-records)).
 - The Attorney General's Office says a review found 315,385 National Numbers granted contrary to legislation and 8,662 National Numbers suspended, showing the national number system in operation ([source, 2026-10-15](https://alwasat.ly/news/481677)).
 - Libya's Attorney General Al-Siddiq Al-Sour said a review found more than 315,000 national identification numbers issued unlawfully, with 8,662 numbers suspended ([source, 2026-10-13](https://libyaobserver.ly/news/libyas-attorney-general-reveals-315000-unlawfully-issued-national-id-numbers-citizenship-data)).
+
+### Madagascar: 3 Established
+
+The national ID system checked people by biometrics in 2026 but rests on no law in force.
+
+- The World Bank says teams collect fingerprints and iris scans, and identity is confirmed against a de-duplicated biometric database ([source, 2026-06-10](https://www.worldbank.org/en/news/feature/2026/07/01/no-longer-invisible-unlocking-legal-identity-for-millions-in-madagascar)).
+- The programme captures fingerprints, facial recognition and iris scans to ensure the uniqueness of each record and eliminate duplicate identities, TechAfrica News reports ([source, 2026-01-27](https://techafricanews.com/2026/01/30/national-biometric-enrolment-begins-paving-way-for-digital-inclusion-in-madagascar/)).
 
 ### Malawi: 3 Established
 
@@ -326,6 +319,13 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 
 - The Ministry of Home Affairs says the new electronic ID card is being rolled out nationwide and issued free to first-time applicants and renewals ([source, 2026-07-29](https://www.namibian.com.na/ministry-of-home-affairs-clarifies-e-id-costs/)).
 - Existing identity cards stay legally valid until withdrawn by gazette, and the E-ID is built on the national population register ([source, 2026-07-25](https://informante.web.na/?p=398234)).
+
+### Niger: 3 Established
+
+The national ID system checked people by biometrics in 2026 but rests on no law in force.
+
+- Enrolment captures fingerprints, face, voice and iris to build a digital model that the authorities say prevents identity theft and guarantees each citizen's uniqueness ([source, 2026-04-25](https://anp.ne/niger-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-niamey/)).
+- Niger opened enrolment for the biometric national identity card CNIB AES in Agadez, collecting fingerprints and biometrics locally and sending files to Niamey for printing, with a five-year validity, per the Journal du Niger ([source, 2026-09-15](https://www.journalduniger.com/agadez-lancement-enrolement-carte-identite-biometrique-cnib-aes/)).
 
 ### Rwanda: 3 Established
 

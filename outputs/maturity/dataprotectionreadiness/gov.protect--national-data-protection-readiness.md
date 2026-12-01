@@ -299,9 +299,9 @@ A data protection law is in force; the authority it creates has not been appoint
 
 A 2015 law is in force and its authority was sworn in during August 2025; no ruling against an organisation is known.
 
-- The CMIL's procedures manual (initial version following its deliberation of 17 October 2025) states that it turns the obligations of Loi n°2014-038 of 9 January 2015 on the protection of personal data and its implementing texts into practical procedures, treating the law as the operative legal basis ([source, 2025-10-17](https://digital.gov.mg/wp-content/uploads/2025/12/manuel-procedures-cmil-03-dec-2025.pdf)).
+- The CMIL's procedures manual (initial version following its deliberation of 17 October 2025) states that it turns the obligations of Loi n°2014-038 of 9 January 2015 on the protection of personal data and its implementing texts into practical procedures, treating the law as the operative legal basis ([source, 2025-10-17](https://web.archive.org/web/20260116124528/https://digital.gov.mg/wp-content/uploads/2025/12/manuel-procedures-cmil-03-dec-2025.pdf)).
 - The African Union's status list of 2 February 2026 records that Madagascar ratified or acceded to the Malabo Convention on 2025-07-17 and deposited its instrument on 2025-09-15 ([source, 2025-07-17](https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf)).
-- The Unité de Gouvernance Digitale announcement says the Commission Malagasy de l'Informatique et des Libertés (CMIL) is now effectively in place after years in which no fully operational authority existed despite the legal framework; the announcement is dated 2026-03-27 and gives no event date ([source, 2026-03-27](https://digital.gov.mg/en/2026/03/27/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar/)).
+- The Unité de Gouvernance Digitale announcement says the Commission Malagasy de l'Informatique et des Libertés (CMIL) is now effectively in place after years in which no fully operational authority existed despite the legal framework; the announcement is dated 2026-03-27 and gives no event date ([source, 2026-03-27](https://web.archive.org/web/20260720222259/https://digital.gov.mg/en/2026/03/27/rapport-annuel-sur-la-confidentialiteet-la-protection-des-donnees-a-madagascar/)).
 
 ### Niger: 3 Established
 

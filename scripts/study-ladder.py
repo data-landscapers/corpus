@@ -7,7 +7,7 @@ r"""study-ladder.py — a maturity study's ladder, counted: the one entry point 
 The ladder is data where it can be (`maturity/documentation/ladders-as-data.md`). The `ladder`
 block of `maturity/{id}/study.json` names its `counter`:
 
-- `first` — `study_first_ladder.py` counts the study's questions and aspects; the block carries
+- `first` — `study_first_ladder.py` counts the ladder's answers and aspects; the block carries
   `sub`, `gaps` (one line a stage), `empty` and `unplaced`, the texts a cell takes when nothing
   answers or nothing places;
 - `figure` — `study_figure.py` counts a measure the reference file holds, from its own table;

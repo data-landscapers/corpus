@@ -150,7 +150,7 @@ Angola's central bank authorised payment service providers in 2026 and runs the 
 The central bank oversaw a national payment switch in 2026; live participation in PAPSS is not on record.
 
 - The BCEAO operates PI-SPI, the interoperable instant payment platform now connecting banks, microfinance institutions, e-money issuers and payment institutions across the eight UEMOA countries, 24/7 ([source, 2026-05-29](https://www.lanation.bj/numerique/plateforme-interoperable-du-systeme-de-paiement-instantane-banques-et-mobile-money-desormais-interconnectes-a-100-dans-luemoa)).
-- BCEAO launched PI-SPI on 30 September 2025, a 24/7 interoperable instant payment platform for the UEMOA, and reports 80 participants connected on 2 April 2026 (communique) ([source, 2026-04-02](https://bceao.int/fr/communique-presse/connexion-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi-de)).
+- BCEAO launched PI-SPI on 30 September 2025, a 24/7 interoperable instant payment platform for the UEMOA, and reports 80 participants connected on 2 April 2026 (communique) ([source, 2026-04-02](https://web.archive.org/web/20260403115603/https://bceao.int/fr/communique-presse/connexion-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi-de)).
 
 ### Burkina Faso: 4 Operating
 

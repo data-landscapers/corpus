@@ -28,11 +28,16 @@ The unit checks also run under `report-render.py --check`.
   R  lookups (estate)  every assessed indicator has one norms row and five rubric rows
   T  frame count       no frame count (117, 121, 123) as a number in any script's logic
   U  history           outputs/reports/maturity-history.csv equals its rebuild from the editions
-  V  implications      (listed, never failing) cells that break a rule in
+  V  implications      cells that break a rule in
                        `lookups/indicator-implications.csv`: where one indicator stands at or
                        above its stage, another should stand at or above its own (R184). A rule
                        Bill strikes (`status` struck) is skipped; a draft or kept one is listed.
-                       A broken rule is a cell pair to look at, not an error: either may be wrong.
+                       A broken rule is a cell pair to look at: either cell may be wrong. It fails
+                       since the last break was settled (housekeeping 102, 2026-12-01).
+                       A `then` cell with no stage is not a break: restaging it would invent
+                       evidence (Bill, bill-notes 194). A pair in
+                       `lookups/indicator-implication-exceptions.csv` is a real exception and is
+                       skipped (bill-notes 200); one that no longer breaks is listed, to strike.
 
 Some §11 checks are not here yet, because they check outputs that do not exist yet: no count
 crossing kinds, published counts matching the lookups, and status/assessment agreement. They
@@ -205,15 +210,17 @@ TITLE = {"U": "history", "N": "stage domain", "O": "stability", "P": "citation",
 
 
 IMPLICATIONS = HERE.parent / "lookups" / "indicator-implications.csv"
+EXCEPTIONS = HERE.parent / "lookups" / "indicator-implication-exceptions.csv"
 
 
 def check_implications(root: Path = HERE.parent) -> list[str]:
     """Every country whose cells break an unstruck rule, against the current assessments in
-    `outputs/maturity/*/assessment.csv`. A `then` cell with no stage is listed too: the rule
-    says evidence should exist."""
+    `outputs/maturity/*/assessment.csv`. A `then` cell with no stage is not a break (bill-notes
+    194); a named exception is skipped, and one that no longer breaks is listed to strike."""
     import csv
     rules = [r for r in csv.DictReader(open(IMPLICATIONS, encoding="utf-8-sig"))
              if r["status"].strip() != "struck"] if IMPLICATIONS.exists() else []
+    excepted = {(r["rule"], r["iso3"]) for r in csv.DictReader(open(EXCEPTIONS, encoding="utf-8-sig"))}         if EXCEPTIONS.exists() else set()
     stage = {}
     for f in (root / "outputs" / "maturity").glob("*/assessment.csv"):
         for r in csv.DictReader(open(f, encoding="utf-8-sig")):
@@ -225,9 +232,15 @@ def check_implications(root: Path = HERE.parent) -> list[str]:
             if ind != rule["if_indicator"] or not st.isdigit() or int(st) < hi:
                 continue
             then = stage.get((iso, rule["then_indicator"]), "")
-            if not then.isdigit() or int(then) < lo:
-                out.append(f"{rule['rule']} {iso}: {ind.split('--')[1]} {st} but "
-                           f"{rule['then_indicator'].split('--')[1]} {then or 'unstaged'} (wants {lo}+)")
+            if not then.isdigit() or int(then) >= lo:
+                continue
+            if (rule["rule"], iso) in excepted:
+                excepted.discard((rule["rule"], iso))
+                continue
+            out.append(f"{rule['rule']} {iso}: {ind.split('--')[1]} {st} but "
+                       f"{rule['then_indicator'].split('--')[1]} {then} (wants {lo}+)")
+    out += [f"{r} {iso}: named an exception but no longer breaks its rule; strike it from "
+            f"{EXCEPTIONS.name}" for r, iso in sorted(excepted)]
     return out
 
 
@@ -272,10 +285,7 @@ def main(argv=None) -> int:
     rc |= report("R", check_lookups())
     rc |= report("T", check_frame_count())
     rc |= report("U", check_history())
-    broken = check_implications()          # listed, never failing (R184)
-    print(f"check V ({TITLE['V']}): {len(broken)} cell pair(s) break an unstruck rule")
-    for p in broken:
-        print(f"     {p}")
+    rc |= report("V", check_implications())
     return rc
 
 

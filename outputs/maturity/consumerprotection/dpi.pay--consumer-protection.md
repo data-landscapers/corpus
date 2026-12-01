@@ -227,7 +227,7 @@ Consumer-protection rules for digital finance were in force in 2026; no source f
 Consumer-protection rules for digital finance were in force in 2026; no source found reports a complaints body.
 
 - Radio Yei reports that consumer protection rules have taken effect in South Sudan under the amended Electronic Money Regulation, covering banks and non-bank e-money issuers, including availability, user notice of disruptions and record keeping ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
-- The Bank of South Sudan issued a notice covering consumer protection for banks, microfinance institutions and digital financial service providers, requiring clear fee and loan disclosure, complaint contacts and no harassment or fraudulent deductions ([source, 2025-09-29](https://jakony.com/digital-money-operators-face-new-security-and-reporting-rules/)).
+- The Bank of South Sudan issued a notice covering consumer protection for banks, microfinance institutions and digital financial service providers, requiring clear fee and loan disclosure, complaint contacts and no harassment or fraudulent deductions ([source, 2025-09-29](https://web.archive.org/web/20260121190258/https://jakony.com/digital-money-operators-face-new-security-and-reporting-rules/)).
 
 ### Tunisia: 3 Established
 

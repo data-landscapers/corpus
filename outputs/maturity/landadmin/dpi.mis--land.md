@@ -125,7 +125,7 @@ Land transactions were processed electronically in 2025; no source found reports
 
 Land transactions were processed electronically in 2026; no source found reports a link to survey maps or valuation.
 
-- The Ministry of Natural Resources and Energy says the Deeds Registry has computerised its land, debts and miscellaneous contract registers since 1995, updated daily as ownership changes hands, with scanned records on-line on a local network ([source, 2026-08-29](https://gov.sz/index.php/departments-sp-623334762/deeds)).
+- The Ministry of Natural Resources and Energy says the Deeds Registry has computerised its land, debts and miscellaneous contract registers since 1995, updated daily as ownership changes hands, with scanned records on-line on a local network ([source, 2026-08-29](https://web.archive.org/web/20260605222630/https://www.gov.sz/index.php/departments-sp-623334762/deeds)).
 
 ### Ghana: 3 Established
 

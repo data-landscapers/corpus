@@ -101,3 +101,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-09,NGA,dpi.id--robustness-of-system,ladder,5,4,NGA-023;NGA-037;NGA-022,"Rung 5 needs the ID issued to the whole population (message 108): 121 million NINs, no share stated; 5 to 4"
 2026-11-10,KEN,dpi.id--robustness-of-system,fact,4,4,KEN-019;KEN-017;KEN-005,"KBC, Aug 2026: High Court halted the Maisha Card's introduction pending a petition; ID cards still issued, AFIS deduplication held, stays 4"
 2026-11-21,LBR,dpi.id--robustness-of-system,fact,3,3,LBR-029;LBR-008;LBR-005,"Nov 2026: registry holds about 740,000 records on the Techno Brain system; the OeSD concession meant to add deduplication is unratified and the House backed its rejection; 3 holds"
+2026-12-01,COG,dpi.id--robustness-of-system,ruling,4,3,COG-006;COG-005,Bill's ruling 198: legislation is essential to be robust; no law in force for the ID
+2026-12-01,KEN,dpi.id--robustness-of-system,ruling,4,3,KEN-019;KEN-017;KEN-005,Bill's ruling 198: legislation is essential to be robust; no law in force for the ID
+2026-12-01,MDG,dpi.id--robustness-of-system,ruling,4,3,MDG-008;MDG-015,Bill's ruling 198: legislation is essential to be robust; no law in force for the ID
+2026-12-01,NER,dpi.id--robustness-of-system,ruling,4,3,NER-025;NER-002,Bill's ruling 198: legislation is essential to be robust; no law in force for the ID

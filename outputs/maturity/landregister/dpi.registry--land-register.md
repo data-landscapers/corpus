@@ -125,7 +125,7 @@ A digital land register was in service for part of the country in 2025; no sourc
 
 A digital land register was in service for part of the country in 2026; no source found reports national coverage.
 
-- The Ministry's Deeds Registry page says that since 1995 the Registry has done away with manual land, debts and miscellaneous contract registers because the information is computerised and retrievable within seconds, with registers updated daily ([source, 2026-08-29](https://gov.sz/index.php/departments-sp-623334762/deeds)).
+- The Ministry's Deeds Registry page says that since 1995 the Registry has done away with manual land, debts and miscellaneous contract registers because the information is computerised and retrievable within seconds, with registers updated daily ([source, 2026-08-29](https://web.archive.org/web/20260605222630/https://www.gov.sz/index.php/departments-sp-623334762/deeds)).
 
 ### Ethiopia: 3 Established
 

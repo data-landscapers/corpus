@@ -51,6 +51,8 @@ Asked in order. Each is answered with a date and a link.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `corridor` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `regional` (`regional`) for 3 and `reported` (`reported`) for 4.
 
+- **Only live send-and-receive participation counts** *(Bill, 2026-12-01, message 202)*: banks reachable for incoming payments, with full participation still to come, do not answer the regional system question. Ethiopia's 28 banks reachable through PAPSS leave it at 3.
+
 ## 4. The norm
 
 The African Union's Digital Transformation Strategy and the Pan-African Payment and Settlement System aim at a single African payments area, with cross-border mobile money regulated and costs brought down. This study asks the four questions above; it does not measure a country against the norm.

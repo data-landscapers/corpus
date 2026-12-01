@@ -55,6 +55,8 @@ Asked in order. Each is answered with a date and a link.
 
 - **A body's own word is enough** *(Bill, message 168)*: a government body saying it uses AI counts toward question 3 though it names no system.
 
+- **One source must state several systems, and the systems must carry weight** *(Bill, 2026-12-01, message 203)*: two sources showing one tool each do not answer question 3, and a light tool such as a form checker counts for less than one doing heavy lifting. Mozambique's central bank chatbot and its registries' form checker leave it at 3.
+
 ## 4. The norm
 
 The Continental AI Strategy asks for AI adopted in the public sector under a governance framework, with innovation-friendly procurement and use cases shared and reported. This study asks the four questions above; it does not measure a country against the norm.

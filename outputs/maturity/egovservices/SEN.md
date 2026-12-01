@@ -8,6 +8,6 @@
 
 **Use published.** No count of users or applications through e-Senegal has been found. The nearest fact: [the presidency calls e-Senegal operational](<https://www.biometricupdate.com/202603/senegal-launches-digital-government-portal-to-ease-access-to-public-services>).
 
-***Also on file***. [ETAX](<https://www.dgid.sn/service/e-services/>); [MON ESPACE PERSO](<https://www.dgid.sn/service/e-services/>); [SEN-ETAFI](<https://www.dgid.sn/service/e-services/>).
+***Also on file***. [ETAX](<https://web.archive.org/web/20250421084021/https://www.dgid.sn/service/e-services/>); [MON ESPACE PERSO](<https://web.archive.org/web/20250421084021/https://www.dgid.sn/service/e-services/>); [SEN-ETAFI](<https://web.archive.org/web/20250421084021/https://www.dgid.sn/service/e-services/>).
 
 ***Not found***. Whether ten or more services can be completed online. How users sign in to e-Senegal. How many use it.

@@ -43,7 +43,7 @@ Cross-border digital payment volumes or costs were reported in 2025.
 Cross-border digital payment volumes or costs were reported in 2024.
 
 - MTN Mobile Money Benin says its customers can send and receive money through PI-SPI to authorised participants in the eight UEMOA countries from 2 November 2026 ([source, 2026-11-02](https://www.24haubenin.info/?Communique-de-MTN-Mobile-Money-Benin=)).
-- Benin is a UEMOA member state on PI-SPI, the regional instant payment platform operated by BCEAO, with 80 participants connected on 2 April 2026 ([source, 2026-04-02](https://bceao.int/fr/communique-presse/connexion-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi-de)).
+- Benin is a UEMOA member state on PI-SPI, the regional instant payment platform operated by BCEAO, with 80 participants connected on 2 April 2026 ([source, 2026-04-02](https://web.archive.org/web/20260403115603/https://bceao.int/fr/communique-presse/connexion-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi-de)).
 - Benin had 8 million intra-UEMOA cross-border transfer operations worth CFA 230 billion in 2024, an average of CFA 5,172, per the BCEAO ([source, 2024](https://www.lanation.bj/economie/finance-numerique-et-inclusion-plus-de-248-millions-de-comptes-momo-dans-luemoa)).
 
 ### Burkina Faso: 5 Mature

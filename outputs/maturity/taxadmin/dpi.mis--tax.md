@@ -91,7 +91,7 @@ In 2025 all income tax and GST returns were filed online, and taxes could be pai
 
 Online filing was mandatory or used by most taxpayers in 2025.
 
-- The OTR statistics page of 20 February 2026 puts the share of VAT returns filed online at 100% in 2025 for the DGE and DME directorates, and 26% for the DCIG/DOFAN/DOFR directorates ([source, 2025](https://www.otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
+- The OTR statistics page of 20 February 2026 puts the share of VAT returns filed online at 100% in 2025 for the DGE and DME directorates, and 26% for the DCIG/DOFAN/DOFR directorates ([source, 2025](https://web.archive.org/web/20260210160443/https://otr.tg/index.php/fr/impots/statistiques-performances/teledeclaration-et-telepaiement.html)).
 
 ### Benin: 4 Operating
 

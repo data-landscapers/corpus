@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy asks for interoperable e-mon
 | 2 Starting | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Interoperable | Yes to 3 |
-| 5 National switch | Yes to 4 |
+| 5 One switch | Yes to 4 |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 27 |
-| 4 Operating | 16 |
+| 5 Mature | 35 |
+| 4 Operating | 8 |
 | 3 Established | 11 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
@@ -44,6 +44,22 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 
 - Expansão reports Kwik, launched by the Banco Nacional de Angola in June 2023, carries instant transfers between banks and digital wallets, with Kz 557.4bn moved in the first half of 2026 ([source, 2026-06](https://www.expansao.co.ao/angola/detalhe/movimentos-entre-carteiras-digitais-valem-apenas-06-no-kwik-74789.html)).
 - KWiK, reported by EMIS, handled 3.14 million transfers worth 74.6 billion kwanzas in February 2026 across wallets and banks, with 12.3 million registered accounts ([source, 2026-02](https://angop.ao/noticias/economia/paypay-ultrapassa-1-6-milhoes-de-transferencias-mensais-no-kwik/)).
+
+### Benin: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- MTN, Moov Money and UBA Benin say transfers between wallets, other operators and banks run through PI-SPI from 2 November 2026 ([source, 2026-11-02](https://triomphemag.com/interoperabilite-du-mobile-money-au-benin-pi-spi-entre-en-vigueur-ce-qui-change-reellement-pour-les-utilisateurs-des-ce-2-novembre/)).
+- Transfers from banks can credit mobile money wallets in seconds and the reverse, in real time, via PI-SPI, which the article says now connects banks and mobile money 100% in UEMOA ([source, 2026-05-29](https://www.lanation.bj/numerique/plateforme-interoperable-du-systeme-de-paiement-instantane-banques-et-mobile-money-desormais-interconnectes-a-100-dans-luemoa)).
+- BCEAO reports 80 participants connected to PI-SPI on 2 April 2026: 59 banks, 9 e-money institutions, 11 microfinance institutions and 1 payment institution, on one interoperable platform ([source, 2026-04-02](https://web.archive.org/web/20260403115603/https://bceao.int/fr/communique-presse/connexion-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi-de)).
+
+### Burkina Faso: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- Through PI-SPI, transfers in Burkina Faso run between banks, financial institutions and e-money operators, 24 hours a day, 7 days a week; nine institutions including Orange Money are authorised as of 24 February 2026 ([source, 2026-02-24](https://lefaso.net/spip.php?article144889)).
+- Burkina24 reports Max It is interconnected with almost all the country's banks for transfers between bank accounts and Orange Money accounts, per Orange's Abdramane Diallo ([source, 2026-09-18](https://burkina24.com/2026/09/21/orange-burkina-faso-lance-la-nouvelle-version-de-son-application-max-it/)).
+- leFaso.net reports that the BCEAO's PI-SPI interoperable instant payment platform, launched 30 September 2025, connects banks, e-money institutions and payment institutions, with 80 connected by 24 June 2026 ([source, 2026-06-24](https://lefaso.net/spip.php?article147670)).
 
 ### Burundi: 5 Mature
 
@@ -82,6 +98,14 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including the Republic of Congo ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
+
+### Cote d'Ivoire: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- Launch Base Africa reports that from 2 November 2026 interoperable e-money transfers in the WAEMU, including in Cote d'Ivoire, are mandated to route through the BCEAO's PI-SPI, with users reporting Orange Money to Wave and bank-to-wallet transfers through it ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
+- The article says SimoCash lets funds move directly from one mobile money operator to another, Orange Money being named as one ([source, 2026-07-29](https://www.wearetech.africa/fr/fils/tech-stars/avec-simocash-l-ivoirien-wilfried-kouame-interconnecte-les-reseaux-d-argent-mobile)).
+- Fraternite Matin reports PI-SPI, launched by the BCEAO on 30 September 2025, lets users transfer instantly between bank accounts, mobile money wallets and microfinance accounts, with 80 institutions connected ([source, 2025-09-30](https://www.fratmat.info/article/2641755/economie/uemoa-linteroperabilite-des-paiements-devient-obligatoire-des-le-30-juin-2026)).
 
 ### Egypt: 5 Mature
 
@@ -137,6 +161,13 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 - AGUIDUTEN described NimbaPay as the national instant payment platform connecting banks, e-money institutions and microfinance institutions, launched with the central bank and Guineenne de Monetique ([source, 2026-07-26](https://focusguinee.info/2026/07/26/laguiduten-salue-le-lancement-de-nimbapay-la-plateforme-nationale-de-paiement-instantane/)).
 - The document describes NimbaPay as Guinea's national instant payment system connecting banks and electronic money institutions, launched on 23 July 2026 ([source, 2026-07-23](https://www.itnewsafrica.com/2026/07/guinea-launches-nimbapay-opening-a-new-era-of-instant-and-inclusive-digital-payments/)).
 
+### Guinea-Bissau: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- The BCEAO list shows banks and Orange Money Guinea-Bissau, a mobile money provider, authorised on PI-SPI in Guinea-Bissau ([source, 2026-09-30](https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf)).
+- BCEAO says interoperable e-money transactions in UEMOA, which includes Guinea-Bissau, go through PI-SPI, with 175 connected participants including banks, e-money issuers and payment institutions ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
+
 ### Lesotho: 5 Mature
 
 A national switch connected mobile money wallets and bank accounts in 2025.
@@ -149,6 +180,14 @@ A national switch connected mobile money wallets and bank accounts in 2025.
 A national switch connected mobile money wallets and bank accounts in 2025.
 
 - The Bankers Association of Malawi's chief executive says the National Switch connects banks and wallets for transfers in both directions ([source, 2025-07](https://mwnation.com/banks-respond-to-digital-services-demand-bam/)).
+
+### Mali: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- Mali's wallet-to-bank and wallet-to-wallet transfers run through PI-SPI from 2 November 2026, with Orange Money and BNDA customers named as using it, per APA ([source, 2026-11-02](https://fr.apanews.net/business/mali-nouvelles-regles-pour-les-transferts-numeriques/)).
+- BCEAO says interoperable e-money transactions in UEMOA, which includes Mali, go through PI-SPI, with 175 connected participants including banks, e-money issuers and payment institutions ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
+- The BCEAO list shows banks and mobile money providers in Mali authorised together on PI-SPI ([source, 2026-09-30](https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf)).
 
 ### Mauritania: 5 Mature
 
@@ -171,6 +210,14 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 - Metix, in production since March 2026 and run by SIMO, integrates banks, microbanks and electronic money institutions, with participation by digital wallet operators mandatory, and processes over 11,000 transfers a day ([source, 2026-07-30](https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/)).
 - Notice 2/GBM/2026 requires institutions to connect to the National Single Network, which centralises card, terminal and digital-channel processing, as a condition for offering electronic payment services including mobile financial services ([source, 2026-06-02](https://clubofmozambique.com/news/mozambique-financial-institutions-have-60-minutes-to-report-failures/)).
 
+### Niger: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- L'Oeil du Sahel says the BCEAO lists 13 participants in Niger authorised to open PI-SPI services to the public, eleven banks plus Airtel Money Niger and i-FUTUR, as of 30 September 2026 ([source, 2026-09-30](https://oeildusahel.com/pi-spi-mobile-money-impact-economique-aes/)).
+- BCEAO says interoperable e-money transactions in UEMOA, which includes Niger, go through PI-SPI, with 175 connected participants including banks, e-money issuers and payment institutions ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
+- BCEAO says PI-SPI allows account-to-account transfers between different types of accounts in the UMOA, which had 81 e-money initiatives at the end of 2025 ([source, 2026-09-15](https://www.lesahel.org/digitalisation-et-services-financiers-numeriques-de-la-bceao-renforcer-linclusion-financiere-la-modernisation-des-services-financiers-et-la-resilience-du-systeme-financier-de-l/)).
+
 ### Nigeria: 5 Mature
 
 A national switch connected mobile money wallets and bank accounts in 2026.
@@ -183,6 +230,14 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 
 - The document says Rwanda made eKash its national instant payment system in July 2026, connecting banks and mobile-money platforms through a common payment infrastructure ([source, 2026-07](https://www.ktpress.rw/2026/09/central-bank-takes-aim-at-cash-as-92-still-rely-on-it/)).
 - NBR calls eKash Rwanda's national instant payment system, reached through banks and mobile money providers, launched nationwide on 14 July 2026 ([source, 2026-07-14](https://www.bnr.rw/documents/Press_Release-_Update_on_the_Performance_of_eKash_Aug_2026.pdf)).
+
+### Senegal: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- Le Soleil reports transfers between bank accounts and e-money wallets in Senegal run through PI-SPI, instant and interoperable, replacing banks' Bank to Wallet services from 2 November 2026 ([source, 2026-11-02](https://lesoleil.sn/actualites/economie/bank-to-wallet-et-wallet-to-bank-la-bceao-chamboule-les-regles-du-jeu/)).
+- PI-SPI, the BCEAO's instant payment platform, allows instant transfers and payments between banks, e-money institutions and payment institutions, and Wave was authorised on it for Senegal on 30 September 2026 ([source, 2026-09-30](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)).
+- PI-SPI, in service since 30 September 2025, enables transfers and payments between accounts at banks, e-money institutions, microfinance institutions and payment institutions, including by interoperable QR code; 80 participants were connected at 24 June 2026 ([source, 2026-06-24](https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html)).
 
 ### Sierra Leone: 5 Mature
 
@@ -203,18 +258,19 @@ A national switch connected mobile money wallets and bank accounts in 2025.
 
 - The Tanzania Instant Payment System, a national system, connects 47 financial service providers including for bank-to-wallet transfers, per the report ([source, 2025](https://ippmedia.co.tz/the-guardian/business/read/tanzanias-financial-inclusion-expands-but-usage-gap-is-becoming-the-next-challenge-2026-07-28-120905)).
 
+### Togo: 5 Mature
+
+PI-SPI, the BCEAO's regional switch, connected mobile money wallets and bank accounts in 2026.
+
+- PI-SPI allows instant transfers between different providers including banks and e-money issuers, and is mandatory for interoperable person-to-person e-money since 2 November 2026, per TogoTimes ([source, 2026-11-02](https://togotimes.info/paiements-numeriques-le-togo-accelere-vers-linstantane/)).
+- leFaso.net reports that the BCEAO's PI-SPI interoperable instant payment platform, launched 30 September 2025, connects banks, e-money institutions and payment institutions, with 80 connected by 24 June 2026 ([source, 2026-06-24](https://lefaso.net/spip.php?article147670)).
+- Mixx users can send and receive money between mobile wallets, banks and microfinance institutions in the eight UEMOA countries through the BCEAO's PI-SPI platform, with an interoperable merchant QR code ([source, 2026-04-14](https://www.togofirst.com/fr/finance/1404-18708-mixx-togo-lance-les-paiements-et-virements-instantanes-dans-luemoa-via-la-plateforme-pi-spi)).
+
 ### Zambia: 5 Mature
 
 A national switch connected mobile money wallets and bank accounts in 2026.
 
 - The National Financial Switch connects banks, non-bank financial institutions, payment service providers, fintechs and mobile money operators, per ITWeb quoting a Sybrin manager ([source, 2026-07-27](https://www.itweb.co.za/article/from-rails-to-routine/dgp45vaB8nQ7X9l8)).
-
-### Benin: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- Transfers from banks can credit mobile money wallets in seconds and the reverse, in real time, via PI-SPI, which the article says now connects banks and mobile money 100% in UEMOA ([source, 2026-05-29](https://www.lanation.bj/numerique/plateforme-interoperable-du-systeme-de-paiement-instantane-banques-et-mobile-money-desormais-interconnectes-a-100-dans-luemoa)).
-- BCEAO reports 80 participants connected to PI-SPI on 2 April 2026: 59 banks, 9 e-money institutions, 11 microfinance institutions and 1 payment institution, on one interoperable platform ([source, 2026-04-02](https://bceao.int/fr/communique-presse/connexion-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi-de)).
 
 ### Botswana: 4 Operating
 
@@ -222,33 +278,12 @@ Payments between mobile money providers or with banks were in service in 2025; n
 
 - The article states mobile money in Botswana is now interoperable with traditional bank accounts ([source, 2025-03-13](https://thevoicebw.com/mobile-money-madness/)).
 
-### Burkina Faso: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- Burkina24 reports Max It is interconnected with almost all the country's banks for transfers between bank accounts and Orange Money accounts, per Orange's Abdramane Diallo ([source, 2026-09-18](https://burkina24.com/2026/09/21/orange-burkina-faso-lance-la-nouvelle-version-de-son-application-max-it/)).
-- leFaso.net reports that the BCEAO's PI-SPI interoperable instant payment platform, launched 30 September 2025, connects banks, e-money institutions and payment institutions, with 80 connected by 24 June 2026 ([source, 2026-06-24](https://lefaso.net/spip.php?article147670)).
-
-### Cote d'Ivoire: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- The article says SimoCash lets funds move directly from one mobile money operator to another, Orange Money being named as one ([source, 2026-07-29](https://www.wearetech.africa/fr/fils/tech-stars/avec-simocash-l-ivoirien-wilfried-kouame-interconnecte-les-reseaux-d-argent-mobile)).
-- Fraternite Matin reports PI-SPI, launched by the BCEAO on 30 September 2025, lets users transfer instantly between bank accounts, mobile money wallets and microfinance accounts, with 80 institutions connected ([source, 2025-09-30](https://www.fratmat.info/article/2641755/economie/uemoa-linteroperabilite-des-paiements-devient-obligatoire-des-le-30-juin-2026)).
-
 ### DR Congo: 4 Operating
 
 Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
 
 - About $88 million has been channelled into the formal banking sector through wallet-to-bank transfers over the past year, according to Vodacom Congo's CEO ([source, 2026-04-03](https://techreviewafrica.com/news/4723/vodacom-congo-calls-for-integrated-financial-ecosystem-to-enhance-inclusion-in-drc)).
 - Onafriq supported the Visa Pay launch in the DRC in Q4 2025, which it says brings interoperability between mobile money and card networks at scale ([source, 2025](https://www.connectingafrica.com/financial-inclusion/how-onafriq-is-growing-digital-finance-amid-uncertainty-in-drc)).
-
-### Guinea-Bissau: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- BCEAO says interoperable e-money transactions in UEMOA, which includes Guinea-Bissau, go through PI-SPI, with 175 connected participants including banks, e-money issuers and payment institutions ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
-- The BCEAO list shows banks and Orange Money Guinea-Bissau, a mobile money provider, authorised on PI-SPI in Guinea-Bissau ([source, 2026-09-30](https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf)).
 
 ### Kenya: 4 Operating
 
@@ -273,40 +308,12 @@ Payments between mobile money providers or with banks were in service in 2026; n
 - Gasy Money users can transfer money to another Gasy Money account, a bank account or Airtel Money, per Newsmada ([source, 2026-09-21](https://newsmada.com/2026/09/21/gasy-money-bgfibank-madagascar-reinvente-le-mobile-banking/)).
 - BGFIBank Madagasikara's Gasy Money app, presented on a Friday before 22 September 2026, currently allows national money transfers in partnership with the country's mobile phone operators, for bank clients, other banks' clients and people without an account ([source, 2026-09-18](https://midi-madagasikara.mg/mobile-banking-gasy-money-entre-dans-la-course-de-la-finance-digitale/)).
 
-### Mali: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- BCEAO says interoperable e-money transactions in UEMOA, which includes Mali, go through PI-SPI, with 175 connected participants including banks, e-money issuers and payment institutions ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
-- The BCEAO list shows banks and mobile money providers in Mali authorised together on PI-SPI ([source, 2026-09-30](https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf)).
-
-### Niger: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- BCEAO says interoperable e-money transactions in UEMOA, which includes Niger, go through PI-SPI, with 175 connected participants including banks, e-money issuers and payment institutions ([source, 2026-09](https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout)).
-- BCEAO says PI-SPI allows account-to-account transfers between different types of accounts in the UMOA, which had 81 e-money initiatives at the end of 2025 ([source, 2026-09-15](https://www.lesahel.org/digitalisation-et-services-financiers-numeriques-de-la-bceao-renforcer-linclusion-financiere-la-modernisation-des-services-financiers-et-la-resilience-du-systeme-financier-de-l/)).
-
-### Senegal: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- PI-SPI, the BCEAO's instant payment platform, allows instant transfers and payments between banks, e-money institutions and payment institutions, and Wave was authorised on it for Senegal on 30 September 2026 ([source, 2026-09-30](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)).
-- PI-SPI, in service since 30 September 2025, enables transfers and payments between accounts at banks, e-money institutions, microfinance institutions and payment institutions, including by interoperable QR code; 80 participants were connected at 24 June 2026 ([source, 2026-06-24](https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html)).
-
 ### Sudan: 4 Operating
 
 Wallet users could send money to and from all banks in 2026; whether a national switch joins wallets and banks is not known.
 
 - Sudani Fintech says Sah users can transfer to and from all banks in Sudan using the BBAN ([source, 2026-04-14](https://www.sudatel.sd/en/news-and-announcement/sudani-fintech-launches-sah-platform/)).
 - Sudan Horizon says the BBAN service lets Bede wallet users send and receive funds across all Sudanese banks ([source, 2026-10-13](https://sudanhorizon.com/bede-sudan-launches-bban-service-to-strengthen-banking-integration-and-expand-digital-transaction/)).
-
-### Togo: 4 Operating
-
-Payments between mobile money providers or with banks were in service in 2026; no source found reports a national switch.
-
-- leFaso.net reports that the BCEAO's PI-SPI interoperable instant payment platform, launched 30 September 2025, connects banks, e-money institutions and payment institutions, with 80 connected by 24 June 2026 ([source, 2026-06-24](https://lefaso.net/spip.php?article147670)).
-- Mixx users can send and receive money between mobile wallets, banks and microfinance institutions in the eight UEMOA countries through the BCEAO's PI-SPI platform, with an interoperable merchant QR code ([source, 2026-04-14](https://www.togofirst.com/fr/finance/1404-18708-mixx-togo-lance-les-paiements-et-virements-instantanes-dans-luemoa-via-la-plateforme-pi-spi)).
 
 ### Uganda: 4 Operating
 

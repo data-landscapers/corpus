@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "robustness",
-      "stage": "4",
+      "stage": "3",
       "system": "inservice",
       "biometric": "checked",
       "assurance": "",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-019;KEN-017;KEN-005",
-      "gaps": "No source found since October 2023 reports a certification, audit or assurance level for the system.",
-      "note": "Stage 4: in May 2026 Kenya's Maisha system runs on AFIS, which detects duplicate registrations from fingerprints when ID applications are processed. An August 2026 High Court order halting the Maisha Card pending a petition does not stop the national ID system, which was issuing cards in November 2026; no certification, audit or assurance level is held, so stage 5 is not met.",
-      "as_at": "2026-11-10"
+      "gaps": "No law in force is found that sets up the national ID system, which stage 4 needs.",
+      "note": "Ruling 198 (Bill, 2026-12-01): legislation is essential to be robust, so stage 4 needs a law in force for the ID. The system checks people by biometrics, but it rests on an executive order, the 1947 Act not being its law. Stage 3.",
+      "as_at": "2026-12-01"
     }
   ]
 }

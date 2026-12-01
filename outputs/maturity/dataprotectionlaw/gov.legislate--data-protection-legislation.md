@@ -418,7 +418,7 @@ Madagascar has a data protection law of 2015 and an authority seated in 2025; no
 *Malabo ratified; Advancing.*
 
 - The CMIL annual report says Law no. 2014-038 on personal data protection was adopted at the end of 2014 and promulgated on 9 January 2015, and treats it as the existing law, long largely unapplied ([source, 2015-01-09](https://drive.google.com/file/d/11XR_I-6z6Y28qnrEjHABu3SOIbjWy6yW/view)).
-- The CMIL's procedures manual (initial version following its deliberation of 17 October 2025) states that it turns the obligations of Loi n°2014-038 of 9 January 2015 on the protection of personal data and its implementing texts into practical procedures, treating the law as the operative legal basis ([source, 2025-10-17](https://digital.gov.mg/wp-content/uploads/2025/12/manuel-procedures-cmil-03-dec-2025.pdf)).
+- The CMIL's procedures manual (initial version following its deliberation of 17 October 2025) states that it turns the obligations of Loi n°2014-038 of 9 January 2015 on the protection of personal data and its implementing texts into practical procedures, treating the law as the operative legal basis ([source, 2025-10-17](https://web.archive.org/web/20260116124528/https://digital.gov.mg/wp-content/uploads/2025/12/manuel-procedures-cmil-03-dec-2025.pdf)).
 
 ### Malawi: 3 Established
 

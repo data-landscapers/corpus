@@ -48,8 +48,8 @@ In 2026 the meteorology institute published a satellite bulletin every ten days;
 
 In 2025 the drought authority ran an early warning service using satellite data, with monthly bulletins; farmers reached are not known.
 
-- Kenya's National Drought Management Authority says it operates the Drought Early Warning System, which uses satellite imagery with ground stations to monitor rainfall, temperature and soil moisture and warn of drought ([source, 2025-08-29](https://ndma.go.ke/drought-information/)).
-- NDMA says it publishes monthly drought early warning bulletins giving drought status, drawing on satellite imagery among other data ([source, 2025-08-29](https://ndma.go.ke/drought-information/)).
+- Kenya's National Drought Management Authority says it operates the Drought Early Warning System, which uses satellite imagery with ground stations to monitor rainfall, temperature and soil moisture and warn of drought ([source, 2025-08-29](https://web.archive.org/web/20250916173149/https://ndma.go.ke/drought-information/)).
+- NDMA says it publishes monthly drought early warning bulletins giving drought status, drawing on satellite imagery among other data ([source, 2025-08-29](https://web.archive.org/web/20250916173149/https://ndma.go.ke/drought-information/)).
 
 ### Madagascar: 4 Operating
 
