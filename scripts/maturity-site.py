@@ -937,16 +937,18 @@ def movement_rows(data: dict, studies: list[dict]) -> list[dict]:
 def movement_page(csv_name: str, n: int, artefacts: str) -> str:
     name = html.escape(csv_name)
     about, panel = info("Maturity movement")
-    body = f"""  <div class="container">
-    <div class="report-head report-head--page mat-move-head" data-dt-above>
-    <header class="article-header">
-      <div class="article-header__crumb"><a href="../">Maturity Assessment</a></div>
-      {feedback("Maturity Assessment: Movement", f"{SITE_BASE}/maturity/movement/")}
+    # The head is the map page's, in the map's box (`.mat-move-wrap`), so the two titles sit alike.
+    body = f"""  <div class="mat-move-wrap">
+    <div class="report-head mat-move-head" data-dt-above>
+    <div class="mat-head">
       <div class="mat-titlebar">
-        <h1 class="article-header__title">Movement{about}</h1>
+        <h1 class="mat-title">Maturity Movement{about}</h1>
         <nav class="mat-tabs"><a href="../">Map</a></nav>
       </div>
-    </header>
+      <div class="mat-buttons">
+        {feedback("Maturity Assessment: Movement", f"{SITE_BASE}/maturity/movement/")}
+      </div>
+    </div>
     </div>
     {panel}
     <div class="dl-datatable"
@@ -969,7 +971,7 @@ def movement_page(csv_name: str, n: int, artefacts: str) -> str:
       </noscript>
     </div>
   </div>"""
-    return page(title="Movement — Maturity Assessment",
+    return page(title="Maturity Movement",
                 description="Every change of stage in the Maturity Assessment, with the evidence for it.",
                 canonical=f"{SITE_BASE}/maturity/movement/", depth=2, body=body, body_class="mat-movement-page",
                 sheets=("country.css", "datatable.css", "maturity.css"),

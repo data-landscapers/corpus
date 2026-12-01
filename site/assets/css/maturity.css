@@ -370,11 +370,12 @@
 .mat-movement-page .dl-datatable .dt-scroll-top { background: var(--accent); border-bottom-color: var(--accent); }
 
 /* Its head is tight, has no rule, and pins with the table's controls and column headers. */
-.mat-movement-page .mat-move-head { margin-bottom: 0; padding-bottom: .45rem; }
-.mat-movement-page .mat-move-head .article-header { border-bottom: none; margin-bottom: 0; padding: .45rem 0 0; }
-.mat-movement-page .mat-move-head .article-header__crumb { margin-bottom: .15rem; }
-.mat-movement-page .mat-move-head .article-header__title { margin-bottom: 0; }
-.mat-movement-page .mat-move-head > .article-header > .feedback-ask { display: block; }
+/* Its title sits where the map's does: `.mat-wrap`'s box and padding, `.mat-head`'s margins. The
+   wrap itself is full width so the table's breakout centres as before. */
+.mat-move-wrap { padding: 0 1.25rem; }
+.mat-move-wrap > :not(.dl-datatable) { max-width: calc(1440px - 2.5rem); margin-left: auto; margin-right: auto; }
+.mat-movement-page .mat-move-head { margin-bottom: 0; padding: .75rem 0 0; }
+.mat-movement-page .mat-move-head .mat-head { margin: .5rem 0 .75rem; }
 .mat-movement-page .dl-datatable { margin-top: 0; }
 /* Paper the full window width: the table beneath breaks out wider than the title. */
 .report-head-sticky .mat-movement-page .mat-move-head {
