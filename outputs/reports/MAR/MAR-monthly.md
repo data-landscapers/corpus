@@ -1,14 +1,14 @@
 ---
-title: Morocco — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Morocco — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: MAR
-ledger_rows: 54
+ledger_rows: 32
 not_held: 13
-record: 33c23a803948
+record: 0625c8443d44
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -31,8 +31,6 @@ record: 33c23a803948
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -40,125 +38,7 @@ record: 33c23a803948
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ministry of Artificial Intelligence, Digital Transformation and Administration Reform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco appoints Ahmed Rahhou as Minister of Artificial Intelligence, Digital Transformation and Administration Reform](https://techreviewafrica.com/news/7773/morocco-appoints-ahmed-rahhou-as-minister-of-artificial-intelligence-digital-transformation-and-administration-reform)** — Tech Review Africa, 16 October 2026
-
-King Mohammed VI swore in Ahmed Rahhou on 16 October 2026 as Minister of Artificial Intelligence, Digital Transformation and Administration Reform in Fatima Ezzahra El Mansouri's new government. He replaces Amal El Fallah Seghrouchni, and the new ministry brings AI, digital transformation and administrative reform under one portfolio.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[SM le Roi préside la cérémonie de nomination des membres du nouveau gouvernement](https://www.maroc.ma/fr/actualites/sm-le-roi-preside-la-ceremonie-de-nomination-des-membres-du-nouveau-gouvernement)** — Maroc.ma (Government of Morocco portal), 16 October 2026
-
-King Mohammed VI presided over the swearing-in of Morocco's new government at the Royal Palace in Rabat on 16 October 2026, according to the government portal. Ahmed Rahhou heads the ministry covering artificial intelligence and digital affairs, with Aicha Guellaa as delegated minister for administration reform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[مرسوم رقم 2.26.831 صادر في 26 أكتوبر 2026 يتعلق باختصاصات وزير الذكاء الاصطناعي والتحول الرقمي وإصلاح الإدارة](https://adala.justice.gov.ma/api/uploads/2026/10/28/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.26.831%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%D8%A7%D8%AA%20%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-1793190483463.pdf)** — Ministère de la Justice du Maroc — Adala (texte publié au Bulletin officiel / الجريدة الرسمية n° 7555, p. 7881), 26 October 2026
-
-Morocco's decree 2-26-831 of 26 October 2026 sets the remit of Ahmed Rahhou, Minister of AI, Digital Transformation and Administrative Reform. It charges him with drafting and implementing government AI policy. It makes him the authority for telecoms under law 24.96 and places the Digital Development Agency under him.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ahmed Rahhou chargé d’élaborer la politique publique en matière d’IA](https://medias24.com/2026/10/28/ahmed-rahhou-charge-delaborer-la-politique-publique-en-matiere-dia-1785031/)** — Médias24, 28 October 2026
-
-Médias24 reported on 28 October 2026 on Morocco's decree giving Ahmed Rahhou the AI policy mandate. It adds that minister-delegate Aïcha Guellaa takes administrative reform. Rahhou also inherits the Maroc Digital 2030 roadmap and the Nouaceur AI Factory project; the decree is summarised under its own entry.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government programme 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[البرنامج الحكومي، الولاية التشريعية 2026-2031، طبقا لأحكام الفصل 88 من الدستور](https://article19.ma/accueil/wp-content/uploads/2026/10/PG-2026-2031.pdf)** — Chef du Gouvernement, Royaume du Maroc, 19 October 2026
-
-Morocco's new government presented its 2026–2031 programme to parliament on 19 October 2026. It commits to a platform and legal framework for data exchange between public bodies, and a law barring under-15s from social media. It also promises 5,000 trained AI specialists, fibre to 80% of homes, 4G everywhere and a sovereign national cloud.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cloud First policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le PLF 2027 veut faire du cloud le choix par défaut des nouveaux projets numériques de l’État — L’Hybride](https://lhybride.ma/briefs/plf-2027-cloud-first-ministere-ia/)** — L'Hybride, 25 October 2026
-
-The cabinet adopted draft finance law 60-26 for 2027 on 20 October 2026. The finance minister presented it to Parliament on 23 October. Its digital section provides for a Cloud First circular making cloud the default for new public projects. It also provides for a 50 MW sovereign data centre in Rabat over 2027-2029. It remains a draft that Parliament can amend.
-
-</div>
-
-</div>
-
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Joint order 218.26 on passenger and flight data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[قرار مشترك لوزير الداخلية ووزيرة الاقتصاد والمالية ووزير النقل واللوجيستيك رقم 218.26 صادر في 9 شعبان 1447 (29 يناير 2026) بتحديد لائحة العناصر التي تتكون منها المعلومات المتعلقة بالركاب وبالرحلات التجارية وبأعضاء طاقمها وكذا برحلات الطيران العام (arrêté conjoint n° 218.26, BO n° 7549)](https://adala.justice.gov.ma/api/uploads/2026/10/12/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%85%D8%B4%D8%AA%D8%B1%D9%83%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9%20%D9%88%D9%88%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%20%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-1791818528335.pdf)** — Royaume du Maroc — Ministère de la Justice, portail Adala (text as published in the Bulletin officiel, édition arabe, n° 7549), 5 October 2026
-
-Joint arrêté n° 218.26 of 29 January 2026, published in Morocco's Bulletin officiel n° 7549 on 5 October 2026, lists the data airlines must send on passengers, commercial flights, crew and general-aviation flights. It applies decree 2.21.624 of 21 July 2022 and covers identity, contact, payment, frequent-flyer, baggage and travel-document details, with a catch-all for other useful information.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transport aérien : les données des passagers désormais davantage surveillées](https://medias24.com/2026/10/15/transport-aerien-les-donnees-des-passagers-desormais-davantage-surveillees-1779811/)** — medias24.com, 15 October 2026
-
-Morocco's Bulletin officiel of 5 October 2026 carries interministerial arrêté n° 218.26 of 29 January 2026, which lists the passenger, booking, payment, baggage, crew and flight data airlines must send to a national processing centre under the DGSN. The stated purpose is preventing terrorism and transnational crime, under decree 2.21.624 and the civil aviation code.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Civil Procedure Code requirement of an email address for legal-person parties</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[غياب البريد الإلكتروني يعرقل مساطر تحصيل الديون أمام المحاكم التجارية](https://www.hespress.com/%d8%ba%d9%8a%d8%a7%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%8a%d8%b9%d8%b1%d9%82%d9%84-%d9%85%d8%b3%d8%a7%d8%b7%d8%b1-%d8%aa%d8%ad-1820848.html)** — Hespress, 13 October 2026
-
-Casablanca's commercial court of first instance rejected a payment-order application for MAD 376,552 because it omitted the debtor company's email address, applying Article 234 of Morocco's Civil Procedure Code, which requires an email for any legal-person party, Hespress reported on 13 October 2026. Creditors without debtors' email addresses face similar refusals. The order's date is not given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Law protecting children from social-media risks</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[البرنامج الحكومي، الولاية التشريعية 2026-2031، طبقا لأحكام الفصل 88 من الدستور](https://article19.ma/accueil/wp-content/uploads/2026/10/PG-2026-2031.pdf)** — Chef du Gouvernement, Royaume du Maroc, 19 October 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -192,20 +72,6 @@ Morocco's government council adopted draft law 52-26 on the integrated national 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">DATA-TIKA data-protection compliance programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CNDP, NIIAT Partner to Train 20,000 Young Moroccans in Data Privacy](https://www.moroccoworldnews.com/2026/10/343292/cndp-niiat-partner-to-train-20000-young-moroccans-in-data-privacy/)** — Morocco World News, 21 October 2026
-
-Morocco's data-protection commission CNDP signed an agreement with the National Institute of Innovation and Advanced Technology on 21 October 2026, bringing it into the CNDP's DATA-TIKA programme. A six-month pilot in Casablanca-Settat is to train at least 20,000 young people in privacy principles, with a national roll-out to follow on no fixed timetable.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Global Privacy Assembly resolution on privacy-enhancing technologies</p>
 
 <div class="bulletin-item" markdown="1">
@@ -234,6 +100,20 @@ Morocco's public prosecution authority and France's Justice Ministry signed a de
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Permanent secretariat of the African data-protection authorities network (RAPDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -243,20 +123,6 @@ Morocco's public prosecution authority and France's Justice Ministry signed a de
 </nav>
 
 ### Domestic budget appropriations and expenditure
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital ministry investment appropriation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PLF 2027 : l'État branché sur l'IA](https://telquel.ma/2026/10/30/plf-2027-letat-branche-sur-lia_2015907)** — TelQuel, 30 October 2026
-
-The presentation note to Morocco's 2027 draft finance bill gives the AI ministry MAD 1.34bn, MAD 1.08bn for investment. It names GemMaroc and IsMa language models and a 50-megawatt sovereign data centre, Jazari Root, for 2027-2029. The tax directorate plans AI models to target complex fraud schemes.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -287,20 +153,6 @@ Morocco's Minister of Artificial Intelligence and Digital Transformation, Ahmed 
 </div>
 
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transformation Acceleration Program</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique et climat : le Maroc consolide deux chantiers de long terme avec 567,3 M€](https://www.laverite.ma/maroc-567-millions-numerique-risques-climatiques-banque-mondiale/)** — La Vérité, 4 October 2026
-
-Morocco's Bulletin officiel of 1 October 2026 published decrees approving two World Bank loans: €218.2 million, signed on 25 June, for the Digital Transformation Acceleration Program, and €349.1 million, signed on 30 June, for climate and risk finance. The digital programme plans a single public services portal and a digital wallet linked to the electronic ID card, with results expected by 2031.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -394,39 +246,9 @@ Morocco had 61.66 million mobile subscriptions and 44.3 million internet subscri
 
 <div class="bulletin-item" markdown="1">
 
-**[FiveNines Group partners with Nexus Core Systems to develop 20MW data centre in Morocco](https://www.einpresswire.com/article/947923731/fivenines-group-partners-with-nexus-core-systems-to-develop-20mw-data-centre-in-morocco)** — EIN Presswire (FiveNines Group announcement), 7 October 2026
-
-The UK firm FiveNines Group was appointed to lead design management and procurement strategy for a 20MW AI data centre that Nexus Core Systems plans near Casablanca, Morocco, using Nvidia's Vera Rubin reference architecture. The announcement puts the wider Nexus AI Factory platform's target at 180MW on renewable power. No cost, permit or construction start is given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Nexus Core Systems annonce le début des travaux de sa plateforme d'IA](https://telquel.ma/instant-t/2026/11/25/nexus-core-systems-annonce-le-debut-des-travaux-de-sa-plateforme-dia_2019760/)** — Telquel, 25 November 2026
 
 Construction began on an AI computing campus at Nouaceur on 25 November 2026. The first 20 MW are due in the third quarter of 2027, and 180 MW by 2028. The investment is 12 billion dirhams. In April the first phase was planned at 36 MW.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sovereign data centre, Rabat</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Le PLF 2027 veut faire du cloud le choix par défaut des nouveaux projets numériques de l’État — L’Hybride](https://lhybride.ma/briefs/plf-2027-cloud-first-ministere-ia/)** — L'Hybride, 25 October 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[PLF 2027 - IA : Les données stratégiques de l’État auront leur propre datacenter](https://lopinion.ma/fr/actu-maroc/plf-2027---ia--les-donnees-strategiques-de-letat-auront-leur-propre-datacenter_a29710?articleId=1b958255-b43c-4b5e-ae46-c28f85519113)** — L'Opinion, 26 October 2026
-
-Morocco's draft 2027 finance bill includes MAD 1.34 billion for digital sovereignty and artificial intelligence. Earlier bills had no such component. It covers cloud services across administrations and a sovereign data centre in Rabat. It also covers AI adapted to national languages and specialised training.
 
 </div>
 
@@ -510,120 +332,6 @@ Morocco's civil pension fund CMR signed agreements with three mutual insurers un
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Direct social support (ASD) transfer payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital payment: The failed revolution against the reign of cash](https://telquel.ma/2026/10/02/digital-payment-the-failed-revolution-against-the-reign-of-cash_2008499)** — TelQuel, 2 October 2026
-
-TelQuel reports that Moroccan social assistance paid into payment accounts is withdrawn as cash within hours. Currency in circulation reached 540 billion dirhams by July 2026. In 2024, withdrawals made up 68% of card transactions, and merchants took 8% of wallet transactions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Memorandum with the UAE central bank on interlinking payment systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBUAE, Bank Al-Maghrib sign two MoUs to strengthen supervisory cooperation, Islamic finance](https://www.eyeofriyadh.com/news/details/cbuae-bank-al-maghrib-sign-two-mous-to-strengthen-supervisory-cooperation-islamic-finance)** — Eye of Riyadh, 4 October 2026
-
-Bank Al-Maghrib and the Central Bank of the UAE signed two memoranda in Abu Dhabi. One covers supervisory information exchange and Islamic finance; the other is to explore linking the two countries' instant payment platforms, card switches and financial messaging systems, and to exchange expertise on central bank digital currencies.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Retail central bank digital currency (research and proof of concept)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[A DSGE Model for a Small Open Economy with a CBDC Option (Bank Al-Maghrib Working Paper)](https://www.bkam.ma/content/download/852056/9193626/file/DSGE_FV_Oct2026.pdf)** — Bank Al-Maghrib, 7 October 2026
-
-A Bank Al-Maghrib working paper dated 7 October 2026, by Michael Kumhof, Mohammed Mikou and Yassine Slaoui, builds an economic model calibrated on Morocco with banked and unbanked households, which can be run with or without a retail central bank digital currency. Under its baseline assumptions, introducing the currency brings modest output gains and modestly better resilience to financial shocks.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Monnaie Digitale de Banque Centrale : Enjeux et enseignements pour le Maroc (Document de travail)](https://www.bkam.ma/content/download/852055/9193624/file/MDBC_VF_Oct2026.pdf)** — Bank Al-Maghrib, 7 October 2026
-
-A Bank Al-Maghrib working paper on central bank digital currency says a proof of concept built with the IMF and World Bank confirmed that a retail CBDC is technically feasible in Morocco. It reports a cross-border CBDC experiment under way with the Central Bank of Egypt and treats any issuance as long-term and gradual. The views are the authors', not the bank's.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[بنك المغرب يصدر وثيقتي عمل حول العملة الرقمية للبنك المركزي](https://assabah.ma/955001.html)** — Assabah, 9 October 2026
-
-Morocco's central bank published two research working papers on a central bank digital currency, one on the stakes and lessons for Morocco and one a modelling exercise. It presents them as its researchers' work, shared for debate.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cash in circulation and card use</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[زحف "الكاش" يمتحن نجاعة خطط "بنك المغرب" لتوسيع الأداء الرقمي](https://www.hespress.com/%d8%b2%d8%ad%d9%81-%d8%a7%d9%84%d9%83%d8%a7%d8%b4-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d9%86%d8%ac%d8%a7%d8%b9%d8%a9-%d8%ae%d8%b7%d8%b7-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-1821861.html)** — Hespress, 13 October 2026
-
-Cash in circulation in Morocco reached 550.3 billion dirhams at the end of August 2026, up 12.1% since the end of 2025, according to Bank Al-Maghrib data. Cash withdrawals made up 85% of the value of card transactions in 2025, even as bank cards rose 7.7% to 23.5 million. The central bank is expanding merchant acceptance, a unified QR payment platform and digital public payments.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Instant transfer platform (PCVI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rapport annuel sur les infrastructures de marchés financiers et les moyens de paiement - Exercice 2025](https://www.bkam.ma/content/download/852741/9198194/Rapport%20annuel%20DSSMP%202025.pdf)** — Bank Al-Maghrib, 21 October 2026
-
-Bank Al-Maghrib's annual report on financial market infrastructures and means of payment for 2025 covers the activity, development projects and assessment of Morocco's gross settlement system, interbank clearing, card and mobile switch, central securities depository and exchange clearing house. It also reports on cyber-resilience oversight, the RIBAT resilience rating, cash in circulation and electronic means of payment.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Payments Development Strategy 2024-2028</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Rapport annuel sur les infrastructures de marchés financiers et les moyens de paiement - Exercice 2025](https://www.bkam.ma/content/download/852741/9198194/Rapport%20annuel%20DSSMP%202025.pdf)** — Bank Al-Maghrib, 21 October 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Switch Al-Maghrib (SWAM) card and mobile switch</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Rapport annuel sur les infrastructures de marchés financiers et les moyens de paiement - Exercice 2025](https://www.bkam.ma/content/download/852741/9198194/Rapport%20annuel%20DSSMP%202025.pdf)** — Bank Al-Maghrib, 21 October 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Samsung Pay on Mastercard tokenisation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -699,20 +407,6 @@ Morocco's justice minister criticised the banks on 4 November 2026 for not respo
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foreign-exchange office E-Declarations platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Office des changes: E-Déclarations platform](https://www.lesmre.com/en/actualites/foreign-assets-currency-office-digitizes-compliance-checks)** — LesMRE, 24 October 2026
-
-The Office des changes opened an international tender for an e-declarations platform. It would digitise declarations of property, assets and funds held abroad by resident Moroccans, and the statistical surveys owed by resident companies. The work runs in five phases under a steering committee, within the Office's 2025-2029 digital strategy.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -812,39 +506,9 @@ Faults in the Treasury-General's integrated expenditure and revenue management s
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Maturity Matrix archetype</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The AI Maturity Matrix 2026: AI Is Transforming How Economies Develop and Compete](https://www.bcg.com/publications/2026/countries-most-ready-for-ai)** — Boston Consulting Group, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The October 2026 report rates more than 75 economies on 33 indicators of exposure to AI and readiness for it. Eleven African economies are rated, and Nigeria moves up to a higher readiness group.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National framework for trust and responsible artificial intelligence</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[PLF 2027 : l'État branché sur l'IA](https://telquel.ma/2026/10/30/plf-2027-letat-branche-sur-lia_2015907)** — TelQuel, 30 October 2026
-
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -934,61 +598,13 @@ On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget
 
 </div>
 
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Innov Invest Fund</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How Morocco Unlocked Private Capital for Startups](https://www.worldbank.org/en/news/feature/2026/10/12/how-morocco-unlocked-private-capital-for-startups)** — World Bank, 12 October 2026
-
-The World Bank said on 12 October 2026 that its US$50 million InnovInvest financing drew over US$70 million in private capital, 2.4 times the target. The programme set up four venture capital funds and supported nearly 1,000 entrepreneurs. It also created more than 4,000 jobs.
-
-</div>
-
-</div>
-
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
 
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Abtal Al Internet online-safety curriculum in schools</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Helping young minds across MENA to explore the online world safely](https://blog.google/intl/en-mena/company-news/outreach-initiatives/helping-young-minds-across-mena-to-explore-the-online-world-safely/)** — Google (The Keyword, MENA), 23 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-Google announced a US$2.4 million Google.org grant to INJAZ Al-Arab to take its Arabic online-safety curriculum, Abtal Al Internet (Be Internet Awesome), into classrooms in nine Middle East and North African countries over four years, aiming to reach more than 2.3 million students in countries including Egypt, Morocco and Tunisia. The curriculum covers misinformation, scams, cyberbullying and protecting private data; Google also set out default protections for users under 18 on its platforms.
-
-</div>
-
-</div>
-
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Executive leadership programme in cybersecurity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**["Cyber Academy" Cybersecurity Training Program for African Leaders Kicks off in Rabat](https://www.maroc.ma/en/news/cyber-academy-cybersecurity-training-program-african-leaders-kicks-rabat-0)** — Maroc.ma (MAP), 6 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Morocco's General Directorate of Information Systems Security and the World Bank, with the Smart Africa Digital Academy, opened the Cyber Academy executive training programme in Rabat on 5 October 2026 for leaders of African cybersecurity authorities. It covers strategic leadership, AI-driven threats and cyber crisis response. No participant numbers are given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
