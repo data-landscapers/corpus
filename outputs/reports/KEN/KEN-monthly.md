@@ -1,14 +1,14 @@
 ---
-title: Kenya — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Kenya — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: KEN
-ledger_rows: 137
+ledger_rows: 81
 not_held: 5
-record: 5acce1b03988
+record: eea6b67b013d
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -37,8 +37,6 @@ record: 5acce1b03988
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -48,111 +46,17 @@ record: 5acce1b03988
 <a href="#standards">Standards</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Policy for Science, Research and Innovation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Invitation for Public Participation in the Review of the Draft National AI Policy for Science, Research and Innovation and the Draft Science Diplomacy Policy](https://gaa.go.ke/sites/default/files/2026-10/State%20Department%20For%20Science%2C%20Research%20And%20Innovation%20Invitation%20For%20Public%20Participation%20In%20The%20Review%20Of%20The%20Draft%20National%20AI%20Policy%20For%20Science%2C%20Research%20And%20Innovation%20And%20The%20Draft%20Science%20Diplomacy%20Policy.pdf)** — State Department for Science, Research and Innovation (Kenya), 1 October 2026
-
-Kenya's State Department for Science, Research and Innovation invited public comment on a draft National AI Policy for Science, Research and Innovation and a draft Science Diplomacy Policy, with a deadline of 14 October 2026. The drafts are posted on the department's website. The notice is undated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Access to Information Policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CS Kabogo gazettes new policy to boost public access to government information](https://peopledaily.digital/news/cs-kabogo-gazettes-new-policy-to-boost-public-access-to-government-information)** — People Daily, 13 October 2026
-
-Kenya's ICT Cabinet Secretary gazetted the Access to Information Policy, 2026 on 9 October. It requires public offices to disclose key records proactively, answer requests within set timelines and give written reasons for refusals.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Has a New Law-Backed Plan to Force Public Offices to Release Records. Will It Work?](https://www.dawan.africa/news/kenya-has-a-new-law-backed-plan-to-force-public-offices-to-release-records-will-it-work)** — Dawan Africa, 13 October 2026
-
-An explainer on Kenya's newly gazetted Access to Information Policy asks whether it will change practice: citizens already hold a right to request records, it notes, but often do not get them.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Harmonised county wayleave framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government to partner with counties to implement ICT related projects across the country](https://www.kenyanews.go.ke/government-to-partner-with-counties-to-implement-ict-related-projects-across-the-country/)** — Kenya News Agency, 31 October 2026
-
-Kenya's ICT Cabinet Secretary William Kabogo said at a forum in Naivasha that the national government will work with county governors on ICT projects (reported October 2026). These include a cybersecurity policy, a review of the Digital Master Plan and monitoring of the national fibre backbone. The ministry will present a draft policy to harmonise wayleave charges across counties.
-
-</div>
-
-</div>
-
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Public awareness of the right to information</p>
+<p class="monthly-story__name">Competition (Amendment) Bill 2026</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[The right to know must reach everyone: Kenya celebrates Access to Information Day](https://www.unesco.org/en/articles/right-know-must-reach-everyone-kenya-celebrates-access-information-day)** — UNESCO, 5 October 2026
+**[Regulators need to talk to one another about data](https://nation.africa/kenya/blogs-opinion/blogs/regulators-need-to-talk-to-one-another-about-data-5657210)** — Daily Nation, 4 November 2026
 
-UNESCO reported on Kenya's observance of Access to Information Day. A 2025 survey by the Commission on Administrative Justice found 68.8% of respondents aware of the right. It said a first State of Openness Report is in preparation. It also said 27 African countries have adopted access to information laws.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics Act 2006 (Cap. 112)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senators push Bill to transform KNBS into Kenya Statistics Authority](https://peopledaily.digital/news/senators-push-bill-to-transform-knbs-into-kenya-statistics-authority)** — People Daily, 12 October 2026
-
-Kenya's Senate finance and budget committee reviewed the draft Statistics Bill 2026 with the national statistics bureau, KNBS, on 12 October 2026. The bill would turn KNBS into a Kenya Statistics Authority as sole producer of official statistics, require a statistics office in every county and set fines of up to KSh 5 million. Senators questioned the authority's independence.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Amendment for digital land succession through eCitizen</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Going digital: Why MPs want land succession done digitally through E-Citizen](https://nation.africa/kenya/news/going-digital-why-mps-want-land-succession-done-digitally-through-e-citizen-5640398)** — Daily Nation, 21 October 2026
-
-Kenya's National Assembly Public Petitions committee recommended amending the Law of Succession Act and related laws so that land succession can be handled through e-Citizen and Huduma Centres. It backs a petition to end paper-based trips to land registries and courts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Election technology ownership and server access provision</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MPs scrap IEBC guarantee of access to election servers, tech](https://nation.africa/kenya/news/politics/mps-scrap-iebc-guarantee-of-access-to-election-servers-tech-5646998)** — Daily Nation, 27 October 2026
-
-Kenya's National Assembly adopted MP Peter Kaluma's amendments to the Elections (Amendment) Bill, 2024. They remove clauses giving the IEBC intellectual property in election technology. They also drop a requirement to keep election servers and data centres in Kenya. The technology must instead stay open to scrutiny. The Bill goes back to the Senate.
+An opinion piece argues that Kenya's competition and data protection regulators should coordinate on mergers where data is the main asset. It cites the Competition Authority of Kenya's approach to data segregation, which would keep an acquirer from reading rivals' information on a shared payments platform. It refers to the Competition (Amendment) Bill 2026.
 
 </div>
 
@@ -161,14 +65,6 @@ Kenya's National Assembly adopted MP Peter Kaluma's amendments to the Elections 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Online Safety Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Online Safety Bill, 2026 (Kenya Gazette Supplement No. 249, National Assembly Bills No. 69)](https://www.parliament.go.ke/sites/default/files/2026-11/THE%20ONLINE%20SAFETY%20BILL%2C%202026.pdf)** — Parliament of Kenya, National Assembly (Kenya Gazette Supplement, Government Printer), 29 October 2026
-
-The Kenya Gazette published the Online Safety Bill, 2026 on 29 October 2026 as National Assembly Bill No. 69. It sets duties of care on illegal and harmful content, and requires age verification and parental consent for children. Penalties reach KES 500 million or 10 per cent of global turnover.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -190,27 +86,13 @@ The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje t
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Kenya Information and Communications (Amendment) Bill 2026, ministry draft</p>
+<p class="monthly-story__name">Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Public Notice: Validation of the Draft Kenya Information and Communication (Amendment) Bill, 2026](https://ict.go.ke/sites/default/files/2026-10/Validation%20Notice-KICA%20Amendment%20Bill%20Nov%2C%202026.pdf)** — Ministry of Information, Communications and the Digital Economy (Kenya), 31 October 2026
+**[Parliament to CBK: Pause new credit rules for mobile digital lenders](https://www.pulse.co.ke/story/parliament-to-cbk-pause-new-credit-rules-for-mobile-digital-lenders-2026111317212276980)** — Pulse Kenya, 13 November 2026
 
-Kenya's information and communications ministry has published a revised draft of the Kenya Information and Communication (Amendment) Bill, 2026, for comment. Written comments are due by 17 November 2026, and a virtual validation forum is set for 25 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Competition (Amendment) Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regulators need to talk to one another about data](https://nation.africa/kenya/blogs-opinion/blogs/regulators-need-to-talk-to-one-another-about-data-5657210)** — Daily Nation, 4 November 2026
-
-An opinion piece argues that Kenya's competition and data protection regulators should coordinate on mergers where data is the main asset. It cites the Competition Authority of Kenya's approach to data segregation, which would keep an acquirer from reading rivals' information on a shared payments platform. It refers to the Competition (Amendment) Bill 2026.
+Delegated Legislation committee tells CBK to suspend Legal Notice 191 credit rules, 12 Nov 2026.
 
 </div>
 
@@ -238,57 +120,21 @@ The Central Bank of Kenya and the Capital Markets Authority require every virtua
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxation of imported mobile phones</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
+
+Kenya's ICT ministry and the ICT Sector Board of the Kenya Private Sector Alliance agreed a set of actions, reported on 30 November 2026. They include a working group on the taxation of imported mobile phones and a roadmap for EU data adequacy. They also agreed a roadmap for a Digital One-Stop Centre.
+
+</div>
+
+</div>
+
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Safeguards for deactivating and recycling telephone numbers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SIM deactivation now backed by law, CA says](https://nation.africa/kenya/business/sim-deactivation-now-backed-by-law-ca-says-5622384)** — Daily Nation, 7 October 2026
-
-Kenya's communications regulator told a National Assembly committee that SIM deactivation and number recycling now run under its 2026 procedures: notice to the subscriber's contact after three months' inactivity, a public notice and status check before recycling after six, and whitelisting for subscribers who are sick, imprisoned or deceased. It was answering a petition against the largest operator's recycling.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CA to set up central database to track recycled phone numbers](https://nation.africa/kenya/business/ca-to-set-up-central-database-to-track-recycled-phone-numbers-5628406)** — Daily Nation, 12 October 2026
-
-Kenya's communications regulator said it will set up a central database of recycled phone numbers, which operators must update every three months. Banks, fintechs and bulk message senders would check it before sending account messages to a number.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data breach suit against Absa Bank Kenya</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How Absa Bank's employee data leak brought down multi-billion business](https://www.standardmedia.co.ke/article/2001559970/how-absa-bank-s-employee-data-leak-brought-down-multi-billion-business)** — The Standard, 12 October 2026
-
-A former senior manager at a Kenyan bank testified, in a Sh1.5 billion data breach suit against it, that a credit manager disclosed a borrower's loan distress to a third party. He said the bank's legal department recommended no action because it saw no material risk of abuse.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">US-Kenya Health Cooperation Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CoA Clears Kenya-US Health Deal for Implementation Pending Appeal](https://capitalfm.africa/coa-clears-kenya-us-health-deal-for-implementation-pending-appeal/)** — Capital FM (Kenya), 13 October 2026
-
-Kenya's Court of Appeal set aside High Court conservatory orders of 19 December 2025. This allows the health cooperation framework with the United States to be implemented while the government's appeal proceeds. The court held that the public interest in essential health services outweighed the risks, and the privacy and data-protection challenges remain for the main petition. The report is dated 13 October 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -460,20 +306,6 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Membership of the international standards organisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ISO - KEBS - Kenya Bureau of Standards](https://www.iso.org/member/1854.html)** — International Organization for Standardization, 16 October 2026
-
-ISO lists the Kenya Bureau of Standards (KEBS), set up under the Standards Act in 1974, as Kenya's member body. It holds one technical committee secretariat, participates in 129 committees and observes 177.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Central bank guidance note on AI for the banking sector</p>
 
 <div class="bulletin-item" markdown="1">
@@ -559,86 +391,6 @@ Kenya welcomed South Korea's decision to extend its USD 1 billion EDCF loan fram
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Framework agreements for national backbone and cross-border links</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Allocates KSh 13 Billion to Expand Fibre Network by 27,000 Kilometres](https://techafricanews.com/2026/10/13/kenya-ksh-13-billion-expand-fibre-network-27000-kilometres/)** — Tech Africa News, 13 October 2026
-
-Kenya will put KSh 13 billion into extending its national fibre backbone and cross-border links by at least 27,000 km, the ICT principal secretary told a pre-bid session. Gaps are to be allocated by reverse auction to draw matching private capital.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Satellite Frequency Licensing Framework, 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stakeholder Consultation on the Satellite Frequency Licensing Framework](https://www.ca.go.ke/sites/default/files/2026-10/Stakeholder%20Consultation%20Document%20for%20the%20Satellite%20Frequency%20Licensing%20Framework.pdf)** — Communications Authority of Kenya, 13 October 2026
-
-The Communications Authority of Kenya published a draft Satellite Frequency Licensing Framework for comment on 13 October 2026, with submissions due by 6 November. It covers spectrum authorisation for satellite services from gateways to user terminals, makes landing rights a prerequisite, and would require type approval of equipment and records of every terminal and its location.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fibre project to link all public institutions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government targets grassroots internet connectivity to open up global digital market for youth](https://www.kenyanews.go.ke/government-targets-grassroots-internet-connectivity-to-open-up-global-digital-market-for-youth/)** — Kenya News Agency (KNA), 18 October 2026
-
-On 18 October 2026 the ICT Principal Secretary said a 17,000 km fibre project linking all public institutions is underway, run with the Communications Authority, ICT Authority and Kenya Power. A KSh13 billion private build of 27,000 km runs alongside it. The Elgeyo Marakwet governor said the county will waive all charges for companies laying fibre.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Plans 44,000km Fiber Expansion to Boost Internet Access](https://techweez.com/2026/10/27/kenya-fiber-optic-network-expansion/)** — Techweez, 27 October 2026
-
-Kenya plans a further 44,000km of fibre. One part is a 17,000km project for public institutions. The other is 27,000km of backbone, middle-mile and cross-border links. Government investment of KES 13 billion backs the plan. The plan sits within a Digital Superhighway target of 100,000km. The ICT Principal Secretary's remarks are the source. An earlier account on file describes the 17,000km as already added since 2022.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Kenya 3500 MHz spectrum assignment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Africa plc, Results for half year ended 30 September 2026](https://www.investegate.co.uk/announcement/rns/airtel-africa--aaf/half-year-report/9849212)** — Airtel Africa plc, 30 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Airtel Africa reported results for the half year to 30 September 2026. Its customer base grew 11.6% to 193.9 million, and mobile money customers grew 22.4% to 60.9 million. The report also records the Kenya 3500 MHz spectrum purchase, 100 MHz for US$65 million over 25 years.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Kenya pays Sh8.4 billion for 5G spectrum in network expansion push](https://nation.africa/kenya/business/companies/airtel-kenya-pays-sh8-4-billion-for-5g-spectrum-in-network-expansion-push-5652832)** — Daily Nation, 31 October 2026
-
-Airtel Kenya acquired 100 MHz in the 3500 MHz band for US$65 million (Sh8.4 billion) on a 25-year term. The Communications Authority of Kenya approved the purchase subject to standard conditions. It follows a new 25-year operating licence the operator obtained in August 2026 for an undisclosed fee.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Kenya secures 100MHz 5G spectrum](https://itweb.africa/article/airtel-kenya-secures-100mhz-5g-spectrum/RgeVDvPR3g2MKJN3)** — ITWeb Africa, 2 November 2026
-
-ITWeb Africa reported Airtel Kenya's purchase of 100 MHz of 3500 MHz spectrum for KES8.4 billion, about US$65 million. It adds that Jamii Telecommunications has challenged the Communications Authority's 2025 spectrum pricing framework in the High Court, with Safaricom joining, and that the revised fees were suspended in April 2025. Kenya's 5G subscriptions reached 2.1 million in June 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -732,29 +484,21 @@ Wananchi Group, which owns Kenyan internet provider Zuku, reported a $2 million 
 
 </div>
 
-### Data Storage
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Konza National Data Centre</p>
+<p class="monthly-story__name">Cable deployment and infrastructure-sharing guidelines</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Kenya’s Konza Technopolis Secures Funding Agreement for Data Centre and Smart City Project](https://techafricanews.com/2026/10/23/kenyas-konza-technopolis-secures-funding-agreement-for-data-centre-and-smart-city-project/)** — Tech Africa News, 23 October 2026
+**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
-A second account of the Konza cloud expansion agreement, naming the counterparty as the PPP Project Facilitation Fund under the National Treasury and listing feasibility work and an investment framework among the costs it covers.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Konza data centre set for expansion through public private partnership](https://peopledaily.digital/business/konza-data-centre-set-for-expansion-through-public-private-partnership)** — People Daily, 23 October 2026
-
-Kenya's Public Private Partnerships Directorate signed a funding agreement on 23 October 2026 to prepare the Konza National Data Centre Cloud Expansion and Smart City Facilities Project, including hiring a transaction adviser to structure it for a private partner. The project joined the PPP pipeline in December 2025 and is presented as strengthening sovereign cloud capacity; no private partner has been chosen, and the agreement does not mean construction has started.
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
 </div>
+
+### Data Storage
 
 <div class="monthly-story" markdown="1">
 
@@ -801,48 +545,6 @@ The ICT ministry announced on 17 November 2026 that Kenya had joined the Digital
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cyber threat events recorded by the communications regulator</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2026-27 Q1 Cyber Security Report - Public Version](https://www.ca.go.ke/sites/default/files/2026-10/Cyber%20Security%20Report%20Q1%202026-2027.pdf)** — Communications Authority of Kenya (National KE-CIRT/CC), 1 October 2026
-
-The 43rd edition covers July to September 2026. It records more than 2.6 billion threat events, up 14.45%, mainly exploitation of vulnerabilities, and over 20 million advisories issued.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Computer and Cybercrimes Coordination Committee</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[2026-27 Q1 Cyber Security Report - Public Version](https://www.ca.go.ke/sites/default/files/2026-10/Cyber%20Security%20Report%20Q1%202026-2027.pdf)** — Communications Authority of Kenya (National KE-CIRT/CC), 1 October 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National computer incident response centre's digital forensics laboratory</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt steps up safety against cybersecurity and data privacy](https://www.standardmedia.co.ke/national/article/2001559644/govt-steps-up-safety-against-cybersecurity-and-data-privacy)** — The Standard, 7 October 2026
-
-Kenya's ICT minister told the Senate that the national incident response centre's digital forensics laboratory has received more than 200 investigation requests, most involving online abuse. A working group on online safety, a national referral directory and a review of gaps in the law have been agreed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -913,8 +615,6 @@ Data stolen from Kenya's eCitizen platform began appearing on the dark web, the 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#data-exchange">Data Exchange</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -926,65 +626,11 @@ Data stolen from Kenya's eCitizen platform began appearing on the dark web, the 
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
-### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Voter register verification against the civil identity register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IEBC turns to ID data to meet voter targets](https://nation.africa/kenya/news/politics/iebc-turns-to-id-data-to-meet-voter-targets-5623352)** — Daily Nation, 8 October 2026
-
-Kenya's electoral commission IEBC is moving its voter registration targets from census estimates of the voting-age population to National Registration Bureau and immigration data on issued ID cards and passports, according to a parliamentary committee report adopted by the National Assembly. Its target of 6.3 million new voters for 2027 was set under the old census model.
-
-</div>
-
-</div>
-
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital live capture devices for identity issuance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bungoma ID registration hampered by staff, vehicle and equipment shortages](https://www.vividvoicenews.com/2026/10/03/bungoma-id-registration-hampered-by-staff-vehicle-and-equipment-shortages/)** — Vivid Voice News, 3 October 2026
-
-Kenya's National Assembly committee on administration and internal security inspected registration offices in Bungoma County on 2 October 2026 and heard that ID and civil registration are held back by shortages of staff, vehicles, equipment and office space. The county has two ageing vehicles. It recorded 19,361 registrations between July and September 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Parliament probes delays in issuance of IDs, birth certificates in Elgeyo Marakwet](https://peopledaily.digital/news/parliament-probes-delays-in-issuance-of-ids-birth-certificates-in-elgeyo-marakwet)** — People Daily, 5 October 2026
-
-Kenya's National Assembly committee on administration and internal security heard on 5 October 2026 that national ID cards in Elgeyo Marakwet County take one to two months to issue against a two-week standard. Officials blamed processing in Nairobi, poor connectivity, too few staff and vehicles, and some sub-counties receiving as little as Sh10,000 for fuel a quarter.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital birth-notification system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[State to Expand Digital Birth Registration to SHA Hospitals Within 3 Months](https://www.kenyans.co.ke/news/127644-state-expand-digital-birth-registration-sha-hospitals-within-3-months)** — Kenyans.co.ke, 6 October 2026
-
-Kenya will extend electronic birth notification to every hospital contracted by the Social Health Authority within three months, by December 2026, the immigration principal secretary said. Newborns notified this way receive a Unique Personal Identifier, and talks with the health ministry on linking civil registration to hospital systems are complete.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya to introduce electronic birth notifications in three counties from Mashujaa Day](https://techtrendske.co.ke/2026/10/14/electronic-birth-notifications-kenya/)** — TechTrendsKE, 14 October 2026
-
-Kenya's Interior Cabinet Secretary, Kipchumba Murkomen, announced that electronic birth notification will be piloted in Nandi, Uasin Gishu and Elgeyo Marakwet counties from Mashujaa Day, 20 October 2026, sending birth records from health facilities straight to civil registration. The Immigration principal secretary said it will reach all hospitals covered by the Social Health Authority within three months.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1025,118 +671,6 @@ Grace Mutung'u wrote chapter 7 of Biometric Digital ID in Africa (Bloomsbury, 20
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-PESA tap-to-pay and QR on Pesapal terminals</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom taps Pesapal’s 30,000 POS terminals to take M-PESA contactless](https://techcabal.com/2026/10/01/safaricom-taps-pesapals-30000-pos-terminals-to-take-m-pesa-contactless/)** — TechCabal, 1 October 2026
-
-Safaricom and Pesapal put M-PESA tap-to-pay and QR payment on Pesapal's 30,000 point-of-sale terminals in Kenya, with no extra fee. Safaricom says scan-to-pay is live at more than 60,000 merchant outlets and targets 500,000 within a year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open finance policy and guidance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[International Bank for Reconstruction and Development Grant](https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-110666)** — Gates Foundation, 1 October 2026
-
-The Gates Foundation committed US$50,000 in October 2026 to the World Bank's lending arm. The nine-month grant supports Kenya in drafting open-finance policy and guidance on data sharing, consumer protection and inclusive access to financial services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EMMA wallet (Finserve Africa)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The strategy behind Equity Bank’s new digital wallet](https://techcabal.com/2026/10/06/why-equity-bank-is-building-a-neo-wallet-for-everyday-cash/)** — TechCabal, 6 October 2026
-
-Equity Bank's fintech arm, Finserve Africa, has launched a wallet called EMMA, reached by Android application, short code or the Equitel SIM toolkit and opened with an identity document and a facial check. Users can send money to M-PESA merchants, Airtel Money and bank accounts; the analysis reads it as the bank's bid to keep everyday payments, and the data behind them, on its own platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PesaLink ID account alias</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PesaLink’s New ID Makes Bank Transfers Easier. The Bigger Question Is Who Owns the Rail.](https://www.linkedin.com/pulse/pesalinks-new-id-makes-bank-transfers-easier-bin1f)** — Fintech Association of Kenya (LinkedIn), 8 October 2026
-
-Kenya's bank-owned instant payment switch says a portable identifier is ready, so a sender need not know the recipient's bank, and institutions must now map customers to it. A fintech association asks who will own the rail as the alias takes hold.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Money virtual card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel’s virtual card will test Safaricom’s grip on Kenya’s online payments](https://techcabal.com/2026/10/14/airtel-money-virtual-card-kenya/)** — TechCabal, 14 October 2026
-
-Airtel Money plans to launch a Mastercard prepaid virtual card linked to its wallets in Kenya, competing with Safaricom's M-PESA GlobalPay. Communications Authority figures put M-PESA's mobile money share at 88.8% and Airtel Money's at 11.1% in June 2026; Airtel has issued more than 875,000 virtual cards in Uganda, Zambia and Tanzania since 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-PESA GlobalPay virtual card</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Airtel’s virtual card will test Safaricom’s grip on Kenya’s online payments](https://techcabal.com/2026/10/14/airtel-money-virtual-card-kenya/)** — TechCabal, 14 October 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money market share</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Airtel’s virtual card will test Safaricom’s grip on Kenya’s online payments](https://techcabal.com/2026/10/14/airtel-money-virtual-card-kenya/)** — TechCabal, 14 October 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MoovnPay wallet agreement with Mastercard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mastercard and Moovn sign five-year deal to expand digital payments across East Africa](https://techafricanews.com/2026/10/19/mastercard-and-moovn-sign-five-year-deal-to-expand-digital-payments-across-east-africa/)** — TechAfrica News, 19 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Mastercard and Moovn Technologies signed a five-year agreement, announced on 19 October 2026, to add Mastercard prepaid cards, tokenisation, online acceptance, Pay Local and cross-border transfers to the MoovnPay wallet. Pay Local is to expand across Kenya and Tanzania, and the Shooga prepaid Mastercard portfolio is to launch next.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1322,184 +856,6 @@ Kenya's ICT Authority issued an international tender on 17 November 2026. The sy
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Migration of contracted health facilities from the insurer's provider portal to the health management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Duale grants one month extension for SHA – HMIS transition](https://www.kbc.co.ke/duale-grants-one-month-extension-for-sha-hmis-transition/)** — Kenya Broadcasting Corporation, 1 October 2026
-
-Kenya's Health Cabinet Secretary Aden Duale extended to 30 October 2026 the deadline for public Level 5 and 6, faith-based and private facilities to move from the Social Health Authority provider portal to hospital management information systems, KBC reported on 1 October 2026. Of 518 contracted faith-based facilities, 38 have moved; the Digital Health Agency will support the rest, and no patient is to be refused care meanwhile.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why SHA is shifting hospitals from portal to HMIS, Duale explains](https://www.standardmedia.co.ke/health/health-science/article/2001559265/why-sha-is-shifting-hospitals-from-portal-to-hmis-duale-explains)** — The Standard, 2 October 2026
-
-Kenya's Health Cabinet Secretary Aden Duale said hospitals are being moved from the Social Health Authority provider portal to their own management information systems because running both created duplicate work and longer waits, The Standard reported on 2 October 2026. All 6,427 public Level 2 to 4 facilities have moved, four of the Level 5 hospitals have migrated, and the Digital Health Agency has certified 28 private systems; the deadline is 30 October.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[New SHA payment system: Why hospitals have a problem with Duale’s plan](https://nation.africa/kenya/health/why-hospitals-have-a-problem-with-duale-s-plan-5618156)** — Daily Nation, 3 October 2026
-
-Kenya's health secretary, Aden Duale, met private hospital owners on 2 October 2026 over the forced move from the Savannah Informatics-run Social Health Authority claims portal to certified hospital information systems bought from accredited vendors. Owners put the cost at up to Sh1 million a year; the ministry extended the deadline to 30 October and agreed a facility-by-facility transition plan.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CS Duale Calls for Timely Transition to HMIS and SHA Contracting](https://www.health.go.ke/cs-duale-calls-timely-transition-hmis-and-sha-contracting)** — Kenya Ministry of Health, 6 October 2026
-
-Kenya's health cabinet secretary urged providers to meet the timelines for moving from the insurer's provider portal to the health management information system and for completing the 2026-2029 contracting cycle. The ministry puts migration at 6,427 public facilities, 38 certified private facilities and 38 of 518 faith-based ones, and says correctly submitted claims will still be paid during the change.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Who switched off Murang'a health portal? State agencies distance themselves from move](https://nation.africa/kenya/counties/muranga/who-switched-off-murang-a-health-portal--5674470)** — Daily Nation, 18 November 2026
-
-In affidavits reported on 18 November 2026, three Kenyan health bodies told the High Court they neither own nor control Murang'a County's Afya.KE system. They are the ministry, the Digital Health Agency and the Social Health Authority. They said they did not switch it off. The agency said Afya.KE was never submitted for certification. The court has yet to determine who disabled the platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social Health Authority centralised provider onboarding</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Duale and Governors Set 14 October Deadline for SHA Facility Contracts](https://www.health.go.ke/duale-and-governors-set-14-october-deadline-sha-facility-contracts)** — Kenya Ministry of Health, 5 October 2026
-
-Kenya's health ministry and the Council of Governors' health committee agreed that current Social Health Authority facility contracts will not be extended again, and that the authority will run HAKIKA contracting clinics in every county until 14 October 2026. Facilities meeting other requirements get 30 days to submit outstanding documents, including data protection compliance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">DCI biometric identification system for police clearance (MBIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DCI rolls out biometric clearance to diplomats](https://www.standardmedia.co.ke/crime-and-justice/article/2001560103/dci-rolls-out-biometric-clearance-to-diplomats)** — The Standard, 14 October 2026
-
-Kenya's Directorate of Criminal Investigations extended its biometric police clearance certificate service to diplomats. The MBIS system behind it, launched on 23 July, linked 26 of 63 application centres by September; the DCI says processing has fallen from 14 days to same-day.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">All Disease Outbreak Module (AdaM)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Disabling of Ebola reporting tool cripples alertness](https://www.standardmedia.co.ke/health/health-science/article/2001560114/disabling-of-ebola-reporting-tool-cripples-alertness)** — The Standard, 15 October 2026
-
-Kenya's health ministry switched off AdaM, its real-time module for reporting suspected Ebola and other notifiable-disease cases, in the middle of its Ebola response. Responders said they had not been told about a replacement, which an insider named as UHAI.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Murang'a county AfyaKE medical records system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kang'ata accuses State of putting lives at risk with AfyaKE shutdown](https://www.standardmedia.co.ke/central/article/2001560193/health-services-disrupted-in-muranga-after-digital-system-shutdown)** — The Standard, 15 October 2026
-
-Murang'a's governor accused Kenya's national government of switching off the county's AfyaKE digital health system to force it onto another platform, leaving patient records from 2023 inaccessible and services scaled down. Claims the county had uploaded to the Social Health Authority are reported missing. See the health ministry's denial under the same heading.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MoH denies tampering with Murang’a County's health portal](https://citizen.digital/article/moh-denies-tampering-with-muranga-countys-health-portal-n392106)** — Citizen Digital, 15 October 2026
-
-Kenya's Ministry of Health denied switching off Murang'a County's AfyaKE electronic medical records system. The health cabinet secretary called the system a private arrangement between the county and its developers and said neither had sought certification from the Digital Health Agency; the county says it has run in 165 facilities since 2023.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AfyaKE system shutdown: 65,000 patient records at centre of Kang’ata-Duale showdown](https://nation.africa/kenya/counties/muranga/afyake-system-shutdown-65-000-patient-records-at-centre-of-kang-ata-duale-showdown-5634726)** — Daily Nation, 16 October 2026
-
-Murang'a Governor Irungu Kang'ata accuses Kenya's national government of switching off the county's AfyaKE hospital system ahead of the 30 October deadline to move to the national Tibabu system, leaving records for about 65,000 patients out of reach and stalling SHA claims. He says the system raised health revenue from Sh80 million to Sh800 million a year; the Ministry of Health says neither the county nor the developers applied for certification.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Murang’a County sues State over patient, hospital system shutdown](https://nation.africa/kenya/counties/muranga/murang-a-county-sues-state-over-patient-hospital-system-shutdown-5634854)** — Daily Nation, 16 October 2026
-
-Murang'a County has petitioned Kenya's High Court against the Ministry of Health, the Digital Health Agency, the Health Cabinet Secretary, SHA and the Attorney-General after losing access to its Afya.KE health information system on 14 October 2026. It seeks orders restoring access and protecting clinical records across its more than 176 health facilities while the petition is heard.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Who switched off Murang'a health portal? State agencies distance themselves from move](https://nation.africa/kenya/counties/muranga/who-switched-off-murang-a-health-portal--5674470)** — Daily Nation, 18 November 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Education Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Education data systems switch leaves schools with millions in funding gaps](https://nation.africa/kenya/news/education/education-data-systems-switch-schools-millions-in-funding-gaps-5633286)** — Daily Nation, 16 October 2026
-
-Kenya's Auditor-General found that the NEMIS learner database, replaced by KEMIS in September 2025, under-counted pupils in national schools and left them underfunded. A parliamentary committee resolved to summon the Education Cabinet Secretary.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Education ministry sued over ‘flaws’ in KEMIS Portal](https://nation.africa/kenya/news/education/education-ministry-sued-over-flaws-in-kemis-portal-5640290)** — Daily Nation, 21 October 2026
-
-Two petitioners have asked a Kenyan court to stop the education ministry finalising senior-school placements, saying the KEMIS portal shows at most 1,000 schools for any subject combination without saying the list is cut. They say 26 combinations are affected, one of them listing 1,000 of 10,515 schools, and that some combinations show no schools at all.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghost students? Puzzle of 2 million primary school learners missing from ministry records](https://nation.africa/kenya/news/education/ghost-students-puzzle-of-2-million-primary-school-learners-missing-from-ministry-records-5667184)** — Daily Nation, 12 November 2026
-
-As at 10 November 2026, KEMIS held about 5.06 million primary learners against an expected 7.2 million. A ministry official said some registered schools show no learners, and the ministry is investigating why. Senior schools hold 3.26 million of an expected 3.5 million, and junior schools 3.18 million. The ministry has warned that schools not entering learners in KEMIS risk their capitation funding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Healthcare IT Digitisation Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PS Oluga calls for accountability, fast-tracking of healthcare digitisation](https://www.kbc.co.ke/oluga-calls-for-accountability-fast-tracking-of-healthcare-digitisation/)** — KBC Digital, 22 October 2026
-
-Kenya's Principal Secretary for Medical Services, Ouma Oluga, chaired the steering committee of the Healthcare IT Digitisation Programme with the Safaricom Consortium, the Digital Health Authority, the Social Health Authority and KEMSA to review progress under the UHC digital transformation programme. He set four priorities for the next phase: holding subcontractors to their obligations, tracking project investments more visibly, speeding up delivery of infrastructure, equipment and systems, and making sure facilities and patients see real benefits.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Electronic Community Health Information System (eCHIS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1521,6 +877,48 @@ The Clinton Health Access Initiative reports on digitising health campaigns in B
 **[Africa Health Data Forum Opens in Nairobi with Focus on Strengthening Health Systems Through Data](https://www.health.go.ke/africa-health-data-forum-opens-nairobi-focus-strengthening-health-systems-through-data)** — Ministry of Health (Kenya), 10 November 2026
 
 The Health Cabinet Secretary announced a National Intelligence and Analytics Centre under the Digital Health Agency. He opened the first Africa Health Data Forum in Nairobi. Over 33 million Kenyans have registered with the Social Health Authority through Afya Yangu.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Education Management Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghost students? Puzzle of 2 million primary school learners missing from ministry records](https://nation.africa/kenya/news/education/ghost-students-puzzle-of-2-million-primary-school-learners-missing-from-ministry-records-5667184)** — Daily Nation, 12 November 2026
+
+As at 10 November 2026, KEMIS held about 5.06 million primary learners against an expected 7.2 million. A ministry official said some registered schools show no learners, and the ministry is investigating why. Senior schools hold 3.26 million of an expected 3.5 million, and junior schools 3.18 million. The ministry has warned that schools not entering learners in KEMIS risk their capitation funding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration of contracted health facilities from the insurer's provider portal to the health management information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who switched off Murang'a health portal? State agencies distance themselves from move](https://nation.africa/kenya/counties/muranga/who-switched-off-murang-a-health-portal--5674470)** — Daily Nation, 18 November 2026
+
+In affidavits reported on 18 November 2026, three Kenyan health bodies told the High Court they neither own nor control Murang'a County's Afya.KE system. They are the ministry, the Digital Health Agency and the Social Health Authority. They said they did not switch it off. The agency said Afya.KE was never submitted for certification. The court has yet to determine who disabled the platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Murang'a county AfyaKE medical records system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Who switched off Murang'a health portal? State agencies distance themselves from move](https://nation.africa/kenya/counties/muranga/who-switched-off-murang-a-health-portal--5674470)** — Daily Nation, 18 November 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -1555,154 +953,6 @@ Kenya's State Department for Correctional Services is fast-tracking an Integrate
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Travel Authorisation (eTA) system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mohammed & another v Ministry of Interior and National Administration & 4 others (Constitutional Petition E006 of 2026) \[2026\] KEHC 15080 (KLR) (5 October 2026) (Judgment)](https://new.kenyalaw.org/akn/ke/judgment/kehc/2026/15080/eng@2026-10-05)** — High Court of Kenya at Marsabit (Kenya Law), 5 October 2026
-
-Kenya's High Court at Marsabit on 5 October 2026 dismissed a constitutional petition against mandatory travel health insurance for foreign visitors under Gazette Notice No. 11492 of 30 July 2026. The court held the notice valid and found the petitioners' claim that insurance data collected through the Electronic Travel Authorisation system was insecure to be general and unproven. No costs were awarded.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Instant Fines Traffic Management System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senate seeks clarity on traffic cameras and NTSA's automated fines](https://radiogeneration.co.ke/senate-seeks-clarity-on-traffic-cameras-and-ntsas-automated-fines-47327)** — Radio Generation, 9 October 2026
-
-Kenya's Senate ICT committee questioned National Transport and Safety Authority director general Nashon Kondiwa on 8 October 2026 about the Instant Fines Traffic Management System, including its legal basis and how offences are detected, notified and paid. The High Court halted automated penalties under the system on 12 March 2026, three days after its announcement, and the authority withdrew its launch notice on 27 March.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Elections Management System procurement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PPARB Application No. 192 of 2026: Leading Edge Limited v Accounting Officer, IEBC & IEBC — Tender No. IEBC/OIT/001A/2026-2027, Integrated Elections Management System (IEMS)](https://ppra.go.ke/?mdocs-file=15510)** — Public Procurement Administrative Review Board (Kenya), 14 October 2026
-
-Kenya's procurement review board dismissed Leading Edge Limited's challenge to the electoral commission's tender for an Integrated Elections Management System. It ordered the commission to proceed and the applicant to pay KSh 2 million in costs.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[IEBC cleared to proceed with Sh6.5bn election technology tender](https://nation.africa/kenya/news/iebc-cleared-to-proceed-with-sh6-5bn-election-technology-tender-5633132)** — Daily Nation, 15 October 2026
-
-Kenya's procurement review board cleared the electoral commission to continue its KSh 6.5 billion tender for election technology for 2027. The board upheld the tender's device and turnover thresholds and rejected a bidder's challenge.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Huduma Centres</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Huduma Centres face legal test after 12 years without framework](https://nation.africa/kenya/news/huduma-centres-face-legal-test-after-12-years-without-framework-5633076)** — Daily Nation, 15 October 2026
-
-Kenya's Auditor-General found that the secretariat running the Huduma Centres has worked since 2014 without the policy and legal framework its founding notice requires, so the legality of its operations could not be confirmed. The Public Service principal secretary told MPs a draft framework is with the Cabinet Secretary.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Speed-limiter telematics platform for the transport authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya’s Technopolis Authority Launches Digital Platform to Monitor Vehicle Speed Limiters](https://techafricanews.com/2026/10/23/kenyas-technopolis-authority-launches-digital-platform-to-monitor-vehicle-speed-limiters/)** — Tech Africa News, 23 October 2026
-
-Kenya's Konza Technopolis Development Authority has put live a Digital Telematics Platform for the National Transport and Safety Authority, which registers and certifies vehicle speed limiters and lets the regulator identify non-compliant vehicles. The authority presents the project as a step toward acting as a technology supplier to government beyond its smart-city remit.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transformation Centre II programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya and Germany Advance Digital Transformation Partnership Through DTC II](https://techafricanews.com/2026/10/27/kenya-germany-digital-transformation-dtc-ii/)** — TechAfrica News, 27 October 2026
-
-Kenya's State Department for ICT and the Digital Economy and GIZ worked on finalising the implementation agreements for the Digital Transformation Centre II programme, after feedback from National Treasury. Tax exemptions for the programme remain unresolved.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Multi-vendor electronic seals under the regional cargo tracking system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[KRA Rolls-Out Multi-Vendor Electronic Cargo Seal Framework to Enhance Trade Efficiency](https://www.kra.go.ke/news-center/press-release/2405-kra-rolls-out-multi-vendor-electronic-cargo-seal-framework-to-enhance-trade-efficiency)** — Kenya Revenue Authority, 27 October 2026
-
-The Kenya Revenue Authority began rolling out a multi-vendor electronic cargo seal framework on 27 October 2026. It replaces the single-vendor arrangement in place since 2017. All seals connect to the East African Community's regional cargo tracking system.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic tax invoices issued through M-Pesa under eTIMS</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[KRA eyes M-Pesa invoices for small and micro traders](https://www.businessdailyafrica.com/bd/economy/kra-eyes-m-pesa-invoices-for-small-and-micro-traders-5650014)** — Business Daily Africa, 28 October 2026
-
-The Kenya Revenue Authority and Safaricom are in talks to let M-Pesa issue electronic tax invoices for small traders. The plan was reported on 28 October 2026. The invoices would come under eTIMS. They would cover traders paid through M-Pesa tills and paybills.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public Finance Management (e-Citizen) Regulations 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[National Treasury pushes new regulations, plan to run e-Citizen](https://www.tnx.africa/national/article/2001560974/national-treasury-pushes-new-regulations-plan-to-run-e-citizen)** — TNX Africa, 28 October 2026
-
-Kenya's Treasury told the National Assembly Finance Committee on 27 October 2026 that a parliamentary committee had approved the eCitizen regulations. The regulations put the Treasury in charge of the platform. It plans to separate revenue collection from services and cites a revenue assurance system against the Auditor-General's ownership concerns.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya DPI Roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Rolls Out 30,000 Kilometres of Fibre Infrastructure Since 2022](https://techafricanews.com/2026/10/30/kenya-rolls-out-30000-kilometres-fibre-infrastructure/)** — Tech Africa News, 30 October 2026
-
-ICT Principal Secretary John Tanui said Kenya has laid more than 30,000 km of fibre since 2022. He spoke at the second national-county ICT consultative forum in Naivasha. The forum took up a proposed County Digital Maturity Index, the National AI Agenda and the draft National DPI Roadmap.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1788,6 +1038,20 @@ Kenya's High Court ordered agencies, banks and private entities linked to eCitiz
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital One-Stop Centre (investment promotion)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1795,48 +1059,6 @@ Kenya's High Court ordered agencies, banks and private entities linked to eCitiz
 </nav>
 
 ### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">County payroll migration to the Human Resource Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Revealed: Counties made Sh8.3bn manual payments outside payroll systems](https://nation.africa/kenya/counties/revealed-counties-made-sh8-3bn-manual-payments-outside-payroll-systems-5615212)** — Daily Nation, 1 October 2026
-
-Kenya's Controller of Budget reported that county governments paid at least Sh8.3 billion in salaries through manual payrolls outside the Human Resource Information System in the year to 30 June 2026, despite a directive to migrate by June 2025. Nakuru County paid Sh1.86 billion, 21.8% of its personnel costs, manually; Wajir, Nairobi, Siaya and Mandera also had high shares.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mombasa county camera-based instant traffic fines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mombasa tuk-tuk fines: Who is watching the watchers?](https://nation.africa/kenya/counties/mombasa/mombasa-tuk-tuk-fines-who-is-watching-the-watchers--5634070)** — Daily Nation, 16 October 2026
-
-Two Mombasa tuk-tuk associations went to the High Court against the county's camera-based instant traffic fines, which block operators' stickers on the county portal until they are paid. They argue that no published law authorises the system or its capture of passengers' images; the case returns on 9 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">County Digital Maturity Index</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya Rolls Out 30,000 Kilometres of Fibre Infrastructure Since 2022](https://techafricanews.com/2026/10/30/kenya-rolls-out-30000-kilometres-fibre-infrastructure/)** — Tech Africa News, 30 October 2026
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1872,81 +1094,9 @@ Kenya's Technopolis Development Authority and Makueni County signed a memorandum
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Maturity Matrix archetype</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The AI Maturity Matrix 2026: AI Is Transforming How Economies Develop and Compete](https://www.bcg.com/publications/2026/countries-most-ready-for-ai)** — Boston Consulting Group, 1 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The October 2026 report rates more than 75 economies on 33 indicators of exposure to AI and readiness for it. Eleven African economies are rated, and Nigeria moves up to a higher readiness group.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Artificial Intelligence Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senate committee shoots down Nyamu's Bill on AI, warns of Sh5 million fines](https://www.the-star.co.ke/news/2026-10-15-senate-committee-shoots-down-nyamus-bill-on-ai)** — The Star (Kenya), 15 October 2026
-
-Kenya's Senate ICT committee has asked the Senate not to proceed with Senator Karen Nyamu's Artificial Intelligence Bill, 2026, after hearing from 143 stakeholders. It objected to fines of up to KSh 5 million and up to two years' imprisonment, and to an AI Commissioner whose powers would overlap existing regulators, and called for a national AI policy first.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Assembly inquiry into AI in education, health and the public sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AI in classrooms and hospitals: MPs launch probe, seek new rules](https://nation.africa/kenya/news/ai-in-classrooms-and-hospitals-mps-launch-probe-seek-new-rules-5636232)** — Daily Nation, 18 October 2026
-
-Kenya's National Assembly gave its communication committee one month to report on how AI is used in education, health and the public sector, and on the rules that govern it. MPs said there is no national AI framework and are weighing a standalone AI law.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT Authority and K-DATA letter of intent on AI-ready government data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya ICT Authority signs AI Data cooperation agreement with South Korea’s K-DATA](https://techreviewafrica.com/news/7877/kenya-ict-authority-signs-ai-data-cooperation-agreement-with-south-korea-s-k-data)** — Tech Review Africa, 22 October 2026
-
-Kenya's ICT Authority signed a letter of intent in Seoul with the Korea Data Agency (K-DATA) to prepare government data for AI and pilot AI in public services, witnessed by ICT Cabinet Secretary William Kabogo. The cooperation also covers data governance, interoperability, secure data exchange across government, data quality certification and training, within the Data Protection Act 2019.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Languages Lexicon (KENGLEX)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya’s language data holds promise for AI-powered services](https://capitalfm.africa/kenyas-language-data-holds-promise-for-ai-powered-services/)** — Capital FM Kenya, 22 October 2026
-
-Kenyan researchers are calling for more investment in local language data for AI services, pointing to Teknobyte's Kenya Languages Lexicon (KENGLEX), which documents more than 133,000 words of Kenyan English with meanings and pronunciations for use in speech recognition, translation and text-to-speech. Swahili has the most language resources in Kenya, while many indigenous languages have no public models, and NLP researcher Cynthia Amol argued that communities should have a say in how their language data is collected, licensed and paid for.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2046,43 +1196,35 @@ Summarised under [AI](#ai).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-assisted chest X-ray screening for tuberculosis</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI budget gap raises election preparedness fears](https://www.standardmedia.co.ke/national/article/2001563284/ai-budget-gap-raises-election-preparedness-fears)** — The Standard, 29 November 2026
+
+No dedicated AI funding in 2026/27 budget; draft AI policy to Cabinet by Dec 2026, AI Bill work from Jan 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-assisted rainfall forecasting, Kenya Meteorological Department</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AI budget gap raises election preparedness fears](https://www.standardmedia.co.ke/national/article/2001563284/ai-budget-gap-raises-election-preparedness-fears)** — The Standard, 29 November 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
 ### ICT Industry
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-KOPA acquisition of a device-locking software company</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[M-KOPA acquires Finnish device-locking company KilpiTek Oy for $8 million](https://techcabal.com/2026/10/07/m-kopa-acquires-finnish-device-locking/)** — TechCabal, 7 October 2026
-
-M-KOPA's financial statements show it completed the US$8m acquisition of a Finnish device-locking software company on 26 March 2026, US$2.67m of it in cash. The purchase brings in-house the technology that restricts financed smartphones when customers fall behind.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Microsoft Africa Development Centre, Nairobi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Microsoft to shut Nairobi engineering centre, putting hundreds of jobs at risk](https://techcabal.com/2026/10/13/mircosoft-close-adc-nairobi-kenya/)** — TechCabal, 13 October 2026
-
-Microsoft is winding down its Africa Development Centre in Nairobi, staff were told on 12 October, putting nearly 400 jobs at risk with fewer than 10 expected to remain. The company confirmed only proposed changes to its engineering operations; Kenya's ICT Cabinet Secretary, briefed the same day, agreed a joint action plan with it.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Microsoft's Nairobi Development Centre Faces Possible Closure](https://www.kenyans.co.ke/news/127805-microsofts-nairobi-development-centre-faces-possible-closure)** — Kenyans.co.ke, 13 October 2026
-
-Microsoft plans to close the engineering department of its Africa Development Centre in Nairobi after more than seven years, a Kenyan outlet reports. Between 400 and 500 employees could be affected.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2098,17 +1240,15 @@ Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 202
 
 </div>
 
-### Innovation ecosystem
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Active business incubators</p>
+<p class="monthly-story__name">ICT sector contribution to the economy</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Mapping business incubating organisations in Kenya as central elements of the entrepreneurial ecosystem](https://publications.hnu.de/7180/1/HNU_Working_Paper_BayerThomas-261018.pdf)** — Hochschule Neu-Ulm (HNU Working Paper Nr. 62), 1 October 2026
+**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
-A working paper from Neu-Ulm University of Applied Sciences, dated October 2026, lists 169 active business incubating organisations in Kenya. It sorts them into six categories and gives each one's founding year, services, location by county, leadership and contact details. The survey draws on secondary research.
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -2123,76 +1263,6 @@ A working paper from Neu-Ulm University of Applied Sciences, dated October 2026,
 </nav>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">University graduates in computing and ICT</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Education dominates Kenya's university graduate fields as STEM output declines](https://www.the-star.co.ke/news/2026-10-01-education-dominates-kenyas-university-degrees-as-stem-output-drops)** — The Star, 1 October 2026
-
-Kenya's Commission for University Education counted 124,912 university graduates in 2025, up from 123,928 in 2024, The Star reported on 1 October 2026. Education graduates rose to 37,817, or 30.3% of the total, while natural sciences, mathematics and statistics fell from 11,019 to 9,097. The commission recommends reviewing funding formulas and bursaries to support science and engineering courses.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Jitume Digital Enablement Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Commissions Jitume ICT Hub in Uasin Gishu as Digital Network Reaches 391 Sites](https://techafricanews.com/2026/10/13/kenya-commissions-jitume-ict-hub-uasin-gishu-391-sites/)** — Tech Africa News, 13 October 2026
-
-Kenya commissioned a Jitume ICT hub at a technical training campus in Uasin Gishu, taking the national network to 391 equipped sites and 23,387 devices. Of 253 technical and vocational institutions, 186 have the equipment and 67 still wait.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya School of Government eLearning and Information Technology Institute (eLITI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Launches KSG Digital Institute as 1,239 Public Officers Graduate in AI Training](https://techafricanews.com/2026/10/13/kenya-ksg-digital-institute-1239-public-officers-ai-training/)** — Tech Africa News, 13 October 2026
-
-The Kenya School of Government launched an eLearning and Information Technology Institute as 1,239 public officers graduated from a UNESCO-Oxford programme on artificial intelligence and digital transformation in government.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI and digital transformation course for public servants</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Expands AI Training to Strengthen Public Services and Digital Governance](https://www.jointsdgfund.org/article/kenya-expands-ai-training-strengthen-public-services-and-digital-governance)** — Joint SDG Fund, 23 October 2026
-
-A second Kenyan cohort of the UNESCO-Oxford course on AI and Digital Transformation in Government opened on 21 October 2026, aimed at 9,000 national and county public servants, after 1,239 of the first cohort's 2,730 learners graduated at the Kenya School of Government on 8 October. The course belongs to DigiKen, a Joint SDG Fund programme led by UNESCO with EU and donor funding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africa AI Upskilling Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Varsity Joins Google-Backed Initiative to Shape Africa’s AI Future](https://sces.strathmore.edu/varsity-joins-google-backed-initiative-to-shape-africas-ai-future/)** — Strathmore University, School of Computing and Engineering Sciences, 27 October 2026
-
-Strathmore University is one of six Kenyan universities selected for the Google.org-funded Africa AI Upskilling Programme, through its School of Computing and Engineering Sciences. The programme is to reach 30 universities in four countries by 2028. An educator workshop was held on 12-16 October 2026, and Strathmore's own start is set for January 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2234,20 +1304,6 @@ Rongo University was awarded a UNESCO Chair on Ethical Artificial Intelligence f
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital and ICT Accessibility Maturity roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[State plans digital accessibility audits to improve services for Persons with Disabilities](https://www.the-star.co.ke/news/2026-10-31-state-plans-digital-accessibility-audits-to-improve-services-for-pwds)** — The Star (Kenya), 31 October 2026
-
-Kenya's Cabinet Secretary for Gender, Hannah Cheptumo, said public institutions are to audit their websites and online platforms and plan to remove barriers for persons with disabilities. She spoke on 30 October 2026 at a forum validating a roadmap on digital and ICT accessibility. The Office of Diversity, Inclusion and Disability Rights is drafting inclusive communication guidelines.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">AbiliSpace</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2277,44 +1333,8 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Inclusive Data Charter Action Plan 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya's second IDC Action Plan expands the country's commitments to inclusive data](https://www.data4sdgs.org/news/kenyas-second-idc-action-plan-expands-countrys-commitments-inclusive-data)** — Global Partnership for Sustainable Development Data, 8 October 2026
-
-Kenya drafted its second Inclusive Data Charter action plan, for 2026 to 2030, at a workshop on 5 to 7 October. It widens the first plan's focus on disability to gender, children and older persons.
-
-</div>
-
-</div>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Community-Based Monitoring and Information System (northern Kenya)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Who owns Indigenous data? Kenyan communities demand more control](https://nation.africa/kenya/climate/who-owns-indigenous-data-kenyan-communities-demand-more-control-5641966)** — Daily Nation, 22 October 2026
-
-Indigenous communities from northern Kenya presented a community-based monitoring and information system at the biodiversity COP17 in Yerevan, developed with the organisation IMPACT, to record traditional knowledge of grazing, water and wildlife digitally. They want that data recognised in national biodiversity reporting while staying under community control.
-
-</div>
-
-</div>
 
 ### Geospatial data
 
