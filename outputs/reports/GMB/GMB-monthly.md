@@ -1,14 +1,14 @@
 ---
-title: Gambia — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Gambia — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: GMB
-ledger_rows: 26
+ledger_rows: 14
 not_held: 2
-record: 8676426374da
+record: a7dbab44a18b
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -17,15 +17,11 @@ record: 8676426374da
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ict-infrastructure">ICT Infrastructure</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -82,79 +78,15 @@ The African Development Bank posted an expression of interest on 6 November 2026
 
 </div>
 
-## ICT Infrastructure
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
-<a href="#data-storage">Data Storage</a>
-</nav>
-
-### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Incumbent operator co-location and facility rental</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Co-Location / Facility Rental Services – GAMTEL](https://gamtel.gm/co-location-facility-rental-services/)** — GAMTEL, 16 October 2026
-
-Gambian operator GAMTEL offers ISPs and small businesses space for servers and network equipment at its 43 sites and towers. Its listed prices include a GMD 3,000 installation fee and GMD 1,000 per square metre of floor space a month.
-
-</div>
-
-</div>
-
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
-
-### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Identity records of the former Semlex biometric ID system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GID tells court it cannot access Semlex ID data](https://dailyobservergambia.com/gid-tells-court-it-cannot-access-semlex-id-data/)** — Daily Observer (Gambia), 6 October 2026
-
-A Gambia Immigration Department officer told a court on 6 October that the department can no longer reach data generated under the former Semlex biometric ID system, its access having ended with the contract. That leaves open who holds the historical identity records, although Semlex says it handed the system to the government in March 2024.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[GID denies losing access to National ID card data](https://gambiana.com/gid-denies-losing-access-to-national-id-card-data/)** — Gambiana, 13 October 2026
-
-The Gambia Immigration Department denied losing access to national identity card data, saying the servers used under the former contract remain in the country. It attributed the reports to a misunderstanding of an officer's court testimony.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Securiport immigration-security contract at Banjul airport</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banjul Airport Security Needs A Public Scorecard Not Another Argument](https://standard.gm/banjul-airport-security-needs-a-public-scorecard-not-another-argument/)** — The Standard, 21 October 2026
-
-An opinion piece argues that the Gambia's contract with Securiport for civil-aviation and immigration security at Banjul airport needs a public scorecard of which findings of the National Audit Office's November 2022 management letter have been closed. It separates what the auditors found for September 2019 to May 2021 from the responses institutions printed, such as the civil aviation authority's report of a joint collection account.
-
-</div>
-
-</div>
 
 ### Digital Payments and Fintech
 
@@ -176,28 +108,6 @@ Summarised under [New investments](#new-investments).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Supplementary voter registration records</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UDP demands full disclosure of supplementary voter data](https://standard.gm/udp-demands-full-disclosure-of-supplementary-voter-data/)** — The Standard, 5 October 2026
-
-The Gambia's United Democratic Party asked the electoral commission to explain a gap of 28,932 between the 212,095 supplementary registrations it announced and the 183,163 in the dataset given to the party. It wants the figures before and after de-duplication, the records deleted and the method used, and says it is not alleging malpractice.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[IEC Chairman Declares Final Voter Register Will Be Released Only After Revising Courts Finish Work](https://standard.gm/iec-chairman-declares-final-voter-register-will-be-released-only-after-revising-courts-finish-work/)** — The Standard, 23 October 2026
-
-The Gambia's electoral commission will give parties the final voter register, combining the 2021 register with the 2026 supplementary registration, only after the revising courts finish and names ordered removed are expunged. The opposition UDP had asked why the commission announced 212,095 new registrations when the dataset it received held 183,163.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Land Administration System and Land Information System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -210,65 +120,7 @@ The Gambia's lands ministry briefed the press on National Land Policy implementa
 
 </div>
 
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Taye Sama informal-sector social security system (ISMIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[New In-House Scheme Saves SSHFC D51.8m And Builds Gambia’s First Informal Sector Social Security System](https://standard.gm/new-in-house-scheme-saves-sshfc-d51-8m-and-builds-gambias-first-informal-sector-social-security-system/)** — The Standard, 12 October 2026
-
-The Social Security and Housing Finance Corporation built the management information system for its Taye Sama informal-sector scheme with its own staff. The system supports offline enrolment and Wave payments, and was reported ready for rollout in April 2026. The Standard reports a saving of D51.8 million.
-
-</div>
-
-</div>
-
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Three-year biometric driving licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gambia Begins Rollout of New Three-Year Driving Licence](https://foroyaa.net/gambia-begins-rollout-of-new-three-year-driving-licence/)** — Foroyaa, 7 October 2026
-
-The Gambia began issuing a biometric driving licence valid for three years on 7 October 2026, at D2,550, replacing annual renewal under section 27(3) of the Motor Traffic Act. Centres open in Banjul and Kanifing first and in Basse and Janjanbureh last, on 22 October. The issuing agency is not named.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Government Procurement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GPPA trains procurement cadre on new act, regulations & standard documents](https://thepoint.gm/africa/gambia/national-news/gppa-trains-procurement-cadre-on-new-act-regulations-and-standard-documents)** — The Point, 8 October 2026
-
-The Gambia Public Procurement Authority held training from 8 to 10 October 2026 for procurement officers on the Public Procurement Act 2022, the 2024 Regulations, new standard documents and the rollout of the electronic government procurement system. Officials said use of the new instruments becomes mandatory from January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">InTouch revenue-monitoring partnership with the Gambia Revenue Authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senegalese Fintech InTouch Signs 10-Year Partnership With Gambia To Strengthen Tax Revenue Collection](https://gambiaj.com/economy/finance/senegalese-fintech-intouch-signs-10-year-partnership-with-gambia-to-strengthen-tax-revenue-collection/)** — The Gambia Journal, 31 October 2026
-
-The Gambia's finance ministry and the Gambia Revenue Authority signed a 10-year agreement with Senegalese fintech InTouch on 30 October 2026, after an international tender with three bidders. InTouch will run a platform that monitors transactions and processes government payments, giving the state real-time revenue data. Online gaming is the first sector targeted.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -301,42 +153,10 @@ The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management Sy
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africa AI Governance Index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: The Gambia](https://www.aipolicy.africa/country-profiles/gambia)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-The Gambia scored 0.91 out of 4 on the Africa AI Governance Index 2026, in the Nascent tier and ranked 37 of 54 states, in a country profile version 1.2 dated 7 October 2026. Its strongest pillar is Strategy and Vision (1.30) and its weakest is Implementation and Impact (0.22).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Monitor Plus electoral information-integrity platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNDP Launches e-Monitor Plus Platform to Safeguard Electoral Information Integrity in The Gambia — Askanwi](https://www.askanwi.com/news/undp-launches-e-monitor-plus-platform-to-safeguard-electoral-information-integrity-in-the-gambia)** — Askanwi, 18 October 2026
-
-UNDP and The Gambia's Independent Electoral Commission launched e-Monitor Plus at Kololi on 13-15 October 2026, a platform pairing AI with human checking to track online misinformation, disinformation and hate speech before the 5 December 2026 presidential election. Civil society speakers warned that monitoring must not turn into censorship.
-
-</div>
-
-</div>
 
 ### ICT Industry
 
@@ -450,50 +270,10 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
-## Inclusion
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#digital-divides">Digital divides</a>
-</nav>
-
-### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smart Africa gender impact assessment tools for digital policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gender checks proposed for digital policies](https://times.co.sz/45787/news/gender-checks-proposed-for-digital-policies/)** — Times of Eswatini, 7 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
-
-Eswatini's ICT minister, opening the gender impact assessment workshop in Mbabane, said the government wants such assessments built into digital policies and programmes before they are implemented.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gender impact tool targets the digital divide facing women](https://www.finguardmagazine.com/business/gender-impact-tool-targets-the-digital-divide-facing-women/)** — FinGuard Magazine, 7 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
-
-A magazine account of the same Eswatini pilot of Smart Africa's gender impact assessment framework, which is meant to test whether digital programmes narrow the divide facing women. It names the tools differently from the ministry's account.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Minister Savannah vows to continue advocating for women In tech](https://independentnews.co.sz/49218/news/minister-savannah-vows-to-continue-advocating-for-women-in-tech/)** — Independent News Eswatini, 7 October 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
-
-Eswatini's ICT ministry and Smart Africa opened a workshop on 7 October to develop and pilot gender impact assessment tools for digital policy, with Eswatini and The Gambia as pilot countries. Three instruments are to be tested on selected digital policies before validation.
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
@@ -521,22 +301,6 @@ The Gambia Bureau of Statistics issued a request for expressions of interest on 
 **[Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295)** — World Bank (procurement notice; issuer Gambia Bureau of Statistics), 27 November 2026
 
 Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics bureau microdata catalogue</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Downloads - GBoS](https://www.gbosdata.org/downloads)** — Gambia Bureau of Statistics, 16 October 2026
-
-The Gambia Bureau of Statistics' downloads page indexes its GDP, price and trade series up to 2025 and its household, health, labour-force and SDG survey reports. Microdata are offered for several surveys, including the DHS and MICS.
 
 </div>
 
