@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MOZ-001",
-      "gaps": "No source found shows AI in service in a second government body, or rules or a register for the government's own use of AI.",
-      "note": "Fact 2026-10-21: the central bank's BmChat is an AI chatbot in service in one public body; no second body has been found.",
-      "as_at": "2026-10-21"
+      "gaps": "No source found states that AI is in service in two or more government bodies; a second tool, in the registries portal, is reported alone (MOZ-002). No rules or register for the government's own use of AI are shown.",
+      "note": "Fact 2026-11-30: a second body, the Ministry of Justice's registries portal, runs an AI form checker (MOZ-002), but no source states AI in service in two or more bodies, so the ladder holds stage 3.",
+      "as_at": "2026-12-01"
     }
   ]
 }
