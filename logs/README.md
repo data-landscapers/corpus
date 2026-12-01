@@ -38,4 +38,5 @@ One line a file or folder, read by `scripts/inventory.py` as its purpose (R168).
 - `status-init-progress.csv`: per country, the status initialisation's state and sizes.
 - `status.md`: the latest status line, written by `corpus-status.py`.
 - `unit-review.csv`: one row per country and region, with the date each was last reviewed.
+- `usage-log.csv`: CORPUS's weekly plan usage, a reading every four hours or more, from `usage-log.py`.
 - `whos-who-tag-folds/`: entity slugs folded into another at the Who's Who launch.
