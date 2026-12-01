@@ -81,9 +81,11 @@ print("\nno run at all")
 check("a fresh push with no run yet is pending", judged([], commit_mins=1), ds.PENDING)
 check("no run after the grace is stuck",
       judged([], commit_mins=ds.NO_RUN_GRACE_MIN + 1), ds.STUCK)
-check("an unpushed commit is stuck", judged([], is_pushed=False, commit_mins=1), ds.STUCK)
-check("and says to push",
-      "git push" in ds.judge([], False, NOW, NOW)[1], True)
+check("a commit not yet pushed is pending", judged([], is_pushed=False, commit_mins=1), ds.PENDING)
+check("an unpushed commit past the grace is stuck",
+      judged([], is_pushed=False, commit_mins=ds.NO_PUSH_GRACE_MIN + 1), ds.STUCK)
+check("and says to push", "git push" in ds.judge(
+      [], False, NOW - dt.timedelta(minutes=ds.NO_PUSH_GRACE_MIN + 1), NOW)[1], True)
 
 print("\ncovering")
 real_git = ds.git

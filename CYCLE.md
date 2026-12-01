@@ -17,7 +17,7 @@ last_reviewed: 2026-10-03
 
 **A cycle opens by clearing what OSINT has asked for** in `C:\corpus-osint-xfer\corpus-notes.md`, so the fix is in tonight's build.
 
-**Its rules are not restated here**: `CLAUDE.md` → *The exchange* and the share's `README.md` → *Conventions*. This file says only when it runs.
+**Its rules are in** `CLAUDE.md` → *The exchange* and the share's `README.md` → *Conventions*.
 
 **An empty queue writes nothing** — no log line, message or commit. Where the drain did work it writes its own `· **NOTES** ·` line before the build's, naming the numbers closed.
 
@@ -30,8 +30,6 @@ last_reviewed: 2026-10-03
 - a record **deleted** from `raw/` — stop.
 - a record **changed** — stop.
 - a record **added** — ignored, and said out loud on the run that ignored it.
-
-A record arriving before stage 2 is built; later ones are the next cycle's.
 
 ## The unit review runs at the seam, on unattended cycles only
 
@@ -46,7 +44,7 @@ A record arriving before stage 2 is built; later ones are the next cycle's.
 ## The run
 
 1. **Drain `corpus-notes.md`**, as above. Nothing open — go to 2.
-1a. **Run `python scripts/traffic.py pull` and `scripts/usage-table.py`**; commit what changed: `logs/site-analytics-*.csv` (`Analytics: <newest day>`), `logs/usage-log.csv` (`Usage: <date>`), the share's table *(Bill, 2026-11-30)*. A failure is a log line, never a hold.
+1a. **Run `python scripts/traffic.py pull`**; commit `logs/site-analytics-*.csv` if changed (`Analytics: <newest day>`). A failure is a log line, never a hold.
 1b. **Send dead links** if `python scripts/link-check.py owed` exits 1: `link-check.py batch`, commit both its CSVs (`Links: dead batch <date>`), then the `[ACT]` note its docstring describes.
 2. **Read the sentinel.** If `logs/.build-in-progress` is present, an earlier build died unaccounted. **In a cycle this is a note, not a stop**: the run about to start is the repair — stage 4 resumes on a set difference. Say in the build line that it resumed.
 3. **Run `BUILD.md`, whole, stage 0 to the end of its ending sequence** — including the ending sequence, which is what puts the tree into the state the seam reads.
@@ -59,6 +57,7 @@ A record arriving before stage 2 is built; later ones are the next cycle's.
 7a. **`python scripts/country-reference.py --quarterly`**; `DUE` lines → `documentation/country-reference.md`.
 7a. **Run `inventory.py`, `lint-inventory.py` and `lint-concordance.py`** *(R166, R168, R183)*. Commit the share's `documentation/inventory-corpus.*` by path and push; a failure is a housekeeping job.
 8. **Rebuild Research's search index, last and alone** *(Bill, 2026-10-29)* `C:\Research\handovers\index-build-for-corpus.md` is the procedure; log it as `log-line.py index`. Each failure is a new block to Bill *(message 102)*.
+9. **Then usage**: `usage-log.py now`, `usage-table.py`; commit both, push. A failure is a log line.
 
 The cycle has no stage of its own; steps 1, 4 and 8 are jobs run where they count.
 

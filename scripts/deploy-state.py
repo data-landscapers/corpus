@@ -68,6 +68,9 @@ PATHS = ["site", f".github/workflows/{WORKFLOW}"]
 STUCK_AFTER_MIN = 30
 # A push this fresh may simply not have its run yet.
 NO_RUN_GRACE_MIN = 3
+# A commit this fresh may simply not be pushed yet: a runbook commits, then pushes a minute later,
+# and a poll tick between the two raised a stuck block for ten minutes (block 204, 2026-12-01).
+NO_PUSH_GRACE_MIN = 15
 MAX_ATTEMPTS = 5
 # Minutes to wait after attempt N fails before re-running it (index N-1): attempts land at
 # about +15, +45, +105 and +225 minutes, which outlasts the stalls seen so far.
@@ -155,6 +158,8 @@ def judge(covering: list[dict], is_pushed: bool, committed: dt.datetime,
     for run in covering:
         if run["status"] == "completed" and run["conclusion"] == "success":
             return DEPLOYED, f"run {run['id']} succeeded", run
+    if not is_pushed and now - committed < dt.timedelta(minutes=NO_PUSH_GRACE_MIN):
+        return PENDING, "committed, not pushed yet", None
     if not is_pushed:
         return STUCK, "the commit is not on the remote - `git push`", None
     if not covering:

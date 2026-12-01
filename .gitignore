@@ -11,6 +11,8 @@
 # (Bill, 2026-11-30).
 !.claude/settings.json
 !.claude/agents/
+# The hook settings.json names: refuse a deletion that would prompt an unattended run (2026-12-01).
+!.claude/hooks/
 
 # FreeFileSync writes one HTML session log per mirror run. Diagnostics, not
 # history — the dated one-liner in logs/mirror_log.md is the record.

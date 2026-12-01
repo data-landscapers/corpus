@@ -61,8 +61,11 @@ DEPLOY_BLOCK = re.compile(r"^## \d+ · .* · (?:CORPUS )?deploy\s*$", re.M)
 
 
 def run(*args: str) -> tuple[int, str]:
+    # UTF-8 out, or a child printing `→` to the cp1252 pipe dies in its own error handler and
+    # the tick shows the UnicodeEncodeError, not the error (osint-backup.py, 2026-12-01).
     p = subprocess.run([sys.executable, *args], cwd=ROOT, capture_output=True, text=True,
-                       encoding="utf-8", errors="replace")
+                       encoding="utf-8", errors="replace",
+                       env={**os.environ, "PYTHONIOENCODING": "utf-8"})
     return p.returncode, (p.stdout + p.stderr).strip()
 
 

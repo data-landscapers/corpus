@@ -59,13 +59,25 @@ def last() -> dt.datetime | None:
     return dt.datetime.fromisoformat(f"{rows[-1]['date']}T{rows[-1]['time_utc']}+00:00")
 
 
+def last_failed() -> bool:
+    """The newest row is `n/a`. **A failed reading is retried at the next tick, not in four
+    hours** *(2026-12-01: the 22:05 reading failed on a login no session had refreshed, and the
+    night's table was left one reading short)*; a run of failures logs one `n/a` row, not one a tick."""
+    if not os.path.exists(LOG):
+        return False
+    rows = list(csv.DictReader(open(LOG, encoding="utf-8", newline="")))
+    return bool(rows) and rows[-1]["seven_day"] == "n/a"
+
+
 def main(argv: list[str]) -> int:
     cmd = argv[0] if argv else "run"
     now = dt.datetime.now(dt.timezone.utc)
-    prior = last()
-    if cmd == "run" and prior and now - prior < EVERY:
+    prior, failed = last(), last_failed()
+    if cmd == "run" and prior and now - prior < EVERY and not failed:
         return 0
     week, resets = reading()
+    if week is None and failed:
+        return 0
     new = not os.path.exists(LOG)
     with open(LOG, "a", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, FIELDS, lineterminator="\n")
