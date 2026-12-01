@@ -1,14 +1,14 @@
 ---
-title: Somalia — News, Oct – Nov 2026
-compiled: 2026-11-30
-period: 2026-10-01 to 2026-11-30
+title: Somalia — News, Nov – Dec 2026
+compiled: 2026-12-01
+period: 2026-11-01 to 2026-12-01
 place: SOM
-ledger_rows: 33
+ledger_rows: 15
 not_held: 1
-record: f8540d0df36d
+record: 8bcc67c71321
 ---
 
-# News, Oct – Nov 2026
+# News, Nov – Dec 2026
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -23,66 +23,18 @@ record: f8540d0df36d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#inclusion">Inclusion</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
 
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digital Coordination Framework (NDCF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dowladda Soomaaliya oo Ansixinaysa Qaab-dhismeedka Qaranka ee Isku-duwidda Dowladda Dijitaalka ah. -](https://hiiraanweyn.net/dowladda-soomaaliya-oo-ansixinaysa-qaab-dhismeedka-qaranka-ee-isku-duwidda-dowladda-dijitaalka-ah/)** — Hiiraan Weyn, 27 October 2026
-
-Somalia's Office of the Prime Minister and communications ministry held a workshop on 27 October 2026 to validate a National Digital Coordination Framework for federal government ICT. Participants reviewed the results of a national ICT baseline assessment.
-
-</div>
-
-</div>
-
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft Penal Code replacing the 1962 code</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Penal Code Reform Targets Cybercrime and Emerging Digital Offences](https://en.goobjoog.com/somalia-moves-to-modernise-penal-code-to-address-cybercrime-and-emerging-offences/)** — Goobjoog English, 14 October 2026
-
-Somalia's parliament is reviewing a draft Penal Code to replace the 1962 code, adding provisions for offences involving digital platforms and information systems. The Speaker of the House of the People discussed it with the judiciary committee and the justice minister. No timetable for a final vote has been announced.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transactions Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia’s House of the People Approves the Digital Transactions Bill with 137 Votes in Favour](https://www.africa-newsroom.com/press/somalias-house-of-the-people-approves-the-digital-transactions-bill-with-137-votes-in-favour)** — Ministry of Communications and Technology, Somalia (via Africa Newsroom), 21 October 2026
-
-Somalia's House of the People passed the Digital Transactions Bill on 21 October 2026 with 137 votes in favour, giving a legal framework to digital transactions and mobile money. The bill was drafted by the communications ministry; the release does not mention the Senate stage or assent.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -149,24 +101,10 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-storage">Data Storage</a>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National interconnection between operators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia’s mobile money remains locked in silos](https://www.itweb.africa/article/somalias-mobile-money-remains-locked-in-silos/mYZRXM9gbKXvOgA8)** — ITWeb Africa, 5 October 2026
-
-The chief executive of Somalia's SomLink Telecom says voice calls now interconnect across six operators while mobile-money wallets remain closed to one another. He calls for cost-based pricing and shared rails, and says the largest operators have little commercial reason to open up.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -196,17 +134,17 @@ Minister Mohamed Adan Moallim Ali said on 15 November 2026 that all Somali telec
 
 </div>
 
-### Data Storage
+### Cybersecurity
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Commercial colocation data centres (Dalkom)</p>
+<p class="monthly-story__name">Government security operations centre</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Colocation And Web Hosting Services](https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187)** — Dalkom Somalia, 16 October 2026
+**[Somalie : vers la première loi nationale de cybersécurité](https://www.wearetech.africa/fr/fils/actualites/tech/somalie-vers-la-premiere-loi-nationale-de-cybersecurite)** — wearetech.africa, 30 November 2026
 
-Somali operator Dalkom offers colocation and hosting in its own data centres in Mogadishu and Nairobi, connected to a redundant 10 Gbps backbone. The company says it holds stakes in the EASSy cable and WIOCC.
+Somalia's upper house approved the national cybersecurity bill on 28 November 2026, after the lower house passed it on 26 January. The bill awaits presidential signature. It would set security duties for critical infrastructure and a reporting regime built on SOM-CIRT.
 
 </div>
 
@@ -215,78 +153,14 @@ Somali operator Dalkom offers colocation and hosting in its own data centres in 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#data-exchange">Data Exchange</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
-### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government API gateway, single sign-on and national digital government portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Request for Expressions of Interest SO-MOCT-FGS-576851-CS-QCBS — Design, Deployment and Operationalization of the Government API Gateway, Government Single Sign-On (SSO) and National Digital Government Portal (World Bank notice OP00475480)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475480)** — World Bank (procurement notice, borrower: Ministry of Communications and Technology, Federal Republic of Somalia), 16 October 2026
-
-Somalia's Ministry of Communications and Technology is seeking expressions of interest from consulting firms to design and run a government API gateway, single sign-on and national digital government portal. The World Bank notice of 16 October 2026 falls under the Eastern Africa Regional Digital Integration Project, with responses due 29 October 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Open tender — Eastern Africa Regional Digital Integration Project: Design, Deployment and Operationalization of the Government API Gateway, Government Single Sign-On (SSO) and National Digital Government Portal — for Somalia by WB in Public Sector Governance, ICT & Telecommunications sectors —](https://www.developmentaid.org/tenders/view/1732699/eastern-africa-regional-digital-integration-project-design-deployment-and-operationalization-of-the)** — DevelopmentAid, 19 October 2026
-
-Somalia invited expressions of interest on 19 October 2026 for the design, deployment and operation of a government API gateway, a government single sign-on system and a national digital government portal. The work falls under the World Bank-financed Eastern Africa Regional Digital Integration Project.
-
-</div>
-
-</div>
-
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National identity requirement for domestic travel</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Puntland passengers blocked from flights over NIRA ID requirement](https://www.hiiraan.com/news4/2026/Oct/206408/puntland_passengers_blocked_from_flights_over_nira_id_requirement.aspx)** — Hiiraan Online, 1 October 2026
-
-Somalia's federal government began enforcing a requirement on 1 October 2026 that domestic travellers carry the NIRA national identity card. Passengers at Garowe in Puntland, where the identification authority has no registration offices and the card is not issued, were refused boarding on flights to Mogadishu and Nairobi.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National identity integration with the HALMEEL public service centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Moves to Link National ID with Public Services](https://en.goobjoog.com/somalia-moves-to-link-national-id-with-public-services/)** — Goobjoog News, 6 October 2026
-
-Somalia's identity authority is moving to link its registration services to HALMEEL, the national unified public service delivery centre, where an area has been set aside for it. The aim is one national identity across several government services; the integration is planned and not yet in place.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia plans unified digital government platform built around national ID](https://www.biometricupdate.com/202610/somalia-plans-unified-digital-government-platform-built-around-national-id)** — Biometric Update, 19 October 2026
-
-Somalia's Unified Public Service Delivery Center, known as Halmeel, plans to launch a unified digital government services platform by the end of March 2027, starting with about 70 services. The national ID will be the only accepted credential, its director general told Biometric Update. Halmeel, created by Cabinet resolution on 23 April, is integrating with the national ID agency NIRA, which had about 2 million people registered as of October 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -324,51 +198,7 @@ Somalia will start issuing the East African Community e-Passport in January 2027
 
 </div>
 
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IOM and Netherlands COMPASS migration management programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IOM, Somalia and Netherlands Launch Migration Management Programme](https://www.dawan.africa/news/iom-somalia-and-netherlands-launch-migration-management-programme)** — Dawan Africa, 7 October 2026
-
-The International Organization for Migration, Somalia's federal government and the Netherlands launched a migration management programme on 5 October 2026 under their COMPASS partnership. It will support civil registration and legal identity in underserved areas, data-protection and information-sharing arrangements, and services for returnees and migrants. No budget or duration is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Guidelines on registering marriage officiants and verifying marriage records</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somali Justice Ministry orders marriage officiants to register under new guidelines](https://www.hiiraan.com/news4/2026/Oct/206588/somali_justice_ministry_orders_marriage_officiants_to_register_under_new_guidelines.aspx)** — Hiiraan Online, 22 October 2026
-
-Somalia's justice ministry issued guidelines requiring officiants of Islamic marriages to register with it and be trained, licensed and overseen, so that marriages can be documented and verified. Only a judge or a registered officiant may solemnise a marriage, and marriage records must be kept confidential.
-
-</div>
-
-</div>
-
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Ebola travel health pass</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia launches digital Ebola travel health pass](https://horneconomicreview.com/2026/10/25/somalia-launches-digital-ebola-travel-health-pass)** — Horn Economic Review, 25 October 2026
-
-A digital Ebola travel health pass began on 22 October 2026. Arrivals must file an online health declaration before travel. It was built by the National Institute of Health and starts at Aden Adde International Airport, with extension to other airports, seaports and land borders on no stated timeline.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -402,48 +232,6 @@ Somalia's Council of Ministers appointed Feisal Mohamed Hashi on 12 November 202
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Halmeel unified digital government services platform</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Somalia plans unified digital government platform built around national ID](https://www.biometricupdate.com/202610/somalia-plans-unified-digital-government-platform-built-around-national-id)** — Biometric Update, 19 October 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Federal electronic visa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somali federal government says eVisa dispute with Somaliland resolved, but Hargeisa denies agreement](https://www.hiiraan.com/politics4/2026/Oct/206580/somali_federal_government_says_evisa_dispute_with_somaliland_resolved_but_hargeisa_denies_agreement.aspx)** — Hiiraan Online, 21 October 2026
-
-Somalia's civil aviation authority said its dispute with Somaliland over the national eVisa system was resolved and that Hargeisa-based travel agencies could use it. Somaliland's aviation minister denied any agreement, saying travellers arriving at Hargeisa with a Somalia-issued eVisa still need a Somaliland visa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-Parliament system of the House of the People</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Parliament Suspends Sessions for Two Weeks to Install E-Parliament System](https://www.dawan.africa/news/somalia-parliament-suspends-sessions-for-two-weeks-to-install-e-parliament-system)** — Dawan Africa, 29 October 2026
-
-Somalia's House of the People will suspend sessions for two weeks from 31 October 2026 to install an E-Parliament system. The Speaker said it would take members' requests online and bring digital attendance and electronic voting.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">SOFIA online aviation licensing platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -463,34 +251,6 @@ Somalia's civil aviation authority launched the first phase of SOFIA, an online 
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Africa AI Governance Index</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Country Profile on AI Governance: Somalia](https://www.aipolicy.africa/country-profiles/somalia)** — AI Policy Lab (LawyersHub), Africa AI Governance Index 2026, 7 October 2026
-
-Somalia scored 1.50 out of 4 on the Africa AI Governance Index 2026, in the Emerging tier and ranked 19 of 54 states, in a country profile version 1.2 dated 7 October 2026, with 56 of 80 indicators scored. Its strongest pillar is Infrastructure and Data (2.22) and its weakest is Implementation and Impact (0.44); it has no published AI strategy but a Data Protection Act 2023 with rules on transfers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ThinkMD clinical triage tool, South West State</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Southwest State digital health programme](https://us-somalia.com/programmes/southwest-state-digital-health/)** — US-Somalia Investment Intelligence (Cleanport Ventures), 27 October 2026
-
-ThinkMD's phone-based triage tool logged 7,871 patient encounters at 22 facilities in Somalia's Southwest State by 26 October 2026. The figures are the programme's own, published by its implementing partner Cleanport Ventures. The programme seeks to scale up to 150 facilities.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -530,34 +290,6 @@ Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledg
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital skills programme for government employees (National Institute of Telecommunications and Technology)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[National Institute of Telecommunications Launches Digital Skills Training for Government Employees](https://sonna.so/en/article/National-Institute-of-Telecommunications-Launches-Digital-Skills-Training-for-Government-Employees)** — SONNA, 17 October 2026
-
-Somalia's National Institute of Telecommunications and Technology, part of the communications ministry, launched a programme to build government employees' digital skills, opening with a workshop on data protection, information security and privacy. The ministry says it wants the institute to take the lead in training civil servants and building public institutions' capacity.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Cybersecurity Academy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Opens Fourth National Cybersecurity Forum in Mogadishu](https://sonna.so/en/article/Somalia-Opens-Fourth-National-Cybersecurity-Forum-in-Mogadishu)** — Somali National News Agency (SONNA), 27 October 2026
-
-The fourth National Cybersecurity Forum opened in Mogadishu. The National Communications Authority and Mogadishu University organised it over two days under a security-by-design theme. The Minister of Communications and Technology noted that the Somalia Computer Incident Response Team was launched in March 2026. The Minister also noted a planned National Cybersecurity Academy later this year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">AI Academy, Mogadishu</p>
 
 <div class="bulletin-item" markdown="1">
@@ -565,28 +297,6 @@ The fourth National Cybersecurity Forum opened in Mogadishu. The National Commun
 **[Somalia to establish AI Academy](https://www.connectingafrica.com/ai/somalia-to-establish-ai-academy)** — Connecting Africa, 5 November 2026
 
 Tabaarak ICT Solutions and the Somali National Artificial Intelligence Centre signed an agreement to set up an AI academy in Mogadishu. It is to offer continuous training, courses, research and internships. No funding, start date or intake has been stated.
-
-</div>
-
-</div>
-
-## Inclusion
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#access-to-services">Access to services</a>
-</nav>
-
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric ID enrolment of returnees from Yemen</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia enrolls citizens returning from Yemen for biometric national IDs](https://www.biometricupdate.com/202610/somalia-enrolls-citizens-returning-from-yemen-for-biometric-national-ids)** — Biometric Update, 22 October 2026
-
-Somalia's National Identification and Registration Authority began enrolling citizens returning from Yemen for biometric national ID cards, working with the National Commission for Refugees and IDPs at its reception camp. NIRA puts national enrolment at about two million against a target of 15 million by 2029, and the Halmeel unified government services platform, covering about 70 services, is due by the end of March 2027.
 
 </div>
 
