@@ -1,6 +1,6 @@
 # Customs: customs
 
-*As at 2026-10-27.*
+*As at 2026-12-01.*
 
 ## The norm
 
@@ -21,8 +21,8 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 | Stage | Countries |
 |---|---|
 | 5 Mature | 12 |
-| 4 Operating | 19 |
-| 3 Established | 18 |
+| 4 Operating | 20 |
+| 3 Established | 17 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -64,6 +64,8 @@ Ghana processes customs declarations electronically, has a single window, and jo
 
 - The ECOWAS Commission says SIGMAT, its interconnected transit-goods system for electronic data exchange between Member States, has been in use by implementing states since 2019, and that a 21-25 July 2025 mission to Ghana resolved the technical and functional challenges hindering transit between Cote d'Ivoire and Ghana ([source, 2025-07-25](https://www.ecowas.int/technical-mission-to-ghana-on-the-deployment-of-sigmat-between-ghana-and-cote-divoire/)).
 - ECOWAS says Ghana was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
+- The government told the World Bank's GovTech survey (2025) that Ghana has a customs online portal that is a single window, linked to the ICUMS external login; no year is given, so the survey round's year is used ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+- Graphic Online reports ICUMS is the main interface used for declarations, classification, valuation and clearing of goods at Ghana's ports of entry ([source, 2026-03-30](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
 
 ### Guinea: 5 Mature
 
@@ -200,6 +202,13 @@ A trade single window joined customs, ports and banks in 2026; no source found r
 - The 7News report describes PortNet as Morocco's National Single Window for Foreign Trade, connecting customs, ports, banks and businesses, with 95,753 active users in June 2026 ([source, 2026-06](https://en.7news.ma/portnet-processes-more-nearly-200000-customs-declarations-in-june/)).
 - PortNet's monthly report says it processed 191,388 Single Goods Declarations (DUM) in June 2026, 115,180 import and 76,208 export declarations ([source, 2026-06](https://en.7news.ma/portnet-processes-more-nearly-200000-customs-declarations-in-june/)).
 
+### Mozambique: 4 Operating
+
+Customs clearance ran through an electronic single window in 2025, with breakdowns and paper steps; exchange with the regional community is not known.
+
+- The Centro de Integridade Pública says the current Janela Unica Electronica (electronic single window), implemented by MCNet under a concession, is in operation, though with frequent breakdowns and hybrid digital and paper procedures ([source, 2025-11-24](https://www.cipmoz.org/wp-content/uploads/2025/11/Ajuste-Directo-da-JUE-Estaria-o-Governo-a-Legitimar-Carteis-que-Lesam-o-Estado-2.pdf)).
+- Mozambique's economy and finance minister told parliament in March 2024 that MCNET is concessionaire of the single electronic system for customs clearance (Janela Unica Electronica), operating since 2010 ([source, 2024-03](https://clubofmozambique.com/news/mozambique-state-collected-2-billion-meticais-from-kudumba-since-2006-carta/)).
+
 ### Nigeria: 4 Operating
 
 A trade single window joined customs and other agencies in 2026; no source found reports electronic exchange with other countries.
@@ -325,13 +334,6 @@ Mali's customs processed declarations in an automated system covering over 95 pe
 
 - Mali's Director-General of Customs said the move to SYDONIAWorld in 2015 built an integrated system that now covers over 95 percent of customs business procedures ([source, 2026-02-23](https://douanes.gouv.ml/node/535)).
 - The UN Global Survey 2025 round records Mali's automated customs system as fully implemented ([source, 2025](https://www.untfsurvey.org/economy?id=MLI)).
-
-### Mozambique: 3 Established
-
-Customs clearance ran on an electronic system in 2025, with breakdowns and paper steps; no source found reports a single window joining other agencies.
-
-- The Centro de Integridade Pública says the current Janela Unica Electronica (electronic single window), implemented by MCNet under a concession, is in operation, though with frequent breakdowns and hybrid digital and paper procedures ([source, 2025-11-24](https://www.cipmoz.org/wp-content/uploads/2025/11/Ajuste-Directo-da-JUE-Estaria-o-Governo-a-Legitimar-Carteis-que-Lesam-o-Estado-2.pdf)).
-- Mozambique's economy and finance minister told parliament in March 2024 that MCNET is concessionaire of the single electronic system for customs clearance (Janela Unica Electronica), operating since 2010 ([source, 2024-03](https://clubofmozambique.com/news/mozambique-state-collected-2-billion-meticais-from-kudumba-since-2006-carta/)).
 
 ### Namibia: 3 Established
 

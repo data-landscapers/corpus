@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-customs.md — customs declarations processed electronically, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-12-01
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -30,8 +30,10 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Is an automated customs system under way? | A source from the last three years says a customs management system is procured, being installed, piloted at some posts or upgraded |
 | 2 | Are declarations processed electronically? | A source from the last three years says customs declarations are lodged and processed in an automated system at the main port, airport or border posts |
-| 3 | Is there a single window for other agencies? | A source from the last three years says a trade single window is in service, joining customs and other border agencies |
+| 3 | Is there a single window for other agencies? | A source from the last three years says a trade single window is in service, where traders meet the formalities of customs and of other border agencies. A source naming the national, foreign-trade or electronic single window as in service answers it without listing the agencies |
 | 4 | Does it exchange data across its regional community? | A source from the last three years says the customs system exchanges declaration or transit data through a system open to every country of its regional economic community, such as ECOWAS's SIGMAT or the EAC single customs territory, even where not every member yet reciprocates |
+
+**A single window named as in service answers question 3** *(rewritten 2026-12-01 at the rebuild, R185)*. The rung had been read two ways: the single windows of Ghana, Senegal and the Republic of Congo counted with no agencies listed, while Mozambique's Janela Única Electrónica, named in operation in November 2025, did not. A customs system described only as taking declarations does not answer it, nor a window still being built or in testing.
 
 **A regional system still in use counts after leaving the community** *(Bill, 2026-10-27)*: Burkina Faso, Mali and Niger left ECOWAS in January 2025 but still exchange transit data through SIGMAT, which answers question 4.
 
@@ -71,6 +73,8 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 - [x] **D3. Written, rendered and linted**, by `study-first-write.py`; on the soft-launch map. Reported to Bill.
 
 - [x] **Rebuild reassess**, 2026-10-26: the second-drafter check agreed on 20 of 20 cells (`agreement.csv`); the 51 first-pass cells were read afresh and four moved. The ECOWAS SIGMAT launch Guinea stood on names Cote d'Ivoire and Liberia equally, so both took it as a fact and stage 5; Libya fell to 2, its full ASYCUDA launch still announced; Mauritania's 2026 clearance guide set 3.
+
+- [x] **Ladder rewritten**, 2026-12-01, at the rebuild: question 3 takes a single window named as in service; every cell restaged `--kind ladder`.
 
 **Decided in the run**: Nothing removed at the top-stage check.
 

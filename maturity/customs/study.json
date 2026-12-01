@@ -1,5 +1,5 @@
 {
-  "searched": "2026-10-26",
+  "searched": "2026-12-01",
  "id": "customs",
  "study_file": "maturity-study-customs.md",
  "pass": "first",
@@ -60,7 +60,7 @@
     "A source from the past three years says customs declarations are processed on paper.",
     "A customs management system is procured, being installed, piloted at some posts or upgraded.",
     "Customs declarations are lodged and processed in an automated system at the main port, airport or border posts.",
-    "A trade single window is in service, joining customs and other border agencies.",
+    "A trade single window is in service, joining customs and other border agencies; a source naming the national, foreign-trade or electronic single window as in service is enough.",
     "The customs system exchanges declaration or transit data electronically through a system open to every country of its regional economic community, such as ECOWAS's SIGMAT or the EAC single customs territory, even where not every member yet reciprocates."
    ],
    "criteria_of": "5f70de8ed7cc"
@@ -127,5 +127,6 @@
   },
   "empty": "Nothing found says how customs declarations are processed.",
   "unplaced": "Nothing found since October 2023 says whether customs declarations are processed electronically."
- }
+ },
+ "ladder_rewritten": "2026-12-01"
 }

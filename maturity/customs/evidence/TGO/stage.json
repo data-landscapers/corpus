@@ -12,7 +12,7 @@
       "stage_sources": "TGO-001;TGO-006;TGO-004",
       "gaps": "",
       "note": "Restaged by hand 2026-11-11 (housekeeping 57): free-zone import manifests are processed through the Guichet unique du commerce exterieur from December 2025 (TGO-006), the foreign-trade single window; with SYDONIA and SIGMAT, every step is met.",
-      "as_at": "2026-11-11"
+      "as_at": "2026-12-01"
     }
   ]
 }
