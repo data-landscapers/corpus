@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://corpus.data-landscapers.io/alerts/</loc></url>
   <url><loc>https://corpus.data-landscapers.io/bulletin/</loc></url>
+  <url><loc>https://corpus.data-landscapers.io/catalogue/dead-links/</loc></url>
   <url><loc>https://corpus.data-landscapers.io/catalogue/</loc></url>
   <url><loc>https://corpus.data-landscapers.io/countries/AGO/all-finance.html</loc></url>
   <url><loc>https://corpus.data-landscapers.io/countries/AGO/budgets.html</loc></url>

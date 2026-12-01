@@ -31,7 +31,7 @@ the batch closes itself.
 
 **Readers see them too** *(Bill, 2026-11-17)*: `dead-links.csv`, the catalogue download's
 columns plus `recorded_dead` (the confirming check; `ingested` is when the link was found)
-and `archive_url`, is offered beside the catalogue CSV, so a link
+and `archive_url`, is offered on its own page, `/catalogue/dead-links/` *(since 2026-12-01)*, so a link
 that once worked and no longer does is on the record rather than silently swapped.
 
 For each confirmed dead link it asks the Wayback Machine for the snapshot nearest the source's

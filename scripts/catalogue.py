@@ -758,7 +758,7 @@ BODY = r"""
     <button class="btn btn--sm" data-dl="json" data-all="1" disabled>&darr; Catalogue JSON</button>
     <button class="btn btn--sm" data-dl="csv" disabled>&darr; Selection CSV</button>
     <button class="btn btn--sm" data-dl="json" disabled>&darr; Selection JSON</button>
-    <a class="btn btn--sm" href="dead-links.csv" download>&darr; Dead links CSV</a>
+    <a class="btn btn--sm" href="dead-links/">Dead links</a>
     <a class="btn btn--sm" href="../datasets/metadata/#catalogue">Metadata</a>
     <a class="btn btn--sm" href="../alerts/" id="getalerts">Get alerts</a>
   </div>
@@ -1682,6 +1682,43 @@ PAGE = """<!DOCTYPE html>
 """
 
 
+def build_dead_links(cdir: Path, out: Path) -> None:
+    """`/catalogue/dead-links/`: how links are checked, what happens to the evidence, and the CSV,
+    from `content/dead-links.md` through Methodology's page shell, as `/datasets/metadata/` is."""
+    import methodology
+    from chrome_lib import script
+    src = CORPUS / "content" / "dead-links.md"
+    out.mkdir(parents=True, exist_ok=True)
+    csv_src = cdir / "dead-links.csv"
+    rows = []
+    if csv_src.exists():
+        shutil.copyfile(csv_src, out / "dead-links.csv")
+        with open(csv_src, encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+    archived = sum(1 for r in rows if r.get("archive_url"))
+    box = (f'<p class="dl-dead"><a class="btn btn--sm" href="dead-links.csv" download>&darr; Dead links CSV</a> '
+           f'{len(rows):,} links, {archived:,} with an archived copy.</p>')
+    marker = "<!-- download: scripts/catalogue.py puts the CSV button and the counts here -->"
+    body = methodology.convert(src)
+    if marker not in body:
+        raise SystemExit("catalogue.py: content/dead-links.md has lost its download marker")
+    canonical = f"{SITE_BASE}/catalogue/dead-links/"
+    (out / "index.html").write_text(external_links(methodology.PAGE.format(
+        **dict(zip(("about", "panel"), info("Catalogue"))),
+        feedback=feedback("Catalogue — dead links", canonical),
+        h1="Dead links", title="Catalogue — dead links",
+        description="How the catalogue's source links are checked, what happens to the evidence "
+                    "when one dies, and the list of dead links.",
+        canonical=canonical, base=SITE_BASE, main=MAIN_SITE, body_class="",
+        chrome=chrome("catalogue", depth=2), foot=foot(depth=2),
+        styles=styles(2, "methodology.css"), ga=ga(),
+        bars=methodology.indent(methodology.contents_strip(src)),
+        script=script("report-head.js", 2),
+        body=methodology.indent(body.replace(marker, box)),
+        source=src.relative_to(CORPUS).as_posix(), built=__import__("datetime").date.today().isoformat(),
+    )), encoding="utf-8")
+
+
 def main() -> int:
     cdir = catalogue_dir()
     rows, ents, extra, built, note = pack_rows(cdir)
@@ -1740,11 +1777,12 @@ def main() -> int:
     # it the way it cuts a selection, from the same chunks, so what a reader gets is the
     # same records without a second published copy of them.
     shutil.copyfile(cdir / "raw-catalogue.csv", out_dir / "raw-catalogue.csv")
-    # Links that once worked and no longer do (`link-check.py publish`), offered beside the
-    # catalogue so a replaced link is on the record (Bill, 2026-11-17). Undated and rewritten
-    # wholesale, like the catalogue CSV; a header-only file until the first batch.
-    if (cdir / "dead-links.csv").exists():
-        shutil.copyfile(cdir / "dead-links.csv", out_dir / "dead-links.csv")
+    # Links that once worked and no longer do (`link-check.py publish`), so a replaced link is on
+    # the record (Bill, 2026-11-17). Undated and rewritten wholesale, like the catalogue CSV. Since
+    # 2026-12-01 it lives on its own page, which says how links are checked (Bill).
+    build_dead_links(cdir, out_dir / "dead-links")
+    if (out_dir / "dead-links.csv").exists():
+        (out_dir / "dead-links.csv").unlink()
     stale_json = out_dir / "raw-catalogue.json"
     if stale_json.exists():
         stale_json.unlink()
