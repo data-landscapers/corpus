@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "protection",
-      "stage": "3",
+      "stage": "4",
       "rules": "inforce",
-      "redress": "",
+      "redress": "redress",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-005",
-      "gaps": "No source found since October 2023 says a financial ombudsman or complaints unit takes complaints; the mediation scheme was to launch on 26 October 2026.",
-      "note": "Stage 4c 2026-10-26: The mediation framework under CEMAC Regulation 01/20, made national by a 2024 decree and two January 2025 orders, covers payment institutions and mobile money, which answers question 2. The mediator's launch on 26 October 2026 is not yet on record as taking complaints.",
-      "as_at": "2026-11-30"
+      "stage_sources": "GAB-006;GAB-005",
+      "gaps": "No source found since October 2023 reports a fine, sanction or complaint figures for digital financial services.",
+      "note": "Rung 4: the financial mediator, interviewed on 12 November 2026, takes complaints from clients of payment establishments such as Moov Money and Airtel Money; rules in force from the CEMAC framework.",
+      "as_at": "2026-12-01"
     }
   ]
 }

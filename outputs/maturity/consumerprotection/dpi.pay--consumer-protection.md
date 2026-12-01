@@ -20,9 +20,9 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 9 |
-| 4 Operating | 10 |
-| 3 Established | 13 |
+| 5 Mature | 11 |
+| 4 Operating | 9 |
+| 3 Established | 12 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
 | Unplaced | 9 |
@@ -38,9 +38,17 @@ Cabo Verde's payment-services law is applied to digital banking, and the central
 - A Banco de Cabo Verde official says the BCV handles complaints about digital payment systems, though often cannot resolve them where the user caused the failure ([source, 2025-03-19](https://www.asemana.cv/index.php/atualidade/14109-maior-parte-das-fraudes-acontece-por-uso-indevido-dos-sistemas-de-pagamentos-digitais-bcv)).
 - The Banco de Cabo Verde recorded 10 complaints about internet banking among 169 banking complaints in 2024, and banks refunded complainants 3.25 million escudos, mainly for unauthorised card and internet-banking transactions ([source, 2024](https://www.bcv.cv/SiteCollectionDocuments/2025/RSC%202024.pdf)).
 
+### Cote d'Ivoire: 5 Mature
+
+The regional banking commission withdrew an e-money institution's licence in 2024 for weak client protection, and a mediating observatory takes complaints.
+
+- The UMOA Banking Commission says it withdrew on 23 September 2024 the e-money institution licence of Africa Digital Finance, based in Cote d'Ivoire, citing weaknesses including client protection and e-money issuance and distribution ([source, 2024-09-23](https://www.cb-umoa.org/fr/actualites/publication-de-sanctions-disciplinaires-et-pecuniaire-prononcees-par-le-college-de)).
+- Launch Base Africa reports the BCEAO capped PI-SPI transfer fees to protect consumers, free under 8,000 CFA francs a day and 0.8 per cent above, in force from 2 November 2026 and applying in Cote d'Ivoire ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
+- The OQSF-CI executive secretary says consumers can bring complaints on financial services to the Observatoire through a green line, an email address and a website, and that financial mediation is part of its consumer-protection mission ([source, 2025-07-03](https://infocentrale.net/2025/07/05/entretien-zoom-sur-les-plateformes-digitales-pour-saisir-loqsf-en-cote-divoire/)).
+
 ### Ghana: 5 Mature
 
-The central bank shut down over 400 illegal online lenders in 2025 and reports complaints against payment service providers.
+The central bank revoked an e-money licence in July 2026 and shut over 400 illegal online lenders in 2025.
 
 - Bank of Ghana, with EOCO and the Cyber Security Authority, said it had uncovered and shut down over 400 illegal online lending operators ([source, 2025-10-15](https://www.graphic.com.gh/business/business-news/ghana-news-bog-eoco-crack-down-on-400-illegal-online-lenders.html)).
 - The Bank of Ghana reports 23 complaints against payment systems and service providers in 2023, digital-fraud complaints rising 48% on 2022, and monetary awards and refunds of GHS 3,803,073.61 across all complaints ([source, 2023](https://www.bog.gov.gh/wp-content/uploads/2024/07/2023-COMPLAINTS-MANAGEMENT-REPORT_Publication.pdf)).
@@ -70,6 +78,14 @@ Enforcement of consumer protection in digital finance was reported in 2026.
 
 - TechCabal reports MTN suspended its airtime lending in April 2026 under a regulatory suspension linked to the FCCPC's new requirements, cutting the lending base to about a quarter of its first-quarter run rate and costing about 50 billion naira in first-half revenue ([source, 2026-04](https://techcabal.com/2026/08/24/mtn-sees-nigeria-rebound-as-airtime-lending-returns/)).
 
+### Senegal: 5 Mature
+
+The finance minister banned two unlicensed online lenders in 2024, fee caps protect transfer users from 2026 and a mediator takes complaints.
+
+- Senegal's finance and budget minister signed a note on 10 January 2024 banning the online lending apps Ouest Credit and SenePret, which offered savings collection and credit without authorisation, and told the public to stop dealing with them ([source, 2024-01-10](https://www.digitalbusiness.africa/senegal-le-ministre-des-finances-proscrit-les-plateformes-de-credit-en-ligne-ouest-credit-et-senepret/)).
+- Launch Base Africa reports the BCEAO capped PI-SPI transfer fees to protect consumers, free under 8,000 CFA francs a day and 0.8 per cent above, in force from 2 November 2026 and applying in Senegal ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
+- The Observatoire de la qualité des services financiers, under the Ministry of Finance since 2009, handled 475 new disputed files in 2025 (379 in 2024) through mediation, 357 of them banking, microfinance, financial institutions and La Poste ([source, 2025](https://aps.sn/mediation-financiere-475-dossiers-traites-en-2025-contre-379-en-2024-oqsf/)).
+
 ### Seychelles: 5 Mature
 
 The central bank published complaint figures for payment service providers for 2025.
@@ -97,12 +113,6 @@ A financial mediator took complaints, e-money included, in 2024; no source found
 
 - The report says decree 2022-1066 of 9 December 2022 created the Observatoire de la qualité des services financiers (OQSF-BF) with financial mediation between providers, including electronic money issuers, and users, and that the UEMOA Banking Commission can also be seized when a complaint is unsatisfied ([source, 2024-12](https://web.archive.org/web/20251018110847/https://www.finances.gov.bf/fileadmin/user_upload/storage/Etude_diagnostique_mecanismes_de_recours_interne_des_PSF_Rapport_Final.pdf)).
 
-### Cote d'Ivoire: 4 Operating
-
-A body took complaints about digital financial services in 2025; enforcement is not reported.
-
-- The OQSF-CI executive secretary says consumers can bring complaints on financial services to the Observatoire through a green line, an email address and a website, and that financial mediation is part of its consumer-protection mission ([source, 2025-07-03](https://infocentrale.net/2025/07/05/entretien-zoom-sur-les-plateformes-digitales-pour-saisir-loqsf-en-cote-divoire/)).
-
 ### Eswatini: 4 Operating
 
 The central bank's ombudsman took complaints, mobile money included, in 2026; enforcement on digital financial services is not on record.
@@ -117,6 +127,13 @@ A financial consumer protection directorate took complaints in 2026; enforcement
 - The NFIS II assessment, reported by The Reporter, says NFIS II established a dedicated financial consumer protection directorate that achieved a 90 percent complaint resolution rate, while auditors cautioned that consumer safety mechanisms remain ill-equipped for digital fraud, scams and social-engineering risks, given weaknesses in the law on electronic transaction liability ([source, 2026-10-03](https://www.thereporterethiopia.com/53174/)).
 - The National Bank of Ethiopia states that financial institutions are required to inform customers about fraud risks and their responsibilities in safeguarding financial instruments under Articles 5.1.7 and 5.2.8 of Financial Consumer Protection Directive No. FCP/01/2020, and instructs banks, payment instrument issuers and microfinance institutions to run a fraud awareness campaign ([source, 2026-03-25](https://nbe.gov.et/announcements/)).
 
+### Gabon: 4 Operating
+
+The financial mediator takes mobile money complaints as of November 2026; enforcement on digital finance is not known.
+
+- Gabon's financial mediator, interviewed on 12 November 2026, takes free complaints from clients of payment establishments such as Moov Money and Airtel Money, alongside banks, microfinance and insurers falling under the CNEF ([source, 2026-11-12](https://agpgabon.ga/gabon-mediation-financiere-interview-la-mise-en-place-de-cette-nouvelle-entite-vise-a-renforcer-la-protection-du-consommateur-dixit-axcele-kissangou-mouele/)).
+- CEMAC Regulation 01/20 of 3 July 2020 on consumer protection for banking products and services, with a Prime Minister's decree of 21 March 2024 and two ministerial arrets of 7 January 2025, sets the financial mediation framework, covering payment institutions and mobile money disputes ([source, 2025-01-07](https://www.echosdeleco.com/articles/mediation-financiere-le-gabon-lance-officiellement-son-dispositif-le-26-octobre)).
+
 ### Lesotho: 4 Operating
 
 The central bank's consumer protection division handled financial complaints in 2026; no source found reports enforcement on digital financial services.
@@ -128,13 +145,6 @@ The central bank's consumer protection division handled financial complaints in 
 A body took complaints about digital financial services in 2026; enforcement is not reported.
 
 - NBR says customers with unresolved eKash problems may complain to the National Bank of Rwanda through the Intumwa chatbot by SMS, WhatsApp, website and social media ([source, 2026-08-05](https://www.bnr.rw/documents/Press_Release-_Update_on_the_Performance_of_eKash_Aug_2026.pdf)).
-
-### Senegal: 4 Operating
-
-Fee caps protect users of instant transfers from 2026 and a mediator takes financial complaints; enforcement on digital finance is not known.
-
-- Launch Base Africa reports the BCEAO capped PI-SPI transfer fees to protect consumers, free under 8,000 CFA francs a day and 0.8 per cent above, in force from 2 November 2026 and applying in Senegal ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
-- The Observatoire de la qualité des services financiers, under the Ministry of Finance since 2009, handled 475 new disputed files in 2025 (379 in 2024) through mediation, 357 of them banking, microfinance, financial institutions and La Poste ([source, 2025](https://aps.sn/mediation-financiere-475-dossiers-traites-en-2025-contre-379-en-2024-oqsf/)).
 
 ### Sudan: 4 Operating
 
@@ -172,7 +182,7 @@ Consumer-protection rules for digital finance were in force in 2026; no source f
 
 ### Cameroon: 3 Established
 
-Regional consumer-protection rules covered payment institutions in 2026; no source found reports a complaints body for digital finance.
+A 2020 regional rule covers payment institutions and a May 2025 order told unlicensed online lenders to stop; no complaints body is known.
 
 - The OBS-CC observatory says CEMAC Regulation 01-20 of 3 July 2020 on consumer protection for banking services also applies to payment institutions and provides for complaint services and mediation, and Regulation 04/18 requires a permanent complaints mechanism for payment services ([source, 2026-10-13](https://obs-cc.org/fraude-mobile-money-cameroun-sensibilisation-ne-suffit-pas/)).
 
@@ -187,12 +197,6 @@ Consumer-protection rules for digital finance were in force in 2026; no source f
 Consumer-protection rules for digital finance were in force in 2024; no source found reports a complaints body.
 
 - The Central Bank of Egypt's instructions of 7 May 2024 set minimum requirements for complaint handling by banks, covering complaints about banks, outsourcing providers, payment service providers and agents contracted by the bank ([source, 2024-05-07](https://www.cbe.org.eg/ar/laws-regulations/regulations/regulations-book/book-14/chapter-2)).
-
-### Gabon: 3 Established
-
-Consumer rules covering payment institutions and mobile money were in force in 2025; no source found reports a working complaints body.
-
-- CEMAC Regulation 01/20 of 3 July 2020 on consumer protection for banking products and services, with a Prime Minister's decree of 21 March 2024 and two ministerial arrets of 7 January 2025, sets the financial mediation framework, covering payment institutions and mobile money disputes ([source, 2025-01-07](https://www.echosdeleco.com/articles/mediation-financiere-le-gabon-lance-officiellement-son-dispositif-le-26-octobre)).
 
 ### Guinea: 3 Established
 
@@ -300,7 +304,7 @@ Not established: The rules held date from March 2020; no source found since Octo
 
 ### Mauritania: Unplaced
 
-A pilot financial complaints line was announced in 2026; rules and a working complaints body are not known, so no stage is set.
+A central bank complaints platform opened in 2026, but no consumer rules for digital finance are known, so no stage is set.
 
 Not established: A pilot week of the central bank's complaints call centre was announced for April 2026; no source shows it taking complaints, and nothing found names rules for digital finance.
 
