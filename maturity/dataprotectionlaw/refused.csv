@@ -3,6 +3,9 @@ BEN,167,2026-06-08-ben-what-is-ai-regulation-in-benin,general,authority,constitu
 BWA,134,2025-08-13-orf-mehta-india-blueprint-africa-dpi,general,standing,in-force,2025-01,Data Protection Act,BWA-024,system,2026-11-21
 CIV,162,2025-02-03-civ-koaci-orange-bank-africa-oneci-convention-authentification,general,application,activity,2025-02-03,ARTICI,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as CIV-001",2026-10-23
 COD,113,2025-06-21-cod-activites-et-services-numeriques-en-rdc-l-arptc-lance-l-operation-d-id,general,authority,provided,2025-06-20,APD,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `provided`, held as COD-014",2026-10-23
+EGY,296,2026-12-01-egy-ministry-trains-data-protection-officers-under-law-151-of-2020,general,authority,constituted,2026-11-30,Personal Data Protection Centre,EGY-018,system,2026-12-02
+EGY,297,2026-11-18-egy-egypt-data-protection-law-full-compliance-from-nov-2026,general,application,activity,2026-11-18,Personal Data Protection Centre,EGY-019,system,2026-12-02
+EGY,297,2026-11-18-egy-egypt-data-protection-law-full-compliance-from-nov-2026,general,authority,constituted,2026-11-18,Personal Data Protection Centre,EGY-018,system,2026-12-02
 ETH,247,2026-11-19-eth-ethiopian-airlines-shebamiles-breach,general,standing,in-force,2024-07,Personal Data Protection Proclamation,ETH-026,system,2026-11-22
 GHA,242,2026-10-22-gha-ghanaian-clinic-stored-patient-records-on-an-unassessed-syst,general,authority,constituted,2026-10-12,Data Protection Commission,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as GHA-047",2026-10-23
 GHA,243,2026-10-22-gha-ghanas-hospitals-are-adopting-ai-but-the-machines-were-never,general,application,activity,2026-10,Data Protection Commission,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as GHA-044",2026-10-23
@@ -19,6 +22,8 @@ KEN,618,2026-11-24-ken-what-data-is-at-risk-in-the-alleged-740gb-ecitizen-data-b
 KEN,627,2026-11-28-ken-state-must-assure-kenyans-that-their-personal-details-are-secure,general,standing,in-force,2026-11-28,Data Protection Act (2019),KEN-054,system,2026-11-29
 KEN,633,2026-11-28-ken-govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks,general,standing,in-force,2026-11-27,"Data Protection Act, 2019",KEN-054,system,2026-11-30
 KEN,638,2026-11-29-ken-ai-budget-gap-raises-election-preparedness-fears,general,standing,in-force,2026-11-29,"Data Protection Act, 2019",KEN-054,system,2026-12-01
+KEN,649,2026-12-02-ken-kenya-parliament-approves-lydia-sitieinei-s-appointment-as-data-commis,general,authority,constituted,2026-12-02,Office of the Data Protection Commissioner,KEN-086,system,2026-12-02
+KEN,651,2026-12-01-ken-mystery-of-camera-hats-who-is-recording-kenyans-and-why,general,authority,constituted,2026-11,Office of the Data Protection Commissioner,KEN-086,system,2026-12-02
 LBR,142,2026-11-02-lbr-concerns-mount-over-nir-us-52m-biometric-id-concession-jeopardizing-jo,general,standing,enacted,2026-03,Personal Data Protection and Privacy Act,LBR-139,source,2026-11-08
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,application,activity,2026-07-28,CNDP communique on AI and personal data,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as MAR-006",2026-10-23
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,authority,constituted,2026-07-28,CNDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MAR-005",2026-10-23
@@ -29,6 +34,8 @@ MAR,259,2026-11-01-mar-gpa-resolution-privacy-enhancing-technologies-cndp,genera
 MAR,267,2026-11-24-mar-maroc-portugal-partenariat-renforc-entre-les-autorit-s-de-protection-d,general,authority,constituted,2026-11,CNDP,MAR-062,system,2026-11-25
 MAR,275,2026-01-13-mar-intelligence-artificielle-un-prompt-made-in-morocco,general,authority,constituted,2026-01-12,CNDP,MAR-062,system,2026-11-26
 MAR,290,2026-11-30-civ-c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection,general,authority,constituted,2026-11,CNDP,MAR-062,system,2026-12-01
+MAR,295,2026-09-25-mar-kaperx-transfert-donnees-etranger-regles-cndp,general,authority,constituted,2026-09-25,CNDP,MAR-062,system,2026-12-02
+MAR,296,2026-04-03-mar-upsilon-transfert-international-donnees-personnelles,general,authority,constituted,2026-04-03,CNDP,MAR-062,system,2026-12-02
 MLI,101,2025-05-26-mli-intelligence-artificielle-au-mali-ou-en-est-on-aujourd-hui,general,authority,constituted,2025-02,APDP-Mali,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MLI-001",2026-10-23
 MLI,131,2025-08-04-mli-usurpation-des-donnees-nina-sur-les-cartes-sim-le-ministere-des-tics-l,general,authority,constituted,2025-08,APDP,MLI-047,system,2026-11-09
 MLI,132,2025-08-02-mli-identification-des-puces-orange-mali-stupefaction-et-coleres,general,authority,constituted,2025-07-29,APDP,MLI-047,system,2026-11-09
@@ -54,3 +61,5 @@ ZAF,467,2026-03-18-zaf-social-media-and-ai-legal-risks-and-south-africa-s-respon
 ZAF,468,2026-01-01-zaf-question-no-274-2026-written-reply-common-law-rights-particularly-the,general,standing,in-force,2026,POPIA,ZAF-063,system,2026-11-25
 ZAF,472,2026-09-28-zaf-ai-regulation-south-africa-where-the-law-stands-in-2026,general,standing,in-force,2026-09-28,Protection of Personal Information Act 4 of 2013,ZAF-067,system,2026-11-26
 ZAF,486,2026-11-29-your-face-for-a-sim-card-icasa-s-biometric-verification-proposal,general,standing,in-force,2026-11-29,"Protection of Personal Information Act, 2013",ZAF-067,system,2026-12-02
+ZAF,491,2026-06-12-zaf-sending-personal-information-out-of-south-africa,general,standing,in-force,2026-06-12,Protection of Personal Information Act 4 of 2013,ZAF-067,system,2026-12-02
+ZAF,492,2026-01-01-zaf-prior-authorisation,general,authority,constituted,2026,Information Regulator (South Africa),ZAF-069,system,2026-12-02
