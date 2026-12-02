@@ -53,6 +53,7 @@ BEN,APDP,Benin,authority,,,,2024-05-07-ben-prestation-de-serment-des-conseillers
 BEN,Autorite de Protection des Donnees a caractere personnel (APDP),Benin,authority,,,,2026-07-01-ben-decret-2026-422-nomination-membres-apdp
 BEN,APDP,Benin,authority,,,,2026-11-09-ben-les-nouveaux-membres-de-l-apdp-pretent-serment
 BEN,APDP,Benin,authority,,State,,2026-11-11-ben-protection-des-donnees-personnelles-l-apdp-met-en-garde-les-createurs-de-conte
+BEN,APDP,Benin,authority,,,,2026-12-01-beninwebtv-apdp-budget-2027
 BFA,ARCOD,Autorite de regulation de la communication et des donnees (Autorite de regulation de la communication et de la protection des donnees a caractere personnel),authority,,,national,2026-08-04-burkina-faso-arcod-created-by-merger-of-csc-and-cil
 BFA,CIL,Commission de l'informatique et des libertes,authority,,,national,2026-08-04-burkina-faso-arcod-created-by-merger-of-csc-and-cil
 BFA,ARCOD,Autorite de regulation de la communication et des donnees (Autorite de regulation de la communication et de la protection des donnees a caractere personnel),authority,,,national,2026-08-03-burkina-alp-adopte-loi-protection-donnees-surete-aerienne
@@ -98,6 +99,7 @@ CIV,ARTCI (Autorité de Protection des Données Personnelles),ARTCI,authority,,S
 CIV,CERTINUM,CERTINUM,other,,ARTCI,"controllers, protection correspondents, advisory firms",2026-08-03-cote-divoire-artci-urges-firms-to-use-certinum-data-authorisation-platform
 CIV,Certinum,Côte d'Ivoire,other,certinumapdp.ci,ARTCI,,2026-07-07-civ-cote-d-ivoire-ce-que-certinum-va-changer-pour-les-entreprises-et-les-a
 CIV,Autorite de protection (ARTCI),Cote d'Ivoire,authority,,ARTCI,,2024-01-16-civ-decisions-autorite-de-protection
+CIV,ARTCI,Cote d'Ivoire,authority,,,,2026-01-20-civ-pret-en-ligne-le-visage-des-arnaqueurs
 CMR,Personal Data Protection Authority,Personal Data Protection Authority,authority,,,,2026-09-25-cmr-laws-before-regulators-data-protection-in-central-africa-and-cameroon
 CMR,Autorite de protection des donnees a caractere personnel (APDP),Cameroon,authority,,,,2026-09-15-cmr-gouvernance-des-donnees-en-afrique-centrale-le-cameroun-sans-apdp-oper
 CMR,Autorité de protection des données à caractère personnel,Cameroon,authority,,,,2026-06-30-cmr-du-regime-de-l-autorisation-inoperant-au-regime-de-l-accountability-ir
@@ -117,6 +119,7 @@ COD,APD (Autorité de Protection des Données),COD,authority,,,,2025-06-21-cod-a
 COD,Data Protection Authority,Data Protection Authority,authority,,,,2026-09-25-cmr-laws-before-regulators-data-protection-in-central-africa-and-cameroon
 COD,Autorite de Regulation de la Poste et des Telecommunications du Congo (ARPTC),RDC,authority,,state,,2025-03-13-cod-allocution-du-president-du-college-de-l-arptc-a-l-occasion-de-la-confe
 COD,Autorite de protection des donnees,Autorite de protection des donnees,authority,,,,2026-11-25-cod-senat-adoption-dune-proposition-de-loi-protegeant-les-mineurs-sur-les
+COD,Autorite de protection des donnees,DR Congo,authority,,,,2026-11-29-cod-senat-mineurs-reseaux-sociaux-code-numerique
 COG,Commission nationale pour la protection des données à caractère personnel (National Personal Data Protection Commission),National Personal Data Protection Commission,authority,,Republic of Congo (established under Law No. 29-2019),national,2026-01-22-congo-launches-data-protection-commission-techafricanews
 COG,Commission nationale pour la protection des données à caractère personnel,Congo,authority,,,,2024-07-05-cog-congo-numerique-vers-la-protection-des-donnees-a-caractere-personnel
 COG,CNPD,Commission nationale pour la protection des données à caractère personnel,authority,,,,2026-09-25-cmr-laws-before-regulators-data-protection-in-central-africa-and-cameroon
@@ -219,6 +222,7 @@ GHA,Data Protection Commission,Ghana,authority,,,,2025-03-14-gha-hon-sam-george-
 GHA,Data Protection Commission,Ghana,authority,,,,2026-03-02-gha-govt-to-introduce-new-data-protection-bill-to-regulate-ai-cross-border
 GHA,Data Protection Commission,Ghana,authority,,,,2026-02-26-gha-moc-keynote-national-data-protection-conference-2026
 GHA,Data Protection Commission,Ghana,authority,,government,,2026-11-05-gha-ghana-must-protect-its-data-sovereignty-commission
+GHA,Data Protection Commission,Ghana,authority,,,,2026-11-29-ghana-plans-300m-national-ai-compute-centre
 GIN,Autorité de Protection des Données à caractère Personnel (APDP),APDP,authority,,Republic of Guinea (bill before the CNT),,2024-06-21-cnt-autorite-protection-donnees-apdp-en-debat
 GIN,Loi L/2016/037/AN relative à la cybersécurité et la protection des données à caractère personnel,Loi L/2016/037/AN,other,,Assemblée nationale de Guinée,,2016-07-01-loi-l2016-037-an-cybersecurite-protection-donnees
 GIN,Autorité de Protection des données à caractère personnel,Autorité de Protection,authority,,,,2016-07-01-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -470,6 +474,8 @@ NGA,Nigeria Data Protection Commission,NDPC,authority,,,,2026-11-11-businessday-
 NGA,NDPC,Nigeria,authority,,,,2026-11-20-nga-nation-18-countries-understudy-ndpc
 NGA,Nigeria Data Protection Commission (NDPC),Nigeria,authority,,NDPC,,2026-11-22-serap-sues-ndpc-inec-ai-manipulation-voters-register
 NGA,Nigeria Data Protection Commission (NDPC),Nigeria,authority,,,,2026-11-30-nga-the-emerging-1-trillion-economy-bottleneck
+NGA,NDPC,Nigeria,authority,,,,2026-12-01-nigeria-data-protection-commission-holds-regulatory-sandbox-workshop-t
+NGA,Nigeria Data Protection Commission (NDPC),Nigeria Data Protection Commission,authority,,Government of Nigeria,,2026-12-01-ndpc-warns-against-biometric-data-exposure
 RWA,Data Protection Act,Data Protection Act (introduced 15 October 2021),other,,,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,authority,,NCSA,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,authority,,,,2025-07-25-rwa-cloud-storage-under-rwanda-s-data-protection-law-what-you-need-to-know
@@ -492,6 +498,7 @@ SEN,Commission de Protection des Donnees Personnelles (CDP),CDP,authority,,,,202
 SEN,Commission de Protection des Donnees Personnelles,Senegal,authority,,Government of Senegal,,2024-12-01-sen-l-etat-du-senegal-entre-transformation-numerique-et-renforcement-de-la
 SEN,Commission de protection des donnees personnelles (CDP),Senegal,authority,,State,,2026-11-20-sen-aps-cdp-formation-sensibilisation-donnees-personnelles
 SEN,Commission de protection des données personnelles (CDP),Senegal,authority,,State,,2024-10-11-sen-ousmane-thiongane-la-cdp-veut-renforcer-la-protection-des-donnees-des
+SEN,CDP,Senegal,authority,,,,2026-11-30-sen-cdp-senegal-atelier-plan-strategique-2026-2028
 SLE,Right to Access Information Commission,Sierra Leone,other,,,,2026-11-15-raic-blows-whistle-on-data-protection-bill
 SOM,Data Protection Act,Data Protection Act,other,,Somalia,,2026-06-02-somalia-dpa-enforces-data-compliance-registration
 SOM,Data Protection Authority,Data Protection Authority,authority,,Federal Government of Somalia,,2026-06-02-somalia-dpa-enforces-data-compliance-registration
@@ -645,6 +652,7 @@ ZAF,Information Regulator,South Africa,authority,,,,2024-12-23-zaf-infringement-
 ZAF,Information Regulator,South Africa,authority,,,,2024-03-11-zaf-voters-roll-to-be-certified-for-2024-national-and-provincial-elections
 ZAF,Information Regulator,South Africa,authority,,,,2025-07-01-zwe-zim-sa-sign-data-protection-agreement
 ZAF,Information Regulator,South Africa,authority,,,,2026-11-16-zaf-inforeg-must-not-be-ai-regulator-says-ex-member
+ZAF,Information Regulator,South Africa,authority,,,,2026-12-01-zaf-justice-committee-recommends-three-information-regulator-candidates
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-compliance-system
 ZMB,Data Protection Act No. 3 of 2021,Data Protection Act No. 3 of 2021,other,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
