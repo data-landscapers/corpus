@@ -22,11 +22,11 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 5 |
-| 3 Established | 15 |
+| 3 Established | 16 |
 | 2 Nascent | 13 |
 | 1 Absent | 9 |
 | Unplaced | 1 |
-| No evidence | 11 |
+| No evidence | 10 |
 
 ## Countries
 
@@ -68,6 +68,12 @@ A body was designated with a mandate over AI in 2025; enforcement is not on reco
 Since 2026 a Code du numérique article punishes undisclosed montages of a person; no designated AI authority or enforcement decision is known.
 
 - La Nation states that article 576 of the Code du numerique provides five years' imprisonment and a FCFA 25 million fine for publishing online, without consent, a montage of a person's image or words whose artificial character is not evident or flagged ([source, 2026-10-11](https://www.lanation.bj/numerique/images-retouchees-par-lintelligence-artificielle-les-limites-a-ne-pas-franchir)).
+
+### Botswana: 3 Established
+
+Since 2025 Botswana's data protection law protects people from solely automated decisions; no designated AI authority or enforcement decision is known.
+
+- Michalsons says the Botswana Data Protection Act 2024, in effect from 14 January 2025, protects individuals from decisions made solely by automated processes and lets them object to automated decision-making ([source, 2025-01-14](https://www.michalsons.com/blog/botswanas-data-protection-act-grace-period-extended/60775)).
 
 ### Burkina Faso: 3 Established
 
@@ -301,12 +307,6 @@ A 2025 source says nothing addresses harms from AI.
 Rwanda's AI principles were policy, not binding rules, in 2026; whether any rule or authority addresses AI harms is unclear, so no stage is set.
 
 Not established: A November 2026 op-ed says no binding AI rule binds developers or deployers, but names a National AI Agency approved by Cabinet in June 2026, so absence of any authority is not shown. No draft rule on AI harms is found.
-
-### Botswana: No evidence
-
-Nothing found names a rule or authority against harms from AI or says there is none, so no stage is set.
-
-Not established: Nothing found says whether anything addresses harms from AI.
 
 ### Central African Republic: No evidence
 

@@ -1,17 +1,18 @@
 {
- "iso3": "BWA",
- "cells": [
-  {
-   "sub_indicator": "aiharm",
-   "stage": "no evidence",
-   "rule": "",
-   "authority": "",
-   "enforced": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found says whether anything addresses harms from AI.",
-   "note": "First pass: counted from the four questions by study-ladder-aiabuse.py."
-  }
- ]
+  "iso3": "BWA",
+  "cells": [
+    {
+      "sub_indicator": "aiharm",
+      "stage": "3",
+      "rule": "inforce",
+      "authority": "",
+      "enforced": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "BWA-001",
+      "gaps": "No source found names a body designated by law or decree with a mandate over AI harms, or gives an enforcement decision about a harm from AI.",
+      "note": "The Data Protection Act 2024, in effect since 14 January 2025, protects individuals from decisions made solely by automated processes (BWA-001), which meets question 2.",
+      "as_at": "2026-12-02"
+    }
+  ]
 }
