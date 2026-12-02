@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: XAF
 ledger_rows: 86
 not_held: 3
-record: 53c9deac974a
+record: a55b50c230b0
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ COMESA will hold a regional workshop in Nairobi from 2 to 4 December 2026. It is
 
 **[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Ghana yet to ratify five AfCFTA protocols incl. Digital Trade; AU end-2026 deadline; chair handover 30-31 Jan 2027.
+This opinion piece says Ghana should take the African Union chair in about nine weeks. The handover is due at the Assembly session of 30 to 31 January 2027. In February 2026 the AU Assembly urged members to ratify five AfCFTA protocols by the end of 2026, Digital Trade among them. Each protocol needs 22 ratifications. The author says the counts are not public.
 
 </div>
 
@@ -1188,7 +1188,7 @@ The iPRIS project opened its tenth cohort in Sweden on 9 November 2026, for regu
 
 **[Putting Human Rights at the Centre of Digital Public Infrastructure: Reflections from FIFAfrica 2026 – Collaboration on International ICT Policy for East and Southern Africa (CIPESA)](https://cipesa.org/2026/12/putting-human-rights-at-the-centre-of-digital-public-infrastructure-reflections-from-fifafrica-2026/)** — CIPESA, 1 December 2026
 
-ICNL finds DPI financing deals thin on rights safeguards; CIPESA media baseline of 680 stories in seven countries.
+The civil society organisation CIPESA reports discussion at the 2026 Forum on Internet Freedom in Africa on rights in digital public infrastructure. ICNL research found that many financing agreements give limited information on human rights, consultation and complaints mechanisms. CIPESA launched its State of Internet Freedom in Africa 2026 report, on this theme, at the close of the forum.
 
 </div>
 

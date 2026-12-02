@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: MRT
 ledger_rows: 19
 not_held: 3
-record: 13e2bb3193ba
+record: ffa8d20d2fea
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, 
 
 **[لجنة المالية بالجمعية الوطنية تناقش ميزانية وزارة التحول الرقمي لسنة 2027](https://ami.mr/category/أنشطة-برلمانية/article/208604-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التحول-الرقمي-لسنة-2027)** — Agence Mauritanienne d'Information (AMI), 1 December 2026
 
-Draft 2027 allocation of 950,269,081 ouguiya for the digital transformation ministry, debated 2026-12-01.
+The finance committee of Mauritania's National Assembly examined the 2027 budget of the Ministry of Digital Transformation and Administrative Modernisation on 1 December 2026. The budget bill allocates the ministry 950,269,081 ouguiya. The minister presented the spending lines to the committee.
 
 </div>
 

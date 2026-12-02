@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: XWA
 ledger_rows: 32
 not_held: 1
-record: 07009d799dd0
+record: 9796b7be247b
 ---
 
 # News, Nov – Dec 2026
@@ -108,7 +108,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 **[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
 
-2026-2030 plan: cybersecurity centre approved; data-protection act under review; Digital Single Market by mid-2030.
+ECOWAS Commission President Birame Diop presented the 2026-2030 Strategic Plan to the ECOWAS Parliament on 30 November 2026. He reported that the Regional Cybersecurity Centre is approved and that the Cybercrime Directive and the Supplementary Act on Personal Data Protection are under review. The plan targets an operational Digital Single Market by mid-2030.
 
 </div>
 
@@ -486,7 +486,7 @@ ECOWAS member-state immigration, visa and IT officials reviewed the prototype EC
 
 **[ECOWAS Commission launches speech-to-text platform to modernise conference management and multilingual services](https://www.ecowas.int/ecowas-commission-launches-speech-to-text-platform-to-modernise-conference-management-and-multilingual-services/)** — ECOWAS Commission, 1 December 2026
 
-Built on WIPO technology; hosted on ECOWAS servers; English, French and Portuguese transcription, translation, summaries.
+The ECOWAS Commission launched a speech-to-text platform built on WIPO technology on 30 November 2026. It runs on ECOWAS servers in Abuja. It transcribes, translates and summarises in English, French and Portuguese.
 
 </div>
 

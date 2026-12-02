@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: DJI
 ledger_rows: 15
 not_held: 10
-record: d26aebcf67fe
+record: 0feec5f01dc3
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 **[Le chef de l’Etat préside les travaux de la 16e séance du Conseil des ministres](https://www.adi.dj/public/article/139160)** — Agence Djiboutienne d'Information (ADI), 1 December 2026
 
-ARMD 2027 budget FDJ 258.8m, up 10.5%; data-centre provider regulation planned.
+Djibouti's Council of Ministers approved a 2027 budget of FDJ 258.8 million for the multisector regulator ARMD. The regulator's 2027 work programme includes a regulatory framework for data-centre providers. The decision was taken at the council's 16th session.
 
 </div>
 

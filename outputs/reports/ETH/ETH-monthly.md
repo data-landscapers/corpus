@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: ETH
 ledger_rows: 30
 not_held: 5
-record: 0603159e5b3a
+record: 8222460fe956
 ---
 
 # News, Nov – Dec 2026
@@ -620,7 +620,7 @@ Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, aga
 
 **[Unisound AI Technology: Inside Information — Business Update for the Third Quarter of 2026](https://ir.unisound.com/file/2026/11/23/20261123094632_8611.pdf)** — Unisound AI Technology Co., Ltd., 23 November 2026
 
-HKEX filing: Ethiopian e-commerce client served via China Mobile; overseas token sites planned in Malaysia and Ethiopia.
+The Hong Kong-listed company reports third-quarter 2026 revenue of about RMB 344 million, up 53.3% on the year. It says it served an Ethiopian e-commerce firm with China Mobile. It plans overseas token sites in Malaysia and Ethiopia, with no date given.
 
 </div>
 
@@ -628,7 +628,7 @@ HKEX filing: Ethiopian e-commerce client served via China Mobile; overseas token
 
 **[Chinese AI Firm Unisound Eyes Ethiopia for Overseas Expansion](https://www.thereporterethiopia.com/53820/)** — The Reporter, 2 December 2026
 
-Q3 2026 filing names Ethiopia for an AI token resource site; no capex, partner or timeline given.
+The Chinese AI company Unisound said in a voluntary filing on its third-quarter 2026 results that it plans an AI token resource site in Ethiopia. The filing gave no capital outlay, Ethiopian partners or timeline. It also lists overseas sites planned in Malaysia and elsewhere.
 
 </div>
 

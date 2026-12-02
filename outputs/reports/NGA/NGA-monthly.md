@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: NGA
 ledger_rows: 97
 not_held: 8
-record: 91795ae46627
+record: 9634419818e7
 ---
 
 # News, Nov – Dec 2026
@@ -764,7 +764,7 @@ Nigeria's government inaugurated a technical working group on a national labour 
 
 **[FG Deploys Digital Security Net, Links Interior Agencies in Historic Intelligence Overhaul](https://www.thisdaylive.com/2026/12/01/fg-deploys-digital-security-net-links-interior-agencies-in-historic-intelligence-overhaul/)** — ThisDay, 1 December 2026
 
-Command-and-Control Centre on home-grown CIMAS links NIS and NCoS records; border system holds ~20m movement records.
+Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking the Immigration Service, Correctional Service and Federal Fire Service on its CIMAS platform. The centre shares records in real time. Its Border Management Information System holds close to 20 million movement records covering ten years.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: MOZ
 ledger_rows: 32
 not_held: 17
-record: a23525af162c
+record: f0f98226089f
 ---
 
 # News, Nov – Dec 2026
@@ -282,7 +282,7 @@ DataReportal published its Digital 2027 report for Mozambique on 5 November 2026
 
 **[Mozambique Launches System to Audit Mobile Tariffs](https://techafricanews.com/2026/12/02/mozambique-incm-launches-tariff-audit-system/)** — Tech Africa News, 2 December 2026
 
-INCM tracks every operator's bundles continuously; 70-package cap per operator; bundles from 1 to 1,000 meticais.
+Mozambique's communications regulator, INCM, has launched a system that lets it monitor mobile operators' tariffs, bundles and promotions on a continuing basis. It has also capped each operator at 70 packages. Voice, data and SMS bundles are now sold in set denominations from 1 to 1,000 meticais.
 
 </div>
 

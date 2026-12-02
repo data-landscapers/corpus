@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: GHA
 ledger_rows: 71
 not_held: 9
-record: 0502e8d258f3
+record: d1bdc0b43646
 ---
 
 # News, Nov – Dec 2026
@@ -246,7 +246,7 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 **[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Ghana yet to ratify five AfCFTA protocols incl. Digital Trade; AU end-2026 deadline; chair handover 30-31 Jan 2027.
+This opinion piece says Ghana should take the African Union chair in about nine weeks. The handover is due at the Assembly session of 30 to 31 January 2027. In February 2026 the AU Assembly urged members to ratify five AfCFTA protocols by the end of 2026, Digital Trade among them. Each protocol needs 22 ratifications. The author says the counts are not public.
 
 </div>
 
@@ -432,7 +432,7 @@ Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Et
 
 **['Agent swarm': BoG reveals the sophisticated cyber-attack behind banking disruptions](https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html)** — Graphic Online, 30 November 2026
 
-Explainer on AI agent-swarm intrusions; BoG fraud-monitoring directive; FICSOC widened to about 900 bodies.
+The article explains the AI agent attacks the Bank of Ghana blamed for banking app and USSD disruptions. The Bank has told banks to deploy fraud monitoring tools and set up a 24-hour emergency response team. It has extended its security operations centre to about 900 institutions.
 
 </div>
 
@@ -490,7 +490,7 @@ Ghana's Cyber Security Authority said on 30 November 2026 that it has the attack
 
 **[Operation Unified Shield: Ghana's response to banking cyber threats](https://www.graphic.com.gh/news/general-news/operation-unified-shield-ghanas-response-to-banking-cyber-threats.html)** — Graphic Online, 1 December 2026
 
-Hotlines 0800 419 419 and 0800 440 440; task-force report due in seven days; minority demands audit and inquiry.
+Ghana's Communications Minister told Parliament on 1 December 2026 that the government had launched Operation Unified Shield and convened a task force on the cyberattacks on the financial sector. A 24-hour public hotline (0800 419 419) and a line for institutions (0800 440 440) are open. A preliminary report is due to the President within seven days.
 
 </div>
 
@@ -498,7 +498,7 @@ Hotlines 0800 419 419 and 0800 440 440; task-force report due in seven days; min
 
 **[Ghana Establishes Task Force to Strengthen Financial Sector Cybersecurity](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/)** — Tech Africa News, 2 December 2026
 
-CSA-coordinated; payment operators to be designated critical information infrastructure; INTERPOL cooperation.
+Ghana has set up a Banking and Finance Sector Incident Investigation Task Force, led by the Communications Minister and coordinated by the Cyber Security Authority. Members include the Bank of Ghana, GhIPSS, law enforcement and intelligence bodies. Agreed measures include round-the-clock transaction monitoring and short verification delays in instant interbank payments.
 
 </div>
 
@@ -570,7 +570,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
 
-Affected channels moved GH¢911.5bn Jan-Oct 2026, GH¢115.1bn in October; fraud cases up 48% to 24,778 in 2025.
+Parts of Ghana's digital payment system were still offline on 2 December 2026, nearly a week after cyberattacks began. The Bank of Ghana has cut daily transaction limits and set limits for mobile money agents for the first time. The Communications Minister told Parliament the government knew who was behind the attacks, and did not name anyone.
 
 </div>
 

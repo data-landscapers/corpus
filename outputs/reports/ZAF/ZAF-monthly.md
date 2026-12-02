@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: ZAF
 ledger_rows: 78
 not_held: 15
-record: e7f3d03260f4
+record: ce5d222e5fcc
 ---
 
 # News, Nov – Dec 2026
@@ -618,7 +618,7 @@ Purple Group disclosed on 30 November 2026 a cyber incident, identified on 25 No
 
 **[EasyEquities back online after cyber scare](https://www.itweb.co.za/article/easyequities-back-online-after-cyber-scare/mYZRXM9gKkRvOgA8)** — ITWeb South Africa, 2 December 2026
 
-About 0.015% of 3.2m accounts potentially affected; no assets lost; Information Regulator and FSCA notified.
+Purple Group restored the core EasyEquities platforms on 2 December 2026 after a cyber incident. It said about 0.015% of some 3.2 million client accounts were potentially affected and no client assets left the platform. The Information Regulator and the Financial Sector Conduct Authority have been notified.
 
 </div>
 
@@ -632,7 +632,7 @@ About 0.015% of 3.2m accounts potentially affected; no assets lost; Information 
 
 **[Hackers target schools: Parents' data exposed in D6 cyber breach](https://www.citizen.co.za/lifestyle/technology/hackers-target-schools-parents-data-exposed-d6-cyber-breach/)** — The Citizen, 2 December 2026
 
-D6 serves about 2,500 schools, under 5% hit; parent and guardian data exposed, no ransom demand.
+Attackers reached information on the parent portal of D6, a school messaging platform used by about 2,500 South African schools. The chief executive said the data exposed was mainly that of parents and guardians. Fewer than 5% of schools were directly affected, he said. D6 closed the route used and asked an outside firm to test the portal.
 
 </div>
 
@@ -1302,7 +1302,7 @@ Huawei South Africa and the Department of Employment and Labour signed a two-yea
 
 **[African UniPods convene in South Africa to advance AI for public good and sovereignty](https://techreviewafrica.com/news/8620/x)** — Tech Review Africa, 2 December 2026
 
-UJ UniPod and UNDP workshop, 30 Nov-4 Dec 2026; five countries; AI community of practice; Japan METI support.
+Young innovators from UniPods in South Africa, Rwanda, Malawi, Zambia and Togo are attending a five-day workshop from 30 November to 4 December 2026. The University of Johannesburg UniPod and UNDP South Africa organise it. It covers AI for public good and AI sovereignty.
 
 </div>
 
@@ -1372,7 +1372,7 @@ South Africa's Parliament launched an online e-Petitions system on 30 November 2
 
 **[ICASA launches South Africa’s first zero-rating portal to expand access to essential mobile services](https://www.icasa.org.za/news/2026/icasa-launches-south-africas-first-zero-rating-portal-to-expand-access-to-essential-mobile-services)** — Independent Communications Authority of South Africa (ICASA), 2 December 2026
 
-Single application portal for PBOs and .gov.za sites; zero-rating licence condition due 15 January 2027.
+South Africa's communications regulator ICASA and the Internet Service Providers' Association launched an online portal for zero-rating applications on 2 December 2026. Public benefit organisations and .gov.za departments can apply to have their mobile content free of data charges. ICASA assesses applications, and ISPA built and hosts the platform.
 
 </div>
 

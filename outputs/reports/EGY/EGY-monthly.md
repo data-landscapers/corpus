@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: EGY
 ledger_rows: 63
 not_held: 33
-record: 702e56eed178
+record: 1bb2c0104c4d
 ---
 
 # News, Nov – Dec 2026
@@ -252,7 +252,7 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 **[Egypt's Personal Data Protection Regime vs. the GDPR: A Comparison](https://www.lw.com/en/practices/admin/upload/SiteAttachments/Egypts-Personal-Data-Protection-Regime-vs-the-GDPR-A-Comparison.pdf)** — Latham & Watkins, 1 November 2026
 
-49-page PDPL-GDPR gap analysis; transfer licences, whitelist not yet issued, SCC status unconfirmed, Nov 2026.
+The law firm compares Egypt's 2020 data protection law and its 2025 regulations with the GDPR. Cross-border transfers need a licence or permit from the Personal Data Protection Centre. The firm says the Centre has not yet issued a list of approved destinations.
 
 </div>
 
@@ -260,7 +260,7 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 **[Egypt Data Protection Law: Full Compliance from Nov 2026](https://www.aoshearman.com/en/insights/ao-shearman-on-data/egypt-personal-data-protection-law-grace-period-ends-and-full-compliance-is-required)** — A&O Shearman, 18 November 2026
 
-PDPL fully enforceable 1 Nov 2026; licence, consent and PDPC white list for transfers; fines to EGP 5m.
+The law firm reports that Egypt's data protection law became fully enforceable on 1 November 2026, when the one-year transition ended. Transfers abroad need a licence or permit, consent and an approved destination. Fines range from EGP 50,000 to EGP 5 million.
 
 </div>
 
@@ -324,7 +324,7 @@ Egypt's communications ministry is taking part in a COMESA workshop in Nairobi f
 
 **[مصر تشارك في الدورة العادية الثالثة لمجلس وزراء الأمن السيبراني العرب - اليوم السابع](https://www.youm7.com/story/2026/12/2/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A/7640606)** — Youm7, 2 December 2026
 
-Doha, 26 Nov 2026; Arab cyber governance and strategy guides adopted; Egypt proposes joint exercises.
+At its third ordinary session in Doha on 26 November 2026, the Council of Arab Cybersecurity Ministers adopted Arab programmes for cyber skills and awareness. It also adopted guidance on national cybersecurity governance, national strategy and sharing of threat information. Egypt took part and proposed joint Arab cyber exercises.
 
 </div>
 
@@ -1154,7 +1154,7 @@ The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 mi
 
 **[الاتصالات: تدريب كوادر متخصصة لدعم تطبيق قانون حماية البيانات الشخصية - اليوم السابع](https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7639168)** — Youm7, 1 December 2026
 
-PDPC's second DPO training cohort, 29-30 Nov 2026; GIZ-backed; Law 151 of 2020 compliance.
+Egypt's Personal Data Protection Centre, part of the communications ministry, ran the second round of a training programme for data protection officers on 29 and 30 November 2026 in Giza. The German development agency GIZ supported it, with the firm PrivacyRules. It prepares staff to help organisations meet Law 151 of 2020 and its executive regulations.
 
 </div>
 

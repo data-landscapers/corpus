@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: BEN
 ledger_rows: 46
 not_held: 4
-record: e504cbfd1477
+record: 57e9d3f9cccc
 ---
 
 # News, Nov – Dec 2026
@@ -146,7 +146,7 @@ A challenge to Article 550 of the digital code was on the Constitutional Court's
 
 **[Rendez-vous du droit et de la tech: L'adaptation du cadre juridique aux mutations numériques au cœur des échanges](https://www.lanation.bj/actualites/rendez-vous-du-droit-et-de-la-tech-ladaptation-du-cadre-juridique-aux-mutations-numeriques-au-coeur-des-echanges)** — La Nation, 2 December 2026
 
-ASIN forum, Cotonou, 1 Dec 2026; Code du numérique review on six axes; white paper to follow.
+The Beninese digital agency ASIN held the second edition of this legal and technology forum in Cotonou on 1 December 2026. It brought together lawyers, engineers, regulators, academics and public officials to review the digital code, digital sovereignty and trust in online services. The code has been operational for nearly a decade.
 
 </div>
 

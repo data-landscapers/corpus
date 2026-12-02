@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: KEN
 ledger_rows: 87
 not_held: 5
-record: 8962db167ae9
+record: ca4cecb29577
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ Kenya's nominee for Data Commissioner, Lydia Sitienei Chelagat, appeared for vet
 
 **[Kenya: Parliament Approves Lydia Sitieinei's Appointment As Data Commissioner](https://allafrica.com/stories/202612020167.html)** — Capital FM (via allAfrica), 2 December 2026
 
-Lydia Chelagat Sitienei cleared to head the ODPC; final legislative hurdle before she takes office.
+Kenya's Parliament has approved Lydia Sitienei as the new Data Commissioner. She will head the Office of the Data Protection Commissioner, which regulates the processing of personal data and investigates privacy complaints.
 
 </div>
 
@@ -408,7 +408,7 @@ Kenya welcomed South Korea's decision to extend its USD 1 billion EDCF loan fram
 
 **[Circle brings its stablecoin infrastructure ambitions to three African markets](https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/)** — TechCabal, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Allaire on dollar stablecoins and monetary sovereignty; 8.5% remittance cost cited; rand stablecoin ZARU on Arc.
+Circle, which issues the USDC stablecoin, signed a memorandum of understanding with the crypto platform Luno on 1 December 2026. It covers South Africa, Nigeria and Kenya. No product launch and no commitment to USDC payments in those countries was announced.
 
 </div>
 

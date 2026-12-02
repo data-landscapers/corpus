@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: SLE
 ledger_rows: 22
 not_held: 4
-record: 861b11a021c3
+record: 88225e6b99ec
 ---
 
 # News, Nov – Dec 2026
@@ -428,7 +428,7 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 
 **[Government of Sierra Leone FY2027 Gender Budget Statement](https://mof.gov.sl/wp-content/uploads/2026/11/FY2027_Gender_Budget_Statement.pdf)** — Ministry of Finance (Sierra Leone), 1 November 2026
 
-15 MDAs; ICT ministry GRB SLe 900,000 for girls' school connectivity, cyber-harassment desk, 30% women.
+The statement sets out gender-responsive budgets for fifteen ministries and agencies for FY2027. The communications and technology ministry has a gender budget of SLe 900,000. This includes SLe 300,000 of donor funds to connect 100 schools, and SLe 100,000 for a cyber desk on online harassment.
 
 </div>
 
