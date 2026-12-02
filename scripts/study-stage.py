@@ -24,7 +24,7 @@ that failed or came back as a bot-check page; `second_route` says which routes a
 recovered lead waits for a decision like any other.
 
 **`stage`** takes every decision that selects its lead and writes the candidate into
-`C:\corpus-osint-xfer\prepared\maturity-study-{id}\`: frontmatter from the decision, the
+`C:\OSINT\prepared\maturity-study-{id}\`: frontmatter from the decision, the
 body **copied from the cache by this script**. One document selected for two countries is
 one file carrying both places. It rewrites the folder from the decisions each time, so a
 withdrawn decision withdraws its file, and it refuses once `READY` is in the folder. Three
@@ -555,7 +555,7 @@ def main(argv=None) -> int:
     ap.add_argument("--note", help="ready: the osint-notes number announcing the delivery")
     ap.add_argument("--rebuild", action="store_true", help="ready: the nightly rebuild's delivery, no note of its own")
     ap.add_argument("--lint", default="", help="ready: the staging lint's result line, for the brief")
-    ap.add_argument("--share", default=status_lib.EXCHANGE)
+    ap.add_argument("--share", default=status_lib.HANDOVER)
     a = ap.parse_args(argv)
     try:
         study = study_lib.load(a.study)

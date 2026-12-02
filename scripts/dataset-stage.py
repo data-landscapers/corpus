@@ -56,7 +56,7 @@ def clean(t: str) -> str:
     return html.unescape(mojibake.repair(t)[0])
 
 NAME = "data-centres"
-QUEUE = pathlib.Path(status_lib.EXCHANGE) / "new-queue"
+QUEUE = pathlib.Path(status_lib.HANDOVER) / "new-queue"
 PREFIX = f"dataset-{NAME}"
 BATCH = 40         # files per batch: OSINT works a dataset batch in one go (Bill, 2026-09-21)
 # Reference pages: listings, registers, profiles and feeds. Cited in place, never staged.

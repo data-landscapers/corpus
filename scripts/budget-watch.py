@@ -54,7 +54,7 @@ has never been polled; `refind` and `unreached` rows wait for R104. For each pag
 4. It is fetched, and dropped if the body is a web page rather than a file, or if its md5 is in
    `artefact-md5-index.csv` — the same document under another address.
 5. What is left is staged, artefact and companion together, to
-   `X:\new-queue\budget-poll-{ISO3}\`, and `READY` is written last. A folder still waiting for
+   `C:\OSINT\new-queue\budget-poll-{ISO3}\`, and `READY` is written last. A folder still waiting for
    the pull is not written into; the run takes `budget-poll-{ISO3}-{YYYYMMDD}` instead.
 
 The companion is a catalogue page on `BUDGET-COLLECT.md` step 2's shape, with `artefact:`
@@ -733,7 +733,7 @@ def companion(row: dict, url: str, text: str, doc_type: str, artefact: str, body
 def stage_folder(iso3: str, today: dt.date) -> Path:
     """`budget-poll-{ISO3}`, unless it is waiting for the pull (it carries `READY`): then the
     dated name. A folder without `READY` is this script's own unfinished run, and is resumed."""
-    base = Path(status_lib.EXCHANGE) / "new-queue"
+    base = Path(status_lib.HANDOVER) / "new-queue"
     folder = base / f"budget-poll-{iso3}"
     if (folder / "READY").exists():
         folder = base / f"budget-poll-{iso3}-{today:%Y%m%d}"

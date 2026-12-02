@@ -15,8 +15,8 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 - **osint-notes**  open notes in `osint-notes.md`. OSINT clears.
 - **corpus-housekeeping** open jobs in `corpus-housekeeping.md`. A `/poll` cycle works one a night.
 - **osint-housekeeping** open jobs in the share's `osint-housekeeping.md`. OSINT clears.
-- **prepared**     folders in the share's `prepared/`, handovers awaiting OSINT's pull.
-- **new-queue**    items in the share's `new-queue/`, awaiting OSINT's ingest.
+- **prepared**     folders in `C:/OSINT/prepared/`, handovers awaiting OSINT's pull.
+- **new-queue**    items in `C:/OSINT/new-queue/`, awaiting OSINT's ingest.
 - **budget**       follow-ups in `logs/budget-followups.md`; most wait on a document or a ruling.
 - **held-facts**   `held:` lines across `maturity/*/refused.csv`, facts that would move a stage.
 - **dead-links** catalogue links `link-check.py` has confirmed dead and not yet sent to OSINT.
@@ -69,6 +69,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")
 OUT = os.path.join(ROOT, "logs", "status.md")
 
 # The share README's two note shapes: `### 246. [ACT] …` and the bold lead `**246** [ACT] …`.
@@ -115,7 +116,7 @@ def messages() -> int:
 
 
 def entries(folder: str) -> int:
-    path = os.path.join(SHARE, folder)
+    path = os.path.join(HANDOVER, folder)
     try:
         return len([e for e in os.listdir(path) if not e.startswith(".") and e.lower() != "readme.md"])
     except OSError:
@@ -237,7 +238,8 @@ def tally() -> str:
         ("prose", prose()),
         ("paragraphs", paragraphs()),
         ("agreement", low_agreement()),
-        ("commits", git_count(ROOT, "status", "--porcelain") + git_count(SHARE, "status", "--porcelain", "--", ".", ":!new-queue")),
+        ("commits", git_count(ROOT, "status", "--porcelain") + git_count(SHARE, "status", "--porcelain")
+                    + git_count(HANDOVER, "status", "--porcelain", "--", "prepared")),
         ("unpushed", git_count(ROOT, "log", "--oneline", "@{u}..") + git_count(SHARE, "log", "--oneline", "@{u}..")),
     ]
     return " ; ".join(f"{k} - {v}" for k, v in counts)

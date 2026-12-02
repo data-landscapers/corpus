@@ -55,7 +55,7 @@ CLONE = os.environ.get("CORPUS_OSINT_WORK", r"C:\osint-work")
 
 # Where a cut patch series is delivered. The share is the one place both machines reach, and
 # `prepared/` is the review's name for work handed over ready to run.
-PREPARED = os.path.join(status_lib.EXCHANGE, "prepared")
+PREPARED = os.path.join(status_lib.HANDOVER, "prepared")
 
 # **What a patch may touch** *(strategic review 4, R1 and OSINT's register comment 5)*. Two
 # directories and three files, checked against the paths git reports rather than against what
@@ -225,8 +225,8 @@ def cut(job: str, subject: str, dry_run: bool) -> int:
         fh.write(f"# {label(job)}, cut {dt.datetime.now().strftime('%Y-%m-%d %H:%M')} from the "
                  f"mirror's HEAD.\n")
         fh.write("# Apply on OSINT's machine:\n")
-        fh.write(f"#   python scripts/assert-containment.py --patch X:\\prepared\\{folder(job)}\n")
-        fh.write(f"#   git am --keep-cr -3 X:\\prepared\\{folder(job)}\\*.patch\n")
+        fh.write(f"#   python scripts/assert-containment.py --patch C:\\OSINT\\prepared\\{folder(job)}\n")
+        fh.write(f"#   git am --keep-cr -3 C:\\OSINT\\prepared\\{folder(job)}\\*.patch\n")
         fh.write("# then lint and commit. A conflict means master wins: refuse the series in "
                  "one line and Corpus re-cuts it.\n")
 

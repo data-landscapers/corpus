@@ -54,6 +54,8 @@ IIAG_CSV = os.path.join(REPO, "lookups", "iiag-profiles.csv")
 # the write exception rather than relocating it.
 # `CORPUS_OSINT_XFER` overrides it, so a move onto a mapped share needs no code change.
 EXCHANGE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+# `prepared/` and `new-queue/` are in the evidence store since 2026-12-02 (Bill), not in the share.
+HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")
 ACQUIRE_CSV = os.path.join(EXCHANGE, "africa-acquire.csv")
 # The other end of the same queue. OSINT's STATUS-ACQUIRE takes a country's rows out of the
 # feed and files them in `acquire-done.csv` with a `status` of `staged` or `dropped` and a `closed` date

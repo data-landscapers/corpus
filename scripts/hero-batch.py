@@ -4,19 +4,19 @@ hero-batch.py — prepare and check a batch of `catalogue_hero` subtitles for OS
 
     python scripts/hero-batch.py prepare --n 200 --sample --out work/hero-00-in.jsonl
     python scripts/hero-batch.py prepare --n 2000 --out work/hero-01-in.jsonl
-    python scripts/hero-batch.py check X:\prepared\hero-00.jsonl
+    python scripts/hero-batch.py check C:\OSINT\prepared\hero-00.jsonl
 
 **Strategic review 4, R28 and R30.** `catalogue_hero` is the subtitle every catalogue row
 shows; 16,787 records ingested before the field was minted carry none. Corpus writes them on
 Sonnet (Bill's ruling R2, for this job only) and delivers `{"slug","hero"}` per line to
-`X:\prepared\hero-NN.jsonl`; OSINT's `catalogue-hero-set.py` dry-runs and writes them.
+`C:\OSINT\prepared\hero-NN.jsonl`; OSINT's `catalogue-hero-set.py` dry-runs and writes them.
 
 **`prepare`** reads `raw/` through the workroot, keeps records with no hero, and writes one
 input line per record: slug, title, publisher, published, places, and the text a hero is
 written from — the record's `note:` where it has one, the first `BODY_CHARS` of its body
 otherwise. `--sample` draws at random (seeded) so Bill judges the population, not its newest
 corner; without it the batch is newest first, as R30 runs. Slugs in any `hero-*.jsonl` already
-on `X:\prepared\` are skipped, so batches never overlap.
+on `C:\OSINT\prepared\` are skipped, so batches never overlap.
 
 **`check`** holds a written batch to the contract in OSINT's `wiki/schemas.md` §4: one line,
 at most 120 characters, no terminal full stop, no markdown or wikilinks, not the title
@@ -41,7 +41,7 @@ import status_lib  # noqa: E402
 import vault_lib as V  # noqa: E402
 
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".workroot", "raw")
-PREPARED = os.path.join(status_lib.EXCHANGE, "prepared")
+PREPARED = os.path.join(status_lib.HANDOVER, "prepared")
 BODY_CHARS = 3000
 CAP = 120
 

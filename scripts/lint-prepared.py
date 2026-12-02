@@ -58,6 +58,7 @@ import re
 import sys
 
 SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")  # holds `prepared/`
 
 HOUSEKEEPING = "osint-housekeeping.md"          # OSINT's register
 NOTES = "osint-notes.md"
@@ -120,14 +121,14 @@ def r_state(ref: str, register_src: str) -> str:
     return "unknown"
 
 
-def closer_of(path: str, share: str) -> str:
+def closer_of(path: str, root: str) -> str:
     """The `Closed by:` line of an item's brief, or an empty string.
 
     A folder carries its own `BRIEF.md`. A bare file handed over on its own — a JSONL batch,
     a drop list — has no folder to put one in, so a `BRIEF.md` sitting beside it in
     `prepared/` is read instead; that is the only place a bare file's closer can live."""
     for candidate in (os.path.join(path, "BRIEF.md"),
-                      os.path.join(share, "prepared", "BRIEF.md")):
+                      os.path.join(root, "prepared", "BRIEF.md")):
         m = CLOSED_BY.search(_read(candidate))
         if m:
             return m.group(1).strip()
@@ -159,7 +160,7 @@ def cited_by_open(name: str, src: dict) -> str:
     return ""
 
 
-def verdict(name: str, path: str, share: str, src: dict) -> tuple[str, str]:
+def verdict(name: str, path: str, root: str, src: dict) -> tuple[str, str]:
     """`(state, why)` for one entry in `prepared/`. State is spent, live or unresolved."""
     if DROPS_ABSORBED.match(name):
         return "spent", "renamed `-drops-absorbed-`, which is what OSINT's close does to it"
@@ -194,7 +195,7 @@ def verdict(name: str, path: str, share: str, src: dict) -> tuple[str, str]:
         return ({"closed": "spent", "open": "live"}.get(s, "unresolved"),
                 f"osint-notes {m.group(1)} is {s}")
 
-    closer = closer_of(path, share)
+    closer = closer_of(path, root)
     if not closer:
         return "unresolved", ("no `Closed by:` in a brief. Name the job, note or review line that "
                               "retires it, so a later run can tell spent from waiting")
@@ -226,13 +227,15 @@ def verdict(name: str, path: str, share: str, src: dict) -> tuple[str, str]:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Spent handovers do not sit in the share.")
     ap.add_argument("--share", default=SHARE, help="the exchange folder")
+    ap.add_argument("--handover", help="holds prepared/ (default: --share if given, else C:/OSINT)")
     a = ap.parse_args(argv)
 
     if not os.path.isdir(a.share):
         print(f"lint-prepared: the share is not at {a.share}. Set CORPUS_OSINT_XFER or "
               f"pass --share.")
         return 2
-    prepared = os.path.join(a.share, "prepared")
+    root = a.handover or (a.share if a.share != SHARE else HANDOVER)
+    prepared = os.path.join(root, "prepared")
     if not os.path.isdir(prepared):
         print("lint-prepared: ok - no prepared/ folder, so nothing is waiting in it.")
         return 0
@@ -250,7 +253,7 @@ def main(argv=None) -> int:
         if name == "BRIEF.md":
             continue
         path = os.path.join(prepared, name)
-        state, why = verdict(name, path, a.share, src)
+        state, why = verdict(name, path, root, src)
         {"spent": spent, "live": live, "unresolved": unresolved}[state].append((name, why))
 
     for name, why in unresolved:
@@ -258,8 +261,8 @@ def main(argv=None) -> int:
     for name, why in live:
         print(f"lint-prepared: waiting - {name}: {why}.")
     for name, why in spent:
-        print(f"lint-prepared: FAIL - {name} is spent ({why}) and is still in the share. "
-              f"Delete it in the commit that records the close - git holds it.")
+        print(f"lint-prepared: FAIL - {name} is spent ({why}) and is still in prepared/. "
+              f"Delete it and commit in C:/OSINT - git holds it.")
     if spent:
         print(f"lint-prepared: {len(spent)} spent item(s) to prune, {len(live)} waiting, "
               f"{len(unresolved)} unresolved.")

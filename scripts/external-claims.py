@@ -63,7 +63,7 @@ ITEMS = ROOT / "lookups" / "external-items.csv"
 COUNTRIES = ROOT / "lookups" / "countries.csv"
 CATALOGUE = ROOT / "outputs" / "catalogue" / "catalogue-internal.csv"
 BASE = ROOT / "reference" / "external"
-QUEUE = pathlib.Path(status_lib.EXCHANGE) / "new-queue"
+QUEUE = pathlib.Path(status_lib.HANDOVER) / "new-queue"
 BATCH = 40
 
 COLUMNS = ["source", "edition", "survey_year", "iso3", "item", "question", "status", "name",

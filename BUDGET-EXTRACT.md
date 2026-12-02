@@ -74,7 +74,7 @@ Then, from the repo root:
 
 An envelope — a ministry total, a thematic total, a body whose mandate is mixed. An MTEF or plan-period figure. A procurement plan or a signed contract. A tax expenditure. State revenue. A commitment plan. A percentage of a mixed line — no apportionment, ever; a line that demonstrably contains digital spend that cannot be separated is `partial`, not estimated. A row for a line the document does not carry a figure for.
 
-**And nothing is written into `C:\OSINT`.** Not the OCR sidecar, not a corrected record, not a note. Where a sitting OCRs a volume at real cost, offer the sidecar to OSINT through the share's `prepared/`; where it finds a defect in a record, that is an `[ACT]` note in `osint-notes.md` with an `Affects:` line, written after the extraction is committed.
+**And nothing is written into `C:\OSINT`.** Not the OCR sidecar, not a corrected record, not a note. Where a sitting OCRs a volume at real cost, offer the sidecar to OSINT through `C:\OSINT\prepared\`; where it finds a defect in a record, that is an `[ACT]` note in `osint-notes.md` with an `Affects:` line, written after the extraction is committed.
 
 ## Done
 
