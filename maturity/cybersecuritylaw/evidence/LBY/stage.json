@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "3",
+      "stage": "4",
       "standing": "in-force",
-      "use": "",
+      "use": "used",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-004",
-      "gaps": "No source found shows Law No. 5 of 2022 used: no arrest, charge or conviction under it. A comprehensive cybersecurity bill is in preparation (LBY-001, LBY-003).",
-      "note": "Cabinet Decision 358 of 15 July 2026 cites Law No. 5 of 2022 on combating cybercrime among its legal bases and lists it as in force (LBY-004), so a law is in force. No use of it is held, so not stage 4.",
-      "as_at": "2026-12-01"
+      "stage_sources": "LBY-010;LBY-004",
+      "gaps": "No source found shows the law in regular use in the last two years.",
+      "note": "Reassessed on LBY-009 and LBY-010: on 2 May 2024 the head of the Criminal Investigation Department said arrest warrants had been issued under Law No. 5 of 2022 in a campaign against cybercrime offenders. That is inside three years, so the law has been used. One campaign is not regular use, so 4.",
+      "as_at": "2026-12-02"
     }
   ]
 }

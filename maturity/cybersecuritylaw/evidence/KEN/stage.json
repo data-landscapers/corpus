@@ -8,7 +8,7 @@
       "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-008;KEN-003",
+      "stage_sources": "KEN-008;KEN-020",
       "gaps": "Nothing on the four questions.",
       "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
       "as_at": "2026-12-01"

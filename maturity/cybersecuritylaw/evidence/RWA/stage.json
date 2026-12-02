@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "3",
+      "stage": "4",
       "standing": "in-force",
-      "use": "",
+      "use": "used",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-001;RWA-002",
-      "gaps": "No arrest, charge, prosecution, conviction or penalty under the law in the last three years is held.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-01"
+      "stage_sources": "RWA-006;RWA-005",
+      "gaps": "No source found shows the law in regular use in the last two years.",
+      "note": "Reassessed on RWA-006: a Kigali court sentenced two journalists on 9 November 2026 under Article 39 of the cybercrime law. The law is in force and has been used. One case is not regular use, so 4.",
+      "as_at": "2026-12-02"
     }
   ]
 }

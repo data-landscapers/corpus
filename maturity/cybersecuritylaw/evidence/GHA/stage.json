@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
-      "use": "used",
+      "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-002;GHA-001",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-01"
+      "stage_sources": "GHA-023;GHA-021",
+      "gaps": "Nothing on the four questions.",
+      "note": "Reassessed on GHA-022 to GHA-025: on 28 November 2026 the Communications Minister told Parliament the Cyber Security Authority has imposed 22 penalties under the Act, and an arrest in November 2026, a charge in March 2026 and a conviction in December 2025 add to them. An official count of cases is regular use, so 5.",
+      "as_at": "2026-12-02"
     }
   ]
 }

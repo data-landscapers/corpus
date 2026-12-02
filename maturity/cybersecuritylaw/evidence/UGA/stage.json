@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
-      "use": "used",
+      "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-003;UGA-009;UGA-002",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-01"
+      "stage_sources": "UGA-012;UGA-002",
+      "gaps": "Nothing on the four questions.",
+      "note": "Reassessed on UGA-012 and UGA-013: separate cases under the Act in August, October and December 2025 and June and September 2026 are five in two years. The Constitutional Court struck down some provisions in March 2026 and the Act stands. Four or more cases is regular use, so 5.",
+      "as_at": "2026-12-02"
     }
   ]
 }

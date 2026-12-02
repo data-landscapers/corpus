@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
-      "use": "used",
+      "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-004;NER-002;NER-013;NER-003",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "Reassessed on NER-012 and NER-013: the October 2025 charges against journalists and the State Court's December 2025 ruling upholding Samira Sabou's conviction under the law join the 2026 case against the lawyer Lirwana. Three cases are not regular use, so 4.",
-      "as_at": "2026-12-01"
+      "stage_sources": "NER-019;NER-024;NER-007",
+      "gaps": "Nothing on the four questions.",
+      "note": "Reassessed on NER-019 and NER-024: RSF says seven journalists were targeted under the law in two months in late 2025, and CPJ says it has been used regularly to detain journalists since sentences were raised in 2024. Press bodies stating repeated use, with the cases already held, are regular use, so 5.",
+      "as_at": "2026-12-02"
     }
   ]
 }

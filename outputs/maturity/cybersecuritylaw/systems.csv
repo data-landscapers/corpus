@@ -21,6 +21,7 @@ BFA,Brigade centrale de lutte contre la cybercriminalité (BCLCC),BCLCC,other,,,
 BFA,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,other,,"Ministère de la Transition digitale, des Postes et des Communications électroniques",,2026-08-01-burkina-faso-balai-citoyen-digital-governance-dialogue
 BFA,Loi n°014-2024/ALT portant sécurité des systèmes d'information,loi portant sécurité des systèmes d'information au Burkina Faso,law,,Assemblée législative de transition,,2026-07-30-burkina-faso-conseil-ministres-025-communique
 BFA,Loi n°014-2024/ALT portant sécurité des systèmes d'information,loi portant sécurité des systèmes d'information au Burkina Faso,law,,Assemblée législative de transition,,2024-07-09-burkina-loi-014-2024-cybersecurite
+BFA,Brigade Centrale de Lutte Contre la Cybercriminalite (BCLCC),Burkina Faso,other,,Police,,2025-12-12-bfa-lutte-contre-la-cybercriminalite-deux-presumes-cyberescroc-interpelles
 BWA,Cyber Security Act,Cyber Security Act,law,,Ministry of Communications and Innovation,,2026-02-25-bwa-digital-services-act-24-month-clock-cyber-act-april
 BWA,National Cybersecurity Authority,National Cybersecurity Authority,other,,,,2026-02-25-bwa-digital-services-act-24-month-clock-cyber-act-april
 BWA,National Computer Security Incident Response,National Computer Security Incident Response,other,,BOCRA,,2026-02-25-bwa-digital-services-act-24-month-clock-cyber-act-april
@@ -37,6 +38,7 @@ CIV,Centre de fusion et d'analyse de données (Cfad),Cfad,other,,ANSSI,national,
 CIV,Pki Racine,Pki Racine,other,,ANSSI,national,2025-05-22-cybercriminalite-rapport-2024-anssi-fratmat
 CIV,Centre d'opération de sécurité cyber (Soc),Soc,other,,ANSSI,national,2025-05-22-cybercriminalite-rapport-2024-anssi-fratmat
 CIV,Alertes 100,Alertes 100,other,,ANSSI,national,2025-05-22-cybercriminalite-rapport-2024-anssi-fratmat
+CIV,Law no. 2013-451 on the fight against cybercrime,Cote d'Ivoire,law,,,,2026-04-01-civ-reglementations-lois
 COD,Code du numérique,Code du numérique,law,,,,2026-09-21-cod-actualite-dibandi-protection-mineurs-numerique
 COD,Code du numérique,Code du numérique,law,,,,2026-09-12-cod-acp-proposition-loi-violence-numerique
 COD,Digital Code,Code du numérique,law,,,,2026-08-17-acp-drc-judicial-police-digital-offences
@@ -78,6 +80,7 @@ DJI,National Cybersecurity Authority,cybersecurity body,other,,State,national,20
 DJI,Malabo Convention,African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention),other,,African Union,,2023-11-09-dji-loi-18-an-23-ratification-convention-malabo
 DZA,Conseil national de la sécurité des systèmes d'information,Conseil national de la sécurité des systèmes d'information,other,,Ministry of National Defence,national,2020-01-20-joradp-decret-20-05-dispositif-national-securite-systemes-information
 DZA,Agence de la sécurité des systèmes d'information,Agence de la sécurité des systèmes d'information,other,,Ministry of National Defence,national,2020-01-20-joradp-decret-20-05-dispositif-national-securite-systemes-information
+DZA,Preliminary cybersecurity bill,Algeria,law,,"Information systems security agency, Ministry of National Defence",,2025-06-30-dza-cybersecurity-bill-before-government
 EGY,Law 175 of 2018 on combating information technology crimes,القانون رقم 175 لسنة 2018 بشأن مكافحة جرائم تقنية المعلومات,law,,,,2026-04-22-mashru-qanun-hamayat-al-atfal-min-al-jaraim-al-iliktruniyya
 EGY,Law 175 of 2018 on combating information technology crimes,القانون رقم 175 لسنة 2018 بشأن مكافحة جرائم تقنية المعلومات,law,,,,2026-04-22-tadilat-qanun-175-2018-jaraim-al-dhaka-al-istinai
 EGY,Egypt National Cybersecurity Strategy 2023-2027,National Cybersecurity Strategy,other,,,,2025-10-19-ntra-uae-cybersecurity-council-framework-agreement-gitex
@@ -91,6 +94,8 @@ ETH,Critical Infrastructure Cybersecurity Fund,Critical Infrastructure Cybersecu
 ETH,Critical Infrastructure Cybersecurity Proclamation No. 1426/2026,Critical Infrastructure Cyber Security Protection Proclamation,law,,Federal Democratic Republic of Ethiopia; INSA issues directives under it,national,2026-07-21-ethiopia-critical-infrastructure-cybersecurity-proclamation-1426-2026
 GAB,SecBOM (Security Bill of Material),SecBOM,other,,ANINF,national,2025-06-01-gabon-aninf-secbom-cybersecurity
 GAB,Loi N° 027/2023 portant règlementation de la cybersécurité et de la lutte contre la cybercriminalité,Gabon,law,,,,2023-07-11-jo-ga-loi-027-2023-cybersecurite-cybercriminalite
+GAB,Law no. 027/2023 on cybersecurity and cybercrime,Gabon,law,,,,2024-06-28-gab-gabon-5-ans-d-emprisonnement-en-cas-d-utilisation-de-l-identite-numeri
+GHA,15 proposed digital ecosystem Bills,Ghana,law,,"Ministry of Communication, Digital Technology and Innovations",,2026-11-30-gha-ghana-proposes-15-bills-to-reform-digital-ecosystem-laws
 GIN,loi sur la cybersécurité,loi de la cybersécurité,law,,,,2025-07-26-aminata-cybersecurity-law-hac-web-media
 GIN,ANSSI Guinée,Agence Nationale de la Sécurité des Systèmes d'Information,other,,"Ministère de la Communication, de l'Économie Numérique et de l'Innovation",,2026-06-12-anssi-campagne-nationale-sensibilisation-cybersecurite
 GMB,African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention),Malabo Convention,other,,African Union,signed by The Gambia on 2022-12-02; ratification and domestication still owed,2022-12-02-mocde-gambia-signs-au-convention-cyber-security-personal-data-protection
@@ -118,8 +123,10 @@ LBR,Liberia National Cybersecurity Center (LNCC),LNCC,other,,Executive,Senator D
 LBR,Liberia Cybersecurity Emergency Response Team (LCERT),LCERT,other,,Executive,Senator Dopoh urges the executive to set it up with a 24/7 contact point; not stated as established,2026-09-25-lbr-fpa-dopoh-cybercrime-enforcement
 LBR,Cybercrime Act of 2025,Liberia,law,,Government of Liberia,,2026-10-28-lbr-senator-cyrus-urges-stronger-cybersecurity-protection-of-citizens-righ
 LBR,Cybercrime Act 2021 (Final Version),Liberia,law,,Ministry of Posts and Telecommunications,,2021-01-01-liberia-cybercrime-act-2021-bill-text-mopt
+LBR,Cybercrime Act of 2025,Liberia,law,,,,2026-09-23-lbr-police-reject-vp-koung-s-request-proceed-with-charges-against-cybercri
 LBY,Law No. 5 of 2022 on Combating Cybercrime,Libya,law,,,,2026-07-15-lby-cabinet-decision-358-2026-cybersecurity-digital-sovereignty-authority
 LBY,National Authority for Cybersecurity and Digital Sovereignty,Libya,other,,Council of Ministers,,2026-07-15-lby-cabinet-decision-358-2026-cybersecurity-digital-sovereignty-authority
+LBY,Cybercrime law,Libya,law,,,,2026-04-23-lby-house-reviews-telecoms-and-digital-space-laws
 LSO,interim Computer Security Incident Response Team (CSIRT),interim CSIRT,other,,Lesotho Communications Authority,,2026-09-23-lso-govls-cybersecurity-bill-2026-consultation
 LSO,interim Cybersecurity Incident Response Team (interim CSIRT),interim CSIRT,other,,"Ministry of Information, Communications, Science, Technology and Innovation",,2026-08-02-government-launches-interim-csirt-to-guard-lesothos-digital-systems
 LSO,Computer Security Incident Response Team (CSIRT),CSIRT,other,,Lesotho Communications Authority,,2026-09-24-lso-lestimes-cybersecurity-bill-2026-consultation
@@ -184,6 +191,7 @@ MUS,Cybersecurity and Cybercrime Act 2021,Mauritius,law,,,,2026-10-29-mus-financ
 MUS,Computer Misuse and Cybercrime Act 2003,Mauritius,law,,Mauritius,,2003-07-30-mus-computer-misuse-and-cybercrime-act-2003
 MUS,National Computer Board Act,Mauritius,other,,Mauritius,,1989-01-11-national-computer-board-act
 MWI,Malawi CERT (MCERT),Malawi CERT,other,,Malawi Communications Regulatory Authority (unit under the Authority),,2016-11-04-malawi-electronic-transactions-and-cyber-security-act
+MWI,Electronic Transactions and Cybersecurity Act 2016,Malawi,law,,,,2025-01-01-mwi-2024-year-of-suppressed-critical-voices-in-malawi
 NAM,NAM-CSIRT,Namibia Cyber Security Incident Response Team,other,,CRAN,,2026-04-11-nam-csirt-namibia-cybersecurity-landscape-report-2025
 NAM,Cybercrime Bill,Cybercrime Bill,law,,,,2026-03-17-nam-cybercrime-bill-heads-to-parliament
 NAM,Cybercrime Bill,Namibia,law,,Ministry of Information and Communication Technology,,2026-02-18-nam-cybercrime-bill-in-the-pipeline-for-namibia
@@ -261,6 +269,7 @@ STP,Computer Security Incident Response Team (CSIRT/CERT),Sao Tome and Principe,
 SWZ,Computer Crime and Cybercrime Act,Eswatini,law,,,,2026-04-29-swz-swazi24-maziya-national-data-policy
 SWZ,Data Protection Act 2022,Eswatini,other,,Eswatini,,2022-03-04 Eswatini Data Protection Act 2022 (Act No. 5 of 2022)
 SWZ,Budapest Convention,Eswatini,other,,,,2026-07-13-swz-government-pushes-ratification-of-three-key-digital-conventions
+SWZ,Computer Crime and Cybercrime Act No. 6 of 2022,Eswatini,law,,,,2026-10-03-swz-facata-teen-jailed-12-years
 SYC,"Cybercrimes and other Related Crimes Act, 2021 (Act 59 of 2021)",Cybercrimes and other Related Crimes Act,law,,National Assembly of Seychelles,national,2025-12-22-seychelles-cybercrimes-amendment-act-2025
 SYC,"Cybercrimes and other Related Crimes Act, 2021 (Act 59 of 2021)",Cybercrimes and other Related Crimes Act,law,,National Assembly of Seychelles,national,2021-12-15-seychelles-cybercrimes-and-other-related-crimes-act-2021
 TCD,Cellule de lutte contre la cybercriminalité (ANSICE),Cellule de lutte contre la cybercriminalité,other,,ANSICE (Agence Nationale de Sécurité Informatique et de Certification Électronique),,2026-06-01-alwihda-cellule-lutte-cybercriminalite-ansice
@@ -279,6 +288,7 @@ TZA,Ministry registration system for critical ICT infrastructure owners and oper
 TZA,2020 Online Content Regulations,Tanzania,other,,TCRA,,2026-05-02-eth-amnesty-east-southern-africa-media-freedom
 TZA,Cybercrimes Act (2015),Tanzania,law,,,,2025-06-01-tza-wsis-20-country-report-tanzania
 TZA,"Cybercrimes Act, 2015",Tanzania,law,,Tanzania,,2015-05-22-tza-cybercrimes-act-2015-act-no-14-as-passed
+TZA,Cybercrimes Act 2015,Tanzania,law,,,,2026-04-30-tza-government-moves-to-strengthen-cybersecurity-and-expand-ict-infrastruc
 UGA,Computer Misuse Act,Computer Misuse Act,law,,Parliament of Uganda,,2026-03-17-constitutional-court-nullifies-computer-misuse-act
 UGA,Computer Misuse Act,"Computer Misuse Act, 2011 (amended 2022)",law,,Parliament of Uganda,,2026-09-01-nilepost-arrests-fake-news-personal-data
 UGA,Computer Misuse Act,"Computer Misuse Act, Cap 96",law,,Parliament of Uganda,,2026-07-01-cipesa-apc-wougnet-uganda-fourth-cycle-upr-submission
@@ -297,6 +307,7 @@ ZMB,Cyber Crimes Act,Zambia,law,,,,2026-10-15-ssd-salc-oral-statement-cybercrime
 ZMB,Cybersecurity and Cybercrime Act of 2025,Zambia,law,,,,2026-10-13-paradigm-initiative-statement-achpr-89th-session-human-rights-situation-africa
 ZMB,Cyber Crimes Act 2025,Zambia,law,,,,2026-07-20-zmb-zambian-journalist-detained-for-audio-leak-under-cyber-laws-weeks-befo
 ZMB,ICT Association of Zambia Act 2018,Zambia,other,,ICTAZ,,2018-07-31-zmb-ictaz-act-7-of-2018
+ZMB,Cyber Security Act and Cyber Crimes Act 2025,Zambia,law,,,,2026-08-10-zmb-zambia-stalled-reforms-risk-reversing-human-rights-gains
 ZWE,National Cybersecurity Authority of Zimbabwe (proposed),National Cybersecurity Authority,other,,"Ministry of ICT, Postal and Courier Services",national,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
 ZWE,National Cyber Incident Response Team (CIRT),National CIRT,other,,Government,national,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
 ZWE,"Criminal Law (Codification and Reform) Act [Chapter 9:23], Part VIII","Criminal Law (Codification and Reform) Act, Part VIII",law,,Government of Zimbabwe,national,2026-01-25-potraz-no-separate-cyber-crimes-act

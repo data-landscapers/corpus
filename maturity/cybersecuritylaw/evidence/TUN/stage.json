@@ -8,7 +8,7 @@
       "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-003;TUN-002",
+      "stage_sources": "TUN-008;TUN-003;TUN-002",
       "gaps": "Nothing on the four questions.",
       "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
       "as_at": "2026-12-01"

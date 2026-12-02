@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
-      "use": "used",
+      "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-008;ZAF-004",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "A Bellville court convicted a man on 17 Cybercrimes Act charges in June 2025 (ZAF-008), so the law has been used. The NPA's count of 37 cases on court rolls dates from November 2024, more than two years ago, and one case since is not regular use, so 4.",
-      "as_at": "2026-12-01"
+      "stage_sources": "ZAF-020;ZAF-004",
+      "gaps": "Nothing on the four questions.",
+      "note": "Reassessed on ZAF-020 and the cases beside it: sentences in June 2025, January, July and October 2026 and charges in November 2026 under the Act are six or more separate cases in two years. Four or more cases is regular use, so 5.",
+      "as_at": "2026-12-02"
     }
   ]
 }

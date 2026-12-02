@@ -8,7 +8,7 @@
       "use": "used",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-015;LBR-011;LBR-024",
+      "stage_sources": "LBR-020;LBR-015;LBR-030",
       "gaps": "No source found shows the law in regular use in the last two years.",
       "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
       "as_at": "2026-12-01"
