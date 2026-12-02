@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: GIN
-ledger_rows: 12
+ledger_rows: 14
 not_held: 2
-record: f5fd7ab33068
+record: 6b049f0e2c3c
 ---
 
 # News, Nov – Dec 2026
@@ -25,8 +25,36 @@ record: f5fd7ab33068
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Governance Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : Fin des travaux de validation de la stratégie nationale de gouvernance des données](https://agpguinee.com/guinee-fin-des-travaux-de-validation-de-la-strategie-nationale-de-gouvernance-des-donnees/)** — Agence Guinéenne de Presse (AGP), 30 November 2026
+
+Guinea validates national data governance strategy: seven pillars, US$72m indicative cost.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté numérique : la Guinée pose les bases de sa gouvernance des données](https://www.africaguinee.com/souverainete-numerique-la-guinee-pose-les-bases-de-sa-gouvernance-des-donnees/)** — Africa Guinée, 1 December 2026
+
+Draft national data governance strategy to 2030 validated at Conakry workshop, 30 Nov 2026.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -39,6 +67,22 @@ record: f5fd7ab33068
 **[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
 
 Guinea's digital agency ANDE closed a four-day review of the national digital-trust framework on 20 November 2026. It announced a two-month mission to draft a three-year roadmap and a 100-day action plan on electronic signature, time-stamping and archiving. The facilitator reported no major flaws in the PKI and e-signature platforms and recommended a pilot.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ITU Plenipotentiary Conference 2026 Final Acts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PP-26 : la Conférence de plénipotentiaires de l’UIT s’achève à Doha sur de nouvelles orientations pour le numérique](https://www.arpt.gov.gn/pp-26-la-conference-de-plenipotentiaires-de-luit-sacheve-a-doha-sur-de-nouvelles-orientations-pour-le-numerique/)** — Autorité de Régulation des Postes et Télécommunications (ARPT) Guinée, 1 December 2026
+
+Guinea signed ITU PP-26 Final Acts at Doha; ARPT sets out implications, 27 Nov 2026.
 
 </div>
 
