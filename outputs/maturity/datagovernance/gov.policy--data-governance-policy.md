@@ -22,8 +22,8 @@ The African Union's Data Policy Framework, endorsed by the Executive Council in 
 |---|---|
 | 5 Mature | 1 |
 | 4 Operating | 4 |
-| 3 Established | 7 |
-| 2 Nascent | 20 |
+| 3 Established | 8 |
+| 2 Nascent | 19 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 21 |
@@ -97,6 +97,12 @@ Mauritius launched its National Data Strategy 2025-2029 in January 2026; no body
 
 - Minister of Information Technology, Communication and Innovation Avinash Ramtohul spoke on 16 July 2026 of the government's commitment to digital governance through the implementation of a National Data Governance Strategy, presenting it as in implementation; the document gives no approval or launch date ([source, 2026-07-16](https://mitci.govmu.org/mitci/mauritius-to-join-america-india-connect-subsea-cable-programme-announces-pm-ramgoolam/)).
 - L'Express reports that the Ministry of ICT (MITCI), with the Data Protection Office, officially launched the Mauritius National Data Strategy 2025-2029 ('A New Era of Trust') at Ebene on 28 January 2026, setting the country's long-term vision for responsible data governance and strategic use of data ([source, 2026-01-28](https://lexpress.mu/node/553938)).
+
+### Mozambique: 3 Established
+
+In December 2026 Mozambique's Council of Ministers adopted its national data governance policy and strategy; no body to carry it out is known.
+
+- Mozambique's Council of Ministers approved a resolution adopting the Data Governance Policy and its implementation strategy at its 35th ordinary session, per the government spokesperson ([source, 2026-12-01](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)).
 
 ### Senegal: 3 Established
 
@@ -184,7 +190,7 @@ Ghana's draft national data strategy was reviewed at a validation workshop in Ju
 
 ### Guinea: 2 Nascent
 
-Guinea began drafting a national data governance strategy in June 2026; no draft or approval has been found.
+Guinea's draft national data governance strategy was validated at a workshop on 30 November 2026; cabinet adoption is awaited.
 
 - Ecofin Agency reports that the Guinean government launched the drafting of a National Data Governance Strategy on 19 June 2026, led by the National Directorate of Information Technology and the Digital Economy (DNTIEN) ([source, 2026-06-19](https://www.ecofinagency.com/news/2606-56858-guinea-begins-work-on-national-data-governance-strategy)).
 
@@ -199,12 +205,6 @@ Kenya's national data governance policy was a final draft in May 2026 and still 
 Liberia's national data governance policy was a draft in March 2026, to be published once approved; no source found reports approval.
 
 - The Ministry of Posts and Telecommunications' National Data Governance Policy carries a cover reading draft, a Document Control version of Final dated March 2026, and a closing line that it will be published upon approval; the text records no approval or launch by the government ([source, 2026-03](https://web.archive.org/web/20260519193620/https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf)).
-
-### Mozambique: 2 Nascent
-
-Mozambique's draft national data governance policy and strategy were validated in December 2025; the minister said in July 2026 they were not yet approved.
-
-- ITWeb Africa reports INTIC's board president saying a national Data Governance Policy and Strategy is currently under development; the article gives no event date beyond a 'Thursday', so its published date of 2026-08-28 is used ([source, 2026-08-28](https://itweb.africa/article/mozambique-steps-up-ai-drive/nWJadvbND3dvbjO1)).
 
 ### Sao Tome and Principe: 2 Nascent
 

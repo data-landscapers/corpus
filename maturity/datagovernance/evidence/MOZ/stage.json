@@ -1,16 +1,17 @@
 {
- "iso3": "MOZ",
- "cells": [
-  {
-   "sub_indicator": "policy",
-   "stage": "2",
-   "standing": "draft",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MOZ-002",
-   "gaps": "No source found says a national data policy is adopted and still running.",
-   "note": "Counted from the four questions by study-ladder-datagovernance.py."
-  }
- ]
+  "iso3": "MOZ",
+  "cells": [
+    {
+      "sub_indicator": "policy",
+      "stage": "3",
+      "standing": "adopted",
+      "use": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MOZ-011",
+      "gaps": "No source found names a council, office, agency, committee or ministry unit set up to carry the policy out, and none names a law, regulation, standard or guideline issued under it. The policy text itself has not been found; the adoption is reported by the government spokesperson.",
+      "note": "The Council of Ministers adopted the Data Governance Policy and its implementation strategy on 1 December 2026 (MOZ-011), so the policy is adopted and running: stage 3. Stage 4 needs a body named to carry it out, and none is found.",
+      "as_at": "2026-12-02"
+    }
+  ]
 }
