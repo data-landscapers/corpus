@@ -133,3 +133,6 @@
 {"n": 728, "slug": "2026-12-01-gha-operation-unified-shield-banking-cyber-response", "facts": [], "systems": [{"system": "GhIPSS instant payment settlement", "country_label": "Ghana", "class": "other", "platform": "", "owner": "GhIPSS", "tiers": ""}], "note": "Document does not state a Bank of Ghana mandate, licensing or oversight of the switch."}
 {"n": 729, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Names no central bank licensing, switch or PAPSS fact."}
 {"n": 730, "slug": "2026-11-30-gha-agent-swarm-bog-cyber-attack-behind-banking-disruptions", "facts": [], "systems": [], "note": "Document explains AI agent-swarm attacks and a BoG fraud-tool directive; it states nothing this study asks for Ghana."}
+{"n": 734, "slug": "2026-12-02-gha-isd-task-force-cyber-financial-threats", "facts": [], "systems": [], "note": "Bank of Ghana emergency line is named, but no mandate, licensing, switch or PAPSS statement."}
+{"n": 735, "slug": "2026-12-01-gha-moc-ghana-must-capture-value-from-its-data", "facts": [], "systems": [], "note": "The document states nothing this study asks for Ghana."}
+{"n": 736, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}

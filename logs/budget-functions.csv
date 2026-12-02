@@ -433,20 +433,20 @@ MOZ,land-registry,absent,,,,Direcção Nacional de Terras e Desenvolvimento Terr
 MOZ,social-registry,absent,,,,Instituto Nacional de Acção Social,hand,keyword scan of the budget laws' maps and the general state account for 2024 to 2026: no organ or project names a social registry,2026-10-02
 MOZ,population-register,absent,,,,,hand,keyword scan of the budget laws' maps and the general state account for 2024 to 2026: no organ or project names a population register,2026-10-02
 MOZ,data-exchange,absent,,,,,hand,"keyword scan of the budget laws' maps and the general state account for 2024 to 2026: the government interoperability platform and an interoperability laboratory are activities of an externally financed project (the account prints them under Externo only), so they are not state rows",2026-10-02
-MRT,statistics,found,whole,36,mrt-2024-81-41-01-03,Agence Nationale de la Statistique et de l'Analyse Démographique et Économique,rows,,
-MRT,civil-registration-id,found,whole,9,mrt-2024-73-42-01-02,Agence Nationale du Registre des Populations et des Titres Sécurisés,rows,,
+MRT,statistics,found,whole,47,mrt-2024-81-41-01-03,Agence Nationale de la Statistique et de l'Analyse Démographique et Économique,rows,,
+MRT,civil-registration-id,found,whole,12,mrt-2024-73-42-01-02,Agence Nationale du Registre des Populations et des Titres Sécurisés,rows,,
 MRT,communications-regulator,absent,,,,Autorité de Régulation Multisectorielle,hand,"keyword scan of the finance laws and revised laws for 2024 to 2026, read at the sitting of 2026-09-24: no chapter names the regulation authority; the ANAC hits are civil aviation",2026-10-02
-MRT,ict-ministry-egov,found,whole,96,mrt-2024-35-01-01-08,Ministère de la Transformation Numérique (portail des procédures),rows,,
-MRT,cybersecurity,found,whole,6,mrt-2024-35-01-01-12,,rows,,
-MRT,data-protection,found,whole,6,mrt-2024-03-27-01-02,,rows,,
-MRT,revenue-systems,found,whole,3,mrt-2024-67-55-06-88,Direction générale des Impôts,rows,,
-MRT,treasury-fmis,found,whole,1,mrt-2026-67-101-01-05-09,Ministère de l'Économie et des Finances,rows,,
-MRT,procurement,found,whole,1,mrt-2026-81-036-01-20-09,Autorité de Régulation des Marchés Publics,rows,,
+MRT,ict-ministry-egov,found,whole,125,mrt-2024-35-01-01-08,Ministère de la Transformation Numérique (portail des procédures),rows,,
+MRT,cybersecurity,found,whole,7,mrt-2024-35-01-01-12,,rows,,
+MRT,data-protection,found,whole,8,mrt-2024-03-27-01-02,,rows,,
+MRT,revenue-systems,found,whole,4,mrt-2024-67-55-06-88,Direction générale des Impôts,rows,,
+MRT,treasury-fmis,found,whole,2,mrt-2026-67-101-01-05-09,Ministère de l'Économie et des Finances,rows,,
+MRT,procurement,found,whole,3,mrt-2026-81-036-01-20-09,Autorité de Régulation des Marchés Publics,rows,,
 MRT,electoral-register,absent,,,,Commission Électorale Nationale Indépendante,hand,"keyword scan of the finance laws and revised laws for 2024 to 2026, read at the sitting of 2026-09-24: the electoral commission is a title of its own (432,507,080 in 2024, 42,507,080 in 2026) and no line in it names the electoral file or a voter register",2026-10-02
-MRT,land-registry,found,partial,2,mrt-2025-20-03-01-05,,rows,,
-MRT,social-registry,found,whole,5,mrt-2024-89-20-01-20,Caisse Nationale de Sécurité Sociale,rows,,
-MRT,population-register,found,whole,9,mrt-2024-73-42-01-02,,rows,,
-MRT,data-exchange,found,whole,6,mrt-2024-18-11-02-08,,rows,,
+MRT,land-registry,found,partial,3,mrt-2025-20-03-01-05,,rows,,
+MRT,social-registry,found,whole,6,mrt-2024-89-20-01-20,Caisse Nationale de Sécurité Sociale,rows,,
+MRT,population-register,found,whole,12,mrt-2024-73-42-01-02,,rows,,
+MRT,data-exchange,found,whole,8,mrt-2024-18-11-02-08,,rows,,
 MUS,statistics,found,whole,3,mus-2024-7-4-7-4,Statistics Mauritius,rows,,
 MUS,civil-registration-id,found,whole,10,mus-2024-2-1-2-103-22900811,Civil Status Division,rows,,
 MUS,communications-regulator,absent,,,,Information and Communication Technologies Authority,hand,"keyword scan of the estimates for 2024-25, 2025-26 and 2026-27, every vote of which is in the held set: the ICT Authority is funded from licence fees and has no vote; it appears only in a procurement notice",2026-10-02
