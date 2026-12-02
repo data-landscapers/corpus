@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: TZA
-ledger_rows: 32
+ledger_rows: 35
 not_held: 4
-record: 30129a0b3536
+record: eb226ef03c85
 ---
 
 # News, Nov – Dec 2026
@@ -38,6 +38,8 @@ record: 30129a0b3536
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Legislation and regulation
@@ -102,6 +104,30 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 </div>
 
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nationwide block on X</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Relief as Tanzania court orders state to lift X blockade](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)** — The EastAfrican, 29 November 2026
+
+High Court judgment of 24 Nov 2026 ends X ban imposed 20 May 2025; government's alternative-platforms defence rejected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania High Court strikes down X ban: freedom of expression cannot be switched off](https://www.southernafricalitigationcentre.org/tanzania-high-court-strikes-down-x-ban-freedom-of-expression-cannot-be-switched-off/)** — Southern Africa Litigation Centre, 30 November 2026
+
+Magoti case reasoning: no statutory power to block a platform; SALC urges immediate compliance, regional rollback.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -151,6 +177,20 @@ Tanzania's Ministry of Finance and Korea Eximbank signed a concessional loan of 
 **[Germany commits €116m to Tanzania’s infrastructure and business reforms](https://www.thecitizen.co.tz/tanzania/news/national/germany-commits-116m-to-tanzania-s-infrastructure-and-business-reforms-5681412)** — The Citizen, 23 November 2026
 
 The Citizen reported that Germany committed EUR 116 million to Tanzania at government negotiations in Berlin on 18 and 19 November 2026. The money is mostly loans for water and energy plus technical cooperation grants. It includes a new phase of the Digital Transformation Centre, with no amount stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EIB loan and EU grant for Vodafone network expansion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
 
 </div>
 
@@ -241,6 +281,20 @@ Airtel Tanzania has partnered with Huawei to expand fibre internet for homes and
 **[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphone users and penetration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Devices Drive Automation in Tanzania](https://www.tcra.go.tz/news/smart-devices-drive-automation-in-tanzania)** — Tanzania Communications Regulatory Authority, 30 November 2026
+
+Q3 2026 statistics: WLAN devices up 295% since Sept 2024; smartphone penetration 47.9%, up from 33.9%.
 
 </div>
 
@@ -337,6 +391,14 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Tanzania Unveils New National ID Card And NIDA Wallet](https://cioafrica.co/tanzania-unveils-new-national-id-card-and-nida-wallet/)** — CIO Africa, 19 November 2026
 
 Tanzania's National Identification Authority unveiled a new national ID card and a phone-based NIDA Wallet on 18 November 2026, with EMPTECH as technology partner. The card has eight information sections, against four before. As at 29 October 2026, 27,648,911 people were registered and 1,832,683 printed cards had not been collected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania unveils next-generation national eID and NIDA wallet](https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/)** — Identity Week, 30 November 2026
+
+EMPTECH-supplied card and NIDA Wallet launched; five personalisation machines, 2,800 cards an hour; services phased in.
 
 </div>
 
