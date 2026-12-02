@@ -211,7 +211,7 @@ South Africa's data and cloud policy requires government national security data 
 
 Côte d'Ivoire's data governance strategy says critical data must be stored in the country, but no rule enacting that has been found.
 
-- The Ministry of Digital Transition's national data governance strategy SNGD 2030 sets as a principle that all data classified as critical information infrastructure must be processed and stored inside Côte d'Ivoire, by staff at least 20% Ivorian, with a copy kept in the country for law enforcement; the document gives no date of its own, so its published date of 2024-01-01 is used ([source, 2024-01-01](https://www.telecom.gouv.ci/new/uploads/publications/174196707541.pdf)).
+- The Ministry of Digital Transition's national data governance strategy SNGD 2030 sets as a principle that all data classified as critical information infrastructure must be processed and stored inside Côte d'Ivoire, by staff at least 20% Ivorian, with a copy kept in the country for law enforcement; the document gives no date of its own, so its published date of 2024-01-01 is used ([source, 2024-01-01](https://web.archive.org/web/20250427192254/https://telecom.gouv.ci/new/uploads/publications/174196707541.pdf)).
 
 ### Gambia: 2 Nascent
 

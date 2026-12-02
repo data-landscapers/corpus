@@ -10,6 +10,6 @@
 
 **Open to African partners.** Côte d'Ivoire has ratified the Malabo Convention. [The African Union list of 2 February 2026](<https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf>) records ratification on 8 March 2023 and deposit on 3 April 2023.
 
-***Also on file***. [The national data governance strategy SNGD 2030](<https://www.telecom.gouv.ci/new/uploads/publications/174196707541.pdf>) was published 1 January 2024. It sets as a principle that data classed as critical information infrastructure be processed and stored in the country.
+***Also on file***. [The national data governance strategy SNGD 2030](<https://web.archive.org/web/20250427192254/https://telecom.gouv.ci/new/uploads/publications/174196707541.pdf>) was published 1 January 2024. It sets as a principle that data classed as critical information infrastructure be processed and stored in the country.
 
 ***Not found***. No source found says any transfer goes without ARTCI's prior authorisation. No source found says ARTCI has published a list of countries, model contract terms or a general authorisation.
