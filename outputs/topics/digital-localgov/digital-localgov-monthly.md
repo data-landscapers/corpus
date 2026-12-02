@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: digital.localgov
-places: AGO; BEN; CMR; TCD; COD; ETH; GAB; KEN; MLI; MAR; NGA; UGA
-record: dfce0130fed1
+places: AGO; BEN; BFA; CMR; TCD; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; UGA
+record: 87ab842cda1c
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: dfce0130fed1
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -25,6 +27,8 @@ record: dfce0130fed1
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -62,6 +66,22 @@ Novo Jornal reported on 26 November 2026 that Angola's President approved a dire
 **[Numérique dans les mairies : l’Ancb mise sur la mutualisation](https://www.lanation.bj/decentralisation/numerique-dans-les-mairies-lancb-mise-sur-la-mutualisation)** — La Nation, 9 November 2026
 
 Benin's association of communes, ANCB, counted 35 software applications from 27 providers across 13 functional areas in municipal administrations. Its digital commission reported this at a session in Dassa-Zoumè on 5 and 6 November 2026, citing interconnection failures, duplication and maintenance costs. It weighed the integrated communal software package PIAC as the remedy.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maisons du citoyen (Zama Tchè)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transformation numérique : les postes africaines se réinventent en relais des services publics](https://www.agenceecofin.com/actualites-numerique/2911-143883-transformation-numerique-les-postes-africaines-se-reinventent-en-relais-des-services-publics)** — Agence Ecofin, 29 November 2026
+
+Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced on 25 November 2026 a first phase of 50 Zama Tche citizen houses in 50 communes. She spoke at the 2027 budget hearing before the finance committee of the National Assembly. The houses are meant to turn post offices into access points for digital public and financial services. Agence Ecofin cites the GSM Association: 416 million people used mobile internet in Africa in 2024, 28% of the population.
 
 </div>
 
@@ -208,6 +228,22 @@ Vihiga County held its first ICT Day and Digital Innovation Expo, reported on 6 
 **[Konza Technopolis to Deploy Smart Technologies for Emergency Management](https://techafricanews.com/2026/11/23/konza-technopolis-to-deploy-smart-technologies-for-emergency-management/)** — Tech Africa News, 23 November 2026
 
 Kenya's Technopolis Development Authority and Makueni County signed a memorandum of understanding on emergency response at Konza Technopolis, reported on 23 November 2026. It provides for firefighting and ambulance services, training for emergency staff and community safety awareness. The agreement also covers IoT sensors, real-time monitoring and data analytics for early warning and coordination.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic payment system at Nsungwi Market, Lilongwe</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lilongwe turns to Japan for roads, digital services boost](https://www.nyasatimes.com/lilongwe-turns-to-japan-for-roads-digital-services-boost/)** — Nyasa Times, 30 November 2026
+
+Lilongwe City Council submitted proposals to the Japanese government, reported on 30 November 2026. They cover cyber security and digital resilience, citizen engagement and an electronic payment system at Nsungwi Market. They also cover road congestion on the city's bypasses. Japan's ambassador, Naito Yasushi, signalled willingness to support the city.
 
 </div>
 

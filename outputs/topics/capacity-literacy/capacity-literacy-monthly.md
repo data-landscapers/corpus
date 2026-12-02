@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: capacity.literacy
 places: CIV; COD; GMB; LBR; MUS; NGA; SEN; SDN; TGO; UGA
-record: 6df79d917daa
+record: 919a385badf4
 ---
 
 # News, Nov – Dec 2026
@@ -137,13 +137,29 @@ Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI Learning Portal (AI for All Inclusive initiative)</p>
+<p class="monthly-story__name">AI Learning Portal (AI for All and Inclusion, AI4AI)</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Highlights of Cabinet Meeting – Friday 27 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting-%20Friday%2027%20NOVEMBER%20%202026.pdf)** — Prime Minister's Office, Mauritius, 27 November 2026
 
 Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning Portal under the AI for All Inclusive initiative. The portal offers AI and digital courses in English, French and Kreol Morisien on Springboard. It includes a foundation course for people with no prior AI knowledge, and some courses carry certification.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National AI Learning Platform : des formations gratuites et accessibles en kreol](https://prod.defimedia.info/national-ai-learning-platform-des-formations-gratuites-et-accessibles-en-kreol)** — Defimedia, 30 November 2026
+
+Mauritius's ICT minister, Avinash Ramtohul, launched the National AI Learning Platform on 30 November 2026. It aims to train 50,000 Mauritians, under measures in the 2026-2027 Budget. Courses are free at ai.govmu.org and run from 30 minutes to five hours. The minister said the courses are available in Kreol.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius pushes AI literacy, and forthcoming AI Act](https://itweb.africa/article/mauritius-pushes-ai-literacy-and-forthcoming-ai-act/4r1lyMR9xZm7pmda)** — ITWeb Africa, 1 December 2026
+
+Mauritius launched a national AI learning portal, AI for All and Inclusion, on 30 November 2026. It offers courses in Mauritian Creole, English and French and aims to train 50,000 people in 2026-2027. A minister announced plans for an AI Act.
 
 </div>
 

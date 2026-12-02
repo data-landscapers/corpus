@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: gov.policy
-places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TGO; TUN; ZMB; ZWE
-record: ea0b9777d394
+places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TGO; TUN; ZMB; ZWE
+record: 41a3f1c9daf4
 ---
 
 # News, Nov – Dec 2026
@@ -29,6 +29,8 @@ record: ea0b9777d394
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -127,6 +129,20 @@ Benin's health minister Benjamin Hounkpatin set out a digital health roadmap at 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulatory council of the telecoms and postal regulator (ARCEP Bénin)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : l'ARCEP crée quatre comités permanents pour renforcer la régulation](https://beninwebtv.bj/benin-arcep-quatre-comites-permanents-regulation/)** — Bénin Web TV, 1 December 2026
+
+Benin's telecoms and postal regulator ARCEP created four standing committees at its council session on 30 November 2026, announced on 1 December. They cover infrastructure and security, economic and postal matters, legal matters, and technology and innovation.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -184,6 +200,14 @@ Cameroon's telecoms regulator adopted its 2026-2030 Strategic Performance Plan a
 **[TRB Refines Its Strategic Vision for the 2026–2030 Period](https://art.cm/en/article/trb-refines-its-strategic-vision-2026%E2%80%932030-period)** — Telecommunications Regulatory Board (TRB), Cameroon, 27 November 2026
 
 Cameroon's Telecommunications Regulatory Board held a working session on 26 November 2026 in Mbankomo to review its 2026-2030 Strategic Performance Plan. The plan succeeds the 2022-2025 Strategic Development Plan. It follows the alignment framework of the Ministry of Economy, Planning and Regional Development.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : l'ART adopte un plan de 420,6 milliards de FCFA pour renforcer la régulation du secteur d'ici 2030](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030)** — Investir au Cameroun, 30 November 2026
+
+Cameroon's telecoms regulator ART adopted a 2026-2030 strategic performance plan on 27 November 2026. The plan is budgeted at CFAF 420.6 billion. It targets 85% national broadband coverage by 2030 and quality monitoring in 25 cities. It succeeds the 2022-2025 plan. The regulator's published information gives no breakdown of spending or funding sources.
 
 </div>
 
@@ -345,6 +369,30 @@ Ghana's proposed Dig Once Policy is before Cabinet, minister Samuel Nartey Georg
 
 </div>
 
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Governance Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : Fin des travaux de validation de la stratégie nationale de gouvernance des données](https://agpguinee.com/guinee-fin-des-travaux-de-validation-de-la-strategie-nationale-de-gouvernance-des-donnees/)** — Agence Guinéenne de Presse (AGP), 30 November 2026
+
+Guinea's communication, digital economy and innovation ministry validated its national data governance strategy at a workshop in Conakry on 30 November 2026. The strategy has seven pillars and an indicative cost of US$72 million. A consultant said work began in May 2026. Reports of the workshop also urged early operationalisation of the personal-data protection authority.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté numérique : la Guinée pose les bases de sa gouvernance des données](https://www.africaguinee.com/souverainete-numerique-la-guinee-pose-les-bases-de-sa-gouvernance-des-donnees/)** — Africa Guinée, 1 December 2026
+
+Guinea's Ministry of Communication, Telecommunications and Digital Economy held a technical validation workshop in Conakry on 30 November 2026 on the draft national data governance strategy. The strategy looks to 2030 and rests on seven pillars. These include legal framework, data protection, cybersecurity, interoperability and open data. Participants came from government, the private sector, civil society and universities.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -478,6 +526,20 @@ Mozambique's digital transformation ministry opened a workshop facilitated by eG
 **[INTIC destaca importância da infra-estrutura pública digital para a modernização dos serviços e benefício dos cidadãos](https://intic.gov.mz/intic-destaca-importancia-da-infra-estrutura-publica-digital-para-a-modernizacao-dos-servicos-e-beneficio-dos-cidadaos/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 27 November 2026
 
 The head of Mozambique's information technology institute, INTIC, presented the strategic, legal and regulatory instruments for digital public infrastructure on 26 and 27 November 2026 in Maputo. He spoke at a workshop on reimagining the country's digital public infrastructure. The instruments include a proposed National Digital Transformation Strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Governance Policy, Strategy and Action Plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
+
+Mozambique's Council of Ministers approved the terms of a public-private partnership concession for the Integrated System for Tax Administration. It did so at its 35th ordinary session on 1 December 2026. It also approved regulations for the e-government interoperability framework. It also approved a Data Governance Policy with an implementation strategy.
 
 </div>
 

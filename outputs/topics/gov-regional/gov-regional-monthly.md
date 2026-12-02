@@ -1,16 +1,18 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: gov.regional
-places: BFA; TCD; CIV; DJI; EGY; ETH; GAB; GHA; KEN; LSO; LBR; LBY; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: 1532fd873af0
+places: BFA; BDI; TCD; CIV; DJI; EGY; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
+record: 95b593acfdf2
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -25,6 +27,8 @@ record: 1532fd873af0
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -130,6 +134,22 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft digital a
 **[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
+
+</div>
+
+</div>
+
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC One Network Area and Regional Digital Integration protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EALA urges Burundi to enforce EAC roaming rules as telecom operators lag](https://www.burunditimes.com/eala-urges-burundi-to-enforce-eac-roaming-rules-as-telecom-operators-lag/)** — Burundi Times, 1 December 2026
+
+A committee of the East African Legislative Assembly visited Burundi on 2-6 November 2026. It found that only one of the country's three mobile operators, Econet Leo, fully implements the EAC One Network Area roaming rules. It urged the regulator ARCT to enforce the decree.
 
 </div>
 
@@ -319,6 +339,22 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 </div>
 
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ITU Plenipotentiary Conference 2026 Final Acts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PP-26 : la Conférence de plénipotentiaires de l’UIT s’achève à Doha sur de nouvelles orientations pour le numérique](https://www.arpt.gov.gn/pp-26-la-conference-de-plenipotentiaires-de-luit-sacheve-a-doha-sur-de-nouvelles-orientations-pour-le-numerique/)** — Autorité de Régulation des Postes et Télécommunications (ARPT) Guinée, 1 December 2026
+
+Guinea's telecoms regulator ARPT said on 1 December 2026 that the Republic of Guinea signed the Final Acts of the ITU Plenipotentiary Conference, adopted at Doha on 27 November 2026. There were 158 signatories among 179 member states attending. ARPT cited provisions on infrastructure protection, digital inclusion and AI as relevant to the national sector.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -346,6 +382,20 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 **[Lesotho - PP-26 policy statement](https://pp.itu.int/2026/en/itu_policy_statements/lesotho-2/)** — ITU Plenipotentiary Conference 2026, Ministry of Information, Communications, Science, Technology and Innovation, 1 November 2026
 
 Lesotho's minister told the ITU conference that the country adopted an AI policy in 2025 and a data policy in April 2026. A compute roadmap is in its first phase. She asked the Union to back shared regional compute and data infrastructure for small states.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint Action Plan on border modernisation with South Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
+
+WCO News published an account by Revenue Services Lesotho of a joint time release study with the South African Revenue Service. The two bodies decided in 2025 to run it at the Maseru Bridge and Ficksburg Bridge border posts. The study ran in May and June 2025 and merged manual timestamps with customs system data. The two posts contribute about 80% of Lesotho's import tax revenue. The study fed the planned conversion of both into one-stop border posts.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: gov.standards
-places: DZA; BEN; BWA; CMR; TCD; CIV; EGY; SWZ; GHA; KEN; LBR; MRT; NGA; RWA; SEN; SDN; TUN; UGA; ZMB
-record: c9540c4eacc3
+places: DZA; BEN; BWA; CMR; TCD; CIV; EGY; SWZ; GHA; KEN; LBR; MRT; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
+record: a257cb4ce7ef
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: c9540c4eacc3
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -237,6 +239,20 @@ Ghana Health Service validated the new strategy and guidelines on 24 November 20
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government data exchange hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sam George calls for stronger African control over data and digital infrastructure](https://www.adomonline.com/sam-george-calls-for-stronger-african-control-over-data-and-digital-infrastructure/)** — Adom Online, 1 December 2026
+
+Ghana's Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, spoke at the 8th Privacy Symposium Africa in Accra, reported on 1 December 2026. He called on African countries to invest in their own digital infrastructure so they can process and commercialise their data. He said Ghana is pursuing about US$300 million in computing infrastructure investment.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -405,6 +421,30 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 </div>
 
+## South Africa
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-in-finance regulatory framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discussion Paper: Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf)** — South African Reserve Bank; Financial Sector Conduct Authority; Prudential Authority, 1 December 2026
+
+The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated 1 December 2026. The same authorities announced it in a media release that day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release)** — South African Reserve Bank, 1 December 2026
+
+The Financial Sector Conduct Authority, the Prudential Authority and the South African Reserve Bank published a discussion paper on AI governance in the financial sector on 1 December 2026. It sets out eleven considerations, including a three-tier risk classification. Written comment is due by 26 February 2027.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -432,6 +472,20 @@ The ISO membership page, on file under 9 November 2026, lists the Sudanese Stand
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt-Tunisia mutual recognition of conformity certificates and its electronic link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تونس: جاهزية الربط الإلكتروني مع مصر لتبادل شهادات المطابقة وتيسير حركة التجارة](https://amwalalghad.com/2026/12/01/%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%85%D8%B9-%D9%85%D8%B5%D8%B1-%D9%84%D8%AA/)** — Amwal Al Ghad, 1 December 2026
+
+Tunisia's national standards body INNORPI said on 1 December 2026 that its electronic link with Egypt's export and import control authority is ready and has been trialled. The link exchanges conformity certificates, exporter data and shipment data under a mutual-recognition memorandum. Certificates are valid for one year.
 
 </div>
 

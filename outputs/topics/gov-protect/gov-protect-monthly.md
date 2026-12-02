@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: gov.protect
 places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 8222bef8f355
+record: 0187872099b7
 ---
 
 # News, Nov – Dec 2026
@@ -535,6 +535,20 @@ An opinion piece of 30 November 2026 says unclear rules on cross-border data flo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection regulatory sandbox</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Data Protection Commission holds regulatory sandbox workshop to balance innovation and compliance](https://techreviewafrica.com/news/8593/x)** — Tech Review Africa, 1 December 2026
+
+The Nigeria Data Protection Commission held a Regulatory Sandbox Co-Creation Workshop with the French Embassy, reported on 1 December 2026. Its commissioner described the sandbox as a supervised testing environment under the Data Protection Act 2023. The commission aims to move the sandbox from discussion to implementation.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -546,6 +560,20 @@ An opinion piece of 30 November 2026 says unclear rules on cross-border data flo
 **[Avis trimestriel N°03-2026 (Juillet - Août - Septembre)](https://sppsyrftszniuaicadvk.supabase.co/storage/v1/object/public/public_docs/avis-trimestriels/avis-trimestriel-1795183821285.pdf)** — Commission de Protection des Données Personnelles (CDP), 20 November 2026
 
 Senegal's data protection commission released its third-quarter 2026 notice on 20 November. It handled 214 files from July to September and rejected four requests, including facial-recognition video surveillance at an Auchan Senegal store. Of 13 complaints, one went to the public prosecutor, and five inspections were carried out.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection commission strategic development plan 2026-2028</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CDP lance à Saly le deuxième atelier d'élaboration de son Plan stratégique de développement 2026-2028](https://www.cdp.sn/actualites/cfae8f7e-ec98-46e1-b0b5-2f52f31e635f)** — Commission de Protection des Données Personnelles (Sénégal), 30 November 2026
+
+Senegal's data protection authority, the CDP, opened the second workshop on its 2026-2028 strategic development plan at Saly on 30 November 2026. The workshop runs three days, with support from the Bureau Organisation et Méthodes. The CDP held a first workshop on 4-6 June 2026 and set up a steering committee on 7 July 2025. The plan is meant to serve as a results-based management tool.
 
 </div>
 
@@ -595,6 +623,20 @@ Sierra Leone's Parliament referred the Data Protection and Right to Access Infor
 **[InfoReg strengthens cyber defences as breaches mount](https://www.itweb.co.za/article/inforeg-strengthens-cyber-defences-as-breaches-mount/DZQ58vV8WyPMzXy2)** — ITWeb South Africa, 19 November 2026
 
 South Africa's Information Regulator told ITWeb on 19 November 2026 that it is strengthening security testing and governance for its own systems. It received 2,374 security compromise notifications in 2024/25, about 198 a month. It has approved an ICT division that includes AI posts, but the funding to fill them has not yet been found.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Appointment of Information Regulator chair and two members</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media Statement: Justice Committee Recommends Three Candidates for Appointment to Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-justice-committee-recommends-three-candidates-appointment-information-regulator)** — Parliament of South Africa, 1 December 2026
+
+Parliament's justice committee recommended three candidates for the Information Regulator on 1 December 2026. It proposed Adv Lebogang Stroom as chairperson. The terms of three members expired on 30 November. The National Assembly must now resolve to recommend the candidates to the President.
 
 </div>
 

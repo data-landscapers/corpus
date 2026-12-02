@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: dpi.id
-places: AGO; BFA; COM; CIV; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; TZA; TUN; UGA
-record: 8d93ad4818f1
+places: AGO; BEN; BFA; CPV; COM; CIV; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
+record: 0abf4411135f
 ---
 
 # News, Nov – Dec 2026
@@ -12,7 +12,11 @@ record: 8d93ad4818f1
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -50,6 +54,8 @@ record: 8d93ad4818f1
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
@@ -82,6 +88,22 @@ Angola's National Assembly adopted the Law on Civil and Criminal Identification 
 **[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
 
 Angola's government began preparing the official electoral registration of citizens abroad on 27 November 2026, at a meeting of heads of diplomatic and consular missions in Luanda. The government says over five million adults have updated their registration since 15 June through 648 one-stop counters. It targets about 16 million by 31 March 2027.
+
+</div>
+
+</div>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric proof of life for pensioners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ouverture d'une période complémentaire d'enrôlement pour la preuve de vie](https://travail.gouv.bj/communiques/ouverture-dune-periode-complementaire-denrolement-pour-la-preuve-de-vie-6b0d42e21e18f)** — Ministère du Budget et de la Fonction Publique (Bénin), 30 November 2026
+
+Benin's budget and civil service ministry announced on 30 November 2026 a supplementary enrolment period for digitalised proof of life. It applies to pensioners of the national pension fund FNRB, in Benin and abroad. Enrolment runs to 11 December 2026. Pensioners who struggle online can get help from the treasury directorate DGTCP.
 
 </div>
 
@@ -122,6 +144,22 @@ Burkina Faso began a mass biometric enrolment on 11 November 2026 to give each r
 **[Burkina : 1 449 volontaires formés pour réussir l'enrôlement national](https://libreinfo.net/burkina-1-449-volontaires-formes-pour-reussir-lenrolement-national/)** — Libreinfo.net, 23 November 2026
 
 Burkina Faso's digital transition ministry began training 1,449 volunteers on 19 November 2026 for the national unique identifier enrolment, with the course running to 27 November. They are 483 supervisors and 966 kit operators recruited through the national volunteer programme. Minister Aminata Zerbo visited the training on 22 November.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SISP remote electronic-signature status</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SISP autorizada a gerir assinaturas eletrónicas remotas em Cabo Verde](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)** — A Semana, 1 December 2026
+
+Cabo Verde's regulator authorised SISP to manage remote electronic signatures, according to a report of 1 December 2026. The authorisation runs for three years and was published in the Boletim Oficial. It falls under the 2023 law on the validity of electronic documents and electronic identification.
 
 </div>
 
@@ -338,6 +376,14 @@ Liberia's refugee commission, the National Identification Registry and Immigrati
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NIR Documents Burkinabè Migrants - Min. Sando Cites National Security, Electoral Integrity](https://analystliberiaonline.com/nir-documents-burkinabe-migrants-min-sando-cites-national-security-electoral-integrity/)** — The Analyst (Liberia), 1 December 2026
+
+Liberia's Deputy Information Minister Daniel Otis Sando toured enrolment centres in Grand Gedeh County on 29 November 2026. The National Identification Registry is enrolling Burkinabe migrants in four counties, taking fingerprints, photographs and personal information. He said the exercise is for security and electoral integrity and is not a prelude to deportation. A migrant representative said rumours kept some people away.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -504,6 +550,20 @@ Jigawa State in Nigeria launched a 90-day National Identification Number enrolme
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity-linked credit card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG links digital identity to consumer credit drive, targets 50% access by 2030](https://businessday.ng/bd-weekender/tech/article/fg-links-digital-identity-to-consumer-credit-drive-targets-50-access-by-2030/)** — BusinessDay, 1 December 2026
+
+Nigeria's National Identity Management Commission unveiled a national-identity-linked credit card at the National Consumer Credit Summit in Abuja on 30 November 2026. It is tied to a presidential target of formal credit access for 50 percent of the working population by 2030. CREDICORP reported reaching 502,177 Nigerians.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -636,6 +696,22 @@ South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026
 
 </div>
 
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-passport production centre, Sudanese embassy in Doha</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رئيس الوزراء يدشن مركز إنتاج الجواز الإلكتروني بالسفارة السودانية بالدوحة ويوجّه بتسهيل الإجراءات للمواطنين](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/)** — Government of the Republic of the Sudan, 30 November 2026
+
+Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre at the Sudanese embassy in Doha on 30 November 2026. The centre also processes the national number for Sudanese abroad. He ordered simpler procedures and shorter waiting times.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -647,6 +723,14 @@ South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026
 **[Tanzania Unveils New National ID Card And NIDA Wallet](https://cioafrica.co/tanzania-unveils-new-national-id-card-and-nida-wallet/)** — CIO Africa, 19 November 2026
 
 Tanzania's National Identification Authority unveiled a new national ID card and a phone-based NIDA Wallet on 18 November 2026, with EMPTECH as technology partner. The card has eight information sections, against four before. As at 29 October 2026, 27,648,911 people were registered and 1,832,683 printed cards had not been collected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania unveils next-generation national eID and NIDA wallet](https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/)** — Identity Week, 30 November 2026
+
+Tanzania's National Identification Authority unveiled a next-generation national eID card and the NIDA Wallet, reported on 30 November 2026. Prime Minister Mwigulu Nchemba attended the ceremony. EMPTECH is the technology partner. NIDA cites five personalisation machines producing 2,800 cards an hour. Wallet integration of health insurance, driving licences and transport is to be phased in.
 
 </div>
 

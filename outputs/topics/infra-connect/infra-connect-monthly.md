@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: infra.connect
-places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA
-record: b0cb743389d1
+places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
+record: 1824e7bdac5c
 ---
 
 # News, Nov – Dec 2026
@@ -91,6 +91,8 @@ record: b0cb743389d1
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Angola
@@ -134,6 +136,20 @@ Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent.
 **[Bénin / Budget 2027 : 11,59 milliards pour un Bénin numérique utile à tous](https://matinlibre.com/2026/11/19/benin-budget-2027-1159-milliards-pour-un-benin-numerique-utile-a-tous/)** — Matin Libre, 19 November 2026
 
 Benin's Minister of Digital Transformation and Innovation presented a 2027 ministry budget of 11.59 billion FCFA to deputies, reported on 19 November 2026. On domestic resources, 71.3 per cent of 2026 credits were committed and 68.5 per cent authorised at 30 September 2026. He cited a 16 per cent rise in domestic effort.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NuRAN Wireless rural network-as-a-service towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
 
 </div>
 
@@ -270,6 +286,21 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender und
 **[Coupures Internet : CAMTEL propose une solution de secours aux banques camerounaises](https://www.agenceecofin.com/actualites-numerique/3011-143914-coupures-internet-camtel-propose-une-solution-de-secours-aux-banques-camerounaises)** — Agence Ecofin, 30 November 2026
 
 CAMTEL and the credit-institutions association APECCAM signed a five-year framework agreement in Douala on 27 November 2026. It provides redundant backup telecom links, dedicated support in Yaoundé and Douala, and discounted access to the Zamengoe data centre. Five pilot banks are testing it.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NuRAN Wireless rural towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
 
 </div>
 
@@ -517,6 +548,21 @@ Equatorial Guinea's Vice-President Nguema Obiang Mangue gave GETESA until Februa
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Block on Facebook and TikTok with throttled bandwidth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equatorial Guinea Restores Access to Facebook, TikTok After Nearly Three-Month Ban](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)** — Newspot Nigeria (AFP), 30 November 2026
+
+Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2026. Authorities had throttled speeds and blocked both platforms since 2 September. Users in Malabo and Bata still reported intermittent outages. AFP reported that the ban followed a viral video accusing the vice president of corruption. Authorities gave no explanation for the restoration.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -536,6 +582,14 @@ Ethio telecom and ZTE announced on 5 November 2026 a pre-commercial AI-driven ra
 **[Ethio telecom extends 5G services to 43 cities in Ethiopia](https://techreviewafrica.com/news/8468/ethio-telecom-extends-5g-services-to-43-cities-in-ethiopia)** — Tech Review Africa, 24 November 2026
 
 Ethio telecom has extended 5G to 10 more cities, bringing coverage to 43 Ethiopian cities as reported on 24 November 2026. The state-owned operator launched commercial 5G at 145 sites in Addis Ababa on 9 September 2023.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio Telecom Extends 4G LTE Advanced Coverage to 17 Towns](https://techafricanews.com/2026/12/01/ethio-telecom-extends-4g-lte-advanced-coverage-to-17-towns/)** — Tech Africa News, 1 December 2026
+
+Ethio telecom extended 4G LTE Advanced coverage to 17 more towns in southern and central Ethiopia, reported on 1 December 2026. Its 2026/27 plan raises 4G sites from 6,924 to 11,014. It also raises population coverage from 82.23 percent to 95 percent.
 
 </div>
 
@@ -1204,6 +1258,14 @@ Rwanda's Cabinet decided on 26 November 2026 that subscribers may change operato
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Why govt will allow users to switch networks without changing numbers](https://www.newtimes.co.rw/article/40855/news/technology/why-govt-will-allow-users-to-switch-networks-without-changing-numbers/amp)** — The New Times, 30 November 2026
+
+The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscribers will be able to switch operators and keep their numbers from January 2027. End-to-end testing is complete. Porting is free. A subscriber must present a National ID, or a TIN for companies, at the new operator's service point. The subscriber then confirms by sending 'PORT' to 4444 and receives a new SIM.
+
+</div>
+
 </div>
 
 ## Senegal
@@ -1607,6 +1669,20 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphone users and penetration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Devices Drive Automation in Tanzania](https://www.tcra.go.tz/news/smart-devices-drive-automation-in-tanzania)** — Tanzania Communications Regulatory Authority, 30 November 2026
+
+The Tanzania Communications Regulatory Authority's July-September 2026 statistics show WLAN devices on mobile networks up 295% between September 2024 and September 2026. Smartphone penetration was 47.9% in September 2026, against 33.9% in September 2024. IoT devices rose 55%, modems 45% and tablets 16.10%. Feature phone penetration fell from 84.84% to 83.76%.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1720,6 +1796,22 @@ Uganda launched its first submarine fibre-optic cable under Lake Victoria, the D
 **[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interministerial committee on the cost of mobile data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabinet establishes committee to tackle high data prices](https://hurumende.com/cabinet-establishes-committee-to-tackle-high-data-prices/)** — Hurumende, 1 December 2026
+
+Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to investigate the high cost of mobile data. Operators cite a reported 35 percent tax burden.
 
 </div>
 

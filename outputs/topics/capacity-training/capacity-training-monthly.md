@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; CPV; CIV; EGY; SWZ; GAB; GMB; GHA; KEN; MDG; MWI; MUS; MAR; NGA; RWA; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: 5e5d2e07286b
+places: DZA; AGO; BEN; BFA; CMR; CPV; CIV; EGY; SWZ; GAB; GMB; GHA; KEN; MDG; MWI; MUS; MAR; NGA; RWA; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
+record: adaaa95440fd
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 5e5d2e07286b
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -141,6 +143,22 @@ Burkina Faso's tax directorate began training more than 400 agents on 4 November
 
 </div>
 
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public-service digital training campus</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Campus: MINFOPRA Chairs Crucial Session on Stalled Works](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2405-smart-campus-minfopra-chairs-crucial-session-on-stalled-works)** — Ministry of Public Service and Administrative Reform (Cameroon), 1 December 2026
+
+At a MINFOPRA steering committee on 1 December 2026, works on the Cameroon-Korea Smart Campus e-government training project stood at about 25% on 14 November 2026. The completion date was 16 November 2026. KOICA proposed ending the contract of the contractor CIMARA and retendering the work for completion in 2027.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -168,6 +186,20 @@ Cabo Verde's education ministry announced a national programme of citizenship an
 **[Digitalisation de l'Agriculture : Bruno Koné appelle à former des techniciens](https://www.fratmat.info/article/2645581/economie/digitalisation-de-lagriculture-bruno-kone-appelle-a-former-des-techniciens)** — Fraternite Matin, 1 November 2026
 
 Côte d'Ivoire opened a Digital Farmer School at the INP-HB technopole in Yamoussoukro on 31 October 2026. Agriculture Minister Bruno Nabagné Koné said the country has too few technicians trained in both farming and digital tools. He called for data on rainfall, vegetation, production, infrastructure and yields to be linked to guide decisions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital ministry youth-employment roadmap 2026-2030 (PJGouv)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PJGouv 2026–2030 : Numérique, transports, entrepreneuriat… Les grands chantiers de l’emploi des jeunes dévoilés](https://www.lemeridien.ci/pjgouv-2026-2030-numerique-transports-entrepreneuriat-les-grands-chantiers-de-lemploi-des-jeunes-devoiles/)** — Le Méridien, 1 December 2026
+
+Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap of 18 projects, reported on 1 December 2026. It includes 16 innovation centres with start-up clinics and training in AI and cybersecurity. The target is 1,000 digital projects in 2027-2029, yielding about 500 firms still active at end-2031 and 4,000 jobs.
 
 </div>
 
@@ -707,6 +739,20 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 **[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei and labour department AI training MOU</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huawei SA, labour dept sign AI skills deal](https://www.itweb.co.za/article/huawei-sa-labour-dept-sign-ai-skills-deal/JN1gPvOARKVMjL6m)** — ITWeb South Africa, 1 December 2026
+
+Huawei South Africa and the Department of Employment and Labour signed a two-year memorandum of understanding on AI training on 1 December 2026. It covers senior civil servants and the public.
 
 </div>
 

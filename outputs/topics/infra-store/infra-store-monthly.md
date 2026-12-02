@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: infra.store
 places: DZA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; NGA; SEN; SYC; ZAF; TZA; TGO
-record: 96f1100c6033
+record: 1ed60afd3aaa
 ---
 
 # News, Nov – Dec 2026
@@ -192,6 +192,14 @@ Eswatini's ICT ministry told Parliament it will set up a 24-hour security operat
 **[Another govt online services blackout](https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/)** — Eswatini Observer, 19 November 2026
 
 Eswatini's government switched off 16 systems hosted at the Royal Science and Technology Park data centre on the night of 17 November 2026, as a precaution. The Government in Your Hand portal, ID and passport applications, company registration and tax services were affected. The ICT ministry gave no cause. Thirteen services had been restored a month earlier after October's disruptions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NO DATA COMPROMISED IN RSTP CYBERATTACK – SAVANNAH](https://eswatinipositivenews.online/no-data-compromised-in-rstp-cyberattack-savannah/)** — Eswatini Positive News, 1 December 2026
+
+Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. He said government is procuring a replacement for its ageing system. He cited budget limits.
 
 </div>
 

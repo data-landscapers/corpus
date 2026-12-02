@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: dpi.mis
 places: DZA; BEN; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: dcc0c6c9dff2
+record: 4ecbf4631aa5
 ---
 
 # News, Nov – Dec 2026
@@ -243,6 +243,8 @@ A Cairo ICT 2026 panel on 9 November 2026 discussed medical AI in Egypt. Health 
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -488,6 +490,20 @@ Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 N
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic fiscal devices and e-invoicing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LRA Reports US$1.26 Billion Revenue, Surpasses Domestic Target; Seeks Five Percent Operational Allocation](https://www.liberianobserver.com/business/lra-reports-us-1-26-billion-revenue-surpasses-domestic-target-seeks-five-percent-operational-allocation/article_05cc90f4-31d9-43af-af2c-5398c734600a.html)** — Liberian Observer, 24 November 2026
+
+The Liberia Revenue Authority told the House of Representatives on 23 November 2026 that it had collected US$1.26 billion by 21 November. That is 97% of the FY2026 target of US$1.302 billion. Domestic revenue was US$1.181 billion, above its own full-year target. Customs reached 105% of its target and the Domestic Tax Department 99%. The authority also asked for five percent of tax revenue collected to fund its operations.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -651,6 +667,20 @@ The 2026 Joint Annual Review made DHIS2 the single national health-data platform
 **[How eHealth Africa is using tech to close immunisation gaps](https://techcabal.com/2026/11/12/ehealth-africa-using-tech-to-close-gaps/)** — TechCabal, 12 November 2026
 
 TechCabal profiles eHealth Africa, a non-profit that maps settlements and plans and tracks vaccination campaigns in Nigeria. Its 2026 Mid-Year Report says campaigns it supported reached over 23 million children in the first half of 2026. In Kebbi State, missed settlements fell from over 20% to about 6% with a digital microplan, eHealth Africa says.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs Electronic Cargo Tracking System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCS reviews B’Odogwu, plans to replace 200 obsolete electronic seals](https://guardian.ng/business-services/maritime/ncs-reviews-bodogwu-plans-to-replace-200-obsolete-electronic-seals/)** — The Guardian Nigeria, 18 November 2026
+
+The Nigeria Customs Service held a three-day review of its B'Odogwu customs management system in Lisbon, reported on 18 November 2026. Trade Modernisation Project Limited and CB-XP representatives took part. Resolutions included upgrading the electronic cargo tracking system and strengthening bond and transit management. Participants also reviewed plans to replace 200 obsolete electronic seals with 2,000 newly procured units.
 
 </div>
 
@@ -875,6 +905,20 @@ Tunisia's minister of state domains, Wajdi Hedhili, briefed a joint parliamentar
 **[وزير التربية: معطيات منصة الحياة المدرسية محفوظة في مقر سيادي](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9-%D9%85%D8%AD%D9%81%D9%88%D8%B8%D8%A9-%D9%81%D9%8A-%D9%85%D9%82%D8%B1-%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A)** — جريدة الشروق التونسية, 18 November 2026
 
 On 18 November 2026 Tunisia's education minister told parliament that school-life platform data is hosted by the state in a sovereign site. He denied any contract outside the official framework. He said the ministry built the system with the communication technologies ministry. He said it will extend to national exams.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National soil information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Agriculture : la Tunisie prépare une plateforme numérique dédiée aux sols](https://www.webmanagercenter.com/2026/12/01/578402/agriculture-la-tunisie-prepare-une-plateforme-numerique-dediee-aux-sols/)** — Webmanagercenter, 1 December 2026
+
+Tunisia held a national workshop on 30 November 2026 to draft a roadmap for a unified national soil information system. It forms part of the FAO SoilFER-VACS project, which Japan funds.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; CMR; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: d223738f1566
+places: DZA; AGO; BEN; BWA; CMR; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: fc37f14145d6
 ---
 
 # News, Nov – Dec 2026
@@ -59,6 +59,8 @@ record: d223738f1566
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -938,6 +940,21 @@ Kenya's High Court ordered agencies, banks and private entities linked to eCitiz
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Transformation Centre II programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Second Phase of the Digital Transformation Centre (DTC) Kenya Officially Launched](https://ict.go.ke/second-phase-digital-transformation-centre-dtc-kenya-officially-launched)** — Kenya Ministry of Information, Communications and the Digital Economy, 30 November 2026
+
+Kenya's Cabinet Secretary for Information, Communications and the Digital Economy, William Kabogo Gitau, launched the second phase of the Digital Transformation Centre on 30 November 2026. Envoys of the European Union, France, Estonia and Germany attended. Phase one began in May 2023 with three partners.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1021,6 +1038,20 @@ Libya's Ministry of Economy and Trade launched the National Trade Facilitation E
 **[إطلاق المرحلة الثانية من المنظومة الرقمية الموحدة للاتحاد العام لغرف التجارة والصناعة والزراعة](https://lana.gov.ly/post.php?id=370039&lang=ar)** — Libyan News Agency (LANA), 14 November 2026
 
 Libya's Deputy Prime Minister, Salem al-Zadma, launched phase two of the General Union of Chambers of Commerce, Industry and Agriculture's unified digital system in Tripoli on 11 November 2026. He did so with the economy and digital-economy ministers. The launch was at the opening of the second Libyan Permanent Economic Forum.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single window for foreign-worker and residence procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العمل والتأهيل يبحث مع رئيس مصلحة الجوازات تفعيل الربط الإلكتروني وتوحيد الإجراءات](https://www.labour.gov.ly/media/news/34)** — Ministry of Labour and Rehabilitation (Libya), 30 November 2026
+
+Libya's labour minister, Ali al-Abed, met the head of the Passports Authority in Tripoli on 30 November 2026. They discussed electronic linkage and data exchange on foreign-labour procedures. The minister cited a proposed single window joining the labour ministry, the passports authority and other bodies. They also discussed residence permits for foreign workers.
 
 </div>
 
@@ -1135,6 +1166,22 @@ Mali's trade directorate, the DGCC, launched the pilot phase of digital import c
 **[الزكاة عبر الهاتف: إطلاق منصة رقمية لإدارتها على بوابة «خدماتي»](https://madar.mr/mauritanie/mauritania-digital-zakat-platform-launch-khidmati-20261127)** — Madar, 27 November 2026
 
 Mauritania launched a digital zakat management platform on its Khidmati portal on 27 November 2026. Payers can settle zakat by mobile phone and e-wallet. The platform links to the civil register and the social registry to identify beneficiaries. No user or collection figures were given.
+
+</div>
+
+</div>
+
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Document Management System (e-DMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fonction publique : Raj Pentiah fixe au 30 novembre la date butoir pour numériser les documents de son ministère](https://www.topfm.mu/actualites/fonction-publique-raj-pentiah-fixe-au-30-novembre-la-date-butoir-pour-numeriser-les-documents-de-son)** — Top FM Mauritius, 29 November 2026
+
+Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that his ministry must finish digitising its documents by 30 November. He spoke at the Public Service Kermesse in Vacoas. He presented an e-filing system and a Grievance Desk open 24 hours a day. He said e-filing would extend to all ministries, with a shared database.
 
 </div>
 
@@ -1421,6 +1468,14 @@ Home Affairs Minister Leon Schreiber announced on 18 November 2026 in Cape Town 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Home Affairs expands Smart ID and passport services to 868 bank branches](https://iol.co.za/news/south-africa/2026-12-01-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches/)** — IOL, 1 December 2026
+
+Home Affairs told Parliament on 1 December 2026 that 868 bank branches are live for Smart ID and passport applications, up from 833 in November. It reported 1.19 million Smart ID applications and about 5,000 passport applications processed to 27 November 2026. Vodacom and MTN are looking to join the programme from 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1570,6 +1625,20 @@ Sudan's Digital Transformation Authority told the UN Governance Innovation Summi
 **[منصة بلدنا - الرئيسية وصفحة تسجيل الدخول (Baldna platform home and login pages)](https://baldna.gov.sd/)** — وزارة التحول الرقمي والاتصالات (Ministry of Digital Transformation and Communications, Sudan), 11 November 2026
 
 Sudan's Baldna portal is run by the Ministry of Digital Transformation and Communications. Users log in with the national digital identity, SudaPass. On 11 November 2026 its home page showed 48 government institutions and 141 digital services. It reported more than 265,000 completed transactions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nazaha public procurement platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الدولة بالمالية يقدم تنويرا لادارات المالية وديوان الضرائب ووزارة الداخلية بنظام الشراء والتعاقد الحكومي الإلكتروني](https://www.suna.sd/posts/ozyr-aldol-balmaly-fy-tnoyrh-badarat-almaly-odyoan-aldrayb-ozar-aldakhly-bntham-alshraaa-oaltaaakd-alhkomy-alalktrony)** — Sudan News Agency (SUNA), 1 December 2026
+
+Sudan's state minister of finance briefed finance departments, the tax chamber and the interior ministry on the government e-procurement system on 1 December 2026. A pilot phase is set for mid-December 2026. Finance, tax and interior are to use the system from 1 January 2027.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: finance.budget
 places: BEN; CIV; MLI; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB
-record: b4f1d4406241
+record: 905b456eeeb2
 ---
 
 # News, Nov – Dec 2026
@@ -56,6 +56,20 @@ Benin's digital ministry presented a 2027 draft budget of FCFA 11.59 billion, 29
 **[Rapport d'exécution au 30 septembre du budget de l'État, gestion 2026 (Bénin)](https://budgetbenin.bj/wp-content/uploads/2026/11/RAPPORT-DEXECUTION-AU-30-SEPTEMBRE-DU-BUDGET-DE-LETAT-GESTION-2026.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 26 November 2026
 
 Benin's Ministry of Economy and Finance published its budget execution report to 30 September 2026 in November 2026. It puts budget revenue and financing resources at FCFA 3,315.8 billion, 79.9% of the revised annual forecast. Spending authorised for payment reached FCFA 2,802.1 billion, 67.5% of the revised forecast.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Budget standing of the digital institutions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Personal data protection: APDP seeks 1.08 billion FCFA budget for 2027 and requests additional funding](https://beninwebtv.bj/en/personal-data-protection-apdp-seeks-1-08-billion-fcfa-budget-for-2027-and-requests-additional-funding/)** — Bénin Web TV, 1 December 2026
+
+Benin's draft finance bill for 2027 allocates 1,077,277,000 CFA francs to the Personal Data Protection Authority (APDP), 45.9% above its revised 2026 budget. Its president presented the request to the National Assembly's Budget Committee in Porto-Novo on 30 November 2026. He put the authority's needs at 1,862,348,000 FCFA and asked deputies to support an additional 785,071,000 FCFA.
 
 </div>
 

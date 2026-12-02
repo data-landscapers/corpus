@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GHA; GIN; GNB; KEN; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 571fe9910eca
+record: 53eb4606b3c9
 ---
 
 # News, Nov – Dec 2026
@@ -445,6 +445,20 @@ Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UnionPay cards issued locally by East Africa Bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UnionPay International Partners with East Africa Bank to Launch First Locally Issued Cards in Djibouti](https://techafricanews.com/2026/12/01/unionpay-international-partners-with-east-africa-bank-to-launch-first-locally-issued-cards-in-djibouti/)** — Tech Africa News, 1 December 2026
+
+UnionPay International and East Africa Bank launched the first locally issued UnionPay cards in Djibouti, reported on 1 December 2026. The cards are a virtual prepaid card and a physical debit card. They are aimed at trade and remittances linked to China along the Belt and Road corridor.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -506,6 +520,20 @@ Actualite.cd reported that an Inspection generale des finances audit of the DR C
 **[Congo-Kinshasa: La BCC met en garde contre l'application de crédit numérique « Crédit Rapid », non agréée au pays](https://fr.allafrica.com/stories/202611250475.html)** — Radio Okapi (via allAfrica), 24 November 2026
 
 On 24 November 2026 the Central Bank of Congo warned the public about the digital credit app Crédit Rapid. It said the app is not licensed in the country. The warning repeats a public notice dated 12 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank de-dollarisation deadline</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interdiction des paiements commerciaux en espèces en dollars et de leur importation physique](https://actualite.cd/2026/11/29/interdiction-des-paiements-commerciaux-en-especes-en-dollars-et-de-leur-importation)** — Actualite.cd, 29 November 2026
+
+The governor of the Banque centrale du Congo, André Wameso, said on 25 November 2026 that a ban on commercial cash payments in foreign currency takes effect on 9 April 2027. Physical import of foreign banknotes will be reserved to the central bank. Holding dollars, bank deposits and electronic or bank settlement stay lawful. He cited a central bank study that found US$8.5 billion in cash imported in 2025, against a US$1.5 billion rise in bank deposits.
 
 </div>
 
@@ -987,6 +1015,20 @@ Payaza, a payment-gateway fintech, obtained Central Bank of Kenya authorisation 
 **[Safaricom Reports 3.7 Million Opt-Ins for M-PESA Shiriki Pay](https://techafricanews.com/2026/11/24/safaricom-shiriki-pay-records-3-7-million-customer-opt-ins/)** — Tech Africa News, 24 November 2026
 
 Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as at 24 November 2026. The service lets an account holder authorise up to five beneficiaries to pay from the wallet, each capped at KES 20,000 a month. Beneficiaries cannot withdraw cash or see the balance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diaspora remittance inflows</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yousend expands into Kenya with Flex Money Transfer partnership](https://techcabal.com/2026/12/01/yousend-launches-in-kenya-partners-flex/)** — TechCabal, 1 December 2026
+
+London-based remittance platform Yousend launched in Kenya on 1 December 2026 in partnership with Flex Money Transfer, which is licensed by the Central Bank of Kenya. Flex provides payout to mobile wallets and bank accounts. Kenya received USD 5.04 billion in diaspora remittances in 2025, about 58% from North America, according to central bank data.
 
 </div>
 
@@ -1974,6 +2016,20 @@ Airtel Zambia launched Airtel Money Buy Shares, letting customers buy Lusaka Sec
 **[Govt explores use of digital lending platforms to finance agricultural inputs](https://diggers.news/business/2026/11/21/govt-explores-use-of-digital-lending-platforms-to-finance-agricultural-inputs/)** — News Diggers, 21 November 2026
 
 Zambia's Ministry of Finance and National Planning said it is exploring digital lending platforms to finance inputs for smallholder farmers. The finance, agriculture and technology ministers met mobile money operators on 20 November 2026. The talks are part of a proposal to move the Farmer Input Support Programme from grants to loans.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social cash transfer households paid by mobile money or bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Trains Social Welfare Officers](https://www.lusakatimes.com/2026/12/01/government-trains-social-welfare-officers/)** — Lusaka Times, 1 December 2026
+
+Zambia began training social welfare officers in digital literacy on 1 December 2026. The training supports digital payment of the Social Cash Transfer, which the government says 99.9 percent of beneficiaries have migrated to.
 
 </div>
 

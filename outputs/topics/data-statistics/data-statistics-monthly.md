@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: data.statistics
-places: DZA; BWA; TCD; COG; GNQ; ETH; GAB; MDG; MLI; NAM; NER; NGA; SEN; TUN; UGA; ZWE
-record: 3743ac4ef9aa
+places: DZA; BWA; TCD; COG; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
+record: 6f9cd9f3757b
 ---
 
 # News, Nov – Dec 2026
@@ -20,13 +20,19 @@ record: 3743ac4ef9aa
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -35,6 +41,8 @@ record: 3743ac4ef9aa
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -145,6 +153,22 @@ The statistics institute INEGE launched a World Bank-funded survey of informal c
 
 </div>
 
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TDT trade-statistics processing platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Turning raw data into trusted statistics: a new open-source tool for countries](https://www.un.org/en/desa/turning-raw-data-into-trusted-statistics-a-new-open-source-tool-for-countries)** — United Nations Department of Economic and Social Affairs (UN DESA), 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+UN DESA's Statistics Division and Eurostat released TDT, an open-source platform for statistical data processing, on 30 November 2026. Its first implementation covers international merchandise trade statistics. It was prototyped and tested in Eswatini and Guyana, followed by a regional workshop in Tunis in July 2026. Pilots in Papua New Guinea and Saint Lucia used actual country data.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -177,6 +201,22 @@ International expert Alain Brilleau held a second mission at Gabon's statistics 
 
 </div>
 
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Directory for National Indicators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supreme Technical Committee of the National Information System Holds Its Ninth Meeting to Review Sectoral Indicators](https://www.gia.gov.ly/en/2026/12/01/supreme-technical-committee-of-the-national-information-system-holds-its-ninth-meeting-to-review-sectoral-indicators/)** — General Information Authority (Libya), 1 December 2026
+
+Libya's Supreme Technical Committee of the National Information System held its ninth meeting on 30 November 2026. It reviewed indicators for the economy and trade, oil and culture sectors. The committee is moving to finalise a 2026 National Indicators Directory for approval in early 2027, and a tenth meeting is tentatively set for 31 December 2026.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -204,6 +244,22 @@ Madagascar's statistics institute INSTAT held a five-day workshop in Antananariv
 **[Mali releases 2023–24 agricultural data under the 50x2030 Initiative](https://www.fao.org/in-action/agrisurvey/news/news-detail/mali-releases-2023-24-agricultural-data-under-the-50x2030-initiative/en)** — FAO, 3 November 2026
 
 FAO reported on 3 November 2026 that Mali published results of its 2023–24 agricultural survey, the first under the 50x2030 Initiative. The survey puts cultivated area at about 7.45 million hectares and cereal output at 8.84 million tonnes. Interactive tables are on Mali's national open data portal.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National household and individual ICT survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Levantamento Nacional Vai Identificar Desigualdades No Acesso Às Tic’S E Orientar Políticas De Inclusão Digital](https://intic.gov.mz/levantamento-nacional-vai-identificar-desigualdades-no-acesso-as-tics-e-orientar-politicas-de-inclusao-digital/)** — INTIC (Mozambique), 30 November 2026
+
+INTIC took part in the formal kick-off of Mozambique's national household and individual ICT survey, reported on 30 November 2026. The national statistics institute INE, the regulator INCM and PADIM are also involved. The sample is estimated at 4,844 households and up to 9,688 individuals, interviewed by tablet. Expected outputs are a validated dataset, an indicator matrix and an analytical report.
 
 </div>
 
@@ -312,6 +368,30 @@ The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 s
 **[Allocution du Premier Ministre Ahmadou Alhaminou Mohamed LO à l'occasion de l’ouverture des travaux du Forum international sur les données](https://primature.sn/publications/actualites/allocution-du-premier-ministre-ahmadou-alhaminou-mohamed-lo-loccasion-de)** — Primature du Senegal, 23 November 2026
 
 Senegal's Prime Minister, Ahmadou Alhaminou Mohamed Lo, opened an international data forum on 23 November 2026. His speech called for African guidelines on official statisticians' access to private big data. It also proposed a trust pact with technology firms on protecting personal data.
+
+</div>
+
+</div>
+
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2026 Population and Housing Census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone deploys over 70 census monitors as counting begins](https://frontlineafrica.tv/sierra-leone-deploys-70-census-monitors-counting-begins/)** — Frontline Africa, 1 December 2026
+
+Sierra Leone deployed more than 70 independent monitors in 32 teams as counting began for its first fully digital population and housing census, reported on 1 December 2026. Census night was 1 December, and household enumeration runs from 2 to 16 December. UNFPA Sierra Leone said the monitors work independently of Statistics Sierra Leone, which runs the count.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNFPA and Stats SL Deploy Independent Census Observers](https://sierraleone.unfpa.org/en/news/unfpa-and-stats-sl-deploy-independent-census-observers)** — UNFPA Sierra Leone, 1 December 2026
+
+UNFPA and Statistics Sierra Leone briefed more than 70 independent census monitors on 1 December 2026. They will work in 32 teams across all 16 districts during the country's first fully digital census. Enumeration starts on 2 December 2026, and monitoring covers coverage, tablet use and enumeration-area boundaries.
 
 </div>
 

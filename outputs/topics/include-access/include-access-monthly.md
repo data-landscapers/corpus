@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: include.access
-places: AGO; BFA; CPV; CIV; ETH; GAB; GHA; KEN; LBY; MWI; NGA; SYC; TZA; TUN; UGA; ZMB
-record: 60814865228d
+places: AGO; BFA; CPV; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 7b47bab10c76
 ---
 
 # News, Nov – Dec 2026
@@ -30,9 +30,15 @@ record: 60814865228d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -41,6 +47,8 @@ record: 60814865228d
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Angola
@@ -154,6 +162,20 @@ The national universal service agency ANSUT launched Côte d'Ivoire's subsidised
 **[Digital 2027: Ethiopia](https://datareportal.com/reports/digital-2027-ethiopia)** — DataReportal (Simon Kemp), 5 November 2026
 
 DataReportal published its Digital 2027 report for Ethiopia on 5 November 2026. It counts 31.1 million internet users at the end of 2026, a penetration of 22.3 per cent. It also counts 105 million mobile connections, equal to 75.3 per cent of the population, and 10.2 million social media identities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ethiopost memorandum with the Gamo Development Association</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopost signs preliminary agreement with Gamo Development Association to expand postal and digital services](https://techreviewafrica.com/news/8588/x)** — Tech Review Africa, 1 December 2026
+
+Ethiopost signed a preliminary memorandum of understanding with the Gamo Development Association, reported on 1 December 2026. It covers virtual post-office boxes, e-commerce linkages and digital addresses tied to phone numbers.
 
 </div>
 
@@ -281,6 +303,46 @@ Refugees International reviews a UNHCR pilot of parametric drought insurance for
 
 </div>
 
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile data basket cost as a share of income</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : 98,3 millions $ pour connecter une population freinée par le coût d’Internet](https://www.agenceecofin.com/actualites-numerique/3011-143900-mali-98-3-millions-pour-connecter-une-population-freinee-par-le-cout-d-internet)** — Agence Ecofin, 30 November 2026
+
+The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget of FCFA 58.75 billion on 26 November 2026. Agence Ecofin converts this to about US$98.33 million. The programme extends network coverage to 162 localities and opens 48 universal access centres in secondary schools. It also trains 1,000 job seekers. ITU data show a 5 GB mobile data basket cost 9.38% of monthly GNI per capita in 2025. AGEFAU's 2026 budget was cut by 32%.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator and FSDMoc digital and financial inclusion memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INCM e FSDMoç reforçam parceria para impulsionar inclusão digital e financeira](https://www.incm.gov.mz/2026/11/30/incm-e-fsdmoc-reforcam-parceria-para-inclusao-digital/)** — INCM (Mozambique), 30 November 2026
+
+Mozambique's communications regulator INCM and the FSDMoç foundation signed a three-year memorandum of understanding in Maputo on 30 November 2026. It covers digital and financial inclusion, consumer protection and universal access. It is linked to the universal access service fund. It continues cooperation first formalised in November 2019.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique regulator and FSDMoç sign three-year agreement to promote digital and financial inclusion](https://techreviewafrica.com/news/8587/x)** — Tech Review Africa, 1 December 2026
+
+Mozambique's communications regulator INCM and the Financial Sector Deepening Foundation (FSDMoç) signed a three-year memorandum of understanding in Maputo on 30 November 2026. It covers telecoms access in underserved areas, digital and financial literacy, consumer protection and startup experimentation. It renews a November 2019 agreement.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -316,6 +378,22 @@ Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Sto
 **[Open Government Reform: Seychelles Advances Plans to Strengthen Food Security, Citizen Participation and Public Accountability](https://www.statehouse.gov.sc/news/7387/open-government-reform-seychelles-advances-plans-to-strengthen-food-security-citizen-participation-and-public-accountability)** — Office of the President (State House Seychelles), 26 November 2026
 
 Seychelles stakeholders validated three commitments for the Third OGP National Action Plan on 20 November 2026. They cover an e-participation portal, an agriculture council and a National Integrity Coalition. Cabinet approval is next.
+
+</div>
+
+</div>
+
+## South Africa
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parliament e-petitions system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public gets direct online route to Parliament](https://www.itweb.co.za/article/public-gets-direct-online-route-to-parliament/WnxpEv4Ywke7V8XL)** — ITWeb South Africa, 1 December 2026
+
+South Africa's Parliament launched an online e-Petitions system on 30 November 2026. The public can lodge petitions through the Parliament website without a Member of Parliament submitting them to the National Assembly. National Assembly rule changes announced on 12 April 2024 had removed that requirement.
 
 </div>
 
@@ -402,6 +480,22 @@ MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel sm
 **[Zambia Plans 10 Million More Smartphones in Five-Year Digital Push](https://www.ecofinagency.com/news-digital/0611-60555-zambia-plans-10-million-more-smartphones-in-five-year-digital-push)** — Ecofin Agency, 6 November 2026
 
 Zambia's Technology and Science Minister Felix Mutati set a target of 10 million additional smartphones over five years, towards broadband access for 80% of the population. He spoke at a meeting with Airtel Zambia on 5 November 2026. Airtel cited ZICTA figures of 12.4 million smartphone connections out of about 27 million (reported 6 November 2026).
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet and data traffic</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe’s mobile voice traffic rises 10 percent as data usage hits record high](https://zimdailyjournal.co.zw/index.php/2026/12/01/zimbabwes-mobile-voice-traffic-rises-10-percent-as-data-usage-hits-record-high/)** — Zimbabwe Daily Journal, 1 December 2026
+
+Zimbabwe's Cabinet approved the Q2 2026 postal and telecommunications sector report, reported on 1 December 2026. Mobile voice traffic rose 10.19% to 5.12 billion minutes. Data traffic rose 6.92% to a record 191.73 petabytes.
 
 </div>
 

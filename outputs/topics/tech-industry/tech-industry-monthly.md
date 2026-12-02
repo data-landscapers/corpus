@@ -1,16 +1,18 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: tech.industry
-places: BEN; EGY; GMB; GIN; KEN; MAR; SLE; ZAF; TGO; ZMB
-record: 10a3e1e818ba
+places: BEN; CPV; EGY; GMB; GIN; KEN; MAR; SLE; ZAF; TGO; ZMB
+record: fb8e30d3cb6d
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -42,6 +44,22 @@ record: 10a3e1e818ba
 **[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technology park operating-model review</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Missão do Grupo de Apoio Orçamental a Cabo Verde](https://www.mf.gov.cv/web/mf/-/miss%C3%A3o-do-grupo-de-apoio-or%C3%A7amental-a-cabo-verde-23-30-de-novembro-de-2026)** — Ministerio das Financas (Cabo Verde), 30 November 2026
+
+The Budget Support Group, co-chaired by Cabo Verde and Luxembourg, held a mission in Praia from 23 to 30 November 2026. It welcomed progress under the National AI and Data Strategy. It urged modernisation of the inter-island submarine cables and completion of the Tech-Park operating-model review. It also noted the move of all public bodies onto the e-procurement platform.
 
 </div>
 

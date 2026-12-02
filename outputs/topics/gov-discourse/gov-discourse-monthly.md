@@ -1,15 +1,17 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: gov.discourse
-places: CIV; EGY; ETH; GHA; MWI; NGA
-record: 6b52c5dbb09b
+places: BWA; CIV; EGY; ETH; GHA; MWI; NGA; TZA; ZMB
+record: 176fb55757e0
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
@@ -21,7 +23,27 @@ record: 6b52c5dbb09b
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 </nav>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online speech under the Cybercrime and Computer Related Crimes Act 2018</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government commits to curb pseudo social media accounts](https://dailynews.gov.bw/news-detail/94384)** — DailyNews (BOPA), 1 December 2026
+
+Botswana's government told Parliament on 1 December 2026 that it has no law requiring mandatory verification of social media accounts. It relies on the police Cyber Forensics Branch to enforce the 2018 Cybercrime and Computer Related Crimes Act. It also relies on the branch to involve Meta in identifying anonymous accounts.
+
+</div>
+
+</div>
 
 ## Cote d'Ivoire
 
@@ -128,6 +150,54 @@ The Independent National Electoral Commission endorsed a voluntary code of condu
 **[NIGERIA AI GOVERNANCE FORUM LAUNCHED AT ABUJA TECH WEEK 2026: A STRATEGIC CALL TO SHAPE NIGERIA'S AI FUTURE | Newspot Nigeria](https://newspotng.com/nigeria-ai-governance-forum-launched-at-abuja-tech-week-2026-a-strategic-call-to-shape-nigerias-ai-future/)** — Newspot Nigeria, 25 November 2026
 
 The Nigeria AI Governance Forum launched at Abuja Tech Week on 24 November 2026. An open letter to President Tinubu makes seven proposals on coordination under Pillar 5 of the national AI strategy.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nationwide block on X</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Relief as Tanzania court orders state to lift X blockade](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)** — The EastAfrican, 29 November 2026
+
+Tanzania's High Court ruled on 24 November 2026 that the nationwide block on X is unconstitutional. A three-judge panel ordered the government to lift all blocking and throttling. The block began on 20 May 2025. The court held that the online content regulations allow action against specific content, not against a whole platform. It also found that users were not heard before the restrictions were imposed. Tito Magoti and Kumbusho Dawson brought the petition.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania High Court strikes down X ban: freedom of expression cannot be switched off](https://www.southernafricalitigationcentre.org/tanzania-high-court-strikes-down-x-ban-freedom-of-expression-cannot-be-switched-off/)** — Southern Africa Litigation Centre, 30 November 2026
+
+The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania's High Court ruling on X. In Magoti v Minister for Communications and Information Technology, three judges held the government had no lawful power to block a whole platform. The block exceeded the regulator's powers and breached four articles of the Constitution. The centre called for compliance. It urged governments in the region to end platform blocking.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online speech under the cyber crimes laws</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police charge Kasonso for alleged breach of Cyber Crimes law, seditious practices](https://www.zambiamonitor.com/police-charge-kasonso-for-alleged-breach-of-cyber-crimes-law-seditious-practices/)** — Zambia Monitor, 5 November 2026
+
+The Zambia Police Service charged Newton Kasonso, 49, with three offences. They are use of a computer system for an offence, use of insulting language and seditious practices. The charges cite section 20 of the Cyber Crimes Act No. 4 of 2025 and the Penal Code, and relate to a social media post of 18 August 2026. Police said he was detained on 27 October 2026 on arriving in Zambia.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[I was drunk, forgive me daddy HH, TikToker pleads as court jails him](https://diggers.news/courts/2026/11/26/i-was-drunk-forgive-me-daddy-hh-tiktoker-pleads-as-court-jails-him/)** — News Diggers, 26 November 2026
+
+A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two weeks in prison. Chief Resident Magistrate Nthandose Chabala passed the sentence. Mwansa pleaded guilty to using a computer system for an offence under the Cyber Crimes Act. The charge concerned remarks insulting President Hakainde Hichilema in a TikTok live broadcast between 1 and 8 September 2026. Only an excerpt of the report was captured.
 
 </div>
 

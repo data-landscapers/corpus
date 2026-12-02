@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZWE
-record: b829d354c4d4
+record: e83e8d66db0a
 ---
 
 # News, Nov – Dec 2026
@@ -793,6 +793,20 @@ Morocco's National Financial Intelligence Authority (ANRF) launched a tender, re
 **[\[Tribune\] IA en sante: le modele montpellierain, une lecon pour Rabat](https://telquel.ma/2026/11/19/tribune-ia-en-sante-le-modele-montpellierain-une-lecon-pour-rabat_2018902)** — Telquel.ma, 19 November 2026
 
 A November 2026 TelQuel op-ed argues Morocco's Jazari institute network lacks a health strand. It cites Montpellier's hospital-led Alliance Santé IA as a model for a joint health and AI programme. It also reports AI-assisted ultrasound extending to 50 rural centres in Béni Mellal-Khénifra.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judicial council circular 26/49 on AI use in courts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco’s Judicial Council issues guidelines on AI use in courts, warns against reliance on automated decisions](https://en.hespress.com/150253-moroccos-judicial-council-issues-guidelines-on-ai-use-in-courts-warns-against-reliance-on-automated-decisions.html)** — Hespress English, 30 November 2026
+
+Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of AI in courts on 30 November 2026. The circular says AI must remain an assistive tool and must not replace judges. It stresses verification of outputs and protection of personal data and the confidentiality of files. The council is working with the public prosecution and the justice ministry on an integrated information system with a national judicial database. The circular coincided with a study day held with UNESCO and CEPEJ.
 
 </div>
 

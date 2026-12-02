@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: include.divides
-places: AGO; ERI; ETH; LBR; NAM; NGA; TZA; ZWE
-record: 5fa8ba73c072
+places: AGO; ERI; ETH; LBR; NAM; NGA; SSD; TZA; ZWE
+record: 5fe072fe0d54
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 5fa8ba73c072
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -146,6 +148,30 @@ CITAD trained 51 women and girls in digital entrepreneurship in Jama'are, Bauchi
 **[African smartphone shipments plunge 40%](https://www.itweb.africa/article/african-smartphone-shipments-plunge-40/xA9POvNEnGVqo4J8)** — ITWeb Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Omdia reported that African smartphone shipments fell 40% year on year in the third quarter of 2026. They fell to 13.7 million units from 22.8 million. Omdia forecasts a 23% fall for 2026.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and UNHCR refugee connectivity partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN, UNHCR launch partnership to expand digital access for refugees in South Sudan](https://www.unhcr.org/africa/news/press-releases/mtn-unhcr-launch-partnership-expand-digital-access-refugees-south-sudan)** — UNHCR, 1 December 2026
+
+MTN South Sudan and UNHCR launched the first phase of a partnership on 1 December 2026 to expand connectivity for refugees and host communities. It covers 2,500 subsidised smartphones at Gorom refugee settlement in Juba. It also covers digital hubs, internet bundles and access to the MTN Digital Academy.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN, UNHCR Partner To Expand Digital Access For Refugees And Host Communities](https://ssbc.gov.ss/news-detail.php?cat=news&id=1096)** — South Sudan Broadcasting Corporation (SSBC), 1 December 2026
+
+MTN South Sudan and UNHCR launched the first phase of a partnership on 1 December 2026. It provides 2,500 subsidised smartphones to refugees, returnees and host community members at Gorom refugee settlement in Juba. It also provides digital hubs, internet bundles and skills training.
 
 </div>
 

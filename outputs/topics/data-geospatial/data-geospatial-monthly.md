@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: data.geospatial
 places: BDI; KEN; LBR; NGA; SYC
-record: baee4355ce2f
+record: c9112d49d37b
 ---
 
 # News, Nov – Dec 2026

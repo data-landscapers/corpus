@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: gov.legislate
-places: DZA; BEN; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
-record: 5da222635782
+places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
+record: 7a33d4416591
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 5da222635782
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -96,6 +98,22 @@ Al Jazair Al Youm reported, citing sources, that Algerian authorities have draft
 **[Bénin : l’article 550 du Code du numérique contesté devant la Cour constitutionnelle](https://beninwebtv.bj/benin-article-550-code-numerique-conteste-cour-constitutionnelle/)** — Bénin Web TV, 13 November 2026
 
 A challenge to Article 550 of the digital code was on the Constitutional Court's roll on 12 November 2026. The article covers online harassment and false information about a person. The case was filed almost 23 months earlier; no ruling is reported.
+
+</div>
+
+</div>
+
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les fintechs devront communiquer chaque mois aux Douanes camerounaises les données financières liées au commerce extérieur](https://www.digitalbusiness.africa/les-fintechs-devront-communiquer-chaque-mois-aux-douanes-camerounaises-les-donnees-financieres-liees-au-commerce-exterieur/)** — Digital Business Africa, 30 November 2026
+
+Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would oblige fintechs to send customs data on foreign-trade payments. The data would be due by the 15th of each month. Fintechs would also have to demand customs documents for import and export settlements. The stated aims are to fight customs fraud, money laundering and terrorist financing. The bill has not been enacted.
 
 </div>
 
@@ -527,6 +545,20 @@ The Central Bank of Kenya and the Capital Markets Authority require every virtua
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kenya Information and Communications (Amendment) Bill 2026, ministry draft</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Sector Law Review Gathers Momentum With Stakeholder Validation Workshop](https://www.ca.go.ke/ict-sector-law-review-gathers-momentum-stakeholder-validation-workshop)** — Communications Authority of Kenya, 30 November 2026
+
+More than 100 stakeholders validated the Kenya Information and Communications (Amendment) Bill, 2026 at a virtual workshop on 25 November 2026. The Ministry of Information, Communications and the Digital Economy convened it. The review covers nine reform areas. Comments are to be consolidated before the bill goes to the National Assembly. The Act was previously amended in 2009, 2013, 2015 and 2018.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Taxation of imported mobile phones</p>
 
 <div class="bulletin-item" markdown="1">
@@ -647,6 +679,28 @@ Mozambique's Council of Ministers approved the regulation of the single social r
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Certification System regulation (Decree 59/2019)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A Avaliação Da Prontidão Da Autoridade Certificadora (Ac) Raiz Do Estado E O Reforço Das Capacidades Técnicas Nacionais Para Acelerar A Operacionalização Do Sistema De Certificação Digital De Moçambique (Scdm) Constituem Os Principais Objectivos Da Missão De Especialistas Do Instituto Nacional De Tecnologia Da Informação (Iti) Do Brasil, Que Se Encontram Em Moçambique, De 28 De Novembro A 5 De Dezembro De 2026, No Quadro Da Cooperação Técnica Com O Instituto Nacional De Tecnologias De Informação E Comunicação (Intic, Ip).](https://intic.gov.mz/cooperacao-com-o-brasil-reforca-preparacao-do-sistema-de-certificacao-digital-de-mocambique/)** — INTIC (Mozambique), 30 November 2026
+
+Experts from Brazil's ITI are in Mozambique from 28 November to 5 December 2026. They are assessing the readiness of the State Root Certification Authority and training staff of INTIC. The mission includes a technical visit and an internal audit. The two institutes formalised their cooperation in February 2026. About 40 public bodies already use INTIC's e-signature tools.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intic Debate O Lançamento Do Sistema De Certificação Digital De Moçambique, Passo Para Serviços Electrónicos Mais Seguros](https://intic.gov.mz/intic-debate-o-lancamento-do-sistema-de-certificacao-digital-de-mocambique-passo-para-servicos-electronicos-mais-seguros/)** — INTIC (Mozambique), 30 November 2026
+
+The technical committee of Mozambique's Digital Certification System held its fifth ordinary session in Maputo on 27 November 2026. INTIC reported the meeting on 30 November. The committee reviewed a proposed revision of Decree 59/2019. It heard a plan for an external audit of the State root authority. It also considered a programme for the system's launch, planned for December 2026.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -738,6 +792,20 @@ New Telegraph reported that the Central Bank of Nigeria's FAQ document of 11 Nov
 **[Osun, UK partner to strengthen digital economy](https://tribuneonlineng.com/osun-uk-partner-to-strengthen-digital-economy/amp/)** — Tribune Online, 21 November 2026
 
 The UK Foreign, Commonwealth and Development Office said at a workshop in Osogbo on 19 November 2026 that it would work with Osun State on digital policy and institutional reform. An Osun commissioner said the state plans about 10 technology hubs, and the UK-funded programme's implementer welcomed progress on the state's Digital Economy Agency Bill. No sum was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Income Tax (Significant Economic Presence) Order 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria to Tax Foreign AI and Digital Service Providers From 2027](https://techafricanews.com/2026/12/01/nigeria-to-tax-foreign-ai-and-digital-service-providers-from-2027/)** — Tech Africa News, 1 December 2026
+
+Nigeria signed the Income Tax (Significant Economic Presence) Order, 2026, reported on 1 December 2026. It extends income tax to non-resident digital providers earning at least NGN 100 million a year from Nigerian users. It takes effect on 1 January 2027, subject to publication, and covers AI, cloud, software and streaming providers.
 
 </div>
 

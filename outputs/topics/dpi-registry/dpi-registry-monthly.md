@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: dpi.registry
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZWE
-record: 3c38897eb722
+record: ac1b1647e72f
 ---
 
 # News, Nov – Dec 2026
@@ -253,6 +253,20 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National addressing and directory process</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les Comores disposent désormais de leurs codes postaux](https://coji-comores.km/actualite?slug=les-comores-disposent-desormais-de-leurs-codes-postaux)** — Ministere des Postes, des Telecommunications, de l'Economie numerique et de la Transparence (Comores), 30 November 2026
+
+The Comoros postal and telecommunications ministry and the Ngazidja governorate presented a new postal code system on 19 November 2026. They did so at Mrodjou, before the island's mayors and prefect. The codes follow Universal Postal Union standards and have five digits starting 99. On Ngazidja they run from 99300 to 99556 and cover 212 localities in 14 circonscriptions. Street names and house numbers come next, then extension to Anjouan and Moheli.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -384,6 +398,20 @@ Immigration PS Belio Kipsang told Kenyan MPs that birth and death certificate fe
 **[Kenya moves to digitize marriage, divorce and adoption services](https://www.pulse.co.ke/story/kenya-moves-to-digitize-marriage-divorce-and-adoption-services-2026111718492406540)** — Pulse Kenya, 17 November 2026
 
 Kenya's ICT Authority issued an international tender on 17 November 2026. The system would cover marriage registration, divorce case records, licensing of ministers of faith and adoption services. It is to exchange data with eCitizen, IPRS, the Judiciary and the Registrar of Societies. The World Bank's KDEAP funds it. Bids close on 14 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Independent assessment of the Ardhisasa land system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consultancy Services for the Comprehensive Assessment of the National Land Information Management System (Ardhisasa)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484656)** — World Bank (Kenya State Department for Lands and Physical Planning), 30 November 2026
+
+Kenya's State Department for Lands published a request for expressions of interest on 30 November 2026. It seeks an independent assessment of the Ardhisasa land information system. The assessment covers architecture, interoperability, workflows, data, infrastructure and cybersecurity. The World Bank-financed HOFLASI project (P513352) pays for it. The notice states no sum.
 
 </div>
 
@@ -547,6 +575,21 @@ Morocco launched Sijil Coop on 28 November 2026, a national platform for coopera
 **[INATRO e ATDI unem esforços para digitalização da carta de condução e do registo de veículos](https://mznews.co.mz/inatro-e-atdi-unem-esforcos-para-digitalizacao-da-carta-de-conducao-e-do-registo-de-veiculos/)** — MZNews, 14 November 2026
 
 Mozambique's road-transport institute INATRO and digital-transformation agency ATDI signed a five-year memorandum, reported on 14 November 2026. It covers the systems behind biometric driving licences, vehicle registration and traffic-offence control. Data centres, cybersecurity and data protection are included; the signing date was not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Historical birth records digitised</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique já digitalizou 4,7 milhões de assentos de nascimento](https://aimnews.org/2026/11/30/mocambique-ja-digitalizou-47-milhoes-de-assentos-de-nascimento/)** — Agência de Informação de Moçambique (AIM), 30 November 2026
+
+Mozambique had digitised about 4.7 million of 5 million planned birth records by 30 November 2026. A director of Bravantic Moçambique gave the figure in Maputo. An AI system extracts about 32 fields from each record, and Ministry of Justice teams check the results. Digitisation began in July 2026. The registries and notary modernisation project is due to finish in February 2027.
 
 </div>
 

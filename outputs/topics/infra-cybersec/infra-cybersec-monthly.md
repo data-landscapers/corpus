@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: infra.cybersec
 places: DZA; BWA; BFA; CPV; COG; CIV; DJI; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
-record: f930e87c68fb
+record: f446c42e99ff
 ---
 
 # News, Nov – Dec 2026
@@ -240,6 +240,8 @@ Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Et
 
 
 
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Task force on the cyber attacks on the financial sector</p>
@@ -318,6 +320,20 @@ Kenya's Ministry of Interior said in November 2026 that it is investigating a ha
 **[eCitizen hackers begin leaking data of 32 million Kenyans on dark web](https://www.nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214)** — Daily Nation, 28 November 2026
 
 Data stolen from Kenya's eCitizen platform began appearing on the dark web, the Daily Nation reported on 28 November 2026. Files it reviewed hold records of 32,128,394 Kenyans, including passport copies, ID numbers, KRA PINs, fingerprints and Social Health Authority IDs. The group ByteToBreach claimed the attack, and the government said it was investigating.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated National AI-Cyber Resilience Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Multi-Agency Committee Proposes Measures to Strengthen Kenya’s Cybersecurity Against AI-Enabled Threats](https://www.ict.go.ke/multi-agency-committee-proposes-measures-strengthen-kenyas-cybersecurity-against-ai-enabled-threats)** — Ministry of Information, Communications and the Digital Economy (Kenya), 30 November 2026
+
+A Multi-Agency Technical Committee chaired by ICT Principal Secretary John Tanui proposed an Integrated National AI-Cyber Resilience Framework for Kenya. The ministry reported the proposal on 30 November 2026. The committee also proposed risk assessments and security audits of critical information infrastructure. It recommended stronger verification of official communications against deepfakes and impersonation.
 
 </div>
 

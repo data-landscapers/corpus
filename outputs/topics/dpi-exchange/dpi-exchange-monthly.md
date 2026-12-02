@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 subject: dpi.exchange
-places: DZA; BDI; CMR; TCD; CIV; DJI; EGY; GHA; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 4b23930e292a
+places: DZA; BDI; CMR; TCD; CIV; DJI; EGY; GHA; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
+record: f9166591f426
 ---
 
 # News, Nov – Dec 2026
@@ -45,6 +45,8 @@ record: 4b23930e292a
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -182,6 +184,20 @@ Djibouti's customs administration and its partners are to review the consultatio
 </div>
 
 ## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed direct customs-to-customs shipment data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصر والصين تبحثان تبادل بيانات الشحنات إلكترونياً لتيسير التجارة](https://amwalalghad.com/2026/11/16/%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7/)** — أموال الغد, 16 November 2026
+
+Egypt's customs authority has proposed to the World Customs Organization a mechanism for direct digital links between customs authorities. Its head said the authority is pursuing the proposal bilaterally, including with China. He spoke at the second Egyptian-Chinese investment forum in November 2026. Under the proposal, shipment data would be exchanged without the documents themselves, so that export data from an official source could support pre-clearance in the importing country. He said an electronic export system began operating in early 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -456,6 +472,22 @@ Sierra Leone's Ministry of Planning and Economic Development convened the first 
 **[Sierra Leone Seeks $18.2m to Improve National Data Systems](https://salonemessengers.com/sierra-leone-18-2m-national-data-systems/)** — Salone Messenger, 13 November 2026
 
 Sierra Leone's planning ministry presented a review at the first Steering Committee meeting of the Power of Data Initiative in Freetown on 13 November 2026. The review found that only 30% of existing data platforms share information effectively. It also found less than 1% of the national budget goes to data and statistics. The government proposed an investment of $18.2 million in national data systems.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SoDMA anticipatory action digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
+
+The Somali Disaster Management Agency launched a shared digital platform for anticipatory action in Mogadishu on 28 November 2026. It opened the fourth-quarter meeting of the National Technical Working Group on Anticipatory Action. The platform collects data and shares it between government and partners. It also tracks preparedness activities and assesses their performance ahead of floods and droughts. The agency has not published its cost or the number of agencies connected.
 
 </div>
 
