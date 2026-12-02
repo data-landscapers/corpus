@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: COD
-ledger_rows: 29
+ledger_rows: 34
 not_held: 6
-record: e98acaa9b512
+record: 61029c657d74
 ---
 
 # News, Nov – Dec 2026
@@ -292,6 +292,20 @@ The governor of the Banque centrale du Congo, André Wameso, said on 25 November
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africell Wazzam digital wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Wazzam wallet by end-2027 in Gambia, Sierra Leone, Angola, DR Congo; lending and credit scoring planned.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -310,6 +324,20 @@ The DR Congo's tax directorate told foreign digital service providers on 5 Novem
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Business-creation single window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fourniture, déploiement et mise en service d’un système intégré de Plateforme GUCE 2.0 pour le Guichet Unique de Création d'Entreprises (World Bank procurement notice OP00482702, Invitation for Bids)](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00482702)** — World Bank, 20 November 2026
+
+World Bank-financed RFP for GUCE 2.0 business-registration platform; USD 2.2m turnover bar, bids due 6 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Land-archive digitisation operation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -317,6 +345,20 @@ The DR Congo's tax directorate told foreign digital service providers on 5 Novem
 **[RDC : plus de 1,8 million de dossiers fonciers identifiés, seulement 14,8 % numérisés](https://www.congojournal.com/articles/13827/rdc-plus-de-1-8-million-de-dossiers-fonciers-identifies-seulement-14-8-numerises)** — Congo Journal, 23 November 2026
 
 The Democratic Republic of the Congo's land affairs minister reported to the Council of Ministers on 20 November 2026. Digitisation of land archives had identified 1,822,051 files, of which 14.8 per cent were digitised. The work began in Kinshasa on 17 August 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FRAP public-administration reference file</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identification biométrique des Agents Publics : le VPM Jean-Pierre Lihau réceptionne un lot de matériels pour renforcer les opérations sur le terrain - Portail de la Fonction Publique RDC](https://fonctionpublique.gouv.cd/identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau-receptionne-un-lot-de-materiels-pour-renforcer-les-operations-sur-le-terrain/)** — Portail de la Fonction publique (RDC), 30 November 2026
+
+World Bank-supplied scanners, fingerprint readers and PVC cards for the FRAP biometric census of civil servants.
 
 </div>
 
@@ -413,6 +455,20 @@ On 19 November 2026 the Deputy Prime Minister for the civil service announced E-
 **[RDC : le numérique doit renforcer la souveraineté nationale, sans créer de nouvelles dépendances (Ministre d’Etat Kayikwamba)](https://acp.cd/nation/rdc-le-numerique-doit-renforcer-la-souverainete-nationale-sans-creer-de-nouvelles-dependances-ministre-detat-kayikwamba/)** — Agence congolaise de presse (ACP), 26 November 2026
 
 The DR Congo foreign ministry moved the deadline of its EU-supported digital master plan from 2030 to 2028, the minister said on 26 November 2026. The roadmap has 27 initiatives on four axes. Electronic mail management is live, and control of data is a priority.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single tax declaration and payment portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Table ronde du système fiscal en RDC : le gouvernement envisage de réduire les 695 prélèvements fiscaux et parafiscaux — Infos.CD](https://infos.cd/actualite/table-ronde-du-systeme-fiscal-en-rdc-le-gouvernement-envisage-de-reduire-les-695-prelevements-fiscaux-et-parafiscaux/66266/)** — Infos.CD, 1 December 2026
+
+Finance minister: no unique tax ID, no interoperable revenue systems; single filing portal planned; tax 12.9% of GDP.
 
 </div>
 
@@ -544,6 +600,8 @@ DR Congo's digital transformation project unit, UG PTN, is recruiting a body to 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#training-and-skills">Training and skills</a>
 </nav>
 
 ### Literacy
@@ -557,6 +615,22 @@ DR Congo's digital transformation project unit, UG PTN, is recruiting a body to 
 **[Haut-Katanga : une classe mobile pour rapprocher les jeunes des métiers d’avenir](https://open.enabel.be/en/update/id/3814)** — Enabel (Open.Enabel), 11 November 2026
 
 Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digital classroom, Njia ya Ujuzi, to provincial authorities in Lubumbashi, Enabel reported on 11 November 2026. The truck carries computers and an internet connection under the Edubase project. It will travel the Lobito corridor offering digital-skills training, ICB certification preparation and solar-technology courses.
+
+</div>
+
+</div>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Empowering DRC Digital Talent training programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plus de 19.000 Congolais déjà formés au numérique](https://acp.cd/nation/plus-de-19-000-congolais-deja-formes-au-numerique/)** — ACP, 9 November 2026
+
+Kadea programme: 19,073 trained in 2025-2026, 17,338 in short courses; EU-backed 2027-2028 phase on Lobito Corridor.
 
 </div>
 
