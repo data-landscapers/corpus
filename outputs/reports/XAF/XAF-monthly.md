@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: XAF
-ledger_rows: 78
+ledger_rows: 84
 not_held: 3
-record: 175cbd42e50b
+record: ceb4b832beb0
 ---
 
 # News, Nov – Dec 2026
@@ -395,6 +395,34 @@ Africa CDC issued its closing release for the fifth International Conference on 
 **[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa AI Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Africa and Digital Impact Alliance launch the AI Leaders Collective to turn Africa’s AI priorities into action](https://smartafrica.org/smart-africa-and-digital-impact-alliance-launch-the-ai-leaders-collective-to-turn-africas-ai-priorities-into-action/)** — Smart Africa, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Peer-exchange sprints tied to six Africa AI Council working groups; launched Kigali, 1 Dec 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Leaders Collective (Smart Africa and the Digital Impact Alliance)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Smart Africa and Digital Impact Alliance launch the AI Leaders Collective to turn Africa’s AI priorities into action](https://smartafrica.org/smart-africa-and-digital-impact-alliance-launch-the-ai-leaders-collective-to-turn-africas-ai-priorities-into-action/)** — Smart Africa, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Summarised under [AI](#ai).
 
 </div>
 
@@ -818,6 +846,20 @@ Afreximbank's Haytham Elmaayergi announced at the PAPSS COWRY Summit in Addis Ab
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Miden virtual commercial cards (Visa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Miden and Visa Partner to Expand Virtual Commercial Cards for African Businesses](https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/)** — TechAfrica News, 1 December 2026
+
+Programmable virtual Visa cards for mid-sized and large firms; direct network link cuts intermediaries.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1230,6 +1272,20 @@ The Korean firm Elice Group said on 16 November 2026 that it has joined the Afri
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Luno-Circle memorandum on stablecoins and onchain finance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Luno and Circle Sign MoU to Explore Stablecoin and Onchain Finance Opportunities in Africa](https://techafricanews.com/2026/12/01/luno-and-circle-sign-mou-to-explore-stablecoin-and-onchain-finance-opportunities-in-africa/)** — Tech Africa News, 1 December 2026
+
+Non-binding Luno-Circle MoU on USDC and onchain finance; South Africa, Nigeria, Kenya; no commitments.
+
+</div>
+
+</div>
+
 ### New investments
 
 <div class="monthly-story" markdown="1">
@@ -1333,6 +1389,34 @@ A Digital Africa investment associate gave an interview published on 29 November
 **[Invest & Connect by EMERGING Valley / Sokhna Maimouna Kabir Mbaye : « L’action de Digital Africa se situe en dehors des grands marchés traditionnels africains »](https://www.africapresse.paris/Invest-Connect-by-EMERGING-Valley-Sokhna-Maimouna-Kabir-Mbaye-L-action-de)** — AfricaPresse.Paris, 29 November 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EIB loan to Vodafone for mobile and fibre networks in five African countries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EIB — Vodafone/Vodacom mobile and fibre network expansion in five African countries, 2026](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank (EIB), 1 December 2026
+
+EUR 350m EIB loan, with EUR 83m European Commission grant, to Vodafone Group; announced 2026-12-01.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">LoftyInc Capital Alpha Fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m](https://disruptafrica.com/2026/12/01/pan-african-vc-form-loftyinc-capital-closes-alpha-fund-at-over-60m/)** — Disrupt Africa, 1 December 2026
+
+Alpha Fund final close above US$60m backs late-seed African startups.
 
 </div>
 
