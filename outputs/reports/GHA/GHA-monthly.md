@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: GHA
 ledger_rows: 67
 not_held: 9
-record: e883d6125136
+record: 29e0496da81d
 ---
 
 # News, Nov – Dec 2026
@@ -142,7 +142,7 @@ Ghana's Communications Ministry presented 15 proposed digital-ecosystem bills to
 
 **[Ghana Digital Bills: 15 Reforms Head to Parliament](https://techmoonshot.com/2026/12/01/ghana-digital-bills-11-of-15-reach-cabinet-mps-briefed/)** — Techmoonshot, 1 December 2026
 
-11 of Ghana 15 digital bills in Cabinet; MPs briefed; NITA Bill and MFWA critiques.
+Ghana's Communications Ministry briefed Parliament's Select Committee on Information and Communications on its 15 digital bills. The four-day engagement opened on 27 November 2026. The ministry said 11 of the 15 bills are with Cabinet. It said the bills are to converge into a single Digital Economy Act.
 
 </div>
 
@@ -276,7 +276,7 @@ Ghana Health Service validated the new strategy and guidelines on 24 November 20
 
 **[Sam George calls for stronger African control over data and digital infrastructure](https://www.adomonline.com/sam-george-calls-for-stronger-african-control-over-data-and-digital-infrastructure/)** — Adom Online, 1 December 2026
 
-George at Privacy Symposium: African control of data; National Data Exchange within nine months.
+Ghana's Minister for Communication, Digital Technology and Innovations, Samuel Nartey George, spoke at the 8th Privacy Symposium Africa in Accra, reported on 1 December 2026. He called on African countries to invest in their own digital infrastructure so they can process and commercialise their data. He said Ghana is pursuing about US$300 million in computing infrastructure investment.
 
 </div>
 
@@ -424,7 +424,7 @@ Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Et
 
 **[CSA imposes GH¢1.08M penalty on 22 unlicensed Cybersecurity Service Providers](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)** — GBC Ghana Online, 28 November 2026
 
-Ghana CSA penalties of GH¢1.08m on 22 unlicensed cybersecurity providers, GH¢600,000 recovered; Nov 2026.
+Ghana's communications minister, Samuel Nartey George, told Parliament that the Cyber Security Authority has imposed penalties totalling GH¢1.08 million on 22 unlicensed cybersecurity service providers. GH¢600,000 has been recovered, about 55.6 per cent. The authority is pursuing the remaining GH¢480,000. The penalties fall under the Cybersecurity Act, 2020 (Act 1038). The authority has begun arrangements to publish an updated list of licensed providers.
 
 </div>
 

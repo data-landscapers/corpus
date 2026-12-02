@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: BWA
 ledger_rows: 21
 not_held: 5
-record: 961ef35a6398
+record: 40cdd9a39e51
 ---
 
 # News, Nov – Dec 2026
@@ -86,7 +86,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Government commits to curb pseudo social media accounts](https://dailynews.gov.bw/news-detail/94384)** — DailyNews (BOPA), 1 December 2026
 
-No mandatory social-media account verification in Botswana; police to enforce 2018 cybercrime act, involve Meta.
+Botswana's government told Parliament on 1 December 2026 that it has no law requiring mandatory verification of social media accounts. It relies on the police Cyber Forensics Branch to enforce the 2018 Cybercrime and Computer Related Crimes Act. It also relies on the branch to involve Meta in identifying anonymous accounts.
 
 </div>
 

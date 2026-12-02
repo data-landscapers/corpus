@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: SSD
 ledger_rows: 6
 not_held: 7
-record: 995ce369942b
+record: cef1aa97cd8c
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ South Sudan's eServices portal listed 14 ministries and agencies on 11 November 
 
 **[MTN, UNHCR launch partnership to expand digital access for refugees in South Sudan](https://www.unhcr.org/africa/news/press-releases/mtn-unhcr-launch-partnership-expand-digital-access-refugees-south-sudan)** — UNHCR, 1 December 2026
 
-2,500 subsidised smartphones and digital hubs at Gorom settlement, Juba; first phase of MTN-UNHCR deal.
+MTN South Sudan and UNHCR launched the first phase of a partnership on 1 December 2026 to expand connectivity for refugees and host communities. It covers 2,500 subsidised smartphones at Gorom refugee settlement in Juba. It also covers digital hubs, internet bundles and access to the MTN Digital Academy.
 
 </div>
 
@@ -134,7 +134,7 @@ South Sudan's eServices portal listed 14 ministries and agencies on 11 November 
 
 **[MTN, UNHCR Partner To Expand Digital Access For Refugees And Host Communities](https://ssbc.gov.ss/news-detail.php?cat=news&id=1096)** — South Sudan Broadcasting Corporation (SSBC), 1 December 2026
 
-Government and MTN speakers at the Gorom launch; Refugee Act 2012 cited for refugees' right to do business.
+MTN South Sudan and UNHCR launched the first phase of a partnership on 1 December 2026. It provides 2,500 subsidised smartphones to refugees, returnees and host community members at Gorom refugee settlement in Juba. It also provides digital hubs, internet bundles and skills training.
 
 </div>
 

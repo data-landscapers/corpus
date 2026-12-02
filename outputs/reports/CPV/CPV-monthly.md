@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: CPV
 ledger_rows: 12
 not_held: 22
-record: a9c2b45abb2b
+record: 3b0666bbd740
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ A Microsoft service failure from 17:00 on 12 November 2026 disrupted Cabo Verde 
 
 **[SISP autorizada a gerir assinaturas eletrónicas remotas em Cabo Verde](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)** — A Semana, 1 December 2026
 
-SISP gets three-year status to manage remote electronic signatures under the 2023 electronic-documents law.
+Cabo Verde's regulator authorised SISP to manage remote electronic signatures, according to a report of 1 December 2026. The authorisation runs for three years and was published in the Boletim Oficial. It falls under the 2023 law on the validity of electronic documents and electronic identification.
 
 </div>
 
@@ -192,7 +192,7 @@ Cabo Verde's General Labour Inspectorate launched an online portal and case-mana
 
 **[Missão do Grupo de Apoio Orçamental a Cabo Verde](https://www.mf.gov.cv/web/mf/-/miss%C3%A3o-do-grupo-de-apoio-or%C3%A7amental-a-cabo-verde-23-30-de-novembro-de-2026)** — Ministerio das Financas (Cabo Verde), 30 November 2026
 
-Cabo Verde budget-support partners back AI and data strategy, inter-island cables, Tech-Park model review.
+The Budget Support Group, co-chaired by Cabo Verde and Luxembourg, held a mission in Praia from 23 to 30 November 2026. It welcomed progress under the National AI and Data Strategy. It urged modernisation of the inter-island submarine cables and completion of the Tech-Park operating-model review. It also noted the move of all public bodies onto the e-procurement platform.
 
 </div>
 

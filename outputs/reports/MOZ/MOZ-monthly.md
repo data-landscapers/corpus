@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: MOZ
 ledger_rows: 31
 not_held: 17
-record: 10c80705ff44
+record: a820ad59b8e3
 ---
 
 # News, Nov – Dec 2026
@@ -88,7 +88,7 @@ The head of Mozambique's information technology institute, INTIC, presented the 
 
 **[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
 
-Mozambique Cabinet approves tax-system PPP concession terms, interoperability regulations and Data Governance Policy.
+Mozambique's Council of Ministers approved the terms of a public-private partnership concession for the Integrated System for Tax Administration. It did so at its 35th ordinary session on 1 December 2026. It also approved regulations for the e-government interoperability framework. It also approved a Data Governance Policy with an implementation strategy.
 
 </div>
 
@@ -132,7 +132,7 @@ Mozambique's Council of Ministers approved the regulation of the single social r
 
 **[A Avaliação Da Prontidão Da Autoridade Certificadora (Ac) Raiz Do Estado E O Reforço Das Capacidades Técnicas Nacionais Para Acelerar A Operacionalização Do Sistema De Certificação Digital De Moçambique (Scdm) Constituem Os Principais Objectivos Da Missão De Especialistas Do Instituto Nacional De Tecnologia Da Informação (Iti) Do Brasil, Que Se Encontram Em Moçambique, De 28 De Novembro A 5 De Dezembro De 2026, No Quadro Da Cooperação Técnica Com O Instituto Nacional De Tecnologias De Informação E Comunicação (Intic, Ip).](https://intic.gov.mz/cooperacao-com-o-brasil-reforca-preparacao-do-sistema-de-certificacao-digital-de-mocambique/)** — INTIC (Mozambique), 30 November 2026
 
-ITI Brazil mission audits Mozambique's State Root CA, 2026-11-28 to 2026-12-05.
+Experts from Brazil's ITI are in Mozambique from 28 November to 5 December 2026. They are assessing the readiness of the State Root Certification Authority and training staff of INTIC. The mission includes a technical visit and an internal audit. The two institutes formalised their cooperation in February 2026. About 40 public bodies already use INTIC's e-signature tools.
 
 </div>
 
@@ -140,7 +140,7 @@ ITI Brazil mission audits Mozambique's State Root CA, 2026-11-28 to 2026-12-05.
 
 **[Intic Debate O Lançamento Do Sistema De Certificação Digital De Moçambique, Passo Para Serviços Electrónicos Mais Seguros](https://intic.gov.mz/intic-debate-o-lancamento-do-sistema-de-certificacao-digital-de-mocambique-passo-para-servicos-electronicos-mais-seguros/)** — INTIC (Mozambique), 30 November 2026
 
-INTIC committee reviews Decree 59/2019 revision and AC Raiz audit ahead of December digital certification launch.
+The technical committee of Mozambique's Digital Certification System held its fifth ordinary session in Maputo on 27 November 2026. INTIC reported the meeting on 30 November. The committee reviewed a proposed revision of Decree 59/2019. It heard a plan for an external audit of the State root authority. It also considered a programme for the system's launch, planned for December 2026.
 
 </div>
 
@@ -244,7 +244,7 @@ Mozambique's parliament and Portugal's parliament signed a cooperation memorandu
 
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
+The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
 
 </div>
 
@@ -396,7 +396,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Moçambique já digitalizou 4,7 milhões de assentos de nascimento](https://aimnews.org/2026/11/30/mocambique-ja-digitalizou-47-milhoes-de-assentos-de-nascimento/)** — Agência de Informação de Moçambique (AIM), 30 November 2026
 
-4.7m of 5m birth records digitised by 2026-11-30; AI field extraction; completion due Feb 2027.
+Mozambique had digitised about 4.7 million of 5 million planned birth records by 30 November 2026. A director of Bravantic Moçambique gave the figure in Maputo. An AI system extracts about 32 fields from each record, and Ministry of Justice teams check the results. Digitisation began in July 2026. The registries and notary modernisation project is due to finish in February 2027.
 
 </div>
 
@@ -572,7 +572,7 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 **[INCM e FSDMoç reforçam parceria para impulsionar inclusão digital e financeira](https://www.incm.gov.mz/2026/11/30/incm-e-fsdmoc-reforcam-parceria-para-inclusao-digital/)** — INCM (Mozambique), 30 November 2026
 
-Three-year INCM-FSDMoç MoU on digital and financial inclusion signed 2026-11-30.
+Mozambique's communications regulator INCM and the FSDMoç foundation signed a three-year memorandum of understanding in Maputo on 30 November 2026. It covers digital and financial inclusion, consumer protection and universal access. It is linked to the universal access service fund. It continues cooperation first formalised in November 2019.
 
 </div>
 
@@ -580,7 +580,7 @@ Three-year INCM-FSDMoç MoU on digital and financial inclusion signed 2026-11-30
 
 **[Mozambique regulator and FSDMoç sign three-year agreement to promote digital and financial inclusion](https://techreviewafrica.com/news/8587/x)** — Tech Review Africa, 1 December 2026
 
-INCM and FSDMoc sign three-year MoU on digital and financial inclusion, building on a 2019 agreement.
+Mozambique's communications regulator INCM and the Financial Sector Deepening Foundation (FSDMoç) signed a three-year memorandum of understanding in Maputo on 30 November 2026. It covers telecoms access in underserved areas, digital and financial literacy, consumer protection and startup experimentation. It renews a November 2019 agreement.
 
 </div>
 
@@ -602,7 +602,7 @@ INCM and FSDMoc sign three-year MoU on digital and financial inclusion, building
 
 **[Levantamento Nacional Vai Identificar Desigualdades No Acesso Às Tic’S E Orientar Políticas De Inclusão Digital](https://intic.gov.mz/levantamento-nacional-vai-identificar-desigualdades-no-acesso-as-tics-e-orientar-politicas-de-inclusao-digital/)** — INTIC (Mozambique), 30 November 2026
 
-Mozambique household and individual ICT survey: 4,844 households, up to 9,688 people, tablet-based interviews.
+INTIC took part in the formal kick-off of Mozambique's national household and individual ICT survey, reported on 30 November 2026. The national statistics institute INE, the regulator INCM and PADIM are also involved. The sample is estimated at 4,844 households and up to 9,688 individuals, interviewed by tablet. Expected outputs are a validated dataset, an indicator matrix and an analytical report.
 
 </div>
 

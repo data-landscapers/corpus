@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: MUS
 ledger_rows: 22
 not_held: 7
-record: 5eee1f614090
+record: ea01ae585770
 ---
 
 # News, Nov – Dec 2026
@@ -268,7 +268,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Fonction publique : Raj Pentiah fixe au 30 novembre la date butoir pour numériser les documents de son ministère](https://www.topfm.mu/actualites/fonction-publique-raj-pentiah-fixe-au-30-novembre-la-date-butoir-pour-numeriser-les-documents-de-son)** — Top FM Mauritius, 29 November 2026
 
-Mauritius public service ministry sets 30 November deadline to digitise its documents, rolls out e-filing.
+Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that his ministry must finish digitising its documents by 30 November. He spoke at the Public Service Kermesse in Vacoas. He presented an e-filing system and a Grievance Desk open 24 hours a day. He said e-filing would extend to all ministries, with a shared database.
 
 </div>
 
@@ -354,7 +354,7 @@ Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning P
 
 **[National AI Learning Platform : des formations gratuites et accessibles en kreol](https://prod.defimedia.info/national-ai-learning-platform-des-formations-gratuites-et-accessibles-en-kreol)** — Defimedia, 30 November 2026
 
-Mauritius launches free National AI Learning Platform in Kreol, targeting 50,000 trainees.
+Mauritius's ICT minister, Avinash Ramtohul, launched the National AI Learning Platform on 30 November 2026. It aims to train 50,000 Mauritians, under measures in the 2026-2027 Budget. Courses are free at ai.govmu.org and run from 30 minutes to five hours. The minister said the courses are available in Kreol.
 
 </div>
 
@@ -362,7 +362,7 @@ Mauritius launches free National AI Learning Platform in Kreol, targeting 50,000
 
 **[Mauritius pushes AI literacy, and forthcoming AI Act](https://itweb.africa/article/mauritius-pushes-ai-literacy-and-forthcoming-ai-act/4r1lyMR9xZm7pmda)** — ITWeb Africa, 1 December 2026
 
-Mauritius launches AI4AI national learning portal and signals a forthcoming AI Act.
+Mauritius launched a national AI learning portal, AI for All and Inclusion, on 30 November 2026. It offers courses in Mauritian Creole, English and French and aims to train 50,000 people in 2026-2027. A minister announced plans for an AI Act.
 
 </div>
 

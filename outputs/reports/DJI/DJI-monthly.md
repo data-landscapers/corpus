@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: DJI
 ledger_rows: 13
 not_held: 10
-record: 299f026f73de
+record: aae6a13a47fc
 ---
 
 # News, Nov – Dec 2026
@@ -196,7 +196,7 @@ Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile
 
 **[UnionPay International Partners with East Africa Bank to Launch First Locally Issued Cards in Djibouti](https://techafricanews.com/2026/12/01/unionpay-international-partners-with-east-africa-bank-to-launch-first-locally-issued-cards-in-djibouti/)** — Tech Africa News, 1 December 2026
 
-UnionPay first locally issued cards in Djibouti via East Africa Bank: virtual prepaid and physical debit.
+UnionPay International and East Africa Bank launched the first locally issued UnionPay cards in Djibouti, reported on 1 December 2026. The cards are a virtual prepaid card and a physical debit card. They are aimed at trade and remittances linked to China along the Belt and Road corridor.
 
 </div>
 

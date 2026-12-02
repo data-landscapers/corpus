@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: BEN
 ledger_rows: 45
 not_held: 4
-record: a84e4b239cd4
+record: 289a271a23ef
 ---
 
 # News, Nov – Dec 2026
@@ -116,7 +116,7 @@ Benin's health minister Benjamin Hounkpatin set out a digital health roadmap at 
 
 **[Bénin : l'ARCEP crée quatre comités permanents pour renforcer la régulation](https://beninwebtv.bj/benin-arcep-quatre-comites-permanents-regulation/)** — Bénin Web TV, 1 December 2026
 
-Regulator's new council sets four standing committees; chairs named; council still decides licences and sanctions.
+Benin's telecoms and postal regulator ARCEP created four standing committees at its council session on 30 November 2026, announced on 1 December. They cover infrastructure and security, economic and postal matters, legal matters, and technology and innovation.
 
 </div>
 
@@ -234,7 +234,7 @@ Benin's Ministry of Economy and Finance published its budget execution report to
 
 **[Personal data protection: APDP seeks 1.08 billion FCFA budget for 2027 and requests additional funding](https://beninwebtv.bj/en/personal-data-protection-apdp-seeks-1-08-billion-fcfa-budget-for-2027-and-requests-additional-funding/)** — Bénin Web TV, 1 December 2026
 
-Data protection authority allocated FCFA 1.08bn for 2027, up 45.9%; says it needs FCFA 1.86bn.
+Benin's draft finance bill for 2027 allocates 1,077,277,000 CFA francs to the Personal Data Protection Authority (APDP), 45.9% above its revised 2026 budget. Its president presented the request to the National Assembly's Budget Committee in Porto-Novo on 30 November 2026. He put the authority's needs at 1,862,348,000 FCFA and asked deputies to support an additional 785,071,000 FCFA.
 
 </div>
 
@@ -302,7 +302,7 @@ Benin's Minister of Digital Transformation and Innovation presented a 2027 minis
 
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-NuRAN 4G pilots lift tower revenue up to 40%; EUR 10m energy debt approved.
+NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
 
 </div>
 
@@ -332,7 +332,7 @@ NuRAN 4G pilots lift tower revenue up to 40%; EUR 10m energy debt approved.
 
 **[Ouverture d'une période complémentaire d'enrôlement pour la preuve de vie](https://travail.gouv.bj/communiques/ouverture-dune-periode-complementaire-denrolement-pour-la-preuve-de-vie-6b0d42e21e18f)** — Ministère du Budget et de la Fonction Publique (Bénin), 30 November 2026
 
-Supplementary digital proof-of-life enrolment for FNRB pensioners open to 11 December 2026.
+Benin's budget and civil service ministry announced on 30 November 2026 a supplementary enrolment period for digitalised proof of life. It applies to pensioners of the national pension fund FNRB, in Benin and abroad. Enrolment runs to 11 December 2026. Pensioners who struggle online can get help from the treasury directorate DGTCP.
 
 </div>
 

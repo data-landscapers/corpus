@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: SLE
 ledger_rows: 21
 not_held: 4
-record: 9a3f30e57c0d
+record: 04d7e44068fb
 ---
 
 # News, Nov – Dec 2026
@@ -450,7 +450,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Sierra Leone deploys over 70 census monitors as counting begins](https://frontlineafrica.tv/sierra-leone-deploys-70-census-monitors-counting-begins/)** — Frontline Africa, 1 December 2026
 
-Census night 1 Dec; enumeration 2-16 Dec; 25,000 tablets; APC and civil-society concerns on readiness.
+Sierra Leone deployed more than 70 independent monitors in 32 teams as counting began for its first fully digital population and housing census, reported on 1 December 2026. Census night was 1 December, and household enumeration runs from 2 to 16 December. UNFPA Sierra Leone said the monitors work independently of Statistics Sierra Leone, which runs the count.
 
 </div>
 
@@ -458,7 +458,7 @@ Census night 1 Dec; enumeration 2-16 Dec; 25,000 tablets; APC and civil-society 
 
 **[UNFPA and Stats SL Deploy Independent Census Observers](https://sierraleone.unfpa.org/en/news/unfpa-and-stats-sl-deploy-independent-census-observers)** — UNFPA Sierra Leone, 1 December 2026
 
-Over 70 independent monitors, 32 teams, 16 districts for first fully digital census; briefing 1 Dec 2026.
+UNFPA and Statistics Sierra Leone briefed more than 70 independent census monitors on 1 December 2026. They will work in 32 teams across all 16 districts during the country's first fully digital census. Enumeration starts on 2 December 2026, and monitoring covers coverage, tablet use and enumeration-area boundaries.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: CMR
 ledger_rows: 23
 not_held: 4
-record: fb5ac21cffb2
+record: 92e745e05006
 ---
 
 # News, Nov – Dec 2026
@@ -82,7 +82,7 @@ Cameroon's Telecommunications Regulatory Board held a working session on 26 Nove
 
 **[Télécoms : l'ART adopte un plan de 420,6 milliards de FCFA pour renforcer la régulation du secteur d'ici 2030](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030)** — Investir au Cameroun, 30 November 2026
 
-ART 2026-2030 plan: CFAF 420.6bn, 85% broadband coverage target, funding breakdown undisclosed.
+Cameroon's telecoms regulator ART adopted a 2026-2030 strategic performance plan on 27 November 2026. The plan is budgeted at CFAF 420.6 billion. It targets 85% national broadband coverage by 2030 and quality monitoring in 25 cities. It succeeds the 2022-2025 plan. The regulator's published information gives no breakdown of spending or funding sources.
 
 </div>
 
@@ -98,7 +98,7 @@ ART 2026-2030 plan: CFAF 420.6bn, 85% broadband coverage target, funding breakdo
 
 **[Les fintechs devront communiquer chaque mois aux Douanes camerounaises les données financières liées au commerce extérieur](https://www.digitalbusiness.africa/les-fintechs-devront-communiquer-chaque-mois-aux-douanes-camerounaises-les-donnees-financieres-liees-au-commerce-exterieur/)** — Digital Business Africa, 30 November 2026
 
-Draft 2027 Finance Bill: fintechs to report foreign-trade flows to Cameroonian customs monthly.
+Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would oblige fintechs to send customs data on foreign-trade payments. The data would be due by the 15th of each month. Fintechs would also have to demand customs documents for import and export settlements. The stated aims are to fight customs fraud, money laundering and terrorist financing. The bill has not been enacted.
 
 </div>
 
@@ -246,7 +246,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-NuRAN 4G pilots lift tower revenue up to 40%; EUR 10m energy debt approved.
+NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
 
 </div>
 
@@ -460,7 +460,7 @@ Douala's urban community launched an online platform for urban-planning applicat
 
 **[Smart Campus: MINFOPRA Chairs Crucial Session on Stalled Works](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2405-smart-campus-minfopra-chairs-crucial-session-on-stalled-works)** — Ministry of Public Service and Administrative Reform (Cameroon), 1 December 2026
 
-Smart Campus e-government centres c.25% complete; KOICA proposes terminating contractor, retender for 2027.
+At a MINFOPRA steering committee on 1 December 2026, works on the Cameroon-Korea Smart Campus e-government training project stood at about 25% on 14 November 2026. The completion date was 16 November 2026. KOICA proposed ending the contract of the contractor CIMARA and retendering the work for completion in 2027.
 
 </div>
 

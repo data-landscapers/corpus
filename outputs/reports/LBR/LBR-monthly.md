@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: LBR
 ledger_rows: 18
 not_held: 6
-record: ae87c2e799c3
+record: 131bf96996db
 ---
 
 # News, Nov – Dec 2026
@@ -136,7 +136,7 @@ Liberia's refugee commission, the National Identification Registry and Immigrati
 
 **[NIR Documents Burkinabè Migrants - Min. Sando Cites National Security, Electoral Integrity](https://analystliberiaonline.com/nir-documents-burkinabe-migrants-min-sando-cites-national-security-electoral-integrity/)** — The Analyst (Liberia), 1 December 2026
 
-NIR biometric enrolment of Burkinabe migrants in four counties, three-month window; government denies deportation aim.
+Liberia's Deputy Information Minister Daniel Otis Sando toured enrolment centres in Grand Gedeh County on 29 November 2026. The National Identification Registry is enrolling Burkinabe migrants in four counties, taking fingerprints, photographs and personal information. He said the exercise is for security and electoral integrity and is not a prelude to deportation. A migrant representative said rumours kept some people away.
 
 </div>
 
@@ -226,7 +226,7 @@ Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 N
 
 **[LRA Reports US$1.26 Billion Revenue, Surpasses Domestic Target; Seeks Five Percent Operational Allocation](https://www.liberianobserver.com/business/lra-reports-us-1-26-billion-revenue-surpasses-domestic-target-seeks-five-percent-operational-allocation/article_05cc90f4-31d9-43af-af2c-5398c734600a.html)** — Liberian Observer, 24 November 2026
 
-LRA FY2027 plan: ASYCUDA at all borders, National Single Window, e-invoicing, VAT from Jan 2027.
+The Liberia Revenue Authority told the House of Representatives on 23 November 2026 that it had collected US$1.26 billion by 21 November. That is 97% of the FY2026 target of US$1.302 billion. Domestic revenue was US$1.181 billion, above its own full-year target. Customs reached 105% of its target and the Domestic Tax Department 99%. The authority also asked for five percent of tax revenue collected to fund its operations.
 
 </div>
 

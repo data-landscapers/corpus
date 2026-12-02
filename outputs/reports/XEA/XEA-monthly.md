@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: XEA
 ledger_rows: 16
 not_held: 0
-record: cc285d7ad9b1
+record: 0321296d0b92
 ---
 
 # News, Nov – Dec 2026
@@ -236,7 +236,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[IGAD Advances Digital Innovation for Resilient Food Systems in the Region.](https://igad.int/igad-advances-digital-innovation-for-resilient-food-systems-in-the-region/)** — IGAD, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-IGAD opens first DACAS Knowledge Fair, Entebbe 1-4 Dec 2026; regional digital agriculture strategy pending.
+IGAD held its first Digital Agro-Climate Advisory Services Knowledge Fair in Entebbe on 1-4 December 2026. The fair falls under the World Bank-backed Food Systems Resilience Program. IGAD reported a regional portal and knowledge network under development. A Regional Digital Agriculture Strategy is still to be finalised.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: BFA
 ledger_rows: 21
 not_held: 6
-record: 0d265c334b1a
+record: d7b8bdce591e
 ---
 
 # News, Nov – Dec 2026
@@ -340,7 +340,7 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 
 **[Transformation numérique : les postes africaines se réinventent en relais des services publics](https://www.agenceecofin.com/actualites-numerique/2911-143883-transformation-numerique-les-postes-africaines-se-reinventent-en-relais-des-services-publics)** — Agence Ecofin, 29 November 2026
 
-Burkina Faso plans 50 post-office citizen centres in 50 communes; set against Africa's mobile internet usage gap.
+Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced on 25 November 2026 a first phase of 50 Zama Tche citizen houses in 50 communes. She spoke at the 2027 budget hearing before the finance committee of the National Assembly. The houses are meant to turn post offices into access points for digital public and financial services. Agence Ecofin cites the GSM Association: 416 million people used mobile internet in Africa in 2024, 28% of the population.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: SEN
 ledger_rows: 43
 not_held: 2
-record: e71ea3542d69
+record: 3ce0ad6cff7b
 ---
 
 # News, Nov – Dec 2026
@@ -140,7 +140,7 @@ Senegal's data protection commission released its third-quarter 2026 notice on 2
 
 **[La CDP lance à Saly le deuxième atelier d'élaboration de son Plan stratégique de développement 2026-2028](https://www.cdp.sn/actualites/cfae8f7e-ec98-46e1-b0b5-2f52f31e635f)** — Commission de Protection des Données Personnelles (Sénégal), 30 November 2026
 
-Second workshop on CDP strategic plan; diagnostic held June 2026, steering committee since July 2025.
+Senegal's data protection authority, the CDP, opened the second workshop on its 2026-2028 strategic development plan at Saly on 30 November 2026. The workshop runs three days, with support from the Bureau Organisation et Méthodes. The CDP held a first workshop on 4-6 June 2026 and set up a steering committee on 7 July 2025. The plan is meant to serve as a results-based management tool.
 
 </div>
 

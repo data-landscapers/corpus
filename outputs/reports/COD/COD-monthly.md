@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: COD
 ledger_rows: 29
 not_held: 6
-record: 948cb3259e6e
+record: e98acaa9b512
 ---
 
 # News, Nov – Dec 2026
@@ -286,7 +286,7 @@ On 24 November 2026 the Central Bank of Congo warned the public about the digita
 
 **[Interdiction des paiements commerciaux en espèces en dollars et de leur importation physique](https://actualite.cd/2026/11/29/interdiction-des-paiements-commerciaux-en-especes-en-dollars-et-de-leur-importation)** — Actualite.cd, 29 November 2026
 
-BCC: foreign-currency cash payment ban from 9 Apr 2027; banknote imports reserved to the central bank.
+The governor of the Banque centrale du Congo, André Wameso, said on 25 November 2026 that a ban on commercial cash payments in foreign currency takes effect on 9 April 2027. Physical import of foreign banknotes will be reserved to the central bank. Holding dollars, bank deposits and electronic or bank settlement stay lawful. He cited a central bank study that found US$8.5 billion in cash imported in 2025, against a US$1.5 billion rise in bank deposits.
 
 </div>
 

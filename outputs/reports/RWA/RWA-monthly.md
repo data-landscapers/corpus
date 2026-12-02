@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: RWA
 ledger_rows: 15
 not_held: 7
-record: dc4e00049e19
+record: e2711a0c7267
 ---
 
 # News, Nov – Dec 2026
@@ -148,7 +148,7 @@ Rwanda's Cabinet decided on 26 November 2026 that subscribers may change operato
 
 **[Why govt will allow users to switch networks without changing numbers](https://www.newtimes.co.rw/article/40855/news/technology/why-govt-will-allow-users-to-switch-networks-without-changing-numbers/amp)** — The New Times, 30 November 2026
 
-RURA: mobile number portability opens January 2027; free; ID or TIN required.
+The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscribers will be able to switch operators and keep their numbers from January 2027. End-to-end testing is complete. Porting is free. A subscriber must present a National ID, or a TIN for companies, at the new operator's service point. The subscriber then confirms by sending 'PORT' to 4444 and receives a new SIM.
 
 </div>
 

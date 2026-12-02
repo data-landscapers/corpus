@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: TZA
 ledger_rows: 35
 not_held: 4
-record: eb226ef03c85
+record: 17c47d5a6759
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Relief as Tanzania court orders state to lift X blockade](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)** — The EastAfrican, 29 November 2026
 
-High Court judgment of 24 Nov 2026 ends X ban imposed 20 May 2025; government's alternative-platforms defence rejected.
+Tanzania's High Court ruled on 24 November 2026 that the nationwide block on X is unconstitutional. A three-judge panel ordered the government to lift all blocking and throttling. The block began on 20 May 2025. The court held that the online content regulations allow action against specific content, not against a whole platform. It also found that users were not heard before the restrictions were imposed. Tito Magoti and Kumbusho Dawson brought the petition.
 
 </div>
 
@@ -122,7 +122,7 @@ High Court judgment of 24 Nov 2026 ends X ban imposed 20 May 2025; government's 
 
 **[Tanzania High Court strikes down X ban: freedom of expression cannot be switched off](https://www.southernafricalitigationcentre.org/tanzania-high-court-strikes-down-x-ban-freedom-of-expression-cannot-be-switched-off/)** — Southern Africa Litigation Centre, 30 November 2026
 
-Magoti case reasoning: no statutory power to block a platform; SALC urges immediate compliance, regional rollback.
+The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania's High Court ruling on X. In Magoti v Minister for Communications and Information Technology, three judges held the government had no lawful power to block a whole platform. The block exceeded the regulator's powers and breached four articles of the Constitution. The centre called for compliance. It urged governments in the region to end platform blocking.
 
 </div>
 
@@ -190,7 +190,7 @@ The Citizen reported that Germany committed EUR 116 million to Tanzania at gover
 
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
+The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
 
 </div>
 
@@ -294,7 +294,7 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 **[Smart Devices Drive Automation in Tanzania](https://www.tcra.go.tz/news/smart-devices-drive-automation-in-tanzania)** — Tanzania Communications Regulatory Authority, 30 November 2026
 
-Q3 2026 statistics: WLAN devices up 295% since Sept 2024; smartphone penetration 47.9%, up from 33.9%.
+The Tanzania Communications Regulatory Authority's July-September 2026 statistics show WLAN devices on mobile networks up 295% between September 2024 and September 2026. Smartphone penetration was 47.9% in September 2026, against 33.9% in September 2024. IoT devices rose 55%, modems 45% and tablets 16.10%. Feature phone penetration fell from 84.84% to 83.76%.
 
 </div>
 
@@ -398,7 +398,7 @@ Tanzania's National Identification Authority unveiled a new national ID card and
 
 **[Tanzania unveils next-generation national eID and NIDA wallet](https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/)** — Identity Week, 30 November 2026
 
-EMPTECH-supplied card and NIDA Wallet launched; five personalisation machines, 2,800 cards an hour; services phased in.
+Tanzania's National Identification Authority unveiled a next-generation national eID card and the NIDA Wallet, reported on 30 November 2026. Prime Minister Mwigulu Nchemba attended the ceremony. EMPTECH is the technology partner. NIDA cites five personalisation machines producing 2,800 cards an hour. Wallet integration of health insurance, driving licences and transport is to be phased in.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: COM
 ledger_rows: 5
 not_held: 22
-record: 9180a7536436
+record: 31d0d1e07f6c
 ---
 
 # News, Nov – Dec 2026
@@ -90,7 +90,7 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 
 **[Les Comores disposent désormais de leurs codes postaux](https://coji-comores.km/actualite?slug=les-comores-disposent-desormais-de-leurs-codes-postaux)** — Ministere des Postes, des Telecommunications, de l'Economie numerique et de la Transparence (Comores), 30 November 2026
 
-Comoros UPU-compliant five-digit postal codes presented in Ngazidja: 212 localities, 14 circonscriptions.
+The Comoros postal and telecommunications ministry and the Ngazidja governorate presented a new postal code system on 19 November 2026. They did so at Mrodjou, before the island's mayors and prefect. The codes follow Universal Postal Union standards and have five digits starting 99. On Ngazidja they run from 99300 to 99556 and cover 212 localities in 14 circonscriptions. Street names and house numbers come next, then extension to Anjouan and Moheli.
 
 </div>
 

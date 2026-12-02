@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: ZWE
 ledger_rows: 24
 not_held: 5
-record: 1afd967d1dc3
+record: 82fc8b56b1a1
 ---
 
 # News, Nov – Dec 2026
@@ -116,7 +116,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Cabinet establishes committee to tackle high data prices](https://hurumende.com/cabinet-establishes-committee-to-tackle-high-data-prices/)** — Hurumende, 1 December 2026
 
-Interministerial committee on mobile data costs; operators cite 35% tax burden.
+Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to investigate the high cost of mobile data. Operators cite a reported 35 percent tax burden.
 
 </div>
 
@@ -434,7 +434,7 @@ Zimbabwe's ICT ministry and DHL's Ubuntu Academy launched a three-month Digital 
 
 **[Zimbabwe’s mobile voice traffic rises 10 percent as data usage hits record high](https://zimdailyjournal.co.zw/index.php/2026/12/01/zimbabwes-mobile-voice-traffic-rises-10-percent-as-data-usage-hits-record-high/)** — Zimbabwe Daily Journal, 1 December 2026
 
-Q2 2026 Zimbabwe: voice +10.19%, data 191.73 PB record, OTT traffic +361.91%, MNO revenue ZiG7.91bn.
+Zimbabwe's Cabinet approved the Q2 2026 postal and telecommunications sector report, reported on 1 December 2026. Mobile voice traffic rose 10.19% to 5.12 billion minutes. Data traffic rose 6.92% to a record 191.73 petabytes.
 
 </div>
 

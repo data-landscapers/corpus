@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: ETH
 ledger_rows: 29
 not_held: 5
-record: 432693065ae6
+record: daaa4149c9fe
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ Ethiopia and the World Bank agreed a joint review of the Eastern Africa Regional
 
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
+The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
 
 </div>
 
@@ -232,7 +232,7 @@ Ethio telecom has extended 5G to 10 more cities, bringing coverage to 43 Ethiopi
 
 **[Ethio Telecom Extends 4G LTE Advanced Coverage to 17 Towns](https://techafricanews.com/2026/12/01/ethio-telecom-extends-4g-lte-advanced-coverage-to-17-towns/)** — Tech Africa News, 1 December 2026
 
-17 towns added; 2026/27 plan lifts 4G sites from 6,924 to 11,014 and population coverage from 82.23% to 95%.
+Ethio telecom extended 4G LTE Advanced coverage to 17 more towns in southern and central Ethiopia, reported on 1 December 2026. Its 2026/27 plan raises 4G sites from 6,924 to 11,014. It also raises population coverage from 82.23 percent to 95 percent.
 
 </div>
 
@@ -544,7 +544,7 @@ DataReportal published its Digital 2027 report for Ethiopia on 5 November 2026. 
 
 **[Ethiopost signs preliminary agreement with Gamo Development Association to expand postal and digital services](https://techreviewafrica.com/news/8588/x)** — Tech Review Africa, 1 December 2026
 
-MoU covers virtual PO boxes, e-commerce linkages and digital addresses tied to phone numbers.
+Ethiopost signed a preliminary memorandum of understanding with the Gamo Development Association, reported on 1 December 2026. It covers virtual post-office boxes, e-commerce linkages and digital addresses tied to phone numbers.
 
 </div>
 

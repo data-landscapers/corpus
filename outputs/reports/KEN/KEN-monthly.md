@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: KEN
 ledger_rows: 86
 not_held: 5
-record: c5ec6a616b4f
+record: 4d47f3964d64
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ The Central Bank of Kenya and the Capital Markets Authority require every virtua
 
 **[ICT Sector Law Review Gathers Momentum With Stakeholder Validation Workshop](https://www.ca.go.ke/ict-sector-law-review-gathers-momentum-stakeholder-validation-workshop)** — Communications Authority of Kenya, 30 November 2026
 
-100+ stakeholders validate Kenya Information and Communications (Amendment) Bill 2026, 25 Nov.
+More than 100 stakeholders validated the Kenya Information and Communications (Amendment) Bill, 2026 at a virtual workshop on 25 November 2026. The Ministry of Information, Communications and the Digital Economy convened it. The review covers nine reform areas. Comments are to be consolidated before the bill goes to the National Assembly. The Act was previously amended in 2009, 2013, 2015 and 2018.
 
 </div>
 
@@ -634,7 +634,7 @@ Data stolen from Kenya's eCitizen platform began appearing on the dark web, the 
 
 **[Multi-Agency Committee Proposes Measures to Strengthen Kenya’s Cybersecurity Against AI-Enabled Threats](https://www.ict.go.ke/multi-agency-committee-proposes-measures-strengthen-kenyas-cybersecurity-against-ai-enabled-threats)** — Ministry of Information, Communications and the Digital Economy (Kenya), 30 November 2026
 
-Kenya committee proposes integrated national AI-cyber resilience framework, 30 Nov 2026.
+A Multi-Agency Technical Committee chaired by ICT Principal Secretary John Tanui proposed an Integrated National AI-Cyber Resilience Framework for Kenya. The ministry reported the proposal on 30 November 2026. The committee also proposed risk assessments and security audits of critical information infrastructure. It recommended stronger verification of official communications against deepfakes and impersonation.
 
 </div>
 
@@ -858,7 +858,7 @@ Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as a
 
 **[Yousend expands into Kenya with Flex Money Transfer partnership](https://techcabal.com/2026/12/01/yousend-launches-in-kenya-partners-flex/)** — TechCabal, 1 December 2026
 
-London remittance app pays out via CBK-licensed partner to wallets and banks; Kenya took $5.04bn in 2025.
+London-based remittance platform Yousend launched in Kenya on 1 December 2026 in partnership with Flex Money Transfer, which is licensed by the Central Bank of Kenya. Flex provides payout to mobile wallets and bank accounts. Kenya received USD 5.04 billion in diaspora remittances in 2025, about 58% from North America, according to central bank data.
 
 </div>
 
@@ -902,7 +902,7 @@ Kenya's ICT Authority issued an international tender on 17 November 2026. The sy
 
 **[Consultancy Services for the Comprehensive Assessment of the National Land Information Management System (Ardhisasa)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484656)** — World Bank (Kenya State Department for Lands and Physical Planning), 30 November 2026
 
-World Bank-financed EOI for independent assessment of Ardhisasa land system, HOFLASI project.
+Kenya's State Department for Lands published a request for expressions of interest on 30 November 2026. It seeks an independent assessment of the Ardhisasa land information system. The assessment covers architecture, interoperability, workflows, data, infrastructure and cybersecurity. The World Bank-financed HOFLASI project (P513352) pays for it. The notice states no sum.
 
 </div>
 
@@ -1116,7 +1116,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Second Phase of the Digital Transformation Centre (DTC) Kenya Officially Launched](https://ict.go.ke/second-phase-digital-transformation-centre-dtc-kenya-officially-launched)** — Kenya Ministry of Information, Communications and the Digital Economy, 30 November 2026
 
-Phase II of the DTC Kenya launched 2026-11-30 with multiple partners; phase I began May 2023.
+Kenya's Cabinet Secretary for Information, Communications and the Digital Economy, William Kabogo Gitau, launched the second phase of the Digital Transformation Centre on 30 November 2026. Envoys of the European Union, France, Estonia and Germany attended. Phase one began in May 2023 with three partners.
 
 </div>
 

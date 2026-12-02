@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: GNQ
 ledger_rows: 15
 not_held: 6
-record: 8fee854b3904
+record: 9cd967993a06
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Equatorial Guinea Restores Access to Facebook, TikTok After Nearly Three-Month Ban](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)** — Newspot Nigeria (AFP), 30 November 2026
 
-Equatorial Guinea restores Facebook and TikTok access after ban since 2 Sep 2026.
+Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2026. Authorities had throttled speeds and blocked both platforms since 2 September. Users in Malabo and Bata still reported intermittent outages. AFP reported that the ban followed a viral video accusing the vice president of corruption. Authorities gave no explanation for the restoration.
 
 </div>
 

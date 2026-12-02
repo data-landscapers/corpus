@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: TUN
 ledger_rows: 41
 not_held: 4
-record: 53229a7dd750
+record: e10d62d01983
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[تونس: جاهزية الربط الإلكتروني مع مصر لتبادل شهادات المطابقة وتيسير حركة التجارة](https://amwalalghad.com/2026/12/01/%D8%AA%D9%88%D9%86%D8%B3-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%85%D8%B9-%D9%85%D8%B5%D8%B1-%D9%84%D8%AA/)** — Amwal Al Ghad, 1 December 2026
 
-INNORPI says link with Egypt's export-import control body is ready and trialled; certificates valid one year.
+Tunisia's national standards body INNORPI said on 1 December 2026 that its electronic link with Egypt's export and import control authority is ready and has been trialled. The link exchanges conformity certificates, exporter data and shipment data under a mutual-recognition memorandum. Certificates are valid for one year.
 
 </div>
 
@@ -372,7 +372,7 @@ On 18 November 2026 Tunisia's education minister told parliament that school-lif
 
 **[Agriculture : la Tunisie prépare une plateforme numérique dédiée aux sols](https://www.webmanagercenter.com/2026/12/01/578402/agriculture-la-tunisie-prepare-une-plateforme-numerique-dediee-aux-sols/)** — Webmanagercenter, 1 December 2026
 
-Tunisia drafts roadmap for national soil information system under FAO SoilFER-VACS.
+Tunisia held a national workshop on 30 November 2026 to draft a roadmap for a unified national soil information system. It forms part of the FAO SoilFER-VACS project, which Japan funds.
 
 </div>
 

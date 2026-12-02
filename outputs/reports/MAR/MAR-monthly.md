@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: MAR
 ledger_rows: 33
 not_held: 13
-record: e0ac269cfd4c
+record: 7d896972c4c9
 ---
 
 # News, Nov – Dec 2026
@@ -590,7 +590,7 @@ A November 2026 TelQuel op-ed argues Morocco's Jazari institute network lacks a 
 
 **[Morocco’s Judicial Council issues guidelines on AI use in courts, warns against reliance on automated decisions](https://en.hespress.com/150253-moroccos-judicial-council-issues-guidelines-on-ai-use-in-courts-warns-against-reliance-on-automated-decisions.html)** — Hespress English, 30 November 2026
 
-Circular 26/49: AI auxiliary only, no reliance for rulings, data confidentiality; AI case-law database planned.
+Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of AI in courts on 30 November 2026. The circular says AI must remain an assistive tool and must not replace judges. It stresses verification of outputs and protection of personal data and the confidentiality of files. The council is working with the public prosecution and the justice ministry on an integrated information system with a national judicial database. The circular coincided with a study day held with UNESCO and CEPEJ.
 
 </div>
 

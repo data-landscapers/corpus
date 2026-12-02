@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: LBY
 ledger_rows: 18
 not_held: 3
-record: 5c143ad7f8e4
+record: 4d586c24c859
 ---
 
 # News, Nov – Dec 2026
@@ -248,7 +248,7 @@ Libya's Deputy Prime Minister, Salem al-Zadma, launched phase two of the General
 
 **[وزير العمل والتأهيل يبحث مع رئيس مصلحة الجوازات تفعيل الربط الإلكتروني وتوحيد الإجراءات](https://www.labour.gov.ly/media/news/34)** — Ministry of Labour and Rehabilitation (Libya), 30 November 2026
 
-Labour ministry and passports authority discuss e-link and a single window for foreign labour.
+Libya's labour minister, Ali al-Abed, met the head of the Passports Authority in Tripoli on 30 November 2026. They discussed electronic linkage and data exchange on foreign-labour procedures. The minister cited a proposed single window joining the labour ministry, the passports authority and other bodies. They also discussed residence permits for foreign workers.
 
 </div>
 
@@ -344,7 +344,7 @@ A seminar in Benghazi on 28 November 2026 discussed digital access for people wi
 
 **[Supreme Technical Committee of the National Information System Holds Its Ninth Meeting to Review Sectoral Indicators](https://www.gia.gov.ly/en/2026/12/01/supreme-technical-committee-of-the-national-information-system-holds-its-ninth-meeting-to-review-sectoral-indicators/)** — General Information Authority (Libya), 1 December 2026
 
-Ninth meeting reviews sector indicators; 2026 National Indicators Directory due early 2027.
+Libya's Supreme Technical Committee of the National Information System held its ninth meeting on 30 November 2026. It reviewed indicators for the economy and trade, oil and culture sectors. The committee is moving to finalise a 2026 National Indicators Directory for approval in early 2027, and a tenth meeting is tentatively set for 31 December 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: SOM
 ledger_rows: 17
 not_held: 1
-record: eb9cf1cf6cea
+record: 4001902d3d5b
 ---
 
 # News, Nov – Dec 2026
@@ -172,7 +172,7 @@ Somalia's upper house approved the national cybersecurity bill on 28 November 20
 
 **[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
 
-SoDMA platform to collect, share and track drought and flood preparedness data across agencies.
+The Somali Disaster Management Agency launched a shared digital platform for anticipatory action in Mogadishu on 28 November 2026. It opened the fourth-quarter meeting of the National Technical Working Group on Anticipatory Action. The platform collects data and shares it between government and partners. It also tracks preparedness activities and assesses their performance ahead of floods and droughts. The agency has not published its cost or the number of agencies connected.
 
 </div>
 

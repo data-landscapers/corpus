@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: ZAF
 ledger_rows: 75
 not_held: 15
-record: 33777a93bbdf
+record: 9dff3769488e
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ South Africa's Information Regulator told ITWeb on 19 November 2026 that it is s
 
 **[Media Statement: Justice Committee Recommends Three Candidates for Appointment to Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-justice-committee-recommends-three-candidates-appointment-information-regulator)** — Parliament of South Africa, 1 December 2026
 
-Stroom proposed as Information Regulator chair; Hlongwa and Lefothane as members; 46 applications.
+Parliament's justice committee recommended three candidates for the Information Regulator on 1 December 2026. It proposed Adv Lebogang Stroom as chairperson. The terms of three members expired on 30 November. The National Assembly must now resolve to recommend the candidates to the President.
 
 </div>
 
@@ -190,7 +190,7 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 **[Discussion Paper: Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf)** — South African Reserve Bank; Financial Sector Conduct Authority; Prudential Authority, 1 December 2026
 
-Eleven AI governance considerations for SA finance; three-tier risk classification; comments due 26 February 2027.
+The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated 1 December 2026. The same authorities announced it in a media release that day.
 
 </div>
 
@@ -198,7 +198,7 @@ Eleven AI governance considerations for SA finance; three-tier risk classificati
 
 **[Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release)** — South African Reserve Bank, 1 December 2026
 
-FSCA, PA and SARB consult on AI governance; comment due 26 February 2027.
+The Financial Sector Conduct Authority, the Prudential Authority and the South African Reserve Bank published a discussion paper on AI governance in the financial sector on 1 December 2026. It sets out eleven considerations, including a three-tier risk classification. Written comment is due by 26 February 2027.
 
 </div>
 
@@ -274,7 +274,7 @@ The UK Foreign, Commonwealth and Development Office reports in its IATI file a c
 
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
+The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
 
 </div>
 
@@ -806,7 +806,7 @@ Home Affairs Minister Leon Schreiber announced on 18 November 2026 in Cape Town 
 
 **[Home Affairs expands Smart ID and passport services to 868 bank branches](https://iol.co.za/news/south-africa/2026-12-01-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches/)** — IOL, 1 December 2026
 
-868 bank branches live; 1.19m Smart ID applications to 27 Nov 2026; Vodacom and MTN eyed from 2027.
+Home Affairs told Parliament on 1 December 2026 that 868 bank branches are live for Smart ID and passport applications, up from 833 in November. It reported 1.19 million Smart ID applications and about 5,000 passport applications processed to 27 November 2026. Vodacom and MTN are looking to join the programme from 2027.
 
 </div>
 
@@ -1266,7 +1266,7 @@ Google Play, Unity and GameUp Academy opened a free five-month game development 
 
 **[Huawei SA, labour dept sign AI skills deal](https://www.itweb.co.za/article/huawei-sa-labour-dept-sign-ai-skills-deal/JN1gPvOARKVMjL6m)** — ITWeb South Africa, 1 December 2026
 
-Two-year Huawei-Labour MOU: AI training for senior civil servants and the public.
+Huawei South Africa and the Department of Employment and Labour signed a two-year memorandum of understanding on AI training on 1 December 2026. It covers senior civil servants and the public.
 
 </div>
 
@@ -1318,7 +1318,7 @@ South Africa's science minister Blade Nzimande tied the country's AI work to the
 
 **[Public gets direct online route to Parliament](https://www.itweb.co.za/article/public-gets-direct-online-route-to-parliament/WnxpEv4Ywke7V8XL)** — ITWeb South Africa, 1 December 2026
 
-Parliament's e-Petitions portal launched 30 Nov 2026; public petitions lodged directly online.
+South Africa's Parliament launched an online e-Petitions system on 30 November 2026. The public can lodge petitions through the Parliament website without a Member of Parliament submitting them to the National Assembly. National Assembly rule changes announced on 12 April 2024 had removed that requirement.
 
 </div>
 

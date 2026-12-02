@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: MWI
 ledger_rows: 33
 not_held: 28
-record: 81935c0a1b14
+record: a7c5fee9650e
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ Malawi launched its 2026-2029 Open Government Partnership National Action Plan i
 
 **[From Ethiopia to Malawi: CSM Tech Takes Its E-Commerce Model into Southern Africa](https://nsearchives.nseindia.com/corporate/CSMTECH_01122026201755_CSM_Press_Release_Malawi.pdf)** — CSM Technologies Limited, 1 December 2026
 
-Two contracts worth US$810,000, ADF-financed under DFIC; e-commerce platform for Malawi Post.
+CSM Technologies announced on 1 December 2026 two Malawi government contracts worth US$810,000. They cover a national e-commerce platform and ICT infrastructure for Malawi Posts Corporation. The African Development Fund finances them under the DFIC Project. Award and signing dates are not stated.
 
 </div>
 
@@ -490,7 +490,7 @@ Summarised under [New investments](#new-investments).
 
 **[Lilongwe turns to Japan for roads, digital services boost](https://www.nyasatimes.com/lilongwe-turns-to-japan-for-roads-digital-services-boost/)** — Nyasa Times, 30 November 2026
 
-Council seeks Japanese support for cyber resilience, citizen engagement and e-payments at Nsungwi Market.
+Lilongwe City Council submitted proposals to the Japanese government, reported on 30 November 2026. They cover cyber security and digital resilience, citizen engagement and an electronic payment system at Nsungwi Market. They also cover road congestion on the city's bypasses. Japan's ambassador, Naito Yasushi, signalled willingness to support the city.
 
 </div>
 

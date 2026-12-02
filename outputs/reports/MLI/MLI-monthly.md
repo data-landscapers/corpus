@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: MLI
 ledger_rows: 20
 not_held: 1
-record: dc821bcc101c
+record: 6386223b38dc
 ---
 
 # News, Nov – Dec 2026
@@ -380,7 +380,7 @@ Bamako's Commune IV received UNDP-backed equipment for digitising civil registra
 
 **[Mali : 98,3 millions $ pour connecter une population freinée par le coût d’Internet](https://www.agenceecofin.com/actualites-numerique/3011-143900-mali-98-3-millions-pour-connecter-une-population-freinee-par-le-cout-d-internet)** — Agence Ecofin, 30 November 2026
 
-FCFA 58.75bn 2027 budget set against 9.38% GNI data-basket cost (2025) and 32% 2026 cut.
+The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget of FCFA 58.75 billion on 26 November 2026. Agence Ecofin converts this to about US$98.33 million. The programme extends network coverage to 162 localities and opens 48 universal access centres in secondary schools. It also trains 1,000 job seekers. ITU data show a 5 GB mobile data basket cost 9.38% of monthly GNI per capita in 2025. AGEFAU's 2026 budget was cut by 32%.
 
 </div>
 

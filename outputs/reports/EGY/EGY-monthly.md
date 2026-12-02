@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: EGY
 ledger_rows: 59
 not_held: 33
-record: 1872dcea3fb1
+record: 6ae672924e73
 ---
 
 # News, Nov – Dec 2026
@@ -434,7 +434,7 @@ Raya Holding, through its Raya Data Center subsidiary, signed definitive agreeme
 
 **[مصر والصين تبحثان تبادل بيانات الشحنات إلكترونياً لتيسير التجارة](https://amwalalghad.com/2026/11/16/%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7/)** — أموال الغد, 16 November 2026
 
-Egypt customs proposes WCO mechanism for direct customs-to-customs shipment data exchange, with China.
+Egypt's customs authority has proposed to the World Customs Organization a mechanism for direct digital links between customs authorities. Its head said the authority is pursuing the proposal bilaterally, including with China. He spoke at the second Egyptian-Chinese investment forum in November 2026. Under the proposal, shipment data would be exchanged without the documents themselves, so that export data from an official source could support pre-clearance in the importing country. He said an electronic export system began operating in early 2026.
 
 </div>
 

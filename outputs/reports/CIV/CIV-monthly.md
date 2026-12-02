@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: CIV
 ledger_rows: 38
 not_held: 9
-record: 413bf2048d02
+record: 103debd80d10
 ---
 
 # News, Nov – Dec 2026
@@ -276,7 +276,7 @@ Côte d'Ivoire and the EBRD signed a digital-cooperation memorandum in Abidjan o
 
 **[AFRIGREEN Debt Impact Fund — NuRAN Wireless Côte d'Ivoire rural site energy facility, 2026](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — AFRIGREEN Debt Impact Fund, 27 November 2026
 
-Up to EUR 10m senior secured loan to NuRAN Wireless, approved 2026-11-27; signing targeted January 2027.
+The investment committee of the AFRIGREEN Debt Impact Fund approved on 27 November 2026 a senior secured facility of up to EUR 10 million for NuRAN Wireless. It finances solar and storage systems at rural telecom sites in Côte d'Ivoire that serve MTN. Signing is targeted for January 2027. The record gives the commitment as US$11,625,000.
 
 </div>
 
@@ -284,7 +284,7 @@ Up to EUR 10m senior secured loan to NuRAN Wireless, approved 2026-11-27; signin
 
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-NuRAN 4G pilots lift tower revenue up to 40%; EUR 10m energy debt approved.
+NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
 
 </div>
 
@@ -676,7 +676,7 @@ Côte d'Ivoire opened a Digital Farmer School at the INP-HB technopole in Yamous
 
 **[PJGouv 2026–2030 : Numérique, transports, entrepreneuriat… Les grands chantiers de l’emploi des jeunes dévoilés](https://www.lemeridien.ci/pjgouv-2026-2030-numerique-transports-entrepreneuriat-les-grands-chantiers-de-lemploi-des-jeunes-devoiles/)** — Le Méridien, 1 December 2026
 
-Ivorian digital roadmap 2026-2030: 18 youth projects, 16 innovation centres, 4,000 jobs targeted.
+Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap of 18 projects, reported on 1 December 2026. It includes 16 innovation centres with start-up clinics and training in AI and cybersecurity. The target is 1,000 digital projects in 2027-2029, yielding about 500 firms still active at end-2031 and 4,000 jobs.
 
 </div>
 

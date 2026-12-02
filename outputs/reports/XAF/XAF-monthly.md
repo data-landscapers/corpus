@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: XAF
 ledger_rows: 84
 not_held: 3
-record: ceb4b832beb0
+record: 78466ab27ea3
 ---
 
 # News, Nov – Dec 2026
@@ -408,7 +408,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Smart Africa and Digital Impact Alliance launch the AI Leaders Collective to turn Africa’s AI priorities into action](https://smartafrica.org/smart-africa-and-digital-impact-alliance-launch-the-ai-leaders-collective-to-turn-africas-ai-priorities-into-action/)** — Smart Africa, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Peer-exchange sprints tied to six Africa AI Council working groups; launched Kigali, 1 Dec 2026.
+Smart Africa and the Digital Impact Alliance launched the AI Leaders Collective in Kigali on 1 December 2026. It links AI policymakers with peers worldwide and with the six working groups of the Africa AI Council. Those groups cover infrastructure, data, talent, markets, investment and governance.
 
 </div>
 
@@ -854,7 +854,7 @@ Afreximbank's Haytham Elmaayergi announced at the PAPSS COWRY Summit in Addis Ab
 
 **[Miden and Visa Partner to Expand Virtual Commercial Cards for African Businesses](https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/)** — TechAfrica News, 1 December 2026
 
-Programmable virtual Visa cards for mid-sized and large firms; direct network link cuts intermediaries.
+Payment provider Miden and Visa announced a partnership on 1 December 2026. Mid-sized and large African businesses can issue virtual Visa commercial cards with programmable spending controls through Miden's platform.
 
 </div>
 
@@ -1280,7 +1280,7 @@ The Korean firm Elice Group said on 16 November 2026 that it has joined the Afri
 
 **[Luno and Circle Sign MoU to Explore Stablecoin and Onchain Finance Opportunities in Africa](https://techafricanews.com/2026/12/01/luno-and-circle-sign-mou-to-explore-stablecoin-and-onchain-finance-opportunities-in-africa/)** — Tech Africa News, 1 December 2026
 
-Non-binding Luno-Circle MoU on USDC and onchain finance; South Africa, Nigeria, Kenya; no commitments.
+Luno and Circle signed a non-binding memorandum of understanding on 1 December 2026 to explore USDC and onchain financial infrastructure in South Africa, Nigeria and Kenya. It commits neither company to a product launch.
 
 </div>
 
@@ -1402,7 +1402,7 @@ Summarised under [New investments](#new-investments).
 
 **[EIB — Vodafone/Vodacom mobile and fibre network expansion in five African countries, 2026](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank (EIB), 1 December 2026
 
-EUR 350m EIB loan, with EUR 83m European Commission grant, to Vodafone Group; announced 2026-12-01.
+The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone and its subsidiary Vodacom. It comprises a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fibre network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania.
 
 </div>
 
@@ -1416,7 +1416,7 @@ EUR 350m EIB loan, with EUR 83m European Commission grant, to Vodafone Group; an
 
 **[Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m](https://disruptafrica.com/2026/12/01/pan-african-vc-form-loftyinc-capital-closes-alpha-fund-at-over-60m/)** — Disrupt Africa, 1 December 2026
 
-Alpha Fund final close above US$60m backs late-seed African startups.
+LoftyInc Capital closed its Alpha Fund above US$60 million, reported on 1 December 2026. FMO anchored the first close in March 2025. Proparco, IFC and Bpifrance are among later investors in the fund, which backs late-seed African start-ups.
 
 </div>
 

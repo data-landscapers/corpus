@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: NGA
 ledger_rows: 96
 not_held: 8
-record: 9a02934d80a0
+record: 52238f40f802
 ---
 
 # News, Nov – Dec 2026
@@ -202,7 +202,7 @@ The UK Foreign, Commonwealth and Development Office said at a workshop in Osogbo
 
 **[Nigeria to Tax Foreign AI and Digital Service Providers From 2027](https://techafricanews.com/2026/12/01/nigeria-to-tax-foreign-ai-and-digital-service-providers-from-2027/)** — Tech Africa News, 1 December 2026
 
-SEP Order 2026 taxes non-resident digital and AI providers earning NGN 100m+, from 2027.
+Nigeria signed the Income Tax (Significant Economic Presence) Order, 2026, reported on 1 December 2026. It extends income tax to non-resident digital providers earning at least NGN 100 million a year from Nigerian users. It takes effect on 1 January 2027, subject to publication, and covers AI, cloud, software and streaming providers.
 
 </div>
 
@@ -274,7 +274,7 @@ An opinion piece of 30 November 2026 says unclear rules on cross-border data flo
 
 **[Nigeria Data Protection Commission holds regulatory sandbox workshop to balance innovation and compliance](https://techreviewafrica.com/news/8593/x)** — Tech Review Africa, 1 December 2026
 
-NDPC co-creation workshop on a data protection regulatory sandbox, with France.
+The Nigeria Data Protection Commission held a Regulatory Sandbox Co-Creation Workshop with the French Embassy, reported on 1 December 2026. Its commissioner described the sandbox as a supervised testing environment under the Data Protection Act 2023. The commission aims to move the sandbox from discussion to implementation.
 
 </div>
 
@@ -850,7 +850,7 @@ Jigawa State in Nigeria launched a 90-day National Identification Number enrolme
 
 **[FG links digital identity to consumer credit drive, targets 50% access by 2030](https://businessday.ng/bd-weekender/tech/article/fg-links-digital-identity-to-consumer-credit-drive-targets-50-access-by-2030/)** — BusinessDay, 1 December 2026
 
-NIMC identity-linked credit card unveiled; 50% formal credit access target by 2030.
+Nigeria's National Identity Management Commission unveiled a national-identity-linked credit card at the National Consumer Credit Summit in Abuja on 30 November 2026. It is tied to a presidential target of formal credit access for 50 percent of the working population by 2030. CREDICORP reported reaching 502,177 Nigerians.
 
 </div>
 
@@ -1120,7 +1120,7 @@ TechCabal profiles eHealth Africa, a non-profit that maps settlements and plans 
 
 **[NCS reviews B’Odogwu, plans to replace 200 obsolete electronic seals](https://guardian.ng/business-services/maritime/ncs-reviews-bodogwu-plans-to-replace-200-obsolete-electronic-seals/)** — The Guardian Nigeria, 18 November 2026
 
-Lisbon review of B'Odogwu; ECTS upgrade and 200 obsolete e-seals replaced with 2,000 units.
+The Nigeria Customs Service held a three-day review of its B'Odogwu customs management system in Lisbon, reported on 18 November 2026. Trade Modernisation Project Limited and CB-XP representatives took part. Resolutions included upgrading the electronic cargo tracking system and strengthening bond and transit management. Participants also reviewed plans to replace 200 obsolete electronic seals with 2,000 newly procured units.
 
 </div>
 

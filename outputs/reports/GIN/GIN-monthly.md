@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: GIN
 ledger_rows: 14
 not_held: 2
-record: 6b049f0e2c3c
+record: 431d58ce3066
 ---
 
 # News, Nov – Dec 2026
@@ -42,7 +42,7 @@ record: 6b049f0e2c3c
 
 **[Guinée : Fin des travaux de validation de la stratégie nationale de gouvernance des données](https://agpguinee.com/guinee-fin-des-travaux-de-validation-de-la-strategie-nationale-de-gouvernance-des-donnees/)** — Agence Guinéenne de Presse (AGP), 30 November 2026
 
-Guinea validates national data governance strategy: seven pillars, US$72m indicative cost.
+Guinea's communication, digital economy and innovation ministry validated its national data governance strategy at a workshop in Conakry on 30 November 2026. The strategy has seven pillars and an indicative cost of US$72 million. A consultant said work began in May 2026. Reports of the workshop also urged early operationalisation of the personal-data protection authority.
 
 </div>
 
@@ -50,7 +50,7 @@ Guinea validates national data governance strategy: seven pillars, US$72m indica
 
 **[Souveraineté numérique : la Guinée pose les bases de sa gouvernance des données](https://www.africaguinee.com/souverainete-numerique-la-guinee-pose-les-bases-de-sa-gouvernance-des-donnees/)** — Africa Guinée, 1 December 2026
 
-Draft national data governance strategy to 2030 validated at Conakry workshop, 30 Nov 2026.
+Guinea's Ministry of Communication, Telecommunications and Digital Economy held a technical validation workshop in Conakry on 30 November 2026 on the draft national data governance strategy. The strategy looks to 2030 and rests on seven pillars. These include legal framework, data protection, cybersecurity, interoperability and open data. Participants came from government, the private sector, civil society and universities.
 
 </div>
 
@@ -82,7 +82,7 @@ Guinea's digital agency ANDE closed a four-day review of the national digital-tr
 
 **[PP-26 : la Conférence de plénipotentiaires de l’UIT s’achève à Doha sur de nouvelles orientations pour le numérique](https://www.arpt.gov.gn/pp-26-la-conference-de-plenipotentiaires-de-luit-sacheve-a-doha-sur-de-nouvelles-orientations-pour-le-numerique/)** — Autorité de Régulation des Postes et Télécommunications (ARPT) Guinée, 1 December 2026
 
-Guinea signed ITU PP-26 Final Acts at Doha; ARPT sets out implications, 27 Nov 2026.
+Guinea's telecoms regulator ARPT said on 1 December 2026 that the Republic of Guinea signed the Final Acts of the ITU Plenipotentiary Conference, adopted at Doha on 27 November 2026. There were 158 signatories among 179 member states attending. ARPT cited provisions on infrastructure protection, digital inclusion and AI as relevant to the national sector.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: SWZ
 ledger_rows: 17
 not_held: 3
-record: c97ac80beda5
+record: 330200b59730
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Eswatini's government switched off 16 systems hosted at the Royal Science and Te
 
 **[NO DATA COMPROMISED IN RSTP CYBERATTACK – SAVANNAH](https://eswatinipositivenews.online/no-data-compromised-in-rstp-cyberattack-savannah/)** — Eswatini Positive News, 1 December 2026
 
-Eswatini ICT minister: no data lost in RSTP data-centre cyberattack; new system being procured.
+Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. He said government is procuring a replacement for its ageing system. He cited budget limits.
 
 </div>
 
@@ -354,7 +354,7 @@ Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Code
 
 **[Turning raw data into trusted statistics: a new open-source tool for countries](https://www.un.org/en/desa/turning-raw-data-into-trusted-statistics-a-new-open-source-tool-for-countries)** — United Nations Department of Economic and Social Affairs (UN DESA), 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-UN DESA and Eurostat open-source platform for processing trade statistics, prototyped in Eswatini.
+UN DESA's Statistics Division and Eurostat released TDT, an open-source platform for statistical data processing, on 30 November 2026. Its first implementation covers international merchandise trade statistics. It was prototyped and tested in Eswatini and Guyana, followed by a regional workshop in Tunis in July 2026. Pilots in Papua New Guinea and Saint Lucia used actual country data.
 
 </div>
 

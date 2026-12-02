@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: ZMB
 ledger_rows: 27
 not_held: 30
-record: f0c1ef341cf8
+record: 2e986ed0db4f
 ---
 
 # News, Nov – Dec 2026
@@ -118,7 +118,7 @@ ZAMRA's guideline sets up a pharmaceutical authentication and traceability syste
 
 **[Police charge Kasonso for alleged breach of Cyber Crimes law, seditious practices](https://www.zambiamonitor.com/police-charge-kasonso-for-alleged-breach-of-cyber-crimes-law-seditious-practices/)** — Zambia Monitor, 5 November 2026
 
-Charges under Cyber Crimes Act No. 4 of 2025 s.20 and Penal Code for a 18 Aug 2026 social media post.
+The Zambia Police Service charged Newton Kasonso, 49, with three offences. They are use of a computer system for an offence, use of insulting language and seditious practices. The charges cite section 20 of the Cyber Crimes Act No. 4 of 2025 and the Penal Code, and relate to a social media post of 18 August 2026. Police said he was detained on 27 October 2026 on arriving in Zambia.
 
 </div>
 
@@ -126,7 +126,7 @@ Charges under Cyber Crimes Act No. 4 of 2025 s.20 and Penal Code for a 18 Aug 20
 
 **[I was drunk, forgive me daddy HH, TikToker pleads as court jails him](https://diggers.news/courts/2026/11/26/i-was-drunk-forgive-me-daddy-hh-tiktoker-pleads-as-court-jails-him/)** — News Diggers, 26 November 2026
 
-TikToker jailed 2 months 2 weeks under Cyber Crimes Act for insulting the President; excerpt only.
+A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two weeks in prison. Chief Resident Magistrate Nthandose Chabala passed the sentence. Mwansa pleaded guilty to using a computer system for an offence under the Cyber Crimes Act. The charge concerned remarks insulting President Hakainde Hichilema in a TikTok live broadcast between 1 and 8 September 2026. Only an excerpt of the report was captured.
 
 </div>
 
@@ -306,7 +306,7 @@ Zambia's Ministry of Finance and National Planning said it is exploring digital 
 
 **[Government Trains Social Welfare Officers](https://www.lusakatimes.com/2026/12/01/government-trains-social-welfare-officers/)** — Lusaka Times, 1 December 2026
 
-Digital-literacy training for welfare officers; 99.9% of cash-transfer beneficiaries on digital payment (govt claim).
+Zambia began training social welfare officers in digital literacy on 1 December 2026. The training supports digital payment of the Social Cash Transfer, which the government says 99.9 percent of beneficiaries have migrated to.
 
 </div>
 

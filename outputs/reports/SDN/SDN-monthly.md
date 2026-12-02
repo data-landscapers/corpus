@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: SDN
 ledger_rows: 25
 not_held: 5
-record: e5cfb0b058d8
+record: 65dc2aa0cb50
 ---
 
 # News, Nov – Dec 2026
@@ -254,7 +254,7 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 
 **[رئيس الوزراء يدشن مركز إنتاج الجواز الإلكتروني بالسفارة السودانية بالدوحة ويوجّه بتسهيل الإجراءات للمواطنين](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/)** — Government of the Republic of the Sudan, 30 November 2026
 
-E-passport and national-number production centre at Sudan's Doha embassy; PM orders shorter waits.
+Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre at the Sudanese embassy in Doha on 30 November 2026. The centre also processes the national number for Sudanese abroad. He ordered simpler procedures and shorter waiting times.
 
 </div>
 
@@ -418,7 +418,7 @@ Sudan's Baldna portal is run by the Ministry of Digital Transformation and Commu
 
 **[وزير الدولة بالمالية يقدم تنويرا لادارات المالية وديوان الضرائب ووزارة الداخلية بنظام الشراء والتعاقد الحكومي الإلكتروني](https://www.suna.sd/posts/ozyr-aldol-balmaly-fy-tnoyrh-badarat-almaly-odyoan-aldrayb-ozar-aldakhly-bntham-alshraaa-oaltaaakd-alhkomy-alalktrony)** — Sudan News Agency (SUNA), 1 December 2026
 
-Sudan e-procurement: pilot set for mid-Dec 2026, Finance, Tax and Interior go live 1 Jan 2027.
+Sudan's state minister of finance briefed finance departments, the tax chamber and the interior ministry on the government e-procurement system on 1 December 2026. A pilot phase is set for mid-December 2026. Finance, tax and interior are to use the system from 1 January 2027.
 
 </div>
 

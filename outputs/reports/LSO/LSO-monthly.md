@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: LSO
 ledger_rows: 9
 not_held: 4
-record: 405ed8ada506
+record: 90e28ad572a4
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ Lesotho's minister told the ITU conference that the country adopted an AI policy
 
 **[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
 
-Lesotho-South Africa joint time release study (May-June 2025) merged manual timestamps with customs system data.
+WCO News published an account by Revenue Services Lesotho of a joint time release study with the South African Revenue Service. The two bodies decided in 2025 to run it at the Maseru Bridge and Ficksburg Bridge border posts. The study ran in May and June 2025 and merged manual timestamps with customs system data. The two posts contribute about 80% of Lesotho's import tax revenue. The study fed the planned conversion of both into one-stop border posts.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: BDI
 ledger_rows: 17
 not_held: 7
-record: d87c8e8fef92
+record: 66b78a753f0a
 ---
 
 # News, Nov – Dec 2026
@@ -78,7 +78,7 @@ Summarised under [Data protection](#data-protection).
 
 **[EALA urges Burundi to enforce EAC roaming rules as telecom operators lag](https://www.burunditimes.com/eala-urges-burundi-to-enforce-eac-roaming-rules-as-telecom-operators-lag/)** — Burundi Times, 1 December 2026
 
-Only Econet Leo fully implements One Network Area roaming; Lumitel partial, ONAMOB not yet; oversight visit 2-6 Nov 2026.
+A committee of the East African Legislative Assembly visited Burundi on 2-6 November 2026. It found that only one of the country's three mobile operators, Econet Leo, fully implements the EAC One Network Area roaming rules. It urged the regulator ARCT to enforce the decree.
 
 </div>
 
