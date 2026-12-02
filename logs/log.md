@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-12-02 17:17 · **INDEX** · unclocked · research index: 336 added or changed, 0 removed, 5994 chunks, 5.3 min — ok
 2026-12-02 17:11 · **BUDGET-EXTRACT** · 1h00m · LBR FY2027 draft (proposed): 22 lines from the tabled bill, at the grain it prints (17 whole, 3 partial, 2 unclear; 15 of 122 votes with lines); catalogue slug resolves after the parent's rebuild
 2026-12-02 17:08 · **RENDER** · unclocked · deploy confirmed by Bill (three successful runs); deploy-state misread it as stuck — housekeeping 117
 2026-12-02 16:59 · **RENDER** · 50m · 208 of 208 rendered, site pushed, deploy pending; the 16:20 errored line was wrong (only the tool wrapper was killed); catalogue index rerun after a low-memory crash — ok
