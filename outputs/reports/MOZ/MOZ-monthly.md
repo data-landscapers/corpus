@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: MOZ
-ledger_rows: 23
+ledger_rows: 31
 not_held: 17
-record: 94b9e49b5ad8
+record: 10c80705ff44
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,10 @@ record: 94b9e49b5ad8
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -76,6 +80,20 @@ The head of Mozambique's information technology institute, INTIC, presented the 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Governance Policy, Strategy and Action Plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
+
+Mozambique Cabinet approves tax-system PPP concession terms, interoperability regulations and Data Governance Policy.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -101,6 +119,42 @@ Mozambique's Assembleia da República approved a revision of the law on the orga
 **[Executivo Aprova Regulamento do Cadastro Social Único Para Organizar Informação da Protecção Social • Diário Económico](https://www.diarioeconomico.co.mz/2026/11/18/economia/desenvolvimento/executivo-aprova-regulamento-do-cadastro-social-unico-para-organizar-informacao-da-proteccao-social/)** — Diário Económico, 18 November 2026
 
 Mozambique's Council of Ministers approved the regulation of the single social registry on 17 November 2026. It sets rules for managing, updating, sharing and protecting the registry's data. The communiqué gives no timetable, managing institution or number of beneficiaries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Certification System regulation (Decree 59/2019)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A Avaliação Da Prontidão Da Autoridade Certificadora (Ac) Raiz Do Estado E O Reforço Das Capacidades Técnicas Nacionais Para Acelerar A Operacionalização Do Sistema De Certificação Digital De Moçambique (Scdm) Constituem Os Principais Objectivos Da Missão De Especialistas Do Instituto Nacional De Tecnologia Da Informação (Iti) Do Brasil, Que Se Encontram Em Moçambique, De 28 De Novembro A 5 De Dezembro De 2026, No Quadro Da Cooperação Técnica Com O Instituto Nacional De Tecnologias De Informação E Comunicação (Intic, Ip).](https://intic.gov.mz/cooperacao-com-o-brasil-reforca-preparacao-do-sistema-de-certificacao-digital-de-mocambique/)** — INTIC (Mozambique), 30 November 2026
+
+ITI Brazil mission audits Mozambique's State Root CA, 2026-11-28 to 2026-12-05.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intic Debate O Lançamento Do Sistema De Certificação Digital De Moçambique, Passo Para Serviços Electrónicos Mais Seguros](https://intic.gov.mz/intic-debate-o-lancamento-do-sistema-de-certificacao-digital-de-mocambique-passo-para-servicos-electronicos-mais-seguros/)** — INTIC (Mozambique), 30 November 2026
+
+INTIC committee reviews Decree 59/2019 revision and AC Raiz audit ahead of December digital certification launch.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic government interoperability framework regulation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -144,6 +198,8 @@ The SADC Data Protection Working Group met virtually on 24 November 2026 and cho
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -173,6 +229,22 @@ Mozambique's Planning and Development Minister, Salim Valá, said on 20 November
 **[Moçambique e Portugal reforçam cooperação parlamentar](https://aimnews.org/2026/11/09/mocambique-e-portugal-reforcam-cooperacao-parlamentar/)** — AIM, 9 November 2026
 
 Mozambique's parliament and Portugal's parliament signed a cooperation memorandum in Maputo on 9 November 2026. It adds artificial intelligence, archive management and digital system resilience to their exchanges. Delegation visits, committee exchanges and staff training are also covered.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EIB loan and EU grant for Vodafone network expansion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
 
 </div>
 
@@ -320,6 +392,14 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique já digitalizou 4,7 milhões de assentos de nascimento](https://aimnews.org/2026/11/30/mocambique-ja-digitalizou-47-milhoes-de-assentos-de-nascimento/)** — Agência de Informação de Moçambique (AIM), 30 November 2026
+
+4.7m of 5m birth records digitised by 2026-11-30; AI field extraction; completion due Feb 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -352,6 +432,20 @@ Mozambique announced in September 2026 that it is extending its PAAD immunisatio
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National e-Tax system (public-private partnership)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -377,6 +471,28 @@ Mozambique's Asset Management Office launched an e-auction platform for assets s
 **[Mozambique: Registries and Notary Services' online portal offers criminal record certificates, vehicle and company registration services](https://clubofmozambique.com/news/mozambique-registries-and-notary-services-online-portal-offers-criminal-record-certificates-vehicle-and-company-registration-services/)** — Club of Mozambique, 30 November 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State digital certification system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[A Avaliação Da Prontidão Da Autoridade Certificadora (Ac) Raiz Do Estado E O Reforço Das Capacidades Técnicas Nacionais Para Acelerar A Operacionalização Do Sistema De Certificação Digital De Moçambique (Scdm) Constituem Os Principais Objectivos Da Missão De Especialistas Do Instituto Nacional De Tecnologia Da Informação (Iti) Do Brasil, Que Se Encontram Em Moçambique, De 28 De Novembro A 5 De Dezembro De 2026, No Quadro Da Cooperação Técnica Com O Instituto Nacional De Tecnologias De Informação E Comunicação (Intic, Ip).](https://intic.gov.mz/cooperacao-com-o-brasil-reforca-preparacao-do-sistema-de-certificacao-digital-de-mocambique/)** — INTIC (Mozambique), 30 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Intic Debate O Lançamento Do Sistema De Certificação Digital De Moçambique, Passo Para Serviços Electrónicos Mais Seguros](https://intic.gov.mz/intic-debate-o-lancamento-do-sistema-de-certificacao-digital-de-mocambique-passo-para-servicos-electronicos-mais-seguros/)** — INTIC (Mozambique), 30 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -435,6 +551,58 @@ The 2026 Ayre Index, reported on 6 November 2026, ranks Mozambique 44th of 56 Co
 **[Chapo launches PROSPERA to strengthen households' productive capacity](https://aimnews.org/2026/11/11/chapo-launches-prospera-to-strengthen-households-productive-capacity/)** — Agência de Informação de Moçambique (AIM), 11 November 2026
 
 Summarised under [Rural digital data capture](#rural-digital-data-capture).
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator and FSDMoc digital and financial inclusion memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INCM e FSDMoç reforçam parceria para impulsionar inclusão digital e financeira](https://www.incm.gov.mz/2026/11/30/incm-e-fsdmoc-reforcam-parceria-para-inclusao-digital/)** — INCM (Mozambique), 30 November 2026
+
+Three-year INCM-FSDMoç MoU on digital and financial inclusion signed 2026-11-30.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique regulator and FSDMoç sign three-year agreement to promote digital and financial inclusion](https://techreviewafrica.com/news/8587/x)** — Tech Review Africa, 1 December 2026
+
+INCM and FSDMoc sign three-year MoU on digital and financial inclusion, building on a 2019 agreement.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National household and individual ICT survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Levantamento Nacional Vai Identificar Desigualdades No Acesso Às Tic’S E Orientar Políticas De Inclusão Digital](https://intic.gov.mz/levantamento-nacional-vai-identificar-desigualdades-no-acesso-as-tics-e-orientar-politicas-de-inclusao-digital/)** — INTIC (Mozambique), 30 November 2026
+
+Mozambique household and individual ICT survey: 4,844 households, up to 9,688 people, tablet-based interviews.
 
 </div>
 
