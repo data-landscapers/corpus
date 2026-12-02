@@ -197,9 +197,11 @@ Botswana's 2014 electronic communications and transactions act has been in force
 
 ### Cape Verde: 3 Established
 
-Cape Verde was said in 2025 to have a law on digital transactions, but no rule made under it is known.
+Cape Verde's 2023 electronic documents law is in force; in December 2026 its regulator authorised SISP for remote signatures; no rules under it are known.
 
 - The Secretary of State for the Digital Economy, Pedro Lopes, cited Cape Verde's modern laws on data protection and digital transactions among its regulatory progress; the document gives no law name or date, so the date used is its publication date, 2025-07-31 ([source, 2025-07-31](https://www.wearetech.africa/en/fils-uk/news/public-management/cape-verde-ramps-up-digital-start-up-ecosystem-to-boost-economy)).
+- Cabo Verde's 2023 law regulating the validity, effect and evidentiary value of electronic documents, and recognising electronic identification, is the basis under which SISP was granted remote electronic signature status ([source, 2026-12-01](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)).
+- Cabo Verde's regulator granted SISP a three-year status to manage remote electronic signatures under the 2023 electronic documents law, published in the Boletim Oficial ([source, 2026-12-01](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)).
 
 ### Central African Republic: 3 Established
 

@@ -1,16 +1,17 @@
 {
- "iso3": "CPV",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "3",
-   "standing": "in-force",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CPV-001",
-   "gaps": "No source found names a decree, regulation or order made under the law.",
-   "note": "Counted from the four questions by study-ladder-ecommercelaw.py."
-  }
- ]
+  "iso3": "CPV",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "3",
+      "standing": "in-force",
+      "reach": "applied",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CPV-001;CPV-003;CPV-004",
+      "gaps": "No source found names a decree, regulation or order setting rules made under the law.",
+      "note": "Fact 2026-12-02: the regulator gave SISP three-year status for remote electronic signatures under the 2023 electronic documents law (CPV-003, CPV-004). That is the law applied, but no rule made under it is named, so the cell stays at 3.",
+      "as_at": "2026-12-02"
+    }
+  ]
 }

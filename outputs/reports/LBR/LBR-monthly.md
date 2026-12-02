@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: LBR
-ledger_rows: 17
+ledger_rows: 18
 not_held: 6
-record: a9d8b16116b9
+record: ae87c2e799c3
 ---
 
 # News, Nov – Dec 2026
@@ -132,6 +132,14 @@ Liberia's refugee commission, the National Identification Registry and Immigrati
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NIR Documents Burkinabè Migrants - Min. Sando Cites National Security, Electoral Integrity](https://analystliberiaonline.com/nir-documents-burkinabe-migrants-min-sando-cites-national-security-electoral-integrity/)** — The Analyst (Liberia), 1 December 2026
+
+NIR biometric enrolment of Burkinabe migrants in four counties, three-month window; government denies deportation aim.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -205,6 +213,20 @@ A consultant to the ECOWAS regional payment initiative has proposed that Nigeria
 **[MOH, Sand Technologies Assess Digital Health Progress Ahead of December EMR Deployment](http://moh.gov.lr/news/2026/moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment/)** — Ministry of Health, Republic of Liberia, 17 November 2026
 
 Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 November 2026. It reviewed facility readiness for electronic medical records, planned for December 2026, and expansion of the National Health Intelligence Center. The ministry said Liberia must keep ownership of its digital health infrastructure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic fiscal devices and e-invoicing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LRA Reports US$1.26 Billion Revenue, Surpasses Domestic Target; Seeks Five Percent Operational Allocation](https://www.liberianobserver.com/business/lra-reports-us-1-26-billion-revenue-surpasses-domestic-target-seeks-five-percent-operational-allocation/article_05cc90f4-31d9-43af-af2c-5398c734600a.html)** — Liberian Observer, 24 November 2026
+
+LRA FY2027 plan: ASYCUDA at all borders, National Single Window, e-invoicing, VAT from Jan 2027.
 
 </div>
 
