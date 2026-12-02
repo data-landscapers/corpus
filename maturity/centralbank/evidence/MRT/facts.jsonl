@@ -39,3 +39,4 @@
 {"n": 199, "slug": "2026-02-10-mrt-mauritania-fintech", "facts": [], "systems": [{"system": "GIMTEL", "country_label": "GIMTEL", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The guide names GIMTEL as the national payments switch (Visa-certified 2025) but does not say the central bank licenses providers, oversees the switch or is live on PAPSS; its CBDC exploration is not a mandate."}
 {"n": 200, "slug": "2026-11-26-mrt-remitly", "facts": [], "systems": [], "note": "Document states no central bank role."}
 {"n": 201, "slug": "2026-07-18-mrt-la-banque-centrale-de-mauritanie-bcm-a-presente-un-premier-bilan-de-la", "facts": [], "systems": [], "note": "States no payments mandate, licensing, switch or PAPSS role for the central bank."}
+{"n": 204, "slug": "2026-02-10-mrt-mauritania-customs-regulations", "facts": [], "systems": [], "note": "Nothing stated."}
