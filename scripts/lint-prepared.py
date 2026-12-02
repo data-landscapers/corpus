@@ -64,9 +64,9 @@ NOTES = "osint-notes.md"
 NOTES_RESOLVED = "osint-notes-resolved.md"
 RESOLVED = "osint-housekeeping-resolved.md"
 # The review registers, read together: numbering continues across reviews, so an R-line names one line
-# in whichever file holds it. They moved into `strategic-reviews/` on 2026-09-25 (share `cbeb6c5`), and
-# the root path this read until then no longer existed, so every R-line closer read as unknown.
-REGISTERS = ("strategic-review-register.md", "strategic-reviews/strategic-review-register*.md")
+# in whichever file holds it. They live in Corpus, local only, since 2026-12-02.
+REVIEWS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "documentation", "strategic-reviews")
+REGISTERS = ("strategic-review-register*.md",)
 
 JOB_DIR = re.compile(r"^job-(\d+(?:-\d+)*)$")
 NOTE_DIR = re.compile(r"^note-(\d+)$")
@@ -240,7 +240,7 @@ def main(argv=None) -> int:
     src = {"open": _read(os.path.join(a.share, HOUSEKEEPING)),
            "resolved": _read(os.path.join(a.share, RESOLVED)),
            "register": "\n".join(_read(p) for g in REGISTERS
-                                   for p in sorted(glob.glob(os.path.join(a.share, g)))
+                                   for p in sorted(glob.glob(os.path.join(REVIEWS, g)))
                                    if "-comments-" not in os.path.basename(p)),
            "notes": _read(os.path.join(a.share, NOTES)),
            "notes_resolved": _read(os.path.join(a.share, NOTES_RESOLVED))}
