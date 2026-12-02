@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: ETH
-ledger_rows: 27
+ledger_rows: 29
 not_held: 5
-record: 19c94a78902c
+record: 432693065ae6
 ---
 
 # News, Nov – Dec 2026
@@ -182,6 +182,20 @@ Ethiopia and the World Bank agreed a joint review of the Eastern Africa Regional
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EIB loan and EU grant for Vodafone network expansion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -211,6 +225,14 @@ Ethio telecom and ZTE announced on 5 November 2026 a pre-commercial AI-driven ra
 **[Ethio telecom extends 5G services to 43 cities in Ethiopia](https://techreviewafrica.com/news/8468/ethio-telecom-extends-5g-services-to-43-cities-in-ethiopia)** — Tech Review Africa, 24 November 2026
 
 Ethio telecom has extended 5G to 10 more cities, bringing coverage to 43 Ethiopian cities as reported on 24 November 2026. The state-owned operator launched commercial 5G at 145 sites in Addis Ababa on 9 September 2023.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio Telecom Extends 4G LTE Advanced Coverage to 17 Towns](https://techafricanews.com/2026/12/01/ethio-telecom-extends-4g-lte-advanced-coverage-to-17-towns/)** — Tech Africa News, 1 December 2026
+
+17 towns added; 2026/27 plan lifts 4G sites from 6,924 to 11,014 and population coverage from 82.23% to 95%.
 
 </div>
 
@@ -509,6 +531,20 @@ Ethiopia's AI Institute opened a residency for 51 AI start-up founders from 12 A
 **[Digital 2027: Ethiopia](https://datareportal.com/reports/digital-2027-ethiopia)** — DataReportal (Simon Kemp), 5 November 2026
 
 DataReportal published its Digital 2027 report for Ethiopia on 5 November 2026. It counts 31.1 million internet users at the end of 2026, a penetration of 22.3 per cent. It also counts 105 million mobile connections, equal to 75.3 per cent of the population, and 10.2 million social media identities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ethiopost memorandum with the Gamo Development Association</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopost signs preliminary agreement with Gamo Development Association to expand postal and digital services](https://techreviewafrica.com/news/8588/x)** — Tech Review Africa, 1 December 2026
+
+MoU covers virtual PO boxes, e-commerce linkages and digital addresses tied to phone numbers.
 
 </div>
 
