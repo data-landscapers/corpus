@@ -148,6 +148,7 @@ MLI,AGEFAU,Mali,other,,Primature,,2026-07-26-mali-agefau-conventions-education-e
 MLI,AGEFAU,Mali,other,,Primature,,2026-07-23-mali-agefau-partenariat-education-emploi-lepays
 MLI,AGEFAU (Agence de gestion du fonds d'acces universel),Mali,ruralaccess,,Government of Mali,,2025-03-17-mli-mali-72-millions-pour-ameliorer-l-acces-aux-services-telecoms-en-2025
 MLI,AGEFAU,AGEFAU (universal access fund agency),ruralaccess,,Government of Mali,,2026-11-27-mli-12eme-session-conseil-dadministration-de-lagefau-le-premier-ministre-abdoul
+MLI,AGEFAU 2027 programme,Mali,ruralaccess,,AGEFAU,,2026-11-30-mli-agefau-connectivity-programme-2027
 MOZ,Universal service mechanism,Mozambique,ruralaccess,,INCM,,2026-08-26-agenceecofin-mozambique-amendes-telecoms-inclusion-numerique
 MOZ,Rural Connectivity Project,Mozambique,ruralaccess,,INCM / FSAU,,2025-10-20-60-new-mobile-stations-rural-connectivity-techafricanews
 MOZ,Universal Access Service Fund (FSAU),Mozambique,ruralaccess,,INCM,,2025-10-20-60-new-mobile-stations-rural-connectivity-techafricanews
@@ -158,6 +159,7 @@ MOZ,Internet for All by 2030,Mozambique,ruralaccess,,"INCM with BDQ Mobile, Movi
 MOZ,FSAU rural connectivity project,MOZ,ruralaccess,,INCM,,2025-04-24-moz-e-m-magazine-the-role-of-government-institutions-in-the-digital-world
 MOZ,PROSPERA,Mozambique,other,"agricultural advisory service (Olá Produtor, AI-backed)",Government of Mozambique,,2026-11-11-moz-chapo-launches-prospera-to-strengthen-households-productive-capacity
 MOZ,GovNet,GovNet,other,,Government of Mozambique,,2026-01-01-iati-xi-iati-ec-intpa-2026-act-63473-mozambique-digital-skills-and-govnet-access
+MOZ,Fundo do Serviço de Acesso Universal (FSAU),Mozambique,ruralaccess,,INCM,,2026-11-30-moz-incm-fsdmoc-digital-inclusion-mou
 MRT,Fonds d'accès universel aux services (FAUS),Mauritanie,other,,Government of Mauritania,,2026-07-31-emergence-conseil-ministres-nouveau-decret-gestion-faus-tresor-public
 MRT,Projet de couverture integrale des services de communication electronique dans les zones frontalieres,Mauritania,ruralaccess,fibre optic backbone with solar-powered coverage sites and radio links,Ministry of Digital Transformation and Regulatory Authority,phases 1 to 3,2024-12-28-mrt-ami-couverture-zones-frontalieres-phases-2-3
 MRT,southern border zones communication coverage project,Mauritania,ruralaccess,,Ministry of Digital Transformation,,2023-12-28-mrt-ami-couverture-zones-frontalieres-sud-axe-1
@@ -210,6 +212,8 @@ NGA,NUCAP,Nigeria,ruralaccess,,"Federal Ministry of Communications, Innovation a
 NGA,Innovation Village,"Innovation Village, Ibwa 2",ruralaccess,,"Federal Ministry of Communications, Innovation and Digital Economy",,2025-05-29-nga-honourable-minister-dr-bosun-tijani-unveils-digital-village-with-free
 NGA,NUCAP,Nigeria,ruralaccess,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-11-25-nga-nigeria-opens-innovation-hub-to-boost-digital-skills-and-employment-in
 NGA,Agric-connect,Nigeria,other,mobile-enabled agricultural information service,"Federal Ministry of Communications, Innovation and Digital Economy with Ogun State Government, MTN Foundation and Huawei",,2025-06-06-nga-fg-launches-agri-connect-initiative-to-support-ogun-farmers
+NGA,Project BRIDGE (Building Resilient Digital Infrastructure for Growth),Nigeria,ruralaccess,,Government of Nigeria,,2026-11-29-nigeria-pushes-ai-driven-growth-and-african-global-influence
+NGA,Emerging Technology Centre (OGITECH),Nigeria,other,,USPF,,2025-02-20-nga-uspf-emerging-technology-centre-ogitech-handover
 RWA,Connect Rwanda,Rwanda,ruralaccess,,MINICT,phase 2,2024-03-19-rwa-rwanda-launches-connect-rwanda-program-phase-2-encourages-responsible
 SDN,Universal Service Fund,Sudan,ruralaccess,,TPRA,,2023-04-01-sdn-paradigm-londa-2022-sudan-universal-service
 SEN,FDSUT,SEN,other,,,,2026-09-11-sen-vibractu-starlink-fracture-numerique-sane
@@ -231,6 +235,7 @@ SSD,NCA 2026 digital transformation agenda,South Sudan,ruralaccess,,National Com
 SSD,Universal Service and Access Fund,South Sudan,other,,"Ministry of Information, Communication Technology and Postal Services",,2026-06-29-ict-ministry-staff-china-digital-training
 SSD,Eastern Africa Regional Digital Integration Project (EARDIP),South Sudan,other,,EAC and IGAD,,2024-09-11-eac-igad-eardip-rollout-connectivity-access
 SSD,Universal Service and Access Fund,South Sudan,other,,USAF,,2025-07-09-ssd-mtn-south-sudan-expands-its-network-to-rural-abuyong
+SSD,MTN-UNHCR refugee connectivity partnership,South Sudan,other,,MTN South Sudan and UNHCR,,2026-12-01-ssd-mtn-unhcr-launch-partnership-digital-access-refugees-south-sudan
 STP,Government-Huawei MoU,Sao Tome and Principe,ruralaccess,,Government of Sao Tome and Principe,,2024-09-09-stp-governo-e-huawei-da-china-firmam-parceria-para-levar-internet-e-ilumin
 SWZ,Universal Access Service Fund,Eswatini,ruralaccess,,ESCCOM,,2026-08-06-eswatini-undp-macetjeni-ihub-digital-skills
 SWZ,Macetjeni iHub,Eswatini,ruralaccess,,Tofo Digital (manager),,2026-08-06-eswatini-undp-macetjeni-ihub-digital-skills
@@ -276,6 +281,7 @@ ZAF,SA Connect,South Africa,ruralaccess,Wi-Fi hotspots,DCDT,,2024-03-01-zaf-mins
 ZAF,SA Connect,South Africa,ruralaccess,Wi-Fi hotspots,Department of Communications and Digital Technologies,,2024-04-05-zaf-government-accelerates-programme-to-connect-citizens-to-internet
 ZAF,SA Connect,South Africa,ruralaccess,,Broadband Infraco and SITA,,2025-03-15-zaf-the-technically-insolvent-state-owned-broadband-company-that-lost-r459
 ZAF,Eastern Cape Fibre Project,South Africa,ruralaccess,,"SITA, Liquid and Eastern Cape Provincial Government",provincial government sites,2024-12-03-zaf-liquid-spends-r1bn-on-fibre-network-expansion-across-sa
+ZAF,SA Connect,South Africa,ruralaccess,,Government of South Africa,,2026-11-30-sa-revives-plans-for-r12-5bn-undersea-internet-cable-to-asia
 ZMB,UASF,Zambia,ruralaccess,,ZICTA,,2026-06-17-zicta-assesses-uasf-projects-muchinga
 ZMB,Universal Access and Service Fund (UASF),Zambia,ruralaccess,,ZICTA,,2025-09-01-zicta-uasf-copperbelt-northwestern
 ZMB,national broadband mapping system,Zambia,other,geospatial system,ZICTA (system custodian),,2026-02-01-africa-broadband-mapping-zambia-national-event-report
