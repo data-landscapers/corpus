@@ -2,7 +2,7 @@
 
 ## Government services online
 
-**Services online.** In August 2026 the tax directorate launched [registrations.dgi.cm for registering deeds online](<https://lefisk.cm/blog/enregistrement-actes-en-ligne-dgi-cameroun-registrations-guide>). Three public procurement acts could be registered and paid for by mobile money. More than 120 other acts in its catalogue, among them property sales, leases and company statutes, were shown as unavailable. Processing was announced at three days after payment.
+**Services online.** In August 2026 the tax directorate launched [registrations.dgi.cm for registering deeds online](<https://lefisk.cm/blog/enregistrement-actes-en-ligne-dgi-cameroun-registrations-guide>). Three public procurement acts could be registered and paid for by mobile money. More than 120 other acts in its catalogue, among them property sales, leases and company statutes, were shown as unavailable. Processing was announced at three days after payment. [The e-GUCE foreign-trade platform carries import declaration, bank domiciliation, the harmonised insurance certificate and the customs receipt online](<https://lefisk.cm/blog/e-guce-connexion-plateforme-guichet-unique-cameroun-e-force-e-payment>), with fees and taxes paid electronically, LeFisk reported in August 2026.
 
 **Single gateway.** No source found says one national portal carries the services of several ministries with one sign-in. The nearest fact found: [the deed registration platform belongs to the tax directorate alone](<https://lefisk.cm/blog/enregistrement-actes-en-ligne-dgi-cameroun-registrations-guide>).
 

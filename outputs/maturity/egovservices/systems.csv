@@ -43,6 +43,7 @@ BEN,Portail National des Services (PNS),Benin,eservices,web portal,Government of
 BEN,service-public.bj,Benin,eservices,,ASIN,,2026-11-14-ben-nouvelletribune-service-public-bj-nouvelle-version
 BEN,National e-services portal,National e-services portal,eservices,,,,2024-12-20-idtechwire-giz-benin-digital-identity-eservices-tender
 BEN,service-public.bj,Benin,eservices,web,,,2026-11-27-ben-la-cnss-impose-les-demarches-en-ligne
+BEN,national public services portal,Benin,eservices,service-public.bj,,,2026-11-30-ecofin-benin-cnss-certificate-applications-online
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Lanaya and e-BDT,Burkina Faso,other,,Public treasury,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-02-20-service-public-bf-lancement-portail-v2
@@ -63,6 +64,7 @@ CIV,Portail des services publics (www.servicesublics.gouv.ci),Côte d'Ivoire (ww
 CIV,CEPICI one-stop shop system,Côte d'Ivoire,other,,CEPICI,,2026-07-28-civ-digitalisation-des-services-publics-en-cote-d-ivoire-les-applications
 CIV,Guichet unique numerique du tourisme (SGAT component),Cote d'Ivoire,eservices,"SGAT, developed with Cybastion",Ministry of Tourism and Leisure,,2026-11-12-cote-d-ivoire-un-guichet-numerique-pour-moderniser-la-gestion-du-touri
 CIV,servicepublic.gouv.ci,Cote d'Ivoire,other,,,,2026-11-10-civ-wb-padci-barometre-service-public
+CIV,APE module on GUCE,Autorisation prealable d'exportation module,eservices,GUCE,"Ministry of Commerce, OCPV, GUCE-CI",,2026-11-19-civ-ministere-du-commerce-les-exportations-de-produits-vivriers-entrent-da
 CMR,Tresor Pay,Cameroon,eservices,www.tresorpublic.cm,Ministry of Finance,,2023-08-08-cmr-cna-tresor-pay-platform
 CMR,Cameroon Online E-Procurement System (Coleps),Coleps,other,,Ministry of Public Contracts,,2025-12-04-cmr-ecomatin-coleps-attribution-en-ligne
 CMR,servicepublic.gov.cm,Cameroon,other,web portal and mobile app,MINFOPRA,,2026-10-20-cmr-servicepublic-gov-cm-minfopra-seeks-homepage-redesign-and-new-portal-id
@@ -323,6 +325,7 @@ MDG,i-Fanagna,i-Fanagna,eservices,web platform,BIANCO,,2026-10-31-mdg-lutte-cont
 MDG,External and domestic financing management platform,Madagascar,other,,Ministry of Economy and Finance (AfDB PREGODI),,2025-01-06-mdg-un-nouvel-outil-national-pour-digitaliser-la-gestion-des-financements
 MDG,Maritime Single Window,"Madagascar, to be deployed",other,digital platform,APMF,,2026-08-07-madagascar-maritime-single-window-indonesia-financing
 MDG,e-Courrier,Madagascar,eservices,online platform,Mesupres,,2026-11-14-mdg-2424-e-courrier-enseignement-superieur
+MDG,SIG-DP,Madagascar,other,,Ministry of Economy and Finance,,2026-11-28-mdg-dette-publique-lancement-du-sig-dp
 MLI,Sigtas / E-Impot,Mali,other,DGI tax management system with teleservices module,Direction generale des impots,,2025-11-26-mali-dgi-recettes-electroniques
 MLI,SIF/GUF,Mali,eservices,,Primature,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
 MLI,SYGOCE,Mali,other,,,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
@@ -617,6 +620,7 @@ ZMB,ZamPortal,ZamPortal,other,,,,2026-11-09-zmb-zambia-national-ict-survey-digit
 ZMB,Biometric Life Verification System,Biometric Life Verification System,other,,Public Service Pensions Fund,,2026-11-17-zmb-pspf-biometric-life-verification-ictaz-fair
 ZMB,Citizen Support Portal,Zambia,eservices,website and mobile app,SMART Zambia Institute,,2025-01-29-zmb-zambia-introduces-e-government-portal
 ZMB,Integrated National Registration Information System (INRIS),Zambia,other,,Government of Zambia,,2026-11-25-zmb-zambia-accelerates-national-digital-id-plans
+ZMB,Digital Zambia Acceleration Project (DZAP),DZAP,other,,"World Bank-financed, SMART Zambia Institute",,2026-12-01-zmb-zambia-climbs-31-places-to-rank-fifth-in-africa-in-un-e-govt-index
 ZWE,Government Service Bus and online portal,Zimbabwe,other,,e-Government Unit / Ministry of ICT,,2026-05-08-zwe-mavetera-enterprise-architecture-linkedin
 ZWE,e-government procurement system,Zimbabwe,other,,Ministry of Finance,,2026-08-08-zimbabwe-budget-transparency-e-procurement
 ZWE,ZimConnect,Zimbabwe,eservices,,Ministry of ICT,,2016-03-04-zwe-techzim-zimconnect-online-company-registration
