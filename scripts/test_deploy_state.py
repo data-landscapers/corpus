@@ -142,6 +142,18 @@ check("a run that will not cancel is force-cancelled, and not re-run if that fai
       (False, True, False))
 
 print()
+print("the listing")
+asked: list[str] = []
+_call = ds.call
+ds.call = lambda method, path, token="", body=None: (asked.append(path) or {"workflow_runs": [
+    {"id": 1, "head_branch": "main"}, {"id": 2, "head_branch": "other"}, {"id": 3, "head_branch": "main"}]})
+listed = [r["id"] for r in ds.runs()]
+ds.call = _call
+check("runs are not filtered by GitHub's ?branch=, which lagged hours on 2026-12-02",
+      "branch=" in asked[0], False)
+check("and only main's runs are kept, newest first", listed, [1, 3])
+
+print()
 if failures:
     print(f"{len(failures)} FAILED: {', '.join(failures)}")
     sys.exit(1)

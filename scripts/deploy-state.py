@@ -135,9 +135,13 @@ def call(method: str, path: str, token: str = "", body: dict | None = None) -> d
 
 
 def runs(token: str = "") -> list[dict]:
-    """The workflow's recent runs on main, newest first."""
-    got = call("GET", f"/workflows/{WORKFLOW}/runs?branch={BRANCH}&per_page=30", token)
-    return got.get("workflow_runs", [])
+    """The workflow's recent runs on main, newest first.
+
+    Filtered here, not with `?branch=`: on 2026-12-02 GitHub's branch-filtered listing stopped
+    at 14:50 while the unfiltered one held six later runs, so a deployed commit read `stuck`
+    and every poll tick dispatched another run (housekeeping 117)."""
+    got = call("GET", f"/workflows/{WORKFLOW}/runs?per_page=30", token)
+    return [r for r in got.get("workflow_runs", []) if r.get("head_branch") == BRANCH]
 
 
 # --------------------------------------------------------------------------- the judgement
