@@ -12,7 +12,7 @@ with `python scripts/osint-cycle-ready.py --done`.
 
 Then work the oldest open job in `C:\CORPUS\manage\corpus-housekeeping.md`, if there is
 one, once. Then, alone, run `CYCLE.md` step 8 (Research's index build) — skipped until now so
-it runs last.
+it runs last, and after it step 9.
 
 Before standing down, check `C:\CORPUS\manage` for uncommitted work, commit it naming
 OSINT in the subject if the work is OSINT's, and push immediately. End on the output of

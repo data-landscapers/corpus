@@ -194,5 +194,7 @@ documentation/archived/status-acquire.md
 
 # The former share, now a private repo of its own inside this public one (Bill, 2026-12-02).
 manage/
+logs/.usage-handover
+logs/.usage-prereset
 documentation/archived/osint-notes-resolved.md
 documentation/archived/osint-housekeeping-resolved.md

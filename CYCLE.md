@@ -43,6 +43,7 @@ last_reviewed: 2026-10-03
 
 ## The run
 
+0. **`python scripts/usage.py handover`**, before any other work: it closes the sweep's share of the night in `manage/usage.csv`.
 1. **Drain `corpus-notes.md`**, as above. Nothing open — go to 2.
 1a. **Run `python scripts/traffic.py pull`**; commit `logs/site-analytics-*.csv` if changed (`Analytics: <newest day>`). A failure is a log line, never a hold.
 1b. **Mend dead links**: `python scripts/dead-links-apply.py`. The poll normally ran it at 21:00, before the sweep cycle, so it usually says `none owed`; when not, it batches the links and mends the records in `raw/` itself — no note.
@@ -57,7 +58,7 @@ last_reviewed: 2026-10-03
 7a. **`python scripts/country-reference.py --quarterly`**; `DUE` lines → `documentation/country-reference.md`.
 7a. **Run `inventory.py`, `lint-inventory.py` and `lint-concordance.py`** *(R166, R168, R183)*. Commit `manage/inventory/inventory-corpus.*` by path and push; a failure is a housekeeping job.
 8. **Rebuild Research's search index, last and alone** *(Bill, 2026-10-29)* `C:\Research\handovers\index-build-for-corpus.md` is the procedure; log it as `log-line.py index`. Each failure is a new block to Bill *(message 102)*.
-9. **Then usage**: `usage-log.py now`, `usage-table.py`; commit both, push. A failure is a log line.
+9. **Then usage**: `usage.py end` (it commits itself), then `usage-log.py now`, `usage-table.py`; commit those two, push. A failure is a log line.
 
 The cycle has no stage of its own; steps 1, 4 and 8 are jobs run where they count.
 
