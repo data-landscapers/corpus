@@ -1,12 +1,12 @@
 ---
 title: Mali: status report
-compiled: 2026-12-01
+compiled: 2026-12-02
 place: MLI
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 7
-sources_cited: 210
+sources_cited: 212
 sections_written: 39
 not_established: 4
 acquire_lines: 46
@@ -182,7 +182,7 @@ In 2024 [birth declarations recorded through City-Web at civil status centres fe
 
 In September 2025 [the health ministry presented OpenClinic with its link to the national identification number still a plan](https://www.biometricupdate.com/202509/mali-introduces-new-platforms-to-enhance-digital-public-service-access). [In 2019 an NGO prototype linked its community health workers' app to a facility medical record by patient identifier](https://medic.org/stories/from-chw-home-visit-to-health-facility-discharge-how-interoperability-with-an-emr-system-can-achieve-closed-loop-care-in-mali/). [On 17-18 November 2026 the pharmacy directorate corrected automatic data migration between DHIS2 and the OSPSANTE health-logistics system](https://www.dirpharma.ml/index.php/fr/blog/interoperabilite-dhis2-ospsante-atelier-koulikoro-2026). In 2025 [civil registration was largely paper-based, with the connection to the NINA number planned](https://cadeproject.org/updates/mali-launches-new-digital-platforms-to-improve-access-to-public-services/). [The replacement national digital economy strategy is still under development](https://dig.watch/resource/national-strategy-for-the-development-of-the-digital-economy-in-mali-draft), and no interoperability roadmap has been found. In 2023 [sharing between government bodies ran case by case with no overarching data governance framework](https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/Mali-Country-Diagnostic.pdf).
 
-[On 24-25 September 2026 the Ivorian and Malian customs reviewed SIGMAT, the transit interconnection system running on the Abidjan-Bamako corridor](https://apps.douanes.ci/info/cooperation-bilaterale). [They adopted a joint roadmap to correct the difficulties that persist](https://apps.douanes.ci/info/cooperation-bilaterale).
+[On 24-25 September 2026 the Ivorian and Malian customs reviewed SIGMAT, the transit interconnection system running on the Abidjan-Bamako corridor](https://apps.douanes.ci/info/cooperation-bilaterale). [They adopted a joint roadmap to correct the difficulties that persist](https://apps.douanes.ci/info/cooperation-bilaterale). [On 21 August 2026 customs and the export promotion agency APEX-Mali agreed a joint technical team to connect SYDONIA to the agency's digital certificate-of-origin platform](https://gouvernement.ml/partenariat-apex-mali-et-douanes-maliennes-vers-linterconnexion-des-solutions-digitales/).
 
 ### Digital Identity and CRVS
 <!-- dpi.id -->
@@ -328,7 +328,7 @@ In March 2025 [the Bamako Forum on digital technology and social cohesion publis
 
 [In June 2025 Mali adopted a statelessness law creating a pathway to registration and nationality](https://reliefweb.int/report/mali/unhcr-applauds-malis-adoption-landmark-law-protect-stateless-people). [Since 2017 nearly 2,400 people at risk of statelessness have been naturalised, and more than 30,000 have received birth certificates and other civil documents](https://reliefweb.int/report/mali/unhcr-applauds-malis-adoption-landmark-law-protect-stateless-people). In 2023 [refugees enrolled through the National Refugee Commission, and displaced people and returnees through the National Social Development Directorate](https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/Mali-Country-Diagnostic.pdf). [No general provision covered permanent residents or temporary workers](https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/Mali-Country-Diagnostic.pdf).
 
-In 2025 [a high-consumption mobile data basket cost 51.5% of gross national income per capita](https://www.itu.int/en/ITU-D/Statistics/Documents/ICT_Prices/ITU_ICTPriceBaskets_Allowance_2025.xlsx).
+In 2025 [a high-consumption mobile data basket cost 51.5% of gross national income per capita](https://www.itu.int/en/ITU-D/Statistics/Documents/ICT_Prices/ITU_ICTPriceBaskets_Allowance_2025.xlsx). [A 5 GB mobile data basket cost 9.38% of monthly income per head in 2025, nearly five times the Broadband Commission's 2% target](https://www.agenceecofin.com/actualites-numerique/3011-143900-mali-98-3-millions-pour-connecter-une-population-freinee-par-le-cout-d-internet).
 
 In December 2023 [mobile-money disbursement of social transfers in Mopti was still framed as informing a future scale-up](https://blogs.worldbank.org/en/africacan/improving-cash-transfer-process-mobile-technologies-mali). In November 2023 [digital financial services had no established mechanisms for consumer complaints](https://blogs.worldbank.org/en/africacan/digital-financial-services-can-bring-inclusion-and-growth-mali). In 2025 [standardised digital addressing covered Bamako district and a handful of towns](https://bamada.net/presentation-du-ninacad-adresse-pour-une-meilleure-organisation-du-territoire-et-des-services).
 
