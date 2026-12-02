@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: ZMB
-ledger_rows: 24
+ledger_rows: 27
 not_held: 30
-record: 233b2df25344
+record: f0c1ef341cf8
 ---
 
 # News, Nov – Dec 2026
@@ -40,6 +40,8 @@ record: 233b2df25344
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -101,6 +103,30 @@ Zambia, COMESA and the World Bank held the first regional validation workshop of
 **[Guideline on the Zambia National Pharmaceutical Authentication and Traceability System (ZNPATS-006)](https://www.zamra.co.zm/wp-content/uploads/2026/11/Guideline-ZNPATS-006_25-Nov-2026_Final.pdf)** — Zambia Medicines Regulatory Authority (ZAMRA), 25 November 2026
 
 ZAMRA's guideline sets up a pharmaceutical authentication and traceability system. Products carry serialised security labels, applied through an online portal. Local products must comply from 1 February 2027. Imports must comply from 1 May 2027. The final deadline is 1 January 2028.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online speech under the cyber crimes laws</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police charge Kasonso for alleged breach of Cyber Crimes law, seditious practices](https://www.zambiamonitor.com/police-charge-kasonso-for-alleged-breach-of-cyber-crimes-law-seditious-practices/)** — Zambia Monitor, 5 November 2026
+
+Charges under Cyber Crimes Act No. 4 of 2025 s.20 and Penal Code for a 18 Aug 2026 social media post.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[I was drunk, forgive me daddy HH, TikToker pleads as court jails him](https://diggers.news/courts/2026/11/26/i-was-drunk-forgive-me-daddy-hh-tiktoker-pleads-as-court-jails-him/)** — News Diggers, 26 November 2026
+
+TikToker jailed 2 months 2 weeks under Cyber Crimes Act for insulting the President; excerpt only.
 
 </div>
 
@@ -272,6 +298,20 @@ Zambia's Ministry of Finance and National Planning said it is exploring digital 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social cash transfer households paid by mobile money or bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Trains Social Welfare Officers](https://www.lusakatimes.com/2026/12/01/government-trains-social-welfare-officers/)** — Lusaka Times, 1 December 2026
+
+Digital-literacy training for welfare officers; 99.9% of cash-transfer beneficiaries on digital payment (govt claim).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -415,8 +455,26 @@ Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, s
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social cash transfer digital payments literacy campaign</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government Trains Social Welfare Officers](https://www.lusakatimes.com/2026/12/01/government-trains-social-welfare-officers/)** — Lusaka Times, 1 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
 
 ### Training and skills
 
