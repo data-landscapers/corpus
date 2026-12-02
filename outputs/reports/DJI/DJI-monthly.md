@@ -3,9 +3,9 @@ title: Djibouti — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: DJI
-ledger_rows: 13
+ledger_rows: 15
 not_held: 10
-record: aae6a13a47fc
+record: d26aebcf67fe
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: aae6a13a47fc
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
 </nav>
 
 ### Regional collaboration
@@ -46,11 +48,45 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 </div>
 
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centre and cloud computing regulatory framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 16e séance du Conseil des ministres](https://www.adi.dj/public/article/139160)** — Agence Djiboutienne d'Information (ADI), 1 December 2026
+
+ARMD 2027 budget FDJ 258.8m, up 10.5%; data-centre provider regulation planned.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multi-sector regulator ARMD's annual budget</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 16e séance du Conseil des ministres](https://www.adi.dj/public/article/139160)** — Agence Djiboutienne d'Information (ADI), 1 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
 
 ### New investments
 
