@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: KEN
-ledger_rows: 81
+ledger_rows: 86
 not_held: 5
-record: d853817fd210
+record: c5ec6a616b4f
 ---
 
 # News, Nov – Dec 2026
@@ -115,6 +115,20 @@ The VASP Act has been in operation since Legal Notice 134 of 22 July 2026. All v
 **[Kenya enforces mandatory crypto licensing](https://itweb.africa/article/kenya-enforces-mandatory-crypto-licensing/DZQ587V8WxkqzXy2)** — ITWeb Africa, 16 November 2026
 
 The Central Bank of Kenya and the Capital Markets Authority require every virtual-asset business to apply for a licence. Their joint notice is dated 13 November 2026. It confirms the VASP Regulations 2026 were gazetted on 22 July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Information and Communications (Amendment) Bill 2026, ministry draft</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Sector Law Review Gathers Momentum With Stakeholder Validation Workshop](https://www.ca.go.ke/ict-sector-law-review-gathers-momentum-stakeholder-validation-workshop)** — Communications Authority of Kenya, 30 November 2026
+
+100+ stakeholders validate Kenya Information and Communications (Amendment) Bill 2026, 25 Nov.
 
 </div>
 
@@ -612,6 +626,20 @@ Data stolen from Kenya's eCitizen platform began appearing on the dark web, the 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated National AI-Cyber Resilience Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Multi-Agency Committee Proposes Measures to Strengthen Kenya’s Cybersecurity Against AI-Enabled Threats](https://www.ict.go.ke/multi-agency-committee-proposes-measures-strengthen-kenyas-cybersecurity-against-ai-enabled-threats)** — Ministry of Information, Communications and the Digital Economy (Kenya), 30 November 2026
+
+Kenya committee proposes integrated national AI-cyber resilience framework, 30 Nov 2026.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -822,6 +850,20 @@ Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diaspora remittance inflows</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yousend expands into Kenya with Flex Money Transfer partnership](https://techcabal.com/2026/12/01/yousend-launches-in-kenya-partners-flex/)** — TechCabal, 1 December 2026
+
+London remittance app pays out via CBK-licensed partner to wallets and banks; Kenya took $5.04bn in 2025.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -847,6 +889,20 @@ Immigration PS Belio Kipsang told Kenyan MPs that birth and death certificate fe
 **[Kenya moves to digitize marriage, divorce and adoption services](https://www.pulse.co.ke/story/kenya-moves-to-digitize-marriage-divorce-and-adoption-services-2026111718492406540)** — Pulse Kenya, 17 November 2026
 
 Kenya's ICT Authority issued an international tender on 17 November 2026. The system would cover marriage registration, divorce case records, licensing of ministers of faith and adoption services. It is to exchange data with eCitizen, IPRS, the Judiciary and the Registrar of Societies. The World Bank's KDEAP funds it. Bids close on 14 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Independent assessment of the Ardhisasa land system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consultancy Services for the Comprehensive Assessment of the National Land Information Management System (Ardhisasa)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484656)** — World Bank (Kenya State Department for Lands and Physical Planning), 30 November 2026
+
+World Bank-financed EOI for independent assessment of Ardhisasa land system, HOFLASI project.
 
 </div>
 
@@ -1047,6 +1103,20 @@ Kenya's High Court ordered agencies, banks and private entities linked to eCitiz
 **[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Transformation Centre II programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Second Phase of the Digital Transformation Centre (DTC) Kenya Officially Launched](https://ict.go.ke/second-phase-digital-transformation-centre-dtc-kenya-officially-launched)** — Kenya Ministry of Information, Communications and the Digital Economy, 30 November 2026
+
+Phase II of the DTC Kenya launched 2026-11-30 with multiple partners; phase I began May 2023.
 
 </div>
 
