@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: GNQ
-ledger_rows: 14
+ledger_rows: 15
 not_held: 6
-record: f06870885b7e
+record: 8fee854b3904
 ---
 
 # News, Nov – Dec 2026
@@ -117,6 +117,20 @@ Equatorial Guinea's Vice-President Nguema Obiang Mangue gave GETESA until Februa
 **[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Block on Facebook and TikTok with throttled bandwidth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equatorial Guinea Restores Access to Facebook, TikTok After Nearly Three-Month Ban](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)** — Newspot Nigeria (AFP), 30 November 2026
+
+Equatorial Guinea restores Facebook and TikTok access after ban since 2 Sep 2026.
 
 </div>
 
