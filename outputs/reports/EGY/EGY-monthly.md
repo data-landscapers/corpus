@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: EGY
-ledger_rows: 56
+ledger_rows: 59
 not_held: 33
-record: b7ac47c50981
+record: 1872dcea3fb1
 ---
 
 # News, Nov – Dec 2026
@@ -428,6 +428,20 @@ Raya Holding, through its Raya Data Center subsidiary, signed definitive agreeme
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Proposed direct customs-to-customs shipment data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصر والصين تبحثان تبادل بيانات الشحنات إلكترونياً لتيسير التجارة](https://amwalalghad.com/2026/11/16/%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7/)** — أموال الغد, 16 November 2026
+
+Egypt customs proposes WCO mechanism for direct customs-to-customs shipment data exchange, with China.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Comprehensive National Data System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -585,6 +599,34 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[From Digital Records to Home-Grown Medical AI: Cairo ICT Panel Maps the Future of Egyptian Healthcare](https://cairoict.com/news/from-digital-records-to-home-grown-medical-ai)** — Cairo ICT 2026 (Tradefairs International), 10 November 2026
 
 A Cairo ICT 2026 panel on 9 November 2026 discussed medical AI in Egypt. Health Care Authority chairman Ahmed El Sobky cited about 6.2 million electronic health files. Hospital automation in the authority exceeds 85%, the chairman said. Noha Adly of the Applied Innovation Center called for sensitive health data to stay in Egypt.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs systems</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[مصر والصين تبحثان تبادل بيانات الشحنات إلكترونياً لتيسير التجارة](https://amwalalghad.com/2026/11/16/%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7/)** — أموال الغد, 16 November 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nafeza national single window for trade</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[مصر والصين تبحثان تبادل بيانات الشحنات إلكترونياً لتيسير التجارة](https://amwalalghad.com/2026/11/16/%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7/)** — أموال الغد, 16 November 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
