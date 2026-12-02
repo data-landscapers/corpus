@@ -1638,7 +1638,7 @@ P001636,Ahmed Salem Bede Etcagha,auto,183143fd21b7
 P001637,Ahmed Salem Ould Bede Etfagha,auto,b32a563c88f6
 P001638,Ahmed Salem Bede Etvagha,auto,50e2109b29b9
 P001639,Ahmed Salem Bede Etvagha,auto,d636da3e04e8
-P001640,Ahmed Salem Ould Bede,auto,e86ea41e2d30
+P001640,,retired,e86ea41e2d30
 P001641,Ahmed Salem Ould Bede,auto,1f7a7095ce76
 P001642,Ahmed Salem Bede,auto,89561683dd0d
 P001643,Ahmed El Beheiry,auto,2880feec6575
@@ -2620,7 +2620,7 @@ P002618,Alioune Ndiaye,auto,90e2b2b5b962
 P002619,Alioune Ndiaye,auto,87796eb9e380
 P002620,Alioune Ndoye,auto,6194dd4f0b24
 P002621,Alioune Sall,auto,8d4d2af278b5
-P002622,Sene Alioune,auto,bf61bbb065b4
+P002622,Alioune Sène,auto,bf61bbb065b4
 P002623,Nicholas Alipui,auto,5f90ab69f8a9
 P002624,Alissabatu Balogun,auto,02e766b9ec11
 P002625,James Michel,auto,5eb4d904975c
@@ -4424,7 +4424,7 @@ P004422,Mamadou Saïdou Bah,auto,a188bab3b2c6
 P004423,Salima Bah,auto,169f06b02814
 P004424,Salima Monorma Bah,auto,be91e511a0a5
 P004425,Salima Mormorna Bah,auto,94c2d9ce47f8
-P004426,Bah N’Daw,auto,30f604769fd9
+P004426,Bah Ndaw,auto,30f604769fd9
 P004427,Njogu Bah,auto,6d4cf18395a8
 P004428,,retired,3b6dd27c6df1
 P004429,Ousman Bah,auto,63bc146e0223
@@ -5670,7 +5670,7 @@ P005668,Boubacar Yacine Diallo,auto,10178af821cb
 P005669,Boubacar Sidiki Diarrah,auto,fbce73e1ab7f
 P005670,Djibo Boubacar,auto,04fd86e21116
 P005671,Boubacar Soumana Garanké,auto,2ac672452c70
-P005672,Ibrahim Boubacar Kéita,auto,6537035b21e7
+P005672,Ibrahim Boubacar Keïta,auto,6537035b21e7
 P005673,Boubacar Sidy Keita,auto,d6476f94fd2a
 P005674,Moussa Mamoudou Boubacar,auto,62c6d5231426
 P005675,Moumouni Boubacar,auto,68bdcc440d57
@@ -11445,7 +11445,7 @@ P011443,Ibrahim Kamara,auto,17081f0b6fef
 P011444,Ibrahim Sorie Kamara,auto,ec5e33da0732
 P011445,Karamoko Ibrahim,auto,6b8948f29f49
 P011446,Khaled Ibrahim,auto,084c709e5612
-P011447,Khalil Ibrahim Konaté,auto,15106db01e41
+P011447,Ibrahim Khalil Konaté,auto,15106db01e41
 P011448,Ibrahim Stevens,auto,006c11388b75
 P011449,Ibrahim Maazou,auto,750ec7638aee
 P011450,Tomboya Ibrahim Mahamat,auto,0d41f0ff8906
@@ -11608,7 +11608,7 @@ P011606,Nelago Indongo,auto,9b2428c52f9f
 P011607,Sri Mulyani Indrawati,auto,09a4529be35d
 P011608,Ines Iraki,auto,26a00ae3f2ad
 P011609,Jessica Ingabire,auto,79d8001317bf
-P011610,Paula Ingabire,auto,ed7c01c9813b
+P011610,Paula Musoni,auto,ed7c01c9813b
 P011611,Paula Ingabire,auto,c0fb5a6504b9
 P011612,,retired,b44de1f4d319
 P011613,Paula Ingabire,auto,de255a568d18
@@ -13034,7 +13034,7 @@ P013032,Moses Kazibwe Kawumi,auto,303c118f8c1b
 P013033,Peter Kawumi,auto,4af1853a9f46
 P013034,Tomonobu Kaya,auto,0957f9d493e8
 P013035,Michel Kayembe,auto,e26bc1f38591
-P013036,Kayi Mivédor-Sambiani,auto,0cb4a07ee2ab
+P013036,Kayi Mivedor-Sambiani,auto,0cb4a07ee2ab
 P013037,Thérèse Kayikwamba Wagner,auto,4347525a6b4c
 P013038,William Kayipa,auto,e9bec324216b
 P013039,Kayisi Sadala,auto,6493f3ac1f9c
@@ -26731,3 +26731,43 @@ P026729,Mintesinot Nigussie,auto,10d61bc1fd7f
 P026730,Molly Nakapela,auto,77d32f013671
 P026731,Myriam Mpoy,auto,3152d5aca7bf
 P026732,Noëlla Ndayishimiye,auto,7e0213280aa1
+P026733,Nura Abba Rimi,auto,2d74a22cbf26
+P026734,Abdilahi Bidhan,auto,93f08d57bde3
+P026735,Abdisalam Sharif Hussein,auto,180fe14bb60c
+P026736,Ouloufa Ismail Abdo,auto,48021de5442a
+P026737,Abdoulkarim Aden Cher,auto,fca13a90071c
+P026738,Abdrahamane Tiani,auto,6f3704219e6e
+P026739,Mohamed Abdullahi Farah,auto,8ea1f1f48050
+P026740,Zulaikha Abdullahi,auto,240f116af613
+P026741,Ali Haji Adam Abubakar,auto,5479c1eb6ea6
+P026742,John Agyekum Kufuor,auto,bc99a459567a
+P026743,Albano Carige António,auto,5d1b8e4eb651
+P026744,Hassan Ali Mohamed Amardambe,auto,69177a600769
+P026745,Américo Barros,auto,1e1154d8b8db
+P026746,Ant Brooks,auto,88fdd90cb166
+P026747,Armand Zingiro,auto,749d21665202
+P026748,Bienvenu Blassou,auto,13e8e5592cde
+P026749,Jean-Francois Le Bihan,auto,000daf535aaa
+P026750,Mohamed Hassan Bullale,auto,8c43935dc12c
+P026751,Madalena Cascais Tome,auto,bdca7e4027ed
+P026752,Donatien Manirampa,auto,526deaf64715
+P026753,Tiago dos Santos,auto,c64b5ff6539e
+P026754,Eduardo Faleiro,auto,4c7e406e20f1
+P026755,Henri Ousmane Gueye,auto,d9e8d8a70001
+P026756,Hermanalas Nahimana,auto,48f64cbc44b6
+P026757,Huang Wei,auto,f8b585577225
+P026758,Ouanilo Jérôme Medegan,auto,2021e5494f8f
+P026759,Joe Phaahla,auto,85feba89a898
+P026760,Keabetswe Modimoeng,auto,912f2b19d07c
+P026761,Linda Laourou Kiki,auto,3ec4e29064ca
+P026762,Willem Kitshoff,auto,e67029a03bd0
+P026763,Kokou Wotobé,auto,801911c79894
+P026764,Likando Lyuwa,auto,da269afe0998
+P026765,Winnie Magagula,auto,87231b699ec8
+P026766,Saber Massmoudi,auto,99b2c39f6f9d
+P026767,Moctar Ouane,auto,3b939ed436d7
+P026768,Mussa Mustafa,auto,e396d41f9f14
+P026769,Namaro Yago,auto,b20c81eee1d3
+P026770,Victor Okafor,auto,cba654dec6a5
+P026771,Patience Okala,auto,9a91f1898fdd
+P026772,Wilberforce Ottichilo,auto,551bca246793

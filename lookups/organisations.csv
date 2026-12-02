@@ -1923,6 +1923,7 @@ cybersmart-botswana,cybersmart-botswana,Cybersmart Botswana,BWA,other,auto
 cybureau,cybureau,CyBureau,XAF,other,auto
 d-ia-advisory,d-ia-advisory,D.IA Advisory,MDG,other,auto
 d-money-djibouti,d-money-djibouti,D-Money,DJI,other,auto
+d6-group,d6-group,D6 Group,ZAF,other,auto
 daba-finance,daba-finance,Daba Finance,NGA,other,auto
 dabyan,dabyan,DABYAN,COD,other,auto
 daf-senegal,daf-senegal,DAF. Il,SEN,other,auto
@@ -2695,6 +2696,7 @@ expresso-das-ilhas,expresso-das-ilhas,Expresso das Ilhas,CPV,other,auto
 extractive-industries-transparency-initiative,extractive-industries-transparency-initiative,Liberia Extractive Industries Transparency Initiative,XGL,other,auto
 eye-radio,eye-radio,Eye Radio,SSD,other,auto
 eyewitness-news,eyewitness-news,Eyewitness News,ZAF,other,auto
+eyone,eyone,Eyone,SEN,other,auto
 ezar,ezar,eZAR,ZAF,other,auto
 ezi-remit,ezi-remit,eZi Remit,ZAF,other,auto
 ezulwini-municipality,ezulwini-municipality,Ezulwini Municipality,SWZ,other,auto
@@ -2998,6 +3000,7 @@ gasynet,gasynet,GasyNet,MDG,other,auto
 gatefield,gatefield,Gatefield,NGA,other,auto
 gates-foundation,gates-foundation,Gates Foundation,USA,other,auto
 gauteng-department-of-e-government,gauteng-department-of-e-government,Gauteng e-Government department,ZAF,other,auto
+gauteng-department-of-health,gauteng-department-of-health,Department of Health,ZAF,other,auto
 gauteng-provincial-legislature,gauteng-provincial-legislature,Gauteng Provincial Legislature,ZAF,other,auto
 gavi,gavi,"Gavi, the Vaccine Alliance",XGL,other,auto
 gazette-du-continent,gazette-du-continent,Gazette du Continent,COD,other,auto
@@ -5047,7 +5050,7 @@ ministere-sante-publique-cameroun,ministere-sante-publique-cameroun,"Ministère 
 ministere-sante-publique-madagascar,ministere-sante-publique-madagascar,"MINISTERE DE LA SANTE PUBLIQUE, Madagascar",MDG,government,auto
 ministere-sante-publique-tchad,ministere-sante-publique-tchad,"ministère de la Santé publique, Chad",TCD,government,auto
 ministere-sante-tchad,ministere-sante-tchad,"Ministère de la Santé publique, Chad",TCD,government,auto
-ministere-sante-togo,ministere-sante-togo,"Ministère de la Santé et de l'Hygiène publique, Togo",TGO,government,auto
+ministere-sante-togo,ministere-sante-togo,"Ministère de la Santé et de l'hygiène publique, de la couverture sanitaire universelle et des assurances, Togo",TGO,government,auto
 ministere-securite-guinea,ministere-securite-guinea,"MINISTERE DE LA SECURITE ET, Guinea",GIN,government,auto
 ministere-securite-protection-civile-mali,ministere-securite-protection-civile-mali,"Ministère de la Sécurité et de la Protection civile, Mali",MLI,government,auto
 ministere-securite-publique-centrafrique,ministere-securite-publique-centrafrique,"Ministère de la Sécurité publique, Central African Republic",CAF,government,auto
@@ -5134,7 +5137,7 @@ ministerio-planificacao-desenvolvimento-mozambique,ministerio-planificacao-desen
 ministry-communication-algeria,ministry-communication-algeria,"Ministry of Communication, Algeria",DZA,government,auto
 ministry-communications-digital-economy-gambia,ministry-communications-digital-economy-gambia,"Ministry of Communications and Digital Economy, Gambia",GMB,government,auto
 ministry-communications-innovation-digital-economy-nigeria,nigeria-ministry-communications-innovation-digital-economy,"Ministry of Communications, Innovation and Digital Economy, Nigeria",NGA,government,auto
-ministry-digital-economy-cabo-verde,ministry-digital-economy-cabo-verde,"Ministry of Digital Economy, Cape Verde",CPV,government,auto
+ministry-digital-economy-cabo-verde,ministry-digital-economy-cabo-verde,"Ministério da Economia Digital, Cape Verde",CPV,government,auto
 ministry-digital-economy-guinea,ministry-digital-economy-guinea,"Ministère des Postes, des Télécommunications et de l’Économie numérique, Guinea",GIN,government,auto
 ministry-digital-transformation-djibouti,ministry-digital-transformation-djibouti,"Ministère de la Transformation numérique, Djibouti",DJI,government,auto
 ministry-digital-transformation-sudan,ministry-digital-transformation-sudan,"Ministry of Digital Transformation and Communications, Sudan",SDN,government,auto
@@ -7163,6 +7166,7 @@ rwanda-centre-for-digital-public-infrastructure,rwanda-centre-for-digital-public
 rwanda-cooperation,rwanda-cooperation,Rwanda Cooperation,RWA,other,auto
 rwanda-development-board,rwanda-development-board,Rwanda Development Board,RWA,other,auto
 rwanda-dispatch,rwanda-dispatch,Rwanda Dispatch,RWA,other,auto
+rwanda-energy-group,rwanda-energy-group,Rwanda Energy,RWA,other,auto
 rwanda-governance-board,rwanda-governance-board,Rwanda Governance Board,RWA,other,auto
 rwanda-ict-chamber,rwanda-ict-chamber,Rwanda ICT Chamber,RWA,other,auto
 rwanda-information-society-authority,rwanda-information-society-authority,Rwanda Information Society Authority,RWA,other,auto
@@ -7406,6 +7410,7 @@ shoppy-marketspace,shoppy-marketspace,Shoppy MarketSpace,CMR,other,auto
 shoprite-group,shoprite-group,Shoprite,ZAF,other,auto
 shore-africa,shore-africa,Shore Africa,XAF,other,auto
 siade,siade,Siade,CIV,other,auto
+sibs,sibs,About SIBS,STP,other,auto
 sic-angola,sic-angola,Serviço de Investigação Criminal,AGO,other,auto
 sicpa,sicpa,SICPA,CHE,other,auto
 sicpa-togo,sicpa-togo,Société industrielle et commerciale de produits alimentaires (SICPA) Togo SAU,TGO,other,auto
@@ -7543,7 +7548,7 @@ somali-revenue-authority,somali-revenue-authority,Somali Revenue Authority,SOM,o
 somali-stream,somali-stream,Somali Stream,SOM,other,auto
 somalia-crvs,somalia-crvs,Civil Registration and Vital Statistics,SOM,other,auto
 somalia-disaster-management-agency,somalia-disaster-management-agency,Somalia Disaster Management Agency,SOM,other,auto
-somalia-federal-ministry-of-health,somalia-federal-ministry-of-health,"Federal Ministry of Health, Somalia",SOM,government,auto
+somalia-federal-ministry-of-health,somalia-federal-ministry-of-health,Ministry of Health of Somalia,SOM,government,auto
 somalia-house-of-the-people,somalia-house-of-the-people,House Of The People Published,SOM,other,auto
 somalia-ministry-communications-technology,somalia-ministry-communications-technology,"Ministry of Communications and Technology, Somalia",SOM,government,auto
 somalia-ministry-labour-social-affairs,somalia-ministry-labour-social-affairs,"Ministry of Labour and Social Affairs, Somalia",SOM,government,auto
@@ -8360,6 +8365,7 @@ unipod,unipod,UniPod,,other,auto
 unipod-botswana,unipod,UniPod,BWA,other,auto
 unipod-malawi,unipod-malawi,UniPod Malawi,MWI,other,auto
 unique-group,unique-group,Unique Group,SLE,other,auto
+unisound,unisound,Unisound,ETH,other,auto
 unita,unita,UNITA,AGO,other,auto
 unitar,unitar,UNITAR,SDN,other,auto
 unite-administration-electronique-tunisia,unite-administration-electronique-tunisia,unité de l'administration électronique,TUN,other,auto
