@@ -1,12 +1,12 @@
 ---
 title: Tunisia: status report
-compiled: 2026-12-01
+compiled: 2026-12-02
 place: TUN
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 279
+sources_cited: 280
 sections_written: 39
 not_established: 0
 acquire_lines: 49
@@ -57,7 +57,7 @@ A replacement for the 2004 data protection statute [was deposited with the Assem
 
 [In April 2013 the two incumbents linked their networks at the Algerian border, with direct internet peering between them](https://www.thd.tn/premiere-au-maghreb-la-tunisie-et-l-algerie-interconnectent-leur-reseaux-internet/). [In June 2026 a joint technical commission planned a new Algeria-Tunisia-Italy submarine cable, an upgrade of the terrestrial link and lower roaming costs](https://www.ecofinagency.com/news-digital/0806-56258-algeria-tunisia-plan-new-submarine-cable-to-expand-digital-connectivity-with-europe). No instrument or timetable for the cable has been published.
 
-In April 2023 Tunisia [had signed the African Union's Malabo Convention but not ratified it](https://www.thd.tn/la-rdc-ratifie-la-convention-africaine-de-malabo-sur-la-cybersecurite-la-tunisie-traine-encore/). No later ratification has been found.
+In April 2023 Tunisia [had signed the African Union's Malabo Convention but not ratified it](https://www.thd.tn/la-rdc-ratifie-la-convention-africaine-de-malabo-sur-la-cybersecurite-la-tunisie-traine-encore/). No later ratification has been found. [According to the data-protection authority, Tunisia has been a party to the Council of Europe's data protection Convention 108 since 2017, its 51st member (February 2026)](https://www.lequotidien.com.tn/fr/societe/9673-nouveau-projet-de-loi-sur-les-donnees-personnelles-des-amendes-mais-aussi-de-la-prison-prevue-contre-les-malveillants).
 
 ### Standards
 <!-- gov.standards -->
@@ -152,7 +152,7 @@ Eighty-seven external commitments to the digital estate are on record, with star
 
 [In 2025 the government's digital-skills effort for the public service reached only basic skills](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Tunisia had an identifiable community of public open-source contributors in 2022](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/tunisia.md). [It has one of the world's highest shares of tertiary graduates in STEM subjects, fed by established engineering and ICT institutions](https://www.un.org/osaa/sites/default/files/files/documents/2025/factsheet_stem_education_in_tunisia_re_december_2025.pdf). [Government effectiveness sat mid-table among African states in 2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-tn.pdf).
 
-[The national computing centre was founded by statute in 1975, with its missions set by decree in 2007](http://www.cni.tn/index.php/fr/layout-3/historique-2). [It runs national systems and e-administration and trains the administration in information technology](http://www.cni.tn/index.php/fr/layout-3/historique-2). [The 2020 interoperability decree-law makes it sole operator of the national exchange platform](https://www.marchespublics.gov.tn/fr/legislations/5923/download). No staffing plan, skills audit or operations report for it has been found. [In August 2024 a donor project equipped the finance ministry's data centre and trained more than 400 of its executives](https://tn.usembassy.gov/embassy/tunis/usaid-tunisia/economic-growth/fiscal-and-accounting-system-of-tunisia-fast/).
+[The national computing centre was founded by statute in 1975, with its missions set by decree in 2007](http://www.cni.tn/index.php/fr/layout-3/historique-2). [It runs national systems and e-administration and trains the administration in information technology](http://www.cni.tn/index.php/fr/layout-3/historique-2). [The 2020 interoperability decree-law makes it sole operator of the national exchange platform](https://www.marchespublics.gov.tn/fr/legislations/5923/download). No staffing plan, skills audit or operations report for it has been found. [In August 2024 a donor project equipped the finance ministry's data centre and trained more than 400 of its executives](https://web.archive.org/web/20250204071819/https://tn.usembassy.gov/embassy/tunis/usaid-tunisia/economic-growth/fiscal-and-accounting-system-of-tunisia-fast/).
 
 <!-- derived -->
 Every one of the seven core government systems assessed in 2025 — financial management, debt management, customs, tax, HR, payroll and social insurance — runs on custom-built software rather than commercial or open-source packages, a pattern that implies in-house build capacity and commits the state to maintaining all of it itself.
@@ -392,7 +392,7 @@ In 2020 the civil register behind vital statistics [digitised only births and de
 ### China activities
 <!-- geopol.china -->
 
-[On 15 December 2025 the Chinese ambassador and the higher-education minister opened a supercomputing and education cloud summit in Tunis](https://tn.china-embassy.gov.cn/sgxw/202512/t20251216_11774538.htm). [The country's first high-performance computing system, a Chinese donation installed by SOHO, ZTE and DSHELL, was inaugurated on 23 July 2026](https://cck.rnu.tn/premier-supercalculateur-hpc-en-tunisie/). No value or access rules for the machine have been found. [On 27 June 2023 China's industry ministry and Tunisia's communication technologies ministry signed an ICT cooperation memorandum at Tianjin](https://web.archive.org/web/20250718151046/https://www.miit.gov.cn/xwdt/gxdt/ldhd/art/2023/art_ed3b564c210048dfb1c696fa4fc94940.html). [It covers digital infrastructure, digital-technology applications, and network and data security](https://web.archive.org/web/20250718151046/https://www.miit.gov.cn/xwdt/gxdt/ldhd/art/2023/art_ed3b564c210048dfb1c696fa4fc94940.html). No record of its renewal or expiry has been found.
+[On 15 December 2025 the Chinese ambassador and the higher-education minister opened a supercomputing and education cloud summit in Tunis](https://web.archive.org/web/20260116071749/https://tn.china-embassy.gov.cn/sgxw/202512/t20251216_11774538.htm). [The country's first high-performance computing system, a Chinese donation installed by SOHO, ZTE and DSHELL, was inaugurated on 23 July 2026](https://cck.rnu.tn/premier-supercalculateur-hpc-en-tunisie/). No value or access rules for the machine have been found. [On 27 June 2023 China's industry ministry and Tunisia's communication technologies ministry signed an ICT cooperation memorandum at Tianjin](https://web.archive.org/web/20250718151046/https://www.miit.gov.cn/xwdt/gxdt/ldhd/art/2023/art_ed3b564c210048dfb1c696fa4fc94940.html). [It covers digital infrastructure, digital-technology applications, and network and data security](https://web.archive.org/web/20250718151046/https://www.miit.gov.cn/xwdt/gxdt/ldhd/art/2023/art_ed3b564c210048dfb1c696fa4fc94940.html). No record of its renewal or expiry has been found.
 
 ### EU activities
 <!-- geopol.eu -->
