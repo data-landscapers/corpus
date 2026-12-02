@@ -1,12 +1,12 @@
 ---
 title: Chad: status report
-compiled: 2026-12-01
+compiled: 2026-12-02
 place: TCD
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 10
-sources_cited: 218
+sources_cited: 223
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -167,6 +167,8 @@ In June 2026 the government [rejected fuel supply as a justification for poor ne
 
 [The 2027 budget orientations, published in August 2026, would interconnect the tax, customs and Treasury systems with budget, accounting, cadastre, land and identity platforms](https://lendjampost.com/budget-2027-le-tchad-mise-sur-le-numerique-pour-verrouiller-les-finances-publiques/). [No ministry is to put in place a system incompatible with those already running](https://lendjampost.com/budget-2027-le-tchad-mise-sur-le-numerique-pour-verrouiller-les-finances-publiques/).
 
+[On 5 December 2025 the shippers' council and customs agreed a common platform to feed electronic cargo tracking note data into SYDONIA World](https://www.coctchad.com/news/le-coc-tchad-et-la-dgddi-signe-un-protocole-daccord). [Customs made the note compulsory for all imports and exports](https://www.coctchad.com/news/le-coc-tchad-et-la-dgddi-signe-un-protocole-daccord). [On 16 January 2026 the customs administrations of Chad and Niger signed a protocol to interconnect their computerised customs systems](https://douanes.td/cooperation-et-partenariats/cooperation-bilaterale-le-tchad-et-le-niger-scellent-un-accord-historique-pour-linterconnexion-de-leurs-systemes-douaniers/). [At a meeting with Chad's customs on 2 June 2026, Cameroon's director general of customs called the interconnection of CAMCIS and SYDONIA World a priority project](https://www.newsducamer.com/cameroun-tchad-les-douanes-se-concertent-pour-aplanir-les-difficultes-liees-aux-flux-de-marchandises/).
+
 [In May 2026 TCHADIX, the national internet exchange point run by ADETIC, marked its first year of operation](https://www.digitalbusiness.africa/tchad-ladetic-celebre-un-an-du-point-dechange-internet-tchadix-bilan-et-perspectives/). [It keeps national traffic off international routes](https://www.digitalbusiness.africa/tchad-ladetic-celebre-un-an-du-point-dechange-internet-tchadix-bilan-et-perspectives/).
 
 ### Digital Identity and CRVS
@@ -212,6 +214,8 @@ The [Unified Social Registry held 684,500 households in September 2025](https://
 [An e-Justice platform was launched with United Nations development support in October 2025](https://tribuneechos.com/e-justice-tchad-le-ministere-de-la-justice-lance-une-plateforme-dechange-numerique/). [In mid-2025 the EU-funded, INTERPOL-implemented police information system was still renovating its data collection centre and rolling out fingerprint identification](https://www.alwihdainfo.com/Tchad-Le-SIPT-en-phase-finale-pour-renforcer-la-securite-interieure-et-regionale_a142249.html). The project was extended to December 2025.
 
 [Tax administration sits on SIGTAS, launched in 2015, and the E.Tax platform of the Direction Générale des Impôts, covering personal and business taxes (2026)](https://taxsummaries.pwc.com/chad/corporate/significant-developments). [Finance Law 2026 makes e-Tax use exclusive and mandatory and requires electronic invoicing](https://kpmg.com/us/en/taxnewsflash/news/2026/02/tnf-chad-direct-and-indirect-tax-changes-in-finance-law-2026.html). It provides for automated data interconnections between the tax administration and specified institutions. [In 2025 the tax administration's custom-built software exchanged data with nothing else](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). A [commercial financial management system is in use for treasury execution, at central government level only](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update), alongside a [commercial public debt management system (2025)](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). Chad has [no civil service human resource management system and no payroll system (2025)](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update).
+
+[A World Bank revenue project that closed in June 2023 moved customs from ASYCUDA++ to ASYCUDA World, known in Chad as SYDONIA World, in 45 customs offices](https://documents1.worldbank.org/curated/en/099122223190572922/pdf/BOSIB-cb55e71f-1eec-4f0c-9ff5-686cca765365.pdf). [At the offices it targeted, average clearance time for imports fell to four hours against a 12-hour target](https://documents1.worldbank.org/curated/en/099122223190572922/pdf/BOSIB-cb55e71f-1eec-4f0c-9ff5-686cca765365.pdf). [In February 2026 the director general of customs put 2025 receipts at 127.19% of the finance-law forecast, crediting reforms, SYDONIA World in particular](https://hirondelle-tchad.org/economie-la-douane-tchadienne-face-aux-enjeux-de-la-modernisation/). [Hauliers at the Nguéli dry port in N'Djamena said trucks could wait up to five days for clearance](https://hirondelle-tchad.org/economie-la-douane-tchadienne-face-aux-enjeux-de-la-modernisation/).
 
 <!-- derived -->
 Half of the ten core back-office government systems tracked are in use — financial management, tax, customs, social insurance and debt management — and half are absent. Of the four whose software type is recorded, three are commercial off-the-shelf products and only the tax system is custom-built.
