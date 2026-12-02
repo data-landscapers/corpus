@@ -44,6 +44,7 @@ BEN,service-public.bj,Benin,eservices,,ASIN,,2026-11-14-ben-nouvelletribune-serv
 BEN,National e-services portal,National e-services portal,eservices,,,,2024-12-20-idtechwire-giz-benin-digital-identity-eservices-tender
 BEN,service-public.bj,Benin,eservices,web,,,2026-11-27-ben-la-cnss-impose-les-demarches-en-ligne
 BEN,national public services portal,Benin,eservices,service-public.bj,,,2026-11-30-ecofin-benin-cnss-certificate-applications-online
+BEN,CUSTOMS WEBB,Benin,other,web,Benin customs administration,,2026-11-27-ben-la-douane-fait-declarer-en-ligne-les-grosses-sommes-en-especes
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Lanaya and e-BDT,Burkina Faso,other,,Public treasury,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-02-20-service-public-bf-lancement-portail-v2
@@ -291,6 +292,8 @@ LBY,e-government portal,Libya,eservices,,"Ministry of Interior, GNU",,2024-03-03
 LBY,Electronic visa unit,Libya,eservices,,"Passports, Nationality and Foreigners Affairs Authority",,2026-10-29-lby-lana-passports-authority-773-evisa-applications-week
 LBY,Dawlati platform,Libya,eservices,,Government Communication Centre,,2024-12-26-lby-cabinet-decision-705-2024-dawlati-platform
 LBY,National Trade Facilitation Enquiry Point (LTFU),Libya,other,Libya Trade Network,Ministry of Economy and Trade,,2026-11-10-lby-launch-of-national-trade-facilitation-enquiry-platform
+LBY,Unified digital system of the General Union of Chambers,Libya,eservices,,"General Union of Chambers of Commerce, Industry and Agriculture",,2026-11-14-lby-lana-chambers-union-unified-digital-system-phase-two
+LBY,Electronic window (customs),Libya,other,,Eastern region Customs Authority,,2026-09-14-lby-eastern-customs-electronic-window-to-start-january-2027
 LSO,RSL eServices (eForms),Lesotho,eservices,,Revenue Services Lesotho,,2026-10-16-lso-rsl-individual-taxpayer-registration-form
 LSO,integrated online services platform,Lesotho,eservices,,"Ministry of Information, Communications, Science, Technology and Innovation",,2026-05-14-lso-lestimes-moorosi-digitisation-interview
 LSO,E-Service Outlet Model,Lesotho,eservices,internet and print shops and mobile money agents,"Ministry of Information, Communications, Science, Technology and Innovation with UNDP",,2024-06-03-lso-undp-e-service-outlet-model
@@ -386,6 +389,8 @@ MUS,MauPass,Mauritius,eservices,,,,2025-07-03-mus-au-1er-juin-2025-300-000-perso
 MUS,RGD online search module and e-vouchers,Mauritius,eservices,RGD online services,Registrar General's Department,,2025-01-01-mus-upcoming-projects
 MUS,KOREK Super App,Mauritius,other,mobile app,Government of Mauritius,,2026-11-09-mus-transport-osman-mahomed-mise-sur-la-modernisation-et-la-s-curit-routi
 MUS,Energy Efficiency Information Management System (EEIMS),EEIMS,eservices,"Drupal 7, hosted at Government Online Centre","Energy Efficiency Management Office, Ministry of Energy and Public Utilities",,2025-04-01-mus-request-for-information-from-potential-service-providers-for-the-maint
+MUS,e-filing,Mauritius,other,,Ministry of Public Service and Administrative Reforms,,2026-11-29-mus-civil-service-digitisation-deadline
+MUS,Grievance Desk,Mauritius,other,,Ministry of Public Service and Administrative Reforms,,2026-11-29-mus-civil-service-digitisation-deadline
 MWI,Enterprise Service Bus,Malawi,other,,Department of e-Government,,2026-01-13-ict-sector-2025-implementation-woes-times
 MWI,National Registration and Identification System (NRIS),Malawi,other,,National Registration Bureau,,2026-07-13-mwi-undp-digital-innovation-egovernment-recognition
 MWI,Bomalathu,Malawi,eservices,locally hosted servers,Department of E-Government,,2026-07-07 Malawi integrates immigration e-services
@@ -443,6 +448,7 @@ SDN,Baldna,Sudan,eservices,,Ministry of Digital Transformation and Communication
 SDN,Sudapass,Sudan,other,,,,2026-11-11-sdn-baldna-portal-home-and-login-national-id-sudapass
 SDN,Baladna,Baladna platform,eservices,,Ministry of Digital Transformation and Communications,,2026-07-29-sdn-suna-health-recovery-plan-endorsed-130-baladna-e-services
 SDN,Baladna,Sudan,eservices,national unified platform,Ministry of Digital Transformation and Telecommunications,,2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government
+SDN,Government e-procurement system,Sudan,other,,Ministry of Finance,,2026-12-01-sdn-suna-state-minister-finance-e-procurement-briefing
 SEN,e-Senegal,Senegal,eservices,web portal,Presidency / Prime Minister,national,2026-03-27-biometricupdate-e-senegal-portal
 SEN,ETAX,Senegal,other,web application,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
 SEN,MON ESPACE PERSO,Senegal,other,web platform,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
