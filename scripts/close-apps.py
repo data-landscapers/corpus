@@ -7,8 +7,9 @@ short with two Claude Code sessions, the Claude desktop app, Obsidian and Dropbo
 is open.
 
 - **Claude Code** (the CLI's `claude.exe`): every session is ended, except any in this
-  process's own ancestry. A session's transcript is on disk, so `/resume` brings it back. The
-  Claude desktop app is also `claude.exe`, from `WindowsApps`, and is left alone.
+  process's own ancestry. A session's transcript is on disk, so `/resume` brings it back.
+- **The Claude desktop app** (also `claude.exe`, from `WindowsApps`): ended outright, every
+  process of it *(Bill, 2026-12-02)*.
 - **Obsidian**: asked to close, then ended after `GRACE` seconds. It saves as it types, so
   ending it loses nothing.
 - **Excel and Word**: asked to close, as the window's close button would. **Never forced**:
@@ -30,10 +31,10 @@ import sys
 import time
 
 GRACE = 30
-FORCE = ["claude.exe"]                       # ended outright
+FORCE = ["claude.exe", "claude-desktop"]     # ended outright
 POLITE_THEN_FORCE = ["Obsidian.exe"]          # asked, then ended
 POLITE_ONLY = ["EXCEL.EXE", "WINWORD.EXE"]   # asked; never ended
-LABEL = {"claude.exe": "Claude Code", "Obsidian.exe": "Obsidian",
+LABEL = {"claude.exe": "Claude Code", "claude-desktop": "Claude desktop", "Obsidian.exe": "Obsidian",
          "EXCEL.EXE": "Excel", "WINWORD.EXE": "Word"}
 
 
@@ -44,7 +45,6 @@ def ps(command: str) -> str:
 
 
 def processes() -> list[dict]:
-    names = ",".join(f"'{n}'" for n in FORCE + POLITE_THEN_FORCE + POLITE_ONLY)
     out = ps("Get-CimInstance Win32_Process | Select-Object ProcessId,ParentProcessId,Name,ExecutablePath "
              "| ConvertTo-Json -Compress")
     every = json.loads(out) if out else []
@@ -56,9 +56,11 @@ def processes() -> list[dict]:
     while pid and pid not in mine:
         mine.add(pid)
         pid = parent.get(pid)
-    desktop = lambda p: "\\windowsapps\\" in (p.get("ExecutablePath") or "").lower()
-    return [p for p in every if (p["Name"] or "").lower() in wanted and p["ProcessId"] not in mine
-            and not desktop(p)]
+    found = [p for p in every if (p["Name"] or "").lower() in wanted and p["ProcessId"] not in mine]
+    for p in found:  # the desktop app is claude.exe too: told apart by where it is installed
+        if "\\windowsapps\\" in (p.get("ExecutablePath") or "").lower():
+            p["Name"] = "claude-desktop"
+    return found
 
 
 def alive(pids: list[int]) -> list[int]:
