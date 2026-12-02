@@ -187,3 +187,7 @@ maturity/*/search-*/
 # Strategic reviews, moved from the private share 2026-12-02 (Bill): local only, because
 # this repo is public. The mirror is their backup.
 documentation/strategic-reviews/
+# Also moved from the share (2026-12-02), local only for the same reason.
+documentation/hardware-migration/
+documentation/archived/acquire-done.csv
+documentation/archived/status-acquire.md

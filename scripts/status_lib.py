@@ -56,10 +56,10 @@ IIAG_CSV = os.path.join(REPO, "lookups", "iiag-profiles.csv")
 EXCHANGE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
 ACQUIRE_CSV = os.path.join(EXCHANGE, "africa-acquire.csv")
 # The other end of the same queue. OSINT's STATUS-ACQUIRE takes a country's rows out of the
-# feed and files them here with a `status` of `staged` or `dropped` and a `closed` date
+# feed and files them in `acquire-done.csv` with a `status` of `staged` or `dropped` and a `closed` date
 # (first run, AGO, 2026-08-24). A row that has left the feed is settled, not forgotten, so
 # both files have to be read to know whether a URL owes an acquisition.
-ACQUIRE_DONE_CSV = os.path.join(EXCHANGE, "documentation", "archived", "acquire-done.csv")
+ACQUIRE_DONE_CSV = os.path.join(REPO, "documentation", "archived", "acquire-done.csv")
 OUTLINE = os.path.join(REPO, "documentation", "status-outline.md")
 # The outline is split across three files to keep each under the spec cap (review 5 R92; R151
 # moved Governance out when its indicators were listed); each chapter's headings live in exactly
@@ -261,7 +261,7 @@ def status_owned(row) -> bool:
 
 
 def acquire_done_rows():
-    """The closed half of the acquire queue. `acquire-done.csv` in EXCHANGE, written by OSINT.
+    """The closed half of the acquire queue. `documentation/archived/acquire-done.csv`, local only.
 
     Same columns as the feed plus `closed`. Read here so that a row OSINT has settled — staged into
     its ingest queue, or dropped with a reason — is not read back as a gap by anything on this
