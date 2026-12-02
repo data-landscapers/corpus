@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: SEN
-ledger_rows: 42
+ledger_rows: 43
 not_held: 2
-record: 7d0d2312c385
+record: e71ea3542d69
 ---
 
 # News, Nov – Dec 2026
@@ -127,6 +127,20 @@ Senegal published Law No. 2026-20 on digital security in its Journal officiel. I
 **[Avis trimestriel N°03-2026 (Juillet - Août - Septembre)](https://sppsyrftszniuaicadvk.supabase.co/storage/v1/object/public/public_docs/avis-trimestriels/avis-trimestriel-1795183821285.pdf)** — Commission de Protection des Données Personnelles (CDP), 20 November 2026
 
 Senegal's data protection commission released its third-quarter 2026 notice on 20 November. It handled 214 files from July to September and rejected four requests, including facial-recognition video surveillance at an Auchan Senegal store. Of 13 complaints, one went to the public prosecutor, and five inspections were carried out.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection commission strategic development plan 2026-2028</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CDP lance à Saly le deuxième atelier d'élaboration de son Plan stratégique de développement 2026-2028](https://www.cdp.sn/actualites/cfae8f7e-ec98-46e1-b0b5-2f52f31e635f)** — Commission de Protection des Données Personnelles (Sénégal), 30 November 2026
+
+Second workshop on CDP strategic plan; diagnostic held June 2026, steering committee since July 2025.
 
 </div>
 
