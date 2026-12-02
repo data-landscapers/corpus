@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: BDI
-ledger_rows: 16
+ledger_rows: 17
 not_held: 7
-record: 680b5c5cd60b
+record: d87c8e8fef92
 ---
 
 # News, Nov – Dec 2026
@@ -65,6 +65,20 @@ Burundi's Council of Ministers approved on 18 November 2026, subject to adjustme
 **[Burundi faces data protection test as EAC advances regional rules](https://www.burunditimes.com/burundi-faces-data-protection-test-as-eac-advances-regional-rules/)** — Burundi Times, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC One Network Area and Regional Digital Integration protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EALA urges Burundi to enforce EAC roaming rules as telecom operators lag](https://www.burunditimes.com/eala-urges-burundi-to-enforce-eac-roaming-rules-as-telecom-operators-lag/)** — Burundi Times, 1 December 2026
+
+Only Econet Leo fully implements One Network Area roaming; Lumitel partial, ONAMOB not yet; oversight visit 2-6 Nov 2026.
 
 </div>
 
