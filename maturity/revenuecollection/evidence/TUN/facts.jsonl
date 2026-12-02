@@ -49,3 +49,6 @@
 {"n": 223, "slug": "2026-11-24-tun-tunisie-l-exp-rience-indienne-au-service-de-la-modernisation-de-l-admi", "facts": [], "systems": [], "note": "A training trip in India; nothing stated about Tunisia."}
 {"n": 224, "slug": "2026-08-15-tun-conseil-ministeriel", "facts": [{"sub_indicator": "revenue", "aspect": "payment", "value": "inservice", "fact": "The ministerial council listed among first-half 2026 achievements the generalisation of the electronic fiscal stamp.", "as_of": "2026", "date_precision": "year", "system": "Timbre fiscal électronique", "class": "revenue"}], "systems": [{"system": "Timbre fiscal électronique", "country_label": "Tunisia", "class": "revenue", "platform": "", "owner": "", "tiers": ""}], "note": ""}
 {"n": 228, "slug": "2026-11-01-papss-payments-network-coverage-november-2026", "facts": [], "systems": [], "note": "Document does not mention tax or fee payment."}
+{"n": 229, "slug": "2025-08-21-tun-papss", "facts": [], "systems": [], "note": "Document states nothing on tax or fee payment."}
+{"n": 232, "slug": "2025-01-01-tun-remittance-prices-worldwide-sending-money-from-france-to-tunisia", "facts": [], "systems": [], "note": "no revenue payment stated"}
+{"n": 233, "slug": "2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour", "facts": [], "systems": [], "note": "Nothing on tax or fee payment."}
