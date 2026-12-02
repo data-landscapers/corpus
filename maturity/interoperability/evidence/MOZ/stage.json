@@ -8,9 +8,10 @@
    "use": "required",
    "cap": "",
    "flags": "",
-   "stage_sources": "MOZ-003;MOZ-006",
+   "stage_sources": "MOZ-003;MOZ-006;MOZ-015",
    "gaps": "No source from the last three years naming or counting public bodies that exchange data under the framework, or are certified as meeting it, is held.",
-   "note": "Counted from the four questions by study-ladder-interoperability.py."
+   "note": "The 2017 decree makes the framework compulsory for all public bodies, with INTIC enforcing it, and the Council of Ministers approved revised regulations applying to the whole public administration on 1 December 2026. No source names or counts bodies that follow it, so not 5.",
+   "as_at": "2026-12-02"
   }
  ]
 }
