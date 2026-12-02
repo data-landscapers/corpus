@@ -359,7 +359,7 @@ def main() -> int:
     ap.add_argument("cmd", choices=["run", "summary", "owed", "batch", "publish"])
     ap.add_argument("--limit", type=int, default=100, help="links per slice")
     ap.add_argument("--minutes", type=float, default=4, help="stop starting requests after this")
-    ap.add_argument("--quiet", action="store_true", help="run: print nothing when nothing was due")
+    ap.add_argument("--quiet", action="store_true", help="run: a short line when nothing was due")
     a = ap.parse_args()
 
     if not acquire_lock():
@@ -369,8 +369,8 @@ def main() -> int:
     try:
         if a.cmd == "run":
             line = run(a.limit, a.minutes)
-            if not (a.quiet and "checked 0" in line):
-                print(line)
+            # Quiet still says so: a tick line with no links word read as the check not running.
+            print("links: none due" if a.quiet and "checked 0" in line else line)
             return 0
         state = merge(load(), catalogue())
         if a.cmd == "summary":
