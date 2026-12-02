@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-ZAF,eparticipation,online,coverage,standing,2026-11-30,ZAF-005,ZAF-001=asked;ZAF-003=asked;ZAF-004=asked,
+ZAF,eparticipation,online,coverage,standing,2026-11-30,ZAF-005;ZAF-006,ZAF-001=asked;ZAF-003=asked;ZAF-004=asked,
 ZAF,eparticipation,published,coverage,published,2023-04,ZAF-002,,nothing dated since 2023-12-02
 ZAF,eparticipation,required,coverage,,,,,nothing found
