@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: CPV
-ledger_rows: 9
+ledger_rows: 12
 not_held: 22
-record: 65033f6c14b5
+record: a9c2b45abb2b
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: 65033f6c14b5
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -105,8 +107,26 @@ A Microsoft service failure from 17:00 on 12 November 2026 disrupted Cabo Verde 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SISP remote electronic-signature status</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SISP autorizada a gerir assinaturas eletrónicas remotas em Cabo Verde](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)** — A Semana, 1 December 2026
+
+SISP gets three-year status to manage remote electronic signatures under the 2023 electronic-documents law.
+
+</div>
+
+</div>
 
 ### Registries
 
@@ -128,6 +148,8 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 </nav>
 
 ### AI
@@ -155,6 +177,22 @@ Cabo Verde's telecommunications and digital economy directorate and the UNDP hel
 **[ILO supports digital transformation of Cabo Verde's General Labour Inspectorate](https://www.ilo.org/resource/article/ilo-supports-digital-transformation-cabo-verde%E2%80%99s-general-labour)** — International Labour Organization, 19 November 2026
 
 Cabo Verde's General Labour Inspectorate launched an online portal and case-management system in Praia on 3 November 2026. Workers can file complaints and track cases, and an AI assistant answers questions in Kriolu. The tools were developed with ILO support under the Luxembourg-funded Form@Empresa project.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technology park operating-model review</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Missão do Grupo de Apoio Orçamental a Cabo Verde](https://www.mf.gov.cv/web/mf/-/miss%C3%A3o-do-grupo-de-apoio-or%C3%A7amental-a-cabo-verde-23-30-de-novembro-de-2026)** — Ministerio das Financas (Cabo Verde), 30 November 2026
+
+Cabo Verde budget-support partners back AI and data strategy, inter-island cables, Tech-Park model review.
 
 </div>
 
@@ -199,6 +237,28 @@ Cabo Verde's education ministry announced a national programme of citizenship an
 **[Nova plataforma digital da IGT permite apresentar queixas laborais e solicitar serviços on-line – ministra](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)** — Inforpress, 3 November 2026
 
 Cabo Verde launched an online portal for its labour inspectorate on 3 November 2026. Workers and employers can file complaints, request interventions and submit declarations on it. The minister said the portal includes AI features and accessibility tools.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crime database disaggregated by offence type</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Missão do Grupo de Apoio Orçamental a Cabo Verde](https://www.mf.gov.cv/web/mf/-/miss%C3%A3o-do-grupo-de-apoio-or%C3%A7amental-a-cabo-verde-23-30-de-novembro-de-2026)** — Ministerio das Financas (Cabo Verde), 30 November 2026
+
+Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
