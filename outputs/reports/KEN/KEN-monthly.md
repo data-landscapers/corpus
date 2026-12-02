@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: KEN
-ledger_rows: 86
+ledger_rows: 87
 not_held: 5
-record: 4d47f3964d64
+record: 8962db167ae9
 ---
 
 # News, Nov – Dec 2026
@@ -200,6 +200,14 @@ Kenya's nominee for Data Commissioner, Lydia Sitienei Chelagat, appeared for vet
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Parliament Approves Lydia Sitieinei's Appointment As Data Commissioner](https://allafrica.com/stories/202612020167.html)** — Capital FM (via allAfrica), 2 December 2026
+
+Lydia Chelagat Sitienei cleared to head the ODPC; final legislative hurdle before she takes office.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -387,6 +395,20 @@ Kenya's ICT ministry reports that the EU digital dialogue closed adequacy talks.
 **[Kenya Welcomes Korea's Extension of $1bn EDCF as Ties Elevated to Strategic Level](https://www.dawan.africa/news/kenya-welcomes-koreas-extension-of-dollar1bn-edcf-as-ties-elevated-to-strategic-level)** — Dawan Africa, 26 November 2026
 
 Kenya welcomed South Korea's decision to extend its USD 1 billion EDCF loan framework beyond December 2026. The framework ran 2022 to 2026. The term, ceiling and projects of the extension were not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Luno-Circle memorandum on stablecoins and onchain finance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circle brings its stablecoin infrastructure ambitions to three African markets](https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/)** — TechCabal, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Allaire on dollar stablecoins and monetary sovereignty; 8.5% remittance cost cited; rand stablecoin ZARU on Arc.
 
 </div>
 
