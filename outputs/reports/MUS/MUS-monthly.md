@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: MUS
-ledger_rows: 21
+ledger_rows: 22
 not_held: 7
-record: d655cf8b6e14
+record: 5eee1f614090
 ---
 
 # News, Nov – Dec 2026
@@ -260,6 +260,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Document Management System (e-DMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fonction publique : Raj Pentiah fixe au 30 novembre la date butoir pour numériser les documents de son ministère](https://www.topfm.mu/actualites/fonction-publique-raj-pentiah-fixe-au-30-novembre-la-date-butoir-pour-numeriser-les-documents-de-son)** — Top FM Mauritius, 29 November 2026
+
+Mauritius public service ministry sets 30 November deadline to digitise its documents, rolls out e-filing.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -326,13 +340,29 @@ La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Chal
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI Learning Portal (AI for All Inclusive initiative)</p>
+<p class="monthly-story__name">AI Learning Portal (AI for All and Inclusion, AI4AI)</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Highlights of Cabinet Meeting – Friday 27 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting-%20Friday%2027%20NOVEMBER%20%202026.pdf)** — Prime Minister's Office, Mauritius, 27 November 2026
 
 Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning Portal under the AI for All Inclusive initiative. The portal offers AI and digital courses in English, French and Kreol Morisien on Springboard. It includes a foundation course for people with no prior AI knowledge, and some courses carry certification.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National AI Learning Platform : des formations gratuites et accessibles en kreol](https://prod.defimedia.info/national-ai-learning-platform-des-formations-gratuites-et-accessibles-en-kreol)** — Defimedia, 30 November 2026
+
+Mauritius launches free National AI Learning Platform in Kreol, targeting 50,000 trainees.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius pushes AI literacy, and forthcoming AI Act](https://itweb.africa/article/mauritius-pushes-ai-literacy-and-forthcoming-ai-act/4r1lyMR9xZm7pmda)** — ITWeb Africa, 1 December 2026
+
+Mauritius launches AI4AI national learning portal and signals a forthcoming AI Act.
 
 </div>
 
