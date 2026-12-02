@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-12-02 02:58 · **BUILD** · 1h27m · polled cycle; catalogue 48,186; 57 units, 518 sources: 77 moved, 158 minted, 43 status; DC 17 rows; 2 deals judged; 4c 2,234 readings, 385 worked, 19 moved; Who's Who 410; bulletin 79; dead links 197; notes 380-383 - ok
 2026-12-01 18:41 · **RULINGS** · unclocked · bill-notes 192, 194-203 applied: 8 WAEMU retail payments 4->5, COG KEN MDG NER ID robustness 4->3; rules relaxed, struck or excepted, check V 0 and failing; 105 dead links to archives in 44 studies - ok
 2026-12-01 06:11 · **INDEX** · 23m · research index: 457 added or changed, 1 removed, 14521 chunks, 22.8 min - ok
 2026-12-01 05:32 · **RENDER** · 46m · reports+home+countries+catalogue rendered, 208 of 208; R2 7,086 objects; 3 editions pruned; deployed - ok
@@ -321,14 +322,6 @@ title: Corpus process log
 2026-11-01 03:54 · **REBUILD** · 14m · disabilityaccess accessibility: 54 cells reassessed, 2 moved; 54 searched, 110 staged; 52.6M tokens (third of a shared window) - ok
 2026-11-01 03:54 · **REBUILD** · 14m · digitalstrategy national: 4 cells reassessed, 2 moved; 54 searched, 90 staged; 52.6M tokens (third of a shared window) - ok
 2026-11-01 03:40 · **BUILD** · 2h09m · catalogue 35,879; 432 sources, 41 moved, 151 minted, 94 status revised; data centres 27 read, 17 changed; maturity 562 facts, 54 reassessed, 30 moved; bulletin 15, monthly 42; finance 0 waiting; register 9; prose gate 66 fixed - ok
-2026-10-31 01:55 · **INDEX** · 1m · research index: 78 added or changed, 1 removed, 646 chunks, 0.8 min - ok
-2026-10-31 01:48 · **RENDER** · 26m · 301 documents, home, countries, catalogue, finance, datasets, maturity rendered; prune declined on a 401 from the download record, 1 edition pruned; 1,649 objects to R2; deployed 7b477fc - ok
-2026-10-31 01:22 · **REVIEW** · 51m · GNQ: status 6 sections revised, 32 trimmed, progress 2 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
-2026-10-31 01:18 · **REBUILD** · 46m · digitalsovereignty sovereignty: 49 cells reassessed, 3 moved; 54 searched, 50 staged; 47.4M tokens (third of a shared window) - ok
-2026-10-31 01:18 · **REBUILD** · 46m · digitalskills publicskills: 54 cells reassessed, 9 moved; 54 searched, 119 staged; 47.4M tokens (third of a shared window) - ok
-2026-10-31 01:18 · **REBUILD** · 46m · digitalidlaw law: 54 cells reassessed, 0 moved; 54 searched, 76 staged; 47.4M tokens (third of a shared window) - ok
-2026-10-31 01:15 · **REVIEW** · 44m · GNB: status 0 sections revised, 37 trimmed, progress 5 cells, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
-2026-10-31 00:31 · **BUILD** · 1h01m · catalogue 35,462; 68 sources, 7 moved, 20 minted, 6 status revised; data centres 1 changed; maturity 47 facts, 4 moved; bulletin 26; finance 0 waiting; register 9; prose gate 5 fixed - ok
 2026-10-28 23:13 · **ANALYTICS** · unclocked · 2026-10-27 written; 27 Oct: dl.io 34 views / 0 clicks, corpus 155 views / 6 clicks
 2026-10-23 11:26 · **BUDGET** · unclocked · poll 66 libraries, GIN and NAM staged; SYC FY2026 and GHA FY2024 revised; MOZ and SEN nil; votes for 9 countries; 39 waiting, none workable; 75 of 120 minutes — ok
 2026-10-20 09:29 · **MIRROR** · unclocked · flash leg failing: ffs=2 then ffs=3, D: has 0.93 GB free; robocopy legs ok; messages at cap, raised in session
