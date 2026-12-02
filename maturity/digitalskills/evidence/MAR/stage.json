@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "3",
-      "training": "inservice",
+      "stage": "2",
+      "training": "underway",
       "measured": "",
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-003;MAR-005",
-      "gaps": "No source found since October 2023 gives a measured share of people with basic digital skills.",
-      "note": "The digital transition ministry's JobIntech programme had trained 1,000 people by August 2024, and youth-centre workshops had reached over 740 children by January 2026. No survey share has been found, so not stage 4.",
-      "as_at": "2026-10-31"
+      "stage_sources": "MAR-005;MAR-006",
+      "gaps": "No source found since October 2023 says: is one in service and counted.",
+      "note": "Under the rewritten ladder no government programme is shown with a number trained and two or more places: JobIntech's 1,000 and the youth-centre workshops' 740 name no place, and Digital Unify is the ST Foundation's own project.",
+      "as_at": "2026-12-02"
     }
   ]
 }

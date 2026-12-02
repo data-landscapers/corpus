@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "4",
-      "training": "inservice",
+      "stage": "2",
+      "training": "underway",
       "measured": "measured",
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-002",
-      "gaps": "No source found since October 2023 gives a measured share of half or more of adults with basic digital skills.",
-      "note": "UNCDF's 2025 national baseline survey measured adult digital literacy, with 25 per cent of adults able to save or delete phone contacts. That is under half, so not stage 5.",
-      "as_at": "2026-10-31"
+      "stage_sources": "SLE-004;SLE-005",
+      "gaps": "No source found since October 2023 says: is one in service and counted.",
+      "note": "Under the rewritten ladder no government programme states a number trained: the 1,500 across 16 hubs is a scale, the Tech 101 cohort has no count, and the 600 trained in one course were the ITU centre's own. The 2025 survey answers the measurement question and no longer stands in for a counted programme.",
+      "as_at": "2026-12-02"
     }
   ]
 }

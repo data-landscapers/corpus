@@ -54,11 +54,11 @@
    "criteria": [
     "A source from the past three years says no programme teaches the public digital skills.",
     "The government, alone or with partners, has launched, piloted or is preparing a programme to teach digital skills to the public.",
-    "A government digital-skills programme for the public, alone or with partners, is in service in more than one location and has trained a stated number of people.",
+    "A government programme for the public, alone or with partners, has trained a stated number of people, delivering the training in two or more places.",
     "A measured share of adults or of the population with basic digital skills is published, from a survey.",
     "A measured share of half or more of adults, or of the population, with basic digital skills is published."
    ],
-   "criteria_of": "0388264ffc93"
+   "criteria_of": "a66561e5f95a"
   }
  ],
  "classes": [
@@ -109,7 +109,7 @@
   }
  ],
  "flags": [],
- "searched": "2026-10-31",
+ "searched": "2026-12-02",
  "ladder": {
   "counter": "first",
   "sub": "publicskills",
@@ -122,5 +122,6 @@
   },
   "empty": "Nothing found says whether the public is taught digital skills.",
   "unplaced": "Nothing found since October 2023 says whether a national digital-skills programme is under way or in service."
- }
+ },
+ "ladder_rewritten": "2026-12-02"
 }

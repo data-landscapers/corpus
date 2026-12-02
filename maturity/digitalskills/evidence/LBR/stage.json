@@ -9,10 +9,10 @@
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-006;LBR-003",
+      "stage_sources": "LBR-006;LBR-011",
       "gaps": "No source found since October 2023 gives a measured share of people with basic digital skills.",
-      "note": "The government's Liberia Digital Transformation Project trained 10,000 young Liberians in digital skills by March 2026, a programme in service and counted. No survey share has been found, so not stage 4.",
-      "as_at": "2026-10-31"
+      "note": "The government's Liberia Digital Transformation Project trained 10,000 young Liberians by March 2026 (LBR-006), and the Presidential Digital Training behind it runs at 45 centres (LBR-011): a counted programme in two or more places. No survey share has been found, so not stage 4.",
+      "as_at": "2026-12-02"
     }
   ]
 }

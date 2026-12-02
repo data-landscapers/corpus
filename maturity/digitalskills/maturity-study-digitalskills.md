@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-digitalskills.md — digital skills taught to the public and measured, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-12-02
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -29,7 +29,7 @@ Asked in order. Each is answered with a date and a link.
 | # | Question | A yes is |
 |---|---|---|
 | 1 | Is a national digital-skills programme under way? | A source from the last three years says the government, alone or with partners, has launched, piloted or is preparing a programme to teach digital skills to the public |
-| 2 | Is one in service and counted? | A source from the last three years says a government digital-skills programme for the public, alone or with partners, is in service in more than one location and has trained a stated number of people |
+| 2 | Is one in service and counted? | A source from the last three years says a government digital-skills programme for the public, alone or with partners, has trained a stated number of people, delivering the training in two or more places |
 | 3 | Is the share of people with digital skills measured? | A source from the last three years gives a measured share of adults or of the population with basic digital skills, from a survey |
 | 4 | Is that share half or more? | A source from the last three years gives a measured share of half or more of adults, or of the population, with basic digital skills |
 
@@ -41,9 +41,17 @@ Asked in order. Each is answered with a date and a link.
 |---|---|
 | 1 Absent | A source from the past three years says no programme teaches the public digital skills. |
 | 2 Under way | Yes to 1 |
-| 3 Programme | Yes to 2 |
+| 3 Programme | Yes to 2: a government programme, alone or with partners, has trained a stated number of people, in two or more places. |
 | 4 Measured | Yes to 3 |
 | 5 Half skilled | Yes to 4 |
+
+**What a yes to question 2 is** *(rewritten 2026-12-02, R185: two readers split on it, 12 of 20 agreeing)*. All three parts are needed, and each may come from a different source about the same programme:
+
+- **Government**: a ministry, agency, regulator or state university runs, funds or delivers it, alone or with partners. A company's, NGO's or donor's own project is not, even where a ministry has signed to expand it.
+- **A stated number trained**: people who completed training or were reached by it. A target, a number enrolled, registered or planned, and a count of equipment, clubs or schools are not.
+- **Two or more places**: the source names them, or says the training reached every district, region or province, or the whole country, or that its trainees came from several provinces, or gives a number of centres, hubs or sites. One course, camp, cohort or site, and a count with no place, are not.
+
+**A yes to question 1 stands over a source of absence**: a policy review's finding of no specific action does not make a country stage 1 where a source from the last three years says a programme has been launched, piloted or is being prepared. A measured share without a counted programme stays at stage 2 (message 114).
 
 **A share of the population counts at question 4** *(Bill, 2026-10-31, messages-for-bill 62, borderline)*: a survey share of individuals, or of everyone above a stated age, of half or more is a yes. BWA, MUS 4→5.
 
