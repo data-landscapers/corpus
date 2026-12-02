@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: BEN
-ledger_rows: 41
+ledger_rows: 45
 not_held: 4
-record: 24c6690fc22d
+record: a84e4b239cd4
 ---
 
 # News, Nov – Dec 2026
@@ -103,6 +103,20 @@ Benin's National Trade Facilitation Committee opened its first ordinary session 
 **[Soigner plus vite, sauver davantage : le pari numérique dans la santé au Bénin](https://www.agenceecofin.com/actualites-numerique/1711-143501-soigner-plus-vite-sauver-davantage-le-pari-numerique-dans-la-sante-au-benin)** — Agence Ecofin, 17 November 2026
 
 Benin's health minister Benjamin Hounkpatin set out a digital health roadmap at the Cyber Africa Forum on 17 November 2026. It includes a hospital information system with an electronic patient record keyed to a QR code. Platforms for emergency referral, blood products, dialysis and maternal and neonatal deaths are to be consolidated over 18 to 36 months. He said health data must be hosted in Benin.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulatory council of the telecoms and postal regulator (ARCEP Bénin)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : l'ARCEP crée quatre comités permanents pour renforcer la régulation](https://beninwebtv.bj/benin-arcep-quatre-comites-permanents-regulation/)** — Bénin Web TV, 1 December 2026
+
+Regulator's new council sets four standing committees; chairs named; council still decides licences and sanctions.
 
 </div>
 
@@ -212,6 +226,20 @@ Benin's Ministry of Economy and Finance published its budget execution report to
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Budget standing of the digital institutions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Personal data protection: APDP seeks 1.08 billion FCFA budget for 2027 and requests additional funding](https://beninwebtv.bj/en/personal-data-protection-apdp-seeks-1-08-billion-fcfa-budget-for-2027-and-requests-additional-funding/)** — Bénin Web TV, 1 December 2026
+
+Data protection authority allocated FCFA 1.08bn for 2027, up 45.9%; says it needs FCFA 1.86bn.
+
+</div>
+
+</div>
+
 ### MoUs and other agreements
 
 <div class="monthly-story" markdown="1">
@@ -266,9 +294,25 @@ Benin's Minister of Digital Transformation and Innovation presented a 2027 minis
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NuRAN Wireless rural network-as-a-service towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+NuRAN 4G pilots lift tower revenue up to 40%; EUR 10m energy debt approved.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -277,6 +321,22 @@ Benin's Minister of Digital Transformation and Innovation presented a 2027 minis
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric proof of life for pensioners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ouverture d'une période complémentaire d'enrôlement pour la preuve de vie](https://travail.gouv.bj/communiques/ouverture-dune-periode-complementaire-denrolement-pour-la-preuve-de-vie-6b0d42e21e18f)** — Ministère du Budget et de la Fonction Publique (Bénin), 30 November 2026
+
+Supplementary digital proof-of-life enrolment for FNRB pensioners open to 11 December 2026.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
