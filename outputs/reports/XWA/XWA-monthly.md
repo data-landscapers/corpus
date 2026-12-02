@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: XWA
-ledger_rows: 27
+ledger_rows: 32
 not_held: 1
-record: 994310cc48eb
+record: 07009d799dd0
 ---
 
 # News, Nov – Dec 2026
@@ -93,8 +93,40 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ai">AI</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS Commission Strategic Plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
+
+2026-2030 plan: cybersecurity centre approved; data-protection act under review; Digital Single Market by mid-2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS Regional Digital Single Market roadmap</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 ### AI
 
@@ -118,6 +150,8 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -204,6 +238,22 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 
 </div>
 
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS Directive C/DIR.1/08/11 on Fighting Cyber Crime</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Data Exchange
 
 <div class="monthly-story" markdown="1">
@@ -215,6 +265,20 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 **[Nigeria Customs pilots joint digital system to boost West African trade](https://guardian.ng/business-services/nigeria-customs-pilots-joint-digital-system-to-boost-west-african-trade/)** — The Guardian Nigeria, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Nigeria Customs said on 14 November 2026 that it is piloting a joint digital customs system with Benin and Cameroon. A declaration cleared in Nigeria becomes the receiving country's manifest, with AI translation between English and French. The ECOWAS Commission pledged support for a joint border post at Seme-Krake.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGMAT (ECOWAS interconnected transit management system)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -409,6 +473,20 @@ The ECOWAS Community Court of Justice is to hold its 2026 Judicial Retreat from 
 **[ECOWAS convenes technical review of the ECOVISA portal for seamless regional travel](https://www.ecowas.int/ecowas-convenes-technical-review-of-the-ecovisa-portal-for-seamless-regional-travel/)** — ECOWAS, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 ECOWAS member-state immigration, visa and IT officials reviewed the prototype ECOVISA Portal at a technical meeting in Dakar from 10 to 12 November 2026. The portal is the planned single regional visa platform. The meeting produced priority actions ahead of user acceptance testing and piloting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS Speech-to-Text platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECOWAS Commission launches speech-to-text platform to modernise conference management and multilingual services](https://www.ecowas.int/ecowas-commission-launches-speech-to-text-platform-to-modernise-conference-management-and-multilingual-services/)** — ECOWAS Commission, 1 December 2026
+
+Built on WIPO technology; hosted on ECOWAS servers; English, French and Portuguese transcription, translation, summaries.
 
 </div>
 
