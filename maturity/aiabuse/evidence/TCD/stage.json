@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "aiharm",
-      "stage": "1",
-      "rule": "none",
+      "stage": "2",
+      "rule": "draft",
       "authority": "",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TCD-002",
-      "gaps": "No source found reports a rule on AI harms in force or a bill.",
-      "note": "A June 2026 UNESCO profile says Chad has no accountability regime for AI harms, which is the stage 1 claim. The October 2025 decree set up an AI directorate, but with no rule or draft the ladder does not reach authority.",
-      "as_at": "2026-11-24"
+      "stage_sources": "TCD-003",
+      "gaps": "No source found says a rule on AI harms is in force.",
+      "note": "Fact 2026-12-02: an October 2026 article says the Senate passed a reform in 2026 widening the mandate of ANSICE to include oversight of AI systems (TCD-003). That is a draft providing for an authority over AI, so 2. No source says it is promulgated, so not 3.",
+      "as_at": "2026-12-02"
     }
   ]
 }

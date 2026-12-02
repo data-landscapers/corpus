@@ -22,9 +22,9 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 5 |
-| 3 Established | 14 |
-| 2 Nascent | 12 |
-| 1 Absent | 11 |
+| 3 Established | 15 |
+| 2 Nascent | 13 |
+| 1 Absent | 9 |
 | Unplaced | 1 |
 | No evidence | 11 |
 
@@ -107,6 +107,12 @@ A 2019 data protection act is reported to regulate automated decisions; an AI Co
 - The draft strategy's assessment says the Data Protection Act (2019) regulates automated decision-making; it also says Kenya has no specific AI law ([source, 2019](https://web.archive.org/web/20250223103530/https://ict.go.ke/sites/default/files/2025-01/Kenya%20National%20AI%20Strategy%20(Draft)%20for%20Public%20Validation%20%20%5B14-01-2025%5D.pdf)).
 - The Star reports the Senate ICT Committee recommended the Senate not proceed with the Artificial Intelligence Bill, 2026, which would create an Office of the AI Commissioner with powers to investigate violations, audit and impose sanctions, with fines up to Sh5 million; the article gives no date for the report, so its publication date is used ([source, 2026-10-15](https://www.the-star.co.ke/news/2026-10-15-senate-committee-shoots-down-nyamus-bill-on-ai)).
 
+### Liberia: 3 Established
+
+In September 2026 police said they would charge a suspect over AI-generated content under Liberia's 2025 Cybercrime Act; an AI authority is not known.
+
+- Liberia National Police said they would charge a suspect over allegedly AI-generated images and videos of the Vice President under four sections of the Cybercrime Act of 2025, which the source describes as newly enacted and facing a first test over AI-generated content ([source, 2026-09-23](https://verityonlinenews.com/police-reject-vp-koungs-request-proceed-with-charges-against-cybercrime-suspect-wrato/)).
+
 ### Mauritius: 3 Established
 
 A rule addressing a harm from AI was in force in 2026; a designated authority is not on record.
@@ -158,6 +164,12 @@ A rule addressing a harm from AI was in force in 2025; a designated authority is
 A rule or authority on harms from AI was being drafted in 2025; none in force is on record.
 
 - Higher Education Minister Kamal Badari, in an answer dated 23 October 2025, said the government is preparing a comprehensive legal text governing ethical use of AI across all sectors and strengthening the regulatory authority ([source, 2025-10-23](https://www.echoroukonline.com/%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%B6%D8%A8%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D9%84%D8%A7%D9%82)).
+
+### Chad: 2 Nascent
+
+In 2026 Chad's Senate passed a reform widening the data agency's mandate to AI oversight; whether it is in force is not known.
+
+- The document says that in 2026 the Senate passed a reform expanding the mandate of the data protection agency ANSICE to include oversight of artificial intelligence systems ([source, 2026](https://youthdemocracycohort.com/stories/digital-rights-chad/)).
 
 ### Equatorial Guinea: 2 Nascent
 
@@ -240,12 +252,6 @@ A 2025 source says nothing addresses harms from AI.
 - Cabo Verde's data protection commission CNPD recognised the need to give the country a law to regulate artificial intelligence, after setting out the data protection rules that bear on AI ([source, 2025-10-03](https://www.cnpd.cv/cnpd-participa-na-workshop-e-na-reuniao-de-stakeholders-da-inteligencia-artificial-ia-na-africa-sobre-governanca-inovadora-e-capacitacao/)).
 - Cabo Verde's Prime Minister told the National Assembly that social media and artificial intelligence are used to manipulate and violate constitutional limits on free expression in the absence of any mechanism of regulation and accountability, and that AI needs regulating ([source, 2025-01-22](https://www.governo.cv/discurso-do-primeiro-ministro-na-sessao-ordinaria-protecao-e-aprimoramento-da-democracia-e-da-boa-governanca/)).
 
-### Chad: 1 Absent
-
-UNESCO said in 2026 that Chad has no redress for harms from AI; whether a rule or authority is being drafted is not known.
-
-- UNESCO's Readiness Assessment Methodology profile states that at this stage Chad has no accountability and redress regime for harms induced by AI systems, and urges a specific liability regime ([source, 2026-06-05](https://www.unesco.org/ethics-ai/fr/chad)).
-
 ### Djibouti: 1 Absent
 
 A 2026 source says nothing addresses harms from AI.
@@ -264,12 +270,6 @@ A 2026 source says nothing addresses harms from AI.
 A 2025 source says nothing addresses harms from AI.
 
 - The Government of Lesotho's press statement, reproduced by DRAA, says Lesotho currently lacks a dedicated cyber law to address AI-generated deepfake videos of the King and the Prime Minister ([source, 2025-08-15](https://digitalrightsalliance.africa/lesotho-government-warns-public-on-deep-fakes-amid-lack-of-cyber-law/)).
-
-### Liberia: 1 Absent
-
-A 2026 source says nothing addresses harms from AI.
-
-- Oracle News Daily reports Abdullah Kamara's memorandum saying Liberia currently lacks clear guardrails for how AI should be used or governed, and that the Ministry of Post & Telecommunications, the Liberia Telecommunications Authority and the National Security Agency have yet to establish AI-specific frameworks ([source, 2026-03-29](https://oraclenewsdaily.com/2026/03/29/liberia-tech-expert-issues-early-warning-as-ai-threatens-liberias-job-market-security/)).
 
 ### Mali: 1 Absent
 
