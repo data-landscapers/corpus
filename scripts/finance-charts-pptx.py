@@ -10,6 +10,7 @@ row's `source_kind` through `outputs/non-state-finance/all-nonstate.csv` (deal t
 `outputs/catalogue/catalogue-internal.csv`, a budget line's `doc_type` from
 `budgets/budgets-all-countries.csv`. Every slide covers YEARS. Bill's running order (2026-11-24):
 
+T. Title slide: logo, title, as-of date and licence footer (Bill, 2026-12-02).
 0. Corpus joins up development finance: three partial sources converge on one dataset (2026-11-25).
 1. Where the money goes: a pie of chapters, each big chapter's topics as bars drawn out from it.
 0a. Where the data comes from: each type's rows by the kind of source they were read from (2026-11-25).
@@ -22,10 +23,9 @@ row's `source_kind` through `outputs/non-state-finance/all-nonstate.csv` (deal t
    XAF and XSS merged as "Africa") and by financier (under US$15 million grouped as Other).
 6. Where the money lands: connectivity per km² beside all digital finance per head (deliberately
    all finance; Bill, 2026-11-24). Regional codes and countries under SMALL_KM2 are left out.
-7. The same two measures on one bivariate map.
-8. National budgets (2026-12-01): what states budget for, by topic and year; which ministries hold it,
-   sector by topic; which states budget most, with per head and share of GDP.
-9. The sectors digital finance leaves behind: social protection, agriculture, local government and the
+7. National budgets (2026-12-01): which states budget most, with per head and share of GDP; what states
+   budget for, by topic and year; which ministries hold it, sector by topic (order: Bill, 2026-12-02).
+8. The sectors digital finance leaves behind: social protection, agriculture, local government and the
    environment against all digital finance, all sources (2026-12-01).
 
 Default output: `Claude outputs/all-finance-deck-{today}.pptx`. Needs `python-pptx`. The subtitles
@@ -62,6 +62,9 @@ YEARS = ["2024", "2025", "2026"]
 AS_AT = TODAY.strftime("%B %Y")
 
 rows = list(csv.DictReader(io.open(SRC, encoding="utf-8-sig")))
+unplaced = [r for r in rows if r["type"] not in SRC_COL]     # "other finance": financier not yet placed
+if unplaced: print("WARNING: left out, financier not placed African or non-African:", sorted({r["financier"] for r in unplaced}))
+rows = [r for r in rows if r["type"] in SRC_COL]
 REF = {r["ISO-3 Code"]: r for r in csv.DictReader(io.open(os.path.join(ROOT, "lookups", "country-reference.csv"), encoding="utf-8-sig"))}
 CHAPTER = {r["Level 2"]: r["Level 1"] for r in csv.DictReader(io.open(os.path.join(ROOT, "lookups", "taxonomy.csv"), encoding="utf-8-sig"))}
 REGION = {"XAF": "Africa", "XSS": "Africa", "XEA": "East Africa", "XWA": "West Africa", "XCA": "Central Africa",
@@ -109,7 +112,7 @@ def frame(slide, title, sub, note):
     ln.line.color.rgb = rgb(RULE); ln.line.width = Pt(0.75)
     text(slide, 0.6, 6.68, 12.1, 0.45, note, 10, color=FAINT)
     text(slide, 0.6, 7.08, 8, 0.25, "Source: Data Landscapers, All finance table", 10, color=INK, bold=True)
-    text(slide, 8.7, 7.08, 4.03, 0.25, "data-landscapers.io", 10, color=FAINT, align=PP_ALIGN.RIGHT)
+    text(slide, 8.7, 7.08, 4.03, 0.25, "corpus.data-landscapers.io", 10, color=FAINT, align=PP_ALIGN.RIGHT)
 
 from pptx.oxml.ns import qn
 from lxml import etree
@@ -623,41 +626,6 @@ if True:
           FOOT + "Grey: none recorded. Colours: five equal-count groups.")
     drawmap(s, perkm, 0.6, 2.25, 3.75, lambda v: f"{v:,.0f}", "Connectivity, US$ per square kilometre")
     drawmap(s, perhd, 6.85, 2.25, 3.75, lambda v: f"{v:,.1f}" if v < 10 else f"{v:,.0f}", "All digital finance, US$ per head")
-    # one combined (bivariate) map: thirds of each measure, crossed
-    BIV = [["E8E8E8", "E4ACAC", "C85A5A"],     # rows: per head low to high; columns: per km² low to high
-           ["B0D5DF", "AD9EA5", "985356"],
-           ["64ACBE", "627F8C", "574249"]]
-    bk, bh = bins(perkm, 3), bins(perhd, 3)
-    def cell(k): return cls(perhd[k], bh), cls(perkm[k], bk)
-    s = prs.slides.add_slide(BLANK)
-    corners = {(2, 2): [], (0, 2): [], (2, 0): [], (0, 0): []}
-    for k in both:
-        if cell(k) in corners: corners[cell(k)].append(k)
-    frame(s, "Where the money lands, on one map",
-          "Each country is shaded by both measures at once: red for connectivity per square kilometre, blue for "
-          "all digital finance per head. Dark is high on both; pale is low on both.",
-          FOOT + "Each measure split into three equal-count groups. Outlined: one measure or none recorded.")
-    MX, MY, MH = 0.6, 1.95, 4.55
-    right = shapes(s, lambda k: BIV[cell(k)[0]][cell(k)[1]] if k in both else None, MX, MY, MH)
-    # key: a 3x3 grid, per km² rising to the right, per head rising upward
-    KX, KY, KS = right + 0.75, 2.1, 0.36
-    for r_ in range(3):
-        for c_ in range(3):
-            sq = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(KX + c_ * KS), Inches(KY + (2 - r_) * KS), Inches(KS), Inches(KS))
-            sq.fill.solid(); sq.fill.fore_color.rgb = rgb(BIV[r_][c_]); sq.line.color.rgb = rgb(PAPER); sq.shadow.inherit = False
-    text(s, KX, KY + 3 * KS + 0.05, 1.9, 0.25, "Connectivity per km² →", 10, color=INK2)
-    tb = text(s, KX - 0.66, KY + 1.5 * KS - 0.12, 1.08, 0.25, "All per head →", 10, color=INK2, align=PP_ALIGN.CENTER)
-    tb.rotation = 270
-    # the four corners, named
-    GX = KX + 1.45; gy = 1.95
-    for (r_, c_), label in (((2, 2), "High on both"), ((0, 2), "Connectivity, little else"),
-                            ((2, 0), "Other finance, little connectivity"), ((0, 0), "Low on both")):
-        ks = sorted(corners[(r_, c_)], key=lambda k: -(perkm[k] / max(perkm.values()) + perhd[k] / max(perhd.values())))
-        sw = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(GX), Inches(gy + 0.04), Inches(0.2), Inches(0.2))
-        sw.fill.solid(); sw.fill.fore_color.rgb = rgb(BIV[r_][c_]); sw.line.fill.background(); sw.shadow.inherit = False
-        text(s, GX + 0.3, gy, 3.3, 0.28, label, 12, color=INK, bold=True)
-        text(s, GX + 0.3, gy + 0.3, 3.2, 0.75, ", ".join(NAME.get(k, k) for k in ks) or "None", 10.5, color=INK2)
-        gy += 1.12
 
 # ---------- Intro: three partial pictures converge on one dataset (Bill, 2026-11-25) ----------
 from pptx.enum.shapes import MSO_CONNECTOR
@@ -710,7 +678,7 @@ ln = s.shapes.add_connector(1, Inches(0.6), Inches(6.62), Inches(12.73), Inches(
 ln.line.color.rgb = rgb(RULE); ln.line.width = Pt(0.75)
 text(s, 0.6, 6.68, 12.1, 0.45, "Scope: financial commitments of relevance to digital transformation in Africa, "
      "from national budgets, aid, and African and non-African financiers.", 10, color=FAINT)
-text(s, 8.7, 7.08, 4.03, 0.25, "data-landscapers.io", 10, color=FAINT, align=PP_ALIGN.RIGHT)
+text(s, 8.7, 7.08, 4.03, 0.25, "corpus.data-landscapers.io", 10, color=FAINT, align=PP_ALIGN.RIGHT)
 
 # ---------- Where the data comes from: rows by kind of source (Bill, 2026-11-25) ----------
 CAT = os.path.join(ROOT, "outputs", "catalogue", "catalogue-internal.csv")
@@ -1012,8 +980,21 @@ for t in [t for t in src4 if any(st_[k][t] >= 0.5 for k, _, _ in NEG)]:
     text(s, x + 0.22, y, 1.4, 0.26, lb, 10.5, color=INK2); x += 0.22 + 0.068 * len(lb) + 0.2
 print("neglected:", {l: round(negv[k]) for k, l, _ in NEG}, f"{negp:.2%}", "| budgeting states", bud_c, "| squares", counts)
 
+# ---------- Title slide (Bill, 2026-12-02) ----------
+LOGO = r"C:\Users\bill\Dropbox\Github\data-landscapers\brandpack\logo\logo_transparent_2048.png"
+if not os.path.exists(LOGO): LOGO = os.path.join(ROOT, "site", "assets", "logo.png")
+s = prs.slides.add_slide(BLANK)
+bg = s.background.fill; bg.solid(); bg.fore_color.rgb = rgb(PAPER)
+text(s, 0.6, 2.6, 8.4, 1.6, "Financing Digital Transformation: A joined-up perspective", 40, bold=True, anchor=MSO_ANCHOR.BOTTOM)
+text(s, 0.6, 4.4, 8.4, 0.5, f"Generated by Claude from Corpus data as of {TODAY.day} {TODAY:%B %Y}", 20, color=INK2)
+s.shapes.add_picture(LOGO, Inches(9.4), Inches(1.9), Inches(3.3), Inches(3.3))
+ln = s.shapes.add_connector(1, Inches(0.6), Inches(6.95), Inches(12.73), Inches(6.95))
+ln.line.color.rgb = rgb(RULE); ln.line.width = Pt(0.75)
+text(s, 0.6, 7.08, 8, 0.25, f"CC BY 4.0 {TODAY.year} Data Landscapers", 10, color=INK2)
+text(s, 8.7, 7.08, 4.03, 0.25, "https://corpus.data-landscapers.io/", 10, color=FAINT, align=PP_ALIGN.RIGHT)
+
 # Bill's running order (2026-11-24; sources before uses, v3 of 2026-11-25): the whole picture, then the rise and its reality check
-ORDER = ["Corpus joins up", "Where the data comes from", "Where the money comes from", "Who the money comes from", "Where the money goes", "Who pays for what", "The foundations", "The rise of African finance", "But the rise", "Where the money lands", "What states budget for", "Digital budgets sit across government", "Which states budget most", "The sectors digital finance leaves behind"]
+ORDER = ["Financing Digital Transformation", "Corpus joins up", "Where the data comes from", "Where the money comes from", "Who the money comes from", "Where the money goes", "Who pays for what", "The foundations", "The rise of African finance", "But the rise", "Where the money lands", "Which states budget most", "What states budget for", "Digital budgets sit across government", "The sectors digital finance leaves behind"]
 lst = prs.slides._sldIdLst
 rank = [next((i for i, t in enumerate(ORDER) if sl.shapes[0].text_frame.text.startswith(t)), 99) for sl in prs.slides]
 ids = list(lst)
