@@ -3,9 +3,9 @@ title: Ethiopia — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: ETH
-ledger_rows: 29
+ledger_rows: 30
 not_held: 5
-record: daaa4149c9fe
+record: 0603159e5b3a
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: daaa4149c9fe
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -597,6 +599,36 @@ UNCDF's AIRADE project published a baseline of its pilot regions on 13 November 
 **[Ethiopia’s GDP Rebase Captures Growth in Digital Financial Services](https://techafricanews.com/2026/11/09/ethiopia-gdp-rebase-captures-growth-in-digital-financial-services/)** — Tech Africa News, 9 November 2026
 
 Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, against 15.09 trillion under the previous series, Tech Africa News reported on 9 November 2026. The reference year moved from 2015/16 to 2024/25 with IMF technical assistance, and digital financial services and ride-hailing platforms entered the count. Preliminary 2025/26 GDP is 31.86 trillion birr.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#china-activities">China activities</a>
+</nav>
+
+### China activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unisound AI token site in Ethiopia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Unisound AI Technology: Inside Information — Business Update for the Third Quarter of 2026](https://ir.unisound.com/file/2026/11/23/20261123094632_8611.pdf)** — Unisound AI Technology Co., Ltd., 23 November 2026
+
+HKEX filing: Ethiopian e-commerce client served via China Mobile; overseas token sites planned in Malaysia and Ethiopia.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chinese AI Firm Unisound Eyes Ethiopia for Overseas Expansion](https://www.thereporterethiopia.com/53820/)** — The Reporter, 2 December 2026
+
+Q3 2026 filing names Ethiopia for an AI token resource site; no capex, partner or timeline given.
 
 </div>
 
