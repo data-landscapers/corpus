@@ -90,7 +90,7 @@ def gate(note: str, share: str, manifest: str, resolved: float = 0.0) -> str:
     URLs the mirror's lookups already hold."""
     read = lint_prepared._read
     state = lint_prepared.note_state(note, read(os.path.join(share, lint_prepared.NOTES)),
-                                     read(os.path.join(share, lint_prepared.NOTES_RESOLVED)))
+                                     read(lint_prepared.in_share(share, lint_prepared.NOTES_RESOLVED)))
     if state != "closed":
         return f"osint-notes {note} is {state}, so the handover has not been worked"
     moved, written = moved_at(note, share), manifest_written(manifest)

@@ -12,7 +12,7 @@ never-prompt-bill). This hook denies both before the check runs; a denial is an 
 reads and works past, so nothing waits.
 
 **Allowed**: `rm`, `rmdir`, `rd`, `del`, `erase`, `unlink`, `Remove-Item` and its aliases on
-literal paths that are relative, or under `C:\CORPUS`, `C:\corpus-osint-xfer` or Claude's temp
+literal paths that are relative, or under `C:\CORPUS`, `C:\CORPUS\manage` or Claude's temp
 tree (`%TEMP%\claude`). Everything else that deletes is refused with a reason saying so.
 
 Exit 0 always; the decision is the JSON on stdout.
@@ -28,7 +28,7 @@ import tempfile
 
 VERBS = {"rm", "rmdir", "rd", "del", "erase", "unlink", "remove-item", "ri"}
 TEMP = os.path.join(tempfile.gettempdir(), "claude")
-ROOTS = [r"C:\CORPUS", r"C:\corpus-osint-xfer",
+ROOTS = [r"C:\CORPUS", r"C:\CORPUS\manage",
          r"C:\OSINT\prepared", r"C:\OSINT\new-queue", TEMP]
 DYNAMIC = re.compile(r"[$%`]")
 

@@ -57,7 +57,7 @@ import glob
 import re
 import sys
 
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")  # holds `prepared/`
 
 HOUSEKEEPING = "osint-housekeeping.md"          # OSINT's register
@@ -68,6 +68,17 @@ RESOLVED = "osint-housekeeping-resolved.md"
 # in whichever file holds it. They live in Corpus, local only, since 2026-12-02.
 REVIEWS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "documentation", "strategic-reviews")
 REGISTERS = ("strategic-review-register*.md",)
+
+ARCHIVED = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "documentation", "archived")  # the two osint archives, local only
+
+
+def in_share(share: str, name: str) -> str:
+    """`name` in the share, or in `documentation/archived/` for an archive that left the real one."""
+    path = os.path.join(share, name)
+    if share == SHARE and not os.path.exists(path):
+        return os.path.join(ARCHIVED, name)
+    return path
+
 
 JOB_DIR = re.compile(r"^job-(\d+(?:-\d+)*)$")
 NOTE_DIR = re.compile(r"^note-(\d+)$")
@@ -241,12 +252,12 @@ def main(argv=None) -> int:
         return 0
 
     src = {"open": _read(os.path.join(a.share, HOUSEKEEPING)),
-           "resolved": _read(os.path.join(a.share, RESOLVED)),
+           "resolved": _read(in_share(a.share, RESOLVED)),
            "register": "\n".join(_read(p) for g in REGISTERS
                                    for p in sorted(glob.glob(os.path.join(REVIEWS, g)))
                                    if "-comments-" not in os.path.basename(p)),
            "notes": _read(os.path.join(a.share, NOTES)),
-           "notes_resolved": _read(os.path.join(a.share, NOTES_RESOLVED))}
+           "notes_resolved": _read(in_share(a.share, NOTES_RESOLVED))}
 
     spent, live, unresolved = [], [], []
     for name in sorted(os.listdir(prepared)):

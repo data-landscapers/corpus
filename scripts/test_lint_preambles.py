@@ -42,7 +42,7 @@ A pointer preamble and nothing else.
 
 **Closing means moving, and nothing is left at the number.** Numbers are never reused.
 **Both sides write, so re-read before editing.** CORPUS does the committing here.
-An unpushed commit is as invisible as an uncommitted edit. Neither path is more correct.
+An unpushed commit is as invisible as an uncommitted edit. Write one that resolves for one side and not the other.
 Reasoning lives in the repo that owns it. Answering a note
 does not let you assign work in it. If a later run can undo it, it is not critical.
 """
@@ -123,9 +123,9 @@ with tempfile.TemporaryDirectory() as td:
 
     print("an over-cap preamble in a file CORPUS owns fails")
     fat = "# Notes\n\n" + ("word " * 300) + "\n\n## Unresolved\n\n**7** a note.\n"
-    rc, out = run(*build(tmp, **{"osint-notes.md": fat}))
+    rc, out = run(*build(tmp, **{"corpus-notes.md": fat}))
     check("exit 1", rc, 1)
-    check("names the file and the count", "osint-notes.md: preamble is 302" in out, True)
+    check("names the file and the count", "corpus-notes.md: preamble is 302" in out, True)
 
     print("the same in a file it does not own is an advisory, not a failure")
     rc, out = run(*build(tmp, **{"osint-housekeeping.md":

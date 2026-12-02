@@ -191,3 +191,8 @@ documentation/strategic-reviews/
 documentation/hardware-migration/
 documentation/archived/acquire-done.csv
 documentation/archived/status-acquire.md
+
+# The former share, now a private repo of its own inside this public one (Bill, 2026-12-02).
+manage/
+documentation/archived/osint-notes-resolved.md
+documentation/archived/osint-housekeeping-resolved.md

@@ -53,7 +53,7 @@ IIAG_CSV = os.path.join(REPO, "lookups", "iiag-profiles.csv")
 # Outside both repos there is no mirror in the path and no write into OSINT at all, which retires
 # the write exception rather than relocating it.
 # `CORPUS_OSINT_XFER` overrides it, so a move onto a mapped share needs no code change.
-EXCHANGE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+EXCHANGE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 # `prepared/` and `new-queue/` are in the evidence store since 2026-12-02 (Bill), not in the share.
 HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")
 ACQUIRE_CSV = os.path.join(EXCHANGE, "africa-acquire.csv")

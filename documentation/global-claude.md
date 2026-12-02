@@ -19,9 +19,9 @@ All projects should have these three folders attached; if any is missing, warn m
 - Data-landscapers : `C:\Users\bill\Dropbox\Github\data-landscapers`
 - OSINT : `C:\OSINT`
 
-**RESEARCH (`C:\research`) needs only OSINT, for reading, and the share `C:\corpus-osint-xfer\` for its notes and staging** *(Bill, 2026-10-27; share 2026-10-29)*. It is Bill's workspace for his own writing, with its own repository and `CLAUDE.md`, and a session there should not warn that Corpus and Data-landscapers are missing.
+**RESEARCH (`C:\research`) needs only OSINT, for reading, and the share `C:\CORPUS\manage\` for its notes and staging** *(Bill, 2026-10-27; share 2026-10-29)*. It is Bill's workspace for his own writing, with its own repository and `CLAUDE.md`, and a session there should not warn that Corpus and Data-landscapers are missing.
 
-Cowork and Claude Code have read/write on Corpus and Data-landscapers. **`C:\OSINT` is Claude Code's evidence store** *(Bill, 2026-12-02)*: there is one agent, OSINT is not a persona or a session, and the sweep cycle and every other process kept there are Claude Code's own. Claude Code writes there when a process calls for it, commits and pushes; Cowork does not write there. `C:\corpus-osint-xfer\` is a git repository of its own, outside both, holding Bill's messages, the housekeeping registers and RESEARCH's notes. Corpus's own `CLAUDE.md` carries the mechanics, and the share's `README.md` describes what is in it.
+Cowork and Claude Code have read/write on Corpus and Data-landscapers. **`C:\OSINT` is Claude Code's evidence store** *(Bill, 2026-12-02)*: there is one agent, OSINT is not a persona or a session, and the sweep cycle and every other process kept there are Claude Code's own. Claude Code writes there when a process calls for it, commits and pushes; Cowork does not write there. `C:\CORPUS\manage\` is a git repository of its own, outside both, holding Bill's messages, the housekeeping registers and RESEARCH's notes. Corpus's own `CLAUDE.md` carries the mechanics, and the share's `README.md` describes what is in it.
 
 ## Corpus is an extension of data-landscapers
 

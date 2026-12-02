@@ -56,7 +56,7 @@ Read its output in `prep/scope/{ISO3}/`; re-derive nothing by hand.
 ### Stage 3 — the parent assembles
 
 1. `python scripts/status-assemble.py {ISO3} --hub-reviewed {date} --intersections {n}`.
-2. **Ask for the gaps.** Every unheld source dated 2024 or later goes in one `[ACT]` note for the country in `C:\corpus-osint-xfer\osint-notes.md`, one URL a line. Commit and push the share at once.
+2. **Ask for the gaps.** Every unheld source dated 2024 or later is staged for ingest in `C:\OSINT\new-queue\status-acquire-{ISO3}\`, `READY` written last. Commit and push `C:\OSINT`.
 3. **Verify**: checks A to K on the assembled file.
 4. `python scripts/status-progress.py`.
 5. Report on two lines: `{ISO3} · sections written NN of 39 · not established NN · sources cited NN · acquire lines NN`, and the run cost.
@@ -82,7 +82,7 @@ For a URL the catalogue does not hold:
 
 ## Writing
 
-- **Read the prose sheet, `C:\corpus-osint-xfer\documentation\prose-style.md`, last, just before drafting.** It sets the reader, the numbers, the paragraph rule, the words, the voice and the no-history rule.
+- **Read the prose sheet, `C:\CORPUS\manage\documentation\prose-style.md`, last, just before drafting.** It sets the reader, the numbers, the paragraph rule, the words, the voice and the no-history rule.
 - **The first sentence is a dated, linked fact** (the sheet → *The paragraph*) — the best-evidenced fact, not the biggest. Never open with a definition, a restatement of the question or the oldest fact.
 - **Facts follow the indicators in the outline's order** (R150), never as sub-headings; `report-render.py` emits the closing absence line (R151).
 - **No apparatus**: no caveats, hedging, "sources indicate" or note that accounts differ.

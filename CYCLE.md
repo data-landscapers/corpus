@@ -15,7 +15,7 @@ last_reviewed: 2026-10-03
 
 ## The notes drain runs first
 
-**A cycle opens by clearing what OSINT has asked for** in `C:\corpus-osint-xfer\corpus-notes.md`, so the fix is in tonight's build.
+**A cycle opens by clearing what OSINT has asked for** in `C:\CORPUS\manage\corpus-notes.md`, so the fix is in tonight's build.
 
 **Its rules are in** `CLAUDE.md` → *The exchange* and the share's `README.md` → *Conventions*.
 

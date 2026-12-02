@@ -4,7 +4,7 @@ argument-hint: "deploy | deploy-cleared | critical"
 ---
 
 `scripts/poll-loop.py` opened this session for `$ARGUMENTS`. The line it read is in
-`%TEMP%\corpus-poll-alert.txt`; read it first. Re-read `C:\corpus-osint-xfer\bill-notes.md`
+`%TEMP%\corpus-poll-alert.txt`; read it first. Re-read `C:\CORPUS\manage\bill-notes.md`
 before editing it, and keep to its form.
 
 - **deploy** — write one `· CORPUS deploy` block quoting the line, replacing any older `· deploy` or `· CORPUS deploy`

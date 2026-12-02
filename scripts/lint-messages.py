@@ -64,7 +64,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 MESSAGES = os.path.join(SHARE, "bill-notes.md")
 MARKER = "<!-- newest first: a new block goes directly below this line -->"
 

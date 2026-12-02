@@ -36,10 +36,10 @@ import os
 import re
 import sys
 
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 
 # (file, does a failure here fail the run). CORPUS writes its outbox; OSINT writes the other.
-FILES = [("osint-notes.md", True), ("corpus-notes.md", False)]
+FILES = [("corpus-notes.md", False)]  # osint-notes.md retired 2026-12-02
 
 # `**49** [ACT] (2026-08-27) - **Title.**` — the shape every note in both archives uses.
 NOTE_RE = re.compile(r"^\*\*(\d+)\*\*\s*(?:\[(\w+)\])?\s*(?:\((\d{4}-\d{2}-\d{2})\))?")

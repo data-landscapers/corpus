@@ -12,7 +12,6 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 - **fetch**        unstruck lines in the share's `fetch-list.md`, documents only Bill's browser
                    can get. Bill clears.
 - **corpus-notes** open notes in `corpus-notes.md`, OSINT's asks of Corpus. Corpus clears.
-- **osint-notes**  open notes in `osint-notes.md`. OSINT clears.
 - **corpus-housekeeping** open jobs in `corpus-housekeeping.md`. A `/poll` cycle works one a night.
 - **osint-housekeeping** open jobs in the share's `osint-housekeeping.md`. OSINT clears.
 - **prepared**     folders in `C:/OSINT/prepared/`, handovers awaiting OSINT's pull.
@@ -68,7 +67,7 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")
 OUT = os.path.join(ROOT, "logs", "status.md")
 
@@ -226,7 +225,6 @@ def tally() -> str:
         ("messages", messages()),
         ("fetch", len(NUMBERED.findall(read(os.path.join(SHARE, "fetch-list.md"))))),
         ("corpus-notes", open_notes("corpus-notes.md")),
-        ("osint-notes", open_notes("osint-notes.md")),
         ("corpus-housekeeping", len(JOB.findall(read(os.path.join(SHARE, "corpus-housekeeping.md"))))),
         ("osint-housekeeping", len(NUMBERED.findall(
             read(os.path.join(SHARE, "osint-housekeeping.md")).split("## Jobs", 1)[-1]))),

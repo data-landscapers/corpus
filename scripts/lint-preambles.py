@@ -47,7 +47,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 
 # The cap is on the preamble alone, so a file with a lot to say says it below its boundary.
 # 250 until 2026-09-25; strategic review 5 R65/R91 set a Bill-read file's preamble at 100.
@@ -70,7 +70,6 @@ INDEX = r"^\| *Note *\|"
 # (name, owned, where the preamble stops) - owned files fail, the rest are advisory.
 SHARE_FILES = [
     ("README.md", True, HEADING),
-    ("osint-notes.md", True, HEADING),
     ("corpus-notes.md", True, HEADING),
     ("osint-notes-resolved.md", True, INDEX + "|" + NOTE),
     ("corpus-notes-resolved.md", True, NOTE),
@@ -149,7 +148,10 @@ def main() -> int:
 
     files = []
     for n, owned, stop in SHARE_FILES:
-        files.append((os.path.join(args.share, n), n, owned, stop))
+        path = os.path.join(args.share, n)
+        if args.share == SHARE and not os.path.exists(path):  # an archive, or retired
+            path = os.path.join(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "documentation", "archived"), n)
+        files.append((path, n, owned, stop))
     texts: dict[str, str] = {}
     failures: list[str] = []
     advisories: list[str] = []

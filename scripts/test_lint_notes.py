@@ -127,12 +127,9 @@ for value in KEPT:
 with tempfile.TemporaryDirectory() as td:
     tmp = Path(td)
 
-    print("end to end — CORPUS's outbox fails, OSINT's is advisory")
+    print("end to end — the one queue left is advisory")
     rc, out = run(build(tmp, note(49)))
     check("a clean pair exits 0", rc, 0)
-    rc, out = run(build(tmp, note(49, affects=None)))
-    check("a missing line in CORPUS's outbox exits 1", rc, 1)
-    check("and says what to write", "would have to say nothing is not a note" in out, True)
     rc, out = run(build(tmp, note(49), corpus=note(9, affects=None)))
     check("the same in OSINT's outbox exits 0", rc, 0)
     check("but is reported", "note - corpus-notes.md" in out, True)

@@ -49,7 +49,7 @@ Visitors arriving on a link tagged `?ref=li` (or `ref=linkedin`, `utm_source=lin
 
 Confirmed subscribers at the last reading of each month (R194). Search impressions join this section once a Search Console account exists (R176).
 
-## Citations (corpus-osint-xfer\citations.csv)
+## Citations (manage\citations.csv)
 
 Most recent 10 citations.
 Format as per csv

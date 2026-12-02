@@ -154,7 +154,7 @@ Count the unit's sources per month across the window **before** promising a comp
 
 ## 8. Byproducts — the pass is a defect detector
 
-Resolving every claim finds duplicate slugs, artefacts with no `url:`, contradictions confirmed closed. **Emit them in the run** as numbered notes in `C:\corpus-osint-xfer\osint-notes.md`.
+Resolving every claim finds duplicate slugs, artefacts with no `url:`, contradictions confirmed closed. **Emit them in the run** as numbered notes in `C:\CORPUS\manage\osint-notes.md`.
 
 ## 9. Files and versions
 

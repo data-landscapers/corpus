@@ -36,7 +36,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\corpus-osint-xfer")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 CORPUS_LOG = os.path.join(ROOT, "logs", "usage-log.csv")
 OSINT_LOG = os.path.join(SHARE, "documentation", "usage-osint.csv")
 OUT = os.path.join(SHARE, "usage-budget.md")
