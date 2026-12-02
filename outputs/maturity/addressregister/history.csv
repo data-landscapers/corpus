@@ -89,3 +89,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-23,SWZ,dpi.registry--address-register,fact,2,2,SWZ-001;SWZ-002;SWZ-005,"National standard launched July 2026 with pilots to come; no register in service, so the cell stays at 2."
 2026-11-30,MWI,dpi.registry--address-register,ruling,2,3,MWI-002;MWI-004,Bill's ruling 152: large-scale physical numbering under a national system is a system in service; 2 to 3.
 2026-11-30,SWZ,dpi.registry--address-register,ruling,2,3,SWZ-005;SWZ-004;SWZ-001,Bill's ruling 152: large-scale physical numbering under a national system is a system in service; 2 to 3.
+2026-12-02,COM,dpi.registry--address-register,fact,1,2,COM-002,"On 19 November 2026 the postal ministry and the Ngazidja governorate presented a five-digit postal code system for Ngazidja island, with street naming and house numbering to follow. This replaces the August 2024 report that the Comoros had no postcodes, so the stage moves from 1 to 2."

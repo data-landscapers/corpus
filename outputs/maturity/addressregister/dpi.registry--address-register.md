@@ -23,8 +23,8 @@ The Universal Postal Union's Addressing the World asks every country for a natio
 | 5 Mature | 0 |
 | 4 Operating | 2 |
 | 3 Established | 12 |
-| 2 Nascent | 25 |
-| 1 Absent | 3 |
+| 2 Nascent | 26 |
+| 1 Absent | 2 |
 | Unplaced | 7 |
 | No evidence | 5 |
 
@@ -143,6 +143,12 @@ An addressing system was under way in 2026; none in service is on record.
 An addressing system was under way in 2024; none in service is on record.
 
 - The journal article says Botswana adopted LAPCAS but village-level addressing remains unresolved, and the authors built a prototype location addressing system for Tlokweng using Python, GeoPandas and Django ([source, 2024-06-20](https://www.ajol.info/index.php/sajg/article/view/272275)).
+
+### Comoros: 2 Nascent
+
+Postal codes were presented for Ngazidja in 2026; no addressing system is known to be in service.
+
+- On 19 November 2026 the Comoros postal ministry and the Ngazidja governorate presented a UPU-compliant five-digit postal code system (99300 to 99556, 212 localities, 14 circonscriptions), with street naming and house numbering to follow, then extension to Anjouan and Moheli ([source, 2026-11-19](https://coji-comores.km/actualite?slug=les-comores-disposent-desormais-de-leurs-codes-postaux)).
 
 ### Congo: 2 Nascent
 
@@ -281,12 +287,6 @@ ZICTA had addressed about 15 Lusaka neighbourhoods by 2025; no address register 
 
 - Zambia's draft street naming and addressing policy, covering postcode and digital addressing and a national address database, awaits final approval, and ZICTA's ongoing National Addressing and Postcode Project has addressed about 15 Lusaka neighbourhoods, according to the UNGEGN paper submitted by Zambia ([source, 2025-04-06](https://unstats.un.org/unsd/ungegn/sessions/4th_session_2025/documents/GEGN.2_2025_119_CRP119_item4c.pdf)).
 - A UN Group of Experts on Geographical Names paper of 22 January 2025 says Zambia's draft street naming and addressing policy, including postcode and digital addressing and a national address database, awaits final approval ([source, 2025-01-22](https://unstats.un.org/unsd/ungegn/sessions/4th_session_2025/documents/GEGN.2_2025_119_item4c.pdf)).
-
-### Comoros: 1 Absent
-
-A 2024 source says there is no national addressing system.
-
-- Comores Infos reports that the Comoros has neither postcodes nor precise methods to locate places or deliver mail, i.e. no structured addressing system, while the telecoms minister only pledges to introduce postcodes ([source, 2024-08-25](https://www.comoresinfos.net/le-ministre-des-telecommunications-envisage-dinstaurer-des-codes-postaux-aux-comores-pour-favoriser-le-developpement/)).
 
 ### Lesotho: 1 Absent
 

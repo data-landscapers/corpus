@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "address",
-      "stage": "1",
-      "addressing": "none",
+      "stage": "2",
+      "addressing": "underway",
       "national": "",
       "used": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COM-001",
-      "gaps": "No source found since October 2023 says: is an addressing system under way.",
-      "note": "Reassessed in the rebuild: in August 2024 the Comoros had no postcodes or structured addressing, and the minister's pledge to bring in postcodes is neither a policy adopted nor work under way. So stage 1.",
-      "as_at": "2026-11-22"
+      "stage_sources": "COM-002",
+      "gaps": "No source found since October 2023 says: is an address register or digital addressing system in service.",
+      "note": "Reassessed 2026-12-02: on 19 November 2026 the postal ministry and the Ngazidja governorate presented a postal code system for the island, with street naming and house numbering to follow. That answers the August 2024 statement that there were no postcodes. No register or digital addressing system is shown in service, so stage 2.",
+      "as_at": "2026-12-02"
     }
   ]
 }

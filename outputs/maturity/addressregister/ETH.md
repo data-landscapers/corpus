@@ -6,7 +6,7 @@
 
 **Nationwide.** No source found since October 2023 says the addressing system covers the whole country. The nearest fact found: [in October 2026 the Minister of Innovation and Technology said the system, started in selected cities, should be expanded nationwide](<https://techafricanews.com/2026/10/27/ethiopia-national-geospatial-data-infrastructure-strategy/>).
 
-**Used by services.** [In December 2025 SSGI's Deputy Director General said eDAS integrates the Fayda digital ID](<https://web.archive.org/web/20260120234552/https://ssgi.gov.et/edas-for-three-cities/>). [It also integrates postal and parcel delivery services and other digital platforms](<https://web.archive.org/web/20260120234552/https://ssgi.gov.et/edas-for-three-cities/>).
+**Used by services.** [In December 2025 SSGI's Deputy Director General said eDAS integrates the Fayda digital ID](<https://web.archive.org/web/20260120234552/https://ssgi.gov.et/edas-for-three-cities/>). [It also integrates postal and parcel delivery services and other digital platforms](<https://web.archive.org/web/20260120234552/https://ssgi.gov.et/edas-for-three-cities/>). [On 1 December 2026 Ethiopost signed a preliminary agreement with the Gamo Development Association](<https://techreviewafrica.com/news/8588/x>). Members and residents are to manage parcels through digital addresses linked to their phone numbers.
 
 ***Also on file***. None found.
 
