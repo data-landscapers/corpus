@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: GHA
-ledger_rows: 62
+ledger_rows: 67
 not_held: 9
-record: 30228f51eb46
+record: e883d6125136
 ---
 
 # News, Nov – Dec 2026
@@ -134,6 +134,34 @@ Ghana's Communications Ministry presented 15 proposed digital-ecosystem bills to
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Regulations under the Cybersecurity Act 2020</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Digital Bills: 15 Reforms Head to Parliament](https://techmoonshot.com/2026/12/01/ghana-digital-bills-11-of-15-reach-cabinet-mps-briefed/)** — Techmoonshot, 1 December 2026
+
+11 of Ghana 15 digital bills in Cabinet; MPs briefed; NITA Bill and MFWA critiques.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovation and Startup Bill</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana Digital Bills: 15 Reforms Head to Parliament](https://techmoonshot.com/2026/12/01/ghana-digital-bills-11-of-15-reach-cabinet-mps-briefed/)** — Techmoonshot, 1 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -235,6 +263,20 @@ Ghana's communications minister, Sam George, said a Cabinet directive requires e
 **[Ghana validates new Health Data and Health Records Strategy and Operational Guidelines to strengthen patient data protection and security](https://afro.who.int/countries/ghana/news/ghana-validates-new-health-data-and-health-records-strategy-and-operational-guidelines-strengthen)** — WHO Regional Office for Africa, 25 November 2026
 
 Ghana Health Service validated the new strategy and guidelines on 24 November 2026. They replace the 2017 policy. They cover patient access to records, approval for secondary use of data and breach procedures. Management approval is still awaited.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government data exchange hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sam George calls for stronger African control over data and digital infrastructure](https://www.adomonline.com/sam-george-calls-for-stronger-african-control-over-data-and-digital-infrastructure/)** — Adom Online, 1 December 2026
+
+George at Privacy Symposium: African control of data; National Data Exchange within nine months.
 
 </div>
 
@@ -369,6 +411,34 @@ The Bank of Ghana has launched ECOMS, a currency-operations system built by its 
 **[Address by Dr Johnson P. Asiama, Governor, Bank of Ghana, at the Chartered Institute of Bankers Ghana 30th National Banking and Ethics Conference](https://www.bog.gov.gh/wp-content/uploads/2026/11/Speech-by-Dr-Johnson-P-Asiama-at-Chartered-Institute-of-Bankers-Ghana-30th-National-Banking-and-Ethics-Conference.pdf)** — Bank of Ghana, 10 November 2026
 
 Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Ethics Conference, held 9–10 November 2026. Communications Director Bernard Otabil delivered the text. It said the bank's security operations centre, FICSOC, supplies threat intelligence to 23 banks. It also said AI in credit assessment needs safeguards against bias and unfair outcomes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Act licensing enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSA imposes GH¢1.08M penalty on 22 unlicensed Cybersecurity Service Providers](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)** — GBC Ghana Online, 28 November 2026
+
+Ghana CSA penalties of GH¢1.08m on 22 unlicensed cybersecurity providers, GH¢600,000 recovered; Nov 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensing and accreditation of cybersecurity providers, establishments and professionals</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CSA imposes GH¢1.08M penalty on 22 unlicensed Cybersecurity Service Providers](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)** — GBC Ghana Online, 28 November 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
