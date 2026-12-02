@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-27-eth-papss-sets-80-000-birr-transaction-limit-on-incoming-payments-to-ethio",
+ "facts": [],
+ "systems": [
+  {
+   "system": "PAPSS",
+   "country_label": "Ethiopia",
+   "class": "other",
+   "platform": "",
+   "owner": "Afreximbank",
+   "tiers": ""
+  }
+ ],
+ "note": "PAPSS is a payments system, not a link, exchange point or data storage."
+}

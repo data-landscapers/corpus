@@ -43,6 +43,8 @@ NGA,623,2026-03-03-nga-joint-statement-on-ai-generated-imagery-and-the-protectio
 NGA,624,2026-02-23-nga-gpa-joint-statement-ai-generated-imagery-privacy,general,authority,constituted,2026-02-23,Nigeria Data Protection Commission,NGA-120,system,2026-11-25
 NGA,627,2026-11-23-nga-central-bank-nibss-seek-stronger-cyber-safeguards-as-ai-raises-risks,general,standing,in-force,2026-11-22,Nigeria Data Protection Act,NGA-117,system,2026-11-26
 NGA,638,2026-11-27-nga-ndpc-meta-train-380-public-officers-on-data-protection-in-abuja,general,authority,constituted,2026-10-27,Nigeria Data Protection Commission,NGA-120,system,2026-11-30
+NGA,649,2026-12-01-ndpc-warns-against-biometric-data-exposure,general,authority,constituted,2026-12-01,Nigeria Data Protection Commission,NGA-120,system,2026-12-02
+SEN,332,2026-11-30-sen-cdp-senegal-atelier-plan-strategique-2026-2028,general,authority,constituted,2026-11-30,CDP,SEN-030,system,2026-12-02
 TUN,120,2026-10-07-tun-gdpr-tunisian-law-and-ai-obligations-in-2026,general,authority,constituted,2026-10-07,INPDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as TUN-014",2026-10-23
 TZA,173,2026-07-20-tza-the-use-of-artificial-intelligence-ai-in-tanzania-what-entities-need-t,general,regulations,issued,2026-07-20,"Personal Data Collection and Processing Regulations, GN 449C of 2023",,"ruled: classed `regulation`, not `general` (housekeeping 29); restates regulations `issued`, held as TZA-022",2026-10-23
 ZAF,417,2026-11-16-zaf-inforeg-must-not-be-ai-regulator-says-ex-member,general,standing,in-force,2021-07-01,POPIA,ZAF-063,system,2026-11-21
@@ -51,3 +53,4 @@ ZAF,451,2026-11-13-zaf-itweb-sa-data-legislation-advancing-gaps-remain-ai,genera
 ZAF,467,2026-03-18-zaf-social-media-and-ai-legal-risks-and-south-africa-s-response,general,standing,in-force,2013,Protection of Personal Information Act 4 of 2013,ZAF-067,system,2026-11-25
 ZAF,468,2026-01-01-zaf-question-no-274-2026-written-reply-common-law-rights-particularly-the,general,standing,in-force,2026,POPIA,ZAF-063,system,2026-11-25
 ZAF,472,2026-09-28-zaf-ai-regulation-south-africa-where-the-law-stands-in-2026,general,standing,in-force,2026-09-28,Protection of Personal Information Act 4 of 2013,ZAF-067,system,2026-11-26
+ZAF,486,2026-11-29-your-face-for-a-sim-card-icasa-s-biometric-verification-proposal,general,standing,in-force,2026-11-29,"Protection of Personal Information Act, 2013",ZAF-067,system,2026-12-02

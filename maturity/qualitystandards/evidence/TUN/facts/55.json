@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-01-tunisia-egypt-electronic-link-conformity-certificates-exchange",
+ "facts": [],
+ "systems": [
+  {
+   "system": "INNORPI",
+   "country_label": "Tunisia",
+   "class": "body",
+   "platform": "",
+   "owner": "Ministry of Industry",
+   "tiers": ""
+  }
+ ],
+ "note": "INNORPI certifies products and quality systems but no IT or data standard or its legal basis is stated."
+}
