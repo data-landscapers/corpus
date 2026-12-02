@@ -21,8 +21,8 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 | Stage | Countries |
 |---|---|
 | 5 Mature | 12 |
-| 4 Operating | 20 |
-| 3 Established | 17 |
+| 4 Operating | 21 |
+| 3 Established | 16 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -149,6 +149,14 @@ A trade single window joined customs and other agencies in 2026; no source found
 
 - Minister Julien Paluku said 93 of 98 foreign-trade documents are dematerialised through the Guichet unique intégral du commerce extérieur, whose system is connected to DGDA's SYDONIA World customs system for electronic transmission of the documentary set ([source, 2026-09-17](https://desknews.cd/2026/09/17/rdc-julien-paluku-vante-la-dematerialisation-des-procedures-commerciales-pour-lutter-contre-la-corruption/)).
 
+### Djibouti: 4 Operating
+
+Customs declarations were processed electronically and a port single window was reported in 2025; exchange across the region is not on record.
+
+- The Djibouti Ports and Free Zones Authority chairman said the Djibouti Port Community System is an electronic single-window platform, mandatory for all import, export and transit documentation, connecting customs, port operators and regulatory bodies ([source, 2025-12-09](https://dpfza.gov.dj/chairman-participates-round-table-trade-facilitation-reforms)).
+- Djibouti customs (DGDDI) states that from 2 September 2025 free-zone operators and forwarders register and clear IM7 and EX3 declarations in SYDONIAWorld, with customs and stamp fees debited from prepayment accounts ([source, 2025-09-02](https://douanes.gouv.dj/module-de-prepaiement/)).
+- ADI reports that Djibouti's customs directorate DGDDI adopted SydoniaWorld in 2012 to run import, export and transit clearance procedures ([source, 2012](https://www.adi.dj/article/12609)).
+
 ### Egypt: 4 Operating
 
 A trade single window joined customs and other agencies in 2026; no source found reports electronic exchange with other countries.
@@ -228,7 +236,7 @@ A trade single window joined customs and clearance actors in 2024; no source fou
 A trade single window was in service in 2025; no source found reports exchange open to the whole regional community.
 
 - The WTO summary says Sierra Leone introduced the Electronic Single Window in 2020 to streamline import procedures ([source, 2020](https://www.wto.org/english/tratop_e/tpr_e/s470_sum_e.pdf)).
-- The NRA ASYCUDA Unit supervisor says ASYCUDA World connects multiple agencies through digital modules, routing information by each institution's role ([source, 2026-10](https://sierraloaded.sl/local/nra-launch-digital-customs-system-jendema/)).
+- The NRA ASYCUDA Unit supervisor says ASYCUDA World connects multiple agencies through digital modules, routing information by each institution's role ([source, 2026-10](http://www.nra.gov.sl/news/128)).
 
 ### Sudan: 4 Operating
 
@@ -280,12 +288,6 @@ Customs declarations were processed electronically in 2026; a single window is n
 Customs declarations were processed electronically in 2026; a single window is not on record.
 
 - Customs says the SYDONIA World platform is used by Chad customs, and Cameroon's CAMCIS is to be made interoperable with it ([source, 2026-04](https://theguardianpostcameroon.com/post/7061/en/hometighten-cemac-transit-cut)).
-
-### Djibouti: 3 Established
-
-Customs declarations were processed electronically in 2023; a single window is not on record.
-
-- Djibouti Customs says it processed 205,678 declarations in 2023, of which transit declarations were routed to yellow, blue, green and red lanes, with selectivity to be extended to other regimes in 2025 ([source, 2023](https://douanes.gouv.dj/wp-content/uploads/2025/02/Plan-Strategique-Djibouti_2025-29_Short_Web_Page.pdf)).
 
 ### Equatorial Guinea: 3 Established
 

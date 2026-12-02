@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "3",
+      "stage": "4",
       "system": "inservice",
-      "window": "",
+      "window": "window",
       "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DJI-001",
-      "gaps": "No source found since October 2023 says a trade single window is in service.",
-      "note": "Customs processed 205,678 declarations through selectivity lanes in 2023, so stage 3. No source describes a trade single window.",
-      "as_at": "2026-12-01"
+      "stage_sources": "DJI-005;DJI-002;DJI-004",
+      "gaps": "No source found since October 2023 says customs exchanges data through a system open to its whole regional community. A national customs single window is still being designed (November 2026).",
+      "note": "In December 2025 the ports authority named the Djibouti Port Community System an electronic single window, mandatory for import, export and transit documents and linking customs and regulators, so stage 4. Transit data reaches Ethiopia's system, a link with one neighbour, which is not stage 5.",
+      "as_at": "2026-12-02"
     }
   ]
 }

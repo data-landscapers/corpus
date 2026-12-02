@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-GAB,customs,system,coverage,inservice,2025-01-23,GAB-002;GAB-003,GAB-001=underway,
-GAB,customs,window,coverage,,,,,nothing held
-GAB,customs,exchange,coverage,,,,,nothing held
+GAB,customs,system,coverage,inservice,2026-10-01,GAB-002;GAB-003;GAB-004;GAB-006;GAB-007,GAB-005=underway;GAB-001=underway,
+GAB,customs,window,coverage,,,,,nothing found
+GAB,customs,exchange,coverage,,,,,nothing found
