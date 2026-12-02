@@ -246,7 +246,7 @@ Nigeria's National Identity Management Commission unveiled a national-identity-l
 
 **[Discussion Paper: Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf)** — South African Reserve Bank; Financial Sector Conduct Authority; Prudential Authority, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated 1 December 2026. The same authorities announced it in a media release that day. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
+The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated December 2026. The same authorities announced it in a media release. <span class="bulletin-item__also">*Also under [AI](#ai).*</span>
 
 </div>
 
