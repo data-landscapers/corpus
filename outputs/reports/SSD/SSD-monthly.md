@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: SSD
-ledger_rows: 5
+ledger_rows: 6
 not_held: 7
-record: 66bfc749f471
+record: 995ce369942b
 ---
 
 # News, Nov – Dec 2026
@@ -16,6 +16,8 @@ record: 66bfc749f471
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -103,6 +105,36 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 **[eServices Account: Government Services \[South Sudan\] - Government Ministries & Agencies and their services](https://accounts.eservices.gov.ss/mdas)** — Government of South Sudan (eServices portal), 11 November 2026
 
 South Sudan's eServices portal listed 14 ministries and agencies on 11 November 2026. The National Communication Authority offered 22 online services, including licence and type-approval applications, and the Revenue Authority's customs division offered permit and licence applications.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#digital-divides">Digital divides</a>
+</nav>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and UNHCR refugee connectivity partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN, UNHCR launch partnership to expand digital access for refugees in South Sudan](https://www.unhcr.org/africa/news/press-releases/mtn-unhcr-launch-partnership-expand-digital-access-refugees-south-sudan)** — UNHCR, 1 December 2026
+
+2,500 subsidised smartphones and digital hubs at Gorom settlement, Juba; first phase of MTN-UNHCR deal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN, UNHCR Partner To Expand Digital Access For Refugees And Host Communities](https://ssbc.gov.ss/news-detail.php?cat=news&id=1096)** — South Sudan Broadcasting Corporation (SSBC), 1 December 2026
+
+Government and MTN speakers at the Gorom launch; Refugee Act 2012 cited for refugees' right to do business.
 
 </div>
 
