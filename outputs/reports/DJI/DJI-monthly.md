@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: DJI
-ledger_rows: 12
+ledger_rows: 13
 not_held: 10
-record: 79c8d75bd796
+record: 299f026f73de
 ---
 
 # News, Nov – Dec 2026
@@ -183,6 +183,20 @@ Djibouti's customs administration and its partners are to review the consultatio
 **[Corridor Djibouti-Ethiopie : paiement mobile et numéro vert pour les usagers](https://www.adi.dj/article/139102)** — Agence Djiboutienne d'Information (ADI), 13 November 2026
 
 Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile Money is the only accepted payment for road-use fees on the Djibouti-Ethiopia corridor. Cash is refused at collection points. It also opened a 24-hour multilingual hotline on 5151. The hotline is run from the call centre of La Poste de Djibouti.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UnionPay cards issued locally by East Africa Bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UnionPay International Partners with East Africa Bank to Launch First Locally Issued Cards in Djibouti](https://techafricanews.com/2026/12/01/unionpay-international-partners-with-east-africa-bank-to-launch-first-locally-issued-cards-in-djibouti/)** — Tech Africa News, 1 December 2026
+
+UnionPay first locally issued cards in Djibouti via East Africa Bank: virtual prepaid and physical debit.
 
 </div>
 
