@@ -10,10 +10,10 @@
       "figures": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-002;SEN-009",
+      "stage_sources": "SEN-009;SEN-011;SEN-012",
       "gaps": "No source found says the national body handled an incident or issued a public alert since October 2023.",
-      "note": "Fact 2026-11-28: Law 2026-20, published in the Journal officiel in November 2026, sets up a National Cybersecurity Authority and binds critical infrastructure operators to report incidents within 24 hours (SEN-009, SEN-010). No response by a national body is found, so 2.",
-      "as_at": "2026-11-28"
+      "note": "Fact 2026-12-02: Law 2026-20, promulgated 10 September and published in the Journal officiel on 17 October 2026, sets up a National Cybersecurity Authority and a national CERT (SEN-011) and binds critical infrastructure operators to report serious incidents (SEN-012). No response by a national body is found, so 2.",
+      "as_at": "2026-12-02"
     }
   ]
 }

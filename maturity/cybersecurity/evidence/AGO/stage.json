@@ -4,16 +4,16 @@
     {
       "sub_indicator": "readiness",
       "stage": "2",
-      "foundation": "strategy",
+      "foundation": "body",
       "response": "",
       "cii": "designated",
       "figures": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-010",
+      "stage_sources": "AGO-003;AGO-018;AGO-019",
       "gaps": "No source found says the national body handled an incident or issued a public alert since October 2023.",
-      "note": "Counted from the four questions by study-ladder-cybersecurity.py.",
-      "as_at": "2026-11-09"
+      "note": "Fact 2026-12-02: Law 9/26 of 28 September 2026 created the National Cybersecurity System by law (AGO-018) and binds critical operators to register and notify incidents (AGO-019). No response by a national body is found, so 2.",
+      "as_at": "2026-12-02"
     }
   ]
 }

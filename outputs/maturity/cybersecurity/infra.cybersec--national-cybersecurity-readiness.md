@@ -192,7 +192,9 @@ The country had a cybersecurity strategy by 2026; no incident response by a nati
 
 Angola approved a national cybersecurity strategy by 2026; an incident handled or public alert issued by a national body since October 2023 is not known.
 
-- President Lourenço's State of the Nation address, as reported by PTI, refers to the approval of the National Cybersecurity Strategy and the structuring of a National Cybersecurity Centre ([source, 2026-10-16](https://pti.ao/estado-da-nacao-presidente-destaca-progressos-nas-telecomunicacoes-e-transformacao-digital/)).
+- Lei n.º 9/26 of 28 September 2026, in force on publication, creates a National Cybersecurity System comprising the Conselho Nacional de Cibersegurança, the Centro Nacional de Cibersegurança and a national CSIRT network; CERT.ao is the Centre's operational arm (PTI, 2 October 2026) ([source, 2026-09-28](https://pti.ao/nova-lei-da-ciberseguranca-impoe-registo-e-notificacao-de-incidentes-a-operadores/)).
+- PLMJ reports that Law 9/26 of 28 September 2026 created Angola's National Cybersecurity System, made up of a National Cybersecurity Council, the National Cybersecurity Centre (CNC) and a national CSIRT network, in force on publication ([source, 2026-09-28](https://www.plmj.com/pt/conhecimento/notas-informativas/Angola-Lei-da-Ciberseguranca/34718/)).
+- PLMJ reports that Law 9/26 sets categories of entities with cybersecurity duties, including operators of critical infrastructure and essential services, who must register with the CNC and notify significant incidents to the competent bodies including CERT.ao ([source, 2026-09-28](https://www.plmj.com/pt/conhecimento/notas-informativas/Angola-Lei-da-Ciberseguranca/34718/)).
 
 ### Benin: 2 Nascent
 
@@ -342,8 +344,9 @@ The country had a cybersecurity strategy by 2025; no incident response by a nati
 
 A 2026 law set up a national cybersecurity authority and binds critical operators to report incidents; no incident response by a national body is known.
 
-- The Direction générale du chiffre et de la sécurité des systèmes d'information (DCSSI) is stated to co-organise the second cybersecurity providers forum and to set the course and norms for cybersecurity ([source, 2026-10-07](https://aps.sn/cybersecurite-des-prestataires-locaux-appellent-a-plus-de-confiance/)).
 - OSIRIS, citing Vie publique, reports Law No. 2026-20 on digital security, published in the Journal officiel, sets up a National Cybersecurity Authority ([source, 2026-11-27](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)).
+- Senegal's law no. 2026-20, promulgated 10 September 2026 and published 17 October 2026, creates a national cybersecurity authority with special status and refers to a national CERT whose sworn agents can enter premises and order corrective measures ([source, 2026-09-10](https://aps.sn/promulgation-de-la-loi-sur-la-protection-des-iic-et-la-securite-numerique-le-senegal-durcit-ses-regles-de-cybersecurite/)).
+- Under law no. 2026-20, networks and systems of national defence, public security, courts, prisons and customs are classed critical information infrastructure by default, others are to be listed in a national register, and their operators must report serious incidents without delay ([source, 2026-10-17](https://aps.sn/promulgation-de-la-loi-sur-la-protection-des-iic-et-la-securite-numerique-le-senegal-durcit-ses-regles-de-cybersecurite/)).
 
 ### Seychelles: 2 Nascent
 

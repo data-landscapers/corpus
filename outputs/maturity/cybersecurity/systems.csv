@@ -28,6 +28,8 @@ AGO,CERT.ao,CERT.ao,response,,Centro Nacional de Cibersegurança,,2026-10-16-ago
 AGO,"centro de estudos, resposta e tratamento de incidentes informáticos",Angola,other,,"Ministério das Telecomunicações, Tecnologias de Informação e Comunicação Social",,2024-11-06-ago-angola-trabalha-na-implementacao-do-centro-de-resposta-de-incidentes-i
 AGO,Conselho Nacional de Ciberseguranca,Conselho Nacional de Ciberseguranca,other,,Government of Angola,,2026-11-10-ago-angola-apresenta-a-uit-projectos-de-fibra-optica-satelite-e
 AGO,National Cybersecurity Centre,National Cybersecurity Centre,other,,,,2026-11-10-ago-angola-seeks-stronger-technology-investment-ties-with-qatar
+AGO,Centro Nacional de Cibersegurança (CNC),Centro Nacional de Cibersegurança,response,,State of Angola,,2026-10-08-ago-angola-lei-da-ciberseguranca
+AGO,CERT.ao,CERT.ao,response,,,,2026-10-08-ago-angola-lei-da-ciberseguranca
 BDI,Stratégie nationale de cybersécurité,Burundi,other,,Government of Burundi / SETIC,,2026-10-16-bdi-wearetech-strategie-nationale-cybersecurite
 BEN,bjCSIRT,bjCSIRT (equipe nationale de reponse aux incidents de cybersecurite),response,,ASIN,,2025-06-26-cyber-africa-forum-2025-rapport-vulnerabilites
 BEN,ANSSI,Agence nationale de la Securite des Systemes d'Information,response,,Ministry of Digital Affairs,,2021-10-27-sgg-decret-2021-550-pssie
@@ -73,6 +75,7 @@ BFA,ANSSI-BF,Burkina Faso,response,,Government of Burkina Faso,,2026-11-03-cyber
 BFA,SOC national,Burkina Faso,other,,ANSSI-BF,,2026-11-03-cybersecurite-le-niger-sollicite-lexperience-du-burkina-faso-pour-son
 BFA,ANSSI,Agence nationale de securite des systemes d'information,response,,,,2024-07-05-bfa-rapport-pour-avis-projet-de-loi-portant-securite-des-systemes-d-inform
 BFA,ANSSI,Agence nationale de sécurité des systèmes d'information,response,,,,2026-11-27-bfa-21e-semaine-du-numerique-la-desinformation-menace-aes
+BFA,ANSSI (Agence nationale de securite des systemes d'information),Burkina Faso,response,,,,2024-07-10-bfa-le-parlement-burkinabe-adopte-la-loi-sur-la-cybersecurite
 BWA,National Cybersecurity Authority,National Cybersecurity Authority,response,,,,2026-05-25-botswana-cybersecurity-act-national-authority-wtisd-itweb
 BWA,Botswana national CIRT,Botswana national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
 BWA,Botswana Computer Security Incident Response Team (BWCSIRT),BWCSIRT,response,,,,2026-06-01-bocra-newsletter-issue-003
@@ -138,6 +141,8 @@ CIV,ANSSI,ANSSI (Agence nationale de la sécurité des systèmes d'information),
 CIV,Cybastion-Cisco Security Operations Centre,Cybastion-Cisco SOC,other,,Cybastion with Cisco,,2026-11-05-civ-cybersecurite-abidjan-qg-americain-afrique-de-l-ouest
 CIV,ANSSI,Agence Nationale de Sécurité des Systèmes d'Information,response,,,,2026-11-13-civ-mtnit-presentation-projet-budget-2027-caef
 CIV,ANSSI,Agence Nationale de la Sécurité des Systèmes d'Information,other,,,,2026-07-01-civ-fiche-d-opportunite-d-investissement-op-5-03-034-transition-numerique
+CIV,PLCC (Plateforme de lutte contre la cybercriminalite),Cote d'Ivoire,other,,ANSSI,,2025-11-07-civ-cote-d-ivoire-aip-la-plcc-demantele-un-reseau-de-chantage-sexuel-en-li
+CIV,PLCC (Plateforme de lutte contre la cybercriminalite),Cote d'Ivoire,other,,ANSSI-CI,,2025-10-24-civ-cote-d-ivoire-propagation-de-fausses-informations-via-les-reseaux-soci
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-21-antic-cirt-cybersecurity-systems-patnuc-techafricanews
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,"2026-01-27 Cameroon deploys cybersecurity system to protect DPI, boost digital trust"
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-01-world-bank-cmr-2026-antic-cirt-cybersecurity-patnuc-bw07
@@ -168,6 +173,7 @@ COD,National SOC and CERT/CSIRT (to be set up),Centre National de Sécurité Op�
 COD,National CSIRT and government SOC,National CSIRT,other,,,,2026-11-04-cod-du-03-au-05-novembre-2026-l-arptc-travaille-d-arrache-pied-pour-doter-
 COD,ANCY,Agence nationale de cybersécurité (ANCY),response,,Government of DRC,,2026-11-03-cod-cybers-curit-un-atelier-de-validation-de-sept-arr-t-s-lanc-kinshasa
 COD,Agence nationale de cybersecurite,Agence nationale de cybersecurite,response,,,,2026-11-25-cod-senat-adoption-dune-proposition-de-loi-protegeant-les-mineurs-sur-les
+COD,Agence nationale de cybersecurite,DR Congo,response,,,,2026-11-29-cod-senat-mineurs-reseaux-sociaux-code-numerique
 COG,Agence nationale de sécurité des systèmes d'information (ANSSI),Congo,response,,"State, under the Presidency",,2026-07-28-anssi-congo-re-passi-audit-provider-referential-validation
 COG,Agence nationale de sécurité des systèmes d'information (ANSSI),Congo,response,,"State, under the Presidency",,2026-07-23-anssi-congo-patn-bei-tender-national-cybersecurity-strategy
 COG,Agence nationale de sécurité des systèmes d'information (ANSSI),Congo,response,,"State, under the Presidency",,2025-01-01-cog-2025-anssi-operations
@@ -272,6 +278,7 @@ ETH,Information Network Security Administration (INSA),Information Network Secur
 ETH,Information Network Security Administration,INSA,response,,Government of Ethiopia,,2024-01-31-eth-insa-thwarts-close-to-99-percent-attempted-cyberattacks-in-half-year
 ETH,INSA,Information Network Security Administration,response,,,,2026-06-11-eth-ethiopia-strengthens-digital-defenses-with-new-cybersecurity-legislati
 ETH,Information Network Security Administration (INSA),INSA,response,,government,national,2026-11-28-eth-ethiopia-must-move-beyond-using-technology-to-creating-and-owning-it
+ETH,Information Network Security Administration (INSA),Ethiopia,response,,INSA,,2026-05-02-eth-insa-inks-proclamation-to-bolster-cybersecurity-defenses
 GAB,ANINF,Gabon,other,,Gabon government,,2026-10-08-gabon-cybersecurite-attaques-ia-kaspersky-libreville
 GAB,CSIRT (Computer Attack Warning and Response Centre),Gabon CSIRT,response,,,,2018-02-20-iati-46002-p-z1-gz0-001-gabon-ict-backbone-feasibility-study
 GAB,ANINF,Agence nationale des infrastructures numériques et des fréquences,response,,Gabon,,2026-09-10-gab-gabonreview-aninf-alertes-polemique-clarification
@@ -337,6 +344,11 @@ GHA,Cyber Security Authority,Cyber Security Authority,response,,government,,2026
 GHA,Cyber Security Authority,Cyber Security Authority,response,,government,,2026-11-30-gha-bank-of-ghana-cuts-transaction-limits-after-cyber-attacks-disrupt-banking-servic
 GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-11-30-gha-cyber-attacks-force-bank-of-ghana-to-cap-daily-transfers
 GHA,Cyber Security Authority,Cyber Security Authority,response,,government,,2026-11-30-gha-the-architecture-of-control-how-ghana-can-secure-its-digital-and-finan
+GHA,Bank of Ghana 24-hour cyber emergency response team,Ghana,other,,Bank of Ghana,,2026-11-30-gha-bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-c
+GHA,Cyber Security Authority,Cyber Security Authority,response,,Government of Ghana,,2026-12-01-ghana-digital-bills-15-reforms-head-to-parliament
+GHA,Cyber Security Authority,Cyber Security Authority,response,,Government of Ghana,,2026-11-29-recent-cyber-attacks-and-service-disruptions-measures-to-safeguard-the
+GHA,Cyber Security Authority (CSA),Ghana,response,,,,2026-11-24-gha-csa-warns-of-up-to-25-years-after-two-sextortion-arrests-in-accra
+GHA,Cyber Security Authority (CSA),Ghana,other,,,,2026-01-24-gha-csa-to-enforce-strict-licensing-of-cybersecurity-providers-from-januar
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -536,6 +548,7 @@ MWI,Malawi national CIRT,Malawi national CIRT,response,,,,2018-09-13-sadc-media-
 MWI,Malawi CERT,Malawi CERT,response,,Malawi Communications Regulatory Authority,,2026-09-11-malawi-macra-cert-mikrotik-vulnerability-alert
 MWI,Cyber Security Emergency Response Team,Macra CSERT,response,,Macra,,2024-08-01-mwi-divisive-war-on-cybercrimes
 MWI,Computer Emergency Response Team,Malawi CERT,response,,,,2026-06-08-mwi-malawi-digital-economy
+MWI,Malawi Computer Emergency Response Team (mwCERT),Malawi,other,,MACRA,,2026-10-27-mwi-national-cyber-drill-and-conference-2026-day-2-conference
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-10-03-nam-technews-cran-appoints-nam-csirt-executive
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-namibian-ransomhouse-ndf-hack-cybercrime-bill
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-technews-defence-ministry-ransomware
@@ -656,6 +669,8 @@ SEN,National cybersecurity structure,national cybersecurity structure,response,,
 SEN,National cryptology commission,Commission nationale de cryptologie (CNC),other,,Office of the President,sets the security policy for government information systems,2017-11-01-sen-national-cybersecurity-strategy-snc2022
 SEN,Special cybersecurity division,"Division spéciale de cybersécurité (DSC, ex BNLC)",other,,Police,police cybercrime unit,2017-11-01-sen-national-cybersecurity-strategy-snc2022
 SEN,Autorite nationale de cybersecurite,Autorite nationale de cybersecurite,response,,,,2026-11-27-sen-cybersecurite-publication-de-la-loi-n-2026-20-sur-la-securite-numeriqu
+SEN,CERT national,Senegal,response,,,,2026-11-30-sen-promulgation-de-la-loi-sur-la-protection-des-iic-et-la-securite-numeri
+SEN,Autorite nationale de cybersecurite,Senegal,response,,,,2026-11-30-sen-promulgation-de-la-loi-sur-la-protection-des-iic-et-la-securite-numeri
 SLE,National Cyber Security Coordination Centre (NC3),National Cyber Security Coordination Centre,response,,MoCTI,,2026-08-26-sierraloaded-digital-protection-plans-critical-sectors
 SLE,CoCCA domain management system (.sl),Sierra Leone,other,,MoCTI,,2026-10-09-thisdaysl-sierra-leone-cyberattack-44-websites
 SLE,National Cyber Security Coordination Centre,Sierra Leone,response,,,,2026-08-05-government-unveils-multi-agency-strategy-to-tackle-rising-cyber-fraud
@@ -732,6 +747,7 @@ TCD,ANSICE (National Agency for Information Security and Electronic Certificatio
 TCD,ANSICE,ANSICE (National Agency for Computer Security and eCertification),response,,,,2026-08-11-chad-cameroon-online-job-scams-cybercrime-report
 TCD,ANSICE,Agence nationale de sécurité informatique et de certification électronique,response,,Government of Chad,,2026-02-16-tcd-l-assemblee-nationale-approuve-la-reforme-de-l-ansice-un-pas-vers-le-n
 TCD,ANSICE,Chad,response,,Ministry of Public Security and Immigration,,2025-12-15-tcd-securite-informatique-gal-hissein-gueillet-hemchi-nomme-dg-de-l-ansice
+TCD,ANSICE,National Agency for Information Security and Electronic Certification,other,,Government of Chad,,2026-10-27-tcd-digital-rights-chad
 TGO,ANCy (National Cybersecurity Agency),Togo,response,,Government of Togo,,2026-09-03-tgo-ancy-cybersecurity-talent-pool
 TGO,CERT.tg (Centre national de reponse aux incidents de cybersecurite),Togo,response,,,,2026-08-20-savoirnews-togo-cert-tg-piratage-comptes-en-ligne
 TGO,CERT.tg,Togo,response,,Cyber Defense Africa,,2026-07-29-palakiyem-assih-chairman-cyber-defense-africa
