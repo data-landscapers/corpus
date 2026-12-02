@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-COD,robustness,system,coverage,inservice,2024-08-09,COD-013,COD-016=underway;COD-010=underway;COD-004=underway;COD-005=underway;COD-006=underway;COD-020=underway;COD-007=underway;COD-015=underway;COD-001=underway;COD-002=underway;COD-003=underway;COD-018=underway;COD-017=underway;COD-008=underway;COD-014=underway;COD-009=underway;COD-023=underway;COD-011=underway;COD-012=underway;COD-019=underway,
+COD,robustness,system,coverage,underway,2026-10-29,COD-001;COD-002;COD-003;COD-004;COD-005;COD-006;COD-007;COD-008;COD-009;COD-010;COD-011;COD-012;COD-014;COD-015;COD-016;COD-017;COD-018;COD-019;COD-020;COD-023,,
 COD,robustness,biometric,coverage,,,,,nothing found
 COD,robustness,assurance,coverage,,,,,nothing found
