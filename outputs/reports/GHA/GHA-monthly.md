@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: GHA
-ledger_rows: 67
+ledger_rows: 71
 not_held: 9
-record: 29e0496da81d
+record: 0502e8d258f3
 ---
 
 # News, Nov – Dec 2026
@@ -238,6 +238,20 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AfCFTA Digital Trade Protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Ghana yet to ratify five AfCFTA protocols incl. Digital Trade; AU end-2026 deadline; chair handover 30-31 Jan 2027.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -414,6 +428,14 @@ Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Et
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**['Agent swarm': BoG reveals the sophisticated cyber-attack behind banking disruptions](https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html)** — Graphic Online, 30 November 2026
+
+Explainer on AI agent-swarm intrusions; BoG fraud-monitoring directive; FICSOC widened to about 900 bodies.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -446,6 +468,44 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Banking and Finance Sector Incident Investigation Task Force</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html)** — Graphic Online, 30 November 2026
+
+On 30 November 2026 President Mahama directed a multi-agency task force to investigate the cyber attacks on Ghana's financial sector. The Cyber Security Authority chairs it, with members from the Bank of Ghana, GhIPSS, mobile money operators and security agencies. A preliminary report is due within seven days of its constitution.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘We have the situation under control’ – CSA assures public over financial sector cyberattacks](https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/)** — MyJoyOnline, 30 November 2026
+
+Ghana's Cyber Security Authority said on 30 November 2026 that it has the attacks on the financial sector largely under control. It has asked banks to suspend online platforms while teams work internally. It noted that banks are designated critical information infrastructure, bound by audit and penetration-testing directives.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Operation Unified Shield: Ghana's response to banking cyber threats](https://www.graphic.com.gh/news/general-news/operation-unified-shield-ghanas-response-to-banking-cyber-threats.html)** — Graphic Online, 1 December 2026
+
+Hotlines 0800 419 419 and 0800 440 440; task-force report due in seven days; minority demands audit and inquiry.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Establishes Task Force to Strengthen Financial Sector Cybersecurity](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/)** — Tech Africa News, 2 December 2026
+
+CSA-coordinated; payment operators to be designated critical information infrastructure; INTERPOL cooperation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Central bank 24-hour cyber emergency response team</p>
 
 <div class="bulletin-item" markdown="1">
@@ -462,11 +522,19 @@ Governor Johnson Pandit Asiama said, as reported on 30 November 2026, that the B
 
 <p class="monthly-story__name">Critical information infrastructure designation</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[‘We have the situation under control’ – CSA assures public over financial sector cyberattacks](https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/)** — MyJoyOnline, 30 November 2026
 
-Ghana's Cyber Security Authority said on 30 November 2026 that it has the attacks on the financial sector largely under control. It has asked banks to suspend online platforms while teams work internally. It noted that banks are designated critical information infrastructure, bound by audit and penetration-testing directives.
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana Establishes Task Force to Strengthen Financial Sector Cybersecurity](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/)** — Tech Africa News, 2 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -488,21 +556,21 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Task force on the cyber attacks on the financial sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html)** — Graphic Online, 30 November 2026
-
-On 30 November 2026 President Mahama directed a multi-agency task force to investigate the cyber attacks on Ghana's financial sector. The Cyber Security Authority chairs it, with members from the Bank of Ghana, GhIPSS, mobile money operators and security agencies. A preliminary report is due within seven days of its constitution.
-
-</div>
+<p class="monthly-story__name">Operation Unified Shield</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[‘We have the situation under control’ – CSA assures public over financial sector cyberattacks](https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/)** — MyJoyOnline, 30 November 2026
+**[Operation Unified Shield: Ghana's response to banking cyber threats](https://www.graphic.com.gh/news/general-news/operation-unified-shield-ghanas-response-to-banking-cyber-threats.html)** — Graphic Online, 1 December 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
+
+Affected channels moved GH¢911.5bn Jan-Oct 2026, GH¢115.1bn in October; fraud cases up 48% to 24,778 in 2025.
 
 </div>
 
@@ -773,6 +841,34 @@ ITWeb Africa reported on 30 November 2026 that disruptions began on 27 November 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html)** — Graphic Online, 30 November 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GhIPSS Instant Pay transfer value</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registered and active mobile-money wallets</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
 
