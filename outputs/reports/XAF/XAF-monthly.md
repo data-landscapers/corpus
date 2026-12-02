@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: XAF
-ledger_rows: 84
+ledger_rows: 86
 not_held: 3
-record: 78466ab27ea3
+record: 53c9deac974a
 ---
 
 # News, Nov – Dec 2026
@@ -165,6 +165,20 @@ Africa CDC published the outcome of its Addis Ababa public health conference on 
 **[Egypt Participates in Shaping COMESA Regional AI Strategy in Nairobi](https://www.technotime.net/19022)** — Techno Time, 30 November 2026
 
 COMESA will hold a regional workshop in Nairobi from 2 to 4 December 2026. It is to adopt a draft Regional AI Strategy, Model Policy Guidelines and a Model Regulatory Framework. The World Bank funds the work through the Eastern and Southern Africa Inclusive Digitalization Program.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State parties to the AfCFTA</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Ghana yet to ratify five AfCFTA protocols incl. Digital Trade; AU end-2026 deadline; chair handover 30-31 Jan 2027.
 
 </div>
 
@@ -1161,6 +1175,20 @@ The AfCFTA Secretariat closed phase 1 of its Digital Inclusion and Entrepreneurs
 **[The iPRIS project marks three years and launches its tenth cohort](https://ipris.digital/the-ipris-project-marks-three-years-and-launches-its-tenth-cohort/)** — iPRIS / SPIDER Center, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
 The iPRIS project opened its tenth cohort in Sweden on 9 November 2026, for regulators from six African countries. In three years it has involved 34 African countries and 56 country-led change initiatives. Five lusophone countries are due to join in February 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DPI Journalism Fellowship for Eastern Africa (CIPESA and Co-Develop)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Putting Human Rights at the Centre of Digital Public Infrastructure: Reflections from FIFAfrica 2026 – Collaboration on International ICT Policy for East and Southern Africa (CIPESA)](https://cipesa.org/2026/12/putting-human-rights-at-the-centre-of-digital-public-infrastructure-reflections-from-fifafrica-2026/)** — CIPESA, 1 December 2026
+
+ICNL finds DPI financing deals thin on rights safeguards; CIPESA media baseline of 680 stories in seven countries.
 
 </div>
 
