@@ -4,8 +4,8 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: SSD
 ledger_rows: 6
-not_held: 7
-record: cef1aa97cd8c
+not_held: 9
+record: 1d6c6f7b9360
 ---
 
 # News, Nov – Dec 2026
