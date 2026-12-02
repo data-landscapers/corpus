@@ -4,7 +4,7 @@
 
 **Authority.** The [2020 draft of the Data Protection Bill](<https://dataprotection.africa/wp-content/uploads/2022/09/Namibia_DPA-Bill.pdf>) sets up a Data Protection Supervisory Authority of Namibia in section 25. The [revised draft dated 2022](<https://action-namibia.org/wp-content/uploads/2022/10/Data-Protection-Draft-Bill-March-2022....pdf>) provides for the same authority and its powers.
 
-**Standing.** The Data Protection Bill is a draft. The ICT minister, Emma Theofelus, [said on 13 July 2026](<https://itweb.africa/article/namibia-pushes-cyber-security-reforms/mQwkoq6YJWlM3r9A>) that Namibia was finalising it.
+**Standing.** The Data Protection Bill is a draft. The ICT minister, Emma Theofelus, [said on 13 July 2026](<https://itweb.africa/article/namibia-pushes-cyber-security-reforms/mQwkoq6YJWlM3r9A>) that Namibia was finalising it. [PHOENIX reported in November 2026](<https://www.phoenix-tech.net/blog/namibia-data-protection-bill/>) that the National Assembly's Order Paper of 28 October 2026 still listed the minister's motion for leave to introduce the bill.
 
 **Regulations.** The ICT ministry [published a revised 59-page draft for comment in 2022](<https://action-namibia.org/wp-content/uploads/2022/10/Data-Protection-Draft-Bill-March-2022....pdf>). Its gazette notice number is left blank.
 

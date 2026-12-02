@@ -111,6 +111,7 @@ Morocco's 2009 data protection law is in force and courts decided 80 criminal da
 - The Supreme Council of the Judicial Power said courts handled 153 personal data cases in 2024, 109 of them in criminal courts with 80 decided ([source, 2024](https://madar21.com/315419.html)).
 - The Nador first instance court convicted a person in 2024 for placing a complainant's photo and name on a student group statement without consent ([source, 2024](https://madar21.com/315419.html)).
 - The CNDP issued a communiqué dated 2026-08-28 to political parties and voters on their duties under Law 09-08 for the 23 September 2026 legislative elections, and opened a 3020 information line ([source, 2026-08-28](https://fr.walaw.press/country/cirdi/QWSP/articles/legislatives_2026_la_cndp_encadre_l_usage_des_donnees_personnelles_et_de_l_ia_pendant_la_campagne/GPFLSXGWQQFM)).
+- Upsilon Consulting cites articles 28 and 48 of decree no. 2-09-165 as setting the CNDP's two-month authorisation procedure for transfers under Law 09-08 ([source, 2026-04-03](https://www.upsilon-consulting.com/transfert-international-donnees-personnelles-maroc/)).
 
 ### Senegal: 5 Mature
 
@@ -537,12 +538,13 @@ Mozambique has no data protection law; its bill was on parliament's agenda in Oc
 
 ### Namibia: 2 Nascent
 
-Namibia has no data protection law; a cabinet committee approved the bill in 2026, and no source found says when it reaches Parliament.
+Namibia has no data protection law; the bill had still not been introduced in Parliament by 28 October 2026.
 
 *Advancing.*
 
 - ICT minister Emma Theofelus said Namibia is finalising the Data Protection Bill, speaking at the first meeting of the new CRAN board on the Monday before the 14 July 2026 article ([source, 2026-07-13](https://itweb.africa/article/namibia-pushes-cyber-security-reforms/mQwkoq6YJWlM3r9A)).
 - The Windhoek Observer, citing the Ministry of Finance's 2026/27 budget estimates, reports the Data Protection Bill has been approved by the cabinet committee on legislation and forwarded to the Ministry of Justice and Labour Relations for further review ([source, 2026-03](https://observer24.com.na/cybercrime-bill-heads-to-parliament/)).
+- PHOENIX states that a revised Data Protection Bill was published for public comment in late 2022 and, per the 28 October 2026 Order Paper, has still not been formally introduced in the National Assembly ([source, 2026-10-28](https://www.phoenix-tech.net/blog/namibia-data-protection-bill/)).
 
 ### Sierra Leone: 2 Nascent
 
