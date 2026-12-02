@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: ZWE
-ledger_rows: 22
+ledger_rows: 24
 not_held: 5
-record: 34127d3d7955
+record: 1afd967d1dc3
 ---
 
 # News, Nov – Dec 2026
@@ -101,8 +101,26 @@ Summarised under [Data protection](#data-protection).
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interministerial committee on the cost of mobile data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabinet establishes committee to tackle high data prices](https://hurumende.com/cabinet-establishes-committee-to-tackle-high-data-prices/)** — Hurumende, 1 December 2026
+
+Interministerial committee on mobile data costs; operators cite 35% tax burden.
+
+</div>
+
+</div>
 
 ### Cybersecurity
 
@@ -401,8 +419,26 @@ Zimbabwe's ICT ministry and DHL's Ubuntu Academy launched a three-month Digital 
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet and data traffic</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe’s mobile voice traffic rises 10 percent as data usage hits record high](https://zimdailyjournal.co.zw/index.php/2026/12/01/zimbabwes-mobile-voice-traffic-rises-10-percent-as-data-usage-hits-record-high/)** — Zimbabwe Daily Journal, 1 December 2026
+
+Q2 2026 Zimbabwe: voice +10.19%, data 191.73 PB record, OTT traffic +361.91%, MNO revenue ZiG7.91bn.
+
+</div>
+
+</div>
 
 ### Digital divides
 
