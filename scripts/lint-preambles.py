@@ -93,7 +93,7 @@ RULES = [
     ("re-read before editing", "README.md"),
     ("does the committing here", "README.md"),
     ("as invisible as an uncommitted edit", "README.md"),
-    ("Neither path is more correct", "README.md"),
+    ("one that resolves for one side and not the other", "README.md"),
     ("Reasoning lives in the repo that owns it", "README.md"),
     ("does not let you assign work in it", "README.md"),
     ("If a later run can undo it", "README.md"),

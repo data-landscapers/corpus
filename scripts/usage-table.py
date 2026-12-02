@@ -23,6 +23,10 @@ plan at about 80%?)*: what OSINT and CORPUS each used in the seven days to that 
 added. A side's use is the sum of its readings' rises, a fall counting as a reset and adding the
 reading itself; what a side used between its last reading and a reset is lost, so it reads low.
 It assumes both accounts are on the same plan, which puts their points on one scale.
+
+**One account from `MERGED`** *(Bill, 2026-12-02)*: OSINT runs on CORPUS's laptop and account, so
+its readings from then are this account's. Its night column still brackets OSINT's own night;
+its budget follows CORPUS's week; both 7d counts OSINT's old account only up to `MERGED`.
 """
 from __future__ import annotations
 
@@ -38,6 +42,7 @@ OSINT_LOG = os.path.join(SHARE, "documentation", "usage-osint.csv")
 OUT = os.path.join(SHARE, "usage-budget.md")
 FIRST_DAY = {"OSINT": 6, "CORPUS": 4}   # weekday() of a week's day 1: Sunday, Friday
 DAYS = 14
+MERGED = dt.datetime(2026, 12, 2, 12, 0)   # OSINT's readings after this are CORPUS's account
 
 
 def num(v: str) -> float | None:
@@ -64,6 +69,8 @@ def readings(side: str) -> list[tuple[dt.datetime, float]]:
 
 
 def budget(side: str, day: dt.date) -> int:
+    if side == "OSINT" and day > MERGED.date():
+        side = "CORPUS"
     return ((day.weekday() - FIRST_DAY[side]) % 7 + 1) * 14
 
 
@@ -95,7 +102,8 @@ def used(rs, a: dt.datetime, b: dt.datetime) -> float | None:
 
 def both(rs, day: dt.date) -> str:
     b = dt.datetime.combine(day, dt.time(9, 0))
-    got = [used(rs[s], b - dt.timedelta(days=7), b) for s in ("OSINT", "CORPUS")]
+    a = b - dt.timedelta(days=7)
+    got = [used(rs["OSINT"], a, min(b, MERGED)) if a < MERGED else 0.0, used(rs["CORPUS"], a, b)]
     if None in got:
         return ""
     v = sum(got)
@@ -121,7 +129,7 @@ def table() -> str:
         "*(Written by Corpus `scripts/usage-table.py` at each cycle; its docstring defines every column. "
         "Usage is the weekly plan usage each morning, in percent; budget is 14 points a day of the side's week, "
         "OSINT's from Sunday and CORPUS's from Friday; night is what the night before used. Bold is over budget; ~ is CORPUS's estimate from its tokens, before it logged readings. "
-        "The two sides are separate accounts; both 7d is what they used together in the seven days to that morning, bold over 80, the one-account test.)*\n\n"
+        "Since 2 December both sides run on one account, so OSINT's usage is that account's reading and its night is OSINT's own share of it; both 7d is the two together in the seven days to that morning, bold over 80.)*\n\n"
         f"Latest: {now or 'none'}.\n\n" + "\n".join(lines) + "\n"
     )
 

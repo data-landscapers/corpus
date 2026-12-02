@@ -1,1 +1,1 @@
-@start "" wt.exe -w main new-tab -p "Research" ; new-tab -p "Corpus-work" ; new-tab -p "Corpus-poll"
+@start "" wt.exe -w main new-tab -p "Research" ; new-tab -p "Corpus-work" ; new-tab -p "Corpus-poll" ; new-tab --title OSINT-POLL --suppressApplicationTitle -d C:\OSINT "C:\Program Files\PowerShell\7\pwsh.exe" -NoExit -Command python scripts/poll-loop.py
