@@ -21,8 +21,8 @@ The Malabo Convention's third chapter commits each party to legal measures again
 | Stage | Countries |
 |---|---|
 | 5 Mature | 14 |
-| 4 Operating | 9 |
-| 3 Established | 27 |
+| 4 Operating | 10 |
+| 3 Established | 26 |
 | 2 Nascent | 4 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -193,6 +193,13 @@ A 2014 cybercrime law is in force; in January 2026 the Presidency cited it annou
 - UNCTAD's Cyberlaw Tracker lists Law No. 2016-031 among Madagascar's cybercrime legislation (law year 2016; survey round 2026-11-10) ([source, 2016](https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide)).
 - The Presidency said on 8 January 2026 that prosecutions were under way against people, accounts or pages for online insults and hate against senior officials ([source, 2026-01-08](https://fr.allafrica.com/stories/202601090348.html)).
 
+### Mauritania: 4 Operating
+
+A cybercrime law has been in force since 2016. In May 2026 two members of parliament were sentenced to four years under it.
+
+- Rimweb reports two MPs, arrested under the 2016 cyber-offences law over social media posts, were sentenced to four years by the Nouakchott-Ouest court on 4 May 2026 ([source, 2026-05-04](https://rimweb.net/2026/05/14/deux-deputees-condamnees-pour-flagrance-numerique-le-verdict-fera-t-il-jurisprudence/)).
+- Rimweb reports two MPs were arrested under Mauritania's 2016 law on cyber-offences ([source, 2026-05-04](https://rimweb.net/2026/05/14/deux-deputees-condamnees-pour-flagrance-numerique-le-verdict-fera-t-il-jurisprudence/)).
+
 ### Rwanda: 4 Operating
 
 A cybercrime law is in force; a court sentenced two journalists under its Article 39 in November 2026. Regular use is not known.
@@ -320,12 +327,6 @@ A cybersecurity and cybercrime law, numbered 027/2023, was in force in 2025; no 
 A 2009 act with cybercrime offences is in force and a cybercrime bill was still pending in 2026; no use of either is known.
 
 - The Information and Communications Act, 2009 (No. 2 of 2009) entered into force on 29 May 2009 and carries Part III of Chapter III, 'Computer Misuse and Cyber Crime', creating offences such as unauthorised access to computer data (fine of 200,000 dalasis or up to five years' imprisonment, or both) ([source, 2009-05-29](https://www.wipo.int/wipolex/en/legislation/details/10478)).
-
-### Mauritania: 3 Established
-
-A cybercrime law has been in force since 2016. No use of the law is known.
-
-- Law no. 2016-007 on cybercrime was adopted by the National Assembly and the Senate and promulgated by the President of the Republic, with 52 articles covering offences, search and interception powers, and international cooperation; the document carries no usable day, so the year is taken from the law number and its published date ([source, 2016](https://mtnima.gov.mr/sites/default/files/loi_2016_-_007_relative_la_cybercriminalite.pdf)).
 
 ### Mauritius: 3 Established
 

@@ -81,6 +81,10 @@ DJI,Malabo Convention,African Union Convention on Cyber Security and Personal Da
 DZA,Conseil national de la sécurité des systèmes d'information,Conseil national de la sécurité des systèmes d'information,other,,Ministry of National Defence,national,2020-01-20-joradp-decret-20-05-dispositif-national-securite-systemes-information
 DZA,Agence de la sécurité des systèmes d'information,Agence de la sécurité des systèmes d'information,other,,Ministry of National Defence,national,2020-01-20-joradp-decret-20-05-dispositif-national-securite-systemes-information
 DZA,Preliminary cybersecurity bill,Algeria,law,,"Information systems security agency, Ministry of National Defence",,2025-06-30-dza-cybersecurity-bill-before-government
+DZA,MPT-CERT,Algeria,other,,Ministry of Posts and Telecommunications,,2026-06-15-mpt-cert-cyber-incident-response--techafricanews
+DZA,MPT-CERT,Algeria,other,,Ministry of Post and Telecommunications,,2026-06-15-mpt-cert-cyber-incident-response-centre-echorouk
+DZA,Law No. 09-04 of 2009,Algeria,law,,,,2026-04-19-algerian-cyber-policy-digital-sovereignty-analysis-echorouk
+DZA,Presidential Decree No. 20-05,Algeria,other,,,,2026-01-26-cybersecurity-framework-national-infrastructure--techafricanews
 EGY,Law 175 of 2018 on combating information technology crimes,القانون رقم 175 لسنة 2018 بشأن مكافحة جرائم تقنية المعلومات,law,,,,2026-04-22-mashru-qanun-hamayat-al-atfal-min-al-jaraim-al-iliktruniyya
 EGY,Law 175 of 2018 on combating information technology crimes,القانون رقم 175 لسنة 2018 بشأن مكافحة جرائم تقنية المعلومات,law,,,,2026-04-22-tadilat-qanun-175-2018-jaraim-al-dhaka-al-istinai
 EGY,Egypt National Cybersecurity Strategy 2023-2027,National Cybersecurity Strategy,other,,,,2025-10-19-ntra-uae-cybersecurity-council-framework-agreement-gitex
@@ -178,6 +182,7 @@ MRT,CSIRT national,equipe nationale d'intervention en cas d'urgence informatique
 MRT,SOC RIAD,centre d'operations de cybersecurite (SOC) pour le Reseau Intranet de l'Administration a haut Debit (RIAD),other,,"WARDIP project unit, Ministry of Digital Transformation",government,2026-10-09-mrt-wardip-csirt-soc-riad-tender
 MRT,CSIRT national,equipe Nationale d'intervention en cas d'urgence informatique (CSIRT),other,,"WARDIP project unit, Ministry of Digital Transformation",government,2025-09-01-wardip-appel-offres-csirt-national-soc-riad-additif-2
 MRT,SOC RIAD,centre d'operations de cybersecurite (SOC) pour le RIAD,other,,"WARDIP project unit, Ministry of Digital Transformation",government,2025-09-01-wardip-appel-offres-csirt-national-soc-riad-additif-2
+MRT,2016 law on cyber-offences,Mauritania,law,,,,2026-05-14-mrt-deux-deputees-condamnees-pour-flagrance-numerique-le-verdict-fera-t-il
 MUS,Cybersecurity and Cybercrime Act 2021,Cybersecurity and Cybercrime Act 2021,law,,"Ministry of Technology, Communication and Innovation",,2026-10-08-mus-mitci-meta-online-abuse
 MUS,National Crime Agency,National Crime Agency,other,,Government of Mauritius,,2026-09-14-mus-mauritiustimes-national-crime-agency-independence
 MUS,National Crime Agency,National Crime Agency,other,,Government of Mauritius,,2026-09-14-mus-newsmoris-legal-experts-crime-agency-warnings
@@ -264,6 +269,7 @@ SSD,"Cybercrimes and Computer Misuse Act, 2026",South Sudan,law,,,,2026-09-11-ss
 SSD,Cybercrime and Computer Misuse Bill 2025,South Sudan,law,,Transitional National Legislative Assembly,,2025-10-24-ssd-cybercrime-bill-faces-backlash-over-rights-concerns
 SSD,"Cybercrimes and Computer Misuse Act, 2026",South Sudan,law,,,,2026-11-20-ssd-eyeradio-cybercrimes-act-rights-group-warns
 SSD,Cybercrime and Computer Misuse Provisional Bill,South Sudan,law,,,,2025-10-21-ssd-media-regulation-faulted-for-south-sudan-s-struggle-with-right-to-acce
+SSD,"Cybercrimes and Computer Misuse Act, 2026",South Sudan,law,,,,2026-09-11-ssd-digital-rights-south-sudan
 STP,Ponto de contacto permanente 24/7 (Polícia Judiciária),"ponto de contacto disponível vinte e quatro horas por dia, sete dias por semana",other,,Polícia Judiciária,national,2017-10-06-sao-tome-lei-15-2017-lei-sobre-cibercrime
 STP,Computer Security Incident Response Team (CSIRT/CERT),Sao Tome and Principe,other,,,,2025-04-11-digital-sao-tome-and-principe-p177158-implementation-status-results-report
 SWZ,Computer Crime and Cybercrime Act,Eswatini,law,,,,2026-04-29-swz-swazi24-maziya-national-data-policy
@@ -301,6 +307,7 @@ ZAF,Cybercrimes Act 19 of 2020,South Africa,law,,South Africa,,2021-06-01-cyberc
 ZAF,ICASA Act 2000,South Africa,other,,ICASA,,2000-05-05-independent-communications-authority-of-south-africa-act-icasa
 ZAF,Protection of Personal Information Act 4 of 2013,South Africa,other,,Information Regulator,,2013-11-26-the-protection-of-personal-information-act-4-of-2013-popi
 ZAF,Cybercrimes Act,South Africa,law,,,,2024-04-10-zaf-cpj-welcomes-south-africa-s-abolition-of-criminal-defamation-calls-for
+ZAF,Cybercrimes Act,South Africa,law,,South Africa,,2026-12-01-zaf-malatsi-calls-for-stronger-enforcement-of-anti-online-abuse-laws
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency,other,,"Government of Zambia, under the President",,2026-07-30-new-africa-tech-policy-insights-on-nigeria-rwanda-and-zambia
 ZMB,Cyber Security and Cybercrimes Act No. 2 of 2021,Zambia,law,,,,2025-03-25-zmb-mots-cyber-bills-amendments
 ZMB,Cyber Crimes Act,Zambia,law,,,,2026-10-15-ssd-salc-oral-statement-cybercrime-law
