@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: MOZ
-ledger_rows: 31
+ledger_rows: 32
 not_held: 17
-record: a820ad59b8e3
+record: a23525af162c
 ---
 
 # News, Nov – Dec 2026
@@ -269,6 +269,20 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 **[Digital 2027: Mozambique](https://datareportal.com/reports/digital-2027-mozambique)** — DataReportal, 5 November 2026
 
 DataReportal published its Digital 2027 report for Mozambique on 5 November 2026. It counts 7.57 million internet users at the end of 2026, a penetration of 20.5 per cent. It also counts 18.4 million mobile connections, equal to 49.9 per cent of the population, and 4.39 million social media identities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INCM Tariff Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique Launches System to Audit Mobile Tariffs](https://techafricanews.com/2026/12/02/mozambique-incm-launches-tariff-audit-system/)** — Tech Africa News, 2 December 2026
+
+INCM tracks every operator's bundles continuously; 70-package cap per operator; bundles from 1 to 1,000 meticais.
 
 </div>
 
