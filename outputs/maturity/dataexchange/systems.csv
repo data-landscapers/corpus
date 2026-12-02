@@ -46,11 +46,15 @@ BEN,XROAD BJ,Benin,exchange,X-Road via UXP,ASIN,,2026-08-12-ben-how-did-you-mana
 BEN,Interoperability scheme (X-Road),Benin X-Road interoperability scheme,exchange,X-Road,,,2025-01-01-ben-transformer-les-donnees-geospatiales-du-benin-en-levier-de-politique-p
 BEN,X-Road BJ,Benin,exchange,UXP,Public,,2026-11-06-dpi-map-2026-11-12
 BEN,X-Road,Benin interoperability infrastructure,exchange,X-Road,ASIN,,2023-11-29-ega-benin-staying-on-top-of-digital-transformation
+BEN,CDES (Customs Declarations Exchange System),Benin,other,,Benin and Nigeria customs,,2026-09-11-ben-modernisation-de-la-frontiere-seme-krake-les-douanes-beninoises-et-nig
 BFA,service-public.gov.bf national portal,Burkina Faso,other,,Government of Burkina Faso,,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Data Exchange System,Burkina Faso,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
 BWA,Information gateway,Botswana,exchange,,Digital Services Authority,,2025-10-17-bwa-digital-services-act-2025
 BWA,Data Exchange System,Botswana,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
 BWA,National Data Exchange Hub,Botswana Data Exchange,exchange,,Ministry of Communications and Innovation,,2026-11-26-bwa-botswana-moves-to-establish-national-data-exchange-hub
+BWA,National Data Exchange Hub,Botswana,exchange,,Ministry of Communications and Innovation,,2026-11-28-botswana-plans-national-data-exchange-hub-as-it-readies-data-policy-for-ai-era
+BWA,national eKYC project,Botswana,other,,Bankers' Association of Botswana,,2026-09-11-bwa-businesstechafrica-national-ekyc
+BWA,Labour Market Information System (LMIS),Botswana,other,,Ministry of Higher Education,,2026-03-23-ministry-of-higher-education-committee-of-supply-speech
 CAF,Dunia platform,Central African Republic,other,,MEPCI-RCA,,2026-02-27-primature-dunia-platform-launch
 CAF,Dunia platform,Central African Republic,other,modular ERP-like administrative platform,MEPCI-RCA with EDEN TiiiT,,2026-02-26-dunia-platform-launch-mepci-interview
 CAF,Dunia platform,Central African Republic,other,modular ERP-like administrative platform,MEPCI-RCA with EDEN TiiiT,,2026-02-05-rca-mepci-dunia-digitalisation-effective
@@ -140,6 +144,7 @@ DZA,national interoperability system,Algeria,exchange,,High Commission for Digit
 DZA,IRIES,IRIES sovereign network,other,fibre network outside the internet,Haut-Commissariat à la numérisation,,2025-02-21-dza-le-haut-commissariat-a-la-numerisation-presente-la-premiere-version-du
 DZA,Plateforme nationale d'interopérabilité,National interoperability platform,exchange,,Haut-Commissariat à la numérisation,,2025-02-21-dza-le-haut-commissariat-a-la-numerisation-presente-la-premiere-version-du
 DZA,Irias sovereign network,Algeria,other,,state,,2026-02-09-dza-aljazairalyoum-national-data-governance-system-launch
+DZA,IRIES,IRIES (sovereign secure network),other,,,,2026-11-27-dza-numerisation-systemes-d-information-energie-carburants
 EGY,Unified environmental data registry for the industrial sector (سجل البيانات البيئية الموحد),Egypt,other,Green Sustainable Industries (GSI) programme,Egyptian Environmental Affairs Agency,,2026-09-01-egypt-masrawy-environmental-data-registry-protocol
 EGY,المحول الرقمي الحكومي (Government Digital Transformer),Egypt,exchange,,Ministry of Communications and Information Technology,,2026-07-27-almal-tarakhis-almahal-alamma-misr-digital-platform-licensing
 EGY,منصة مصر الرقمية (Digital Egypt platform),Egypt,other,,Ministry of Communications and Information Technology,,2026-07-27-almal-tarakhis-almahal-alamma-misr-digital-platform-licensing
@@ -189,6 +194,7 @@ GHA,Smart Africa Data Exchange (SADX),Ghana,other,federated cross-border exchang
 GHA,national data exchange hub,National data exchange hub,exchange,,"Ministry of Communication, Digital Technology and Innovations",,2026-10-21-gha-sam-george-announces-national-data-exchange-hub-to-connect-48-public-r
 GHA,CitizenApp Data Interoperability System,Ghana,exchange,,,,2026-11-03-gha-refonte-ghana-gov-cbrain-omni-strategies-contract
 GHA,Data Exchange System,Ghana,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
+GHA,National Data Exchange,Ghana,exchange,,"Ministry of Communication, Digital Technology and Innovations",,2026-12-01-sam-george-calls-for-stronger-african-control-over-data-and-digital-in
 GIN,X-Road,Guinea,exchange,X-Road,ANDE,,2026-08-21-vision-guinee-transformation-numerique-le-ministre-francois-bourouno
 GIN,Portail national e-service,Guinea,other,,Ministry of Administrative Modernisation,,2026-08-21-vision-guinee-transformation-numerique-le-ministre-francois-bourouno
 GIN,X-Road,Guinea,exchange,X-Road,ANDE,,2026-08-20-africa-guinee-acceleration-de-la-modernisation-de-l
@@ -294,6 +300,7 @@ MOZ,national interoperability platform,Mozambique,exchange,X-Road,ATDI,,2026-03-
 MOZ,Government interoperability platform (X-Road linkage),interoperability platform,exchange,X-Road,INAGE,,2026-04-23-moz-implementation-status-results-report-digital-governance-and-economy-pr
 MOZ,Data Exchange System,Mozambique,exchange,ESB,INTIC,,2026-11-06-dpi-map-2026-11-12
 MOZ,X-Road,X-Road,exchange,X-Road,Ministry of Communications and Digital Transformation,,2026-11-26-moz-governo-quer-abandonar-sistemas-digitais-isolados-e-apostar-em-infra-estrut
+MOZ,Plataforma Nacional de Interoperabilidade,Mozambique,exchange,National Interoperability Platform,Government of Mozambique,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
 MRT,Maadeni (النظام المعلوماتي المندمج معدني),Mauritania,other,,Agence nationale Maaden Mauritanie,,2026-03-24-apd-mudawala-002-2026-nizam-maadeni-rabt-bayni-sijil-watani-lilsukkan
 MRT,GIMTEL CONNECT,Mauritania,other,,,,2026-03-24-apd-mudawala-002-2026-nizam-maadeni-rabt-bayni-sijil-watani-lilsukkan
 MRT,integrated government digital platform for qualification and classification of firms,Mauritania,other,,Ministry of Housing,,2026-09-16-mrt-ami-rqmnt-tahil-tasnif-muassasat
@@ -404,6 +411,7 @@ SEN,PINS (X-Road),Plateforme interministérielle et interopérable d'échange de
 SEN,national data exchange platform,Senegal,exchange,,,,2026-06-05-sen-techreviewafrica-public-sector-data-governance-workshop-dial-ansd
 SEN,APPEL,Senegal,other,e-procurement platform,ARCOP,,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation-budgetai
 SEN,SYSBUDGED,Senegal,other,budget information system,Direction generale du Budget,,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation-budgetai
+SEN,X-Road,Senegal,other,X-Road,Ministry of Telecommunications and Digital,,2026-11-27-sen-new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investi
 SLE,national Data Exchange Layer (X-Road based),Sierra Leone,exchange,X-Road,Ministry of Finance,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,Government Service Bus prototype,Sierra Leone,exchange,X-Road or another open-source platform,Ministry of Finance,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,Government Service Bus,Sierra Leone,exchange,,,,2026-05-20-sierra-leone-mof-reoi-municipal-property-tax-system-bo-koidu
@@ -475,6 +483,7 @@ TUN,UXP/WSO2,Tunisia,exchange,UXP,,,2025-12-18-worldbank-govtech-dataset-dec2025
 TUN,Plateforme nationale d'interoperabilite,Tunisia,exchange,,,,2024-03-19-tun-tunisie-transformation-digitale-l-etat-accelere-les-chantiers-numeriqu
 TUN,Unified Exchange Platform - UXP,TUN,exchange,UXP,,,2026-11-06-dpi-map-2026-11-12
 TUN,national interoperability platform,Tunisia,exchange,,Ministry of Communication Technologies,,2026-11-18-tun-parliament-begins-examining-2027-communication-technologies-budget
+TUN,INNORPI-GOEIC electronic link,Tunisia,other,,INNORPI,,2026-12-01-tunisia-egypt-electronic-link-conformity-certificates-exchange
 TZA,GovESB (Government Enterprise Service Bus),Tanzania,exchange,,e-Government Authority,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GePG,Tanzania,other,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GovESB (e-GA),TZA,exchange,,e-Government Authority (e-GA),,2025-06-23-majaliwa-taasisi-umma-kujiunga-govesb
