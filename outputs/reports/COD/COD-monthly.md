@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: COD
-ledger_rows: 28
+ledger_rows: 29
 not_held: 6
-record: b74444974dff
+record: 948cb3259e6e
 ---
 
 # News, Nov – Dec 2026
@@ -273,6 +273,20 @@ Actualite.cd reported that an Inspection generale des finances audit of the DR C
 **[Congo-Kinshasa: La BCC met en garde contre l'application de crédit numérique « Crédit Rapid », non agréée au pays](https://fr.allafrica.com/stories/202611250475.html)** — Radio Okapi (via allAfrica), 24 November 2026
 
 On 24 November 2026 the Central Bank of Congo warned the public about the digital credit app Crédit Rapid. It said the app is not licensed in the country. The warning repeats a public notice dated 12 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank de-dollarisation deadline</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interdiction des paiements commerciaux en espèces en dollars et de leur importation physique](https://actualite.cd/2026/11/29/interdiction-des-paiements-commerciaux-en-especes-en-dollars-et-de-leur-importation)** — Actualite.cd, 29 November 2026
+
+BCC: foreign-currency cash payment ban from 9 Apr 2027; banknote imports reserved to the central bank.
 
 </div>
 
