@@ -2,9 +2,9 @@
 
 ## General law
 
-**Authority.** The Act [establishes the Personal Data Protection Commission as a body corporate, with a seven-member Board and a Director General](<https://www.pdpc.go.tz/media/media/THE_PERSONAL_DATA_PROTECTION_ACT.pdf>). The Commission [delivered a ruling on a complaint on 19 August 2025](<https://fbattorneys.co.tz/instagram-photo-triggers-payment-of-fine/>). Its Director General, Dr Emmanuel Mkilia, [announced on-site inspections in Dodoma on 28 August 2026](<https://www.thecitizen.co.tz/tanzania/news/national/data-protection-regulator-begins-compliance-crackdown-5574710>).
+**Authority.** The Act [establishes the Personal Data Protection Commission as a body corporate, with a seven-member Board and a Director General](<https://www.pdpc.go.tz/media/media/THE_PERSONAL_DATA_PROTECTION_ACT.pdf>). The Commission [delivered a ruling on a complaint on 19 August 2025](<https://fbattorneys.co.tz/instagram-photo-triggers-payment-of-fine/>). Its Director General, Dr Emmanuel Mkilia, [announced on-site inspections in Dodoma on 28 August 2026](<https://www.thecitizen.co.tz/tanzania/news/national/data-protection-regulator-begins-compliance-crackdown-5574710>). On 30 April 2026 the government told Parliament it would [strengthen the Commission](<https://www.therespondents.co.tz/2026/04/government-moves-to-strengthen.html>).
 
-**Standing.** The [Personal Data Protection Act, 2022 (Act No. 11 of 2022, Chapter 44) commenced on 1 May 2023](<https://www.pdpc.go.tz/media/media/THE_PERSONAL_DATA_PROTECTION_ACT.pdf>). It applies to Mainland Tanzania and, for union matters, Zanzibar.
+**Standing.** The [Personal Data Protection Act, 2022 (Act No. 11 of 2022, Chapter 44) commenced on 1 May 2023](<https://www.pdpc.go.tz/media/media/THE_PERSONAL_DATA_PROTECTION_ACT.pdf>).
 
 **Regulations.** The [Personal Data Protection (Collection and Processing) Regulations, Government Notice No. 449C of 2023, apply alongside the Act](<https://www.clydeco.com/en/insights/2026/02/notification-obligations-arising-from-personal-dat>). The Commission's ruling of 19 August 2025 [applied regulation 17, on erasure, and regulation 18, on children's data in commercial advertisements](<https://fbattorneys.co.tz/instagram-photo-triggers-payment-of-fine/>).
 
