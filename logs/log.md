@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-12-02 03:05 · **REVIEW** · 7m · GMB: status 2 sections revised, 3 trimmed, finance 0 rows; 0 deals queued, 0 notes for OSINT — ok
 2026-12-02 02:58 · **BUILD** · 1h27m · polled cycle; catalogue 48,186; 57 units, 518 sources: 77 moved, 158 minted, 43 status; DC 17 rows; 2 deals judged; 4c 2,234 readings, 385 worked, 19 moved; Who's Who 410; bulletin 79; dead links 197; notes 380-383 - ok
 2026-12-01 18:41 · **RULINGS** · unclocked · bill-notes 192, 194-203 applied: 8 WAEMU retail payments 4->5, COG KEN MDG NER ID robustness 4->3; rules relaxed, struck or excepted, check V 0 and failing; 105 dead links to archives in 44 studies - ok
 2026-12-01 06:11 · **INDEX** · 23m · research index: 457 added or changed, 1 removed, 14521 chunks, 22.8 min - ok
