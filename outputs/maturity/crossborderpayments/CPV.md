@@ -2,6 +2,12 @@
 
 ## Cross-border functionality
 
+**Corridor in service.** In 2025 the World Bank's Remittance Prices Worldwide [listed transfers from Portugal to Cape Verde sent through internet access points](<https://remittanceprices.worldbank.org/corridor/Portugal/Cape%20Verde>).
+
+**Regional system.** No source found since October 2023 says the country takes part in PAPSS or a regional payment system. The nearest fact found: [in 2025 the World Bank listed online transfers from Portugal to Cape Verde](<https://remittanceprices.worldbank.org/corridor/Portugal/Cape%20Verde>).
+
+**Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact found: [the World Bank's 2025 corridor listing](<https://remittanceprices.worldbank.org/corridor/Portugal/Cape%20Verde>) gives prices, not volumes.
+
 ***Also on file***. [Makeba](<https://remitscope.org/wp-content/uploads/2023/06/CaboVerde_Diagnostics_Remitscope_AFRICA_EN-1.pdf>).
 
-***Not found***. Nothing found since October 2023 says whether a cross-border digital payment channel is in service.
+***Not found***. No source found since October 2023 says the country takes part in a regional payment system, or gives a figure for its cross-border digital payments.

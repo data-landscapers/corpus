@@ -22,10 +22,10 @@ The African Union's Digital Transformation Strategy and the Pan-African Payment 
 |---|---|
 | 5 Mature | 26 |
 | 4 Operating | 11 |
-| 3 Established | 8 |
-| 2 Nascent | 5 |
+| 3 Established | 10 |
+| 2 Nascent | 4 |
 | 1 Absent | 0 |
-| Unplaced | 1 |
+| Unplaced | 0 |
 | No evidence | 3 |
 
 ## Countries
@@ -324,6 +324,12 @@ A bank has sent and received international transfers since 2025; the central ban
 
 - BANCOBU launched instant international transfers on its eNoti platform on 1 August 2025 with Thunes, letting holders of a foreign-currency account send and receive money in 48 countries, with a Bank of the Republic of Burundi payment systems director present ([source, 2025-08-01](https://andikamagazine.net/bancobu-launches-instant-international-money-transfers-via-enoti/)).
 
+### Cape Verde: 3 Established
+
+A cross-border digital payment corridor was in service in 2025; no regional payment system link is on record.
+
+- The World Bank's Remittance Prices Worldwide lists Portugal to Cape Verde transfers sent through internet access points, with average total costs measured for Q1 2025 ([source, 2025](https://remittanceprices.worldbank.org/corridor/Portugal/Cape%20Verde)).
+
 ### Comoros: 3 Established
 
 A cross-border digital payment corridor was in service in 2024; no source found reports a regional payment system link.
@@ -371,6 +377,12 @@ A cross-border digital payment corridor was in service in 2025; no source found 
 
 - ITWeb Africa reports MTN MoMo in South Sudan, with Onafriq, now offers inbound international remittances into MoMo wallets from 15 countries including the UAE, Uganda, Kenya, the US and Australia ([source, 2025-05-29](https://itweb.africa/article/mtn-momo-onafriq-partner-on-remittances-in-south-sudan/kYbe97XbmYYqAWpG)).
 
+### Tunisia: 3 Established
+
+A cross-border digital payment corridor was in service in 2025; no regional payment system link is on record.
+
+- The World Bank's Remittance Prices Worldwide lists France to Tunisia transfers sent through internet access points, with average total costs measured for Q3 2025 ([source, 2025-09](https://remittanceprices.worldbank.org/corridor/France/Tunisia)).
+
 ### Libya: 2 Nascent
 
 A cross-border digital payment corridor was under way in 2026; none in service is on record.
@@ -396,18 +408,6 @@ A cross-border digital payment corridor was under way in 2026; none in service i
 A cross-border digital payment corridor was under way in 2026; none in service is on record.
 
 - Sudan's Finance Ministry says it is finalising an electronic payment framework connecting to mobile banking apps in Saudi Arabia, built with the Ministry of Digital Transformation and Telecommunications, to route diaspora remittances through regulated channels (State Minister Mohamed Nour Abdel Daim, Jeddah) ([source, 2026-08-29](https://africa.businessinsider.com/local/lifestyle/war-torn-sudan-plans-banking-app-to-bring-millions-in-remittances-home-from-citizens/mtdf2c9)).
-
-### Tunisia: 2 Nascent
-
-A cross-border digital payment corridor was under way in 2026; none in service is on record.
-
-- PAPSS lists Tunisia as 'live soon' as a participant country, not yet in service ([source, 2026-06](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf)).
-
-### Cape Verde: Unplaced
-
-Nothing found since 2023 names a cross-border digital payment channel, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether a cross-border digital payment channel is in service.
 
 ### Algeria: No evidence
 

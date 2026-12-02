@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "unplaced",
-      "corridor": "",
+      "stage": "3",
+      "corridor": "inservice",
       "regional": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether a cross-border digital payment channel is in service.",
-      "note": "The only rows, IFAD's RemitSCOPE account of online channels and their cost, are dated 2021, outside the three years. Nothing inside the window places the cell.",
-      "as_at": "2026-11-30"
+      "stage_sources": "CPV-003",
+      "gaps": "No source found since October 2023 gives a regional payment system link or a figure for the country's cross-border digital payments.",
+      "note": "The World Bank's Remittance Prices Worldwide lists online transfers from Portugal to Cape Verde in 2025 (CPV-003), so a corridor is in service. No regional system has been found, so not 4.",
+      "as_at": "2026-12-02"
     }
   ]
 }

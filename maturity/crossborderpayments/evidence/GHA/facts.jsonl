@@ -121,3 +121,10 @@
 {"n": 714, "slug": "2026-11-02-gha-notice-no-bg-gov-sec-2026-40-unlicensed-digital-credit-services-provid", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 715, "slug": "2026-07-14-gha-revocation-of-the-licence-of-zeepay-ghana-ltd-notice-no-bg-gov-sec-202", "facts": [], "systems": [], "note": "Document states nothing on cross-border payments."}
 {"n": 716, "slug": "2025-01-01-gha-remittance-prices-worldwide-united-states-to-ghana", "facts": [], "systems": [], "note": "Dropped by the parent: not a fact of the study."}
+{"n": 720, "slug": "2026-12-01-ghana-digital-bills-15-reforms-head-to-parliament", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 721, "slug": "2026-12-01-sam-george-calls-for-stronger-african-control-over-data-and-digital-in", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 722, "slug": "2026-11-30-president-mahama-directs-communications-minister-to-form-task-force-ov", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 723, "slug": "2026-11-29-ghana-plans-300m-national-ai-compute-centre", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 724, "slug": "2026-11-29-recent-cyber-attacks-and-service-disruptions-measures-to-safeguard-the", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 726, "slug": "2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour", "facts": [{"sub_indicator": "crossborder", "aspect": "corridor", "value": "underway", "fact": "Managers reported on 2026-12-01 that regulators of Ghana, with five other countries, have worked jointly on mutual recognition of fintech licences and cross-border payment interoperability, discussed at the 19th AfCFTA trade ministers' meeting in Zimbabwe.", "as_of": "2026-12-01", "date_precision": "day", "system": "six-country fintech licensing and payments corridor", "class": "crossborder"}], "systems": [], "note": ""}
+{"n": 727, "slug": "2026-11-29-africas-digital-id-revolution-mass-surveillance", "facts": [], "systems": [], "note": "Only ID verification across borders is mentioned, not payments."}
