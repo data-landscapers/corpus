@@ -58,3 +58,5 @@
 {"n": 226, "slug": "2026-11-19-nam-namibian-banks-handle-25-of-sadc-payments", "facts": [], "systems": [], "note": "Interbank settlement only; no mobile money or retail service."}
 {"n": 236, "slug": "2024-11-07-lso-cross-border-payments-at-the-speed-of-a-local-eft", "facts": [], "systems": [], "note": "No domestic retail service stated."}
 {"n": 237, "slug": "2024-01-01-lso-remittance-prices-worldwide-sending-money-from-south-africa-to-lesotho", "facts": [], "systems": [], "note": "Document is about remittance costs, not domestic retail payments."}
+{"n": 242, "slug": "2026-11-30-lso-adoption-electronic-payment-technologies", "facts": [], "systems": [], "note": "Anecdotal electronic taxi payments with no mobile money or e-money service named."}
+{"n": 243, "slug": "2026-11-30-lso-cyber-criminals-outpace-financial-defences", "facts": [{"sub_indicator": "retail", "aspect": "service", "value": "inservice", "fact": "An ACAMS speaker put Lesotho's registered mobile money users at an estimated 2.6 million.", "as_of": "2026-11", "date_precision": "month", "system": "mobile money", "class": "retail"}], "systems": [], "note": ""}

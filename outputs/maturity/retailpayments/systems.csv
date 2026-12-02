@@ -446,6 +446,7 @@ GHA,GhQR,Ghana,retail,QR code payment scheme,,,2026-11-30-gha-cyber-attacks-forc
 GHA,GhanaPay,GhanaPay,other,,,,2026-11-30-gha-investigate-cyber-attacks-on-financial-institutions-and-submit-report-
 GHA,GhIPSS Instant Pay,GhIPSS Instant Pay,other,,,,2026-11-30-gha-the-architecture-of-control-how-ghana-can-secure-its-digital-and-finan
 GHA,Zeepay wallet,Ghana,other,e-money wallet,Zeepay Ghana Ltd,,2026-07-14-gha-revocation-of-the-licence-of-zeepay-ghana-ltd-notice-no-bg-gov-sec-202
+GHA,GhIPSS instant interbank transfer and GhQR,Ghana,retail,GhIPSS,GhIPSS,,2026-11-29-recent-cyber-attacks-and-service-disruptions-measures-to-safeguard-the
 GIN,NimbaPay,Guinea,retail,Mojaloop,BCRG,,2026-07-28-guinea-ecofin-nimbapay-national-instant-payment-system
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-24-guinee-nimbapay-inclusion-financiere-infrastructure-numerique
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-23-guinea-nimbapay-instant-payment-system-launch
@@ -474,6 +475,7 @@ GIN,NimbaPay,Guinea,retail,Mojaloop,Guineenne de Monetique (GuiM),"banks, e-mone
 GIN,Switch National Monetique et Digital (GuiM),Guinea,retail,national switch,BCRG project with Guineenne de Monetique,,2025-02-28-gin-mise-en-place-du-systeme-de-paiement-instantane-des-dirigeants-de-banq
 GIN,Switch National Monétique et Digital,Guinea,retail,,Guinéenne de Monétique (GuiM) / BCRG,,2025-01-01-gin-la-banque-centrale-de-la-republique-de-guinee-lance-le-switch-monetiqu
 GIN,Switch National Monétique et Digital,Guinée,retail,national switch,Guinéenne de Monétique (GuiM) with BCRG,,2025-01-13-gin-communique-de-presse-lancement-du-switch-national-monetique-et-digital
+GIN,NimbaPay,Guinea,retail,Mojaloop,La Guineenne de Monetique,,2026-11-30-nimbapay-guinea-instant-payment-mojaloop
 GMB,BANTABA 2.0,The Gambia,retail,Mojaloop,Gamswitch,,"2025-12-15 Gambia launches BANTABA 2.0, first real-time interoperable payment system"
 GMB,Wave,Gambia,retail,,Wave Gambia,,2025-06-20-wave-gambia-gtsc-digital-payment-partnership-thepoint
 GMB,Gamswitch,Gambia,retail,"RTGS, ACH",Central Bank of The Gambia,,2024-10-01-dpi-map-gambia-country-profile
@@ -1035,6 +1037,7 @@ SWZ,DeltaPay,Eswatini,retail,mobile money,DeltaPay,,2026-05-13-swz-deltapay-secu
 SWZ,Eswatini Payment Switch,Eswatini,retail,national instant payment switch,Central Bank of Eswatini,banks and mobile money providers,2025-11-12-swz-e856-mln-processed-through-eswatini-payment-switch
 SWZ,MoMo Pay,Eswatini,retail,,,,2026-10-19-swz-your-side-hustle-could-cost-you-if-you-don-t-file-ers-warns
 SWZ,mobile money,Eswatini,retail,,,,2026-07-24-swz-governor-s-remarks-launch-of-finscope-eswatini-2026-consumer-survey
+SWZ,MTN Mobile Money,Eswatini,retail,,MTN Eswatini,,2026-04-08-swz-state-moves-to-recover-facata-proceeds-through-asset-seizure
 SYC,Fusepay,Seychelles,retail,"digital money accounts, instant payments, FuseCheq",Fusepay,,2025-11-14-fusepay-psp-licence-approval
 SYC,FusePay,Seychelles,other,,Fusepay,,2026-07-22-fusepay-fuse360-ai-operating-system
 SYC,Unified Payments Interface (UPI),Seychelles,other,NPCI International,Central Bank of Seychelles,,2026-06-30-africabusinessinsight-seychelles-upi
@@ -1135,6 +1138,7 @@ TZA,M-Pesa,Tanzania,retail,mobile money,Vodacom,,2026-02-10-tza-mobile-money-acc
 TZA,Airtel Money,Tanzania,retail,,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
 TZA,Airtel Money,Tanzania,retail,Comviva mobiquity Pay,Airtel Money,,2026-11-20-airtel-money-upgrades-mobile-money-platform-in-malawi-and-tanzania
 TZA,Mixx Tanzania,Tanzania,retail,mobile money,AXIAN Telecom,,2026-11-26-xaf-axian-telecom-revenue-rises-23-to-1-5-billion-in-nine-months
+TZA,Tanzania Instant Payment System (TIPS),Tanzania,other,,Bank of Tanzania,,2026-11-30-tanzania-s-cashless-mandate-make-digital-payments-worth-using
 UGA,MTN MoMo,Uganda,retail,"MoMo app, USSD *165*3#",MTN Mobile Money (U) Limited,,2026-03-30-mtn-momo-power-of-momo-campaign
 UGA,MTN MoMo,Uganda,retail,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,other,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance

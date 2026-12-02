@@ -48,3 +48,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-01,MLI,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,MLI-019;MLI-009;MLI-011,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
 2026-12-01,NER,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,NER-013;NER-008;NER-004,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
 2026-12-01,GNB,dpi.pay--p2p-p2g-and-p2b-functionality,ruling,4,5,GNB-006;GNB-003,Bill's ruling 201: a fully functional regional switch counts; PI-SPI joins wallets and banks across the WAEMU
+2026-12-02,MUS,dpi.pay--p2p-p2g-and-p2b-functionality,fact,3,3,MUS-001;MUS-002,"On 20 November 2026 the Bank of Mauritius Governor said MauCAS connects banks and non-bank payment operators. No wallet is named, so the stage stays at 3."
