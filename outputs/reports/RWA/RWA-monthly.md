@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: RWA
 ledger_rows: 15
 not_held: 7
-record: 607f384ab0a2
+record: dc4e00049e19
 ---
 
 # News, Nov – Dec 2026
@@ -141,6 +141,14 @@ Summarised under [New investments](#new-investments).
 **[Telecom Market Faces a New Test as Customers Gain Power to Walk Away](https://www.ktpress.rw/2026/11/telecom-market-faces-a-new-test-as-customers-gain-power-to-walk-away/)** — KT Press, 26 November 2026
 
 Rwanda's Cabinet decided on 26 November 2026 that subscribers may change operator and keep their number and mobile money account. Under RURA's August 2025 regulation, operators may not charge for the transfer. MTN held 65.8% and Airtel 34.2% of 14.5 million subscriptions in June 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why govt will allow users to switch networks without changing numbers](https://www.newtimes.co.rw/article/40855/news/technology/why-govt-will-allow-users-to-switch-networks-without-changing-numbers/amp)** — The New Times, 30 November 2026
+
+RURA: mobile number portability opens January 2027; free; ID or TIN required.
 
 </div>
 
