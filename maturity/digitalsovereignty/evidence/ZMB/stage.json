@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sovereignty",
-      "stage": "unplaced",
-      "rule": "",
+      "stage": "2",
+      "rule": "underway",
       "hosted": "",
       "terms": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether control of state data is a stated goal or a rule.",
-      "note": "The 2021 Data Protection Act and the 2019 consolidation of government hosting (ZMB-001, ZMB-002) both date from before the window. No later source states either, so no rung is set.",
-      "as_at": "2026-11-28"
+      "stage_sources": "ZMB-003",
+      "gaps": "No source found says the Cyber Security Act 2025 is in force, or that the Agency has designated state data as critical information to be held in Zambia. No source since October 2023 says government data or a core system is hosted in a national data centre or cloud.",
+      "note": "The Cyber Security Act 3 of 2025 lists the public sector among critical sectors and requires critical information to be stored in Zambia unless the Agency allows otherwise (ZMB-003), which meets the stated goal. The source does not date its commencement or show state data designated, so a rule in force is not shown.",
+      "as_at": "2026-12-02"
     }
   ]
 }

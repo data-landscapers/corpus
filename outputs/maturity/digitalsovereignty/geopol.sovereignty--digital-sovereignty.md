@@ -23,9 +23,9 @@ The AU Data Policy Framework asks for localisation of certain categories of data
 | 5 Mature | 0 |
 | 4 Operating | 8 |
 | 3 Established | 1 |
-| 2 Nascent | 33 |
+| 2 Nascent | 34 |
 | 1 Absent | 0 |
-| Unplaced | 9 |
+| Unplaced | 8 |
 | No evidence | 3 |
 
 ## Countries
@@ -296,6 +296,12 @@ Government cloud labels from 2024 make control of state data a stated goal; no s
 
 - The communications ministry says G-Cloud labels, awarded in July 2024 under decree-law 2023-17 and a ministerial decision of 13 September 2023, go only to Tunisian hosting providers linked to the administration's network, as part of the 2025 digital strategy to guarantee digital sovereignty ([source, 2024-07](https://www.webmanagercenter.com/2024/07/12/527554/tunisie-3s-et-eo-data-center-recoivent-le-label-g-cloud/)).
 
+### Zambia: 2 Nascent
+
+Zambia enacted a 2025 law keeping critical information, including the public sector's, in the country; its commencement and any designated state data are not known.
+
+- Bowmans states the Cyber Security Act 3 of 2025 lists the public sector among critical sectors and requires critical information to be stored in Zambia unless the Agency authorises otherwise ([source, 2025-10-07](https://bowmanslaw.com/insights/zambia-new-laws-to-strengthen-cybersecurity-and-cybercrime-capacities/)).
+
 ### Zimbabwe: 2 Nascent
 
 Zimbabwe hosts government platforms nationally and proposed a rule for state data in 2026; none is in force.
@@ -350,12 +356,6 @@ Not established: No source found since October 2023 says control of state data i
 Uganda hosts government systems in its national data centre; no goal or rule on state data is on record.
 
 Not established: No source found since October 2023 says control of state data is a stated goal or a rule in force; NITA-U's National Data Centre (UGA-001, UGA-002) does not answer that.
-
-### Zambia: Unplaced
-
-Nothing found since 2023 names control of state data, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether control of state data is a stated goal or a rule.
 
 ### Equatorial Guinea: No evidence
 
