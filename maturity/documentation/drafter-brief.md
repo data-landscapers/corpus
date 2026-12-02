@@ -78,4 +78,4 @@ Each listed country gets an entry, shaped as a country file's lists and `note`.
 
 ## When you finish
 
-Reply in three lines at most: documents read, facts written, anything the parent needs.
+Check your files in one Python call, never a process a file, and leave nothing running in the background *(2026-12-02: two drafters' loops were still running an hour on, when memory ran out)*. Reply in three lines at most: documents read, facts written, anything the parent needs.
