@@ -4,8 +4,8 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: ZMB
 ledger_rows: 27
-not_held: 30
-record: 2e986ed0db4f
+not_held: 29
+record: 83ad3b4b0ef0
 ---
 
 # News, Nov – Dec 2026
