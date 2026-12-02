@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; EGY; GHA; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: f9166591f426
+record: 12fdbacbdb88
 ---
 
 # News, Nov – Dec 2026
@@ -386,6 +386,20 @@ Nigeria's National Single Window will open export processing on 14 December 2026
 **[FG moves to integrate national labour data to address skills-employment gap](https://guardian.ng/news/fg-moves-to-integrate-national-labour-data-to-address-skills-employment-gap/)** — The Guardian Nigeria, 25 November 2026
 
 Nigeria's government inaugurated a technical working group on a national labour force intelligence system. NECA leads it, with the National Bureau of Statistics and UNDP. It is to build an interoperable labour data exchange linking federal and state systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centralised Interior Management and Administration System (CMAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG Deploys Digital Security Net, Links Interior Agencies in Historic Intelligence Overhaul](https://www.thisdaylive.com/2026/12/01/fg-deploys-digital-security-net-links-interior-agencies-in-historic-intelligence-overhaul/)** — ThisDay, 1 December 2026
+
+Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking the Immigration Service, Correctional Service and Federal Fire Service on its CIMAS platform. The centre shares records in real time. Its Border Management Information System holds close to 20 million movement records covering ten years.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: infra.connect
 places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
-record: 1824e7bdac5c
+record: 4e6b6fef1167
 ---
 
 # News, Nov – Dec 2026
@@ -1068,6 +1068,20 @@ Morocco had 61.66 million mobile subscriptions and 44.3 million internet subscri
 **[Digital 2027: Mozambique](https://datareportal.com/reports/digital-2027-mozambique)** — DataReportal, 5 November 2026
 
 DataReportal published its Digital 2027 report for Mozambique on 5 November 2026. It counts 7.57 million internet users at the end of 2026, a penetration of 20.5 per cent. It also counts 18.4 million mobile connections, equal to 49.9 per cent of the population, and 4.39 million social media identities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INCM Tariff Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique Launches System to Audit Mobile Tariffs](https://techafricanews.com/2026/12/02/mozambique-incm-launches-tariff-audit-system/)** — Tech Africa News, 2 December 2026
+
+Mozambique's communications regulator, INCM, has launched a system that lets it monitor mobile operators' tariffs, bundles and promotions on a continuing basis. It has also capped each operator at 70 packages. Voice, data and SMS bundles are now sold in set denominations from 1 to 1,000 meticais.
 
 </div>
 

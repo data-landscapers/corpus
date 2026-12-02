@@ -3,19 +3,45 @@ title: China activities — News, November – December 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: geopol.china
-places: GAB; TGO; ZMB
-record: 27af5bf0c4e0
+places: ETH; GAB; TGO; ZMB
+record: 93524075cc7f
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 </nav>
+
+## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unisound AI token site in Ethiopia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Unisound AI Technology: Inside Information — Business Update for the Third Quarter of 2026](https://ir.unisound.com/file/2026/11/23/20261123094632_8611.pdf)** — Unisound AI Technology Co., Ltd., 23 November 2026
+
+The Hong Kong-listed company reports third-quarter 2026 revenue of about RMB 344 million, up 53.3% on the year. It says it served an Ethiopian e-commerce firm with China Mobile. It plans overseas token sites in Malaysia and Ethiopia, with no date given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chinese AI Firm Unisound Eyes Ethiopia for Overseas Expansion](https://www.thereporterethiopia.com/53820/)** — The Reporter, 2 December 2026
+
+The Chinese AI company Unisound said in a voluntary filing on its third-quarter 2026 results that it plans an AI token resource site in Ethiopia. The filing gave no capital outlay, Ethiopian partners or timeline. It also lists overseas sites planned in Malaysia and elsewhere.
+
+</div>
+
+</div>
 
 ## Gabon
 

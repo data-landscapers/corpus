@@ -3,8 +3,8 @@ title: Digital divides — News, November – December 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: include.divides
-places: AGO; ERI; ETH; LBR; NAM; NGA; SSD; TZA; ZWE
-record: 5fe072fe0d54
+places: AGO; ERI; ETH; LBR; NAM; NGA; ZAF; SSD; TZA; ZWE
+record: e05c71838d0b
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 5fe072fe0d54
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -148,6 +150,22 @@ CITAD trained 51 women and girls in digital entrepreneurship in Jama'are, Bauchi
 **[African smartphone shipments plunge 40%](https://www.itweb.africa/article/african-smartphone-shipments-plunge-40/xA9POvNEnGVqo4J8)** — ITWeb Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Omdia reported that African smartphone shipments fell 40% year on year in the third quarter of 2026. They fell to 13.7 million units from 22.8 million. Omdia forecasts a 23% fall for 2026.
+
+</div>
+
+</div>
+
+## South Africa
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zero-rating of public-benefit websites</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA launches South Africa’s first zero-rating portal to expand access to essential mobile services](https://www.icasa.org.za/news/2026/icasa-launches-south-africas-first-zero-rating-portal-to-expand-access-to-essential-mobile-services)** — Independent Communications Authority of South Africa (ICASA), 2 December 2026
+
+South Africa's communications regulator ICASA and the Internet Service Providers' Association launched an online portal for zero-rating applications on 2 December 2026. Public benefit organisations and .gov.za departments can apply to have their mobile content free of data charges. ICASA assesses applications, and ISPA built and hosts the platform.
 
 </div>
 

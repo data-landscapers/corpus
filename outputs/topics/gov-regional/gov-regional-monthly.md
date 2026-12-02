@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: gov.regional
 places: BFA; BDI; TCD; CIV; DJI; EGY; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: 95b593acfdf2
+record: 3812228ed340
 ---
 
 # News, Nov – Dec 2026
@@ -269,6 +269,20 @@ Egypt's communications ministry is taking part in a COMESA workshop in Nairobi f
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Council of Arab Cybersecurity Ministers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصر تشارك في الدورة العادية الثالثة لمجلس وزراء الأمن السيبراني العرب - اليوم السابع](https://www.youm7.com/story/2026/12/2/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A/7640606)** — Youm7, 2 December 2026
+
+At its third ordinary session in Doha on 26 November 2026, the Council of Arab Cybersecurity Ministers adopted Arab programmes for cyber skills and awareness. It also adopted guidance on national cybersecurity governance, national strategy and sharing of threat information. Egypt took part and proposed joint Arab cyber exercises.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -334,6 +348,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AfCFTA Digital Trade Protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+This opinion piece says Ghana should take the African Union chair in about nine weeks. The handover is due at the Assembly session of 30 to 31 January 2027. In February 2026 the AU Assembly urged members to ratify five AfCFTA protocols by the end of 2026, Digital Trade among them. Each protocol needs 22 ratifications. The author says the counts are not public.
 
 </div>
 
@@ -859,9 +887,9 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 
 <div class="bulletin-item" markdown="1">
 
-**[Bunge Laridhia Azimio la Tanzania Kujiunga na Mkataba wa Usalama Angamtandao - Tanzania Leo](https://tanzanialeo.co.tz/bunge-laridhia-azimio-la-tanzania-kujiunga-na-mkataba-wa-usalama-angamtandao/)** — Tanzania Leo, 5 November 2026
+**[Bunge laridhia azimio la Tanzania kujiunga na Mkataba wa Usalama Angamtandao (Mkataba wa Malabo)](https://www.mawasiliano.go.tz/news/bunge-laridhia-azimio-la-tanzania-kujiunga-na-mkataba-wa-usalama-angamtandao-mkataba-wa-malabo)** — Wizara ya Mawasiliano na Teknolojia ya Habari, 5 November 2026
 
-Tanzania's Parliament passed a resolution for the country to accede to the African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention, 2014), reported on 5 November 2026. ICT minister Angellah Kairuki tabled it, with the backing of the Standing Committee on Infrastructure. The report does not give the sitting date.
+Parliament approved a resolution for Tanzania to join the African Union convention on cyber security and personal data protection. The ICT minister, Angellah Kairuki, tabled it. The infrastructure committee backed it. The ministry published the report on 5 November 2026 and gives no sitting date.
 
 </div>
 

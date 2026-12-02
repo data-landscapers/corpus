@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: gov.legislate
 places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
-record: 7a33d4416591
+record: 2254fc29e65f
 ---
 
 # News, Nov – Dec 2026
@@ -98,6 +98,20 @@ Al Jazair Al Youm reported, citing sources, that Algerian authorities have draft
 **[Bénin : l’article 550 du Code du numérique contesté devant la Cour constitutionnelle](https://beninwebtv.bj/benin-article-550-code-numerique-conteste-cour-constitutionnelle/)** — Bénin Web TV, 13 November 2026
 
 A challenge to Article 550 of the digital code was on the Constitutional Court's roll on 12 November 2026. The article covers online harassment and false information about a person. The case was filed almost 23 months earlier; no ruling is reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASIN review of the Code du numerique</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rendez-vous du droit et de la tech: L'adaptation du cadre juridique aux mutations numériques au cœur des échanges](https://www.lanation.bj/actualites/rendez-vous-du-droit-et-de-la-tech-ladaptation-du-cadre-juridique-aux-mutations-numeriques-au-coeur-des-echanges)** — La Nation, 2 December 2026
+
+The Beninese digital agency ASIN held the second edition of this legal and technology forum in Cotonou on 1 December 2026. It brought together lawyers, engineers, regulators, academics and public officials to review the digital code, digital sovereignty and trust in online services. The code has been operational for nearly a decade.
 
 </div>
 

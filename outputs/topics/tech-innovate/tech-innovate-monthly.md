@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: tech.innovate
 places: BEN; BDI; CIV; COD; EGY; SWZ; ETH; GMB; GHA; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
-record: 308279c79ce6
+record: 0f0b22fc93d9
 ---
 
 # News, Nov – Dec 2026
@@ -319,7 +319,7 @@ The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US
 
 <div class="bulletin-item" markdown="1">
 
-**[البنك المركزي الموريتاني يختتم هاكاثون التكنولوجيا المالية ويكرّم الفرق الفائزة](https://www.ami.mr/archives/273515)** — Agence mauritanienne d’information (AMI), 20 November 2026
+**[البنك المركزي الموريتاني يختتم هاكاثون التكنولوجيا المالية ويكرّم الفرق الفائزة](https://web.archive.org/web/20261120215413/https://www.ami.mr/archives/273515)** — Agence mauritanienne d’information (AMI), 20 November 2026
 
 The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 November 2026. About 100 entrants competed in an ideas track and a sandbox track. Six teams won, in digital credit, buy-now-pay-later and crowdfunding, with support from the PAFIID programme and GIZ.
 

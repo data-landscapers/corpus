@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; CMR; CPV; CIV; EGY; SWZ; GAB; GMB; GHA; KEN; MDG; MWI; MUS; MAR; NGA; RWA; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: adaaa95440fd
+record: 9f784f60e866
 ---
 
 # News, Nov – Dec 2026
@@ -216,6 +216,20 @@ Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap 
 **[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection officer capacity-building programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الاتصالات: تدريب كوادر متخصصة لدعم تطبيق قانون حماية البيانات الشخصية - اليوم السابع](https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7639168)** — Youm7, 1 December 2026
+
+Egypt's Personal Data Protection Centre, part of the communications ministry, ran the second round of a training programme for data protection officers on 29 and 30 November 2026 in Giza. The German development agency GIZ supported it, with the firm PrivacyRules. It prepares staff to help organisations meet Law 151 of 2020 and its executive regulations.
 
 </div>
 
@@ -753,6 +767,20 @@ Google Play, Unity and GameUp Academy opened a free five-month game development 
 **[Huawei SA, labour dept sign AI skills deal](https://www.itweb.co.za/article/huawei-sa-labour-dept-sign-ai-skills-deal/JN1gPvOARKVMjL6m)** — ITWeb South Africa, 1 December 2026
 
 Huawei South Africa and the Department of Employment and Labour signed a two-year memorandum of understanding on AI training on 1 December 2026. It covers senior civil servants and the public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Johannesburg UniPod</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African UniPods convene in South Africa to advance AI for public good and sovereignty](https://techreviewafrica.com/news/8620/x)** — Tech Review Africa, 2 December 2026
+
+Young innovators from UniPods in South Africa, Rwanda, Malawi, Zambia and Togo are attending a five-day workshop from 30 November to 4 December 2026. The University of Johannesburg UniPod and UNDP South Africa organise it. It covers AI for public good and AI sovereignty.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: gov.protect
 places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 0187872099b7
+record: 6748625ee6bd
 ---
 
 # News, Nov – Dec 2026
@@ -294,6 +294,14 @@ Immaculate Kassait leaves office as Kenya's first Data Commissioner on 16 Novemb
 **[Data Commissioner nominee pledges stronger privacy enforcement](https://www.the-star.co.ke/news/2026-11-25-data-commissioner-nominee-pledges-stronger-privacy-enforcement)** — The Star (Kenya), 25 November 2026
 
 Kenya's nominee for Data Commissioner, Lydia Sitienei Chelagat, appeared for vetting before the National Assembly communications committee, reported on 25 November 2026. She pledged stronger enforcement of the Data Protection Act, publication of determinations and local awareness campaigns. The committee will report its recommendation to the House.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Parliament Approves Lydia Sitieinei's Appointment As Data Commissioner](https://allafrica.com/stories/202612020167.html)** — Capital FM (via allAfrica), 2 December 2026
+
+Kenya's Parliament has approved Lydia Sitienei as the new Data Commissioner. She will head the Office of the Data Protection Commissioner, which regulates the processing of personal data and investigates privacy complaints.
 
 </div>
 

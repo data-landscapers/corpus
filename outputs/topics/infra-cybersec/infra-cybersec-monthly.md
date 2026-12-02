@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: infra.cybersec
 places: DZA; BWA; BFA; CPV; COG; CIV; DJI; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
-record: f446c42e99ff
+record: 7966e9463994
 ---
 
 # News, Nov – Dec 2026
@@ -235,16 +235,21 @@ Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Et
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**['Agent swarm': BoG reveals the sophisticated cyber-attack behind banking disruptions](https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html)** — Graphic Online, 30 November 2026
+
+The article explains the AI agent attacks the Bank of Ghana blamed for banking app and USSD disruptions. The Bank has told banks to deploy fraud monitoring tools and set up a 24-hour emergency response team. It has extended its security operations centre to about 900 institutions.
+
 </div>
 
-
-
+</div>
 
 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Task force on the cyber attacks on the financial sector</p>
+<p class="monthly-story__name">Banking and Finance Sector Incident Investigation Task Force</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -254,6 +259,26 @@ On 30 November 2026 President Mahama directed a multi-agency task force to inves
 
 </div>
 
+
+
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Operation Unified Shield</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
+
+Parts of Ghana's digital payment system were still offline on 2 December 2026, nearly a week after cyberattacks began. The Bank of Ghana has cut daily transaction limits and set limits for mobile money agents for the first time. The Communications Minister told Parliament the government knew who was behind the attacks, and did not name anyone.
+
+</div>
 
 </div>
 
@@ -594,6 +619,28 @@ SA Home Loans detected unauthorised access to some of its systems, including a c
 **[Purple Group takes EasyEquities offline after incident](https://www.itweb.co.za/article/purple-group-takes-easyequities-offline-after-incident/j5alrMQAX5BMpYQk)** — ITWeb South Africa, 30 November 2026
 
 Purple Group disclosed on 30 November 2026 a cyber incident, identified on 25 November, that took its EasyEquities platform offline. Some systems were accessed without authorisation and regulators have been notified. Whether personal information was accessed is still being established.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EasyEquities back online after cyber scare](https://www.itweb.co.za/article/easyequities-back-online-after-cyber-scare/mYZRXM9gKkRvOgA8)** — ITWeb South Africa, 2 December 2026
+
+Purple Group restored the core EasyEquities platforms on 2 December 2026 after a cyber incident. It said about 0.015% of some 3.2 million client accounts were potentially affected and no client assets left the platform. The Information Regulator and the Financial Sector Conduct Authority have been notified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">D6 school-communication platform breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers target schools: Parents' data exposed in D6 cyber breach](https://www.citizen.co.za/lifestyle/technology/hackers-target-schools-parents-data-exposed-d6-cyber-breach/)** — The Citizen, 2 December 2026
+
+Attackers reached information on the parent portal of D6, a school messaging platform used by about 2,500 South African schools. The chief executive said the data exposed was mainly that of parents and guardians. Fewer than 5% of schools were directly affected, he said. D6 closed the route used and asked an outside firm to test the portal.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Standards — News, November – December 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: gov.standards
-places: DZA; BEN; BWA; CMR; TCD; CIV; EGY; SWZ; GHA; KEN; LBR; MRT; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: a257cb4ce7ef
+places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
+record: 3093d22e490e
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: a257cb4ce7ef
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -172,6 +174,22 @@ Chad's regulator ARCEP opened its 16th national quality-of-service audit of Airt
 **[Côte d'Ivoire : un cadre en préparation pour encadrer les réseaux de fibre optique](https://www.wearetech.africa/fr/fils/actualites/tech/cote-divoire-un-cadre-en-preparation-pour-encadrer-les-reseaux-de-fibre-optique)** — wearetech.africa, 10 November 2026
 
 Côte d'Ivoire's regulator ARTCI drafted fibre-optic deployment standards and a quality-of-service measurement protocol for fixed networks at a seminar in Assinie on 4–6 November 2026. A third draft sets conditions for activating VoLTE and VoWiFi. The three drafts go to the ARTCI regulatory council for adoption, WeAreTech reported.
+
+</div>
+
+</div>
+
+## Djibouti
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centre and cloud computing regulatory framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 16e séance du Conseil des ministres](https://www.adi.dj/public/article/139160)** — Agence Djiboutienne d'Information (ADI), 1 December 2026
+
+Djibouti's Council of Ministers approved a 2027 budget of FDJ 258.8 million for the multisector regulator ARMD. The regulator's 2027 work programme includes a regulatory framework for data-centre providers. The decision was taken at the council's 16th session.
 
 </div>
 
@@ -431,7 +449,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Discussion Paper: Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf)** — South African Reserve Bank; Financial Sector Conduct Authority; Prudential Authority, 1 December 2026
 
-The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated 1 December 2026. The same authorities announced it in a media release that day.
+The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated December 2026. The same authorities announced it in a media release.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Access to services — News, November – December 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: include.access
-places: AGO; BFA; CPV; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 7b47bab10c76
+places: AGO; BFA; CPV; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 36959a042b2f
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 7b47bab10c76
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -378,6 +380,22 @@ Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Sto
 **[Open Government Reform: Seychelles Advances Plans to Strengthen Food Security, Citizen Participation and Public Accountability](https://www.statehouse.gov.sc/news/7387/open-government-reform-seychelles-advances-plans-to-strengthen-food-security-citizen-participation-and-public-accountability)** — Office of the President (State House Seychelles), 26 November 2026
 
 Seychelles stakeholders validated three commitments for the Third OGP National Action Plan on 20 November 2026. They cover an e-participation portal, an agriculture council and a National Integrity Coalition. Cabinet approval is next.
+
+</div>
+
+</div>
+
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gender-responsive budgeting</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government of Sierra Leone FY2027 Gender Budget Statement](https://mof.gov.sl/wp-content/uploads/2026/11/FY2027_Gender_Budget_Statement.pdf)** — Ministry of Finance (Sierra Leone), 1 November 2026
+
+The statement sets out gender-responsive budgets for fifteen ministries and agencies for FY2027. The communications and technology ministry has a gender budget of SLe 900,000. This includes SLe 300,000 of donor funds to connect 100 schools, and SLe 100,000 for a cyber desk on online harassment.
 
 </div>
 

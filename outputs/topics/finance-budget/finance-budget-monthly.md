@@ -3,8 +3,8 @@ title: Domestic budget appropriations and expenditure — News, November – Dec
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: finance.budget
-places: BEN; CIV; MLI; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB
-record: 905b456eeeb2
+places: BEN; CIV; MLI; MRT; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB
+record: f461b32c6138
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 905b456eeeb2
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -116,6 +118,22 @@ The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivo
 **[12ème Session Conseil d’Administration de L’AGEFAU : Le Premier Ministre Abdoulaye MAIGA invite l’agence à poursuivre les reformes pour l’amélioration de la gouvernance](https://gouvernement.ml/12eme-session-conseil-dadministration-de-lagefau-le-premier-ministre-abdoulaye-maiga-invite-lagence-a-poursuivre-les-reformes-pour-lamelioration-de-la-gouvernanc/)** — Information Gouvernementale du Mali, 27 November 2026
 
 Mali's universal access fund agency, AGEFAU, adopted a 2027 budget of FCFA 58.75bn on 26 November 2026. The prime minister chaired the board session. The budget extends network coverage to 162 localities. It also funds public solar phone-charging stations there. It builds 48 universal access centres in public secondary schools.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital ministry budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لجنة المالية بالجمعية الوطنية تناقش ميزانية وزارة التحول الرقمي لسنة 2027](https://ami.mr/category/أنشطة-برلمانية/article/208604-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التحول-الرقمي-لسنة-2027)** — Agence Mauritanienne d'Information (AMI), 1 December 2026
+
+The finance committee of Mauritania's National Assembly examined the 2027 budget of the Ministry of Digital Transformation and Administrative Modernisation on 1 December 2026. The budget bill allocates the ministry 950,269,081 ouguiya. The minister presented the spending lines to the committee.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 subject: finance.mou
 places: BEN; BWA; BDI; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN
-record: 1caa440973a0
+record: 64a02032aaa3
 ---
 
 # News, Nov – Dec 2026
@@ -212,6 +212,20 @@ Kenya's ICT ministry reports that the EU digital dialogue closed adequacy talks.
 **[Kenya Welcomes Korea's Extension of $1bn EDCF as Ties Elevated to Strategic Level](https://www.dawan.africa/news/kenya-welcomes-koreas-extension-of-dollar1bn-edcf-as-ties-elevated-to-strategic-level)** — Dawan Africa, 26 November 2026
 
 Kenya welcomed South Korea's decision to extend its USD 1 billion EDCF loan framework beyond December 2026. The framework ran 2022 to 2026. The term, ceiling and projects of the extension were not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Luno-Circle memorandum on stablecoins and onchain finance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circle brings its stablecoin infrastructure ambitions to three African markets](https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/)** — TechCabal, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Circle, which issues the USDC stablecoin, signed a memorandum of understanding with the crypto platform Luno on 1 December 2026. It covers South Africa, Nigeria and Kenya. No product launch and no commitment to USDC payments in those countries was announced.
 
 </div>
 
