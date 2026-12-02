@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: LBY
-ledger_rows: 16
+ledger_rows: 18
 not_held: 3
-record: f0d0b754aef0
+record: 5c143ad7f8e4
 ---
 
 # News, Nov – Dec 2026
@@ -240,6 +240,20 @@ Libya's Deputy Prime Minister, Salem al-Zadma, launched phase two of the General
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single window for foreign-worker and residence procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العمل والتأهيل يبحث مع رئيس مصلحة الجوازات تفعيل الربط الإلكتروني وتوحيد الإجراءات](https://www.labour.gov.ly/media/news/34)** — Ministry of Labour and Rehabilitation (Libya), 30 November 2026
+
+Labour ministry and passports authority discuss e-link and a single window for foreign labour.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -315,8 +329,26 @@ A seminar in Benghazi on 28 November 2026 discussed digital access for people wi
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Directory for National Indicators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supreme Technical Committee of the National Information System Holds Its Ninth Meeting to Review Sectoral Indicators](https://www.gia.gov.ly/en/2026/12/01/supreme-technical-committee-of-the-national-information-system-holds-its-ninth-meeting-to-review-sectoral-indicators/)** — General Information Authority (Libya), 1 December 2026
+
+Ninth meeting reviews sector indicators; 2026 National Indicators Directory due early 2027.
+
+</div>
+
+</div>
 
 ### Open data
 
