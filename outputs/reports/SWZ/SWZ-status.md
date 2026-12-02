@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-01
+compiled: 2026-12-02
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 245
+sources_cited: 246
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -137,7 +137,7 @@ In June 2025 [the regulator decided to switch off 2G by 31 December 2028 and 3G 
 ### Data Storage
 <!-- infra.store -->
 
-[In September 2026 the finance minister told Parliament that the facility at the Royal Science and Technology Park was not a fully operational data centre](https://independentnews.co.sz/48729/news/govt-systems-crippled-by-digital-outages/). [On 24 September the Park confirmed an incident at the facility that disrupted at least 12 government services](https://times.co.sz/44621/news/national-data-centre-hit-by-incident/). [In November 2026 the ICT ministry told Parliament that 75% of the affected services had been restored and that it would set up a 24-hour security operations centre](https://eswatinipositivenews.online/govt-to-set-up-24-7-cybersecurity-centre-after-attacks/). [On the night of 17 November 2026 the ministry switched off 16 systems hosted there as a precaution, giving no cause](https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/). [In May 2026 the state's Digital Landscape Assessment named government's near-universal dependence on the Park a "structural concentration risk"](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/). [Ministries have no internal fallback if that capacity fails](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/).
+[In September 2026 the finance minister told Parliament that the facility at the Royal Science and Technology Park was not a fully operational data centre](https://independentnews.co.sz/48729/news/govt-systems-crippled-by-digital-outages/). [On 24 September the Park confirmed an incident at the facility that disrupted at least 12 government services](https://times.co.sz/44621/news/national-data-centre-hit-by-incident/). [In November 2026 the ICT ministry told Parliament that 75% of the affected services had been restored and that it would set up a 24-hour security operations centre](https://eswatinipositivenews.online/govt-to-set-up-24-7-cybersecurity-centre-after-attacks/). [On the night of 17 November 2026 the ministry switched off 16 systems hosted there as a precaution](https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/). [On 30 November 2026 the ICT minister told the Senate that a cyberattack on the facility about two weeks earlier had interrupted services, and that investigations had found no data compromised](https://eswatinipositivenews.online/no-data-compromised-in-rstp-cyberattack-savannah/). [In May 2026 the state's Digital Landscape Assessment named government's near-universal dependence on the Park a "structural concentration risk"](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/). [Ministries have no internal fallback if that capacity fails](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/).
 
 [In 2025 the Park described the National Data Centre as the country's basic government data centre](https://rstp.org.sz/national-data-centre/). [It is carrier-neutral on two diverse provider feeds, and backed by four 500 KVA diesel generators](https://rstp.org.sz/national-data-centre). [It sells colocation and remote hands, and platform, infrastructure and software as a service](https://rstp.org.sz/national-data-centre). [The operator's 2023 brochure describes a Tier III facility at 99.982% uptime](https://rstp.org.sz/wp-content/uploads/2023/07/Data-Center.pdf). No capacity, named tenant or utilisation figure has been found. [In 2024 the wider estate was small-scale Tier I-II facilities only](https://datacenterplatform.com/countries/eswatini/). [In 2025 there was no hyperscale region in the country, and the nearest availability zones were 6-10ms away](https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html).
 
