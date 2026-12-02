@@ -14,3 +14,4 @@
 {"n": 66, "slug": "2024-07-23-moz-2024-east-africa-submarine-cable-outage-report", "facts": [], "systems": [], "note": "No data centre is stated."}
 {"n": 73, "slug": "2026-11-11-bdi-saudi-support-digital-id-data-centre", "facts": [], "systems": [{"system": "National data centre (PAFEN)", "country_label": "Burundi", "class": "other", "platform": "", "owner": "Government of Burundi", "tiers": ""}], "note": "The national data centre is a planned project with a 2028 completion target; none in service for hire is stated."}
 {"n": 85, "slug": "2026-11-18-bdi-wb-op00482177-pafen-gip-pki-rfp", "facts": [], "systems": [], "note": "A government data centre is named as an install site only; no data centre for hire stated."}
+{"n": 89, "slug": "2026-11-24-bdi-burundi-faces-data-protection-test-as-eac-advances-regional-rules", "facts": [], "systems": [], "note": "Nothing on data centres."}

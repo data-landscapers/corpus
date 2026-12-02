@@ -1700,6 +1700,8 @@ NGA,MainOne Data Centre,Nigeria,datacentre,,,Tier III,2024-03-19-nga-nigeria-s-8
 NGA,Rack Centre,Nigeria,datacentre,,,Tier III,2024-03-19-nga-nigeria-s-8-subsea-cables-spur-new-investment-in-hyperscale-data-centr
 NGA,OADC,Nigeria,datacentre,,,,2024-11-26-nga-lagos-subsea-cable-update
 NGA,AFRIDATA Nigeria (Lagos Free Zone campus),AFRIDATA Nigeria,other,,INFRAGORA Global Capital,Tier III+/IV planned,2026-11-29-nga-infragora-picks-lagos-free-zone-as-site-for-1bn-data-center
+NGA,Nigeria-Togo Twin Data Park (Egbin),Nigeria,other,,"joint SPV, government and private",,2026-11-28-nga-nigeria-togo-target-50m-data-park-investment
+NGA,AFRIDATA Nigeria,Nigeria,other,"planned carrier-neutral campuses, Lagos and Asaba",INFRAGORA,Tier III+/IV planned,2026-11-29-lagos-delta-data-centres-target-1bn-investment
 RWA,"AOS data centre, Kigali","AOS data centre, Kigali",other,,AOS,,2026-03-19-water-policy-data-centres-newtimes
 RWA,"Africa Data Centres Kigali (2MW, planned)","Africa Data Centres Kigali (2MW, planned)",other,,Africa Data Centres (Cassava Technologies),,2022-11-28-africa-data-centres-kigali-2mw-data-centre
 RWA,Strettch Cloud,Strettch Cloud,other,,Strettch,,2026-08-26-four-african-cloud-startups-to-watch-2026
@@ -1866,6 +1868,7 @@ SWZ,National Data Center,Eswatini,datacentre,,Royal Science and Technology Park,
 SWZ,RSTP Tier 3 Data Center,Eswatini,other,,Royal Science and Technology Park,Tier 3,2024-10-17-swz-eswatini-aims-to-establish-itself-as-hub-for-ai-development-deployment
 SWZ,National Data Centre,National Data Centre (Tier 4),datacentre,,government,Tier 4,2025-07-28-swz-government-has-not-signed-google-deal
 SWZ,RSTP data centre,Eswatini,other,,Royal Science and Technology Park,,2025-07-22-swz-dubai-based-company-sues-govt-for-e31-4m
+SWZ,Royal Science and Technology Park data centre,Eswatini,other,,,,2026-12-01-no-data-compromised-in-rstp-cyberattack-savannah
 SYC,Airtel Seychelles Perseverance data centre,data centre,datacentre,,Airtel Seychelles,,2022-01-04-sbc-airtel-perseverance-data-centre
 SYC,Airtel Seychelles new datacentre,datacentre,other,Ericsson hybrid network cloud,Airtel Seychelles,,2021-12-13-itweb-airtel-seychelles-ericsson-turnkey-5g
 SYC,Cable & Wireless Seychelles Tier IV data centre,Tier IV data centre,datacentre,,Cable & Wireless Seychelles,,2026-03-20-cable-wireless-seychelles-linkedin-tier-iv-data-centre

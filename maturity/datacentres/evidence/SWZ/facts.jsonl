@@ -16,3 +16,4 @@
 {"n": 70, "slug": "2026-11-14-govt-to-set-up-24-7-cybersecurity-centre-after-attacks", "facts": [], "systems": [], "note": "National Data Centre named but no hire, Tier or cloud region stated."}
 {"n": 76, "slug": "2026-11-19-swz-another-govt-online-services-blackout", "facts": [], "systems": [], "note": "RSTP Data Centre hosts government systems; hire to others, tier and ownership not stated."}
 {"n": 79, "slug": "2026-07-31-swz-governing-ai-ensuring-innovation-serves-humanity", "facts": [], "systems": [], "note": "Nothing on data centres."}
+{"n": 81, "slug": "2026-12-01-no-data-compromised-in-rstp-cyberattack-savannah", "facts": [], "systems": [{"system": "Royal Science and Technology Park data centre", "country_label": "Eswatini", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A data centre at the park was attacked; the source does not say it rents space or computing to others."}
