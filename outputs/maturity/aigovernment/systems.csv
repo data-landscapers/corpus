@@ -148,6 +148,7 @@ MAR,AI legal assistant,Morocco,govai,,"Ministry of AI, Digital Transition and Ad
 MAR,AI business assistant,Morocco,govai,,"Ministry of AI, Digital Transition and Administrative Reform",,2026-11-18-mar-strategie-numerique-rahhou-dessine-les-prochaines-etapes-de-l-offensiv
 MAR,ANRF AI assistant platform (tendered),Morocco,govai,,ANRF,,2026-11-11-mar-renseignement-financier-l-anrf-integre-l-ia-pour-ameliorer-son-capital
 MAR,Idarati AI,Morocco,govai,Marketplace souveraine,Ministry of Digital Transition and Administration Reform,,2026-09-09-mar-maroc-ia-2030-jazari-data-centers-ia-souveraine-ou-en-est-concretement
+MAR,Integrated judicial information system with AI,Morocco,other,national database of legal and judicial information,"Supreme Council of the Judiciary, Public Prosecutor's Office, Ministry of Justice",,2026-11-30-mar-judicial-council-ai-guidelines-courts
 MDG,Logipenal,Madagascar,other,,Judicial authorities,,2026-06-08-wearetech-madagascar-digital-criminal-records-platform
 MDG,Customs AI for data analysis and risk,Madagascar,govai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
 MDG,chatbot douanier,Madagascar,govai,,Direction générale des douanes,,2025-05-23-mdg-la-douane-malagasy-a-la-foire-internationale-de-madagascar-cap-sur-la
@@ -159,6 +160,7 @@ MOZ,BmChat,Mozambique,govai,"WhatsApp, Facebook, website",Banco de Mocambique,,2
 MOZ,Artificial Intelligence Policy,Mozambique,other,,Banco de Mocambique,,2026-10-28-moz-governor-felisberto-navalha-delivers-opening-address-at-51st-banco-de
 MOZ,PAAD,Advanced Data Analytics Platform (PAAD),other,Zenysis Harmony,Ministry of Health (MISAU),,2026-11-04-moz-how-ai-is-helping-mozambique-to-boost-vaccine-decision-making
 MOZ,Registries and Notary Services portal,Mozambique,other,online portal,"DNRN, Ministry of Justice",,2026-11-30-moz-registries-and-notary-services-online-portal-offers-criminal-record-certificates
+MOZ,Sistema de Digitalizacao dos Servicos dos Registos e Notariado,Mozambique,govai,Bravantic Mocambique,Ministry of Justice,,2026-11-30-moz-birth-records-digitised-4-7m
 MRT,Commission nationale des concours platform,Mauritania,govai,digital competitive-exam platform,Commission nationale des concours,,2026-02-25-mauritanie-conseil-ministres-decret-concours-numeriques-ia-recrutement-3000-agents
 MRT,Mourchid,Mauritania,govai,,"Ministry of Youth Empowerment, Employment, Sports and Civil Service",,2026-06-26-mrt-erribat-mourchid-ai-government-assistant
 MRT,solution d'IA dédiée à la sécurité routière,Mauritania,govai,"smart cameras, computer vision",Agence numérique de l'État (AN-État) under MTNIMA; operated by DGSN,,2025-12-26-mrt-la-mauritanie-met-en-service-une-solution-dia-dediee-a-la-securite-rou
@@ -184,6 +186,7 @@ MUS,DIVA,Mauritius,govai,virtual assistant,Ministry of ICT,,2026-06-01-mus-minis
 MUS,Chatbot for Government + Mobile App MAIA,Mauritius,govai,,"Ministry of Information Technology, Communication and Innovation",,2024-11-01-mus-cib-list-of-operational-systems
 MUS,MAIA+,Mauritius,other,chatbot,"Ministry of Information Technology, Communication and Innovation",,2025-04-15-mus-public-consultation-on-child-online-safety-draft-report
 MUS,AI4AI,Mauritius,other,national learning platform,Ministry of ICT,,2026-11-30-mus-l-ia-desormais-accessible-en-km
+MUS,National AI Learning Platform,Mauritius,other,ai.govmu.org,"AI Unit, Ministry of ICT",,2026-11-30-mus-national-ai-learning-platform-kreol
 MWI,iCHIS,Malawi,other,DHIS2 with chatbot interface for community health workers,Ministry of Health,,2026-01-01-mwi-malawi-dhis2
 MWI,AI for Public Good Challenge,Malawi,govai,,UniPod Malawi with government ministries,,2026-01-01-mwi-applications-now-open-for-the-ai-for-public-good-challenge
 NAM,Pocketbot,Namibia,govai,e-Pocket Guide 2.0,Office of the Prime Minister,,2025-01-31-nam-nust-pocket-bot-chatbot-efficacy-thesis
@@ -278,6 +281,7 @@ ZAF,CIPC AI chatbot,CIPC customer chatbot,govai,,Companies and Intellectual Prop
 ZAF,Electronic Travel Authorisation (ETA),South Africa,govai,,Department of Home Affairs,,2026-02-23-zaf-home-affairs-eta-machine-learning-reforms
 ZAF,Ask Lwazi,South Africa,govai,Sars website,Sars,,2026-06-18-zaf-ai-is-now-hunting-tax-cheats-in-south-africa
 ZAF,Ask Lwazi,Ask Lwazi,govai,,South African Revenue Service,,2026-11-27-zaf-sars-supports-president-ramaphosas-call-to-turn-ai-ambition-into-actio
+ZAF,Ask Lwazi,South Africa,govai,,SARS,,2026-11-29-sars-backs-ramaphosa-s-ai-drive-pointing-to-r110bn-in-annual-debt-collections
 ZMB,Ask Viamo Anything (AVA),Zambia,other,"voice service on any phone, AI-generated voice responses",Viamo,,2026-01-15 Leveraging AI to Bypass the Smartphone Barrier and Advance Digital Inclusion in Africa
 ZMB,AI-enabled Endpoint Detection and Response (EDR),Zambia,govai,,National Pension Scheme Authority,,2025-07-03-zmb-tender-for-the-provision-of-an-artificial-intelligence-enabled-ai-endp
 ZMB,ZRA AI-powered chatbot,Zambia,govai,,Zambia Revenue Authority,,2026-07-16-zmb-techbytes-zra-turns-to-ai-research-to-strengthen-tax-administration

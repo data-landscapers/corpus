@@ -60,3 +60,6 @@
 {"n": 279, "slug": "2024-09-01-mus-edb-mauritius-newsletter-september-2024-interview-satish-purmessur", "facts": [], "systems": [], "note": "Nothing on AI in administration."}
 {"n": 282, "slug": "2026-02-23-nga-gpa-joint-statement-ai-generated-imagery-privacy", "facts": [], "systems": [], "note": "No government use of AI stated."}
 {"n": 286, "slug": "2026-11-30-mus-l-ia-desormais-accessible-en-km", "facts": [], "systems": [{"system": "AI4AI", "country_label": "Mauritius", "class": "other", "platform": "national learning platform", "owner": "Ministry of ICT", "tiers": ""}], "note": "A training platform, not AI used in administration."}
+{"n": 290, "slug": "2026-12-01-mus-mauritius-pushes-ai-literacy-and-forthcoming-ai-act", "facts": [], "systems": [], "note": "The AI4AI portal is a public learning platform, not AI used in administration."}
+{"n": 291, "slug": "2026-11-30-mus-national-ai-learning-platform-kreol", "facts": [], "systems": [{"system": "National AI Learning Platform", "country_label": "Mauritius", "class": "other", "platform": "ai.govmu.org", "owner": "AI Unit, Ministry of ICT", "tiers": ""}], "note": "A training platform, not AI used in administration."}
+{"n": 292, "slug": "2026-12-01-gates-foundation-chikava-siips-keynote-inclusive-digital-payments", "facts": [], "systems": [], "note": "Named only as the venue."}

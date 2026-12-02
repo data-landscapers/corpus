@@ -59,3 +59,4 @@
 {"n": 216, "slug": "2026-10-20-dza-mesrs-cinquieme-reunion-multisectorielle-strategie-nationale-ia", "facts": [], "systems": [], "note": "The only AI tool named is for tax law, a sectoral matter; no general administration AI is stated."}
 {"n": 219, "slug": "2024-12-07-dza-aps-premiere-version-strategie-nationale-ia", "facts": [], "systems": [], "note": "The document states no AI use in government administration."}
 {"n": 220, "slug": "2026-05-26-dza-itmag-gouvernement-valide-strategie-ia-dzair-digital-services", "facts": [], "systems": [{"system": "Dzair Digital Services", "country_label": "Algeria", "class": "other", "platform": "national public-services portal", "owner": "Government of Algeria", "tiers": ""}], "note": "The portal is not AI; the strategy only plans AI tools."}
+{"n": 224, "slug": "2025-06-30-dza-cybersecurity-bill-before-government", "facts": [], "systems": [], "note": "No government use of AI is stated."}
