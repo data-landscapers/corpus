@@ -9,3 +9,4 @@
 {"n": 22, "slug": "2026-02-23-cmr-artac-conference-in-kinshasa-drc", "facts": [], "systems": [], "note": "Recommendations only; no licence or sale stated."}
 {"n": 29, "slug": "2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 30, "slug": "2026-02-19-cod-rdc-gabon-signature-protocole-accord-roaming-acp", "facts": [], "systems": [], "note": "Only a general mention of integrating NGSO services into policies; no licence or service."}
+{"n": 33, "slug": "2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove", "facts": [{"sub_indicator": "satellite", "aspect": "service", "value": "sale", "fact": "Eutelsat OneWeb serves businesses and telecom operators in Gabon, per Anadolu Agency.", "as_of": "2026-12-02", "date_precision": "day", "system": "Eutelsat OneWeb", "class": "satellite"}], "systems": [], "note": ""}
