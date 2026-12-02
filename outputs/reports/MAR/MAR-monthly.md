@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: MAR
-ledger_rows: 32
+ledger_rows: 33
 not_held: 13
-record: 0625c8443d44
+record: e0ac269cfd4c
 ---
 
 # News, Nov – Dec 2026
@@ -577,6 +577,20 @@ Morocco's National Financial Intelligence Authority (ANRF) launched a tender, re
 **[\[Tribune\] IA en sante: le modele montpellierain, une lecon pour Rabat](https://telquel.ma/2026/11/19/tribune-ia-en-sante-le-modele-montpellierain-une-lecon-pour-rabat_2018902)** — Telquel.ma, 19 November 2026
 
 A November 2026 TelQuel op-ed argues Morocco's Jazari institute network lacks a health strand. It cites Montpellier's hospital-led Alliance Santé IA as a model for a joint health and AI programme. It also reports AI-assisted ultrasound extending to 50 rural centres in Béni Mellal-Khénifra.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judicial council circular 26/49 on AI use in courts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco’s Judicial Council issues guidelines on AI use in courts, warns against reliance on automated decisions](https://en.hespress.com/150253-moroccos-judicial-council-issues-guidelines-on-ai-use-in-courts-warns-against-reliance-on-automated-decisions.html)** — Hespress English, 30 November 2026
+
+Circular 26/49: AI auxiliary only, no reliance for rulings, data confidentiality; AI case-law database planned.
 
 </div>
 
