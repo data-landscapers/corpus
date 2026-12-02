@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: NGA
-ledger_rows: 92
+ledger_rows: 96
 not_held: 8
-record: 333d8dfc7a00
+record: 9a02934d80a0
 ---
 
 # News, Nov – Dec 2026
@@ -194,6 +194,20 @@ The UK Foreign, Commonwealth and Development Office said at a workshop in Osogbo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Income Tax (Significant Economic Presence) Order 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria to Tax Foreign AI and Digital Service Providers From 2027](https://techafricanews.com/2026/12/01/nigeria-to-tax-foreign-ai-and-digital-service-providers-from-2027/)** — Tech Africa News, 1 December 2026
+
+SEP Order 2026 taxes non-resident digital and AI providers earning NGN 100m+, from 2027.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -247,6 +261,20 @@ SERAP has sued Nigeria's Data Protection Commission and Independent National Ele
 **[The Emerging $1 Trillion Economy Bottleneck](https://www.thisdaylive.com/2026/11/30/the-emerging-1-trillion-economy-bottleneck/)** — ThisDay, 30 November 2026
 
 An opinion piece of 30 November 2026 says unclear rules on cross-border data flows hold back Nigeria's goal of a $1 trillion economy. Delays over customer data protection can cost Nigerian firms export contracts, it argues. It notes that the European Commission and Kenya concluded talks on mutual data adequacy on 16 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection regulatory sandbox</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Data Protection Commission holds regulatory sandbox workshop to balance innovation and compliance](https://techreviewafrica.com/news/8593/x)** — Tech Review Africa, 1 December 2026
+
+NDPC co-creation workshop on a data protection regulatory sandbox, with France.
 
 </div>
 
@@ -814,6 +842,20 @@ Jigawa State in Nigeria launched a 90-day National Identification Number enrolme
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity-linked credit card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG links digital identity to consumer credit drive, targets 50% access by 2030](https://businessday.ng/bd-weekender/tech/article/fg-links-digital-identity-to-consumer-credit-drive-targets-50-access-by-2030/)** — BusinessDay, 1 December 2026
+
+NIMC identity-linked credit card unveiled; 50% formal credit access target by 2030.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1065,6 +1107,20 @@ The 2026 Joint Annual Review made DHIS2 the single national health-data platform
 **[How eHealth Africa is using tech to close immunisation gaps](https://techcabal.com/2026/11/12/ehealth-africa-using-tech-to-close-gaps/)** — TechCabal, 12 November 2026
 
 TechCabal profiles eHealth Africa, a non-profit that maps settlements and plans and tracks vaccination campaigns in Nigeria. Its 2026 Mid-Year Report says campaigns it supported reached over 23 million children in the first half of 2026. In Kebbi State, missed settlements fell from over 20% to about 6% with a digital microplan, eHealth Africa says.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs Electronic Cargo Tracking System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCS reviews B’Odogwu, plans to replace 200 obsolete electronic seals](https://guardian.ng/business-services/maritime/ncs-reviews-bodogwu-plans-to-replace-200-obsolete-electronic-seals/)** — The Guardian Nigeria, 18 November 2026
+
+Lisbon review of B'Odogwu; ECTS upgrade and 200 obsolete e-seals replaced with 2,000 units.
 
 </div>
 
