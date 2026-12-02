@@ -22,8 +22,8 @@ The African Charter on Democracy, Elections and Governance asks for citizen part
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 1 |
-| 3 Established | 9 |
-| 2 Nascent | 23 |
+| 3 Established | 10 |
+| 2 Nascent | 22 |
 | 1 Absent | 0 |
 | Unplaced | 7 |
 | No evidence | 14 |
@@ -85,6 +85,13 @@ The National Assembly's portal took citizen contributions on several bills in 20
 The World Bank's 2025 GovTech survey records a national platform for policy participation in Morocco; whether the government publishes what it receives is not known.
 
 - The World Bank's GovTech survey (2025) records a national platform for citizen participation in policy decision-making in Morocco, linked as www.eparticipation.ma; the survey round's year is used as the date ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+
+### South Africa: 3 Established
+
+Parliament launched an online petitions system for the public on 30 November 2026; published answers to online comments are not known.
+
+- South Africa's Parliament launched an online e-Petitions system on 30 November 2026 through which the public lodges petitions on policy or service delivery matters on its website ([source, 2026-11-30](https://www.itweb.co.za/article/public-gets-direct-online-route-to-parliament/WnxpEv4Ywke7V8XL)).
+- Home Affairs Minister Leon Schreiber published the Draft Revised White Paper on Citizenship, Immigration and Refugee Protection for public comment from 12 December 2025 to 31 January 2026, available on the Department's website with written comments accepted by email ([source, 2025-12-12](https://www.gov.za/news/speeches/minister-leon-schreiber-invites-public-comment-draft-revised-white-paper-citizenship)).
 
 ### Tunisia: 3 Established
 
@@ -215,12 +222,6 @@ The central bank put draft payment regulations online for comment in February 20
 Somalia opened a digital platform for views on proposed constitutional amendments in 2024; a portal taking comments on more than one draft is not known.
 
 - On 17 March 2024 Lower House Speaker Madobe launched a Digital Platform for Public Consultations, built by the Independent Constitutional Review and Implementation Commission, to gather citizens' feedback on the proposed constitutional amendments, per Radio Dalsan ([source, 2024-03-17](https://radiodalsan.com/2024/03/18/speaker-madobe-launches-digital-platform-for-public-consultations-on-constitutional-review/)).
-
-### South Africa: 2 Nascent
-
-South Africa posted a draft immigration white paper online for comment by email in 2025; a portal taking comments online is not known.
-
-- The SARB lists a 2026 draft directive on issuing and acquiring payments for offshore merchants with a comment template, comments due on 17 July 2026; the page does not say how comments were submitted ([source, 2026-07-17](https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements/regulation)).
 
 ### Tanzania: 2 Nascent
 

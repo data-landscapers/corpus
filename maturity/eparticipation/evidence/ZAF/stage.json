@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eparticipation",
-      "stage": "2",
-      "online": "asked",
+      "stage": "3",
+      "online": "standing",
       "published": "",
       "required": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-001",
-      "gaps": "No source found since October 2023 says a portal takes comments online on more than one draft.",
-      "note": "Reassessed 2026-11-03: the central bank and Home Affairs posted drafts for comment in 2025 and 2026, and the central bank's published feedback note dates from 2023, before the window. Nothing shows a portal taking comments online on more than one draft, so it is not stage 3.",
-      "as_at": "2026-11-03"
+      "stage_sources": "ZAF-005;ZAF-003",
+      "gaps": "No source found since October 2023 says the comments received online were published.",
+      "note": "Parliament launched an online e-Petitions system on 30 November 2026 that the public can use, a yes to question 2, so stage 3. The feedback note answering comments dates from 2023, before the window, so not 4.",
+      "as_at": "2026-12-02"
     }
   ]
 }
