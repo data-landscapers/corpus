@@ -3,9 +3,9 @@ title: Sierra Leone — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: SLE
-ledger_rows: 22
+ledger_rows: 27
 not_held: 4
-record: 88225e6b99ec
+record: 2a97dd78cd85
 ---
 
 # News, Nov – Dec 2026
@@ -65,6 +65,20 @@ Sierra Leone's Minister of Information tabled two bills in Parliament, SierraLoa
 **[Government Budget and Statement of Economic and Financial Policies for the Financial Year 2027 (Sierra Leone)](https://mof.gov.sl/wp-content/uploads/2026/11/Budget-Speech-November-2026.pdf)** — Ministry of Finance (Sierra Leone), 27 November 2026
 
 Sierra Leone's Minister of Finance delivered the Government Budget and Statement of Economic and Financial Policies for FY2027 in Parliament on 27 November 2026. It sets domestic revenue at NLe27.1 billion and spending at NLe32.7 billion. It lists a Digital Governance Bill for 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Procurement Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[500 Firms Join Sierra Leone’s E-Procurement Drive](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/)** — Awoko Newspaper SL, 30 November 2026
+
+500+ firms on Salone e-GP since Jan 2026; rollout to all MDAs and IFMIS link in 2027; Procurement Bill 2026 pending.
 
 </div>
 
@@ -189,6 +203,8 @@ Sierra Leone's ministries of energy and of communication, technology and innovat
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -231,6 +247,22 @@ Sierra Leone's planning ministry presented a review at the first Steering Commit
 **[Government of Sierra Leone to Require Bank Accounts to Be Linked to TIN or National ID Numbers](https://sierraloaded.sl/news/govt-require-bank-accounts-linked-tin-id/)** — Sierraloaded, 28 November 2026
 
 Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to a Taxpayer Identification Number or National Identification Number, reported on 28 November 2026. The aim is to compare transaction data with tax returns. The statement also proposes that e-commerce operators register with the National Revenue Authority. It gives no implementation process or deadline.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wazzam digital wallet (Africell)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Wazzam wallet by end-2027 in Gambia, Sierra Leone, Angola, DR Congo; lending and credit scoring planned.
 
 </div>
 
@@ -309,6 +341,20 @@ Sierra Leone's Ministry of Communication, Technology and Innovation began traini
 **[DSTI, Sierra Leone Fire Force Sign MoU to Advance Digital Transformation](https://sierraloaded.sl/local/dsti-fire-force-sigmou-digital-transformation/)** — SierraLoaded, 12 November 2026
 
 Sierra Leone's Directorate of Science, Technology and Innovation and the Sierra Leone Fire Force signed a memorandum of understanding on 15 September 2026. Initial talks had been held on 24 August 2026. The two bodies are to develop digital tools for personnel management, asset and fleet tracking, incident reporting, inspections and emergency coordination.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic government procurement platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[500 Firms Join Sierra Leone’s E-Procurement Drive](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/)** — Awoko Newspaper SL, 30 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -393,8 +439,26 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Household ICT ownership and adult ICT use and skills (MICS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Multiple Indicator Cluster Survey 2025-26, Statistical Snapshots of Key Findings](https://www.unicef.org/sierraleone/media/4271/file/MICS-SL-2026-Snapshots%20final%20web.pdf.pdf)** — Statistics Sierra Leone, 1 November 2026
+
+72% of households own a mobile phone, 8% a computer; 37% of 15–49s did one of 11 computer activities.
+
+</div>
+
+</div>
 
 ### Training and skills
 
@@ -443,6 +507,20 @@ The statement sets out gender-responsive budgets for fifteen ministries and agen
 </nav>
 
 ### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multiple Indicator Cluster Survey 2025-26</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Sierra Leone Multiple Indicator Cluster Survey 2025-26, Statistical Snapshots of Key Findings](https://www.unicef.org/sierraleone/media/4271/file/MICS-SL-2026-Snapshots%20final%20web.pdf.pdf)** — Statistics Sierra Leone, 1 November 2026
+
+Summarised under [Literacy](#literacy).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
