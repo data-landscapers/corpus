@@ -95,6 +95,8 @@ def mend(path: str, r: dict) -> str:
         if not val or val[0] in "|>":
             return "block url_note"
         old = str(yaml.safe_load(val)).rstrip()
+        if note in old:      # a re-run over the same batch: `url` stays where there is no archive
+            return "already noted"
         note = (old if old.endswith(".") else old + ".") + " " + note
     q = "url_note: " + json.dumps(note, ensure_ascii=False)
     if "url_note" in at:
