@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: BEN
-ledger_rows: 45
+ledger_rows: 46
 not_held: 4
-record: 289a271a23ef
+record: e504cbfd1477
 ---
 
 # News, Nov – Dec 2026
@@ -133,6 +133,20 @@ Benin's telecoms and postal regulator ARCEP created four standing committees at 
 **[Bénin : l’article 550 du Code du numérique contesté devant la Cour constitutionnelle](https://beninwebtv.bj/benin-article-550-code-numerique-conteste-cour-constitutionnelle/)** — Bénin Web TV, 13 November 2026
 
 A challenge to Article 550 of the digital code was on the Constitutional Court's roll on 12 November 2026. The article covers online harassment and false information about a person. The case was filed almost 23 months earlier; no ruling is reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASIN review of the Code du numerique</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rendez-vous du droit et de la tech: L'adaptation du cadre juridique aux mutations numériques au cœur des échanges](https://www.lanation.bj/actualites/rendez-vous-du-droit-et-de-la-tech-ladaptation-du-cadre-juridique-aux-mutations-numeriques-au-coeur-des-echanges)** — La Nation, 2 December 2026
+
+ASIN forum, Cotonou, 1 Dec 2026; Code du numérique review on six axes; white paper to follow.
 
 </div>
 
