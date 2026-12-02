@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: XEA
-ledger_rows: 14
+ledger_rows: 16
 not_held: 0
-record: fb49508f5a54
+record: cc285d7ad9b1
 ---
 
 # News, Nov – Dec 2026
@@ -161,6 +161,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
@@ -219,6 +221,36 @@ The EAC Secretariat and Estonia's ESTDEV signed a cooperation agreement under th
 **[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD Digital Agro-Climate Advisory Services (DACAS) Knowledge Network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGAD Advances Digital Innovation for Resilient Food Systems in the Region.](https://igad.int/igad-advances-digital-innovation-for-resilient-food-systems-in-the-region/)** — IGAD, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+IGAD opens first DACAS Knowledge Fair, Entebbe 1-4 Dec 2026; regional digital agriculture strategy pending.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD Regional Digital Agriculture Strategy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IGAD Advances Digital Innovation for Resilient Food Systems in the Region.](https://igad.int/igad-advances-digital-innovation-for-resilient-food-systems-in-the-region/)** — IGAD, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 </div>
 
