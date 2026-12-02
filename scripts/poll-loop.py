@@ -24,6 +24,9 @@ Claude is opened only for work, in a new tab:
 - **a critical error** — `--claim` exit 2 — runs `/poll-alert critical` and stops the loop,
   the one thing that does.
 
+**The night's first tick closes Claude Code, Obsidian, Excel and Word** (`close-apps.py`; Bill,
+2026-12-02), once a night, before any tab of its own is open.
+
 Each tick also runs `traffic.py pull`, which keeps Cloudflare's request log, and
 `link-check.py run`, a slice of the catalogue's source links, and `osint-backup.py run`, which
 copies OSINT's new git-ignored files to the private bucket, and `usage-log.py run`, CORPUS's plan
@@ -168,16 +171,26 @@ def deploy_messages() -> str:
 
 def tick() -> tuple[str, bool]:
     """One poll. Returns the line to print and whether the loop goes on."""
+    # The night's first tick closes Claude Code, Obsidian, Excel and Word (close-apps.py), before
+    # any tab of the poll's own is open (Bill, 2026-12-02: the render ran short of memory).
+    note = ""
+    now = dt.datetime.now()
+    evening = (now - dt.timedelta(hours=12)).date() if now.hour < 12 else now.date()
+    stamp = os.path.join(tempfile.gettempdir(), f"corpus-close-apps-{evening}")
+    if not os.path.exists(stamp):
+        open(stamp, "w").close()
+        _, closed = run("scripts/close-apps.py")
+        if closed:
+            note += f" · {closed.splitlines()[-1]}"
+
     code, line = run("scripts/deploy-state.py", "--fix", "--quiet")
     text = deploy_messages()
     if code == 2 and line and line not in text:
         alert("deploy", line)
-        note = " · deploy stuck, alert opened"
+        note += " · deploy stuck, alert opened"
     elif code == 0 and DEPLOY_BLOCK.search(text):
         alert("deploy-cleared", "")
-        note = " · deploy cleared, alert opened"
-    else:
-        note = ""
+        note += " · deploy cleared, alert opened"
 
     # The site's request log: a complete day not yet held is pulled, which the night's first
     # tick does; every later tick finds it held and costs nothing. Its trouble is a note, not a stop.
