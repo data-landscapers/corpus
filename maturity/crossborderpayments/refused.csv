@@ -1,3 +1,14 @@
 iso3,n,source_slug,sub_indicator,aspect,value,as_of,system,removed,rule,refused_on
 TUN,125,2025-08-30-tun-panafrican-payment-and-settlement-system-papss-une-necessaire-adhesion,crossborder,regional,regional,2025-08,PAPSS,TUN-001,system,2026-10-27
 ZWE,194,2026-10-09-zwe-cbz-links-new-trade-venture-to-system,crossborder,regional,regional,2026-10-09,PAPSS,ZWE-003,system,2026-10-27
+AGO,,2025-08-01-ago-remittance-prices-worldwide-sending-money-from-south-africa-to-angola,crossborder,reported,reported,2025-09,South Africa to Angola corridor,AGO-011,4c,2026-12-02
+COM,,2025-01-01-com-sending-money-from-france-to-comoros,crossborder,reported,reported,2025,France to Comoros corridor,COM-007,4c,2026-12-02
+CPV,,2025-01-01-cpv-remittance-prices-worldwide-sending-money-from-portugal-to-cape-verde,crossborder,reported,reported,2025,Portugal to Cape Verde corridor,CPV-004,4c,2026-12-02
+SLE,,2025-01-01-sle-remittance-prices-worldwide-sending-money-from-united-kingdom-to-sierr,crossborder,reported,reported,2025-09,United Kingdom to Sierra Leone corridor,SLE-007,4c,2026-12-02
+TUN,,2025-01-01-tun-remittance-prices-worldwide-sending-money-from-france-to-tunisia,crossborder,reported,reported,2025-09,France to Tunisia corridor,TUN-006,4c,2026-12-02
+SWZ,,2026-11-07-swz-emaswati-abroad-lose-16-4-when-sending-money-home,crossborder,reported,reported,2025,South Africa to Eswatini remittance corridor,SWZ-012,4c,2026-12-02
+EGY,,2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour,crossborder,corridor,underway,2026-12-01,six-country fintech licensing and payments corridor,EGY-019,4c,2026-12-02
+GHA,,2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour,crossborder,corridor,underway,2026-12-01,six-country fintech licensing and payments corridor,GHA-021,4c,2026-12-02
+KEN,,2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour,crossborder,corridor,underway,2026-12-01,six-country fintech licensing and payments corridor,KEN-015,4c,2026-12-02
+RWA,,2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour,crossborder,corridor,underway,2026-12-01,six-country fintech licensing and payments corridor,RWA-015,4c,2026-12-02
+ZAF,,2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour,crossborder,corridor,underway,2026-12-01,six-country fintech licensing and payments corridor,ZAF-023,4c,2026-12-02
