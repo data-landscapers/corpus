@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 25
-sources_cited: 244
+sources_cited: 245
 sections_written: 39
 not_established: 0
 acquire_lines: 21
@@ -106,7 +106,7 @@ ANSIE was [appropriated 451.7 million francs for 2024](https://www.journaloffici
 <!-- derived -->
 The two digital bodies' appropriations read together rose from 897.6 million francs for 2024 to 1,013.7 million for 2025, up 12.9% at the appropriated stage.
 
-[The 2025 Digital Code obliges telecommunications operators to pay the regulator a share of turnover for digital development](https://www.journalofficiel.dj/wp-content/uploads/2025/09/code-numerique.pdf). [A further turnover contribution feeds a Universal Service Fund](https://www.journalofficiel.dj/wp-content/uploads/2025/09/code-numerique.pdf). [Both percentages are left to regulation (articles 210, 302 and 308)](https://www.journalofficiel.dj/wp-content/uploads/2025/09/code-numerique.pdf). [The fund's draft decree came out of a World Bank-financed mission reviewed on 20 April 2026](https://web.archive.org/web/20260818063037/https://www.armd.dj/en/blog/a-feedback-meeting-of-the-final-report-regarding-the-universal-service-fund-establishment-74). [The regulator's own 2026 budget of 258.1 million francs draws on spectrum and licence fees and a state subsidy of 139.06 million](https://www.presidence.dj/conseil-des-ministres/2025-12-30).
+[The 2025 Digital Code obliges telecommunications operators to pay the regulator a share of turnover for digital development](https://www.journalofficiel.dj/wp-content/uploads/2025/09/code-numerique.pdf). [A further turnover contribution feeds a Universal Service Fund](https://www.journalofficiel.dj/wp-content/uploads/2025/09/code-numerique.pdf). [Both percentages are left to regulation (articles 210, 302 and 308)](https://www.journalofficiel.dj/wp-content/uploads/2025/09/code-numerique.pdf). [The fund's draft decree came out of a World Bank-financed mission reviewed on 20 April 2026](https://web.archive.org/web/20260818063037/https://www.armd.dj/en/blog/a-feedback-meeting-of-the-final-report-regarding-the-universal-service-fund-establishment-74). [On 1 December 2026 the Council of Ministers approved the regulator's 2027 budget of 258.8 million francs](https://www.adi.dj/public/article/139160). [For 2027 it draws 153.1 million from fees paid by regulated operators and a state subsidy of 105.6 million](https://www.adi.dj/public/article/139160). [The 2026 budget of 258.1 million had carried a subsidy of 139.06 million](https://www.presidence.dj/conseil-des-ministres/2025-12-30).
 
 [The state has put its own funds into digitising public archives since 2023](https://www.lanation.dj/djibouti-entre-dans-lere-des-archives-numeriques-le-sgg-et-le-pnud-unissent-leurs-forces-pour-dematerialiser-la-memoire-de-letat/) (August 2026). [The President financed putting 126 years of the Journal officiel online](https://www.lanation.dj/djibouti-entre-dans-lere-des-archives-numeriques-le-sgg-et-le-pnud-unissent-leurs-forces-pour-dematerialiser-la-memoire-de-letat/). [In February 2026 the World Bank's Digital Foundations Project was finalising the purchase of internet capacity to connect the remaining public institutions](https://documents1.worldbank.org/curated/en/099021026071059349/pdf/P174461-c8bd0e28-2653-456e-845a-f8242ec8facc.pdf).
 
