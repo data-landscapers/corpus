@@ -172,3 +172,9 @@
 {"n": 607, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "No owner stated."}
 {"n": 609, "slug": "2026-11-29-nga-infragora-picks-lagos-free-zone-as-site-for-1bn-data-center", "facts": [], "systems": [], "note": "Only a planned data centre by a South Africa-based firm; nothing in service."}
 {"n": 610, "slug": "2026-11-29-nga-jigawa-launches-database-campaign-to-capture-residents-identity", "facts": [], "systems": [], "note": "Only a state-level (Jigawa) enrolment drive and intentions stated; nothing national that answers this study."}
+{"n": 612, "slug": "2026-11-28-nga-nigeria-togo-target-50m-data-park-investment", "facts": [], "systems": [], "note": "No nationally owned data centre for hire in service stated; the park is planned."}
+{"n": 613, "slug": "2026-11-30-wiocc-group-secures-strategic-investment-from-afc-vision-invest-dfc", "facts": [], "systems": [], "note": "No Nigerian data centre or owner is named."}
+{"n": 615, "slug": "2026-11-30-south-africa-s-infragora-signs-preliminary-deal-for-up-to-1bn-nigeri", "facts": [{"sub_indicator": "national", "aspect": "owner", "value": "foreign", "fact": "The article describes MainOne as Equinix-owned.", "as_of": "2026-11-30", "date_precision": "day", "system": "MainOne", "class": "datacentre"}], "systems": [], "note": ""}
+{"n": 616, "slug": "2026-11-29-lagos-delta-data-centres-target-1bn-investment", "facts": [], "systems": [], "note": "No nationally owned data centre in service is stated; the planned campus is INFRAGORA's."}
+{"n": 617, "slug": "2026-12-01-nigeria-and-togo-partner-to-attract-investment-in-west-africa-s-cloud-infrastruc", "facts": [], "systems": [], "note": "Planned parks only; no nationally owned data centre in service stated."}
+{"n": 618, "slug": "2026-11-30-techs-tg-togo-nigeria-data-parks", "facts": [], "systems": [], "note": "Planned parks only."}

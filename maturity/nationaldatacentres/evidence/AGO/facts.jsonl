@@ -42,3 +42,4 @@
 {"n": 192, "slug": "2026-11-25-ago-angola-quer-desenvolver-industria-nacional-de-software-e-equipamentos", "facts": [], "systems": [], "note": "Government data centre named but no for-hire service or hosting of state systems stated."}
 {"n": 193, "slug": "2026-06-13-ago-angola-cables-lanca-plataforma-de-ia-e-aposta-na-soberania-digital-do", "facts": [], "systems": [], "note": "No data centre, owner or tier for Angola is stated."}
 {"n": 195, "slug": "2025-11-30-ago-angola-cables-anuncia-kubernetes-e-prepara-gpus-para-inteligencia-arti", "facts": [], "systems": [{"system": "Clouds2Africa Luanda-02 node", "country_label": "Clouds2Africa, Luanda-02", "class": "other", "platform": "Clouds2Africa", "owner": "Angola Cables", "tiers": ""}], "note": "Ownership of the cloud node and any tier rating are not stated."}
+{"n": 196, "slug": "2026-10-08-ago-angola-lei-da-ciberseguranca", "facts": [], "systems": [], "note": "Names no nationally owned data centre."}
