@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-r"""log-line.py — write one run line into logs/log.md, newest first.
+r"""log-line.py — write one run line into manage/corpus-log.md, newest first.
 
-`logs/log.md` reads **newest first** (flipped 2026-08-16). A run's line therefore has
+`manage/corpus-log.md` reads **newest first** (flipped 2026-08-16). A run's line therefore has
 to be *inserted* under the marker, not appended, and this exists so that neither
 runbook has to hand-roll the insert.
 
-**Why not `>> logs/log.md`.** That was the old recipe and it still works — it just puts
+**Why not `>> manage/corpus-log.md`.** That was the old recipe and it still works — it just puts
 the newest run at the bottom of a file that now reads top-down, which is the one failure
 mode nobody notices, because the line is present and correct and only its position is
 wrong. The next run appends under it and the log is quietly half-sorted.
@@ -69,10 +69,11 @@ import datetime as dt
 import io
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RUN_LOG = os.path.join(ROOT, "logs", "log.md")
+RUN_LOG = os.path.join(ROOT, "manage", "corpus-log.md")
 LOGS = os.path.join(ROOT, "logs")
 MARKER = "<!-- newest first: a new entry goes directly below this line -->"
 UNCLOCKED = "unclocked"
@@ -264,8 +265,23 @@ def insert_at(lines: list[str], marker_at: int, when: dt.datetime) -> int:
     return after_last
 
 
+def commit_log(job: str) -> None:
+    """The log is in `manage/`, its own repository, so no job's commit carries it: this does.
+    Warns and carries on. Only for the real log, never a test's."""
+    if os.path.normcase(RUN_LOG) != os.path.normcase(os.path.join(ROOT, "manage", "corpus-log.md")):
+        return
+    repo, name = os.path.split(RUN_LOG)
+    for step in (["add", "--", name], ["commit", "-q", "-m", f"CORPUS log: {job}", "--", name],
+                 ["push", "-q"]):
+        p = subprocess.run(["git", "-C", repo, *step], capture_output=True, text=True,
+                           errors="replace")
+        if p.returncode:
+            print(f"log-line: git {step[0]} failed in manage/: {p.stderr.strip()[:200]}")
+            return
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Write one line to logs/log.md, newest first.")
+    ap = argparse.ArgumentParser(description="Write one line to manage/corpus-log.md, newest first.")
     ap.add_argument("job", help="the pass name, e.g. build or render")
     ap.add_argument("message", nargs="?", help="what happened, one terse line")
     ap.add_argument("--at", default=None, metavar="'YYYY-MM-DD HH:MM'",
@@ -346,7 +362,7 @@ def main() -> int:
     try:
         at = lines.index(MARKER)
     except ValueError:
-        print("log-line: logs/log.md carries no newest-first marker, so where the "
+        print("log-line: manage/corpus-log.md carries no newest-first marker, so where the "
               "entries begin cannot be established. Expected the line:")
         print(f"  {MARKER}")
         return 1
@@ -368,6 +384,8 @@ def main() -> int:
     with io.open(RUN_LOG, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(body)
 
+    commit_log(args.job)
+
     # Only now: a stamp consumed before the write is lost if the write fails, and the
     # retry would then report `unclocked` for a run whose start time was on disk.
     if stamp:
@@ -383,7 +401,7 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
     place = "the top of" if where == at + 1 else "its place in"
-    print(f"log-line: wrote to {place} logs/log.md - {entry}")
+    print(f"log-line: wrote to {place} manage/corpus-log.md - {entry}")
     if pruned:
         print(f"log-line: pruned {pruned} line(s) older than {KEEP_DAYS} days before the "
               f"newest; git holds them.")

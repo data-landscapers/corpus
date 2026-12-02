@@ -8,7 +8,7 @@ the share is.
 
 **There is no cap on the number of blocks** *(Bill, 2026-10-23)*. Five used to be the
 limit, and at five a run took the conservative option and logged it instead; on 2026-10-23
-that sent eight ladder questions to `logs/log.md`, where nobody reads them. Bill reads this
+that sent eight ladder questions to `manage/corpus-log.md`, where nobody reads them. Bill reads this
 file, and what is owed him goes in it. What still binds:
 
 - **At most 80 words per block**, heading excluded. Detail belongs in git or in

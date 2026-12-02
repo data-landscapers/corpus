@@ -34,8 +34,8 @@ if [ -e logs/.build-in-progress ]; then
   echo "RENDER STOP: $(cat logs/.build-in-progress) — that build never finished"; exit 1
 fi
 # 2. the newest build line must exist and must not be an error line
-build_line=$(grep -m1 -i -E ' · (\*\*)?build(\*\*)? · ' logs/log.md)
-[ -n "$build_line" ] || { echo "RENDER STOP: no build line in logs/log.md"; exit 1; }
+build_line=$(grep -m1 -i -E ' · (\*\*)?build(\*\*)? · ' manage/corpus-log.md)
+[ -n "$build_line" ] || { echo "RENDER STOP: no build line in manage/corpus-log.md"; exit 1; }
 case "$build_line" in *errored*) echo "RENDER STOP: last build errored — $build_line"; exit 1 ;; esac
 # 3. outputs/ must be committed — a finished build leaves nothing outstanding
 if [ -n "$(git status --porcelain outputs)" ]; then

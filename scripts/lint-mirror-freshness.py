@@ -54,7 +54,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MIRROR_LOG = os.path.join(ROOT, "logs", "mirror_log.md")
-RUN_LOG = os.path.join(ROOT, "logs", "log.md")
+RUN_LOG = os.path.join(ROOT, "manage", "corpus-log.md")
 
 # `- **2026-08-16 12:54** - ok - osint(robocopy=3 bundle=0) corpus(...) ffs=0`
 MIRROR_RE = re.compile(r"^-\s+\*\*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})\*\*\s*-\s*(\S+)\s*-\s*(.*)$")
@@ -93,7 +93,7 @@ def newest_mirror() -> tuple[dt.datetime, str, str] | None:
 
 
 def newest_run(pass_name: str) -> dt.datetime | None:
-    """The newest `· {pass} ·` line in logs/log.md."""
+    """The newest `· {pass} ·` line in manage/corpus-log.md."""
     if not os.path.exists(RUN_LOG):
         return None
     best = None

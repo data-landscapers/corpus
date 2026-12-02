@@ -135,7 +135,7 @@ def git_count(repo: str, *args: str) -> int:
 
 
 def newest(job: str) -> str:
-    for line in read(os.path.join(ROOT, "logs", "log.md")).splitlines():
+    for line in read(os.path.join(ROOT, "manage", "corpus-log.md")).splitlines():
         if f"· **{job}** ·" in line:
             return line
     return ""
