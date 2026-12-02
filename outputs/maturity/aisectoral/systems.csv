@@ -83,6 +83,8 @@ EGY,Al-Mashura platform,Al-Mashura,other,,Egyptian Tax Authority,,2026-11-10-egy
 EGY,AI real estate tax calculation,Egyptian Tax Authority AI,sectorai,,Egyptian Tax Authority,,2026-09-14-egy-eta-ai-real-estate-tax-calculation
 EGY,Educational Republic platform,Egypt,other,AI and data-analysis learning platform,"National Press Authority / Dar Al-Tahrir, with MCIT technical support",,2026-11-26-egy-egypt-signs-cooperation-protocol-to-establish-ai-powered-educational-republic-pl
 EGY,Remote criminal litigation system speech-to-text,Egypt,sectorai,remote criminal litigation system,Ministry of Justice and MCIT,,2025-08-13-egy-ict-justice-ministers-introduce-remote-criminal-litigation-system
+EGY,Customs valuation and classification AI,Egypt,sectorai,,Egyptian Customs Authority,,2026-11-16-egy-egypt-china-customs-shipment-data-exchange-proposal
+EGY,central electronic valuation system,Egyptian Customs Authority AI valuation,sectorai,,Egyptian Customs Authority,,2025-07-19-egy-customs-authority-targets-two-day-release-time
 ERI,CAD4TB,CAD4TB,sectorai,offline software,Thirona and Delft Imaging,,2020-03-06-eri-delft-cad4tb-moh-tb-screening
 ERI,CAD4TB,Eritrea,sectorai,Delft Light,Ministry of Health,,2026-01-01-eri-delft-imaging-impact-eritrea-cad4tb
 ETH,national monitoring and evaluation platform,Ethiopia,sectorai,"unified digital platform ('One Plan, One Report')",Ministry of Planning and Development,national,2026-05-18-ethiopia-data-sovereignty-ai-monitoring-platform
@@ -152,6 +154,7 @@ MAR,AI-assisted ultrasound,"AI-assisted ultrasound, Beni Mellal-Khenifra",sector
 MAR,Agent IA au service de l'Agriculteur,Chatbot des filieres agricoles,sectorai,"generative-AI chat agent, text and audio","Pole Digital, Ministry of Agriculture",,2026-01-01-mar-pole-digital-programme-innovation-agents-ia
 MAR,EquiBot,EquiBot,sectorai,conversational agent,"Pole Digital, Ministry of Agriculture",,2026-01-01-mar-pole-digital-programme-innovation-agents-ia
 MAR,OASIA,OASIA,sectorai,conversational agent,"Pole Digital, Ministry of Agriculture",,2026-01-01-mar-pole-digital-programme-innovation-agents-ia
+MAR,Integrated judicial information system with AI,Morocco,sectorai,national database of legal and judicial information,"Supreme Council of the Judiciary, Public Prosecutor's Office, Ministry of Justice",,2026-11-30-mar-judicial-council-ai-guidelines-courts
 MDG,Enhanced Risk Assessment (ERA),Madagascar,sectorai,,Malagasy customs,,2025-06-07-douanes-madagascar-modele-ia-cedia-midi
 MDG,EC-MADA programme civil registration digitisation,Madagascar,other,Studia Inc OCR and AI-driven indexing,,,2026-05-08-studia-ai-digitisation-civil-records-intelligentcio
 MDG,Customs AI for data analysis and risk,Madagascar,sectorai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
@@ -160,6 +163,7 @@ MDG,ERA (Enhanced Risk Management),ERA,sectorai,Sydonia World,Direction Generale
 MDG,Enhanced Risk Management (ERA),Madagascar,sectorai,Sydonia World,Direction Generale des Douanes,,2024-12-04-mdg-lancement-du-projet-de-modernisation-du-systeme-de-dedouanement-electr
 MDG,Enhanced Risk Assessment (ERA),Madagascar,sectorai,Sydonia,Direction Generale des Douanes,,2025-03-27-mdg-la-douane-malagasy-un-modele-regional-dans-l-usage-de-la-donnee-et-de
 MDG,customs chatbot with e-Tariff,Madagascar,other,e-Tariff,Direction generale des douanes,,2026-11-16-mdg-madagascar-et-l-intelligence-artificielle-ou-en-est-le-pays
+MDG,Enhanced Risk Assessment (ERA),Madagascar customs risk system and data warehouse,sectorai,SYDONIA,Douane Malagasy,,2025-04-01-mdg-media-brief-avril-2025
 MOZ,Malaria early-warning dashboard pilot,early-warning dashboard,sectorai,DHIS2,Ministry of Health with Saudigitus and CHAI,,2025-06-30-moz-dhis2-chap-malaria-forecast-pilots
 MOZ,Chap Modelling Platform,Mozambique,sectorai,DHIS2,,,2026-08-03-moz-mocambique-dhis2-clima-e-saude
 MOZ,Telegram chatbot for AdRMM,Mozambique,other,Telegram,LTPlabs and MAAT for AdRMM,,2024-04-09-moz-mozambique-portugal-based-firms-develop-ai-solution-for-maputo-water-c
@@ -298,6 +302,7 @@ ZAF,SARS compliance programme AI and machine learning,SARS compliance AI,sectora
 ZAF,dpclVR,South Africa,other,,,,2026-11-25-xaf-meta-launches-us-700-000-ai-grant-to-support-innovation-across-africa
 ZAF,SARS entity compliance models,SARS entity compliance models,sectorai,,South African Revenue Service,,2026-11-27-zaf-sars-supports-president-ramaphosas-call-to-turn-ai-ambition-into-actio
 ZAF,SARS debt propensity models,SARS debt propensity models,sectorai,,South African Revenue Service,,2026-11-27-zaf-sars-supports-president-ramaphosas-call-to-turn-ai-ambition-into-actio
+ZAF,SARS propensity models,South Africa,sectorai,,SARS,,2026-11-29-sars-backs-ramaphosa-s-ai-drive-pointing-to-r110bn-in-annual-debt-collections
 ZMB,Obrizum AI education pilot,Zambia,sectorai,Obrizum,Ministry of Technology and Science,,2026-03-09-mutati-launches-ai-pilot-in-education
 ZMB,NRW Decision Intelligence Platform,Zambia,sectorai,"timbuktoo EDGE node, University of Zambia AI UniPod",Lusaka Water Supply and Sanitation Company,,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot
 ZMB,ZRA AI fraud detection,Zambia,sectorai,,Zambia Revenue Authority,,2024-06-18-zmb-mots-ai-increases-zra-revenue-collection
