@@ -271,7 +271,7 @@ Family transfers were paid by bank transfer and checked against the civil and so
 
 A government programme paid people digitally in 2026; no source found reports a second main stream.
 
-- NaCSA says Economic Inclusion Grants under the PSSNYE social safety net project were disbursed through Afri-money mobile money to selected beneficiaries in Falaba District, marking the start of disbursements across the chiefdom ([source, 2026-07-06](https://www.nacsa.gov.sl/post/economic-inclusion-grants-empower-falaba-sle-3-7-million-worth-of-businesses-created-and-recalibrat)).
+- NaCSA says Economic Inclusion Grants under the PSSNYE social safety net project were disbursed through Afri-money mobile money to selected beneficiaries in Falaba District, marking the start of disbursements across the chiefdom ([source, 2026-07-06](https://web.archive.org/web/20260719023846/https://www.nacsa.gov.sl/post/economic-inclusion-grants-empower-falaba-sle-3-7-million-worth-of-businesses-created-and-recalibrat)).
 - Officials say retired citizens can receive NACSA support directly through mobile money wallets ([source, 2026-05-27](https://sierraloaded.sl/business/afrimoney-prepaid-visa-card-launched-sierra-leone/)).
 
 ### Somalia: 3 Established

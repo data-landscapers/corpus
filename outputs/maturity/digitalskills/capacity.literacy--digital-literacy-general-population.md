@@ -68,7 +68,7 @@ A 2025 household survey found 43.7 per cent of people had basic digital skills; 
 
 Burundi's digital ministry trained 102 girls from all provinces in digital skills in 2025; no survey measures the share.
 
-- The ministry in charge of the digital economy, with UN Women Burundi and Belgian funding, launched phase III of the AGCCI coding camps on 25 September 2025, training 102 girls aged 17-25 from all provinces in digital literacy and coding, with telecentres supported at Bubanza, Kirundo and Ruyigi ([source, 2025-09-25](https://abpinfo.bi/2025/09/30/la-promotion-des-competences-numeriques-des-jeunes-filles-burundaises-une-priorite/)).
+- The ministry in charge of the digital economy, with UN Women Burundi and Belgian funding, launched phase III of the AGCCI coding camps on 25 September 2025, training 102 girls aged 17-25 from all provinces in digital literacy and coding, with telecentres supported at Bubanza, Kirundo and Ruyigi ([source, 2025-09-25](https://web.archive.org/web/20251206054725/https://abpinfo.bi/2025/09/30/la-promotion-des-competences-numeriques-des-jeunes-filles-burundaises-une-priorite)).
 
 ### Egypt: 3 Established
 

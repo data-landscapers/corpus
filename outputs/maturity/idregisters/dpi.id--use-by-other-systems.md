@@ -216,7 +216,7 @@ Linking the tax, social security and health insurance numbers to the national ID
 
 Public bodies were required in 2024 to use the national ID number to exchange data; a register using it is not known.
 
-- The Ministry of Digital Affairs says use of the NNI is obligatory for all institutions to exchange data between public bodies, and an interoperability platform with ANSIE is being set up ([source, 2024](https://numerique.gouv.dj/Articles/detailArticleAvancee/15)).
+- The Ministry of Digital Affairs says use of the NNI is obligatory for all institutions to exchange data between public bodies, and an interoperability platform with ANSIE is being set up ([source, 2024](https://web.archive.org/web/20250809080341/https://numerique.gouv.dj/Articles/detailArticleAvancee/15)).
 
 ### Gabon: 2 Nascent
 

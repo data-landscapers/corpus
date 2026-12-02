@@ -8,6 +8,6 @@
 
 **Exchange reported.** No source found since October 2023 gives a figure for records exchanged between the two. The nearest fact: [in July 2026 the DGPF director said an integrated identity and civil-status system was the long-term aim](<https://www.lanation.dj/notre-vision-est-de-faire-de-la-direction-generale-de-la-population-et-de-la-famille-une-administration-entierement-modernisee-interconnectee-et-proche-des-citoyens-abdi-abdillahi-obsie/>).
 
-***Also on file***. [SIGEC](<https://villededjibouti.dj/actualite2.php?id=31>); [RNPP / NNI](<https://numerique.gouv.dj/Articles/detailArticleAvancee/15>).
+***Also on file***. [SIGEC](<https://villededjibouti.dj/actualite2.php?id=31>); [RNPP / NNI](<https://web.archive.org/web/20250809080341/https://numerique.gouv.dj/Articles/detailArticleAvancee/15>).
 
 ***Not found***. No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers.

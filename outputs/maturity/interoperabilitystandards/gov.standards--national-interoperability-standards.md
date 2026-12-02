@@ -124,7 +124,7 @@ The Democratic Republic of the Congo adopted draft digital standards for the pub
 
 Ghana's technology agency issued a draft second version of its interoperability framework, with technical standards, in 2022; no source found reports a final version.
 
-- NITA's eGovernment Interoperability Framework version 2.0, labelled a draft for stakeholder review, sets eGIF standards for government systems across technical annexes on data, network, service-oriented architecture, channels, business process, security and applications interoperability; the captured text carries no printed date, so 2022 is the published-date proxy ([source, 2022](https://nita.gov.gh/wp-content/uploads/2022/02/Ghana-eGovernment-Interoperability-Framework-eGIF-Version-2.0_v.Draft-for-Stakeholder-Review-1.pdf)).
+- NITA's eGovernment Interoperability Framework version 2.0, labelled a draft for stakeholder review, sets eGIF standards for government systems across technical annexes on data, network, service-oriented architecture, channels, business process, security and applications interoperability; the captured text carries no printed date, so 2022 is the published-date proxy ([source, 2022](https://web.archive.org/web/20260619003509/https://nita.gov.gh/wp-content/uploads/2022/02/Ghana-eGovernment-Interoperability-Framework-eGIF-Version-2.0_v.Draft-for-Stakeholder-Review-1.pdf)).
 
 ### Kenya: 2 Nascent
 

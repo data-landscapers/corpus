@@ -145,7 +145,7 @@ Fewer than a third of the population held a national ID in 2026.
 
 Fewer than a third of the population held a national ID in 2026.
 
-- The Interior Minister told the National Assembly that 335,384 people have been enrolled in the CNIE campaign since 2024, about 12.9% of the 2.6 million population (computed from the population given) ([source, 2026-06-02](https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees/)).
+- The Interior Minister told the National Assembly that 335,384 people have been enrolled in the CNIE campaign since 2024, about 12.9% of the 2.6 million population (computed from the population given) ([source, 2026-06-02](https://web.archive.org/web/20260608142348/https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees)).
 
 ### Liberia: 1 Absent
 

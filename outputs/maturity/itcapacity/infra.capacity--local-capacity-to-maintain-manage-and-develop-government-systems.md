@@ -286,8 +286,8 @@ A government technology body runs systems for the rest of government by 2024; no
 
 A government technology body runs systems for the rest of government by 2025; no in-house build is known since 2023.
 
-- The Department of Information Communication Technology is stated to run the Electronic Government Network and develop applications for use across it by ministries, departments and agencies, and to support their IT operations day to day ([source, 2025-06-12](https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information)).
-- A National Assembly committee visit found the Department of Information Communication Technology's own Software Development Section develops and tests applications for the Electronic Government Network and its Network Operations Section administers the network; DICT has 74 staff, 75% technical and 90% Seychellois, per its Principal Secretary ([source, 2025-06-12](https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information)).
+- The Department of Information Communication Technology is stated to run the Electronic Government Network and develop applications for use across it by ministries, departments and agencies, and to support their IT operations day to day ([source, 2025-06-12](https://web.archive.org/web/20250618015131/https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information)).
+- A National Assembly committee visit found the Department of Information Communication Technology's own Software Development Section develops and tests applications for the Electronic Government Network and its Network Operations Section administers the network; DICT has 74 staff, 75% technical and 90% Seychellois, per its Principal Secretary ([source, 2025-06-12](https://web.archive.org/web/20250618015131/https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information)).
 
 ### Sierra Leone: 3 Established
 

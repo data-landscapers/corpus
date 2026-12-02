@@ -80,7 +80,7 @@ A 2025 data protection directive sets duties for anyone deploying AI; several AI
 
 Regulations of January 2025 prohibit fabricated AI-generated content online; there is no law on AI itself.
 
-- Government Notice No. 57, published 28 January 2025 under the Electronic and Postal Communications Act, amends the 2020 Online Content Regulations to add unethical, fabricated and AI-generated content (video, audio, still pictures) to prohibited online content, and obliges internet service providers and social media platform owners to filter and remove it ([source, 2025-01-28](https://www.tcra.go.tz/tcra-tovuti/2025/mamlaka-website/documents/regulations/en_1738833320_Online_Content_Amendment_Regulations_2025_GN_No_57_of_28_January_2025_fad57339dc.pdf)).
+- Government Notice No. 57, published 28 January 2025 under the Electronic and Postal Communications Act, amends the 2020 Online Content Regulations to add unethical, fabricated and AI-generated content (video, audio, still pictures) to prohibited online content, and obliges internet service providers and social media platform owners to filter and remove it ([source, 2025-01-28](https://web.archive.org/web/20261018220123/https://www.tcra.go.tz/tcra-tovuti/2025/mamlaka-website/documents/regulations/en_1738833320_Online_Content_Amendment_Regulations_2025_GN_No_57_of_28_January_2025_fad57339dc.pdf)).
 
 ### Algeria: 2 Nascent
 

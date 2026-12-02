@@ -423,8 +423,8 @@ A council revenue system was at proof of concept in eight councils in March 2026
 
 *Register survey; Advancing.*
 
-- Smart Zambia announced plans for an e-Council system to digitise revenue management and financial reporting in all local authorities, letting councils identify revenue streams and track collections in real time; no register of payers is described ([source, 2026-03](https://kalemba.news/local/government-to-track-cdf-transactions-payment-digitally-as-e-council-develops/)).
-- Phase one is a proof of concept in eight councils (Ndola, Kalulushi, Kalumbila, Kitwe, Solwezi, Chingola, Chilanga and one more), with system demonstration expected by 19 June 2026, before extension to the rest ([source, 2026-03](https://kalemba.news/local/government-to-track-cdf-transactions-payment-digitally-as-e-council-develops/)).
+- Smart Zambia announced plans for an e-Council system to digitise revenue management and financial reporting in all local authorities, letting councils identify revenue streams and track collections in real time; no register of payers is described ([source, 2026-03](https://web.archive.org/web/20260419211957/https://kalemba.news/local/government-to-track-cdf-transactions-payment-digitally-as-e-council-develops)).
+- Phase one is a proof of concept in eight councils (Ndola, Kalulushi, Kalumbila, Kitwe, Solwezi, Chingola, Chilanga and one more), with system demonstration expected by 19 June 2026, before extension to the rest ([source, 2026-03](https://web.archive.org/web/20260419211957/https://kalemba.news/local/government-to-track-cdf-transactions-payment-digitally-as-e-council-develops)).
 - The IGC policy brief states that in Zambia the prevailing use of manual systems and hard copy maps for administering property undermines councils' property tax revenue, and that most local councils still run on manual systems, with the few partly digitalised working in silos at department or section level; the date is the brief's own (May 2024) ([source, 2024-05](https://www.theigc.org/sites/default/files/2024-08/Kaputula%20and%20Oliveira-Cunha%20Policy%20brief%20May%202024_1.pdf)).
 
 ### Algeria: Unplaced

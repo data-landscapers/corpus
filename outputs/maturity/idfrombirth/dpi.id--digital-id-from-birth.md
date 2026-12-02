@@ -84,7 +84,7 @@ Children were given a unique ID number at birth registration in 2026, at least i
 
 Children were given a unique ID number at birth registration in 2024, at least in part of the country.
 
-- The Ministry of Digital Affairs says the National Identification Number is attributed from birth to any person entered in a civil register ([source, 2024](https://numerique.gouv.dj/Articles/detailArticleAvancee/15)).
+- The Ministry of Digital Affairs says the National Identification Number is attributed from birth to any person entered in a civil register ([source, 2024](https://web.archive.org/web/20250809080341/https://numerique.gouv.dj/Articles/detailArticleAvancee/15)).
 
 ### Ethiopia: 3 Established
 

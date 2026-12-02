@@ -216,7 +216,7 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 
 The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
 
-- The Interior Minister told the National Assembly that 164,944 CNIE cards have been produced and 147,224 collected by holders, from the enrolment campaign begun in 2024 ([source, 2026-06-02](https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees/)).
+- The Interior Minister told the National Assembly that 164,944 CNIE cards have been produced and 147,224 collected by holders, from the enrolment campaign begun in 2024 ([source, 2026-06-02](https://web.archive.org/web/20260608142348/https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees)).
 - Gabon launched a new generation national digital ID system in July 2024, which the government says it is now moving to operationalise ([source, 2024-07](https://www.biometricupdate.com/202609/gabon-ramping-up-digital-id-interoperability-infrastructure-implementation)).
 
 ### Ghana: 3 Established

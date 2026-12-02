@@ -8,6 +8,6 @@
 
 **Published regularly.** [In August 2018 Seychelles Nation said the NBS publishes vital statistics from Civil Status records on a bi-annual basis](<https://www.nation.sc/article.html?id=259946>). [They appear in electronic publications](<https://www.nation.sc/article.html?id=259946>).
 
-***Also on file***. [End of year population 2025](<https://www.nbs.gov.sc/downloads/36-data-acquisition-census/16-population-and-vital-statistics/176-2025>); [Mid 2025 Estimated Resident Population](<https://www.nbs.gov.sc/downloads/36-data-acquisition-census/16-population-and-vital-statistics/176-2025>); [National Population Database](<https://www.nation.sc/article.html?id=259946>).
+***Also on file***. [End of year population 2025](<https://web.archive.org/web/20260425193546/https://www.nbs.gov.sc/downloads/36-data-acquisition-census/16-population-and-vital-statistics/176-2025>); [Mid 2025 Estimated Resident Population](<https://web.archive.org/web/20260425193546/https://www.nbs.gov.sc/downloads/36-data-acquisition-census/16-population-and-vital-statistics/176-2025>); [National Population Database](<https://www.nation.sc/article.html?id=259946>).
 
 ***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.

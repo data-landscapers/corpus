@@ -346,7 +346,7 @@ Work with Statistics Denmark on using administrative records has run since 2024;
 
 Work to draw statistics from administrative records was under way in 2025; nothing published since 2023 is known.
 
-- The National Bureau of Statistics held a two-day in-boarding training in Abuja and distributed hardware and software to 15 pilot ministries, departments and agencies for the World Bank-supported Integrated Systems of Administrative Statistics, whose MDAs were to sign a Data Supply Pledge to share administrative data regularly ([source, 2025-05-15](https://nannews.ng/2025/05/15/nbs-commits-to-effective-mgt-of-administrative-data/)).
+- The National Bureau of Statistics held a two-day in-boarding training in Abuja and distributed hardware and software to 15 pilot ministries, departments and agencies for the World Bank-supported Integrated Systems of Administrative Statistics, whose MDAs were to sign a Data Supply Pledge to share administrative data regularly ([source, 2025-05-15](https://web.archive.org/web/20250614053019/https://nannews.ng/2025/05/15/nbs-commits-to-effective-mgt-of-administrative-data)).
 - The NPC chairman said NPC is training data officers in advanced analytics to support the publication of vital statistics ([source, 2025-09-16](http://www.nationalpopulation.gov.ng/news/npc-chairman-joins-stakeholders-to-celebrate-the-7th-national-day-of-identity-in-abuja)).
 
 ### Senegal: 2 Nascent

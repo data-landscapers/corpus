@@ -12,6 +12,6 @@
 
 **A map of the systems.** No source found says the government has published an enterprise architecture or an inventory of its systems. [In April 2024 the finance ministry used VAM and the Treasury Information System for government accounting, with many manual interventions](<https://www.imf.org/-/media/files/publications/hls/2024/english/hlsea2024029.pdf>).
 
-***Also on file***. [Electronic Government Network (EGN)](<https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information>); [SeyID](<https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information>); [Integrated Financial Management Information System (IFMIS)](<https://www.imf.org/-/media/files/publications/hls/2024/english/hlsea2024029.pdf>).
+***Also on file***. [Electronic Government Network (EGN)](<https://web.archive.org/web/20250618015131/https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information>); [SeyID](<https://web.archive.org/web/20250618015131/https://www.nationalassembly.sc/media/news/2025-06/media-youth-sports-and-culture-committee-conduct-visit-department-information>); [Integrated Financial Management Information System (IFMIS)](<https://www.imf.org/-/media/files/publications/hls/2024/english/hlsea2024029.pdf>).
 
 ***Not found***. No source found from 2023 or later says both the tax system and the payroll are in use.

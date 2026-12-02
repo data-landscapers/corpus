@@ -86,7 +86,7 @@ Backbone fibre reached every province or region by 2023; no source found says wh
 
 Backbone fibre reached every province or region by 2024; no source found says whether other operators buy capacity on it.
 
-- ARCT states BBS's fibre (1,750 km) covers all provinces of Burundi and that the national territory is now covered by fibre optic, as at 31 December 2024 ([source, 2024-12-31](https://arct.gov.bi/wp-content/uploads/2025/08/RAPPORT-DES-INDICATEURS-DU-SECTEUR-DES-TIC-EDITION-2024-VALIDE-ET-PUBLIE-1.pdf)).
+- ARCT states BBS's fibre (1,750 km) covers all provinces of Burundi and that the national territory is now covered by fibre optic, as at 31 December 2024 ([source, 2024-12-31](https://web.archive.org/web/20251017131354/https://arct.gov.bi/wp-content/uploads/2025/08/RAPPORT-DES-INDICATEURS-DU-SECTEUR-DES-TIC-EDITION-2024-VALIDE-ET-PUBLIE-1.pdf)).
 
 ### Guinea: 4 Operating
 

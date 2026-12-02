@@ -300,7 +300,7 @@ Namibia's 2011 Statistics Act is in force and a policy was made under it in 2015
 
 Niger's 2004 statistics law is in force; cabinet adopted a replacement draft ordonnance in January 2026, and no source found says whether it is signed.
 
-- The document is the text of Niger's Loi n° 2004-011 of 30 March 2004 on the organisation of statistical activity, which creates the Institut National de la Statistique and the national statistical system; it states it was adopted by the National Assembly and promulgated by the President ([source, 2004-03-30](https://unstats.un.org/unsd/dnss/docViewer.aspx?docID=2129)).
+- The document is the text of Niger's Loi n° 2004-011 of 30 March 2004 on the organisation of statistical activity, which creates the Institut National de la Statistique and the national statistical system; it states it was adopted by the National Assembly and promulgated by the President ([source, 2004-03-30](https://web.archive.org/web/20110911070555/http://unstats.un.org/unsd/dnss/docViewer.aspx?docID=2129)).
 
 ### Nigeria: 3 Established
 
@@ -325,7 +325,7 @@ São Tomé and Príncipe's 1998 statistics law is in force; no source found repo
 
 Seychelles' 2010 statistics act is in force, and a 2025 peer review urged a new bill; no source found names rules under it.
 
-- The National Bureau of Statistics says that in July 2010 its legal framework was recast and the National Statistics Bureau Act 2005 was repealed and replaced by the National Bureau of Statistics Act 2010 ([source, 2010-07](https://www.nbs.gov.sc/downloads/36-data-acquisition-census/16-population-and-vital-statistics/176-2025)).
+- The National Bureau of Statistics says that in July 2010 its legal framework was recast and the National Statistics Bureau Act 2005 was repealed and replaced by the National Bureau of Statistics Act 2010 ([source, 2010-07](https://web.archive.org/web/20260425193546/https://www.nbs.gov.sc/downloads/36-data-acquisition-census/16-population-and-vital-statistics/176-2025)).
 - The document is the text of the National Bureau of Statistics Act, 2010 (Act No. 14 of 2010), which establishes the National Bureau of Statistics as the principal statistics agency and repeals the National Statistics Bureau Act 2005; it was assented to on 9 July 2010 and published in the Official Gazette supplement of 19 July 2010 ([source, 2010-07-09](https://www.nbs.gov.sc/images/Act14-NBS.pdf)).
 
 ### Sierra Leone: 3 Established

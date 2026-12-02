@@ -172,7 +172,7 @@ Taxes could be filed and paid online through the eTax platform in 2026; how many
 Tax returns were filed online and taxes paid through the tax system in 2026; whether most returns are filed online is not known.
 
 - The Star column says KRA's iTax portal takes electronically submitted returns, with VAT returns filed on iTax from mid-August 2026 after moving off the offline Excel template ([source, 2026-08](https://www.the-star.co.ke/opinion/star-blogs/2026-09-01-monari-when-itax-fails-the-taxpayer-still-pays)).
-- KRA's public notice of 23 April 2026 says that from May 2026 validated export values from iCMS are prefilled in the VAT return in iTax, which taxpayers file there ([source, 2026-05](https://www.kra.go.ke/news-center/public-notices/2368-integration-of-the-export-process-in-icms-with-the-vat-return-in-itax)).
+- KRA's public notice of 23 April 2026 says that from May 2026 validated export values from iCMS are prefilled in the VAT return in iTax, which taxpayers file there ([source, 2026-05](https://web.archive.org/web/20260423154121/https://www.kra.go.ke/news-center/public-notices/2368-integration-of-the-export-process-in-icms-with-the-vat-return-in-itax)).
 - ANO Advocates says capital gains tax is paid on the Kenya Revenue Authority's iTax system and that stamp duty payment on iTax no longer needs the CGT acknowledgement number ([source, 2024-07-30](https://anoadvocates.com/insights/stamp-duty-payments-simplified-by-ardhipay)).
 
 ### Lesotho: 4 Operating

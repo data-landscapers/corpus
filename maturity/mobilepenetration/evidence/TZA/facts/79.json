@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-30-smart-devices-drive-automation-in-tanzania",
+ "facts": [],
+ "systems": [
+  {
+   "system": "TCRA device penetration statistics",
+   "country_label": "smartphones 47.9% of population, Sept 2026; feature phones 83.76%",
+   "class": "other",
+   "platform": "",
+   "owner": "TCRA",
+   "tiers": ""
+  }
+ ],
+ "note": "Smartphone and feature-phone penetration are device counts per population, not the share of people owning a mobile phone."
+}

@@ -102,7 +102,7 @@ Ethiopia approved a government interoperability framework by 2019; a 2023 assess
 
 Ghana adopted an e-government interoperability framework in 2008; a 2022 draft update calls its implementation ineffectual.
 
-- The document states the first Government of Ghana eGIF, with the Government of Ghana Enterprise Architecture, was adopted in 2008 ([source, 2008](https://nita.gov.gh/wp-content/uploads/2022/02/Ghana-eGovernment-Interoperability-Framework-eGIF-Version-2.0_v.Draft-for-Stakeholder-Review-1.pdf)).
+- The document states the first Government of Ghana eGIF, with the Government of Ghana Enterprise Architecture, was adopted in 2008 ([source, 2008](https://web.archive.org/web/20260619003509/https://nita.gov.gh/wp-content/uploads/2022/02/Ghana-eGovernment-Interoperability-Framework-eGIF-Version-2.0_v.Draft-for-Stakeholder-Review-1.pdf)).
 
 ### Guinea-Bissau: 3 Established
 

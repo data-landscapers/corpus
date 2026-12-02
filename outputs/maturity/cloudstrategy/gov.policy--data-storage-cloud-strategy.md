@@ -87,7 +87,7 @@ Cloud-first guidelines of 2018 require ministries and agencies to host classifie
 
 A cloud hosting procedure for ministries and institutions was approved in June 2021; no source found says where public bodies must host.
 
-- The ANSUT document 'Politique d'hébergement des données dans le cloud', version 1.0 dated 14 June 2021, was approved on 17 June 2021 by ANSUT's Directeur de l'Exploitation and sets the procedure for ministries and institutions to host applications in the cloud; no end or replacement is stated ([source, 2021-06-17](https://www.telecom.gouv.ci/new/uploads/publications/174558607847.pdf)).
+- The ANSUT document 'Politique d'hébergement des données dans le cloud', version 1.0 dated 14 June 2021, was approved on 17 June 2021 by ANSUT's Directeur de l'Exploitation and sets the procedure for ministries and institutions to host applications in the cloud; no end or replacement is stated ([source, 2021-06-17](https://web.archive.org/web/20250512063946/https://telecom.gouv.ci/new/uploads/publications/174558607847.pdf)).
 
 ### Egypt: 3 Established
 

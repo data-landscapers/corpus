@@ -308,9 +308,9 @@ Côte d'Ivoire has a published digital strategy for 2021-2025, now past its peri
 
 *Lapsed.*
 
-- The ministry's published text of the strategy, Version 1.4 dated 26 January 2022, carries a message from the Prime Minister and one from the Minister and sets the orientations, reforms and projects for 2021-2025; it states no adopting act and no source calls it a draft ([source, 2022-01-26](https://www.telecom.gouv.ci/new/uploads/publications/171137227746.pdf)).
-- The document is the strategy's own text, published on the ministry's site telecom.gouv.ci ([source, 2022-01-26](https://www.telecom.gouv.ci/new/uploads/publications/171137227746.pdf)).
-- The strategy covers 2021-2025, with 2025 targets set for its 36 strategic indicators ([source, 2022-01-26](https://www.telecom.gouv.ci/new/uploads/publications/171137227746.pdf)).
+- The ministry's published text of the strategy, Version 1.4 dated 26 January 2022, carries a message from the Prime Minister and one from the Minister and sets the orientations, reforms and projects for 2021-2025; it states no adopting act and no source calls it a draft ([source, 2022-01-26](https://web.archive.org/web/20240520024113/https://telecom.gouv.ci/new/uploads/publications/171137227746.pdf)).
+- The document is the strategy's own text, published on the ministry's site telecom.gouv.ci ([source, 2022-01-26](https://web.archive.org/web/20240520024113/https://telecom.gouv.ci/new/uploads/publications/171137227746.pdf)).
+- The strategy covers 2021-2025, with 2025 targets set for its 36 strategic indicators ([source, 2022-01-26](https://web.archive.org/web/20240520024113/https://telecom.gouv.ci/new/uploads/publications/171137227746.pdf)).
 - The Ministry of Digital Transition's policy letter in the World Bank appraisal says the National Digital Transformation Strategy 2025-2035 (NDTS 2035), developed with co-financing from the Bank's RAPID programme to make digital a catalyst for the Ivorian economy's structural transformation, was presented at a workshop on 6-7 May 2025 and validated at a workshop on 19-22 August 2025; the document records no adopting act ([source, 2025-08-22](https://documents1.worldbank.org/curated/en/099092225092021892/pdf/BOSIB-af66fe3f-3dfc-4703-ab9c-9f1fb5cf5714.pdf)).
 
 ### DR Congo: 2 Nascent

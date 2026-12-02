@@ -246,7 +246,7 @@ An exchange point in service by 2026; no global content network is known to serv
 
 An exchange point in service by 2026; no global content network is known to serve from it.
 
-- MOZIX, the Mozambique Internet Exchange in Maputo run by CIUEM at Eduardo Mondlane University, says it was created in May 2002 and has grown from 5 to 18 peers that exchange traffic between themselves; the site carries no date, so as_of is the 2026-08-08 capture date ([source, 2026-08-08](https://mozix.org.mz/)).
+- MOZIX, the Mozambique Internet Exchange in Maputo run by CIUEM at Eduardo Mondlane University, says it was created in May 2002 and has grown from 5 to 18 peers that exchange traffic between themselves; the site carries no date, so as_of is the 2026-08-08 capture date ([source, 2026-08-08](https://web.archive.org/web/20260721190243/https://mozix.org.mz)).
 
 ### Namibia: 2 Nascent
 

@@ -8,6 +8,6 @@
 
 **Published regularly.** No source found states that statistics from administrative records are published regularly. The nearest fact: [in August 2026 INSEED revised the national statistical yearbook first released in December 2025](<https://web.archive.org/web/20260418122127/https://inseed.tg/download/7668/>).
 
-***Also on file***. [Open Data Portal (ODP 1.0 / ODP 2.0)](<https://inseed.tg/atelier-national-de-formation-sur-la-modelisation-sdmx-et-la-mise-en-place-dune-plateforme-odp2-0-au-profit-des-points-focaux-du-togo/>); [Annuaire national 2025-2026](<https://planifeducation.gouv.tg/index.php/liste-des-annuaires-nationals/>).
+***Also on file***. [Open Data Portal (ODP 1.0 / ODP 2.0)](<https://web.archive.org/web/20260503042449/https://inseed.tg/atelier-national-de-formation-sur-la-modelisation-sdmx-et-la-mise-en-place-dune-plateforme-odp2-0-au-profit-des-points-focaux-du-togo>); [Annuaire national 2025-2026](<https://planifeducation.gouv.tg/index.php/liste-des-annuaires-nationals/>).
 
 ***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.

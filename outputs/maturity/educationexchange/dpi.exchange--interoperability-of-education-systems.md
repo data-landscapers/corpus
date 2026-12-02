@@ -167,7 +167,7 @@ Exam results and a health link run through an education data platform in pilot s
 In 2026 UNICEF sought a consultant to build a school registration system linked to the ministry's records; no link in service has been found.
 
 - A UNICEF consultancy notice seeks a consultant to design, develop and deploy a web-based school registration Information Management System for the Ministry of Primary and Secondary Education, including EMIS integration ([source, 2026-04-16](https://www.undpjobs.net/vacancy/development-of-an-information-management-system-for-school-registration-at-the-ministry-of-primary-and-secondary-education-harare-zimbabve-5-months-nationals-only-home-based-840187)).
-- A UNICEF consultancy notice seeks a consultant to design, develop and deploy a web-based school registration Information Management System for the Ministry of Primary and Secondary Education, including EMIS integration ([source, 2026-04-16](https://jobs.unicef.org/en-us/job/592432/development-of-an-information-management-system-for-school-registration-at-the-ministry-of-primary-and-secondary-education-harare-zimbabve-5-months-nationals-only-home-based)).
+- A UNICEF consultancy notice seeks a consultant to design, develop and deploy a web-based school registration Information Management System for the Ministry of Primary and Secondary Education, including EMIS integration ([source, 2026-04-16](https://web.archive.org/web/20260424144650/https://jobs.unicef.org/en-us/job/592432/development-of-an-information-management-system-for-school-registration-at-the-ministry-of-primary-and-secondary-education-harare-zimbabve-5-months-nationals-only-home-based)).
 
 ### DR Congo: 1 Absent
 

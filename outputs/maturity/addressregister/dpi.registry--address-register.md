@@ -227,7 +227,7 @@ One commune, Beni Ansar, began an addressing project in 2023; no address registe
 
 An addressing system was under way in 2025; none in service is on record.
 
-- Marracuene, in Maputo province, became the first municipality in the country to start postal addressing (naming and numbering streets and buildings, postal codes, toponymic signs and a geographic database), launched on 3 October 2025 by the Ministry of State Administration and Public Service under Decree 74/2024, the Jornal NGANI reports ([source, 2025-10-03](https://ngani.co.mz/politica/04/10/2025/marracuene-da-inicio-ao-processo-de-enderecamento-postal/)).
+- Marracuene, in Maputo province, became the first municipality in the country to start postal addressing (naming and numbering streets and buildings, postal codes, toponymic signs and a geographic database), launched on 3 October 2025 by the Ministry of State Administration and Public Service under Decree 74/2024, the Jornal NGANI reports ([source, 2025-10-03](https://web.archive.org/web/20251018170647/https://ngani.co.mz/politica/04/10/2025/marracuene-da-inicio-ao-processo-de-enderecamento-postal)).
 
 ### Namibia: 2 Nascent
 

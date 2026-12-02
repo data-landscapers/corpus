@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-01-no-data-compromised-in-rstp-cyberattack-savannah",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Royal Science and Technology Park data centre",
+   "country_label": "Eswatini",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Reports a cyberattack on the RSTP data centre and a replacement system being procured; states no hosting or cloud policy."
+}

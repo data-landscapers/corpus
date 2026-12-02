@@ -123,7 +123,7 @@ Mali's national health information system exchanged data with the medicines logi
 
 The national health information system was linked to another health system in 2026; its reporting rate is not published.
 
-- MISAU's SISMA interoperability page says SIS-MA exchanges data with the medicines logistics platform Ferramenta Central (CMAM) and with the Ministry of Justice's SIRCEV death-certificate system ([source, 2026-08-28](https://sisma.misau.gov.mz/interoperability.html)).
+- MISAU's SISMA interoperability page says SIS-MA exchanges data with the medicines logistics platform Ferramenta Central (CMAM) and with the Ministry of Justice's SIRCEV death-certificate system ([source, 2026-08-28](https://web.archive.org/web/20260508081010/https://sisma.misau.gov.mz/interoperability.html)).
 
 ### Niger: 4 Operating
 
@@ -226,7 +226,7 @@ A national health information system on DHIS2 held monthly facility data to 2024
 
 - The research team says the Kenya Health Information System, built on DHIS2, holds monthly facility clinical data from across Kenya (January 2019 to February 2024) that the health ministry has collected for many years ([source, 2025-10-13](https://www.gavi.org/vaccineswork/child-malnutrition-kenya-ai-model-can-forecast-rates-six-months-they-become)).
 - The Ministry of Health says 6,427 public facilities, 38 DHA-certified private facilities and 38 of 518 faith-based facilities have completed migration from the SHA Provider Portal to the Health Management Information System ([source, 2026-10-06](https://www.health.go.ke/cs-duale-calls-timely-transition-hmis-and-sha-contracting)).
-- The Council of Governors committed to support Level 5 hospitals to complete their transition to the Health Management Information System, per the Ministry of Health ([source, 2026-10-05](https://www.health.go.ke/duale-and-governors-set-14-october-deadline-sha-facility-contracts)).
+- The Council of Governors committed to support Level 5 hospitals to complete their transition to the Health Management Information System, per the Ministry of Health ([source, 2026-10-05](https://web.archive.org/web/20261007053325/https://www.health.go.ke/duale-and-governors-set-14-october-deadline-sha-facility-contracts)).
 
 ### Liberia: 3 Established
 

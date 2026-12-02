@@ -71,7 +71,7 @@ Uganda launched a national data strategy in October 2026 with a steering committ
 
 Côte d'Ivoire has a national data governance strategy to 2030, launched with the Prime Minister's foreword; who carries it out is not known.
 
-- The Prime Minister's foreword to the National Data Governance Strategy 2024-2030 (SNGD 2030) speaks of the official launch of the strategy by the government, after a participatory process begun in April 2024 with over 200 experts; the document gives no launch date, so the year is its published date, 2024 ([source, 2024](https://www.telecom.gouv.ci/new/uploads/publications/174196707541.pdf)).
+- The Prime Minister's foreword to the National Data Governance Strategy 2024-2030 (SNGD 2030) speaks of the official launch of the strategy by the government, after a participatory process begun in April 2024 with over 200 experts; the document gives no launch date, so the year is its published date, 2024 ([source, 2024](https://web.archive.org/web/20250427192254/https://telecom.gouv.ci/new/uploads/publications/174196707541.pdf)).
 
 ### Guinea-Bissau: 3 Established
 

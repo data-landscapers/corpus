@@ -152,7 +152,7 @@ Cabinet approved a start-ups policy in 2024 and ordered a startup act finalised;
 A startup law or strategy was being prepared in 2025; none adopted is on record.
 
 - Agence Ecofin reports Burkina Faso's AFP-PME is preparing a startup law, with draft texts examined at a national validation workshop on 17-18 July 2025 ([source, 2025-07-17](https://ecomnewsafrique.com/2025/08/04/burkina-faso-le-gouvernement-burkinabe-a-engage-un-processus-visant-a-elaborer-une-loi-specifique-dediee-a-la-creation-au-financement-et-a-la-croissance-des-start-up-locales/)).
-- AFP-PME held a 17-18 July 2025 national workshop in Ouagadougou to validate the draft startup promotion bill and its implementing decree, after drafting workshops from March 2025 ([source, 2025-07-17](https://directinfoburkina.net/burkina-faso-un-atelier-national-de-validation-des-projets-de-textes-juridiques-pour-la-promotion-des-startups-en-cours/)).
+- AFP-PME held a 17-18 July 2025 national workshop in Ouagadougou to validate the draft startup promotion bill and its implementing decree, after drafting workshops from March 2025 ([source, 2025-07-17](https://web.archive.org/web/20250808174723/https://directinfoburkina.net/burkina-faso-un-atelier-national-de-validation-des-projets-de-textes-juridiques-pour-la-promotion-des-startups-en-cours)).
 
 ### Cameroon: 2 Nascent
 
