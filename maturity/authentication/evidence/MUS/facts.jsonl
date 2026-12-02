@@ -40,3 +40,5 @@
 {"n": 203, "slug": "2025-01-01-mus-individual-e-filing-guide-season-2025", "facts": [], "systems": [], "note": "The document states nothing this study asks for Mauritius."}
 {"n": 225, "slug": "2026-11-20-permis-de-conduire-numerique-erreurs-sur-l-application-korek-les-usagers", "facts": [], "systems": [{"system": "KOREK!", "country_label": "Mauritius", "class": "other", "platform": "mobile app", "owner": "Ministry of ICT", "tiers": ""}], "note": "The app displays licence records; no ID authentication service is described."}
 {"n": 226, "slug": "2026-11-19-xaf-gates-connect-payment-systems-cross-border-trade", "facts": [], "systems": [], "note": "Document names the country only as venue, a hypothetical example or a credit-scoring exploration; it states nothing this study asks."}
+{"n": 239, "slug": "2026-12-01-africa-instant-payment-systems-71-4bn-transactions-siips-2026", "facts": [], "systems": [], "note": "Nothing on authentication."}
+{"n": 240, "slug": "2026-12-01-gates-foundation-chikava-siips-keynote-inclusive-digital-payments", "facts": [], "systems": [], "note": "Named only as the venue."}

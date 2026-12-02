@@ -60,3 +60,6 @@
 {"n": 458, "slug": "2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 459, "slug": "2026-10-01-rwa-simplified-stakeholder-engagement-plan-sep-final", "facts": [], "systems": [], "note": "Mentions digital ID only as a general foundation; no authentication service described."}
 {"n": 464, "slug": "2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027", "facts": [], "systems": [], "note": "States no authentication service."}
+{"n": 470, "slug": "2026-11-29-africas-digital-id-revolution-mass-surveillance", "facts": [{"sub_indicator": "authentication", "aspect": "service", "value": "inservice", "fact": "The 1 Nation Media opinion piece says Ghana, Rwanda and Benin recently linked their digital ID databases through the Smart Africa Data Exchange for cross-border verification.", "as_of": "2026-11", "date_precision": "month", "system": "Smart Africa Data Exchange", "class": "authentication"}], "systems": [], "note": ""}
+{"n": 471, "slug": "2026-11-30-rwanda-mobile-number-portability-switch-networks", "facts": [], "systems": [], "note": "document says nothing on authentication services"}
+{"n": 473, "slug": "2026-12-01-africa-instant-payment-systems-71-4bn-transactions-siips-2026", "facts": [], "systems": [], "note": "Nothing on authentication."}
