@@ -1,10 +1,24 @@
 #!/usr/bin/env python3
-r"""poll-loop.py — the poll: watch for a closed sweep cycle and open a Claude session to build it.
+r"""poll-loop.py — the one poll: dead links, then OSINT's sweep cycle, then CORPUS's cycle.
 
 *(Bill, 2026-10-29.)* Replaces arming `/poll` by hand. It runs in the `CORPUS-POLL` terminal
-tab, which starts it, and ticks every 10 minutes from 21:00 to 06:00 *(Bill, 2026-11-10)*. **A tick costs no model
-turn**: the checks are scripts, and a tick that finds nothing prints one line. Claude is
-opened only for work, in a new tab:
+tab, which starts it, and ticks every 10 minutes from 20:00 to 06:00. **A tick costs no model
+turn**: the checks are scripts, and a tick that finds nothing prints one line.
+
+**The night runs in order** *(Bill, 2026-12-02: one poll, not two, once OSINT moved onto this
+laptop)*:
+
+- **20:00 to `SWEEP_AT` (21:00), the dead-link hour**: `link-check.py run` in large slices.
+  Link checks run in this hour only, so the night's batch is whole when it is sent.
+- **From `SWEEP_AT`**: `dead-links-send.py` sends any confirmed dead links as an `[ACT]` note,
+  so OSINT's cycle mends them in its first act; then OSINT's own trigger, `C:\OSINT`'s
+  `scripts/poll-loop.py --now`, opens the sweep cycle once a night, and reopens it once after
+  a failed Exa canary. Launched with `C:\OSINT` as its working directory, the way OSINT runs
+  its scripts; this poll runs it and reads none of OSINT's process. No new sweep cycle opens
+  after `OSINT_LAST` (01:00): it would close after this poll stops.
+- **At OSINT's close**, CORPUS's `/cycle`, as below.
+
+Claude is opened only for work, in a new tab:
 
 - **a close to build** — `osint-cycle-ready.py --claim` exit 0 — runs `/cycle`;
 - **a deploy block owed or spent** — `deploy-state.py --fix` exit 2 with no block quoting
@@ -54,7 +68,9 @@ SPENT = 98.0      # percent of the week at which a new tab starts on the key, no
 
 # The window: ticks run from START to STOP, across midnight (Bill, 2026-10-29). Outside it
 # the machine is Bill's, and a close waits for the night. WINDOWS moves one night's hours.
-START, STOP = dt.time(21, 0), dt.time(6, 0)
+START, STOP = dt.time(20, 0), dt.time(6, 0)
+SWEEP_AT, OSINT_LAST = dt.time(21, 0), dt.time(1, 0)   # OSINT's sweep cycle may open from, and not after
+OSINT_ROOT = os.environ.get("CORPUS_OSINT_MIRROR", r"C:\OSINT")
 WINDOWS = os.path.join(ROOT, "lookups", "poll-window.csv")
 
 DEPLOY_BLOCK = re.compile(r"^## \d+ · .* · (?:CORPUS )?deploy\s*$", re.M)
@@ -170,10 +186,18 @@ def tick() -> tuple[str, bool]:
     if traffic:
         note += f" · {traffic.splitlines()[-1]}"
 
-    # A slice of the catalogue's source links (link-check.py); no model turn, at most four minutes.
-    _, links = run("scripts/link-check.py", "run", "--quiet")
-    if links:
-        note += f" · {links.splitlines()[-1]}"
+    # The dead-link hour, then OSINT's sweep cycle (the docstring's order). No model turn here:
+    # the sweep cycle opens in its own tab.
+    phase = night_phase(dt.datetime.now())
+    if phase == "links":
+        _, links = run("scripts/link-check.py", "run", "--quiet", "--limit", "1000", "--minutes", "8")
+        if links:
+            note += f" · {links.splitlines()[-1]}"
+    elif phase == "sweep":
+        _, sent = run("scripts/dead-links-send.py")
+        if sent and "none owed" not in sent:
+            note += f" · {sent.splitlines()[-1]}"
+        note += f" · osint: {osint_trigger()}"
 
     # OSINT's git-ignored evidence, to the private bucket (osint-backup.py, R196). No model
     # turn, at most six minutes of uploads, and a listing when nothing is new.
@@ -197,6 +221,27 @@ def tick() -> tuple[str, bool]:
     _, gates = run("scripts/corpus-status.py", "--gates")
     gates = " · ".join(l.strip() for l in gates.splitlines() if l.strip())
     return "nothing to do" + (f" · {gates}" if gates else "") + note, True
+
+
+def night_phase(now: dt.datetime) -> str:
+    """`links` before `SWEEP_AT` on tonight's evening, `sweep` from then until `OSINT_LAST`,
+    else `late`. The evening is the start date of the night `now` falls in."""
+    for day in (now.date(), now.date() - dt.timedelta(days=1)):
+        a, b = night(day)
+        if a <= now < b:
+            sweep = dt.datetime.combine(day, SWEEP_AT)
+            last = dt.datetime.combine(day + dt.timedelta(days=1), OSINT_LAST)
+            return "links" if now < sweep else "sweep" if now < last else "late"
+    return "late"
+
+
+def osint_trigger() -> str:
+    """OSINT's own trigger, one check: it opens the sweep cycle, stands down, or reopens it."""
+    p = subprocess.run([sys.executable, "scripts/poll-loop.py", "--now"], cwd=OSINT_ROOT,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    out = (p.stdout + p.stderr).strip()
+    return (out.splitlines()[-1].split("  ", 1)[-1] if out else f"exit {p.returncode}")[:160]
 
 
 def next_slot(now: dt.datetime, minutes: int) -> dt.datetime:

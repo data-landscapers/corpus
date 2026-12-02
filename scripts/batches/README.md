@@ -1,3 +1,3 @@
 # Batch files that open the Corpus sessions on this laptop
 
-`corpus-poll.bat` opens both polls: CORPUS-POLL (21:00–06:00) and OSINT-POLL, which opens OSINT's sweep cycle in `C:\OSINT` from 20:00 (Bill, 2026-12-02: OSINT runs here, on this account). `osint-poll.bat` opens OSINT-POLL alone.
+`corpus-poll.bat` opens CORPUS-POLL, the one poll: the dead-link hour from 20:00, OSINT's sweep cycle from 21:00, then CORPUS's cycle at OSINT's close (`scripts/poll-loop.py`).
