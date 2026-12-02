@@ -12,6 +12,8 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-12-02 15:48 · **BUILD** · 1h07m · polled; catalogue 48,287; 39 units, 116 sources, 21 moved, 31 minted, 20 status revised; 4c 112 arrivals, 124 facts, 3 moved; 124 paragraphs; studies relinked (hk 113); bulletin 107; budget 0 waiting; notes 95; message 209 — ok
+2026-12-02 14:41 · **NOTES** · unclocked · corpus-notes 95 closed: Tunisian tag merge in the change log; data-transfers study entry declined (routine build)
 2026-12-02 04:18 · **INDEX** · unclocked · research index: 663 added or changed, 0 removed, 13710 chunks, 14.5 min - ok
 2026-12-02 03:51 · **RENDER** · 29m · reports 208 rendered, home, countries, catalogue, finance, datasets, maturity; 1 edition pruned; deployed b09fed8 - ok
 2026-12-02 03:22 · **REBUILD** · 23m · datatransfers rule: ladder rungs 2-5 rewritten, 54 cells restaged, 2 moved (CAF, MLI 2 to 3); agreement 18/20; 54 searched, 78 staged; 67.7M tokens (shared window) - ok
