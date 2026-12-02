@@ -19,17 +19,15 @@ This repo holds the Phase 3 public site: design record, prototypes, and whatever
 
 **A change to a shared asset belongs upstream first.** Edit it in `data-landscapers/assets/shared/`, then copy down and update the marker. Editing the Corpus copy in place is how the two versions diverge.
 
-## The OSINT repo is read-only
+## `C:\OSINT` is CC's evidence store
 
-**A CORPUS session reads `C:\OSINT` and never writes to it, without exception.** OSINT's own sessions, opened in `C:\OSINT` under its `CLAUDE.md`, are its only writers *(Bill, 2026-12-02)*. No edits, no new files, no moves, no deletes, no git operations, no running of its procedure files anywhere else in the tree — including `log.md`, the review queues and every process file. **Writing is what the boundary forbids; reading is not restricted** *(Bill, 2026-09-25)* — the prohibition on writing has not narrowed, and never does.
+**There is one agent, and it is CC** *(Bill, 2026-12-02)*. OSINT is no longer a persona, a session or a second side: `C:\OSINT` is a folder holding the evidence (`raw/`, `wiki/`, `lookups/`, `budget-archive/`) and the processes that build it, and those processes — the sweep cycle first — are CC's own. It is the master, on this laptop and this Claude account, with no mirror and no mapped drives. CC writes there when a process calls for it, commits in that repository and pushes.
 
-**What is bounded is attention, not access** *(Bill, 2026-09-25)*. CC may read anything in `C:\OSINT` that serves a Corpus output — the evidence in `raw/`, `wiki/` and `lookups/`, the documents in `budget-archive/`, its `cycle-manifest.json` and its git metadata as a staleness clock. What it does not do is **watch OSINT**: Corpus once ran dedicated linters over OSINT's internal logs, parsed `ingested_log.md` forensically and carried incident histories of OSINT's defects in docstrings, and that time was wasted. So **no Corpus script reads OSINT's process material** — `logs/`, `reviews/`, `index/`, `new/`, `sweep/` or its process files — and `scripts/lint-interface.py` counts it, over the workroot junction list and every OSINT path a script builds; its exception list is empty and a stale exception fails. **An observation about OSINT that does not change a Corpus output is not logged, not noted and not mentioned** — the same test the note template applies. The rule is symmetrical: OSINT reads Corpus's data through the share and, read-only, at `C:\CORPUS`, and does not police Corpus's `logs/`, `documentation/` or runbooks.
+**One poll runs the night** (`scripts/poll-loop.py`): the dead-link hour from 20:00, `dead-links-apply.py` mending what it confirmed in `raw/`, the sweep cycle from 21:00 in its own tab, opened in `C:\OSINT` so its `CLAUDE.md` governs it, then `/cycle` at the sweep's manifest.
 
-**`C:\OSINT` is the master** *(Bill, 2026-12-02)*. OSINT moved onto this laptop and this Claude account: there is no mirror and no mapped drive, and **One poll runs the night** (`scripts/poll-loop.py`): the dead-link hour from 20:00, OSINT's sweep cycle from 21:00 in its own tab, then CORPUS's cycle at OSINT's close. CORPUS reads it in place, so a read during OSINT's night can meet a tree mid-write: CORPUS's cycle waits for the manifest, and a hand read should too.
+**A finding is fixed, not sent.** A change needed in `C:\OSINT` is made there by the run that finds it, or registered as a housekeeping job if it is too big for that run. No new note goes to `osint-notes.md` and no patch to `prepared/`: a note CC writes to itself is a delay. The notes still open there are drained by the sweep cycle until none remain.
 
-The shared drop point is **`C:\corpus-osint-xfer\`**, outside both repos. Corpus writes there and nowhere in `C:\OSINT` at all. (`scripts/status_lib.py` → `EXCHANGE` is the one path that has to agree, overridable by `CORPUS_OSINT_XFER`.)
-
-The reason is the direction of dependency. The site is a derived view of the wiki; a derived view that writes back to its source destroys the property that makes it derivable. OSINT is also the store of record, so a mistake there is a data loss, whereas a mistake in Corpus is a rebuild.
+**Two cautions survive the merge.** `C:\OSINT` is the store of record: a mistake there is a data loss, where a mistake in Corpus is a rebuild, so a destructive step there is confirmed first. And the sweep cycle writes there from 21:00 until its manifest, so a hand session leaves the tree alone and runs no git there in those hours.
 
 ## Be decisive
 
@@ -49,17 +47,13 @@ The reason is the direction of dependency. The site is a derived view of the wik
 
 **None of this touches the boundaries.** OSINT stays read-only, the metadata-only commitment on `outputs/` holds, and a destructive or outward-facing step still gets confirmed. Being decisive is not licence to widen what CC may touch.
 
-## CC sends commits to OSINT's repository; it never makes one on `master`
-
-**The folder is not the repository, and only the folder is forbidden** *(Bill, 2026-09-17, strategic review 4 R1)*. A CORPUS session never writes a byte to `C:\OSINT` — that rule is unchanged and absolute. What CC may do is prepare a change to OSINT's *repository* and hand it over: `scripts/osint-patch.py prepare` clones `C:\OSINT` into `C:\osint-work` (outside both repositories), CC edits the clone, and `cut` commits it and writes a `git format-patch` series to `prepared/job-NN/` on the share with the base commit named beside it. OSINT runs its own containment check, applies with `git am --keep-cr -3`, lints and commits. **`master` has one writer and it is OSINT**; a conflict means `master` wins and CC re-cuts.
-
-**A patch carries `scripts/`, `lookups/` and the three wiki index pages, and nothing else.** Not `raw/`: frontmatter changes travel as a script plus its input, because a patch is cut against a mirror that ingest rewrites nightly and across thousands of files a conflict is certain. Not wiki prose, which is where Phase B writes. Not OSINT's `logs/`, `reviews/` or process files, which CC does not read either. `scripts/lint-interface.py` holds the clone to that set and fails if `osint-patch.py`'s own allowed set is widened; `osint-patch.py` refuses to cut a straying series in the first place. The enforcing guard is OSINT's, on the side that can verify it.
-
 ## Pace
 
 **Bill sets the balance between stability and moving; build what he asks for when he asks** *(Bill, 2026-09-14)*. Corpus has no quota problem, and a live site has to answer feedback and feature requests quickly. Quota is watched on OSINT's side, where work other than sweeps goes through him.
 
 ## The exchange
+
+**Since 2026-12-02 the channel has one writer** — CC, and RESEARCH — because OSINT is a folder, not a side (*`C:\OSINT` is CC's evidence store*, above). What follows describes the share as it was built for two sides; housekeeping job 111 cuts it down to what one agent needs, and until then nothing in it overrides that section.
 
 **Everything CC produces goes in Corpus**, including anything about OSINT — except a document both sides work from, which lives in the share's `documentation/` *(Bill, 2026-09-23)*. If a change is needed *in* OSINT — a corrected path, a stale statement, a note for the queues — CC writes it as a numbered note in **`C:\corpus-osint-xfer\osint-notes.md`** and tells Bill; it does not make the change. OSINT's cycle works the note at the night's first act, or sooner when Bill asks OSINT to by hand, and OSINT moves it to the resolved file *(Bill, 2026-10-06)*.
 
