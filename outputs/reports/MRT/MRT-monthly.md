@@ -3,9 +3,9 @@ title: Mauritania — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: MRT
-ledger_rows: 18
+ledger_rows: 19
 not_held: 3
-record: 79bbe93a5b95
+record: 13e2bb3193ba
 ---
 
 # News, Nov – Dec 2026
@@ -83,8 +83,26 @@ GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, 
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital ministry budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لجنة المالية بالجمعية الوطنية تناقش ميزانية وزارة التحول الرقمي لسنة 2027](https://ami.mr/category/أنشطة-برلمانية/article/208604-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التحول-الرقمي-لسنة-2027)** — Agence Mauritanienne d'Information (AMI), 1 December 2026
+
+Draft 2027 allocation of 950,269,081 ouguiya for the digital transformation ministry, debated 2026-12-01.
+
+</div>
+
+</div>
 
 ### New investments
 
@@ -336,7 +354,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="bulletin-item" markdown="1">
 
-**[البنك المركزي الموريتاني يختتم هاكاثون التكنولوجيا المالية ويكرّم الفرق الفائزة](https://www.ami.mr/archives/273515)** — Agence mauritanienne d’information (AMI), 20 November 2026
+**[البنك المركزي الموريتاني يختتم هاكاثون التكنولوجيا المالية ويكرّم الفرق الفائزة](https://web.archive.org/web/20261120215413/https://www.ami.mr/archives/273515)** — Agence mauritanienne d’information (AMI), 20 November 2026
 
 The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 November 2026. About 100 entrants competed in an ideas track and a sandbox track. Six teams won, in digital credit, buy-now-pay-later and crowdfunding, with support from the PAFIID programme and GIZ.
 
