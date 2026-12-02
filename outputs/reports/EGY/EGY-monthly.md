@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: EGY
-ledger_rows: 59
+ledger_rows: 63
 not_held: 33
-record: 6ae672924e73
+record: 702e56eed178
 ---
 
 # News, Nov – Dec 2026
@@ -246,6 +246,50 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Cross-border personal data transfer regime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt's Personal Data Protection Regime vs. the GDPR: A Comparison](https://www.lw.com/en/practices/admin/upload/SiteAttachments/Egypts-Personal-Data-Protection-Regime-vs-the-GDPR-A-Comparison.pdf)** — Latham & Watkins, 1 November 2026
+
+49-page PDPL-GDPR gap analysis; transfer licences, whitelist not yet issued, SCC status unconfirmed, Nov 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt Data Protection Law: Full Compliance from Nov 2026](https://www.aoshearman.com/en/insights/ao-shearman-on-data/egypt-personal-data-protection-law-grace-period-ends-and-full-compliance-is-required)** — A&O Shearman, 18 November 2026
+
+PDPL fully enforceable 1 Nov 2026; licence, consent and PDPC white list for transfers; fines to EGP 5m.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection centre list of adequate transfer destinations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt's Personal Data Protection Regime vs. the GDPR: A Comparison](https://www.lw.com/en/practices/admin/upload/SiteAttachments/Egypts-Personal-Data-Protection-Regime-vs-the-GDPR-A-Comparison.pdf)** — Latham & Watkins, 1 November 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt Data Protection Law: Full Compliance from Nov 2026](https://www.aoshearman.com/en/insights/ao-shearman-on-data/egypt-personal-data-protection-law-grace-period-ends-and-full-compliance-is-required)** — A&O Shearman, 18 November 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Six-country digital trade accord</p>
 
 <div class="bulletin-item" markdown="1">
@@ -267,6 +311,20 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 **[مصر تشارك في إعداد استراتيجية إقليمية للذكاء الاصطناعي بدول الكوميسا](https://www.youm7.com/story/2026/11/30/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%8A%D8%B3%D8%A7/7637937)** — Youm7, 30 November 2026
 
 Egypt's communications ministry is taking part in a COMESA workshop in Nairobi from 2 to 4 December 2026. It considers a draft regional AI strategy, model policy guidelines and a model regulatory framework. The COMESA Secretariat runs it with the Kenyan government and StrateJAI. The World Bank funds it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Council of Arab Cybersecurity Ministers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصر تشارك في الدورة العادية الثالثة لمجلس وزراء الأمن السيبراني العرب - اليوم السابع](https://www.youm7.com/story/2026/12/2/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A/7640606)** — Youm7, 2 December 2026
+
+Doha, 26 Nov 2026; Arab cyber governance and strategy guides adopted; Egypt proposes joint exercises.
 
 </div>
 
@@ -1083,6 +1141,20 @@ The two ministries opened a hackathon on 25 November 2026. Startups have three w
 **[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection officer capacity-building programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الاتصالات: تدريب كوادر متخصصة لدعم تطبيق قانون حماية البيانات الشخصية - اليوم السابع](https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7639168)** — Youm7, 1 December 2026
+
+PDPC's second DPO training cohort, 29-30 Nov 2026; GIZ-backed; Law 151 of 2020 compliance.
 
 </div>
 
