@@ -220,6 +220,7 @@ DJI,Stratégie Nationale de Cybersécurité (SNC) 2024-2030,Stratégie Nationale
 DJI,CERT,DJI,response,,ANSIE,,2025-01-14-dji-travaux-de-la-2ieme-seance-du-mardi-14-janvier-2025
 DJI,ANC,Autorite Nationale de Cybersecurite (ANC),other,,Government of Djibouti,,2026-11-09-djibouti-anc-cybersecurity-campaign-assembly
 DJI,ANC,National Cybersecurity Authority (ANC),response,,Government of Djibouti,,2026-01-01-dji-djibouti-global-hub
+DJI,Agence nationale de cyber securite,Agence nationale de cyber securite,other,,,,2026-10-29-dji-lutte-contre-la-cybercriminalite-quatre-affaires-elucidees-par-la-sect
 DZA,MPT-CERT,"MPT-CERT (Sectoral Center for Vigilance, Detection and Response to Cyber Incidents)",other,,Ministry of Posts and Telecommunications,,2026-06-15-mpt-cert-cyber-incident-response--techafricanews
 DZA,MPT-CERT,"MPT-CERT (sectoral centre for vigilance, alert and response to IT incidents)",other,,Ministry of Posts and Telecommunications,,2026-06-15-mpt-cert-cyber-incident-response-centre-echorouk
 DZA,Information Systems Security Agency,Information Systems Security Agency,response,,Ministry of National Defence,,2026-03-05-national-cybersecurity-strategy-2025-2029--wearetech
@@ -234,6 +235,7 @@ DZA,Agence de la securite des systemes d'information (ASSI),ASSI,response,,,,202
 DZA,ASSI,Agence de la sécurité des systèmes d'information,response,,Ministry of National Defence,,2026-03-03-dza-mdn-le-contenu-de-la-strategie-nationale-de-la-securite-des-systemes-d
 DZA,CNOSSI,Centre National Opérationnel de Sécurité des Systèmes d'Information,response,,,,2024-07-29-dza-apres-la-panne-informatique-mondiale-les-recommandations-de-care
 DZA,ONPPE cyber-vigilance cell,Algeria,other,,Organe national de protection et de promotion de l'enfance,,2026-11-19-dza-radioalgerie-onppe-cellule-vigilance-cybernetique
+DZA,Agence de securite des systemes d'information,Agency for Information Systems Security,other,,Ministry of National Defence,,2025-06-30-dza-cybersecurity-bill-before-government
 EGY,EG-CERT (Egyptian Computer Emergency Readiness Team),Egypt,response,,NTRA,,2024-09-18-tra-egypt-tier1-itu-cybersecurity-index
 EGY,National Cybersecurity Strategy 2023-2027,Egypt,response,,,,2024-09-18-tra-egypt-tier1-itu-cybersecurity-index
 EGY,Supreme Cybersecurity Council,Egypt,response,,Egypt,,2026-09-27-egy-technotime-cybersecurity-digital-sovereignty-arab-security-conference
@@ -349,6 +351,8 @@ GHA,Cyber Security Authority,Cyber Security Authority,response,,Government of Gh
 GHA,Cyber Security Authority,Cyber Security Authority,response,,Government of Ghana,,2026-11-29-recent-cyber-attacks-and-service-disruptions-measures-to-safeguard-the
 GHA,Cyber Security Authority (CSA),Ghana,response,,,,2026-11-24-gha-csa-warns-of-up-to-25-years-after-two-sextortion-arrests-in-accra
 GHA,Cyber Security Authority (CSA),Ghana,other,,,,2026-01-24-gha-csa-to-enforce-strict-licensing-of-cybersecurity-providers-from-januar
+GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,Government of Ghana,,2026-12-02-gha-cyberattacks-keep-ghanas-payment-channels-partly-offline
+GHA,Cyber Security Authority,Cyber Security Authority,response,"short code 292, WhatsApp 0501603111",Government of Ghana,,2026-12-01-gha-operation-unified-shield-banking-cyber-response
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -830,6 +834,7 @@ ZMB,Zambia Cyber Incident Response Team,Zambia,response,,Zambia Cyber Security A
 ZMB,Sectoral cyber incident response teams,Zambia,other,,"sector institutions, overseen by the Agency",sector,2025-04-15-zambia-cyber-security-act-no-3-of-2025
 ZMB,Zambia Cyber Security Agency,ZCSA,response,,Government of Zambia,,2026-05-08-zmb-zambia24-zcsa-ai-content-advisory
 ZMB,Cyber Security Agency,Zambia Cyber Security Agency,response,,Office of the President,,2025-07-02-zmb-gni-statement-on-zambia-s-new-cyber-laws-a-blow-to-freedom-of-expressi
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency,response,,government,,2025-10-07-zmb-zambia-new-laws-to-strengthen-cybersecurity-and-cybercrime-capacities
 ZWE,National CIRT (ITU project 9ZIM17008),Zimbabwe national CIRT at POTRAZ,response,,POTRAZ,,2026-08-08-itu-project-9zim17008-zimbabwe-national-cirt-establishment
 ZWE,National Cybersecurity Authority of Zimbabwe (proposed),National Cybersecurity Authority,response,,Ministry of ICT,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
 ZWE,"National Cyber Incident Response Team (CIRT), to be operationalised within 12 months",National CIRT,response,,,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
