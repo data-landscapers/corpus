@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 6
-sources_cited: 293
+sources_cited: 294
 sections_written: 39
 not_established: 1
 acquire_lines: 50
@@ -154,7 +154,7 @@ The posts and telecommunications minister [presented the commercial launch of 5G
 
 DR Congo has [no government cloud platform and no policy governing where government data may be hosted (2025)](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Nothing has been published about its hosting arrangements (2025)](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [The minister presented the 2023 Digital Code as obliging each category of data to be stored and hosted in the country](https://7sur7.cd/2023/04/14/rdc-des-innovations-du-code-du-numerique). No implementing text saying which data or how has been found. In July 2022 the Council of Ministers [adopted in draft a decree under which national data centres are to host the data of all ministries, public services and bodies](https://acp.cd/economie/le-gouvernement-adopte-le-projet-de-decret-portant-gestion-des-data-center-nationaux-en-rdc/).
 
-The 2023 Digital Code [permits transfer abroad only where the receiving jurisdiction or organisation offers protection equal to or better than DR Congo's](https://www.dlapiperdataprotection.com/index.html?t=law&c=CD). [Its implementing decrees have not been issued](https://www.dlapiperdataprotection.com/index.html?t=law&c=CD).
+The 2023 Digital Code [permits transfer abroad only where the receiving jurisdiction or organisation offers protection equal to or better than DR Congo's](https://www.dlapiperdataprotection.com/index.html?t=law&c=CD). [Its implementing decrees have not been issued](https://www.dlapiperdataprotection.com/index.html?t=law&c=CD). [Under ARPTC's decision of 11 September 2025, each transfer abroad needs its own prior authorisation, valid for at most one year](https://www.africadataprotection.org/Guide_RDC_Protection_des_donnees_Africa_Data_Protection.pdf). [The regulator charges US$750 to examine a transfer application and US$750 to issue the authorisation](https://www.africadataprotection.org/Guide_RDC_Protection_des_donnees_Africa_Data_Protection.pdf).
 
 ### Energy
 <!-- infra.energy -->
