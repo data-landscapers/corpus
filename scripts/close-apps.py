@@ -10,11 +10,11 @@ is open.
   process's own ancestry. A session's transcript is on disk, so `/resume` brings it back.
 - **The Claude desktop app** (also `claude.exe`, from `WindowsApps`): ended outright, every
   process of it *(Bill, 2026-12-02)*.
-- **Obsidian**: asked to close, then ended after `GRACE` seconds. It saves as it types, so
-  ending it loses nothing.
-- **Excel and Word**: asked to close, as the window's close button would. **Never forced**:
-  a document with unsaved changes holds its window open on the save prompt, and ending the
-  process would discard the changes. One still open after `GRACE` is named in the line.
+- **Obsidian, Excel and Word**: asked to close, as the window's close button would, then
+  ended after `GRACE` seconds. Obsidian saves as it types. **Excel or Word still open then is
+  holding unsaved changes on its save prompt, and ending it discards them** *(Bill,
+  2026-12-02: force them too)*; the line names each one forced, and Office's AutoRecover may
+  hold a copy.
 
     python scripts/close-apps.py            # close them
     python scripts/close-apps.py --dry-run  # say what it would close; touch nothing
@@ -32,8 +32,8 @@ import time
 
 GRACE = 30
 FORCE = ["claude.exe", "claude-desktop"]     # ended outright
-POLITE_THEN_FORCE = ["Obsidian.exe"]          # asked, then ended
-POLITE_ONLY = ["EXCEL.EXE", "WINWORD.EXE"]   # asked; never ended
+POLITE_THEN_FORCE = ["Obsidian.exe", "EXCEL.EXE", "WINWORD.EXE"]   # asked, then ended
+OFFICE = ["EXCEL.EXE", "WINWORD.EXE"]   # forced only when holding unsaved work
 LABEL = {"claude.exe": "Claude Code", "claude-desktop": "Claude desktop", "Obsidian.exe": "Obsidian",
          "EXCEL.EXE": "Excel", "WINWORD.EXE": "Word"}
 
@@ -49,7 +49,7 @@ def processes() -> list[dict]:
              "| ConvertTo-Json -Compress")
     every = json.loads(out) if out else []
     every = every if isinstance(every, list) else [every]
-    wanted = {n.lower() for n in FORCE + POLITE_THEN_FORCE + POLITE_ONLY}
+    wanted = {n.lower() for n in FORCE + POLITE_THEN_FORCE}
     # This process's ancestry: never end the chain the poll itself runs under.
     parent = {p["ProcessId"]: p["ParentProcessId"] for p in every}
     mine, pid = set(), os.getpid()
@@ -106,19 +106,17 @@ def main() -> int:
 
     force = [pid for n in FORCE for pid in by.get(n, [])]
     end(force)
-    asked = [pid for n in POLITE_THEN_FORCE + POLITE_ONLY for pid in by.get(n, [])]
+    asked = [pid for n in POLITE_THEN_FORCE for pid in by.get(n, [])]
     ask(asked)
     if asked:
         time.sleep(GRACE)
-    end([pid for n in POLITE_THEN_FORCE for pid in alive(by.get(n, []))])
+    held = {n: alive(by.get(n, [])) for n in POLITE_THEN_FORCE}
+    end([pid for pids in held.values() for pid in pids])
 
-    left = {LABEL[n]: len(alive(by.get(n, []))) for n in POLITE_ONLY}
-    closed = [f"{LABEL[k]} ({len(v)})" for k, v in by.items()
-              if not (k in POLITE_ONLY and left.get(LABEL[k]))]
-    line = "close-apps: closed " + (", ".join(closed) if closed else "nothing")
-    held = [f"{name} ({n}, unsaved work?)" for name, n in left.items() if n]
-    if held:
-        line += " · left open: " + ", ".join(held)
+    line = "close-apps: closed " + ", ".join(f"{LABEL[k]} ({len(v)})" for k, v in by.items())
+    lost = [LABEL[n] for n in OFFICE if held.get(n)]
+    if lost:
+        line += " · forced with unsaved work: " + ", ".join(lost)
     print(line)
     return 0
 
