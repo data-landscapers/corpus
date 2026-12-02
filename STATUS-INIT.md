@@ -82,7 +82,7 @@ For a URL the catalogue does not hold:
 
 ## Writing
 
-- **Read the prose sheet, `C:\CORPUS\manage\documentation\prose-style.md`, last, just before drafting.** It sets the reader, the numbers, the paragraph rule, the words, the voice and the no-history rule.
+- **Read the prose sheet, `C:\CORPUS\documentation\prose-style.md`, last, just before drafting.** It sets the reader, the numbers, the paragraph rule, the words, the voice and the no-history rule.
 - **The first sentence is a dated, linked fact** (the sheet → *The paragraph*) — the best-evidenced fact, not the biggest. Never open with a definition, a restatement of the question or the oldest fact.
 - **Facts follow the indicators in the outline's order** (R150), never as sub-headings; `report-render.py` emits the closing absence line (R151).
 - **No apparatus**: no caveats, hedging, "sources indicate" or note that accounts differ.

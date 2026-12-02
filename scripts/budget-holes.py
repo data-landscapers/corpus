@@ -4,7 +4,7 @@ r"""budget-holes.py — check A of the budget data review: the holes a count can
     python scripts/budget-holes.py            # write logs/budget-holes.csv and print the tally
     python scripts/budget-holes.py GHA        # one country, printed and not written
 
-The plan is the share's `documentation/budget-data-review.md`. A hole is one of three kinds:
+The plan is `documentation/budget-data-review.md`. A hole is one of three kinds:
 a document not held, a document held and not read, and a line passed over inside a document
 that was read. **This finds the first two and never the third** — a file whose rows look
 complete says nothing here, which is why checks B, C and D exist.

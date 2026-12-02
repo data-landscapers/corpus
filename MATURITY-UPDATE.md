@@ -14,7 +14,7 @@ last_reviewed: 2026-11-15
 
 `study-update.py` → `HELD` is the switch, off since 2026-10-17 *(Bill)*.
 
-`scripts/study-update.py` is the mechanical half and its docstring holds the files and the rebuild's rules. A country is worked under the three briefs in `maturity/documentation/`: `drafter-brief.md` for a fact, `stager-brief.md` for a stage, `writer-brief.md` for the summaries, `paragraph-brief.md` for its lead, and the share's `documentation/prose-style.md` last.
+`scripts/study-update.py` is the mechanical half and its docstring holds the files and the rebuild's rules. A country is worked under the three briefs in `maturity/documentation/`: `drafter-brief.md` for a fact, `stager-brief.md` for a stage, `writer-brief.md` for the summaries, `paragraph-brief.md` for its lead, and `documentation/prose-style.md` last.
 
 **The facts are in news, not in large documents** *(Bill, 2026-10-17)*: instruments, stories older than the three-year window and a country's stories past 20 are closed unread.
 

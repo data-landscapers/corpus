@@ -21,7 +21,7 @@ status: in force; Corpus-owned
 
 ### Plain English
 
-**The prose sheet, `C:\CORPUS\manage\documentation\prose-style.md`, holds the plain-English rules** *(strategic review 7, R132)*: the reader, the three numbers, the paragraph rule, the words, the voice and the no-history rule. It binds the OSINT wiki's synthesis pages too (R147). Read it last before drafting. `documentation/AI-speak.md` lists more examples; worked examples from Corpus reports:
+**The prose sheet, `C:\CORPUS\documentation\prose-style.md`, holds the plain-English rules** *(strategic review 7, R132)*: the reader, the three numbers, the paragraph rule, the words, the voice and the no-history rule. It binds the OSINT wiki's synthesis pages too (R147). Read it last before drafting. `documentation/AI-speak.md` lists more examples; worked examples from Corpus reports:
 
 | Not this | This |
 |---|---|

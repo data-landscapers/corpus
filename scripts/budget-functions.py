@@ -5,7 +5,7 @@ r"""budget-functions.py — checks B and C of the budget data review.
     python scripts/budget-functions.py GHA      # one country, printed and not written
     python scripts/budget-functions.py --absent GHA procurement "FY2026: ... PBB 2026 MoF, table 1.6"
 
-The plan is the share's `documentation/budget-data-review.md`. Check A counts rows, and a
+The plan is `documentation/budget-data-review.md`. Check A counts rows, and a
 count cannot find a line passed over inside a document that was read: Ghana's statistics
 office was a cost centre of the finance ministry's vote and the file looked complete without
 it. These two checks ask a different question — **what should be there** — from two lists

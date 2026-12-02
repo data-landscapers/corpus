@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""lint-prose.py — the prose sheet's numbers and words, over every narrative block in `outputs/`.
 
-Strategic review 7, R133. The sheet is the share's `documentation/prose-style.md` (R132); this is
+Strategic review 7, R133. The sheet is `documentation/prose-style.md` (R132); this is
 the half of it a script can read. Whether a change names the position it changed from (R152) is
 read by a person, at the unit review, and has no check here.
 

@@ -14,9 +14,7 @@ that less the first reading in the same span, or the usage itself where the week
 A CORPUS row whose `source` is `estimate` is printed with `~`: tokens at the account's own ratio,
 for the days before readings were logged.
 
-CORPUS's readings are its own `logs/usage-log.csv` (`usage-log.py`). OSINT's come through the
-share, `documentation/usage-osint.csv`, which OSINT writes; no Corpus script reads OSINT's
-`logs/`. Fourteen days, newest first.
+CORPUS's readings are its own `logs/usage-log.csv` (`usage-log.py`). OSINT's are `C:/OSINT/logs/usage-log.csv`. Fourteen days, newest first.
 
 **Both 7d** is the one-account test *(Bill, 2026-11-30: can both sides run a normal week on one
 plan at about 80%?)*: what OSINT and CORPUS each used in the seven days to that morning's 09:00,
@@ -38,7 +36,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 CORPUS_LOG = os.path.join(ROOT, "logs", "usage-log.csv")
-OSINT_LOG = os.path.join(SHARE, "documentation", "usage-osint.csv")
+OSINT_LOG = r"C:\OSINT\logs\usage-log.csv"
 OUT = os.path.join(SHARE, "usage-budget.md")
 FIRST_DAY = {"OSINT": 6, "CORPUS": 4}   # weekday() of a week's day 1: Sunday, Friday
 DAYS = 14

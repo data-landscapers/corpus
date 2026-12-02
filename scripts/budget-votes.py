@@ -4,7 +4,7 @@ r"""budget-votes.py — check D of the budget data review: which votes have been
     python scripts/budget-votes.py            # check budgets/votes-read.csv and print the tally
     python scripts/budget-votes.py GHA        # one country, vote by vote
 
-The plan is the share's `documentation/budget-data-review.md`. `budgets/votes-read.csv` is a
+The plan is `documentation/budget-data-review.md`. `budgets/votes-read.csv` is a
 source file like the country files beside it: a sitting writes it and nothing regenerates
 it. One row per country, fiscal year and vote, every vote in the summary table of the
 document `source_slug` names, each marked

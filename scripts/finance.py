@@ -490,7 +490,7 @@ def absences_html(used: list[str], names: dict) -> str:
 
     A table with no line for a country's revenue service reads two ways: nobody looked, or
     somebody looked and it is not there. `logs/budget-functions.csv` holds which, and this
-    prints the second *(the share's `budget-data-review.md`, section 5)*. One row a country
+    prints the second *(`documentation/budget-data-review.md`, section 5)*. One row a country
     and date, for the countries the table above carries; a function not yet looked for is
     not listed, because nothing is known about it."""
     if not FUNCTIONS_LOG.exists():

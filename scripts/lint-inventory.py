@@ -33,7 +33,7 @@ from status_lib import EXCHANGE  # noqa: E402
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--csv", type=Path, default=Path(EXCHANGE) / "documentation" / "inventory-corpus.csv")
+    ap.add_argument("--csv", type=Path, default=Path(EXCHANGE) / "inventory" / "inventory-corpus.csv")
     args = ap.parse_args()
     try:
         rows = list(csv.DictReader(args.csv.open(encoding="utf-8")))
