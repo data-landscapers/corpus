@@ -165,6 +165,7 @@ LSO,Infolink,Lesotho,other,,EpiC Lesotho,,2026-06-19-epic-lesotho-digital-health
 LSO,DHIS2 Tracker,Lesotho,other,DHIS2,EpiC Lesotho,,2026-06-19-epic-lesotho-digital-health-data-analytics-consultancy
 LSO,national EMIS/DHIS2 platform,Lesotho,other,DHIS2,Ministry of Education,district,2026-05-14-lso-request-for-proposal-consultancy-for-capacity-building-for-emis-distri
 MAR,DHIS2,plateforme nationale DHIS2,hmis,DHIS2 (PostgreSQL database),Ministère de la Santé et de la Protection Sociale (MSPS),,2026-08-10-morocco-dhis2-health-data-audit
+MAR,SSDMAR,SSDMAR,other,,Ministry of Health and Social Protection,"national, regional",2025-11-21-mar-lancement-de-la-plateforme-nationale-du-systeme-de-surveillance-des-de
 MDG,DHIS2,Madagascar,hmis,DHIS2,Ministry of Public Health (DEPSI),,2025-10-07-mtomady-dhis2-interoperability
 MDG,mTOMADY,Madagascar,other,,mTOMADY,,2025-10-07-mtomady-dhis2-interoperability
 MDG,CommCare,Madagascar,other,CommCare,"Ministry of Public Health, with USAID ACCESS/MSH/Dimagi","community health volunteers, health centers, districts",2024-05-21-msh-mobile-app-health-delivery-rural-madagascar
@@ -240,6 +241,7 @@ SLE,DHIS2-based health management information system,Sierra Leone,hmis,DHIS2,,na
 SLE,DHIS2,Sierra Leone,hmis,DHIS2,Ministry of Health,"national, district, facility",2025-01-01-sle-analysis-report-2025-analysis-of-reproductive-maternal-newborn-child-a
 SLE,Electronic Medical Records (EMR) system,Sierra Leone,other,,Ministry of Health and Sanitation with Smart Systems Sierra Leone Limited,Connaught Hospital pilot,2023-10-11-sle-emr-system-to-improve-health-care-delivery-in-sierra-leone
 SLE,District Health Information System (DHIS2),Sierra Leone,hmis,DHIS2,,,2023-10-11-sle-emr-system-to-improve-health-care-delivery-in-sierra-leone
+SLE,PReSTrack,PReSTrack,other,mobile app,DSTI,,2024-07-03-sle-prestrack-will-revolutionize-maternal-health-in-sierra-leone-dr-austin
 SOM,DHIS2,Somalia,hmis,DHIS2,Federal Ministry of Health,national,2026-05-27-somalia-raad-bamni-ehr-dhis2-integration
 SOM,RAAD (BAMNI),Somalia,other,,Ministry of Health,"111 primary healthcare facilities, six states",2026-05-27-somalia-raad-bamni-ehr-dhis2-integration
 SOM,DHIS2,Somalia,hmis,DHIS2,Federal Ministry of Health,national,2026-04-14-somalia-caafimaad-plus-digitalized-data-system
