@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-02
 place: TZA
 ledger_rows: 35
 not_held: 4
-record: 17c47d5a6759
+record: 65c203bd6371
 ---
 
 # News, Nov – Dec 2026
@@ -82,9 +82,9 @@ Tanzania's Personal Data Protection Commission reports that by October 2026 more
 
 <div class="bulletin-item" markdown="1">
 
-**[Bunge Laridhia Azimio la Tanzania Kujiunga na Mkataba wa Usalama Angamtandao - Tanzania Leo](https://tanzanialeo.co.tz/bunge-laridhia-azimio-la-tanzania-kujiunga-na-mkataba-wa-usalama-angamtandao/)** — Tanzania Leo, 5 November 2026
+**[Bunge laridhia azimio la Tanzania kujiunga na Mkataba wa Usalama Angamtandao (Mkataba wa Malabo)](https://www.mawasiliano.go.tz/news/bunge-laridhia-azimio-la-tanzania-kujiunga-na-mkataba-wa-usalama-angamtandao-mkataba-wa-malabo)** — Wizara ya Mawasiliano na Teknolojia ya Habari, 5 November 2026
 
-Tanzania's Parliament passed a resolution for the country to accede to the African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention, 2014), reported on 5 November 2026. ICT minister Angellah Kairuki tabled it, with the backing of the Standing Committee on Infrastructure. The report does not give the sitting date.
+Parliament approves accession to AU Malabo Convention; tabled by ICT minister Kairuki; ministry's own release.
 
 </div>
 
