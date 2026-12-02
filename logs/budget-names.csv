@@ -209,6 +209,7 @@ CIV,hosting,E-government agency,ict-ministry-egov,Portail du gouvernement (paren
 CIV,hosting,Communications regulator,communications-regulator,Autorité de régulation des télécommunications/TIC (ARTCI),line,civ-2024-334-90098090247
 CIV,hosting,Audit office,,Cour des comptes,no line,
 CIV,hosting,Anti-corruption commission,,Haute autorité pour la bonne gouvernance (HABG),no line,
+CIV,deal-recipient,Private Sector,,NuRAN Wireless,no line,
 CIV,deal-recipient,Multilateral,,"CIV; UNDP (extending agency, transaction receiver)",no line,
 CIV,deal-recipient,Public Sector,,Agence Nationale de la Statistique (ANSTAT),line,civ-2024-325-90033000003
 CIV,deal-recipient,Public Sector,,Republic of Cote d'Ivoire,no line,
@@ -301,6 +302,7 @@ COD,deal-recipient,Private Sector,,Eastcastle Infrastructure DRC SARLU,no line,
 COD,deal-recipient,Public Sector,,Democratic Republic of the Congo,no line,
 COD,deal-recipient,Public Sector,,Government of Democratic Republic of the Congo,no line,
 COD,deal-recipient,Public Sector,,"DRC Ministry of Posts, Telecommunications and Digital Affairs",no line,
+COD,deal-recipient,Public Sector,,Banque Centrale du Congo,no line,
 COD,deal-recipient,Private Sector,,Axian Telecom Holding and Management plc,no line,
 COD,deal-recipient,Public Sector,,Government of DR Congo,no line,
 COD,deal-recipient,Public Sector,,Democratic Republic of Congo,no line,
@@ -476,6 +478,7 @@ EGY,hosting,Cybersecurity agency / National CERT,cybersecurity,Egypt CERT,no lin
 EGY,hosting,Communications regulator,communications-regulator,National Telecom Regulatory Authority,no line,
 EGY,hosting,Audit office,,Accountability State Authority,no line,
 EGY,hosting,Anti-corruption commission,,Administrative Control Authority,no line,
+EGY,deal-recipient,Private Sector,,GPX Egypt,no line,
 EGY,deal-recipient,Multi-stakeholder,,"EGY; Ministry Of Communication In; United Nations Development Programme, named as transaction receiver",no line,
 EGY,deal-recipient,Multi-stakeholder,,"EGY; IT Industry Devel. Agency; United Nations Development Programme, named as transaction receiver",no line,
 EGY,deal-recipient,Private Sector,,Startups in artificial intelligence and advanced technologies,no line,
@@ -653,9 +656,8 @@ GIN,deal-recipient,Multilateral,,UNFPA Guinea,no line,
 GIN,deal-recipient,Public Sector,,ANAFIC,no line,
 GIN,deal-recipient,Public Sector,,Agence Nationale de la Météorologie,no line,
 GIN,deal-recipient,Public Sector,,Government of Guinea / Ministry of Plan and International Cooperation,no line,
+GIN,deal-recipient,Private Sector,,Guinéenne de Fibre Optique,no line,
 GIN,deal-recipient,Private Sector,,"Guinea (GIN); recipient organisation not named, recipient unspecified",no line,
-GIN,deal-recipient,Private Sector,,Orange Finances Mobiles Guinee SA,no line,
-GIN,deal-recipient,Private Sector,,Orange Guinee SA,no line,
 GMB,hosting,Presidency,,Office of the President,no line,
 GMB,hosting,Parliament,,National Assembly of The Gambia,no line,
 GMB,hosting,Foreign Affairs,,Ministry of Foreign Affairs,no line,
@@ -791,10 +793,10 @@ KEN,deal-recipient,Private Sector,,IHS Kenya Ltd (IHS Towers subsidiary),no line
 KEN,deal-recipient,Public Sector,,Government of Kenya,no line,
 LBR,hosting,Presidency,,Executive Mansion,no line,
 LBR,hosting,Parliament,,Liberian Senate,no line,
-LBR,hosting,Foreign Affairs,,Ministry of Foreign Affairs,no line,
+LBR,hosting,Foreign Affairs,,Ministry of Foreign Affairs,line,lbr-2027-111-030459
 LBR,hosting,Defence,,Ministry of National Defense,no line,
 LBR,hosting,Police,,Liberia National Police,no line,
-LBR,hosting,Justice,,Ministry of Justice,no line,
+LBR,hosting,Justice,,Ministry of Justice,line,lbr-2027-202-030485
 LBR,hosting,Treasury / Finance,treasury-fmis,Ministry of Finance and Development Planning,line,lbr-2024-130-0500-221621
 LBR,hosting,Revenue Service,revenue-systems,Liberia Revenue Authority,line,lbr-2024-140-0830
 LBR,hosting,Interior / Home Affairs,,Ministry of Internal Affairs,no line,
@@ -813,7 +815,7 @@ LBR,hosting,Ports authority,,National Port Authority,no line,
 LBR,hosting,E-government agency,ict-ministry-egov,Government of Liberia portal,no line,
 LBR,hosting,Communications regulator,communications-regulator,Liberia Telecommunications Authority,no line,
 LBR,hosting,Audit office,,General Auditing Commission,no line,
-LBR,hosting,Anti-corruption commission,,Liberia Anti-Corruption Commission,no line,
+LBR,hosting,Anti-corruption commission,,Liberia Anti-Corruption Commission,line,lbr-2027-123-030480
 LBR,deal-recipient,Public Sector,,Republic of Liberia,no line,
 LBR,deal-recipient,Public Sector,,Liberia Agriculture Commodity Regulatory Authority,no line,
 LBR,deal-recipient,Public Sector,,Government of Liberia / Ministry of Health,line,lbr-2024-310-0500
@@ -1680,6 +1682,7 @@ ZAF,hosting,Communications regulator,communications-regulator,ICASA,line,zaf-202
 ZAF,hosting,Audit office,,Auditor-General of South Africa,no line,
 ZAF,hosting,Anti-corruption commission,,Special Investigating Unit,line,zaf-2024-25-5-special-investigating-unit
 ZAF,hosting,Anti-corruption commission,,Public Protector,no line,
+ZAF,deal-recipient,Public Sector,,South Africa (Department of Communications and Digital Technologies request; AIISA hubs),no line,
 ZAF,deal-recipient,Private Sector,,Vodacom Mpumalanga region network,no line,
 ZAF,deal-recipient,Private Sector,,Vodacom KwaZulu-Natal region network,no line,
 ZAF,deal-recipient,Research,,"ZAF; University of the Witwatersrand, Johannesburg (transaction receiver)",no line,

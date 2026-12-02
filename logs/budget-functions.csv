@@ -252,11 +252,11 @@ GAB,social-registry,absent,,,,Caisse Nationale de Sécurité Sociale,hand,"FY202
 GAB,population-register,absent,,,,,hand,"FY2024 to FY2026: the finance law prints each mission's programmes by titre, about 150 programmes in 44 missions and 12 special accounts, and nothing finer; all were read on 2026-09-24. No programme names a population register.",2026-10-02
 GAB,data-exchange,absent,,,,,hand,"FY2024 to FY2026: the finance law prints each mission's programmes by titre, about 150 programmes in 44 missions and 12 special accounts, and nothing finer; all were read on 2026-09-24. No programme names interoperability or data exchange.",2026-10-02
 GHA,statistics,found,whole,56,gha-2024-010-01003-statistical-service,Ghana Statistical Service,rows,,
-GHA,civil-registration-id,found,whole,15,gha-2024-001-ow-nia,National Identification Authority,rows,,
-GHA,communications-regulator,found,partial,3,gha-2024-026-0268002,National Communications Authority,rows,,
-GHA,ict-ministry-egov,found,whole,29,gha-2024-026-02604,National Information Technology Agency,rows,,
-GHA,cybersecurity,found,whole,4,gha-2024-026-02604,Cyber Security Authority,rows,,
-GHA,data-protection,found,whole,3,gha-2024-026-02659,Data Protection Commission,rows,,
+GHA,civil-registration-id,found,whole,18,gha-2024-001-ow-nia,National Identification Authority,rows,,
+GHA,communications-regulator,found,partial,4,gha-2024-026-0268002,National Communications Authority,rows,,
+GHA,ict-ministry-egov,found,whole,36,gha-2024-026-02604,National Information Technology Agency,rows,,
+GHA,cybersecurity,found,whole,5,gha-2024-026-02604,Cyber Security Authority,rows,,
+GHA,data-protection,found,whole,4,gha-2024-026-02659,Data Protection Commission,rows,,
 GHA,revenue-systems,absent,,,,Ghana Revenue Authority,hand,"FY2026: the Ghana Revenue Authority is cost centre 01050 of the finance vote, one office, with no systems line. PBB 2026 Ministry of Finance, summary by cost centre (table 1.6).",2026-10-02
 GHA,treasury-fmis,found,partial,1,gha-2026-010-0100207,Ministry of Finance,hand,"FY2024 to FY2026: cost centre 0100207 ICTM of the Controller and Accountant-General's Department, in the finance ministry's PBB volume, is the directorate that runs the government's financial management system; held at partial",2026-10-02
 GHA,procurement,absent,,,,Public Procurement Authority; Ghana Electronic Procurement System,hand,"FY2026: the Public Procurement Authority is cost centre 01004 of the finance vote, one administration office, with no line for the e-procurement system. PBB 2026 Ministry of Finance, summary by cost centre (table 1.6).",2026-10-02
@@ -335,14 +335,14 @@ KEN,land-registry,found,whole,6,ken-2024-1112-0121010,Ministry of Lands (Ardhisa
 KEN,social-registry,absent,,,,National Social Security Fund; State Department for Social Protection,hand,keyword scan of the programme budgets and development estimates for 2024/25 to 2026/27: the Enhanced Single Registry appears as an output of the social protection department's programme text in 2025/26 and no sub-programme or project head is named for it,2026-10-02
 KEN,population-register,found,whole,3,ken-2024-1024-0605010,,rows,,
 KEN,data-exchange,absent,,,,,hand,"keyword scan of the programme budgets and development estimates for 2024/25 to 2026/27: interoperability appears once, as an indicator; no line funds a data exchange",2026-10-02
-LBR,statistics,found,whole,3,lbr-2024-114-0400,Liberia Institute of Statistics and Geo-Information Services,rows,,
-LBR,civil-registration-id,found,whole,3,lbr-2024-142-0100,National Identification Registry,rows,,
+LBR,statistics,found,whole,4,lbr-2024-114-0400,Liberia Institute of Statistics and Geo-Information Services,rows,,
+LBR,civil-registration-id,found,whole,5,lbr-2024-142-0100,National Identification Registry,rows,,
 LBR,communications-regulator,absent,,,,Liberia Telecommunications Authority,hand,"FY2024 to FY2026: each budget book prints every spending entity (112, 117 and 120 chapters) to department, project and object line, and was read whole on 2026-09-24. The telecommunications authority is not a spending entity in any book; it is funded from its own fees.",2026-10-02
 LBR,ict-ministry-egov,found,whole,1,lbr-2025-301-0238-national-digital-transformation-project,Government of Liberia portal,rows,,
 LBR,cybersecurity,found,whole,1,lbr-2024-404-0983,,rows,,
-LBR,data-protection,found,whole,1,lbr-2026-404-40401-263720,,rows,,
+LBR,data-protection,found,whole,2,lbr-2026-404-40401-263720,,rows,,
 LBR,revenue-systems,found,whole,1,lbr-2026-140-083000,Liberia Revenue Authority,hand,FY2024 to FY2026: the revenue authority's project to digitise revenue transaction systems across government.,2026-10-02
-LBR,treasury-fmis,found,whole,9,lbr-2024-130-0500-221621,Ministry of Finance and Development Planning,rows,,
+LBR,treasury-fmis,found,whole,12,lbr-2024-130-0500-221621,Ministry of Finance and Development Planning,rows,,
 LBR,procurement,absent,,,,Public Procurement and Concessions Commission,hand,"FY2024 to FY2026: each budget book prints every spending entity (112, 117 and 120 chapters) to department, project and object line, and was read whole on 2026-09-24. The procurement and concessions commission is chapter 118 (1,671,957 in FY2026), a body with no e-procurement line.",2026-10-02
 LBR,electoral-register,absent,,,,National Elections Commission,hand,"FY2024 to FY2026: each budget book prints every spending entity (112, 117 and 120 chapters) to department, project and object line, and was read whole on 2026-09-24. The elections commission is chapter 113 (4,538,450 in FY2026) and prints no voter-register line.",2026-10-02
 LBR,land-registry,found,unclear,1,lbr-2026-129-024100,Liberia Land Authority,rows,,
