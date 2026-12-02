@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: MLI
-ledger_rows: 19
+ledger_rows: 20
 not_held: 1
-record: 87bb19651c53
+record: dc821bcc101c
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 87bb19651c53
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -357,6 +359,28 @@ Summarised under [Registries](#registries).
 **[DIGITALISATION DE L’ETAT CIVIL : La commune IV en tête du peloton avec 60 à 200 actes de naissance par jour](https://gouvernement.ml/digitalisation-de-letat-civil-la-commune-iv-en-tete-du-peloton-avec-60-a-200-actes-de-naissance-par-jour/)** — Information Gouvernementale du Mali, 25 November 2026
 
 Bamako's Commune IV received UNDP-backed equipment for digitising civil registration on 24 November 2026. The territorial administration ministry expects daily output of birth certificates to rise from about 60 to about 200. The same equipment, with solar power, was also installed in Commune V.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile data basket cost as a share of income</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : 98,3 millions $ pour connecter une population freinée par le coût d’Internet](https://www.agenceecofin.com/actualites-numerique/3011-143900-mali-98-3-millions-pour-connecter-une-population-freinee-par-le-cout-d-internet)** — Agence Ecofin, 30 November 2026
+
+FCFA 58.75bn 2027 budget set against 9.38% GNI data-basket cost (2025) and 32% 2026 cut.
 
 </div>
 
