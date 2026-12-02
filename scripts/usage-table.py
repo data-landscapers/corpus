@@ -7,7 +7,7 @@ r"""usage-table.py — OSINT's and CORPUS's weekly plan usage against budget, on
 **Usage** is a side's weekly plan usage, as `/usage` shows it. **Budget** is where it should be
 by the morning: 14 points for each day of the side's week. CORPUS's week runs Friday to
 Thursday (Friday 14 … Thursday 98; the status line's rule, Bill 2026-10-26); OSINT's runs
-Sunday to Saturday (the share's `osint-daily-usage-targets.md`). Each side is on its own account.
+Sunday to Saturday. Each side is on its own account.
 
 A day's **usage** is the side's last reading from 12:00 the day before to 09:00 UTC; its **night** is
 that less the first reading in the same span, or the usage itself where the week reset between.
