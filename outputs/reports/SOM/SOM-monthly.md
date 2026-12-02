@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: SOM
-ledger_rows: 15
+ledger_rows: 17
 not_held: 1
-record: 8bcc67c71321
+record: eb9cf1cf6cea
 ---
 
 # News, Nov – Dec 2026
@@ -153,12 +153,30 @@ Somalia's upper house approved the national cybersecurity bill on 28 November 20
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SoDMA anticipatory action digital platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
+
+SoDMA platform to collect, share and track drought and flood preparedness data across agencies.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -306,6 +324,8 @@ Tabaarak ICT Solutions and the Somali National Artificial Intelligence Centre si
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### Open data
@@ -319,6 +339,22 @@ Tabaarak ICT Solutions and the Somali National Artificial Intelligence Centre si
 **[Ministry of Finance | Federal Government of Somalia](https://mof.gov.so/)** — Ministry of Finance, Federal Government of Somalia, 10 November 2026
 
 The Federal Government of Somalia's Ministry of Finance website, captured on 12 November 2026, carries a transparency portal of budget, debt, procurement and audit publications. Its Open Budget Initiative section promises open data and machine-readable releases. A fiscal dashboard puts the public debt stock at US$1.48bn in Q2 2026, figures the ministry says are still being checked.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somalia Multi-Hazard Early Warning System and National Situation Room</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
