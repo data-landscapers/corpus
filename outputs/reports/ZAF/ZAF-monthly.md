@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: ZAF
-ledger_rows: 69
-not_held: 17
-record: 31c0e3f448f4
+ledger_rows: 75
+not_held: 15
+record: 33777a93bbdf
 ---
 
 # News, Nov – Dec 2026
@@ -25,6 +25,8 @@ record: 31c0e3f448f4
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
 
@@ -38,6 +40,8 @@ record: 31c0e3f448f4
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -116,6 +120,20 @@ South Africa's Information Regulator told ITWeb on 19 November 2026 that it is s
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Appointment of Information Regulator chair and two members</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media Statement: Justice Committee Recommends Three Candidates for Appointment to Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-justice-committee-recommends-three-candidates-appointment-information-regulator)** — Parliament of South Africa, 1 December 2026
+
+Stroom proposed as Information Regulator chair; Hlongwa and Lefothane as members; 46 applications.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -157,6 +175,30 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-in-finance regulatory framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discussion Paper: Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf)** — South African Reserve Bank; Financial Sector Conduct Authority; Prudential Authority, 1 December 2026
+
+Eleven AI governance considerations for SA finance; three-tier risk classification; comments due 26 February 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release)** — South African Reserve Bank, 1 December 2026
+
+FSCA, PA and SARB consult on AI governance; comment due 26 February 2027.
 
 </div>
 
@@ -219,6 +261,20 @@ South African fintech Yoco secured a US$100 million credit facility from Victory
 **[Southern Africa Bilateral - Building Sustainable AI Innovation Hubs](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-400199-413)** — UK FCDO, 11 November 2026
 
 The UK Foreign, Commonwealth and Development Office reports in its IATI file a commitment of GBP 150,000 for South Africa. The grant sustains the AI Institute of South Africa and its four university AI hubs, at the request of the Department of Communications and Digital Technologies. It covers 2026 to 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EIB loan and EU grant for Vodafone network expansion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+EUR 350m EIB loan plus EUR 83m EU grant; about 5,500 sites and 463,000 fibre homes across five countries.
 
 </div>
 
@@ -746,6 +802,14 @@ Home Affairs Minister Leon Schreiber announced on 18 November 2026 in Cape Town 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Home Affairs expands Smart ID and passport services to 868 bank branches](https://iol.co.za/news/south-africa/2026-12-01-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches/)** — IOL, 1 December 2026
+
+868 bank branches live; 1.19m Smart ID applications to 27 Nov 2026; Vodacom and MTN eyed from 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -964,6 +1028,28 @@ President Ramaphosa said on 28 November 2026 that South Africa's planned AI fund
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prudential Authority AI and cloud supervision standards</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Discussion Paper: Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf)** — South African Reserve Bank; Financial Sector Conduct Authority; Prudential Authority, 1 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release)** — South African Reserve Bank, 1 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1172,6 +1258,20 @@ Google Play, Unity and GameUp Academy opened a free five-month game development 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei and labour department AI training MOU</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huawei SA, labour dept sign AI skills deal](https://www.itweb.co.za/article/huawei-sa-labour-dept-sign-ai-skills-deal/JN1gPvOARKVMjL6m)** — ITWeb South Africa, 1 December 2026
+
+Two-year Huawei-Labour MOU: AI training for senior civil servants and the public.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -1197,6 +1297,28 @@ The National R&D Survey for 2024/25 puts South Africa's ICT research spending at
 **[Minister Blade Nzimande: South Africa and the AI opportunity conference](https://www.gov.za/news/speeches/minister-blade-nzimande-south-africa-and-ai-opportunity-conference-19-nov-2026)** — South African Government (Department of Science, Technology and Innovation), 19 November 2026
 
 South Africa's science minister Blade Nzimande tied the country's AI work to the Science, Technology and Innovation Decadal Plan 2022–2032. His closing remarks were posted on 19 November 2026. He named a research programme on sovereign compute and the Centre for Artificial Intelligence Research. He said projects and partnerships should follow within 90 days.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parliament e-petitions system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public gets direct online route to Parliament](https://www.itweb.co.za/article/public-gets-direct-online-route-to-parliament/WnxpEv4Ywke7V8XL)** — ITWeb South Africa, 1 December 2026
+
+Parliament's e-Petitions portal launched 30 Nov 2026; public petitions lodged directly online.
 
 </div>
 
