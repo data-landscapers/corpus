@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: CIV
-ledger_rows: 35
+ledger_rows: 38
 not_held: 9
-record: 1aa508f2f57c
+record: 413bf2048d02
 ---
 
 # News, Nov – Dec 2026
@@ -202,6 +202,8 @@ Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -264,6 +266,30 @@ Côte d'Ivoire and the EBRD signed a digital-cooperation memorandum in Abidjan o
 
 </div>
 
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRIGREEN facility for NuRAN rural site energy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRIGREEN Debt Impact Fund — NuRAN Wireless Côte d'Ivoire rural site energy facility, 2026](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — AFRIGREEN Debt Impact Fund, 27 November 2026
+
+Up to EUR 10m senior secured loan to NuRAN Wireless, approved 2026-11-27; signing targeted January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+NuRAN 4G pilots lift tower revenue up to 40%; EUR 10m energy debt approved.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -283,6 +309,20 @@ Côte d'Ivoire and the EBRD signed a digital-cooperation memorandum in Abidjan o
 **[Connectivité rurale : les satellites Leo et les réseaux mobiles envisagés pour connecter les zones reculées](https://www.linfodrome.com/economie/127576-connectivite-rurale-les-satellites-leo-et-les-reseaux-mobiles-envisages-pour-connecter-les-zones-reculees)** — Linfodrome, 13 November 2026
 
 Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agency ANSUT have begun a feasibility study on satellite solutions for localities that operators will not serve. The study covers how financing would be split between the state, satellite providers and operators, a panel at the Ivoire Tech Forum heard on 12 November 2026. The PNCR built about 578 radio sites in 2024-2025. They cover some 684 localities and about 900,000 people.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NuRAN Wireless rural sites for MTN</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
@@ -623,6 +663,20 @@ Cote d'Ivoire's digital-transition ministry trained the heads and boards of its 
 **[Digitalisation de l'Agriculture : Bruno Koné appelle à former des techniciens](https://www.fratmat.info/article/2645581/economie/digitalisation-de-lagriculture-bruno-kone-appelle-a-former-des-techniciens)** — Fraternite Matin, 1 November 2026
 
 Côte d'Ivoire opened a Digital Farmer School at the INP-HB technopole in Yamoussoukro on 31 October 2026. Agriculture Minister Bruno Nabagné Koné said the country has too few technicians trained in both farming and digital tools. He called for data on rainfall, vegetation, production, infrastructure and yields to be linked to guide decisions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital ministry youth-employment roadmap 2026-2030 (PJGouv)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PJGouv 2026–2030 : Numérique, transports, entrepreneuriat… Les grands chantiers de l’emploi des jeunes dévoilés](https://www.lemeridien.ci/pjgouv-2026-2030-numerique-transports-entrepreneuriat-les-grands-chantiers-de-lemploi-des-jeunes-devoiles/)** — Le Méridien, 1 December 2026
+
+Ivorian digital roadmap 2026-2030: 18 youth projects, 16 innovation centres, 4,000 jobs targeted.
 
 </div>
 
