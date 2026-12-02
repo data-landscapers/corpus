@@ -69,3 +69,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-21,SEN,dpi.exchange--interoperability-of-health-systems,fact,no evidence,2,SEN-002,Ecofin (Oct 2026): health ministry building a shared patient record across facilities; no evidence to 2
 2026-11-21,AGO,dpi.exchange--interoperability-of-health-systems,fact,2,2,AGO-002;AGO-001,Hospital directors reported no integrated system and no shared patient data (Dec 2025); links under way since Feb 2026 stand; stays 2
 2026-11-21,MLI,dpi.exchange--interoperability-of-health-systems,fact,3,3,MLI-005;MLI-003;MLI-002,"DHIS2-OSPSANTE automatic transfer restored Nov 2026; a second link into DHIS2, not one exchange of three; stays 3"
+2026-12-02,ZWE,dpi.exchange--interoperability-of-health-systems,fact,3,3,ZWE-004,"ICTworks of 1 Dec 2026 says the Global Fund-financed exchange links Impilo to DHIS2 and lab systems, but also that it is still being built; UNDP sought its architecture design in Nov 2026. Left at stage 3."

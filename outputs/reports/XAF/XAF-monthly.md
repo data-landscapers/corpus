@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: XAF
-ledger_rows: 86
+ledger_rows: 89
 not_held: 3
-record: a55b50c230b0
+record: 83c7ac615fc7
 ---
 
 # News, Nov – Dec 2026
@@ -568,6 +568,20 @@ This unsigned analysis says international bandwidth into Africa is growing fast 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African markets with low-earth-orbit satellite broadband live</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Starlink's expansion across 30 African countries sparks debate over digital sovereignty](https://www.aa.com.tr/en/africa/starlinks-expansion-across-30-african-countries-sparks-debate-over-digital-sovereignty/4145447)** — Anadolu Agency, 2 December 2026
+
+30 markets, 300,000 African subscribers by June 2026; licensing pushback in Senegal, South Africa and Namibia.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -855,6 +869,20 @@ AXIAN Digibank & Fintech has signed with Huawei for new core wallet platforms be
 **[PAPSS Opens Cross-Border Payment Network to Direct Fintech Participation](https://birrmetrics.com/papss-opens-cross-border-payment-network-to-direct-fintech-participation/)** — Birr Metrics, 26 November 2026
 
 Afreximbank's Haytham Elmaayergi announced at the PAPSS COWRY Summit in Addis Ababa on 26 November 2026 that PAPSS will admit eligible licensed fintechs as direct participants, subject to regulatory approval. The network covers 31 countries and 24 central banks. He reported transaction volumes up about 1,000% and values up 120% between comparable periods in 2025 and 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Project iQAS (Centre of Excellence for Inclusive Instant Payments)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[#141 - Seventy-One Billion Payments Later](https://frontierfintech.substack.com/p/141-seventy-one-billion-payments)** — Frontier Fintech, 30 November 2026
+
+Samora Kariuki on SIIPS 2026; NIP sole mature system, PesaLink held back by bank ownership; case for common standards.
 
 </div>
 
@@ -1189,6 +1217,20 @@ The iPRIS project opened its tenth cohort in Sweden on 9 November 2026, for regu
 **[Putting Human Rights at the Centre of Digital Public Infrastructure: Reflections from FIFAfrica 2026 – Collaboration on International ICT Policy for East and Southern Africa (CIPESA)](https://cipesa.org/2026/12/putting-human-rights-at-the-centre-of-digital-public-infrastructure-reflections-from-fifafrica-2026/)** — CIPESA, 1 December 2026
 
 The civil society organisation CIPESA reports discussion at the 2026 Forum on Internet Freedom in Africa on rights in digital public infrastructure. ICNL research found that many financing agreements give limited information on human rights, consultation and complaints mechanisms. CIPESA launched its State of Internet Freedom in Africa 2026 report, on this theme, at the close of the forum.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures (Sightsavers, Mastercard Foundation)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
 
 </div>
 

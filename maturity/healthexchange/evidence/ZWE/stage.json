@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "ZWE-004",
       "gaps": "No source found says three or more health systems exchange data; the national exchange is being built. No identifier linking records is reported.",
-      "note": "Impilo sends data to DHIS2 by FHIR from over 700 facilities (ZWE-004): two systems, 3. The exchange to join laboratories and logistics to Impilo is still being built (ZWE-001, ZWE-003), so not 4.",
-      "as_at": "2026-11-05"
+      "note": "Impilo sends data to DHIS2 by FHIR from over 700 facilities (ZWE-004): two systems, 3. The exchange to join laboratories and logistics to Impilo is still being built (ZWE-001, ZWE-003), so not 4. ICTworks of 1 December 2026 (ZWE-008) says the Global Fund-financed exchange links Impilo to DHIS2 and lab systems, but the same piece calls it still being built and UNDP sought its architecture design in November 2026 (ZWE-006), so not in service across three systems.",
+      "as_at": "2026-12-02"
     }
   ]
 }

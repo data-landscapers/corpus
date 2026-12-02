@@ -39,6 +39,8 @@ BWA,Health Information Exchange,Botswana,exchange,,Ministry of Health,,2026-03-0
 BWA,Centralised Electronic Medical Record,Botswana,other,,Ministry of Health,,2026-03-05-ministry-of-health-committee-of-supply-speech
 BWA,eLMIS,Botswana,other,,Central Medical Stores,,2026-03-05-ministry-of-health-committee-of-supply-speech
 BWA,HIE,health information exchange (HIE),exchange,,Ministry of Health,,2026-01-26-wb-bwa-heprr-information-systems-2026
+BWA,National Data Exchange Hub,Botswana,other,,Ministry of Communications and Innovation,,2026-11-28-botswana-plans-national-data-exchange-hub-as-it-readies-data-policy-for-ai-era
+BWA,National Data Exchange Hub,Botswana,other,,Ministry of Communications and Innovation,,2026-11-26-bwa-botswana-moves-to-establish-national-data-exchange-hub
 CAF,DHIS2 (SNIS national platform),Central African Republic,other,DHIS2,Ministry of Health and Population,"central, regional, district",2026-05-26-dhis2-community-snis-reconstruction-rca
 CAF,HISP EMR (e-SENI),Central African Republic,exchange,HISP EMR,Ministry of Health with HISP Rwanda and the Susan Buffett Foundation,"hospital, health centre, central",2026-03-18-hisprwanda-emr-digitizing-hospital-care-car
 CAF,DHIS2 (national health information systems),Central African Republic,other,DHIS2,Ministry of Health,national,2026-03-18-hisprwanda-emr-digitizing-hospital-care-car
@@ -94,6 +96,7 @@ DZA,cloud computing national (Centre national algérien des services numériques
 DZA,dossier électronique du patient,Algeria,other,,Ministry of Health,national,2025-10-18-dz-aps-dossier-electronique-patient
 DZA,dossier medical electronique (DME),Dossier medical electronique,other,,"Ministry of Health, built by its information-systems directorate",,2026-09-08-dza-elwatan-dme-deadline-15-november
 DZA,dossier medical electronique (DME),Dossier medical electronique,other,,"Ministry of Health, built by its information-systems directorate",,2026-07-26-dza-interlignes-dme-deploiement-69-wilayas
+DZA,Système national de veille et d'alerte pour l'approvisionnement en produits pharmaceutiques,Algeria,other,,High Commission for Digitalisation,,2025-01-26-dza-produits-pharmaceutiques-presentation-de-la-plateforme-du-systeme-nati
 EGY,Health information exchange (HIE),Egypt,exchange,,Ministry of Health and Population,,2026-09-30-egy-shorouknews-mohp-vodafone-health-information-exchange
 EGY,Egypt Smart Healthcare Platform,Egypt,exchange,MTS and Inspur discussed as partners,Ministry of Health and Population,,2026-09-14-egy-dailynews-unified-platform-patient-records
 EGY,"GAHAR digital institutional development (smart applications, unified information infrastructure)",Egypt,other,,General Authority for Healthcare Accreditation and Regulation,,2025-12-02-mcit-gahar-mou-digital-institutional-development
@@ -409,3 +412,6 @@ ZWE,DHIS2,Zimbabwe,other,DHIS2,,,2025-01-01-zwe-integration-and-interoperability
 ZWE,Impilo EHR to DHIS2 FHIR integration,Zimbabwe,exchange,FHIR; OpenHIE,,,2025-01-01-zwe-integration-and-interoperability-of-impilo-electronic-health-record-eh
 ZWE,Health Information Exchange (HIE),Zimbabwe,exchange,core platform with mediators and secure channels,,,2026-11-13-zwe-undp-hie-architecture-core-platform-rfp
 ZWE,Zimbabwe Health Information Exchange,Zimbabwe,exchange,,Ministry of Health and Child Care,,2025-08-30-zwe-impilo-deployed-to-1-200-public-health-centres
+ZWE,National Health Data Warehouse,Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-ingestion-fhir-integration-and-etl-
+ZWE,National Health Data Warehouse (NHDWH),Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics
+ZWE,Health information exchange,Zimbabwe,exchange,,Ministry of Health and Child Care,,2026-12-01-zwe-ictworks-zwe-health-records
