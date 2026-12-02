@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: NGA
-ledger_rows: 97
+ledger_rows: 100
 not_held: 8
-record: 9634419818e7
+record: 9976d6310fd4
 ---
 
 # News, Nov – Dec 2026
@@ -233,6 +233,22 @@ Nigeria's Data Protection Commission held its first practical audit training for
 **[2027: Experts accuse INEC of failing data transparency test](https://guardian.ng/politics/2027-experts-accuse-inec-of-failing-data-transparency-test/)** — The Guardian Nigeria, 16 November 2026
 
 The Digital Rights Lawyers Initiative said on 16 November 2026 that Nigeria's electoral commission has not disclosed how it handles voters' data. It has also not said who runs its BVAS and IReV platforms. The data protection commission listed INEC as compliant for one past year only. The initiative has gone to court.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Voter Privacy and Umpires' Transparency: An Assessment of The Electoral Bodies' Compliance With The Nigeria Data Protection Act (NDPA) 2023](https://thenigerialawyer.com/wp-content/uploads/2026/11/Voter-Privacy-and-Umpires-Olumide-Babalola-and-Solomon-Okedara-Edt.pdf)** — Digital Rights Lawyers Initiative (DRLI), 17 November 2026
+
+DRLI audit of INEC and 36 state electoral commissions against the NDPA: no SIEC privacy policy, no NDPC audit on record.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Voters’ data at risk as INEC, state electoral commissions fall short on privacy safeguards – Report | The ICIR- Latest News, Politics, Governance, Elections, Investigation, Factcheck, Covid-19](https://www.icirnigeria.org/voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on-privacy-safeguards-report/)** — ICIR, 2 December 2026
+
+DRLI assessment: none of 36 state electoral commissions publishes a privacy policy; no NDPC audit of INEC on record.
 
 </div>
 
@@ -568,6 +584,14 @@ Nigeria's active mobile subscriptions reached 200.3 million in September 2026, N
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year](https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/)** — TechCabal, 2 December 2026
+
+NCC: 60.08% in Oct 2026, up from 49.89% a year earlier; 202.96m active subscribers; MTN and Airtel hold 86.25%.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -623,6 +647,30 @@ Nigeria switched on two NUCAP connectivity towers at Ogheye and Oboghoro in Warr
 **[World Bank awards EY ₦315m contract for Nigeria’s $2bn Project BRIDGE fibre plan](https://businessamlive.com/world-bank-awards-ey-%E2%82%A6315m-contract-for-nigerias-2bn-project-bridge-fibre-plan/)** — BusinessAM Live, 19 November 2026
 
 The World Bank awarded EY Nigeria and Kennedia Consulting a six-month contract worth NGN 315.23 million, with notice issued on 30 September 2026. They will advise on the special purpose vehicle for Nigeria's planned 90,000-kilometre fibre backbone under Project BRIDGE. The consortium ranked first of four bidders, with a combined score of 85.02.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG targets December for 90,000km fibre rollout](https://punchng.com/fg-targets-december-for-90000km-fibre-rollout/)** — The Punch, 1 December 2026
+
+Katsina groundbreaking set for 2 Dec 2026; 3-5 year build, 35,000 km backbone to 125,000 km, state 25-49% stake.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria begins $1.6bn fibre rollout with Katsina groundbreaking](https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/)** — TechCabal, 2 December 2026
+
+Contractor builds first 3,000 km for BRIDGE OA; state stake 25-49%; 11 investors interested; 90,000 km by Sept 2030.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Shettima Launches $1.6bn Project BRIDGE to Deploy 90,000km Fibre Network Across Nigeria](https://thetrumpet.ng/shettima-launches-1-6bn-project-bridge-to-deploy-90000km-fibre-network-across-nigeria/)** — The Trumpet, 2 December 2026
+
+Katsina groundbreaking 2 Dec 2026; 3,187 km first phase due Sept 2027; USD 500m IDA credit; 20,000 direct jobs.
 
 </div>
 
@@ -1022,6 +1070,20 @@ AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UnionPay e-commerce acceptance through ChamsSwitch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UnionPay Partners Nigeria’s ChamsSwitch to Expand eCommerce Payments Acceptance](https://techafricanews.com/2026/12/02/unionpay-partners-nigerias-chamsswitch-to-expand-ecommerce-payments-acceptance/)** — Tech Africa News, 2 December 2026
+
+Nigerian banks and PSPs can accept UnionPay card payments online via ChamsSwitch processing; travel, trade, retail focus.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1165,6 +1227,20 @@ Nigeria's agriculture minister inaugurated a joint technical committee on digita
 **[2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch](https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/)** — ThisDay, 28 November 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PenCas pension contributor administration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PenCom Launches Digital Platform to Simplify Pension Transactions - Voice of Nigeria](https://von.gov.ng/pencom-launches-digital-platform-to-simplify-pension-transactions/)** — Voice of Nigeria, 2 December 2026
+
+PenCas merges RSA registration, transfers, data recapture and NIN resolution; self-service portal opens 7 Dec 2026.
 
 </div>
 
@@ -1436,6 +1512,14 @@ Nigeria's federal government recruited 50,000 young people in seven North-West s
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[FG mobilises 50,000 North-Central youths for digital skills, employment programme](https://guardian.ng/news/fg-mobilises-50000-north-central-youths-for-digital-skills-employment-programme/)** — Guardian Nigeria, 2 December 2026
+
+Orientation began 30 Nov 2026; 11-month hybrid training in six states and FCT, run by Tech4Dev, aimed at BPO jobs.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1587,6 +1671,20 @@ CITAD trained 51 women and girls in digital entrepreneurship in Jama'are, Bauchi
 **[African smartphone shipments plunge 40%](https://www.itweb.africa/article/african-smartphone-shipments-plunge-40/xA9POvNEnGVqo4J8)** — ITWeb Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Omdia reported that African smartphone shipments fell 40% year on year in the third quarter of 2026. They fell to 13.7 million units from 22.8 million. Omdia forecasts a 23% fall for 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures programme for young people with disabilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
 
 </div>
 
