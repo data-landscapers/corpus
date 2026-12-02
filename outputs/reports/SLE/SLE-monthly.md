@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: SLE
-ledger_rows: 20
+ledger_rows: 21
 not_held: 4
-record: 2583ad7539bd
+record: 9a3f30e57c0d
 ---
 
 # News, Nov – Dec 2026
@@ -437,6 +437,28 @@ Summarised under [Data Exchange](#data-exchange).
 **[Sierra Leone Seeks $18.2m to Improve National Data Systems](https://salonemessengers.com/sierra-leone-18-2m-national-data-systems/)** — Salone Messenger, 13 November 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2026 Population and Housing Census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone deploys over 70 census monitors as counting begins](https://frontlineafrica.tv/sierra-leone-deploys-70-census-monitors-counting-begins/)** — Frontline Africa, 1 December 2026
+
+Census night 1 Dec; enumeration 2-16 Dec; 25,000 tablets; APC and civil-society concerns on readiness.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNFPA and Stats SL Deploy Independent Census Observers](https://sierraleone.unfpa.org/en/news/unfpa-and-stats-sl-deploy-independent-census-observers)** — UNFPA Sierra Leone, 1 December 2026
+
+Over 70 independent monitors, 32 teams, 16 districts for first fully digital census; briefing 1 Dec 2026.
 
 </div>
 
