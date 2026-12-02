@@ -9,10 +9,10 @@
       "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNQ-004;GNQ-003",
+      "stage_sources": "GNQ-014;GNQ-004",
       "gaps": "No source dated in the last three years says a newspaper, broadcaster, party or group inside the country criticised a government policy in public.",
-      "note": "Access Now attributes the internet and phone blackout on Annobón, begun in July 2024 and still documented in October 2026, to the government: a cut in one province still in force inside the twelve months, so stage 1.",
-      "as_at": "2026-10-30"
+      "note": "The authorities blocked and throttled Facebook and TikTok from 2 September to 30 November 2026, and Access Now attributes the Annobon blackout since July 2024 to the government: cuts inside the twelve months, so stage 1.",
+      "as_at": "2026-12-02"
     }
   ]
 }

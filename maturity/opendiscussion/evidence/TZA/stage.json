@@ -9,10 +9,10 @@
       "penalty": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-022",
+      "stage_sources": "TZA-022;TZA-025",
       "gaps": "",
-      "note": "The EastAfrican reports state throttling around the 6 November 2026 sentencing of Tundu Lissu (TZA-022), a cut inside the twelve months, so 1 whatever else is held.",
-      "as_at": "2026-11-22"
+      "note": "The EastAfrican reports state throttling around the 6 November 2026 sentencing of Tundu Lissu, and that X was blocked nationwide from 20 May 2025 until the High Court ordered the block lifted in November 2026: cuts inside the twelve months, so stage 1 whatever else is held. The court's ruling that the block was unconstitutional is a bar on cuts, but it cannot raise a stage while a cut stands inside the twelve months.",
+      "as_at": "2026-12-02"
     }
   ]
 }

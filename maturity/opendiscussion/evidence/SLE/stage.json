@@ -6,13 +6,13 @@
       "stage": "2",
       "debate": "criticised",
       "connection": "",
-      "penalty": "",
+      "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-003",
-      "gaps": "No source says the country went the last twelve months with no one punished for what they said or published.",
-      "note": "The Sierra Leone Association of Journalists raised concerns over the regulator's withdrawal of two broadcasters' frequencies in July 2025, a yes to question 1. No source answers question 2, so stage 2.",
-      "as_at": "2026-11-12"
+      "stage_sources": "SLE-003;SLE-005;SLE-006",
+      "gaps": "A person was arrested, charged or jailed, or an outlet suspended or closed, for what was said or published, inside the last twelve months.",
+      "note": "The Sierra Leone Association of Journalists raised concerns over the regulator's withdrawal of two broadcasters' frequencies in July 2025, a yes to question 1. A rapper was tried over online posts in April 2026 and an activist arrested in January 2026, so question 2 is a no and the stage stays 2.",
+      "as_at": "2026-12-02"
     }
   ]
 }

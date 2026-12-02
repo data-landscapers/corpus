@@ -45,9 +45,10 @@ In November 2026 a media union and Amnesty Bénin criticised the digital code in
 
 ### Botswana: 2 Nascent
 
-In February 2026 a civil society chairperson called for fuller consultation on a court process; no source reports any cut, block or punishment for speech.
+Civil society sought fuller consultation in February 2026; a social media personality was charged over posts in March 2026; no cut is known.
 
 - BOCONGO's board chairperson told the minister at a dialogue with civil society that the Constitutional Court process must rest on meaningful, structured, inclusive participation, that consultations must go beyond mere formality, and called for clear public information and more time; the document gives the date as the Monday before its 10 Feb 2026 report ([source, 2026-02-09](https://dailynews.gov.bw/news-detail/89903)).
+- The Botswana Gazette reports social media personality Tshepo Sethibe was charged with offensive electronic communication under the Cybercrime and Computer Related Act over posts concerning a headman of records, denied bail and remanded to 17 March 2026 ([source, 2026-03-05](https://www.thegazette.news/news/moeladilotlhoko-detained-until-march-17/)).
 
 ### Burkina Faso: 2 Nascent
 
@@ -189,9 +190,11 @@ Press bodies and commentators criticised policy in 2026, and a columnist was cha
 
 ### Sierra Leone: 2 Nascent
 
-In 2025 the journalists' association objected to the regulator withdrawing two broadcasters' frequencies; whether anyone was punished since is not found.
+A journalists' association objected to withdrawn broadcast frequencies in 2025; a rapper and an activist were arrested over posts in 2026; no cut is found.
 
 - The Sierra Leone Association of Journalists raised concerns with the information minister and the regulator NaTCA over NaTCA's July 2025 withdrawal of broadcast frequencies from Truth Media and G8 Media Group, warning it could undermine press freedom ([source, 2025-07](https://africapublicity.com/sierra-leones-press-freedom-under-pressure-mrcg-flags-arrests-assaults-and-digital-threats-against-journalists/)).
+- Sierraloaded reports rapper Boss LA was arrested on 30 March 2026 and tried at Bo Magistrate Court from 1 April on three counts of cyberbullying and insulting conduct directed at the Mayor of Kenema City ([source, 2026-04-01](https://sierraloaded.sl/news/boss-la-appears-court-trial-begins-bo/)).
+- Environmental activist Trevor Young was arrested on 8 January 2026 in Freetown after posting a video describing a police stop, and released on bail pending investigation, per Eu SEE (Hivos) ([source, 2026-01-08](https://eusee.hivos.org/alert/trevor-young-arrested-for-cyberbullying-and-cyberstalking-against-the-sierra-leone-police/)).
 
 ### Somalia: 2 Nascent
 
@@ -256,10 +259,10 @@ In February 2026 Egypt was still blocking independent news sites, at least 630 w
 
 ### Equatorial Guinea: 1 Absent
 
-The government has kept Annobón island without internet since July 2024; no public criticism of policy from inside the country is known.
+Facebook and TikTok were blocked from September to November 2026 and Annobón is offline since July 2024; no policy criticism is known.
 
+- AFP reports Equatorial Guinea's authorities blocked and throttled Facebook and TikTok from 2 September 2026 until access was restored on 30 November 2026, after a viral video accused the vice president of corruption ([source, 2026-09-02](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)).
 - Access Now attributes Annobon's internet and communications blackout, begun in July 2024 and still documented in its 2026-10-20 report, to Equatorial Guinea's government ([source, 2026-10-20](https://www.ambolegadu.com/en/annobon-sin-internet-access-now-reune-testimonios-y-reclama-el-fin-del-apagon/)).
-- Access Now includes Annobon among places with indefinite internet and communications blackouts, documented through testimonies from 2024 to 2026 ([source, 2026-10-20](https://www.accessnow.org/indefinite-internet-shutdowns/)).
 
 ### Eritrea: 1 Absent
 
@@ -315,9 +318,10 @@ In August 2026 a court in El Obeid jailed a pharmacist for six years over a priv
 
 ### Tanzania: 1 Absent
 
-The internet was slowed around an opposition leader's sentencing in November 2026, after the October 2025 election cut; a bar on cuts is not known.
+Tanzania blocked X from May 2025 until the High Court ruled the block unconstitutional in November 2026; the internet was also slowed that month.
 
 - The EastAfrican says Tanzania's internet and communication slowdowns around major political and judicial events, such as the 6 November 2026 sentencing of Chadema leader Tundu Lissu, are part of a recurring pattern of state-managed bandwidth throttling ([source, 2026-11-06](https://www.theeastafrican.co.ke/tea/news/east-africa/digital-freedom-declining-in-east-africa-mo-ibrahim-report-5679002)).
+- The EastAfrican reports Tanzania's government blocked X nationwide from 20 May 2025, after hackers took over the police force's X account ([source, 2025-05-20](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)).
 
 ### Tunisia: 1 Absent
 
