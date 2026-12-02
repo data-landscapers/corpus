@@ -12,6 +12,7 @@ title: Corpus process log
 *(**`status-init` joined the log on 2026-08-16** and writes one line per country, not per session. Before that it rewrote status reports and committed them while leaving no trace here, so the log implied `outputs/` only ever moves under BUILD — untrue since the campaign began, and the lines above 12:21 on 2026-08-16 are the gap it left. Nothing has been backfilled: the runs are in git, and a hand-written line dated to a run nobody logged is a worse record than an admitted hole.)*
 
 <!-- newest first: a new entry goes directly below this line -->
+2026-12-02 17:08 · **RENDER** · unclocked · deploy confirmed by Bill (three successful runs); deploy-state misread it as stuck — housekeeping 117
 2026-12-02 16:59 · **RENDER** · 50m · 208 of 208 rendered, site pushed, deploy pending; the 16:20 errored line was wrong (only the tool wrapper was killed); catalogue index rerun after a low-memory crash — ok
 2026-12-02 16:20 · **RENDER** · 11m · errored at step 5 (catalogue indexes): stopped by Claude Code for low system memory; steps 1-4 written to site/, uncommitted, nothing pushed — rerun RENDER.md
 2026-12-02 16:08 · **REBUILD** · 18m · digitalskills publicskills: 54 cells reassessed, 2 moved (SLE 4->2, MAR 3->2); 54 searched, 154 staged; 76.9M tokens — ok
