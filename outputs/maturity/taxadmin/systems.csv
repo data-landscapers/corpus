@@ -11,6 +11,7 @@ BEN,Integrated Tax and Assimilated Management System (SIGTAS),Benin,taxsystem,,,
 BEN,e-services.impots.bj,Benin,taxsystem,web portal,Direction generale des Impots,,2025-09-19-ben-benin-la-dgi-dematerialise-les-timbres-fiscaux-et-l-enregistrement-des
 BEN,SIGRHP,Benin,other,,Ministry of Economy and Finance / Public Service,,2026-03-09-ben-dgb-solde-sigrhp
 BEN,Webb Customs,Benin,other,Webb Fontaine,Benin customs,,2025-04-15-ben-webbfontaine-national-rollout-customs-system
+BEN,CUSTOMS WEBB,cw.douanes.bj/cash-declaration,other,CUSTOMS WEBB,Benin customs administration,,2026-11-27-ben-la-douane-fait-declarer-en-ligne-les-grosses-sommes-en-especes
 BFA,eSINTAX,Burkina Faso,taxsystem,,Direction generale des impots,"DGE, DME",2019-12-30-bfa-burkina24-dgi-esintax-teledeclaration-obligatoire
 BFA,SECeF,Burkina Faso,other,certified electronic invoicing system,Direction générale des impôts,large and medium enterprises,2026-11-04-bfa-communiqu-dgi-facturation-lectronique-certifi-e-obligatoire-pour-les-g
 BFA,eSINTAX JAVA,portail de teleprocedures fiscales,taxsystem,,Direction generale des impots,national,2026-11-05-bfa-burkina-economie-la-dgi-renforce-les-capacites-de-ses-agents-pour-accelerer-sa-d
@@ -159,6 +160,7 @@ MDG,SAFI,Integrated Tax Administration System (SAFI),taxsystem,,Ministry of Econ
 MDG,e-Hetra,e-Hetra,taxsystem,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,SAFI - Système d'Administration Fiscale Intégrée,Madagascar,taxsystem,,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
 MDG,e-Hetra,Madagascar,taxsystem,,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
+MDG,SE&AM,SE&AM,other,,"Ministry of Water, Sanitation and Hygiene",,2026-11-19-mdg-madagascar-secteur-eah-les-donnees-pour-mieux-piloter-les-investissements
 MLI,E-Impôt,Mali,taxsystem,,Direction Générale des Impôts,,2026-04-24-mali-dgi-trois-options-declaration-e-liasse
 MLI,E-Liasse,Mali,taxsystem,www.dgi.gouv.ml,Direction Générale des Impôts,,2026-04-24-mali-dgi-trois-options-declaration-e-liasse
 MLI,Sigtas,Mali,taxsystem,,Direction générale des impôts,"DGE, CIME, Bamako and regional centres",2025-11-26-mali-dgi-recettes-electroniques
@@ -171,6 +173,7 @@ MOZ,eDeclaração,Mozambique,taxsystem,,Autoridade Tributária de Moçambique,,2
 MOZ,Contribuinte Portal,Mozambique,taxsystem,,Autoridade Tributária de Moçambique,,2026-08-11-moz-pwc-tax-administration-individual
 MOZ,Sistema Informatico para Gestao de Maquinas Fiscais (SGMF),Mozambique,other,,Autoridade Tributaria,,2025-07-08-moz-autoridade-tributaria-confirma-gasto-de-mais-de-70-milhoes-de-meticais
 MOZ,e-Taxation - Online services and forms,Mozambique,,,Autoridade Tributária de Moçambique,,2025-12-18-worldbank-govtech-dataset-dec2025
+MOZ,Integrated System for Tax Administration,Mozambique,taxsystem,,Ministry of Communications and Digital Transformation and Ministry of Finance,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
 MRT,Système de télédéclaration et télépaiement (STT),Mauritania,taxsystem,stt.e-tax.impots.gov.mr,Direction Générale des Impôts,,2026-09-16-dgi-mauritanie-teleservices
 MRT,Téléservices,Mauritania,taxsystem,www.tele-services.gov.mr,Direction Générale des Impôts,,2026-09-16-dgi-mauritanie-teleservices
 MRT,JIBAYA,Mauritania,,,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
