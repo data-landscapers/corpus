@@ -1,12 +1,12 @@
 ---
 title: Sudan: status report
-compiled: 2026-12-01
+compiled: 2026-12-02
 place: SDN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 219
+sources_cited: 220
 sections_written: 39
 not_established: 3
 acquire_lines: 49
@@ -203,7 +203,7 @@ That list restates a programme financed a decade earlier: payroll automation and
 ### Other GovTech and e-Gov
 <!-- dpi.govtech -->
 
-Sudan [launched Nazaha, a national digital public-procurement and contracting system, on 12 August 2026](https://www.connectingafrica.com/digital-inclusion/sudan-unveils-new-digital-public-procurement-system). It was announced with [no coverage figure, no mandatory-use rule and no contract-value threshold](https://www.connectingafrica.com/digital-inclusion/sudan-unveils-new-digital-public-procurement-system). Three days earlier the prime minister [reviewed e-tendering, payroll computerisation, accounting standards and a treasury single account against the IMF's debt-relief roadmap](https://allafrica.com/stories/202608110045.html). [In November 2025 the medical supplies fund ran its first electronic tender since the war, drawing 67 bids](https://sudannabaa.com/en/news-en/first-electronic-tender-for-medical-supplies-since-the-war-draws-67-competitors/63060/).
+Sudan [launched Nazaha, a national digital public-procurement and contracting system, on 12 August 2026](https://www.connectingafrica.com/digital-inclusion/sudan-unveils-new-digital-public-procurement-system). It was announced with [no coverage figure, no mandatory-use rule and no contract-value threshold](https://www.connectingafrica.com/digital-inclusion/sudan-unveils-new-digital-public-procurement-system). [On 1 December 2026 the state minister of finance set a pilot phase for mid-December 2026, with live use at the finance ministry, the tax chamber and the interior ministry from 1 January 2027](https://www.suna.sd/posts/ozyr-aldol-balmaly-fy-tnoyrh-badarat-almaly-odyoan-aldrayb-ozar-aldakhly-bntham-alshraaa-oaltaaakd-alhkomy-alalktrony). On 9 August 2026 the prime minister [reviewed e-tendering, payroll computerisation, accounting standards and a treasury single account against the IMF's debt-relief roadmap](https://allafrica.com/stories/202608110045.html). [In November 2025 the medical supplies fund ran its first electronic tender since the war, drawing 67 bids](https://sudannabaa.com/en/news-en/first-electronic-tender-for-medical-supplies-since-the-war-draws-67-competitors/63060/).
 
 [On 11 November 2026 Baladna's own counters showed more than 141 services from more than 48 institutions and more than 265,785 transactions, with sign-in by SudaPass](https://baldna.gov.sd/). [Its listing names passports and immigration, higher education, the civil registry, customs, the tax chamber and the central bank](https://baldna.gov.sd/product/1/details), and [no basic-education body](https://baldna.gov.sd/product/1/details). The [Tax Chamber's portal lets taxpayers register, obtain a number, file returns and request clearance certificates](https://tax.gov.sd/en/home/), and [its payment channel is being activated state by state](https://tax.gov.sd/en/home/). [Driving licence renewal runs through the traffic police's Salem platform and Baladna, checked against the national identity number](https://almashhadalsudani.com/services/149406/). In July 2026 the [Salem service for citizens abroad ran through embassies in 16 countries, up from six, and had issued 1,519 licences](https://sudantribune.net/article/316412).
 
