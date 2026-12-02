@@ -1,3 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-ZAF,rule,standing,coverage,in-force,2020-07,ZAF-001,,nothing dated since 2023-09-28
-ZAF,rule,use,coverage,none,2024-01-17,ZAF-002,,
+ZAF,rule,standing,coverage,in-force,2026-06-12,ZAF-001;ZAF-005,,
+ZAF,rule,open,coverage,open,2026-06-12,ZAF-006,ZAF-003=localised;ZAF-004=localising,
+ZAF,rule,route,coverage,none,2024-01-17,ZAF-002,,
+ZAF,rule,africa,coverage,,,,,nothing found

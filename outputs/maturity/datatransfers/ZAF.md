@@ -4,7 +4,7 @@
 
 **Protected when sent abroad.** Yes. [POPIA took effect in July 2020](<https://infotrust.com/articles/south-africas-protection-of-personal-information-act-popia/>) with a grace period to 30 June 2021. It bars transfers of personal information outside South Africa unless the recipient is under adequate legal protection.
 
-**Open without permission each time.** Yes. The [same source](<https://infotrust.com/articles/south-africas-protection-of-personal-information-act-popia/>) says transfers may also go on the person's consent or where a contract requires it. No authorisation step is described.
+**Open without permission each time.** Yes. The [same source](<https://infotrust.com/articles/south-africas-protection-of-personal-information-act-popia/>) says transfers may also go on the person's consent or where a contract requires it. No authorisation step is described. [MJ Kotze Inc wrote in June 2026](<https://mjkinc.co.za/popia/cross-border-transfers>) that ordinary personal information needs no approval from the Regulator and that no data-localisation rule applies.
 
 **Published way to send data without asking.** No. [The source, published on 17 January 2024](<https://infotrust.com/articles/south-africas-protection-of-personal-information-act-popia/>), says POPIA names no countries with adequate protection and creates no way to recognise them. The sender must judge adequacy itself.
 

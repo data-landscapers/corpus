@@ -23,8 +23,8 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 | 5 Mature | 1 |
 | 4 Operating | 1 |
 | 3 Established | 14 |
-| 2 Nascent | 24 |
-| 1 Absent | 3 |
+| 2 Nascent | 25 |
+| 1 Absent | 2 |
 | Unplaced | 11 |
 | No evidence | 0 |
 
@@ -145,9 +145,10 @@ Transfers need adequacy and authorisation, or consent, yet one source says data 
 
 ### Botswana: 2 Nascent
 
-Since January 2025 data may go only to approved countries, with a copy kept in Botswana; the Malabo Convention is unratified.
+Since January 2025 data may go only to approved countries, with a copy kept in Botswana, so openness is not shown.
 
 - Mmegi reports that the Data Protection Act, in effect since January 2025, allows data transfers abroad only to approved countries and requires a copy of the data to remain in Botswana; the report is dated 2025-11-25 and gives no other date for the statement ([source, 2025-11-25](https://www.mmegi.bw/business/govt-moves-to-in-house-local-data/news)).
+- MISA says transfers may go on an adequacy decision, safeguards such as standard clauses, or derogations including explicit consent, though a copy must be kept in Botswana and contract-based safeguards need the Commission's authorisation ([source, 2025-01-14](https://misa.org/blog/new-botswana-data-protection-act-progressive-step-to-a-more-secure-digital-environment/)).
 
 ### Burkina Faso: 2 Nascent
 
@@ -250,6 +251,12 @@ Mozambique's Council of Ministers approved a data protection bill with transfer 
 
 - INTIC reports the Council of Ministers approved on 3 March 2026 the Personal Data Protection Bill for submission to the Assembly of the Republic, which sets strict rules for international transfers of personal data, allowed only where equivalent protection is assured ([source, 2026-03-03](https://intic.gov.mz/proposta-de-lei-de-proteccao-de-dados-pessoais-segue-para-debate-na-assembleia-da-republica/)).
 
+### Namibia: 2 Nascent
+
+A 2022 draft Data Protection Bill would restrict transfers abroad, but no law is in force as of 2026, so only a draft rule exists.
+
+- PHOENIX states that the 2022 draft Data Protection Bill restricted transfers of personal data to other countries unless the recipient offers an adequate level of protection or another exception such as consent applies ([source, 2022-11](https://www.phoenix-tech.net/blog/namibia-data-protection-bill/)).
+
 ### Rwanda: 2 Nascent
 
 Rwanda's 2021 law allows transfers on approval, consent or exceptions and has standard clauses, but one source says it generally keeps personal data in Rwanda.
@@ -266,10 +273,11 @@ Senegal's 2008 law bars transfers to countries without sufficient protection and
 
 ### Tanzania: 2 Nascent
 
-Tanzania's 2023 data protection law conditions transfers abroad and the Commission issues transfer permits; whether any transfer needs none is not shown.
+Tanzania's 2023 data protection law conditions transfers abroad, and a 2026 guide says every transfer needs the Commission's prior approval.
 
 - The Personal Data Protection Act, Chapter 44, published in the Gazette on 13 June 2023 (the document's published date; no commencement date is given in the captured text), contains Part V on transborder data flow: section 31 on transfer of personal data to a state with adequate data protection and section 32 on transfer to a state without adequate protection ([source, 2023-06-13](https://www.pdpc.go.tz/media/media/THE_PERSONAL_DATA_PROTECTION_ACT.pdf)).
 - The Commission says the Personal Data Protection Act, Chapter 44, mandates it to regulate transfer of personal data outside the country so that it is given an adequate level of protection, through a cross-border data transfer permit ([source, 2026-08](https://pdpc.go.tz/)).
+- Equilex Law Group says in current practice every cross-border transfer needs prior PDPC approval on Form No. 7 under Regulation 20, whether or not the destination is adequate ([source, 2026-11-05](https://equilexgroup.co.tz/practical-guide-to-cross-border-transfers-of-personal-data-from-tanzania/)).
 
 ### Tunisia: 2 Nascent
 
@@ -295,12 +303,6 @@ Zimbabwe's 2024 guideline bars transfers abroad unless the authority is notified
 Eritrea has no data protection law and no rule on sending data abroad, as reviewed in June 2026; it has not signed the Malabo Convention.
 
 - Levellers, in a legal-status page last reviewed 8 June 2026, states that Eritrea has no data protection legislation and no restriction on cross-border transfer of data in its law ([source, 2026-06-08](https://www.levellers.ai/what-is/ai-regulation-eritrea)).
-
-### Namibia: 1 Absent
-
-An opposition MP said on 4 August 2026 that Namibia has no data protection statute, so no rule on transfers abroad.
-
-- Opposition MP Rodney Cloete (IPC shadow minister of international relations and trade) told the Windhoek Observer that Namibia has no data protection statute, so no rules govern cross-border transfers of data; this is a named actor's stated position, dated by the article's published date ([source, 2026-08-04](https://observer24.com.na/mp-raises-concerns-about-data-control-of-smart-city-grant-from-china/)).
 
 ### Sudan: 1 Absent
 

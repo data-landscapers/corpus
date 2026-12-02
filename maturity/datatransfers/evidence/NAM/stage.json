@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "rule",
-      "stage": "1",
-      "standing": "none",
+      "stage": "2",
+      "standing": "draft",
       "open": "",
       "route": "",
       "africa": "ratified",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-001",
-      "gaps": "No source found shows a law, regulation or draft in Namibia that sets a condition for sending personal data abroad.",
-      "note": "Rescored under Bill's ruling of 2026-10-31 (messages-for-bill 58): [NAM-001] is a dated statement, from August 2026, that Namibia has no data protection statute and so no rule on cross-border transfers; it sets stage 1. [NAM-004] shows ratification of Malabo, which cannot lift a country with no transfer rule.",
+      "stage_sources": "NAM-006",
+      "gaps": "No data protection law is in force and the Bill has not been introduced to Parliament; no source found says what a rule in force would allow without permission, or of a published list, model terms or general authorisation.",
+      "note": "Rescored under Bill's ruling of 2026-10-31 (messages-for-bill 58): [NAM-006] says the latest published draft Data Protection Bill (2022) restricts transfers unless the recipient offers adequate protection or another exception applies, which answers question 1 as a draft; [NAM-001] confirms no statute is in force. A draft is stage 2. [NAM-004] shows ratification of Malabo, which sits above the break.",
       "as_at": "2026-12-02"
     }
   ]

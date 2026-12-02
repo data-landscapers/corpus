@@ -5,14 +5,14 @@
       "sub_indicator": "rule",
       "stage": "2",
       "standing": "in-force",
-      "open": "",
+      "open": "closed",
       "route": "published",
       "africa": "none",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-002",
-      "gaps": "No source found says how the Act's requirement that a copy of the data stay in Botswana works beside transfers to approved countries.",
-      "note": "Rescored under Bill's ruling of 2026-10-31 (messages-for-bill 58): The Data Protection Act allows transfers abroad only to approved countries [BWA-002], which answers question 1. The same report says a copy must stay in Botswana, so openness is not shown and the stage is 2. An adequacy list is reported [BWA-001].",
+      "stage_sources": "BWA-002;BWA-006",
+      "gaps": "Sources disagree on openness: Michalsons names routes without permission and is silent on the copy, while the Act's copy requirement is reported by Mmegi and MISA. No source found says how the copy requirement works beside transfers to approved countries.",
+      "note": "Rescored under Bill's ruling of 2026-10-31 (messages-for-bill 58): The Data Protection Act allows transfers abroad only to approved countries or on other stated grounds [BWA-002][BWA-007], which answers question 1. Two sources say a copy must stay in Botswana [BWA-002][BWA-006], so openness is not shown and the stage is 2. A list of 45 approved countries is reported [BWA-009].",
       "as_at": "2026-12-02"
     }
   ]

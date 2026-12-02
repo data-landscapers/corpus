@@ -1,3 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-TUN,rule,standing,coverage,in-force,2026-10-07,TUN-001;TUN-003,TUN-004=draft,
-TUN,rule,use,coverage,means,2018,TUN-002,,nothing dated since 2023-10-22
+TUN,rule,standing,coverage,in-force,2026-10-07,TUN-001;TUN-003;TUN-007,TUN-004=draft,
+TUN,rule,open,coverage,closed,2024-04,TUN-008,TUN-005=localised,
+TUN,rule,route,coverage,published,2024-04,TUN-009,TUN-002=means,
+TUN,rule,africa,coverage,signed,2019-04-23,TUN-006,,nothing dated since 2023-12-02

@@ -1,3 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-UGA,rule,standing,coverage,in-force,2026-02-20,UGA-001;UGA-004;UGA-006,,
-UGA,rule,use,coverage,applied,2026-02-20,UGA-002;UGA-003;UGA-005;UGA-007,,
+UGA,rule,standing,coverage,in-force,2026-02-20,UGA-001;UGA-004;UGA-006;UGA-010,,
+UGA,rule,open,coverage,open,2025-07-18,UGA-011,,
+UGA,rule,route,coverage,applied,2026-02-20,UGA-002;UGA-003;UGA-005;UGA-007,UGA-012=none,
+UGA,rule,africa,coverage,none,2026-08-12,UGA-008;UGA-009,,
