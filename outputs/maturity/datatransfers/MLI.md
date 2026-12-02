@@ -4,7 +4,7 @@
 
 **Protected when sent abroad.** Mali's [law 2013-015 of 21 May 2013](<https://primature.ml/apdp-autorite-de-protection-des-donnees-a-caractere-personnel/>) lets a controller transfer personal data to a foreign state when the data protection authority finds the receiving state's protection sufficient. Where contract clauses or internal rules cover a transfer, the authority decides. The National Assembly adopted the law on 9 May 2013.
 
-**Open without permission each time.** Not shown. Both routes in article 11 of the [same law](<https://primature.ml/apdp-autorite-de-protection-des-donnees-a-caractere-personnel/>) run through the authority. No source says a transfer may go without its decision.
+**Open without permission each time.** Yes. Article 11 of the [same law](<https://primature.ml/apdp-autorite-de-protection-des-donnees-a-caractere-personnel/>) lets a controller transfer data to a state the authority has found protective. No source says each such transfer needs its decision; only transfers under contract clauses or internal rules do.
 
 **Published way to send data without asking.** Not shown. No source says the authority has published a list of countries, model contract terms or a general authorisation. The [law](<https://primature.ml/apdp-autorite-de-protection-des-donnees-a-caractere-personnel/>) leaves the finding to the authority.
 
@@ -12,4 +12,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found says any transfer goes without the authority's decision. No source found says the authority has published a list of countries, model contract terms or a general authorisation.
+***Not found***. No source found says the authority has published a list of countries, model contract terms or a general authorisation.

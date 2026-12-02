@@ -1,6 +1,6 @@
 # Cross-border data transfers: rule on sending data abroad
 
-*As at 2026-10-31.*
+*As at 2026-12-02.*
 
 ## The norm
 
@@ -11,10 +11,10 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 | Stage | Answers |
 |---|---|
 | 1 Absent | Closed or unprotected: a rule in force keeps personal data in general in the country, with no transfer rule on record; or a dated source says nothing protects personal data sent abroad |
-| 2 Preparing | Protected but closed: a transfer rule is being written; or one is in force but every transfer needs the authority's permission, or a rule keeping personal data in general at home stands beside it |
+| 2 Preparing | Protected but closed: a transfer rule is being written; or one is in force but every transfer needs the authority's permission, or it names no route that goes without permission, or a rule keeping personal data in general at home stands beside it |
 | 3 Establishing | Protected and open: yes to 1 and 2 |
-| 4 Operating | Workable: yes to 1, 2 and 3 |
-| 5 Mature | Open to Africa: yes to all four |
+| 4 Operating | Workable: yes to 1 and 2, shown by their own evidence, and yes to 3 |
+| 5 Mature | Open to Africa: yes to all four, each shown by its own evidence |
 
 ## Countries by stage
 
@@ -22,8 +22,8 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 |---|---|
 | 5 Mature | 1 |
 | 4 Operating | 1 |
-| 3 Established | 12 |
-| 2 Nascent | 26 |
+| 3 Established | 14 |
+| 2 Nascent | 24 |
 | 1 Absent | 3 |
 | Unplaced | 11 |
 | No evidence | 0 |
@@ -59,6 +59,12 @@ Transfers go to adequate countries or on consent and listed grounds since 2013; 
 - DLA Piper states that Cape Verde's Data Protection Law (Law 133/V/2001 as amended, including by Law 41/VIII/2013 and Law 121/IX/2021) permits international transfer of personal data only to a country with an adequate level of protection, or otherwise with the data subject's consent or in listed situations such as contract necessity or vital interests; the document gives no date for the rule, so its published date of 2025-01-16 is used ([source, 2025-01-16](https://www.dlapiperdataprotection.com/?c=CV&t=law)).
 - Lei n.º 41/VIII/2013, published 17 September 2013 and in force thirty days later, amends the general data protection law (Lei 133/V/2001) so that article 19 allows transfer abroad only to a country assuring an adequate level of protection, the CNPD deciding which foreign states do, and article 20 lets the CNPD permit transfer elsewhere on consent, contract necessity, public interest, vital interests or a public register, or authorise it where the controller gives sufficient guarantees such as adequate contractual clauses ([source, 2013-10](https://www.cnpd.cv/wp-content/uploads/2025/03/Lei-n-41_VIII_2013-regime-juridico-geral-de-proteccao-de-dados-pessoais-das-pessoas-singulares.pdf)).
 
+### Central African Republic: 3 Established
+
+A 2025 account says transfers outside CEMAC and ECCAS need sufficient protection in the recipient state, with no permission mentioned; no list is on file.
+
+- Jurist Zengue writes the law conditions transfers to non-CEMAC or non-ECCAS states on a sufficient level of protection in the recipient state, with further requirements for other transfers ([source, 2025-09-16](https://www.village-justice.com/articles/%EF%81%9Bcentrafrique%EF%81%9D-les-huit-forces-loi-relative-protection-des-donnees,54519.html)).
+
 ### Comoros: 3 Established
 
 Since 2021 transfers abroad rest on adequacy, safeguards or derogations; no published list is on file, and Malabo is signed only.
@@ -84,6 +90,12 @@ Malawi's Data Protection Act, in force since 3 June 2024, lets data go abroad on
 
 - ITLawCo states the Data Protection Act came into force on 3 June 2024 and that sections 38-40 restrict transfers of personal data outside Malawi unless the receiving country has adequate data protection laws or mechanisms such as binding corporate rules are in place ([source, 2024-06-03](https://itlawco.com/focus-areas/data-protection-and-privacy/malawis-data-protection-act-2024-an-overview/)).
 - The Data Protection Act, 2024 (Act No. 3 of 2024), assented 31 January 2024, bars a controller or processor from transferring personal data from Malawi unless the recipient is under a law, binding corporate rule, contractual clause, code of conduct or certification affording adequate protection, or consent or a contract condition applies (s.38, s.39); the Act comes into operation on a date the Minister appoints by Gazette notice (s.1) and the document states no such date, so in-force status is not shown ([source, 2024-01-31](https://www.mca.ac.mw/mca-siteup/uploads/Data%20Protection%20Act%202024.pdf)).
+
+### Mali: 3 Established
+
+Mali's 2013 law lets personal data go abroad to a state the authority finds protective; no published list is on file.
+
+- Law no. 2013-015 of 21 May 2013, adopted by the National Assembly on 9 May 2013 and promulgated, lets a data controller transfer personal data to a foreign state in article 11 when the receiving state's protection is found sufficient by the data protection authority, or by the authority's decision where a transfer is covered by contract clauses or internal rules; the document gives no repeal ([source, 2013-05-21](https://primature.ml/apdp-autorite-de-protection-des-donnees-a-caractere-personnel/)).
 
 ### Nigeria: 3 Established
 
@@ -156,12 +168,6 @@ Since the 2024 law every transfer abroad needs the authority's authorisation, th
 - The authors say the Act requires all cross-border transfers of personal data to be authorised by the data protection authority, with the Act enforceable after an 18-month grace period ([source, 2024-12-23](https://www.africanlawbusiness.com/expert-views/key-features-of-cameroons-new-data-protection-law/)).
 - ACTPOL says the 2024 law requires the Authority's prior authorisation for every transfer of personal data abroad, with the compliance period ended 23 June 2026 and the Authority not yet created ([source, 2026-06-23](https://www.actpol.org/research/central-africa-laws-before-regulators-cameroon)).
 
-### Central African Republic: 2 Nascent
-
-A 2025 account says transfers outside CEMAC and ECCAS need sufficient protection in the recipient state; no open route is on file.
-
-- Jurist Zengue writes the law conditions transfers to non-CEMAC or non-ECCAS states on a sufficient level of protection in the recipient state, with further requirements for other transfers ([source, 2025-09-16](https://www.village-justice.com/articles/%EF%81%9Bcentrafrique%EF%81%9D-les-huit-forces-loi-relative-protection-des-donnees,54519.html)).
-
 ### Chad: 2 Nascent
 
 Chad's 2015 law sets conditions for sending data abroad, by notification or prior authorisation; no transfer is shown going without permission.
@@ -230,12 +236,6 @@ Kenya's Data Protection Act and the Commissioner's guidance of September 2026 se
 Lesotho's Data Protection Act of 2012 sets cross-border transfer rules; no Commissioner is appointed and no source shows which transfers go without permission.
 
 - Z. Mayet and Associates says Lesotho's Data Protection Act (Act No. 5 of 2012) is the law in force and has SADC-model-inspired rules on cross-border data transfers, which it says need modern adequacy tools; no date given for the statement, so the 2025-10-31 publication date is used ([source, 2025-10-31](https://web.archive.org/web/20260207105849/https://zmayetlaw.co.ls/lesothos-outdated-data-protection-act-no-commissioner-no-teeth-what-should-change-next/)).
-
-### Mali: 2 Nascent
-
-Mali's 2013 law lets personal data go abroad where the authority finds the receiving state's protection sufficient; no route without its decision is shown.
-
-- Law no. 2013-015 of 21 May 2013, adopted by the National Assembly on 9 May 2013 and promulgated, lets a data controller transfer personal data to a foreign state in article 11 when the receiving state's protection is found sufficient by the data protection authority, or by the authority's decision where a transfer is covered by contract clauses or internal rules; the document gives no repeal ([source, 2013-05-21](https://primature.ml/apdp-autorite-de-protection-des-donnees-a-caractere-personnel/)).
 
 ### Mauritius: 2 Nascent
 

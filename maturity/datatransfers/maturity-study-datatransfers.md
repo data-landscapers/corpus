@@ -29,7 +29,7 @@ Asked in order. Each is answered with a date and a link.
 | # | Question | A yes is |
 |---|---|---|
 | 1 | Is personal data sent abroad protected? | A law, regulation or directive in force, or a bill or published draft, that a source says sets a condition for sending personal data abroad: the receiving country's protection judged good enough, the authority's permission, the person's consent, or a contract |
-| 2 | Can data leave without the authority's permission each time? | The rule in force lets some transfers go without a case-by-case permission (to a country judged adequate, on consent, or under a contract), and no rule in force requires personal data in general to be kept in the country |
+| 2 | Can data leave without the authority's permission each time? | A source names a route in the rule in force that lets some transfers go (to a country judged adequate, on consent, or under a contract) and does not say that route needs the authority's permission each time, and no rule in force requires personal data in general, or a copy of it, to be kept in the country |
 | 3 | Is there a published way to send data without asking? | A dated source saying the authority has published a list of countries data may go to, model contract terms, or a general authorisation covering a class of transfers. A form or procedure for applying for permission is not a yes |
 | 4 | Is the country open to its African partners? | The country has ratified the AfCFTA Digital Trade Protocol or the Malabo Convention, or a source says it treats a regional partner's protection as good enough and that is applied |
 
@@ -40,16 +40,18 @@ Asked in order. Each is answered with a date and a link.
 | Stage | Answers |
 |---|---|
 | 1 Absent | Closed or unprotected: a rule in force keeps personal data in general in the country, with no transfer rule on record; or a dated source says nothing protects personal data sent abroad |
-| 2 Preparing | Protected but closed: a transfer rule is being written; or one is in force but every transfer needs the authority's permission, or a rule keeping personal data in general at home stands beside it |
+| 2 Preparing | Protected but closed: a transfer rule is being written; or one is in force but every transfer needs the authority's permission, or it names no route that goes without permission, or a rule keeping personal data in general at home stands beside it |
 | 3 Establishing | Protected and open: yes to 1 and 2 |
-| 4 Operating | Workable: yes to 1, 2 and 3 |
-| 5 Mature | Open to Africa: yes to all four |
+| 4 Operating | Workable: yes to 1 and 2, shown by their own evidence, and yes to 3 |
+| 5 Mature | Open to Africa: yes to all four, each shown by its own evidence |
 
 - **Every lower stage is shown by its own evidence** *(Bill, 2026-10-31, ruling 51)*: a ratification without a transfer rule in force places nothing above stage 1, and a published adequacy list does not answer question 2 where a general localisation rule stands.
 - **Questions 1, 2 and 4 have no time limit**: a rule in force or a ratification stands, with its year, until a dated source says it has gone. A statement that nothing protects data sent abroad counts for three years.
 - **A rule that keeps one kind of data at home is not general localisation**: banking, payment, health, subscriber or government data. It is noted, and does not answer question 2 no. Personal data in general, or all data of a class of controllers as wide as every company, is general.
-- **Every transfer needs permission** where the source says the authority must authorise transfers and names no route without it. Where transfers to adequate countries, on consent or under contract go without it, question 2 is a yes even if the rest need permission.
-- **A rule in force whose openness is not shown either way is stage 2**: protected, and not shown open. The gap names question 2.
+- **Every transfer needs permission** where the source says the authority must authorise, approve or assess transfers and names no route without it. Where a source names a route (transfers to an adequate country, on consent, or under a contract) and does not say that route needs the authority's permission, question 2 is a yes even if the rest need permission. Notice to the authority is not permission.
+- **A rule in force whose openness is not shown either way is stage 2**: protected, and not shown open. A source that says only that transfers meet "conditions" or "safeguards", with no route named, shows nothing either way. The gap names question 2.
+- **A copy kept at home is a rule keeping personal data at home.** Question 2 is then no.
+- **A published list or model terms also show question 2** where no general localisation rule stands, and question 3 is not a yes without question 2 shown.
 - **A transfer rule on one kind of data only is noted, not staged**: subscriber, banking or payment data. Question 1 asks about personal data in general.
 - **A data protection law alone is not a yes to question 1.** A source must say it sets a condition on sending data abroad. What a law's text says is not read for the purpose.
 - **A law passed, with no source saying it has come into effect, is a draft.**
@@ -92,6 +94,10 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 - **What fell**: regimes that make every transfer wait on permission, and those with a general localisation rule beside their transfer rule. Angola, Nigeria and Uganda fell from 5 to 3: open, but no route without asking is published.
 - **Why nearly no one is at 5**: of the nineteen that ratified Malabo, only Cabo Verde, São Tomé and Mauritania are also open, and only Mauritania publishes a route without asking.
 - **Next**: the rebuild searches each country on the four new questions; whether permission is needed for every transfer is the question the news least often answers, so a stage-2 cell often means *not shown open*.
+
+## Ladder rewrite, 2026-12-02
+
+The second reader agreed on 12 of 20 cells (60%): it read a named route as open, and the first drafter did so only where the source also said no permission was needed. Question 2 now says a named route with no permission stated is a yes, and a rule naming no route is not (§2, §3); rungs 2, 3, 4 and 5 are reworded to match, with no rung added or removed. All 54 cells were restaged: Central African Republic and Mali moved from 2 to 3.
 
 ## Boundary
 
