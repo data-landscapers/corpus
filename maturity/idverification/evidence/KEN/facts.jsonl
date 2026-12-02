@@ -37,3 +37,4 @@
 {"n": 195, "slug": "2026-11-24-ken-what-data-is-at-risk-in-the-alleged-740gb-ecitizen-data-breach", "facts": [], "systems": [], "note": "KYC documents are described in general; no service verifying against the national ID is named."}
 {"n": 197, "slug": "2026-11-28-ken-ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web", "facts": [], "systems": [], "note": "An e-KYC database is named, but no service checking people against the national ID is described."}
 {"n": 198, "slug": "2026-11-28-ken-state-must-assure-kenyans-that-their-personal-details-are-secure", "facts": [], "systems": [], "note": "Mentions ID numbers held in the eCitizen database but no system verifying people against the national ID."}
+{"n": 205, "slug": "2026-11-29-africas-digital-id-revolution-mass-surveillance", "facts": [], "systems": [], "note": "Nothing stated of services checking against the ID."}

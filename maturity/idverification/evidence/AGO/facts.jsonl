@@ -10,3 +10,4 @@
 {"n": 31, "slug": "2026-10-27-ago-infosi-certifica-e-aprova-utilizacao-da-plataforma-angolaid", "facts": [], "systems": [], "note": "Nothing the document states answers this study."}
 {"n": 35, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-f8fcda5f4d": "nothing: a database's no"}}
 {"n": 39, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; its one claim is a no.", "claims": {"dpimap-314aa262ba": "nothing: a database's no"}}
+{"n": 58, "slug": "2026-05-04-ago-banco-nacional-de-angola-governor-hosting-afis-fixing-challenges-to-cr", "facts": [], "systems": [], "note": "E-money KYC rules are mentioned in a question only, with no national ID check stated."}
