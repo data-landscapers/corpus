@@ -124,7 +124,9 @@ A data protection law is in force, the Personal Data Protection Office is workin
 
 - By letter of 17 July 2026 the PDPO confirmed WhatsApp LLC had implemented the corrective measures within the prescribed timelines, and no appeal was lodged in the statutory period ([source, 2026-07-17](https://businesstimesug.com/whatsapp-updates-privacy-policies-after-uganda-data-protection-enforcement/)).
 - The PDPO's decision of 20 February 2026 partly upheld the AdLegal International complaint and issued five corrective orders to WhatsApp LLC, with Meta joined for implementation only; no fine was imposed ([source, 2026-02-20](https://businesstimesug.com/whatsapp-updates-privacy-policies-after-uganda-data-protection-enforcement/)).
-- The Personal Data Protection Office, established under the Data Protection and Privacy Act, is headed by director Baker Birikujja, who addressed an ISACA Kampala breakfast on 18 August 2026 ([source, 2026-08-18](https://www.monitor.co.ug/uganda/news/national/over-35-000-entities-unregistered-as-regulator-cracks-down-on-data-privacy-violations-5563326)).
+- The Personal Data Protection Office registered more than 16,000 entities, audited 15 government bodies between November 2025 and April 2026, and launched an audit and inspection manual on 26 November 2026 ([source, 2026-11-26](https://nilepost.co.ug/news/390990/eight-government-agencies-fail-data-protection-audit)).
+- The Personal Data Protection Office audited 15 government bodies between November 2025 and April 2026 and launched an audit and inspection manual ([source, 2026-11-26](https://www.newvision.co.ug/category/news/eight-government-institutions-fail-data-prote-NV_244898_112026)).
+- Nile Post reports the Personal Data Protection Office, headed by director Baker Birikujja, is operating and has more than 16,000 entities registered ([source, 2026-11-26](https://nilepost.co.ug/news/390990/eight-government-agencies-fail-data-protection-audit)).
 
 ### Algeria: 4 Operating
 
@@ -344,6 +346,7 @@ A data protection law is in force, but no authority is appointed, so none has ru
 
 A law has been in force since 2016, but its authority was not appointed as of 2022 and no ruling is known.
 
+- Law Lab Africa's dossier says Law No. 1/2016 on the Protection of Personal Data is in force in Equatorial Guinea ([source, 2026-10-23](https://research.lawlab.africa/equatorial-guinea/)).
 - Ley Núm. 1/2016 of 22 July 2016, sanctioned and promulgated by the President, sets rules for personal data processing in the public and private sectors and enters into force twenty days after its publication in the Boletín Oficial del Estado (date taken from the law's own date, 22 July 2016) ([source, 2016-07-22](https://blog.africadataprotection.org/wp-content/uploads/2024/10/Guinee-equatoriale-ley-1-2.016-de-proteccion-de-datos.pdf)).
 
 ### Liberia: 2 Nascent
@@ -429,8 +432,8 @@ In 2026 the data protection law is still a draft bill and no authority is appoin
 
 In 2026 South Sudan's data protection law is still a draft bill; no authority is appointed and no ruling against an organisation is known.
 
+- Youth Democracy Cohort states South Sudan has no national data protection law in force ([source, 2026-09-11](https://youthdemocracycohort.com/stories/digital-rights-south-sudan/)).
 - Digital Rights Frontlines, with the NCA, convened a two-day workshop of over 30 stakeholders to review and validate the Data Protection Bill, 2025 (Version 1.0) and make recommendations for its finalisation; the post is dated 2026-05-05 and gives no separate event date ([source, 2026-05-05](https://www.linkedin.com/posts/digital-rights-frontlines_dataprotection-digitalrights-cybersecurity-activity-7457423027161620480-l2o_)).
-- The World Bank's ID4D diagnostic states South Sudan does not have a national data protection or privacy law and has no national data protection and privacy regime; no event date is given, so the published date of 2026-05-01 is used ([source, 2026-05-01](https://documents1.worldbank.org/curated/en/099053126171570627/pdf/P502463-0c06abde-be3d-4f83-b9e1-eca068e7bc1e.pdf)).
 
 ### Sudan: 1 Absent
 

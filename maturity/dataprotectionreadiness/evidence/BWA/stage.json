@@ -1,18 +1,19 @@
 {
- "iso3": "BWA",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "5",
-   "law": "in-force",
-   "treaty": "none",
-   "authority": "appointed",
-   "practice": "ruling",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "BWA-002;BWA-005;BWA-003",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
-  }
- ]
+  "iso3": "BWA",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "5",
+      "law": "in-force",
+      "treaty": "signed",
+      "authority": "appointed",
+      "practice": "ruling",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "BWA-002;BWA-005;BWA-003",
+      "gaps": "Nothing on the four questions.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
+      "as_at": "2026-12-02"
+    }
+  ]
 }
