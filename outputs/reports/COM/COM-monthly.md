@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: COM
-ledger_rows: 4
+ledger_rows: 5
 not_held: 22
-record: efa79a20c096
+record: 9180a7536436
 ---
 
 # News, Nov – Dec 2026
@@ -77,6 +77,20 @@ Telco Money, the operator of the MVola mobile money service in the Comoros, publ
 **[Le Gouvernement comorien et la Banque mondiale renforcent leur partenariat autour du Projet Mayendeleyo](https://pfss-comores.org/articles/le-gouvernement-comorien-et-la-banque-mondiale-renforcent-leur-partenariat-autour-du-projet-mayendeleyo)** — PFSS-RRC, 9 November 2026
 
 On 9 November 2026 the Comorian health and social protection minister met a World Bank delegation in Moroni. The single social registry now lists 81,075 households in 152 of 319 localities. An additional US$11 million for the Mayendeleyo project raises the cash transfer target from 40,010 to 55,000 households.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National addressing and directory process</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les Comores disposent désormais de leurs codes postaux](https://coji-comores.km/actualite?slug=les-comores-disposent-desormais-de-leurs-codes-postaux)** — Ministere des Postes, des Telecommunications, de l'Economie numerique et de la Transparence (Comores), 30 November 2026
+
+Comoros UPU-compliant five-digit postal codes presented in Ngazidja: 212 localities, 14 circonscriptions.
 
 </div>
 
