@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: BEN
-ledger_rows: 46
+ledger_rows: 47
 not_held: 4
-record: 57e9d3f9cccc
+record: 79ac75bceda3
 ---
 
 # News, Nov – Dec 2026
@@ -147,6 +147,20 @@ A challenge to Article 550 of the digital code was on the Constitutional Court's
 **[Rendez-vous du droit et de la tech: L'adaptation du cadre juridique aux mutations numériques au cœur des échanges](https://www.lanation.bj/actualites/rendez-vous-du-droit-et-de-la-tech-ladaptation-du-cadre-juridique-aux-mutations-numeriques-au-coeur-des-echanges)** — La Nation, 2 December 2026
 
 The Beninese digital agency ASIN held the second edition of this legal and technology forum in Cotonou on 1 December 2026. It brought together lawyers, engineers, regulators, academics and public officials to review the digital code, digital sovereignty and trust in online services. The code has been operational for nearly a decade.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree on once-only collection and reuse of administrative data ("Dites-le nous une fois")</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Compte rendu du Conseil des Ministres du 02 déc. 2026](https://sgg.gouv.bj/cm/2026-12-02)** — Secrétariat Général du Gouvernement du Bénin, 2 December 2026
+
+Official SGG record: once-only data decree adopted, 12-36 months to comply; AI advisers named in five ministries.
 
 </div>
 
@@ -713,6 +727,14 @@ Benin's higher education minister, Sèdami Medegan Fagla, said Benin plans an AI
 **[Bénin : des conseillers en intelligence artificielle bientôt au cœur des ministères](https://africaho.bj/article/benin-des-conseillers-en-intelligence-artificielle-bientot-au-coeur-des-ministeres/)** — Africaho, 22 November 2026
 
 Benin's digital minister Mahuna Akplogan told the Cyber Africa Forum in Cotonou that AI technical advisers are being placed in several ministries. The Council of Ministers of 4 November 2026 named advisers in the commerce, energy, small business, finance and digital ministries. Their task is to identify needs, use ministry data and design applications. The report describes this as speeding up the 2023 to 2027 national AI strategy, not a new policy.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Compte rendu du Conseil des Ministres du 02 déc. 2026](https://sgg.gouv.bj/cm/2026-12-02)** — Secrétariat Général du Gouvernement du Bénin, 2 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
