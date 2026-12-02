@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: KEN
-ledger_rows: 87
+ledger_rows: 91
 not_held: 5
-record: ca4cecb29577
+record: 1ac5e96306b3
 ---
 
 # News, Nov – Dec 2026
@@ -1030,6 +1030,48 @@ Kenya's State Department for Correctional Services is fast-tracking an Integrate
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Healthcare IT Digitisation Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Duale, World Bank push for faster implementation of Kenya’s UHC reforms](https://www.kenyanews.go.ke/duale-world-bank-push-for-faster-implementation-of-kenyas-uhc-reforms/)** — Kenya News Agency, 1 December 2026
+
+33.8m registered with SHA; 90% of public facilities digitised; KEMSA on national logistics MIS.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Logistics Management Information System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Duale, World Bank push for faster implementation of Kenya’s UHC reforms](https://www.kenyanews.go.ke/duale-world-bank-push-for-faster-implementation-of-kenyas-uhc-reforms/)** — Kenya News Agency, 1 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social Health Authority registrations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Duale, World Bank push for faster implementation of Kenya’s UHC reforms](https://www.kenyanews.go.ke/duale-world-bank-push-for-faster-implementation-of-kenyas-uhc-reforms/)** — Kenya News Agency, 1 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1365,6 +1407,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Government launches NYOTA AGPO Digital Training for 600,000 entrepreneurs](https://www.kbc.co.ke/government-launches-nyota-agpo-digital-training-for-600000-entrepreneurs/)** — KBC Digital, 4 November 2026
 
 Kenya's State Department for MSMEs launched the NYOTA AGPO Digital Training Programme, reported on 4 November 2026. The free 10-week self-paced course targets more than 600,000 young entrepreneurs and teaches registration and bidding on the government's IFMIS and e-GP procurement systems. Enrolment is by USSD, with a subsidised Safaricom data bundle.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures (Sightsavers)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
 
 </div>
 
