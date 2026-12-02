@@ -82,7 +82,7 @@ Nigeria's 2022 Startup Act is in force and labels startups; no investment by its
 
 ### Senegal: 4 Operating
 
-A startup law took effect with its decree in 2025, and over 400 startups had registered under it by June 2026; no public fund under it is on record.
+A startup law took effect in 2025, and over 400 startups had registered under it by June 2026; no public fund under it is found.
 
 - NovoTech, citing the digital minister's report, says more than 400 start-ups had registered on the Startup Act platform by 30 June 2026 but none was yet labelled, as no steering committee is installed; over 120 files are ready ([source, 2026-06-30](https://novotech.blog/article/budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-milliards-de)).
 - Prime Minister Ousmane Sonko highlighted the implementation of the Startup Act and support measures for tech entrepreneurs ([source, 2026-03-24](https://aps.sn/ousmane-sonko-prone-une-coordination-renforcee-pour-reussir-la-transformation-digitale-de-letat/)).
