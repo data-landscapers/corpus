@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: CMR
-ledger_rows: 19
+ledger_rows: 23
 not_held: 4
-record: a2c8a217c7ab
+record: fb5ac21cffb2
 ---
 
 # News, Nov – Dec 2026
@@ -20,12 +20,16 @@ record: a2c8a217c7ab
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 </nav>
 
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
@@ -71,6 +75,30 @@ Cameroon's telecoms regulator adopted its 2026-2030 Strategic Performance Plan a
 **[TRB Refines Its Strategic Vision for the 2026–2030 Period](https://art.cm/en/article/trb-refines-its-strategic-vision-2026%E2%80%932030-period)** — Telecommunications Regulatory Board (TRB), Cameroon, 27 November 2026
 
 Cameroon's Telecommunications Regulatory Board held a working session on 26 November 2026 in Mbankomo to review its 2026-2030 Strategic Performance Plan. The plan succeeds the 2022-2025 Strategic Development Plan. It follows the alignment framework of the Ministry of Economy, Planning and Regional Development.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : l'ART adopte un plan de 420,6 milliards de FCFA pour renforcer la régulation du secteur d'ici 2030](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030)** — Investir au Cameroun, 30 November 2026
+
+ART 2026-2030 plan: CFAF 420.6bn, 85% broadband coverage target, funding breakdown undisclosed.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les fintechs devront communiquer chaque mois aux Douanes camerounaises les données financières liées au commerce extérieur](https://www.digitalbusiness.africa/les-fintechs-devront-communiquer-chaque-mois-aux-douanes-camerounaises-les-donnees-financieres-liees-au-commerce-exterieur/)** — Digital Business Africa, 30 November 2026
+
+Draft 2027 Finance Bill: fintechs to report foreign-trade flows to Cameroonian customs monthly.
 
 </div>
 
@@ -191,6 +219,34 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender und
 **[Coupures Internet : CAMTEL propose une solution de secours aux banques camerounaises](https://www.agenceecofin.com/actualites-numerique/3011-143914-coupures-internet-camtel-propose-une-solution-de-secours-aux-banques-camerounaises)** — Agence Ecofin, 30 November 2026
 
 CAMTEL and the credit-institutions association APECCAM signed a five-year framework agreement in Douala on 27 November 2026. It provides redundant backup telecom links, dedicated support in Yaoundé and Douala, and discounted access to the Zamengoe data centre. Five pilot banks are testing it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile penetration and subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Télécoms : l'ART adopte un plan de 420,6 milliards de FCFA pour renforcer la régulation du secteur d'ici 2030](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030)** — Investir au Cameroun, 30 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NuRAN Wireless rural towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+NuRAN 4G pilots lift tower revenue up to 40%; EUR 10m energy debt approved.
 
 </div>
 
@@ -383,6 +439,28 @@ The Littoral regional centre of Cameroon's public procurement regulator began tr
 **[Cameroun – Innovation technologique : la Communauté urbaine de Douala lance une plateforme numérique pour les actes d'urbanisme](https://direct-info.net/cameroun-innovation-technologique-la-communaute-urbaine-de-douala-lance-une-plateforme-numerique-pour-les-actes-durbanisme/)** — Direct Info, 18 November 2026
 
 Douala's urban community launched an online platform for urban-planning applications on 17 November 2026. Applicants can file and track dossiers online. Those found eligible must still deposit paper copies for verification of signatures. The system is in a transitional phase.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public-service digital training campus</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Smart Campus: MINFOPRA Chairs Crucial Session on Stalled Works](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2405-smart-campus-minfopra-chairs-crucial-session-on-stalled-works)** — Ministry of Public Service and Administrative Reform (Cameroon), 1 December 2026
+
+Smart Campus e-government centres c.25% complete; KOICA proposes terminating contractor, retender for 2027.
 
 </div>
 
