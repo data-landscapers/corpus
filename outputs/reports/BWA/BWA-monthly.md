@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: BWA
-ledger_rows: 20
+ledger_rows: 21
 not_held: 5
-record: 02c8c73ee637
+record: 961ef35a6398
 ---
 
 # News, Nov – Dec 2026
@@ -32,6 +32,8 @@ record: 02c8c73ee637
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -69,6 +71,22 @@ South Africa was re-elected to the ITU Council in Doha, ICASA said on 16 Novembe
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online speech under the Cybercrime and Computer Related Crimes Act 2018</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government commits to curb pseudo social media accounts](https://dailynews.gov.bw/news-detail/94384)** — DailyNews (BOPA), 1 December 2026
+
+No mandatory social-media account verification in Botswana; police to enforce 2018 cybercrime act, involve Meta.
 
 </div>
 
