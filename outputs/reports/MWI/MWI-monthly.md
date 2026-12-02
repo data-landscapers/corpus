@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: MWI
-ledger_rows: 30
+ledger_rows: 33
 not_held: 28
-record: 100e6790530a
+record: 81935c0a1b14
 ---
 
 # News, Nov – Dec 2026
@@ -15,9 +15,13 @@ record: 100e6790530a
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -97,6 +101,28 @@ Malawi's Data Protection Authority, MACRA, reviewed proposed registration fees f
 **[MALAWI LAUNCHES 2026–2029 OPEN GOVERNMENT PARTNERSHIP NATIONAL ACTION PLAN](https://www.malawivoice.com/2026/11/18/malawi-launches-2026-2029-open-government-partnership-national-action-plan/)** — Malawi Voice, 18 November 2026
 
 Malawi launched its 2026-2029 Open Government Partnership National Action Plan in Lilongwe on 18 November 2026. Justice Minister Charles Mhango presented it. It has 11 commitments across five areas, including anti-corruption, fiscal openness and digital governance.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Support for Digitalization, Financial Inclusion and Competitiveness</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Ethiopia to Malawi: CSM Tech Takes Its E-Commerce Model into Southern Africa](https://nsearchives.nseindia.com/corporate/CSMTECH_01122026201755_CSM_Press_Release_Malawi.pdf)** — CSM Technologies Limited, 1 December 2026
+
+Two contracts worth US$810,000, ADF-financed under DFIC; e-commerce platform for Malawi Post.
 
 </div>
 
@@ -429,6 +455,42 @@ Malawi's procurement regulator, the PPDA, says government will not fund procurem
 **[PPDA tough on registration](https://times.mw/ppda-tough-on-registration/)** — The Times Group, 3 November 2026
 
 Malawi's procurement regulator says vendors not registered on the MANePS e-procurement system by 31 December will be barred. By October 2026, 7,704 suppliers had registered, 9% of them small and medium enterprises.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi Posts Corporation e-commerce platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[From Ethiopia to Malawi: CSM Tech Takes Its E-Commerce Model into Southern Africa](https://nsearchives.nseindia.com/corporate/CSMTECH_01122026201755_CSM_Press_Release_Malawi.pdf)** — CSM Technologies Limited, 1 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic payment system at Nsungwi Market, Lilongwe</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lilongwe turns to Japan for roads, digital services boost](https://www.nyasatimes.com/lilongwe-turns-to-japan-for-roads-digital-services-boost/)** — Nyasa Times, 30 November 2026
+
+Council seeks Japanese support for cyber resilience, citizen engagement and e-payments at Nsungwi Market.
 
 </div>
 
