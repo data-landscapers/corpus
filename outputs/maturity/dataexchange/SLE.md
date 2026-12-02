@@ -8,6 +8,6 @@
 
 **Use reported.** No source found since October 2023 gives a figure for the exchanges through the platform. The nearest fact: [in August 2026 the Data Exchange Layer pilot was based on Estonia's X-Road](<https://sierraloaded.sl/news/ncra-urges-identity-approach-sierra-leones/>).
 
-***Also on file***. [Municipal Property Tax System (MOPTAX 2.0, CGMRS)](<https://mof.gov.sl/wp-content/uploads/2026/05/REoI-for-Tax-System_RUSLP.pdf>).
+***Also on file***. [Municipal Property Tax System (MOPTAX 2.0, CGMRS)](<https://mof.gov.sl/wp-content/uploads/2026/05/REoI-for-Tax-System_RUSLP.pdf>); [Sierra Leone National Single Window](<https://nightwatchnewspaper.com/parliament-ratifies-passes-merchant-shipping-act-2026/>).
 
 ***Not found***. No source found since October 2023 says the platform is in service.

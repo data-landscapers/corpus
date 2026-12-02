@@ -8,6 +8,6 @@
 
 **Use reported.** No source found since October 2023 gives a figure for the exchanges through the platform. The nearest fact: [in February 2026 X-Road was presented as a way to enable electronic information sharing](<https://www.gov.ls/ict/micsti-and-nul-advanced-lesotho-digital-public-infrastructure/>).
 
-***Also on file***. [MOSIP](<https://www.gov.ls/ict/micsti-and-nul-advanced-lesotho-digital-public-infrastructure/>).
+***Also on file***. [MOSIP](<https://www.gov.ls/ict/micsti-and-nul-advanced-lesotho-digital-public-infrastructure/>); [Lesotho National Single Window](<https://swazi24.com/49844/business/trade-investment/lesotho-launches-digital-trade-platform/>).
 
 ***Not found***. No primary source found since October 2023 says the platform is in service. None names the bodies whose systems it connects.

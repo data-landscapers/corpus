@@ -8,6 +8,6 @@
 
 **Use reported.** No source found since October 2023 gives a figure for the exchanges through the platform. The nearest fact: [in July 2026 the population directorate said it was working on real-time ID card checks](<https://www.lanation.dj/notre-vision-est-de-faire-de-la-direction-generale-de-la-population-et-de-la-famille-une-administration-entierement-modernisee-interconnectee-et-proche-des-citoyens-abdi-abdillahi-obsie/>).
 
-***Also on file***. [CatIS](<https://ega.ee/project/public-administration-modernisation-djibouti/>); [Sydonia World / e-Guichet](<https://www.journalofficiel.dj/texte-juridique/loi-de-finances-n203-an-25-9eme-l-portant-budget-initial-de-letat-pour-lexercice-2026/>).
+***Also on file***. [CatIS](<https://ega.ee/project/public-administration-modernisation-djibouti/>); [Sydonia World / e-Guichet](<https://www.journalofficiel.dj/texte-juridique/loi-de-finances-n203-an-25-9eme-l-portant-budget-initial-de-letat-pour-lexercice-2026/>); [Djibouti Port Community System](<https://dpfza.gov.dj/chairman-participates-round-table-trade-facilitation-reforms>).
 
 ***Not found***. No source found since October 2023 says the platform is in service.

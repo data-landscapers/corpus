@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-LSO,exchange,platform,coverage,inservice,2024-10-01,LSO-003,LSO-002=underway;LSO-001=underway,
-LSO,exchange,reach,coverage,,,,,nothing found
-LSO,exchange,usage,coverage,,,,,nothing found
+LSO,exchange,platform,coverage,inservice,2026-08-24,LSO-004;LSO-007,LSO-002=underway;LSO-001=underway;LSO-003=underway,
+LSO,exchange,reach,coverage,wide,2026-08-24,LSO-005,,
+LSO,exchange,usage,coverage,reported,2026-08-24,LSO-006,,

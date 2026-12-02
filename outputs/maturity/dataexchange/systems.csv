@@ -118,6 +118,7 @@ DJI,système d'interopérabilité (DGPF),Djibouti,exchange,,Direction générale
 DJI,"Plate-forme d'échange des données (art. 38, to be set up by the Direction de l'Exécution Budgétaire with all central-administration departments)",Djibouti,exchange,,Direction de l'Exécution Budgétaire (Ministry of the Budget),,2025-12-31-djibouti-loi-de-finances-203-an-25-budget-initial-2026
 DJI,Sydonia World / e-Guichet,Djibouti,other,Sydonia World,Direction Générale des Douanes et Droits Indirects,,2025-12-31-djibouti-loi-de-finances-203-an-25-budget-initial-2026
 DJI,X-Road,DJI,exchange,X-Road,ANSIE,,2025-01-14-dji-travaux-de-la-2ieme-seance-du-mardi-14-janvier-2025
+DJI,Djibouti Port Community System (DPCS),Djibouti,other,electronic single window,Djibouti Ports and Free Zones Authority,,2025-12-09-dji-chairman-participates-in-round-table-on-trade-facilitation-reforms
 DZA,Système national d'interopérabilité,Algeria,exchange,secure interconnection network,Haut commissariat à la numérisation,public institutions and administrations; bodies and enterprises with a public service on need,2025-12-30-joradp-decret-25-320-gouvernance-donnees
 DZA,Secure data exchange platform,Algeria,exchange,,,,2026-08-20-elmasdar-algeria-new-phase-digital-transformation
 DZA,National data platform (المنصة الوطنية للبيانات),Algeria,other,,Haut commissariat à la numérisation,,2026-08-20-elmasdar-algeria-new-phase-digital-transformation
@@ -247,6 +248,8 @@ LSO,X-Road,Lesotho,exchange,X-Road,MICSTI,,2026-02-20 MICSTI AND NUL ADVANCED LE
 LSO,MOSIP,Lesotho,other,MOSIP,MICSTI,,2026-02-20 MICSTI AND NUL ADVANCED LESOTHO DIGITAL PUBLIC INFRASTRUCTURE
 LSO,National Data Exchange,National Data Exchange,exchange,X-Road,MICSTI,,2026-10-21-lso-the-government-of-lesotho-remains-committed-to-strengthening-secure-da
 LSO,Data Exchange System,Lesotho,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
+LSO,Lesotho National Single Window,Lesotho,other,LNSW,Revenue Services Lesotho,,2026-08-25-swazi24-lesotho-national-single-window-launch
+LSO,Lesotho National Single Window,Lesotho,other,LNSW,Revenue Services Lesotho,,2025-10-23-lso-more-govt-agencies-adopt-lnsw
 MAR,E-government interoperability platform,Morocco,exchange,Minsait,Agency for Digital Development (ADD),,2022-09-07-morocco-e-government-interoperability-platform
 MAR,Single Social Register (RSU),Morocco,other,,,,2022-09-07-morocco-e-government-interoperability-platform
 MAR,MASSAR,Morocco,other,,,,2022-09-07-morocco-e-government-interoperability-platform
@@ -280,6 +283,7 @@ MLI,SMTD data centre,Mali,other,"colocation, IaaS, SaaS, backup",SMTD,,2022-01-0
 MLI,AGETIC data centre,Mali,other,"hosting, IaaS, SaaS, backup",AGETIC,,2022-01-01-itu-cadre-icp-gouvernement-mali-centres-de-donnees
 MLI,Government PKI (planned),Mali,other,,,,2022-01-01-itu-cadre-icp-gouvernement-mali-centres-de-donnees
 MLI,SIGMAT,"Systeme Interconnecte de Gestion des Marchandises en Transit, Cote d'Ivoire-Mali customs transit corridor",other,,Ivorian and Malian customs,,2026-09-01-mli-cooperation-bilaterale-la-cote-d-ivoire-et-le-mali-ont-evalue-la-mise
+MLI,SYDONIA,Mali,exchange,customs system,Direction Generale des Douanes,,2026-08-26-mli-partenariat-apex-mali-et-douanes-maliennes-vers-l-interconnexion-des-s
 MOZ,X-Road,Mozambique,exchange,X-Road,ATDI,,2026-10-09-moz-mznews-atdi-x-road-training
 MOZ,Plataforma de Interoperabilidade (SIS-MA),Mozambique,exchange,DHIS2-based SIS-MA with intermediary API and Master Facility List,"Ministry of Health (MISAU), Departamento de Informação para Saúde",,2026-08-28-sisma-interoperability-platform
 MOZ,Ferramenta Central,Mozambique,other,,Central de Medicamentos e Artigos Médicos (CMAM),,2026-08-28-sisma-interoperability-platform
@@ -366,6 +370,7 @@ NGA,Galaxy Backbone,Galaxy Backbone Limited,other,,Government of Nigeria (state-
 NGA,Nigerian Data Exchange (NGDX),Nigeria,other,,NITDA,,2026-06-13-nga-thisdaylive-katsina-dpi-ngf-readiness-ikatsina
 NGA,Nigeria Data Exchange (NGDX),Nigeria,exchange,,NITDA,,2025-09-18-nga-fg-to-begin-implementation-of-digital-public-infrastructure-data-excha
 NGA,NGEA (Nigeria Government Enterprise Architecture),Nigeria,exchange,API Gateway,NGEA Governing Committee,,2026-11-06-dpi-map-2026-11-12
+NGA,Centralised Interior Management and Authentication System (CIMAS),Nigeria,other,home-grown,Ministry of Interior,,2026-12-01-nga-fg-deploys-digital-security-net-links-interior-agencies-in-historic
 RWA,National Data Sharing Platform (DSP),Rwanda,exchange,"to be built on APIs, metadata structures and standard data formats; cloud or hybrid infrastructure",Ministry of ICT and Innovation; implemented by RISA,,2025-09-27-data-sharing-platform-2026-newtimes
 RWA,Data Sharing Platform,Rwanda,exchange,,RISA oversees infrastructure and platforms used for data sharing,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
 RWA,Shared Government Data Hub,Rwanda,exchange,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -412,6 +417,7 @@ SEN,national data exchange platform,Senegal,exchange,,,,2026-06-05-sen-techrevie
 SEN,APPEL,Senegal,other,e-procurement platform,ARCOP,,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation-budgetai
 SEN,SYSBUDGED,Senegal,other,budget information system,Direction generale du Budget,,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation-budgetai
 SEN,X-Road,Senegal,other,X-Road,Ministry of Telecommunications and Digital,,2026-11-27-sen-new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investi
+SEN,Guichet Unique (ORBUS INFINITY),Senegal,other,ORBUS INFINITY,GAINDE 2000 / Port Autonome de Dakar / Customs,,2025-06-03-sen-modernisation-et-digitalisation-des-procedures-la-douane-et-le-port-au
 SLE,national Data Exchange Layer (X-Road based),Sierra Leone,exchange,X-Road,Ministry of Finance,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,Government Service Bus prototype,Sierra Leone,exchange,X-Road or another open-source platform,Ministry of Finance,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,Government Service Bus,Sierra Leone,exchange,,,,2026-05-20-sierra-leone-mof-reoi-municipal-property-tax-system-bo-koidu
@@ -420,6 +426,8 @@ SLE,"Municipal Property Tax System (MOPTAX 2.0, CGMRS)",Sierra Leone,other,,Mini
 SLE,Data Exchange Layer (DEL),Sierra Leone,exchange,,NCRA and MoCTI (MoU signed 2024-05-10),,2024-05-15-ncra-mocti-digital-governance-mou
 SLE,Government Service Bus,Sierra Leone,exchange,,Ministry of Finance,PFM systems,2025-07-01-sle-ministry-of-finance-ends-two-day-stakeholder-engagement-on-public-fina
 SLE,Government Service Bus (GSB) based on X-Road,Sierra Leone,exchange,X-Road,,,2025-12-18-worldbank-govtech-dataset-dec2025
+SLE,ASYCUDA World,Sierra Leone,other,ASYCUDA World,National Revenue Authority,,2026-10-05-sle-jendema-border-prepares-for-asycuda-world-go-live
+SLE,Sierra Leone National Single Window (SLNSW),Sierra Leone,other,BOT single window,Government / Blueribbon Solutions SL,,2026-06-15-sle-parliament-ratifies-passes-merchant-shipping-act-2026
 SOM,Central data exchange platform (PFM),Somalia,exchange,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Federal Government of Somalia,,2026-08-10-somalia-auditor-general-fmis-systems-fragmentation
@@ -432,6 +440,8 @@ SOM,Electronic Non-Tax Revenue System,Somalia,other,,,,2026-08-10-somalia-audito
 SOM,DFS Revenue Collection System,Somalia,other,,,,2026-08-10-somalia-auditor-general-fmis-systems-fragmentation
 SOM,Government API Gateway,Somalia,exchange,,,,2026-10-19-som-developmentaid-eardip-api-gateway-sso-portal-reoi
 SOM,Government API Gateway and Developer Portal,Somalia,other,,Ministry of Communications and Technology,,2026-10-16-som-wb-op00475480-api-gateway-sso-portal-reoi
+SOM,SoDMA anticipatory action platform,Somalia,other,,Somali Disaster Management Agency (SoDMA),,2026-11-29-som-somalia-digital-platform-anticipatory-action
+SOM,Somalia Multi-Hazard Early Warning System and National Situation Room,Somalia,other,,"Government of Somalia, with ICPAC",,2026-11-29-som-somalia-digital-platform-anticipatory-action
 STP,Interoperability and data-exchange platform (DEX),STP,exchange,,"INIC and DGRN, with System Integrator Ooru",,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
 STP,Verifiable Credentials Infrastructure (VCI),STP,other,,INIC and DGRN,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
 STP,Citizen Portal and Mobile App,STP,other,,,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025

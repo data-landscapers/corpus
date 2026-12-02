@@ -19,3 +19,13 @@ RWA,002,platform,inservice,revalued: platform:underway,"Housekeeping 73: the int
 RWA,009,platform,inservice,revalued: platform:underway,"Housekeeping 73: a survey answer that the GESB is in use names no public bodies' systems it carries data between"
 EGY,010,platform,underway,removed,"Stage 4c: a link between the Libyan and Egyptian labour ministries is a platform between states, not a national exchange"
 LBY,007,platform,underway,removed,"Stage 4c: a link between the Libyan and Egyptian labour ministries is a platform between states, not a national exchange"
+DJI,005,platform,inservice,classed other,"Stage 4c: the Djibouti Port Community System is a port system run with port operators, not a government data exchange platform"
+DJI,006,usage,reported,classed other,"Stage 4c: a monthly value of online transactions is not a count of exchanges, and the system is a port community system"
+SEN,010,platform,inservice,classed other,"Stage 4c: the Dakar port single window is the port's own system, with private operators, not a national exchange"
+SOM,003,platform,inservice,classed other,"Stage 4c: a disaster agency's platform for anticipatory action is one agency's system, with no bodies counted, not a national exchange"
+NGA,007,platform,inservice,classed other,"Stage 4c: CIMAS links three agencies of one ministry, a single ministry's integration, not a national exchange"
+LSO,004,platform,inservice,classed other,"Stage 4c: the Lesotho National Single Window is a trade single window run by the revenue service, the customs study's subject, not a government data exchange platform (study file section 1)"
+LSO,005,reach,wide,classed other,Stage 4c: as LSO-004
+LSO,006,usage,reported,classed other,Stage 4c: as LSO-004
+LSO,007,platform,inservice,classed other,Stage 4c: as LSO-004
+SLE,005,platform,underway,classed other,"Stage 4c: the national single window is a trade single window, not a government data exchange platform"
