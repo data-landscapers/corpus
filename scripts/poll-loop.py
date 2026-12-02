@@ -7,12 +7,12 @@ turn**: the checks are scripts, and a tick that finds nothing prints one line.
 
 **The night runs in order** *(Bill, 2026-12-02: one poll, not two)*:
 
-- **20:00 to `SWEEP_AT` (21:00), the dead-link hour**: `link-check.py run` in large slices.
+- **The window's first hour (`LINK_HOUR`; 20:00 to 21:00 by default), the dead-link hour**: `link-check.py run` in large slices.
   Link checks run in this hour only, so the night's batch is whole when it is sent.
-- **From `SWEEP_AT`**: `dead-links-apply.py` mends the hour's confirmed dead links in `raw/`;
+- **After it**: `dead-links-apply.py` mends the hour's confirmed dead links in `raw/`;
   then the sweep cycle's trigger, `C:\OSINT\scripts\poll-loop.py --now`, run in `C:\OSINT`,
   opens the sweep cycle once a night in its own tab, and reopens it once after a failed Exa
-  canary. No sweep cycle opens after `OSINT_LAST` (01:00): it would close after this poll stops.
+  canary. No sweep cycle opens later than `SWEEP_OPEN` after that (01:00 by default): it would close after this poll stops.
 - **At the sweep cycle's manifest**, `/cycle`, as below. One agent runs all of it *(Bill,
   2026-12-02)*: `C:\OSINT` is its evidence store, not a second side.
 
@@ -67,7 +67,8 @@ SPENT = 98.0      # percent of the week at which a new tab starts on the key, no
 # The window: ticks run from START to STOP, across midnight (Bill, 2026-10-29). Outside it
 # the machine is Bill's, and a close waits for the night. WINDOWS moves one night's hours.
 START, STOP = dt.time(20, 0), dt.time(6, 0)
-SWEEP_AT, OSINT_LAST = dt.time(21, 0), dt.time(1, 0)   # the sweep cycle may open from, and not after
+# The window's first hour checks links; the sweep cycle may open in the four hours after it.
+LINK_HOUR, SWEEP_OPEN = dt.timedelta(hours=1), dt.timedelta(hours=4)
 OSINT_ROOT = os.environ.get("CORPUS_OSINT_MIRROR", r"C:\OSINT")
 WINDOWS = os.path.join(ROOT, "lookups", "poll-window.csv")
 
@@ -222,14 +223,14 @@ def tick() -> tuple[str, bool]:
 
 
 def night_phase(now: dt.datetime) -> str:
-    """`links` before `SWEEP_AT` on tonight's evening, `sweep` from then until `OSINT_LAST`,
-    else `late`. The evening is the start date of the night `now` falls in."""
+    """`links` for the window's first `LINK_HOUR`, `sweep` for the `SWEEP_OPEN` after that,
+    else `late`. Relative to the window's start, so a `poll-window.csv` row moves the whole
+    night (Bill, 2026-12-02: a 12:00 start runs links to 13:00, the sweep at 13:00)."""
     for day in (now.date(), now.date() - dt.timedelta(days=1)):
         a, b = night(day)
         if a <= now < b:
-            sweep = dt.datetime.combine(day, SWEEP_AT)
-            last = dt.datetime.combine(day + dt.timedelta(days=1), OSINT_LAST)
-            return "links" if now < sweep else "sweep" if now < last else "late"
+            sweep = a + LINK_HOUR
+            return "links" if now < sweep else "sweep" if now < sweep + SWEEP_OPEN else "late"
     return "late"
 
 
