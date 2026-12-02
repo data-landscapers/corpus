@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: LSO
-ledger_rows: 7
+ledger_rows: 9
 not_held: 4
-record: aa097f697e1d
+record: 405ed8ada506
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,20 @@ Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable c
 **[Lesotho - PP-26 policy statement](https://pp.itu.int/2026/en/itu_policy_statements/lesotho-2/)** — ITU Plenipotentiary Conference 2026, Ministry of Information, Communications, Science, Technology and Innovation, 1 November 2026
 
 Lesotho's minister told the ITU conference that the country adopted an AI policy in 2025 and a data policy in April 2026. A compute roadmap is in its first phase. She asked the Union to back shared regional compute and data infrastructure for small states.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint Action Plan on border modernisation with South Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
+
+Lesotho-South Africa joint time release study (May-June 2025) merged manual timestamps with customs system data.
 
 </div>
 
@@ -127,8 +141,26 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs single declaration with South Africa</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
 
 ### Registries
 
