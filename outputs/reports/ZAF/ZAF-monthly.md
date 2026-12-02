@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-02
 period: 2026-11-01 to 2026-12-02
 place: ZAF
-ledger_rows: 75
+ledger_rows: 78
 not_held: 15
-record: 9dff3769488e
+record: e7f3d03260f4
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 **[Discussion Paper: Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf)** — South African Reserve Bank; Financial Sector Conduct Authority; Prudential Authority, 1 December 2026
 
-The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated 1 December 2026. The same authorities announced it in a media release that day.
+The South African Reserve Bank, the Financial Sector Conduct Authority and the Prudential Authority issued a discussion paper on governance and regulatory considerations for AI in the financial sector. The paper is dated December 2026. The same authorities announced it in a media release.
 
 </div>
 
@@ -611,6 +611,28 @@ SA Home Loans detected unauthorised access to some of its systems, including a c
 **[Purple Group takes EasyEquities offline after incident](https://www.itweb.co.za/article/purple-group-takes-easyequities-offline-after-incident/j5alrMQAX5BMpYQk)** — ITWeb South Africa, 30 November 2026
 
 Purple Group disclosed on 30 November 2026 a cyber incident, identified on 25 November, that took its EasyEquities platform offline. Some systems were accessed without authorisation and regulators have been notified. Whether personal information was accessed is still being established.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EasyEquities back online after cyber scare](https://www.itweb.co.za/article/easyequities-back-online-after-cyber-scare/mYZRXM9gKkRvOgA8)** — ITWeb South Africa, 2 December 2026
+
+About 0.015% of 3.2m accounts potentially affected; no assets lost; Information Regulator and FSCA notified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">D6 school-communication platform breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers target schools: Parents' data exposed in D6 cyber breach](https://www.citizen.co.za/lifestyle/technology/hackers-target-schools-parents-data-exposed-d6-cyber-breach/)** — The Citizen, 2 December 2026
+
+D6 serves about 2,500 schools, under 5% hit; parent and guardian data exposed, no ransom demand.
 
 </div>
 
@@ -1272,6 +1294,20 @@ Huawei South Africa and the Department of Employment and Labour signed a two-yea
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Johannesburg UniPod</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African UniPods convene in South Africa to advance AI for public good and sovereignty](https://techreviewafrica.com/news/8620/x)** — Tech Review Africa, 2 December 2026
+
+UJ UniPod and UNDP workshop, 30 Nov-4 Dec 2026; five countries; AI community of practice; Japan METI support.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -1306,6 +1342,8 @@ South Africa's science minister Blade Nzimande tied the country's AI work to the
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -1319,6 +1357,22 @@ South Africa's science minister Blade Nzimande tied the country's AI work to the
 **[Public gets direct online route to Parliament](https://www.itweb.co.za/article/public-gets-direct-online-route-to-parliament/WnxpEv4Ywke7V8XL)** — ITWeb South Africa, 1 December 2026
 
 South Africa's Parliament launched an online e-Petitions system on 30 November 2026. The public can lodge petitions through the Parliament website without a Member of Parliament submitting them to the National Assembly. National Assembly rule changes announced on 12 April 2024 had removed that requirement.
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zero-rating of public-benefit websites</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA launches South Africa’s first zero-rating portal to expand access to essential mobile services](https://www.icasa.org.za/news/2026/icasa-launches-south-africas-first-zero-rating-portal-to-expand-access-to-essential-mobile-services)** — Independent Communications Authority of South Africa (ICASA), 2 December 2026
+
+Single application portal for PBOs and .gov.za sites; zero-rating licence condition due 15 January 2027.
 
 </div>
 
