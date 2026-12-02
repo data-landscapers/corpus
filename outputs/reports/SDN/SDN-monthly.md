@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-02
+period: 2026-11-01 to 2026-12-02
 place: SDN
-ledger_rows: 23
+ledger_rows: 25
 not_held: 5
-record: 51724e06dd1e
+record: e5cfb0b058d8
 ---
 
 # News, Nov – Dec 2026
@@ -233,6 +233,8 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -241,6 +243,22 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-passport production centre, Sudanese embassy in Doha</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رئيس الوزراء يدشن مركز إنتاج الجواز الإلكتروني بالسفارة السودانية بالدوحة ويوجّه بتسهيل الإجراءات للمواطنين](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/)** — Government of the Republic of the Sudan, 30 November 2026
+
+E-passport and national-number production centre at Sudan's Doha embassy; PM orders shorter waits.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
@@ -387,6 +405,20 @@ Sudan's Digital Transformation Authority told the UN Governance Innovation Summi
 **[منصة بلدنا - الرئيسية وصفحة تسجيل الدخول (Baldna platform home and login pages)](https://baldna.gov.sd/)** — وزارة التحول الرقمي والاتصالات (Ministry of Digital Transformation and Communications, Sudan), 11 November 2026
 
 Sudan's Baldna portal is run by the Ministry of Digital Transformation and Communications. Users log in with the national digital identity, SudaPass. On 11 November 2026 its home page showed 48 government institutions and 141 digital services. It reported more than 265,000 completed transactions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nazaha public procurement platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الدولة بالمالية يقدم تنويرا لادارات المالية وديوان الضرائب ووزارة الداخلية بنظام الشراء والتعاقد الحكومي الإلكتروني](https://www.suna.sd/posts/ozyr-aldol-balmaly-fy-tnoyrh-badarat-almaly-odyoan-aldrayb-ozar-aldakhly-bntham-alshraaa-oaltaaakd-alhkomy-alalktrony)** — Sudan News Agency (SUNA), 1 December 2026
+
+Sudan e-procurement: pilot set for mid-Dec 2026, Finance, Tax and Interior go live 1 Jan 2027.
 
 </div>
 
