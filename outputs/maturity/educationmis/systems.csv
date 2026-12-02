@@ -198,6 +198,8 @@ TGO,StatEduc,Togo,emis,StatEduc with DHIS2,Ministry of Primary and Secondary Edu
 TGO,SIGE,Togo,emis,,CNDP-TICE,,2025-03-27-tgo-meps-le-cndp-tice-au-cur-de-la-modernisation-du-systeme-educatif
 TGO,District Health Information System platform used for EMIS,DHIS2 EMIS pilot,emis,District Health Information System,,,2023-12-31-iati-xm-dac-301-2-110313-001-empowering-districts-and-schools-with-data-a-digital-platfor
 TGO,SIGE,SIGE (StatEduc and DHIS2) 2026,emis,StatEduc; DHIS2,Ministry of National Education,,2026-08-31-tgo-using-dhis2-to-plan-teacher-deployment-and-school-construction-in-togo
+TGO,plateforme de digitalisation de l'examen du CFA,Togo,other,,Agence Togo Digital for the technical education ministry,,2025-03-26-tgo-lancement-de-la-plateforme-de-digitalisation-du-cfa-une-revolution-pou
+TGO,Recensement Scolaire Annuel (RSA),RSA 2025-2026,other,"PDF questionnaires, planifeducation.gouv.tg portal","DPSSE, Ministere de l'Education nationale",,2026-08-01-tgo-direction-de-la-planification-des-statistiques-et-du-suivi-evaluation
 TUN,school-life platform,Plateforme de la vie scolaire,emis,,Ministry of Education,,2026-11-18-tun-alchourouk-school-life-platform-data-sovereign-hosting
 TZA,PReM,Tanzania,emis,,"Ministry of Education, Science and Technology",,2018-05-08-tza-gpe-prem-electronic-student-registration
 TZA,School Information System (SIS),Tanzania,emis,web and app (sis.tamisemi.go.tz),PO-RALG (TAMISEMI),,2025-07-14-tza-poralg-sis-privacy-policy-prem-number
@@ -215,6 +217,7 @@ UGA,National Identification Number (NIN),Uganda,other,,NIRA,,2024-10-03-uga-conc
 UGA,UNEB index number,Uganda,other,developed by SMS ONE Ltd,UNEB,,2024-10-03-uga-concern-as-unique-identifiers-confuse-students-parents-educators
 UGA,District Health Information System platform used for EMIS,DHIS2 EMIS pilot,emis,District Health Information System,,,2023-12-31-iati-xm-dac-301-2-110313-001-empowering-districts-and-schools-with-data-a-digital-platfor
 UGA,EMIS,Education Management Information System,emis,web-based,Ministry of Education and Sports,,2024-10-19-uga-private-schools-on-the-spot-for-delayed-digital-registration
+UGA,EMIS (Education Management Information System),Uganda,emis,,Ministry of Education and Sports,,2025-12-12-uga-uict-graduates-600-as-leaders-push-for-a-digitally-skilled-uganda
 ZAF,SA-SAMS (modernised),South Africa,emis,cloud-based,"Department of Basic Education (EMIS Directorate), delivered by NECT","school, district, provincial, national",2026-02-04-dbe-sa-sams-modernisation-uat
 ZAF,Learner Unit Record Information Tracking System (LURITS),South Africa,emis,,Department of Basic Education,national,2026-01-07-zaf-question-nw5625-to-the-minister-of-basic-education
 ZAF,LURITS,Learner Unit Record Information and Tracking System,emis,,Department of Basic Education,"national, fed by provincial systems and data warehouses",2025-12-19-zaf-question-to-the-minister-of-basic-education-nw7339
