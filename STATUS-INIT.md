@@ -76,7 +76,7 @@ Read its output in `prep/scope/{ISO3}/`; re-derive nothing by hand.
 For a URL the catalogue does not hold:
 
 - **dated before 2024** — state the fact, link it, nothing owed;
-- **dated 2024 or later** — state it, link it, and list it in the country's note (stage 3, step 2), unless the share's `documentation\archived\acquire-done.csv` already closed it.
+- **dated 2024 or later** — state it, link it, and list it in the country's note (stage 3, step 2), unless `documentation/archived/acquire-done.csv` already closed it.
 
 **No disagreement is narrated.** Where a fact is unestablished, one plain dated sentence about the country — *"No dedicated data protection law had been enacted as at August 2026"* — never about the evidence.
 
