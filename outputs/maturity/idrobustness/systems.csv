@@ -367,6 +367,7 @@ LBR,National Biometric Identification Program (NIR),Liberia,idsystem,,National I
 LBR,National Identification (ID) cards,Liberia,other,,,,2025-02-01-lbr-president-boakai-issues-executive-order-no-144-to-enhance-support-for
 LBR,National Identification Registry,Liberia,other,,NIR,,2026-11-18-lbr-biometricupdate-parliament-rejects-52m-national-id-contract
 LBR,National Identification Registry biometric platform,Liberia,idsystem,Techno Brain,National Identification Registry,,2026-11-18-lbr-house-endorses-committees-report-rejecting-oesd-nir-concession-agreement
+LBR,National Identification Registry,Liberia,idsystem,,National Identification Registry,,2026-12-01-lbr-nir-documents-burkinabe-migrants
 LBY,National Number (الرقم الوطني),Libya,idsystem,unified electronic civil status system,Civil Status Authority (مصلحة الأحوال المدنية),,2026-09-27-lby-alwasat-national-number-fraud-civil-registry
 LBY,National Number system,Libya,idsystem,,Civil Registry Authority,,2026-04-19-fake-national-numbers-for-sale-alwasat
 LBY,National Identification Number,Libya,idsystem,,Civil Registry Authority,,2026-01-02-attorney-general-civil-registry-id-fraud-crackdown-libyaherald
@@ -596,6 +597,7 @@ SDN,National number and national card,Sudan,other,,"General Administration of Ci
 SDN,National identity cards,Sudan,idsystem,,,,2026-11-07-sdn-pakistan-sudan-to-strengthen-security-digital-registration-efforts
 SDN,SUDAPASS,Sudan,idsystem,National Digital Identity Platform,Sudanese Cybersecurity Authority; keys and certificates with NADC,,2026-05-29-sdn-press-statement-sudanese-cybersecurity-authority-sca
 SDN,digital identity system,Sudan,idsystem,,,,2026-11-11-sdn-digital-transformation-minister-itu-pp26
+SDN,national number,Sudan,idsystem,,Government of Sudan,,2026-11-30-sdn-sudan-pm-inaugurates-e-passport-centre-doha
 SEN,ECOWAS biometric identity card,Senegal,idsystem,Malaysian contractor,Ministry of Interior (DAF),,2026-09-30-sen-vipeoples-passports-id-cards-national-expertise
 SEN,DAF national identity card files,Senegal,idsystem,,Direction de l'automatisation des fichiers (Interior Ministry),,2026-09-24-sen-beninwebtv-daf-cyberattack-data-intact
 SEN,carte nationale d'identite,Senegal,idsystem,,DAF,,2026-04-07-aps-daf-reprise-production-cni
@@ -655,6 +657,7 @@ SOM,NIRA national ID system,NIRA,idsystem,,NIRA,,2026-04-02-som-promoting-innova
 SOM,Somali National ID system (NIRA),Somalia,idsystem,,NIRA,,2024-08-26-som-somalia-introduces-modern-digital-identification-to-enhance-banking-se
 SOM,Somali national ID card,Somalia,idsystem,,Immigration and Citizenship Agency,,2026-11-26-som-somalia-unveils-new-eac-aligned-passport-in-uganda
 SOM,National ID,Somalia,idsystem,,,,2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027
+SOM,HALMEEL (National Unified Public Service Delivery Centre),Somalia,idsystem,,"Federal Government of Somalia, Ministry of Interior",,2026-11-30-som-interior-minister-visits-halmeel-centre-integrated-service
 SSD,"Directorate of Civil Registry, Nationality, Passports and Immigration digital registry",South Sudan,other,,"Directorate of Civil Registry, Nationality, Passports and Immigration",,2026-07-28-civil-registry-digital-system-birth-death-marriage
 SSD,National ID,South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passport and Immigration",,2026-05-08-govt-procures-5-machine-systems-id-passport-onecitizendaily
 SSD,National ID card,South Sudan,idsystem,,,,2026-10-12-ssd-nec-chiefs-verify-voters-without-ids
@@ -766,6 +769,7 @@ TZA,National Identification Number,NIN / NIDA,idsystem,,National Identification 
 TZA,NIDA national ID system,Tanzania,idsystem,,NIDA,,2026-11-19-tza-tanzania-unveils-new-national-id-card-and-nida-wallet
 TZA,NIDA national ID,TZA,idsystem,,,,2026-11-12-xaf-africas-uncollected-national-id-cards-mass-issuance
 TZA,NIDA national ID,Tanzania,idsystem,,NIDA,,2026-11-22-zmb-tanzania-s-smart-id-puts-zambia-s-ageing-nrc-under-the-spotlight
+TZA,National eID card (NIDA),Tanzania,idsystem,EMPTECH,National Identification Authority (NIDA),,2026-11-30-tanzania-unveils-next-generation-national-eid-and-nida-wallet
 UGA,Uganda new national ID card,Uganda,idsystem,,NIRA,,2026-09-11-business-focus-nira-new-national-ids-fail-services
 UGA,National Identification Register / national ID card,UGA,idsystem,,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,NIRA national identity platform on MOSIP,Uganda,idsystem,MOSIP,NIRA,,2026-02-19-mosip-brownfield-sierra-leone-migration
@@ -829,6 +833,7 @@ ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,"ABSA, Capit
 ZAF,Smart ID,South Africa,idsystem,bank branches,Department of Home Affairs,,2026-11-18-zaf-home-affairs-passports-480-bank-branches
 ZAF,EMCS 2.0,"Electronic Movement Control System 2.0 (biometric border control, live at three airports since August 2026)",other,,Border Management Authority,,2026-11-24-zaf-no-budget-for-digital-border-control-at-land-ports-as-sa-faces-busy-festive-
 ZAF,digital ID,Digital ID,idsystem,,Department of Home Affairs,,2025-02-11-zaf-dha-home-affairs-walks-the-talk-on-digital-transformation
+ZAF,Smart ID,South Africa,idsystem,,Department of Home Affairs,,2026-12-01-zaf-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches
 ZMB,Integrated National Registration Information System (INRIS),Zambia,idsystem,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
 ZMB,MOSIP-based digital ID,Zambia,idsystem,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
 ZMB,INRIS,Zambia,idsystem,,"Department of National Registration, Passport and Citizenship",,2025-12-28 Over 1.3 Million Citizens Enrolled on INRIS
@@ -855,3 +860,4 @@ ZWE,Online Border Management System (OBMS),Zimbabwe,other,Garsu Pasaulis,Departm
 ZWE,national identity documents,Zimbabwe,idsystem,,Civil Registry Department,,2026-09-18-zwe-herald-30-new-vehicles-boost-civil-registry-services
 ZWE,National identity card,ZWE,idsystem,,Civil Registry Department,,2025-10-01-zwe-civil-registry-computerise-sub-offices
 ZWE,Zimbabwe Population Registry System (ZPRS),ZWE,idsystem,,Civil Registry Department,,2023-11-12-zwe-herald-issuance-of-id-cards-going-on-smoothly-rg
+ZWE,eGates,Beitbridge eGates,other,,Department of Immigration,,2025-04-08-zwe-government-goes-digital-at-ports-of-entry

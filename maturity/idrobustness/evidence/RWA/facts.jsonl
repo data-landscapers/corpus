@@ -53,3 +53,6 @@
 {"n": 455, "slug": "2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 456, "slug": "2026-10-01-rwa-simplified-stakeholder-engagement-plan-sep-final", "facts": [], "systems": [], "note": "Digital ID mentioned only in passing as a foundation."}
 {"n": 461, "slug": "2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027", "facts": [{"sub_indicator": "robustness", "aspect": "system", "value": "inservice", "fact": "The EAC Chiefs of Immigration meeting in Kampala commended Rwanda for progress in issuing electronic national identity cards.", "as_of": "2026-11-26", "date_precision": "day", "system": "electronic national identity card", "class": "idsystem"}], "systems": [], "note": ""}
+{"n": 467, "slug": "2026-11-29-africas-digital-id-revolution-mass-surveillance", "facts": [], "systems": [], "note": "Nothing on issuance, biometrics or certification."}
+{"n": 468, "slug": "2026-11-30-rwanda-mobile-number-portability-switch-networks", "facts": [], "systems": [], "note": "document only says the National ID is presented for number porting"}
+{"n": 469, "slug": "2026-12-01-africa-instant-payment-systems-71-4bn-transactions-siips-2026", "facts": [], "systems": [], "note": "Nothing on the ID system."}
