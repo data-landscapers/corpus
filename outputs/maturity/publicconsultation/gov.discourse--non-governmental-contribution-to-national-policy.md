@@ -203,10 +203,10 @@ The information technology agency invited comments on a draft data bill in Novem
 
 ### Guinea: 2 Nascent
 
-A government agency put a draft state information security policy to digital-sector people in April 2025; no source found says whether a report was published.
+A ministry held a validation workshop on a draft data strategy in November 2026 with civil society; no published report is found.
 
+- The ministry held a validation workshop on the draft National Data Governance Strategy on 30 November 2026, bringing together public administration, the private sector, civil society and academia and research, after a six-month inclusive process ([source, 2026-11-30](https://www.africaguinee.com/souverainete-numerique-la-guinee-pose-les-bases-de-sa-gouvernance-des-donnees/)).
 - The Cite des sciences et de l'innovation, under the higher education ministry, held the DounIA conference on 30 April 2025 in Conakry with researchers, technology firm heads, innovators and students to co-build a national digital data and AI strategy, closed by the Prime Minister ([source, 2025-04-30](https://lelynx.net/2025/05/cite-des-sciences-de-guinee-une-conference-autour-de-lintelligence-artificielle/)).
-- ANSSI, under the Ministry of Posts, Telecommunications and the Digital Economy, held a workshop to validate the draft State Information Systems Security Policy (PSSIE), attended by public institution representatives, cybersecurity experts and digital-sector actors, who analysed, enriched and validated its components ([source, 2025-04-18](https://anssi.gov.gn/atelier-de-validation-de-la-politique-de-securite-des-systemes-dinformation-de-letat-pssie/)).
 
 ### Lesotho: 2 Nascent
 
