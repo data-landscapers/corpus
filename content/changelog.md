@@ -1,3 +1,7 @@
+## 2 December 2026
+
+- Two Tunisian bodies, the data protection authority and the Assembly of the Representatives of the People, carried two names each in the evidence base and now carry one. Each appears once in Who's Who and the catalogue filters.
+
 ## 1 December 2026
 
 - Methodology has a new Quality Assurance page explaining how we keep hallucinations and fake news off the site. It covers our sources, the checks before and after publishing, nightly claim checking and the editor's rulings.
