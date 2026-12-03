@@ -122,6 +122,7 @@ DZA,ALCES,ALCES customs information system,other,,Douanes algeriennes,,2024-09-2
 DZA,Centre national des services numériques,Centre national des services numériques,other,data centre,Government of Algeria,,2026-07-06-national-digital-services-centre-inaugurated-elmoudjahid
 DZA,Centre national des services numériques,Centre national des services numériques,other,data centre,Government of Algeria,,2026-07-05-jeune-independant-centre-national-services-numeriques
 DZA,Système intégré de gestion budgétaire (SIGB),Algeria,other,budget and accounting platform,Ministry of Finance,,2024-03-01-dza-ouest-tribune-numerisation-finances-systeme-information-tresor
+DZA,ALCES,ALCES,other,,Algerian customs,,2026-08-20-dza-douanes-mis-en-service-d-un-guichet-unique-electronique
 EGY,Digital treasury system,Egypt,other,Digital Egypt,MCIT,,2026-07-29-egypt-launches-digital-public-shop-licensing-system-on-digital-egypt-platform
 EGY,Public Shop Licensing System,Egypt,other,Digital Egypt,Ministry of Local Development and Environment,,2026-07-29-egypt-launches-digital-public-shop-licensing-system-on-digital-egypt-platform
 EGY,Institutional memory system (manzumat al-dhakira al-mu'assasiyya),Egypt,other,,Cabinet Information and Decision Support Centre; Ministry of Social Solidarity,,2026-08-19-dostor-social-solidarity-institutional-memory
@@ -328,6 +329,7 @@ LBY,ASYCUDA,Libya,other,ASYCUDA (UNCTAD),Customs Authority,,2025-08-25-lby-libya
 LBY,GFMIS,Libya,other,FreeBalance,Ministry of Finance,,2025-10-08-lby-alwasat-mof-freebalance-gfmis-talks
 LBY,Unified treasury account system,Unified treasury account,core,,Ministry of Finance,,2025-09-01-lby-gnu-starts-paying-public-sector-wages-through-new-treasury-system
 LBY,Financial management information system (new),new financial management information system,other,,Ministry of Finance,,2025-09-01-lby-gnu-starts-paying-public-sector-wages-through-new-treasury-system
+LBY,ASYCUDA World,ASYCUDA World (SABAQ 1),other,UNCTAD ASYCUDA,Libyan Customs Authority,,2026-07-18-lby-customs-eubam-discuss-asycuda-world-training
 LSO,"Integrated Financial Management Information System (Epicor 10.2, upgrade to Epicor Kinetic planned)",IFMIS,core,Epicor,Ministry of Finance and Development Planning,"all ministries and councils, foreign missions",2026-08-26-lesotho-mofdp-ifmis-epicor-kinetic-upgrade-tor
 LSO,"Digital Signature Service, EPM Payment Gateway, X-Road data exchange platform",MICSTI government technology stack,other,X-Road,MICSTI,,2026-08-26-lesotho-mofdp-ifmis-epicor-kinetic-upgrade-tor
 LSO,Integrated Financial Management Information System,IFMIS,core,,Ministry of Finance and Development Planning,,2023-03-06-worldbank-lesotho-public-sector-foundations-pid
@@ -351,10 +353,12 @@ MAR,Idarati,Idarati (idarati.ma),other,,Ministry of Digital Transition and Admin
 MAR,Epolice,Epolice (epolice.ma),other,,DGSN,,2025-01-26-mar-plateforme-epolice-comment-la-dgsn-amorce-sa-transformation-digitale-p
 MAR,NARSA licence and registration system,NARSA permis et cartes grises / gestion des infractions,other,,NARSA,,2024-09-18-mar-cartes-grises-permis-de-conduire-infractions-la-narsa-modernise-son-sy
 MAR,E-Blagh,E-Blagh (www.e-blagh.ma),other,,DGSN,,2024-06-06-mar-dgsn-entree-en-service-du-portail-e-blagh-dedie-au-signalement-de-cont
+MAR,integrated expenditure and revenue management system (Treasury-General),Treasury-General integrated expenditure and revenue management system,other,,Treasury-General,communes,2026-11-26-mar-alraqmana-tujammid-madakhil-aljamaat
 MDG,SAFI,Integrated Tax Administration System (SAFI),core,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,IFMIS,Integrated Public Finance Management System (being upgraded),other,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,AUGURE,AUGURE payroll (being modernised),other,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,SIGPensions,SIGPensions,other,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
+MDG,SIG-DP (Systeme integre de gestion de la dette publique),Madagascar,other,,"Ministry of Economy and Finance, with AfDB support (PREGODI)",,2026-11-28-mdg-dette-publique-lancement-du-sig-dp
 MLI,Système intégré de gestion des ressources humaines des fonctions publiques de l'État et des collectivités (SIGRH),SIGRH,core,,Ministère de la Refondation de l'État,central government and local authorities,2026-02-20-lessor-sigrh-controle-biometrique-agents-etat
 MLI,"Tier III data centre, Bamako",Mali,other,,"Ministry of Communication, Digital Economy and Administration Modernisation",,2026-02-02-mali-inauguration-data-center-tier-iii-bamako
 MLI,COCCASFR,Mali,other,,AGETIC,,2026-01-12-agetic-plan-passation-marches-2026
@@ -384,6 +388,7 @@ MOZ,e-SNGRHE,State Human Resources Management System,core,BioPV mobile app,Minis
 MOZ,e-SISTAFE,e-SISTAFE,core,,CEDSIF,,2026-09-01-moz-cedsif-modulos-e-sistafe
 MOZ,e-Tributação,e-Tributação,core,,CEDSIF,,2026-09-01-moz-cedsif-modulos-e-sistafe
 MOZ,e-SISTAFE,e-SISTAFE,core,,CEDSIF,,2024-12-09-moz-e-sistafe-passa-a-ser-ferramenta-de-auditoria
+MOZ,Integrated System for Tax Administration,Mozambique,other,,Ministry of Communications and Digital Transformation and Ministry of Finance,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
 MRT,RIAD,Réseau Intranet Administratif haut Débit,other,,Ministère de la Transformation Numérique et de la Modernisation de l'Administration,,2024-09-20-mtnima-riad-reseau-intranet-administratif-haut-debit
 MRT,public finance management platform,plateformes pour la gestion des finances publiques,other,,,,2025-02-01-banque-mondiale-diagnostic-economie-numerique-mauritanie
 MRT,tax declaration platform,plateformes pour les déclarations fiscales,other,,,,2025-02-01-banque-mondiale-diagnostic-economie-numerique-mauritanie
@@ -494,6 +499,7 @@ SEN,Systeme integre de gestion financiere et comptable,"new integrated financial
 SEN,financial management system (SEN-FISCALE rollout),Senegal,other,,Government of Senegal,,2025-06-24-sen-world-bank-approves-115-million-to-support-senegal-s-fiscal-reforms-an
 SEN,PIDSM,Plateforme integree des donnees du secteur minier,other,,Ministere des Mines et de la Geologie,,2026-11-10-sen-pidsm-mining-platform
 SEN,e-Justice,e-Justice,other,,Ministere de la Justice,,2026-11-06-sen-senegal-633-equipements-pour-la-justice-numerique
+SEN,Gaindé,Senegal,other,,Direction générale des Douanes,,2023-12-26-sen-douanes-senegalaises-lancement-le-1er-janvier-2024-de-la-dematerialisa
 SLE,Integrated Tax Administration System (ITAS),ITAS,core,,National Revenue Authority,,2025-12-01-nra-moves-to-digital-tax-and-mobile-payments-to-modernise-collection
 SLE,IFMIS,Integrated Financial Management Information System,core,,Ministry of Finance,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,ITAS,Integrated Tax Administration System,core,,National Revenue Authority,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
@@ -523,6 +529,7 @@ SLE,Justice App,Justice App,other,mobile app,Judiciary of Sierra Leone,,2024-07-
 SLE,IFMIS,Sierra Leone,core,,Ministry of Finance,,2025-10-31-sle-dfmst-and-stakeholders-conclude-two-day-validation-exercise-on-draft-i
 SLE,ITAX,Sierra Leone,core,,National Revenue Authority,,2025-10-31-sle-dfmst-and-stakeholders-conclude-two-day-validation-exercise-on-draft-i
 SLE,ITAS,Sierra Leone,other,,National Revenue Authority,,2025-08-22-sle-nra-hits-100-digital-tax-filing-compliance-as-sierra-leone-s-revenue-r
+SLE,Integrated Financial Management Information System (IFMIS),IFMIS,other,,,,2026-11-30-sle-500-firms-join-sierra-leones-e-procurement-drive
 SOM,SFMIS,Somali Financial Management Information System,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,Government payroll system,Government payroll system,core,,Office of the Accountant General,,2026-08-30-somalia-payroll-nira-id-database-link
 SOM,NIRA national identification system,NIRA national identification system,other,,NIRA,,2026-08-30-somalia-payroll-nira-id-database-link
@@ -560,6 +567,7 @@ SOM,HRMIS,Somalia,other,,,,2026-09-08-som-pfm-smart-signs-contract-with-the-fede
 SOM,IFMIS (Garowe municipality),IFMIS Garowe 2020,other,,Garowe municipality,city,2024-10-08-som-challenges-of-automating-the-property-tax-system-in-garowe-city-puntla
 SOM,ITAS,Somalia,other,,Somali Revenue Authority,,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms
 SOM,SOMCAS,Somalia,other,,Customs,,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms
+SOM,SFMIS,Somalia Financial Management Information System,core,,Ministry of Finance,federal,2026-12-02-som-somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit
 SSD,Government Enterprise Architecture (GEA) and Implementation Plan,Government Enterprise Architecture (GEA),other,,"Ministry of Information, Communication Technology and Postal Services",,2026-05-25-gea-consulting-tender-eardip-south-sudan
 SSD,National e-Tax System,National e-Tax System,core,,South Sudan Revenue Authority,,2026-03-13-manual-revenue-collection-banned-mandatory-etax
 SSD,Government Enterprise Architecture (GEA),GEA,other,,"Ministry of Information, Communication Technology and Postal Services",,2024-06-07-south-sudan-eardip-implementation-support-mission
@@ -576,6 +584,7 @@ SSD,PPDAA tender portal (ppdaatenderportal.gov.ss),South Sudan,other,,Public Pro
 SSD,government payroll digitisation,South Sudan,other,,South Sudan e-Services board,,2024-11-11-ssd-government-to-digitize-payroll-system-in-2025
 SSD,IFMIS,South Sudan,core,,Ministry of Finance and Planning,,2026-11-24-ssd-central-bank-launches-electronic-payment-system-to-replace-manual-cheq
 SSD,IFMIS,South Sudan,core,,Ministry of Finance and Planning,,2026-11-24-ssd-opinion-south-sudan-leaps-away-from-the-cheque-book
+SSD,IFMIS,Integrated Financial Management Information System,core,,Ministry of Finance and Planning,,2026-12-02-ssd-finance-ministry-urges-public-to-use-authorized-payment-channels-follo
 STP,Integrated Financial Management Information System (IFMIS),IFMIS,other,,Ministry of Economy and Finance (ISP-CAPEM management unit),,2025-09-03-stp-mef-ifmis-request-for-proposal
 SWZ,Integrated Financial Management Information System (IFMIS),Integrated Financial Management Information System (IFMIS),core,,Ministry of Finance,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
 SWZ,Performance Management System,Performance Management System,other,,Ministry of Public Service,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
@@ -619,10 +628,12 @@ TCD,SIGFiP,Chad,core,,Ministry of Finance and Budget,,2024-01-10-tcd-circulaire-
 TCD,E-Tax,Chad,other,,,,2024-01-10-tcd-circulaire-portant-instructions-relatives-a-l-execution-du-budget-gene
 TCD,Mirador,Mirador,other,,Ministry of National Education,,2026-10-30-tcd-lendjampost-education-nationale-le-numerique-pour-mieux-gerer-les-agents
 TCD,SIGFiP,SIGFiP,core,,Ministry of Finance,,2026-01-23-tcd-tchad-l-etat-opte-pour-une-gestion-publique-100-numerique-des-2026
+TCD,SYDONIA World,Chad,other,,customs (DGDDI),,2026-02-03-tcd-economie-la-douane-tchadienne-face-aux-enjeux-de-la-modernisation
 TGO,SIGFiP,SIGFiP,core,,Ministry of Finance and Budget,,2024-09-18-tgo-mfb-formation-solaf-execution-budget
 TGO,SOLAF,SOLAF,other,web-based,Ministry of Finance and Budget,,2024-09-18-tgo-mfb-formation-solaf-execution-budget
 TGO,SIGFiP,SIGFiP,core,,Ministère des Finances et du Budget,,2026-02-25-tgo-renforcement-de-la-gestion-des-finances-publiques-au-togo
 TGO,Systeme d'information budgetaire et comptable,budget and accounting information system,other,,Ministere des Finances et du Budget,,2026-11-05-tgo-appel-a-manifestation-dinteret-recrutement-dun-cabinet-pour-la-realisa
+TGO,Etude diagnostique du systeme d'information budgetaire et comptable,Togo,other,,Ministry of Finance and Budget (SP-PRPF),,2026-11-13-tgo-togoreformes-document-library
 TUN,Plateforme nationale d'interconnexion,Tunisia,other,,Ministry of Communication Technologies,,2026-08-17-tunisia-pm-gov-interconnection-digitalisation-decision
 TUN,Système national de suivi des projets,Tunisia,other,,,,2026-08-17-tunisia-pm-gov-interconnection-digitalisation-decision
 TUN,Modernisation of the Customs information system,Tunisia,other,,Customs,,2026-08-16-tunisia-khadamet-digital-transformation-114-projects

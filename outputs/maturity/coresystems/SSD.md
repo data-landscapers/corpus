@@ -2,7 +2,7 @@
 
 ## Core government systems
 
-**Budget, accounts and payments.** [FreeBalance's press release says South Sudan's Ministry of Finance and Planning is expanding its existing IFMIS to additional ministries, departments and agencies](<https://www.freebalance.com/en/press-release/south-sudan-to-expand-ifmis-and-introduce-biometricically-integrated-payroll-with-freebalance/>). The contract was signed in Juba on 4 February 2025.
+**Budget, accounts and payments.** [FreeBalance's press release says South Sudan's Ministry of Finance and Planning is expanding its existing IFMIS to additional ministries, departments and agencies](<https://www.freebalance.com/en/press-release/south-sudan-to-expand-ifmis-and-introduce-biometricically-integrated-payroll-with-freebalance/>). The contract was signed in Juba on 4 February 2025. On 1 December 2026 the ministry said in a public notice that [IFMIS is integrated with the Bank of South Sudan's RTGS](<https://eyeradio.org/finance-ministry-urges-public-to-use-authorized-payment-channels-following-ifmis-integration/>) to process and settle government payments.
 
 **Tax.** [The South Sudan Revenue Authority Commissioner General directed on 2026-03-13 that all government revenues be paid exclusively through the National e-Tax System](<https://www.sudanspost.com/south-sudan-bans-manual-revenue-collection-orders-mandatory-e-tax-system-usage/>). Manual collection was banned with immediate effect, and electronic receipts are proof of payment.
 
