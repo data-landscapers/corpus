@@ -1,5 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-SSD,system,law,coverage,none,2026-09-11,SSD-003;SSD-007;SSD-008;SSD-011;SSD-014,SSD-001=not-yet;SSD-002=not-yet;SSD-004=not-yet;SSD-006=not-yet;SSD-009=not-yet,
+SSD,system,law,coverage,none,2026-09-11,SSD-003;SSD-007;SSD-008;SSD-011;SSD-014;SSD-017,SSD-001=not-yet;SSD-002=not-yet;SSD-004=not-yet;SSD-006=not-yet;SSD-009=not-yet,
 SSD,system,treaty,coverage,none,2026-09-11,SSD-012;SSD-015,,
 SSD,system,authority,coverage,none,2026-09-11,SSD-005;SSD-010;SSD-013;SSD-016,,
 SSD,system,practice,coverage,,,,,nothing found
