@@ -6,9 +6,9 @@ last_reviewed: 2026-12-03
 status: design; not yet built
 ---
 
-# Cyber incidents affecting the public
+# Cyber incidents
 
-**Question it answers:** which cyber incidents in Africa affected the public, and what did officials do about it? It is for non-specialists, not a threat feed.
+**Question it answers:** which cyber incidents in Africa did harm, to the public, government or business, and what did officials do about it? It is for non-specialists, not a threat feed.
 
 Fields: `outputs/datasets/cyber-incidents/metadata.csv`. Maintained like the other datasets (`datasets.md` §1), updated nightly.
 
@@ -19,14 +19,14 @@ A row needs all four.
 1. **A cyber incident:** unauthorised access to or misuse of a system or account, deliberate disruption, or data an organisation held being exposed, whether or not anyone attacked.
 2. **A victim in an African country:** an organisation or public service, identified or described by a source.
 3. **Confirmed:** by the organisation, government, a regulator, police or a court; or by press reporting that shows its own evidence, or two independent outlets that do not rely on the attacker.
-4. **A public effect, confirmed or possible:** people's personal data, a service people use, or money belonging to the public or the state. A public institution's website or official account being taken over counts as disruption.
+4. **Harm, confirmed or possible, to the public, government or a business:** personal data exposed; a service or an organisation's own operations disrupted; money lost, public or private; government or business information or systems compromised. Harm to government counts even where the public feels nothing. A website or official account being taken over counts.
 
 Incidents from 1 January 2026, dated by when they happened or first came to light.
 
 ## Exclusions
 
 - Attacker or leak-site claims nobody has confirmed. Once confirmed, the incident goes in.
-- Company losses with no effect on people or services.
+- Attempts blocked before any harm.
 - Scams and phishing against individuals where no organisation was breached.
 - Waves or campaigns with no identified victim, and vulnerability alerts with no confirmed intrusion.
 - Internet shutdowns, cable damage, outages not shown to be cyber, online abuse and cyber legislation.
