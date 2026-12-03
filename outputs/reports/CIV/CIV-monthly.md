@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: CIV
-ledger_rows: 38
+ledger_rows: 39
 not_held: 9
-record: 103debd80d10
+record: f40a2d198aae
 ---
 
 # News, Nov – Dec 2026
@@ -647,6 +647,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Côte d’Ivoire : Le ministre Djibril Ouattara veut former plus de 3 830 décideurs et élus à l’intelligence artificielle](https://www.koaci.com/article/2026/11/27/cote-divoire/technologie/cote-divoire-le-ministre-djibril-ouattara-veut-former-plus-de-3-830-decideurs-et-elus-a-lintelligence-artificielle_203124.html)** — KOACI, 27 November 2026
 
 Cote d'Ivoire's digital-transition ministry trained the heads and boards of its supervised bodies in AI in Abidjan on 26 November 2026. The session belongs to a national leaders' AI programme run with aivancity. The programme aims to reach more than 3,830 decision-makers and elected officials. It sits within the 2026-2028 digital roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovation and culture centres in schools</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire: Inclusion numérique, l'ANSUT déploie ses CICN dans six localités pour réduire la fracture numérique - KOACI](https://www.koaci.com/article/2026/12/02/cote-divoire/technologie/cote-divoire-inclusion-numerique-lansut-deploie-ses-cicn-dans-six-localites-pour-reduire-la-fracture-numerique_203279.html)** — KOACI, 2 December 2026
+
+Six localities, 25 Nov-2 Dec 2026; school ICT centres plus phone-based public training with Les Amazones du Web.
 
 </div>
 
