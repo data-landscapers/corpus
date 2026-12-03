@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: NGA
-ledger_rows: 100
+ledger_rows: 101
 not_held: 8
-record: 83647bff1cbe
+record: d1328cdcc6ad
 ---
 
 # News, Nov – Dec 2026
@@ -467,6 +467,20 @@ The Independent National Electoral Commission endorsed a voluntary code of condu
 **[NIGERIA AI GOVERNANCE FORUM LAUNCHED AT ABUJA TECH WEEK 2026: A STRATEGIC CALL TO SHAPE NIGERIA'S AI FUTURE | Newspot Nigeria](https://newspotng.com/nigeria-ai-governance-forum-launched-at-abuja-tech-week-2026-a-strategic-call-to-shape-nigerias-ai-future/)** — Newspot Nigeria, 25 November 2026
 
 The Nigeria AI Governance Forum launched at Abuja Tech Week on 24 November 2026. An open letter to President Tinubu makes seven proposals on coordination under Pillar 5 of the national AI strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Home-grown Technology is Key to Building Trust in AI-Driven Future, NITDA Tells Stakeholders](https://nitda.gov.ng/home-grown-technology-is-key-to-building-trust-in-ai-driven-future-nitda-tells-stakeholders/10009/)** — National Information Technology Development Agency (NITDA), 3 December 2026
+
+NIGF 2026 opening, Abuja; NITDA DG on indigenous technology, AI hallucination risk and trust by design.
 
 </div>
 
