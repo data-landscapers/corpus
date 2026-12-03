@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "no evidence",
+      "stage": "unplaced",
       "training": "",
       "measured": "",
       "half": "",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "Nothing found says whether the public is taught digital skills.",
-      "note": "No row on digital skills of the public is held for the country, so no stage is set.",
+      "gaps": "The one row held is a one-off camp for girls in one locality, which is no programme to teach the public digital skills.",
+      "note": "The regulator launched a girls-in-ICT camp in one locality in April 2026. A one-off camp shows no programme, so no stage is set.",
       "as_at": "2026-12-02"
     }
   ]

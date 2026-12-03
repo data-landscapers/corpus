@@ -22,11 +22,11 @@ The Digital Transformation Strategy asks for 300 million Africans a year trained
 |---|---|
 | 5 Mature | 1 |
 | 4 Operating | 3 |
-| 3 Established | 16 |
-| 2 Nascent | 27 |
+| 3 Established | 19 |
+| 2 Nascent | 24 |
 | 1 Absent | 0 |
-| Unplaced | 2 |
-| No evidence | 5 |
+| Unplaced | 4 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -58,11 +58,25 @@ A 2025 household survey found 43.7 per cent of people had basic digital skills; 
 
 - The 2025 ZIMSTAT and POTRAZ ICT household survey found 43.7 percent of Zimbabweans have basic digital skills ([source, 2025](https://www.newzimbabwe.com/ai-gains-ground-as-zimbabweans-turn-to-digital-learning/)).
 
+### Algeria: 3 Established
+
+The 7-77 programme trained 1,166 online and hundreds in person in several wilayas in 2026; no survey share of skills has been found.
+
+- Horizons reports that the 7-77 digital inclusion programme, run by the Ministry of Post and Telecommunications with Algerie Telecom since 12 July 2026, has held 40 online sessions for 1,400 beneficiaries (per project director Yacine Chikhar) and in-person sessions at Setif (170 participants) and Annaba (211), with Saida the third ([source, 2026-08-15](https://www.horizons.dz/2026/08/programme-algerien-7-77-saida-accueille-la-3e-session-en-presentiel/)).
+- Algérie Télécom says the 7-77 digital inclusion programme launched by the Ministry of Post and Telecommunications has run 40 online sessions for 1,166 participants, with in-person sessions at its Skills Centers in Sétif, Annaba and Saïda from 9 August 2026 and over 150,000 registrants from all wilayas ([source, 2026-08-10](https://www.interfilalgerie.com/initiative-nationale-dinclusion-et-dautonomisation-numerique-des-citoyens-algerie-telecom-deploie-le-programme-7-77-en-sessions-presentielles-dans-ses-skills-centers-de-setif-annaba/)).
+
 ### Burundi: 3 Established
 
 Burundi's digital ministry trained 102 girls from all provinces in digital skills in 2025; no survey measures the share.
 
 - The ministry in charge of the digital economy, with UN Women Burundi and Belgian funding, launched phase III of the AGCCI coding camps on 25 September 2025, training 102 girls aged 17-25 from all provinces in digital literacy and coding, with telecentres supported at Bubanza, Kirundo and Ruyigi ([source, 2025-09-25](https://web.archive.org/web/20251206054725/https://abpinfo.bi/2025/09/30/la-promotion-des-competences-numeriques-des-jeunes-filles-burundaises-une-priorite)).
+
+### Cote d'Ivoire: 3 Established
+
+A state company trained 440 people in two localities in 2025 under a government programme; no survey share of skills has been found.
+
+- KOACI reports that SNDI, with ministry funding under the PANFEJ programme, trained 270 people at Sinématiali and 170 at Korhogo in November 2025, all receiving certificates ([source, 2025-11](https://www.koaci.com/article/2025/11/29/cote-divoire/societe/cote-divoire-vulgarisation-du-numerique-en-zone-rurale-la-sndi-offre-des-competences-pratiques-et-exploitables-a-plus-de-450-femmes-et-jeunes-du-poro_192379.html)).
+- The state company SNDI launched on 1 December 2025 a five-day digital-skills programme for over 150 rural women, youth and chiefs at Gagnoa, the seventh locality to host it, under the national digital inclusion strategy; no number trained is stated ([source, 2025-12-01](https://www.aip.ci/cote-divoire-aip-inclusion-numerique-la-sndi-renforce-les-competences-digitales-des-populations-rurales-de-gagnoa/)).
 
 ### Egypt: 3 Established
 
@@ -114,6 +128,12 @@ A government project had trained 10,000 young people in digital skills by 2026; 
 - Oracle News Daily says the Liberia Digital Transformation Project, chaired by Abdullah Kamara, trained 10,000 young Liberians in digital skills as promised by President Joseph Boakai ([source, 2026-03-29](https://oraclenewsdaily.com/2026/03/29/liberia-tech-expert-issues-early-warning-as-ai-threatens-liberias-job-market-security/)).
 - LTA Acting Chairperson Abdullah Kamara said the Presidential Digital Training for 10,000 young people began on 12 August 2024 at 45 centres equipped with computers, with a plan to reach about 500,000 young people ([source, 2024-08-12](https://thenewsnewspaperonline.com/govt-to-include-digital-literacy-into-national-curriculum/)).
 
+### Morocco: 3 Established
+
+JobInTech trained nearly 2,700 young people across 12 regions by 2026; no survey share of skills has been found.
+
+- The government's 2027 budget note says its JobInTech programme trained 1,000 young people in the pilot and nearly 2,700 in the first nationwide phase across 12 regions, with 14,000 targeted by end-2027 ([source, 2026-10-27](https://en.le360.ma/economy/moroccos-2027-budget-sets-out-digital-sovereignty-plans-from-cloud-infrastructure-to-homegrown-ai_ZV4W54HS7FHUNETIKJMOZ6ROTE/)).
+
 ### Namibia: 3 Established
 
 The ICT ministry's literacy programme had certified over 900 people in all regions by 2025; the share with digital skills is not known.
@@ -132,6 +152,7 @@ A government rural digital literacy campaign had trained 350,000 people in all r
 The Digital Ambassadors Programme had trained over 4.5 million people in every district by 2025; the share with digital skills is not known.
 
 - RISA says the Digital Ambassadors Programme, run since 2017 with over 2,000 ambassadors and 60 supervisors in every district and backed by KOICA and the World Bank, has trained more than 4.5 million Rwandans in digital skills ([source, 2025-10-17](https://www.risa.gov.rw/news-detail/digital-literacy-day-2025-celebrating-rwandas-journey-toward-universal-digital-empowerment)).
+- RISA, with KOICA, deployed 1,000 Digital Ambassadors and 30 Supervisors nationwide under the Digital Ambassador Program, which trained 1,567,034 citizens, over 93% of its target, and closed on 20 May 2026 ([source, 2026-05-20](https://www.risa.gov.rw/news-detail/rwanda-and-koica-conclude-digital-ambassador-project-dap-at-966-implementation)).
 
 ### Senegal: 3 Established
 
@@ -163,12 +184,6 @@ The regulator's fund trained over 13,000 women and 11,000 rural people in digita
 A government digital literacy programme trained 243 citizens in six localities in 2024; the share with digital skills is not known.
 
 - The SMART Zambia Institute's digital literacy programme for citizens, funded by ITU and Norway, trained 243 people (56 per cent women) across six localities (Mongu, Mumbwa, Chipata, Chibombo, Kafue, Choma) from 15 July to 26 September 2024, per ITU Academy ([source, 2024-09](https://academy.itu.int/about/news/itu-and-norway-support-dtc-zambia-equip-more-240-cooperative-members-across-6-localities-basic-and)).
-
-### Algeria: 2 Nascent
-
-The vocational training ministry launched a national AI skills course in 2026; a count of people trained has not been found.
-
-- Algeria's Ministry of Vocational Training and Education launched a national 12-week artificial intelligence training programme to develop advanced digital skills ([source, 2026-04-27](https://techreviewafrica.com/news/5172/algeria-launches-artificial-intelligence-training-programme-to-enhance-digital-skills)).
 
 ### Angola: 2 Nascent
 
@@ -224,13 +239,6 @@ A World Bank-financed project from 2024 plans digital-skills training for 40,000
 The government launched a digital project with public skills training in 2025; a count of people trained has not been found.
 
 - The European Investment Bank says the Congolese Prime Minister's representative launched the EU part of the digital transformation project on 17 June 2025, which aims to develop the digital skills of the Congolese population, especially young people and women; the five-year EU part began in November 2024 ([source, 2025-06-17](https://www.eib.org/en/press/all/2025-250-pour-un-avenir-numerique-et-inclusif-au-service-de-la-gouvernance-de-l-economie-et-de-la-jeunesse-l-union-europeenne-renforce-son-engagement-en-faveur-de-l-acceleration-de-la-transformation-numerique-au-congo)).
-
-### Cote d'Ivoire: 2 Nascent
-
-The government planned and funded digital-skills training in 2025 and 2026; a count of people trained has not been found.
-
-- The Ministry of Digital Transition presented digital-training infrastructure investments in the PND 2026-2030, with an estimated budget of 95 billion FCFA, aiming to train tens of thousands of digital talents across the territory, under a strategy pillar on developing digital skills ([source, 2026-09-15](https://www.afriqueeconomie.net/2026/09/pnd-2026-2030-5413-milliards-de-fcfa-dopportunites-dinvestissement-presentees-au-secteur-prive-dans-le-numerique/)).
-- The Conseil des ministres communique of 4 February 2026 says the IDA-financed PADCI phase 1 loan, concluded 17 October 2025, provides for developing advanced and intermediate digital skills, targeting young people and women in particular (US$5m component per the appraisal document) ([source, 2025-10-17](https://www.bilan.gouv.ci/actualite/19406)).
 
 ### DR Congo: 2 Nascent
 
@@ -296,13 +304,6 @@ Mauritius launched community digital training in 2025 and a free online course p
 - The Mauritius Digital Promotion Agency says the Minister of Information Technology, Communication and Innovation launched the inaugural Community Digital Empowerment Programme in Bel Air on 10-11 May 2025, with similar events planned in other regions ([source, 2025-05-11](https://mdpa.govmu.org/mdpa/index.php/community-digital-empowerment-programme/)).
 - Tech Review Africa reports Mauritius Telecom and AWS launched the free myt Learning Hub portal with 16 digital and AI courses for all Mauritians, as part of the government's target to train 50,000 people, with no number trained stated ([source, 2026-11-06](https://techreviewafrica.com/news/8162/mauritius-telecom-launches-free-digital-and-ai-skills-training-platform)).
 
-### Morocco: 2 Nascent
-
-Morocco's digital ministry launched JobIntech bootcamps, with 1,000 trained by 2024 and no place given; no count shows a programme in two places.
-
-- The minister said two national digital-skills and AI training programmes for ages 8 to 18 were launched: one aimed at nearly 200,000 young people through the football federation, and youth-centre workshops that have reached over 740 children since October 2025 ([source, 2026-01](https://fr.alyaoum24.com/numerique-et-innovation/53166.html)).
-- The minister recalled the launch of a national digital and AI training programme for children aged 8 to 14, led by several ministries with Mohammed VI Polytechnic University and UNESCO under Maroc Digital 2030; no number trained is given ([source, 2025-10-24](https://fr.le360.ma/economie/amal-el-fallah-seghrouchni-le-maroc-prepare-un-cadre-legal-et-une-direction-generale-dedies-a-lia_7Y2OPEV52NDFVPQ3X5ETTFOMGE/)).
-
 ### Mozambique: 2 Nascent
 
 The youth ministry agreed a national digital-skills programme for 40,000 young people in 2026; a national count of people trained has not been found.
@@ -362,6 +363,18 @@ An EU-backed platform to assess digital skills was due in 2026; no government pr
 
 Not established: The one row held is the Libyan Innovation Digital Lab's assessment platform under EU4Skills, with no government named.
 
+### Sudan: Unplaced
+
+Nothing found shows a programme teaching the public digital skills, so no stage is set.
+
+Not established: The one row held is a one-off camp for girls in one locality, which is no programme to teach the public digital skills.
+
+### Tunisia: Unplaced
+
+Nothing found names a national digital-skills programme or says there is none, so no stage is set.
+
+Not established: The one row held is a literacy strategy still being prepared, which shows no programme to teach the public digital skills.
+
 ### Comoros: No evidence
 
 Nothing found names a national digital-skills programme or says there is none, so no stage is set.
@@ -375,18 +388,6 @@ Nothing found names a national digital-skills programme or says there is none, s
 Not established: Nothing found says whether the public is taught digital skills.
 
 ### Eritrea: No evidence
-
-Nothing found names a national digital-skills programme or says there is none, so no stage is set.
-
-Not established: Nothing found says whether the public is taught digital skills.
-
-### Sudan: No evidence
-
-Nothing found names a national digital-skills programme or says there is none, so no stage is set.
-
-Not established: Nothing found says whether the public is taught digital skills.
-
-### Tunisia: No evidence
 
 Nothing found names a national digital-skills programme or says there is none, so no stage is set.
 

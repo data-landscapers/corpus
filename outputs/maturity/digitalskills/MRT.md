@@ -2,7 +2,7 @@
 
 ## Digital skills of the public
 
-**Training for the public.** [In July 2026 the vocational training minister launched a digital-skills project for 2,150 young people](<https://www.ami.mr/archives/264918>). France funds it and Simplon runs it, in six cities. [Simplon said its earlier work with the French embassy gave basic digital skills to nearly 5,000 people](<https://www.ami.mr/archives/264918>). [In November 2024 the digital ministry said it was preparing a public campaign on safe use of digital tools](<https://mtnima.gov.mr/fr/education-numerique-lancement-prochain-dune-campagne-de-sensibilisation/>).
+**Training for the public.** [In July 2026 the vocational training minister launched a digital-skills project for 2,150 young people](<https://www.ami.mr/archives/264918>). France funds it and Simplon runs it, in six cities. [Simplon said its earlier work with the French embassy gave basic digital skills to nearly 5,000 people](<https://www.ami.mr/archives/264918>). [In November 2024 the digital ministry said it was preparing a public campaign on safe use of digital tools](<https://mtnima.gov.mr/fr/education-numerique-lancement-prochain-dune-campagne-de-sensibilisation/>). [In June 2026 the vocational training ministry held an information day for a French-funded project to train 2,000 young people in six cities](<https://emergence.mr/2026/06/30/mauritanie-un-projet-formera-2-000-jeunes-aux-metiers-du-numerique-dans-six-villes/>).
 
 **Share measured.** No survey since October 2023 has been found that gives the share of people with basic digital skills. The nearest fact found is [the July 2026 project launch](<https://www.ami.mr/archives/264918>).
 

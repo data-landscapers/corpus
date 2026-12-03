@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "2",
+      "stage": "3",
       "training": "underway",
       "measured": "",
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-001;CIV-003",
-      "gaps": "The 51,601 young people the government's youth programme trained since 2023 are not placed in more than one location by any source. No source found since October 2023 gives a measured share of people with basic digital skills.",
-      "note": "The government's youth programme counts 51,601 young people given digital skills since 2023, and the GENIE project opened 35 centres in 2025. No source places the counted training in more than one location, so not stage 3.",
+      "stage_sources": "CIV-014;CIV-013",
+      "gaps": "No source found since October 2023 gives a measured share of people with basic digital skills.",
+      "note": "SNDI, a state company funded by the digital transition ministry, trained 270 people at Sinématiali and 170 at Korhogo in November 2025 under PANFEJ: a government programme with a stated number trained in two places. No survey share has been found, so not stage 4.",
       "as_at": "2026-12-02"
     }
   ]

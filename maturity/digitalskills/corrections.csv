@@ -21,3 +21,11 @@ MAR,003,training,inservice,revalued: training:underway,"R185 ladder rewrite: the
 SLE,001,training,inservice,classed other,R185 ladder rewrite: the ITU Digital Transformation Centre's single 20-day course names no government body and one cohort is no programme in two places
 MAR,005,training,inservice,revalued: training:underway,R185 ladder rewrite: the 740 children reached by youth-centre workshops are given with no place named or number of centres; a count with no place is not enough
 MAR,007,training,inservice,classed other,"R185 ladder rewrite: Digital Unify is the ST Foundation's own project, run in partnership with the ministry; a company's or foundation's own project is not a government programme"
+CAF,002,training,underway,classed other,"Stage 4c: Donor-funded training for several countries, announced at TICAD 9: Japan, not this government, runs it; no government programme of this country is shown"
+COD,007,training,inservice,classed other,"Stage 4c: Housekeeping rule as MOZ DiGi: Vodacom Congo, Kadea Academy and GIZ's own project; the ministry is a partner and not the programme's owner, so no government programme"
+COD,009,training,inservice,classed other,"Stage 4c: The Kadea Academy cofounder's count for Vodacom and Kadea's own programme, supported by the ministry; a company's project is no government programme"
+SDN,001,training,underway,classed other,Stage 4c: A one-off camp for girls in one locality on Girls in ICT Day; a one-off camp is no programme
+SSD,008,training,underway,classed other,"Stage 4c: MTN's own 21-day literacy campaign, which the deputy minister launched; a company's campaign is no government programme"
+TUN,001,training,underway,classed other,"Stage 4c: a lifelong-learning strategy for literacy, still being prepared, which would add digital skills to adult literacy courses; it shows no programme to teach the public digital skills"
+RWA,011,measured,measured,removed,"Stage 4c: the 75.2 per cent is cited in a RISA release from the statistics institute with no survey, age base or skills definition named"
+RWA,012,half,half,removed,"Stage 4c: the 75.2 per cent is cited in a RISA release from the statistics institute with no survey, age base or skills definition named"

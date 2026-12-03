@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "no evidence",
+      "stage": "unplaced",
       "training": "",
       "measured": "",
       "half": "",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "Nothing found says whether the public is taught digital skills.",
-      "note": "No row on digital skills of the public is held for the country, so no stage is set.",
-      "as_at": "2026-12-02"
+      "gaps": "The one row held is a literacy strategy still being prepared, which shows no programme to teach the public digital skills.",
+      "note": "The social affairs minister announced in September 2025 a lifelong-learning strategy being prepared, with digital skills as part of adult literacy. A literacy strategy shows no digital-skills programme, so no stage is set.",
+      "as_at": "2026-12-03"
     }
   ]
 }

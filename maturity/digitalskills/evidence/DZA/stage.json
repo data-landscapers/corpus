@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "2",
-      "training": "underway",
+      "stage": "3",
+      "training": "inservice",
       "measured": "",
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-001",
-      "gaps": "The 7-77 programme counts 1,166 people in online sessions, with in-person sessions only beginning at Sétif; no count shown in more than one location. No source found since October 2023 gives a measured share of people with basic digital skills.",
-      "note": "The national 7-77 programme opened in July 2026 and had reached 1,166 people online by August, with in-person sessions just begun at Sétif. A count shown in more than one location has not been found, so not stage 3.",
+      "stage_sources": "DZA-005;DZA-006",
+      "gaps": "No source found since October 2023 gives a measured share of people with basic digital skills.",
+      "note": "The Ministry of Post and Telecommunications' 7-77 programme, run with Algérie Télécom since July 2026, had 1,166 participants in online sessions and in-person sessions of 170 at Sétif and 211 at Annaba by August 2026. A stated number trained in two or more places, so stage 3; no survey share, so not stage 4.",
       "as_at": "2026-12-02"
     }
   ]
