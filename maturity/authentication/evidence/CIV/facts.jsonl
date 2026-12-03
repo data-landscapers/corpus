@@ -66,3 +66,5 @@
 {"n": 331, "slug": "2024-09-16-civ-cote-d-ivoire-la-plateforme-econseil-2-0-vitrine-de-la-numerisation-de", "facts": [], "systems": [{"system": "eConseil", "country_label": "Cote d'Ivoire", "class": "other", "platform": "", "owner": "ANSUT", "tiers": ""}], "note": "eConseil e-signature feature is reported only conditionally and within one records platform."}
 {"n": 337, "slug": "2026-11-27-afrigreen-debt-impact-fund-nuran-wireless-2026-civ-rural-site-energy", "facts": [], "systems": [], "note": "Document is a loan for solar power at telecom sites; nothing on authentication."}
 {"n": 338, "slug": "2026-04-01-civ-reglementations-lois", "facts": [], "systems": [], "note": "the e-transactions law covers e-signature and certification in law only; no service stated"}
+{"n": 341, "slug": "2026-12-02-civ-caf-2026-souverainete-numerique-proteger-les-donnees-critiques-sans-fr", "facts": [], "systems": [], "note": "Document states nothing on authentication."}
+{"n": 342, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
