@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: KEN
-ledger_rows: 91
+ledger_rows: 92
 not_held: 5
-record: 725fff8e4f4e
+record: 740688ef3d28
 ---
 
 # News, Nov – Dec 2026
@@ -409,6 +409,28 @@ Kenya welcomed South Korea's decision to extend its USD 1 billion EDCF loan fram
 **[Circle brings its stablecoin infrastructure ambitions to three African markets](https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/)** — TechCabal, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Circle, which issues the USDC stablecoin, signed a memorandum of understanding with the crypto platform Luno on 1 December 2026. It covers South Africa, Nigeria and Kenya. No product launch and no commitment to USDC payments in those countries was announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nairobi Securities Exchange-Circle memorandum on USDC and Arc</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya](https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya)** — Circle Internet Group, 3 December 2026
+
+Joint NSE-Circle release: non-binding MOU on USDC and Arc for cross-border investment flows; no launch or timeline.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stablecoin issuer Circle targets Kenya’s capital markets in deal with Nairobi bourse](https://techcabal.com/2026/12/03/circle-nse-stock-market/)** — TechCabal, 3 December 2026
+
+USDC and Arc for foreign-investor funding, settlement and dividends; follows Tether's July MoU; no timeline.
 
 </div>
 
@@ -1325,6 +1347,14 @@ Kenya's ICT ministry told MPs on 27 November 2026 that the 2026/27 national budg
 **[Govt admits Kenya has no dedicated AI budget despite growing risks](https://peopledaily.digital/news/govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks)** — People Daily (Kenya), 28 November 2026
 
 Summarised under [AI](#ai).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comesa races to harmonise AI rules as technology outpaces readiness](https://www.the-star.co.ke/business/markets/2026-12-03-comesa-races-to-harmonise-ai-rules-as-technology-outpaces-readiness)** — The Star (Kenya), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Kenya's AI and Emerging Technologies Policy awaits Cabinet, launch targeted February 2027; COMESA AI drafts in Nairobi.
 
 </div>
 
