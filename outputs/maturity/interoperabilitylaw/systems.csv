@@ -5,6 +5,7 @@ AGO,Interoperability platform (Enterprise Service Bus / X-ROAD),interoperability
 AGO,Plataforma de Interoperabilidade da Administração Pública (PIAP),PIAP,other,"central services, trust services and middleware for API management and orchestration","Instituto de Modernização Administrativa (IMA), under the World Bank-financed PADA",pilot of up to five public institutions and ten priority services or integrations,2026-02-09-tdr-implementacao-da-interoperabilidade-da-administracao-publica
 AGO,Plataforma Tecnológica de Interoperabilidade (PTI),PTI,other,"transactional service bus (web services orchestration), digital authentication, electronic payments, SMS gateway, single service portals",,central and local state administration,2018-02-14-decreto-presidencial-46-18-pnagia-interoperabilidade-administracao-do-estado
 AGO,Base de dados do registo civil,base de dados do registo civil,other,,Ministry of Justice (departamento ministerial responsável pelo Sector da Justiça),"civil registry offices, health units, social assistance, social security and tax services",2015-05-08-lei-6-15-simplificacao-do-registo-de-nascimento-e-do-registo-civil
+AGO,Law on Civil and Criminal Identification,Angola,other,,National Assembly,,2026-11-27-ago-la-nouvelle-loi-sur-l-identification-civile-et-criminelle-consacre-la
 BEN,XRoad BJ,Plateforme d'Interopérabilité XRoad BJ,other,X-Road (UXP),Presidency of the Republic (ASIN),,2020-03-18-benin-decret-2020-209-plateforme-interoperabilite-xroad-bj
 BEN,X-Road BJ,Benin,,X-Road,,,2026-11-06-dpi-map-2026-11-12
 BWA,Information Gateway,information gateway,other,,Digital Services Authority,public bodies,2025-10-17-bwa-digital-services-act-2025
@@ -106,6 +107,9 @@ MLI,Customs administrative interconnection / single window,interconnexion admini
 MOZ,Quadro de Interoperabilidade de Sistemas de Governo Digital (eGIF4M2),eGIF4M2,other,,"MCTD, INTIC and ATDI",public institutions,2026-06-11-intic-egif4m2-regulation-review
 MOZ,Plataforma Comum de Comunicacao de Dados do Governo e de Interoperabilidade,Plataforma de Interoperabilidade,other,,INAGE (Instituto Nacional de Governo Electronico),"all public administration institutions, central and local",2017-12-01-regulamento-quadro-interoperabilidade-governo-electronico-decreto-67-2017
 MOZ,Decree 67/2017,Mozambique,law,,,,2025-05-27-moz-ict-legal-and-regulatory-framework-for-the-development-of-digital-iden
+MOZ,Regulamento de Interoperabilidade de Sistemas de Governo Electrónico,Mozambique,other,,,,2026-11-27-moz-mocambique-integra-grupo-de-trabalho-regional-da-sadc-sobre-proteccao
+MOZ,e-government interoperability framework regulations,Mozambique,other,,Council of Ministers,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
+MOZ,Regulamento do Quadro de Interoperabilidade,Mozambique,law,,Council of Ministers,,2026-12-02-moz-intic-interoperability-framework-regulation-approved
 MUS,Mauritius Mobile ID,Mauritius Mobile ID (mID),other,,,,2024-01-01 National Identity Card (Mobile ID) Regulations 2024 (Mauritius)
 MUS,InfoHighway,InfoHighway,other,,"Ministry of Information Technology, Communication and Innovation","national: Bank of Mauritius, Registrar of Civil Status, Mauritius Police Force",2022-04-15-mus-bom-central-kyc-mous-infohighway
 MUS,Central KYC,Central KYC,other,,Bank of Mauritius,national,2022-04-15-mus-bom-central-kyc-mous-infohighway

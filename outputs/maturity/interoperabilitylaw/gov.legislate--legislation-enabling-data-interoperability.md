@@ -62,7 +62,7 @@ A 2025 ordinance makes it compulsory for administrations to interconnect and exc
 
 ### Mozambique: 4 Operating
 
-A 2017 decree obliges public bodies to share data and use one exchange platform; a revised regulation was still in consultation in June 2026.
+A 2017 decree obliged public bodies to share data; cabinet approved a replacement regulation in December 2026, text not known, and no application is known.
 
 - Decree no. 67/2017 (decree) Article 11 obliges public administration entities to share the data they hold and reuse data held by other state entities, Article 12 obliges them to reuse citizen data already supplied via the interoperability platform, and Article 17 obliges them to use the single interoperability platform ([source, 2017-12-01](https://web.archive.org/web/20211209034307/https://www.intic.gov.mz/wp-content/uploads/2021/04/BR_188_I_SERIE_2017.pdf)).
 - INTIC's chairman said Mozambique has made progress including a thorough review of the Electronic Government Systems Interoperability Regulation, which sets standards for integrating and managing public information systems; the report names no decree number or year, and does not say the regulation covers data exchange or obliges bodies to share (a regulation, under review; as_of is the report's published date) ([source, 2025-12-05](https://techafricanews.com/2025/12/05/mozambique-prioritizes-data-governance-as-cornerstone-of-digital-sovereignty/)).
