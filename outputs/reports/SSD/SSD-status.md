@@ -1,12 +1,12 @@
 ---
 title: South Sudan: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: SSD
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 230
+sources_cited: 231
 sections_written: 39
 not_established: 2
 acquire_lines: 51
@@ -307,7 +307,7 @@ In 2025 [at least three institutions offered computer science and information te
 
 In August 2026 [Germany's development ministry funded an East African Community AI research and training network, with digital skills work for young people across partner states including South Sudan](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/eac-obtains-eur5m-for-ai-network-training-youths-2026-08-13-103440).
 
-In 2025 there was [no state-run employment or jobs-matching platform](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). In August 2026 [1,225 entrepreneurs graduated from a mobile-money operator's training programme](https://techafricanews.com/2026/08/24/mtn-momo-equips-1225-entrepreneurs-digital-finance-skills/). [An ICT hub opened at Rumbek in Lakes State on 8 September 2026](https://techafricanews.com/2026/09/09/mtn-south-sudan-launches-rumbek-ict-hub-to-boost-digital-skills-and-innovation/).
+In 2025 there was [no state-run employment or jobs-matching platform](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). In August 2026 [1,225 entrepreneurs graduated from a mobile-money operator's training programme](https://techafricanews.com/2026/08/24/mtn-momo-equips-1225-entrepreneurs-digital-finance-skills/). [In June 2026 STEMpower South Sudan certified a second cohort of 180 from its Swiss-funded digital skills programme, run at six STEM centres](https://eyeradio.org/180-students-graduate-from-stempower-digital-skills-program/). [More than 350 had graduated since it began, of about 540 targeted](https://eyeradio.org/180-students-graduate-from-stempower-digital-skills-program/). [An ICT hub opened at Rumbek in Lakes State on 8 September 2026](https://techafricanews.com/2026/09/09/mtn-south-sudan-launches-rumbek-ict-hub-to-boost-digital-skills-and-innovation/).
 
 ### Research institutions
 <!-- capacity.research -->
