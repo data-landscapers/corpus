@@ -196,6 +196,7 @@ GHA,national data exchange hub,National data exchange hub,exchange,,"Ministry of
 GHA,CitizenApp Data Interoperability System,Ghana,exchange,,,,2026-11-03-gha-refonte-ghana-gov-cbrain-omni-strategies-contract
 GHA,Data Exchange System,Ghana,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
 GHA,National Data Exchange,Ghana,exchange,,"Ministry of Communication, Digital Technology and Innovations",,2026-12-01-sam-george-calls-for-stronger-african-control-over-data-and-digital-in
+GHA,National Data Exchange,National Data Exchange,exchange,,"Ministry of Communication, Digital Technology and Innovations",,2026-12-01-gha-moc-ghana-must-capture-value-from-its-data
 GIN,X-Road,Guinea,exchange,X-Road,ANDE,,2026-08-21-vision-guinee-transformation-numerique-le-ministre-francois-bourouno
 GIN,Portail national e-service,Guinea,other,,Ministry of Administrative Modernisation,,2026-08-21-vision-guinee-transformation-numerique-le-ministre-francois-bourouno
 GIN,X-Road,Guinea,exchange,X-Road,ANDE,,2026-08-20-africa-guinee-acceleration-de-la-modernisation-de-l
@@ -305,6 +306,7 @@ MOZ,Government interoperability platform (X-Road linkage),interoperability platf
 MOZ,Data Exchange System,Mozambique,exchange,ESB,INTIC,,2026-11-06-dpi-map-2026-11-12
 MOZ,X-Road,X-Road,exchange,X-Road,Ministry of Communications and Digital Transformation,,2026-11-26-moz-governo-quer-abandonar-sistemas-digitais-isolados-e-apostar-em-infra-estrut
 MOZ,Plataforma Nacional de Interoperabilidade,Mozambique,exchange,National Interoperability Platform,Government of Mozambique,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
+MOZ,Plataforma Nacional de Interoperabilidade,Mozambique,exchange,,,,2026-12-02-moz-intic-interoperability-framework-regulation-approved
 MRT,Maadeni (النظام المعلوماتي المندمج معدني),Mauritania,other,,Agence nationale Maaden Mauritanie,,2026-03-24-apd-mudawala-002-2026-nizam-maadeni-rabt-bayni-sijil-watani-lilsukkan
 MRT,GIMTEL CONNECT,Mauritania,other,,,,2026-03-24-apd-mudawala-002-2026-nizam-maadeni-rabt-bayni-sijil-watani-lilsukkan
 MRT,integrated government digital platform for qualification and classification of firms,Mauritania,other,,Ministry of Housing,,2026-09-16-mrt-ami-rqmnt-tahil-tasnif-muassasat
@@ -329,6 +331,7 @@ MWI,Bomalathu,Bomalathu data exchange platform,exchange,,,,2025-02-01-mwi-digita
 MWI,Bomalathu Platform,Malawi,exchange,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 MWI,Data Exchange System,Malawi,exchange,ESB,Ministry of Information and Digitalization,,2026-11-06-dpi-map-2026-11-12
 MWI,Data Sharing App for the Malawi Social Registry,Malawi,other,app,Ministry of Finance,,2026-05-20-mwi-malawi-launches-data-sharing-app-for-social-registry
+MWI,Enterprise Service Bus (ESB),Malawi,exchange,Digital Malawi Project,,,2025-01-01-mwi-promotion-of-digital-literacy-rights-and-inclusion-mw0018
 NAM,Nam-X,Namibia,exchange,Cybernetica Unified eXchange Platform (UXP),"Office of the Prime Minister, Department of Public Service e-Government Management",,2024-01-01-namibia-governmental-interoperability-framework-nam-x
 NAM,National Data Exchange Service Bus,Namibia,exchange,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9
 NAM,National Population Registration System (NPRS),Namibia,other,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9

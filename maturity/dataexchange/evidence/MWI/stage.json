@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-001;MWI-003",
-      "gaps": "No source found since October 2023 says the platform is in service.",
-      "note": "Rebuild 2026-10-28: Boma Lathu is described as under implementation in June 2026, and the Enterprise Service Bus was not operational in 2025. Nothing says either is in service.",
-      "as_at": "2026-10-28"
+      "gaps": "No source found since October 2023 says the platform is in service. A 2025 OGP page says the Digital Malawi Project introduced a service bus, without saying it is live.",
+      "note": "Rebuild 2026-10-28: Boma Lathu is described as under implementation in June 2026, and the Enterprise Service Bus was not operational in 2025. Nothing says either is in service. A 2025 OGP page that the project introduced a service bus does not say it is live, and the Times reported it not operational in 2025.",
+      "as_at": "2026-12-03"
     }
   ]
 }
