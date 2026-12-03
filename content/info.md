@@ -117,3 +117,12 @@ Nothing shows until you search. Search names, positions or organisations (three 
 ## Who's Who disclaimer
 
 This is an index of names extracted from the Corpus repository. It makes no claim to comprehensiveness. Its accuracy is only based on the quoted sources. For legal reasons no personal data beyond that contained in this table is held on this site. The country relates to the organisation, not the person. An attempt has been made to normalise names, positions and organisation names - mistakes in this process are possible and acknowledged.
+
+
+## Cyber incidents
+
+One row per cyber incident in an African country in 2026 that did harm to the public, government or a business: what happened, who was affected and what officials did. **This is a first version.** Attackers' claims are left out unless someone else has confirmed them.
+
+The list shows what was disclosed and what we found. A country with more rows may disclose more, not suffer more. "None found" does not prove that officials did nothing.
+
+Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.

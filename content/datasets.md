@@ -98,16 +98,6 @@ No line read so far has a US dollar figure, so no totals are shown. The lines ar
 
 No budget line or non-state commitment is yet held for {name}.
 
-## cyber-incidents-intro
-
-One row per cyber incident in an African country in 2026 that did harm to the public, government or a business: what happened, who was affected and what officials did. **This is a first version.** Attackers' claims are left out unless someone else has confirmed them.
-
-The list shows what was disclosed and what we found. A country with more rows may disclose more, not suffer more. "None found" does not prove that officials did nothing.
-
-## cyber-incidents-table-note
-
-Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.
-
 ## dataset-cyber-incidents
 
 Cyber incidents in African countries in 2026 that did harm to the public, government or a business: the organisation affected, what happened, who confirmed it, the effect, any official response, and the sources.
