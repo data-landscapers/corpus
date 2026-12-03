@@ -1,11 +1,11 @@
 ---
 title: Guinea-Bissau — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: GNB
-ledger_rows: 6
+ledger_rows: 7
 not_held: 2
-record: 2f0a761b1c04
+record: a686fae964c2
 ---
 
 # News, Nov – Dec 2026
@@ -85,6 +85,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Guinea-Bissau - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)** — International Telecommunication Union, 1 November 2026
 
 Guinea-Bissau's telecommunications minister gave a policy statement at the ITU Plenipotentiary Conference in Doha in November 2026. He said the national internet exchange point is nearly complete and that a tender for a 2,300 km backbone is under way. He also said a national cloud would centralise state data now held in dispersed locations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National fibre backbone tender</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PPP for the Design, Construction, Operation and Maintenance of the National Fiber-Optic Backbone Network of the Republic of Guinea-Bissau (Invitation for Initial Selection)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00484310)** — World Bank Group (WARDIP Guinea-Bissau PCU), 30 November 2026
+
+ISD WARDIP-W-002-2026-2; applications due 3 Mar 2027, RFP expected Mar 2027; IDA grant E 2610GW.
 
 </div>
 
