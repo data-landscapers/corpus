@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: MAR
-ledger_rows: 33
+ledger_rows: 34
 not_held: 13
-record: 7d896972c4c9
+record: 2cf14c0ed54c
 ---
 
 # News, Nov – Dec 2026
@@ -339,6 +339,20 @@ Morocco's civil pension fund CMR signed agreements with three mutual insurers un
 **[Samsung Pay Launches in Morocco with Mastercard Tokenization Technology](https://techafricanews.com/2026/11/05/samsung-pay-launches-in-morocco-with-mastercard-tokenization-technology/)** — Tech Africa News, 5 November 2026
 
 Samsung Pay launched in Morocco on 5 November 2026 using Mastercard's tokenisation service. Eligible Mastercard cardholders at participating banks can pay with compatible Samsung devices. The banks were not named.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UnionPay contactless acceptance through the interbank card centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UnionPay Expands Contactless Payment Acceptance to 80,000 POS Terminals in Morocco](https://techafricanews.com/2026/12/02/unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco/)** — Tech Africa News, 2 December 2026
+
+Partnership with Centre Monétique Interbancaire; UnionPay tap and mobile pay across CMI's merchant network.
 
 </div>
 
