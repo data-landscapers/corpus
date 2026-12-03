@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 248
+sources_cited: 249
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -288,6 +288,8 @@ Guinea [ranked 133rd of 139 economies in the 2025 Global Innovation Index](https
 [In 2025 nine private institutions listed computer engineering, computer science or MIAGE degrees on the national admissions portal](https://parcoursupguinee.org/institutions-et-formations). [In May 2026 digital-skills training for civil servants was among nine projects to modernise public administration](https://www.wearetech.africa/fr/fils/actualites/tech/guinea-launches-nine-digital-projects-to-modernize-public-administration). [A private coding school opened a Conakry campus on 16 July 2026](https://mediaguinee.com/2026/07/numerique-et-ia-holberton-guinee-officiellement-lancee-a-conakry/). [In September 2026 a feasibility study for a national digital academy was under validation](https://www.africaguinee.com/souverainete-numerique-en-guinee-lande-au-coeur-de-la-creation-de-lacademie-nationale-du-numerique/). [It would offer short certified courses in information systems, AI and cybersecurity, first to civil servants](https://www.africaguinee.com/souverainete-numerique-en-guinee-lande-au-coeur-de-la-creation-de-lacademie-nationale-du-numerique/).
 
 [In August 2026 students taking computer training in Conakry cybercafés could not reliably finish, as power and connection both failed](https://afrique.le360.ma/societe/guinee-frequentes-coupures-delectricite-a-conakry-vacances-sous-tension_UV6SVPRQCFCTLFZRKVX26JKYIQ/).
+
+[In 2024 the operator Orange's digital centre in Guinea ran 120 training modules and placed 688 learners in work, on the operator group's own account](https://sonatel.sn/wp-content/uploads/2025/06/Rapport-RSE-Sonatel-2024_.pdf). [It also trained 292 children that year](https://sonatel.sn/wp-content/uploads/2025/06/Rapport-RSE-Sonatel-2024_.pdf).
 
 [On 5 October 2026 an operator's foundation and UNICEF signed a protocol to equip 50 schools in six regions with connected learning hubs](https://mediaguinee.com/2026/10/education-la-fondation-orange-guinee-et-lunicef-signent-un-partenariat-pour-numeriser-50-ecoles/). [It also plans to train 500 adolescents in science, technology and digital skills](https://mediaguinee.com/2026/10/education-la-fondation-orange-guinee-et-lunicef-signent-un-partenariat-pour-numeriser-50-ecoles/). [No budget or delivery date is stated](https://mediaguinee.com/2026/10/education-la-fondation-orange-guinee-et-lunicef-signent-un-partenariat-pour-numeriser-50-ecoles/).
 
