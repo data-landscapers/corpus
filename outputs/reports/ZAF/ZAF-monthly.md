@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: ZAF
 ledger_rows: 79
 not_held: 15
-record: 6fa1a6d5c0c7
+record: c098a330c487
 ---
 
 # News, Nov – Dec 2026
@@ -836,7 +836,7 @@ Home Affairs told Parliament on 1 December 2026 that 868 bank branches are live 
 
 **[Home Affairs releases map illustrating 423% increase in Smart ID Card service](https://www.gov.za/news/media-statements/home-affairs-releases-map-illustrating-423-increase-smart-id-card-service-02)** — Department of Home Affairs, 2 December 2026
 
-Smart ID replacement points 214 to 1,120 in eight months; 906 bank branches added since March 2026.
+South Africa's Home Affairs said on 2 December 2026 that Smart ID replacement points rose from 214 to 1,120 in eight months. Banks added 906 branches since March 2026. There are also 217 mobile units.
 
 </div>
 
@@ -1088,7 +1088,7 @@ Summarised under [Standards](#standards).
 
 **[Opening address by Minister Blade Nzimande at Science Forum South Africa 2026](https://www.dsti.gov.za/speeches/opening-address-by-south-africa-s-minister-of-science-technology-and-innovation-prof-blade-nzimande-at-science-forum-south-africa-2026-csir-international-convention-centre-1-december-2026)** — Department of Science, Technology and Innovation, 1 December 2026
 
-DSTI drafting national AI strategy framework with UJ and CSIR; call for sovereign compute and data governance.
+South Africa's science minister opened Science Forum South Africa on 1 December 2026. His department is drafting a national AI strategy framework with the University of Johannesburg and the CSIR. He called for sovereign computing capacity and data governance.
 
 </div>
 

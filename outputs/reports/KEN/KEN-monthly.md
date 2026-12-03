@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: KEN
 ledger_rows: 91
 not_held: 5
-record: 1ac5e96306b3
+record: 725fff8e4f4e
 ---
 
 # News, Nov – Dec 2026
@@ -1038,7 +1038,7 @@ Kenya's State Department for Correctional Services is fast-tracking an Integrate
 
 **[Duale, World Bank push for faster implementation of Kenya’s UHC reforms](https://www.kenyanews.go.ke/duale-world-bank-push-for-faster-implementation-of-kenyas-uhc-reforms/)** — Kenya News Agency, 1 December 2026
 
-33.8m registered with SHA; 90% of public facilities digitised; KEMSA on national logistics MIS.
+Kenya's health secretary met a World Bank delegation on 1 December 2026 to speed universal health coverage reforms. The meeting noted 33.8 million people registered with the Social Health Authority and 90% of public facilities digitised. The national medical supplies agency has joined the national logistics information system.
 
 </div>
 
@@ -1420,7 +1420,7 @@ Kenya's State Department for MSMEs launched the NYOTA AGPO Digital Training Prog
 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

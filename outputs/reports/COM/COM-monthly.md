@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: COM
 ledger_rows: 7
 not_held: 22
-record: 0cb8bf05fe4d
+record: e268db05a733
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ On 13 November 2026 the Comoros customs director general, Djaanfar Salim Allaoui
 
 **[Projet E-administration : 80 % des activités prévues ont été « réalisées ou sont en cours de réalisation »](https://alwatwan.net/societe/projet-e-administration-i-80-des-activit%C3%A9s-pr%C3%A9vues-ont-%C3%A9t%C3%A9-%C2%ABr%C3%A9alis%C3%A9es-ou-sont-en-cours-de-r%C3%A9alisation%C2%BB.html)** — Al-Watwan, 1 December 2026
 
-EUR 2m EU/Expertise France HR reform to April 2028; 46 HR staff trained; HR information system in preparation.
+The steering committee of the Comoros E-administration project met on 26 November 2026. It reported that about 80% of planned activities were done or under way. 46 human resources staff have been trained. The EUR 2 million project runs to April 2028, and a civil service HR information system is in preparation.
 
 </div>
 

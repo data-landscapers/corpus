@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: ETH
 ledger_rows: 30
 not_held: 5
-record: 007c71230929
+record: 6074012bd9ef
 ---
 
 # News, Nov – Dec 2026
@@ -316,7 +316,7 @@ Ethiopia's national ID programme has renamed itself FaydaVerse and joined Ethiop
 
 **[Experts call for shared standards to connect Africa’s digital public infrastructure](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure)** — Biometric Update, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-UNECA webinar on draft DPI-in-Africa report, 30 Nov 2026; mapping then working group on standards; Fayda at 55m.
+Experts at a UN Economic Commission for Africa webinar on 30 November 2026 reviewed a draft report on Africa's digital public infrastructure. They called for shared standards linking identity, payment and data exchange systems across countries. Panellists proposed mapping existing projects and a technical working group. One said the core problem is systems that do not work together.
 
 </div>
 

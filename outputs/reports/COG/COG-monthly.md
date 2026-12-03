@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: COG
 ledger_rows: 16
 not_held: 6
-record: e59ba10b7ae1
+record: 9a0804812ad3
 ---
 
 # News, Nov – Dec 2026
@@ -304,7 +304,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Congo/Emploi : Le gouvernement lance un programme pour former un million de jeunes en cinq ans](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/)** — Agence Congolaise d'information, 3 November 2026
 
-Five-year PDCEJ for 16-35s in all 15 departments, digital among priority trades; MoUs with MTN Congo and MBTP.
+The Congolese employment ministry presented a five-year youth skills programme in Brazzaville on 3 November 2026. It aims to train one million people aged 16 to 35 in all 15 departments. Digital trades are among the priorities, and agreements with MTN Congo were announced.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: LBR
 ledger_rows: 22
 not_held: 6
-record: 4bb5c9b0f677
+record: 8f5ea28a7409
 ---
 
 # News, Nov – Dec 2026
@@ -102,7 +102,7 @@ The International Organization for Standardization lists the Liberia Standards A
 
 **[Liberia — Draft National Budget, Fiscal Year 2027 (January 1 to December 31)](https://mfdp.gov.lr/uploads/documents/2026/11/draft-national-budget-fy2027.pdf)** — Ministry of Finance and Development Planning, Republic of Liberia, 9 November 2026
 
-Liberia draft FY2027 budget as tabled: resource envelope US$1,538,916,274, by sector, spending entity and COFOG.
+Liberia's finance ministry submitted its draft national budget for fiscal year 2027 to the Legislature in November 2026. The preface sets the resource envelope at US$1,538,916,274. Tables break spending down by sector, spending entity and government function.
 
 </div>
 
@@ -142,7 +142,7 @@ Liberia has regained its voting rights in the African Telecommunications Union, 
 
 **[Liberia Steps Up Cybersecurity Drive as Government Targets Stronger Protection of Critical Digital Systems - GTV Online News](https://gtvonlinenews.com/liberia-steps-up-cybersecurity-drive-as-government-targets-stronger-protection-of-critical-digital-systems/)** — GTV Online News, 2 December 2026
 
-WARDIP workshop with 44 officials; national CSIRT and government SOC planned; five bodies to seek ISO 27001.
+Liberia's Ministry of Posts and Telecommunications and the World Bank ran a three-day technical engagement on cybersecurity under the West Africa Regional Digital Integration Program. It brought together 44 representatives of government institutions and other organisations. Sessions covered weaknesses in the cybersecurity framework, incident response, and the protection of telecommunications networks, financial institutions and national databases.
 
 </div>
 
@@ -380,7 +380,7 @@ Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na
 
 **[CBL, Mojaloop Foundation Launch Hackathon to Build Liberian Fintech Talent](https://liberianinvestigator.com/cbl-mojaloop-accelerator-hackathon-liberian-youth-digital-payments/)** — The Liberian Investigator, 2 December 2026
 
-Accelerator and hackathon to build local Mojaloop skills behind the Pay-Na-Na instant payment system.
+The Central Bank of Liberia and the Mojaloop Foundation launched the Mojaloop In-Country Accelerator and Hackathon Program, reported on 2 December 2026. Developers, students and entrepreneurs will receive technical training and mentorship on open-source payment technology. The Executive Governor said modernising the financial sector requires a skilled domestic workforce.
 
 </div>
 

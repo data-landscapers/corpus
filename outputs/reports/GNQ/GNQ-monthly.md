@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: GNQ
 ledger_rows: 16
 not_held: 6
-record: 4d4516e218de
+record: d60be05fb671
 ---
 
 # News, Nov – Dec 2026
@@ -94,7 +94,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Discurso de Efua Asangono en la clausura del Segundo Periodo Ordinario de Sesiones del Parlamento 2026](https://www.guineaecuatorialpress.com/noticias/discurso_de_efua_asangono_en_la_clausura_del_segundo_periodo_ordinario_de_sesiones_del_parlamento_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 1 December 2026
 
-Senate president warns of AI 'silent colonisation', urges youth training; Senate passes press-freedom bill.
+The Senate president of Equatorial Guinea closed the parliamentary session in a speech reported on 1 December 2026. She urged training young people in artificial intelligence to protect cultural and linguistic sovereignty. She said the Senate unanimously passed the 2027 budget and hydrocarbons, mining and press freedom bills.
 
 </div>
 

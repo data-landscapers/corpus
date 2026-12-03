@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: SDN
 ledger_rows: 26
 not_held: 5
-record: dc1f04214747
+record: a08228d7da22
 ---
 
 # News, Nov – Dec 2026
@@ -268,7 +268,7 @@ Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre
 
 **[أكثر من 70% من سكان بعض المناطق يفتقرون للأوراق الثبوتية](https://www.suna.sd/posts/orsh-mshtrk-bksla-hol-alhoy-oalhmay-alagtmaaay)** — Sudan News Agency (SUNA), 1 December 2026
 
-Kassala State: 70%+ lack birth certificates or national number in some villages; survey finds 300 mothers without ID.
+Sudan's news agency reported on 1 December 2026 that over 70% of residents in some villages of Kassala State lack identity documents such as birth certificates or a national number. A survey found 300 mothers without identification.
 
 </div>
 

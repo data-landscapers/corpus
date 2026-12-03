@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: MUS
 ledger_rows: 25
 not_held: 7
-record: dacb0d5a78e2
+record: 6fe668451b6b
 ---
 
 # News, Nov – Dec 2026
@@ -78,7 +78,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Mauritius launches National AI Learning Portal to strengthen AI skills across the population](https://mitci.govmu.org/mitci/mauritius-launches-national-ai-learning-portal-to-strengthen-ai-skills-across-the-population/)** — Ministry of Information Technology, Communication and Innovation, 30 November 2026
 
-AI4AI gateway launched 30 Nov 2026 by MITCI's AI Unit; courses in Creole, Infosys platform; AI Act announced.
+Mauritius's information technology ministry launched the AI4AI national learning portal on 30 November 2026. It gathers existing learning platforms in one place and offers courses in Creole. Infosys supplies the platform. The ministry also announced an AI Act.
 
 </div>
 
@@ -298,7 +298,7 @@ Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that 
 
 **[Permis de conduire : Les démarches administratives passent au numérique à travers l'E-appointment dès ce 1er décembre 2026](https://topfm.mu/actualites/permis-de-conduire-les-demarches-administrative-passent-au-numérique-travers-le-appointment-des-ce)** — Top FM Mauritius, 1 December 2026
 
-Traffic Branch E-Appointment portal via MauPass from 1 December 2026; e-payment, test booking, counter help kept.
+From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedures through an online E-Appointment portal, accessed with MauPass. Users can pay and book tests online. Counter assistance remains. The aim is to reduce crowding at the Casernes centrales office.
 
 </div>
 
@@ -452,7 +452,7 @@ Mauritius launched the free AI4AI national learning platform in English, French 
 
 **[Launching of ADAS](https://mdpa.govmu.org/mdpa/index.php/launching-of-adas/)** — Mauritius Digital Promotion Agency, 2 December 2026
 
-MDPA scheme with ICTA and Mauritius Post; basic digital skills for vulnerable communities; launched 2 December 2026.
+Mauritius launched the Assisted Digital Access Scheme at Montagne Blanche on 2 December 2026. The Mauritius Digital Promotion Agency leads it under the ICT Digital Transformation Blueprint 2025-2029, with the ICT Authority and Mauritius Post. It aims to give vulnerable communities basic digital skills and encourage use of digital public services.
 
 </div>
 

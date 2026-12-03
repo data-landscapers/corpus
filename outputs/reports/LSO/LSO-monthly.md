@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: LSO
 ledger_rows: 10
 not_held: 4
-record: 931187dbda60
+record: fe8c37ff13ad
 ---
 
 # News, Nov – Dec 2026
@@ -174,7 +174,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Ambassador Yang Xiaokun Attended the Standard Lesotho Bank Cross-Border Interbank Payment System Launch](https://ls.china-embassy.gov.cn/eng/dshd/202612/t20261201_12071031.htm)** — Embassy of the People's Republic of China in Lesotho, 1 December 2026
 
-Standard Lesotho Bank joins China's CIPS directly; renminbi settlement for Lesotho-China trade from 1 December 2026.
+Standard Lesotho Bank launched direct participation in China's Cross-Border Interbank Payment System on 1 December 2026. It offers renminbi settlement for trade between Lesotho and China. The Chinese ambassador and Lesotho's trade minister attended the event.
 
 </div>
 

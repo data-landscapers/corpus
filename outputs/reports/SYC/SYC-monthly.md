@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: SYC
 ledger_rows: 11
 not_held: 6
-record: bb8c8375fa28
+record: 78c2ed210ffa
 ---
 
 # News, Nov – Dec 2026
@@ -168,7 +168,7 @@ Seychelles' environment, climate and energy ministry and the National Bureau of 
 
 **[National Addressing System Bill, 2026 (Bill No. 25 of 2026)](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2025%20-%20National%20Addressing%20System%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 30 November 2026
 
-New department in local government ministry; national addressing framework, post codes and database; S-42 standards.
+Seychelles gazetted the National Addressing System Bill on 30 November 2026. It would create a national addressing framework and a department in the local government ministry. The bill covers post codes and an address database. It says the country has no standard framework for assigning official addresses.
 
 </div>
 

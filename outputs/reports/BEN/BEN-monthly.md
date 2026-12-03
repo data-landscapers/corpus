@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: BEN
 ledger_rows: 47
 not_held: 4
-record: 79ac75bceda3
+record: f4aca75bd263
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ The Beninese digital agency ASIN held the second edition of this legal and techn
 
 **[Compte rendu du Conseil des Ministres du 02 déc. 2026](https://sgg.gouv.bj/cm/2026-12-02)** — Secrétariat Général du Gouvernement du Bénin, 2 December 2026
 
-Official SGG record: once-only data decree adopted, 12-36 months to comply; AI advisers named in five ministries.
+Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An administration may no longer ask a user for a document or datum it already holds. Authorised private bodies may consult strictly necessary data with the client's prior consent. Administrations have 12 to 36 months to comply.
 
 </div>
 

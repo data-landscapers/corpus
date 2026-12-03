@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: ZMB
 ledger_rows: 29
 not_held: 28
-record: b0e2e5365d7b
+record: 5e99bf09936b
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ Zambia's government has asked Hobbiton Investments Limited to form a Ministerial
 
 **[Zambia Wants Fiber-Optic Cables Laid During Roadwork to Cut Costs](https://www.ecofinagency.com/news-digital/0212-61383-zambia-wants-fiber-optic-cables-laid-during-roadwork-to-cut-costs)** — Ecofin Agency, 2 December 2026
 
-Mutati proposes fibre ducts in new and upgraded roads at RoadSIP III launch, 30 Nov 2026.
+Zambia's Technology and Science Minister, Felix Mutati, proposed on 30 November 2026 that fibre-optic ducts be laid whenever roads are built or upgraded. He spoke at the launch of the Third Road Sector Investment Programme, which runs from 2025 to 2035. A 2021 study found that road construction was the leading cause of fibre cable damage in Lusaka.
 
 </div>
 
@@ -514,7 +514,7 @@ Mulungushi University and Communication University of Zhejiang launched an AI Co
 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: GIN
 ledger_rows: 14
 not_held: 2
-record: 3ce8a4ef0a90
+record: a29c2b3a3534
 ---
 
 # News, Nov – Dec 2026
@@ -280,7 +280,7 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 
 **[Conakry : Le ministre Fana Soumah lance le programme E-Gate](https://agpguinee.com/conakry-le-ministre-fana-soumah-lance-le-programme-e-gate/)** — Agence Guinéenne de Presse, 2 December 2026
 
-Launch ceremony 1 Dec 2026; SME access to Alibaba.com and Jumia, entrepreneur training; World Bank delegation.
+Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce programme in Conakry on 1 December 2026. It aims to bring Guinean small businesses onto platforms including Alibaba.com and Jumia and to train entrepreneurs. The minister, Fana Soumah, first received a World Bank delegation.
 
 </div>
 

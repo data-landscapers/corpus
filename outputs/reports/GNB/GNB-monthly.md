@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: GNB
 ledger_rows: 7
 not_held: 2
-record: a686fae964c2
+record: a861c221ddd8
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ Guinea-Bissau's telecommunications minister gave a policy statement at the ITU P
 
 **[PPP for the Design, Construction, Operation and Maintenance of the National Fiber-Optic Backbone Network of the Republic of Guinea-Bissau (Invitation for Initial Selection)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00484310)** — World Bank Group (WARDIP Guinea-Bissau PCU), 30 November 2026
 
-ISD WARDIP-W-002-2026-2; applications due 3 Mar 2027, RFP expected Mar 2027; IDA grant E 2610GW.
+Guinea-Bissau invited initial applications in November 2026 for a public-private partnership to build and run its national fibre-optic backbone. The World Bank's regional digital programme supports it through an IDA grant. Applications are due on 3 March 2027, and a request for proposals is expected that month.
 
 </div>
 

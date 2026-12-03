@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: ZWE
 ledger_rows: 29
 not_held: 5
-record: 3e8bad442461
+record: 6a983c4ac825
 ---
 
 # News, Nov – Dec 2026
@@ -124,7 +124,7 @@ Techzim reported on 19 November 2026 that Zimbabwe's 2027 Budget allocates about
 
 **[ICT Ministry welcomes 2027 Budget measures to reduce mobile phone costs](https://www.heraldonline.co.zw/ict-ministry-welcomes-2027-budget-measures-to-reduce-mobile-phone-costs/)** — The Herald, 2 December 2026
 
-ICT ministry backs handset duty cut, VAT deferment on telecoms equipment and ZWG1bn allocation.
+Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovation Week in Harare. The budget removes the 25% duty on mobile phones and defers VAT on telecom equipment. It gives the ministry over ZWG1 billion. The money covers last-mile connectivity, school ICT labs, an AI laboratory and local device production.
 
 </div>
 
@@ -260,7 +260,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Zimbabwe turns to AI and blockchain to unlock mineral wealth and curb smuggling](https://www.heraldonline.co.zw/zimbabwe-turns-to-ai-and-blockchain-to-unlock-mineral-wealth-and-curb-smuggling/)** — The Herald, 2 December 2026
 
-Mineral information system to link mining cadastre and fiscal systems; AI exploration, blockchain traceability.
+Zimbabwe's mines minister, Polite Kambamura, said on 1 December 2026 that a digital mineral information system will link to the mining cadastre and fiscal systems. AI-assisted exploration and blockchain traceability are proposed beside it. The aim is closer monitoring of output and less smuggling.
 
 </div>
 
@@ -306,7 +306,7 @@ By 23 November 2026, Zimbabwe's e-Cadastre held over one million of an estimated
 
 **[Zimbabwe to establish sole land registry](https://www.heraldonline.co.zw/zimbabwe-to-establish-sole-land-registry/)** — The Herald, 30 November 2026
 
-Sole Land Registry for ownership, occupancy, survey and transfer records; e-Cadastre launch Q1 2027.
+Zimbabwe's government plans a single land registry for ownership, occupancy, survey and transfer records, the Herald reported on 30 November 2026. It would rest on a national electronic cadastre due to launch in the first quarter of 2027. The lands minister also announced a new land policy.
 
 </div>
 
@@ -560,7 +560,7 @@ Zimbabwe's finance minister proposed in the 2027 National Budget to cut customs 
 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

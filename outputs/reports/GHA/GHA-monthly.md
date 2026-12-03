@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: GHA
 ledger_rows: 73
 not_held: 9
-record: 7989f0a56e04
+record: 5eeac69ed0ca
 ---
 
 # News, Nov – Dec 2026
@@ -1076,7 +1076,7 @@ Ghana's interior minister said the TraffiTech-GH system recorded 13,699 offences
 
 **[AI Hub Ghana faces test to turn talent into lasting business value](https://ghanaguardian.com/ai-hub-ghana-faces-test-to-turn-talent-into-lasting-business-value)** — Ghana Guardian, 1 December 2026
 
-Launched 24 Nov 2026 with GIZ-outlined two-phase plan; asks for paid pilots, IP terms and a six-month progress report.
+AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI developers with customers in Germany and Europe. A Ghanaian outlet says its success depends on paid work, clear intellectual property terms and a progress report after six months. The development agency GIZ outlined a two-phase plan.
 
 </div>
 
@@ -1224,7 +1224,7 @@ A flood early-warning project led by the Trans-African Hydro-Meteorological Obse
 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

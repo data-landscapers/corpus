@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: MOZ
 ledger_rows: 33
 not_held: 16
-record: 21c47bb240f4
+record: 77c05d41624d
 ---
 
 # News, Nov – Dec 2026
@@ -164,7 +164,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Governo aprova instrumentos legais para reforçar a interoperabilidade na administração pública](https://intic.gov.mz/governo-aprova-instrumentos-legais-para-reforcar-a-interoperabilidade-na-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 2 December 2026
 
-Council of Ministers, 1 December 2026; national interoperability platform architecture; revokes Decree 67/2017.
+Mozambique's Council of Ministers approved the Regulation of the Interoperability Framework and the technical architecture for the National Interoperability Platform on 1 December 2026. The regulation applies to all public administration bodies and sets principles for integrating state information systems and delivering electronic services. It revokes Decree No. 67/2017.
 
 </div>
 
@@ -596,7 +596,7 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 **[Technical assistance services for the Digital Ambassadors Program (DAP) and implementation of large-scale training in digital skills at the CMCs](https://freetender.net/tender/technical-assistance-services-for-the-digital-ambassadors-program-dap-and-implementation-o-op00482393)** — Ministry of Communications and Digital Transformation (Mozambique Digital Acceleration Project), via FreeTender, 20 November 2026
 
-966 Digital Ambassadors planned across 152 districts; 58,880 trainees at CMCs in 2027-28; EOIs close 4 December 2026.
+Mozambique's communications ministry asked consultants on 20 November 2026 to express interest in running its Digital Ambassadors Programme. It plans 966 ambassadors across 152 districts and training for 58,880 people at community centres in 2027-28. Expressions of interest close on 4 December 2026.
 
 </div>
 

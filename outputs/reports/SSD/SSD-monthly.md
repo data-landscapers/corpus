@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: SSD
 ledger_rows: 7
 not_held: 9
-record: c7d9173ca076
+record: 6e8f643f7087
 ---
 
 # News, Nov – Dec 2026
@@ -106,7 +106,7 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 
 **[Finance Ministry urges public to use authorized payment channels following IFMIS integration](https://eyeradio.org/finance-ministry-urges-public-to-use-authorized-payment-channels-following-ifmis-integration/)** — Eye Radio, 2 December 2026
 
-Public notice of 1 Dec 2026; government payments to settle through authorised channels; banks, suppliers told to comply.
+South Sudan's finance ministry said on 1 December 2026 that its financial management system is now linked to the central bank's real-time settlement system. Government payments are to go only through authorised, monitored banking channels.
 
 </div>
 

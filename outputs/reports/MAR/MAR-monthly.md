@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: MAR
 ledger_rows: 34
 not_held: 13
-record: 2cf14c0ed54c
+record: df5eb1abd662
 ---
 
 # News, Nov – Dec 2026
@@ -352,7 +352,7 @@ Samsung Pay launched in Morocco on 5 November 2026 using Mastercard's tokenisati
 
 **[UnionPay Expands Contactless Payment Acceptance to 80,000 POS Terminals in Morocco](https://techafricanews.com/2026/12/02/unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco/)** — Tech Africa News, 2 December 2026
 
-Partnership with Centre Monétique Interbancaire; UnionPay tap and mobile pay across CMI's merchant network.
+UnionPay International and Morocco's Centre Monétique Interbancaire announced on 2 December 2026 that UnionPay cardholders can pay contactless at more than 80,000 point-of-sale terminals in the country. Payment is by tapping a physical card or using UnionPay Mobile Pay. Hotels, restaurants, retail outlets and airport duty-free shops are covered.
 
 </div>
 

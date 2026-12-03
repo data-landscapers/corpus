@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: TCD
 ledger_rows: 19
 not_held: 23
-record: 6830af376a14
+record: cc0fa2ee0a11
 ---
 
 # News, Nov – Dec 2026
@@ -148,7 +148,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[TIC : Le Tchad se connecte à la fibre optique dorsale transsaharienne](https://www.ndjamenaactu.com/2026/12/02/tic-le-tchad-se-connecte-a-la-fibre-optique-dorsale-transsaharienne/)** — N'Djaména Actu, 2 December 2026
 
-559 km leg handed over at Ngouri 2 Dec 2026; EUR 28.907m from EU and AfDB; links Chad to Niger.
+Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbone at Ngouri, in Lac province, on 2 December 2026. The section links Chad to Niger and serves Massaguet, Massakory, Ngouri, Bol, Liwa, Rig-Rig and Daboua. It was financed with EUR 28.907 million from the European Union and the African Development Bank.
 
 </div>
 

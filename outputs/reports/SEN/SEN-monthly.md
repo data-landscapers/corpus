@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: SEN
 ledger_rows: 45
 not_held: 2
-record: 1f76445946ac
+record: cd4e663ac2b9
 ---
 
 # News, Nov – Dec 2026
@@ -540,7 +540,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Digitalisation des services de santé : une amélioration de la traçabilité des soins notée au Sénégal - Le Soleil](https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/)** — Le Soleil, 1 December 2026
 
-National patient record at 30 Nov 2026: 834,810 patients, 2.83m billed services, 27,877 digital appointments.
+Le Soleil reported on 1 December 2026 that digitised health services in Senegal have improved the traceability of care. The national patient record held 834,810 patients at 30 November 2026. It showed 2.83 million billed services and 27,877 digital appointments.
 
 </div>
 
@@ -748,7 +748,7 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

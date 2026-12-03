@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: NGA
 ledger_rows: 100
 not_held: 8
-record: 9976d6310fd4
+record: 83647bff1cbe
 ---
 
 # News, Nov – Dec 2026
@@ -240,7 +240,7 @@ The Digital Rights Lawyers Initiative said on 16 November 2026 that Nigeria's el
 
 **[Voter Privacy and Umpires' Transparency: An Assessment of The Electoral Bodies' Compliance With The Nigeria Data Protection Act (NDPA) 2023](https://thenigerialawyer.com/wp-content/uploads/2026/11/Voter-Privacy-and-Umpires-Olumide-Babalola-and-Solomon-Okedara-Edt.pdf)** — Digital Rights Lawyers Initiative (DRLI), 17 November 2026
 
-DRLI audit of INEC and 36 state electoral commissions against the NDPA: no SIEC privacy policy, no NDPC audit on record.
+The Digital Rights Lawyers Initiative assessed whether Nigeria's electoral commission and the 36 state electoral commissions comply with the Nigeria Data Protection Act 2023. It found no privacy policy at the state commissions. It found no audit by the data protection commission on record.
 
 </div>
 
@@ -248,7 +248,7 @@ DRLI audit of INEC and 36 state electoral commissions against the NDPA: no SIEC 
 
 **[Voters’ data at risk as INEC, state electoral commissions fall short on privacy safeguards – Report | The ICIR- Latest News, Politics, Governance, Elections, Investigation, Factcheck, Covid-19](https://www.icirnigeria.org/voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on-privacy-safeguards-report/)** — ICIR, 2 December 2026
 
-DRLI assessment: none of 36 state electoral commissions publishes a privacy policy; no NDPC audit of INEC on record.
+The Digital Rights Lawyers Initiative assessed Nigeria's electoral bodies against the 2023 data protection law ahead of the 2027 elections. It found significant gaps at the national commission and all 36 state commissions. No state commission had published a privacy policy. Most had no working website.
 
 </div>
 
@@ -588,7 +588,7 @@ Nigeria's active mobile subscriptions reached 200.3 million in September 2026, N
 
 **[Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year](https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/)** — TechCabal, 2 December 2026
 
-NCC: 60.08% in Oct 2026, up from 49.89% a year earlier; 202.96m active subscribers; MTN and Airtel hold 86.25%.
+Nigeria's broadband penetration reached 60.08% in October 2026, according to Nigerian Communications Commission statistics. It stood at 49.89% in October 2025. The National Broadband Plan 2020-2025 had set a target of 70% by the end of 2025, so the country remains almost 10 percentage points short.
 
 </div>
 
@@ -654,7 +654,7 @@ The World Bank awarded EY Nigeria and Kennedia Consulting a six-month contract w
 
 **[FG targets December for 90,000km fibre rollout](https://punchng.com/fg-targets-december-for-90000km-fibre-rollout/)** — The Punch, 1 December 2026
 
-Katsina groundbreaking set for 2 Dec 2026; 3-5 year build, 35,000 km backbone to 125,000 km, state 25-49% stake.
+Nigeria's communications minister said the government aims to start building a 90,000 km fibre network in Katsina on 2 December 2026. He said the date depends on private investors. The plan reportedly extends the 35,000 km backbone to 125,000 km, with state stakes of 25 to 49%.
 
 </div>
 
@@ -662,7 +662,7 @@ Katsina groundbreaking set for 2 Dec 2026; 3-5 year build, 35,000 km backbone to
 
 **[Nigeria begins $1.6bn fibre rollout with Katsina groundbreaking](https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/)** — TechCabal, 2 December 2026
 
-Contractor builds first 3,000 km for BRIDGE OA; state stake 25-49%; 11 investors interested; 90,000 km by Sept 2030.
+Nigeria broke ground on its US$1.6 billion national fibre project in Katsina on 2 December 2026. A private contractor will build and maintain the first 3,000 km, Communications Minister Bosun Tijani said. It then passes to Bridge Open Access Limited, a special-purpose vehicle. The contractor is not yet chosen, and the vehicle has no management team.
 
 </div>
 
@@ -670,7 +670,7 @@ Contractor builds first 3,000 km for BRIDGE OA; state stake 25-49%; 11 investors
 
 **[Shettima Launches $1.6bn Project BRIDGE to Deploy 90,000km Fibre Network Across Nigeria](https://thetrumpet.ng/shettima-launches-1-6bn-project-bridge-to-deploy-90000km-fibre-network-across-nigeria/)** — The Trumpet, 2 December 2026
 
-Katsina groundbreaking 2 Dec 2026; 3,187 km first phase due Sept 2027; USD 500m IDA credit; 20,000 direct jobs.
+Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE in Katsina State on 2 December 2026. The project plans 90,000 km of open-access fibre across Nigeria's 774 local government areas, with a funding requirement of US$1.6 billion, including a US$500 million World Bank credit. The first phase covers 3,187 km, targeted for completion in September 2027.
 
 </div>
 
@@ -1078,7 +1078,7 @@ AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is
 
 **[UnionPay Partners Nigeria’s ChamsSwitch to Expand eCommerce Payments Acceptance](https://techafricanews.com/2026/12/02/unionpay-partners-nigerias-chamsswitch-to-expand-ecommerce-payments-acceptance/)** — Tech Africa News, 2 December 2026
 
-Nigerian banks and PSPs can accept UnionPay card payments online via ChamsSwitch processing; travel, trade, retail focus.
+UnionPay International has partnered with the Nigerian payments company ChamsSwitch, announced on 2 December 2026. Nigerian banks, payment service providers and merchants will be able to accept UnionPay cards online through ChamsSwitch's processing infrastructure. The announcement cites Nigeria-China trade of US$17.4 billion in the first half of 2026, up 35% on a year earlier.
 
 </div>
 
@@ -1240,7 +1240,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[PenCom Launches Digital Platform to Simplify Pension Transactions - Voice of Nigeria](https://von.gov.ng/pencom-launches-digital-platform-to-simplify-pension-transactions/)** — Voice of Nigeria, 2 December 2026
 
-PenCas merges RSA registration, transfers, data recapture and NIN resolution; self-service portal opens 7 Dec 2026.
+Nigeria's National Pension Commission launched the Pension Contributor Administration System, known as PenCas, in Abuja. Holders of retirement savings accounts can register, recapture data and transfer accounts without visiting a pension fund administrator or the Commission's offices. The Director-General said industry assets exceed 32 trillion naira.
 
 </div>
 
@@ -1516,7 +1516,7 @@ Nigeria's federal government recruited 50,000 young people in seven North-West s
 
 **[FG mobilises 50,000 North-Central youths for digital skills, employment programme](https://guardian.ng/news/fg-mobilises-50000-north-central-youths-for-digital-skills-employment-programme/)** — Guardian Nigeria, 2 December 2026
 
-Orientation began 30 Nov 2026; 11-month hybrid training in six states and FCT, run by Tech4Dev, aimed at BPO jobs.
+Nigeria has mobilised 50,000 young people in the North-Central region for the iDICE Skills-to-Jobs Programme, reported on 2 December 2026. It trains for digital work, including business process outsourcing. The African Development Bank, the Agence française de développement and the Islamic Development Bank fund it. The Bank of Industry runs it.
 
 </div>
 
@@ -1684,7 +1684,7 @@ Omdia reported that African smartphone shipments fell 40% year on year in the th
 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

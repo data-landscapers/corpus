@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: NAM
 ledger_rows: 23
 not_held: 8
-record: 9de9c941b6a6
+record: 62a02c9e460c
 ---
 
 # News, Nov – Dec 2026
@@ -76,7 +76,7 @@ Namibia's Communications Regulatory Authority is developing a regulatory sandbox
 
 **[Namibia's Data Protection Bill to advance in Parliament in February](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)** — The Brief (Namibia), 2 December 2026
 
-Bill AG-certified and tabled, motivation Feb 2027; OPM interoperability standards, Home Affairs certified first.
+Namibia's ICT Minister, Emma Theofelus, said in a report of 2 December 2026 that the Data Protection Bill has been certified by the Attorney General and tabled in the National Assembly. It is to be motivated in February 2027. She added that the Office of the Prime Minister has set common technical standards for government systems, with the Ministry of Home Affairs the first institution certified interoperable. N$75 million is committed this financial year to connectivity.
 
 </div>
 

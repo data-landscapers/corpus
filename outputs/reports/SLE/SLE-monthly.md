@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: SLE
 ledger_rows: 27
 not_held: 4
-record: 2a97dd78cd85
+record: 675692a45c1f
 ---
 
 # News, Nov – Dec 2026
@@ -78,7 +78,7 @@ Sierra Leone's Minister of Finance delivered the Government Budget and Statement
 
 **[500 Firms Join Sierra Leone’s E-Procurement Drive](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/)** — Awoko Newspaper SL, 30 November 2026
 
-500+ firms on Salone e-GP since Jan 2026; rollout to all MDAs and IFMIS link in 2027; Procurement Bill 2026 pending.
+More than 500 firms have registered on Sierra Leone's electronic procurement system since January 2026. The FY2027 Budget presented to Parliament reports this. The system is to extend to all ministries and agencies in 2027, with a link to the financial management system. A Procurement Bill is pending.
 
 </div>
 
@@ -262,7 +262,7 @@ Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to 
 
 **[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-Wazzam wallet by end-2027 in Gambia, Sierra Leone, Angola, DR Congo; lending and credit scoring planned.
+Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
 
 </div>
 
@@ -454,7 +454,7 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 
 **[Sierra Leone Multiple Indicator Cluster Survey 2025-26, Statistical Snapshots of Key Findings](https://www.unicef.org/sierraleone/media/4271/file/MICS-SL-2026-Snapshots%20final%20web.pdf.pdf)** — Statistics Sierra Leone, 1 November 2026
 
-72% of households own a mobile phone, 8% a computer; 37% of 15–49s did one of 11 computer activities.
+Statistics Sierra Leone published snapshots of its 2025-26 household survey, run with UNICEF. They report that 72% of households own a mobile phone and 8% own a computer. 37% of people aged 15 to 49 had done one of 11 listed computer activities.
 
 </div>
 

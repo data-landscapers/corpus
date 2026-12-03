@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: GMB
 ledger_rows: 16
 not_held: 2
-record: 1ffdf32e23bf
+record: 1827d6a7c0bc
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ Summarised under [New investments](#new-investments).
 
 **[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-Wazzam wallet by end-2027 in Gambia, Sierra Leone, Angola, DR Congo; lending and credit scoring planned.
+Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
 
 </div>
 
@@ -172,7 +172,7 @@ The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management Sy
 
 **[IEC: All Logistics in Place for Presidential Election, but Digital Results System Suspended — Askanwi](https://www.askanwi.com/news/iec-all-logistics-in-place-for-presidential-election-but-digital-results-system-suspended)** — Askanwi, 2 December 2026
 
-Untested digital results system and GIS dropped for 5 Dec 2026 vote; manual collation instead.
+The Gambia's Independent Electoral Commission announced on 2 December 2026 that its digital results system and geographic information system are suspended for the presidential election of 5 December, because they had not been tested. Results will be collated manually. The Commission chairperson said all logistical arrangements are in place.
 
 </div>
 

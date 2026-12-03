@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: CIV
 ledger_rows: 39
 not_held: 9
-record: f40a2d198aae
+record: 9f4fe5a2cea9
 ---
 
 # News, Nov – Dec 2026
@@ -660,7 +660,7 @@ Cote d'Ivoire's digital-transition ministry trained the heads and boards of its 
 
 **[Côte d'Ivoire: Inclusion numérique, l'ANSUT déploie ses CICN dans six localités pour réduire la fracture numérique - KOACI](https://www.koaci.com/article/2026/12/02/cote-divoire/technologie/cote-divoire-inclusion-numerique-lansut-deploie-ses-cicn-dans-six-localites-pour-reduire-la-fracture-numerique_203279.html)** — KOACI, 2 December 2026
 
-Six localities, 25 Nov-2 Dec 2026; school ICT centres plus phone-based public training with Les Amazones du Web.
+Côte d'Ivoire's universal service agency, ANSUT, handed over digital innovation and culture centres in secondary schools in six localities between 25 November and 2 December 2026. They are Sakassou, Bongouanou, Dabou, Djékanou, Kouto and Katiola. Each opened with public phone-based digital-skills sessions run with the NGO Les Amazones du Web.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: MLI
 ledger_rows: 23
 not_held: 1
-record: 18ef5266f5b8
+record: 9150f10e2386
 ---
 
 # News, Nov – Dec 2026
@@ -372,7 +372,7 @@ Bamako's Commune IV received UNDP-backed equipment for digitising civil registra
 
 **[Digitalisation des communes au Mali : des outils numériques, mais pour quels résultats ?](https://benbere.org/au-grin/digitalisation-communes-mali-outils-numeriques-mais-quels-resultats/)** — Benbere, 30 November 2026
 
-ReCoDe in 643 communes (April 2025) yet little used; power cuts, resistance and a missing finance-ministry order.
+A Malian outlet reports that digital tools for local councils have spread since 2024. They include mobile tax payment and digital civil registration. A national platform covers 643 communes but is little used. Power cuts, internal resistance and a missing finance-ministry order are cited as obstacles.
 
 </div>
 

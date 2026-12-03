@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: SOM
 ledger_rows: 20
 not_held: 1
-record: db99fba2e84a
+record: 130c0a7e030b
 ---
 
 # News, Nov – Dec 2026
@@ -82,7 +82,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Electronic Transactions Bill Goes Before Somalia's Senate](https://somaliprobe.com/electronic-transactions-bill-somalia/)** — Somali Probe, 30 November 2026
 
-10 chapters, 51 articles; e-signatures valid, mobile money under central bank; data-protection and anti-fraud clauses.
+Somalia's communications minister presented an Electronic Transactions Bill to the Senate, reported on 29 November 2026. It has 10 chapters and 51 articles. It would give legal force to electronic records and signatures, put mobile money under the central bank, and add data protection and anti-fraud provisions.
 
 </div>
 
@@ -244,7 +244,7 @@ Somalia will start issuing the East African Community e-Passport in January 2027
 
 **[Somalia Parliament Approves 2025 Accounts With First-Ever Clean Audit Opinion](https://www.dawan.africa/news/somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit-opinion)** — Dawan Africa, 2 December 2026
 
-175-4-5 vote; credited to SFMIS, TSA and IPSAS; seven revenue systems incl. e-Visa still outside SFMIS.
+Somalia's House of the People approved the federal government's 2025 audited accounts on 2 December 2026, by 175 votes to 4 with 5 abstentions. It is the first unqualified audit opinion in the country's history. The Accountant General credited IPSAS cash-basis accounting, the SFMIS financial system and the Treasury Single Account. The audit found seven revenue systems, including the e-Visa, not yet integrated with SFMIS.
 
 </div>
 

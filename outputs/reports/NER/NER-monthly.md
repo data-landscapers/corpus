@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: NER
 ledger_rows: 9
 not_held: 1
-record: 08fbdaa9a82e
+record: b61f42dc42e6
 ---
 
 # News, Nov – Dec 2026
@@ -168,7 +168,7 @@ Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 Novembe
 
 **[Niger : 350 artisans de trois régions à l'école de l'utilisation du numérique dans leurs métiers](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/)** — Agence Nigérienne de Presse, 17 November 2026
 
-UNDP-backed 72-hour course for 350 artisans of Niamey, Dosso, Tillabéri; first phase of 900; Wadata IT room.
+Niger's tourism and crafts minister launched a 72-hour digital skills course on 17 November 2026 for 350 artisans from Niamey, Dosso and Tillaberi. UNDP funds it. It is the first phase of a planned 900, and a computer room is to be built at the Wadata craft village.
 
 </div>
 

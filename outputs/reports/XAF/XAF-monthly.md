@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: XAF
 ledger_rows: 89
 not_held: 3
-record: 83c7ac615fc7
+record: 0cea79732af2
 ---
 
 # News, Nov – Dec 2026
@@ -576,7 +576,7 @@ This unsigned analysis says international bandwidth into Africa is growing fast 
 
 **[Starlink's expansion across 30 African countries sparks debate over digital sovereignty](https://www.aa.com.tr/en/africa/starlinks-expansion-across-30-african-countries-sparks-debate-over-digital-sovereignty/4145447)** — Anadolu Agency, 2 December 2026
 
-30 markets, 300,000 African subscribers by June 2026; licensing pushback in Senegal, South Africa and Namibia.
+Anadolu reports that Starlink reached 300,000 African subscribers by June 2026, citing Space in Africa, and that its service map covers 30 African markets, citing Satcom Pathways. Nigeria, Zimbabwe and Zambia account for 64% of users. Senegal suspended its licence in September, South Africa's regulator warned of a halt to unauthorised operations, and Namibia's regulator rejected applications in March.
 
 </div>
 
@@ -882,7 +882,7 @@ Afreximbank's Haytham Elmaayergi announced at the PAPSS COWRY Summit in Addis Ab
 
 **[#141 - Seventy-One Billion Payments Later](https://frontierfintech.substack.com/p/141-seventy-one-billion-payments)** — Frontier Fintech, 30 November 2026
 
-Samora Kariuki on SIIPS 2026; NIP sole mature system, PesaLink held back by bank ownership; case for common standards.
+Frontier Fintech's 141st edition reviews the 2026 report on inclusive instant payment systems in Africa. It finds Nigeria's NIP the only mature system. It says PesaLink is held back by its bank ownership. The author argues for common standards across the continent.
 
 </div>
 
@@ -1230,7 +1230,7 @@ The civil society organisation CIPESA reports discussion at the 2026 Forum on In
 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
-12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

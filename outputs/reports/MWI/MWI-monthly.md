@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: MWI
 ledger_rows: 35
 not_held: 28
-record: 865230a71695
+record: ec8645421c83
 ---
 
 # News, Nov – Dec 2026
@@ -482,7 +482,7 @@ Summarised under [New investments](#new-investments).
 
 **[Malawi Foreign Affairs Ministry Goes Digital Following Presidential Directive](https://thetruthmw.com/2026/12/02/malawi-foreign-affairs-ministry-goes-digital-following-presidential-directive/)** — The Truth (Malawi), 2 December 2026
 
-Chaponda launches ministry digital system under presidential directive; paperless operations, backup for outages.
+Malawi's Minister of Foreign Affairs, George Chaponda, said on 2 December 2026 that the ministry has launched a digital system for its operations. He presented it as meeting a presidential directive to digitise government work and move to paperless operations, with backup mechanisms for network failures. The system is not named.
 
 </div>
 
@@ -530,7 +530,7 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 
 **[Digital economy with literacy problems in Malawi](https://www.mojaafrica.net/en/magazine/digital-economy-with-literacy-problems-in-malawi-2)** — MOJA (Nation Publications Limited), 8 November 2026
 
-Adult literacy about 68% (2022); 25% own a smartphone; adult literacy programme carries no digital skills.
+A Malawian magazine article says access to phones does not mean people can use them. It puts adult literacy at about 68% and smartphone ownership at 25%. The adult literacy programme carries no digital skills component.
 
 </div>
 
