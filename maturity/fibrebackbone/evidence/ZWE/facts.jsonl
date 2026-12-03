@@ -11,3 +11,4 @@
 {"n": 43, "slug": "2026-08-24-myzimbabwe-telone-fibre-ppp-expansion", "facts": [], "systems": [{"system": "TelOne fibre-to-the-home project", "country_label": "Zimbabwe", "class": "other", "platform": "GPON", "owner": "TelOne", "tiers": ""}], "note": "Only a proposed fibre-to-the-home project at pipeline stage; no backbone contract, works or route stated."}
 {"n": 53, "slug": "2025-10-14-xaf-starlink-expanding-in-africa", "facts": [], "systems": [], "note": "Nothing stated for this country."}
 {"n": 58, "slug": "2026-11-17-mwi-ses-expands-rural-school-connectivity", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
+{"n": 62, "slug": "2026-12-01-zwe-cabinet-establishes-committee-to-tackle-high-data-prices", "facts": [], "systems": [], "note": "Document does not mention a fibre backbone."}

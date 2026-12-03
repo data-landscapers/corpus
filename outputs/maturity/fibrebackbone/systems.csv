@@ -99,6 +99,7 @@ CMR,Camtel national fibre backbone,Cameroon,backbone,fibre,Camtel,,2026-10-01-cm
 CMR,CAMTEL national fibre-optic network,CAMTEL national fibre network,backbone,,CAMTEL,,2026-11-10-cmr-art-communique-166-controle-qualite-service-operateurs-mobiles
 CMR,Camtel optical fibre network,Cameroon,backbone,,Camtel,,2024-12-13-cmr-ralph-mupita-pdg-de-mtn-group-annonce-un-investissement-de-62-4-millia
 CMR,Camtel national fibre backbone,Camtel national fibre backbone,backbone,,Camtel,,2026-11-17-cmr-camtel-disputes-network-quality-findings
+CMR,"National backbone extension programme, phase 4",Camtel national fibre backbone,other,,Camtel,,2026-11-30-cmr-art-plan-strategique-2026-2030-420-milliards
 COD,"DRC fibre concession programme (four 20-year PPP lots, 11,600 km)",Congo fibre concession programme,other,,Government of DRC (Digital Transformation Project),,2026-09-26-cod-theppppost-fibre-concession-ppp
 COD,Project East2West,Project East2West,other,,Bayobab (MTN Group) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 COD,"national fibre backbone (55,000 km planned)",national fibre backbone,backbone,,"Government of DRC (Ministry of Posts, Telecommunications and Digital Affairs)",,2025-05-06 DRC e-government initiative makes bold blockchain bet
@@ -387,6 +388,11 @@ NGA,NICTIB,National Information and Communication Technology Infrastructure Back
 NGA,Project BRIDGE,Nigeria,backbone,,Bridge Open Access,,2026-10-24-nga-nigerias-tijani-pitches-fibre-and-skills-drive-for-ai-in-seoul
 NGA,Lagos-Dakar terrestrial route,Nigeria,other,cross-border fibre,Phase3 Telecom with Sonatel,,2025-05-08-sen-phase3-and-sonatel-launch-lagos-dakar-terrestrial-fibre-route
 NGA,Project BRIDGE,Nigeria,other,,Federal government,,2026-11-25-nga-nigeria-opens-innovation-hub-to-boost-digital-skills-and-employment-in
+NGA,Project BRIDGE,Nigeria,other,"90,000 km additional fibre",Government of Nigeria,,2026-11-29-nigeria-pushes-ai-driven-growth-and-african-global-influence
+NGA,Project BRIDGE,Nigeria,backbone,open-access fibre network,Bridge Open Access Limited,,2026-12-02-nga-shettima-launches-1-6bn-project-bridge-to-deploy-90-000km-fibre-networ
+NGA,Project BRIDGE,Nigeria,backbone,fibre,Bridge Open Access Limited,,2026-12-02-nga-techcabal-nigeria-begins-1-6bn-fibre-rollout-katsina
+NGA,Project BRIDGE,Nigeria,backbone,fibre,Bridge Open Access,national,2026-12-01-fg-targets-december-for-90-000km-fibre-rollout
+NGA,Project BRIDGE,Nigeria,other,,Government of Nigeria,,2026-12-02-nga-techcabal-nigeria-broadband-penetration-hits-60
 RWA,Project East2West,East2West,other,terrestrial fibre (dark fibre and active capacity),Bayobab (MTN GlobalConnect) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 RWA,National Backbone Optic Fiber,National Backbone Optic Fiber,backbone,,Government of Rwanda; managed and operated by a designated company under an SLA with RDB,central and local government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
 RWA,National Data Center,NDC,other,,"Government of Rwanda, run by a selected managing company",government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
@@ -463,6 +469,7 @@ TCD,Centre national des données numériques,,other,Huawei,Government of Chad,,2
 TCD,PMICE fibre programme (1200 km planned),Projet de modernisation des infrastructures de communication electronique,other,,Ministry of Telecommunications and Digital Economy,,2023-06-01-atpe-communication-electronique-tchad-modernise-infrastructures
 TCD,"PMICE fibre programme (775.54 km Abeche axis, 1200 to 2000 km planned)",Projet de modernisation des infrastructures de communications electroniques,other,,"Government of Chad, financed by China Eximbank loan",,2020-07-08-magazinedelafrique-tchad-lancement-pmice-financement-chine
 TCD,N'Djamena-Mbere fibre route,Chad,other,fibre,SOTEL and Airtel (MoU suspended),,2026-02-06-tcd-chad-reopens-talks-with-telecom-operators-over-strategic-fiber-link
+TCD,Dorsale transsaharienne (DTS-Tchad),Chad,backbone,fibre,,,2026-12-02-tcd-ndjamenaactu-tcd-fibre-transsaharienne
 TGO,Yas Togo core and transmission network,Yas Togo,other,Nokia cloud-native,Yas Togo (AXIAN Telecom),,2025-12-19-yas-togo-nokia-partenariat-strategique
 TGO,Togocom backbone,backbone Togocom,backbone,,Togocom,,2023-02-20-togo-specifications-tic-administrations-acces-internet
 TGO,Societe d'Infrastructures Numeriques (SIN) fibre mutualisation,SIN,other,,State (created 2016),,2021-01-15-tgo-rtg-deploiement-systematique-fibre-optique
