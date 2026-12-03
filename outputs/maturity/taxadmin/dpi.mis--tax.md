@@ -179,7 +179,7 @@ Tax returns were filed online and taxes paid through the tax system in 2026; whe
 
 Taxes could be filed online and paid electronically in 2025; no source found reports mandatory or majority online filing.
 
-- Revenue Services Lesotho says taxes can be paid through its e-Payments platform by mobile money and by bank electronic transfer ([source, 2025-06](https://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
+- Revenue Services Lesotho says taxes can be paid through its e-Payments platform by mobile money and by bank electronic transfer ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
 - Revenue Services Lesotho's guide says tax payments can be made through its e-Payments platform using mobile money (EcoCash and M-Pesa) and by bank EFT, with Standard Lesotho Bank payments via the Unayo app reflected immediately in the RSL system ([source, 2025-02-06](https://www.rsl.org.ls/sites/default/files/2025-02/Guide%20on%20E-Taxation%20Platform%20%28E-Filing%29.pdf)).
 
 ### Liberia: 4 Operating

@@ -375,7 +375,7 @@ Nigeria's comparable digital budget fell 14.5 per cent for 2026, and a levy-fund
 
 The 2024 budget gives 33,599,219 dobras to digital lines, but the year before and no source found says what was spent.
 
-- Budget tables: the budget for Exercício 2024 gives 33,599,219 STN to 24 digital line(s). Dated by the budget document ([source, 2024-02-14](https://financas.gov.st/phocadownload/Orcamento/oge/A-2024/OGE2024-APROVADO/5%20-%20STP%20OGE%202024%20-%20DESPESAS%20GERAL.pdf)).
+- Budget tables: the budget for Exercício 2024 gives 33,599,219 STN to 24 digital line(s). Dated by the budget document ([source, 2024-02-14](https://web.archive.org/web/20250508171607/https://financas.gov.st/phocadownload/Orcamento/oge/A-2024/OGE2024-APROVADO/5%20-%20STP%20OGE%202024%20-%20DESPESAS%20GERAL.pdf)).
 
 ### Seychelles: 2 Nascent
 

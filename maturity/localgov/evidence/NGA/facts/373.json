@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-02-nga-shettima-launches-1-6bn-project-bridge-to-deploy-90-000km-fibre-networ",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Project BRIDGE",
+   "country_label": "Nigeria",
+   "class": "backbone",
+   "platform": "open-access fibre network",
+   "owner": "Bridge Open Access Limited",
+   "tiers": ""
+  }
+ ],
+ "note": "Targets of connecting schools, health facilities and local government offices by 2030 are a plan, with no local government office stated connected."
+}

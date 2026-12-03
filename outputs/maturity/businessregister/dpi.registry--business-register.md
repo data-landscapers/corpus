@@ -323,7 +323,7 @@ A digital business register was under way in 2026; online registration is not on
 A digital business register was under way in 2025; online registration is not on record.
 
 - CAFI Managing Director Chaba Mokuku said a Business Facilitation Single Window at the One Stop Business Facilitation Centre (OBFC), designed to simplify business registration and licensing, has been deployed and is to be launched by the end of 2025 or early 2026 ([source, 2025-11-20](https://lestimes.com/?p=89016)).
-- Revenue Services Lesotho says businesses can contact the One Stop Business Facilitation Centre at the Ministry of Trade, Industry and Small Business for help registering with RSL, and that companies register first with the relevant ministries and then obtain a TIN from RSL ([source, 2025-06](https://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
+- Revenue Services Lesotho says businesses can contact the One Stop Business Facilitation Centre at the Ministry of Trade, Industry and Small Business for help registering with RSL, and that companies register first with the relevant ministries and then obtain a TIN from RSL ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
 
 ### Liberia: 2 Nascent
 

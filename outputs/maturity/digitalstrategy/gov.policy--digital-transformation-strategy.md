@@ -214,7 +214,7 @@ Zimbabwe's Smart Zimbabwe 2030 Master Plan was launched in 2024 and runs to 2030
 
 - ICT Minister Tatenda Mavetera launched the Smart Zimbabwe 2030 Master Plan, the strategy for a digital economy by 2030, with the National ICT Policy 2022-2027 and Broadband Plan 2020-2030 on 7 March 2024 ([source, 2024-03-07](https://gemnation.co.zw/mavetera-launches-ict-policies/)).
 - The Smart Zimbabwe 2030 Master Plan launched on 7 March 2024 runs to 2030 ([source, 2024-03-07](https://gemnation.co.zw/mavetera-launches-ict-policies/)).
-- The Smart Zimbabwe 2030 Master Plan states that it puts in place an institutional arrangement with the mandate to coordinate ICT interventions in all sectors of the economy through the Ministry of ICT, Postal and Courier Services; the document carries no date, so the published date of 2019 is used, and it states no budget line ([source, 2019](https://www.ictministry.gov.zw/assets/documents/Smart%20Zimbabwe%202030%20Master%20Plan.pdf)).
+- The Smart Zimbabwe 2030 Master Plan states that it puts in place an institutional arrangement with the mandate to coordinate ICT interventions in all sectors of the economy through the Ministry of ICT, Postal and Courier Services; the document carries no date, so the published date of 2019 is used, and it states no budget line ([source, 2019](https://web.archive.org/web/20251031171405/https://www.ictministry.gov.zw/assets/documents/Smart%20Zimbabwe%202030%20Master%20Plan.pdf)).
 
 ### Benin: 2 Nascent
 

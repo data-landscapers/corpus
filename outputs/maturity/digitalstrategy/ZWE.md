@@ -6,7 +6,7 @@
 
 **Standing.** ICT Minister Tatenda Mavetera [launched the Smart Zimbabwe 2030 Master Plan on 7 March 2024](<https://gemnation.co.zw/mavetera-launches-ict-policies/>). It came with the National ICT Policy 2022-2027 and the Broadband Plan 2020-2030, as the strategy for a digital economy by 2030. A successor, the National Digital Roadmap for 2026 to 2030, began its [formulation at a regulator's workshop in November 2025](<https://techreviewafrica.com/public/news/3036/zimbabwe-opens-potraz-strategic-workshop-to-shape-2026-2030-national-digital-roadmap>).
 
-**Text.** The ministry publishes the [Smart Zimbabwe 2030 Master Plan](<https://www.ictministry.gov.zw/assets/documents/Smart%20Zimbabwe%202030%20Master%20Plan.pdf>). It sets out its pillars and the institutional arrangement to coordinate ICT across the economy.
+**Text.** The ministry publishes the [Smart Zimbabwe 2030 Master Plan](<https://web.archive.org/web/20251031171405/https://www.ictministry.gov.zw/assets/documents/Smart%20Zimbabwe%202030%20Master%20Plan.pdf>). It sets out its pillars and the institutional arrangement to coordinate ICT across the economy.
 
 **Period.** The [Master Plan runs to 2030](<https://gemnation.co.zw/mavetera-launches-ict-policies/>). The [National Digital Roadmap](<https://techreviewafrica.com/public/news/3036/zimbabwe-opens-potraz-strategic-workshop-to-shape-2026-2030-national-digital-roadmap>) now being drafted is meant for 2026 to 2030.
 

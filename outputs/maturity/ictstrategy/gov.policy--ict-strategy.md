@@ -47,8 +47,8 @@ Eswatini has an ICT infrastructure policy adopted in 2006 with no end year; no s
 
 *Dated.*
 
-- The document states that the draft ICT policy, endorsed at a stakeholder validation workshop in January 2006, was adopted by Cabinet in August 2006 as the Swaziland National Information and Communication Infrastructure (NICI) Policy, and that the Prime Minister launched it on 3 August 2007 ([source, 2006-08](https://www.gov.sz/images/stories/swd%20nici%20plan%20-%20final%203.pdf)).
-- The NICI Policy and its Implementation Plan 2012-2016 are hosted together as a PDF on the government site gov.sz; the date is the document's published date, 2006-08-01 ([source, 2006-08](https://www.gov.sz/images/stories/swd%20nici%20plan%20-%20final%203.pdf)).
+- The document states that the draft ICT policy, endorsed at a stakeholder validation workshop in January 2006, was adopted by Cabinet in August 2006 as the Swaziland National Information and Communication Infrastructure (NICI) Policy, and that the Prime Minister launched it on 3 August 2007 ([source, 2006-08](https://web.archive.org/web/20180420062123/http://www.gov.sz/images/stories/swd%20nici%20plan%20-%20final%203.pdf)).
+- The NICI Policy and its Implementation Plan 2012-2016 are hosted together as a PDF on the government site gov.sz; the date is the document's published date, 2006-08-01 ([source, 2006-08](https://web.archive.org/web/20180420062123/http://www.gov.sz/images/stories/swd%20nici%20plan%20-%20final%203.pdf)).
 
 ### Ghana: 3 Established
 

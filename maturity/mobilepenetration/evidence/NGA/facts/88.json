@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-02-nga-techcabal-nigeria-broadband-penetration-hits-60",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Active mobile subscribers (NCC)",
+   "country_label": "202.96 million active subscribers, October 2026",
+   "class": "other",
+   "platform": "",
+   "owner": "NCC",
+   "tiers": ""
+  }
+ ],
+ "note": "Gives broadband penetration and subscriber counts, not the share of people who own a mobile phone."
+}

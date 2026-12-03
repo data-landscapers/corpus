@@ -213,7 +213,7 @@ Taxpayers were registered on computer in 2025; no source found reports a number 
 Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
 
 - Revenue Services Lesotho's online form registers individual taxpayers (employees, directors, partners) and asks for a TIN (New) in the format 200000000-0 ([source, 2026-10-16](https://eservices.rsl.org.ls/ereg/public/individualform)).
-- Revenue Services Lesotho says individual taxpayers can register online through eTax to obtain a Taxpayer Identification Number, while companies obtain the TIN from RSL after registering with the relevant ministries ([source, 2025-06](https://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
+- Revenue Services Lesotho says individual taxpayers can register online through eTax to obtain a Taxpayer Identification Number, while companies obtain the TIN from RSL after registering with the relevant ministries ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
 
 ### Madagascar: 3 Established
 

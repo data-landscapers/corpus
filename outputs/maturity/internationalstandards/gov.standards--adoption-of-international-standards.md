@@ -288,7 +288,7 @@ South Africa's standards body took part in the international information technol
 Tanzania's standards bureau was an ISO member body in 2026; no international standard on information technology or data adopted nationally is known.
 
 - The ISO member page lists the Tanzania Bureau of Standards as a member body of ISO, with 42 technical committees as participating member and 148 as observing member ([source, 2026](https://www.iso.org/member/2120.html)).
-- The Tanzania Bureau of Standards letterhead describes it as a member of the International Standardization (ISO), and an agent for ISO ([source, 2025-02-14](https://www.tbs.go.tz/uploads/publications/en-1739785468-Stakeholders'%20Comments%20Letter%20Feb%202025.pdf)).
+- The Tanzania Bureau of Standards letterhead describes it as a member of the International Standardization (ISO), and an agent for ISO ([source, 2025-02-14](https://web.archive.org/web/20250324152528/https://www.tbs.go.tz/uploads/publications/en-1739785468-Stakeholders'%20Comments%20Letter%20Feb%202025.pdf)).
 
 ### Togo: 2 Nascent
 
