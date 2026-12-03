@@ -18,3 +18,10 @@
 {"n": 73, "slug": "2024-10-03-zwe-reforms-in-media-law-policies-begin", "facts": [], "systems": [], "note": "The document gives no price of mobile data."}
 {"n": 75, "slug": "2026-11-29-zwe-zimbabwes-ai-strategy-building-the-framework-as-the-charter-sets-the-r", "facts": [], "systems": [], "note": "Data prices are said to be high but no price or share of income is given."}
 {"n": 77, "slug": "2026-12-01-zwe-cabinet-establishes-committee-to-tackle-high-data-prices", "facts": [], "systems": [], "note": "Gives a 35 percent operator tax burden, not a price of 5 GB against income."}
+{"n": 78, "slug": "2026-06-29-govt-debt-to-telone-doubles", "facts": [], "systems": [], "note": "States no price of mobile data or share of income."}
+{"n": 79, "slug": "2026-04-30-econet-5g-exceeds-netone-telecel-combined", "facts": [], "systems": [], "note": "Network and revenue figures only; no price of a data bundle."}
+{"n": 80, "slug": "2025-11-08 Digital 2026 Zimbabwe - DataReportal", "facts": [], "systems": [], "note": "Connections and internet use only; no data price or share of income."}
+{"n": 81, "slug": "2025-06-16-auditor-general-zimbabwe-state-owned-enterprises-parastatals-2024", "facts": [], "systems": [], "note": "Audit findings on payroll tax; no mobile data price."}
+{"n": 82, "slug": "2025-05-21-potraz-approves-telco-tariff-raise", "facts": [], "systems": [], "note": "Promotional bundle prices rose about 35 per cent in ZiG; no price for 5 GB stated."}
+{"n": 83, "slug": "2024-09-10-techzim-potraz-press-statement-licensing-of-starlink-575k", "facts": [], "systems": [], "note": "Starlink licence fees only; no mobile data price or share of income."}
+{"n": 87, "slug": "2026-12-02-zwe-itweb-zwe-data-costs", "facts": [{"sub_indicator": "price", "aspect": "cost", "value": "share:12.9", "fact": "ITWeb Africa, citing ITU ICT Price Baskets, says available figures show mobile data costing Zimbabwe 12.90% of monthly gross national income per capita.", "as_of": "2026-12-02", "date_precision": "day", "system": "ITU ICT Price Baskets", "class": "price"}], "systems": [], "note": ""}

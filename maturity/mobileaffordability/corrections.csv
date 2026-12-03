@@ -26,3 +26,5 @@ GNB,005,cost,share:9.79,revalued: share:24.48,"The figure is for the 2 GB basket
 MRT,006,cost,share:3.01,revalued: share:7.53,"The figure is for the 2 GB basket; brought to 5 GB it is 7.53 per cent. It is for 2023, outside the window; 4c 2026-11-12"
 MAR,006,cost,share:1.0,removed,"The dashboard's 1.0 per cent for 2022 names no basket, where the 5 GB figure for 2022 is 1.94: it cannot be brought to 5 GB, and it is outside the window; 4c 2026-11-12"
 MLI,005,cost,share:9.38,removed,"4c 2026-12-02: repeats MLI-004, the same ITU figure for 2025"
+TUN,006,cost,share:1.3,removed,"a high-consumption basket sold with voice and SMS, not the 5 GB data-only basket, and given as a rounded figure of unstated year; plans sold with voice are never used; rebuild 2026-12-02"
+ZWE,005,cost,share:12.9,removed,the article gives the 12.90 per cent with no year and no basket ('available figures'); a figure with no stated year cannot be held to the 2024 window and is not taken as dated by the article's publication; rebuild 2026-12-02
