@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: DJI
-ledger_rows: 15
+ledger_rows: 17
 not_held: 10
-record: 0feec5f01dc3
+record: 70b91467e686
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 0feec5f01dc3
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -279,6 +281,42 @@ The African Development Bank issued a call for expressions of interest on 2 Nove
 **[Administration numérique : Djibouti mise sur l’expérience de l’Azerbaïdjan](https://www.wearetech.africa/fr/fils/actualites/tech/administration-numerique-djibouti-mise-sur-l-experience-de-l-azerbaidjan)** — wearetech.africa, 9 November 2026
 
 Djibouti's Ministry of Labour signed an MoU with Azerbaijan's ASAN Service in Baku on 5 November 2026 on sharing expertise in digitalising public services on ASAN's one-stop-centre model. It follows a September 2025 study visit and an October 2025 inventory in which Djibouti listed 503 administrative procedures. Of these, 83 were prioritised for first-phase digitalisation.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cisco academy at the Lycée technique de Gabode</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interview : « Le numérique doit devenir une chance pour chaque jeune Djiboutien »](https://www.lanation.dj/interview-le-numerique-doit-devenir-une-chance-pour-chaque-jeune-djiboutien/)** — La Nation, 3 December 2026
+
+In an interview published on 3 December 2026, Fathia Hassan Farah of Djibouti's vocational training directorate (MENFOP) says more than 250 learners are studying IT, networks and cybersecurity. Courses run from the vocational baccalaureate to the BTS. She also describes a Cisco CCNA programme with a 95 per cent pass rate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Luban Workshop e-commerce degree</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Interview : « Le numérique doit devenir une chance pour chaque jeune Djiboutien »](https://www.lanation.dj/interview-le-numerique-doit-devenir-une-chance-pour-chaque-jeune-djiboutien/)** — La Nation, 3 December 2026
+
+Summarised under [Training and skills](#training-and-skills).
 
 </div>
 
