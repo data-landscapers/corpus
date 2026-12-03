@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: COM
-ledger_rows: 5
+ledger_rows: 7
 not_held: 22
-record: 31d0d1e07f6c
+record: 0cb8bf05fe4d
 ---
 
 # News, Nov – Dec 2026
@@ -16,6 +16,8 @@ record: 31d0d1e07f6c
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -48,6 +50,8 @@ Comoros' national digital development agency, Anaden, and UNDP launched a Digita
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Digital Identity and CRVS
@@ -107,6 +111,44 @@ The Comoros postal and telecommunications ministry and the Ngazidja governorate 
 **[DOUANES – SYNACO : vers un partenariat renforcé au service du commerce comorien](http://douane.gov.km/douane-comorienne/actualites/article.php?slug=douanes-synaco-vers-un-partenariat-renforce-au-service-du-commerce-comorien)** — Direction Générale des Douanes, Union des Comores, 13 November 2026
 
 On 13 November 2026 the Comoros customs director general, Djaanfar Salim Allaoui, received the newly elected board of the national traders' union SYNACO. He set out five commitments. They are wider use of the SYDONIA electronic manifest, home clearance for approved operators, risk-based targeting of controls, stronger post-clearance audit and a permanent consultation framework. Customs and SYNACO are to meet on the first Thursday of each month.
+
+</div>
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil-service human resources information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet E-administration : 80 % des activités prévues ont été « réalisées ou sont en cours de réalisation »](https://alwatwan.net/societe/projet-e-administration-i-80-des-activit%C3%A9s-pr%C3%A9vues-ont-%C3%A9t%C3%A9-%C2%ABr%C3%A9alis%C3%A9es-ou-sont-en-cours-de-r%C3%A9alisation%C2%BB.html)** — Al-Watwan, 1 December 2026
+
+EUR 2m EU/Expertise France HR reform to April 2028; 46 HR staff trained; HR information system in preparation.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#eu-activities">EU activities</a>
+</nav>
+
+### EU activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">European electronic administration project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet E-administration : 80 % des activités prévues ont été « réalisées ou sont en cours de réalisation »](https://alwatwan.net/societe/projet-e-administration-i-80-des-activit%C3%A9s-pr%C3%A9vues-ont-%C3%A9t%C3%A9-%C2%ABr%C3%A9alis%C3%A9es-ou-sont-en-cours-de-r%C3%A9alisation%C2%BB.html)** — Al-Watwan, 1 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
