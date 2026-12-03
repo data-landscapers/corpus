@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: MUS
-ledger_rows: 22
+ledger_rows: 25
 not_held: 7
-record: ea01ae585770
+record: dacb0d5a78e2
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: ea01ae585770
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -63,6 +65,20 @@ Mauritius's ICT ministry and regulator ICTA launched a three-month campaign on s
 **[Campagne nationale : Pas de censure des réseaux sociaux, jure l’État, qui revoit la loi](https://lexpress.mu/node/564465)** — L'Express (Maurice), 7 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Act</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius launches National AI Learning Portal to strengthen AI skills across the population](https://mitci.govmu.org/mitci/mauritius-launches-national-ai-learning-portal-to-strengthen-ai-skills-across-the-population/)** — Ministry of Information Technology, Communication and Innovation, 30 November 2026
+
+AI4AI gateway launched 30 Nov 2026 by MITCI's AI Unit; courses in Creole, Infosys platform; AI Act announced.
 
 </div>
 
@@ -274,6 +290,20 @@ Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Traffic Branch E-Appointment portal for driving-licence procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Permis de conduire : Les démarches administratives passent au numérique à travers l'E-appointment dès ce 1er décembre 2026](https://topfm.mu/actualites/permis-de-conduire-les-demarches-administrative-passent-au-numérique-travers-le-appointment-des-ce)** — Top FM Mauritius, 1 December 2026
+
+Traffic Branch E-Appointment portal via MauPass from 1 December 2026; e-payment, test booking, counter help kept.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -350,6 +380,14 @@ Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning P
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mauritius launches National AI Learning Portal to strengthen AI skills across the population](https://mitci.govmu.org/mitci/mauritius-launches-national-ai-learning-portal-to-strengthen-ai-skills-across-the-population/)** — Ministry of Information Technology, Communication and Innovation, 30 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 <div class="bulletin-item" markdown="1">
 
 **[National AI Learning Platform : des formations gratuites et accessibles en kreol](https://prod.defimedia.info/national-ai-learning-platform-des-formations-gratuites-et-accessibles-en-kreol)** — Defimedia, 30 November 2026
@@ -393,6 +431,28 @@ Mauritius Telecom and AWS launched the myt Learning Hub, a free online portal fo
 **[Plateforme nationale d'apprentissage : L'IA désormais accessible en KM](https://lexpress.mu/s/lia-desormais-accessible-en-km-565282)** — L'Express (Maurice), 30 November 2026
 
 Mauritius launched the free AI4AI national learning platform in English, French and Kreol Morisien, according to a report of 30 November 2026. The platform aims to train 50,000 citizens in AI.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#digital-divides">Digital divides</a>
+</nav>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Assisted Digital Access Scheme (ADAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Launching of ADAS](https://mdpa.govmu.org/mdpa/index.php/launching-of-adas/)** — Mauritius Digital Promotion Agency, 2 December 2026
+
+MDPA scheme with ICTA and Mauritius Post; basic digital skills for vulnerable communities; launched 2 December 2026.
 
 </div>
 
