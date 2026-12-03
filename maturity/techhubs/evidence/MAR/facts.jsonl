@@ -49,3 +49,7 @@
 {"n": 247, "slug": "2026-11-27-mar-ai-digital-strategy-ahmed-rahhous-pragmatic-blueprint", "facts": [], "systems": [], "note": "Jazari Institute network is not described as a hub or incubator."}
 {"n": 248, "slug": "2026-04-08-mar-gitex-2026-ladd-multiplie-les-partenariats-pour-structurer-lecosysteme", "facts": [], "systems": [], "note": "Document names no court, hub, startup or consultation matter for this country; it covers ADD digital cooperation agreements."}
 {"n": 249, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Not stated."}
+{"n": 252, "slug": "2026-12-01-mar-eu-ai-cooperation-workshops", "facts": [], "systems": [], "note": "No hub, incubator or park is stated."}
+{"n": 253, "slug": "2026-11-30-mmsp-ma-rahhou-ausim-cloud-ai", "facts": [], "systems": [], "note": "No hub, incubator or park is stated."}
+{"n": 254, "slug": "2026-12-01-pan-african-vc-form-loftyinc-capital-closes-alpha-fund-at-over-60m", "facts": [], "systems": [], "note": "Nothing on hubs in the country."}
+{"n": 257, "slug": "2026-10-27-mar-morocco-s-2027-budget-sets-out-digital-sovereignty-plans-from-cloud-in", "facts": [{"sub_indicator": "hub", "aspect": "hubs", "value": "inservice", "fact": "The note says the Technopark network ran five editions of Boost Up Lab supporting 84 winning startups and accelerated 18 startups in 2025, the year its Essaouira site opened.", "as_of": "2026-10-27", "date_precision": "day", "system": "Technopark network", "class": "hub"}], "systems": [], "note": ""}
