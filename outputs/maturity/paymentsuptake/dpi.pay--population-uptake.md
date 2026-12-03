@@ -113,7 +113,7 @@ Global Findex put adults with an account at 58% in 2024; no survey found puts th
 
 Global Findex 2025 put adults with an account at 63%; no survey found puts the share at four in five.
 
-- The World Bank's Global Findex 2025 report puts 63 per cent of adults in Eswatini with an account at a financial institution or a mobile money provider ([source, 2025](https://www.times.co.sz/business/readmore.php?bhsadjgfoh=Mobile+money+drives+financial+inclusion+growth&bvhdgsj=Business+and+Economy&yiphi=435)).
+- The World Bank's Global Findex 2025 report puts 63 per cent of adults in Eswatini with an account at a financial institution or a mobile money provider ([source, 2025](https://web.archive.org/web/20250823213531/https://www.times.co.sz/business/readmore.php?bhsadjgfoh=Mobile+money+drives+financial+inclusion+growth&yiphi=435&bvhdgsj=Business+and+Economy)).
 
 ### Gabon: 3 Established
 
