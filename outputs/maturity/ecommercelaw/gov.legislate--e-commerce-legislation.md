@@ -383,9 +383,10 @@ Lesotho had no electronic transactions law in 2026; a revised bill went to valid
 
 ### Somalia: 2 Nascent
 
-Somalia's E-Transactions Law was described in August 2026 as moving through the legislative process; no law is known to be in force.
+An electronic transactions bill went to Somalia's Senate in November 2026; no law is known to be in force.
 
 - A Ministry of Information adviser, writing in a personal capacity, says Somalia has an E-Transactions Law moving through the legislative process, alongside a Data Protection Act and a Cybersecurity Bill; no date is given for the stage reached, so as_of is the document's published date ([source, 2026-08-19](https://sonna.so/en/article/Somalia%E2%80%99s-Most-Valuable-Chinese-Tech-Import-Is-Not-a-Model-It-Is-a-Megawatt)).
+- Somalia's Communications Minister presented the Electronic Transactions Bill (10 chapters, 51 articles), giving electronic records and digital signatures legal validity, to the Senate, reported by FTL Somalia on 29 November 2026 with no vote date ([source, 2026-11-29](https://somaliprobe.com/electronic-transactions-bill-somalia/)).
 
 ### Zimbabwe: 2 Nascent
 

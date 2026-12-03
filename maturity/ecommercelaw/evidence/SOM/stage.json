@@ -1,16 +1,17 @@
 {
- "iso3": "SOM",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "2",
-   "standing": "draft",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SOM-001",
-   "gaps": "No source found says a law on electronic transactions or e-commerce is in force.",
-   "note": "Counted from the four questions by study-ladder-ecommercelaw.py."
-  }
- ]
+  "iso3": "SOM",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "2",
+      "standing": "draft",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SOM-001;SOM-003",
+      "gaps": "No source found says a law on electronic transactions or e-commerce is in force.",
+      "note": "Reassessed 2026-12-02: the Communications Minister presented the Electronic Transactions Bill to the Senate in November 2026 after the House approved the Digital Transactions Bill in October; a bill before parliament is a draft, so 2.",
+      "as_at": "2026-12-02"
+    }
+  ]
 }
