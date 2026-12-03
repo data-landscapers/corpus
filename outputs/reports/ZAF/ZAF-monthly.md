@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: ZAF
-ledger_rows: 79
+ledger_rows: 81
 not_held: 15
-record: c098a330c487
+record: 99d1146c8f5e
 ---
 
 # News, Nov – Dec 2026
@@ -482,6 +482,28 @@ SAEx East is planned as an all-wet subsea cable of about 11,700 km from Cape Tow
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom Northern Gauteng network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom Invests R1.2 Billion in Network Expansion Across Northern Gauteng](https://techafricanews.com/2026/12/03/vodacom-invests-r1-2-billion-network-expansion-northern-gauteng/)** — Tech Africa News, 3 December 2026
+
+R503m radio network, R84m core, R55m energy; 96 new and 210 upgraded sites across Tshwane and North West in FY27.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom — Northern Gauteng network capital and operating expenditure, 2026](https://techafricanews.com/2026/12/03/vodacom-invests-r1-2-billion-network-expansion-northern-gauteng/)** — Vodacom, 3 December 2026
+
+Over R1.2bn self-funded CAPEX and OPEX in FY27 across Tshwane and North West; 96 new and 210 upgraded sites.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -521,6 +543,20 @@ Cassava's AI factory has been at full capacity since 1 November 2026. It is a 3-
 **[Google outlines support for South Africa’s AI ambitions following Ramaphosa’s Silicon Valley visit](https://techreviewafrica.com/news/8471/google-outlines-support-for-south-africas-ai-ambitions-following-ramap)** — Tech Review Africa, 24 November 2026
 
 Google set out its support for South Africa's AI plans after hosting President Ramaphosa's delegation in Mountain View during his November 2026 Silicon Valley visit. Its offer includes public-sector services from its SITA-accredited Johannesburg cloud region and partnerships with 10 universities. Students get 12 months' free Gemini access, and each start-up accelerator finalist R1 million in equity-free funding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Teraco and NAPAfrica ownership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Berkshire Partners Announces Sale of Remaining Stake in Teraco to Digital Realty](https://www.businesswire.com/news/home/20261203711462/en/Berkshire-Partners-Announces-Sale-of-Remaining-Stake-in-Teraco-to-Digital-Realty)** — Berkshire Partners (Business Wire), 3 December 2026
+
+Digital Realty takes Berkshire's remaining Teraco stake; terms undisclosed; NAPAfrica traffic up 12x since 2019.
 
 </div>
 
