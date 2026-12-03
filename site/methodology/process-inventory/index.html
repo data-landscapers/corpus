@@ -436,9 +436,9 @@
       <td>Run by hand, some days and not others, when a morning's catch is worth publishing before that night's sweep. Re-runs the bulletin stage alone, republishing the catalogue and the counts alongside it so no page states a figure another page contradicts. Deliberately does not trigger a full build.</td>
       </tr>
       <tr>
-      <td><strong>Send something back the other way</strong></td>
-      <td>The exchange folder, <code>osint-<wbr>notes.md</code>, <code>scripts/<wbr>osint-<wbr>patch.py</code></td>
-      <td>The publishing side cannot write into the collection repository. A correction or a request is written as a numbered note in a folder outside both repositories; each side's cycle reads the notes addressed to it at the start of its run and works them. A change to the collection side's scripts or lookups is prepared as a patch that the collection side checks and applies itself.</td>
+      <td><strong>Send something back</strong></td>
+      <td><code>scripts/<wbr>lint-<wbr>staged-<wbr>queue.py</code></td>
+      <td>A document found while publishing is staged in the collection side's ingest queue, which adjudicates it like any other. A wrong record is corrected in the collection store by the run that finds it.</td>
       </tr>
       </tbody>
       </table>
@@ -447,7 +447,7 @@
     <div class="colophon">
       <strong>About this page</strong>
       <dl>
-        <dt>Built</dt><dd class="mono">2026-12-02</dd>
+        <dt>Built</dt><dd class="mono">2026-12-03</dd>
         <dt>Source</dt><dd><code>content/process-inventory.md</code> &mdash; the page is that file, converted</dd>
         <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd>
       </dl>
