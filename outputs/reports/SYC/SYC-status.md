@@ -1,6 +1,6 @@
 ---
 title: Seychelles: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: SYC
 region: XEA
 built_by: STATUS-INIT
@@ -185,7 +185,7 @@ Four commitments to Seychelles' digital sector are on record (November 2026), sp
 ### Registries
 <!-- dpi.registry -->
 
-[In 2026 neither the land register nor the business register could be tied to a national address register](https://www.registry.gov.sc/BizRegistration/WebBusinessRegsitration.aspx). [A company's address is captured only as free text](https://www.registry.gov.sc/BizRegistration/WebBusinessRegsitration.aspx). [Cabinet approved a National Addressing System Bill in April 2026](https://statehouse.gov.sc/news/6905/vice-president-pillay-outlines-cabinet-decisions-on-public-safety-system-reform-and-service-delivery). [It creates a National Addressing Department and a National Addressing Database Unit](https://statehouse.gov.sc/news/6905/vice-president-pillay-outlines-cabinet-decisions-on-public-safety-system-reform-and-service-delivery). The Bill rests on [the international S42 address standard, which Cabinet had already endorsed](https://seychellespostalregulator.com/pages/national-addressing-system).
+[In 2026 neither the land register nor the business register could be tied to a national address register](https://www.registry.gov.sc/BizRegistration/WebBusinessRegsitration.aspx). [A company's address is captured only as free text](https://www.registry.gov.sc/BizRegistration/WebBusinessRegsitration.aspx). [A National Addressing System Bill, gazetted on 30 November 2026, would create an addressing department, post codes and a National Addressing Database](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2025%20-%20National%20Addressing%20System%20Bill%202026.pdf). The Bill rests on [the international S42 address standard, which Cabinet had already endorsed](https://seychellespostalregulator.com/pages/national-addressing-system).
 
 [The National Population Database, held by the Civil Status Division, consolidates birth, marriage, death and identity records for the whole resident population](https://www.ics.gov.sc/about/department/civil-status-division). [UNHCR records the country as having achieved universal birth registration](https://rimap.unhcr.org/countries/seychelles). [A birth must be registered in person within 30 days at one of three civil status offices](https://www.ics.gov.sc/civil-status/birth-registration). [Since May 2023 maternity wards have notified Civil Status of each birth electronically within three days](https://www.nation.sc/articles/17824/new-birth-and-death-notification-system-rolled-out). [Doctors notify each death within 24 hours](https://www.nation.sc/articles/17824/new-birth-and-death-notification-system-rolled-out). [Civil registration scored 50.0 out of 100 on the Ibrahim Index in 2023, unmoved since 2014](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sc.pdf).
 
