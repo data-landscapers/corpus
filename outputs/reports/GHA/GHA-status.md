@@ -1,12 +1,12 @@
 ---
 title: Ghana: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: GHA
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 15
-sources_cited: 377
+sources_cited: 378
 sections_written: 39
 not_established: 0
 acquire_lines: 60
@@ -169,7 +169,7 @@ Ghana sits in the ['High' group of the UN's 2024 E-Government Development Index]
 ### Cybersecurity
 <!-- infra.cybersec -->
 
-From 27 November 2026 cyber attacks [disrupted the apps and transfer services of banks including GCB, Fidelity, Stanbic, Access and First Atlantic](https://www.itweb.africa/article/cyber-attacks-force-bank-of-ghana-to-cap-daily-transfers/RgeVDvPR2DDMKJN3). On 29 November the Bank of Ghana [cut daily limits on mobile money wallets and bank accounts, saying nothing suggested deposits were compromised](https://techafricanews.com/2026/11/30/bank-of-ghana-cuts-transaction-limits-cyber-attacks/). On 30 November the President [ordered a task force chaired by the Cyber Security Authority to investigate](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html). On 1 December the communications minister told Parliament the government had [launched Operation Unified Shield, with a 24-hour public reporting line, 0800 419 419](https://www.graphic.com.gh/news/general-news/operation-unified-shield-ghanas-response-to-banking-cyber-threats.html). [The Banking and Finance Sector Incident Investigation Task Force, coordinated by the Authority, was set up the same day](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/). The governor [told banks and payment providers to deploy fraud monitoring tools](https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/).
+From 27 November 2026 cyber attacks [disrupted the apps and transfer services of banks including GCB, Fidelity, Stanbic, Access and First Atlantic](https://www.itweb.africa/article/cyber-attacks-force-bank-of-ghana-to-cap-daily-transfers/RgeVDvPR2DDMKJN3). On 29 November the Bank of Ghana [cut daily limits on mobile money wallets and bank accounts, saying nothing suggested deposits were compromised](https://techafricanews.com/2026/11/30/bank-of-ghana-cuts-transaction-limits-cyber-attacks/). On 30 November the President [ordered a task force chaired by the Cyber Security Authority to investigate](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html). On 1 December the communications minister told Parliament the government had [launched Operation Unified Shield, with a 24-hour public reporting line, 0800 419 419](https://www.graphic.com.gh/news/general-news/operation-unified-shield-ghanas-response-to-banking-cyber-threats.html). [The Banking and Finance Sector Incident Investigation Task Force, coordinated by the Authority, was set up the same day](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/). The governor [told banks and payment providers to deploy fraud monitoring tools](https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/). On 3 December the minister told Parliament that [six persons of interest had been arrested, and that all but eight commercial banks had restored online banking](https://www.graphic.com.gh/news/general-news/cyberattacks-6-arrested-8-banks-yet-to-restore-online-services-sam-george-tells-parliament.html).
 
 The Authority recorded [GH¢209.7 million of cybercrime losses on 4,938 incidents between January and September 2026, against GH¢22.5 million on 4,604 incidents in the whole of 2025](https://www.graphic.com.gh/news/general-news/ghana-news-ghana-records-ghc209m-in-cybercrime-losses-in-nine-months.html). In 2025 [fraud cases reported by banks and payment providers rose 48% to 24,778, almost all of the rise electronic fraud at payment providers](https://www.bog.gov.gh/wp-content/uploads/2026/07/FRAUD-REPORT-2025.pdf). On 30 November 2026 the Bank of Ghana was reported to have [expanded its Financial Industry Command Security Operations Centre to about 900 institutions, including the pensions, insurance and securities regulators](https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html).
 
