@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: TGO
 ledger_rows: 27
 not_held: 15
-record: 850e88dd418a
+record: fd234e1d80b2
 ---
 
 # News, Nov – Dec 2026
@@ -171,6 +171,14 @@ Nigeria and Togo signed an agreement in Lagos on 26 November 2026 to develop int
 **[Cybersécurité : le Togo organise son premier grand rendez-vous national](https://www.republiquetogolaise.tg/gestion-publique/2011-12515-cybersecurite-le-togo-organise-son-premier-grand-rendez-vous-national)** — République Togolaise, 20 November 2026
 
 Togo's national cybersecurity agency, ANCy, held the first Togo Cyber Arena in Lomé on 19 and 20 November 2026, supported by GIZ. The programme included a national capture-the-flag final, a demonstration of the national incident response centre and workshops.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Cyber Arena 2026 : Lomé pose les bases d'un écosystème numérique de confiance](https://ancy.gouv.tg/togo-cyber-arena-2026-lome-pose-les-bases-dun-ecosysteme-numerique-de-confiance/)** — Agence nationale de la cybersécurité (ANCy), 2 December 2026
+
+Over 1,200 attendees vs 600 expected; 130 certified trainees; national CTF won by Z3n_; to be annual.
 
 </div>
 
