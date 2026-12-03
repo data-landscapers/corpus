@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: BFA
-ledger_rows: 21
+ledger_rows: 23
 not_held: 6
-record: d7b8bdce591e
+record: 3eb4d5e520c1
 ---
 
 # News, Nov – Dec 2026
@@ -206,6 +206,34 @@ Burkina Faso's Ministry of Security said cybercrime caused 956 victims and losse
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money theft through malicious phone apps</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Arnaque via Mobile money : plus de 100 victimes et un préjudice financier estimé à plus de 44 millions F CFA](https://www.sidwaya.info/2026/12/03/arnaque-via-mobile-money-plus-de-100-victimes-et-un-prejudice-financier-estime-a-plus-de-44-millions-f-cfa/)** — Sidwaya, 3 December 2026
+
+13 suspect apps, five analysed; about 100 victims, over FCFA 44m lost; SMS and OTP interception.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Burkina Faso anti-fraud cell and reporting line</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina/Cyber sécurité : Orange Burkina alerte sur la multiplication des cas d'arnaques](https://lefaso.net/spip.php?article151241)** — leFaso.net, 3 December 2026
+
+Fraud cell, toll-free line 128, Maxi 2.0 update with randomised PIN keypad; 121 named as sole secure number.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -265,6 +293,14 @@ Burkina Faso began a mass biometric enrolment on 11 November 2026 to give each r
 **[Burkina : 1 449 volontaires formés pour réussir l'enrôlement national](https://libreinfo.net/burkina-1-449-volontaires-formes-pour-reussir-lenrolement-national/)** — Libreinfo.net, 23 November 2026
 
 Burkina Faso's digital transition ministry began training 1,449 volunteers on 19 November 2026 for the national unique identifier enrolment, with the course running to 27 November. They are 483 supervisors and 966 kit operators recruited through the national volunteer programme. Minister Aminata Zerbo visited the training on 22 November.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
+
+Regional enrolment opens in Nando, 2 Dec 2026; 20,000+ added since 11 Nov launch; 99% target; WURI-backed.
 
 </div>
 
