@@ -3,9 +3,9 @@ title: Malawi — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: MWI
-ledger_rows: 35
+ledger_rows: 36
 not_held: 28
-record: ec8645421c83
+record: c5e5010cbfb3
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: ec8645421c83
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -505,6 +507,28 @@ Malawi's Minister of Foreign Affairs, George Chaponda, said on 2 December 2026 t
 **[Lilongwe turns to Japan for roads, digital services boost](https://www.nyasatimes.com/lilongwe-turns-to-japan-for-roads-digital-services-boost/)** — Nyasa Times, 30 November 2026
 
 Lilongwe City Council submitted proposals to the Japanese government, reported on 30 November 2026. They cover cyber security and digital resilience, citizen engagement and an electronic payment system at Nsungwi Market. They also cover road congestion on the city's bypasses. Japan's ambassador, Naito Yasushi, signalled willingness to support the city.
+
+</div>
+
+</div>
+
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
+</nav>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mvera Smart City, Dowa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt probes billions spent on Mvera Smart City](https://malawi24.com/2026/12/02/govt-probes-billions-spent-on-mvera-smart-city/)** — Malawi24, 2 December 2026
+
+Forensic audit under way; K4.2bn spent on preparation, 207.53 of 1,000 ha acquired; MACRA seeks handover to government.
 
 </div>
 
