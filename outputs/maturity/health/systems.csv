@@ -1569,6 +1569,7 @@ SEN,electronic patient records,Senegal,emr,,Health Ministry,,2026-10-05-nga-nige
 SEN,dossier patient numérique,dossier patient informatisé,emr,,Ministère de la Santé (CCDOSS),T3;T4,2025-04-28-sen-digitalisation-du-systeme-de-sante-le-gouvernement-engage-six-projets
 SEN,Dossier patient informatise,DPI,emr,,Ministry of Health and Social Action,T3;T4,2025-04-28-sen-le-senegal-valide-le-cadre-politique-de-sa-strategie-de-sante-digitale
 SEN,Dossier patient unique partage,Senegal,emr,,Ministry of Health,,2025-01-14-sen-dr-khaliloullah-dia-du-ministere-de-la-sante-sur-la-digitalisation-du
+SEN,Dossier Patient Informatisé (DPI),Dossier Patient Informatisé,emr,,Ministry of Health and Public Hygiene,,2026-12-01-sen-digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilit
 SLE,"Integrated National Digital Mortality Surveillance, Registration and Certification System","Integrated National Digital Mortality Surveillance, Registration and Certification System",single-function,,National Public Health Agency (NPHA),"not stated; planned, suppliers engaged and a prototype dashboard shown (August 2026)",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,National Health Information Hub,National Health Information Hub,exchange,,,"not stated; launched January 2026, integrates data streams",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,electronic Integrated Disease Surveillance and Response (eIDSR),eIDSR,single-function,,National Public Health Agency (NPHA),health facilities nationwide,2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
@@ -2071,6 +2072,7 @@ UGA,Health data inter-operability framework (draft),,exchange,,Ministry of Healt
 UGA,METS electronic medical records,Uganda,emr,,Ministry of Health (handed over from Makerere University School of Public Health METS),,2026-04-07-uga-u-s-backed-health-systems-transition-to-ugandan-control-in-major-digit
 UGA,MakSPH-METS national digital health systems (16 systems),Uganda,emr,,Ministry of Health,,2026-03-31-uga-government-takes-over-national-digital-health-systems-from-makerere-un
 UGA,UgandaEMR+ (OpenMRS O3 distribution),Uganda,tracker,OpenMRS O3,Ministry of Health with METS,HIV and TB clinics; activated at 3 of 10 target facilities in March 2024,2024-03-23-uga-national-wide-rollout-of-ugandaemrplus-o3-distro-in-uganda
+UGA,iHMIS (Integrated Health Management Information System),Uganda,hmis,,,,2025-12-12-uga-uict-graduates-600-as-leaders-push-for-a-digitally-skilled-uganda
 ZAF,Health Patient Record System (HPRS),Health Patient Record System (HPRS),emr,,National Department of Health,,2026-08-26-ndoh-chief-directorate-health-systems-digital-information
 ZAF,Healthforce,Healthforce,emr,Healthforce practice management software with an electronic medical record and decision support,Healthforce (private; acquired by Dis-Chem in 2021),private nurse-led clinics,2026-08-20-itweb-nhi-telemedicine
 ZAF,Turn.io,Turn.io,enabling,WhatsApp-based telemedicine consultations,Turn.io (private),,2026-08-20-itweb-nhi-telemedicine
@@ -2230,3 +2232,4 @@ ZWE,CBS,Case-Based Surveillance Zimbabwe,tracker,DHIS2 Tracker,Ministry of Healt
 ZWE,Impilo,Zimbabwe,emr,Impilo,Ministry of Health and Child Care,T3;T4,2025-08-19-zwe-electronic-health-record-systems-in-limited-resource-settings-a-compre
 ZWE,Impilo EHR,Zimbabwe,emr,,Ministry of Health and Child Care,T1;T3,2025-08-30-zwe-impilo-deployed-to-1-200-public-health-centres
 ZWE,Impilo,Zimbabwe,emr,Impilo,Ministry of Health and Child Care,,2025-02-05-zwe-zimbabwe-to-expand-electronic-health-records-to-500-more-facilities-in
+ZWE,Impilo,Zimbabwe,emr,,Ministry of Health and Child Care,,2026-12-01-zwe-ictworks-zwe-health-records
