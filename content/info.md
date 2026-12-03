@@ -130,7 +130,7 @@ Click a row to see the full record and its sources. Sort on any column, filter w
 
 ## Data centres
 
-One row per facility, whether operational, under construction or planned. For each one the table records the operator, the ownership chain up to the ultimate parent, and who controls the facility: African, US, other foreign, or joint. **Control is our reading of the ownership chain, not a legal finding.** The table is maintained automatically. When new evidence arrives, the affected rows are corrected or added, and each change is [listed below](#changes) with its sources.
+One row per facility, whether operational, under construction or planned. For each one the table records the operator, the ownership chain up to the ultimate parent, and who controls the facility: African, US, other foreign, or joint. **Control is our reading of the ownership chain, not a legal finding.** The table is maintained automatically. When new evidence arrives, the affected rows are corrected or added, and each change is listed below the table with its sources.
 
 Click a row to see the full record. Sort on any column, shift-click another to sort within it, filter with the dropdowns, and search across every field.
 
