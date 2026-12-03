@@ -3,9 +3,9 @@ title: Sierra Leone — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: SLE
-ledger_rows: 27
+ledger_rows: 28
 not_held: 4
-record: 675692a45c1f
+record: c303a4a7d81c
 ---
 
 # News, Nov – Dec 2026
@@ -154,6 +154,8 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -191,6 +193,22 @@ The West Africa Integration and Investment Summit closed in Sierra Leone on 18 N
 **[Government Announces Partnership to Integrate Energy and Telecommunications Infrastructure, Reduce Connectivity Costs and Expand Digital Access](https://mocti.gov.sl/government-announces-partnership-to-integrate-energy-and-telecommunications-infrastructure-reduce-connectivity-costs-and-expand-digital-access/)** — Ministry of Communication, Technology and Innovation, Sierra Leone, 20 November 2026
 
 Sierra Leone's ministries of energy and of communication, technology and innovation signed a memorandum of understanding with Aton Path LLC, announced at WAIIS 2026 on 20 November 2026. The firm will help draw up a national master plan for energy, telecoms and digital infrastructure. The plan aims to move telecom sites from diesel to grid power.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Road safety authority vehicle licensing system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Four Remanded As Police Close Case in SLRSA Fraud Trial - A-Z Multimedia Corporation](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/)** — A-Z Multimedia Corporation, 19 November 2026
+
+Prosecution closes case against four over forged vehicle registrations and RFID stickers.
 
 </div>
 
