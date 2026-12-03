@@ -55,6 +55,7 @@ CIV,Reseau National Haut Debit (RNHD),Cote d'Ivoire,ruralaccess,fibre backbone,A
 CIV,Nos villages connectes,Nos villages connectes,ruralaccess,,ANSUT,,2026-11-15-ansut-lance-programme-acces-smartphones-subventionnes
 CIV,Programme National de Connectivité Rurale (PNCR),Côte d'Ivoire,ruralaccess,,Ministère de la Transition Numérique et de l'Innovation Technologique,,2026-11-13-civ-mtnit-presentation-projet-budget-2027-caef
 CIV,Programme National de Connectivité Rurale,Côte d'Ivoire,ruralaccess,,Government,,2026-05-17-civ-mtnit-declaration-journee-mondiale-telecommunications-2026
+CIV,Centres d'innovation et de culture numérique (CICN),Côte d'Ivoire,other,,ANSUT,,2026-12-02-civ-cote-d-ivoire-inclusion-numerique-l-ansut-deploie-ses-cicn-dans-six-lo
 CMR,Digital Transformation Acceleration Project (PATNUC),Cameroon,ruralaccess,,Ministry of Posts and Telecommunications,,2025-11-09 Cameroon aims to connect 328 rural communities by 2028 (PATNUC)
 CMR,Fonds special des telecommunications,Cameroon,other,,Government of Cameroon,,2025-07-11-cmr-numerique-pour-tous-le-cameroun-valide-sa-strategie-nationale-de-servi
 CMR,PATNUC,PATNUC rural connectivity programme,ruralaccess,,Ministry of Posts and Telecommunications,,2026-11-16-cmr-acces-services-numeriques-campo-beach
@@ -214,6 +215,7 @@ NGA,NUCAP,Nigeria,ruralaccess,,"Federal Ministry of Communications, Innovation a
 NGA,Agric-connect,Nigeria,other,mobile-enabled agricultural information service,"Federal Ministry of Communications, Innovation and Digital Economy with Ogun State Government, MTN Foundation and Huawei",,2025-06-06-nga-fg-launches-agri-connect-initiative-to-support-ogun-farmers
 NGA,Project BRIDGE (Building Resilient Digital Infrastructure for Growth),Nigeria,ruralaccess,,Government of Nigeria,,2026-11-29-nigeria-pushes-ai-driven-growth-and-african-global-influence
 NGA,Emerging Technology Centre (OGITECH),Nigeria,other,,USPF,,2025-02-20-nga-uspf-emerging-technology-centre-ogitech-handover
+NGA,Project BRIDGE,Nigeria,ruralaccess,fibre network,Bridge Open Access,national,2026-12-01-fg-targets-december-for-90-000km-fibre-rollout
 RWA,Connect Rwanda,Rwanda,ruralaccess,,MINICT,phase 2,2024-03-19-rwa-rwanda-launches-connect-rwanda-program-phase-2-encourages-responsible
 SDN,Universal Service Fund,Sudan,ruralaccess,,TPRA,,2023-04-01-sdn-paradigm-londa-2022-sudan-universal-service
 SEN,FDSUT,SEN,other,,,,2026-09-11-sen-vibractu-starlink-fracture-numerique-sane
@@ -295,3 +297,4 @@ ZWE,Universal Service Fund,Zimbabwe,ruralaccess,,POTRAZ,,2026-08-16-zimbabwe-int
 ZWE,Universal Service Fund,Zimbabwe,other,,POTRAZ,,2025-10-10-zimbabwe-postal-and-telecommunications-amendment-bill-hb-10-2025
 ZWE,Tower Relocation Project,Tower Relocation Project (TRP),ruralaccess,Universal Services Fund,POTRAZ,,2025-09-16-zwe-tower-relocation-project-brings-mobile-connectivity-to-marginalised-co
 ZWE,Presidential Internet Scheme,Zimbabwe,ruralaccess,,"Ministry of ICT, Postal and Courier Services",,2025-07-24-zwe-ict-ministry-donates-250-starlink-kits-to-local-authorities
+ZWE,Starlink Kit Roll-Out,Zimbabwe,ruralaccess,Starlink,"Ministry of ICT, Postal and Courier Services with Potraz",,2026-04-17-zwe-unlocking-the-great-zimbabwe-firewall-maphisa-goes-global-how-uhuru-tu
