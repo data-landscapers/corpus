@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: BWA
-ledger_rows: 21
+ledger_rows: 23
 not_held: 5
-record: 40cdd9a39e51
+record: b9da7ac49852
 ---
 
 # News, Nov – Dec 2026
@@ -141,6 +141,8 @@ Botswana Fibre Networks signed a memorandum with EIMC on 11 November 2026 to dig
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -163,6 +165,22 @@ Botswana Telecommunications Corporation announced on 20 November 2026 a partners
 **[Starlink brings satellite-to-mobile to Botswana](https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V)** — ITWeb Africa, 20 November 2026
 
 Botswana Telecommunications Corporation and Starlink plan to launch a satellite-to-mobile service, BTC Satellite, commercially in early 2027, ITWeb Africa reported on 20 November 2026. The company says it will cover the whole country for standard 4G smartphones. The Democratic Republic of the Congo launched a similar service after an August 2026 partnership between Airtel Africa and SpaceX.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mascom Cloud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mascom opens Gaborone cloud hub](https://itweb.africa/article/mascom-opens-gaborone-cloud-hub/JBwEr7n3jQgM6Db2)** — ITWeb Africa, 3 December 2026
+
+On-country cloud at Tier III Phakalane data centre; open to business and government; operator pivots to tech.
 
 </div>
 
@@ -285,6 +303,28 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 </div>
 
 ### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lekgetho Live</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Notice: Value Added Tax Reverse Charged Supplies Reporting](https://www.burs.org.bw/images/Value%20Added%20Tax%20Reverse%20Charged%20Supplies.jpg)** — Botswana Unified Revenue Service, 3 November 2026
+
+BURS: extended VAT 002 return for reverse charging live; October 2026 filers may amend by 28 Nov 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Botswana Tax Agency Issues Public Notice on VAT System Improvements for Remote Services, Reverse-Charging](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)** — Bloomberg Tax, 6 November 2026
+
+BURS notice of 3 Nov: Lekgetho Live now files and pays VAT on remote services and reverse-charged supplies.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
