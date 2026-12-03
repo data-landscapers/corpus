@@ -1,12 +1,12 @@
 ---
 title: Sierra Leone: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: SLE
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 10
-sources_cited: 253
+sources_cited: 255
 sections_written: 39
 not_established: 2
 acquire_lines: 48
@@ -107,7 +107,7 @@ The state's own money is 88.6% of the digital lines of the 2026 estimates, NLe63
 
 [On 11 March 2026 the World Bank approved the USD 137 million second West Africa Regional Digital Integration Project](https://www.biometricupdate.com/202603/new-137m-initiative-to-enable-digital-service-access). [It covers broadband and digital services in Sierra Leone, Benin and Liberia, with no national share set out](https://www.biometricupdate.com/202603/new-137m-initiative-to-enable-digital-service-access).
 
-[In July 2022 the World Bank lent USD 50 million on concessional terms for the Digital Transformation Project, running to 2027](https://projects.worldbank.org/en/projects-operations/project-detail/P177077). [In August 2019 China Eximbank lent RMB 207 million on concessional terms for 721.5 km of national fibre backbone](https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf).
+[In July 2022 the World Bank lent USD 50 million on concessional terms for the Digital Transformation Project, running to 2027](https://projects.worldbank.org/en/projects-operations/project-detail/P177077). [In August 2019 China Eximbank lent RMB 207 million on concessional terms for 721.5 km of national fibre backbone](https://web.archive.org/web/20190523205430/https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf).
 
 [MIGA's USD 97.2 million political risk guarantee of 2018 runs to 2033 over SONATEL's 50% stake in Orange Sierra Leone](https://www.miga.org/press-release/miga-guarantees-investment-orange-sierra-leone-ltd). [A USD 13.5 million MIGA guarantee of 2021 covers solar-hybrid power at around 600 Orange tower sites](https://www.miga.org/project/escotel-africa-0).
 
@@ -155,7 +155,7 @@ Forty-eight digital-sector commitments are on record for Sierra Leone as at Nove
 ### Cybersecurity
 <!-- infra.cybersec -->
 
-The communications ministry [confirmed that 44 website addresses were hit on 25 September 2026 by unauthorised access to the system that administers the national internet domain](https://thisdaysl.com/sierra-leone-government-confirms-cyberattack-on-44-websites/). [They were restored the same day](https://thisdaysl.com/sierra-leone-government-confirms-cyberattack-on-44-websites/). [The road safety authority disclosed, in a notice dated 2 October 2026, an unauthorised intrusion into the systems used to produce vehicle licences](https://www.sierraleonemonitor.com/slrsa-alerts-public-fake-vehicle-licences/). [Five people were arrested](https://www.sierraleonemonitor.com/slrsa-alerts-public-fake-vehicle-licences/).
+The communications ministry [confirmed that 44 website addresses were hit on 25 September 2026 by unauthorised access to the system that administers the national internet domain](https://thisdaysl.com/sierra-leone-government-confirms-cyberattack-on-44-websites/). [They were restored the same day](https://thisdaysl.com/sierra-leone-government-confirms-cyberattack-on-44-websites/). [The road safety authority disclosed, in a notice dated 2 October 2026, an unauthorised intrusion into the systems used to produce vehicle licences](https://www.sierraleonemonitor.com/slrsa-alerts-public-fake-vehicle-licences/). [In November 2026 four men, one of them a licence agent employed by the authority, were remanded on a 61-count fraud and forgery indictment over vehicle documents and RFID stickers](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/). [In August 2026 AYV Media Empire said its website and news app had been hit by a cyberattack after its coverage of a security-force search, with no attacker identified](https://sierraloaded.sl/news/ayv-cyberattack-jos-leijdekkers-umar-sheriff/).
 
 [In a ministerial statement in August 2026 the government named the linking of SIM cards to national identification numbers as its main enforcement lever against mobile-money fraud](https://sierraleoneconcordtimes.com/government-unveils-multi-agency-strategy-to-tackle-rising-cyber-fraud/). [It conceded that not all subscribers have yet linked a SIM to a verified number](https://sierraleoneconcordtimes.com/government-unveils-multi-agency-strategy-to-tackle-rising-cyber-fraud/). [The regulator later set 1 November 2026 as the deadline for that linkage](https://thecalabashnewspaper.com/archives/65628).
 
@@ -366,7 +366,7 @@ Education is [the single largest driver of the country's decade of governance im
 ### China activities
 <!-- geopol.china -->
 
-[In August 2019 China Eximbank lent RMB 207 million on concessional terms for Phase 2 of the National Fibre Optic Backbone Infrastructure Project](https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf). [The 721.5 km network reaches 15 cities across the northern, eastern and southern regions](https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf). [The Ministry of Finance on-lent the money to SALCAB, the state backbone company that owns the network](https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf). [Huawei was the engineering, procurement and construction contractor, under a contract signed in April 2019](https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf).
+[In August 2019 China Eximbank lent RMB 207 million on concessional terms for Phase 2 of the National Fibre Optic Backbone Infrastructure Project](https://web.archive.org/web/20190523205430/https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf). [The 721.5 km network reaches 15 cities across the northern, eastern and southern regions](https://web.archive.org/web/20190523205430/https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf). [The Ministry of Finance on-lent the money to SALCAB, the state backbone company that owns the network](https://web.archive.org/web/20190523205430/https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf). [Huawei was the engineering, procurement and construction contractor, under a contract signed in April 2019](https://web.archive.org/web/20190523205430/https://statehouse.gov.sl/wp-content/uploads/2019/05/Address-by-His-Excellency-Julius-Maada-Bio-President-of-the-Republic-and-Commander-in-Chief-of-the-Republic-of-Sierra-Leone-Armed-Forces-on-the-Occasion-of-the-State-Opening-of-Parliament.pdf).
 
 ### EU activities
 <!-- geopol.eu -->
