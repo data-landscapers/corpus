@@ -248,6 +248,7 @@ An addressing system was under way in 2026; none in service is on record.
 
 - Cabinet approved in principle the National Addressing System Bill, 2026 and a National Addressing System Department under the Ministry of Local Government and Inner Islands, to be submitted to the National Assembly, per State House ([source, 2026-08-26](https://statehouse.gov.sc/news/7211/cabinet-business-wednesday-26th-august-2026)).
 - Cabinet approved the Seychelles National Addressing System Bill, 2026, a framework for a standardised, digitally enabled national addressing system with a National Addressing Department and a National Addressing Database Unit, per State House ([source, 2026-04-03](https://statehouse.gov.sc/news/6905/vice-president-pillay-outlines-cabinet-decisions-on-public-safety-system-reform-and-service-delivery)).
+- The Official Gazette published the National Addressing System Bill, 2026 (Bill No. 25 of 2026) on 30 November 2026, providing a National Addressing System Department, a National Addressing Framework with standards and post codes, and a National Addressing Database ([source, 2026-11-30](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2025%20-%20National%20Addressing%20System%20Bill%202026.pdf)).
 
 ### Sierra Leone: 2 Nascent
 
