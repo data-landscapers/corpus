@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: NAM
-ledger_rows: 21
+ledger_rows: 23
 not_held: 8
-record: d530c3548e78
+record: 9de9c941b6a6
 ---
 
 # News, Nov – Dec 2026
@@ -63,6 +63,20 @@ Namibia's Cabinet announced on 3 November 2026 that it had approved a revised Na
 **[CRAN develops regulatory framework for AI, satellite internet and blockchain](https://thebrief.com.na/2026/11/cran-develops-regulatory-framework-for-ai-satellite-internet-and-blockchain/)** — The Brief (Namibia), 12 November 2026
 
 Namibia's Communications Regulatory Authority is developing a regulatory sandbox, The Brief reported on 12 November 2026. It would let operators, start-ups, universities and government projects test AI, satellite broadband, direct-to-cell, drones, blockchain and digital-identity services under set conditions. A steering committee would recommend changes to regulation; the framework is still at stakeholder consultation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia's Data Protection Bill to advance in Parliament in February](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)** — The Brief (Namibia), 2 December 2026
+
+Bill AG-certified and tabled, motivation Feb 2027; OPM interoperability standards, Home Affairs certified first.
 
 </div>
 
@@ -203,6 +217,20 @@ The Namibia Revenue Agency signed a customs data agreement with Russia in Moscow
 **[BIPA, NAMFISA sign MoU](https://observer24.com.na/bipa-namfisa-sign-mou/)** — Windhoek Observer, 18 November 2026
 
 Namibia's business registrar BIPA and the financial regulator NAMFISA signed an MoU on cooperation and information sharing, reported on 18 November 2026. It covers exchange of data, including beneficial ownership information, overseen by a Joint Working Committee. The two will explore real-time data exchange between their systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interoperability standards and certification for government systems</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Namibia's Data Protection Bill to advance in Parliament in February](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)** — The Brief (Namibia), 2 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
