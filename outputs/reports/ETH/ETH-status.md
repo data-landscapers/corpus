@@ -1,12 +1,12 @@
 ---
 title: Ethiopia: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: ETH
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 272
+sources_cited: 273
 sections_written: 39
 not_established: 0
 acquire_lines: 67
@@ -191,7 +191,7 @@ On declared arrangements the country scores well, in [Tier 2, Advancing, of the 
 ### Digital Identity and CRVS
 <!-- dpi.id -->
 
-[A public developer sandbox opened for Fayda in October 2026, when it counted more than 52 million registrations and 208 million electronic verifications](https://www.biometricupdate.com/202610/ethiopia-launches-developer-sandbox-to-support-fayda-digital-id-innovation-integration). [By mid-2026, 13 million cards had been printed](https://www.youtube.com/watch?v=B_iGkxWXNbg). [In October 2025, 23 million IDs had been issued against a target of 63 million by the year's end](https://www.biometricupdate.com/202510/ethiopia-hopes-to-take-digital-id-issuance-to-63m-by-year-end).
+[In November 2026 the National ID Program said Fayda had registered more than 55 million people](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure). [A public developer sandbox opened in October 2026, when the programme counted 208 million electronic verifications](https://www.biometricupdate.com/202610/ethiopia-launches-developer-sandbox-to-support-fayda-digital-id-innovation-integration). [By mid-2026, 13 million cards had been printed](https://www.youtube.com/watch?v=B_iGkxWXNbg). [In October 2025, 23 million IDs had been issued against a target of 63 million by the year's end](https://www.biometricupdate.com/202510/ethiopia-hopes-to-take-digital-id-issuance-to-63m-by-year-end).
 
 [Proclamation No. 1284/2023 established the digital identification system, with enrolment rights, data protection principles and penalties for fraud](https://justice.gov.et/en/law/ethiopian-digital-identification-proclamation/). [Enrolment is formally voluntary, though relying parties may make it mandatory with their regulator's approval](https://www.ethiotelecom.et/national-id/). [By October 2025 Fayda was mandatory for new bank accounts, tax numbers, property and notary transactions, SIM registration and national examinations](https://documents1.worldbank.org/curated/en/099102925060510930/pdf/P179040-49e3036e-1e1a-40ff-97e0-effe57cb36f7.pdf). [From January 2026 the National Bank required it for all new bank accounts](https://www.biometricupdate.com/202512/ethiopia-banks-harmonize-customer-account-information-with-fayda-digital-id). [In September 2026 the Commercial Bank of Ethiopia restricted unlinked accounts in Addis Ababa, Dire Dawa, Harari and 24 other cities](https://birrmetrics.com/cbe-gives-customers-until-november-9-to-link-bank-accounts-with-fayda-id/). [Customers elsewhere have until 9 November 2026 to link theirs](https://birrmetrics.com/cbe-gives-customers-until-november-9-to-link-bank-accounts-with-fayda-id/).
 
@@ -352,7 +352,7 @@ On declared arrangements the country scores well, in [Tier 2, Advancing, of the 
 
 [In 2023 Ethiopia scored 19.0 out of 100 for equal access to public services, 47th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf). [The score rose only 2.2 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf). [Access for women scored 23.6, 43rd of 54, up 15.8 points since 2014](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-et.pdf).
 
-[In October 2025 Fayda was mandatory for a new bank account, a SIM, a tax number and national examinations](https://documents1.worldbank.org/curated/en/099102925060510930/pdf/P179040-49e3036e-1e1a-40ff-97e0-effe57cb36f7.pdf). [Enrolment is formally voluntary, and registration and the number are free](https://www.ethiotelecom.et/national-id/). [By October 2026 the programme counted more than 52 million registrations](https://www.biometricupdate.com/202610/ethiopia-launches-developer-sandbox-to-support-fayda-digital-id-innovation-integration). [For refugees the credential replaces the case-by-case endorsement letters once needed for the same services](https://reliefweb.int/attachments/7d074d2a-3696-4937-a37f-41911c4756b3/unhcr-prospects-ethiopia-report.pdf) (2025). [A June 2025 UNHCR brief found Ethiopia one of two among 14 sub-Saharan states whose financial-access rules extend to both refugees and asylum seekers](<https://edge.sitecorecloud.io/dlapiperukl2c48-dlapiper7aff-prodb8eb-83a9/media/project/dlapiper-tenant/dlapiper/events/2025/06/a28820_unhcr_5_june_event_briefing_doc_report_v3-(2).pdf>).
+[In October 2025 Fayda was mandatory for a new bank account, a SIM, a tax number and national examinations](https://documents1.worldbank.org/curated/en/099102925060510930/pdf/P179040-49e3036e-1e1a-40ff-97e0-effe57cb36f7.pdf). [Enrolment is formally voluntary, and registration and the number are free](https://www.ethiotelecom.et/national-id/). [By November 2026 the programme counted more than 55 million registrations](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure). [For refugees the credential replaces the case-by-case endorsement letters once needed for the same services](https://reliefweb.int/attachments/7d074d2a-3696-4937-a37f-41911c4756b3/unhcr-prospects-ethiopia-report.pdf) (2025). [A June 2025 UNHCR brief found Ethiopia one of two among 14 sub-Saharan states whose financial-access rules extend to both refugees and asylum seekers](<https://edge.sitecorecloud.io/dlapiperukl2c48-dlapiper7aff-prodb8eb-83a9/media/project/dlapiper-tenant/dlapiper/events/2025/06/a28820_unhcr_5_june_event_briefing_doc_report_v3-(2).pdf>).
 
 [In 2025 Ethio Telecom offered telebirr access by IVR, USSD and voice command, and connectivity discounts of up to 35 per cent, for people with disabilities](https://techafricanews.com/2025/05/13/ethio-telecom-champions-digital-inclusion-for-persons-with-disabilities/). [In October 2026 the federal ombudsman took complaints, with status tracking, and freedom-of-information requests online](https://web.archive.org/web/20260604073843/http://www.ethombudsman.gov.et/).
 
