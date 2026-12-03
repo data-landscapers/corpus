@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: RWA
-ledger_rows: 15
+ledger_rows: 17
 not_held: 7
-record: e2711a0c7267
+record: 912d9e4bd6ce
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: e2711a0c7267
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -222,6 +224,20 @@ The National Bank of Rwanda and the National Bank of Cambodia launched a proof-o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank digital currency proof of concept</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BNR ‘cautious’ as it continues with digital currency trials](https://www.newtimes.co.rw/article/40929/news/technology/bnr-cautious-as-it-continues-with-digital-currency-trials)** — The New Times, 3 December 2026
+
+Proof of concept done; citizen and business pilot January-December 2027; no issuance decision yet.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -327,6 +343,28 @@ The Korea International Cooperation Agency and the Rwanda TVET Board held a cere
 **[From Investments to Integration: Building a Resilient Digital Learning System in Rwanda](https://www.worldbank.org/en/news/feature/2026/11/24/building-resilient-digital-learning-system-rwanda-mastercard-fdn)** — World Bank, 24 November 2026
 
 The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board upgraded its Moodle e-learning platform. The new version adds a mobile app and serves English training across 16 Teacher Training Colleges. A pilot in six model schools includes AI literacy training for teachers.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#china-activities">China activities</a>
+</nav>
+
+### China activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic World Trade Platform partnership with Alibaba</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda, Chinese tech giant explore deeper cooperation](https://www.newtimes.co.rw/article/40927/news/technology/rwanda-chinese-tech-giant-explore-deeper-cooperation)** — The New Times, 3 December 2026
+
+ICT minister meets Alibaba on fintech, cloud and AI, 2 Dec 2026; exploratory, no agreement.
 
 </div>
 
