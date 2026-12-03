@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
-      "use": "regular",
+      "use": "used",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-021;ZMB-019",
-      "gaps": "Nothing on the four questions.",
-      "note": "Reassessed on ZMB-021: Amnesty International says authorities are increasingly using the cyber laws to arrest critics, journalists, activists and opposition politicians, and a journalist has been held under section 10 since 17 July 2026. A rights body stating repeated use is regular use, so 5.",
-      "as_at": "2026-12-02"
+      "stage_sources": "ZMB-012;ZMB-014;ZMB-019",
+      "gaps": "No source found shows the law in regular use in the last two years.",
+      "note": "Bill, 2026-12-03: Amnesty International saying the cyber laws are used to arrest critics is not regular use. Two cases are named, the July 2025 sentencing of two women (ZMB-014) and the July 2026 detention of a journalist (ZMB-012), so 4.",
+      "as_at": "2026-12-03"
     }
   ]
 }

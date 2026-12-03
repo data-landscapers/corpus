@@ -20,8 +20,8 @@ The Malabo Convention's third chapter commits each party to legal measures again
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 14 |
-| 4 Operating | 10 |
+| 5 Mature | 13 |
+| 4 Operating | 11 |
 | 3 Established | 26 |
 | 2 Nascent | 4 |
 | 1 Absent | 0 |
@@ -131,13 +131,6 @@ The Computer Misuse Act is in force, and five separate cases were brought under 
 - A human rights lawyer said journalist Timothy Kalyegira was taken to Kira Magistrates Court on 29 June 2026 facing computer misuse charges over content allegedly posted on X; the posts were not disclosed ([source, 2026-06-29](https://nilepost.co.ug/news/352209/missing-journalist-kalyegira-in-custody-faces-computer-misuse-charges)).
 - Nilepost says Uganda's cyber-offence framework is anchored in the Computer Misuse Act, 2011 as amended by the Computer Misuse (Amendment) Act, 2022, with some offences carrying up to 10 years in prison ([source, 2026-09-01](https://nilepost.co.ug/news/368071/three-arrested-over-alleged-fake-news-personal-data-offences-on-social-media)).
 
-### Zambia: 5 Mature
-
-The 2025 Cyber Crimes Act is in force; in 2026 Amnesty International said it is increasingly used to arrest critics and journalists.
-
-- Amnesty International, a rights body, says authorities are increasingly using the cyber laws to arrest critics, journalists, activists and opposition politicians, creating a widespread climate of fear ([source, 2026-08-10](https://www.amnesty.org/en/latest/news/2026/08/zambia-stalled-reforms-risk-reversing-human-rights-gains/)).
-- Amnesty International says the Cyber Security Act and the Cyber Crimes Act 2025 were enacted to repeal and replace the Cyber Security and Cyber Crimes Act No. 2 of 2021 and continue to give broad powers ([source, 2026-08-10](https://www.amnesty.org/en/latest/news/2026/08/zambia-stalled-reforms-risk-reversing-human-rights-gains/)).
-
 ### Benin: 4 Operating
 
 A cybercrime law has been in force since 2018; courts used it in two 2025 cases. Regular use is not known.
@@ -214,6 +207,14 @@ A cybercrime law has been in force since 2008; a man was sentenced in 2024 for a
 - Le Soleil reports Moustapha Diakhate was tried and sentenced on 28 November 2024 to two months in prison after a hearing at the Division speciale de cybersecurite for an insult committed through a computer system ([source, 2024-11-28](https://lesoleil.sn/actualites/societe-fait-divers/division-speciale-de-cybersecurite-police-des-reseaux-sociaux-gardien-des-moeurs/)).
 - A 2018 practitioner Q&A states Senegal adopted the Cybercrime Law (Law 2008-10 of 25 January 2008), completing the Penal Code and Penal Procedure Code, and lists the offences and penalties of six months to 10 years; it says no separate cybersecurity act was yet adopted ([source, 2008-01-25](https://www.mondaq.com/data-protection/693598/data-security-and-cybercrime-in-senegal)).
 - Law No. 2026-20 of 10 September 2026 on the protection of critical information infrastructure and digital security, adopted by the National Assembly on 20 August 2026 and promulgated on 10 September 2026, is printed in Journal officiel No. 7939 of 17 October 2026; it sets up a National Cybersecurity Authority and a 24-hour incident notice ([source, 2026-09-10](https://www.vie-publique.sn/docs/83318790-e7fb-46b2-b193-928873e16474/JO-7939-du-17-octobre-2026.pdf)).
+
+### Zambia: 4 Operating
+
+The 2025 Cyber Crimes Act is in force; two women were sentenced under it in July 2025 and a journalist was detained in July 2026.
+
+- CPJ, citing his lawyer and a police statement, reports ZNBC journalist MacPherson Mukuka has been detained at Kabwata Police Station since 17 July 2026 over an alleged violation of Section 10 of the 2025 Cyber Crimes Act for publishing a secret audio recording ([source, 2026-07-17](https://cpj.org/2026/07/zambian-journalist-detained-for-audio-leak-under-cyber-laws-weeks-before-elections/)).
+- CAJ News reports two Chipata women pleaded guilty and were sentenced to 18 and 24 months by a magistrate for TikTok videos insulting the president, under the Cyber Crimes Act ([source, 2025-07-14](https://cajnewsafrica.com/2025/07/16/women-jailed-under-zambias-new-cyber-security-law/)).
+- Amnesty International says the Cyber Security Act and the Cyber Crimes Act 2025 were enacted to repeal and replace the Cyber Security and Cyber Crimes Act No. 2 of 2021 and continue to give broad powers ([source, 2026-08-10](https://www.amnesty.org/en/latest/news/2026/08/zambia-stalled-reforms-risk-reversing-human-rights-gains/)).
 
 ### Algeria: 3 Established
 
