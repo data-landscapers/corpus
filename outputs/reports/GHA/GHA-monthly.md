@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: GHA
-ledger_rows: 73
+ledger_rows: 75
 not_held: 9
-record: 5eeac69ed0ca
+record: 7b5c03166166
 ---
 
 # News, Nov – Dec 2026
@@ -576,6 +576,20 @@ Parts of Ghana's digital payment system were still offline on 2 December 2026, n
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Ghana iEnabler portal cyber attack</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[University of Ghana reports cyberattack on MIS portal, warns students and staff against sharing PINs](https://www.myjoyonline.com/university-of-ghana-reports-cyberattack-on-mis-portal-warns-students-and-staff-against-sharing-pins/)** — MyJoyOnline, 3 December 2026
+
+Attack contained 2 Dec 2026; unsolicited PIN emails, a few accounts accessed, no server compromise found.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -871,6 +885,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Precautionary suspension of online banking after the November 2026 cyber attacks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks: 6 arrested; 8 banks yet to restore online services - Sam George tells Parliament](https://www.graphic.com.gh/news/general-news/cyberattacks-6-arrested-8-banks-yet-to-restore-online-services-sam-george-tells-parliament.html)** — Graphic Online, 3 December 2026
+
+Minister to Parliament 3 Dec 2026; PSPs and e-money issuers to be designated critical information infrastructure.
 
 </div>
 
