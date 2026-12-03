@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: GNQ
-ledger_rows: 15
+ledger_rows: 16
 not_held: 6
-record: 9cd967993a06
+record: 4d4516e218de
 ---
 
 # News, Nov – Dec 2026
@@ -81,6 +81,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Press law revision</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discurso de Efua Asangono en la clausura del Segundo Periodo Ordinario de Sesiones del Parlamento 2026](https://www.guineaecuatorialpress.com/noticias/discurso_de_efua_asangono_en_la_clausura_del_segundo_periodo_ordinario_de_sesiones_del_parlamento_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 1 December 2026
+
+Senate president warns of AI 'silent colonisation', urges youth training; Senate passes press-freedom bill.
 
 </div>
 
