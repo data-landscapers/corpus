@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: SDN
-ledger_rows: 25
+ledger_rows: 26
 not_held: 5
-record: 65dc2aa0cb50
+record: dc1f04214747
 ---
 
 # News, Nov – Dec 2026
@@ -255,6 +255,20 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 **[رئيس الوزراء يدشن مركز إنتاج الجواز الإلكتروني بالسفارة السودانية بالدوحة ويوجّه بتسهيل الإجراءات للمواطنين](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/)** — Government of the Republic of the Sudan, 30 November 2026
 
 Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre at the Sudanese embassy in Doha on 30 November 2026. The centre also processes the national number for Sudanese abroad. He ordered simpler procedures and shorter waiting times.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity-document gap in Kassala State</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أكثر من 70% من سكان بعض المناطق يفتقرون للأوراق الثبوتية](https://www.suna.sd/posts/orsh-mshtrk-bksla-hol-alhoy-oalhmay-alagtmaaay)** — Sudan News Agency (SUNA), 1 December 2026
+
+Kassala State: 70%+ lack birth certificates or national number in some villages; survey finds 300 mothers without ID.
 
 </div>
 
