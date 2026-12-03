@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: ZAF
-ledger_rows: 78
+ledger_rows: 79
 not_held: 15
-record: ce5d222e5fcc
+record: 6fa1a6d5c0c7
 ---
 
 # News, Nov – Dec 2026
@@ -832,6 +832,14 @@ Home Affairs told Parliament on 1 December 2026 that 868 bank branches are live 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Home Affairs releases map illustrating 423% increase in Smart ID Card service](https://www.gov.za/news/media-statements/home-affairs-releases-map-illustrating-423-increase-smart-id-card-service-02)** — Department of Home Affairs, 2 December 2026
+
+Smart ID replacement points 214 to 1,120 in eight months; 906 bank branches added since March 2026.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1067,6 +1075,20 @@ Summarised under [Standards](#standards).
 **[Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release)** — South African Reserve Bank, 1 December 2026
 
 Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Science department national AI strategy framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Opening address by Minister Blade Nzimande at Science Forum South Africa 2026](https://www.dsti.gov.za/speeches/opening-address-by-south-africa-s-minister-of-science-technology-and-innovation-prof-blade-nzimande-at-science-forum-south-africa-2026-csir-international-convention-centre-1-december-2026)** — Department of Science, Technology and Innovation, 1 December 2026
+
+DSTI drafting national AI strategy framework with UJ and CSIR; call for sovereign compute and data governance.
 
 </div>
 
