@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: BEN
-ledger_rows: 47
+ledger_rows: 48
 not_held: 4
-record: f4aca75bd263
+record: cd0b4e0b6d5d
 ---
 
 # News, Nov – Dec 2026
@@ -185,6 +185,20 @@ The eight members of Benin's data protection authority (APDP) took their oath be
 **[Dr Luciano Hounkponou re-elected President of Benin’s Data Protection Authority](https://techreviewafrica.com/news/8202/x)** — Tech Review Africa, 10 November 2026
 
 The eight councillors of Benin's Personal Data Protection Authority (APDP) were sworn in before the Supreme Court. At their first elective plenary of the authority's fourth term, they unanimously re-elected Luciano Hounkponou as president. Tech Review Africa reported this on 10 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection authority's 2027 strategic plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Travaux budgétaires à l’Assemblée nationale : L'Apdp réclame 785 millions F Cfa supplémentaires](https://www.lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-lapdp-reclame-785-millions-f-cfa-supplementaires)** — La Nation, 1 December 2026
+
+Needs FCFA 1.862bn against FCFA 1.077bn envelope; FCFA 785m gap; nine-axis 2027 strategic plan.
 
 </div>
 
