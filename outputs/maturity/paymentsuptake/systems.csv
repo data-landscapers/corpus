@@ -3,6 +3,7 @@ AGO,ATM,Angola,other,,,,2026-07-31-angola-unitel-ciberataque-atm-luanda
 AGO,TPA (Terminal de Pagamento Automatico),Angola,other,,,,2026-07-31-angola-unitel-ciberataque-atm-luanda
 AGO,SPTR,Angola,other,,BNA,,2026-07-16-bna-conclui-migracao-iso-20022
 AGO,FinScope Consumer Survey Angola 2022,Angola,survey,,Banco Nacional de Angola with FinMark Trust,,2023-06-01-ago-finscope-angola-2022-resultados
+AGO,Wazzam,AGO,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 BEN,PI-SPI,UEMOA (Benin),other,instant payment platform,BCEAO,"banks, microfinance, e-money issuers, payment institutions",2026-05-29-pi-spi-banques-mobile-money-interconnectes
 BEN,MTN Mobile Money,Benin,other,,MTN,,2025-01-06-mobile-money-contourner-taxe-especes
 BEN,Moov Money,Benin,other,,Moov,,2025-01-06-mobile-money-contourner-taxe-especes
@@ -15,6 +16,7 @@ CIV,Global Findex 2024,Cote d'Ivoire,survey,,World Bank,,2025-08-24-civ-en-cote-
 CMR,PAPSS,Cameroon,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 CMR,Matricule Unique,Cameroon,other,school card platform (carte scolaire),Ministry of Secondary Education (MINESEC),,2024-08-01-cmr-matricule-unique-nouvelle-etape-de-la-digitalisation-de-l-enseignement
 COD,FlashApp,DRC,other,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
+COD,Wazzam,COD,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 COG,DigiTransfer,Republic of Congo,other,Android and iOS app over Visa and Mastercard networks,DigiPay Group and Belmoney,,2026-05-28-belmoney-digipay-instant-transfer-app-wearetech
 COG,mobile money penetration,55.8%,other,,Arpce,,2026-10-17-cog-aci-arpce-livre-blanc-indicateurs-marche
 DJI,PAPSS,Djibouti,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
@@ -26,6 +28,7 @@ EGY,Global Findex 2025,Egypt,survey,,World Bank,,2025-07-21-egy-world-bank-finde
 GAB,Mobile money accounts,"3,169,109 accounts in 2022",other,,,,2024-05-01-gab-mobile-money-au-gabon-tr3-arcep-gabon
 GMB,PAPSS,Gambia,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 GMB,Gamswitch,Gambia,other,Mojaloop,,,2026-06-11-gmb-gambia-s-financial-inclusion-reaches-82-central-bank-targets-full-cove
+GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 KEN,FinAccess Household Survey,Kenya,survey,household survey of adults 18+,Central Bank of Kenya with KNBS and FSD Kenya,,2024-12-01-ken-cbk-2024-finaccess-household-survey
 KEN,M-PESA,Kenya,other,mobile money,Safaricom,,2024-12-01-ken-cbk-2024-finaccess-household-survey
@@ -65,6 +68,7 @@ SEN,Max it,Senegal,other,,Sonatel,,2026-07-15-wearetech-sonatel-maxit-brt
 SEN,PI-SPI,PI-SPI,other,,BCEAO,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Orange Money,Orange Money,other,,Orange,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Wave,Wave,other,,Wave,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
+SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,PAPSS,Somalia,other,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026

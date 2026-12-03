@@ -43,3 +43,4 @@
 {"n": 222, "slug": "2025-05-21-ago-aviso-n-o-03-2025-sistema-de-pagamentos-de-angola-participacao-no-sadc", "facts": [], "systems": [], "note": "No survey figures."}
 {"n": 226, "slug": "2026-07-01-ago-bna-proibe-oito-entidades-de-exercer-actividades-financeiras-e-alerta", "facts": [], "systems": [], "note": "no account survey share stated"}
 {"n": 227, "slug": "2025-08-01-ago-remittance-prices-worldwide-sending-money-from-south-africa-to-angola", "facts": [], "systems": [], "note": "no account survey share stated"}
+{"n": 228, "slug": "2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa", "facts": [], "systems": [{"system": "Wazzam", "country_label": "AGO", "class": "other", "platform": "digital wallet", "owner": "Africell", "tiers": ""}], "note": "Document only reports a planned Wazzam wallet launch by end-2027 for this country; no licence, pilot or service stated."}
