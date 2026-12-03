@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: TZA
-ledger_rows: 36
+ledger_rows: 39
 not_held: 4
-record: a5c40998a584
+record: 60b02e47be3a
 ---
 
 # News, Nov – Dec 2026
@@ -300,6 +300,20 @@ The Tanzania Communications Regulatory Authority's July-September 2026 statistic
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar government institutions connected to the broadband backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanzibar seeks to cut bureaucracy with digital services](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)** — The Citizen, 3 December 2026
+
+112 institutions on broadband backbone; 8,000+ trained at 11 ICT centres; tablets for shehas; data centre planned.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -399,6 +413,20 @@ Tanzania's National Identification Authority unveiled a new national ID card and
 **[Tanzania unveils next-generation national eID and NIDA wallet](https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/)** — Identity Week, 30 November 2026
 
 Tanzania's National Identification Authority unveiled a next-generation national eID card and the NIDA Wallet, reported on 30 November 2026. Prime Minister Mwigulu Nchemba attended the ceremony. EMPTECH is the technology partner. NIDA cites five personalisation machines producing 2,800 cards an hour. Wallet integration of health insurance, driving licences and transport is to be phased in.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar shehia digital resident verification</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zanzibar seeks to cut bureaucracy with digital services](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)** — The Citizen, 3 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -605,8 +633,26 @@ Summarised under [Data Storage](#data-storage).
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">People trained at Zanzibar's ICT centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zanzibar seeks to cut bureaucracy with digital services](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)** — The Citizen, 3 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
 
 ### Training and skills
 
