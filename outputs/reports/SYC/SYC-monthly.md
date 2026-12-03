@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: SYC
-ledger_rows: 10
+ledger_rows: 11
 not_held: 6
-record: 49ec4eefb088
+record: bb8c8375fa28
 ---
 
 # News, Nov – Dec 2026
@@ -123,6 +123,8 @@ Seychelles' Ministry of Finance published Part 2 of its 2027 budget book. It cov
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -151,6 +153,22 @@ Seychelles' Department of Blue Economy signed two open-ended data-sharing memora
 **[MECENR and NBS strengthen collaboration on climate and environmental data](https://www.nation.sc/articles/33377/mecenr-and-nbs-strengthen-collaboration-on-climate-and-environmental-data)** — Seychelles Nation, 27 November 2026
 
 Seychelles' environment, climate and energy ministry and the National Bureau of Statistics signed a memorandum of understanding on climate, environmental and energy data, reported on 27 November 2026. It sets a framework for timely and secure data sharing between them. The signing date is not stated.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Addressing and Postcode System (S42 standard)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Addressing System Bill, 2026 (Bill No. 25 of 2026)](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2025%20-%20National%20Addressing%20System%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 30 November 2026
+
+New department in local government ministry; national addressing framework, post codes and database; S-42 standards.
 
 </div>
 
