@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: TCD
-ledger_rows: 18
+ledger_rows: 19
 not_held: 23
-record: 96763ce81407
+record: 6830af376a14
 ---
 
 # News, Nov – Dec 2026
@@ -135,6 +135,20 @@ Internet Society Pulse lists one active internet exchange point in Chad in Novem
 **[Déclaration du ministre des Télécommunications du Tchad, Conférence de plénipotentiaires de l'UIT (PP-26)](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Chad_CHOUA-MAHAMAT_FR_v2.pdf)** — Ministère des Télécommunications, de l'Économie numérique et de la Digitalisation du Tchad, 1 November 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre-optic backbone, Chadian section</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TIC : Le Tchad se connecte à la fibre optique dorsale transsaharienne](https://www.ndjamenaactu.com/2026/12/02/tic-le-tchad-se-connecte-a-la-fibre-optique-dorsale-transsaharienne/)** — N'Djaména Actu, 2 December 2026
+
+559 km leg handed over at Ngouri 2 Dec 2026; EUR 28.907m from EU and AfDB; links Chad to Niger.
 
 </div>
 
