@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: MOZ
-ledger_rows: 33
+ledger_rows: 34
 not_held: 16
-record: 77c05d41624d
+record: 67d817e67113
 ---
 
 # News, Nov – Dec 2026
@@ -265,6 +265,8 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
 </nav>
 
@@ -293,6 +295,22 @@ DataReportal published its Digital 2027 report for Mozambique on 5 November 2026
 **[Mozambique Launches System to Audit Mobile Tariffs](https://techafricanews.com/2026/12/02/mozambique-incm-launches-tariff-audit-system/)** — Tech Africa News, 2 December 2026
 
 Mozambique's communications regulator, INCM, has launched a system that lets it monitor mobile operators' tariffs, bundles and promotions on a continuing basis. It has also capped each operator at 70 packages. Voice, data and SMS bundles are now sold in set denominations from 1 to 1,000 meticais.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centres licensed under the 2025 regulations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: More than 40 institutions already using electronic signatures](https://clubofmozambique.com/news/mozambique-more-than-40-institutions-already-using-electronic-signatures/)** — Club of Mozambique, 2 December 2026
+
+PM's FGIMz2026 speech: 5,000+ e-signed documents, 10 data centres licensed, data protection bill before Assembly.
 
 </div>
 
@@ -517,6 +535,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Intic Debate O Lançamento Do Sistema De Certificação Digital De Moçambique, Passo Para Serviços Electrónicos Mais Seguros](https://intic.gov.mz/intic-debate-o-lancamento-do-sistema-de-certificacao-digital-de-mocambique-passo-para-servicos-electronicos-mais-seguros/)** — INTIC (Mozambique), 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mozambique: More than 40 institutions already using electronic signatures](https://clubofmozambique.com/news/mozambique-more-than-40-institutions-already-using-electronic-signatures/)** — Club of Mozambique, 2 December 2026
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
