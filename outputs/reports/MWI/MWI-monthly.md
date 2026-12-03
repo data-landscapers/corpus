@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: MWI
-ledger_rows: 33
+ledger_rows: 35
 not_held: 28
-record: a7c5fee9650e
+record: 865230a71695
 ---
 
 # News, Nov – Dec 2026
@@ -474,6 +474,20 @@ Summarised under [New investments](#new-investments).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign affairs ministry digital system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi Foreign Affairs Ministry Goes Digital Following Presidential Directive](https://thetruthmw.com/2026/12/02/malawi-foreign-affairs-ministry-goes-digital-following-presidential-directive/)** — The Truth (Malawi), 2 December 2026
+
+Chaponda launches ministry digital system under presidential directive; paperless operations, backup for outages.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -499,10 +513,28 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Adult Literacy Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital economy with literacy problems in Malawi](https://www.mojaafrica.net/en/magazine/digital-economy-with-literacy-problems-in-malawi-2)** — MOJA (Nation Publications Limited), 8 November 2026
+
+Adult literacy about 68% (2022); 25% own a smartphone; adult literacy programme carries no digital skills.
+
+</div>
+
+</div>
 
 ### Training and skills
 
