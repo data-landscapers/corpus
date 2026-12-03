@@ -3,9 +3,9 @@ title: Angola — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: AGO
-ledger_rows: 13
+ledger_rows: 14
 not_held: 6
-record: 61398fc6a0c0
+record: 64f2c2ffe583
 ---
 
 # News, Nov – Dec 2026
@@ -177,6 +177,20 @@ Angola's Serviço de Migração e Estrangeiros has made border-visa applications
 **[Parlamento inaugura nova era de proximidade digital](https://www.parlamento.ao/noticias/72506)** — Assembleia Nacional de Angola, 27 November 2026
 
 Angola's National Assembly launched the O Meu Parlamento mobile app and a redesigned web portal on 26 November 2026. Citizens can follow the work of deputies and committees, consult laws and submit petitions, complaints and concerns. Both are available in Portuguese, English and French.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated government domains, e-mail and portals platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo vai renovar licenças de portais e e-mails do Estado por 1,3 milhões USD](https://www.novojornal.co.ao/politica/detalhe/governo-vai-renovar-licencas-de-portais-e-e-mails-do-estado-por-13-milhoes-usd-76429.html)** — Novo Jornal, 3 December 2026
+
+USD 1.3m simplified procurement for IMA-run domains, e-mail and portals; government portal found offline same day.
 
 </div>
 
