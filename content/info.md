@@ -48,23 +48,23 @@ Corpus' work on building finance datasets is aimed at overcoming three challenge
 - No one has joined up the full spectrum of cross-border and domestic, public and private investment.
 - With the exception of the World Bank, no investors or governments have attempted to adopt a common modern taxonomy that classifies investments in categories compatible with digital transformation.
 
-The ***Non-state Finance*** dataset documents funds committed to digital transformation by financiers other than the state: bilateral and multilateral donors, development finance institutions, foundations, private investors, vendors and operators. Figures are commitments, not money spent, and are recorded in the year they were made (not spread across multi-year contracts). Regions are recipients in their own right, not totals of the countries in them.
+The ***Non-state Finance*** dataset documents funds committed to digital transformation from 2015 to the present by financiers other than the state: bilateral and multilateral donors, development finance institutions, foundations, private investors, vendors and operators. Figures are commitments, not money spent, and are recorded in the year they were made (not spread across multi-year contracts). Regions are recipients in their own right, not totals of the countries in them. Pre-commitment memorandums of understanding are also included as are companies' own investments in their facilities (classified as "Self-funded").
 
-We parse the text accompanying each commitment to arrive at a primary topic categorisation. Some commitments are only partly digital: a rural project that pairs broadband with electrification, for example. The digital part cannot be separated, so `commitment_usd_m` counts 50% of a commitment whose scope is partial or unclear. The `scope_basis` column explains why a row was judged that way,
+We parse the text accompanying each commitment to arrive at a primary topic categorisation. Some commitments are only partly digital: a rural project that pairs broadband with electrification, for example. The digital part cannot be separated, so `commitment_usd_m` counts 50% of a commitment whose scope is partial or unclear. The `scope_basis` column explains why a row was judged that way.
 
 The ***Budgets*** dataset monitors national budgets since 2024. Where available every digital-transformation-related budget line is traced from proposed through appropriated and revised to actual and audited expenditure. These values are recorded in the local currency. The most recent of the values is converted to US dollars for cross-country comparison.
 
-The ***All Finance*** dataset combines the above two tables. As far as we are aware this is the first time this integrated approach has been attempted in Africa.
+We have developed our own taxonomy of 30 topics, 174 sub-topics and 21 sectors to create a standard categorisation of all transactions.
+
+The ***All Finance*** dataset combines the above two tables so it is restricted to transactions since 2024. As far as we are aware this is the first time this integrated approach has been attempted in Africa.
 
 ## Maturity assessment
 
-***Maturity*** says where the country stands on each indicator, and what changed in the last twelve months.
-
 The maturity assessment dashboard compares the progress of all 54 countries across {indicators} indicators. The indicators are grouped into {chapters} chapters and {topics} topics. The criteria for classifying each indicator is derived from a norm or target stated in one of the African Union's foundational instruments. 
 
-Corpus provides country analysis in three reports. ***Status*** says what is happening in each topic. ***News*** says what has been reported since the beginning of last month.
+Corpus provides country analysis in three reports. In addition to this report ***Status*** says what is happening in each topic. ***News*** says what has been reported since the beginning of last month.
 
-These assessments are updated overnight whenever new relevant evidence arrives. And once a month each indicator is rebuilt entirely.
+These assessments are updated overnight whenever new relevant evidence arrives. And once every two months each indicator is rebuilt entirely.
 
 ## Maturity movement
 
@@ -80,6 +80,8 @@ The methodology section explains the architecture and processes involved in main
 **Methodology** - provides a largely non-technical explanation for analysts.
 
 **Document lifecycle** - explains the processes, checks and balances by tracing the journey of a single news story.
+
+**Quality assurance** - outlines the measures put in place to avoid hallucinations and fake news, and processes for regular claim checking.
 
 **Process inventory** - maps for developers the array of objects deployed from search through to render.
 
@@ -121,9 +123,9 @@ This is an index of names extracted from the Corpus repository. It makes no clai
 
 ## Cyber incidents
 
-One row per cyber incident in an African country in 2026 that did harm to the public, government or a business: what happened, who was affected and what officials did. **This is a first version.** Attackers' claims are left out unless someone else has confirmed them.
+There are a number of technical sites aimed at the security industry that build datasets using intelligence from the dark web and a range of other threat analysis sources. This dataset makes no claims to duplicate that work. As with the rest of CORPUS this set is compiled from nightly sweeps of public news sources.
 
-The list shows what was disclosed and what we found. A country with more rows may disclose more, not suffer more. "None found" does not prove that officials did nothing.
+One row per cyber incident in an African country in 2026 that did harm to the public, government or a business: what happened, who was affected and what officials did. **This is a first version.** Attackers' claims are left out unless someone else has confirmed them.
 
 Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.
 
