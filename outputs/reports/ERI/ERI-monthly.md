@@ -1,11 +1,11 @@
 ---
 title: Eritrea — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: ERI
 ledger_rows: 2
-not_held: 22
-record: 688ef50bcf41
+not_held: 21
+record: 9574c56de19c
 ---
 
 # News, Nov – Dec 2026
