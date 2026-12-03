@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: LSO
-ledger_rows: 9
+ledger_rows: 10
 not_held: 4
-record: 90e28ad572a4
+record: 931187dbda60
 ---
 
 # News, Nov – Dec 2026
@@ -143,6 +143,8 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 </nav>
 
@@ -157,6 +159,22 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 **[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Renminbi settlement access through CIPS</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ambassador Yang Xiaokun Attended the Standard Lesotho Bank Cross-Border Interbank Payment System Launch](https://ls.china-embassy.gov.cn/eng/dshd/202612/t20261201_12071031.htm)** — Embassy of the People's Republic of China in Lesotho, 1 December 2026
+
+Standard Lesotho Bank joins China's CIPS directly; renminbi settlement for Lesotho-China trade from 1 December 2026.
 
 </div>
 
