@@ -1,0 +1,48 @@
+---
+type: design-note
+reader: cc
+title: cyber-incidents.md — the cyber incidents dataset
+last_reviewed: 2026-12-03
+status: design; not yet built
+---
+
+# Cyber incidents affecting the public
+
+**Question it answers:** which cyber incidents in Africa affected the public, and what did officials do about it? It is for non-specialists, not a threat feed.
+
+Fields: `outputs/datasets/cyber-incidents/metadata.csv`. Maintained like the other datasets (`datasets.md` §1), updated nightly.
+
+## Inclusion
+
+A row needs all four.
+
+1. **A cyber incident:** unauthorised access to or misuse of a system or account, deliberate disruption, or data an organisation held being exposed, whether or not anyone attacked.
+2. **A victim in an African country:** an organisation or public service, identified or described by a source.
+3. **Confirmed:** by the organisation, government, a regulator, police or a court; or by press reporting that shows its own evidence, or two independent outlets that do not rely on the attacker.
+4. **A public effect, confirmed or possible:** people's personal data, a service people use, or money belonging to the public or the state. A public institution's website or official account being taken over counts as disruption.
+
+Incidents from 1 January 2026, dated by when they happened or first came to light.
+
+## Exclusions
+
+- Attacker or leak-site claims nobody has confirmed. Once confirmed, the incident goes in.
+- Company losses with no effect on people or services.
+- Scams and phishing against individuals where no organisation was breached.
+- Waves or campaigns with no identified victim, and vulnerability alerts with no confirmed intrusion.
+- Internet shutdowns, cable damage, outages not shown to be cyber, online abuse and cyber legislation.
+
+## Counting
+
+- One row per incident per country. Later news updates the row.
+- A supplier breach is one row for the supplier, naming affected clients in the effect. A client gets its own row only if it reports a distinct effect.
+- A second attack on the same victim is a new row only if a source shows it is separate.
+
+## Sources and corrections
+
+- A source must have been opened and must say what the row says. Aggregator "threat briefs" may lead to a source but cannot be the only one.
+- Official response is searched when a row is added, then again at 30 and 90 days.
+- A row that fails a later check is retired with a reason, not deleted.
+
+## What readers must be told
+
+The list reflects what was disclosed and found. A country with more rows may disclose more, not suffer more. "None found" is not proof that officials did nothing.
