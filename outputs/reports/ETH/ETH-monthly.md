@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: ETH
 ledger_rows: 30
 not_held: 5
-record: 6074012bd9ef
+record: 07d166f55ff2
 ---
 
 # News, Nov – Dec 2026
@@ -89,6 +89,14 @@ Ethiopian Airlines told members on 18 November 2026 of a cybersecurity incident 
 **[Ethiopian Airlines Breach Puts 72-Hour Data Reporting Rule Under Scrutiny](https://cioafrica.co/ethiopian-airlines-breach-puts-72-hour-data-reporting-rule-under-scrutiny/)** — CIO Africa, 20 November 2026
 
 Ethiopian Airlines told ShebaMiles members on 18 November 2026 that unauthorised access to customer information had occurred. Addis Fortune reported on 19 November that fewer than 8,000 accounts were reached. Proclamation 1321/2024 requires notice to the Communications Authority within 72 hours, and the airline had not said whether it gave notice.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ShebaMiles Breach Tests Ethiopia's 72-hour Data Rule](https://addisfortune.news/shebamiles-breach-tests-ethiopias-72-hour-data-rule)** — Addis Fortune, 21 November 2026
+
+Regulator confirms written 17 Nov breach notice; thousands of 5.38m ShebaMiles accounts reached.
 
 </div>
 
