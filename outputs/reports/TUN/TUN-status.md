@@ -1,12 +1,12 @@
 ---
 title: Tunisia: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: TUN
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 280
+sources_cited: 282
 sections_written: 39
 not_established: 0
 acquire_lines: 49
@@ -302,6 +302,8 @@ Reported use of AI applications runs well ahead of reported use of online public
 <!-- capacity.literacy -->
 
 [In 2026 the telecommunications regulator's observatory reported 85.9 per cent of respondents using the internet](https://radioexpressfm.com/fr/actualites/internet-en-tunisie-859-dutilisateurs-et-une-forte-percee-de-lintelligence-artificielle/). [It found 84.3 per cent owning a smartphone and 41 per cent a computer, and 47.9 per cent of internet users using AI tools (2026)](https://radioexpressfm.com/fr/actualites/internet-en-tunisie-859-dutilisateurs-et-une-forte-percee-de-lintelligence-artificielle/). No test of the population's digital skills has been found.
+
+[In September 2025 the social affairs minister announced a national lifelong-learning strategy that extends adult literacy teaching to digital skills, such as using online services](https://www.touwensa.com/national-affairs/41083-mn-alabjdyt-aly-alrqmyt-astratyjyt-wtnyt-jdydt-lmhw-alamyt-waladmaj-alajtma-y.html). [He put illiteracy at 19.3 per cent in 2024, 22.4 per cent among women and 12 per cent among men](https://www.touwensa.com/national-affairs/41083-mn-alabjdyt-aly-alrqmyt-astratyjyt-wtnyt-jdydt-lmhw-alamyt-waladmaj-alajtma-y.html). No text of the strategy has been found. [In March 2024 Ooredoo, GIZ and the GSMA launched a national campaign to train people in mobile internet use](https://newsplus.tn/%d8%a8%d8%a7%d9%84%d8%b5%d9%88%d8%b1-ooredoo-%d8%aa%d8%b7%d9%84%d9%82-%d8%ad%d9%85%d9%84%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d8%b1%d9%82/); no participant figure has been found.
 
 [In July 2026 the national cybersecurity agency answered a phishing campaign with advice to distrust unsolicited SMS and to check that a site sits on the .tn domain](https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/151319-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D9%86%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86). [The agency states that Tunisian government websites use that domain exclusively](https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/151319-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D9%86%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86).
 
