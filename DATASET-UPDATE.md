@@ -21,3 +21,19 @@ python scripts/dataset-scan.py --packet data-centres {PLACE}     # --parts N pas
 3. **Apply**: `python scripts/dataset-scan.py --apply data-centres {PLACE} --dry-run` until clean, then without `--dry-run`. It writes the master, logs each change at the top of `logs/dataset-updates.csv` with its sources, and marks every accounted slug considered.
 
 **A night's arrivals are one packet**: `--packet data-centres ALL`, applied as `--apply data-centres ALL`. The backlog was read place by place. Commit the master, `considered.txt`, `url-audit.csv`, `claims-to-source.csv` and the log. RENDER mints the dated edition.
+
+## Cyber incidents
+
+`documentation/cyber-incidents.md` holds the rules; every night, after Data Centres. From `scripts/.workroot/`:
+
+```bash
+python scripts/cyber-scan.py            # what is waiting; nothing waiting ends the step
+python scripts/cyber-scan.py --packet   # prep/cyber-scan/packet.md
+```
+
+1. Screen the new records by title and summary; read in full any that may report an incident or move a held row.
+2. For each new row, and each row listed as due (30 and 90 days after it was added), search for the official response. List every row searched under `checked`.
+3. Check each new or changed claim against its source in a second pass.
+4. Write `prep/cyber-scan/decisions.json` (format: the script's docstring), then `--apply --dry-run` until clean, then `--apply`.
+
+Commit the master, `considered.txt` and the log.

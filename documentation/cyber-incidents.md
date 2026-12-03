@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: cyber-incidents.md — the cyber incidents dataset
 last_reviewed: 2026-12-03
-status: built and published; nightly update not yet set up
+status: built and published; updated nightly (DATASET-UPDATE.md)
 ---
 
 # Cyber incidents

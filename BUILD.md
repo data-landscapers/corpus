@@ -79,7 +79,7 @@ python scripts/lint-scope.py                               # the whole backlog
 
 ## Stages 4b–4d — datasets, maturity studies, Who's Who (model authoring)
 
-- **`DATASET-UPDATE.md`**: stage 4's set difference over the Data Centres dataset; a night's arrivals are one packet.
+- **`DATASET-UPDATE.md`**: stage 4's set difference over the Data Centres dataset; a night's arrivals are one packet. Then its Cyber incidents section.
 - **`MATURITY-UPDATE.md`**: the same over each finished study's reading lists; a fact bearing on a stage has its cell reassessed and logged.
 - **`WHOS-WHO-UPDATE.md`**: stage 2e's batches, one Sonnet reader each, admitted to the cache and rebuilt.
 
