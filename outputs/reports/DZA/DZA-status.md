@@ -1,12 +1,12 @@
 ---
 title: Algeria: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: DZA
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 11
-sources_cited: 282
+sources_cited: 284
 sections_written: 39
 not_established: 2
 acquire_lines: 58
@@ -291,7 +291,7 @@ In 2021 [science and engineering accounted for 34.2% of tertiary graduates, arou
 
 In 2024 [digital-skills gaps remained a recognised challenge](https://www.trade.gov/country-commercial-guides/algeria-digital-economy). The 2024-25 school programme [moved first-grade enrolment to an online portal for parents](https://www.agenceecofin.com/formation/1104-117776-algerie-numerisation-des-documents-scolaires-des-la-rentree-2024-2025). [It put tablets and digital textbooks into a limited number of selected schools, chosen partly on whether their electricity supply was reliable](https://www.agenceecofin.com/formation/1104-117776-algerie-numerisation-des-documents-scolaires-des-la-rentree-2024-2025). It did not digitise day-to-day record capture inside them.
 
-In May 2026 the state launched the ["7.77" national digital empowerment programme, open to citizens aged 7 to 77](https://techreviewafrica.com/news/5502/algeria-launches-national-digital-empowerment-programme-targeting-citizens-aged-7-to-77). [It aims to raise basic digital skills across the population](https://techreviewafrica.com/news/5502/algeria-launches-national-digital-empowerment-programme-targeting-citizens-aged-7-to-77). [More than 150,000 had registered by August 2026, when Algérie Télécom opened its first in-person sessions](https://lechiffredaffaires.dz/algerie-telecom-lance-les-premieres-sessions-presentielles-du-programme-national-7-77/). Digital skills provision for citizens is [recorded as fee-based on the World Bank's GovTech Maturity Index 2025 update](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update).
+[On 16 May 2026 the Ministry of Post and Telecommunications launched the "7.77" national digital empowerment programme with Algérie Télécom and Mobilis, open to citizens aged 7 to 77](https://www.horizons.dz/2026/05/lancement-du-programme-national-dautonomisation-numerique/). [It aims to train 25,000 to 30,000 citizens a year through seven skills centres of 1,000 places each, with cybersecurity awareness compulsory on every track](https://www.horizons.dz/2026/05/lancement-du-programme-national-dautonomisation-numerique/). [More than 150,000 had registered by August 2026, when Algérie Télécom opened its first in-person sessions](https://www.interfilalgerie.com/initiative-nationale-dinclusion-et-dautonomisation-numerique-des-citoyens-algerie-telecom-deploie-le-programme-7-77-en-sessions-presentielles-dans-ses-skills-centers-de-setif-annaba/). [The first sessions drew 170 participants at Sétif and 211 at Annaba](https://www.horizons.dz/2026/08/programme-algerien-7-77-saida-accueille-la-3e-session-en-presentiel/), and [200 at Saïda on 16 August 2026](https://lechodalgerie.dz/programme-77-7-dalgerie-telecom-a-saida-200-jeunes-formes-aux-competences-numeriques/). [Its 40 online sessions had reached 1,166 participants by August 2026, by Algérie Télécom's count](https://www.interfilalgerie.com/initiative-nationale-dinclusion-et-dautonomisation-numerique-des-citoyens-algerie-telecom-deploie-le-programme-7-77-en-sessions-presentielles-dans-ses-skills-centers-de-setif-annaba/). Digital skills provision for citizens is [recorded as fee-based on the World Bank's GovTech Maturity Index 2025 update](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update).
 
 ### Training and skills
 <!-- capacity.training -->
