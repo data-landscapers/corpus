@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: ETH
 ledger_rows: 30
 not_held: 5
-record: 8222460fe956
+record: 007c71230929
 ---
 
 # News, Nov – Dec 2026
@@ -309,6 +309,14 @@ Ethiopia's Information Network Security Administration (INSA) and the University
 **[FaydaVerse Expands Beyond National ID Registration](https://capitalethiopia.com/2026/11/01/faydaverse-expands-beyond-national-id-registration/)** — Capital Newspaper, 1 November 2026
 
 Ethiopia's national ID programme has renamed itself FaydaVerse and joined Ethiopian Investment Holdings, its stakeholder engagement director told Capital on 1 November 2026. He said more than 52 million citizens have registered, registration machines have grown from under 100 to 15,000, and 150 institutions work with the programme. Other countries have asked it for digital public infrastructure services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Experts call for shared standards to connect Africa’s digital public infrastructure](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure)** — Biometric Update, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+UNECA webinar on draft DPI-in-Africa report, 30 Nov 2026; mapping then working group on standards; Fayda at 55m.
 
 </div>
 
