@@ -2,6 +2,7 @@ iso3,system,country_label,class,platform,owner,tiers,sources
 AGO,SPTR,Angola,other,,BNA,,2026-07-16-bna-conclui-migracao-iso-20022
 AGO,Sistema Nacional da Contratação Pública Electrónica (SNCPE),Angola,procurement,,Serviço Nacional da Contratação Pública,,2022-06-13-ago-angop-poupanca-compras-publicas-online
 AGO,SNCPE,Angola,procurement,Plataforma Electrónica,Ministry of Finance,,2017-09-06-ago-lexao-decreto-202-17-sncpe
+AGO,Wazzam,AGO,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 BDI,e-GP,e-GP,procurement,custom open-source,"Ministry of Finance, Budget and Digital Economy / ARMP",,2026-09-23-bdi-pafen-ddp-e-gp-deploiement
 BDI,e-GP,e-GP,procurement,,"Ministry of Finance, Budget and Digital Economy",,2026-08-27-bdi-indundi-plateforme-e-gp-2027
 BEN,PI-SPI,UEMOA (Benin),other,instant payment platform,BCEAO,"banks, microfinance, e-money issuers, payment institutions",2026-05-29-pi-spi-banques-mobile-money-interconnectes
@@ -39,6 +40,7 @@ COD,SIGMAP,DR Congo,procurement,,ARMP / DGCMP,,2026-03-19-cod-armp-dgcmp-concert
 COD,SIGMAP,Democratic Republic of the Congo,procurement,,Ministry of Budget with COREF and ARMP,,2022-11-10-cod-coref-lancement-sigmap
 COD,SIGMAP,DRC,procurement,,Government,,2026-10-01-cod-drc-moves-to-expand-public-procurement-access-for-msmes-and-start-ups
 COD,payment file tracking platform (Ministry of Finance),Democratic Republic of the Congo,other,Ministry of Finance website,Ministry of Finance,,2024-11-18-cod-public-finance-dr-congo-launches-online-portal-to-track-payments
+COD,Wazzam,COD,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 COG,DigiTransfer,Republic of Congo,other,Android and iOS app over Visa and Mastercard networks,DigiPay Group and Belmoney,,2026-05-28-belmoney-digipay-instant-transfer-app-wearetech
 COG,National public procurement dematerialisation platform,Congo,procurement,,Pagir,,2026-06-05-cog-aci-validation-dao-plateforme-dematerialisation
 COG,e-GP,Congo,procurement,,ARMP / DGCMP,,2026-09-22-cog-la-republique-du-congo-s-active-a-reformer-la-gestion-des-marches-publ
@@ -80,6 +82,7 @@ GIN,Telemos,Telemos,procurement,,"Ministry of Economy, Finance and Budget",,2026
 GMB,PAPSS,Gambia,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 GMB,Electronic Government Procurement (E-GP) system,The Gambia,procurement,,Gambia Public Procurement Authority,,2026-10-08-gmb-thepoint-gppa-procurement-cadre-egp
 GMB,e-procurement portal,The Gambia,procurement,,GPPA,,2025-08-18-gmb-foroyaa-gppa-dg-jaiteh-e-procurement-portal
+GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 GNQ,e-GP (système électronique de passation des marchés),Guinée équatoriale,procurement,,Ministère des Finances et du Budget,,2025-02-10-gnq-tacdcartena-systeme-electronique-passation-marches
 GNQ,GE Compras,GE Compras (Sistema Electrónico de Información de Compras y Contratación Pública),procurement,,government,,2026-01-08-gnq-la-nueva-ley-de-contratos-del-sector-publico-en-guinea-ecuatorial-proc
@@ -206,6 +209,8 @@ SLE,e-GP Portal,Sierra Leone,procurement,,National Public Procurement Authority,
 SLE,Salone Electronic Government Procurement (e-GP) System,Sierra Leone,procurement,,NPPA,,2026-07-10-sle-nppa-afdb-review-progress-on-sierra-leone-s-public-procurement-reforms
 SLE,eProcurement,eProcurement,procurement,,Government of Sierra Leone,,2024-10-01-sle-africa-regional-forum-on-data-governance-and-digital-government
 SLE,e-GP system,Sierra Leone,procurement,,Government of Sierra Leone,,2023-12-04-sle-specific-procurement-notice-design-development-customization-supply-in
+SLE,Salone Electronic Government Procurement (e-GP) System,Salone e-GP,procurement,,Ministry of Finance,,2026-11-30-sle-500-firms-join-sierra-leones-e-procurement-drive
+SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,PAPSS,Somalia,other,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026
