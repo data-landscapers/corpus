@@ -3,9 +3,9 @@ title: Niger — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: NER
-ledger_rows: 9
+ledger_rows: 11
 not_held: 1
-record: b61f42dc42e6
+record: 44d58f36a2a5
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: b61f42dc42e6
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -29,6 +31,8 @@ record: b61f42dc42e6
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
 
@@ -43,6 +47,22 @@ record: b61f42dc42e6
 **[Transformation numérique, IA et souveraineté des données](https://www.f2in.ne/opportunites/transformation-numerique-ia-souverainete-donnees/)** — F2IN (Gouvernement du Niger, MCNTI), 24 November 2026
 
 Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million, for AI governance and digital services. The 48-month project, listed for the F2IN investment forum of 24-26 November 2026, includes a sovereign cloud. It plans over 20 e-services, with UNDP named as integrator.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Justice ministry's data-protection remit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMMUNIQUÉ DU CONSEIL DES MINISTRES DU MARDI 01 DECEMBRE 2026](https://actuniger.com/politique/communique-du-conseil-des-ministres-du-mardi-01-decembre-2026.html)** — ActuNiger, 1 December 2026
+
+Justice ministry reorganised to absorb abolished data-protection authority HAPDP's missions; ICT ministry decree amended.
 
 </div>
 
@@ -89,6 +109,28 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft digital a
 **[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+</nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2027 finance law</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[COMMUNIQUÉ DU CONSEIL DES MINISTRES DU MARDI 01 DECEMBRE 2026](https://actuniger.com/politique/communique-du-conseil-des-ministres-du-mardi-01-decembre-2026.html)** — ActuNiger, 1 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
