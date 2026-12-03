@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: GMB
-ledger_rows: 14
+ledger_rows: 16
 not_held: 2
-record: a7dbab44a18b
+record: 1ffdf32e23bf
 ---
 
 # News, Nov – Dec 2026
@@ -104,6 +104,20 @@ Summarised under [New investments](#new-investments).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wazzam digital wallet (Africell)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Wazzam wallet by end-2027 in Gambia, Sierra Leone, Angola, DR Congo; lending and credit scoring planned.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -145,6 +159,20 @@ The Gambia Revenue Authority said on 19 November 2026 that a delegation visited 
 **[GICTA develops digital cabinet system to cut meeting hours, boost efficiency](https://thepoint.gm/africa/gambia/national-news/gicta-develops-digital-cabinet-system-to-cut-meeting-hours-boost-efficiency)** — The Point, 27 November 2026
 
 The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management System, built in-house, on 25 November 2026. It came at the close of a WARDIP-funded software engineering course for 17 government staff. The Director General put its cost under USD 150,000, against USD 1-5m through international procurement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Election digitalisation for the December 2026 polls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEC: All Logistics in Place for Presidential Election, but Digital Results System Suspended — Askanwi](https://www.askanwi.com/news/iec-all-logistics-in-place-for-presidential-election-but-digital-results-system-suspended)** — Askanwi, 2 December 2026
+
+Untested digital results system and GIS dropped for 5 Dec 2026 vote; manual collation instead.
 
 </div>
 
