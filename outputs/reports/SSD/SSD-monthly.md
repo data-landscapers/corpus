@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: SSD
-ledger_rows: 6
+ledger_rows: 7
 not_held: 9
-record: 1d6c6f7b9360
+record: c7d9173ca076
 ---
 
 # News, Nov – Dec 2026
@@ -67,6 +67,8 @@ The Bank of South Sudan and the National Communication Authority signed an updat
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -89,6 +91,22 @@ On 24 November 2026, South Sudan's central bank and finance ministry launched th
 **[Opinion| South Sudan leaps away from the cheque book](https://www.radiotamazuj.org/en/news/article/opinion-south-sudan-leaps-away-from-the-cheque-book)** — Radio Tamazuj, 24 November 2026
 
 A University of Juba economist assessed South Sudan's SSIPSS payment system, launched on 24 November 2026. He argues the rails digitise arrears but do not create cash. He urges a rule of no commitment without cash and quarterly IFMIS reports.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Financial Management Information System (IFMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finance Ministry urges public to use authorized payment channels following IFMIS integration](https://eyeradio.org/finance-ministry-urges-public-to-use-authorized-payment-channels-following-ifmis-integration/)** — Eye Radio, 2 December 2026
+
+Public notice of 1 Dec 2026; government payments to settle through authorised channels; banks, suppliers told to comply.
 
 </div>
 
