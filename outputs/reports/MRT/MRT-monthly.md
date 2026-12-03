@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: MRT
-ledger_rows: 19
+ledger_rows: 20
 not_held: 3
-record: ffa8d20d2fea
+record: 11e09cde44e7
 ---
 
 # News, Nov – Dec 2026
@@ -289,6 +289,20 @@ Mauritania's education ministry opened a workshop in Tekant on 11 November 2026.
 **[الزكاة عبر الهاتف: إطلاق منصة رقمية لإدارتها على بوابة «خدماتي»](https://madar.mr/mauritanie/mauritania-digital-zakat-platform-launch-khidmati-20261127)** — Madar, 27 November 2026
 
 Mauritania launched a digital zakat management platform on its Khidmati portal on 27 November 2026. Payers can settle zakat by mobile phone and e-wallet. The platform links to the civil register and the social registry to identify beneficiaries. No user or collection figures were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Khdamati remote transactions platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement d’un portail numérique dédié au secteur du travail offrant huit services en ligne sur la plateforme « Khidmati »](https://lequotidien.mr/lancement-dun-portail-numerique-dedie-au-secteur-du-travail-offrant-huit-services-en-ligne-sur-la-plateforme-khidmati/)** — Le Quotidien de Nouakchott, 3 December 2026
+
+Eight e-services for civil servants and employers on Khidmati; service certificates, diploma equivalence tracking.
 
 </div>
 
