@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: COG
-ledger_rows: 15
+ledger_rows: 16
 not_held: 6
-record: 147f9a22a93a
+record: e59ba10b7ae1
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: 147f9a22a93a
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -281,6 +283,28 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Congo (Rep. of the) - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/congo-rep-of-the/)** — International Telecommunication Union, 14 November 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Youth employability skills programme (PDCEJ)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Emploi : Le gouvernement lance un programme pour former un million de jeunes en cinq ans](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/)** — Agence Congolaise d'information, 3 November 2026
+
+Five-year PDCEJ for 16-35s in all 15 departments, digital among priority trades; MoUs with MTN Congo and MBTP.
 
 </div>
 
