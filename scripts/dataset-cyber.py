@@ -46,14 +46,14 @@ def month_chart(rows: list[dict], today: date) -> str:
         year = str(y) if i == 0 or m == 1 else "&nbsp;"
         cols.append(
             f'<li title="{tip}" aria-label="{tip}" style="flex:1;min-width:0;text-align:center">'
-            f'<div style="height:170px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)">'
+            f'<div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)">'
             f'<span style="font:12px var(--mono);color:var(--ink-light)">{n}</span>'
             f'<div style="height:{round(145 * n / top)}px;margin:2px auto 0;width:70%;max-width:42px;'
             f'background:var(--accent);opacity:{".45" if now else "1"};border-radius:4px 4px 0 0"></div></div>'
             f'<div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">{name}<br>{year}</div></li>')
-    head = ['    <style>.article-header + .byline ~ .dl-datatable { margin-top: .5rem; }</style>',
-            '    <figure style="margin:1rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">',
-            '      <figcaption style="font-weight:700;margin-bottom:.75rem">Incidents per month</figcaption>',
+    head = ['    <style>.article-header + .byline ~ .dl-datatable { margin-top: .5rem; } .article-header { margin-bottom: .5rem; padding-bottom: .5rem; } .article-header + .byline { margin: 0; padding: 0; }</style>',
+            '    <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">',
+            '      <figcaption style="font-weight:700;margin-bottom:0">Incidents per month</figcaption>',
             '      <ol style="display:flex;gap:2px;list-style:none;margin:0;padding:0">']
     foot = ['      </ol>',
             '    </figure>']
