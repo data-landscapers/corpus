@@ -370,14 +370,18 @@ TEMPLATE = """<!DOCTYPE html>
           <a class="card__name" href="{base}/finance/all/">Finance</a>
           <span class="card__text">The financing of digital transformation, by country and topic.</span>
           <span class="chips">
-            <a href="{base}/finance/budgets/">National budgets</a>
-            <a href="{base}/finance/">Non-state finance</a>
-            <a href="{base}/finance/all/">The two combined</a>
+            <a href="{base}/finance/budgets/">State</a>
+            <a href="{base}/finance/">Non-state</a>
+            <a href="{base}/finance/all/">Combined</a>
           </span>
         </div>
         <a class="card" href="{base}/datasets/data-centres/">
           <span class="card__name">Data centres</span>
-          <span class="card__text">Data centres across Africa: who operates each one, who controls it, and which hyperscalers are involved.</span>
+          <span class="card__text">Who operates and controls Africa&rsquo;s data centres.</span>
+        </a>
+        <a class="card" href="{base}/datasets/cyber-incidents/">
+          <span class="card__name">Cyber incidents</span>
+          <span class="card__text">Who was hit, what happened and what officials did.</span>
         </a>
         <a class="card" href="{base}/datasets/institution-hosting/">
           <span class="card__name">Hosting</span>

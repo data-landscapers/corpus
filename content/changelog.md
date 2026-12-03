@@ -1,3 +1,7 @@
+## 3 December 2026
+
+- Cyber incidents is a new dataset, and Datasets is back in the main navigation. Incidents in 2026 that harmed the public, governments or businesses can be searched and downloaded.
+
 ## 2 December 2026
 
 - Two Tunisian bodies, the data protection authority and the Assembly of the Representatives of the People, carried two names each in the evidence base and now carry one. Each appears once in Who's Who and the catalogue filters.

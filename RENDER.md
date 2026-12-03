@@ -154,7 +154,7 @@ python scripts/build-title-index.py --stats           # the same for the title s
 ```bash
 python scripts/finance.py         # -> site/finance/index.html + all-nonstate-{edition}.csv, budgets/, all/
 python scripts/datasets.py        # -> site/datasets/ + data-centres-{edition}.csv, institution-hosting-{edition}.csv
-python scripts/dataset-cyber.py   # -> site/datasets/cyber-incidents/ (unlinked, noindex)
+python scripts/dataset-cyber.py   # -> site/datasets/cyber-incidents/
 ```
 
 The Datasets pages publish maintained tables (`documentation/datasets.md`): an edition is cut only when a master under `outputs/datasets/` has changed. Institution Hosting is the exception: its source is `R&D/Hyperscaler-dependence/institution-hosting.csv`, rewritten by `hyperscaler-combine.py` after a rescan.

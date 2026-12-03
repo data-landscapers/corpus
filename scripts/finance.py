@@ -58,7 +58,7 @@ import editions  # noqa: E402  - one implementation of the edition grammar (§9)
 from copy_lib import copy_md  # noqa: E402
 import structured_data  # noqa: E402
 from datatable_bake import table_page  # noqa: E402  - a table's first rows, written into its page
-from chrome_lib import chrome, external_links, feedback, foot, ga, info, script, styles  # noqa: E402
+from chrome_lib import chrome, external_links, feedback, foot, ga, info, script, styles, title_head  # noqa: E402
 from country import AID_LABELS, FILTER_ALL, FINANCE_DETAIL, attr_json  # noqa: E402  - the row panel's fields, one list for every finance table
 # `BUDGETS_DATED` is the launch switch, set in `country.py`: one flag for this page's file
 # and every country's. `BUDGET_TABLE_OMIT` keeps `doc_locator` and `notes` out of the table,
@@ -221,19 +221,15 @@ PAGE = """<!DOCTYPE html>
 {jsonld}
 {ga}
 </head>
-<body>
+<body class="mat-movement-page">
 <div class="site-wrap">
 
 {chrome}
 
   <main id="main">
-  <div class="container container--wide">
+  <div class="mat-move-wrap">
 
-    <header class="article-header">
-      {feedback}
-      <h1 class="article-header__title">Finance{about}</h1>
-    </header>
-    {panel}
+{head}
 
 {toc}
 
@@ -300,19 +296,15 @@ BUDGETS_PAGE = """<!DOCTYPE html>
 {jsonld}
 {ga}
 </head>
-<body>
+<body class="mat-movement-page">
 <div class="site-wrap">
 
 {chrome}
 
   <main id="main">
-  <div class="container container--wide">
+  <div class="mat-move-wrap">
 
-    <header class="article-header">
-      {feedback}
-      <h1 class="article-header__title">Finance{about}</h1>
-    </header>
-    {panel}
+{head}
 
 {toc}
 
@@ -542,10 +534,10 @@ def publish_budgets(out: Path, names: dict, tag: dict) -> None:
     numeric = [c for c in header if c in BUDGET_NUMERIC]
     page.write_text(table_page(page.parent, BUDGETS_PAGE.format(
         about=ABOUT, panel=PANEL,
-        feedback=feedback("National budgets", f"{SITE_BASE}/finance/budgets/"),
+        head=title_head("Finance", f"{SITE_BASE}/finance/budgets/"),
         base=SITE_BASE, main=MAIN_SITE, chrome=chrome('finance', depth=2),
-        foot=foot(depth=2), styles=styles(2, "country.css", "datatable.css"), ga=ga(),
-        datatable=script("datatable.js", 2),
+        foot=foot(depth=2), styles=styles(2, "country.css", "datatable.css", "maturity.css"), ga=ga(),
+        datatable=script("report-head.js", 2) + "\n" + script("datatable.js", 2),
         artefacts=(editions.artefact_meta("budgets-all-countries", edition, editions.digest(body))
                    if BUDGETS_DATED else ""),
         edition_rows=edition_rows,
@@ -582,19 +574,15 @@ ALL_PAGE = """<!DOCTYPE html>
 {jsonld}
 {ga}
 </head>
-<body>
+<body class="mat-movement-page">
 <div class="site-wrap">
 
 {chrome}
 
   <main id="main">
-  <div class="container container--wide">
+  <div class="mat-move-wrap">
 
-    <header class="article-header">
-      {feedback}
-      <h1 class="article-header__title">Finance{about}</h1>
-    </header>
-    {panel}
+{head}
 
 {toc}
 
@@ -731,10 +719,10 @@ def publish_all_finance(out: Path, sdir: Path, names: dict) -> None:
     years = sorted({int(r["year"]) for r in rows if r["year"].isdigit()})
     page.write_text(table_page(page.parent, ALL_PAGE.format(
         about=ABOUT, panel=PANEL,
-        feedback=feedback("All finance", f"{SITE_BASE}/finance/all/"),
+        head=title_head("Finance", f"{SITE_BASE}/finance/all/"),
         base=SITE_BASE, main=MAIN_SITE, chrome=chrome('finance', depth=2),
-        foot=foot(depth=2), styles=styles(2, "country.css", "datatable.css"), ga=ga(),
-        datatable=script("datatable.js", 2),
+        foot=foot(depth=2), styles=styles(2, "country.css", "datatable.css", "maturity.css"), ga=ga(),
+        datatable=script("report-head.js", 2) + "\n" + script("datatable.js", 2),
         artefacts=(editions.artefact_meta("all-finance", edition, editions.digest(body))
                    if BUDGETS_DATED else ""),
         edition_rows=edition_rows,
@@ -833,10 +821,10 @@ def render(agg: dict, names: dict, csv_name: str, edition: str, table_csv: str,
     yr = f"{agg['year_min']}–{agg['year_max']}" if agg["year_min"] else "n/a"
     return PAGE.format(
         about=ABOUT, panel=PANEL,
-        feedback=feedback("Finance", f"{SITE_BASE}/finance/"),
+        head=title_head("Finance", f"{SITE_BASE}/finance/"),
         base=SITE_BASE, main=MAIN_SITE, chrome=CHROME, foot=FOOT,
-        styles=styles(1, "country.css", "datatable.css"), ga=ga(),
-        datatable=script("datatable.js", 1),
+        styles=styles(1, "country.css", "datatable.css", "maturity.css"), ga=ga(),
+        datatable=script("report-head.js", 1) + "\n" + script("datatable.js", 1),
         csv_name=csv_name, table_csv=table_csv, labels=labels, tips=attr_json(facet_tips()),
         metadata=METADATA_CSV, detail=", ".join(with_facets(FINANCE_DETAIL.split(", "))),
         filter_all=attr_json(FILTER_ALL),

@@ -39,7 +39,7 @@ import editions  # noqa: E402  - one implementation of the edition grammar (§9)
 from copy_lib import copy, copy_md  # noqa: E402
 import structured_data  # noqa: E402
 from datatable_bake import table_page  # noqa: E402  - a table's first rows, written into its page
-from chrome_lib import chrome, external_links, feedback, foot, ga, info, script, styles, with_bom  # noqa: E402
+from chrome_lib import chrome, external_links, feedback, foot, ga, info, script, styles, title_head, with_bom  # noqa: E402
 import methodology  # noqa: E402  - the table directive and the page shell, one copy
 
 CORPUS = Path(__file__).resolve().parent.parent
@@ -85,32 +85,6 @@ IH_DETAIL = ("domains", "names", "routable", "unattributed", "mail_security", "s
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-
-
-TABS = (("data-centres", "Data centres"), ("institution-hosting", "Institution hosting"))
-
-
-def title_head(current: str, title: str, url: str, buttons: str = "") -> str:
-    """The Maturity pages' head *(Bill, 2026-12-03)*: title and ⓘ, the sibling pages beside it in
-    the nav's type, feedback and any buttons on the right. Cyber incidents is not in `TABS`: it
-    is not yet linked from anywhere."""
-    about, panel = info(title)
-    tabs = ['<a href="../">All datasets</a>'] + [f'<a href="../{slug}/">{label}</a>'
-                                                 for slug, label in TABS if slug != current]
-    return f'''    <style>.mat-move-wrap > .byline {{ margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }}
-      .mat-move-wrap .mat-tabs {{ display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }}</style>
-    <div class="report-head mat-move-head" data-dt-above>
-    <div class="mat-head">
-      <div class="mat-titlebar">
-        <h1 class="mat-title">{title}{about}</h1>
-        <nav class="mat-tabs" aria-label="Datasets">{" ".join(tabs)}</nav>
-      </div>
-      <div class="mat-buttons">
-        {feedback(title, url)}{buttons}
-      </div>
-    </div>
-    </div>
-    {panel}'''
 
 
 def notice() -> str:
@@ -421,6 +395,9 @@ INDEX_PAGE = """<!DOCTYPE html>
     <div class="byline">{ih_institutions} institutions &nbsp;·&nbsp; {ih_countries} countries &nbsp;·&nbsp; edition {ih_edition}</div>
 {ih}
 
+    <h2 class="section-heading"><a href="cyber-incidents/">Cyber incidents</a></h2>
+{cyber}
+
     <h2 class="section-heading"><a href="../catalogue/">Catalogue</a></h2>
 {catalogue}
 
@@ -463,7 +440,7 @@ def build_metadata() -> None:
         feedback=feedback("Datasets — metadata", canonical),
         h1="Metadata", title="Datasets — metadata",
         description="What each column in the Data Landscapers datasets means: data centres, "
-                    "institution hosting, non-state finance, national budgets and the catalogue.",
+                    "institution hosting, cyber incidents, non-state finance, national budgets and the catalogue.",
         canonical=canonical, base=SITE_BASE, main=MAIN_SITE, body_class="",
         chrome=chrome("datasets", depth=2), foot=foot(depth=2),
         styles=styles(2, "methodology.css"), ga=ga(),
@@ -563,7 +540,7 @@ def build_institution_hosting(names: dict) -> dict:
         cols=", ".join(IH_COLS), filters=", ".join(IH_FILTERS), numeric=", ".join(IH_NUMERIC),
         detail=", ".join(IH_DETAIL),
         labels=attr({"iso3": {c: names.get(c, c) for c in used}}), tips=tips(meta),
-        head=title_head(IH, "Institution hosting", f"{SITE_BASE}/datasets/{IH}/",
+        head=title_head("Institution hosting", f"{SITE_BASE}/datasets/{IH}/",
                         "".join(f'\n        <a class="mat-btn" href="{slug if slug.startswith("https://") else slug + "/"}">{label}</a>'
                                 for slug, label in IH_VIEWS if slug)),
         institutions=f"{len(rows):,}", countries=len(used), scanned=scanned,
@@ -607,7 +584,7 @@ def main() -> int:
         styles=styles(2, "country.css", "datatable.css", "maturity.css"), ga=ga(),
         datatable=script("report-head.js", 2) + "\n" + script("datatable.js", 2), artefacts=artefacts,
         jsonld=dc_dataset(rows, csv_path.name, edition, len(used)),
-        head=title_head(NAME, "Data centres", f"{SITE_BASE}/datasets/{NAME}/"),
+        head=title_head("Data centres", f"{SITE_BASE}/datasets/{NAME}/"),
         csv_name=csv_path.name, metadata=METADATA_CSV,
         cols=", ".join(COLS), filters=", ".join(FILTERS), numeric=", ".join(NUMERIC),
         detail=", ".join(DETAIL), badges=attr(BADGES),
@@ -626,6 +603,7 @@ def main() -> int:
         dc=indent(copy("datasets", "index-data-centres")),
         ih=indent(copy("datasets", "index-institution-hosting")), **ih_counts,
         finance=indent(copy("datasets", "index-finance")),
+        cyber=indent(copy("datasets", "index-cyber-incidents")),
         catalogue=indent(copy("datasets", "index-catalogue")),
         edition=edition, **counts)), encoding="utf-8")
     print(f"datasets: {NAME} {len(rows)} rows, edition {edition} -> site/datasets/")

@@ -4,8 +4,7 @@
     python scripts/dataset-cyber.py   -> site/datasets/cyber-incidents/ (table, dated CSV, changes CSV)
                                          and site/metadata/cyber-incidents-metadata.csv
 
-The page is the Data Centres page with this dataset's columns. **Not yet in navigation** (Bill,
-2026-12-03): nothing links to it and it carries `noindex`, which also keeps it out of the sitemap.
+The page is the Data Centres page with this dataset's columns.
 """
 import csv, importlib.util, io, pathlib
 from datetime import date
@@ -64,8 +63,7 @@ def template() -> str:
     t = d.DC_PAGE
     start, end = t.index('<meta name="description"'), t.index('<link rel="canonical"')
     t = t[:start] + ('<meta name="description" content="Cyber incidents in African countries in 2026: who was affected, '
-                     'what happened and what officials did. Searchable and downloadable.">\n'
-                     '<meta name="robots" content="noindex">\n') + t[end:]
+                     'what happened and what officials did. Searchable and downloadable.">\n') + t[end:]
     for old, new in (
         ('    <div class="dl-datatable"', '{chart}\n    <div class="dl-datatable"'),
         ("<title>Data centres in Africa", "<title>Cyber incidents in Africa"),
@@ -76,7 +74,7 @@ def template() -> str:
         ("{facilities} rows", "{records} rows"),
         ("No facility matches", "No incident matches"),
         ('data-sort="country:asc"', 'data-sort="date:desc"'),
-        ("../metadata/#data-centres", "../../metadata/{metadata}"),
+        ("../metadata/#data-centres", "../metadata/#cyber-incidents"),
         (", its allowed values, and how the derived columns are worked out", " and its allowed values"),
     ):
         t = swap(t, old, new)
@@ -120,7 +118,7 @@ def main() -> None:
         feedback=d.feedback("Cyber incidents", url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
         foot=d.foot(depth=2), styles=d.styles(2, "country.css", "datatable.css", "maturity.css"), ga=d.ga(),
         datatable=d.script("report-head.js", 2) + "\n" + d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(NAME, edition, d.editions.digest(body)),
-        jsonld=jsonld, status="", head=d.title_head(NAME, "Cyber incidents", url), chart=month_chart(rows, date.today()),
+        jsonld=jsonld, status="", head=d.title_head("Cyber incidents", url), chart=month_chart(rows, date.today()),
         csv_name=csv_path.name, metadata=f"{NAME}-metadata.csv", cols=", ".join(COLS), filters=", ".join(FILTERS),
         numeric="", detail=", ".join(DETAIL), badges=d.attr({}),
         labels=d.attr({"country": {c: countries.get(c, c) for c in used}}), tips=d.tips(d.dl.metadata(NAME)),

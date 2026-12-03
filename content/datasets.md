@@ -28,6 +28,10 @@ The location, ownership and (where available) capacity of the growing number of 
 
 Where ministries, regulators, security services, banks and payment systems host their websites, email and name servers: US cloud, US online services, behind a shield, African data centres, telecoms networks or their own systems.
 
+## index-cyber-incidents
+
+Cyber incidents that harmed the public, governments or businesses in African countries in 2026.
+
 ## index-catalogue
 
 A searchable index of all sources stored in the repository. While the full text of these sources cannot be shared for copyright reasons, they can all be accessed using the links provided.

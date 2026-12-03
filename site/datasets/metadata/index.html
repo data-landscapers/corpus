@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Datasets — metadata — Data Landscapers</title>
-<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, non-state finance, national budgets and the catalogue.">
+<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, non-state finance, national budgets and the catalogue.">
 <link rel="canonical" href="https://corpus.data-landscapers.io/datasets/metadata/">
 <link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
@@ -59,10 +59,11 @@
                 <li><a href="https://corpus.data-landscapers.io/finance/all/">All finance</a></li>
               </ul>
             </li>
-            <li><a href="https://corpus.data-landscapers.io/datasets/">Datasets</a>
+            <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Datasets</a>
               <ul>
                 <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data Centres</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
               </ul>
             </li>
             <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
@@ -98,6 +99,7 @@
       <a href="https://corpus.data-landscapers.io/countries/">Countries</a>
       <a href="https://corpus.data-landscapers.io/topics/">Topics</a>
       <a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+      <a href="https://corpus.data-landscapers.io/datasets/data-centres/" class="active">Datasets</a>
       <a href="https://corpus.data-landscapers.io/whos-who/">Who's Who</a>
       <a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a>
       <a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
@@ -150,6 +152,8 @@
       <a href="#data-centres">Data centres</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#institution-hosting">Institution hosting</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#cyber-incidents">Cyber incidents</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#non-state-finance">Non-state finance</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -661,6 +665,135 @@
       <td>Scan date</td>
       <td>YYYY-MM-DD</td>
       <td>The day the institution was scanned. Every figure is as of this date.</td>
+      </tr>
+      </tbody>
+      </table>
+      <h2 id="cyber-incidents">Cyber incidents</h2>
+      <p class="lookup-csv"><a class="btn btn--sm" href="../../metadata/cyber-incidents-metadata.csv" download>&darr; CSV</a></p>
+
+      <table>
+      <thead>
+      <tr>
+      <th>column</th>
+      <th>label</th>
+      <th>values</th>
+      <th>definition</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>incident_id</td>
+      <td>ID</td>
+      <td>ISO3-NNN</td>
+      <td>Permanent identifier.</td>
+      </tr>
+      <tr>
+      <td>country</td>
+      <td>ISO3</td>
+      <td>ISO3 from lookups/countries.csv</td>
+      <td>Country where the harm was felt.</td>
+      </tr>
+      <tr>
+      <td>country_name</td>
+      <td>Country</td>
+      <td></td>
+      <td>Country name.</td>
+      </tr>
+      <tr>
+      <td>organisation</td>
+      <td>Organisation</td>
+      <td></td>
+      <td>The organisation or service attacked.</td>
+      </tr>
+      <tr>
+      <td>sector</td>
+      <td>Sector</td>
+      <td>Government; State utility or company; Finance; Telecoms; Technology provider; Health; Transport; Education and research; Other business; Civil society and media</td>
+      <td>What kind of organisation.</td>
+      </tr>
+      <tr>
+      <td>date</td>
+      <td>Date</td>
+      <td>YYYY-MM-DD or YYYY-MM</td>
+      <td>When it happened, or the nearest known date.</td>
+      </tr>
+      <tr>
+      <td>date_basis</td>
+      <td>Date shows</td>
+      <td>Occurred; Detected; Disclosed; Reported</td>
+      <td>What the date records.</td>
+      </tr>
+      <tr>
+      <td>incident_type</td>
+      <td>Type</td>
+      <td>Ransomware; Data breach; Accidental exposure; Service disruption; Fraud or theft; Account or website takeover; Intrusion, method not stated</td>
+      <td>What happened.</td>
+      </tr>
+      <tr>
+      <td>summary</td>
+      <td>What happened</td>
+      <td></td>
+      <td>Plain-English account, at most 40 words.</td>
+      </tr>
+      <tr>
+      <td>confirmed_by</td>
+      <td>Confirmed by</td>
+      <td>Organisation; Government; Regulator; Police or court; Press</td>
+      <td>The strongest confirmation held.</td>
+      </tr>
+      <tr>
+      <td>effect_type</td>
+      <td>Harm to</td>
+      <td>Personal data; Public service; Organisation operations; Money; Government or business information</td>
+      <td>What was harmed.</td>
+      </tr>
+      <tr>
+      <td>effect_status</td>
+      <td>Effect is</td>
+      <td>Confirmed; Possible</td>
+      <td>Whether the effect is established.</td>
+      </tr>
+      <tr>
+      <td>effect</td>
+      <td>Effect</td>
+      <td></td>
+      <td>Who or what was harmed and how, at most 40 words.</td>
+      </tr>
+      <tr>
+      <td>response_type</td>
+      <td>Official response</td>
+      <td>Arrest or prosecution; Regulatory action; Investigation; Public statement or warning; None found</td>
+      <td>The furthest step by a government body, regulator, police or court.</td>
+      </tr>
+      <tr>
+      <td>official_response</td>
+      <td>What officials did</td>
+      <td></td>
+      <td>What was done, by whom. If none, say None found.</td>
+      </tr>
+      <tr>
+      <td>response_checked</td>
+      <td>Response checked</td>
+      <td>YYYY-MM-DD</td>
+      <td>When a response was last searched for.</td>
+      </tr>
+      <tr>
+      <td>source_urls</td>
+      <td>Sources</td>
+      <td>URLs</td>
+      <td>Documents supporting the row.</td>
+      </tr>
+      <tr>
+      <td>raw_slugs</td>
+      <td>Catalogue records</td>
+      <td>slugs</td>
+      <td>Sources held in the catalogue.</td>
+      </tr>
+      <tr>
+      <td>last_updated</td>
+      <td>Updated</td>
+      <td>YYYY-MM-DD</td>
+      <td>When the row last changed.</td>
       </tr>
       </tbody>
       </table>

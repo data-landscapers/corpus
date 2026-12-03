@@ -67,6 +67,9 @@ NAV = [
     # (Bill); Datasets is reached from the three-bar menu and the home page.
     ("Finance", f"{SITE_BASE}/finance/"),
     # Launched 2026-11-25 (Bill); live unlinked and `noindex` from 2026-11-20.
+    # Back in the bar on 2026-12-03 (Bill), opening on Data centres.
+    ("Datasets", f"{SITE_BASE}/datasets/data-centres/"),
+    # Launched 2026-11-25.
     ("Who's Who", f"{SITE_BASE}/whos-who/"),
     ("Catalogue", f"{SITE_BASE}/catalogue/"),
     # Renamed from "Method" at /method/ on 2026-08-27 (Bill); /method/ keeps a
@@ -329,6 +332,36 @@ def chrome(active: str | None = None, depth: int = 1, *,
 # ---------------------------------------------------------------------------
 # The feedback ask
 # ---------------------------------------------------------------------------
+
+# The datasets, in the order their heads list them (Bill, 2026-12-03). The page's own is its title.
+DATASET_TABS = (("finance/", "Finance"), ("datasets/data-centres/", "Data centres"),
+                ("datasets/institution-hosting/", "Institution hosting"),
+                ("datasets/cyber-incidents/", "Cyber incidents"))
+
+
+def title_head(title: str, url: str, buttons: str = "") -> str:
+    """The Maturity pages' head over a dataset *(Bill, 2026-12-03)*: *Datasets*, then title and
+    ⓘ with the other datasets beside it, and feedback and any buttons on the right."""
+    about, panel = info(title)
+    tabs = " ".join(f'<a href="{SITE_BASE}/{path}">{label}</a>'
+                    for path, label in DATASET_TABS if label != title)
+    return f"""    <style>.mat-move-wrap > .byline {{ margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }}
+      .mat-move-wrap .mat-tabs {{ display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }}
+      .ds-kicker {{ margin: 0 0 -.4rem; padding-top: .25rem; font: 500 .72rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }}</style>
+    <div class="report-head mat-move-head" data-dt-above>
+    <p class="ds-kicker">Datasets</p>
+    <div class="mat-head">
+      <div class="mat-titlebar">
+        <h1 class="mat-title">{title}{about}</h1>
+        <nav class="mat-tabs" aria-label="Datasets">{tabs}</nav>
+      </div>
+      <div class="mat-buttons">
+        {feedback(title, url)}{buttons}
+      </div>
+    </div>
+    </div>
+    {panel}"""
+
 
 # Where reader feedback goes (Bill, 2026-09-10). A role address rather than a
 # personal one, and that is the whole point: this string is baked into every
