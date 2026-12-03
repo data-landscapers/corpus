@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: GIN
 ledger_rows: 14
 not_held: 2
-record: 431d58ce3066
+record: 3ce8a4ef0a90
 ---
 
 # News, Nov – Dec 2026
@@ -273,6 +273,14 @@ Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed 
 **[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conakry : Le ministre Fana Soumah lance le programme E-Gate](https://agpguinee.com/conakry-le-ministre-fana-soumah-lance-le-programme-e-gate/)** — Agence Guinéenne de Presse, 2 December 2026
+
+Launch ceremony 1 Dec 2026; SME access to Alibaba.com and Jumia, entrepreneur training; World Bank delegation.
 
 </div>
 
