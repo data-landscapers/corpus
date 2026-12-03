@@ -1,12 +1,12 @@
 ---
 title: Guinea: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: GIN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 247
+sources_cited: 248
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -259,6 +259,8 @@ At least seven distinct government digital platforms entered service or procurem
 [In August 2025 Guinea awarded the build of its national vehicle-attestation platform to two Ivorian startups, SIIN and DIGITECH GROUP](https://web.archive.org/web/20250801102310/https://aminata.com/deux-start-up-ivoiriennes-pour-la-conception-et-la-mise-en-oeuvre-de-la-plateforme-nationale-de-gestion-des-attestations-automobiles/). [A 2025 China Eximbank concessional loan carries the Safe City surveillance programme across eight cities](https://enquete224.com/2026/03/14/securite-des-populations-le-gouvernement-guineen-prevoit-linstallation-de-324-sites-de-videosurveillance-dans-huit-villes/).
 
 [The state took over MTN's Guinean business at the end of 2024](https://www.connectingafrica.com/investment/mtn-sells-guinea-conakry-business-to-guinean-government). [It became sole owner by decree in December 2025](https://guineenews.org/2025/12/11/telecoms-etat-reprend-le-controle-total-dareeba-guinee-s-a/). [In May 2025 the digital ministry counted a Technopark at Sonfonia among its digital-economy projects](https://mediaguinee.com/2025/05/nous-avons-acquis-875-de-mtn-guinee-pour-reprendre-la-main-sur-notre-avenir-telecom-ministre-rose-pola-pricemou/). [Cauridor, a cross-border payments company founded in Guinea in 2022, operates in 36 African countries](https://techcabal.com/2026/04/14/cauridor-hires-ex-flutterwave-exec/). [In April 2026 it hired a former Flutterwave executive as chief operating officer](https://techcabal.com/2026/04/14/cauridor-hires-ex-flutterwave-exec/). [Coris joined the mobile money market in February 2026](https://www.agenceecofin.com/actualites-numerique/1802-135920-guinee-coris-rejoint-le-marche-du-mobile-money). [The state launched LANDAYA in January 2026 to issue industrial permits digitally](https://mediaguinee.com/2026/01/industrie-dre-diaka-sidibe-lance-landaya-pour-fluidifier-la-relation-entre-letat-et-les-promoteurs-industriels/). [A laptop assembly unit opened at the Mamou higher technical institute on 10 November 2024 with the Chinese firm Green View](https://www.wearetech.africa/fr/fils/actualites/tech/guinee-une-usine-d-assemblage-d-ordinateurs-portables-ouvre-ses-portes-a-mamou). [Its director put output at 500 computers a day](https://www.africaguinee.com/dr-hamidou-barry-dg-de-list-de-mamou-on-a-une-chaine-de-production-moyenne-de-500-ordinateurs-par-jour-avec-le-label-europeen/) (November 2024).
+
+[On 1 December 2026 the digital-economy ministry launched the World Bank's E-GATE programme in Conakry](https://agpguinee.com/conakry-le-ministre-fana-soumah-lance-le-programme-e-gate/). [It aims to bring Guinean small and medium firms onto platforms including Alibaba.com and Jumia, and to train entrepreneurs](https://agpguinee.com/conakry-le-ministre-fana-soumah-lance-le-programme-e-gate/).
 
 [In the 2024 Ibrahim Index, business and competition regulation scored 56.7 of 100, 21st of 54, up 1.8 points](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf). [In 2023 the wider business and labour environment scored 36.3, 42nd of 54, after a 1.5-point fall](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf).
 
