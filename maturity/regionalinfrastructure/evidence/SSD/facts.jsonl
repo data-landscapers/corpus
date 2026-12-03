@@ -17,3 +17,5 @@
 {"n": 50, "slug": "2025-05-16-ken-kenya-world-bank-deepen-cross-border-connectivity", "facts": [], "systems": [], "note": "The laid fibre is on the Kenyan side to the border; no South Sudan party or works are named."}
 {"n": 53, "slug": "2024-07-23-moz-2024-east-africa-submarine-cable-outage-report", "facts": [], "systems": [], "note": "Named only as a neighbour; no arrangement is stated."}
 {"n": 60, "slug": "2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre", "facts": [], "systems": [], "note": "A licence to a company for cross-border fibre; no agreement between bodies stated."}
+{"n": 61, "slug": "2025-04-01-ssd-south-sudan-joins-regional-cargo-tracking-system", "facts": [], "systems": [{"system": "RECTS", "country_label": "South Sudan", "class": "other", "platform": "", "owner": "SSRA with URA", "tiers": ""}], "note": "RECTS cargo tracking is a customs system, which is other; no link, exchange or storage facility."}
+{"n": 62, "slug": "2026-09-11-ssd-digital-rights-south-sudan", "facts": [], "systems": [], "note": "No shared infrastructure mentioned."}
