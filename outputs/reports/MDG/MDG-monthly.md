@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: MDG
 ledger_rows: 20
 not_held: 5
-record: c95efb9eeba7
+record: d9355c6c5785
 ---
 
 # News, Nov – Dec 2026
@@ -99,6 +99,14 @@ Madagascar's National Assembly put off the vote on access-to-public-information 
 **[TÉLÉCOMMUNICATIONS - Le gouvernement réexamine le projet de loi sur le numérique](https://www.lexpress.mg/2026/11/telecommunications-le-gouvernement.html)** — L’Express de Madagascar, 24 November 2026
 
 Madagascar's government withdrew bill 040/2026 on electronic communications from the National Assembly's agenda on 2 November 2026. The cybercrime bill was withdrawn with it. On 13 November the Prime Minister's office said its clauses on competition and an impartial regulator need revising. Filed on 28 August 2026 to replace the 2005 law, the bill is to return later.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi sur le numérique : Enjeux majeurs pour la 4e révolution industrielle](https://midi-madagasikara.mg/loi-sur-le-numerique-enjeux-majeurs-pour-la-4e-revolution-industrielle/)** — Midi Madagasikara, 3 December 2026
+
+Council of Ministers clears revised bill to replace 2005 sector law; text goes back to National Assembly.
 
 </div>
 
