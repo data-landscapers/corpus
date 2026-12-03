@@ -1,12 +1,12 @@
 ---
 title: Niger: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: NER
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 230
+sources_cited: 232
 sections_written: 39
 not_established: 1
 acquire_lines: 33
@@ -311,6 +311,8 @@ That single licence is the joint-smallest payment-institution sector in the unio
 [By 2022 the Université Islamique du Niger's Faculté des Sciences et Techniques had produced more than 1,200 ICT and telecommunications graduates since 2009](https://www.uin-ne.org/en/facultes/sciences-techniques/).
 
 [Codeloccol, Niger's first coding school, opened with a Fab Lab at the Cité de l'Innovation de Sadoré in 2022](https://en.innovando.news/cite-innovation-sadore-hub-niger-technology/). [The incubator CIPMEN has combined incubation with training since 2014](https://www.wearetech.africa/fr/fils/tech-stars/cipmen-un-incubateur-d-entreprises-qui-stimule-l-innovation-et-l-entrepreneuriat-au-niger). [In August 2026 an Airtel Africa Foundation course trained women in agri-food processing and pottery in Zinder in digital financial tools](https://techafricanews.com/2026/08/28/airtel-africa-foundation-expands-financial-inclusion-support-for-women/). [In May 2026 the smart-villages project called for a firm to source, train and carry young digital talent under contract for ANSI](https://www.nigermarches.com/appel_d_offre/recrutement-dune-firme-pour-le-programme-de-developpement-et-retention-des-talents-numeriques-via-assistance-technique/). [On 8 September 2026 Algérie Télécom agreed to set up a skills centre at the national telecoms school](https://anp.ne/cooperation-algerie-telecom-signe-deux-conventions-de-partenariat-avec-niger-telecom-et-escep-niger/). [Niamey hosted the 13th AfricaCERT Handshake symposium in July 2025, opened by the Prime Minister](https://www.lesahel.org/13e-edition-du-symposium-africacert-handshake-2025-le-niger-au-coeur-de-la-strategie-numerique-africaine/).
+
+[By April 2026 the African Girls Can Code Initiative had trained 200 girls from Niamey, Maradi and Dosso in coding camps run by ANSI](https://mcnti.gouv.ne/african-girls-can-code-le-ministre-adji-ali-salatou-remet-100-ordinateurs-aux-futures-championnes-du-numerique/). [UN Women implements it with Belgian funding](https://mcnti.gouv.ne/african-girls-can-code-le-ministre-adji-ali-salatou-remet-100-ordinateurs-aux-futures-championnes-du-numerique/). [On 17 November 2026 the tourism and crafts ministry opened a 72-hour digital course for 350 artisans of Niamey, Dosso and Tillabéri](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/). [It is the first phase of a UNDP-backed programme for 900 artisans and tourism workers in all eight regions](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/).
 
 ### Research institutions
 <!-- capacity.research -->
