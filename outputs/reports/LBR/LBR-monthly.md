@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: LBR
-ledger_rows: 18
+ledger_rows: 22
 not_held: 6
-record: 131bf96996db
+record: 4bb5c9b0f677
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 131bf96996db
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -84,10 +86,34 @@ The International Organization for Standardization lists the Liberia Standards A
 
 </div>
 
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+</nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia — Draft National Budget, Fiscal Year 2027 (January 1 to December 31)](https://mfdp.gov.lr/uploads/documents/2026/11/draft-national-budget-fy2027.pdf)** — Ministry of Finance and Development Planning, Republic of Liberia, 9 November 2026
+
+Liberia draft FY2027 budget as tabled: resource envelope US$1,538,916,274, by sector, spending entity and COFOG.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -101,6 +127,36 @@ The International Organization for Standardization lists the Liberia Standards A
 **[Liberia Regains ATU Voting Rights After U.S.$400k Debt Waiver](https://allafrica.com/stories/202611090734.html)** — The Liberian Investigator via allAfrica, 9 November 2026
 
 Liberia has regained its voting rights in the African Telecommunications Union, the telecoms regulator's chair Clarence K. Massaquoi said on 9 November 2026. A waiver of more than US$400,000 and a government payment of the balance ended its observer status. He gave neither the amount paid nor the date the rights were restored.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ISO/IEC 27001 certification of five public institutions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Steps Up Cybersecurity Drive as Government Targets Stronger Protection of Critical Digital Systems - GTV Online News](https://gtvonlinenews.com/liberia-steps-up-cybersecurity-drive-as-government-targets-stronger-protection-of-critical-digital-systems/)** — GTV Online News, 2 December 2026
+
+WARDIP workshop with 44 officials; national CSIRT and government SOC planned; five bodies to seek ISO 27001.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National CSIRT and Government Security Operations Centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Liberia Steps Up Cybersecurity Drive as Government Targets Stronger Protection of Critical Digital Systems - GTV Online News](https://gtvonlinenews.com/liberia-steps-up-cybersecurity-drive-as-government-targets-stronger-protection-of-critical-digital-systems/)** — GTV Online News, 2 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -294,6 +350,8 @@ The Ministry of Mines and Energy says its online mining licence and permit syste
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#training-and-skills">Training and skills</a>
 </nav>
 
 ### Literacy
@@ -307,6 +365,22 @@ The Ministry of Mines and Energy says its online mining licence and permit syste
 **[CBL Outlines Four Priorities to Transform Liberia’s Digital Payment System](https://www.liberianobserver.com/business/cbl-outlines-four-priorities-to-transform-liberia-s-digital-payment-system/article_39f669bb-c385-4c6e-a854-e9f6581fc1e6.html)** — Liberian Observer, 20 November 2026
 
 Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na-Na payment platform for the next 12 months, at a panel on 19 November 2026. They are onboarding banks and fintechs, interoperability, merchant payments and wider adoption through lower person-to-person charges. A financial-literacy curriculum is being developed with the Ministry of Education.
+
+</div>
+
+</div>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mojaloop In-Country Accelerator and Hackathon Program</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBL, Mojaloop Foundation Launch Hackathon to Build Liberian Fintech Talent](https://liberianinvestigator.com/cbl-mojaloop-accelerator-hackathon-liberian-youth-digital-payments/)** — The Liberian Investigator, 2 December 2026
+
+Accelerator and hackathon to build local Mojaloop skills behind the Pay-Na-Na instant payment system.
 
 </div>
 
