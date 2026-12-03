@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: infra.store
 places: DZA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; NGA; SEN; SYC; ZAF; TZA; TGO
-record: 1ed60afd3aaa
+record: 4185b7367352
 ---
 
 # News, Nov – Dec 2026

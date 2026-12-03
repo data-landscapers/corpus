@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: infra.cybersec
 places: DZA; BWA; BFA; CPV; COG; CIV; DJI; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
-record: 7966e9463994
+record: 13f2511e80cc
 ---
 
 # News, Nov – Dec 2026
@@ -709,6 +709,14 @@ Togo's national cybersecurity agency, ANCy, held the first Togo Cyber Arena in L
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Togo Cyber Arena 2026 : Lomé pose les bases d'un écosystème numérique de confiance](https://ancy.gouv.tg/togo-cyber-arena-2026-lome-pose-les-bases-dun-ecosysteme-numerique-de-confiance/)** — Agence nationale de la cybersécurité (ANCy), 2 December 2026
+
+Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on 19 and 20 November 2026. It drew over 1,200 participants against 600 expected. 130 trainees received cybersecurity certification and a fourth national capture-the-flag final was played. The event becomes annual under the National Cybersecurity Strategy 2024-2028.
+
+</div>
+
 </div>
 
 ## Uganda
@@ -733,13 +741,6 @@ Bank of Uganda's governor opened Visa's Kampala office on 26 November 2026. He u
 
 <p class="monthly-story__name">ICT Government Fusion Centre</p>
 
-<div class="bulletin-item" markdown="1">
-
-**[ICT ministry gets ZiG1 billion in 2027 budget](https://www.techzim.co.zw/2026/11/ict-ministry-gets-zig1-billion-in-2027-budget/)** — Techzim, 19 November 2026
-
-Techzim reported on 19 November 2026 that Zimbabwe's 2027 Budget allocates about ZiG1 billion to the ICT ministry. The Statement lists 20 projects worth ZiG305.3 million, led by ZiG50 million for school ICT labs and ZiG40 million for the ICT Government Fusion Centre. A Zimbabwe Government Data Exchange receives ZiG5 million.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 

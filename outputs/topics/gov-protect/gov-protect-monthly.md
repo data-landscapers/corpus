@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: gov.protect
 places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 6748625ee6bd
+record: 7c2aaf96742d
 ---
 
 # News, Nov – Dec 2026
@@ -510,6 +510,22 @@ Nigeria's Data Protection Commission held its first practical audit training for
 **[2027: Experts accuse INEC of failing data transparency test](https://guardian.ng/politics/2027-experts-accuse-inec-of-failing-data-transparency-test/)** — The Guardian Nigeria, 16 November 2026
 
 The Digital Rights Lawyers Initiative said on 16 November 2026 that Nigeria's electoral commission has not disclosed how it handles voters' data. It has also not said who runs its BVAS and IReV platforms. The data protection commission listed INEC as compliant for one past year only. The initiative has gone to court.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Voter Privacy and Umpires' Transparency: An Assessment of The Electoral Bodies' Compliance With The Nigeria Data Protection Act (NDPA) 2023](https://thenigerialawyer.com/wp-content/uploads/2026/11/Voter-Privacy-and-Umpires-Olumide-Babalola-and-Solomon-Okedara-Edt.pdf)** — Digital Rights Lawyers Initiative (DRLI), 17 November 2026
+
+The Digital Rights Lawyers Initiative assessed whether Nigeria's electoral commission and the 36 state electoral commissions comply with the Nigeria Data Protection Act 2023. It found no privacy policy at the state commissions. It found no audit by the data protection commission on record.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Voters’ data at risk as INEC, state electoral commissions fall short on privacy safeguards – Report | The ICIR- Latest News, Politics, Governance, Elections, Investigation, Factcheck, Covid-19](https://www.icirnigeria.org/voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on-privacy-safeguards-report/)** — ICIR, 2 December 2026
+
+The Digital Rights Lawyers Initiative assessed Nigeria's electoral bodies against the 2023 data protection law ahead of the 2027 elections. It found significant gaps at the national commission and all 36 state commissions. No state commission had published a privacy policy. Most had no working website.
 
 </div>
 

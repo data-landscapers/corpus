@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GHA; GIN; GNB; KEN; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 53eb4606b3c9
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 14d542aff752
 ---
 
 # News, Nov – Dec 2026
@@ -40,6 +40,8 @@ record: 53eb4606b3c9
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
@@ -47,6 +49,8 @@ record: 53eb4606b3c9
 <a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -71,6 +75,10 @@ record: 53eb4606b3c9
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -182,6 +190,20 @@ EMIS reported 435.7 million Multicaixa operations worth Kz 5.54 trillion in Octo
 **[Metade dos internautas em 4 províncias de Angola, já usa aplicações bancárias e carteiras digitais](https://fintechs.ao/metade-dos-internautas-em-4-provincias-de-angola-ja-usa-aplicacoes-bancarias-e-carteiras-digitais/)** — FinTechs Angola, 26 November 2026
 
 A MIRA Audiencias study published on 24 November 2026 covers Luanda, Benguela, Huambo and Huila. About half of internet users there use banking apps or digital wallets. The article adds EMIS's October 2026 count. Multicaixa Express had over 2.6 million active users, about 70% of network operations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africell Wazzam digital wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
 
 </div>
 
@@ -539,6 +561,20 @@ The governor of the Banque centrale du Congo, André Wameso, said on 25 November
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africell Wazzam digital wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -662,6 +698,22 @@ PAPSS's November 2026 coverage report sets a cap of 80,000 birr per incoming pay
 **[Seven Banks Queue for Continental Payment, None Connected Yet](https://addisfortune.news/seven-banks-queue-for-continental-payment-none-connected-yet)** — Addis Fortune, 28 November 2026
 
 Addis Fortune reported on 28 November 2026 that PAPSS expects its first transactions with Ethiopian banks in the first quarter of 2027. Seven unnamed banks are preparing to join, and none is integrated yet. The National Bank of Ethiopia joined PAPSS on 15 October 2026.
+
+</div>
+
+</div>
+
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wazzam digital wallet (Africell)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
 
 </div>
 
@@ -1034,6 +1086,22 @@ London-based remittance platform Yousend launched in Kenya on 1 December 2026 in
 
 </div>
 
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Renminbi settlement access through CIPS</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ambassador Yang Xiaokun Attended the Standard Lesotho Bank Cross-Border Interbank Payment System Launch](https://ls.china-embassy.gov.cn/eng/dshd/202612/t20261201_12071031.htm)** — Embassy of the People's Republic of China in Lesotho, 1 December 2026
+
+Standard Lesotho Bank launched direct participation in China's Cross-Border Interbank Payment System on 1 December 2026. It offers renminbi settlement for trade between Lesotho and China. The Chinese ambassador and Lesotho's trade minister attended the event.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1259,6 +1327,20 @@ Alakhbar reported on 26 November 2026 that a Mauritanian bank's Masrvi app has p
 **[Samsung Pay Launches in Morocco with Mastercard Tokenization Technology](https://techafricanews.com/2026/11/05/samsung-pay-launches-in-morocco-with-mastercard-tokenization-technology/)** — Tech Africa News, 5 November 2026
 
 Samsung Pay launched in Morocco on 5 November 2026 using Mastercard's tokenisation service. Eligible Mastercard cardholders at participating banks can pay with compatible Samsung devices. The banks were not named.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UnionPay contactless acceptance through the interbank card centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UnionPay Expands Contactless Payment Acceptance to 80,000 POS Terminals in Morocco](https://techafricanews.com/2026/12/02/unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco/)** — Tech Africa News, 2 December 2026
+
+UnionPay International and Morocco's Centre Monétique Interbancaire announced on 2 December 2026 that UnionPay cardholders can pay contactless at more than 80,000 point-of-sale terminals in the country. Payment is by tapping a physical card or using UnionPay Mobile Pay. Hotels, restaurants, retail outlets and airport duty-free shops are covered.
 
 </div>
 
@@ -1515,6 +1597,20 @@ AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UnionPay e-commerce acceptance through ChamsSwitch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UnionPay Partners Nigeria’s ChamsSwitch to Expand eCommerce Payments Acceptance](https://techafricanews.com/2026/12/02/unionpay-partners-nigerias-chamsswitch-to-expand-ecommerce-payments-acceptance/)** — Tech Africa News, 2 December 2026
+
+UnionPay International has partnered with the Nigerian payments company ChamsSwitch, announced on 2 December 2026. Nigerian banks, payment service providers and merchants will be able to accept UnionPay cards online through ChamsSwitch's processing infrastructure. The announcement cites Nigeria-China trade of US$17.4 billion in the first half of 2026, up 35% on a year earlier.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1602,6 +1698,38 @@ The BCEAO governor spoke at AFIS 2026 on 4 November. He covered the regional ins
 **[Senegal’s PosteFinances Selects PaySky to Build Digital Banking Platform](https://techafricanews.com/2026/11/30/senegal-postefinances-selects-paysky-digital-banking-platform/)** — Tech Africa News, 30 November 2026
 
 PosteFinances Senegal selected PaySky to build a single digital banking app, according to a report of 30 November 2026. The app is to cover payments, transfers, savings, micro-insurance and micro-investment, and to reach customers through branches in all 45 departments. No contract value or launch date was stated.
+
+</div>
+
+</div>
+
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wazzam digital wallet (Africell)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry point-of-sale machines</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Parliament Approves 2025 Accounts With First-Ever Clean Audit Opinion](https://www.dawan.africa/news/somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit-opinion)** — Dawan Africa, 2 December 2026
+
+Somalia's House of the People approved the federal government's 2025 audited accounts on 2 December 2026, by 175 votes to 4 with 5 abstentions. It is the first unqualified audit opinion in the country's history. The Accountant General credited IPSAS cash-basis accounting, the SFMIS financial system and the Treasury Single Account. The audit found seven revenue systems, including the e-Visa, not yet integrated with SFMIS.
 
 </div>
 

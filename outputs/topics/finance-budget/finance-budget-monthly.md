@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: finance.budget
-places: BEN; CIV; MLI; MRT; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB
-record: f461b32c6138
+places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB; ZWE
+record: af9a3c66f329
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: f461b32c6138
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -31,6 +33,8 @@ record: f461b32c6138
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Benin
@@ -102,6 +106,22 @@ The digital ministry requests 120.72 billion FCFA for 2027 across five programme
 **[Côte d’Ivoire-AIP/ L’Assemblée nationale adopte le budget 2027 du ministère de la Transition numérique arrêté à 120,72 milliards FCFA - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-lassemblee-nationale-adopte-le-budget-2027-du-ministere-de-la-transition-numerique-arrete-a-12072-milliards-fcfa/)** — Agence Ivoirienne de Presse, 14 November 2026
 
 The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivoire's Ministry of Digital Transition on 13 November 2026, at 120.72 billion FCFA. The 2026 budget was 83.3 billion FCFA. It includes 27.5 billion for the World Bank-financed PADCI and a first dedicated programme of 1.8 billion for the cybersecurity agency ANSSI.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia — Draft National Budget, Fiscal Year 2027 (January 1 to December 31)](https://mfdp.gov.lr/uploads/documents/2026/11/draft-national-budget-fy2027.pdf)** — Ministry of Finance and Development Planning, Republic of Liberia, 9 November 2026
+
+Liberia's finance ministry submitted its draft national budget for fiscal year 2027 to the Legislature in November 2026. The preface sets the resource envelope at US$1,538,916,274. Tables break spending down by sector, spending entity and government function.
 
 </div>
 
@@ -285,6 +305,30 @@ Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries
 **[Zambia accelerates national digital ID plans](https://africabriefing.com/zambia-accelerates-national-digital-id-plans/)** — Africa Briefing, 25 November 2026
 
 Zambia's 2027 budget proposal earmarks ZK367.8 million ($17.8 million) for digital ID. Africa Briefing reports 572 of 1,578 government services integrated, a UNDP memorandum of understanding without new funding, and continuing gaps in registration and data protection.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT ministry allocation in the 2027 budget proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT ministry gets ZiG1 billion in 2027 budget](https://www.techzim.co.zw/2026/11/ict-ministry-gets-zig1-billion-in-2027-budget/)** — Techzim, 19 November 2026
+
+Techzim reported on 19 November 2026 that Zimbabwe's 2027 Budget allocates about ZiG1 billion to the ICT ministry. The Statement lists 20 projects worth ZiG305.3 million, led by ZiG50 million for school ICT labs and ZiG40 million for the ICT Government Fusion Centre. A Zimbabwe Government Data Exchange receives ZiG5 million.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Ministry welcomes 2027 Budget measures to reduce mobile phone costs](https://www.heraldonline.co.zw/ict-ministry-welcomes-2027-budget-measures-to-reduce-mobile-phone-costs/)** — The Herald, 2 December 2026
+
+Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovation Week in Harare. The budget removes the 25% duty on mobile phones and defers VAT on telecom equipment. It gives the ministry over ZWG1 billion. The money covers last-mile connectivity, school ICT labs, an AI laboratory and local device production.
 
 </div>
 

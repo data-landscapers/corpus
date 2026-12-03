@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: gov.policy
 places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TGO; TUN; ZMB; ZWE
-record: 41a3f1c9daf4
+record: cb95d96d78a8
 ---
 
 # News, Nov – Dec 2026
@@ -762,6 +762,20 @@ The trade ministry's e-commerce director said the consultancy work on Tunisia's 
 **[Zambia : Mutati Reaffirms Significance Of Technology](https://www.lusakatimes.com/2026/11/11/mutati-reaffirms-significance-of-technology/)** — Lusaka Times, 11 November 2026
 
 Zambia's government has asked Hobbiton Investments Limited to form a Ministerial Technology Advisory Panel, minister Felix Mutati said (reported 11 November 2026). The panel joins public and private stakeholders. It is to speed the digitisation of public services under the Grow Zambia Agenda.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dig Once fibre-duct policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Wants Fiber-Optic Cables Laid During Roadwork to Cut Costs](https://www.ecofinagency.com/news-digital/0212-61383-zambia-wants-fiber-optic-cables-laid-during-roadwork-to-cut-costs)** — Ecofin Agency, 2 December 2026
+
+Zambia's Technology and Science Minister, Felix Mutati, proposed on 30 November 2026 that fibre-optic ducts be laid whenever roads are built or upgraded. He spoke at the launch of the Third Road Sector Investment Programme, which runs from 2025 to 2035. A 2021 study found that road construction was the leading cause of fibre cable damage in Lusaka.
 
 </div>
 

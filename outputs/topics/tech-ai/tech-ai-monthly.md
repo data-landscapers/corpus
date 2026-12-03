@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZWE
-record: e83e8d66db0a
+record: 3fb15322b659
 ---
 
 # News, Nov – Dec 2026
@@ -152,6 +152,7 @@ Benin's higher education minister, Sèdami Medegan Fagla, said Benin plans an AI
 Benin's digital minister Mahuna Akplogan told the Cyber Africa Forum in Cotonou that AI technical advisers are being placed in several ministries. The Council of Ministers of 4 November 2026 named advisers in the commerce, energy, small business, finance and digital ministries. Their task is to identify needs, use ministry data and design applications. The report describes this as speeding up the 2023 to 2027 national AI strategy, not a new policy.
 
 </div>
+
 
 </div>
 
@@ -539,6 +540,20 @@ Ghana Police's TraffiTech-GH camera enforcement system went live on 1 November 2
 **[Traffitech records 13,699 offences, GH¢4m fines in first week – Interior Minister](https://www.myjoyonline.com/traffitech-records-13699-offences-gh%c2%a24m-fines-in-first-week-interior-minister/)** — MyJoyOnline, 26 November 2026
 
 Ghana's interior minister said the TraffiTech-GH system recorded 13,699 offences in its first week, with fines of nearly GH¢4 million. He reported fewer road crashes. The system enforces speed limits only at present.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Hub Ghana</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI Hub Ghana faces test to turn talent into lasting business value](https://ghanaguardian.com/ai-hub-ghana-faces-test-to-turn-talent-into-lasting-business-value)** — Ghana Guardian, 1 December 2026
+
+AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI developers with customers in Germany and Europe. A Ghanaian outlet says its success depends on paid work, clear intellectual property terms and a progress report after six months. The development agency GIZ outlined a two-phase plan.
 
 </div>
 
@@ -1090,6 +1105,21 @@ President Ramaphosa closed a Silicon Valley working visit on 20 November 2026 by
 **[Ramaphosa bullish on R1bn AI fund plans](https://www.sundaytimes.timeslive.co.za/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/)** — TimesLIVE (Sunday Times), 28 November 2026
 
 President Ramaphosa said on 28 November 2026 that South Africa's planned AI fund could draw up to 1 billion rand. He named private investors, venture capital and global lenders as sources. The Industrial Development Corporation would provide capital and government would match Andile Ngcaba's 25 million rand.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Science department national AI strategy framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Opening address by Minister Blade Nzimande at Science Forum South Africa 2026](https://www.dsti.gov.za/speeches/opening-address-by-south-africa-s-minister-of-science-technology-and-innovation-prof-blade-nzimande-at-science-forum-south-africa-2026-csir-international-convention-centre-1-december-2026)** — Department of Science, Technology and Innovation, 1 December 2026
+
+South Africa's science minister opened Science Forum South Africa on 1 December 2026. His department is drafting a national AI strategy framework with the University of Johannesburg and the CSIR. He called for sovereign computing capacity and data governance.
 
 </div>
 

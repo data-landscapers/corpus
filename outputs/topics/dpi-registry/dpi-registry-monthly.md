@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: dpi.registry
-places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SLE; SDN; TGO; UGA; ZWE
-record: ac1b1647e72f
+places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; UGA; ZWE
+record: c8a11bd6f732
 ---
 
 # News, Nov – Dec 2026
@@ -53,6 +53,8 @@ record: ac1b1647e72f
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -285,6 +287,20 @@ The DR Congo's tax directorate told foreign digital service providers on 5 Novem
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Business-creation single window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fourniture, déploiement et mise en service d’un système intégré de Plateforme GUCE 2.0 pour le Guichet Unique de Création d'Entreprises (World Bank procurement notice OP00482702, Invitation for Bids)](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00482702)** — World Bank, 20 November 2026
+
+The DR Congo's TRANSFORME project unit invited bids on 20 November 2026 for a GUCE 2.0 platform, a one-stop shop for registering businesses. The World Bank finances it. Bidders need a turnover of USD 2.2 million, and bids are due on 6 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Land-archive digitisation operation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -292,6 +308,20 @@ The DR Congo's tax directorate told foreign digital service providers on 5 Novem
 **[RDC : plus de 1,8 million de dossiers fonciers identifiés, seulement 14,8 % numérisés](https://www.congojournal.com/articles/13827/rdc-plus-de-1-8-million-de-dossiers-fonciers-identifies-seulement-14-8-numerises)** — Congo Journal, 23 November 2026
 
 The Democratic Republic of the Congo's land affairs minister reported to the Council of Ministers on 20 November 2026. Digitisation of land archives had identified 1,822,051 files, of which 14.8 per cent were digitised. The work began in Kinshasa on 17 August 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FRAP public-administration reference file</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identification biométrique des Agents Publics : le VPM Jean-Pierre Lihau réceptionne un lot de matériels pour renforcer les opérations sur le terrain - Portail de la Fonction Publique RDC](https://fonctionpublique.gouv.cd/identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau-receptionne-un-lot-de-materiels-pour-renforcer-les-operations-sur-le-terrain/)** — Portail de la Fonction publique (RDC), 30 November 2026
+
+The DR Congo civil service ministry received computers, scanners, fingerprint readers and cards from the World Bank, reported on 30 November 2026. They support biometric identification of public servants. They also support clean-up of the civil service reference file in every province.
 
 </div>
 
@@ -671,6 +701,22 @@ Senegal launched a physical and biometric audit of local-government staff on 10 
 
 </div>
 
+## Seychelles
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Addressing and Postcode System (S42 standard)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Addressing System Bill, 2026 (Bill No. 25 of 2026)](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2025%20-%20National%20Addressing%20System%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 30 November 2026
+
+Seychelles gazetted the National Addressing System Bill on 30 November 2026. It would create a national addressing framework and a department in the local government ministry. The bill covers post codes and an address database. It says the country has no standard framework for assigning official addresses.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -776,6 +822,20 @@ Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 
 **[New digital land registry captures 1m properties, nears launch](https://www.heraldonline.co.zw/new-digital-land-registry-captures-1m-properties-nears-launch/)** — The Herald, 24 November 2026
 
 By 23 November 2026, Zimbabwe's e-Cadastre held over one million of an estimated 1.3-1.4 million property records. Spatial digitisation covers about 60% of the country, and over 100,000 survey diagrams are online. Lands minister Vangelis Haritatos targets an official launch in the first quarter of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sole Land Registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe to establish sole land registry](https://www.heraldonline.co.zw/zimbabwe-to-establish-sole-land-registry/)** — The Herald, 30 November 2026
+
+Zimbabwe's government plans a single land registry for ownership, occupancy, survey and transfer records, the Herald reported on 30 November 2026. It would rest on a national electronic cadastre due to launch in the first quarter of 2027. The lands minister also announced a new land policy.
 
 </div>
 

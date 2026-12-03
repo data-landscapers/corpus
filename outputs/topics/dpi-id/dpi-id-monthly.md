@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: dpi.id
 places: AGO; BEN; BFA; CPV; COM; CIV; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 0abf4411135f
+record: 4e7b63e41120
 ---
 
 # News, Nov – Dec 2026
@@ -255,6 +255,14 @@ Equatorial Guinea's government approved on 11 November 2026 the second of three 
 **[FaydaVerse Expands Beyond National ID Registration](https://capitalethiopia.com/2026/11/01/faydaverse-expands-beyond-national-id-registration/)** — Capital Newspaper, 1 November 2026
 
 Ethiopia's national ID programme has renamed itself FaydaVerse and joined Ethiopian Investment Holdings, its stakeholder engagement director told Capital on 1 November 2026. He said more than 52 million citizens have registered, registration machines have grown from under 100 to 15,000, and 150 institutions work with the programme. Other countries have asked it for digital public infrastructure services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Experts call for shared standards to connect Africa’s digital public infrastructure](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure)** — Biometric Update, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Experts at a UN Economic Commission for Africa webinar on 30 November 2026 reviewed a draft report on Africa's digital public infrastructure. They called for shared standards linking identity, payment and data exchange systems across countries. Panellists proposed mapping existing projects and a technical working group. One said the core problem is systems that do not work together.
 
 </div>
 
@@ -707,6 +715,20 @@ South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026
 **[رئيس الوزراء يدشن مركز إنتاج الجواز الإلكتروني بالسفارة السودانية بالدوحة ويوجّه بتسهيل الإجراءات للمواطنين](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/)** — Government of the Republic of the Sudan, 30 November 2026
 
 Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre at the Sudanese embassy in Doha on 30 November 2026. The centre also processes the national number for Sudanese abroad. He ordered simpler procedures and shorter waiting times.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity-document gap in Kassala State</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أكثر من 70% من سكان بعض المناطق يفتقرون للأوراق الثبوتية](https://www.suna.sd/posts/orsh-mshtrk-bksla-hol-alhoy-oalhmay-alagtmaaay)** — Sudan News Agency (SUNA), 1 December 2026
+
+Sudan's news agency reported on 1 December 2026 that over 70% of residents in some villages of Kassala State lack identity documents such as birth certificates or a national number. A survey found 300 mothers without identification.
 
 </div>
 

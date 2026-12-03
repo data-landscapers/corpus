@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: dpi.mis
-places: DZA; BEN; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 4ecbf4631aa5
+places: DZA; BEN; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: d88795008790
 ---
 
 # News, Nov – Dec 2026
@@ -54,11 +54,15 @@ record: 4ecbf4631aa5
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -700,6 +704,22 @@ Nigeria's agriculture minister inaugurated a joint technical committee on digita
 
 </div>
 
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shared patient record (dossier patient partage)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation des services de santé : une amélioration de la traçabilité des soins notée au Sénégal - Le Soleil](https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/)** — Le Soleil, 1 December 2026
+
+Le Soleil reported on 1 December 2026 that digitised health services in Senegal have improved the traceability of care. The national patient record held 834,810 patients at 30 November 2026. It showed 2.83 million billed services and 27,877 digital appointments.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -771,6 +791,22 @@ South Africa's public service minister told Parliament on 10 November 2026 that 
 **[Joint media statement between South African Revenue Service and National Consumer Commission on Track and Trace System](https://www.sars.gov.za/media-release/joint-media-statement-between-south-african-revenue-service-and-national-consumer-commission-on-track-and-trace-system/)** — South African Revenue Service, 12 November 2026
 
 South Africa's revenue service (SARS) and the National Consumer Commission agreed on 12 November 2026 a coordinated approach to legislating for and procuring a Track and Trace system against illicit trade. SARS's request for proposals for a cigarette track-and-trace capability is described as imminent. The two bodies are aligning technical standards and information-sharing.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Financial Management Information System (IFMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finance Ministry urges public to use authorized payment channels following IFMIS integration](https://eyeradio.org/finance-ministry-urges-public-to-use-authorized-payment-channels-following-ifmis-integration/)** — Eye Radio, 2 December 2026
+
+South Sudan's finance ministry said on 1 December 2026 that its financial management system is now linked to the central bank's real-time settlement system. Government payments are to go only through authorised, monitored banking channels.
 
 </div>
 

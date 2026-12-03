@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: infra.connect
 places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
-record: 4e6b6fef1167
+record: a2f863016309
 ---
 
 # News, Nov – Dec 2026
@@ -352,6 +352,21 @@ Internet Society Pulse lists one active internet exchange point in Chad in Novem
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre-optic backbone, Chadian section</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TIC : Le Tchad se connecte à la fibre optique dorsale transsaharienne](https://www.ndjamenaactu.com/2026/12/02/tic-le-tchad-se-connecte-a-la-fibre-optique-dorsale-transsaharienne/)** — N'Djaména Actu, 2 December 2026
+
+Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbone at Ngouri, in Lac province, on 2 December 2026. The section links Chad to Niger and serves Massaguet, Massakory, Ngouri, Bol, Liwa, Rig-Rig and Daboua. It was financed with EUR 28.907 million from the European Union and the African Development Bank.
+
+</div>
+
+</div>
+
 ## Congo
 
 <div class="monthly-story" markdown="1">
@@ -666,6 +681,20 @@ The 24th FRATEL annual meeting met in Conakry from 28 to 30 October 2026 on the 
 **[Guinea-Bissau - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/guinea-bissau/)** — International Telecommunication Union, 1 November 2026
 
 Guinea-Bissau's telecommunications minister gave a policy statement at the ITU Plenipotentiary Conference in Doha in November 2026. He said the national internet exchange point is nearly complete and that a tender for a 2,300 km backbone is under way. He also said a national cloud would centralise state data now held in dispersed locations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National fibre backbone tender</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PPP for the Design, Construction, Operation and Maintenance of the National Fiber-Optic Backbone Network of the Republic of Guinea-Bissau (Invitation for Initial Selection)](https://projects.bancomundial.org/es/projects-operations/procurement-detail/OP00484310)** — World Bank Group (WARDIP Guinea-Bissau PCU), 30 November 2026
+
+Guinea-Bissau invited initial applications in November 2026 for a public-private partnership to build and run its national fibre-optic backbone. The World Bank's regional digital programme supports it through an IDA grant. Applications are due on 3 March 2027, and a request for proposals is expected that month.
 
 </div>
 
@@ -1197,6 +1226,14 @@ Nigeria's active mobile subscriptions reached 200.3 million in September 2026, N
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year](https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/)** — TechCabal, 2 December 2026
+
+Nigeria's broadband penetration reached 60.08% in October 2026, according to Nigerian Communications Commission statistics. It stood at 49.89% in October 2025. The National Broadband Plan 2020-2025 had set a target of 70% by the end of 2025, so the country remains almost 10 percentage points short.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1252,6 +1289,30 @@ Nigeria switched on two NUCAP connectivity towers at Ogheye and Oboghoro in Warr
 **[World Bank awards EY ₦315m contract for Nigeria’s $2bn Project BRIDGE fibre plan](https://businessamlive.com/world-bank-awards-ey-%E2%82%A6315m-contract-for-nigerias-2bn-project-bridge-fibre-plan/)** — BusinessAM Live, 19 November 2026
 
 The World Bank awarded EY Nigeria and Kennedia Consulting a six-month contract worth NGN 315.23 million, with notice issued on 30 September 2026. They will advise on the special purpose vehicle for Nigeria's planned 90,000-kilometre fibre backbone under Project BRIDGE. The consortium ranked first of four bidders, with a combined score of 85.02.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG targets December for 90,000km fibre rollout](https://punchng.com/fg-targets-december-for-90000km-fibre-rollout/)** — The Punch, 1 December 2026
+
+Nigeria's communications minister said the government aims to start building a 90,000 km fibre network in Katsina on 2 December 2026. He said the date depends on private investors. The plan reportedly extends the 35,000 km backbone to 125,000 km, with state stakes of 25 to 49%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria begins $1.6bn fibre rollout with Katsina groundbreaking](https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/)** — TechCabal, 2 December 2026
+
+Nigeria broke ground on its US$1.6 billion national fibre project in Katsina on 2 December 2026. A private contractor will build and maintain the first 3,000 km, Communications Minister Bosun Tijani said. It then passes to Bridge Open Access Limited, a special-purpose vehicle. The contractor is not yet chosen, and the vehicle has no management team.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Shettima Launches $1.6bn Project BRIDGE to Deploy 90,000km Fibre Network Across Nigeria](https://thetrumpet.ng/shettima-launches-1-6bn-project-bridge-to-deploy-90000km-fibre-network-across-nigeria/)** — The Trumpet, 2 December 2026
+
+Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE in Katsina State on 2 December 2026. The project plans 90,000 km of open-access fibre across Nigeria's 774 local government areas, with a funding requirement of US$1.6 billion, including a US$500 million World Bank credit. The first phase covers 3,187 km, targeted for completion in September 2027.
 
 </div>
 

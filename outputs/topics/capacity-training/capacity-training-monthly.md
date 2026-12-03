@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; CMR; CPV; CIV; EGY; SWZ; GAB; GMB; GHA; KEN; MDG; MWI; MUS; MAR; NGA; RWA; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: 9f784f60e866
+places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
+record: 2f2cf155d2f4
 ---
 
 # News, Nov – Dec 2026
@@ -22,7 +22,11 @@ record: 9f784f60e866
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#congo">Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -36,6 +40,8 @@ record: 9f784f60e866
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
@@ -44,9 +50,13 @@ record: 9f784f60e866
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#niger">Niger</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -175,6 +185,22 @@ Cabo Verde's education ministry announced a national programme of citizenship an
 
 </div>
 
+## Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Youth employability skills programme (PDCEJ)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Emploi : Le gouvernement lance un programme pour former un million de jeunes en cinq ans](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/)** — Agence Congolaise d'information, 3 November 2026
+
+The Congolese employment ministry presented a five-year youth skills programme in Brazzaville on 3 November 2026. It aims to train one million people aged 16 to 35 in all 15 departments. Digital trades are among the priorities, and agreements with MTN Congo were announced.
+
+</div>
+
+</div>
+
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
@@ -200,6 +226,22 @@ Côte d'Ivoire opened a Digital Farmer School at the INP-HB technopole in Yamous
 **[PJGouv 2026–2030 : Numérique, transports, entrepreneuriat… Les grands chantiers de l’emploi des jeunes dévoilés](https://www.lemeridien.ci/pjgouv-2026-2030-numerique-transports-entrepreneuriat-les-grands-chantiers-de-lemploi-des-jeunes-devoiles/)** — Le Méridien, 1 December 2026
 
 Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap of 18 projects, reported on 1 December 2026. It includes 16 innovation centres with start-up clinics and training in AI and cybersecurity. The target is 1,000 digital projects in 2027-2029, yielding about 500 firms still active at end-2031 and 4,000 jobs.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Empowering DRC Digital Talent training programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plus de 19.000 Congolais déjà formés au numérique](https://acp.cd/nation/plus-de-19-000-congolais-deja-formes-au-numerique/)** — ACP, 9 November 2026
+
+The Kadea training programme reported on 9 November 2026 that 19,073 Congolese were trained in digital trades in 2025 and 2026. Most took short courses. A further phase for 2027 to 2028 is planned with European Union support, focused on the Lobito Corridor.
 
 </div>
 
@@ -357,6 +399,36 @@ Kenya's State Department for MSMEs launched the NYOTA AGPO Digital Training Prog
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures (Sightsavers)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mojaloop In-Country Accelerator and Hackathon Program</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBL, Mojaloop Foundation Launch Hackathon to Build Liberian Fintech Talent](https://liberianinvestigator.com/cbl-mojaloop-accelerator-hackathon-liberian-youth-digital-payments/)** — The Liberian Investigator, 2 December 2026
+
+The Central Bank of Liberia and the Mojaloop Foundation launched the Mojaloop In-Country Accelerator and Hackathon Program, reported on 2 December 2026. Developers, students and entrepreneurs will receive technical training and mentorship on open-source payment technology. The Executive Governor said modernising the financial sector requires a skilled domestic workforce.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -435,6 +507,22 @@ The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 mi
 
 </div>
 
+## Niger
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital skills programme for artisans and tourism workers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger : 350 artisans de trois régions à l'école de l'utilisation du numérique dans leurs métiers](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/)** — Agence Nigérienne de Presse, 17 November 2026
+
+Niger's tourism and crafts minister launched a 72-hour digital skills course on 17 November 2026 for 350 artisans from Niamey, Dosso and Tillaberi. UNDP funds it. It is the first phase of a planned 900, and a computer room is to be built at the Wadata craft village.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -482,6 +570,14 @@ Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcom
 **[FG recruits 50,000 young Nigerians for digital and creative skills training under iDICE](https://techcabal.com/2026/11/13/fg-recruits-50000-young-nigerians-for-digital-and-creative-skills-training-under-idice/)** — TechCabal, 13 November 2026
 
 Nigeria's federal government recruited 50,000 young people in seven North-West states between 1 September and 9 October 2026 for digital and creative skills training under the iDICE initiative. Training of 10 to 18 weeks starts on 16 November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG mobilises 50,000 North-Central youths for digital skills, employment programme](https://guardian.ng/news/fg-mobilises-50000-north-central-youths-for-digital-skills-employment-programme/)** — Guardian Nigeria, 2 December 2026
+
+Nigeria has mobilised 50,000 young people in the North-Central region for the iDICE Skills-to-Jobs Programme, reported on 2 December 2026. It trains for digital work, including business process outsourcing. The African Development Bank, the Agence française de développement and the Islamic Development Bank fund it. The Bank of Industry runs it.
 
 </div>
 
@@ -612,6 +708,22 @@ The Korea International Cooperation Agency and the Rwanda TVET Board held a cere
 **[From Investments to Integration: Building a Resilient Digital Learning System in Rwanda](https://www.worldbank.org/en/news/feature/2026/11/24/building-resilient-digital-learning-system-rwanda-mastercard-fdn)** — World Bank, 24 November 2026
 
 The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board upgraded its Moodle e-learning platform. The new version adds a mobile app and serves English training across 16 Teacher Training Colleges. A pilot in six model schools includes AI literacy training for teachers.
+
+</div>
+
+</div>
+
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures skills programme for young people with disabilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 
@@ -829,6 +941,20 @@ Togo's education ministry reported that 1,000 young people have been trained in 
 **[The AI Confucius Institute: A New Chapter in Chinese Language and Digital-Intelligence Education in Zambia](https://zm.china-embassy.gov.cn/eng/dshdyjh/202611/t20261116_12060498.htm)** — Embassy of the People’s Republic of China in Zambia, 16 November 2026
 
 Mulungushi University and Communication University of Zhejiang launched an AI Confucius Institute, which China's ambassador described as the first in Africa focused on AI. He said it would extend from Chinese teaching into digital education, media and AI applications linked to the TAZARA corridor. The article, dated 16 November 2026, does not give the launch date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures programme for young people with disabilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
 
 </div>
 

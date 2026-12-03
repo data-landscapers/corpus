@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: capacity.literacy
-places: CIV; COD; GMB; LBR; MUS; NGA; SEN; SDN; TGO; UGA
-record: 919a385badf4
+places: CIV; COD; GMB; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
+record: 7b0ffc553496
 ---
 
 # News, Nov – Dec 2026
@@ -18,11 +18,17 @@ record: 919a385badf4
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -84,6 +90,20 @@ Cote d'Ivoire's digital-transition ministry trained the heads and boards of its 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovation and culture centres in schools</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire: Inclusion numérique, l'ANSUT déploie ses CICN dans six localités pour réduire la fracture numérique - KOACI](https://www.koaci.com/article/2026/12/02/cote-divoire/technologie/cote-divoire-inclusion-numerique-lansut-deploie-ses-cicn-dans-six-localites-pour-reduire-la-fracture-numerique_203279.html)** — KOACI, 2 December 2026
+
+Côte d'Ivoire's universal service agency, ANSUT, handed over digital innovation and culture centres in secondary schools in six localities between 25 November and 2 December 2026. They are Sakassou, Bongouanou, Dabou, Djékanou, Kouto and Katiola. Each opened with public phone-based digital-skills sessions run with the NGO Les Amazones du Web.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -133,6 +153,22 @@ Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na
 
 </div>
 
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Adult Literacy Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital economy with literacy problems in Malawi](https://www.mojaafrica.net/en/magazine/digital-economy-with-literacy-problems-in-malawi-2)** — MOJA (Nation Publications Limited), 8 November 2026
+
+A Malawian magazine article says access to phones does not mean people can use them. It puts adult literacy at about 68% and smartphone ownership at 25%. The adult literacy programme carries no digital skills component.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -147,6 +183,7 @@ Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning P
 
 </div>
 
+
 <div class="bulletin-item" markdown="1">
 
 **[National AI Learning Platform : des formations gratuites et accessibles en kreol](https://prod.defimedia.info/national-ai-learning-platform-des-formations-gratuites-et-accessibles-en-kreol)** — Defimedia, 30 November 2026
@@ -160,6 +197,22 @@ Mauritius's ICT minister, Avinash Ramtohul, launched the National AI Learning Pl
 **[Mauritius pushes AI literacy, and forthcoming AI Act](https://itweb.africa/article/mauritius-pushes-ai-literacy-and-forthcoming-ai-act/4r1lyMR9xZm7pmda)** — ITWeb Africa, 1 December 2026
 
 Mauritius launched a national AI learning portal, AI for All and Inclusion, on 30 November 2026. It offers courses in Mauritian Creole, English and French and aims to train 50,000 people in 2026-2027. A minister announced plans for an AI Act.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Ambassadors national digital literacy programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Technical assistance services for the Digital Ambassadors Program (DAP) and implementation of large-scale training in digital skills at the CMCs](https://freetender.net/tender/technical-assistance-services-for-the-digital-ambassadors-program-dap-and-implementation-o-op00482393)** — Ministry of Communications and Digital Transformation (Mozambique Digital Acceleration Project), via FreeTender, 20 November 2026
+
+Mozambique's communications ministry asked consultants on 20 November 2026 to express interest in running its Digital Ambassadors Programme. It plans 966 ambassadors across 152 districts and training for 58,880 people at community centres in 2027-28. Expressions of interest close on 4 December 2026.
 
 </div>
 
@@ -192,6 +245,22 @@ Google.org committed US$600,000 to the TechSocietal Development Foundation for N
 **[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
+
+</div>
+
+</div>
+
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Household ICT ownership and adult ICT use and skills (MICS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Multiple Indicator Cluster Survey 2025-26, Statistical Snapshots of Key Findings](https://www.unicef.org/sierraleone/media/4271/file/MICS-SL-2026-Snapshots%20final%20web.pdf.pdf)** — Statistics Sierra Leone, 1 November 2026
+
+Statistics Sierra Leone published snapshots of its 2025-26 household survey, run with UNICEF. They report that 72% of households own a mobile phone and 8% own a computer. 37% of people aged 15 to 49 had done one of 11 listed computer activities.
 
 </div>
 

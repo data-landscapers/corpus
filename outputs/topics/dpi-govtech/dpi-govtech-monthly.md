@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; CMR; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: fc37f14145d6
+places: DZA; AGO; BEN; BWA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: fbdb036f6a80
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: fc37f14145d6
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -67,6 +69,8 @@ record: fc37f14145d6
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -367,6 +371,22 @@ Chad's state mining company SONEMIC handed servers, interconnection equipment an
 
 </div>
 
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil-service human resources information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet E-administration : 80 % des activités prévues ont été « réalisées ou sont en cours de réalisation »](https://alwatwan.net/societe/projet-e-administration-i-80-des-activit%C3%A9s-pr%C3%A9vues-ont-%C3%A9t%C3%A9-%C2%ABr%C3%A9alis%C3%A9es-ou-sont-en-cours-de-r%C3%A9alisation%C2%BB.html)** — Al-Watwan, 1 December 2026
+
+The steering committee of the Comoros E-administration project met on 26 November 2026. It reported that about 80% of planned activities were done or under way. 46 human resources staff have been trained. The EUR 2 million project runs to April 2028, and a civil service HR information system is in preparation.
+
+</div>
+
+</div>
+
 ## Congo
 
 <div class="monthly-story" markdown="1">
@@ -490,6 +510,20 @@ On 19 November 2026 the Deputy Prime Minister for the civil service announced E-
 **[RDC : le numérique doit renforcer la souveraineté nationale, sans créer de nouvelles dépendances (Ministre d’Etat Kayikwamba)](https://acp.cd/nation/rdc-le-numerique-doit-renforcer-la-souverainete-nationale-sans-creer-de-nouvelles-dependances-ministre-detat-kayikwamba/)** — Agence congolaise de presse (ACP), 26 November 2026
 
 The DR Congo foreign ministry moved the deadline of its EU-supported digital master plan from 2030 to 2028, the minister said on 26 November 2026. The roadmap has 27 initiatives on four axes. Electronic mail management is live, and control of data is a priority.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single tax declaration and payment portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Table ronde du système fiscal en RDC : le gouvernement envisage de réduire les 695 prélèvements fiscaux et parafiscaux — Infos.CD](https://infos.cd/actualite/table-ronde-du-systeme-fiscal-en-rdc-le-gouvernement-envisage-de-reduire-les-695-prelevements-fiscaux-et-parafiscaux/66266/)** — Infos.CD, 1 December 2026
+
+At a tax reform round table in Kinshasa on 1 December 2026, the DR Congo finance minister said the Federation of Enterprises counts 695 taxes and levies. He said there is no unique taxpayer identifier and revenue systems do not interoperate. A single filing portal is planned. Tax stands at 12.9% of GDP.
 
 </div>
 
@@ -774,6 +808,20 @@ The Gambia Revenue Authority said on 19 November 2026 that a delegation visited 
 **[GICTA develops digital cabinet system to cut meeting hours, boost efficiency](https://thepoint.gm/africa/gambia/national-news/gicta-develops-digital-cabinet-system-to-cut-meeting-hours-boost-efficiency)** — The Point, 27 November 2026
 
 The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management System, built in-house, on 25 November 2026. It came at the close of a WARDIP-funded software engineering course for 17 government staff. The Director General put its cost under USD 150,000, against USD 1-5m through international procurement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Election digitalisation for the December 2026 polls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEC: All Logistics in Place for Presidential Election, but Digital Results System Suspended — Askanwi](https://www.askanwi.com/news/iec-all-logistics-in-place-for-presidential-election-but-digital-results-system-suspended)** — Askanwi, 2 December 2026
+
+The Gambia's Independent Electoral Commission announced on 2 December 2026 that its digital results system and geographic information system are suspended for the presidential election of 5 December, because they had not been tested. Results will be collated manually. The Commission chairperson said all logistical arrangements are in place.
 
 </div>
 
@@ -1139,6 +1187,21 @@ Malawi's procurement regulator says vendors not registered on the MANePS e-procu
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign affairs ministry digital system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi Foreign Affairs Ministry Goes Digital Following Presidential Directive](https://thetruthmw.com/2026/12/02/malawi-foreign-affairs-ministry-goes-digital-following-presidential-directive/)** — The Truth (Malawi), 2 December 2026
+
+Malawi's Minister of Foreign Affairs, George Chaponda, said on 2 December 2026 that the ministry has launched a digital system for its operations. He presented it as meeting a presidential directive to digitise government work and move to paperless operations, with backup mechanisms for network failures. The system is not named.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1182,6 +1245,20 @@ Mauritania launched a digital zakat management platform on its Khidmati portal o
 **[Fonction publique : Raj Pentiah fixe au 30 novembre la date butoir pour numériser les documents de son ministère](https://www.topfm.mu/actualites/fonction-publique-raj-pentiah-fixe-au-30-novembre-la-date-butoir-pour-numeriser-les-documents-de-son)** — Top FM Mauritius, 29 November 2026
 
 Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that his ministry must finish digitising its documents by 30 November. He spoke at the Public Service Kermesse in Vacoas. He presented an e-filing system and a Grievance Desk open 24 hours a day. He said e-filing would extend to all ministries, with a shared database.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Traffic Branch E-Appointment portal for driving-licence procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Permis de conduire : Les démarches administratives passent au numérique à travers l'E-appointment dès ce 1er décembre 2026](https://topfm.mu/actualites/permis-de-conduire-les-demarches-administrative-passent-au-numérique-travers-le-appointment-des-ce)** — Top FM Mauritius, 1 December 2026
+
+From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedures through an online E-Appointment portal, accessed with MauPass. Users can pay and book tests online. Counter assistance remains. The aim is to reduce crowding at the Casernes centrales office.
 
 </div>
 
@@ -1259,6 +1336,22 @@ Mozambique's Asset Management Office launched an e-auction platform for assets s
 **[Online Monitoring Dashboard Ready, NPC Tells Prime Minister](https://www.caprivivision.com/online-monitoring-dashboard-ready-npc-tells-prime-minister/)** — Caprivi Vision, 14 November 2026
 
 Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 November 2026 that its online dashboard for NDP6 projects is complete but not yet live. Built with the University of Namibia, it will let the public track projects and compare capital spending with budgets. Slow progress reports from ministries and agencies are holding it back.
+
+</div>
+
+</div>
+
+## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PenCas pension contributor administration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PenCom Launches Digital Platform to Simplify Pension Transactions - Voice of Nigeria](https://von.gov.ng/pencom-launches-digital-platform-to-simplify-pension-transactions/)** — Voice of Nigeria, 2 December 2026
+
+Nigeria's National Pension Commission launched the Pension Contributor Administration System, known as PenCas, in Abuja. Holders of retirement savings accounts can register, recapture data and transfer accounts without visiting a pension fund administrator or the Commission's offices. The Director-General said industry assets exceed 32 trillion naira.
 
 </div>
 
@@ -1473,6 +1566,14 @@ Home Affairs Minister Leon Schreiber announced on 18 November 2026 in Cape Town 
 **[Home Affairs expands Smart ID and passport services to 868 bank branches](https://iol.co.za/news/south-africa/2026-12-01-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches/)** — IOL, 1 December 2026
 
 Home Affairs told Parliament on 1 December 2026 that 868 bank branches are live for Smart ID and passport applications, up from 833 in November. It reported 1.19 million Smart ID applications and about 5,000 passport applications processed to 27 November 2026. Vodacom and MTN are looking to join the programme from 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Home Affairs releases map illustrating 423% increase in Smart ID Card service](https://www.gov.za/news/media-statements/home-affairs-releases-map-illustrating-423-increase-smart-id-card-service-02)** — Department of Home Affairs, 2 December 2026
+
+South Africa's Home Affairs said on 2 December 2026 that Smart ID replacement points rose from 214 to 1,120 in eight months. Banks added 906 branches since March 2026. There are also 217 mobile units.
 
 </div>
 

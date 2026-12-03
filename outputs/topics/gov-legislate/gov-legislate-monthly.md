@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: gov.legislate
-places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
-record: 2254fc29e65f
+places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
+record: 84a925062d2a
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 2254fc29e65f
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -112,6 +114,20 @@ A challenge to Article 550 of the digital code was on the Constitutional Court's
 **[Rendez-vous du droit et de la tech: L'adaptation du cadre juridique aux mutations numériques au cœur des échanges](https://www.lanation.bj/actualites/rendez-vous-du-droit-et-de-la-tech-ladaptation-du-cadre-juridique-aux-mutations-numeriques-au-coeur-des-echanges)** — La Nation, 2 December 2026
 
 The Beninese digital agency ASIN held the second edition of this legal and technology forum in Cotonou on 1 December 2026. It brought together lawyers, engineers, regulators, academics and public officials to review the digital code, digital sovereignty and trust in online services. The code has been operational for nearly a decade.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree on once-only collection and reuse of administrative data ("Dites-le nous une fois")</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Compte rendu du Conseil des Ministres du 02 déc. 2026](https://sgg.gouv.bj/cm/2026-12-02)** — Secrétariat Général du Gouvernement du Bénin, 2 December 2026
+
+Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An administration may no longer ask a user for a document or datum it already holds. Authorised private bodies may consult strictly necessary data with the client's prior consent. Administrations have 12 to 36 months to comply.
 
 </div>
 
@@ -367,6 +383,23 @@ Egypt's Financial Regulatory Authority announced on 29 November 2026 that it gra
 **[Aprobación del Proyecto de Ley Reguladora de los Servicios de Imprenta, Comunicación Audiovisual y Digital](https://www.guineaecuatorialpress.com/noticias/aprobacion_del_proyecto_de_ley_reguladora_de_los_servicios_de_imprenta_comunicacion_audiovisual_y_digital)** — Oficina de Información y Prensa de Guinea Ecuatorial, 9 November 2026
 
 Equatorial Guinea's Chamber of Deputies unanimously passed a digital communication bill and a copyright bill on 9 November 2026. The government says the first sets obligations for digital platforms and protects minors online. The second covers computer programs and databases and creates a collective-management body.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Press law revision</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discurso de Efua Asangono en la clausura del Segundo Periodo Ordinario de Sesiones del Parlamento 2026](https://www.guineaecuatorialpress.com/noticias/discurso_de_efua_asangono_en_la_clausura_del_segundo_periodo_ordinario_de_sesiones_del_parlamento_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 1 December 2026
+
+The Senate president of Equatorial Guinea closed the parliamentary session in a speech reported on 1 December 2026. She urged training young people in artificial intelligence to protect cultural and linguistic sovereignty. She said the Senate unanimously passed the 2027 budget and hydrocarbons, mining and press freedom bills.
 
 </div>
 
@@ -633,6 +666,22 @@ Malawi's regulator MACRA has begun work on a framework against online audiovisua
 
 </div>
 
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Act</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius launches National AI Learning Portal to strengthen AI skills across the population](https://mitci.govmu.org/mitci/mauritius-launches-national-ai-learning-portal-to-strengthen-ai-skills-across-the-population/)** — Ministry of Information Technology, Communication and Innovation, 30 November 2026
+
+Mauritius's information technology ministry launched the AI4AI national learning portal on 30 November 2026. It gathers existing learning platforms in one place and offers courses in Creole. Infosys supplies the platform. The ministry also announced an AI Act.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -715,6 +764,21 @@ The technical committee of Mozambique's Digital Certification System held its fi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic government interoperability framework regulation</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo aprova instrumentos legais para reforçar a interoperabilidade na administração pública](https://intic.gov.mz/governo-aprova-instrumentos-legais-para-reforcar-a-interoperabilidade-na-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 2 December 2026
+
+Mozambique's Council of Ministers approved the Regulation of the Interoperability Framework and the technical architecture for the National Interoperability Platform on 1 December 2026. The regulation applies to all public administration bodies and sets principles for integrating state information systems and delivering electronic services. It revokes Decree No. 67/2017.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -726,6 +790,20 @@ The technical committee of Mozambique's Digital Certification System held its fi
 **[CRAN develops regulatory framework for AI, satellite internet and blockchain](https://thebrief.com.na/2026/11/cran-develops-regulatory-framework-for-ai-satellite-internet-and-blockchain/)** — The Brief (Namibia), 12 November 2026
 
 Namibia's Communications Regulatory Authority is developing a regulatory sandbox, The Brief reported on 12 November 2026. It would let operators, start-ups, universities and government projects test AI, satellite broadband, direct-to-cell, drones, blockchain and digital-identity services under set conditions. A steering committee would recommend changes to regulation; the framework is still at stakeholder consultation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Namibia's Data Protection Bill to advance in Parliament in February](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)** — The Brief (Namibia), 2 December 2026
+
+Namibia's ICT Minister, Emma Theofelus, said in a report of 2 December 2026 that the Data Protection Bill has been certified by the Attorney General and tabled in the National Assembly. It is to be motivated in February 2027. She added that the Office of the Prime Minister has set common technical standards for government systems, with the Ministry of Home Affairs the first institution certified interoperable. N$75 million is committed this financial year to connectivity.
 
 </div>
 
@@ -937,6 +1015,20 @@ Sierra Leone's Minister of Finance delivered the Government Budget and Statement
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Procurement Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[500 Firms Join Sierra Leone’s E-Procurement Drive](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/)** — Awoko Newspaper SL, 30 November 2026
+
+More than 500 firms have registered on Sierra Leone's electronic procurement system since January 2026. The FY2027 Budget presented to Parliament reports this. The system is to extend to all ministries and agencies in 2027, with a link to the financial management system. A Procurement Bill is pending.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -951,6 +1043,21 @@ Somalia's Upper House of the Federal Parliament approved the Cybersecurity Bill,
 
 </div>
 
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Transactions Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Electronic Transactions Bill Goes Before Somalia's Senate](https://somaliprobe.com/electronic-transactions-bill-somalia/)** — Somali Probe, 30 November 2026
+
+Somalia's communications minister presented an Electronic Transactions Bill to the Senate, reported on 29 November 2026. It has 10 chapters and 51 articles. It would give legal force to electronic records and signatures, put mobile money under the central bank, and add data protection and anti-fraud provisions.
+
+</div>
 
 </div>
 

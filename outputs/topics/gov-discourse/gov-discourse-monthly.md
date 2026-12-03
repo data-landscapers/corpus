@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 subject: gov.discourse
 places: BWA; CIV; EGY; ETH; GHA; MWI; NGA; TZA; ZMB
-record: 176fb55757e0
+record: 7d8ce1d78e3b
 ---
 
 # News, Nov – Dec 2026
