@@ -1,12 +1,12 @@
 ---
 title: Egypt: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: EGY
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 10
-sources_cited: 274
+sources_cited: 275
 sections_written: 39
 not_established: 0
 acquire_lines: 60
@@ -114,7 +114,7 @@ In June 2026 the point-of-sale consumer lender Blnk [closed a raise of equity le
 [In 2023 the AIIB gave a US$200m partial guarantee on a Chinese-market bond whose proceeds go to digital infrastructure and green transport](https://www.aiib.org/en/projects/details/2026/_download/Egypt/PIMR_SBF-Guarantee-on-Bond_P000692_Egypt-Sustainable-Transport-and-Digital-Infrastructure-Guarantee_November-2025_Final.pdf). The source does not split out the digital share. [In April 2026 the EBRD lent up to EGP 250m to Fawry's small-business finance arm under a youth credit line](https://www.ebrd.com/home/news-and-events/news/2026/ebrd--eu-and-fawry-support-young-entrepreneurs-in-egypt.html). [XDR 376,350.87 of the African Development Bank's XDR 1,890,224.56 court-automation grant had been disbursed against a project window that closed in 2022](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-G-EG-KZ0-ZZZ-001). [The grant was for an automated case management system for the Court of Cassation and for legislative drafting and open rule-making in the Ministry of Justice](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-G-EG-KZ0-ZZZ-001).
 
 <!-- derived -->
-In all, 88 non-state deals are on record for Egypt, 86 of them with an amount, together about US$1.7 billion, starting between 2015 and 2026 (November 2026). Of these, 69 are donor grants, together about US$123 million (November 2026). Data storage takes most of the value, about US$1.2 billion across six data-centre and cloud facilities between 2021 and 2026. Development-finance institutions hold eight of the records, an AIIB guarantee (2023) and seven equity stakes, together about a tenth of the value.
+In all, 91 non-state deals are on record for Egypt, 89 of them with an amount, together about US$1.7 billion, starting between 2015 and 2026 (December 2026). Of these, 70 are donor grants, together about US$123 million (December 2026). Data storage takes most of the value, about US$1.3 billion across seven data-centre and cloud deals between 2021 and 2026. Development-finance institutions hold eight of the records, an AIIB guarantee (2023) and seven equity stakes, together about a tenth of the value.
 
 ## ICT Infrastructure
 
@@ -228,7 +228,7 @@ Egypt's National Social Insurance Authority says its new system [served 8,621,00
 <!-- derived -->
 Every core government transaction system the GovTech Maturity Index assesses for Egypt is recorded as in use — financial management, treasury, tax administration, customs, human resources, payroll, social insurance, debt management and e-procurement — and the national public service portal is transactional rather than informational, so front office and back office alike sit at the index's upper bands (2025).
 
-The [financial management information system runs on commercial off-the-shelf software](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update), and [tax administration and customs are both hybrids of custom and off-the-shelf products](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) (2025). [Practitioners told Al-Borsa that some tax offices still work from paper files during inspection before entering results on the system](https://www.alborsaanews.com/2026/07/29/1982823) (July 2026). [They said historic credit balances have not been carried into it](https://www.alborsaanews.com/2026/07/29/1982823). [E-invoicing has been mandatory since December 2022](https://eta.gov.eg/en/home).
+The [financial management information system runs on commercial off-the-shelf software](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update), and [tax administration and customs are both hybrids of custom and off-the-shelf products](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) (2025). [Practitioners told Al-Borsa that some tax offices still work from paper files during inspection before entering results on the system](https://www.alborsaanews.com/2026/07/29/1982823) (July 2026). [They said historic credit balances have not been carried into it](https://www.alborsaanews.com/2026/07/29/1982823). [The Tax Authority began running its new core tax system in the Giza First region and nine of its offices on 2 November 2026, with other offices to follow in phases](https://eta.gov.eg/ar/news/bd-tshghyl-mnzwmt-alamal-aldrybyt-alryysyt-bmntqt-aljyzt-awl-almdmjt-w9-mamwryat-tabt-lha-fy-2). [E-invoicing has been mandatory since December 2022](https://eta.gov.eg/en/home).
 
 The health ministry [launched DHIS2 as part of its national health information system in January 2026](https://dhis2.org/egypt-launches-dhis2-in-health-information-system). [It supports the National Digital Health Strategic Priorities 2025-2029](https://dhis2.org/egypt-launches-dhis2-in-health-information-system). [Hospital information systems were live in 265 primary care units and 166 other facilities in July 2026](https://www.almasryalyoum.com/news/details/4321204). [Laboratory systems were live in 299 and radiology systems in 94](https://www.almasryalyoum.com/news/details/4321204). [Primary healthcare centres and units in the governorates where the Universal Health Insurance System applies are fully digitised, with electronic health records and electronic prescriptions](https://eha.gov.eg/en/news/highlights-transformation/) (2024). [In November 2026 the healthcare authority's chairman put automation in its hospitals above 85%, with about 6.2 million electronic health files](https://cairoict.com/news/from-digital-records-to-home-grown-medical-ai).
 
