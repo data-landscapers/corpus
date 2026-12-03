@@ -1,0 +1,20 @@
+﻿column,v2_name,label,type,values,derived,definition,guidance
+incident_id,,ID,id,ISO3-NNN,,Permanent identifier.,Country code and the next free number. Never reissued.
+country,,ISO3,code,ISO3 from lookups/countries.csv,,Country where the harm was felt.,One row per country where a source establishes separate harm.
+country_name,,Country,text,,from country,Country name.,From lookups/countries.csv.
+organisation,,Organisation,text,,,The organisation or service attacked.,"Use its own name. Where the source withholds it, describe it (an unnamed Cell C supplier)."
+sector,,Sector,category,Government; State utility or company; Finance; Telecoms; Technology provider; Health; Transport; Education and research; Other business; Civil society and media,,What kind of organisation.,Central banks are Government. A state-owned bank is Finance.
+date,,Date,date,YYYY-MM-DD or YYYY-MM,,"When it happened, or the nearest known date.",Month only where no source gives a day.
+date_basis,,Date shows,category,Occurred; Detected; Disclosed; Reported,,What the date records.,"Take the earliest of these a source establishes, in this order."
+incident_type,,Type,category,"Ransomware; Data breach; Accidental exposure; Service disruption; Fraud or theft; Account or website takeover; Intrusion, method not stated",,What happened.,Choose Ransomware only if a confirming source says so.
+summary,,What happened,text,,,"Plain-English account, at most 40 words.","No jargon, no attacker claims unless marked as claims."
+confirmed_by,,Confirmed by,category,Organisation; Government; Regulator; Police or court; Press,,The strongest confirmation held.,"Strength: Police or court, Regulator, Government, Organisation, Press. A state body speaking about its own breach is Organisation."
+effect_type,,Harm to,list,Personal data; Public service; Organisation operations; Money; Government or business information,,What was harmed.,Separate several with |.
+effect_status,,Effect is,category,Confirmed; Possible,,Whether the effect is established.,Possible: a confirming source says it may have happened.
+effect,,Effect,text,,,"Who or what was harmed and how, at most 40 words.",Give numbers and duration only where a source does.
+response_type,,Official response,category,Arrest or prosecution; Regulatory action; Investigation; Public statement or warning; None found,,"The furthest step by a government body, regulator, police or court.",The attacked organisation speaking for itself does not count. General advice counts only if it names this incident.
+official_response,,What officials did,text,,,"What was done, by whom. If none, say None found.",A regulator saying it was not notified is a Public statement.
+response_checked,,Response checked,date,YYYY-MM-DD,,When a response was last searched for.,None found means none as of this date.
+source_urls,,Sources,list,URLs,,Documents supporting the row.,Separate with |. Every claim in the row must rest on one.
+raw_slugs,,Catalogue records,list,slugs,from source_urls,Sources held in the catalogue.,
+last_updated,,Updated,date,YYYY-MM-DD,,When the row last changed.,
