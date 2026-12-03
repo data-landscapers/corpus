@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: UGA
 ledger_rows: 44
-not_held: 11
-record: 07e129d45954
+not_held: 10
+record: 6e301af30053
 ---
 
 # News, Nov – Dec 2026
