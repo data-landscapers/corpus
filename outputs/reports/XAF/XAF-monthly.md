@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: XAF
-ledger_rows: 89
+ledger_rows: 91
 not_held: 3
-record: 0cea79732af2
+record: 6fe1eb832fac
 ---
 
 # News, Nov – Dec 2026
@@ -165,6 +165,28 @@ Africa CDC published the outcome of its Addis Ababa public health conference on 
 **[Egypt Participates in Shaping COMESA Regional AI Strategy in Nairobi](https://www.technotime.net/19022)** — Techno Time, 30 November 2026
 
 COMESA will hold a regional workshop in Nairobi from 2 to 4 December 2026. It is to adopt a draft Regional AI Strategy, Model Policy Guidelines and a Model Regulatory Framework. The World Bank funds the work through the Eastern and Southern Africa Inclusive Digitalization Program.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">REFRAM-RIARC studies on online-platform regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : les régulateurs africains de la communication réunis à N’Djaména pour la 12e CIRCAF et le 2e Forum de dialogue avec les plateformes numériques](https://www.lepaystchad.com/tchad-les-regulateurs-africains-de-la-communication-reunis-a-ndjamena-pour-la-12e-circaf-et-le-2e-forum-de-dialogue-avec-les-plateformes-numeriques/)** — Le Pays Tchad, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+17 countries at N'Djamena 2-4 Dec 2026; Google, Meta, X, TikTok attend; 2027-2028 roadmap and platform mechanism due.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : deux études sur la régulation numérique annoncées à l’issue du 2e Forum du REFRAM et du RIARC](https://www.lepaystchad.com/tchad-deux-etudes-sur-la-regulation-numerique-annoncees-a-lissue-du-2e-forum-du-refram-et-du-riarc/)** — Le Pays Tchad, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Final communiqué 3 Dec 2026; two studies due end-2027 on platform regulation; transparency and child-protection asks.
 
 </div>
 
@@ -897,6 +919,20 @@ Frontier Fintech's 141st edition reviews the 2026 report on inclusive instant pa
 **[Miden and Visa Partner to Expand Virtual Commercial Cards for African Businesses](https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/)** — TechAfrica News, 1 December 2026
 
 Payment provider Miden and Visa announced a partnership on 1 December 2026. Mid-sized and large African businesses can issue virtual Visa commercial cards with programmable spending controls through Miden's platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paystack integration in the MoneyHash payment-orchestration network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoneyHash brings Paystack’s payment infrastructure into its Pan-African network](https://techcabal.com/2026/12/03/moneyhash-paystack-partnership/)** — TechCabal, 3 December 2026
+
+Paystack rails via MoneyHash orchestration in Nigeria, Ghana, South Africa, Kenya, Côte d'Ivoire; announced 3 Dec 2026.
 
 </div>
 
