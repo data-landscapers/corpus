@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-03
 period: 2026-11-01 to 2026-12-03
 place: CIV
-ledger_rows: 39
+ledger_rows: 40
 not_held: 9
-record: 9f4fe5a2cea9
+record: cd197b7f8417
 ---
 
 # News, Nov – Dec 2026
@@ -579,6 +579,20 @@ Djassao, a web platform from the Ivorian company Cedihome, gathers public and pr
 **[Côte d’Ivoire : Ivana Valera numérise le scoring et l'octroi de crédits](https://www.wearetech.africa/fr/fils/tech-stars/cote-d-ivoire-ivana-valera-numerise-le-scoring-et-loctroi-de-credits)** — wearetech.africa, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 Ivana Valera founded Faba Finance in Abidjan in 2025. Its mobile application lets individuals and small businesses simulate a loan and send the application remotely to partner banks and financial institutions. It targets slow and document-heavy credit procedures in West Africa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Digital Centers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange Côte d'Ivoire Opens Fourth Orange Digital Center in Yamoussoukro](https://techafricanews.com/2026/12/03/orange-cote-divoire-opens-fourth-orange-digital-center-yamoussoukro/)** — Tech Africa News, 3 December 2026
+
+Opened 1 Dec 2026 at INP-HB; free Code School, FabLab, Orange Fab; EU- and BMZ-backed DigiGreen & Agri project.
 
 </div>
 
