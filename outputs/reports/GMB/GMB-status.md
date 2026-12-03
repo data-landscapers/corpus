@@ -1,12 +1,12 @@
 ---
 title: Gambia: status report
-compiled: 2026-12-01
+compiled: 2026-12-03
 place: GMB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 23
-sources_cited: 293
+sources_cited: 294
 sections_written: 39
 not_established: 0
 acquire_lines: 39
@@ -364,7 +364,7 @@ In April 2026 [draft regulations giving consumers a right to complain, with time
 
 On 7 October 2026 [Smart Africa opened a workshop to pilot gender impact assessment tools for digital policy, with Eswatini and The Gambia as pilot countries](https://independentnews.co.sz/49218/news/minister-savannah-vows-to-continue-advocating-for-women-in-tech/). In October 2025 [the communications ministry launched a project with the Digital Cooperation Organization to give women-owned small businesses digital skills and business capacity](https://www.kerrfatou.com/government-launches-we-elevate-project-to-empower-women-in-the-digital-economy/).
 
-[The National Gender Policy 2025-2034 names the digital gender divide as a problem but puts no figure on it](https://policies.gov.gm/d/4abc2f7e-13ad-11f0-b086-029254d29bb1). [GSMA's Mobile Gender Gap Report 2025 does not survey the country](https://www.gsma.com/wp-content/uploads/2025/12/The-Mobile-Gender-Gap-Report-2025.pdf). No published measure of the Gambian digital gender gap has been found. [The policy, dated June 2024 and funded by the African Development Bank, succeeds the Gender and Women Empowerment Policy 2010-2020](https://policies.gov.gm/d/4abc2f7e-13ad-11f0-b086-029254d29bb1). [Its situational analysis covers economic development, gender-based violence, education, health, justice and governance](https://policies.gov.gm/d/4abc2f7e-13ad-11f0-b086-029254d29bb1).
+[The National Gender Policy 2025-2034 names the digital gender divide as a problem but puts no figure on it](https://policies.gov.gm/d/4abc2f7e-13ad-11f0-b086-029254d29bb1). [GSMA's Mobile Gender Gap Report 2025 does not survey the country](https://www.gsma.com/wp-content/uploads/2025/12/The-Mobile-Gender-Gap-Report-2025.pdf). [The statistics bureau's 2018 Multiple Indicator Cluster Survey found 42.1% of women and 59.6% of men aged 15-49 had used the internet in the previous three months](https://www.unicef.org/gambia/media/776/file/The%20Gambia%20Multiple%20Indicator%20Cluster%20Survey%202018.pdf). [Among rural women the 2018 figure was 21.3%](https://www.unicef.org/gambia/media/776/file/The%20Gambia%20Multiple%20Indicator%20Cluster%20Survey%202018.pdf). [The policy, dated June 2024 and funded by the African Development Bank, succeeds the Gender and Women Empowerment Policy 2010-2020](https://policies.gov.gm/d/4abc2f7e-13ad-11f0-b086-029254d29bb1). [Its situational analysis covers economic development, gender-based violence, education, health, justice and governance](https://policies.gov.gm/d/4abc2f7e-13ad-11f0-b086-029254d29bb1).
 
 On 1 October 2025 [the World Bank released Gambian microdata from the Global Findex Database 2025](https://microdata.worldbank.org/catalog/7905), drawn from 2024 fieldwork. [It adds national readings of mobile ownership, internet use, digital safety and account access](https://microdata.worldbank.org/catalog/7905). The Bank also publishes a [Gambia Gender Data Landscape](https://documents1.worldbank.org/curated/en/099034106302238022/pdf/IDU0c0de908b0b89c040780abc80aa4c96edce6c.pdf), setting gender-equity indicators against regional and income-group peers.
 
