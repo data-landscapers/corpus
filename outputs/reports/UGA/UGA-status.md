@@ -1,12 +1,12 @@
 ---
 title: Uganda: status report
-compiled: 2026-12-01
+compiled: 2026-12-03
 place: UGA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 13
-sources_cited: 316
+sources_cited: 317
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -310,7 +310,7 @@ In July 2026 [innovations from Uganda's academic and technical institutions were
 ### Literacy
 <!-- capacity.literacy -->
 
-Uganda's [education score on the Ibrahim Index fell 4.6 points over the decade to 43.9 out of 100 (2023), 38th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ug.pdf). [Completion was the weakest part of it at 17.2, down 11.1 points](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ug.pdf).
+Uganda's [education score on the Ibrahim Index fell 4.6 points over the decade to 43.9 out of 100 (2023), 38th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ug.pdf). [Completion was the weakest part of it at 17.2, down 11.1 points](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ug.pdf). The fourth national development plan, as GSMA reported in October 2025, [puts the digitally skilled share of the population at 26% in FY2023/24 and targets 36% by FY2029/30](https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2025/10/GSMA-Uganda-Digital-Economy-Final-2.pdf).
 
 [26% of adults owned an internet-enabled mobile phone (2021)](https://www.afrobarometer.org/publication/ad515-limited-access-to-electricity-and-digital-technologies-a-barrier-to-e-learning-in-uganda/), which Afrobarometer traced through to whether e-learning was possible at all. On the UN's reading, the binding weakness is [the telecommunications infrastructure rather than the human capital behind it](https://publicadministration.un.org/egovkb/en-us/reports/un-e-government-survey-2024). [Head teachers in rural primary schools still complete annual census forms by hand](https://education.dhis2.org/routine-data-collection-uganda/), to be keyed into the national system later.
 
