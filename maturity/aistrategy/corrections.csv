@@ -1,45 +1,45 @@
 iso3,n,aspect,value,action,why
-BEN,001,use,body,removed,"a ministry given the national AI strategy among its duties is the ministry responsible in general; no body or unit is named for the job"
+BEN,001,use,body,removed,a ministry given the national AI strategy among its duties is the ministry responsible in general; no body or unit is named for the job
 BEN,004,use,body,removed,"a decree creating a ministry with a mandate to lead the strategy names the ministry, not a body or unit set up to carry it out"
-EGY,011,use,body,removed,"the source does not say the council was given the job of carrying out the strategy; other rows do"
-EGY,018,use,funded,removed,"a statement that implementation relies on programme budgets names no money allocated to the strategy"
-GHA,002,use,funded,removed,"a commitment restated to build a computing centre is not money allocated"
+EGY,011,use,body,removed,the source does not say the council was given the job of carrying out the strategy; other rows do
+EGY,018,use,funded,removed,a statement that implementation relies on programme budgets names no money allocated to the strategy
+GHA,002,use,funded,removed,a commitment restated to build a computing centre is not money allocated
 GHA,004,use,body,removed,"the Responsible AI Office is still to be set up, as the President said at the launch"
-GHA,006,use,funded,removed,"the US$20 million was announced at the launch and in September 2026 the minister said it awaited operationalisation; money announced and not released is not allocated"
-GHA,007,use,body,removed,"an office and an authority that would be established are not a body set up or named"
-GHA,009,use,body,removed,"the source names no single body set up for the strategy"
-GHA,010,use,funded,removed,"a budget said to prioritise AI names no money for the strategy"
-GHA,013,use,body,removed,"an office that will oversee the strategy is not yet set up"
-GHA,020,use,body,removed,"the office is named as a step still to be taken"
-GHA,025,use,funded,removed,"the minister says the money announced awaits operationalisation"
-GHA,030,use,funded,removed,"the US$20 million was announced at the launch and in September 2026 the minister said it awaited operationalisation; money announced and not released is not allocated"
-KEN,028,use,funded,removed,"a strategy's own costing of its implementation is not public money allocated to it"
-MDG,001,standing,none,removed,"a report saying a national AI policy is still to be built does not say there is none and none being written"
-MLI,002,standing,none,removed,"a recommendation to draw up a strategy does not say there is none"
-MUS,004,use,body,removed,"a council being built to oversee the strategy is not yet set up"
-MUS,013,use,funded,removed,"a statement that implementation relies on programme budgets names no money allocated to the strategy"
-SWZ,002,standing,none,removed,"a plan announced to develop a strategy does not say there is none"
-TCD,001,standing,none,removed,"a first step toward a strategy does not say there is none and none being written"
-TGO,002,standing,none,removed,"a minister saying the country needs a strategy does not say there is none"
-ZAF,008,standing,ended,revalued: draft,"a draft withdrawn is still a draft; ended is for an adopted strategy that has run out"
-ZAF,017,standing,ended,revalued: draft,"a draft withdrawn is still a draft; ended is for an adopted strategy that has run out"
-ZAF,027,standing,ended,revalued: draft,"a draft withdrawn is still a draft; ended is for an adopted strategy that has run out"
-ZAF,028,standing,ended,revalued: draft,"a draft withdrawn is still a draft; ended is for an adopted strategy that has run out"
-ZWE,003,use,funded,removed,"funding from the Treasury and the Universal Service Fund is stated with no amount and no allocation"
-BDI,002,standing,adopted,revalued: draft,"validated at a workshop in April 2026; nothing says the government has approved or launched it"
-BFA,004,standing,draft,removed,"a list of countries at different stages of developing a strategy adds nothing to the dated workshop on the draft roadmap"
-LSO,004,standing,adopted,revalued: draft,"sources of August 2026 call the AI policy a draft and say work on a strategy has begun"
-MLI,001,standing,draft,removed,"a list of countries at different stages of developing a strategy; in August 2026 the digital economy director recommended that one be drawn up"
-NER,001,standing,draft,removed,"recommendations said to feed a national strategy do not say one is being written"
-NGA,003,standing,adopted,revalued: draft,"the strategy is cited as existing; no source says the government approved or launched it and a source of September 2026 says only that the ministry has developed it"
-NGA,005,standing,adopted,revalued: draft,"the minister lists the strategy among initiatives introduced; no approval or launch is stated"
-TGO,001,standing,adopted,revalued: draft,"the government names a national AI strategy; no approval or launch is stated"
+GHA,006,use,funded,removed,the US$20 million was announced at the launch and in September 2026 the minister said it awaited operationalisation; money announced and not released is not allocated
+GHA,007,use,body,removed,an office and an authority that would be established are not a body set up or named
+GHA,009,use,body,removed,the source names no single body set up for the strategy
+GHA,010,use,funded,removed,a budget said to prioritise AI names no money for the strategy
+GHA,013,use,body,removed,an office that will oversee the strategy is not yet set up
+GHA,020,use,body,removed,the office is named as a step still to be taken
+GHA,025,use,funded,removed,the minister says the money announced awaits operationalisation
+GHA,030,use,funded,removed,the US$20 million was announced at the launch and in September 2026 the minister said it awaited operationalisation; money announced and not released is not allocated
+KEN,028,use,funded,removed,a strategy's own costing of its implementation is not public money allocated to it
+MDG,001,standing,none,removed,a report saying a national AI policy is still to be built does not say there is none and none being written
+MLI,002,standing,none,removed,a recommendation to draw up a strategy does not say there is none
+MUS,004,use,body,removed,a council being built to oversee the strategy is not yet set up
+MUS,013,use,funded,removed,a statement that implementation relies on programme budgets names no money allocated to the strategy
+SWZ,002,standing,none,removed,a plan announced to develop a strategy does not say there is none
+TCD,001,standing,none,removed,a first step toward a strategy does not say there is none and none being written
+TGO,002,standing,none,removed,a minister saying the country needs a strategy does not say there is none
+ZAF,008,standing,ended,revalued: draft,a draft withdrawn is still a draft; ended is for an adopted strategy that has run out
+ZAF,017,standing,ended,revalued: draft,a draft withdrawn is still a draft; ended is for an adopted strategy that has run out
+ZAF,027,standing,ended,revalued: draft,a draft withdrawn is still a draft; ended is for an adopted strategy that has run out
+ZAF,028,standing,ended,revalued: draft,a draft withdrawn is still a draft; ended is for an adopted strategy that has run out
+ZWE,003,use,funded,removed,funding from the Treasury and the Universal Service Fund is stated with no amount and no allocation
+BDI,002,standing,adopted,revalued: draft,validated at a workshop in April 2026; nothing says the government has approved or launched it
+BFA,004,standing,draft,removed,a list of countries at different stages of developing a strategy adds nothing to the dated workshop on the draft roadmap
+LSO,004,standing,adopted,revalued: draft,sources of August 2026 call the AI policy a draft and say work on a strategy has begun
+MLI,001,standing,draft,removed,a list of countries at different stages of developing a strategy; in August 2026 the digital economy director recommended that one be drawn up
+NER,001,standing,draft,removed,recommendations said to feed a national strategy do not say one is being written
+NGA,003,standing,adopted,revalued: draft,the strategy is cited as existing; no source says the government approved or launched it and a source of September 2026 says only that the ministry has developed it
+NGA,005,standing,adopted,revalued: draft,the minister lists the strategy among initiatives introduced; no approval or launch is stated
+TGO,001,standing,adopted,revalued: draft,the government names a national AI strategy; no approval or launch is stated
 CIV,015,,,removed,"Stage 4c (use:body): the centre's director describing its own role, not a body the government named for the strategy"
 TUN,011,,,removed,"Stage 4c (standing:adopted): a vendor blog naming a strategy for AI and digitalisation, read as the digital strategy and contradicted by every later source"
 GHA,041,use,funded,removed,"the US$20 million committed at the launch, as GHA-006 and GHA-030 were; in September 2026 the minister said it awaited operationalisation; money announced and not released is not allocated"
 GHA,042,standing,adopted,removed,a paper citing the strategy as a case states no approval or launch; Cabinet approved it in February 2026
 RWA,022,standing,adopted,removed,a paper citing the policy as a case states no approval or launch; it adds nothing to the 2023 adoption held
-ZAF,041,standing,adopted,revalued: draft,"the 2024 National AI Policy Framework was a discussion document put out for comment; nothing says it was approved"
+ZAF,041,standing,adopted,revalued: draft,the 2024 National AI Policy Framework was a discussion document put out for comment; nothing says it was approved
 BFA,006,use,funded,"revalued: standing, draft","a budget announced for a roadmap not yet adopted or published is its own costing, not money allocated to carrying it out; what the row settles is that the roadmap was still a draft in October 2026"
 CIV,016,standing,draft,removed,"a seminar listing the strategy among those already drawn up, the same event CIV-008 holds as adopted, does not show it is a draft"
 RWA,024,standing,draft,removed,"an undated projects page describing C4IR's part in co-designing the 2023 policy, dated by its retrieval month, does not show a policy being written in 2026"
@@ -61,7 +61,7 @@ MRT,008,standing,adopted,revalued: draft,"a launch, unveiling or issue by the mi
 ZAF,042,standing,none,revalued: draft,"a withdrawn draft with a policy still to come is a strategy being written, not none; dated to publication, as the year alone fell after the as-at"
 ZWE,047,standing,draft,revalued: adopted,"a strategy the President launched is adopted; the briefing gives the launch, not a draft"
 EGY,019,standing,adopted,removed,its source record is no longer held in raw/; 4c 2026-11-21
-CMR,012,standing,adopted,"revalued: draft","a strategy adopted at national consultations is validated at a workshop, still a draft; messages-for-bill 132; 4c 2026-11-25"
+CMR,012,standing,adopted,revalued: draft,"a strategy adopted at national consultations is validated at a workshop, still a draft; messages-for-bill 132; 4c 2026-11-25"
 DZA,001,standing,adopted,revalued: draft,"a launch, unveiling or issue by the minister or ministry is not adoption; formal validation is needed (Bill, messages-for-bill 132, 2026-11-16); rebuild 2026-11-26"
 DZA,003,standing,adopted,revalued: draft,"a launch, unveiling or issue by the minister or ministry is not adoption; formal validation is needed (Bill, messages-for-bill 132, 2026-11-16); rebuild 2026-11-26"
 DZA,006,standing,adopted,revalued: draft,"a launch, unveiling or issue by the minister or ministry is not adoption; formal validation is needed (Bill, messages-for-bill 132, 2026-11-16); rebuild 2026-11-26"
@@ -106,6 +106,11 @@ MAR,007,standing,adopted,revalued: draft,"a minister's presentation is not adopt
 STP,001,standing,none,removed,"says there is no strategy, not that none is being written, so it does not show stage 1 (housekeeping 104, 2026-11-30)"
 STP,003,standing,none,removed,"says there is no strategy, not that none is being written, so it does not show stage 1 (housekeeping 104, 2026-11-30)"
 MAR,005,standing,adopted,revalued: draft,"the ministry's own saying it adopted a digital strategy is not formal validation of an AI strategy (messages-for-bill 132) (housekeeping 104, 2026-11-30)"
-CPV,003,standing,adopted,removed,"progress reported under a named strategy does not say it was adopted; the strategy was still to be written in April 2026"
+CPV,003,standing,adopted,removed,progress reported under a named strategy does not say it was adopted; the strategy was still to be written in April 2026
 GHA,049,use,funded,removed,"a plan to invest in a National AI Centre in the 2027 budget, with no split published, is a plan and not money allocated"
 MRT,011,standing,adopted,revalued: draft,"a minister describing the strategy as setting priorities is not formal validation (Bill, messages-for-bill 132, 2026-11-16)"
+GHA,050,standing,adopted,removed,"restates the April 2026 launch, already held (GHA-024); 4c 2026-12-02"
+KEN,050,standing,draft,removed,"restates the separate AI and Emerging Technologies Policy as a draft, already held in the cell; 4c 2026-12-02"
+NGA,022,standing,draft,removed,a passing reference that does not state the strategy's status; the cell's draft position is held from NGA-008 to NGA-010; 4c 2026-12-02
+ZAF,049,standing,draft,removed,restates the redrafting already held (ZAF-032); 4c 2026-12-02
+ZWE,055,use,none,removed,restates ZWE-028 (the same lawyer's July 2026 remark on the budget); a finder's failure to see a council appointed is not a statement of record; 4c 2026-12-02

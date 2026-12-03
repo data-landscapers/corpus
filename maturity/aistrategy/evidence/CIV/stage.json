@@ -5,13 +5,13 @@
       "sub_indicator": "strategy",
       "stage": "2",
       "standing": "draft",
-      "use": "",
+      "use": "funded",
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-017;CIV-009",
-      "gaps": "No source found says the government adopted the strategy: it went to the Prime Minister for adoption in March 2025, and in November 2026 a firm was helping the ministry draft a 2026-2030 strategy. Ecofin's report of adoption that month (CIV-011) names no adopting act. No body named to carry it out has been found.",
-      "note": "Rebuild 2026-11-26: a launch or issue by the ministry is not adoption (messages-for-bill 132). The strategy was handed to the Prime Minister for adoption in March 2025, no government adoption is reported, and in November 2026 a 2026-2030 strategy was being drafted, so stage 2.",
-      "as_at": "2026-11-26"
+      "gaps": "No source found says the government adopted the strategy: it went to the Prime Minister for adoption in March 2025, and in November 2026 a firm was helping the ministry draft a 2026-2030 strategy. Ecofin's report of adoption that month (CIV-011) names no adopting act. No body named to carry it out has been found. The minister's announcement of FCFA 1,300 billion over five years (CIV-021, July 2025) is money for a strategy not yet adopted.",
+      "note": "Reassessed 2026-12-03: the minister announced FCFA 1,300 billion over five years for the strategy in July 2025 (CIV-021), which cannot lift a cell whose second question is unmet. A launch or issue by the ministry is not adoption (messages-for-bill 132); the strategy was handed to the Prime Minister in March 2025 and no government adoption is reported, so stage 2.",
+      "as_at": "2026-12-03"
     }
   ]
 }
