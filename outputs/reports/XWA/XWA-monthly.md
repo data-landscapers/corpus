@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: XWA
 ledger_rows: 32
 not_held: 1
-record: 9796b7be247b
+record: 18ad80f9afe6
 ---
 
 # News, Nov – Dec 2026
@@ -615,6 +615,14 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 **[Cybersécurité: Rabat accueille une initiative dédiée aux femmes africaines](https://fr.apanews.net/security/cybersecurite-rabat-accueille-une-initiative-dediee-aux-femmes-africaines/)** — APAnews - Agence de Presse Africaine, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 Morocco's information systems security directorate said Rabat will host the ECOWAS Women in Cybersecurity initiative from 16 to 20 November 2026. The programme builds capacity among women cybersecurity professionals from ECOWAS countries. It involves the directorate, Smart Africa and the World Bank.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECOWAS launches regional initiative to strengthen women's leadership in cybersecurity](https://www.ecowas.int/ecowas-launches-regional-initiative-to-strengthen-womens-leadership-in-cybersecurity/)** — Economic Community of West African States (ECOWAS), 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+ECOWAS ran the first edition of its Women in Cybersecurity Initiative in Rabat from 16 to 20 November 2026, with the World Bank's WARDIP programme, Smart Africa and Morocco's DGSSI. Women professionals from member states were trained in CSIRT development, critical information infrastructure protection, cyber crisis management and cybercrime. The initiative seeds a regional network of women cybersecurity professionals.
 
 </div>
 
