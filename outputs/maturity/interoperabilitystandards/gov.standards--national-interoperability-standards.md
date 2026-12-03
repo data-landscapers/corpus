@@ -22,11 +22,11 @@ The African Union's Digital Transformation Strategy asks for technical standards
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 3 |
-| 3 Established | 8 |
+| 3 Established | 9 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
-| No evidence | 31 |
+| No evidence | 30 |
 
 ## Countries
 
@@ -75,6 +75,12 @@ Mauritius published technical standards in its e-government interoperability fra
 Mozambique's interoperability regulation sets standards for public information systems and was under revision in 2026; no source found says whether public bodies must use them.
 
 - INTIC chairman Lourino Chemane said Mozambique has completed a thorough review of the Electronic Government Systems Interoperability Regulation, which sets standards for integrating and managing public information systems; the report is dated 2025-12-05 and gives no other date ([source, 2025-12-05](https://techafricanews.com/2025/12/05/mozambique-prioritizes-data-governance-as-cornerstone-of-digital-sovereignty/)).
+
+### Namibia: 3 Established
+
+The prime minister's office set common technical standards for government systems in 2026; whether they are compulsory is not known.
+
+- Minister Theofelus said the Office of the Prime Minister has set common technical standards for government institutions upgrading or replacing information systems, to improve interoperability ([source, 2026-12-02](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)).
 
 ### South Africa: 3 Established
 
@@ -296,12 +302,6 @@ Nothing found names technical standards for government systems to exchange data 
 Not established: Nothing found names technical standards for government systems to exchange data, or says there are none.
 
 ### Morocco: No evidence
-
-Nothing found names technical standards for government systems to exchange data or says there are none, so no stage is set.
-
-Not established: Nothing found names technical standards for government systems to exchange data, or says there are none.
-
-### Namibia: No evidence
 
 Nothing found names technical standards for government systems to exchange data or says there are none, so no stage is set.
 

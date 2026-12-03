@@ -79,6 +79,7 @@ NAM,Nam-X,Nam-X,other,Cybernetica UXP (Unified eXchange Platform),"Office of the
 NAM,NamX,NamX,other,,,inter-ministry,2025-09-03 Season 3 - Namibia's Digital Identity Journey - From Vision to Reality (UNDP)
 NAM,Nam-X,Nam-X,other,,Office of the Prime Minister,public sector,2025-01-01-developing-digital-services-nam-x
 NAM,Nam-X (X-Road based UXP),Nam-X,other,"Cybernetica UXP, based on Estonian X-Road",,,2016-12-01 Governmental Interoperability in Namibia - E-riigi Akadeemia
+NAM,OPM common technical standards,Namibia,standards,,Office of the Prime Minister,,2026-12-02-nam-namibia-s-data-protection-bill-to-advance-in-parliament-in-february
 NER,Registre National de la Population (RNP),RNP,other,,Ministere de l'Interieur (MISPAT),,2026-08-29-niger-agadez-reformes-etat-civil-identification
 NER,Registre National de la Population (RNP),RNP,other,,Ministere de l'Interieur (MISPAT),,2026-08-20-lesahel-tillaberi-etat-civil-identification
 NER,Registre National de la Population (RNP),RNP,other,,Ministere de l'Interieur (MISPAT),,2026-08-17-niger-dosso-civil-status-tour-aneri-decrees
@@ -101,6 +102,8 @@ RWA,PKI Service Integration Guidelines (RISA-GovCA),Rwanda,other,,Rwanda Informa
 SDN,National Switch (المحول القومي),المحول القومي,other,,Central Bank of Sudan via Electronic Banking Services (EBS),national; Bank of Omdurman connected 2026-08-06,2026-08-06-suna-central-bank-launches-national-payment-switch-services
 SDN,National Instant Payment System (NIPS),National Instant Payment System,other,,Central Bank of Sudan,,2026-04-20-cbos-nips-national-instant-payment-system-tender
 SDN,National Instant Payment System (NIPS),NIPS,other,commercial off-the-shelf real-time settlement solution to be procured,Central Bank of Sudan,"commercial banks, credit unions and payment services institutions",2026-04-07-sudan-cbos-nips-rfp-v5
+SDN,National Instant Payment System (NIPS),Sudan,other,,Central Bank of Sudan,,2026-11-19-sdn-sudanhorizon-cbos-nips-contract
+SDN,National Instant Payment System (NIPS),Sudan,other,,Central Bank of Sudan,,2026-11-23-sdn-sudan-central-bank-plans-national-instant-payment-platform-to-curb-cash-
 SLE,Enterprise Architecture Blueprint,Enterprise Architecture Blueprint,other,,Government of Sierra Leone (developed with DIAL),government departments,2026-01-01-dial-digital-transformation-in-sierra-leone
 SLE,Government Service Bus (GSB),Government Service Bus,other,,,"central government; city councils (Bo, Koidu) to conform",2026-05-20-sierra-leone-mof-reoi-municipal-property-tax-system-bo-koidu
 SLE,Government Enterprise Architecture Framework,Government Enterprise Architecture Framework,other,,MoCTI,MDAs,2025-10-31-sierra-leone-mocti-enterprise-architecture-training
