@@ -538,13 +538,14 @@ Mozambique has no data protection law; its bill was on parliament's agenda in Oc
 
 ### Namibia: 2 Nascent
 
-Namibia has no data protection law; the bill had still not been introduced in Parliament by 28 October 2026.
+Namibia has no data protection law; the minister said in December 2026 the bill is tabled in Parliament.
 
 *Advancing.*
 
 - ICT minister Emma Theofelus said Namibia is finalising the Data Protection Bill, speaking at the first meeting of the new CRAN board on the Monday before the 14 July 2026 article ([source, 2026-07-13](https://itweb.africa/article/namibia-pushes-cyber-security-reforms/mQwkoq6YJWlM3r9A)).
 - The Windhoek Observer, citing the Ministry of Finance's 2026/27 budget estimates, reports the Data Protection Bill has been approved by the cabinet committee on legislation and forwarded to the Ministry of Justice and Labour Relations for further review ([source, 2026-03](https://observer24.com.na/cybercrime-bill-heads-to-parliament/)).
 - PHOENIX states that a revised Data Protection Bill was published for public comment in late 2022 and, per the 28 October 2026 Order Paper, has still not been formally introduced in the National Assembly ([source, 2026-10-28](https://www.phoenix-tech.net/blog/namibia-data-protection-bill/)).
+- ICT Minister Emma Theofelus said the Data Protection Bill has been finalised, certified by the Attorney General, deposited with the National Assembly and tabled, to be motivated in February 2027 ([source, 2026-12-02](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)).
 
 ### Sierra Leone: 2 Nascent
 

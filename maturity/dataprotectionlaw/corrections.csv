@@ -13,8 +13,8 @@ ZAF,007,application,reported,revalued: activity,"counts complaints or breach rep
 ZAF,008,application,reported,revalued: activity,"counts complaints or breach reports received, not decisions or complaints settled: activity"
 ZAF,010,application,applied,revalued: activity,"a referral to the enforcement committee, no decision yet: activity"
 TZA,033,application,applied,overruled: stage 4,step 5: the stager read an identified ruling as activity because the report does not name the respondent; a decision identified by its number and date is a decision on one controller
-AGO,036,standing,in-force,removed,"Stage 4c: a note on the beneficial-owner law that only refers to the data protection law; no fact about that law"
-ZAF,043,standing,in-force,removed,"Stage 4c: a procurement-data registry entry that only refers to POPIA; no fact about the law"
+AGO,036,standing,in-force,removed,Stage 4c: a note on the beneficial-owner law that only refers to the data protection law; no fact about that law
+ZAF,043,standing,in-force,removed,Stage 4c: a procurement-data registry entry that only refers to POPIA; no fact about the law
 SWZ,034,authority,provided,removed,"Stage 4c: a statement that breaches are reported to the Authority under the Act, not that the Authority is unconstituted; authority is held as constituted"
 SYC,019,application,activity,revalued: applied,"cases handled imply decisions; read as applied, not a reported count (Bill, 2026-10-31, messages-for-bill 63)"
 LBR,139,standing,enacted,removed,"a passing mention of the signing, not a statement that the Act has not commenced; standing is held as transition"
@@ -29,14 +29,14 @@ MLI,047,authority,constituted,removed,"Stage 4c: APDP constituted, held"
 NGA,117,standing,in-force,removed,"Stage 4c: an agency saying it complies with the NDPA, in force and held"
 SEN,029,standing,in-force,removed,"Stage 4c: law 2008-12 cited, in force and held"
 SEN,030,authority,constituted,removed,"Stage 4c: the CDP constituted, held"
-SOM,027,standing,enacted,removed,"Stage 4c: NIRA deck saying the Act is enacted; in force already held"
-SOM,028,authority,constituted,removed,"Stage 4c: NIRA deck saying the authority is established; constituted already held"
+SOM,027,standing,enacted,removed,Stage 4c: NIRA deck saying the Act is enacted; in force already held
+SOM,028,authority,constituted,removed,Stage 4c: NIRA deck saying the authority is established; constituted already held
 TGO,038,standing,in-force,removed,"Stage 4c: law 2019-014 cited, in force and held"
-TGO,039,authority,provided,removed,"Stage 4c: IPDCP provided by the 2019 law; constituted already held"
+TGO,039,authority,provided,removed,Stage 4c: IPDCP provided by the 2019 law; constituted already held
 UGA,069,standing,in-force,removed,"Stage 4c: a playbook naming the Act as a design aim, in force and held"
 ZAF,063,standing,in-force,removed,"Stage 4c: a minister citing POPIA, in force and held"
-GHA,071,standing,drafting,removed,"Stage 4c: a ministry review of ten unnamed draft digital bills; no data protection bill is named"
-SDN,005,standing,none,"revalued: drafting","the piece states a data and AI bill approved by the cabinet on 1 November 2026: no law, a bill in preparation, so drafting, dated to the approval"
+GHA,071,standing,drafting,removed,Stage 4c: a ministry review of ten unnamed draft digital bills; no data protection bill is named
+SDN,005,standing,none,revalued: drafting,"the piece states a data and AI bill approved by the cabinet on 1 November 2026: no law, a bill in preparation, so drafting, dated to the approval"
 CIV,027,standing,in-force,removed,"Stage 4c: a procurement notice citing Law 2013-450, in force and held"
 EGY,037,regulations,issued,removed,"Stage 4c: regulations of 2025, issued and held"
 EGY,038,authority,constituted,removed,"Stage 4c: the Center, constituted and held"
@@ -78,7 +78,7 @@ EGY,017,regulations,issued,removed,"Stage 4c 2026-11-21: its source record is no
 EGY,018,authority,constituted,removed,"Stage 4c 2026-11-21: its source record is no longer held in raw/, so the row cannot be cited"
 EGY,019,application,activity,removed,"Stage 4c 2026-11-21: its source record is no longer held in raw/, so the row cannot be cited"
 TUN,028,authority,constituted,revalued: provided,"Stage 4c: the article says only that the 2004 law is overseen by the INPDP; it names no member and no act, so it shows the authority provided, not constituted"
-SDN,008,standing,passed,"revalued: drafting","Stage 4c 2026-11-28: the piece relays SUNA that laws were 'approved' with no vote, promulgation or gazette named; the only approval on record is the cabinet's of 1 November 2026 (SDN-005), so drafting"
+SDN,008,standing,passed,revalued: drafting,"Stage 4c 2026-11-28: the piece relays SUNA that laws were 'approved' with no vote, promulgation or gazette named; the only approval on record is the cabinet's of 1 November 2026 (SDN-005), so drafting"
 DZA,061,authority,constituted,removed,"Stage 4c: repeats the ANPDP president and the authority's constitution already held (DZA-012, DZA-060)"
 GHA,083,standing,in-force,removed,Stage 4c: repeats the review of the Act already held (GHA-078)
 GHA,084,standing,in-force,removed,"Stage 4c: a governor citing Act 843, which adds nothing to the law in force already held"
@@ -88,3 +88,12 @@ KEN,088,application,applied,removed,"Stage 4c: repeats the enforcement notice to
 TCD,009,authority,constituted,revalued: provided,"Stage 4c: states ANSICE is responsible for enforcement, not that it is constituted and acting"
 ZWE,086,standing,in-force,removed,"Stage 4c: a conviction under the cyberbullying section of the Act, stating nothing on data protection"
 ZWE,087,standing,in-force,removed,"Stage 4c: a conviction under the cyberbullying section of the Act, stating nothing on data protection"
+GHA,091,authority,constituted,removed,"a passing line in an AI-hub article that the Commission requires registration, which the cell already holds from GHA's own registration facts; 4c 2026-12-02"
+KEN,091,regulations,issued,removed,"a passing citation of the 2021 regulations, already held as issued; 4c 2026-12-02"
+MWI,041,standing,in-force,removed,"restates the Act's duties, already held as in force; 4c 2026-12-02"
+MWI,044,standing,enacted,removed,"an OGP page dated 2024 giving enacted, superseded by the in-force rows of 2026; 4c 2026-12-02"
+NGA,142,standing,in-force,removed,"restates the Act as in force, already held; 4c 2026-12-02"
+NGA,143,regulations,issued,removed,"restates the Directive, already held as issued; 4c 2026-12-02"
+TGO,053,authority,constituted,removed,"restates the IPDCP acting, already held; 4c 2026-12-02"
+TGO,055,authority,constituted,removed,"restates the IPDCP acting, already held; 4c 2026-12-02"
+TGO,056,standing,in-force,removed,"restates law 2019-014 as in force, already held; 4c 2026-12-02"
