@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
 <link rel="stylesheet" href="../../assets/css/country.css?v=8ad99761">
 <link rel="stylesheet" href="../../assets/css/datatable.css?v=284d32e1">
+<link rel="stylesheet" href="../../assets/css/maturity.css?v=6387aab7">
 <link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
 {
@@ -181,7 +182,7 @@
   gtag('config', 'G-BF3X4N6YML');
 </script>
 </head>
-<body>
+<body class="mat-movement-page">
 <div class="site-wrap">
 
   <header class="site-header">
@@ -268,24 +269,33 @@
   </nav>
 
   <main id="main">
-  <div class="container container--wide">
+  <div class="mat-move-wrap">
 
-    <header class="article-header">
-      <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Cyber%20incidents&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/cyber-incidents/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
-      <h1 class="article-header__title">Cyber incidents <button type="button" class="info-btn" popovertarget="info-cyber-incidents" aria-label="About this page">i</button></h1>
-<div class="info-pop" id="info-cyber-incidents" popover>
+    <style>.mat-move-wrap > .byline { margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }
+      .mat-move-wrap .mat-tabs { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }</style>
+    <div class="report-head mat-move-head" data-dt-above>
+    <div class="mat-head">
+      <div class="mat-titlebar">
+        <h1 class="mat-title">Cyber incidents<button type="button" class="info-btn" popovertarget="info-cyber-incidents" aria-label="About this page">i</button></h1>
+        <nav class="mat-tabs" aria-label="Datasets"><a href="../">All datasets</a> <a href="../data-centres/">Data centres</a> <a href="../institution-hosting/">Institution hosting</a></nav>
+      </div>
+      <div class="mat-buttons">
+        <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Cyber%20incidents&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/cyber-incidents/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+      </div>
+    </div>
+    </div>
+    <div class="info-pop" id="info-cyber-incidents" popover>
 <button type="button" class="info-pop__close" popovertarget="info-cyber-incidents" popovertargetaction="hide" aria-label="Close">&times;</button>
 <p>One row per cyber incident in an African country in 2026 that did harm to the public, government or a business: what happened, who was affected and what officials did. <strong>This is a first version.</strong> Attackers' claims are left out unless someone else has confirmed them.</p>
 <p>The list shows what was disclosed and what we found. A country with more rows may disclose more, not suffer more. "None found" does not prove that officials did nothing.</p>
 <p>Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.</p>
 </div>
-    </header>
 
 
 
     <div class="byline">82 incidents &nbsp;·&nbsp; 23 countries &nbsp;·&nbsp; 2026</div>
 
-    <style>.article-header + .byline ~ .dl-datatable { margin-top: .5rem; } .article-header { margin-bottom: .5rem; padding-bottom: .5rem; } .article-header + .byline { margin: 0; padding: 0; }</style>
+    <style>.mat-movement-page .mat-move-wrap > .dl-datatable { margin-top: .5rem; }</style>
     <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">
       <figcaption style="font-weight:700;margin-bottom:0">Incidents per month</figcaption>
       <ol style="display:flex;gap:2px;list-style:none;margin:0;padding:0">
@@ -303,9 +313,6 @@
         <li title="December 2026: 0 incidents so far" aria-label="December 2026: 0 incidents so far" style="flex:1;min-width:0;text-align:center"><div style="height:165px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--rule)"><span style="font:12px var(--mono);color:var(--ink-light)">0</span><div style="height:0px;margin:2px auto 0;width:70%;max-width:42px;background:var(--accent);opacity:.45;border-radius:4px 4px 0 0"></div></div><div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">Dec<br>&nbsp;</div></li>
       </ol>
     </figure>
-
-
-
     <div class="dl-datatable"
       data-src="cyber-incidents-2026-12-03.csv"
       data-cols="country, date, organisation, sector, incident_type, summary, effect_type, response_type"
@@ -445,6 +452,7 @@
   </footer>
 
 </div>
+<script src="../../assets/js/report-head.js?v=0441905f"></script>
 <script src="../../assets/js/datatable.js?v=3bb4a6e8"></script>
 <script>
 /* The table is drawn after load and is tens of thousands of pixels tall, so a jump to an anchor

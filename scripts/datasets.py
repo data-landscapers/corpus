@@ -87,6 +87,32 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 
+TABS = (("data-centres", "Data centres"), ("institution-hosting", "Institution hosting"))
+
+
+def title_head(current: str, title: str, url: str, buttons: str = "") -> str:
+    """The Maturity pages' head *(Bill, 2026-12-03)*: title and ⓘ, the sibling pages beside it in
+    the nav's type, feedback and any buttons on the right. Cyber incidents is not in `TABS`: it
+    is not yet linked from anywhere."""
+    about, panel = info(title)
+    tabs = ['<a href="../">All datasets</a>'] + [f'<a href="../{slug}/">{label}</a>'
+                                                 for slug, label in TABS if slug != current]
+    return f'''    <style>.mat-move-wrap > .byline {{ margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }}
+      .mat-move-wrap .mat-tabs {{ display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }}</style>
+    <div class="report-head mat-move-head" data-dt-above>
+    <div class="mat-head">
+      <div class="mat-titlebar">
+        <h1 class="mat-title">{title}{about}</h1>
+        <nav class="mat-tabs" aria-label="Datasets">{" ".join(tabs)}</nav>
+      </div>
+      <div class="mat-buttons">
+        {feedback(title, url)}{buttons}
+      </div>
+    </div>
+    </div>
+    {panel}'''
+
+
 def notice() -> str:
     """The *still being finalised* notice, or nothing once its block is emptied."""
     text = copy("datasets", "data-centres-status").strip()
@@ -205,27 +231,19 @@ DC_PAGE = """<!DOCTYPE html>
 {jsonld}
 {ga}
 </head>
-<body>
+<body class="mat-movement-page">
 <div class="site-wrap">
 
 {chrome}
 
   <main id="main">
-  <div class="container container--wide">
+  <div class="mat-move-wrap">
 
-    <header class="article-header">
-      {feedback}
-      <div class="article-header__crumb"><a href="{base}/datasets/">Datasets</a></div>
-      <h1 class="article-header__title">Data centres</h1>
-    </header>
+{head}
 
 {status}
 
     <div class="byline">{facilities} facilities &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; {operational} operational, {pipeline} under construction or planned</div>
-
-{intro}
-
-{table_note}
 
     <div class="dl-datatable"
       data-src="{csv_name}"
@@ -309,26 +327,17 @@ IH_PAGE = """<!DOCTYPE html>
 {jsonld}
 {ga}
 </head>
-<body>
+<body class="mat-movement-page">
 <div class="site-wrap">
 
 {chrome}
 
   <main id="main">
-  <div class="container container--wide">
+  <div class="mat-move-wrap">
 
-    <header class="article-header">
-      {feedback}
-      <div class="article-header__crumb"><a href="{base}/datasets/">Datasets</a></div>
-      <h1 class="article-header__title">Institution hosting</h1>
-    </header>
+{head}
 
-{views}
     <div class="byline">{institutions} institutions &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; scanned {scanned}</div>
-
-{intro}
-
-{table_note}
 
     <div class="dl-datatable"
       data-src="{csv_name}"
@@ -547,16 +556,16 @@ def build_institution_hosting(names: dict) -> dict:
     page.write_text(table_page(page.parent, IH_PAGE.format(
         feedback=feedback("Institution hosting", f"{SITE_BASE}/datasets/{IH}/"),
         base=SITE_BASE, main=MAIN_SITE, chrome=CHROME, foot=foot(depth=2),
-        styles=styles(2, "country.css", "datatable.css"), ga=ga(),
-        datatable=script("datatable.js", 2),
+        styles=styles(2, "country.css", "datatable.css", "maturity.css"), ga=ga(),
+        datatable=script("report-head.js", 2) + "\n" + script("datatable.js", 2),
         artefacts=editions.artefact_meta(IH, edition, editions.digest(body)), jsonld=jsonld,
-        intro=indent(copy("datasets", "institution-hosting-intro")),
-        table_note=indent(copy("datasets", "institution-hosting-table-note")),
         csv_name=csv_path.name, metadata=f"{IH}-metadata.csv",
         cols=", ".join(IH_COLS), filters=", ".join(IH_FILTERS), numeric=", ".join(IH_NUMERIC),
         detail=", ".join(IH_DETAIL),
         labels=attr({"iso3": {c: names.get(c, c) for c in used}}), tips=tips(meta),
-        views=indent(ih_views("")),
+        head=title_head(IH, "Institution hosting", f"{SITE_BASE}/datasets/{IH}/",
+                        "".join(f'\n        <a class="mat-btn" href="{slug if slug.startswith("https://") else slug + "/"}">{label}</a>'
+                                for slug, label in IH_VIEWS if slug)),
         institutions=f"{len(rows):,}", countries=len(used), scanned=scanned,
         built=date.today().isoformat(), edition=edition)), encoding="utf-8")
     build_ih_methodology()
@@ -595,11 +604,10 @@ def main() -> int:
     page.write_text(table_page(page.parent, DC_PAGE.format(
         feedback=feedback("Data centres", f"{SITE_BASE}/datasets/data-centres/"),
         base=SITE_BASE, main=MAIN_SITE, chrome=CHROME, foot=foot(depth=2),
-        styles=styles(2, "country.css", "datatable.css"), ga=ga(),
-        datatable=script("datatable.js", 2), artefacts=artefacts,
+        styles=styles(2, "country.css", "datatable.css", "maturity.css"), ga=ga(),
+        datatable=script("report-head.js", 2) + "\n" + script("datatable.js", 2), artefacts=artefacts,
         jsonld=dc_dataset(rows, csv_path.name, edition, len(used)),
-        intro=indent(copy("datasets", "data-centres-intro")),
-        table_note=indent(copy("datasets", "data-centres-table-note")),
+        head=title_head(NAME, "Data centres", f"{SITE_BASE}/datasets/{NAME}/"),
         csv_name=csv_path.name, metadata=METADATA_CSV,
         cols=", ".join(COLS), filters=", ".join(FILTERS), numeric=", ".join(NUMERIC),
         detail=", ".join(DETAIL), badges=attr(BADGES),

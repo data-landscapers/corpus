@@ -51,7 +51,7 @@ def month_chart(rows: list[dict], today: date) -> str:
             f'<div style="height:{round(145 * n / top)}px;margin:2px auto 0;width:70%;max-width:42px;'
             f'background:var(--accent);opacity:{".45" if now else "1"};border-radius:4px 4px 0 0"></div></div>'
             f'<div style="font:11px var(--mono);color:var(--ink-faint);line-height:1.5;margin-top:4px">{name}<br>{year}</div></li>')
-    head = ['    <style>.article-header + .byline ~ .dl-datatable { margin-top: .5rem; } .article-header { margin-bottom: .5rem; padding-bottom: .5rem; } .article-header + .byline { margin: 0; padding: 0; }</style>',
+    head = ['    <style>.mat-movement-page .mat-move-wrap > .dl-datatable { margin-top: .5rem; }</style>',
             '    <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">',
             '      <figcaption style="font-weight:700;margin-bottom:0">Incidents per month</figcaption>',
             '      <ol style="display:flex;gap:2px;list-style:none;margin:0;padding:0">']
@@ -67,10 +67,9 @@ def template() -> str:
                      'what happened and what officials did. Searchable and downloadable.">\n'
                      '<meta name="robots" content="noindex">\n') + t[end:]
     for old, new in (
+        ('    <div class="dl-datatable"', '{chart}\n    <div class="dl-datatable"'),
         ("<title>Data centres in Africa", "<title>Cyber incidents in Africa"),
         ("/datasets/data-centres/", "/datasets/cyber-incidents/"),
-        ('      <div class="article-header__crumb"><a href="{base}/datasets/">Datasets</a></div>\n', ""),
-        (">Data centres</h1>", ">Cyber incidents {about}</h1>\n{panel}"),
         ('{facilities} facilities &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; {operational} operational, {pipeline} under construction or planned',
          '{records} incidents &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; 2026'),
         ("Africa &mdash; data centres", "Africa &mdash; cyber incidents"),
@@ -119,10 +118,9 @@ def main() -> None:
         modified=edition or None, version=edition or None, extra_keywords=("Cyber security", "Data breaches"))
     page.write_text(d.table_page(page.parent, template().format(
         feedback=d.feedback("Cyber incidents", url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
-        foot=d.foot(depth=2), styles=d.styles(2, "country.css", "datatable.css"), ga=d.ga(),
-        datatable=d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(NAME, edition, d.editions.digest(body)),
-        jsonld=jsonld, intro=month_chart(rows, date.today()), table_note="", status="",
-        **dict(zip(("about", "panel"), d.info("Cyber incidents"))),
+        foot=d.foot(depth=2), styles=d.styles(2, "country.css", "datatable.css", "maturity.css"), ga=d.ga(),
+        datatable=d.script("report-head.js", 2) + "\n" + d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(NAME, edition, d.editions.digest(body)),
+        jsonld=jsonld, status="", head=d.title_head(NAME, "Cyber incidents", url), chart=month_chart(rows, date.today()),
         csv_name=csv_path.name, metadata=f"{NAME}-metadata.csv", cols=", ".join(COLS), filters=", ".join(FILTERS),
         numeric="", detail=", ".join(DETAIL), badges=d.attr({}),
         labels=d.attr({"country": {c: countries.get(c, c) for c in used}}), tips=d.tips(d.dl.metadata(NAME)),

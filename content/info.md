@@ -126,3 +126,17 @@ One row per cyber incident in an African country in 2026 that did harm to the pu
 The list shows what was disclosed and what we found. A country with more rows may disclose more, not suffer more. "None found" does not prove that officials did nothing.
 
 Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.
+
+
+## Data centres
+
+One row per facility, whether operational, under construction or planned. For each one the table records the operator, the ownership chain up to the ultimate parent, and who controls the facility: African, US, other foreign, or joint. **Control is our reading of the ownership chain, not a legal finding.** The table is maintained automatically. When new evidence arrives, the affected rows are corrected or added, and each change is [listed below](#changes) with its sources.
+
+Click a row to see the full record. Sort on any column, shift-click another to sort within it, filter with the dropdowns, and search across every field.
+
+
+## Institution hosting
+
+This dataset shows who hosts the public internet services of Africa's strategic institutions, and how much of that hosting is with US cloud companies. It covers the presidency, ministries, regulators, security services, the largest banks and the payment systems in 54 countries, one row per institution. Each row splits the institution's working addresses between US cloud (Amazon, Microsoft, Google, Oracle), US online services such as Microsoft 365, shields such as Cloudflare that hide the real host, government or the institution's own systems, African data centres, telecoms networks and other foreign hosts. **The shares add up to 100 and are as of the scan date.** The scan sees websites, mail and name servers only, not where databases, payroll or core banking systems run.
+
+Click a row to see the full record. Sort on any column, shift-click another to sort within it, filter with the dropdowns, and search across every field. Shares are percentages.

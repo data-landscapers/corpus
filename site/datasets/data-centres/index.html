@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
 <link rel="stylesheet" href="../../assets/css/country.css?v=8ad99761">
 <link rel="stylesheet" href="../../assets/css/datatable.css?v=284d32e1">
+<link rel="stylesheet" href="../../assets/css/maturity.css?v=6387aab7">
 <link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
 {
@@ -350,8 +351,7 @@
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://corpus.data-landscapers.io/datasets/data-centres/data-centres-2026-12-03.csv",
-      "contentSize": "2.2 MB"
+      "contentUrl": "https://corpus.data-landscapers.io/datasets/data-centres/data-centres-2026-12-03.csv"
     }
   ],
   "size": {
@@ -372,7 +372,7 @@
   gtag('config', 'G-BF3X4N6YML');
 </script>
 </head>
-<body>
+<body class="mat-movement-page">
 <div class="site-wrap">
 
   <header class="site-header">
@@ -459,21 +459,30 @@
   </nav>
 
   <main id="main">
-  <div class="container container--wide">
+  <div class="mat-move-wrap">
 
-    <header class="article-header">
-      <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Data%20centres&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/data-centres/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
-      <div class="article-header__crumb"><a href="https://corpus.data-landscapers.io/datasets/">Datasets</a></div>
-      <h1 class="article-header__title">Data centres</h1>
-    </header>
+    <style>.mat-move-wrap > .byline { margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }
+      .mat-move-wrap .mat-tabs { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }</style>
+    <div class="report-head mat-move-head" data-dt-above>
+    <div class="mat-head">
+      <div class="mat-titlebar">
+        <h1 class="mat-title">Data centres<button type="button" class="info-btn" popovertarget="info-data-centres" aria-label="About this page">i</button></h1>
+        <nav class="mat-tabs" aria-label="Datasets"><a href="../">All datasets</a> <a href="../institution-hosting/">Institution hosting</a></nav>
+      </div>
+      <div class="mat-buttons">
+        <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Data%20centres&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/data-centres/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+      </div>
+    </div>
+    </div>
+    <div class="info-pop" id="info-data-centres" popover>
+<button type="button" class="info-pop__close" popovertarget="info-data-centres" popovertargetaction="hide" aria-label="Close">&times;</button>
+<p>One row per facility, whether operational, under construction or planned. For each one the table records the operator, the ownership chain up to the ultimate parent, and who controls the facility: African, US, other foreign, or joint. <strong>Control is our reading of the ownership chain, not a legal finding.</strong> The table is maintained automatically. When new evidence arrives, the affected rows are corrected or added, and each change is <a target="_blank" rel="noopener" href="#changes">listed below</a> with its sources.</p>
+<p>Click a row to see the full record. Sort on any column, shift-click another to sort within it, filter with the dropdowns, and search across every field.</p>
+</div>
 
 
 
     <div class="byline">662 facilities &nbsp;·&nbsp; 54 countries &nbsp;·&nbsp; 473 operational, 116 under construction or planned</div>
-
-    <p>One row per facility, whether operational, under construction or planned. For each one the table records the operator, the ownership chain up to the ultimate parent, and who controls the facility: African, US, other foreign, or joint. <strong>Control is our reading of the ownership chain, not a legal finding.</strong> The table is maintained automatically. When new evidence arrives, the affected rows are corrected or added, and each change is <a href="#changes">listed below</a> with its sources.</p>
-
-    <p>Click a row to see the full record. Sort on any column, shift-click another to sort within it, filter with the dropdowns, and search across every field.</p>
 
     <div class="dl-datatable"
       data-src="data-centres-2026-12-03.csv"
@@ -641,6 +650,7 @@
   </footer>
 
 </div>
+<script src="../../assets/js/report-head.js?v=0441905f"></script>
 <script src="../../assets/js/datatable.js?v=3bb4a6e8"></script>
 <script>
 /* The table is drawn after load and is tens of thousands of pixels tall, so a jump to an anchor
