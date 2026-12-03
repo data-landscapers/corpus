@@ -1,12 +1,12 @@
 ---
 title: Djibouti: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: DJI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 25
-sources_cited: 245
+sources_cited: 246
 sections_written: 39
 not_established: 0
 acquire_lines: 21
@@ -359,7 +359,7 @@ The World Bank-supported SKILLS Project had [trained around 1,500 people by Apri
 
 [E-SKILLS, worth EUR 7m over four years and implemented by Expertise France with Djibouti's digital ministry, was launched on 24 November 2025](https://rtd.dj/lunion-europeenne-co-organise-le-projet-e-skills/). [It targets over 3,000 young people and women by 2029 through Campus 42 Djibouti and regional Maisons du Numérique](https://rtd.dj/lunion-europeenne-co-organise-le-projet-e-skills/). A [feasibility study for its Digital Houses across the five inland regions was launched](https://www.wearetech.africa/en/fils-uk/news/public-management/djibouti-seeks-to-narrow-digital-divide-with-digital-houses-initiative) (May 2026).
 
-[240 young Djiboutians completed MENFOP's D-CLIC training in cybersecurity, mobile development and web development](http://www.education.gov.dj/index.php/categories-1-layout/item/417-ceremonie-de-cloture-des-formations-aux-metiers-du-numerique-21-octobre-2025) at a closing ceremony on 21 October 2025. [In October 2026 the Francophonie organisation and the ministry signed an agreement to train 200 more in development, networks and cybersecurity](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-et-loif-ciblent-les-metiers-de-la-cybersecurite-pour-inserer-la-jeunesse). A [civil-service digital-skills programme runs with the Digital Cooperation Organization, Oracle University and the administration institute INAP](https://www.wearetech.africa/en/fils-uk/news/public-management/djibouti-launches-digital-skills-program-for-government-officials) (February 2025). [In May 2026 IGAD, whose implementation unit sits in Djibouti, opened a call for digital-trade training and mentorship for women- and youth-led MSMEs](https://igad.int/wp-content/uploads/2026/05/HDMI-In-Country-Call-for-Applications.pdf). [It is to run from June to December 2026](https://igad.int/wp-content/uploads/2026/05/HDMI-In-Country-Call-for-Applications.pdf).
+[240 young Djiboutians completed MENFOP's D-CLIC training in cybersecurity, mobile development and web development](http://www.education.gov.dj/index.php/categories-1-layout/item/417-ceremonie-de-cloture-des-formations-aux-metiers-du-numerique-21-octobre-2025) at a closing ceremony on 21 October 2025. [In October 2026 the Francophonie organisation and the ministry signed an agreement to train 200 more in development, networks and cybersecurity](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-et-loif-ciblent-les-metiers-de-la-cybersecurite-pour-inserer-la-jeunesse). In December 2026 the ministry's vocational training director said [more than 250 learners were in computing, networks and cybersecurity tracks](https://www.lanation.dj/interview-le-numerique-doit-devenir-une-chance-pour-chaque-jeune-djiboutien/). [The Gabode technical lycée, a Cisco academy, prepares them for CCNA certification free of charge](https://www.lanation.dj/interview-le-numerique-doit-devenir-une-chance-pour-chaque-jeune-djiboutien/). A [civil-service digital-skills programme runs with the Digital Cooperation Organization, Oracle University and the administration institute INAP](https://www.wearetech.africa/en/fils-uk/news/public-management/djibouti-launches-digital-skills-program-for-government-officials) (February 2025). [In May 2026 IGAD, whose implementation unit sits in Djibouti, opened a call for digital-trade training and mentorship for women- and youth-led MSMEs](https://igad.int/wp-content/uploads/2026/05/HDMI-In-Country-Call-for-Applications.pdf). [It is to run from June to December 2026](https://igad.int/wp-content/uploads/2026/05/HDMI-In-Country-Call-for-Applications.pdf).
 
 [The EFTP digital-transformation strategy was developed from 28 May 2025 with OIF/IFEF support](https://ifef.francophonie.org/djibouti-valide-sa-strategie-nationale-de-transformation-numerique-de-leftp/). [It proposes an action programme built around digital tools in learning, graduate tracking and job placement](https://ifef.francophonie.org/djibouti-valide-sa-strategie-nationale-de-transformation-numerique-de-leftp/).
 
