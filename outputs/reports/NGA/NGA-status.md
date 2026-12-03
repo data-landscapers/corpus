@@ -1,12 +1,12 @@
 ---
 title: Nigeria: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: NGA
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-09
 intersections_read: 16
-sources_cited: 392
+sources_cited: 393
 sections_written: 39
 not_established: 0
 acquire_lines: 41
@@ -381,7 +381,7 @@ Behind that sits about US$4.3 billion of external and private commitment to Nige
 
 [Public Citizen v. United States Department of State was filed in the District of Columbia on 2 April 2026, and Nigeria is one of its sixteen countries](https://www.citizen.org/wp-content/uploads/2026.04.02-Complaint.pdf). [The Nigeria Request, submitted on 22 December 2025, seeks the health memorandum, its appendices, the data sharing agreement, the specimen agreement and the financing agreements](https://www.citizen.org/wp-content/uploads/2026.04.02-Complaint.pdf). [It also seeks budget tables and implementation plans](https://www.citizen.org/wp-content/uploads/2026.04.02-Complaint.pdf). The appendix that would show which Nigerian health systems the United States may reach [is not public](https://www.citizen.org/wp-content/uploads/2026.04.02-Complaint.pdf).
 
-[On 10 July 2026 the Federal Competition and Consumer Protection Commission opened a probe into Meta, Alphabet, X and generative-AI platforms on a federal directive](https://techmoonshot.com/2026/07/10/why-nigeria-is-investigating-meta-google-x-and-ai-firms/). Nigeria's lever on the platforms has been competition law, not data law. [The competition tribunal upheld the commission's US$220m penalty against Meta in April 2025](https://fccpc.gov.ng/violations-tribunal-upholds-fccpcs-220-million-fine-against-meta-whatsapp/). [The penalty was still contested in July 2026](https://www.zawya.com/en/economy/africa/nigeria-tests-data-sovereignty-tfwnm5he). [The Data Protection Commission's own two-year privacy programme is financed out of Meta settlement money](https://itweb.africa/article/meta-backs-ndpc-in-landmark-privacy-initiative/lwrKxq3Y2W27mg1o). [No global hyperscaler runs a full cloud region in Nigeria](https://businessday.ng/technology/article/why-global-hyperscalers-are-avoiding-nigeria/). [Amazon serves the country from Cape Town and from edge infrastructure](https://aws.amazon.com/local/africa/). [The Data Protection Commission does not treat the United States as an adequate destination for personal data](https://techtrends.africa/edge-computing-in-africa/). [American money in the network build is a feasibility grant for the fibre backbone](https://www.ustda.gov/ustda-nigeria-partner-to-advance-internet-access/).
+[On 10 July 2026 the Federal Competition and Consumer Protection Commission opened a probe into Meta, Alphabet, X and generative-AI platforms on a federal directive](https://techmoonshot.com/2026/07/10/why-nigeria-is-investigating-meta-google-x-and-ai-firms/). Nigeria's lever on the platforms has been competition law, not data law. [The competition tribunal upheld the commission's US$220m penalty against Meta in April 2025](https://fccpc.gov.ng/violations-tribunal-upholds-fccpcs-220-million-fine-against-meta-whatsapp/). [The penalty was still contested in July 2026](https://www.zawya.com/en/economy/africa/nigeria-tests-data-sovereignty-tfwnm5he). [The Data Protection Commission's own two-year privacy programme is financed out of Meta settlement money](https://itweb.africa/article/meta-backs-ndpc-in-landmark-privacy-initiative/lwrKxq3Y2W27mg1o). [No global hyperscaler runs a full cloud region in Nigeria](https://businessday.ng/technology/article/why-global-hyperscalers-are-avoiding-nigeria/). [Amazon serves the country from Cape Town and from edge infrastructure](https://aws.amazon.com/local/africa/). [The Data Protection Commission does not treat the United States as an adequate destination for personal data](https://techtrends.africa/edge-computing-in-africa/). [American money in the network build is a feasibility grant for the fibre backbone](https://www.ustda.gov/ustda-nigeria-partner-to-advance-internet-access/). [A Business Day investigation published in December 2026 counted at least 17 engagements between Meta, Google, Microsoft and Nigerian government bodies since 2024](https://pulitzercenter.org/stories/big-techs-invisible-hand-nigeria). [Nigeria has no lobbying register](https://pulitzercenter.org/stories/big-techs-invisible-hand-nigeria).
 
 ### China activities
 <!-- geopol.china -->
