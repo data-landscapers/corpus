@@ -1,12 +1,12 @@
 ---
 title: Morocco: status report
-compiled: 2026-12-02
+compiled: 2026-12-03
 place: MAR
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 13
-sources_cited: 283
+sources_cited: 284
 sections_written: 39
 not_established: 1
 acquire_lines: 61
@@ -317,7 +317,7 @@ The Ministry of Digital Transition and Administration Reform signed [a memorandu
 
 Morocco's cybersecurity agency, the DGSSI, [hosted the African Network of Cybersecurity Authorities' executive leadership programme in Rabat from 1 to 5 June 2026](https://assabah.ma/928742.html). [A bilateral agreement with Gabon signed at GITEX Africa in April 2026](https://techafricanews.com/2026/04/13/new-morocco-and-gabon-agreement-focuses-on-digital-skills-and-capacity-building/) commits the two digital ministries to work together on digital skills, capacity-building and artificial intelligence.
 
-The domestic pipeline runs through tertiary institutions teaching ICT, [Mohammed VI Polytechnic University among them](https://um6p.ma/en/um6p/accreditations-and-rankings) (2023). It also runs through a [network of technology and innovation hubs](https://www.afrilabs.com/hub_country/morocco/) (2019). [In March 2024 the research and education network MARWAN connected more than 250 higher-education and research institutions in 45 cities](https://africaconnect3.net/marwan-boosting-connectivity-in-morocco/). [Digital Morocco 2030 carries targets for digital jobs and new start-ups by 2030](https://www.wearetech.africa/fr/fils/actualites/tech/intelligence-artificielle-le-maroc-renforce-son-ecosysteme-avec-lappui-de-capgemini) (2026). The World Bank has given its reading of why Moroccan firms are slow to digitise. In that reading, [financing instruments will not do it without subsidised technical assistance, practical training and structured links between smaller firms and technology vendors](https://lematin.ma/economie/numerique-pourquoi-les-entreprises-marocaines-peinent-encore-a-accelerer/358014) (2026). The security directorate and the World Bank [opened an executive cybersecurity programme in Rabat for leaders of African cybersecurity authorities](https://www.maroc.ma/en/news/cyber-academy-cybersecurity-training-program-african-leaders-kicks-rabat-0) (2026).
+The domestic pipeline runs through tertiary institutions teaching ICT, [Mohammed VI Polytechnic University among them](https://um6p.ma/en/um6p/accreditations-and-rankings) (2023). It also runs through a [network of technology and innovation hubs](https://www.afrilabs.com/hub_country/morocco/) (2019). [In March 2024 the research and education network MARWAN connected more than 250 higher-education and research institutions in 45 cities](https://africaconnect3.net/marwan-boosting-connectivity-in-morocco/). [The presentation note to the draft 2027 finance bill put enrolment in public-university digital streams at 22,779 in 2025-26, up from 10,712 in 2022-23](https://en.le360.ma/economy/moroccos-2027-budget-sets-out-digital-sovereignty-plans-from-cloud-infrastructure-to-homegrown-ai_ZV4W54HS7FHUNETIKJMOZ6ROTE/) (October 2026). [The same note counts about 2,700 young people trained in the JobInTech coding programme's first nationwide phase, after 1,000 in its pilot, with 14,000 targeted by the end of 2027](https://en.le360.ma/economy/moroccos-2027-budget-sets-out-digital-sovereignty-plans-from-cloud-infrastructure-to-homegrown-ai_ZV4W54HS7FHUNETIKJMOZ6ROTE/). [Digital Morocco 2030 carries targets for digital jobs and new start-ups by 2030](https://www.wearetech.africa/fr/fils/actualites/tech/intelligence-artificielle-le-maroc-renforce-son-ecosysteme-avec-lappui-de-capgemini) (2026). The World Bank has given its reading of why Moroccan firms are slow to digitise. In that reading, [financing instruments will not do it without subsidised technical assistance, practical training and structured links between smaller firms and technology vendors](https://lematin.ma/economie/numerique-pourquoi-les-entreprises-marocaines-peinent-encore-a-accelerer/358014) (2026). The security directorate and the World Bank [opened an executive cybersecurity programme in Rabat for leaders of African cybersecurity authorities](https://www.maroc.ma/en/news/cyber-academy-cybersecurity-training-program-african-leaders-kicks-rabat-0) (2026).
 
 ### Research institutions
 <!-- capacity.research -->
