@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: ZMB
-ledger_rows: 27
-not_held: 29
-record: 83ad3b4b0ef0
+ledger_rows: 29
+not_held: 28
+record: b0e2e5365d7b
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,20 @@ record: 83ad3b4b0ef0
 **[Zambia : Mutati Reaffirms Significance Of Technology](https://www.lusakatimes.com/2026/11/11/mutati-reaffirms-significance-of-technology/)** — Lusaka Times, 11 November 2026
 
 Zambia's government has asked Hobbiton Investments Limited to form a Ministerial Technology Advisory Panel, minister Felix Mutati said (reported 11 November 2026). The panel joins public and private stakeholders. It is to speed the digitisation of public services under the Grow Zambia Agenda.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dig Once fibre-duct policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Wants Fiber-Optic Cables Laid During Roadwork to Cut Costs](https://www.ecofinagency.com/news-digital/0212-61383-zambia-wants-fiber-optic-cables-laid-during-roadwork-to-cut-costs)** — Ecofin Agency, 2 December 2026
+
+Mutati proposes fibre ducts in new and upgraded roads at RoadSIP III launch, 30 Nov 2026.
 
 </div>
 
@@ -487,6 +501,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[The AI Confucius Institute: A New Chapter in Chinese Language and Digital-Intelligence Education in Zambia](https://zm.china-embassy.gov.cn/eng/dshdyjh/202611/t20261116_12060498.htm)** — Embassy of the People’s Republic of China in Zambia, 16 November 2026
 
 Mulungushi University and Communication University of Zhejiang launched an AI Confucius Institute, which China's ambassador described as the first in Africa focused on AI. He said it would extend from Chinese teaching into digital education, media and AI applications linked to the TAZARA corridor. The article, dated 16 November 2026, does not give the launch date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures programme for young people with disabilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
 
 </div>
 
