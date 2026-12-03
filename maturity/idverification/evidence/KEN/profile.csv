@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-KEN,use,use,coverage,inservice,2026-07-18,KEN-001;KEN-002;KEN-003;KEN-004;KEN-005;KEN-007;KEN-009,KEN-008=underway,
+KEN,use,use,coverage,inservice,2026-11-30,KEN-001;KEN-002;KEN-003;KEN-004;KEN-005;KEN-007;KEN-009;KEN-012,KEN-008=underway,
 KEN,use,sectors,coverage,several,2026-05,KEN-006;KEN-010,,
 KEN,use,usage,coverage,reported,2026-05,KEN-011,,

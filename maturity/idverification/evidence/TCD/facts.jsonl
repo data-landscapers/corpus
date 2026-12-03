@@ -5,3 +5,6 @@
 {"n": 40, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-b430494c23": "nothing: contradicted by TCD-002"}}
 {"n": 41, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; both claims are a no.", "claims": {"dpimap-0f40c8d1a3": "nothing: a database's no", "dpimap-5d9c5b6af9": "nothing: a database's no"}}
 {"n": 61, "slug": "2026-09-07-cmr-beac-lays-foundation-for-interoperable-payments-across-central-africa", "facts": [], "systems": [], "note": "Says bank eKYC is done separately; no check against the national ID stated."}
+{"n": 63, "slug": "2026-06-08-cmr-cameroun-tchad-les-douanes-se-concertent-pour-aplanir-les-difficultes", "facts": [], "systems": [], "note": "Customs data-sharing agreement; states nothing on this study's question."}
+{"n": 64, "slug": "2026-04-08-tcd-cooperation-bilaterale-le-tchad-et-le-niger-scellent-un-accord-histori", "facts": [], "systems": [], "note": "Customs data-sharing agreement; states nothing on this study's question."}
+{"n": 65, "slug": "2025-12-09-tcd-le-coc-tchad-et-la-dgddi-signent-un-protocole-d-accord", "facts": [], "systems": [], "note": "Customs data-sharing agreement; states nothing on this study's question."}

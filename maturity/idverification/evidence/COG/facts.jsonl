@@ -11,3 +11,5 @@
 {"n": 38, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-dd9cd5ac10": "nothing: a database's no"}}
 {"n": 40, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; both claims are a no.", "claims": {"dpimap-b1daba3fc0": "nothing: a database's no", "dpimap-46e39a67d9": "nothing: a database's no"}}
 {"n": 58, "slug": "2026-09-07-cmr-beac-lays-foundation-for-interoperable-payments-across-central-africa", "facts": [], "systems": [], "note": "Says bank eKYC is done separately; no check against the national ID stated."}
+{"n": 61, "slug": "2026-10-21-cog-semaine-du-client-guot-2026-cinq-jours-pour-renforcer-la-qualite-de-se", "facts": [], "systems": [], "note": "Document states nothing on checks against the national ID."}
+{"n": 62, "slug": "2025-07-04-cog-visite-du-guichet-unique-des-operations-transfrontalieres-guot", "facts": [], "systems": [], "note": "Customs single window communique; no check against the national ID."}
