@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 9
-sources_cited: 279
+sources_cited: 280
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -202,7 +202,9 @@ In 2021 [no identity-specific judicial oversight existed, and grievances ran thr
 
 [In October 2026 the central bank governor said a pilot linking eKash to Tanzania's instant payment system was under way](https://gfmag.com/transaction-banking/rwandas-ekash-instant-payment-system-growth/). [Payments within the EAC go through the regional EAC payment system, and those beyond it through PAPSS](https://gfmag.com/transaction-banking/rwandas-ekash-instant-payment-system-growth/). [In October 2026 the Bank of Ghana said it is testing payment interoperability with Rwanda, including stablecoins and mobile wallets](https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html). [On 15 November 2026 the central banks of Rwanda and Cambodia launched a proof of concept linking Cambodia's Bakong system to eKash, for transfers from Cambodia into Rwandan accounts and wallets](https://www.bnr.rw/documents/Joint_PR_Cross_border_payment_between_Cambodia_and_Rwanda.pdf).
 
-[The central bank runs the real-time gross settlement system and settles eKash positions through it once daily (2023)](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy-Rwanda.pdf). [eKash was the only instant payment system in Africa publishing its scheme rules in 2023](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy-Rwanda.pdf). [Law N 61/2021 requires operators to appoint an accredited external auditor](https://rwandalii.org/akn/rw/act/law/2021/61/eng@2021-11-01). No audit findings specific to eKash have been published. [A central bank directive of 8 December 2025 sets binding rules for digital credit, remote account opening and digital savings](https://www.bnr.rw/documents/Directive_on_Digital_Financial_Services.pdf).
+[In December 2026 the central bank said its digital-currency proof of concept was complete, with a pilot for citizens and businesses set for 2027](https://www.newtimes.co.rw/article/40929/news/technology/bnr-cautious-as-it-continues-with-digital-currency-trials).
+
+[The central bank runs the real-time gross settlement system and settles eKash positions through it once daily (2023)](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy-Rwanda.pdf). [Law N 61/2021 requires operators to appoint an accredited external auditor](https://rwandalii.org/akn/rw/act/law/2021/61/eng@2021-11-01). No audit findings specific to eKash have been published. [A central bank directive of 8 December 2025 sets binding rules for digital credit, remote account opening and digital savings](https://www.bnr.rw/documents/Directive_on_Digital_Financial_Services.pdf).
 
 [In September 2026 the central bank opened a campaign against cash, on data showing 85.3% of Rwandans with a digital account and 92% mainly paying in cash](https://www.ktpress.rw/2026/09/central-bank-takes-aim-at-cash-as-92-still-rely-on-it/). [A digital agricultural lending platform is in a six-month pilot with four lenders, the governor said in October 2026](https://www.ktpress.rw/2026/10/rwanda-is-testing-digital-platform-to-get-small-farmers-loans-in-48-hours/). [Vision Umurenge cash transfers began moving to mobile money in three districts in August 2025](https://www.loda.gov.rw/updates/news-detail/loda-launches-awareness-campaign-to-help-vup-recipients-access-support-through-digital-payments).
 
