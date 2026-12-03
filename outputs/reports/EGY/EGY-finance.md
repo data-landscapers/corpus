@@ -1,6 +1,6 @@
 ---
 title: Egypt: finance
-compiled: 2026-11-30
+compiled: 2026-12-03
 place: EGY
 ---
 
@@ -32,7 +32,7 @@ place: EGY
 <tfoot><tr><th scope="row">All topics</th><td class="num">145</td><td class="num">37</td><td class="num">451</td><td class="num">571</td><td class="num">333</td><td class="num">997</td><td class="num total">2,534</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/all-finance.html">Full table &mdash; 222 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/all-finance.html">Full table &mdash; 223 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/EGY/EGY-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -84,6 +84,6 @@ place: EGY
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/finance.html">Full table &mdash; 90 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/finance.html">Full table &mdash; 91 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/EGY/EGY-nonstate.csv" download>&darr; Download CSV</a>
 </div>

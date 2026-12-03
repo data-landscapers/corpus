@@ -163,7 +163,7 @@ afap,afap,AFAP Concluído,STP,other,auto
 afapdp,afapdp,AFAPDP,,other,auto
 afc-capital-partners,afc-capital-partners,ACP,NGA,other,auto
 afcfta,afcfta,AfCFTA Secretariat,XAF,other,hand
-afcfta-adjustment-fund,afcfta-adjustment-fund,AfCFTA Adjustment Fund,GHA,other,auto
+afcfta-adjustment-fund,afcfta-adjustment-fund,AfCFTA Adjustment Fund,XWA,other,auto
 afcfta-secretariat,afcfta-secretariat,AfCFTA Secretariat,TGO,other,auto
 afd,agence-francaise-de-developpement,Agence française de développement,FRA,other,auto
 afdb,african-development-bank,African Development Bank,ZAF,other,auto
@@ -7944,7 +7944,7 @@ telecel,telecel,Telecel,,other,auto
 telecel-centrafrique,telecel-centrafrique,Telecel Centrafrique,CAF,other,auto
 telecel-faso,telecel-faso,Telecel Faso,BFA,other,auto
 telecel-ghana,telecel-ghana,Telecel Ghana,GHA,other,auto
-telecel-global-services,telecel-global-services,Telecel Global Services,LBR,other,auto
+telecel-global-services,telecel-global-services,Telecel Global Services,XWA,other,auto
 telecel-group,telecel,Telecel,GHA,other,auto
 telecel-guine-bissau,telecel-guine-bissau,TELECEL Guiné-Bissau,GNB,other,auto
 telecom-egypt,telecom-egypt,Telecom Egypt,EGY,other,auto

@@ -1,6 +1,6 @@
 ---
 title: Cameroon: finance
-compiled: 2026-11-29
+compiled: 2026-12-03
 place: CMR
 ---
 
@@ -12,7 +12,7 @@ place: CMR
 <tr><th scope="row">Connectivity</th><td class="num">643</td><td class="num zero"></td><td class="num zero"></td><td class="num">30</td><td class="num">279</td><td class="num">341</td><td class="num total">1,294</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">164</td><td class="num zero"></td><td class="num zero"></td><td class="num">126</td><td class="num">83</td><td class="num">16</td><td class="num total">389</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">38</td><td class="num">8</td><td class="num">&lt;1</td><td class="num">7</td><td class="num">29</td><td class="num">96</td><td class="num total">178</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">19</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num total">21</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">19</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">2</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">21</td></tr>
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">18</td><td class="num total">18</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">17</td><td class="num">&lt;1</td><td class="num total">17</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">11</td><td class="num">3</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">15</td></tr>
@@ -30,7 +30,7 @@ place: CMR
 <tfoot><tr><th scope="row">All topics</th><td class="num">896</td><td class="num">17</td><td class="num">4</td><td class="num">168</td><td class="num">410</td><td class="num">485</td><td class="num total">1,980</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/all-finance.html">Full table &mdash; 178 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/all-finance.html">Full table &mdash; 179 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CMR/CMR-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -64,7 +64,7 @@ place: CMR
 <tr><th scope="row">Connectivity</th><td class="num">643</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">225</td><td class="num">270</td><td class="num total">1,138</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">164</td><td class="num zero"></td><td class="num zero"></td><td class="num">108</td><td class="num">66</td><td class="num zero"></td><td class="num total">338</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">38</td><td class="num">8</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">12</td><td class="num zero"></td><td class="num total">59</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">19</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">0</td><td class="num zero"></td><td class="num zero"></td><td class="num total">20</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">19</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">0</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">20</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">17</td><td class="num">&lt;1</td><td class="num total">17</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">11</td><td class="num">3</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">14</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">14</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">14</td></tr>
@@ -81,6 +81,6 @@ place: CMR
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/finance.html">Full table &mdash; 124 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/finance.html">Full table &mdash; 125 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CMR/CMR-nonstate.csv" download>&darr; Download CSV</a>
 </div>
