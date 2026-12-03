@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: CMR
-ledger_rows: 23
+ledger_rows: 24
 not_held: 4
-record: 92e745e05006
+record: bf891008bbd3
 ---
 
 # News, Nov – Dec 2026
@@ -99,6 +99,20 @@ Cameroon's telecoms regulator ART adopted a 2026-2030 strategic performance plan
 **[Les fintechs devront communiquer chaque mois aux Douanes camerounaises les données financières liées au commerce extérieur](https://www.digitalbusiness.africa/les-fintechs-devront-communiquer-chaque-mois-aux-douanes-camerounaises-les-donnees-financieres-liees-au-commerce-exterieur/)** — Digital Business Africa, 30 November 2026
 
 Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would oblige fintechs to send customs data on foreign-trade payments. The data would be due by the 15th of each month. Fintechs would also have to demand customs documents for import and export settlements. The stated aims are to fight customs fraud, money laundering and terrorist financing. The bill has not been enacted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tourist-tax collection by online booking platforms (draft 2027 finance law, article 221 bis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appartements meublés : Les plateformes numériques bientôt collectrices de la taxe sur les nuitées réservées en ligne au Cameroun](https://leconomie.info/article/appartements-meubles-les-plateformes-numeriques-bientot-collectrices-de-la-taxe-sur-les-nuitees-reservees-en-ligne-au-cameroun)** — Le quotidien L'Economie, 3 December 2026
+
+PLF 2027 art. 221 bis: platforms collect FCFA 2,000 a night, register with tax office; default risks market suspension.
 
 </div>
 
