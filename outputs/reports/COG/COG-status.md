@@ -1,12 +1,12 @@
 ---
 title: Congo: status report
-compiled: 2026-12-01
+compiled: 2026-12-03
 place: COG
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 212
+sources_cited: 214
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -295,6 +295,8 @@ In 2021 [financial exclusion in Congo tracked income, wealth, education, financi
 In March 2025 [PATN's approved 2025 work plan put training for 1,200 young people in digital skills alongside connecting the universities and further ministries](https://www.adiac-congo.com/content/patn-le-budget-exercice-2025-arrete-plus-de-21-milliards-de-fcfa-163438). The [World Bank's Congo Digital Acceleration Project, running to 2027, funds digital skills development alongside broadband and digital financial services](https://projects.worldbank.org/en/projects-operations/project-detail/P175592). [Its European-financed part, launched on 17 June 2025 and running five years from November 2024, adds digital skills for employability aimed at young people and women](https://www.eib.org/en/press/all/2025-250-pour-un-avenir-numerique-et-inclusif-au-service-de-la-gouvernance-de-l-economie-et-de-la-jeunesse-l-union-europeenne-renforce-son-engagement-en-faveur-de-l-acceleration-de-la-transformation-numerique-au-congo). In 2025 the government's own effort was [a strategy for basic digital skills in the public sector](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Nothing has been published on what it has delivered](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update).
 
 In 2025 [Marien Ngouabi University's National School of Polytechnic Studies (ENSP) teaches computer science, electronics and telecommunications](https://www.umng.cg/?q=en%2Fnode%2F15). [Denis Sassou Nguesso University, the Congo University of Science and Technology and private institutes teach alongside it](https://www.umng.cg/?q=en%2Fnode%2F15). The Ibrahim Index [returns no measure for human resources in education](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-cg.pdf) (2023).
+
+From February to July 2025 [the Francophonie's D-CLIC project trained 303 young people, 38% of them women, in digital trades in Brazzaville, Pointe-Noire, Dolisie and Oyo](https://www.francophonie.org/congo-bilan-premiere-cohorte-300-jeunes-formes-aux-metiers-du-numerique-8393). [Some found work with the national oil company, Airtel and local firms, and others became self-employed](https://www.francophonie.org/congo-bilan-premiere-cohorte-300-jeunes-formes-aux-metiers-du-numerique-8393); no placement rate has been found. [A second cohort of 380, 45% of them women, began on 11 February 2026 and was due to finish in July 2026](https://www.francophonie.org/congo-bilan-premiere-cohorte-300-jeunes-formes-aux-metiers-du-numerique-8393). On 3 November 2026 [the employment ministry launched a five-year programme to train one million people aged 16 to 35 in all 15 departments, with digital among its priority trades](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/). [MTN Congo and the MBTP group signed agreements to train and support its beneficiaries](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/).
 
 ### Research institutions
 <!-- capacity.research -->
