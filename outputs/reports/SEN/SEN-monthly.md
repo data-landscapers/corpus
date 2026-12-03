@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: SEN
-ledger_rows: 43
+ledger_rows: 45
 not_held: 2
-record: 3ce0ad6cff7b
+record: 1f76445946ac
 ---
 
 # News, Nov – Dec 2026
@@ -381,6 +381,8 @@ Senegal's cybersecurity directorate, the DCSSI, put online a new institutional p
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -523,6 +525,22 @@ Senegal launched a physical and biometric audit of local-government staff on 10 
 **[État civil : 77 % des 629 centres déjà équipés du logiciel de gestion, selon le directeur général de l’ANEC - APS](https://aps.sn/etat-civil-77-des-629-centres-deja-equipes-du-logiciel-de-gestion-selon-le-directeur-general-de-lanec/)** — Agence de Presse Sénégalaise (APS), 16 November 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shared patient record (dossier patient partage)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation des services de santé : une amélioration de la traçabilité des soins notée au Sénégal - Le Soleil](https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/)** — Le Soleil, 1 December 2026
+
+National patient record at 30 Nov 2026: 834,810 patients, 2.83m billed services, 27,877 digital appointments.
 
 </div>
 
@@ -700,6 +718,8 @@ Senegal's digital economy ministry announced a demo day in Dakar on 24 November 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#training-and-skills">Training and skills</a>
 </nav>
 
 ### Literacy
@@ -713,6 +733,22 @@ Senegal's digital economy ministry announced a demo day in Dakar on 24 November 
 **[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
+
+</div>
+
+</div>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Futures skills programme for young people with disabilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12,000+ young people with disabilities in seven countries over 4.5 years; AI skills in curriculum; no amount stated.
 
 </div>
 
