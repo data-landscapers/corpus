@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: MOZ
-ledger_rows: 32
-not_held: 17
-record: f0f98226089f
+ledger_rows: 33
+not_held: 16
+record: 21c47bb240f4
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: f0f98226089f
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -155,6 +157,14 @@ The technical committee of Mozambique's Digital Certification System held its fi
 **[Mozambique: Cabinet approves PPP concession for the Integrated System for Tax Administration](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)** — Club of Mozambique, 1 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo aprova instrumentos legais para reforçar a interoperabilidade na administração pública](https://intic.gov.mz/governo-aprova-instrumentos-legais-para-reforcar-a-interoperabilidade-na-administracao-publica/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 2 December 2026
+
+Council of Ministers, 1 December 2026; national interoperability platform architecture; revokes Decree 67/2017.
 
 </div>
 
@@ -565,6 +575,28 @@ The 2026 Ayre Index, reported on 6 November 2026, ranks Mozambique 44th of 56 Co
 **[Chapo launches PROSPERA to strengthen households' productive capacity](https://aimnews.org/2026/11/11/chapo-launches-prospera-to-strengthen-households-productive-capacity/)** — Agência de Informação de Moçambique (AIM), 11 November 2026
 
 Summarised under [Rural digital data capture](#rural-digital-data-capture).
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+</nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Ambassadors national digital literacy programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Technical assistance services for the Digital Ambassadors Program (DAP) and implementation of large-scale training in digital skills at the CMCs](https://freetender.net/tender/technical-assistance-services-for-the-digital-ambassadors-program-dap-and-implementation-o-op00482393)** — Ministry of Communications and Digital Transformation (Mozambique Digital Acceleration Project), via FreeTender, 20 November 2026
+
+966 Digital Ambassadors planned across 152 districts; 58,880 trainees at CMCs in 2027-28; EOIs close 4 December 2026.
 
 </div>
 
