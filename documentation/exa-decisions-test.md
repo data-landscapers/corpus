@@ -23,3 +23,12 @@ status: tested once; not adopted
 **Found on the way.** A contradiction on Côte d'Ivoire's page (housekeeping 119).
 
 **Rerun.** The script was session scratch and is not kept.
+
+## Stage 5 evidence check, 2026-12-03
+
+Bill: stage 5 may be overscored. The ten published stage 5 cells of *Data protection legislation* were read from `evidence.csv` and the page.
+
+- Holds: AGO, GAB, KEN, MLI, MUS (modest: complaints closed, no sanctions), ZAF.
+- Thin: BEN (files, authorisations and complaints; one unnamed fine, July 2024), SEN (registration files and complaints examined; last named notice April 2024), MAR (a court count; no authority sanction).
+- KEN, MUS and MAR rest on 2024 counts, which leave the two-year window on 31 December 2026.
+- Proposed to Bill, not applied: stage 5 counts enforcement outcomes only (sanctions, formal notices, rulings, complaints decided), not registrations, authorisations or complaints received.
