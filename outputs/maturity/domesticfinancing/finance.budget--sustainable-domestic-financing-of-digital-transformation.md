@@ -348,6 +348,7 @@ Madagascar's digital budget lines fell 2.0 percent in 2026, while a telecoms fun
 Mauritania's digital ministry budget is reported up 104.6% for 2026, with no 2025 figure; its universal access fund was repealed in 2026.
 
 - Ecofin Agency states the Ministry of Digital Transformation's 2026 budget is $24.2m ([source, 2026](https://www.ecofinagency.com/news-digital/3006-56943-mauritania-launches-national-cloud-to-strengthen-digital-sovereignty)).
+- AMI reports that the draft 2027 finance law gives the Ministry of Digital Transformation and Administrative Modernisation a budget of 950,269,081 ouguiya, debated by the National Assembly finance committee ([source, 2026-12-01](https://ami.mr/category/أنشطة-برلمانية/article/208604-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التحول-الرقمي-لسنة-2027)).
 
 ### Morocco: 2 Nascent
 
