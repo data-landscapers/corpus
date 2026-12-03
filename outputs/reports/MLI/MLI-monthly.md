@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: MLI
-ledger_rows: 20
+ledger_rows: 23
 not_held: 1
-record: 6386223b38dc
+record: 18ef5266f5b8
 ---
 
 # News, Nov – Dec 2026
@@ -359,6 +359,48 @@ Summarised under [Registries](#registries).
 **[DIGITALISATION DE L’ETAT CIVIL : La commune IV en tête du peloton avec 60 à 200 actes de naissance par jour](https://gouvernement.ml/digitalisation-de-letat-civil-la-commune-iv-en-tete-du-peloton-avec-60-a-200-actes-de-naissance-par-jour/)** — Information Gouvernementale du Mali, 25 November 2026
 
 Bamako's Commune IV received UNDP-backed equipment for digitising civil registration on 24 November 2026. The territorial administration ministry expects daily output of birth certificates to rise from about 60 to about 200. The same equipment, with solar power, was also installed in Commune V.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local development monitoring and evaluation tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation des communes au Mali : des outils numériques, mais pour quels résultats ?](https://benbere.org/au-grin/digitalisation-communes-mali-outils-numeriques-mais-quels-resultats/)** — Benbere, 30 November 2026
+
+ReCoDe in 643 communes (April 2025) yet little used; power cuts, resistance and a missing finance-ministry order.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ReCoDe commune budget and revenue software</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digitalisation des communes au Mali : des outils numériques, mais pour quels résultats ?](https://benbere.org/au-grin/digitalisation-communes-mali-outils-numeriques-mais-quels-resultats/)** — Benbere, 30 November 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Salen market-fee collection app, Koulikoro</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digitalisation des communes au Mali : des outils numériques, mais pour quels résultats ?](https://benbere.org/au-grin/digitalisation-communes-mali-outils-numeriques-mais-quels-resultats/)** — Benbere, 30 November 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
 
 </div>
 
