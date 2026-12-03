@@ -147,6 +147,12 @@ def mean_line(rows: list[dict]) -> str:
             f"- {verdict}")
 
 
+def night_of(now: dt.datetime) -> str:
+    """The date a review is stamped with: the evening its night began, so one after midnight
+    belongs to the same night as one before it."""
+    return (now - dt.timedelta(hours=12)).date().isoformat()
+
+
 def owed_now(poll: bool, now: dt.datetime) -> bool:
     return poll or now.hour >= NIGHT_FROM or now.hour < NIGHT_TO
 
@@ -175,7 +181,14 @@ def main(argv=None, now: dt.datetime | None = None, path: str = ROTATION,
         if not owed_now(a.poll, now):
             print(f"not owed: {now:%H:%M} is outside {NIGHT_FROM:02d}:00-{NIGHT_TO:02d}:00 and the cycle is not from /poll")
             return 1
-        for r in overdue_order(rows)[:PER_NIGHT]:
+        # A unit stamped since the night began counts against tonight's quota, so calling
+        # `next` again after `done` does not hand out a second unit (2026-12-03: three ran).
+        night = night_of(now)
+        left = PER_NIGHT - sum(1 for r in rows if (r["last_reviewed"] or "") == night)
+        if left <= 0:
+            print(f"not owed: {PER_NIGHT} unit(s) already reviewed on the night of {night}")
+            return 1
+        for r in overdue_order(rows)[:left]:
             print(f"{r['unit']}\t{r['kind']}\t{r['name']}\tlast reviewed {r['last_reviewed'] or 'never'}")
         return 0
 
@@ -185,7 +198,7 @@ def main(argv=None, now: dt.datetime | None = None, path: str = ROTATION,
         if not hit:
             print(f"unit-review: {unit} is not in the rotation")
             return 2
-        hit[0]["last_reviewed"] = now.date().isoformat()
+        hit[0]["last_reviewed"] = night_of(now)
         hit[0]["status_revised"] = "" if a.status is None else str(a.status)
         hit[0]["status_trimmed"] = "" if a.trimmed is None else str(a.trimmed)
         hit[0]["progress_revised"] = ""
