@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-03
+period: 2026-11-01 to 2026-12-03
 place: XCA
-ledger_rows: 3
+ledger_rows: 4
 not_held: 0
-record: 043c10a2b67b
+record: ddc6ef21e8c5
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,20 @@ record: 043c10a2b67b
 **[CEMAC : La BEAC engage une étude pour une stratégie interne d'intelligence artificielle](https://www.droitmediasfinance.com/index.php/actualites/droit-tech-fintech/1431-cemac-la-beac-engage-une-etude-pour-une-strategie-interne-dintelligence-artificielle)** — Droit Médias Finance, 4 November 2026
 
 The central bank BEAC opened an international selection, funded from its own resources, for a firm to assist with AI project management. The firm would run a maturity diagnostic, draft an internal AI adoption strategy and identify priority processes and use cases. Bids are due on 23 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Brazzaville Declaration and regional roadmap 2027-2029 on AI in higher education</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Éducation : L’intégration responsable de l’intelligence artificielle au cœur d’une conférence à Brazzaville](https://www.aci.cg/congo-education-lintegration-responsable-de-lintelligence-artificielle-au-coeur-dune-conference-a-brazzaville/)** — Agence Congolaise d'Information (ACI), 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a>
+
+Six-country conference opened 2 Dec 2026; Brazzaville Declaration, 2027-2029 roadmap and IA-Sup network on the agenda.
 
 </div>
 
