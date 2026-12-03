@@ -3,18 +3,18 @@
   "cells": [
     {
       "sub_indicator": "core",
-      "stage": "4",
+      "stage": "3",
       "finance": "inuse",
       "revenue": "inuse",
       "payroll": "inuse",
-      "renewed": "live",
+      "renewed": "",
       "architecture": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-004;SEN-001;SEN-006",
-      "gaps": "No source found says the government has published an enterprise architecture or an inventory of its systems.",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the Treasury's 2024 report puts the accounts on ASTER (SEN-005) and the November 2023 architecture terms of reference list eSolde as the payroll in use (SEN-006); with SENTAX replacing ETAX in 2026, 4. The terms of reference commission an architecture; none is published.",
-      "as_at": "2026-11-11"
+      "stage_sources": "SEN-001;SEN-006;SEN-005",
+      "gaps": "No source found says the financial, tax or payroll system went live on a new or upgraded system since October 2023.",
+      "note": "Counted from the four questions by study-ladder-coresystems.py.",
+      "as_at": "2026-12-03"
     }
   ]
 }

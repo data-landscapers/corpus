@@ -1,19 +1,20 @@
 {
- "iso3": "GIN",
- "cells": [
-  {
-   "sub_indicator": "core",
-   "stage": "no evidence",
-   "finance": "",
-   "revenue": "",
-   "payroll": "",
-   "renewed": "",
-   "architecture": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found says whether the government's finance, tax or payroll systems are in use.",
-   "note": "Counted from the four questions by study-ladder-coresystems.py."
-  }
- ]
+  "iso3": "GIN",
+  "cells": [
+    {
+      "sub_indicator": "core",
+      "stage": "no evidence",
+      "finance": "",
+      "revenue": "",
+      "payroll": "",
+      "renewed": "",
+      "architecture": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "",
+      "gaps": "Nothing found says whether the government's finance, tax or payroll systems are in use.",
+      "note": "Counted from the four questions by study-ladder-coresystems.py.",
+      "as_at": "2026-12-03"
+    }
+  ]
 }

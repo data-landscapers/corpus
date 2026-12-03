@@ -1,55 +1,55 @@
 iso3,stage,finance,revenue,payroll,renewed,architecture,stage_sources
-AGO,2,inuse,,,,,AGO-001
+AGO,4,inuse,inuse,inuse,live,,AGO-004;AGO-003;AGO-005
 BDI,unplaced,,inuse,,,,
-BEN,no evidence,,,,,,
+BEN,unplaced,,inuse,,,,
 BFA,no evidence,,,,,,
 BWA,2,inuse,,,,,BWA-001
-CAF,unplaced,,inuse,,,,
-CIV,unplaced,,,,,,
-CMR,unplaced,,,,,,
+CAF,2,inuse,inuse,,,,CAF-002
+CIV,2,inuse,,,,,CIV-002
+CMR,unplaced,,,inuse,,,
 COD,no evidence,,,,,,
 COG,no evidence,,,,,,
 COM,no evidence,,,,,,
 CPV,2,inuse,,,,,CPV-001
 DJI,no evidence,,,,,,
-DZA,4,,,,live,,DZA-001
-EGY,2,inuse,,inuse,,,EGY-003
+DZA,2,inuse,inuse,,,,DZA-002
+EGY,3,inuse,inuse,inuse,,,EGY-004;EGY-002;EGY-003
 ERI,no evidence,,,,,,
 ETH,2,inuse,,,,,ETH-001
 GAB,4,inuse,inuse,inuse,live,,GAB-004;GAB-003;GAB-001
-GHA,3,inuse,inuse,inuse,,,GHA-002;GHA-003;GHA-008
+GHA,3,inuse,inuse,inuse,,,GHA-002;GHA-003;GHA-012
 GIN,no evidence,,,,,,
 GMB,2,inuse,none,,,published,GMB-002
-GNB,no evidence,,,,,,
+GNB,unplaced,,,inuse,live,,
 GNQ,2,inuse,,,,,GNQ-001
-KEN,2,inuse,inuse,,,,KEN-007
+KEN,3,inuse,inuse,inuse,,published,KEN-005;KEN-012;KEN-011
 LBR,2,inuse,inuse,,,,LBR-003
-LBY,unplaced,,inuse,,,,
-LSO,2,inuse,,inuse,,,LSO-001
+LBY,unplaced,,inuse,inuse,,,
+LSO,3,inuse,inuse,inuse,,,LSO-005;LSO-004;LSO-001
 MAR,no evidence,,,,,,
-MDG,no evidence,,,,,,
+MDG,unplaced,,inuse,,,,
 MLI,unplaced,,,inuse,,,
-MOZ,2,inuse,,,,,MOZ-002
+MOZ,3,inuse,inuse,inuse,,,MOZ-007;MOZ-008;MOZ-001
 MRT,no evidence,,,,,,
-MUS,5,,,inuse,,published,MUS-001;MUS-004
-MWI,2,inuse,,,,,MWI-001
+MUS,5,inuse,inuse,inuse,live,published,MUS-001;MUS-006;MUS-009
+MWI,2,inuse,,inuse,,,MWI-004
 NAM,unplaced,,inuse,,,,
 NER,no evidence,,,,,,
-NGA,5,inuse,,inuse,live,published,NGA-005;NGA-004;NGA-001
-RWA,5,inuse,,,live,published,RWA-002;RWA-004;RWA-003
-SDN,4,,,inuse,live,,SDN-002;SDN-001
-SEN,no evidence,,,,,,
+NGA,5,inuse,inuse,inuse,live,published,NGA-005;NGA-004;NGA-014
+RWA,5,inuse,inuse,inuse,live,published,RWA-002;RWA-004;RWA-006
+SDN,unplaced,,,inuse,,,
+SEN,3,inuse,inuse,inuse,,,SEN-001;SEN-006;SEN-005
 SLE,2,inuse,inuse,,,,SLE-003
-SOM,3,inuse,inuse,inuse,,,SOM-004;SOM-001;SOM-002
+SOM,3,inuse,inuse,inuse,,,SOM-004;SOM-001;SOM-006
 SSD,2,inuse,inuse,,,,SSD-002
 STP,no evidence,,,,,,
-SWZ,unplaced,down,,,,,
-SYC,2,inuse,,,,,SYC-001
+SWZ,2,inuse,down,,,,SWZ-004
+SYC,2,inuse,,,,,SYC-002
 TCD,3,inuse,inuse,inuse,,,TCD-002;TCD-003;TCD-001
-TGO,5,inuse,,,,published,TGO-002;TGO-003
+TGO,2,inuse,inuse,,,published,TGO-004
 TUN,no evidence,,,,,,
-TZA,no evidence,,,,,,
-UGA,5,,,,,published,UGA-002
-ZAF,no evidence,,,,,,
-ZMB,2,inuse,,,,,ZMB-001
+TZA,2,inuse,,,,,TZA-001
+UGA,3,inuse,inuse,inuse,,published,UGA-008;UGA-006;UGA-005
+ZAF,unplaced,,inuse,inuse,,,
+ZMB,3,inuse,inuse,inuse,,,ZMB-003;ZMB-002;ZMB-004
 ZWE,5,inuse,inuse,inuse,live,published,ZWE-004;ZWE-002;ZWE-006

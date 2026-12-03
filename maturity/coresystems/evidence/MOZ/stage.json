@@ -14,7 +14,7 @@
       "stage_sources": "MOZ-002;MOZ-004;MOZ-005",
       "gaps": "No source found says the financial, tax or payroll system went live on a new or upgraded system since October 2023, or that an architecture or inventory is published.",
       "note": "Fact 2025-10: e-SNGRHE runs the payroll; with SESPE collecting taxes electronically through e-SISTAFE (MOZ-002), all three core jobs run on systems. No renewal since October 2023 is found, so not 4.",
-      "as_at": "2026-11-08"
+      "as_at": "2026-12-03"
     }
   ]
 }

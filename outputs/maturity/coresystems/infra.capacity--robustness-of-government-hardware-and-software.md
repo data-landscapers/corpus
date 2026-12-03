@@ -1,6 +1,6 @@
 # Robustness of government hardware and software: core government systems
 
-*As at 2026-11-11.*
+*As at 2026-12-03.*
 
 ## The norm
 
@@ -13,16 +13,16 @@ The African Charter on the Values and Principles of Public Service and Administr
 | 1 Absent | A source from 2023 or later says the government's finances are not run on a computer system |
 | 2 Preparing | Yes to 1: the money runs on a computer system |
 | 3 Establishing | Yes to 2: tax and the payroll do too |
-| 4 Operating | Yes to 3: one of them renewed in the last three years |
+| 4 Operating | Yes to 3: one of them went live in full on a new or upgraded system since October 2023 |
 | 5 Mature | Yes to 4: a published architecture or inventory |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 5 |
-| 4 Operating | 3 |
-| 3 Established | 8 |
+| 5 Mature | 4 |
+| 4 Operating | 2 |
+| 3 Established | 10 |
 | 2 Nascent | 16 |
 | 1 Absent | 0 |
 | Unplaced | 10 |
@@ -54,14 +54,6 @@ Rwanda runs its budget, tax and payroll on computer systems, upgraded IFMIS in 2
 - MINECOFIN says it completed a major technological upgrade of the IFMIS, replacing legacy components that had reached end of support with new enterprise technologies ([source, 2026-10-06](https://www.minecofin.gov.rw/news-detail/ifmis-upgraded-to-modern-platform-strengthening-public-financial-management)).
 - The Rwanda Revenue Authority's 2025 Tax Handbook says taxpayers declare taxes online or by phone using E-Tax, M-Declaration and the Local Government Taxes system, and pay through E-Payment, online banking and mobile money ([source, 2025](https://www.rra.gov.rw/fileadmin/Folder_for_2025/RRA_Tax_Handbook_2025_Final.pdf)).
 
-### Uganda: 5 Mature
-
-Uganda runs its finances, tax and payroll on computer systems, is moving payroll to a new HR system and renewed its enterprise architecture in 2026.
-
-- eGA reports that the Government of Uganda renewed its Government Enterprise Architecture, led by NITA-U with World Bank support, delivering a renewed architecture aligned with Vision 2040; the article is dated 2026-05-27 and gives no earlier completion date ([source, 2026-05-27](https://ega.ee/uganda-renewed-digital-government-frameworks/)).
-- The PFM Reforms Strategy 2025-2030 says the Human Capital Management system, now running HR and payroll in 160 entities, is replacing the Integrated Personnel and Payroll System ([source, 2025-05](https://finance.go.ug/sites/default/files/2025-07/PFM-Reforms-Strategy-2025.pdf)).
-- The Uganda Revenue Authority says tax can be paid by EFT, RTGS, card, bank and mobile USSD, and that Local Excise Duty, Rental Income Tax and VAT returns have moved to web-based platforms ([source, 2026-06](https://ura.go.ug/en/ask-ura-commissioner-general-19/)).
-
 ### Zimbabwe: 5 Mature
 
 Finance, tax and payroll in use, one renewed, and a map of government systems published by 2024.
@@ -86,14 +78,6 @@ Finance, tax and payroll systems in use, one renewed in 2026; no published map o
 - SIGFIP went live on 15 January 2026, moving Gabon from fragmented systems to one integrated platform (Ecofin Agency) ([source, 2026-01-15](https://www.ecofinagency.com/news/1801-52022-gabon-launches-integrated-digital-platform-for-public-finance-management)).
 - SIGFIP, launched 15 January 2026, centralises the state's tax, customs and non-tax revenue collection and payments in a single database with a single payment interface (Ecofin Agency) ([source, 2026-01-15](https://www.ecofinagency.com/news/1801-52022-gabon-launches-integrated-digital-platform-for-public-finance-management)).
 - The Fichier unique de référence, in operation for about twenty years, is the application the public service ministry currently uses to manage state human resources and feeds the Solde payroll, though it has coding malfunctions that leave regularised situations invisible to payroll (L'Union, 27 August 2026; meeting of 25 August 2026) ([source, 2026-08-25](https://union.sonapresse.com/fr/fonction-publique-redynamiser-le-fichier-unique-de-reference)).
-
-### Senegal: 4 Operating
-
-Senegal runs its accounts, tax and payroll on computer systems and renewed its large-taxpayer platform in 2026; no map of government systems is published.
-
-- The DGID says SENTAX replaces the ETAX application for tax declaration and payment by DGE taxpayers from 1 September 2026 ([source, 2026-09-01](https://www.dgid.sn/sentax)).
-- A DGID communique of 27 August 2026 says the SENTAX platform handles online tax declaration and payment for Large Enterprise Directorate (DGE) taxpayers, mandatory for all declarations and payments from 1 September 2026, with paper returns no longer accepted ([source, 2026-09-01](https://www.dgid.sn/storage/uploads/communique-sentax-1790185473.pdf)).
-- Terms of reference of November 2023 for a government enterprise architecture list among the state's high-impact systems in use the finance ministry's payroll (eSolde), the tax directorate's etax and SIGTAS, and the Treasury's ASTER ([source, 2023-11](https://paens.sn/wp-content/uploads/2024/07/PAENS_TDR_INN_ARCHITECTURE-GOUV_-4-SENUM-BM_valide.pdf)).
 
 ### Chad: 3 Established
 
@@ -143,13 +127,29 @@ Finance, tax collection and payroll run on computer systems by 2025; none is kno
 - The Ministry of Economy and Finance says e-SISTAFE, the state financial administration system running since 2004, has 11 modules, all operational except the internal audit module, which is in development, with real-time transactions to the Single Treasury Account ([source, 2024-11-26](https://www.mef.gov.mz/index.php/imprensa/noticias/847-amilcar-tivane-nas-celebracoes-dos-20-anos-do-e-sistafe)).
 - Mozambique's Ministry of Finance said the State Human Resources Management System (e-SNGRHE) removes employees from the payroll automatically if they miss the annual biometric proof of life, and 18,899 were suspended ([source, 2025-10](https://360mozambique.com/development/biometric-verification-removes-over-18000-nonexistent-employees-from-the-state-payroll/)).
 
+### Senegal: 3 Established
+
+Senegal runs its accounts, tax and payroll on computer systems and renewed its large-taxpayer platform in 2026; no map of government systems is published.
+
+- A DGID communique of 27 August 2026 says the SENTAX platform handles online tax declaration and payment for Large Enterprise Directorate (DGE) taxpayers, mandatory for all declarations and payments from 1 September 2026, with paper returns no longer accepted ([source, 2026-09-01](https://www.dgid.sn/storage/uploads/communique-sentax-1790185473.pdf)).
+- Terms of reference of November 2023 for a government enterprise architecture list among the state's high-impact systems in use the finance ministry's payroll (eSolde), the tax directorate's etax and SIGTAS, and the Treasury's ASTER ([source, 2023-11](https://paens.sn/wp-content/uploads/2024/07/PAENS_TDR_INN_ARCHITECTURE-GOUV_-4-SENUM-BM_valide.pdf)).
+- The Treasury's 2024 activity report says revenue and expenditure operations between its ASTER accounting system and SIGCDD were automated in 2024, and audits the internal accounting controls built into ASTER ([source, 2024](https://www.vie-publique.sn/docs/72afedd6-17cc-46f8-bd98-fb673c0b3291/rapport-d-activites-2024-de-la-direction-generale-de-la-comptabilite-publique-et-du-tresor-dgcpt.pdf)).
+
 ### Somalia: 3 Established
 
 Finance, tax and payroll run on computer systems by 2025; none is known to have been renewed since 2023.
 
 - The report states the Electronic Tax Administration System (ETAS) and other digital platforms improved automation and streamlined revenue collection in 2025, with total domestic revenue of USD 404.3 million ([source, 2025](https://mof.gov.so/sites/default/files/Publications/FGS_Annual_Report%20_%26_Consolidated_Financial_Statements.pdf)).
 - The Office of the Accountant General's letter of 29 August 2026 refers to the existing government payroll system, to be linked to NIRA's national ID system from a pilot on 1 October 2026; the document's published date is used as no event date is given for the system itself ([source, 2026-08-30](https://en.goobjoog.com/somalia-to-link-government-payroll-system-with-national-id-database/)).
-- The letter refers to the Somali Financial Management Information System (SFMIS) as an existing system to be integrated with NIRA's identification system; published date used as no event date is given ([source, 2026-08-30](https://en.goobjoog.com/somalia-to-link-government-payroll-system-with-national-id-database/)).
+- PFM Smart says the Ministry of Finance signed a contract on 8 September 2026 to enhance and roll out the existing Somali Financial Management Information System (SFMIS) across the federal government and four member states, moving them off the BISAN platform ([source, 2026-09-08](https://pfmsmartsys.com/en/news/pfm_smart_signs_contract_with_the_federal_government_of_somalia_to_enhance_and_roll_out_the_sfmis_across_federal_member_states)).
+
+### Uganda: 3 Established
+
+Uganda runs its finances, tax and payroll on computer systems, is moving payroll to a new HR system and renewed its enterprise architecture in 2026.
+
+- The Uganda Revenue Authority says tax can be paid by EFT, RTGS, card, bank and mobile USSD, and that Local Excise Duty, Rental Income Tax and VAT returns have moved to web-based platforms ([source, 2026-06](https://ura.go.ug/en/ask-ura-commissioner-general-19/)).
+- The PFM Reforms Strategy 2025-2030 says the Human Capital Management system is used to manage HR and payroll processes, rolled out in phases to 160 entities ([source, 2025-05](https://finance.go.ug/sites/default/files/2025-07/PFM-Reforms-Strategy-2025.pdf)).
+- The finance ministry's PFM Reforms Strategy 2025-2030 says IFMS, the core system for recording, reporting and managing financial transactions, has been rolled out to all 163 central and 176 local government votes ([source, 2025-05](https://finance.go.ug/sites/default/files/2025-07/PFM-Reforms-Strategy-2025.pdf)).
 
 ### Zambia: 3 Established
 

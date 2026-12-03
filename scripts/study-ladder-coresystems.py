@@ -8,13 +8,17 @@ r"""study-ladder-coresystems.py — the core government systems study's four que
 `maturity/documentation/maturity-study-method.md` §7. The ladder is
 `maturity-study-coresystems.md` §2 and §3:
 
-1. **The money**: the newest `finance` row inside three years is `inuse`.
-2. **Tax and payroll**: the newest `revenue` and `payroll` rows inside three years are `inuse`.
-3. **Renewed**: a `renewed` row of `live` inside three years.
+1. **The money**: the newest `finance` row dated 1 January 2023 or later is `inuse`.
+2. **Tax and payroll**: the newest `revenue` and `payroll` rows dated 1 January 2023 or later are `inuse`.
+3. **Renewed**: a `renewed` row of `live` dated 1 October 2023 or later, the whole system in service.
 4. **Mapped**: an `architecture` row of `published`, no window.
 
+**The windows are fixed dates and do not roll** *(rewritten 2026-12-03: the ladder says "2023 or
+later", and a rolling three years let the same fact stand or fall by the night)*; only `down`
+rolls, over twelve months.
+
 **A system out of action is not in use**: a `down` row inside twelve months, newer than the
-newest `inuse` on that aspect, answers its question no. A `none` inside three years and newer
+newest `inuse` on that aspect, answers its question no. A `none` since 2023 and newer
 than any `inuse` does the same. **Each step of the ladder must be met to progress** *(Bill,
 2026-11-09, message 114)*: a later yes no longer answers the earlier ones, and a cell takes the
 last rung its evidence reaches without a gap. A `finance` of `none` with no yes at all is stage 1.
@@ -37,6 +41,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import study_lib  # noqa: E402
 
 STUDY = "coresystems"
+USE_FROM = dt.date(2023, 1, 1)        # questions 1 and 2
+RENEWED_FROM = dt.date(2023, 10, 1)   # question 3
 CORE = ("finance", "revenue", "payroll")
 NAMES = {"finance": "financial management system", "revenue": "tax system", "payroll": "payroll"}
 GAPS = {
@@ -96,9 +102,9 @@ def stage(rows: list[dict], as_at: dt.date) -> dict:
         return {"stage": "no evidence", "sources": [], "values": {},
                 "gaps": "Nothing found says whether the government's finance, tax or payroll "
                         "systems are in use."}
-    three, twelve = study_lib.months_back(as_at, 36), study_lib.months_back(as_at, 12)
+    three, twelve = USE_FROM, study_lib.months_back(as_at, 12)
     a = {k: answer(live, k, three, twelve) for k in CORE}
-    renewed = next((r for d, r in live if r["aspect"] == "renewed" and r["value"] == "live" and d >= three), None)
+    renewed = next((r for d, r in live if r["aspect"] == "renewed" and r["value"] == "live" and d >= RENEWED_FROM), None)
     mapped = next((r for d, r in live if r["aspect"] == "architecture" and r["value"] == "published"), None)
     q = [a["finance"][0],
          "no" if "no" in (a["revenue"][0], a["payroll"][0])

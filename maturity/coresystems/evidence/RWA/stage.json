@@ -14,7 +14,7 @@
       "stage_sources": "RWA-002;RWA-004;RWA-006",
       "gaps": "",
       "note": "Restaged by hand 2026-11-11 (housekeeping 57): the revenue authority's 2025 Tax Handbook puts filing and payment on E-Tax (RWA-006); with IFMIS, IPPIS, the IFMIS upgrade of October 2026 and the published architecture framework, every step is met.",
-      "as_at": "2026-11-11"
+      "as_at": "2026-12-03"
     }
   ]
 }

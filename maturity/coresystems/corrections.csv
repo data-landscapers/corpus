@@ -8,3 +8,10 @@ GHA,011,removed,"Top-stage check, arrivals of 2026-10-17: a 2008 architecture it
 GHA,006,removed,"Top-stage check, arrivals of 2026-10-17: a first-phase onboarding of 400 taxpayers, not a live system"
 SLE,005,removed,"Top-stage check, arrivals of 2026-10-17: an architecture said to be developed, not published"
 GAB,011,removed,A census cross-matched with payroll data does not say the payroll runs on a computer system; GAB-001 holds the payroll position.
+DZA,001,removed,"Ladder rewrite 2026-12-03: the first phase of a deployment is not a go-live in full."
+SEN,002,removed,"Ladder rewrite 2026-12-03: SENTAX replaces ETAX for the large-taxpayer directorate first, others to follow; not a go-live in full."
+SEN,004,removed,"Ladder rewrite 2026-12-03: SENTAX replaces ETAX for the large-taxpayer directorate first, others to follow; not a go-live in full."
+UGA,007,removed,"Ladder rewrite 2026-12-03: HCM runs in 160 entities and is replacing IPPS; a rollout still under way is not a go-live in full."
+NGA,008,removed,"Ladder rewrite 2026-12-03: federal tertiary institutions' payroll only; not the whole system."
+NGA,010,removed,"Ladder rewrite 2026-12-03: one payroll platform migrated, the rest under way; not a go-live in full. NGA-004 and NGA-016 hold the go-live."
+SDN,002,removed,"Ladder rewrite 2026-12-03: a move from paper files to a digital platform replaces no system."

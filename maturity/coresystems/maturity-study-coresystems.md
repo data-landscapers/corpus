@@ -44,7 +44,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 Absent | A source from 2023 or later says the government's finances are not run on a computer system |
 | 2 Preparing | Yes to 1: the money runs on a computer system |
 | 3 Establishing | Yes to 2: tax and the payroll do too |
-| 4 Operating | Yes to 3: one of them renewed in the last three years |
+| 4 Operating | Yes to 3: one of them went live in full on a new or upgraded system since October 2023 |
 | 5 Mature | Yes to 4: a published architecture or inventory |
 
 - **A core system out of action for a week or more in the last twelve months is not in use** until a source says it is back. Eswatini's financial system, down in a government-wide outage from 18 September 2026, is the case at the as-at. Ghana's tax payment faults of August 2026 are not: filing was unaffected and a September source says the system is working.
@@ -52,7 +52,8 @@ Asked in order. Each is answered with a date and a link.
 - **Stage 3 drops the custodian and the supported platform.** Whether a platform is supported is a vendor's judgement no story states. The renewal question takes its place: a system renewed in the last three years is current.
 - **Stage 4 drops the government network, the data centre and the incident report**, which other rows assess or which no story states for all three systems.
 - **Stage 5 keeps the Charter's end state as a fact**: a published architecture or inventory. Shared platforms and performance reporting go, as no story states them as one fact.
-- **Window**: questions 1 to 3 are three years; question 4 has none, since an architecture stands until replaced.
+- **Window, rewritten 2026-12-03** (the ladder said "2023 or later" and the count read it as a rolling three years, so a fact dated mid-2023 stood in a hand-staged cell and fell out of a counted one): **the dates are fixed as written, and they do not roll.** Questions 1 and 2 take a source dated 1 January 2023 or later; question 3 takes a go-live dated 1 October 2023 or later; question 4 has no window, since an architecture stands until replaced. A date moves only by a rewrite of the ladder. A report that a system is down counts for twelve months.
+- **A go-live is the whole system in service.** A pilot, a first phase with more to follow, a rollout that has so far reached one taxpayer group or some of the entities, a launch that is a move from paper, and a purchase are `other`; the row that says the rollout is complete counts. This was practice (`corrections.csv`, GHA-004 and GHA-006) and is now the rung's wording.
 
 `study.json` holds this as five aspects, which head the long summary's paragraphs: `finance`, `revenue` and `payroll` (`inuse`, `down`, `none`) for questions 1 and 2, `renewed` (`live`) for question 3 and `architecture` (`published`) for question 4. **For the drafter**: `none` needs a statement that the job is done on paper or spreadsheets; `down` a dated report that the system has stopped. A tender, a contract or a pilot is `other`, with the system's name in `country_label`.
 

@@ -3,18 +3,18 @@
   "cells": [
     {
       "sub_indicator": "core",
-      "stage": "5",
+      "stage": "3",
       "finance": "inuse",
       "revenue": "inuse",
       "payroll": "inuse",
-      "renewed": "live",
+      "renewed": "",
       "architecture": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-002;UGA-007;UGA-008",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the May 2025 PFM Reforms Strategy says IFMS runs in all 339 votes and HCM, replacing IPPS, runs HR and payroll in 160 entities (UGA-005 to UGA-007); URA's web-based returns answer the tax question (UGA-008); the renewed 2026 architecture completes it.",
-      "as_at": "2026-11-11"
+      "stage_sources": "UGA-008;UGA-006;UGA-005",
+      "gaps": "No source found says the financial, tax or payroll system went live on a new or upgraded system since October 2023.",
+      "note": "Counted from the four questions by study-ladder-coresystems.py.",
+      "as_at": "2026-12-03"
     }
   ]
 }

@@ -97,7 +97,10 @@ def extract(resp: requests.Response, url: str) -> tuple[str, str, str]:
     kind = resp.headers.get("content-type", "").lower()
     if "pdf" in kind or resp.content[:5] == b"%PDF-":
         import pymupdf  # noqa: PLC0415
-        doc = pymupdf.open(stream=resp.content, filetype="pdf")
+        try:
+            doc = pymupdf.open(stream=resp.content, filetype="pdf")
+        except Exception:   # a 403 page served as a PDF: empty, so the caller reads it as unfetchable
+            return "", "pdf", ""
         title = (doc.metadata or {}).get("title") or ""
         return "\n\n".join(p.get_text() for p in doc).strip(), "pdf", title.strip()
     import trafilatura  # noqa: PLC0415
