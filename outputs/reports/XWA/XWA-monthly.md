@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-03
 place: XWA
 ledger_rows: 32
 not_held: 1
-record: 18ad80f9afe6
+record: 48d3c03a608f
 ---
 
 # News, Nov – Dec 2026
@@ -349,6 +349,22 @@ The Central Bank of West African States announced an update on 9 November 2026. 
 **[Liste des API Business PI-SPI homologuées par la BCEAO (novembre 2026)](https://www.bceao.int/sites/default/files/2026-11/liste_des_api-business_pi-spi_homologuees_Nov_2026-11-09.pdf)** — BCEAO, 9 November 2026
 
 The Central Bank of West African States listed 34 participants with homologated Business APIs on the PI-SPI platform. The list was updated on 9 November 2026. Côte d'Ivoire and Senegal have 11 each. Burkina Faso, Mali and Niger have three each, and Benin, Guinea-Bissau and Togo have one each.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste des API Business PI-SPI homologuées par la BCEAO (décembre 2026)](https://www.bceao.int/sites/default/files/2026-12/liste_des_api-business_pi-spi_homologuees_2%20D%C3%A9c%202026.pdf)** — BCEAO, 1 December 2026
+
+43 homologated Business APIs by country, Côte d'Ivoire 14 and Senegal 13; banks, e-money issuers, fintechs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste actualisée des API Business PI-SPI homologuées par la BCEAO au 1er décembre 2026](https://www.bceao.int/fr/communique-presse/liste-actualisee-des-api-business-pi-spi-homologuees-par-la-bceao-au-1-12-2026)** — Banque Centrale des Etats de l'Afrique de l'Ouest (BCEAO), 2 December 2026
+
+Update of 1 Dec 2026: 43 participants cleared to offer integrated payment services over PI-SPI, up from 34.
 
 </div>
 
