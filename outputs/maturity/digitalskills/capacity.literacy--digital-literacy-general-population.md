@@ -22,8 +22,8 @@ The Digital Transformation Strategy asks for 300 million Africans a year trained
 |---|---|
 | 5 Mature | 1 |
 | 4 Operating | 3 |
-| 3 Established | 19 |
-| 2 Nascent | 24 |
+| 3 Established | 20 |
+| 2 Nascent | 23 |
 | 1 Absent | 0 |
 | Unplaced | 4 |
 | No evidence | 3 |
@@ -165,6 +165,13 @@ A public university's programme had trained over 100,000 young people across all
 The national digital-skills plan reported 4,000 beneficiaries in all nine provinces in 2026; no survey of the share with digital skills has been found.
 
 - The Collective X, which coordinates South Africa's National Digital Skills Plan, said its board chair reports 600 member organisations, R600 million mobilised in its Digital Skills Impact Fund and 4,000 beneficiaries across all nine provinces ([source, 2026-10-15](https://techcabal.com/2026/10/16/south-africa-152m-digital-skills-jobs/)).
+
+### Tanzania: 3 Established
+
+Zanzibar's ministry said in 2026 that over 8,000 people were trained at 11 centres; a measured share with basic skills is not known.
+
+- Zanzibar's Ministry of Communication, Information Technology and Innovation says more than 8,000 people have received digital skills training through 11 ICT centres in Unguja and Pemba, its permanent secretary told the fifth Digital Infrastructure Stakeholders Conference ([source, 2026-12-03](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)).
+- The Zanzibar ministry says it trained 1,015 citizens in digital skills (639 women, 376 men) between July 2025 and March 2026 and will continue ICT training through community centres ([source, 2026-03](https://www.eastafricanherald.com/business/2026/6/2/tanzania-isles-sets-ambitious-digital-agenda-with-5339bn-ict-budget)).
 
 ### Togo: 3 Established
 
@@ -343,13 +350,6 @@ Two ministries launched a digital-skills learning platform in 2026; a count of p
 
 - The Junub Academy National E-Learning Platform, launched by MTN South Sudan with two ministries, carries digital skills training and digital literacy resources for students, teachers and young people, zero-rated on MTN ([source, 2026-06-28](https://radioyei.org/news/technology/data-free-junub-academy-brings-ai-supported-education-to-south-sudan/)).
 - The Ministry of ICT and Postal Services lists its Girls in ICT initiative, which gives girls and young women opportunities to gain ICT knowledge and skills, as part of its youth digital programme ([source, 2026-08-29](https://mictps.gov.ss/projects/)).
-
-### Tanzania: 2 Nascent
-
-The regulator had set up 800 digital clubs by 2026; a count of people trained has not been found.
-
-- TCRA's Director General says the government, through TCRA, has established 800 digital clubs across the country, promoted from nursery school to university to build digital literacy and practical ICT skills ([source, 2026-08-04](https://dailynews.co.tz/tcra-ups-support-for-mathematics-digital-clubs/)).
-- Minister Angellah Kairuki said the government, through TCRA, has established 800 Digital Clubs aimed at developing ICT skills among citizens ([source, 2026-09-04](https://dailynews.co.tz/tanzania-tells-wtpf-session-how-its-citizens-enjoy-access-to-inclusive-secure-communication-services/)).
 
 ### Central African Republic: Unplaced
 
