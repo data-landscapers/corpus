@@ -19,6 +19,7 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `finance-subtopic-rules.csv`: pattern rules that assign a finance record its sub-topic.
 - `finance-subtopics.csv`: the finance sub-topics, their topics, definitions and inclusion tests.
 - `iiag-profiles.csv`: each country's Ibrahim Index profile document and where it is held.
+- `indicator-implication-exceptions.csv`: indicator pairs whose implication rule is broken on purpose, skipped by `lint-maturity.py` (bill-notes 200).
 - `indicators.csv`: the indicator frame that Maturity, Status, Methodology and the topic pages read.
 - `maturity-measures.csv`: the measured figures and cuts that cap a maturity stage.
 - `maturity-norms.csv`: the African Union or other instrument each maturity ladder takes its norm from.

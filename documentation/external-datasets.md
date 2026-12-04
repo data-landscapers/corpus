@@ -104,4 +104,6 @@ The first reading, on 2026-11-10, found three patterns:
 
 ## 6. Disagreements, for triage
 
+*Exa Decisions was tested as a register against staged cells and not adopted: `exa-decisions-test.md`.*
+
 **Where a register and a staged cell disagree on a fact, the cell is listed** *(R186)*: `scripts/external-disagree.py` writes `logs/external-disagreements.csv` from the registers and GTMI's answers only, at `same` fit, and its docstring defines the four kinds. A line says where to look first, never that Corpus is wrong; R187's checklist reads it.
