@@ -18,8 +18,8 @@ this module also parsed `logs/ingested_log.md` and `logs/sweep-cycle_log.md` as 
 a mirror carrying no manifest, and most of its length was the forensics that took: a heading
 format that changed under it, a mistyped stamp four hours in the reader's future, a clustering
 constant that guessed at OSINT's working day. **That fallback is retired** — a manifest has
-been read on the mirror, note 16's condition is met, and reading another repository's internal
-logs is outside the interface `lint-interface.py` asserts. Where the manifest cannot be read
+been read on the mirror, note 16's condition is met, and the manifest is the account of a close
+the evidence store writes for this purpose. Where the manifest cannot be read
 the answer is `None`, and the reason comes back with it.
 
 **The mirror path is one constant.** `osint-cycle-ready.py` held its own copy until this module

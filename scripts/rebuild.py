@@ -148,11 +148,8 @@ def setup_workroot():
     against OSINT's copy; Corpus owning the index removes the reason, and with it the path by
     which `finance-compile-scope.py --commit` would have written into `C:\\OSINT\\reviews\\`.)*
 
-    **This list is now what Corpus is allowed, not only what the build needs** *(strategic
-    review task 15)*. The interface is `raw/`, `wiki/` and `lookups/` — the evidence and the
-    vocabularies — and `scripts/lint-interface.py` fails a junction onto anything else, which
-    is the boundary checked at its widest point. The boundary remains one-directional:
-    nothing here ever writes.
+    The junctions are `raw/`, `wiki/` and `lookups/` — the evidence and the vocabularies —
+    and nothing a build stage runs writes through them.
     """
     # **Refuse to run from inside the workroot** *(2026-09-06)*. Reached through the workroot's
     # own `scripts` junction, `__file__` puts CORPUS at `.workroot` and WORK at
@@ -251,8 +248,8 @@ def scope_lint():
 
     **It reports and never gates.** `BUILD.md` → *No check stops a finished run*
     is the rule and nothing in Job 1 is an exception: an out-of-remit record is a work item for
-    OSINT, not a reason to withhold a build of the other ten thousand. A non-zero count
-    goes in the run's log line and, where it is new, into a note for OSINT."""
+    the evidence store, not a reason to withhold a build of the other ten thousand. A non-zero
+    count goes in the run's log line and, where it is new, into a housekeeping job."""
     rc = subprocess.run([sys.executable, os.path.join("scripts", "lint-scope.py"), "--list", "5"],
                         cwd=WORK).returncode
     if rc == 2:

@@ -3,16 +3,10 @@ r"""test_lint_prepared.py — spent, waiting and unresolved are three answers, n
 
     python scripts/test_lint_prepared.py
 
-The failure that matters is not a false alarm, it is a false clear: a handover this passes
-over stays in the share for ever, which is exactly how `prepared/` reached 5.3 MB across 33
-spent items without anyone noticing. So every route to *spent* is exercised, and so is every
-route that must **not** reach it — an open job, a drop list not yet absorbed, and the case
-this deliberately refuses to guess at, an item naming no closer at all.
-
-The three-way verdict is the point. A checker that answered only spent-or-not would have to
-call an unresolvable item one of the two, and both are wrong: calling it spent deletes work
-somebody is waiting on, and calling it waiting is how silt accumulates while the check
-reports clean.
+The failure that matters is a false clear: a handover this passes over stays for ever, which
+is how `prepared/` reached 5.3 MB across 33 spent items. So every route to *spent* is
+exercised, and every route that must **not** reach it — an open job, a delivery not yet
+pulled, and an item naming no closer, which this refuses to guess at.
 """
 from __future__ import annotations
 
@@ -40,22 +34,21 @@ def check(label, got, want):
         fails.append(label)
 
 
-def build(root: Path, *, open_jobs=(), closed_jobs=(), open_r=(), closed_r=(),
-          open_notes=(), closed_notes=()):
+def job(n, body="still owed"):
+    return f"## {n} · a job\n\n**Cause.** {body}\n\n"
+
+
+def build(root: Path, *, open_jobs=(), closed_jobs=(), open_r=(), closed_r=()):
     root.mkdir(parents=True, exist_ok=True)
     (root / "prepared").mkdir(exist_ok=True)
-    io.open(root / "osint-housekeeping.md", "w", encoding="utf-8").write(
-        "# register\n\n" + "".join(f"{n}. **still owed**\n\n" for n in open_jobs))
-    io.open(root / "osint-housekeeping-resolved.md", "w", encoding="utf-8").write(
-        "# resolved\n\n" + "".join(f"x{n}. **done**\n\n" for n in closed_jobs))
+    io.open(root / lp.HOUSEKEEPING, "w", encoding="utf-8").write(
+        "# register\n\n## NEXT JOB NUMBER: 999\n\n" + "".join(job(n) for n in open_jobs))
+    io.open(root / lp.RESOLVED, "w", encoding="utf-8").write(
+        "# resolved\n\n## Done — oldest first\n\n" + "".join(job(n, "done") for n in closed_jobs))
     lines = [f"- [ ] **R{r} [OSINT]** - owed" for r in open_r]
     lines += [f"- [x] **R{r} [OSINT]** - done" for r in closed_r]
-    io.open(root / "strategic-review-register.md", "w", encoding="utf-8").write(
+    io.open(root / "register.md", "w", encoding="utf-8").write(
         "# register\n\n" + "\n".join(lines) + "\n")
-    io.open(root / "osint-notes.md", "w", encoding="utf-8").write(
-        "# notes\n\n" + "".join(f"**{n}** [ACT] (2026-09-23) - owed\n\n" for n in open_notes))
-    io.open(root / "osint-notes-resolved.md", "w", encoding="utf-8").write(
-        "# resolved\n\n" + "".join(f"### {n}. `[ACT]` done\n\n" for n in closed_notes))
 
 
 def item(root: Path, name: str, closer: str | None = None, folder=True):
@@ -72,9 +65,9 @@ def item(root: Path, name: str, closer: str | None = None, folder=True):
 
 
 def states(root: Path) -> dict:
-    src = {"open": lp._read(str(root / "osint-housekeeping.md")),
-           "resolved": lp._read(str(root / "osint-housekeeping-resolved.md")),
-           "register": lp._read(str(root / "strategic-review-register.md"))}
+    src = {"open": lp._read(root / lp.HOUSEKEEPING),
+           "resolved": lp._read(root / lp.RESOLVED),
+           "register": lp._read(root / "register.md")}
     out = {}
     for name in sorted(os.listdir(root / "prepared")):
         if name == "BRIEF.md":
@@ -98,25 +91,24 @@ try:
     check("a number in neither register is unresolved", s["job-999"], "unresolved")
 
     print("\na closed name is not enough on its own")
-    # Note 40: the first prune deleted two folders whose names were struck jobs and whose files
-    # were the only copy of an open job's input. A name-only test cannot see that.
     r = tmp / "still-needed"
-    build(r, open_jobs=(121,), closed_jobs=(96, 105, 107, 116))
+    build(r, closed_jobs=(96, 105, 107, 116))
     for n in ("job-96-116", "job-105", "job-107"):
         item(r, n)
-    io.open(r / "osint-housekeeping.md", "w", encoding="utf-8").write(
-        "# register\n\n121. **an open job whose input is `prepared\\job-105\\"
-        "entity-fragments.csv` and `prepared/job-96-116/entity-variants.csv`**\n\n")
+    with io.open(r / lp.HOUSEKEEPING, "a", encoding="utf-8") as fh:
+        fh.write(job(121, "its input is `prepared\\job-105\\entity-fragments.csv` and "
+                          "`prepared/job-96-116/entity-variants.csv`"))
+        fh.write(job(122, "nothing of the others"))
     s = states(r)
     check("a folder an open job still names is waiting", s["job-96-116"], "live")
     check("with a backslash path too", s["job-105"], "live")
     check("and a folder nobody names stays spent", s["job-107"], "spent")
 
     r = tmp / "closed-mention"
-    build(r, closed_jobs=(107,))
+    build(r, open_jobs=(5,))
     item(r, "job-107")
-    io.open(r / "osint-housekeeping-resolved.md", "w", encoding="utf-8").write(
-        "# resolved\n\nx107. **done; its input was `prepared/job-107/x.csv`**\n\n")
+    with io.open(r / lp.RESOLVED, "a", encoding="utf-8") as fh:
+        fh.write(job(107, "its input was `prepared/job-107/x.csv`"))
     check("a closed job naming it does not save it", states(r)["job-107"], "spent")
 
     print("\nthe drop lists, which carry their own answer")
@@ -158,6 +150,16 @@ try:
     check("resolved from the sibling brief", states(r)["hero-00.jsonl"], "spent")
     check("and the shared brief is not itself an item", "BRIEF.md" in states(r), False)
 
+    print("\nthe nightly rebuild's folder is closed by the pull")
+    r = tmp / "pull"
+    build(r)
+    item(r, "maturity-study-rebuilt", closer="the pull. Delivered under the standing osint-notes 237.")
+    waiting = item(r, "maturity-study-waiting", closer="the pull.")
+    io.open(waiting / "READY", "w", encoding="utf-8").write("")
+    s = states(r)
+    check("READY still there, it waits for the pull", s["maturity-study-waiting"], "live")
+    check("READY gone, it is spent", s["maturity-study-rebuilt"], "spent")
+
     print("\nexit codes")
     r = tmp / "exit-clean"
     build(r, open_jobs=(1,))
@@ -172,43 +174,9 @@ try:
     check("an empty prepared/ exits 0", lp.main(["--share", str(r)]), 0)
     r = tmp / "exit-none"
     r.mkdir()
-    io.open(r / "osint-housekeeping.md", "w", encoding="utf-8").write("# x\n")
+    io.open(r / lp.HOUSEKEEPING, "w", encoding="utf-8").write("# x\n")
     check("no prepared/ at all exits 0", lp.main(["--share", str(r)]), 0)
-    check("no share exits 2", lp.main(["--share", str(tmp / "nope")]), 2)
-
-    print("\nnote-NNN resolves against the notes files")
-    r = tmp / "notes"
-    build(r, open_notes=(164,), closed_notes=(150,))
-    for n in ("note-164", "note-150", "note-999"):
-        item(r, n)
-    src = {"open": "", "resolved": "", "register": "",
-           "notes": lp._read(r / "osint-notes.md"),
-           "notes_resolved": lp._read(r / "osint-notes-resolved.md")}
-    check("an open note is waiting",
-          lp.verdict("note-164", str(r / "prepared" / "note-164"), str(r), src)[0], "live")
-    check("a resolved note is spent",
-          lp.verdict("note-150", str(r / "prepared" / "note-150"), str(r), src)[0], "spent")
-    check("a note in neither file is unresolved",
-          lp.verdict("note-999", str(r / "prepared" / "note-999"), str(r), src)[0], "unresolved")
-
-    print("\na folder named for what it holds is closed by the note in its brief")
-    item(r, "maturity-study-health", closer="osint-notes 164")
-    item(r, "maturity-study-done", closer="osint-notes 150")
-    check("its note still open, it waits",
-          lp.verdict("maturity-study-health", str(r / "prepared" / "maturity-study-health"),
-                     str(r), src)[0], "live")
-    check("its note resolved, it is spent",
-          lp.verdict("maturity-study-done", str(r / "prepared" / "maturity-study-done"),
-                     str(r), src)[0], "spent")
-
-    print("\nthe nightly rebuild's folder is closed by the pull, whatever note its brief names")
-    pulled = item(r, "maturity-study-rebuilt", closer="the pull. Under the standing osint-notes 150.")
-    waiting = item(r, "maturity-study-waiting", closer="the pull. Under the standing osint-notes 150.")
-    io.open(waiting / "READY", "w", encoding="utf-8").write("")
-    check("READY still there, it waits for the pull",
-          lp.verdict("maturity-study-waiting", str(waiting), str(r), src)[0], "live")
-    check("READY gone, it is spent",
-          lp.verdict("maturity-study-rebuilt", str(pulled), str(r), src)[0], "spent")
+    check("no register exits 2", lp.main(["--share", str(tmp / "nope")]), 2)
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
 

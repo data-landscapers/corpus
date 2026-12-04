@@ -102,7 +102,7 @@ python scripts/study-update.py next           # any other cycle
 *(Bill, 2026-10-11.)* **What is found reaches Corpus only through ingest**: OSINT pulls it in its next sweep cycle and stage 4c reads it the night after.
 
 8. **Search every country on every question of the ladder, whatever is held** *(Bill, 2026-10-19)*, under the method's §5: one Sonnet searcher a country to `searcher-brief.md`, the brief naming tonight's sub-indicator, then `scripts/study-stage.py` to fetch and stage. An earlier `maturity/{id}/search/` is first `git mv`'d to `search-{its searched date}/`, or `stage` hands its selections over again. **A searcher 20 minutes past its wave is stopped** and staged as it stands.
-9. **Deliver without a note**: `python scripts/lint-staged-queue.py {folder}` passes, then `python scripts/study-stage.py {id} ready --rebuild --lint "<its line>"`. OSINT pulls it on `READY` (`osint-notes` 237). Delete any `prepared\maturity-study-*` folder `lint-prepared.py` calls spent, and commit and push in `C:\OSINT`. Nothing selected stages nothing.
+9. **Deliver without a note**: `python scripts/lint-staged-queue.py {folder}` passes, then `python scripts/study-stage.py {id} ready --rebuild --lint "<its line>"`. The sweep pulls it on `READY`. Delete any `prepared\maturity-study-*` folder `lint-prepared.py` calls spent, and commit and push in `C:\OSINT`. Nothing selected stages nothing.
 
 ### Close
 
@@ -123,4 +123,4 @@ python scripts/study-update.py next           # any other cycle
 
 ## Boundary
 
-Nothing here writes to `C:\OSINT`. A defect in a held record is an `[ACT]` note with its `Affects:` line; a document the indicator needs and the catalogue lacks is what the rebuild's search asks for.
+A defect in a held record is corrected in `C:\OSINT`'s `raw/` and committed there, or registered as a housekeeping job; a document the indicator needs and the catalogue lacks is what the rebuild's search asks for.

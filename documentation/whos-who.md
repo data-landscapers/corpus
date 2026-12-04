@@ -36,7 +36,7 @@ status: design, owned by CC; stages 1–5 done, launched 2026-11-25 (§15); Bill
 
 - **No evidence sentence is ever written to a tracked file.** The extractor reads the body, emits the fields and the source's URL, and discards the text.
 - **No attribute is stored on a person.** Not a country, not a type, not a note. A person's place is derived at build time from the organisations of their positions and is never written down.
-- **Scratch that holds bodies or sentences lives outside the repo**, as `osint-patch.py`'s clone does.
+- **Scratch that holds bodies or sentences lives outside the repo**.
 - **The extraction cache is tracked** (§4): it holds only a name as written, a title, an organisation as written, years and a URL, so it is inside the rule, and it is the one artefact a rebuild cannot cheaply remake.
 
 ## 4. The model
@@ -105,7 +105,7 @@ The published table is the join: `people.name`, `year`, `position`, `organisatio
 
 - **The published name carries the country.** `angola-ministry-of-interior` displays as *Ministry of Interior*, which is one of dozens. Where `kind` is `government` and the name does not already contain its place, the published form is `{name}, {country}`.
 - **A ministry's name is true for a period.** Reshuffles rename, merge and split portfolios. **Each named incarnation keeps its own row and its own slug**, because a 2019 attestation should publish under the 2019 name, and `org-lineage.csv` links an incarnation to its successor. Nothing is collapsed. Lineage is filled by hand where a reader would be misled; it is not a completeness target.
-- **One body, two languages.** `ministere-justice-djibouti` and an English slug for the same ministry are one organisation; `entity-variants.py` already finds these. A confirmed pair sets `canonical_slug` here and is sent to OSINT as an `[ACT]` note so the tags converge; the index does not wait for that. When OSINT merges two slugs, the dropped one's `organisations.csv` row goes in the same commit as the rebuild that stops resolving to it.
+- **One body, two languages.** `ministere-justice-djibouti` and an English slug for the same ministry are one organisation; `entity-variants.py` already finds these. A confirmed pair sets `canonical_slug` here, and the tags are converged in `C:\OSINT` or registered as a job; the index does not wait for that. When OSINT merges two slugs, the dropped one's `organisations.csv` row goes in the same commit as the rebuild that stops resolving to it.
 
 **The government itself is not a position-holding organisation.** A row resolving only to `government-of-{country}` is kept for heads of state and government and dropped otherwise, since *Minister, Government of Ghana* tells a reader nothing the ministry row would not.
 

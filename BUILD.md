@@ -37,14 +37,12 @@ The **compiles** (vocab, catalogue, finance, budgets) are pure functions of OSIN
 python -c "import datetime,io; io.open('logs/.build-in-progress','w',encoding='utf-8').write('started {:%Y-%m-%d %H:%M}\n'.format(datetime.datetime.now()))"
 python scripts/log-line.py --start build
 python scripts/lint-osint-freshness.py    # 0 fresh · 1 stale or regressed · 2 nothing readable
-python scripts/lint-interface.py          # 0 the interface holds · 1 a read outside it
 python scripts/lint-prepared.py           # 0 no spent handover is still in prepared/
 python scripts/lint-prose.py --open       # the prose gate's base
 ```
 
 - **The freshness lint reports and never stops the run.** A `STALE` or `UNREADABLE` line goes in the run's message to Bill and the build continues.
-- **The interface lint stops a read outside `raw/`, `wiki/`, `lookups/` and the mirror's git metadata** (`CLAUDE.md` → *The OSINT repo is read-only*).
-- **The prepared lint says what `C:\OSINT\prepared\` is holding that is already spent.** A handover leaves `prepared/` when the job it was cut for closes; the closure signal is in the share and the review registers, so this can tell without opening anything of OSINT's. Prune what it names, in the commit that records the close.
+- **The prepared lint says what `C:\OSINT\prepared\` is holding that is already spent**: a maturity delivery the sweep has pulled, or a job's input once the job is resolved. Delete what it names and commit and push in `C:\OSINT`.
 - **A resumed run re-stamps the clock**, so its duration is that sitting: say in the log line that it resumed, and use `--since` where the whole-job figure is the one worth having.
 - **The sentinel exists for exactly as long as a run is unaccounted for.** `RENDER.md` Step 0 refuses to render while it is present. Never hand-remove it.
 
@@ -62,14 +60,14 @@ Writes `outputs/catalogue/`, `outputs/non-state-finance/`, `outputs/budgets/`, r
 
 **The remit is Africa, and non-African material is admissible in exactly two cases**: a **sovereignty** issue filing under a closed `geopol.*` slug, and material treating the **global south generally** (`XGL`). A single non-African country's domestic story is out however good it is.
 
-**Applying the rule is OSINT's job; Corpus cannot do it.** `lint-scope.py` sorts every catalogue record three ways — **in**, **XGL unverified**, **unaccounted** — and the unaccounted bucket is a **review list, not a delete list**.
+**Applying the rule is the sweep's job** (its LINT #32). `lint-scope.py` sorts every catalogue record three ways — **in**, **XGL unverified**, **unaccounted** — and the unaccounted bucket is a **review list, not a delete list**.
 
 ```bash
 python scripts/lint-scope.py --since {last build's date}   # what the last sweep sent
 python scripts/lint-scope.py                               # the whole backlog
 ```
 
-`--since` reads `ingested`, not `published`. **It reports and never gates**: carry the counts in the run's log line, and where the arrivals are new, write a note for OSINT. **Clearing a deletion means checking every layer Corpus writes *and* every layer it reads** — the ledgers, the status baselines, and OSINT's `wiki/` — and saying which were searched rather than reporting a bare *nothing found*.
+`--since` reads `ingested`, not `published`. **It reports and never gates**: carry the counts in the run's log line, and where the arrivals are new, register a housekeeping job naming them: deleting from `raw/` is a destructive step in the store of record. **Clearing a deletion means checking every layer Corpus writes *and* every layer it reads** — the ledgers, the status baselines, and OSINT's `wiki/` — and saying which were searched rather than reporting a bare *nothing found*.
 
 ## Stage 4 — report update (the ledgers' move; model authoring)
 

@@ -16,7 +16,7 @@ status: agreed by Bill 2026-10-01; tasks at the foot are ticked as each is done
 
 | The problem needs | It goes in | Read by |
 |---|---|---|
-| OSINT to act (collect a document, correct or retire a record) | `osint-notes.md`, tagged `[ACT]` | OSINT's cycle, at the night's first act |
+| The evidence to change (collect a document, correct or retire a record) | fixed in `C:\OSINT` by the run that finds it, or a job in the register below | that run, or `/cycle` |
 | CORPUS to act (read a budget, fix a table or a page), too big for the run that found it | a job in `C:\CORPUS\manage\corpus-housekeeping.md` | `/cycle`, one a night after `--done` |
 | Bill to decide | `C:\CORPUS\manage\bill-notes.md` | Bill |
 

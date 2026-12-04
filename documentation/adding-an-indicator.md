@@ -22,7 +22,7 @@ status: in force from the maturity assessment build; first used for indicator-di
 
 **An indicator hangs off a taxonomy Level-2 subject, and the subject must exist.** `indicators_lib.frame()` joins `Topic L2` to `lookups/taxonomy.csv`; an unknown subject breaks the render. The vocabulary is **OSINT's** (`lookups/taxonomy.md`, what sources are tagged against). `lookups/taxonomy.csv` is Corpus's display copy — order, Level-1 group, label — and gains the row only once the mirror shows the subject.
 
-So a new indicator either sits under an existing subject — preferred, a Corpus-only change — or needs a new subject, an OSINT change: `scripts/osint-patch.py prepare`, add the slug to `lookups/taxonomy.md` (and to `lookups/report-region-sections.csv`) in the clone, `cut`, deliver to `prepared/` on the share, and write the `[ACT]` note asking OSINT to apply it; the note names the slug's concept page as OSINT's to mint, since a patch may not carry wiki prose. **Nothing in the frame is minted until the mirror shows the subject.** Tagging sources with it is a sweep brief on Bill's call, never a Corpus-side write.
+So a new indicator either sits under an existing subject — preferred, a Corpus-only change — or needs a new subject, a change in `C:\OSINT`: add the slug to `lookups/taxonomy.md` (and to `lookups/report-region-sections.csv`) and mint its concept page there, committed and pushed outside the sweep's hours. **Nothing in the frame is minted until `C:\OSINT` holds the subject.** Tagging sources with it is a sweep brief on Bill's call, never a Corpus-side write.
 
 ## 2. The id
 

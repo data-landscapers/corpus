@@ -11,7 +11,7 @@ last_reviewed: 2026-10-03
 
 ## Why the cycle is a driver and not a third runbook
 
-A combined file that restated `BUILD.md` or `RENDER.md` would drift from its original silently, leaving an unattended run two instructions on one step and no way to rule between them. So nothing bridges the halves: no state is passed but the committed tree, and there is no work at the seam but the unit review, which has its own runbook. The cycle drives four jobs rather than two — the notes drain and the unit review are jobs whose *placement* the cycle fixes, and whose own rules stay where they already live.
+A combined file that restated `BUILD.md` or `RENDER.md` would drift from its original silently, leaving an unattended run two instructions on one step and no way to rule between them. So nothing bridges the halves: no state is passed but the committed tree, and there is no work at the seam but the unit review, which has its own runbook. The cycle drives more than two jobs — the dead-link mend and the unit review are jobs whose *placement* the cycle fixes, and whose own rules stay where they already live.
 
 Each runbook stands alone exactly as written; nothing in either was changed to make the cycle possible beyond a pointer to it. That is the test of the seam: if the combined form had needed either half altered, the halves were not separable.
 
@@ -21,15 +21,9 @@ Each runbook stands alone exactly as written; nothing in either was changed to m
 - **`BUILT-FROM` gets tighter for free**: in a cycle, the stamped HEAD is the build's own final commit.
 - **One mirror covers both halves.** RENDER's *Mirror* captures the build's `outputs/` and the render's `site/` in one pass; a build never followed by a render is not backed up until one is.
 
-## Why the notes drain runs first
+## Why dead links are mended first
 
-Every open note names in its `Affects:` line the artefact it bears on — usually something the cycle is about to rebuild. Drained first, the fix is in tonight's build; drained after, or not at all, it waits for the next close, and a note that waits a cycle is indistinguishable from one nobody read. The drain used to happen when Bill said so, which meant it happened when he remembered; a close is the one event that reliably recurs.
-
-A note left open by a drain is a note still queued, which is where it started — which is why a note too large for the run, or one that fails, does not hold the cycle.
-
-## Why dead links go out with the drain
-
-The poll finds them; a note sent at the cycle's start is in OSINT's queue a night sooner than one sent at its end. The rules that keep an outage from reading as dead links are in `scripts/link-check.py`'s docstring, beside the code that applies them.
+A record mended before stage 2 is in tonight's build; one mended after waits a night. There is no notes drain: since 2026-12-02 a finding is fixed where it is found. The rules that keep an outage from reading as dead links are in `scripts/link-check.py`'s docstring, beside the code that applies them.
 
 ## Why a cycle ignores what OSINT sends after it has started
 
@@ -39,7 +33,7 @@ The three ways `raw/` can move are not one thing. A record deleted leaves the ca
 
 `report-render._assert_catalogue_current` counts the records at or below the stamp's own high-water mark, which answers that exactly: a deletion or an edit moves a record out of that population, an addition never enters it. There is no pin file and no second clock — the pin cannot drift from the thing it pins because it *is* that thing. `scripts/test_catalogue_pin.py` holds it down, including the case that makes the shape necessary: one record deleted and one arrived leaves `raw/` holding the same number of files it held at the build, which a plain count would pass.
 
-This does not freeze the tree at step 1. A record arriving between the drain and stage 2 is built like any other; the cycle is consistent from stage 2 onward, which is what the render half needs.
+This does not freeze the tree at step 1. A record arriving between step 1 and stage 2 is built like any other; the cycle is consistent from stage 2 onward, which is what the render half needs.
 
 ## Why the seam has no repair
 

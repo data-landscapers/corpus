@@ -79,7 +79,7 @@ Commands run from `scripts/.workroot/`, where `raw/` and `wiki/` resolve; the ro
 6. **Log it**:
 
    ```bash
-   python scripts/log-line.py review "{U}: status <n> sections revised, <n> trimmed, finance <n> rows; <n> deals queued, <n> notes for OSINT — ok"
+   python scripts/log-line.py review "{U}: status <n> sections revised, <n> trimmed, finance <n> rows; <n> deals queued, <n> records corrected — ok"
    ```
 
    Counts of zero are written, not omitted, so a line says what was looked at.

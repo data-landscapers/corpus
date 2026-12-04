@@ -11,8 +11,8 @@ is not dropped in any move until it has passed.
 
 **Which files.** The extensions OSINT's `.gitignore` excludes under those two folders:
 `.pdf .png .jpg .jpeg .gif .webp .docx .zip`. Its `.xlsx` files are tracked there, so git
-already backs them up. The list is held here, not read from OSINT's `.gitignore`: a root
-process file is outside what `lint-interface.py` lets a Corpus script read. On 2026-11-26 the
+already backs them up. The list is held here, not read from OSINT's `.gitignore`, so a
+rule added there is a decision to back up or not, made here. On 2026-11-26 the
 list matched `git check-ignore`, run from scratch on a copy of the rules, file for file (4,900).
 
 **Count before upload.** A folder missing from the mirror reads as empty, not as an error.

@@ -40,8 +40,8 @@ the whole of it into **`cycle-manifest.json`** as `rotation`, and only then mirr
 
 **It reads the manifest, not `logs/sweep-cycle_log.md`** *(2026-09-06, `corpus-notes`
 16)*. Until then this parsed OSINT's rotation table directly, header-asserted, because
-nothing else stated a close. The manifest states one, it is inside the interface
-`lint-interface.py` asserts and the log is not, and OSINT computes `newest_close` itself — so
+nothing else stated a close. The manifest states one, it is written to be read
+and the log is not, and OSINT computes `newest_close` itself — so
 the maximum this used to take over the `End` column, and the header assertion that guarded
 the column order, go with the parse.
 
