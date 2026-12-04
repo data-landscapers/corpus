@@ -143,6 +143,8 @@ CIV,ANSSI,Agence Nationale de Sécurité des Systèmes d'Information,response,,,
 CIV,ANSSI,Agence Nationale de la Sécurité des Systèmes d'Information,other,,,,2026-07-01-civ-fiche-d-opportunite-d-investissement-op-5-03-034-transition-numerique
 CIV,PLCC (Plateforme de lutte contre la cybercriminalite),Cote d'Ivoire,other,,ANSSI,,2025-11-07-civ-cote-d-ivoire-aip-la-plcc-demantele-un-reseau-de-chantage-sexuel-en-li
 CIV,PLCC (Plateforme de lutte contre la cybercriminalite),Cote d'Ivoire,other,,ANSSI-CI,,2025-10-24-civ-cote-d-ivoire-propagation-de-fausses-informations-via-les-reseaux-soci
+CIV,CI-CERT,Cote d'Ivoire Computer Emergency Response Team,response,,,,2026-02-21-air-cote-d-ivoire-victime-d-une-cyberattaque
+CIV,ANSSI-CI,Agence Nationale de la Securite des Systemes d'Information,response,,,,2026-02-21-air-cote-d-ivoire-victime-d-une-cyberattaque
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-21-antic-cirt-cybersecurity-systems-patnuc-techafricanews
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,"2026-01-27 Cameroon deploys cybersecurity system to protect DPI, boost digital trust"
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-01-world-bank-cmr-2026-antic-cirt-cybersecurity-patnuc-bw07
@@ -281,6 +283,7 @@ ETH,Information Network Security Administration,INSA,response,,Government of Eth
 ETH,INSA,Information Network Security Administration,response,,,,2026-06-11-eth-ethiopia-strengthens-digital-defenses-with-new-cybersecurity-legislati
 ETH,Information Network Security Administration (INSA),INSA,response,,government,national,2026-11-28-eth-ethiopia-must-move-beyond-using-technology-to-creating-and-owning-it
 ETH,Information Network Security Administration (INSA),Ethiopia,response,,INSA,,2026-05-02-eth-insa-inks-proclamation-to-bolster-cybersecurity-defenses
+ETH,INSA,Information Network Security Administration,response,,,,2026-11-21-shebamiles-breach-tests-ethiopia-s-72-hour-data-rule
 GAB,ANINF,Gabon,other,,Gabon government,,2026-10-08-gabon-cybersecurite-attaques-ia-kaspersky-libreville
 GAB,CSIRT (Computer Attack Warning and Response Centre),Gabon CSIRT,response,,,,2018-02-20-iati-46002-p-z1-gz0-001-gabon-ict-backbone-feasibility-study
 GAB,ANINF,Agence nationale des infrastructures numériques et des fréquences,response,,Gabon,,2026-09-10-gab-gabonreview-aninf-alertes-polemique-clarification
@@ -354,6 +357,7 @@ GHA,Cyber Security Authority (CSA),Ghana,other,,,,2026-01-24-gha-csa-to-enforce-
 GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,Government of Ghana,,2026-12-02-gha-cyberattacks-keep-ghanas-payment-channels-partly-offline
 GHA,Cyber Security Authority,Cyber Security Authority,response,"short code 292, WhatsApp 0501603111",Government of Ghana,,2026-12-01-gha-operation-unified-shield-banking-cyber-response
 GHA,Cyber Security Authority,Cyber Security Authority,other,,Government of Ghana,,2026-12-02-gha-isd-task-force-cyber-financial-threats
+GHA,Cyber Security Authority,Cyber Security Authority,response,,Government of Ghana,,2026-12-03-gha-the-first-four-days-what-ghanas-bank-outages-should-teach-us
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -580,6 +584,8 @@ NAM,Nam-CSIRT,Nam-CSIRT,response,,Ministry of Information and Communication Tech
 NAM,NAM-CSIRT,NAM-CSIRT,response,,CRAN,,2026-11-06-nam-namibian-cybersecurity-risks-remain-elevated-nam-csirt
 NAM,NAM-CSIRT,Namibia Cybersecurity Incident Response Team,response,,,,2026-11-09-ipris-tenth-cohort
 NAM,National Cybersecurity Incident Response Team,National Cybersecurity Incident Response Team for Namibia,response,,,"planned; the draft strategy would set it up, the review asks for it by March 2022",2021-09-01-nam-nmt-review-national-cybersecurity-strategy-2022-2027
+NAM,NAM-CSIRT,Namibia Cyber Security Incident Response Team,response,,Communications Regulatory Authority of Namibia,,2026-06-22-nam-entities-warned-of-fortinet-cyber-breach
+NAM,Nam-CSIRT,Namibia Cyber Security Incident Response Team,response,,Communication Regulatory Authority of Namibia,,2026-03-29-cran-calls-for-responsible-handling-of-nac-data-leakage-the-namibian
 NER,"centre national de cyber-sécurité (CNAC), with a Security Operations Centre and a CERT",Centre national de cyber-sécurité (CNAC),response,,Ministry of Communication and New Information Technologies,,2025-07-24-national-committee-critical-digital-infrastructure-lesahel
 NER,Agence Nigérienne pour la Société de l'Information (ANSI),NER,other,,State,,2025-07-25-africacert-handshake-symposium-niamey-lesahel
 NER,Centre National de Cybersécurité (CNAC),NER,response,,State (public administrative establishment),,2025-10-11-gouv-conseil-ministres-cnac-ance
