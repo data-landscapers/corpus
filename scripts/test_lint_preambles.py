@@ -34,7 +34,7 @@ def check(name: str, got, want) -> None:
         failures.append(name)
 
 
-README = """# CORPUS-OSINT-XFER
+README = """# corpus-manage
 
 A pointer preamble and nothing else.
 
