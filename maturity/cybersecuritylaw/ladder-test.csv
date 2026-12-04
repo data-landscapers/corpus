@@ -14,7 +14,7 @@ CPV,3,in-force,,CPV-001;CPV-002
 DJI,3,in-force,,DJI-003
 DZA,3,in-force,,DZA-005;DZA-006
 EGY,5,in-force,regular,EGY-015;EGY-019;EGY-012
-ERI,3,in-force,,ERI-002
+ERI,2,bill,,ERI-003;ERI-002
 ETH,4,in-force,used,ETH-004;ETH-005;ETH-003
 GAB,3,in-force,,GAB-002;GAB-001
 GHA,5,in-force,regular,GHA-023;GHA-021
@@ -51,5 +51,5 @@ TUN,5,in-force,regular,TUN-008;TUN-003;TUN-002
 TZA,3,in-force,,TZA-002;TZA-003
 UGA,5,in-force,regular,UGA-012;UGA-002
 ZAF,5,in-force,regular,ZAF-020;ZAF-027
-ZMB,5,in-force,regular,ZMB-021;ZMB-019
+ZMB,4,in-force,used,ZMB-008;ZMB-020;ZMB-019
 ZWE,3,in-force,,ZWE-002;ZWE-003
