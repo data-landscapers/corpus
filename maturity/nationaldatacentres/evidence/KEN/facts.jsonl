@@ -117,3 +117,5 @@
 {"n": 558, "slug": "2026-11-24-ken-eu-kenya-digital-dialogue-joint-communique", "facts": [], "systems": [], "note": "The communique states nothing that answers this study's questions for Kenya."}
 {"n": 560, "slug": "2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw", "facts": [], "systems": [{"system": "iXAfrica NBOX1 Nairobi Campus", "country_label": "Kenya", "class": "datacentre", "platform": "", "owner": "iXAfrica", "tiers": ""}], "note": "iXAfrica is called a local firm but its ownership is not stated."}
 {"n": 561, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "No owner stated."}
+{"n": 565, "slug": "2026-12-01-paratus-expands-cloud-services-for-kenyan-businesses", "facts": [], "systems": [], "note": "Ownership of the Paratus Cloud facility is not stated."}
+{"n": 566, "slug": "2026-12-02-civ-caf-2026-souverainete-numerique-proteger-les-donnees-critiques-sans-fr", "facts": [], "systems": [], "note": "Document names no nationally owned data centre for hire."}
