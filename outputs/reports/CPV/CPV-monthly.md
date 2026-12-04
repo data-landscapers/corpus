@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: CPV
-ledger_rows: 12
+ledger_rows: 17
 not_held: 22
-record: 3b0666bbd740
+record: e70ce12f9192
 ---
 
 # News, Nov – Dec 2026
@@ -104,6 +104,48 @@ A Microsoft service failure from 17:00 on 12 November 2026 disrupted Cabo Verde 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Campaign (NOSi)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Arranque da Campanha Nacional sobre Cibersegurança](https://nosi.cv/pt/web/guest/w/arranque-da-campanha-nacional-sobre-cibersegun%C3%A7a)** — NOSi, 3 December 2026
+
+NOSi campaign with education ministry, DGTED and UNICEF, aimed chiefly at children and schools; launched 27 Nov 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cidade Segura surveillance programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orçamento da Administração Interna para 2027 aumenta 3,32% e Polícia Nacional recebe 66% da verba](https://www.inforpress.cv/en/orcamento-da-administracao-interna-para-2027-aumenta-3-32-e-policia-nacional-recebe-66-da-verba)** — Inforpress, 4 December 2026
+
+CVE 5,738.39m for 2027, 66% to the police; Cidade Segura phase three cameras and drones put at EUR 12m, China-financed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SISP card-data security incident, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SISP regista incidente de segurança informática mas "serviços de pagamento não foram afectados"](https://www.expressodasilhas.cv/pais/2026/12/04/sisp-regista-incidente-de-seguranca-informatica-mas-servicos-de-pagamento-nao-foram-afectados/105824)** — Expresso das Ilhas, 4 December 2026
+
+Interbank switch says restricted set of card data from some banks involved; regulators notified, payments unaffected.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -150,6 +192,8 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -198,6 +242,22 @@ The Budget Support Group, co-chaired by Cabo Verde and Luxembourg, held a missio
 
 </div>
 
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN Joint Office municipal programme tracker (SDG Blockchain Accelerator pilot)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -224,6 +284,8 @@ Cabo Verde's education ministry announced a national programme of citizenship an
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -237,6 +299,22 @@ Cabo Verde's education ministry announced a national programme of citizenship an
 **[Nova plataforma digital da IGT permite apresentar queixas laborais e solicitar serviços on-line – ministra](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)** — Inforpress, 3 November 2026
 
 Cabo Verde launched an online portal for its labour inspectorate on 3 November 2026. Workers and employers can file complaints, request interventions and submit declarations on it. The minister said the portal includes AI features and accessibility tools.
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bendi Max digital inclusion pilot for women traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projecto Bendi Max aposta na inclusão digital e no crescimento dos negócios das rabidantes](https://inforpress.cv/pt/article-12658)** — Inforpress, 3 December 2026
+
+First 100 market traders graduate from AfDB-funded digital-literacy project; 250 women on four islands in phase one.
 
 </div>
 
