@@ -58,3 +58,4 @@
 {"n": 292, "slug": "2025-02-13-sle-sierra-leone-launches-instant-payment-service", "facts": [], "systems": [], "note": "Nothing stated on government payments to people."}
 {"n": 294, "slug": "2024-10-07-sle-natca-fines-africell-and-orange-le500-million-each", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
 {"n": 299, "slug": "2025-01-01-sle-remittance-prices-worldwide-sending-money-from-united-kingdom-to-sierr", "facts": [], "systems": [], "note": "no government payments to people stated"}
+{"n": 303, "slug": "2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa", "facts": [], "systems": [{"system": "Wazzam", "country_label": "SLE", "class": "other", "platform": "digital wallet", "owner": "Africell", "tiers": ""}], "note": "Document only reports a planned Wazzam wallet launch by end-2027 for this country; no licence, pilot or service stated."}

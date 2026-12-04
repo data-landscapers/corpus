@@ -2,6 +2,7 @@ iso3,system,country_label,class,platform,owner,tiers,sources
 AGO,SPTR,Angola,other,,BNA,,2026-07-16-bna-conclui-migracao-iso-20022
 AGO,KWENDA,Angola,g2p,"partner bank accounts, ATMs and branches",FAS - Instituto de Desenvolvimento Local,,2025-01-11-ago-fas-kwenda-transferencia-contas-cabinda
 AGO,Kwenda,Programa Kwenda,g2p,"electronic card, mobile money",FAS,,2023-08-16-ago-angop-kwenda-44-mil-millones-modalidades
+AGO,Wazzam,AGO,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 BDI,Merankabandi,Burundi,g2p,mobile phone,Government of Burundi with World Bank and WFP,,2025-09-22-sos-medias-burundi-fin-merankabandi-transferts-monetaires-refugies
 BEN,GBESSOKE (Programme de Filets de Protection Sociale Productifs),Benin,g2p,secured SIM cards,Ministere des Affaires Sociales et de la Microfinance,,2025-09-22-gbessoke-transferts-monetaires-demarrage
 BEN,ARCH,Benin,other,,Ministere des Affaires Sociales et de la Microfinance,,2025-09-22-gbessoke-transferts-monetaires-demarrage
@@ -42,6 +43,7 @@ COD,CADECO,RDC,other,public savings bank,State,,2026-07-24-actualitecd-cadeco-cs
 COD,FlashApp,DRC,other,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,Mobile banking salary payment for remote-area civil servants,Democratic Republic of the Congo,g2p,"mobile money (Afrimoney, M-Pesa, Airtel Money, Orange Money)",Ministere de la Fonction publique,,2024-01-26-cod-bientot-les-fonctionnaires-des-zones-reculees-seront-payes-par-mobile
 COD,Payroll bancarisation of civil servants,Democratic Republic of the Congo,g2p,bank accounts,Ministere de la Fonction publique,,2025-08-13-cod-fonction-publique-jean-pierre-lihau-trace-la-voie-d-une-paie-modernise
+COD,Wazzam,COD,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 COG,Programme National de Filets Sociaux,Congo,other,,Ministère des Affaires Sociales,"conditional cash transfers, income-generating transfers, social pension, top-up social aid",2024-08-16-lancement-programme-national-filets-sociaux-congo
 COG,Registre Social Unique,Congo,other,,,,2024-08-16-lancement-programme-national-filets-sociaux-congo
 COG,DigiTransfer,Republic of Congo,other,Android and iOS app over Visa and Mastercard networks,DigiPay Group and Belmoney,,2026-05-28-belmoney-digipay-instant-transfer-app-wearetech
@@ -98,6 +100,7 @@ GMB,Wave,Gambia,other,,,,2026-01-21-rise-project-nafa-cash-transfers
 GMB,PAPSS,Gambia,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 GMB,Nafa Cash Transfer,"GMD 3,000 monthly paid via QMoney, nationwide rollout complete",g2p,QMoney,National Nutrition Agency,national,2026-07-28-gmb-thousands-of-beneficiaries-receive-nafa-cash-transfer
 GMB,Gamswitch,Gambia,other,,,,2026-11-06-dpi-map-2026-11-12
+GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 GNB,Orange Money,Guinea-Bissau,other,mobile money,Orange,,2026-09-11-gnb-ang-educacao-digitalizacao-orcamento
 GNB,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Guinea-Bissau,other,,,,2026-11-06-dpi-map-2026-11-12
@@ -224,6 +227,7 @@ SLE,PSSNYE Economic Inclusion Grants,Sierra Leone,g2p,Afri-money,NaCSA,,2026-07-
 SLE,Afrimoney,Sierra Leone,g2p,mobile money,Afrimoney,,2025-04-01-sle-afrimoney-partners-with-nacsa-for-safe-cash-transfers-to-elderly-peopl
 SLE,PSSNYE cash transfer,Sierra Leone,g2p,Orange Money,"Ministry of Employment, Labour and Social Security / NaCSA",,2024-09-01-sle-ministry-of-labour-embarks-on-cash-transfer-of-nle1-018-to-poor-sierra
 SLE,Orange Money,Sierra Leone,other,mobile money,Orange,,2024-02-12-sle-orange-money-facilitates-payment-to-35-000-beneficiary-households
+SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SOM,BOOST-You (Building Opportunities and Outcomes in Social Protection and Youth Employment),SOM,other,,Ministry of Labor and Social Affairs,,2026-05-13-somalia-boost-you-additional-financing-project-paper
 SOM,Social Protection Delivery System (SPDS),SOM,other,,,,2026-05-13-somalia-boost-you-additional-financing-project-paper
 SOM,Unified Social Registry (USR),SOM,other,,,,2026-05-13-somalia-boost-you-additional-financing-project-paper
