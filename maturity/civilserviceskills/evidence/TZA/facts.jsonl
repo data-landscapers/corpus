@@ -48,3 +48,5 @@
 {"n": 252, "slug": "2026-11-28-tza-govt-injects-4-3bn-into-tpc-digital-overhaul", "facts": [], "systems": [], "note": "No civil-service training stated."}
 {"n": 257, "slug": "2026-12-02-xaf-sightsavers-digital-futures-mastercard-foundation-programme", "facts": [], "systems": [], "note": "NGO programme for young people with disabilities; no civil servant training."}
 {"n": 258, "slug": "2026-12-01-tza-tari-ucsaf-mou", "facts": [{"sub_indicator": "csskills", "aspect": "training", "value": "underway", "fact": "TARI and UCSAF signed a five-year MoU in Dodoma that includes building the ICT capacity of extension officers, young researchers and other stakeholders, as UCSAF's chief executive said.", "as_of": "2026-12-01", "date_precision": "day", "system": "TARI-UCSAF MoU", "class": "csskills"}], "systems": [], "note": ""}
+{"n": 260, "slug": "2026-12-03-tza-zanzibar-seeks-to-cut-bureaucracy-with-digital-services", "facts": [], "systems": [], "note": "Training named is for the public, not civil servants."}
+{"n": 261, "slug": "2024-05-28-tza-government-states-intent-to-clear-workers-salary-arrears", "facts": [], "systems": [], "note": "No training stated."}
