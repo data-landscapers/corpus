@@ -1,12 +1,12 @@
 ---
 title: Somalia: status report
-compiled: 2026-12-03
+compiled: 2026-12-04
 place: SOM
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 243
+sources_cited: 244
 sections_written: 39
 not_established: 2
 acquire_lines: 38
@@ -229,6 +229,8 @@ The ministry's [eGovernment Strategy for 2025-2029](https://moct.gov.so/en/wp-co
 [In July 2026 Hirshabelle's SUMER platform, built by the Mogadishu firm Tabaarak ICT, was collecting checkpoint revenue through card terminals](https://www.dawan.africa/news/hirshabelles-digital-fix-for-somalias-oldest-tax-problem). [The terminal holds the tariff schedule: the officer enters vehicle type, origin and category, and the device sets the amount due](https://www.dawan.africa/news/hirshabelles-digital-fix-for-somalias-oldest-tax-problem). [Payment moves by mobile money straight into the government account, and a QR-coded receipt posts to a central system in real time](https://www.dawan.africa/news/hirshabelles-digital-fix-for-somalias-oldest-tax-problem).
 
 [Before SUMER, paper vouchers were carried up to 90km and keyed in by hand](https://www.dawan.africa/news/hirshabelles-digital-fix-for-somalias-oldest-tax-problem) (July 2026). [The state finance minister put reconciliation at 30 to 45 days, and shilling cash sat 48 hours in the treasury before deposit](https://www.dawan.africa/news/hirshabelles-digital-fix-for-somalias-oldest-tax-problem). [The state reports a many-fold rise in collections at equipped checkpoints in the first quarter of 2026 against 2020](https://www.dawan.africa/news/hirshabelles-digital-fix-for-somalias-oldest-tax-problem).
+
+[In December 2025 a Somali Public Agenda study found Puntland running its own financial management system, PFMIS, extended from the federal model in 2017](https://somalipublicagenda.org/wp-content/uploads/2025/12/SPA_Research_Report_No_19-Examining-the-Role-of-Public-Finance-Management-PFM-Systems-in-Improving-Fiscal-Performance-in-the-Federal-Government-of-Somalia-FGS-and-Federal-Member-States-FMS.pdf). [Jubaland, Hirshabelle, South West and Galmudug use BISAN, a World Bank-funded system](https://somalipublicagenda.org/wp-content/uploads/2025/12/SPA_Research_Report_No_19-Examining-the-Role-of-Public-Finance-Management-PFM-Systems-in-Improving-Fiscal-Performance-in-the-Federal-Government-of-Somalia-FGS-and-Federal-Member-States-FMS.pdf). [Officials told the study there is no integration or systematic information sharing between these systems and the federal SFMIS](https://somalipublicagenda.org/wp-content/uploads/2025/12/SPA_Research_Report_No_19-Examining-the-Role-of-Public-Finance-Management-PFM-Systems-in-Improving-Fiscal-Performance-in-the-Federal-Government-of-Somalia-FGS-and-Federal-Member-States-FMS.pdf).
 
 [Local administrations in five federal member states take part in the 19-district digital civil registration pilot announced in August 2025](https://www.ecofinagency.com/news-digital/1108-48024-somalia-pilots-19-district-digital-civil-registry-lays-groundwork-for-nationwide-legal-identity). [In 2024 Garowe and Bosaso ran municipal land registration on their own, alongside UN-Habitat GIS tax databases in five towns](https://arablandinitiative.gltn.net/sites/default/files/2024-12/docs/somalia-land-sector-snapshot.pdf).
 
