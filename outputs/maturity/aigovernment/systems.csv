@@ -117,6 +117,7 @@ KEN,Enterprise Platform,Kenya,govai,API-linked government platform,Ministry of I
 KEN,Shuru AI chatbot,Shuru (KRA),govai,WhatsApp,Kenya Revenue Authority,,2026-11-28-ken-govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks
 KEN,SecureKE/Konza Sovereign Security Operations Centre,SecureKE/Konza SOC,other,AI-enabled analytics,Government of Kenya,,2026-11-28-ken-govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks
 KEN,Hustler Fund,Kenya,govai,,Government of Kenya,,2026-12-02-xaf-kilimonews-comesa-harmonise-ai-regulations-validation-workshop
+KEN,Hustler Fund,Kenya,govai,,Government of Kenya,,2026-12-03-ken-the-star-comesa-harmonise-ai-rules-kenya-ai-policy
 LBR,LRA AI-powered Contact Center,Liberia,govai,,"Liberia Revenue Authority, Taxpayer Services Division, with Kwagei Group",,2026-09-10-lbr-transforming-taxpayer-services-lra-advances-ai-powered-contact-center
 LBR,AI-powered virtual information assistant,CSA virtual information assistant,govai,,Civil Service Agency,,2026-08-06-lbr-civil-service-agency-launches-monthly-electronic-newsletter
 LBR,MONARCH,MONARCH (Monetary Analytics and Research Control Hub),govai,analytics and forecasting platform,"Surna Technologies, used by Central Bank of Liberia",,2026-03-26-lbr-liberia-hellen-s-momoh-s-surna-technologies-emerged-as-finalist-in-the
@@ -218,10 +219,12 @@ NGA,NORA,Nigeria (Anambra State),govai,adapted open-source technology,Anambra St
 NGA,NITDA Knowledge Management System,Nigeria,govai,,NITDA,,2025-03-01-nga-ai-transformation-roadmap
 NGA,Service-Wise GPT,Nigeria,govai,,Office of the Head of the Civil Service of the Federation,,2026-11-26-xaf-wearetech-shadow-ai-souverainete-numerique-afrique
 NGA,NIMC AI chatbot,NIMC website chatbot,govai,,NIMC,,2026-11-27-nga-why-nimc-is-linking-nigerians-identities-across-govt-institutions
+NGA,GovGuide Nigeria,GovGuide Nigeria,govai,Meta technology,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-03-nga-pulitzer-big-tech-invisible-hand-nigeria
 RWA,Mbaza,Mbaza,govai,Proto AI agent,MINALOC with RISA,,2026-02-01-rwa-rwanda-s-government-and-proto-partner-to-deploy-integrated-ai-citizen
 RWA,Intumwa,Intumwa,govai,Proto AI agent,National Bank of Rwanda,,2026-02-01-rwa-rwanda-s-government-and-proto-partner-to-deploy-integrated-ai-citizen
 RWA,Kubaka AI agent,Rwanda,govai,Kubaka.gov.rw,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
 RWA,AI-Powered Commodity Classification System,Rwanda,govai,UMUCYO e-Procurement,RISA and RPPA,,2025-01-01-rwa-call-for-proposals-ai-powered-commodity-classification-system-for-rwan
+RWA,Mbaza Chatbot,RWA,other,,,,2024-02-01-rwa-digital-transformation-digital-economy-cluster
 SDN,Chatbot on admission.gov.sd,Sudan,govai,admission.gov.sd,Ministry of Higher Education and Scientific Research,,2026-09-25-sdn-soudan-un-assistant-automatise-pour-repondre-immediatement-aux-questio
 SDN,Baladna,Baladna platform,other,,Digital Transformation Authority,,2026-11-06-sdn-suna-digital-transformation-reconstruction-un-governance-summit
 SDN,Baldna,Sudan,other,,Ministry of Digital Transformation,,2026-11-11-sdn-digital-transformation-minister-itu-pp26
