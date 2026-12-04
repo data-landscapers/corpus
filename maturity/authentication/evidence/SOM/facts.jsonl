@@ -59,3 +59,4 @@
 {"n": 238, "slug": "2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027", "facts": [], "systems": [], "note": "E-passport linked to the national ID is not an authentication service."}
 {"n": 243, "slug": "2026-11-29-som-nira-unhcr-national-identification-returnees-displaced", "facts": [], "systems": [], "note": "document says nothing on authentication services"}
 {"n": 244, "slug": "2026-11-30-som-interior-minister-visits-halmeel-centre-integrated-service", "facts": [], "systems": [], "note": "No authentication service stated."}
+{"n": 246, "slug": "2026-09-01-som-somalia-to-link-government-payroll-to-national-id-system-in-bid-to-tig", "facts": [], "systems": [{"system": "Hubiye", "country_label": "SOM", "class": "authentication", "platform": "", "owner": "NIRA", "tiers": ""}], "note": "Hubiye is said only to be developed; already held as in service from NIRA's own statements."}

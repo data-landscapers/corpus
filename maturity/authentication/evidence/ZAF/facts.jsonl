@@ -92,3 +92,8 @@
 {"n": 590, "slug": "2026-09-29-zaf-south-africa-s-ratification-of-the-afcfta-protocol-on-digital-trade-an", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 593, "slug": "2026-12-02-zaf-dha-smart-id-423-increase", "facts": [], "systems": [], "note": "Statement counts Smart ID replacement service points and bank branches; it states nothing this study asks."}
 {"n": 594, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
+{"n": 597, "slug": "2026-12-03-vodacom-zaf-northern-gauteng-network-2026-northern-gauteng-network-capex", "facts": [], "systems": [], "note": "A telecom operator's network spending; nothing on this study."}
+{"n": 598, "slug": "2026-12-02-south-african-crypto-platform-altify-hit-by-system-intrusion", "facts": [], "systems": [], "note": "A private platform's portal login; no state authentication service."}
+{"n": 599, "slug": "2026-11-12-iol-investigation-stolen-south-african-personal-data-traded-on-dark-web-as-breac", "facts": [], "systems": [], "note": "No authentication service stated."}
+{"n": 600, "slug": "2026-10-22-armco-superlite-email-account-incident-notice", "facts": [], "systems": [], "note": "A company's own MFA rollout after an email breach; not a state authentication service."}
+{"n": 601, "slug": "2026-12-03-techcabal-moneyhash-paystack-partnership", "facts": [], "systems": [], "note": "Private payment orchestration partnership; nothing stated on this."}

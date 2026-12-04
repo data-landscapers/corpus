@@ -128,3 +128,4 @@
 {"n": 537, "slug": "2026-12-01-ghana-digital-bills-15-reforms-head-to-parliament", "facts": [], "systems": [{"system": "NITA Electronic Document Wallet", "country_label": "Ghana", "class": "other", "platform": "", "owner": "NITA", "tiers": ""}], "note": "The document wallet is named, but its legal weight is said to depend on pending law updates and it is not stated as an authentication service."}
 {"n": 542, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Research RFP; states nothing about an authentication service."}
 {"n": 545, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
+{"n": 547, "slug": "2026-12-03-techcabal-moneyhash-paystack-partnership", "facts": [], "systems": [], "note": "Private payment orchestration partnership; nothing stated on this."}
