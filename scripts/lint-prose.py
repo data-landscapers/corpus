@@ -55,7 +55,7 @@ revised. With no `--open` taken, the base is `HEAD`.
 **`logs/prose.csv` is the estate's measure**, one line a unit a night (`--log` rewrites the
 day's lines): `date,unit,blocks,failing,words,sentences,mean,longest,contrast,first,word_hits,
 mood_hits`. Units are a place code, `bulletin`, and `wiki`. **The estate count is the failing
-blocks across every unit but `wiki`** — what the status line prints as `prose - NN`.
+blocks across every unit but `wiki`** (off the status line since 2026-12-04).
 
     python scripts/lint-prose.py                      # the estate, counts per unit; reports only
     python scripts/lint-prose.py --unit ZAF -v        # one unit, each failing block named
