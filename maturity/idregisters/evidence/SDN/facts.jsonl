@@ -35,3 +35,5 @@
 {"n": 142, "slug": "2026-09-19-sdn-khartoum-moves-to-replace-foreign-street-names-with-sudanese-ones", "facts": [], "systems": [], "note": "Document states nothing on registers keyed on the ID number."}
 {"n": 145, "slug": "2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government", "facts": [], "systems": [{"system": "Bayan", "country_label": "Sudan", "class": "other", "platform": "civil service personnel platform", "owner": "Ministry of Human Resources and Social Welfare", "tiers": ""}], "note": "Bayan holds civil servants' data, but no source says it is keyed on the national ID number."}
 {"n": 149, "slug": "2026-11-30-sdn-sudan-pm-inaugurates-e-passport-centre-doha", "facts": [], "systems": [], "note": "document says nothing on registers keyed on the ID number"}
+{"n": 150, "slug": "2026-12-01-sdn-kassala-over-70-percent-lack-identity-documents", "facts": [], "systems": [], "note": "No public register keyed on the ID number is stated."}
+{"n": 151, "slug": "2026-10-30-sdn-sudan-s-digital-transformation-expanding-services-and-the-challenge-of", "facts": [], "systems": [], "note": "No ID register matching stated."}

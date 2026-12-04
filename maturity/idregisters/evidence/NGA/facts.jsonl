@@ -137,3 +137,11 @@
 {"n": 802, "slug": "2026-11-29-africas-digital-id-revolution-mass-surveillance", "facts": [], "systems": [], "note": "Linking to tax, banking and employment systems is only a hypothetical."}
 {"n": 803, "slug": "2026-03-27-nga-nigeria-s-national-single-window-goes-live", "facts": [], "systems": [], "note": "Tax Identification Number required of users, but not a public register keyed on the national ID."}
 {"n": 804, "slug": "2026-12-01-gates-foundation-chikava-siips-keynote-inclusive-digital-payments", "facts": [], "systems": [], "note": "Keynote with illustrative examples, no stated fact for the country."}
+{"n": 807, "slug": "2026-12-01-nga-fg-deploys-digital-security-net-links-interior-agencies-in-historic", "facts": [], "systems": [], "note": "No public register keyed on the national ID number stated."}
+{"n": 808, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Names no register keyed on the ID number."}
+{"n": 809, "slug": "2026-12-01-xaf-siips-2027-rfp-ws1-consent-based-data-exchange-landscape", "facts": [], "systems": [], "note": "Request for proposals for a research study; the only Nigeria statement is that open banking go-live was deferred, which this study does not ask."}
+{"n": 812, "slug": "2026-12-02-nga-pencom-launches-digital-platform-to-simplify-pension-transactions-voic", "facts": [], "systems": [], "note": "Pension platform launch; states no authentication, ID system, coverage, link, maintenance or ID-check fact for the study."}
+{"n": 813, "slug": "2026-12-01-nga-v-pass-experts-seek-trial-period-fear-rushed-rollout-may-trigger-airpo", "facts": [], "systems": [], "note": "V-Pass is a passenger check against the NIN, not a public register keyed on it."}
+{"n": 814, "slug": "2026-12-02-civ-caf-2026-souverainete-numerique-proteger-les-donnees-critiques-sans-fr", "facts": [], "systems": [], "note": "Document states nothing on registers keyed on the ID number."}
+{"n": 815, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
+{"n": 818, "slug": "2026-12-03-techcabal-moneyhash-paystack-partnership", "facts": [], "systems": [], "note": "Private payment orchestration partnership; nothing stated on this."}
