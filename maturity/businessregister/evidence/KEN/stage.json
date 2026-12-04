@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "3",
+      "stage": "4",
       "registration": "inservice",
-      "shared": "",
+      "shared": "shared",
       "owners": "partial",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-006;KEN-001",
-      "gaps": "Nothing found says registration gives one number shared with tax or social security; nothing found says the register holds the beneficial owners of every company.",
-      "note": "Restaged on the rewritten rung 5 (Bill, 2026-10-25): beneficial owners of every company recorded, with question 3 shown by its own evidence; the held filings fall short of every company.",
-      "as_at": "2026-10-25"
+      "stage_sources": "KEN-011;KEN-006",
+      "gaps": "Nothing found says the register holds the beneficial owners of every company.",
+      "note": "New companies registered through the Business Registration Service on eCitizen are issued tax PINs automatically (KEN-011, KRA, June 2025), so one number serves tax too. Beneficial owners are held for some companies, not every one, so not stage 5.",
+      "as_at": "2026-12-04"
     }
   ]
 }

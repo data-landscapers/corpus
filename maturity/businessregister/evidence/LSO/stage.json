@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "2",
-      "registration": "underway",
+      "stage": "3",
+      "registration": "inservice",
       "shared": "",
       "owners": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LSO-001;LSO-002",
-      "gaps": "No source found since October 2023 says: can firms register online.",
-      "note": "First pass: counted from the four questions by study-ladder-businessregister.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "LSO-003;LSO-001",
+      "gaps": "No source found says registration gives a firm one number shared with tax or social security.",
+      "note": "The AAPAM case study lists a Company Registration and Business Licensing system offering online registration of companies (LSO-003). Nothing found says the firm's number is shared with tax, so not stage 4.",
+      "as_at": "2026-12-04"
     }
   ]
 }

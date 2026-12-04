@@ -21,9 +21,9 @@ The African Union's Digital Transformation Strategy asks for an electronic busin
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 4 |
+| 4 Operating | 5 |
 | 3 Established | 31 |
-| 2 Nascent | 17 |
+| 2 Nascent | 16 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 2 |
@@ -42,6 +42,13 @@ A firm's registration number served the tax authority and social security too in
 
 - CEPICI states that the Identifiant Unique (IDU), operational since 2018, is now the one number a firm needs with every administration, registering it with the commercial register, the tax authority and the social security fund (CNPS) ([source, 2025](https://cepici.africa/reforme)).
 - CEPICI states that firms can be created online through the E-Entreprise platform on the 225Invest portal, where creators complete their formalities ([source, 2025-01-01](https://cepici.africa/reforme)).
+
+### Kenya: 4 Operating
+
+Firms register online and new companies got a tax PIN automatically in 2025; a register of owners covers some companies, not known for all.
+
+- New companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically, and a fixed error in commencement dates affected those cases ([source, 2025-06](https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
+- Kenyans.co.ke reports the Business Registration Service launched its BRS Version II online portal on eCitizen on 16 February 2026 for company changes, and digital downloadable certificates have replaced physical ones ([source, 2026-02-16](https://www.kenyans.co.ke/news/120891-huduma-kenya-clarifies-end-physical-business-certificates-after-ecitizen-integration)).
 
 ### Rwanda: 4 Operating
 
@@ -132,12 +139,12 @@ Guinea-Bissau's one-stop centre took company files online in 2026, with payment 
 - The Centro de Formalização de Empresas' official platform lets founders submit company-creation files online or through an agent, with validation and payment at the counter, and counts over 7,666 firms created ([source, 2026](https://cfegb.com/)).
 - The Centro de Formalização de Empresas is described as an autonomous public one-stop shop (guiché único) under the Ministry of Economy for company creation and registration formalities, with online company registration still only planned ([source, 2026](https://web.archive.org/web/20251216050647/https://cfe.gw/sobre-nos/)).
 
-### Kenya: 3 Established
+### Lesotho: 3 Established
 
-Firms could register online in 2026; a number shared with tax is not known, and an online register of beneficial owners ran for private companies.
+A company registration system offered online registration in 2025; a number shared with tax is not known.
 
-- Kenyans.co.ke reports the Business Registration Service launched its BRS Version II online portal on eCitizen on 16 February 2026 for company changes, and digital downloadable certificates have replaced physical ones ([source, 2026-02-16](https://www.kenyans.co.ke/news/120891-huduma-kenya-clarifies-end-physical-business-certificates-after-ecitizen-integration)).
-- The Business Registration Service says name reservation and business registration are merged into one step, with three preferred names and the full application submitted online ([source, 2026](https://web.archive.org/web/20260713154444/https://brs.go.ke/)).
+- The AAPAM case study lists a Company Registration and Business Licensing system offering online registration of companies and businesses, a database of registered companies, and issuance and renewal of business licences ([source, 2025-10](https://uapam.org/wp-content/uploads/2025/10/Digital-transformation-the-case-of-the-kingdom-of-Lesotho-By-Lerato-Monyane.pdf)).
+- CAFI Managing Director Chaba Mokuku said a Business Facilitation Single Window at the One Stop Business Facilitation Centre (OBFC), designed to simplify business registration and licensing, has been deployed and is to be launched by the end of 2025 or early 2026 ([source, 2025-11-20](https://lestimes.com/?p=89016)).
 
 ### Madagascar: 3 Established
 
@@ -317,13 +324,6 @@ A digital business register was under way in 2026; online registration is not on
 
 - Judicalex, the operator of the Conakry commercial court's digitisation platform, says digitisation projects for the RCCM and other requests are in development for the coming months ([source, 2026-03-04](https://judicalex-gn.org/blog/post/tribunal-du-commerce-le-ministre-de-la-justice-ibrahima-sory-2-tounkara-decouvre-les-installations-de-judicalex/)).
 - APIP-Guinee says it is digitalising company-creation procedures, deploying a new version of the SYNERGUI2 platform linked to the tax system SAFIG2, and trained notaries' clerks on it ([source, 2025-06-19](https://apip.gov.gn/apip-guinee-digitalisation-des-services-renforcement-des-capacites/)).
-
-### Lesotho: 2 Nascent
-
-A digital business register was under way in 2025; online registration is not on record.
-
-- CAFI Managing Director Chaba Mokuku said a Business Facilitation Single Window at the One Stop Business Facilitation Centre (OBFC), designed to simplify business registration and licensing, has been deployed and is to be launched by the end of 2025 or early 2026 ([source, 2025-11-20](https://lestimes.com/?p=89016)).
-- Revenue Services Lesotho says businesses can contact the One Stop Business Facilitation Centre at the Ministry of Trade, Industry and Small Business for help registering with RSL, and that companies register first with the relevant ministries and then obtain a TIN from RSL ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
 
 ### Liberia: 2 Nascent
 
