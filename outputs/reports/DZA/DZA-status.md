@@ -1,12 +1,12 @@
 ---
 title: Algeria: status report
-compiled: 2026-12-03
+compiled: 2026-12-04
 place: DZA
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 11
-sources_cited: 284
+sources_cited: 285
 sections_written: 39
 not_established: 2
 acquire_lines: 58
@@ -203,7 +203,7 @@ On 20 September 2026 the Council of Ministers [ordered a presidential decree on 
 
 [Algeria began a nationwide rollout of the AMLAK electronic land system in January 2026](https://www.wearetech.africa/en/fils-uk/news/public-management/algeria-moves-to-electronic-land-titles-with-amlak-system), [replacing paper land titles progressively with an electronic format](https://www.wearetech.africa/en/fils-uk/news/public-management/algeria-moves-to-electronic-land-titles-with-amlak-system). [A decree published on 27 January 2026 formalised the electronic land booklet](https://algerie-eco.com/2026/01/27/algerie-publication-dun-decret-officialisant-la-mise-en-place-du-livret-foncier-electronique/). [Around 60% of private land is not legally registered and has no title](https://arablandinitiative.gltn.net/sites/default/files/2024-08/docs/algeria-land-sector-snapshot.pdf) (2024).
 
-[Cadastral delimitation is not complete nationwide](https://ecotimesdz.com/modernisation-gestion-foncier-algerie-numerique/) (2025). [Field operations had covered more than 75% of urban land and 98% of rural land at the end of 2024](https://ecotimesdz.com/numerisation-prestations-cadastrales-livret-foncier-electronique/).
+[Cadastral delimitation is not complete nationwide](https://ecotimesdz.com/modernisation-gestion-foncier-algerie-numerique/) (2025). [Field operations had covered more than 75% of urban land and 98% of rural land at the end of 2024](https://ecotimesdz.com/numerisation-prestations-cadastrales-livret-foncier-electronique/). In December 2025 the finance minister told the National People's Assembly that [the ministry held a database of citizens' and companies' assets, shared with other institutions under exchange agreements](https://news.radioalgerie.dz/en/node/74026).
 
 [The CNRC runs Sidjilcom as a fully digital trade register providing online registration, extracts and legal information](https://sidjilcom.cnrc.dz/en) (2026). [Its company-creation portal sends one filing to the register, the tax administration, both social-security funds and the statistics office](https://sidjilcom-entreprise.cnrc.dz/acceuil). [It issues a common identifier within three days of approval](https://sidjilcom-entreprise.cnrc.dz/acceuil). [During 2025, 173,651 new registrations were recorded against 125,195 strike-offs](https://www.echoroukonline.com/%D8%A8%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D8%AC%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%AA).
 
