@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: CIV
 ledger_rows: 40
 not_held: 9
-record: cd197b7f8417
+record: b86b8c92cd6b
 ---
 
 # News, Nov – Dec 2026
@@ -592,7 +592,7 @@ Ivana Valera founded Faba Finance in Abidjan in 2025. Its mobile application let
 
 **[Orange Côte d'Ivoire Opens Fourth Orange Digital Center in Yamoussoukro](https://techafricanews.com/2026/12/03/orange-cote-divoire-opens-fourth-orange-digital-center-yamoussoukro/)** — Tech Africa News, 3 December 2026
 
-Opened 1 Dec 2026 at INP-HB; free Code School, FabLab, Orange Fab; EU- and BMZ-backed DigiGreen & Agri project.
+Orange Côte d'Ivoire opened its fourth Orange Digital Center on 1 December 2026, at the Institut National Polytechnique Félix Houphouët-Boigny in Yamoussoukro. It offers a free Code School, a FabLab and Orange Fab start-up support. The centre belongs to the DigiGreen & Agri project, backed by the EU Delegation, Germany's development ministry (BMZ) and Orange Middle East and Africa.
 
 </div>
 

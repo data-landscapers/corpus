@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: XAF
 ledger_rows: 91
 not_held: 3
-record: 6fe1eb832fac
+record: 148f88433529
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ COMESA will hold a regional workshop in Nairobi from 2 to 4 December 2026. It is
 
 **[Tchad : les régulateurs africains de la communication réunis à N’Djaména pour la 12e CIRCAF et le 2e Forum de dialogue avec les plateformes numériques](https://www.lepaystchad.com/tchad-les-regulateurs-africains-de-la-communication-reunis-a-ndjamena-pour-la-12e-circaf-et-le-2e-forum-de-dialogue-avec-les-plateformes-numeriques/)** — Le Pays Tchad, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-17 countries at N'Djamena 2-4 Dec 2026; Google, Meta, X, TikTok attend; 2027-2028 roadmap and platform mechanism due.
+African media regulators from 17 countries met in N'Djamena from 2 to 4 December 2026. The meeting was the 12th CIRCAF conference, with a forum with Google, Meta, X and TikTok. Chad's media authority, HAMA, co-hosted it with the RIARC and REFRAM regulator networks. The meeting is to adopt a roadmap for 2027 to 2028 and a mechanism for cooperation with the platforms.
 
 </div>
 
@@ -186,7 +186,7 @@ COMESA will hold a regional workshop in Nairobi from 2 to 4 December 2026. It is
 
 **[Tchad : deux études sur la régulation numérique annoncées à l’issue du 2e Forum du REFRAM et du RIARC](https://www.lepaystchad.com/tchad-deux-etudes-sur-la-regulation-numerique-annoncees-a-lissue-du-2e-forum-du-refram-et-du-riarc/)** — Le Pays Tchad, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Final communiqué 3 Dec 2026; two studies due end-2027 on platform regulation; transparency and child-protection asks.
+The media regulators' networks REFRAM and RIARC closed their second forum with Meta and TikTok in N'Djamena on 3 December 2026. They announced two studies, due by the end of 2027, on francophone digital usage and on African regulators' powers over online platforms. The final communiqué asks platforms for more transparency, content moderation and child protection. The forum ran alongside the 12th CIRCAF, which Chad's media regulator HAMA hosted from 2 December with 17 countries.
 
 </div>
 
@@ -932,7 +932,7 @@ Payment provider Miden and Visa announced a partnership on 1 December 2026. Mid-
 
 **[MoneyHash brings Paystack’s payment infrastructure into its Pan-African network](https://techcabal.com/2026/12/03/moneyhash-paystack-partnership/)** — TechCabal, 3 December 2026
 
-Paystack rails via MoneyHash orchestration in Nigeria, Ghana, South Africa, Kenya, Côte d'Ivoire; announced 3 Dec 2026.
+MoneyHash, a payment-orchestration company, has integrated Nigerian payments firm Paystack into its network, TechCabal reported on 3 December 2026. Businesses on MoneyHash can reach Paystack's local payment methods in Nigeria, Ghana, South Africa, Kenya and Côte d'Ivoire without building separate integrations. MoneyHash partnered with Ozow and Luno in October.
 
 </div>
 

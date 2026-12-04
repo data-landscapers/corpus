@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: GNQ
 ledger_rows: 17
 not_held: 6
-record: 973eeab5e063
+record: 75874e6c9afc
 ---
 
 # News, Nov – Dec 2026
@@ -218,7 +218,7 @@ Equatorial Guinea's government approved on 11 November 2026 the second of three 
 
 **[Equatorial Guinea Economic Update 2026](https://documents1.worldbank.org/curated/en/099110226133018790/pdf/P512960-28d629a6-e6d1-4082-a028-96444ca40529.pdf)** — World Bank, 2 November 2026
 
-CONTFIN IFMIS live in Bioko but covers 10-15% of spending; TSA due Q1 2027; domestic tax administration paper-based.
+The World Bank published its fourth Equatorial Guinea Economic Update, with data as of 20 October 2026. It reports that CONTFIN, the integrated financial management system, is operational on Bioko. CONTFIN covers 10 to 15 percent of total spending. Expansion to the mainland is planned for 2026. A Treasury Single Account is being set up under a decree the Senate approved in November 2023.
 
 </div>
 

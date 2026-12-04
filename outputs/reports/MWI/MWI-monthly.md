@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: MWI
 ledger_rows: 36
 not_held: 28
-record: c5e5010cbfb3
+record: cc435be38522
 ---
 
 # News, Nov – Dec 2026
@@ -528,7 +528,7 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 
 **[Govt probes billions spent on Mvera Smart City](https://malawi24.com/2026/12/02/govt-probes-billions-spent-on-mvera-smart-city/)** — Malawi24, 2 December 2026
 
-Forensic audit under way; K4.2bn spent on preparation, 207.53 of 1,000 ha acquired; MACRA seeks handover to government.
+Malawi's government has commissioned a forensic audit of the Mvera Smart City project in Dowa, the ICT minister, Shadric Namalomba, said. He said no decision on its future will be taken until the audit is complete. The communications regulator, MACRA, puts preparatory spending at about K4.2 billion, and says 207.53 of a targeted 1,000 hectares have been acquired.
 
 </div>
 

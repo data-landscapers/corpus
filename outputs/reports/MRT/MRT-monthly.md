@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: MRT
 ledger_rows: 20
 not_held: 3
-record: 11e09cde44e7
+record: e64a7b4213ac
 ---
 
 # News, Nov – Dec 2026
@@ -302,7 +302,7 @@ Mauritania launched a digital zakat management platform on its Khidmati portal o
 
 **[Lancement d’un portail numérique dédié au secteur du travail offrant huit services en ligne sur la plateforme « Khidmati »](https://lequotidien.mr/lancement-dun-portail-numerique-dedie-au-secteur-du-travail-offrant-huit-services-en-ligne-sur-la-plateforme-khidmati/)** — Le Quotidien de Nouakchott, 3 December 2026
 
-Eight e-services for civil servants and employers on Khidmati; service certificates, diploma equivalence tracking.
+Mauritania's ministries of digital transformation and of public service and labour launched a labour-sector portal on the national Khidmati public-services platform. It offers eight online services, including service certificates and retirement decisions for civil servants. Employers can file establishment-opening declarations online. The report of 3 December 2026 does not state the launch day.
 
 </div>
 

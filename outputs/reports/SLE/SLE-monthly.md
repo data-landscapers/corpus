@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: SLE
 ledger_rows: 28
 not_held: 4
-record: c303a4a7d81c
+record: 72a266ac101b
 ---
 
 # News, Nov – Dec 2026
@@ -208,7 +208,7 @@ Sierra Leone's ministries of energy and of communication, technology and innovat
 
 **[Four Remanded As Police Close Case in SLRSA Fraud Trial - A-Z Multimedia Corporation](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/)** — A-Z Multimedia Corporation, 19 November 2026
 
-Prosecution closes case against four over forged vehicle registrations and RFID stickers.
+Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Road Safety Authority. They are accused of printing vehicle registration documents and RFID stickers without authority on 22 September 2026. The prosecution closed its case at Pademba Road Court in Freetown. The magistrate refused bail and adjourned the case to 23 November.
 
 </div>
 

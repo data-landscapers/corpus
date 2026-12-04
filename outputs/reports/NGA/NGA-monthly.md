@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: NGA
 ledger_rows: 101
 not_held: 8
-record: d1328cdcc6ad
+record: ce2fb85e9da7
 ---
 
 # News, Nov – Dec 2026
@@ -480,7 +480,7 @@ The Nigeria AI Governance Forum launched at Abuja Tech Week on 24 November 2026.
 
 **[Home-grown Technology is Key to Building Trust in AI-Driven Future, NITDA Tells Stakeholders](https://nitda.gov.ng/home-grown-technology-is-key-to-building-trust-in-ai-driven-future-nitda-tells-stakeholders/10009/)** — National Information Technology Development Agency (NITDA), 3 December 2026
 
-NIGF 2026 opening, Abuja; NITDA DG on indigenous technology, AI hallucination risk and trust by design.
+At the opening of the Nigeria Internet Governance Forum 2026 in Abuja, the NITDA director general, Kashifu Inuwa Abdullahi, called for investment in indigenous technology and responsible innovation. His goodwill message, read by an agency director, said public trust in an AI-driven future depends on both. The forum's theme was trust in the age of intelligence.
 
 </div>
 

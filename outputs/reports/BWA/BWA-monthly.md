@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: BWA
 ledger_rows: 23
 not_held: 5
-record: b9da7ac49852
+record: 5c6dd5a2a499
 ---
 
 # News, Nov – Dec 2026
@@ -180,7 +180,7 @@ Botswana Telecommunications Corporation and Starlink plan to launch a satellite-
 
 **[Mascom opens Gaborone cloud hub](https://itweb.africa/article/mascom-opens-gaborone-cloud-hub/JBwEr7n3jQgM6Db2)** — ITWeb Africa, 3 December 2026
 
-On-country cloud at Tier III Phakalane data centre; open to business and government; operator pivots to tech.
+Mascom Wireless, Botswana's largest mobile operator, launched Mascom Cloud at its Mascom Tech Connect event, reported on 3 December 2026. The platform is hosted at the company's Tier III-certified data centre in Phakalane, Gaborone. It is aimed at businesses, government and organisations. Mascom says it is moving from connectivity provider to technology company.
 
 </div>
 
@@ -312,7 +312,7 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 
 **[Public Notice: Value Added Tax Reverse Charged Supplies Reporting](https://www.burs.org.bw/images/Value%20Added%20Tax%20Reverse%20Charged%20Supplies.jpg)** — Botswana Unified Revenue Service, 3 November 2026
 
-BURS: extended VAT 002 return for reverse charging live; October 2026 filers may amend by 28 Nov 2026.
+On 3 November 2026 the Botswana Unified Revenue Service said an extended VAT 002 return is available. The new return covers reverse-charged supplies. Taxpayers who filed for the period ending October 2026 have until 28 November to amend their returns.
 
 </div>
 
@@ -320,7 +320,7 @@ BURS: extended VAT 002 return for reverse charging live; October 2026 filers may
 
 **[Botswana Tax Agency Issues Public Notice on VAT System Improvements for Remote Services, Reverse-Charging](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)** — Bloomberg Tax, 6 November 2026
 
-BURS notice of 3 Nov: Lekgetho Live now files and pays VAT on remote services and reverse-charged supplies.
+Bloomberg Tax reports a public notice from the Botswana Unified Revenue Service dated 3 November 2026. It covers changes to the Lekgetho Live VAT system, in effect from 1 November. Taxpayers can now file and pay VAT on remote services and on reverse-charged supplies. Those who filed for October 2026 have until 28 November to amend.
 
 </div>
 

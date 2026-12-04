@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: ETH
 ledger_rows: 30
 not_held: 5
-record: 07d166f55ff2
+record: a1cb5b51b4c0
 ---
 
 # News, Nov – Dec 2026
@@ -96,7 +96,7 @@ Ethiopian Airlines told ShebaMiles members on 18 November 2026 that unauthorised
 
 **[ShebaMiles Breach Tests Ethiopia's 72-hour Data Rule](https://addisfortune.news/shebamiles-breach-tests-ethiopias-72-hour-data-rule)** — Addis Fortune, 21 November 2026
 
-Regulator confirms written 17 Nov breach notice; thousands of 5.38m ShebaMiles accounts reached.
+Hackers reached thousands of the 5.38 million accounts in Ethiopian Airlines' ShebaMiles programme. The airline spotted them on 17 November 2026. It notified the Ethiopian Communications Authority in writing that day and told members on 18 November. Ethiopia's data protection law requires a breach to be reported to the authority within 72 hours. The airline said it had found no evidence that financial information was accessed.
 
 </div>
 

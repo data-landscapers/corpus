@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: ZAF
 ledger_rows: 81
 not_held: 15
-record: 99d1146c8f5e
+record: bf423c0312c3
 ---
 
 # News, Nov – Dec 2026
@@ -490,7 +490,7 @@ SAEx East is planned as an all-wet subsea cable of about 11,700 km from Cape Tow
 
 **[Vodacom Invests R1.2 Billion in Network Expansion Across Northern Gauteng](https://techafricanews.com/2026/12/03/vodacom-invests-r1-2-billion-network-expansion-northern-gauteng/)** — Tech Africa News, 3 December 2026
 
-R503m radio network, R84m core, R55m energy; 96 new and 210 upgraded sites across Tshwane and North West in FY27.
+Vodacom's Northern Gauteng region will invest more than R1.2 billion in network infrastructure in the 2027 financial year. R503 million goes to the radio access network, R84 million to the core and R55 million to energy. About 96 new sites and 210 upgrades are planned across Tshwane and North West, including Ratsegae, which had no Vodacom coverage.
 
 </div>
 
@@ -498,7 +498,7 @@ R503m radio network, R84m core, R55m energy; 96 new and 210 upgraded sites acros
 
 **[Vodacom — Northern Gauteng network capital and operating expenditure, 2026](https://techafricanews.com/2026/12/03/vodacom-invests-r1-2-billion-network-expansion-northern-gauteng/)** — Vodacom, 3 December 2026
 
-Over R1.2bn self-funded CAPEX and OPEX in FY27 across Tshwane and North West; 96 new and 210 upgraded sites.
+Vodacom committed more than R1.2 billion of its own capital and operating expenditure to its Northern Gauteng region for the 2027 financial year, announced on 3 December 2026. The region covers the City of Tshwane and North West province. The money funds about 96 new sites and 210 upgraded ones.
 
 </div>
 
@@ -556,7 +556,7 @@ Google set out its support for South Africa's AI plans after hosting President R
 
 **[Berkshire Partners Announces Sale of Remaining Stake in Teraco to Digital Realty](https://www.businesswire.com/news/home/20261203711462/en/Berkshire-Partners-Announces-Sale-of-Remaining-Stake-in-Teraco-to-Digital-Realty)** — Berkshire Partners (Business Wire), 3 December 2026
 
-Digital Realty takes Berkshire's remaining Teraco stake; terms undisclosed; NAPAfrica traffic up 12x since 2019.
+Berkshire Partners announced on 3 December 2026 that it has completed the sale of its remaining stake in Teraco, Africa's largest data centre operator, to Digital Realty. Berkshire invested in Teraco in 2019 and sold a majority stake to Digital Realty in January 2022. The terms were not disclosed.
 
 </div>
 

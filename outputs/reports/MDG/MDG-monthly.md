@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: MDG
 ledger_rows: 20
 not_held: 5
-record: d9355c6c5785
+record: 1afb56b66d27
 ---
 
 # News, Nov – Dec 2026
@@ -106,7 +106,7 @@ Madagascar's government withdrew bill 040/2026 on electronic communications from
 
 **[Loi sur le numérique : Enjeux majeurs pour la 4e révolution industrielle](https://midi-madagasikara.mg/loi-sur-le-numerique-enjeux-majeurs-pour-la-4e-revolution-industrielle/)** — Midi Madagasikara, 3 December 2026
 
-Council of Ministers clears revised bill to replace 2005 sector law; text goes back to National Assembly.
+Madagascar's Council of Ministers approved a revised bill on electronic communication and digital infrastructure around 1 December 2026. The government had withdrawn the earlier text from the National Assembly after the sector minister resigned. The bill would replace the 2005 law, and Midi Madagasikara notes that Madagascar ranks 184th of 193 countries for digital infrastructure.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: NER
 ledger_rows: 11
 not_held: 1
-record: 44d58f36a2a5
+record: e7861f1eb274
 ---
 
 # News, Nov – Dec 2026
@@ -62,7 +62,7 @@ Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million,
 
 **[COMMUNIQUÉ DU CONSEIL DES MINISTRES DU MARDI 01 DECEMBRE 2026](https://actuniger.com/politique/communique-du-conseil-des-ministres-du-mardi-01-decembre-2026.html)** — ActuNiger, 1 December 2026
 
-Justice ministry reorganised to absorb abolished data-protection authority HAPDP's missions; ICT ministry decree amended.
+Niger's Council of Ministers met on 1 December 2026. It adopted a draft decree reorganising the Ministry of Justice. The ministry takes on the missions of HAPDP, the data protection authority. Decree 2026-310/PRN of 8 June 2026 had already transferred the authority to it. The council also adopted a draft decree reorganising the Ministry of Communication and New Information Technologies.
 
 </div>
 

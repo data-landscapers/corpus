@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: BFA
 ledger_rows: 23
 not_held: 6
-record: 3eb4d5e520c1
+record: ce317181cee5
 ---
 
 # News, Nov – Dec 2026
@@ -214,7 +214,7 @@ Burkina Faso's Ministry of Security said cybercrime caused 956 victims and losse
 
 **[Arnaque via Mobile money : plus de 100 victimes et un préjudice financier estimé à plus de 44 millions F CFA](https://www.sidwaya.info/2026/12/03/arnaque-via-mobile-money-plus-de-100-victimes-et-un-prejudice-financier-estime-a-plus-de-44-millions-f-cfa/)** — Sidwaya, 3 December 2026
 
-13 suspect apps, five analysed; about 100 victims, over FCFA 44m lost; SMS and OTP interception.
+Burkina Faso's central cybercrime brigade (BCLCC) reported on 3 December 2026 about 100 victims and losses above FCFA 44 million from malicious phone apps that drain mobile-money wallets. It has identified 13 suspect apps and examined five in depth. They spread through social engineering and can intercept SMS messages and one-time codes.
 
 </div>
 
@@ -228,7 +228,7 @@ Burkina Faso's Ministry of Security said cybercrime caused 956 victims and losse
 
 **[Burkina/Cyber sécurité : Orange Burkina alerte sur la multiplication des cas d'arnaques](https://lefaso.net/spip.php?article151241)** — leFaso.net, 3 December 2026
 
-Fraud cell, toll-free line 128, Maxi 2.0 update with randomised PIN keypad; 121 named as sole secure number.
+Orange Burkina Faso told journalists on 1 December 2026 that fraud against its subscribers is rising. The fraud uses social engineering and malware. Orange set up a cell to handle attacks and a free reporting line on 128. It updated its Maxi 2.0 platform with a randomised PIN keypad. It said 121 is its only secure calling number.
 
 </div>
 
@@ -300,7 +300,7 @@ Burkina Faso's digital transition ministry began training 1,449 volunteers on 19
 
 **[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
 
-Regional enrolment opens in Nando, 2 Dec 2026; 20,000+ added since 11 Nov launch; 99% target; WURI-backed.
+On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
 
 </div>
 

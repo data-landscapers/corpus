@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: MOZ
 ledger_rows: 34
 not_held: 16
-record: 67d817e67113
+record: e0089573016f
 ---
 
 # News, Nov – Dec 2026
@@ -310,7 +310,7 @@ Mozambique's communications regulator, INCM, has launched a system that lets it 
 
 **[Mozambique: More than 40 institutions already using electronic signatures](https://clubofmozambique.com/news/mozambique-more-than-40-institutions-already-using-electronic-signatures/)** — Club of Mozambique, 2 December 2026
 
-PM's FGIMz2026 speech: 5,000+ e-signed documents, 10 data centres licensed, data protection bill before Assembly.
+Mozambique's Prime Minister, Maria Benvinda Levi, said on 2 December 2026 that more than 40 institutions use advanced electronic signatures. Over 5,000 documents have been signed in the pilot of the digital certification system. The root certification authority was set up in June 2025. She said the cybersecurity and cybercrime laws are in force and a draft data protection law is before parliament. The government has licensed 10 new data centres.
 
 </div>
 

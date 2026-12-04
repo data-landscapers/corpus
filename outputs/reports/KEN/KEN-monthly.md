@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: KEN
 ledger_rows: 92
 not_held: 5
-record: 740688ef3d28
+record: a2f01087a84c
 ---
 
 # News, Nov – Dec 2026
@@ -422,7 +422,7 @@ Circle, which issues the USDC stablecoin, signed a memorandum of understanding w
 
 **[Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya](https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya)** — Circle Internet Group, 3 December 2026
 
-Joint NSE-Circle release: non-binding MOU on USDC and Arc for cross-border investment flows; no launch or timeline.
+The Nairobi Securities Exchange and Circle Internet Group signed a memorandum of understanding, announced on 3 December 2026. They will explore using USDC and Circle's Arc blockchain in Kenya's capital markets. The aim is faster cross-border flows, from funding to settlement and dividends to foreign investors. The release says the work depends on regulatory approval.
 
 </div>
 
@@ -430,7 +430,7 @@ Joint NSE-Circle release: non-binding MOU on USDC and Arc for cross-border inves
 
 **[Stablecoin issuer Circle targets Kenya’s capital markets in deal with Nairobi bourse](https://techcabal.com/2026/12/03/circle-nse-stock-market/)** — TechCabal, 3 December 2026
 
-USDC and Arc for foreign-investor funding, settlement and dividends; follows Tether's July MoU; no timeline.
+Circle and the Nairobi Securities Exchange signed a memorandum of understanding on 3 December 2026 to explore using USDC and Circle's Arc blockchain. The uses are foreign-investor funding, securities settlement and dividend payments. It follows the exchange's July 2026 memorandum with Tether. TechCabal reports no amount, timeline or Kenyan licence.
 
 </div>
 
@@ -1354,7 +1354,7 @@ Summarised under [AI](#ai).
 
 **[Comesa races to harmonise AI rules as technology outpaces readiness](https://www.the-star.co.ke/business/markets/2026-12-03-comesa-races-to-harmonise-ai-rules-as-technology-outpaces-readiness)** — The Star (Kenya), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Kenya's AI and Emerging Technologies Policy awaits Cabinet, launch targeted February 2027; COMESA AI drafts in Nairobi.
+Comesa is drafting a regional AI strategy, model policy guidelines and a regulatory framework. They would cover its 21 member states. A workshop in Nairobi from 2 to 4 December 2026 is reviewing the drafts. They then go to Comesa's policy organs. The Star reports that Kenya's AI and Emerging Technologies Policy awaits Cabinet approval. Its launch is set for February 2027.
 
 </div>
 

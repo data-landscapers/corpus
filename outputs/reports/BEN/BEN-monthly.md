@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: BEN
 ledger_rows: 48
 not_held: 4
-record: cd0b4e0b6d5d
+record: a0b223ed03b6
 ---
 
 # News, Nov – Dec 2026
@@ -198,7 +198,7 @@ The eight councillors of Benin's Personal Data Protection Authority (APDP) were 
 
 **[Travaux budgétaires à l’Assemblée nationale : L'Apdp réclame 785 millions F Cfa supplémentaires](https://www.lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-lapdp-reclame-785-millions-f-cfa-supplementaires)** — La Nation, 1 December 2026
 
-Needs FCFA 1.862bn against FCFA 1.077bn envelope; FCFA 785m gap; nine-axis 2027 strategic plan.
+Benin's data protection authority, the Apdp, presented its 2027 budget to the National Assembly's budget committee. The framework letter allows FCFA 1,077,277,000, while the authority puts its needs at FCFA 1,862,348,000. It asked deputies for the FCFA 785,071,000 difference to fund a nine-axis 2027 strategic plan.
 
 </div>
 

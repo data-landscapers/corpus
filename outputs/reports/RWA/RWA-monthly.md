@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: RWA
 ledger_rows: 17
 not_held: 7
-record: 912d9e4bd6ce
+record: 87c664e98180
 ---
 
 # News, Nov – Dec 2026
@@ -232,7 +232,7 @@ The National Bank of Rwanda and the National Bank of Cambodia launched a proof-o
 
 **[BNR ‘cautious’ as it continues with digital currency trials](https://www.newtimes.co.rw/article/40929/news/technology/bnr-cautious-as-it-continues-with-digital-currency-trials)** — The New Times, 3 December 2026
 
-Proof of concept done; citizen and business pilot January-December 2027; no issuance decision yet.
+The National Bank of Rwanda has completed the proof of concept for a central bank digital currency, Governor Soraya Hakuziyaremye told a joint sitting of Parliament on 2 December 2026. A pilot with citizens and businesses will run from January to December 2027. The bank has not decided whether to introduce a digital currency.
 
 </div>
 
@@ -364,7 +364,7 @@ The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board 
 
 **[Rwanda, Chinese tech giant explore deeper cooperation](https://www.newtimes.co.rw/article/40927/news/technology/rwanda-chinese-tech-giant-explore-deeper-cooperation)** — The New Times, 3 December 2026
 
-ICT minister meets Alibaba on fintech, cloud and AI, 2 Dec 2026; exploratory, no agreement.
+Rwanda's ICT minister, Paula Musoni, met senior Alibaba Group officials on 2 December 2026 to discuss cooperation in fintech, cloud computing and artificial intelligence. The ministry described the talks as exploring opportunities. No agreement was reported.
 
 </div>
 

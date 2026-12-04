@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: AGO
 ledger_rows: 14
 not_held: 6
-record: 64f2c2ffe583
+record: 1ff42b6873ba
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ Angola's National Assembly launched the O Meu Parlamento mobile app and a redesi
 
 **[Governo vai renovar licenças de portais e e-mails do Estado por 1,3 milhões USD](https://www.novojornal.co.ao/politica/detalhe/governo-vai-renovar-licencas-de-portais-e-e-mails-do-estado-por-13-milhoes-usd-76429.html)** — Novo Jornal, 3 December 2026
 
-USD 1.3m simplified procurement for IMA-run domains, e-mail and portals; government portal found offline same day.
+Angola's President authorised a simplified procurement to renew the licence for the government's integrated platform of domains, e-mail and portals, run by the Institute of Administrative Modernisation (IMA). The contract is worth USD 1.3 million, according to a presidential order seen by Novo Jornal on 3 December 2026. The newspaper found the government's official website offline that morning.
 
 </div>
 

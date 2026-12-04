@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: XCA
 ledger_rows: 4
 not_held: 0
-record: ddc6ef21e8c5
+record: 4fd812ad2bd8
 ---
 
 # News, Nov – Dec 2026
@@ -48,7 +48,7 @@ The central bank BEAC opened an international selection, funded from its own res
 
 **[Congo/Éducation : L’intégration responsable de l’intelligence artificielle au cœur d’une conférence à Brazzaville](https://www.aci.cg/congo-education-lintegration-responsable-de-lintelligence-artificielle-au-coeur-dune-conference-a-brazzaville/)** — Agence Congolaise d'Information (ACI), 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a>
 
-Six-country conference opened 2 Dec 2026; Brazzaville Declaration, 2027-2029 roadmap and IA-Sup network on the agenda.
+Congo's higher education minister, Delphine Edith Emmanuel, opened a conference on artificial intelligence in universities in Brazzaville on 2 December 2026. Officials and academics from six Central African countries attended. The three-day meeting is to adopt a Brazzaville Declaration and a regional roadmap for 2027 to 2029. It is also to launch a Central African network on AI in higher education.
 
 </div>
 

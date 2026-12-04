@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: TZA
 ledger_rows: 39
 not_held: 4
-record: 60b02e47be3a
+record: a0de6b8f0cd2
 ---
 
 # News, Nov – Dec 2026
@@ -308,7 +308,7 @@ The Tanzania Communications Regulatory Authority's July-September 2026 statistic
 
 **[Zanzibar seeks to cut bureaucracy with digital services](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)** — The Citizen, 3 December 2026
 
-112 institutions on broadband backbone; 8,000+ trained at 11 ICT centres; tablets for shehas; data centre planned.
+Zanzibar officials told the fifth Digital Infrastructure Stakeholders Conference that 112 government institutions are connected to the National ICT Broadband Backbone. More than 8,000 people have been trained at 11 ICT centres. The government plans over 100,000 household connections and a central data centre, and each sheha now holds a tablet for verifying residents.
 
 </div>
 

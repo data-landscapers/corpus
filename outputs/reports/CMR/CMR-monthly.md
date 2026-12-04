@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: CMR
 ledger_rows: 24
 not_held: 4
-record: bf891008bbd3
+record: bd2d5a7b188f
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 
 **[Appartements meublés : Les plateformes numériques bientôt collectrices de la taxe sur les nuitées réservées en ligne au Cameroun](https://leconomie.info/article/appartements-meubles-les-plateformes-numeriques-bientot-collectrices-de-la-taxe-sur-les-nuitees-reservees-en-ligne-au-cameroun)** — Le quotidien L'Economie, 3 December 2026
 
-PLF 2027 art. 221 bis: platforms collect FCFA 2,000 a night, register with tax office; default risks market suspension.
+L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It would make online booking platforms collect the tourist tax on nights booked with non-professional hosts. A new article 221 bis of the tax code sets FCFA 2,000 a night for furnished lets. Platforms would remit monthly. Those that do not register with the tax authority could be banned from the market.
 
 </div>
 

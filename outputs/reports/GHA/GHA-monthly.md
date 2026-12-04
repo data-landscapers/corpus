@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: GHA
 ledger_rows: 75
 not_held: 9
-record: 7b5c03166166
+record: 4e098c8d5e1f
 ---
 
 # News, Nov – Dec 2026
@@ -584,7 +584,7 @@ Parts of Ghana's digital payment system were still offline on 2 December 2026, n
 
 **[University of Ghana reports cyberattack on MIS portal, warns students and staff against sharing PINs](https://www.myjoyonline.com/university-of-ghana-reports-cyberattack-on-mis-portal-warns-students-and-staff-against-sharing-pins/)** — MyJoyOnline, 3 December 2026
 
-Attack contained 2 Dec 2026; unsolicited PIN emails, a few accounts accessed, no server compromise found.
+The University of Ghana's IT Directorate reported an automated attack on its iEnabler self-service portal. The attack ran from 30 November to 2 December 2026. A small number of staff and student accounts were accessed. Some staff received unsolicited PIN emails. The directorate said it contained the attack on 2 December. It found no evidence that its servers were compromised.
 
 </div>
 
@@ -898,7 +898,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Cyberattacks: 6 arrested; 8 banks yet to restore online services - Sam George tells Parliament](https://www.graphic.com.gh/news/general-news/cyberattacks-6-arrested-8-banks-yet-to-restore-online-services-sam-george-tells-parliament.html)** — Graphic Online, 3 December 2026
 
-Minister to Parliament 3 Dec 2026; PSPs and e-money issuers to be designated critical information infrastructure.
+Ghana's communications minister, Samuel Nartey George, told Parliament on 3 December 2026 that six persons of interest were arrested in the previous 48 hours over the late-November cyberattacks. He said the Bank of Ghana and the GhIPSS interbank payment system were not compromised. Eight banks had yet to restore online services. Payment service providers and e-money issuers will be designated critical information infrastructure.
 
 </div>
 
