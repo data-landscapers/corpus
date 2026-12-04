@@ -148,6 +148,7 @@ KEN,DHIS2 (Kenya),Kenya,hmis,DHIS2,,,2024-01-01-crs-302-2024020421b-2024-healthi
 KEN,DHIS2 (Kenya),Kenya,hmis,DHIS2,,,2024-01-01-crs-302-2024020421d-2024-healthit-sustaining-use-of-district-health-informa
 KEN,SHA Oncology Module,Kenya,other,,Digital Health Agency,,2026-11-20-ken-sha-single-approval-cancer-treatment
 KEN,Kenya Health Information System,Kenya,hmis,DHIS2,Ministry of Health,,2025-10-13-ken-child-malnutrition-in-kenya-ai-model-can-forecast-rates-six-months-bef
+KEN,National Logistics Management Information System,Kenya,hmis,,Ministry of Health,,2026-12-01-ken-duale-world-bank-push-for-faster-implementation-of-kenya-s-uhc-reforms
 LBR,HMIS/DHIS2 at its national health data warehouse,Liberia,hmis,DHIS2,Ministry of Health,,2025-12-09-state-lbr-afghs-data-systems-2025-record
 LBR,eIDSR/IDSR,Liberia,other,,,,2025-12-09-state-lbr-afghs-data-systems-2025-record
 LBR,mSupply,Liberia,other,,,,2025-12-09-state-lbr-afghs-data-systems-2025-record
@@ -235,6 +236,7 @@ SEN,DHIS2,Senegal,hmis,DHIS2,MSAS,,2024-01-01-sen-digitalisation-de-certains-sys
 SEN,DHIS2 for Education,Senegal,other,DHIS2,Ministry of Education,two districts,2024-01-01-dhis2-education-senegal
 SEN,DHIS2,DHIS2,hmis,DHIS2,Ministry of Health and Social Action,,2024-02-02-sen-osiris-dossier-patient-unique-partage
 SEN,national DHIS2 platform,Senegal,hmis,DHIS2,Ministry of Health and Public Hygiene,,2026-05-01-sen-projet-de-declaration-dsiss-ams79-point-12-10
+SEN,Dossier Patient Informatise (DPI),DPI national,other,,Ministere de la Sante et de l'Hygiene publique,,2026-12-01-sen-digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilit
 SLE,Health Information Hub,Sierra Leone,hmis,,Ministry of Health,"national, district, facility",2026-01-20-sierra-leone-moh-launches-health-information-hub
 SLE,District Health Information System (DHIS2),Sierra Leone,hmis,DHIS2,Ministry of Health,,2026-01-20-sierra-leone-moh-launches-health-information-hub
 SLE,DHIS2-based health management information system,Sierra Leone,hmis,DHIS2,,national,2026-04-07-sierra-leone-mbsse-dhis2-national-education-data-hub
