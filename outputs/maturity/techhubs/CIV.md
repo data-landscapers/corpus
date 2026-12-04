@@ -6,7 +6,7 @@
 
 **Several cities.** No source found since October 2023 says hubs with programmes are in service in two or more cities. The hubs on record, IvorTech and the [UniPod](<https://www.aip.ci/aip-le-pnud-dote-la-cote-divoire-de-son-premier-pole-dinnovation-et-de-technologie-unipod/>), are both in Abidjan. [GGGI said in February 2025 that its GENIE project was setting up 35 learning and innovation centres](<https://gggi.org/the-government-of-cote-divoire-gggi-and-koica-launch-8-25m-genie-initiative-to-train-over-45000-youth-in-digital-skills-and-green-entrepreneurship-through-35-centers-across-the-country/>) in seven cities. All were to open by the end of 2025.
 
-**Technology park.** No source found since October 2023 says a science or technology park is in service with tenants. The digital ministry's [draft 2025 budget](<https://www.telecom.gouv.ci/new/uploads/publications/173214119048.pdf>) gives FCFA 1.0 billion to developing the Grand-Bassam free zone for ICT companies. It sets aside FCFA 500 million to attract 100 ICT and biotechnology firms there.
+**Technology park.** No source found since October 2023 says a science or technology park is in service with tenants. The digital ministry's [draft 2025 budget](<https://web.archive.org/web/20241210051217/https://telecom.gouv.ci/new/uploads/publications/173214119048.pdf>) gives FCFA 1.0 billion to developing the Grand-Bassam free zone for ICT companies. It sets aside FCFA 500 million to attract 100 ICT and biotechnology firms there.
 
 ***Also on file***. None found.
 
