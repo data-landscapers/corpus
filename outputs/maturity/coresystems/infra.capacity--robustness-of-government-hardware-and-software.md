@@ -217,7 +217,7 @@ The government budgets and pays through a computer system by 2026; the tax syste
 
 The government budgets and pays through a computer system by 2026; no source found says whether tax and payroll do too.
 
-- The ministry states it is taking measures to integrate IFMIS with LITAS, SIGTAS, ASYCUDA, the transitory accounts and the General Revenue Account, treating IFMIS as an existing system; no date of use or coverage is given ([source, 2026-05-19](https://mfdp.gov.lr/index.php/media-center/press-release/joint-press-conference-by-the-ministry-of-finance-and-development-planning-liberia-revenue-authority-and-central-bank-of-liberia-on-gac-s-compliance-audit-report-on-the-government-of-liberia-revenue-collection-and-reconciliation-processes-for-the-period-july-1-2018-to-december-31-2024)).
+- The ministry states it is taking measures to integrate IFMIS with LITAS, SIGTAS, ASYCUDA, the transitory accounts and the General Revenue Account, treating IFMIS as an existing system; no date of use or coverage is given ([source, 2026-05-19](https://web.archive.org/web/20260614221150/https://mfdp.gov.lr/index.php/media-center/press-release/joint-press-conference-by-the-ministry-of-finance-and-development-planning-liberia-revenue-authority-and-central-bank-of-liberia-on-gac-s-compliance-audit-report-on-the-government-of-liberia-revenue-collection-and-reconciliation-processes-for-the-period-july-1-2018-to-december-31-2024)).
 
 ### Malawi: 2 Nascent
 

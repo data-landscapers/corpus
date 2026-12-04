@@ -102,7 +102,7 @@ Two or more programmes used the social registry in 2026; no source found reports
 
 Two or more programmes used the social registry in 2025; no source found reports a link to the national ID.
 
-- The document says all National Safety Net Programme cash transfers (HSNP, OPCT, CT-OVC, PwSD-CT) use the Enhanced Single Registry, with poverty targeting for all except the OPCT, which is not poverty-targeted ([source, 2025-08](https://www.socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf)).
+- The document says all National Safety Net Programme cash transfers (HSNP, OPCT, CT-OVC, PwSD-CT) use the Enhanced Single Registry, with poverty targeting for all except the OPCT, which is not poverty-targeted ([source, 2025-08](https://web.archive.org/web/20260508095132/https://socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf)).
 
 ### Liberia: 4 Operating
 

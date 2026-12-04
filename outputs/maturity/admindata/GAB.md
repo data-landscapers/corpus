@@ -8,6 +8,6 @@
 
 **Published regularly.** No source found states that statistics from administrative records are published regularly. The nearest fact: [the same 2024 review lists a statistics office publication giving detainees by type of infraction and prisoners by sex, latest data year 2017](<https://odin.opendatawatch.com/>).
 
-***Also on file***. [Système d'information énergétique (SIE)](<https://agpgabon.ga/gabon-energie-les-resultats-du-recensement-2026-alimenteront-le-calcul-des-indicateurs-du-sie-ministere-de-lenergie/>); [Annuaire statistique 2020](<https://www.union.sonapresse.com/fr/projet-e-gabon-sis-un-dispositif-pour-mieux-connaitre-le-systeme-sanitaire>).
+***Also on file***. [Système d'information énergétique (SIE)](<https://agpgabon.ga/gabon-energie-les-resultats-du-recensement-2026-alimenteront-le-calcul-des-indicateurs-du-sie-ministere-de-lenergie/>); [Annuaire statistique 2020](<https://web.archive.org/web/20251012203854/https://www.union.sonapresse.com/fr/projet-e-gabon-sis-un-dispositif-pour-mieux-connaitre-le-systeme-sanitaire>).
 
 ***Not found***. No source found reports statistics from administrative records published since October 2023.

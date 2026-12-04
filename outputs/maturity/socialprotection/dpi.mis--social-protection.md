@@ -34,7 +34,7 @@ The African Union's Protocol on Social Protection asks for an integrated social 
 
 One information system served several social programmes in 2025.
 
-- The document says KSEIP 2 strengthens cash transfer delivery through the CCTP-MIS, and that the CCTP comprises the Older Persons, Orphans and Vulnerable Children, and Severe Disabilities cash transfers ([source, 2025-08](https://www.socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf)).
+- The document says KSEIP 2 strengthens cash transfer delivery through the CCTP-MIS, and that the CCTP comprises the Older Persons, Orphans and Vulnerable Children, and Severe Disabilities cash transfers ([source, 2025-08](https://web.archive.org/web/20260508095132/https://socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf)).
 
 ### Burundi: 4 Operating
 

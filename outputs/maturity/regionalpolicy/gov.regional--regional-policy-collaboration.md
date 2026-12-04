@@ -365,7 +365,7 @@ Seychelles signed a digital trade memorandum with the African free trade area's 
 South Africa signed a digital cooperation declaration with Eswatini in 2025; nothing agreed is known to be in effect.
 
 - Eswatini's and South Africa's ICT ministers signed a Declaration of Intent in Pretoria on ICT policy harmonisation, broadband, AI, cybersecurity and data protection, e-government and digital skills, as the basis for a later MoU ([source, 2025-06-30](https://techafricanews.com/2025/06/30/eswatini-and-south-africa-sign-digital-cooperation-pact-to-accelerate-regional-transformation/)).
-- South Africa's communications minister, with the ministers of Kenya and Uganda and the African Telecommunications Union secretary general, signed a joint communique at the ATU, DCDT and Huawei ministerial forum in Cape Town committing to national cloud, solar micro-grids and rural coverage, as reported by Gadget ([source, 2024-11](https://gadget.co.za/africantelecoms24m/)).
+- South Africa's communications minister, with the ministers of Kenya and Uganda and the African Telecommunications Union secretary general, signed a joint communique at the ATU, DCDT and Huawei ministerial forum in Cape Town committing to national cloud, solar micro-grids and rural coverage, as reported by Gadget ([source, 2024-11](https://web.archive.org/web/20241118184923/https://gadget.co.za/africantelecoms24m/)).
 
 ### Central African Republic: 2 Nascent
 
