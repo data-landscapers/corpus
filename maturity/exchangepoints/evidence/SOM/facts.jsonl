@@ -5,3 +5,5 @@
 {"n": 31, "slug": "2026-11-09-xaf-af-ix-african-ixp-list", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "The African IXP Association's undated list of exchange points, retrieved 2026-11-09, names for Somalia: SoIXP, Mogadishu.", "as_of": "2026-11-09", "date_precision": "day", "system": "SoIXP", "class": "exchange"}], "systems": [], "note": ""}
 {"n": 32, "slug": "2024-07-23-moz-2024-east-africa-submarine-cable-outage-report", "facts": [], "systems": [], "note": "Somalia is named only as a neighbour of Kenya's land links."}
 {"n": 33, "slug": "2024-02-07-som-waxa-uu-salka-ku-hayo-walaaca-laga-qabo-in-internetka-laga-jaro-soomaa", "facts": [], "systems": [], "note": "Submarine cables only; no exchange point stated."}
+{"n": 41, "slug": "2026-11-15-som-dawan-45-government-agencies-state-network-2027", "facts": [], "systems": [], "note": "Document does not mention exchange points."}
+{"n": 42, "slug": "2026-11-15-som-dawan-telecom-consortium-shared-fibre-routes", "facts": [], "systems": [], "note": "Document does not mention exchange points."}
