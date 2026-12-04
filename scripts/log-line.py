@@ -53,6 +53,12 @@ happened — detail belongs in git, and anything owed a decision in
 the share's `bill-notes.md`. A cap nobody counts drifts, so this one is counted here,
 at the door.
 
+**The weekly usage rides after the time, in brackets** *(Bill, 2026-12-04)*:
+`2026-12-04 02:58 (12%) · **INDEX** · …`. It is read live from the endpoint `usage-log.py`
+reads, whole percent of the account's week, when the line is written (an `--at` line too);
+an unreadable endpoint writes `(n/a)` and never stops the run. Lines before 2026-12-04
+carry none and are not backfilled.
+
 Usage:  python scripts/log-line.py --start build
         python scripts/log-line.py build  "catalogue 9,407, 20 ledgers updated — ok"
         python scripts/log-line.py render "241/241 rendered, catalogue 10,731 — ok"
@@ -97,7 +103,7 @@ PASS_RE = re.compile(r"^\w[\w-]*$")
 # A date-only stamp is normalised to that day's last minute rather than its first: an
 # unclocked line is written at the end of the work it describes, which is where the four
 # already sat relative to their own day.
-ENTRY_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?) · ")
+ENTRY_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?)(?: \([^)]*\))? · ")
 
 
 def entry_stamp(text: str) -> str:
@@ -114,7 +120,21 @@ STAMP_FMT = "%Y-%m-%d %H:%M"
 # lint-mirror-freshness the newest render line, and a month without a build must still
 # read as *no recent build*, not as *no build ever*.
 KEEP_DAYS = 31
-JOB_RE = re.compile(r"^\S+(?: \d{2}:\d{2})? · (?:\*\*)?(.+?)(?:\*\*)? · ")
+JOB_RE = re.compile(r"^\S+(?: \d{2}:\d{2})?(?: \([^)]*\))? · (?:\*\*)?(.+?)(?:\*\*)? · ")
+
+
+def week_usage() -> str:
+    """`(12%)`, the account's weekly usage now, or `(n/a)`; never raises."""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "usage_log", os.path.join(ROOT, "scripts", "usage-log.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        week = mod.reading()[0]
+    except Exception:  # noqa: BLE001 — a log line is never lost to a usage reading
+        week = None
+    return "(n/a)" if week is None else f"({week:.0f}%)"
 
 
 def prune(lines: list[str], at: int) -> int:
@@ -369,8 +389,8 @@ def main() -> int:
 
     # The job name is written bold and upper-case so a run stands out on a skim
     # (Bill, 2026-09-17); readers match it case-insensitively with or without the stars.
-    entry = "{:%Y-%m-%d %H:%M} · **{}** · {} · {}".format(
-        when, args.job.upper(), took, args.message.strip())
+    entry = "{:%Y-%m-%d %H:%M} {} · **{}** · {} · {}".format(
+        when, week_usage(), args.job.upper(), took, args.message.strip())
     where = insert_at(lines, at, when)
     lines.insert(where, entry)
     if where != at + 1:
