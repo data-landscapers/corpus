@@ -135,23 +135,38 @@ def _drawn(path: str) -> str:
     return out or dt.date.fromtimestamp(os.path.getmtime(path)).isoformat()
 
 
-def agreement(sid: str, root: str | None = None) -> tuple[dict, str]:
+def filed_on(sid: str, day: str, root: str | None = None) -> dict:
+    """{(iso3, indicator_id): stage} as filed at the end of `day`: today's `assessment.csv`
+    with every later `history.csv` row undone, so the earliest row after the day gives its
+    `from`. A change logged on the day itself counts as before it."""
+    filed = {(r["iso3"], r["indicator_id"]): r["stage"]
+             for r in study_lib.read_csv(os.path.join(study_lib.out_dir(sid, root), "assessment.csv"))}
+    later = [r for r in study_lib.read_csv(history_path(sid, root)) if r.get("date", "") > day]
+    for r in sorted(later, key=lambda r: r["date"], reverse=True):
+        filed[(r["iso3"], r["indicator_id"])] = r["from"]
+    return filed
+
+
+def agreement(sid: str, root: str | None = None, path: str | None = None,
+              drawn: str | None = None) -> tuple[dict, str]:
     """Second-drafter agreement by indicator, in whole per cent, and the day it was drawn.
 
-    The second drafter's stage in `maturity/{id}/agreement.csv` against the stage filed now in
-    `assessment.csv`, over the cells the second drafter staged. Empty where nothing was drawn."""
-    path = os.path.join(study_lib.study_dir(sid, root), "agreement.csv")
+    The second drafter's stage in `maturity/{id}/agreement.csv` against the stage filed on the
+    day it was drawn (`filed_on`), over the cells the second drafter staged: a cell moved since
+    by a new fact or a ruling is not a disagreement (housekeeping 107). Empty where nothing was
+    drawn. `path` and `drawn` score an older draw, as `git show` keeps it."""
+    path = path or os.path.join(study_lib.study_dir(sid, root), "agreement.csv")
     rows = [r for r in study_lib.read_csv(path) if r.get("second_stage", "").strip()]
     if not rows:
         return {}, ""
-    filed = {(r["iso3"], r["indicator_id"]): r["stage"]
-             for r in study_lib.read_csv(os.path.join(study_lib.out_dir(sid, root), "assessment.csv"))}
+    drawn = drawn or _drawn(path)
+    filed = filed_on(sid, drawn, root)
     n, agree = {}, {}
     for r in rows:
         c = r["indicator_id"]
         n[c] = n.get(c, 0) + 1
         agree[c] = agree.get(c, 0) + (filed.get((r["iso3"], c)) == r["second_stage"].strip())
-    return {c: str(round(100 * agree[c] / n[c])) for c in n}, _drawn(path)
+    return {c: str(round(100 * agree[c] / n[c])) for c in n}, drawn
 
 
 def rulings(sid: str, since: str, root: str | None = None) -> dict:
