@@ -74,7 +74,7 @@ Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival
 
 ## The rebuild — one indicator a night
 
-**One indicator a night is rebuilt whole** *(Bill, 2026-12-01; two from 2026-11-13)*: 54 cells reassessed, then searched. `logs/maturity-review.csv` is the control list: one row an indicator: last rebuild, its cost, agreement and rulings.
+**One indicator a night is rebuilt whole** *(Bill, 2026-12-01; two from 2026-11-13)*: 54 cells reassessed, then searched. `logs/maturity-review.csv` is the control list: last rebuild, cost, agreement and rulings.
 **The rebuild is the deep dive** *(Bill, 2026-10-16)*: most indicators were first studied in batches that skip the second drafter and stage hard cells low (`maturity/documentation/first-pass-batch.md`, `study.json` → `"pass": "first"`). For those the rebuild adds method §7.3's second drafter and rereads every cell whose `note` opens *First pass:*.
 
 ```bash
@@ -82,7 +82,7 @@ python scripts/study-update.py next --poll    # polled
 python scripts/study-update.py next           # any other cycle
 ```
 
-**Exit 0 names tonight's indicator; exit 1 means none is owed.** It runs in `CYCLE.md` after the unit review and is skipped whenever that is. Work it whole, steps 1 to 10.
+**Exit 0 names tonight's indicator, exit 1 none.** It runs in `CYCLE.md` after the unit review, skipped with it. Work steps 1 to 10.
 
 **Measure each one** *(Bill, 2026-10-17)*. Before step 1 run `python scripts/log-line.py --start rebuild` and `python scripts/study-tokens.py --total`, and keep the figure; step 10 takes the difference.
 
@@ -94,7 +94,7 @@ python scripts/study-update.py next           # any other cycle
 3. **Age does not expire a stage, and it can lower one** *(Bill)*. A cell is not moved because a window has closed. But where the only evidence for a rung is old enough that it no longer shows the country is there now, the reassessment may lower the stage, as a judgement, and says so in the note. The short summary of any cell resting on a fact older than three years prints its year.
 4. **Restage what fails** under the stager brief, and **log every cell reassessed, moved or not**, with `--kind review`. A cell read and left alone is not logged; the indicator's `done` covers it.
 5. **Rewrite what the restaging made untrue**: the short summary, and the country's paragraphs. Each cell reassessed is brought to the sheet whole, as stage 4c step 4.
-6. **A rung read two ways is not rewritten here.** That is a change to the ladder and Bill's: write it as a block in `bill-notes.md` with the two readings and the countries each would move, and stage on the wording meanwhile. Any restage applying his answer to a message is logged `--kind ruling`. **Unless `next` says *rewrite the ladder*** *(R185)*: rewrite the rung that split the readings, restage every cell `--kind ladder`, stamp `ladder_rewritten`, then `study-profile.py --draw 20`, a fresh sub-agent stages the draw, and `--score`.
+6. **A rung read two ways is not rewritten here.** That is a change to the ladder and Bill's: write it as a block in `bill-notes.md` with the two readings and the countries each would move, and stage on the wording meanwhile. **Ask only on an `evidence.csv` row the study file and `corrections.csv` leave unsettled** *(Bill, 2026-12-04)*. Any restage applying his answer to a message is logged `--kind ruling`. **Unless `next` says *rewrite the ladder*** *(R185)*: rewrite the rung that split the readings, restage every cell `--kind ladder`, stamp `ladder_rewritten`, then `study-profile.py --draw 20`, a fresh sub-agent stages the draw, and `--score`.
 7. **Fold and check**: step 9 of stage 4c.
 
 ### Search
