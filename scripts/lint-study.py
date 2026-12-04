@@ -233,6 +233,7 @@ def systems_problems(study: dict, rows: list[dict], countries: dict) -> list[str
 # Cells whose published stage stands on a ruling the ladder script does not count, or waits on
 # one (housekeeping 73). A held cell the script now agrees with fails as stale: strike it here.
 LADDER_HELD = {
+    ("g2ppayments", "LBY"): "Bill, message 199: a stage 4 resting on salaries needs a social protection register in service; LBY's is at 2",
     ("civilserviceskills", "CMR"): "Bill, message 32: a programme open to all civil servants reaches across government",
     ("educationexchange", "SEN"): "Bill, message 68: SEN unplaced",
     ("disabilityaccess", "BEN"): "Bill, message 144: a service delivered counts; staged 2 stands",

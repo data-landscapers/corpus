@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks governments to digitise
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 8 |
-| 3 Established | 31 |
+| 4 Operating | 7 |
+| 3 Established | 32 |
 | 2 Nascent | 7 |
 | 1 Absent | 0 |
 | Unplaced | 4 |
@@ -68,14 +68,6 @@ Social cash transfers and civil service salaries were paid digitally in 2026; no
 - The Government of Liberia's REALISE Social Cash Transfer programme pays extremely poor families quarterly by MTN mobile money, with all transfers delivered digitally (REALISE Project, Government of Liberia) ([source, 2026-05-06](https://realise.liberiasp.gov.lr/2026/05/18/government-of-liberia-presents-crisis-response-plan-to-world-bank/)).
 - The directive names salaries, pensions, social benefits and other transfers as the government payments by mobile money routed through NEPS/IIPS ([source, 2025-10-27](https://cbl.org.lr/sites/default/files/documents/NEPS-IIPS%20Directive%20-%20092325.pdf)).
 - The speaker says civil servants' salaries were pushed to wallets through the instant payment system, with government payments as its first use case ([source, 2026-08-16](https://www.linkedin.com/posts/africanenda_bringing-every-stakeholder-to-the-table-isnt-activity-7494679350248820736--7a1)).
-
-### Libya: 4 Operating
-
-Salaries and the children's allowance were paid digitally in 2026; whether payments are checked against the ID is not known.
-
-- The Central Bank of Libya says September 2026 public sector salary authorizations from the Ministry of Finance are being transferred to commercial banks for immediate processing via the Your Salary Instantly system, with about 1.75 million of 2.2 million public employees registered (79%) ([source, 2026-09-28](https://cbl.gov.ly/en/the-central-bank-of-libya-announces-the-commencement-of-september-salary-payments-through-the-your-salary-instantly-system/)).
-- Governor Issa said about 1.75 million of 2.2 million public employees have registered for the Ratibak Lahzi instant-salary project, which cut salary disbursement time to under an hour ([source, 2026-09](https://libyaherald.com/2026/09/cbl-governor-issa-launches-several-initiatives-and-reviews-achievements-at-tripoli-arab-savings-and-financial-literacy-conference)).
-- GACI chairman Abdul Basit Al-Baour said the children's allowance was disbursed electronically within a short period, through integrated government databases ([source, 2026-06-01](https://lana.gov.ly/post.php?id=358533&lang=en)).
 
 ### Mali: 4 Operating
 
@@ -212,6 +204,13 @@ Child grants and old-age grants were paid by mobile money in 2026; whether salar
 
 - UNICEF says that through the Ntlafatsa Bana programme 25,575 households now receive Child Grants Programme payments through digital mobile cash transfers ([source, 2026-07-28](https://www.unicef.org/lesotho/stories/how-birth-certificate-opened-door-support)).
 - The Lesotho Times reports that more than 40,000 elderly people, about 53 percent of all old-age pension beneficiaries, now receive their grants electronically, mostly through M-Pesa and EcoCash ([source, 2026-01-16](https://lestimes.com/?p=89428)).
+
+### Libya: 3 Established
+
+Public sector salaries were paid digitally in 2026; a second stream counts only with a social protection register in service.
+
+- The Central Bank of Libya says September 2026 public sector salary authorizations from the Ministry of Finance are being transferred to commercial banks for immediate processing via the Your Salary Instantly system, with about 1.75 million of 2.2 million public employees registered (79%) ([source, 2026-09-28](https://cbl.gov.ly/en/the-central-bank-of-libya-announces-the-commencement-of-september-salary-payments-through-the-your-salary-instantly-system/)).
+- Governor Issa said about 1.75 million of 2.2 million public employees have registered for the Ratibak Lahzi instant-salary project, which cut salary disbursement time to under an hour ([source, 2026-09](https://libyaherald.com/2026/09/cbl-governor-issa-launches-several-initiatives-and-reviews-achievements-at-tripoli-arab-savings-and-financial-literacy-conference)).
 
 ### Malawi: 3 Established
 

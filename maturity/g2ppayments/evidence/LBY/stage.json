@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "g2p",
-      "stage": "4",
+      "stage": "3",
       "payment": "inservice",
-      "streams": "several",
+      "streams": "",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-001;LBY-003;LBY-006",
-      "gaps": "No source found since October 2023 says government payments are checked against the national ID or a social registry; pensions are not covered.",
-      "note": "Public sector salaries are paid through the instant-salary system (LBY-001, LBY-003) and the children's allowance was disbursed electronically in 2026 (LBY-006): two main streams. No check of payments against the ID or a registry is held, so the cell stops at 4.",
-      "as_at": "2026-10-29"
+      "stage_sources": "LBY-001;LBY-003",
+      "gaps": "Two main streams are paid digitally, salaries and the children's allowance, but a stage 4 resting on salaries needs a social protection register in service, and Libya's is not.",
+      "note": "Public sector salaries are paid through the instant-salary system (LBY-001, LBY-003), so stage 3. The children's allowance was disbursed electronically in 2026 (LBY-006), but a stage 4 resting on salaries needs a social protection register at stage 3, and Libya's is at 2 (Bill, 2026-12-01, message 199).",
+      "as_at": "2026-12-04"
     }
   ]
 }
