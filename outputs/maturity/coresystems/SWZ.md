@@ -6,7 +6,7 @@
 
 **Tax.** [The revenue service's taxpayer portal, with filing and customs information, went offline](<https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/>) when the government shut down systems at its data centre on 17 November 2026. [Sixteen systems were switched off](<https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/>), and the ministry gave no cause.
 
-**Payroll.** Nothing found describes the civil-service payroll. The nearest fact found is the October 2026 report that [civil servants' loans stalled while IFMIS was out of reach](<https://www.eswatiniobserver.com/system-glitch-stalls-civil-servants-loans/>).
+**Payroll.** The payroll runs on a national system. In October 2025 an acting government spokesperson said [the national payroll system processes salaries for permanent employees](<https://www.eswatiniobserver.com/treasury-department-unable-to-process-october-salaries/>). [It could not also process the uniformed forces' October salaries that month](<https://www.eswatiniobserver.com/treasury-department-unable-to-process-october-salaries/>). In October 2026 [civil servants' loans stalled while IFMIS was out of reach](<https://www.eswatiniobserver.com/system-glitch-stalls-civil-servants-loans/>).
 
 **Renewal.** Nothing found says a core system went live on a new or upgraded platform. The nearest fact found is [IFMIS's restoration on 23 October 2026](<https://eswatinipositivenews.online/govt-restores-13-online-services-website-still-down/>).
 
@@ -14,4 +14,4 @@
 
 ***Also on file***. [Performance Management System](<https://www.eswatiniobserver.com/system-glitch-stalls-civil-servants-loans/>).
 
-***Not found***. No source found from 2023 or later says the tax system and the payroll are in use. Nothing found says a core system was renewed or that the government has published a map of its systems.
+***Not found***. Nothing found says a core system was renewed or that the government has published a map of its systems.
