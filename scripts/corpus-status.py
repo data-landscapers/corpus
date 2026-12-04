@@ -30,8 +30,7 @@ claimed, a cycle the trigger cannot judge, `logs/.hold-cycle` up, a build sentin
 behind, the newest BUILD or RENDER line `errored`, a deploy stuck, the OSINT mirror stale, the
 Corpus backup stale. **No gate open is the normal reading.**
 
-It writes the reading to `logs/status.md` (gitignored) as well as printing it, so "display
-status" is `cat logs/status.md` without recomputing.
+It prints the reading and writes no file: `logs/status.md` went on 2026-12-04 (Bill).
 
     python scripts/corpus-status.py            # the tally line, then the gates
     python scripts/corpus-status.py --gates    # gates only; prints nothing and exits 0 when none
@@ -62,7 +61,6 @@ if hasattr(sys.stdout, "reconfigure"):
 ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")
-OUT = os.path.join(ROOT, "logs", "status.md")
 
 # The share README's two note shapes: `### 246. [ACT] …` and the bold lead `**246** [ACT] …`.
 # One note carries both, so the heading alone is counted where a file uses headings.
@@ -225,10 +223,6 @@ def main() -> int:
     elif not args.gates:
         lines.append("gates: none open")
 
-    if not args.gates:
-        stamp = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
-        io.open(OUT, "w", encoding="utf-8", newline="\n").write(
-            f"# Corpus status, {stamp}\n\n" + "\n".join(lines) + "\n")
     if lines:
         print("\n".join(lines))
     return 1 if open_gates else 0

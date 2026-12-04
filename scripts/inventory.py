@@ -43,8 +43,7 @@ from status_lib import EXCHANGE  # noqa: E402
 COLUMNS = ["object", "kind", "purpose", "purpose_from", "read_by", "written_by"]
 
 # Logs that a runbook works down, oldest first, until empty: a queue, not a record.
-QUEUES = {"logs/budget-followups.md", "logs/link-dead/",
-          "logs/requests-for-osint.csv"}
+QUEUES = {"logs/budget-followups.md", "logs/link-dead/"}
 
 # Folders whose files cannot state a purpose themselves (a CSV has no docstring) keep one line each
 # in a README; that line is the file's purpose, and the README is not counted as a reader.
