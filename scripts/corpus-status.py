@@ -19,10 +19,10 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 - **held-facts**   `held:` lines across `maturity/*/refused.csv`, facts that would move a stage.
 - **dead-links** catalogue links `link-check.py` has confirmed dead and not yet sent to OSINT.
                    The cycle's step 1b sends them.
-- **commits**      uncommitted paths, Corpus plus share. A job commits what it changed. The share's
+- **commits**      uncommitted paths, Corpus, share and `C:/OSINT`. A job commits what it changed. The share's
                    `new-queue/` is left out: Bill's ad-hoc items sit there uncommitted until OSINT
                    moves them at the night's start, and `new-queue` already counts them.
-- **unpushed**     commits not on origin, Corpus plus share. A job pushes what it commits.
+- **unpushed**     commits not on origin, Corpus, share and `C:/OSINT`. A job pushes what it commits.
 
 **Gates are the half-finished states** — reported apart from the tally, in prose, because each
 one is a reason the next cycle may not run or the site may be stale: a close owed and not yet
@@ -205,8 +205,9 @@ def tally() -> str:
         ("held-facts", held_facts()),
         ("dead-links", dead_links()),
         ("commits", git_count(ROOT, "status", "--porcelain") + git_count(SHARE, "status", "--porcelain")
-                    + git_count(HANDOVER, "status", "--porcelain", "--", "prepared")),
-        ("unpushed", git_count(ROOT, "log", "--oneline", "@{u}..") + git_count(SHARE, "log", "--oneline", "@{u}..")),
+                    + git_count(HANDOVER, "status", "--porcelain", "--", ".", ":!new-queue")),
+        ("unpushed", git_count(ROOT, "log", "--oneline", "@{u}..") + git_count(SHARE, "log", "--oneline", "@{u}..")
+                     + git_count(HANDOVER, "log", "--oneline", "@{u}..")),
     ]
     return " ; ".join(f"{k} - {v}" for k, v in counts)
 
