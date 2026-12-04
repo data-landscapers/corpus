@@ -1,6 +1,6 @@
 ---
 title: South Africa: finance
-compiled: 2026-11-30
+compiled: 2026-12-04
 place: ZAF
 ---
 
@@ -10,7 +10,7 @@ place: ZAF
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
 <tr><th scope="row">Data Storage</th><td class="num">1,206</td><td class="num">160</td><td class="num">1,701</td><td class="num">846</td><td class="num">1,605</td><td class="num">438</td><td class="num total">5,956</td></tr>
-<tr><th scope="row">Connectivity</th><td class="num">769</td><td class="num">703</td><td class="num">125</td><td class="num">506</td><td class="num">71</td><td class="num">1,462</td><td class="num total">3,636</td></tr>
+<tr><th scope="row">Connectivity</th><td class="num">769</td><td class="num">703</td><td class="num">125</td><td class="num">506</td><td class="num">71</td><td class="num">1,529</td><td class="num total">3,703</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">174</td><td class="num">205</td><td class="num">219</td><td class="num total">599</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">17</td><td class="num zero"></td><td class="num zero"></td><td class="num">144</td><td class="num">159</td><td class="num">168</td><td class="num total">488</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">76</td><td class="num">120</td><td class="num">106</td><td class="num total">303</td></tr>
@@ -37,10 +37,10 @@ place: ZAF
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">2,140</td><td class="num">875</td><td class="num">1,878</td><td class="num">1,894</td><td class="num">2,317</td><td class="num">2,692</td><td class="num total">11,796</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">2,140</td><td class="num">875</td><td class="num">1,878</td><td class="num">1,894</td><td class="num">2,317</td><td class="num">2,758</td><td class="num total">11,863</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/all-finance.html">Full table &mdash; 460 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/all-finance.html">Full table &mdash; 461 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZAF/ZAF-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -81,7 +81,7 @@ place: ZAF
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
 <tr><th scope="row">Data Storage</th><td class="num">1,206</td><td class="num">160</td><td class="num">1,701</td><td class="num">846</td><td class="num">1,605</td><td class="num">438</td><td class="num total">5,956</td></tr>
-<tr><th scope="row">Connectivity</th><td class="num">769</td><td class="num">703</td><td class="num">125</td><td class="num">465</td><td class="num zero"></td><td class="num">1,417</td><td class="num total">3,479</td></tr>
+<tr><th scope="row">Connectivity</th><td class="num">769</td><td class="num">703</td><td class="num">125</td><td class="num">465</td><td class="num zero"></td><td class="num">1,483</td><td class="num total">3,546</td></tr>
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">57</td><td class="num">10</td><td class="num">34</td><td class="num zero"></td><td class="num">4</td><td class="num">112</td><td class="num total">217</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">36</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">8</td><td class="num total">45</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">26</td><td class="num zero"></td><td class="num">5</td><td class="num">10</td><td class="num zero"></td><td class="num zero"></td><td class="num total">41</td></tr>
@@ -105,10 +105,10 @@ place: ZAF
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Research institutions</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">2,140</td><td class="num">875</td><td class="num">1,878</td><td class="num">1,332</td><td class="num">1,610</td><td class="num">1,981</td><td class="num total">9,816</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">2,140</td><td class="num">875</td><td class="num">1,878</td><td class="num">1,332</td><td class="num">1,610</td><td class="num">2,048</td><td class="num total">9,883</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/finance.html">Full table &mdash; 225 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZAF/finance.html">Full table &mdash; 226 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZAF/ZAF-nonstate.csv" download>&darr; Download CSV</a>
 </div>
