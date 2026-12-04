@@ -12,3 +12,4 @@
 {"n": 63, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "claims": {"wdi-4af95e7f9a": "nothing: fixed broadband subscriptions, a count of subscriptions the study never uses"}, "note": "WDI line gives fixed broadband subscriptions per 100 people, not a share of people using the internet."}
 {"n": 68, "slug": "2025-10-02-lbr-after-starlink-liberia-now-seeks-amazon-satellite-internet-entry", "facts": [], "systems": [], "note": "Only a DataReportal figure, which is not used."}
 {"n": 69, "slug": "2025-01-10-lbr-starlink-goes-live-in-liberia", "facts": [], "systems": [], "note": "Only an unsourced 30% penetration remark, not a stated survey or ITU share of people."}
+{"n": 88, "slug": "2026-03-20-lbr-liberia-experts-warn-digital-divide-is-crushing-a-generation-s-dreams", "facts": [], "systems": [], "note": "No share of the population using the internet is given."}
