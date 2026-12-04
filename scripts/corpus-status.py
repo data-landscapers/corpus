@@ -8,24 +8,17 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 
 **The tally is the queues** — work waiting to start, each with who clears it:
 
-- **messages**     open blocks in the share's `bill-notes.md`. Bill clears.
+- **bill-notes**   open blocks in the share's `bill-notes.md`. Bill clears.
 - **fetch**        unstruck lines in the share's `fetch-list.md`, documents only Bill's browser
                    can get. Bill clears.
 - **corpus-notes** open notes in `corpus-notes.md`, OSINT's asks of Corpus. Corpus clears.
 - **corpus-housekeeping** open jobs in `corpus-housekeeping.md`. A `/poll` cycle works one a night.
-- **osint-housekeeping** open jobs in the share's `osint-housekeeping.md`. OSINT clears.
 - **prepared**     folders in `C:/OSINT/prepared/`, handovers awaiting OSINT's pull.
 - **new-queue**    items in `C:/OSINT/new-queue/`, awaiting OSINT's ingest.
 - **budget**       follow-ups in `logs/budget-followups.md`; most wait on a document or a ruling.
 - **held-facts**   `held:` lines across `maturity/*/refused.csv`, facts that would move a stage.
 - **dead-links** catalogue links `link-check.py` has confirmed dead and not yet sent to OSINT.
                    The cycle's step 1b sends them.
-- **prose**        narrative blocks failing the prose sheet on the newest night of `logs/prose.csv`,
-                   every unit but the wiki (`lint-prose.py`, R133). The unit-review rotation clears them.
-- **paragraphs**   maturity cells with evidence and no fresh paragraph (`maturity-paragraph.py count`,
-                   R162): stale plus missing. Stage 4c and the rebuild clear them.
-- **agreement**    studies with a ladder under 70 % second-drafter agreement in
-                   `logs/maturity-review.csv` (R185). The nightly rebuild rewrites them.
 - **commits**      uncommitted paths, Corpus plus share. A job commits what it changed. The share's
                    `new-queue/` is left out: Bill's ad-hoc items sit there uncommitted until OSINT
                    moves them at the night's start, and `new-queue` already counts them.
@@ -193,13 +186,6 @@ def keep_manifests() -> None:
         run("git", "-C", ROOT, "push", "-q")
 
 
-def prose() -> int:
-    """Failing blocks on `prose.csv`'s newest night, the wiki apart; 0 before its first night."""
-    rows = list(csv.DictReader(io.StringIO(read(os.path.join(ROOT, "logs", "prose.csv")))))
-    last = max((r["date"] for r in rows), default=None)
-    return sum(int(r["failing"]) for r in rows if r["date"] == last and r["unit"] != "wiki")
-
-
 def dead_links() -> int:
     """`link-check.py owed`'s count; 0 before the first check or if the script fails."""
     _, out = py("link-check.py", "owed")
@@ -207,35 +193,17 @@ def dead_links() -> int:
     return int(m.group(1)) if m else 0
 
 
-def paragraphs() -> int:
-    """`maturity-paragraph.py count`'s stale plus missing; 0 if the script fails."""
-    _, out = py("maturity-paragraph.py", "count")
-    m = re.search(r"(\d+) stale, (\d+) missing", out)
-    return int(m.group(1)) + int(m.group(2)) if m else 0
-
-
-def low_agreement() -> int:
-    """Studies with any indicator under 70 % in `maturity-review.csv`'s `agreement` column."""
-    rows = csv.DictReader(io.StringIO(read(os.path.join(ROOT, "logs", "maturity-review.csv"))))
-    return len({r["study"] for r in rows if (r.get("agreement") or "").isdigit() and int(r["agreement"]) < 70})
-
-
 def tally() -> str:
     counts = [
-        ("messages", messages()),
+        ("bill-notes", messages()),
         ("fetch", len(NUMBERED.findall(read(os.path.join(SHARE, "fetch-list.md"))))),
         ("corpus-notes", open_notes("corpus-notes.md")),
         ("corpus-housekeeping", len(JOB.findall(read(os.path.join(SHARE, "corpus-housekeeping.md"))))),
-        ("osint-housekeeping", len(NUMBERED.findall(
-            read(os.path.join(SHARE, "osint-housekeeping.md")).split("## Jobs", 1)[-1]))),
         ("prepared", entries("prepared")),
         ("new-queue", entries("new-queue")),
         ("budget", len(FOLLOWUP.findall(read(os.path.join(ROOT, "logs", "budget-followups.md"))))),
         ("held-facts", held_facts()),
         ("dead-links", dead_links()),
-        ("prose", prose()),
-        ("paragraphs", paragraphs()),
-        ("agreement", low_agreement()),
         ("commits", git_count(ROOT, "status", "--porcelain") + git_count(SHARE, "status", "--porcelain")
                     + git_count(HANDOVER, "status", "--porcelain", "--", "prepared")),
         ("unpushed", git_count(ROOT, "log", "--oneline", "@{u}..") + git_count(SHARE, "log", "--oneline", "@{u}..")),
