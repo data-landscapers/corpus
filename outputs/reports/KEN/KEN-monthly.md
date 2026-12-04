@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-04
 period: 2026-11-01 to 2026-12-04
 place: KEN
-ledger_rows: 92
+ledger_rows: 99
 not_held: 5
-record: a2f01087a84c
+record: 036ed9cac715
 ---
 
 # News, Nov – Dec 2026
@@ -44,6 +44,8 @@ record: a2f01087a84c
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Legislation and regulation
@@ -348,6 +350,22 @@ Linda Omondi of CIPIT analysed the Central Bank of Kenya's draft AI guidance for
 
 </div>
 
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Allegations over the election results-transmission procurement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC's election technology tender row risks eroding public confidence, analysts warn](https://eastleighvoice.co.ke/news/430891/iebcs-election-technology-tender-row-risks-eroding-public-confidence-analysts-warn)** — The Eastleigh Voice, 3 December 2026
+
+Gachagua's bid figures and voter-register access claim; Kalonzo demands Miru bid be reconciled with Sh1.125bn notice.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -556,6 +574,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal Service Fund mobile network sites, Garissa County</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Moves to Resume Stalled Mobile Network Projects in Garissa](https://techafricanews.com/2026/12/04/kenya-resume-stalled-mobile-network-projects-garissa/)** — Tech Africa News, 4 December 2026
+
+Four Universal Service Fund mast sites stalled by security concerns; alternative locations and community siting agreed.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -679,6 +711,20 @@ Data stolen from Kenya's eCitizen platform began appearing on the dark web, the 
 **[Multi-Agency Committee Proposes Measures to Strengthen Kenya’s Cybersecurity Against AI-Enabled Threats](https://www.ict.go.ke/multi-agency-committee-proposes-measures-strengthen-kenyas-cybersecurity-against-ai-enabled-threats)** — Ministry of Information, Communications and the Digital Economy (Kenya), 30 November 2026
 
 A Multi-Agency Technical Committee chaired by ICT Principal Secretary John Tanui proposed an Integrated National AI-Cyber Resilience Framework for Kenya. The ministry reported the proposal on 30 November 2026. The committee also proposed risk assessments and security audits of critical information infrastructure. It recommended stronger verification of official communications against deepfakes and impersonation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
 
 </div>
 
@@ -903,6 +949,20 @@ Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as a
 **[Yousend expands into Kenya with Flex Money Transfer partnership](https://techcabal.com/2026/12/01/yousend-launches-in-kenya-partners-flex/)** — TechCabal, 1 December 2026
 
 London-based remittance platform Yousend launched in Kenya on 1 December 2026 in partnership with Flex Money Transfer, which is licensed by the Central Bank of Kenya. Flex provides payout to mobile wallets and bank accounts. Kenya received USD 5.04 billion in diaspora remittances in 2025, about 58% from North America, according to central bank data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Direct link between PesaLink and M-Pesa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pesalink woos M-Pesa for direct mobile-to-bank transfers](https://www.businessdailyafrica.com/bd/corporate/companies/pesalink-woos-m-pesa-for-direct-mobile-to-bank-transfers-11236822)** — Business Daily Africa, 3 December 2026
+
+IPSL seeks direct M-Pesa wallet-to-bank link in place of bank paybills; free lede only.
 
 </div>
 
@@ -1206,6 +1266,36 @@ Kenya's Cabinet Secretary for Information, Communications and the Digital Econom
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
+
+Phase II runs 2026-2029 on AI and data governance, digital jobs and DPI; GIZ, ESTDEV, Expertise France implement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Election technology tender award to Miru Systems</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IEBC's election technology tender row risks eroding public confidence, analysts warn](https://eastleighvoice.co.ke/news/430891/iebcs-election-technology-tender-row-risks-eroding-public-confidence-analysts-warn)** — The Eastleigh Voice, 3 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Maraga-Led Coalition Threatens Court Action to Stop IEBC's Sh1.12bn Miru Election Technology Deal](https://allafrica.com/stories/202612040223.html)** — allAfrica (Capital FM), 4 December 2026
+
+Petition planned against Miru award; no DPIA, voter education data, source-code escrow and 45-day bid window demanded.
+
+</div>
+
 </div>
 
 ## Digitalisation
@@ -1250,6 +1340,8 @@ Kenya's Technopolis Development Authority and Makueni County signed a memorandum
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -1388,6 +1480,20 @@ Summarised under [AI](#ai).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Privacy-preserving AI training for the national AI accelerator (UNDP and FLock.io)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1413,6 +1519,22 @@ Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 202
 **[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Catalytic Jobs Fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Investor Nominations Open for Kenyan Tech Ventures Under the Kenya Catalytic Jobs Fund](https://www.eabusinesstimes.com/investor-nominations-open-for-kenyan-tech-ventures-under-the-kenya-catalytic-jobs-fund/)** — The East African Business Times, 3 December 2026
+
+FCDO-funded fund takes investor nominations of Kenyan tech ventures for deal-closure help; closes 30 Dec 2026.
 
 </div>
 
