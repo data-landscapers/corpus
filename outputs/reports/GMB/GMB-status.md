@@ -1,12 +1,12 @@
 ---
 title: Gambia: status report
-compiled: 2026-12-03
+compiled: 2026-12-04
 place: GMB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 23
-sources_cited: 294
+sources_cited: 295
 sections_written: 39
 not_established: 0
 acquire_lines: 39
@@ -242,7 +242,7 @@ In 2026 [a Labour Market and Migration Information System linked to the job cent
 
 In September 2026 [the Liberia Revenue Authority agreed to help the Gambia Revenue Authority build a revenue collection dashboard](https://gnnliberia.com/lra-to-provide-technical-support-for-gambias-revenue-collection-dashboard/). [It is to send the developer of its own dashboard to Banjul for an initial three weeks](https://gnnliberia.com/lra-to-provide-technical-support-for-gambias-revenue-collection-dashboard/). [The procurement authority trained a second cohort of its cadre from 8 to 10 October 2026 on the 2022 Act, the 2024 Regulations and the rollout of the Electronic Government Procurement system](https://thepoint.gm/africa/gambia/national-news/gppa-trains-procurement-cadre-on-new-act-regulations-and-standard-documents). [The new instruments are mandatory from January 2027](https://thepoint.gm/africa/gambia/national-news/gppa-trains-procurement-cadre-on-new-act-regulations-and-standard-documents). [A World Bank fiscal-management project had dropped its acquisition of the system for delays in the technical prerequisites, before closing in June 2024](https://documents1.worldbank.org/curated/en/099122424124014150/pdf/BOSIB1c7b47a6108a19327103d64e90505c.pdf).
 
-[The government's account of 2025 non-tax revenue, D4.05 billion and 66% of target, named the absence of digital payment systems among the reasons](https://op.gov.gm/good-governance-impacting-economic-growth). [Work is under way on a GovPay platform to bring public-sector payments across ministries onto one monitored channel](https://op.gov.gm/good-governance-impacting-economic-growth).
+[In December 2025 the Auditor General recorded the integrated financial management system in use since 2007, upgraded to Epicor 10 in 2020](https://nao.gm/wp-content/uploads/2025/12/AGs-Report_2024_091225-Final-Report-24-1.pdf). [Its roll-out to donor-funded projects was still under way](https://nao.gm/wp-content/uploads/2025/12/AGs-Report_2024_091225-Final-Report-24-1.pdf). [The government's account of 2025 non-tax revenue, D4.05 billion and 66% of target, named the absence of digital payment systems among the reasons](https://op.gov.gm/good-governance-impacting-economic-growth). [Work is under way on a GovPay platform to bring public-sector payments across ministries onto one monitored channel](https://op.gov.gm/good-governance-impacting-economic-growth).
 
 [The Gambia scored 0.2552 on the UN E-Government Development Index in 2024, ranking 181st](https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/63-Gambia). [Gambians rated obtaining an identity document at 38.4 out of 100 in 2023, 21st of 54 African states and up 7.8 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gm.pdf). In September 2026 [a MyGov platform carrying identity-card, passport and immigration workflows was built but not launched, held up by unresolved contracts over passport issuance](https://thepoint.gm/africa/gambia/headlines/govt-steps-up-to-tackle-id-card-passport-delays). [Rollout is targeted before the end of 2026](https://thepoint.gm/africa/gambia/headlines/govt-steps-up-to-tackle-id-card-passport-delays).
 
