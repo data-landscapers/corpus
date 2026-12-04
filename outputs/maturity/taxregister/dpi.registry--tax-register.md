@@ -21,8 +21,8 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 16 |
-| 3 Established | 19 |
+| 4 Operating | 17 |
+| 3 Established | 18 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 9 |
@@ -113,6 +113,13 @@ The tax number was issued on computer and with company registration in 2026; no 
 - DGCI Instruction 25/2025 states that production, validation and issue of the NIF may be done only through the module in the DGCI's Kontaktu system, and bans issue through SIGEF ([source, 2025-12-03](https://kontaktu.mef.gw/instructions)).
 - The CFE page states that the NIF is issued as part of company registration at the CFE, the data being sent automatically to the DGCI, so applicants need not go to the DGCI ([source, 2026](https://web.archive.org/web/20260311133337/https://cfe.gw/numero-de-identificacao-fiscal/)).
 
+### Kenya: 4 Operating
+
+Taxpayers were registered on computer in 2025 and companies get a taxpayer number at business registration; no source found ties it to national ID.
+
+- The Kenya Revenue Authority's November/December 2025 release notes describe the iTax Taxpayer Registration Module in service, with PIN application, PIN checker, profile amendment and obligation registration online, via the portal, M-Service app and USSD ([source, 2025-12](https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf)).
+- Companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically ([source, 2025-06](https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
+
 ### Mauritania: 4 Operating
 
 The taxpayer number was shared with business registration or customs in 2025; no source found reports a tie to the national ID.
@@ -201,12 +208,6 @@ Taxpayer numbers were registered on computer in 2024 and tied to the national ID
 Taxpayers were registered on computer in 2025; no source found reports a number shared with business registration or customs.
 
 - The Direction Générale des Impôts' e-tax guide says taxpayers can start registration online through the 'Je m'immatricule' button, with a taxpayer number (NIF) held by enrolled taxpayers and DGI agents completing checks at a tax office ([source, 2025-10-22](https://e-tax.dgi.ga/_espaces/ECONTRIBUABLEDGIGA/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
-
-### Kenya: 3 Established
-
-Taxpayers were registered on computer in 2025; no source found reports a number shared with business registration or customs.
-
-- The Kenya Revenue Authority's November/December 2025 release notes describe the iTax Taxpayer Registration Module in service, with PIN application, PIN checker, profile amendment and obligation registration online, via the portal, M-Service app and USSD ([source, 2025-12](https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf)).
 
 ### Lesotho: 3 Established
 
