@@ -5,16 +5,16 @@
       "sub_indicator": "core",
       "stage": "2",
       "finance": "inuse",
-      "revenue": "",
+      "revenue": "inuse",
       "payroll": "",
       "renewed": "",
       "architecture": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-001",
+      "stage_sources": "ETH-006",
       "gaps": "No source found from 2023 or later says both the tax system and the payroll are in use.",
-      "note": "Counted from the four questions by study-ladder-coresystems.py.",
-      "as_at": "2026-12-03"
+      "note": "The Ministry of Finance reported in November 2025 that its IFMIS runs budget execution and payments (ETH-006), which answers the money: stage 2. The Auditor General reported in July 2026 that the Ministry of Revenues still runs tax on SIGTAS (ETH-005), but nothing found says payroll is on a system, so not 3.",
+      "as_at": "2026-12-04"
     }
   ]
 }

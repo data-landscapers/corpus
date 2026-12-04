@@ -29,10 +29,12 @@ BDI,Nouveau Systeme Integre de Gestion des Finances publiques,new Integrated Pub
 BEN,SIGIBe,SIGIBe (Systeme integre de gestion des impots du Benin),core,,"DGI Benin, owns source code, funded from national budget",,2026-11-19-ben-one-platform-for-all-what-benin-s-e-tax-rollout-to-small-businesses-ca
 BFA,CIM (Circuit Intégré de gestion des Missions de l'Administration publique),Burkina Faso,other,,,,2021-09-01-bfa-rapport-annuel-2020
 BFA,TPEE,Tableau prévisionnel des emplois et des effectifs,other,,MENAPLN,,2025-02-14-tcd-unesco-outils-gestion-enseignants-sahel
+BFA,SIGASPE,SIGASPE,core,,Ministry of the Civil Service,,2025-05-20-bfa-refonte-de-la-plateforme-sigaspe-vers-une-meilleure-integration-des-se
 BWA,Botswana eHealth Enterprise Architecture,"Botswana eHealth Enterprise Architecture (Ministry of Health, developed 2023-2024)",other,HL7 FHIR / HL7 v2,Ministry of Health,"business, data, application, technology",2026-01-01-developing-a-national-ehealth-enterprise-architecture-in-botswana
 BWA,Government Accounting and Budgeting System (GABS),GABS,core,Oracle,Ministry of Communications and Innovation,"central government, all ministries, departments and agencies",2025-03-18-bwa-gabs-now-fully-operational-tshere-committee-of-supply
 BWA,Vehicle Registration and Driver Licensing,Vehicle Registration and Driver Licensing,other,,,,2025-03-18-bwa-gabs-now-fully-operational-tshere-committee-of-supply
 BWA,GABS and FMIS,Government Accounting and Budgeting System; Financial Management Information System,other,,Ministry of Finance,,2025-11-04-bwa-dailynews-tax-reforms-e-vat-invoicing
+BWA,GABS,Botswana,core,,Ministry of Finance,,2024-08-27-bwa-government-commits-to-address-gabs-challenges
 CAF,Progiciel e-Tax,e-Tax,other,,Ministry of Finance and Budget,Document lists accelerating its implementation as a priority action; does not state it is in use.,2025-03-26-car-plan-e-finances-publiques-note-cadrage
 CAF,SIM_ba,SIM_ba,other,,Ministry of Finance and Budget,,2025-03-26-car-plan-e-finances-publiques-note-cadrage
 CAF,SIGMAP,SIGMAP,other,,Ministry of Finance and Budget,"Procurement management system, to be set up.",2025-03-26-car-plan-e-finances-publiques-note-cadrage
@@ -91,6 +93,7 @@ COM,plateforme d'interopérabilité et d'échange de données,COM,other,,ANADEN,
 COM,Integrated Administration Network (RIA),COM,other,,,,2024-09-01-com-afdb-padec-project-appraisal-report
 COM,National Digital Identity System (SNID),COM,other,,,,2024-09-01-com-afdb-padec-project-appraisal-report
 COM,MIX-ID,MIX-ID,other,,"Ministere des Finances, du Budget et du Secteur Bancaire",,2025-03-03-com-mfbsb-mix-id-fonctionnaires
+COM,SIRH (planned state human resource system),Comoros,other,,Government of the Union of the Comoros,,2026-03-12-com-consultation-pour-accompagner-le-dialogue-sur-le-sigrhe-des-comores-h
 CPV,eleicoes.cv election results portal,Election results portal,other,,NOSi,,2026-05-27-nosi-relatorio-preliminar-causas-de-ordem-tecnica-anacao
 CPV,Election results portal,Election results portal,other,,NOSi,,2026-05-25-nosi-ainda-nao-divulgou-conclusoes-anomalias-noite-eleitoral-anacao
 CPV,Rede Tecnologica Privativa do Estado,State private technology network,other,,NOSi,,2026-05-18-nosi-alegado-ciberataque-divulgacao-resultados-legislativas-anacao
@@ -140,6 +143,7 @@ ERI,Debt Management and Financial Analysis System (DMFAS),DMFAS,other,,Ministry 
 ERI,IFMIS,"IFMIS (PFM Smart, in final testing)",other,PFM Smart,Ministry of Finance and National Development,,2025-12-12-eri-pfm-smart-ifmis-final-testing-rollout-planning
 ERI,Integrated Financial Management Information System (IFMIS),"IFMIS, launched as a project with PFM Smart, funded by the African Development Bank",other,PFM Smart,Government of Eritrea,,2023-11-30-eri-pfm-smart-ifmis-project-launch
 ERI,EriTAS,Eritrea Integrated Tax Administration System,other,COTS,Ministry of Finance,,2025-05-19-eri-implementation-progress-and-results-report-strengthening-tax-administr
+ERI,IFMIS (Focal Point General Trading and PFM Smart System contract signed 2023-11-09),ERI,other,PFM Smart,Ministry of Finance and National Development,,2025-05-19-eri-implementation-progress-and-results-report-ipr-pfm-and-statistics-tech
 ETH,Integrated Tax Administration System (ITAS),ITAS,other,,Ministry of Revenue,national,2026-10-08-eth-getchereta-mor-itas-chief-architect-reoi
 ETH,e-Invoicing,e-Invoicing,other,,Ministry of Revenue,national,2026-10-08-eth-getchereta-mor-itas-chief-architect-reoi
 ETH,DW/BI,DW/BI,other,,Ministry of Revenue,national,2026-10-08-eth-getchereta-mor-itas-chief-architect-reoi
@@ -171,6 +175,9 @@ ETH,MESOB,MESOB (Modern Ethiopian Service for Organised Benefits),other,single s
 ETH,MESOB,MESOB,other,MOSIP-based Fayda digital ID authentication,,federal,2025-07-12 How Fayda powers Ethiopia's MESOB one-stop government platform
 ETH,ICSMIS,Integrated Civil Service Management Information System (Ministry of Planning and Development),other,,Ministry of Planning and Development,,2025-03-26-eth-mopd-icsmis-integrated-civil-service-hr-information-system
 ETH,e-tax system,Ethiopia,core,,Ministry of Revenues,,2024-01-16-eth-ministry-embarks-on-e-tax-services
+ETH,SIGTAS,Standard Integrated Government Tax Administration System,core,Java,Ministry of Revenues,,2026-07-20-eth-audit-finds-ministry-used-just-16-of-q1-budget-as-audit-exposes-tax-co
+ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2026-01-14-eth-gambella-university-launches-ifmis
+ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2025-11-19-eth-ethiopia-and-development-partners-relaunch-public-financial-management
 GAB,Système Intégré de Gestion des Ressources Humaines (SIGRH),SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des Capacités,central,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,Solde,Solde (payroll),other,,,,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,SIGRH,"Système intégré de gestion des ressources humaines et de la paie (SIGRH), being advanced, not stated as in use",other,,,,2026-08-31-wearetech-gabon-rwanda-digital-transformation
@@ -373,6 +380,7 @@ MLI,SIGRH,Systeme Integre de Gestion des Ressources Humaines,other,,Ministere de
 MLI,Système Intégré de Gestion des Ressources Humaines de l'Etat et des Collectivités territoriales,SIGRH project,other,,State,,2023-11-24-mli-decret-2023-0679-identification-agents-fonctions-publiques
 MLI,SIGRH,Systeme Integre de Gestion des Ressources Humaines,other,,Government,,2023-11-13-mli-fonctions-publiques-de-l-etat-et-des-collectivites-territoriales-mise
 MLI,SIGRH,Mali civil-service HR and payroll system,other,"in-house software, server hosted in Mali",Government of Mali,,2025-06-25-mli-operationnalisation-du-sigrh-tres-bientot-un-outil-efficace-de-gestion
+MLI,SIGRH,Mali,core,software built and hosted in Mali,Ministry of State Refoundation,,2025-08-19-mli-gestion-des-ressources-humaines-des-fonctions-publiques-le-rapport-du
 MOZ,Sistema de Gestão Autárquico (SGA) / e-SISTAFE Autárquico,"SGA, e-SISTAFE Autárquico",other,,"CEDSIF, IP",municipal,2020-02-21-moz-lancado-o-sistema-de-gestao-autarquico-sga-na-componente-e-sistafe-aut
 MOZ,e-SISTAFE,e-SISTAFE (State Financial Administration System),core,,,,2026-10-12-moz-consulting-co-mz-ai-public-finance-management-strategy
 MOZ,e-SISTAFE,e-SISTAFE,core,,Ministry of Finance,central;provincial;municipal,2025-11-01-mef-cge-2024-discurso-sespe
@@ -465,6 +473,8 @@ NGA,IPPIS,Integrated Personnel and Payroll Information System,core,,Office of th
 NGA,GIFMIS,Government Integrated Financial Management Information System,core,,Office of the Accountant-General of the Federation,,2024-12-05-nga-mdas-without-ippis-won-t-get-2025-budget-approval-fg
 NGA,Revenue Assurance and Central Disbursement Solutions,Revenue Assurance and Central Disbursement Solutions,other,GIFMIS,Federal Ministry of Finance,,2024-06-25-nga-fg-tackles-revenue-leakage-deploys-central-disbursement-solutions
 NGA,IPPIS,Nigeria,core,SoftAlliance and Resources platform,Office of the Accountant-General of the Federation,federal,2026-07-27-nga-fg-launches-digital-hr-system-ends-manual-staff-postings-across-civil
+NGA,GIFMIS,GIFMIS,core,,Office of the Accountant-General of the Federation,,2025-08-14-nga-2025-budget-ministries-in-dilemma-as-accountant-general-suspends-fund
+NGA,OAGF cash-planning portal,OAGF cash-planning portal,other,,Office of the Accountant-General of the Federation,,2025-08-14-nga-2025-budget-ministries-in-dilemma-as-accountant-general-suspends-fund
 RWA,Irembo,Irembo public-services portal,other,,,,2026-08-31-wearetech-gabon-rwanda-digital-transformation
 RWA,Integrated Personnel and Payroll Information System (IPPIS),Rwanda,other,,"Rwanda Standards Board (site menu link, Employee Self-Service Portal)",,2026-03-06-rsb-mutual-recognition-arrangements-aconoq-saz-2026
 RWA,IFMIS,Rwanda,core,,Ministry of Finance and Economic Planning,across government,2018-10-23-wb-rwa-003-rwanda-public-finance-management-reform-project
@@ -568,6 +578,7 @@ SOM,IFMIS (Garowe municipality),IFMIS Garowe 2020,other,,Garowe municipality,cit
 SOM,ITAS,Somalia,other,,Somali Revenue Authority,,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms
 SOM,SOMCAS,Somalia,other,,Customs,,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms
 SOM,SFMIS,Somalia Financial Management Information System,core,,Ministry of Finance,federal,2026-12-02-som-somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit
+SOM,SFMIS,SOM,core,,Ministry of Finance,,2026-09-01-som-somalia-to-link-government-payroll-to-national-id-system-in-bid-to-tig
 SSD,Government Enterprise Architecture (GEA) and Implementation Plan,Government Enterprise Architecture (GEA),other,,"Ministry of Information, Communication Technology and Postal Services",,2026-05-25-gea-consulting-tender-eardip-south-sudan
 SSD,National e-Tax System,National e-Tax System,core,,South Sudan Revenue Authority,,2026-03-13-manual-revenue-collection-banned-mandatory-etax
 SSD,Government Enterprise Architecture (GEA),GEA,other,,"Ministry of Information, Communication Technology and Postal Services",,2024-06-07-south-sudan-eardip-implementation-support-mission
@@ -585,6 +596,7 @@ SSD,government payroll digitisation,South Sudan,other,,South Sudan e-Services bo
 SSD,IFMIS,South Sudan,core,,Ministry of Finance and Planning,,2026-11-24-ssd-central-bank-launches-electronic-payment-system-to-replace-manual-cheq
 SSD,IFMIS,South Sudan,core,,Ministry of Finance and Planning,,2026-11-24-ssd-opinion-south-sudan-leaps-away-from-the-cheque-book
 SSD,IFMIS,Integrated Financial Management Information System,core,,Ministry of Finance and Planning,,2026-12-02-ssd-finance-ministry-urges-public-to-use-authorized-payment-channels-follo
+SSD,e-Tax,e-Tax system,core,,South Sudan Revenue Authority,,2026-03-14-ssd-revenue-authority-orders-e-tax-use-warns-against-manual-payments
 STP,Integrated Financial Management Information System (IFMIS),IFMIS,other,,Ministry of Economy and Finance (ISP-CAPEM management unit),,2025-09-03-stp-mef-ifmis-request-for-proposal
 SWZ,Integrated Financial Management Information System (IFMIS),Integrated Financial Management Information System (IFMIS),core,,Ministry of Finance,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
 SWZ,Performance Management System,Performance Management System,other,,Ministry of Public Service,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
@@ -600,6 +612,7 @@ SWZ,IFMIS,Umsebe IFMIS,core,,Ministry of Finance,,2025-11-19-swz-times-budget-th
 SWZ,IFMIS,Eswatini,core,,government,,2026-10-24-swz-govt-restores-13-online-services-website-still-down
 SWZ,IFMIS,Integrated Financial Management Information System,core,,Ministry of Finance,,2025-11-23-swz-government-embarks-on-new-era-of-budgeting-with-ifmis-rollout
 SWZ,IFMIS,Integrated Financial Management Information System,core,"National Data Centre, RSTP",Government of Eswatini,,2026-11-14-govt-to-set-up-24-7-cybersecurity-centre-after-attacks
+SWZ,national payroll system,Eswatini,core,,Treasury Department,,2025-10-24-swz-treasury-department-unable-to-process-october-salaries
 SYC,Electronic Government Network (EGN),Electronic Government Network,other,,Department of Information Communication Technology,,2025-06-17-national-assembly-dict-egn-visit
 SYC,SeyID,SeyID,other,,Department of Information Communication Technology,,2025-06-17-national-assembly-dict-egn-visit
 SYC,Visual Account Mate (VAM) and Treasury Information System (TIS),VAM and TIS,core,,"Department of Information, Communication and Technology",,2024-07-01-syc-imf-gfs-psds-mission-summary
@@ -629,11 +642,13 @@ TCD,E-Tax,Chad,other,,,,2024-01-10-tcd-circulaire-portant-instructions-relatives
 TCD,Mirador,Mirador,other,,Ministry of National Education,,2026-10-30-tcd-lendjampost-education-nationale-le-numerique-pour-mieux-gerer-les-agents
 TCD,SIGFiP,SIGFiP,core,,Ministry of Finance,,2026-01-23-tcd-tchad-l-etat-opte-pour-une-gestion-publique-100-numerique-des-2026
 TCD,SYDONIA World,Chad,other,,customs (DGDDI),,2026-02-03-tcd-economie-la-douane-tchadienne-face-aux-enjeux-de-la-modernisation
+TCD,Base de donnees centralisee de gestion previsionnelle des ressources humaines,Livestock ministry HR planning database,other,,Ministere de l'Elevage et de la Production animale,,2026-10-21-tcd-num-rique-le-pastoralisme-tchadien-entame-sa-r-volution-digitale-avec-l-app
 TGO,SIGFiP,SIGFiP,core,,Ministry of Finance and Budget,,2024-09-18-tgo-mfb-formation-solaf-execution-budget
 TGO,SOLAF,SOLAF,other,web-based,Ministry of Finance and Budget,,2024-09-18-tgo-mfb-formation-solaf-execution-budget
 TGO,SIGFiP,SIGFiP,core,,Ministère des Finances et du Budget,,2026-02-25-tgo-renforcement-de-la-gestion-des-finances-publiques-au-togo
 TGO,Systeme d'information budgetaire et comptable,budget and accounting information system,other,,Ministere des Finances et du Budget,,2026-11-05-tgo-appel-a-manifestation-dinteret-recrutement-dun-cabinet-pour-la-realisa
 TGO,Etude diagnostique du systeme d'information budgetaire et comptable,Togo,other,,Ministry of Finance and Budget (SP-PRPF),,2026-11-13-tgo-togoreformes-document-library
+TGO,SIGFiP,Togo,core,,Ministry of Finance and Budget,,2026-07-01-tgo-synthese-du-compte-general-de-l-administration-des-finances-exercice-2
 TUN,Plateforme nationale d'interconnexion,Tunisia,other,,Ministry of Communication Technologies,,2026-08-17-tunisia-pm-gov-interconnection-digitalisation-decision
 TUN,Système national de suivi des projets,Tunisia,other,,,,2026-08-17-tunisia-pm-gov-interconnection-digitalisation-decision
 TUN,Modernisation of the Customs information system,Tunisia,other,,Customs,,2026-08-16-tunisia-khadamet-digital-transformation-114-projects
@@ -646,6 +661,7 @@ TUN,SINDA 2,SINDA 2,other,,Direction générale de la Douane,,2025-11-12-tun-lap
 TZA,Government Assets Management Information System (GAMIS),GAMIS,other,,Ministry of Finance (Government Assets Management Department),central,2026-08-09-tanzania-gamis-public-asset-management-system
 TZA,MUSE,Government Payment System,core,,Ministry of Finance,,2025-02-27-tza-tanzania-leads-africa-in-debt-management-payment-systems-integration
 TZA,CS-Meridian,Debt Recording and Management System,other,Commonwealth Secretariat,Ministry of Finance,,2025-02-27-tza-tanzania-leads-africa-in-debt-management-payment-systems-integration
+TZA,HCMIS,Tanzania,core,,"President's Office, Public Service Management and Good Governance",,2024-05-28-tza-government-states-intent-to-clear-workers-salary-arrears
 UGA,Government Enterprise Architecture (GEA),Government Enterprise Architecture,core,,NITA-U,,2026-02-18-ega-uganda-launches-renewal-gea-egif
 UGA,e-Government Interoperability Framework (e-GIF),e-GIF,other,,NITA-U,,2026-02-18-ega-uganda-launches-renewal-gea-egif
 UGA,Government Enterprise Architecture (GEA),Government Enterprise Architecture,core,,NITA-U,,2026-05-27-ega-uganda-renewed-digital-government-frameworks

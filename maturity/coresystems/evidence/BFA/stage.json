@@ -3,18 +3,18 @@
   "cells": [
     {
       "sub_indicator": "core",
-      "stage": "no evidence",
+      "stage": "unplaced",
       "finance": "",
       "revenue": "",
-      "payroll": "",
+      "payroll": "inuse",
       "renewed": "",
       "architecture": "",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "Nothing found says whether the government's finance, tax or payroll systems are in use.",
-      "note": "Counted from the four questions by study-ladder-coresystems.py.",
-      "as_at": "2026-12-03"
+      "gaps": "No source found from 2023 or later says the government financial management system is in use.",
+      "note": "A May 2025 ministry statement that SIGASPE handles careers and salary processing shows the payroll runs on a system, but nothing yet says the money does, so no rung is reached (BFA-001).",
+      "as_at": "2026-12-04"
     }
   ]
 }

@@ -25,8 +25,8 @@ The African Charter on the Values and Principles of Public Service and Administr
 | 3 Established | 10 |
 | 2 Nascent | 16 |
 | 1 Absent | 0 |
-| Unplaced | 10 |
-| No evidence | 12 |
+| Unplaced | 11 |
+| No evidence | 11 |
 
 ## Countries
 
@@ -197,15 +197,15 @@ The government budgets and pays through a computer system by 2025; no source fou
 
 ### Eswatini: 2 Nascent
 
-The government's financial system was restored in October 2026; the tax portal went down in November and no source found reports a payroll system.
+The financial system was restored in October 2026 and payroll runs on a national system; the tax portal went down in November.
 
 - Eswatini's ICT ministry said on 23 October 2026 that the Integrated Financial Management Information System (IFMIS) was among 13 services restored after disruptions ([source, 2026-10-23](https://eswatinipositivenews.online/govt-restores-13-online-services-website-still-down/)).
 
 ### Ethiopia: 2 Nascent
 
-The government budgets and pays through a computer system by 2025; no source found says whether tax and payroll do too.
+The government budgets, pays and collects tax through computer systems by 2026; no source found says whether payroll runs on one.
 
-- The Ministry of Finance's full-year EFY 2017 (Sene-2017) federal budget vs expenditure report is drawn from IFMIS and states that of 174 federal public sites, 118 use IFMIS and 56 use IBEX, reported separately ([source, 2025-07](https://www.mofed.gov.et/media/filer_public/c4/ed/c4ede8e5-2fc8-419e-8129-c9ddea96364f/fourth_quarter_2017_report.xlsx)).
+- Ethiopia's Ministry of Finance says it has made significant progress in modernising the IFMIS system for budget execution, procurement, payroll and payments ([source, 2025-11-19](https://www.mofed.gov.et/blog/ethiopia-and-development-partners-relaunch-public-financial-management-reforms-to-strengthen-transparency-and-fiscal-accountability/)).
 
 ### Gambia: 2 Nascent
 
@@ -245,7 +245,7 @@ The government budgets and pays through a computer system by 2025; no source fou
 
 ### Tanzania: 2 Nascent
 
-The government pays through a computer system by 2025; no source found says whether tax and payroll do too.
+The government pays and runs payroll through computer systems by 2025; no source found says whether tax does.
 
 - The Ministry of Finance says Tanzania has integrated the CS-Meridian debt system with MUSE, the Government Payment System, and Kenyan officials were trained on the operating integration ([source, 2025-02-27](https://web.archive.org/web/20250311233007/https://thebizlens.co.tz/2025/02/27/tanzania-leads-africa-in-debt-management-payment-systems-integration/)).
 
@@ -260,6 +260,12 @@ Togo runs budget execution in SIGFiP and tax returns online in 2026; no source f
 Benin's tax office has run tax on an online platform since 2022; nothing found covers finance or payroll systems, so no stage is set.
 
 Not established: Nothing found says whether the government's budget, accounts and payments or its payroll run on a computer system.
+
+### Burkina Faso: Unplaced
+
+Payroll ran on a computer system in 2025; no source found says whether the government budgets and pays on one, so no stage is set.
+
+Not established: No source found from 2023 or later says the government financial management system is in use.
 
 ### Burundi: Unplaced
 
@@ -314,12 +320,6 @@ Not established: No source found from 2023 or later says the government's financ
 A civil-service records platform launched in 2026; nothing says the government's finances run on a computer system, so no stage is set.
 
 Not established: No source found from 2023 or later says the government's financial management system is in use; the Bayan civil-service records platform is held only as launched, not as in service.
-
-### Burkina Faso: No evidence
-
-Nothing found says whether the government's finance, tax or payroll systems are in use, so no stage is set.
-
-Not established: Nothing found says whether the government's finance, tax or payroll systems are in use.
 
 ### Comoros: No evidence
 
