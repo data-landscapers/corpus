@@ -75,7 +75,7 @@ One Exa brief per country, searchers on Sonnet to `searcher-brief.md`, `scripts/
 
 ## 6. After a search
 
-**What ingest admits arrives through `MATURITY-UPDATE.md` stage 4c**, like any other document. `scripts/study-returned.py {id}` checks `staged.csv` against the mirror's URL indexes once the note has closed, and the spent handover is deleted in the same commit.
+**What ingest admits arrives through `MATURITY-UPDATE.md` stage 4c**, like any other document. `scripts/study-returned.py {id}` checks `staged.csv` against the URL indexes once the sweep cycle has pulled the handover and written its manifest, and the spent handover is deleted in the same commit.
 
 ## 7. Stage
 

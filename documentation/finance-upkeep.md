@@ -17,8 +17,8 @@ status: agreed by Bill 2026-10-01; tasks at the foot are ticked as each is done
 | The problem needs | It goes in | Read by |
 |---|---|---|
 | OSINT to act (collect a document, correct or retire a record) | `osint-notes.md`, tagged `[ACT]` | OSINT's cycle, at the night's first act |
-| CORPUS to act (read a budget, fix a table or a page) | `corpus-notes.md`, tagged `[ACT]` | CORPUS's cycle, at its first step |
-| Bill to decide | CORPUS's or OSINT's own messages-for-Bill file | Bill |
+| CORPUS to act (read a budget, fix a table or a page), too big for the run that found it | a job in `C:\CORPUS\manage\corpus-housekeeping.md` | `/cycle`, one a night after `--done` |
+| Bill to decide | `C:\CORPUS\manage\bill-notes.md` | Bill |
 
 - **A queue is only a queue if something reads it.** Before writing "queued", name what reads the file and when. Each side's own logs are invisible to the other.
 - **`africa-acquire.csv` is retired** *(Bill, 2026-10-01)*. It was a one-off backfill. Nothing read it afterwards, and 113 budget documents asked for on 2026-09-25 sat in it unseen; they went to OSINT as note 195. A document needed to close a gap is asked for in a note.

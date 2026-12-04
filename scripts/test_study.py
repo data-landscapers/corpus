@@ -521,24 +521,25 @@ try:
           ("rejected", "out-of-remit"))
     check("one in neither is not returned", out[2]["outcome"], "not-returned")
 
-    share = tmp / "share"
-    share.mkdir()
-    (share / "osint-notes.md").write_text("**231** [ACT] (2026-10-20) - evidence\n", encoding="utf-8")
-    (share / "osint-notes-resolved.md").write_text("### 200. `[ACT]` done\n", encoding="utf-8")
+    hand = tmp / "prepared" / "maturity-study-health"
+    hand.mkdir(parents=True)
+    (hand / "READY").write_text("", encoding="utf-8")
     manifest = tmp / "cycle-manifest.json"
     manifest.write_text('{"written_utc": "2026-10-21 04:00"}', encoding="utf-8")
-    check("an open note shuts the gate", "is open" in returned.gate("231", str(share), str(manifest)), True)
-    check("a note in neither file shuts it", "is unknown" in returned.gate("999", str(share), str(manifest)), True)
-    moved = dt.datetime(2026, 10, 21, 2, 0, tzinfo=dt.timezone.utc)
-    returned.moved_at = lambda note, s: moved
-    check("a mirror written after the move opens it", returned.gate("200", str(share), str(manifest)), "")
+    check("a handover still carrying READY shuts the gate",
+          "has not pulled" in returned.gate(str(hand), str(manifest)), True)
+    check("no handover shuts it", "no handover" in returned.gate(str(tmp / "nowhere"), str(manifest)), True)
+    (hand / "READY").unlink()
+    pulled = dt.datetime(2026, 10, 21, 2, 0, tzinfo=dt.timezone.utc)
+    returned.pulled_at = lambda f: pulled
+    check("a manifest written after the pull opens it", returned.gate(str(hand), str(manifest)), "")
     manifest.write_text('{"written_utc": "2026-10-21 01:00"}', encoding="utf-8")
-    check("a mirror written before it does not",
-          "predates the ingest" in returned.gate("200", str(share), str(manifest)), True)
-    check("a mirror that already holds the batch opens it",
-          returned.gate("200", str(share), str(manifest), 0.9), "")
-    returned.moved_at = lambda note, s: None
-    check("no move in the history shuts it", "does not show" in returned.gate("200", str(share), str(manifest)), True)
+    check("a manifest written before it does not",
+          "predates the ingest" in returned.gate(str(hand), str(manifest)), True)
+    check("lookups that already hold the batch open it",
+          returned.gate(str(hand), str(manifest), 0.9), "")
+    returned.pulled_at = lambda f: None
+    check("an unreadable pull time shuts it", "cannot be read" in returned.gate(str(hand), str(manifest)), True)
 
     # ----------------------------------------------------------------------- #
     print("\nthe page")

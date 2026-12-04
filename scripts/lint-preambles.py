@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""lint-preambles.py — a channel file carries a pointer, not a copy of the rules.
 
-Strategic review task 13. The conventions governing the exchange live in one place, the
+Strategic review task 13. The conventions governing the share live in one place, its
 share's `README.md` -> *Conventions*; the ones governing `bill-notes.md` live
 in `CLAUDE.md` -> *Be decisive*. Every other file carries a link and its own content.
 
@@ -23,15 +23,13 @@ So this counts two things:
 
 **`CLAUDE.md` is not a duplicate and is not governed.** It carries the share's operating
 rules because a CORPUS session loads it and may never open the share at all; the README is
-the share's own documentation, written for both sides. Two files addressed to two readers
-are not two copies of one rule, and a later pass should not "fix" this by deleting either.
-The channel files are different: their reader is already in the folder and can follow a
-link.
+the share's own documentation. Two files addressed to two readers are not two copies of one
+rule, and a later pass should not "fix" this by deleting either. The other files are
+different: their reader is already in the folder and can follow a link.
 
-**A file the run cannot edit is reported, never failed.** `osint-housekeeping.md` is OSINT's
-register; CORPUS reads it and does not fix it, and a
-lint that fails on a file you may not touch is a lint that gets skipped. OSINT carries the
-same assertion over its own files from `LINT.md` #24.
+**Archives are measured and never failed**: they quote retired rules verbatim, and OSINT's
+two sit in `documentation/archived/`. Since 2026-12-04 every live file here is CC's own
+(housekeeping 111), so every live file fails.
 
 Usage:  python scripts/lint-preambles.py
         python scripts/lint-preambles.py --share some/other/dir   # for tests
@@ -56,31 +54,24 @@ PREAMBLE_CAP = 100
 README_CAP = 250
 
 # Where a file's preamble stops, stated per file because the files are not one shape. A
-# generic "first heading" rule reads `osint-housekeeping.md`'s counter as the whole preamble
-# and lets a thousand words of rules below it through unmeasured; a generic "first entry"
-# rule counts `osint-notes.md`'s standing constraints, which are that file's substance,
-# as preamble. Naming the boundary is shorter than a heuristic that gets both right.
+# generic "first heading" rule reads a register's counter as the whole preamble and lets
+# the rules below it through unmeasured; a generic "first entry" rule counts a file's own
+# standing content as preamble. Naming the boundary is shorter than a heuristic that gets both right.
 HEADING = r"^## "
 MARKER = r"^<!-- newest first:"
 NOTE = r"^\*\*\d+\*\* |^## \d+ "
-SIZING = r"^## Rough sizing"  # OSINT's boundary for its register, as its own LINT #24 reads it
 DONE = r"^## Done"            # and for its archive
 INDEX = r"^\| *Note *\|"
 
 # (name, owned, where the preamble stops) - owned files fail, the rest are advisory.
 SHARE_FILES = [
     ("README.md", True, HEADING),
-    ("corpus-notes.md", True, HEADING),
-    ("osint-notes-resolved.md", True, INDEX + "|" + NOTE),
-    ("corpus-notes-resolved.md", True, NOTE),
-    # OSINT's two files, on the boundaries OSINT's own LINT #24 reads. The register's used to
-    # run to "## The bar", which counted the sizing table: a table that grows with every open
-    # job is content, and under a 100-word cap it would breach whenever jobs were open (R91).
-    ("osint-housekeeping.md", False, SIZING),            # OSINT's register
-    ("osint-housekeeping-resolved.md", False, DONE),     # OSINT's archive
+    ("osint-notes-resolved.md", False, INDEX + "|" + NOTE),  # archived 2026-12-02
+    ("corpus-notes-resolved.md", False, NOTE),               # closed 2026-12-04
+    ("osint-housekeeping-resolved.md", False, DONE),         # archived; the register merged here
     ("corpus-housekeeping.md", True, NOTE),          # CORPUS's register, measured to its first job
     ("corpus-housekeeping-resolved.md", True, DONE),  # CORPUS's archive, from 2026-11-03
-    ("bill-notes.md", True, MARKER),         # CORPUS and OSINT to Bill; CORPUS holds the preamble
+    ("bill-notes.md", True, MARKER),         # CC to Bill
 ]
 
 # A phrase, and the one file allowed to state it. Distinctive enough that a match is the
@@ -90,12 +81,9 @@ RULES = [
     ("Numbers are never reused", "README.md"),
     ("Closing means moving", "README.md"),
     ("re-read before editing", "README.md"),
-    ("does the committing here", "README.md"),
     ("as invisible as an uncommitted edit", "README.md"),
-    ("one that resolves for one side and not the other", "README.md"),
-    ("Reasoning lives in the repo that owns it", "README.md"),
-    ("does not let you assign work in it", "README.md"),
-    ("If a later run can undo it", "README.md"),
+    ("A closed name is necessary and not sufficient", "README.md"),
+    ("The counter at its head is the only source of job numbers", "README.md"),
     ("the irreversible and the already-public", "CLAUDE.md"),
 ]
 

@@ -13,17 +13,7 @@ last_reviewed: 2026-10-03
 
 **`BUILD.md` and `RENDER.md` remain the procedures, unedited and unabridged.** This file fixes where the other jobs go; their rules stay where they live.
 
-## The notes drain runs first
-
-**A cycle opens by clearing what OSINT has asked for** in `C:\CORPUS\manage\corpus-notes.md`, so the fix is in tonight's build.
-
-**Its rules are in** `CLAUDE.md` → *The exchange* and the share's `README.md` → *Conventions*.
-
-**An empty queue writes nothing** — no log line, message or commit. Where the drain did work it writes its own `· **NOTES** ·` line before the build's, naming the numbers closed.
-
-**A note too large for the run does not hold the cycle, and neither does one that fails.** Take the conservative option and state it, never stop to ask: annotate the note with what was established, leave it open at its number, put a line in the build half's message to Bill, and go on to the build. **Never start the build over a half-written share**: commit and push before stage 0, or leave the share untouched.
-
-## A cycle ignores what OSINT sends after it has started
+## A cycle ignores what the sweep changes after it has started
 
 **The base is pinned at stage 2, and the catalogue is the pin** *(Bill, 2026-09-08)*. `report-render._assert_catalogue_current` enforces it:
 
@@ -44,7 +34,6 @@ last_reviewed: 2026-10-03
 ## The run
 
 0. **`python scripts/usage.py handover`** first (`manage/usage.csv`).
-1. **Drain `corpus-notes.md`**, as above.
 1a. **Run `python scripts/traffic.py pull`**; commit `logs/site-analytics-*.csv` if changed (`Analytics: <newest day>`). A failure is a log line, never a hold.
 1b. **Mend dead links**: `python scripts/dead-links-apply.py`. The poll normally ran it at 21:00, before the sweep cycle, so it usually says `none owed`; when not, it batches the links and mends the records in `raw/` itself — no note.
 2. **Read the sentinel.** If `logs/.build-in-progress` is present, an earlier build died unaccounted. **In a cycle this is a note, not a stop**: the run about to start is the repair — stage 4 resumes on a set difference. Say in the build line that it resumed.
@@ -64,7 +53,7 @@ The cycle has no stage of its own.
 
 ## What does not change
 
-- **`· **BUILD** ·`, `· **REVIEW** ·` and `· **RENDER** ·`, exactly as each job writes them — no `· **CYCLE** ·` job name.** A `· **NOTES** ·` line precedes them when something was drained.
+- **`· **BUILD** ·`, `· **REVIEW** ·` and `· **RENDER** ·`, exactly as each job writes them — no `· **CYCLE** ·` job name.**
 - **Two message blocks, each written by the half that owes it, when it owes it.**
 - **The `.build-in-progress` sentinel stays, and there is no cycle sentinel.** A cycle dying in the render half is repaired by a render or another cycle.
 - **Commit discipline is unchanged**: one commit per coherent stage in both halves; the cycle adds none.

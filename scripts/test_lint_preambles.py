@@ -41,17 +41,15 @@ A pointer preamble and nothing else.
 ## Conventions
 
 **Closing means moving, and nothing is left at the number.** Numbers are never reused.
-**Both sides write, so re-read before editing.** CORPUS does the committing here.
-An unpushed commit is as invisible as an uncommitted edit. Write one that resolves for one side and not the other.
-Reasoning lives in the repo that owns it. Answering a note
-does not let you assign work in it. If a later run can undo it, it is not critical.
+**Bill edits here too, so re-read before editing.** The counter at its head is the only
+source of job numbers. An unpushed commit is as invisible as an uncommitted edit. A closed
+name is necessary and not sufficient.
 """
 CLAUDE = "# CLAUDE.md\n\nReserve his attention for the irreversible and the already-public.\n"
 POINTER = "# Notes\n\n*(Conventions: README.md.)*\n\n## Unresolved\n\n**7** [ACT] a note.\n"
 RESOLVED_O = "# Resolved\n\n*(Pointer.)*\n\n| Note | Subject |\n|---|---|\n"
 RESOLVED_C = "# Resolved\n\n*(Pointer.)*\n\n## 12 — a closed note\n"
-# Shaped like OSINT's two files, so the default share exercises their real boundaries:
-# the register is measured to `## Rough sizing`, its archive to `## Done` (R91).
+# Shaped like the housekeeping archives, measured to `## Done` (R91).
 JOBS = ("# jobs\n\n## NEXT JOB NUMBER: 9\n\n*(Pointer.)*\n\n"
         "## Rough sizing\n\n| Job | Est. |\n\n"
         "## The bar - all six\n\nThe register's own rules, which stay.\n\n"
@@ -69,11 +67,8 @@ def build(tmp: Path, **over: str) -> tuple[Path, Path]:
     share.mkdir(exist_ok=True)
     files = {
         "README.md": README,
-        "osint-notes.md": POINTER,
-        "corpus-notes.md": POINTER,
         "osint-notes-resolved.md": RESOLVED_O,
         "corpus-notes-resolved.md": RESOLVED_C,
-        "osint-housekeeping.md": JOBS,
         "osint-housekeeping-resolved.md": JOBS,
         "corpus-housekeeping-resolved.md": JOBS,
         "bill-notes.md": FOR_BILL,
@@ -104,13 +99,11 @@ check("stops at the named line",
       lp.preamble_of("a\nb\n## Heading\nc", lp.HEADING).split(), ["a", "b"])
 check("a file with no boundary is all preamble",
       lp.preamble_of("a\nb\nc", lp.HEADING).split(), ["a", "b", "c"])
-check("OSINT's register stops at the rules it is for",
-      lp.preamble_of("intro\n## Rough sizing\n| 7 | 30 |\n", lp.SIZING).split(), ["intro"])
-check("and its archive at its own heading",
+check("an archive stops at its own heading",
       lp.preamble_of("intro\n## Done - oldest first\n", lp.DONE).split(), ["intro"])
 
 print("flat — a rule wrapped across two lines is still the rule")
-check("hard wrapping folds", "If a later run can undo it" in lp.flat(README), True)
+check("hard wrapping folds", "The counter at its head is the only source of job numbers" in lp.flat(README), True)
 check("unwrapped text is unchanged", lp.flat("one two"), "one two")
 
 with tempfile.TemporaryDirectory() as td:
@@ -122,21 +115,21 @@ with tempfile.TemporaryDirectory() as td:
     check("and says what it checked", "rule(s) stated once" in out, True)
 
     print("an over-cap preamble in a file CORPUS owns fails")
-    fat = "# Notes\n\n" + ("word " * 300) + "\n\n## Unresolved\n\n**7** a note.\n"
-    rc, out = run(*build(tmp, **{"corpus-notes.md": fat}))
+    fat = "# jobs\n\n" + ("word " * 300) + "\n\n## 1 · A job\n\n- Work.\n"
+    rc, out = run(*build(tmp, **{"corpus-housekeeping.md": fat}))
     check("exit 1", rc, 1)
-    check("names the file and the count", "corpus-notes.md: preamble is 302" in out, True)
+    check("names the file and the count", "corpus-housekeeping.md: preamble is 302" in out, True)
 
-    print("the same in a file it does not own is an advisory, not a failure")
-    rc, out = run(*build(tmp, **{"osint-housekeeping.md":
+    print("the same in an archive is an advisory, not a failure")
+    rc, out = run(*build(tmp, **{"osint-housekeeping-resolved.md":
                                  "# jobs\n\n" + ("word " * 300) +
-                                 "\n\n## Rough sizing\n\n8. A job.\n"}))
+                                 "\n\n## Done - oldest first\n\n8. A job.\n"}))
     check("exit 0", rc, 0)
-    check("but it is reported", "note - osint-housekeeping.md: preamble is 302" in out, True)
+    check("but it is reported", "note - osint-housekeeping-resolved.md: preamble is 302" in out, True)
 
     print("a rule restated away from home fails")
-    copied = "# Notes\n\n*(Numbers are never reused.)*\n\n## Unresolved\n\n**7** a note.\n"
-    rc, out = run(*build(tmp, **{"corpus-notes.md": copied}))
+    copied = CORPUS_JOBS.replace("*(Pointer.)*", "*(Numbers are never reused.)*")
+    rc, out = run(*build(tmp, **{"corpus-housekeeping.md": copied}))
     check("exit 1", rc, 1)
     check("names the phrase and its home",
           "restates 'Numbers are never reused', which belongs in README.md" in out, True)

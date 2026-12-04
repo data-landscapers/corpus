@@ -11,7 +11,6 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 - **bill-notes**   open blocks in the share's `bill-notes.md`. Bill clears.
 - **fetch**        unstruck lines in the share's `fetch-list.md`, documents only Bill's browser
                    can get. Bill clears.
-- **corpus-notes** open notes in `corpus-notes.md`, OSINT's asks of Corpus. Corpus clears.
 - **corpus-housekeeping** open jobs in `corpus-housekeeping.md`. A `/poll` cycle works one a night.
 - **prepared**     folders in `C:/OSINT/prepared/`, handovers awaiting OSINT's pull.
 - **new-queue**    items in `C:/OSINT/new-queue/`, awaiting OSINT's ingest.
@@ -62,13 +61,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
 HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")
 
-# The share README's two note shapes: `### 246. [ACT] …` and the bold lead `**246** [ACT] …`.
-# One note carries both, so the heading alone is counted where a file uses headings.
-NOTE_HEADING = re.compile(r"^#{2,3} \d+[.\s]", re.M)
-NOTE_LEAD = re.compile(r"^\*\*\d+\*\*[ (]", re.M)
 JOB = re.compile(r"^## \d+ · ", re.M)
 FOLLOWUP = re.compile(r"^- \*\*", re.M)
-# An open fetch line or OSINT job is `75. …`; a struck one is `x75. …`.
+# An open fetch line is `75. …`; a struck one is `x75. …`.
 NUMBERED = re.compile(r"^\d+\. ", re.M)
 MARKER = "<!-- newest first: a new block goes directly below this line -->"
 
@@ -91,12 +86,6 @@ def run(*cmd: str, cwd: str = ROOT, timeout: int = 180) -> tuple[int, str]:
 
 def py(script: str, *args: str) -> tuple[int, str]:
     return run(sys.executable, os.path.join(ROOT, "scripts", script), *args)
-
-
-def open_notes(name: str) -> int:
-    text = read(os.path.join(SHARE, name))
-    text = text.split("## Unresolved", 1)[-1]
-    return len(NOTE_HEADING.findall(text)) or len(NOTE_LEAD.findall(text))
 
 
 def messages() -> int:
@@ -195,7 +184,6 @@ def tally() -> str:
     counts = [
         ("bill-notes", messages()),
         ("fetch", len(NUMBERED.findall(read(os.path.join(SHARE, "fetch-list.md"))))),
-        ("corpus-notes", open_notes("corpus-notes.md")),
         ("corpus-housekeeping", len(JOB.findall(read(os.path.join(SHARE, "corpus-housekeeping.md"))))),
         ("prepared", entries("prepared")),
         ("new-queue", entries("new-queue")),

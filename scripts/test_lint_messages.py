@@ -109,10 +109,8 @@ try:
           run("## 7001 · 2026-11-05 12:40 · review\n\n- Text.\n\n")[0], 1)
     check("a block before message 90 naming no sender passes",
           run("## 89 · 2026-11-05 05:25 · rebuild\n\n- Text.\n\n")[0], 0)
-    check("an OSINT block passes",
-          run("## 7001 · 2026-11-05 12:40 · OSINT osint-notes 290\n\n- Text.\n\n")[0], 0)
-    check("an OSINT block over the word cap is reported, not failed",
-          run("## 7001 · 2026-11-05 12:40 · OSINT x\n\n" + "word " * 81 + "\n\n")[0], 0)
+    check("an OSINT block fails: one sender since 2026-12-02",
+          run("## 7001 · 2026-11-05 12:40 · OSINT osint-notes 290\n\n- Text.\n\n")[0], 1)
     check("a CORPUS block passes",
           run("## 7001 · 2026-11-05 12:40 · CORPUS review\n\n- Text.\n\n")[0], 0)
 

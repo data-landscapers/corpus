@@ -2,9 +2,8 @@
 """lint-messages.py — the rules on the share's bill-notes.md, counted in code.
 
 The file moved from `logs/` to the share on 2026-10-02 *(Bill)*, beside the notes he
-already reads there. **Since 2026-11-05 both CORPUS and OSINT write to it** *(Bill;
-corpus-notes 85)*, each block naming its sender; `CORPUS_OSINT_XFER` overrides where
-the share is.
+already reads there. Blocks name their sender, and since 2026-12-02 there is one: OSINT is a folder, not a
+side (CORPUS housekeeping 111). `CORPUS_OSINT_XFER` overrides where the share is.
 
 **There is no cap on the number of blocks** *(Bill, 2026-10-23)*. Five used to be the
 limit, and at five a run took the conservative option and logged it instead; on 2026-10-23
@@ -24,9 +23,7 @@ file, and what is owed him goes in it. What still binds:
   takes **N*** issues them, as the notes' counters do; a closed number stays retired.
   The `· deploy` block is a state, not a message, and goes unnumbered.
 - **Every block from number 90 names its sender** *(2026-11-05)*: the job field starts
-  `CORPUS` or `OSINT`. An older block naming none is CORPUS's and is left alone. An
-  OSINT block over the word cap is reported, not failed: it is OSINT's to trim, and
-  CORPUS does not edit it.
+  `CORPUS`, the one sender since 2026-12-02. An older block naming none is left alone.
 - **At most one `· deploy` block.** A stuck deploy is a state, not a history: the newer
   replaces the older; `scripts/deploy-state.py` exit 0 is what settles it.
 - **Every indicator id a block names exists** *(Bill, 2026-10-30, message 49)*: in
@@ -78,8 +75,8 @@ ANY_HEADING = re.compile(r"^## ")
 DEPLOY_HEADING = re.compile(r"^## (?:\d+ · )?\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})? · (?:CORPUS )?deploy\s*$")
 # The job field, after the date and optional time: from 2026-11-05 it starts with the sender.
 JOB = re.compile(r"^## (?:\d+ · )?\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})? · (.*)$")
-SENDERS = ("CORPUS", "OSINT")
-SENDER_FROM = 90  # OSINT's first block under the rule (corpus-notes 85)
+SENDERS = ("CORPUS",)  # OSINT too until 2026-12-02 (housekeeping 111)
+SENDER_FROM = 90  # the first block under the rule (corpus-notes 85)
 
 # **What a struck-but-present block looks like.** Two shapes, both of them an edit made
 # instead of a deletion: a heading struck through or prefixed out of its dated form, and a
@@ -192,7 +189,7 @@ def main() -> int:
         if not m or m.group(1).split(" ", 1)[0] not in SENDERS:
             failed = True
             print(f"lint-messages: '{heading}' names no sender. From message "
-                  f"{SENDER_FROM} the job field starts with CORPUS or OSINT.")
+                  f"{SENDER_FROM} the job field starts with CORPUS.")
 
     ids = known_ids()
     for bad in sorted({m.group(1) for m in INDICATOR.finditer(text.split(MARKER, 1)[1])} - ids):
@@ -220,10 +217,7 @@ def main() -> int:
         job = JOB.match(heading)
         if job and job.group(1).rstrip().endswith(" steps"):
             continue
-        if job and job.group(1).startswith("OSINT"):
-            print(f"lint-messages: note - '{heading}' is OSINT's and {words} words against "
-                  f"the cap of {BLOCK_WORD_CAP}; OSINT's to trim.")
-        elif date is not None and date < CAP_FROM:
+        if date is not None and date < CAP_FROM:
             print(f"lint-messages: note - '{heading}' is {words} words against the cap "
                   f"of {BLOCK_WORD_CAP}, and predates the cap ({CAP_FROM}); left to "
                   f"Bill to clear.")
