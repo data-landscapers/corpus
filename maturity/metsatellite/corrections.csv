@@ -8,3 +8,7 @@ ZMB,001,stream,inservice,revalued: stream:underway,"Housekeeping 73: advanced sa
 ZWE,001,stream,inservice,revalued: stream:underway,"Housekeeping 73: a PUMA 2025 station fully operational and receiving data is a receiving station, not use in forecasts"
 LSO,001,stream,inservice,revalued: stream:underway,"Housekeeping 73: a 2023 consultancy nowcasting system with no later source is not in service (ruling 125)"
 UGA,001,stream,inservice,revalued: stream:underway,"Housekeeping 73: Synergie and MDD systems receiving satellite imagery and data are a receiving station, not use in forecasts"
+BDI,001,stream,underway,revalued: stream:inservice,"Ladder rewritten 2026-12-04: IGEBU's own viewer showing Meteosat layers is use in forecasts (ruling 125, as NER-001)"
+CMR,001,stream,underway,revalued: stream:inservice,"Ladder rewritten 2026-12-04: the service's own page offering satellite nowcasting products with real-time visualisation is use in forecasts (ruling 125, as NER-001)"
+GHA,003,stream,inservice,revalued: stream:underway,"Ladder rewritten 2026-12-04: stations received and staff trained are a receiving station, not use in forecasts (as GNB-001 and ZWE-001)"
+SYC,004,stream,inservice,revalued: warnings:issued,"Ladder rewritten 2026-12-04: the Minister says satellite observations form the foundation of the Authority's forecasts and warnings, which answers question 3 (as EGY-003 and MAR-004); SYC-001 answers question 2"

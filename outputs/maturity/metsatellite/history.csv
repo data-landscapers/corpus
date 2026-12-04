@@ -110,3 +110,57 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-12,CIV,data.geospatial--meteorological-use-of-satellite-data,fact,no evidence,4,CIV-001;CIV-002,NMS director (2024): Meteosat nowcasts underpin early warning platform; orange alert for Abidjan June 2024: no evidence->4
 2026-11-12,DZA,data.geospatial--meteorological-use-of-satellite-data,fact,unplaced,3,DZA-004,ONM official (Mar 2026): new-generation satellite data received daily and refining numerical models; used in forecasts
 2026-11-13,COD,data.geospatial--meteorological-use-of-satellite-data,fact,2,2,COD-001;COD-002,"Housekeeping 71: COD-001 and COD-002 show EUMETCast reception, revalued to underway; no source says forecasts use satellite data, so held at 2 and the Not found line now names question 2."
+2026-12-04,AGO,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,AGO-002,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,BDI,data.geospatial--meteorological-use-of-satellite-data,ladder,2,3,BDI-001,"2 to 3: IGEBU's own viewer shows Meteosat layers, use under the rewritten question 2 (ruling 125)."
+2026-12-04,BEN,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,BEN-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,BFA,data.geospatial--meteorological-use-of-satellite-data,ladder,5,5,BFA-002;BFA-003;BFA-005,Held at 5 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,BWA,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,BWA-002;BWA-001,Held at 2: the AUC's installed PUMA station now sets question 1 beside the 2023 donation.
+2026-12-04,CAF,data.geospatial--meteorological-use-of-satellite-data,ladder,unplaced,unplaced,,Held at unplaced under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,CIV,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,CIV-001;CIV-002,Held at 4 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,CMR,data.geospatial--meteorological-use-of-satellite-data,ladder,2,3,CMR-001,"2 to 3: the service's own page offers satellite nowcasting products in real time, use under the rewritten question 2."
+2026-12-04,COD,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,COD-001;COD-002,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,COG,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,COG-002,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,COM,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,COM-003,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,CPV,data.geospatial--meteorological-use-of-satellite-data,ladder,unplaced,unplaced,,Held at unplaced under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,DJI,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,DJI-001,Held at 3: web imagery is a route under the rewritten question 1 and its use for nowcasting answers question 2.
+2026-12-04,DZA,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,DZA-004,Held at 3 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,EGY,data.geospatial--meteorological-use-of-satellite-data,ladder,5,5,EGY-002;EGY-003;EGY-004,Held at 5 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,ERI,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,ERI-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,ETH,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,ETH-002,Held at 4 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,GAB,data.geospatial--meteorological-use-of-satellite-data,ladder,unplaced,unplaced,,Held at unplaced under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,GHA,data.geospatial--meteorological-use-of-satellite-data,ladder,3,2,GHA-003,"3 to 2: stations received and staff trained are reception, not use in forecasts, under the rewritten question 2."
+2026-12-04,GIN,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,GIN-001,Held at 3 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,GMB,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,GMB-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,GNB,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,GNB-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,GNQ,data.geospatial--meteorological-use-of-satellite-data,ladder,no evidence,no evidence,,Held at no evidence under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,KEN,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,KEN-002;KEN-003,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,LBR,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,LBR-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,LBY,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,LBY-002,Held at 4 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,LSO,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,LSO-002,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,MAR,data.geospatial--meteorological-use-of-satellite-data,ladder,5,5,MAR-001;MAR-003;MAR-004;MAR-005,Held at 5 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,MDG,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,MDG-002,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,MLI,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,MLI-001,Held at 3 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,MOZ,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,MOZ-004,Held at 4 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,MRT,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,MRT-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,MUS,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,MUS-005,Held at 3 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,MWI,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,MWI-004;MWI-005,"Held at 4: flash flood guidance built on satellite rainfall estimates is a tool the service runs, use under the rewritten question 2."
+2026-12-04,NAM,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,NAM-003,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,NER,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,NER-001,Held at 3: satellite products shown on its own site answer the rewritten question 2 (ruling 125).
+2026-12-04,NGA,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,NGA-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,RWA,data.geospatial--meteorological-use-of-satellite-data,ladder,5,5,RWA-004;RWA-005;RWA-006,Held at 5 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,SDN,data.geospatial--meteorological-use-of-satellite-data,ladder,no evidence,no evidence,,Held at no evidence under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,SEN,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,SEN-002,Held at 4 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,SLE,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,SLE-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,SOM,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,SOM-001,Held at 3: a receiver put into service to supply forecasting answers the rewritten question 2 (ruling 125).
+2026-12-04,SSD,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,SSD-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,STP,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,STP-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,SWZ,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,SWZ-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,SYC,data.geospatial--meteorological-use-of-satellite-data,ladder,3,5,SYC-001;SYC-004;SYC-002,"3 to 5: the Minister ties the Authority's warnings to satellite observations (SYC-004, March 2026) and it holds ISO 9001."
+2026-12-04,TCD,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,TCD-001,Held at 3 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,TGO,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,TGO-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,TUN,data.geospatial--meteorological-use-of-satellite-data,ladder,4,4,TUN-003,Held at 4 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,TZA,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,TZA-001;TZA-002,Held at 3 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,UGA,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,UGA-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,ZAF,data.geospatial--meteorological-use-of-satellite-data,ladder,3,3,ZAF-001,Held at 3 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,ZMB,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,ZMB-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.
+2026-12-04,ZWE,data.geospatial--meteorological-use-of-satellite-data,ladder,2,2,ZWE-001,Held at 2 under questions 1 and 2 as rewritten 2026-12-04.

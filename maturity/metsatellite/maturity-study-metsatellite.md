@@ -28,8 +28,8 @@ Asked in order. Each is answered with a date and a link.
 
 | # | Question | A yes is |
 |---|---|---|
-| 1 | Does the weather service receive satellite data? | A source from the last three years says the national meteorological service has a satellite receiving station or data stream installed, contracted or being upgraded |
-| 2 | Does it use it in forecasts? | A source from the last three years says the national meteorological service uses satellite data in its forecasts or nowcasting |
+| 1 | Does the weather service receive satellite data? | A source from the last three years says the national meteorological service gets satellite data by any route: its own receiving station installed, contracted or being upgraded, a PUMA station the African Union Commission lists as installed or contracted for the country, EUMETCast, or satellite products taken from the internet |
+| 2 | Does it use it in forecasts? | A source from the last three years says the national meteorological service uses satellite data or products in its forecasts or nowcasting, or shows them on its own site or lists them among its operational tools |
 | 3 | Does it issue warnings from it? | A source from the last three years says the national meteorological service issues early warnings or impact-based forecasts that draw on satellite data |
 | 4 | Is the service ISO 9001-certified? | A source from the last three years says the national meteorological service holds ISO 9001 certification for its services |
 
@@ -40,14 +40,19 @@ Asked in order. Each is answered with a date and a link.
 | Stage | Answers |
 |---|---|
 | 1 Absent | A source from the past three years says the national weather service receives no satellite data. |
-| 2 Receiving | Yes to 1 |
-| 3 Used in forecasts | Yes to 2 |
+| 2 Receiving | Yes to 1: by its own station or any other route |
+| 3 Used in forecasts | Yes to 2: the service is said to use the data in its forecasts |
 | 4 Warnings issued | Yes to 3 |
 | 5 Certified | Yes to 4 |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `stream` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `warnings` (`issued`) for 3 and `certified` (`certified`) for 4.
 
 **Displaying satellite products is using them; a pilot is not established use; a 2023 project with nothing since is not in service** *(Bill, 2026-11-11, message 125)*. Niger's live Meteosat imagery page answers question 2, NER 2→3; South Sudan's forecasting pilot is under way, SSD 3→2; Lesotho's 2023 consultancy nowcasting system has no later source, LSO 3→unplaced. Djibouti and Somalia stay at 3.
+
+**Questions 1 and 2, rewritten 2026-12-04** (the agreement check scored 13 of 20, and three of its seven splits were readings, not new facts: Djibouti and Niger, whose satellite imagery comes over the internet, were unplaced by one reading and 3 by the other, and Somalia's receiver launched for forecasting 2 and 3; the other four followed facts added after the draw). Ruling 125 is kept and now stands in the rung's wording:
+
+- **Any route counts for question 1**: the service's own station, EUMETCast, a PUMA station the African Union Commission lists as installed or contracted for the country, or satellite products taken from the internet (EUMETView, web imagery). A station not named as the service's, such as ASECNA's at an airport or a regional relay, does not.
+- **Question 2 is use by the service, stated**: the service or a reviewer says satellite data or products go into its forecasts or nowcasts; a receiver it put into service is said to supply its forecasting; it shows satellite products on its own site or lists them among its operational tools; or it runs a forecasting tool built on satellite estimates, such as flash flood guidance. A station installed and receiving with nothing said of forecasts stays at 2, and so do a pilot, training, and a ministry tool being piloted.
 
 ## 4. The norm
 

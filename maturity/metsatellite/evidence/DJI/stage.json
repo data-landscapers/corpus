@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "DJI-001",
       "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
-      "note": "A 2025 peer review says forecasters rely on web satellite imagery for nowcasting, the PUMA workstation being out of service. Nothing says warnings draw on it.",
-      "as_at": "2026-11-11"
+      "note": "A 2025 peer review says forecasters rely on satellite imagery from the web for nowcasting, the PUMA workstation being out of service: satellite data by any route, used in forecasts (ladder rewritten 2026-12-04). Nothing says warnings draw on it.",
+      "as_at": "2026-12-04"
     }
   ]
 }

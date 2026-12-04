@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
       "stage_sources": "CMR-001",
-      "gaps": "No source found since October 2023 says: does it use it in forecasts.",
-      "note": "The service's page describes access to EUMETSAT nowcasting products (January 2026). Access is stated, not their use in its forecasts.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The service's own page offers EUMETSAT satellite nowcasting products with real-time visualisation (January 2026), and satellite products shown on its own site are in use (ladder rewritten 2026-12-04). Nothing says its warnings draw on them.",
+      "as_at": "2026-12-04"
     }
   ]
 }

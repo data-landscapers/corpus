@@ -9,10 +9,10 @@
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-001",
-      "gaps": "Nothing found says the donated station is installed or receiving, or that forecasts use satellite data.",
-      "note": "Restaged 2026-11-09 on Bill's ruling (message 93): the Daily News report of 12 December 2023 that China donated a satellite ground station to the met department sets stage 2. Nothing says it is operating.",
-      "as_at": "2026-11-09"
+      "stage_sources": "BWA-002;BWA-001",
+      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts.",
+      "note": "The African Union Commission lists a PUMA station installed in Botswana as at May 2026, and China donated a ground station to the met department in December 2023 (Bill, message 93). Nothing says the service uses satellite data in its forecasts.",
+      "as_at": "2026-12-04"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "3",
-      "stream": "inservice",
+      "stage": "2",
+      "stream": "underway",
       "warnings": "",
       "certified": "certified",
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-003",
-      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data. The 2022 account of nowcasts for early warning is older than three years.",
-      "note": "GMet received PUMA-2025 and ClimSA stations giving MTG data for its forecasts, with forecasters trained (November 2025), as Mali-Meteo (MLI-001) is read. Warnings from satellite data rest on a 2022 source, so not 4; its ISO 9001 re-certification (2025) cannot count until then.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found since October 2023 says GMet uses satellite data in its forecasts; the 2022 account of nowcasts for early warning is older than three years.",
+      "note": "GMet received PUMA-2025 and ClimSA stations giving it MTG data in November 2025, so question 1 is answered; receiving the data and training staff are not use in forecasts (ladder rewritten 2026-12-04). Its ISO 9001 re-certification (2025) cannot count until that step is met.",
+      "as_at": "2026-12-04"
     }
   ]
 }

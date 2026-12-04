@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found says the station is installed or receiving data, or that forecasts use satellite data.
+***Not found***. No source found since October 2023 says the department's forecasts use satellite data.

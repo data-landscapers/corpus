@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "NER-001",
       "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
-      "note": "Restaged 2026-11-11 on Bill's ruling (message 125): a weather service displaying satellite products is using them. The DMN's live Meteosat imagery page (NER-001) answers question 2, so stage 3.",
-      "as_at": "2026-11-11"
+      "note": "The DMN's live Meteosat imagery page (March 2026) shows satellite products on its own site, which is use (Bill, message 125; in the rung since 2026-12-04). Nothing says its warnings draw on them.",
+      "as_at": "2026-12-04"
     }
   ]
 }

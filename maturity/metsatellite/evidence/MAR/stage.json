@@ -12,7 +12,7 @@
       "stage_sources": "MAR-001;MAR-003;MAR-004;MAR-005",
       "gaps": "Nothing found shows which warnings draw on satellite data and which on radar or stations.",
       "note": "The DGM says its satellite receivers serve accurate warning bulletins (March 2025), read as BFA-003 is, and it ordered an audit to keep ISO 9001:2015 in October 2025. Each step is met on its own evidence.",
-      "as_at": "2026-11-12"
+      "as_at": "2026-12-04"
     }
   ]
 }

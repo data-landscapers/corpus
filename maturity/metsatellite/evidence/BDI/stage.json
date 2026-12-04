@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
       "stage_sources": "BDI-001",
-      "gaps": "No source found since October 2023 says: does it use it in forecasts.",
-      "note": "IGEBU's satellite viewer shows Meteosat layers on automatic update (August 2026), so the service receives satellite data. Nothing says its forecasts use them.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "IGEBU's own viewer shows Meteosat layers on automatic update (August 2026), and a service showing satellite products on its own site uses them (ladder rewritten 2026-12-04). Nothing says its warnings draw on them.",
+      "as_at": "2026-12-04"
     }
   ]
 }
