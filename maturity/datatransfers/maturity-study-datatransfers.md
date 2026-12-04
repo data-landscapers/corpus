@@ -67,38 +67,12 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 
 ## 5. What the run reads
 
-- **Carried, nothing opened**: the facts the data protection and data localisation studies hold that name sending data abroad.
-- **Carried for the rescore of 2026-10-31**: every `standing` fact of the data localisation study, as `localise`, and every regional law fact on the Malabo Convention or the AfCFTA Digital Trade Protocol, as `africa`: 179 rows, added to each country's `evidence.csv` with new ids.
-- **Read**: the 21 news stories about sending data abroad; the 142 stories the current cells cite; then, for a country still short of an answer to question 1 or 2, one call of the news that mentions the subject in passing.
-- **Not read**: the texts of the laws and long reports.
+The facts the data protection, data localisation and regional law studies hold on sending data abroad, carried as `localise` and `africa`; the news about it and the stories the cells cite. Not the texts of laws or long reports. Ceiling: 40 million tokens, checked after every fan-out.
 
-## 6. Token ceiling
+## 6. History
 
-**40 million.** The run checks after every fan-out and stops at it.
+- **2026-10-13**: commissioned, read and staged as at 2026-09-30 (agreement 19 of 20); about 46 million tokens against the ceiling.
+- **2026-10-31, rescore** (messages-for-bill 58): the ladder replaced to reward a country that encourages transfers while protecting personal data. 179 facts carried in; all 54 cells restaged by hand from the facts and every page rewritten. Regimes that make every transfer wait on permission, or keep a general localisation rule beside their transfer rule, fell; Angola, Nigeria and Uganda fell from 5 to 3. Of the nineteen that ratified Malabo, only Cabo Verde, São Tomé and Mauritania are also open, and only Mauritania publishes a route without asking. The news rarely says whether every transfer needs permission, so a stage-2 cell often means *not shown open*.
+- **2026-12-02, ladder rewrite**: the second reader agreed on 12 of 20 cells; it read a named route as open where the first drafter wanted no permission stated too. Question 2 now takes a named route with no permission stated as a yes (§2, §3); rungs 2 to 5 reworded, none added or removed. All 54 cells restaged; Central African Republic and Mali moved from 2 to 3.
 
-## 7. Tasks, in order
-
-- [x] **D0. Prepare**: this file and `study.json`, 2026-10-13.
-- [x] **D1. Bill's word**: run on it, 2026-10-13.
-- [x] **D2. Read**: 27 facts carried from 25 the earlier studies hold; then 90 calls in two fan-outs; 74 facts.
-- [x] **D3. Staged** as at 2026-09-30: 5: 5, 4: 5, 3: 19, 2: 3, 1: 3, and 19 without evidence; six rows removed or revalued (`corrections.csv`); agreement 19 of 20, and the twentieth cell restaged the second reader's way.
-- [x] **D4. Written, rendered and linted**; on the soft-launch map. **D5. Reported to Bill**, 2026-10-13.
-
-**Decided in the run**: superseded by the rescore of 2026-10-31 below. The run took about 46 million tokens against a ceiling of 40 million.
-
-## Rescore, 2026-10-31
-
-**Bill's ruling of 2026-10-31 (messages-for-bill 58)** replaced the ladder (§1 to §3): the indicator now rewards a country that encourages transfers while protecting personal data. 179 facts were carried in from the data localisation and regional law studies; three Sonnet drafters restaged all 54 cells from the facts alone and rewrote every page, and the parent checked each against the ladder. Every cell is staged by hand; The script that counted the 2026-10-13 ladder is deleted (git holds it).
-
-- **Now**: `outputs/maturity/datatransfers/assessment.csv` holds the stages.
-- **What fell**: regimes that make every transfer wait on permission, and those with a general localisation rule beside their transfer rule. Angola, Nigeria and Uganda fell from 5 to 3: open, but no route without asking is published.
-- **Why nearly no one is at 5**: of the nineteen that ratified Malabo, only Cabo Verde, São Tomé and Mauritania are also open, and only Mauritania publishes a route without asking.
-- **Next**: the rebuild searches each country on the four new questions; whether permission is needed for every transfer is the question the news least often answers, so a stage-2 cell often means *not shown open*.
-
-## Ladder rewrite, 2026-12-02
-
-The second reader agreed on 12 of 20 cells (60%): it read a named route as open, and the first drafter did so only where the source also said no permission was needed. Question 2 now says a named route with no permission stated is a yes, and a rule naming no route is not (§2, §3); rungs 2, 3, 4 and 5 are reworded to match, with no rung added or removed. All 54 cells were restaged: Central African Republic and Mali moved from 2 to 3.
-
-## Boundary
-
-Nothing here writes to `C:\OSINT` or to `raw/`.
+`outputs/maturity/datatransfers/assessment.csv` holds the stages. Nothing here writes to `raw/`.
