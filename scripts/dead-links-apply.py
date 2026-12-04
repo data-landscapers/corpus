@@ -16,8 +16,19 @@ An existing `url_note` keeps its text and the statement is appended. Then
 `raw-url-index.py --rebuild` and `--lint`, and two commits, each of its own paths only, each
 pushed: the batch in CORPUS, the records and the index in `C:\OSINT`. No model turn.
 
+**The citations follow the record** *(housekeeping 113)*. A record whose `url` moved to its
+archive copy is still cited by its dead original in maturity evidence, reading lists, cell
+files, paragraphs and country reports, which `lint-study.py` and check G then fail. So the same
+run rewrites the original to the archive copy across the tracked files of `maturity/`,
+`outputs/maturity/` and `outputs/reports/` (`archived/` left alone), in its raw, decoded and
+re-encoded spellings, and only where the archive copy is held and the original no longer is.
+A rewrite is a link moving, not a fact: a cell paragraph that was fresh against its section
+keeps its digest restamped to the new section, and a report's `record:` likewise, so nothing
+reads as changed underneath. A third commit, CORPUS, of those paths only, pushed.
+
     python scripts/dead-links-apply.py                     # batch what is owed, then mend it
     python scripts/dead-links-apply.py --batch FILE        # mend an existing batch
+    python scripts/dead-links-apply.py --relink            # every batch's archive copies, cited (backfill)
     python scripts/dead-links-apply.py ... --dry-run       # count only; write nothing
 
 Exit 0 mended or nothing owed; 1 a step failed (the line says which; the night goes on).
@@ -27,13 +38,19 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import glob
+import importlib.util
 import json
 import os
 import re
 import subprocess
 import sys
+from urllib.parse import quote, unquote
 
 import yaml
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import maturity_words as mw  # noqa: E402
+import vault_lib  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VAULT = os.environ.get("CORPUS_OSINT_MIRROR", r"C:\OSINT")
@@ -42,6 +59,12 @@ PUBLIC = os.path.join("outputs", "catalogue", "dead-links.csv")
 INDEX = os.path.join("lookups", "raw-url-index.csv")
 TRAILER = "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
 KEY = re.compile(r"^(url|url_note):(.*)$")
+CITING = ("maturity", os.path.join("outputs", "maturity"), os.path.join("outputs", "reports"))
+CITING_EXT = (".csv", ".md", ".jsonl", ".json")
+# A URL ends where a markdown link, a CSV field, a JSON string or a list separator does; it
+# starts after anything but a slash, so an archive copy (`…/web/2021…/https://…`) is never
+# rewritten again.
+BEFORE, AFTER = r"(?<![/\w%])", r"(?=[\s)\]\"'<>|;,]|$)"
 
 
 def sh(args: list[str], cwd: str, stdin: str | None = None) -> tuple[int, str]:
@@ -110,8 +133,150 @@ def mend(path: str, r: dict) -> str:
     return "mended"
 
 
+def held() -> set[str]:
+    """Every normalised URL a record in `raw/` holds, from the index this run has just rebuilt."""
+    return {r["url_normalized"] for r in rows(os.path.join(VAULT, INDEX)) if r.get("url_normalized")}
+
+
+def norm(url: str) -> str:
+    return vault_lib.normalise_url(unquote(url))
+
+
+def pairs(batch: list[dict], index: set[str]) -> dict[str, str]:
+    """{dead original: archive copy} for the rows a citation should follow: the copy is held and
+    the original is not (a second record holding the original keeps it citable)."""
+    index = {unquote(u) for u in index}
+    return {r["url"]: r["archive"] for r in batch
+            if r.get("archive", "none") not in ("none", "") and r["url"] != r["archive"]
+            and norm(r["archive"]) in index and norm(r["url"]) not in index}
+
+
+def spellings(url: str) -> set[str]:
+    """The ways a citation copied from the record may spell it: as held, percent-decoded, or
+    re-encoded (the 2026-12-02 relink missed 24 such PDFs)."""
+    plain = unquote(url)
+    return {url, plain, quote(plain, safe=":/?&=#+~@!$*,;'()%")} - {""}
+
+
+def report_digest():
+    spec = importlib.util.spec_from_file_location(
+        "report_render", os.path.join(ROOT, "scripts", "report-render.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.digest, mod.link_target
+
+
+def restamp_paragraphs(issued: str, iso: str, old: str, new: str) -> bool:
+    """A paragraph fresh against its section before the rewrite stays fresh after it."""
+    paras = mw.read_paragraphs(issued)
+    if not paras:
+        return False
+    with open(os.path.join(ROOT, "maturity", os.path.basename(issued), "study.json"), encoding="utf-8") as fh:
+        labels = {s["label"]: s["indicator_id"] for s in json.load(fh).get("sub_indicators", [])}
+    path = os.path.join(issued, mw.PARAGRAPH_FILE)
+    text = open(path, "rb").read().decode("utf-8")
+    moved = False
+    for label, iid in labels.items():
+        row = paras.get((iso, iid))
+        was, now = _section(old, label), _section(new, label)
+        if row and was != now and row.get("digest") == mw.digest(was):
+            # In place, not through `write_paragraphs`: some files are CRLF, and the writer is LF.
+            head = f"{iso},{iid},{row['stage']},"
+            text, k = re.subn("^" + re.escape(head + row["digest"]) + ",",
+                              lambda _: head + mw.digest(now) + ",", text, count=1, flags=re.M)
+            moved |= bool(k)
+    if moved:
+        open(path, "wb").write(text.encode("utf-8"))
+    return moved
+
+
+def _section(text: str, label: str) -> str:
+    """A `## ` section's body as `maturity-paragraph.py` reads it, so the digest is the same."""
+    out, head, buf = {}, None, []
+    for ln in text.splitlines():
+        if ln.startswith("## ") and not ln.startswith("###"):
+            if head is not None:
+                out[head] = "\n".join(buf).strip()
+            head, buf = ln[3:].strip(), []
+        elif head is not None:
+            buf.append(ln)
+    if head is not None:
+        out[head] = "\n".join(buf).strip()
+    return out.get(label, "")
+
+
+def relink(moves: dict[str, str], dry: bool) -> tuple[list[str], int]:
+    """Rewrite every citation of a moved URL to its archive copy. (changed paths, rewrites)."""
+    if not moves:
+        return [], 0
+    digest, link_target = report_digest()
+    to: dict[str, str] = {}
+    for old, new in moves.items():
+        for s in spellings(old):
+            to.setdefault(s, new)
+            to.setdefault(link_target(s), link_target(new))
+    pattern = re.compile(BEFORE + "(" + "|".join(map(re.escape, sorted(to, key=len, reverse=True)))
+                         + ")" + AFTER)
+    code, out = sh(["git", "ls-files", "-z", "--", *CITING], ROOT)
+    files = [f for f in out.split("\0") if f.endswith(CITING_EXT) and "/archived/" not in f]
+    changed, n = [], 0
+    for rel in files:
+        path = os.path.join(ROOT, rel)
+        try:
+            data = open(path, "rb").read().decode("utf-8")
+        except (OSError, UnicodeDecodeError):
+            continue
+        if "http" not in data:
+            continue
+        new, k = pattern.subn(lambda m: to[m.group(1)], data)
+        if not k:
+            continue
+        n += k
+        changed.append(rel)
+        if dry:
+            continue
+        parts = rel.replace("\\", "/").split("/")
+        if parts[:2] == ["outputs", "reports"] and rel.endswith(".md"):
+            m = re.search(r"^record:\s*([0-9a-f]{12})\s*$", data, re.M)
+            if m and m.group(1) == digest(data):
+                new = new.replace(m.group(0), f"record: {digest(new)}", 1)
+        open(path, "wb").write(new.encode("utf-8"))
+        if (parts[:2] == ["outputs", "maturity"] and len(parts) == 4
+                and re.fullmatch(r"[A-Z]{3}\.md", parts[3])):
+            issued = os.path.join(ROOT, "outputs", "maturity", parts[2])
+            if restamp_paragraphs(issued, parts[3][:3], data, new):
+                para = "/".join(["outputs", "maturity", parts[2], mw.PARAGRAPH_FILE])
+                if para not in changed:
+                    changed.append(para)
+    return changed, n
+
+
+def commit_relink(changed: list[str], n: int, label: str) -> int:
+    paths = "\n".join(changed) + "\n"
+    sh(["git", "add", "--pathspec-from-file=-"], ROOT, paths)
+    msg = (f"Links: {n} citations follow {label} to archive copies\n\n"
+           f"Maturity evidence, reading lists, cell files and reports rewritten to the records' "
+           f"Wayback copies across {len(changed)} files; paragraph digests and report records "
+           f"restamped where the link was all that moved.{TRAILER}")
+    code, out = sh(["git", "commit", "-q", "-m", msg, "--pathspec-from-file=-"], ROOT, paths)
+    if code != 0:
+        print(f"dead links: relink commit failed · {out[-200:]}")
+        return 1
+    sh(["git", "push", "-q"], ROOT)
+    return 0
+
+
 def main(argv: list[str]) -> int:
     dry = "--dry-run" in argv
+    if "--relink" in argv:
+        batch = [r for f in sorted(glob.glob(os.path.join(BATCHES, "*.csv"))) for r in rows(f)]
+        moves = pairs(batch, held())
+        changed, n = relink(moves, dry)
+        print(f"dead links: {len(moves)} archive copies, {n} citations in {len(changed)} files"
+              + (" (dry run)" if dry else ""))
+        if dry or not changed:
+            return 0
+        return commit_relink(changed, n, "every dead-link batch")
     if "--batch" in argv:
         path = argv[argv.index("--batch") + 1]
         todo = rows(path)
@@ -171,7 +336,11 @@ def main(argv: list[str]) -> int:
         print(f"dead links: vault commit failed · {out[-200:]}")
         return 1
     sh(["git", "push", "-q"], VAULT)
-    print(f"dead links: {len(changed)} mended · {summary}")
+    moved, n = relink(pairs(todo, held()), dry=False)
+    if moved and commit_relink(moved, n, os.path.basename(path)[:-4]):
+        return 1
+    # One line: the poll logs only the last.
+    print(f"dead links: {len(changed)} mended · {summary} · {n} citations relinked in {len(moved)} files")
     return 0
 
 
