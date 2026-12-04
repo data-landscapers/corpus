@@ -72,6 +72,7 @@ CMR,servicepublic.gov.cm,Cameroon,other,web portal and mobile app,MINFOPRA,,2026
 CMR,AIGLES,Cameroun,other,,MINFOPRA,,2026-10-27-aigles-le-ministre-joseph-le-motive-l-appropriation-de-loutil-et-annonce-la
 CMR,registrations.dgi.cm,Cameroon,eservices,Harmony SSO,Direction Generale des Impots,3 acts live of 120+ catalogued,2026-08-15-cmr-registrations-dgi-cm-enregistrer-un-acte-en-ligne
 CMR,servicepublic.gov.cm,servicepublic.gov.cm,eservices,,MINFOPRA,,2026-11-11-cmr-servicepublic-gov-cm-cameroon-s-public-services-move-towards-a-digital
+CMR,SIGIT,Cameroon,other,,Direction Générale des Impôts,,2025-02-24-cmr-avis-d-appel-d-offres-n00005-aoir-minfi-cipm-minfi-cccm-spi-relatif-a
 COD,DRCPass,DRC,other,blockchain digital ID,government with Trident,,2026-05-06-drc-seeks-consultant-digital-transformation-dpi-biometricupdate
 COD,DRCPass,DRC,other,blockchain digital ID,"Ministry of Posts, Telecommunications and Digital Affairs",,2025-05-06 DRC e-government initiative makes bold blockchain bet
 COD,eCitizen,Kenya,other,,Pesaflow (cited),,2026-08-12-drc-digital-registries-pesaflow-recommendation
@@ -216,6 +217,7 @@ GAB,Baana,plateforme numérique Baana,eservices,,CPPF,,2026-11-18-gab-gabon-pres
 GAB,Baana,Gabon,eservices,ars.cppf.ga,CPPF,,2026-11-17-gab-gabon-prestations-familiales-mouila-la-cppf-sensibilise-les-agents-pub
 GAB,SIGRH,Gabon,other,,Ministry of the Civil Service,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
 GAB,e-Fonction publique portal,Gabon,other,,Ministry of the Civil Service,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
+GAB,GECOP 2.0,Gabon,eservices,,Conseil gabonais des chargeurs,,2026-09-07-cybersecurite-le-gouvernement-appelle-a-une-vigilance-accrue-face-aux-cybermenac
 GHA,Interior Ministry online digital services portal,Ghana,eservices,,Ministry of the Interior,,2025-12-11-interior-ministry-digital-services-portal-graphic
 GHA,Ghana.gov portal,Ghana,eservices,,,,2024-01-01-ghana-digital-economy-policy-and-strategy
 GHA,e-Payment portal,Ghana,eservices,,,,2024-01-01-ghana-digital-economy-policy-and-strategy
@@ -373,6 +375,7 @@ MRT,Khidmaty,Mauritania,eservices,web portal,Ministry of Digital Transformation,
 MRT,Khadamati,Mauritania,eservices,,,,2026-08-30-mrt-anrpts-from-national-identity-to-digital-state-op-ed
 MRT,Online judicial records,Mauritania,eservices,,Ministry of Justice,,2025-10-22-mrt-mauritania-signs-2-year-deal-to-strengthen-courts-with-moroccan-digita
 MRT,Khidmati,Mauritania,eservices,web,Ministry of Digital Transformation,,2026-11-27-mrt-digital-zakat-platform-khidmati
+MRT,Khidmati,Khidmati national public services platform,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-03-mrt-lancement-d-un-portail-numerique-dedie-au-secteur-du-travail-offrant-hu
 MUS,Corporate and Business Registration Department online services portal,Mauritius,eservices,companies.govmu.org,"Corporate and Business Registration Department, Ministry of Finance",national,2026-01-01-corporate-and-business-registration-department-online-services-portal
 MUS,MRA e-Services,Mauritius,eservices,mra.mu,Mauritius Revenue Authority,national,2025-01-01-simplified-vat-registration-mra-e-services
 MUS,InfoHighway,Mauritius,other,Service Oriented Architecture publish-and-subscribe platform at the Government Online Centre,"Ministry of Technology, Communication and Innovation",national,2024-01-01-infohighway-leaflet-v12
@@ -391,6 +394,7 @@ MUS,KOREK Super App,Mauritius,other,mobile app,Government of Mauritius,,2026-11-
 MUS,Energy Efficiency Information Management System (EEIMS),EEIMS,eservices,"Drupal 7, hosted at Government Online Centre","Energy Efficiency Management Office, Ministry of Energy and Public Utilities",,2025-04-01-mus-request-for-information-from-potential-service-providers-for-the-maint
 MUS,e-filing,Mauritius,other,,Ministry of Public Service and Administrative Reforms,,2026-11-29-mus-civil-service-digitisation-deadline
 MUS,Grievance Desk,Mauritius,other,,Ministry of Public Service and Administrative Reforms,,2026-11-29-mus-civil-service-digitisation-deadline
+MUS,E-Appointment,E-Appointment portal,eservices,MauPass,Traffic Branch,,2026-12-01-mus-driving-licence-procedures-online-e-appointment
 MWI,Enterprise Service Bus,Malawi,other,,Department of e-Government,,2026-01-13-ict-sector-2025-implementation-woes-times
 MWI,National Registration and Identification System (NRIS),Malawi,other,,National Registration Bureau,,2026-07-13-mwi-undp-digital-innovation-egovernment-recognition
 MWI,Bomalathu,Malawi,eservices,locally hosted servers,Department of E-Government,,2026-07-07 Malawi integrates immigration e-services
@@ -426,6 +430,7 @@ NGA,Online passport application portal,Nigeria,eservices,passport.immigration.go
 NGA,INEC online voter registration platform,Nigeria,eservices,web platform,INEC,national,2026-07-17-nga-six-months-to-presidential-poll-inec-raises-preparation-tempo
 NGA,NCC eServices portal,NCC eServices,eservices,,Nigerian Communications Commission,,2026-01-01-nga-ncc-type-approval-device-verification-guide
 NGA,BVAS / IReV,Nigeria,other,,INEC,,2026-11-28-nga-2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch
+NGA,PenCas,Nigeria,eservices,,National Pension Commission,,2026-12-02-nga-pencom-launches-digital-platform-to-simplify-pension-transactions-voic
 RWA,Irembo,Rwanda,eservices,online portal,Government of Rwanda with RwandaOnline Platform Ltd,national,2025-01-01-irembo-rwandan-government-e-service-portal
 RWA,Irembo,Rwanda,eservices,web and mobile,,,2026-09-04-internet-society-rwanda-digital-parenting-training-karongi
 RWA,IremboGov,IremboGov,eservices,,Irembo,,2025-05-27-gha-dial-adli-data-exchange-exemplars
@@ -451,6 +456,7 @@ SDN,Sudapass,Sudan,other,,,,2026-11-11-sdn-baldna-portal-home-and-login-national
 SDN,Baladna,Baladna platform,eservices,,Ministry of Digital Transformation and Communications,,2026-07-29-sdn-suna-health-recovery-plan-endorsed-130-baladna-e-services
 SDN,Baladna,Sudan,eservices,national unified platform,Ministry of Digital Transformation and Telecommunications,,2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government
 SDN,Government e-procurement system,Sudan,other,,Ministry of Finance,,2026-12-01-sdn-suna-state-minister-finance-e-procurement-briefing
+SDN,Baladna,Sudan,eservices,,Ministry of Digital Transformation and Communications,,2026-10-30-sdn-sudan-s-digital-transformation-expanding-services-and-the-challenge-of
 SEN,e-Senegal,Senegal,eservices,web portal,Presidency / Prime Minister,national,2026-03-27-biometricupdate-e-senegal-portal
 SEN,ETAX,Senegal,other,web application,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
 SEN,MON ESPACE PERSO,Senegal,other,web platform,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
