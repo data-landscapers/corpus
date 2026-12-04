@@ -1,5 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-NAM,system,law,coverage,none,2026-10-28,NAM-001;NAM-015;NAM-019;NAM-021,NAM-002=not-yet;NAM-003=not-yet;NAM-013=not-yet;NAM-004=not-yet;NAM-005=not-yet;NAM-006=not-yet;NAM-017=not-yet;NAM-007=not-yet;NAM-009=not-yet;NAM-011=not-yet,
+NAM,system,law,coverage,not-yet,2026-12-02,NAM-002;NAM-003;NAM-004;NAM-005;NAM-006;NAM-007;NAM-009;NAM-011;NAM-013;NAM-017;NAM-023,NAM-021=none;NAM-001=none;NAM-015=none;NAM-019=none,
 NAM,system,treaty,coverage,ratified,2025-09-30,NAM-012;NAM-014;NAM-018;NAM-020,,
 NAM,system,authority,coverage,none,2026-10-28,NAM-008;NAM-010;NAM-016;NAM-022,,
 NAM,system,practice,coverage,,,,,nothing found
