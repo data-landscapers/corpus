@@ -34,3 +34,4 @@
 {"n": 104, "slug": "2026-11-01-lso-lesotho-pp-26-policy-statement", "facts": [], "systems": [{"system": "national data centre", "country_label": "Lesotho", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Names an existing national data centre but does not say it rents space or computing to others, or its tier."}
 {"n": 105, "slug": "2026-08-18-lso-dpm-commends-advancing-digital", "facts": [], "systems": [], "note": "Only a planned national data centre blueprint; no data centre for hire stated."}
 {"n": 107, "slug": "2026-09-22-lso-opening-remarks-by-the-right-honourable-prime-minister-samuel-ntsokoan", "facts": [], "systems": [], "note": "An operational government data centre is named but not said to rent space or computing to others."}
+{"n": 110, "slug": "2025-10-01-lso-aapam-lesotho-digital-transformation-case-study", "facts": [], "systems": [], "note": "Data centres are mentioned without any rented to others."}
