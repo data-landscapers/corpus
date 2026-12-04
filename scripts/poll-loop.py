@@ -29,8 +29,7 @@ Claude is opened only for work, in a new tab:
 
 Each tick also runs `traffic.py pull`, which keeps Cloudflare's request log, and
 `link-check.py run`, a slice of the catalogue's source links, and `osint-backup.py run`, which
-copies OSINT's new git-ignored files to the private bucket, and `usage-log.py run`, CORPUS's plan
-usage every four hours; none needs a turn.
+copies OSINT's new git-ignored files to the private bucket; none needs a turn.
 
 A cycle already running reads as exit 1 while its claim is younger than the trigger's
 `LIVE_HOURS`, so a tick beside it is a quiet one. What the alert prompt needs to quote goes
@@ -50,6 +49,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import importlib.util
 import os
 import re
 import subprocess
@@ -64,7 +64,6 @@ ALERT = os.path.join(tempfile.gettempdir(), "corpus-poll-alert.txt")
 # **The API fallback** *(Bill, 2026-11-30)*: a Console key, one line, outside every repository.
 # Absent, there is no fallback and a spent week stalls the tab as before.
 API_KEY_FILE = os.path.join(os.path.expanduser("~"), ".claude", "corpus-api-key.txt")
-USAGE_LOG = os.path.join(ROOT, "logs", "usage-log.csv")
 SPENT = 98.0      # percent of the week at which a new tab starts on the key, not the plan
 
 # The window: ticks run from START to STOP, across midnight (Bill, 2026-10-29). Outside it
@@ -125,14 +124,17 @@ def in_window(now: dt.datetime) -> bool:
 
 
 def week_spent() -> bool:
-    """True when the newest usage reading (`usage-log.py`, logged at every tick) is at `SPENT` or
+    """True when the account's weekly usage, read live (`usage-log.py`), is at `SPENT` or
     over. Claude Code does not fall back from a plan to a key by itself, so the choice is made
     here, when a tab opens; a tab that runs out mid-session still stalls, and the next one opens
     on the key."""
     try:
-        rows = list(csv.DictReader(open(USAGE_LOG, encoding="utf-8", newline="")))
-        return float(rows[-1]["seven_day"]) >= SPENT
-    except (OSError, IndexError, KeyError, ValueError):
+        spec = importlib.util.spec_from_file_location("usage_log", os.path.join(ROOT, "scripts", "usage-log.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        week = mod.reading()[0]
+        return week is not None and week >= SPENT
+    except Exception:  # noqa: BLE001 — no reading, no fallback
         return False
 
 
@@ -216,11 +218,6 @@ def tick() -> tuple[str, bool]:
     _, backup = run("scripts/osint-backup.py", "run", "--quiet", "--minutes", "6")
     if backup:
         note += f" · {backup.splitlines()[-1]}"
-
-    # CORPUS's weekly plan usage, a reading every four hours of the night (usage-log.py). No model turn.
-    _, usage = run("scripts/usage-log.py", "run")
-    if usage:
-        note += f" · {usage.splitlines()[-1]}"
 
     code, out = run("scripts/osint-cycle-ready.py", "--claim")
     first = out.splitlines()[0] if out else ""

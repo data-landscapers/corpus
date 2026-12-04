@@ -58,7 +58,7 @@ last_reviewed: 2026-10-03
 7a. **`python scripts/country-reference.py --quarterly`**; `DUE` lines → `documentation/country-reference.md`.
 7a. **Run `inventory.py`, `lint-inventory.py` and `lint-concordance.py`** *(R166, R168, R183)*. Commit `manage/inventory/inventory-corpus.*` by path and push; a failure is a housekeeping job.
 8. **Rebuild Research's search index, last and alone** *(Bill, 2026-10-29)* `C:\Research\handovers\index-build-for-corpus.md` is the procedure; log it as `log-line.py index`. Each failure is a new block to Bill *(message 102)*.
-9. **Then usage**: `usage.py end`, `usage-log.py now`, `usage-table.py`; commit, push. A failure is a log line.
+9. **Then usage**: `usage.py end`; commit, push. A failure is a log line.
 
 The cycle has no stage of its own.
 
