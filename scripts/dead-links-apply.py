@@ -61,10 +61,11 @@ TRAILER = "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
 KEY = re.compile(r"^(url|url_note):(.*)$")
 CITING = ("maturity", os.path.join("outputs", "maturity"), os.path.join("outputs", "reports"))
 CITING_EXT = (".csv", ".md", ".jsonl", ".json")
-# A URL ends where a markdown link, a CSV field, a JSON string or a list separator does; it
-# starts after anything but a slash, so an archive copy (`…/web/2021…/https://…`) is never
-# rewritten again.
-BEFORE, AFTER = r"(?<![/\w%])", r"(?=[\s)\]\"'<>|;,]|$)"
+# A URL is rewritten only where it opens and closes a markdown link, a CSV field, a JSON string
+# or a list item. Not after a slash, so an archive copy (`…/web/2021…/https://…`) is never
+# rewritten again; not after a space, because a record whose `url` is two URLs (AidData's
+# project page and its source) is held whole, and its second half is not a citation of its own.
+BEFORE, AFTER = r"(?<=[(<,\"'\[|;])", r"(?=[\s)\]\"'<>|;,]|$)"
 
 
 def sh(args: list[str], cwd: str, stdin: str | None = None) -> tuple[int, str]:
