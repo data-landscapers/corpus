@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 place: MAR
-ledger_rows: 34
+ledger_rows: 35
 not_held: 13
-record: df5eb1abd662
+record: 4baf7246ba95
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: df5eb1abd662
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -643,6 +645,28 @@ On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget
 **[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#geospatial-data">Geospatial data</a>
+</nav>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological directorate ISO 9001 certification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Evaluation du système de management de la qualité de la Direction Générale de la Météorologie en vue du renouvellement de sa certification selon la norme ISO 9001 version 2015 (Marché à tranches conditionnelles).](https://www.marches-maroc.com/appels-d-offres/81924-93-2026-dgm-evaluation-du-systeme-de-management-de-la-qualite-de-la-direction-generale-de)** — Marchés-Maroc, 13 November 2026
+
+Tender 93/2026/DGM, est. MAD 239,700, to audit the met service for ISO 9001:2015 renewal; bids due 7 Dec 2026.
 
 </div>
 
