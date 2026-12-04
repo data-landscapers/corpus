@@ -1,12 +1,12 @@
 ---
 title: Senegal: status report
-compiled: 2026-12-03
+compiled: 2026-12-04
 place: SEN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 13
-sources_cited: 325
+sources_cited: 327
 sections_written: 39
 not_established: 2
 acquire_lines: 49
@@ -162,7 +162,7 @@ For the sovereign cloud, Senegal signed [a memorandum with Google in October 202
 ### Cybersecurity
 <!-- infra.cybersec -->
 
-[In 2025 the DGID tax authority lost roughly 1TB of data, including tax declarations and identity documents](https://www.connectingafrica.com/cybersecurity/senegal-s-free-internet-plan-could-pose-cybersecurity-risks). [The air transport directorate was named alongside the tax and identity agencies among the services attacked](https://www.seneweb.com/fr/news/Politique/cybersecurite-ousmane-sonko-annonce-des-auditions-apres-les-recentes-attaques_n_501983.html) (August 2026).
+[In 2025 the DGID tax authority lost roughly 1TB of data, including tax declarations and identity documents](https://www.connectingafrica.com/cybersecurity/senegal-s-free-internet-plan-could-pose-cybersecurity-risks). [The air transport directorate was named alongside the tax and identity agencies among the services attacked](https://www.seneweb.com/fr/news/Politique/cybersecurite-ousmane-sonko-annonce-des-auditions-apres-les-recentes-attaques_n_501983.html) (August 2026). [In May 2026 a cyberattack hit part of the Treasury's information systems over a weekend](https://aps.sn/le-tresor-public-victime-dun-piratage-informatique/). [On 18 May the Treasury began restoring payments and collections, and said malicious acts had caused the incident, with an irregular release of information](https://aps.sn/le-tresor-public-annonce-la-reprise-progressive-de-ses-services-a-la-suite-de-lincident-informatique/).
 
 [In February 2026 ransomware at the DAF identity agency halted production of national identity cards](https://www.biometricupdate.com/202602/senegal-data-breach-disrupts-national-id-issuance). [Production resumed on 1 April 2026](https://aps.sn/la-daf-annonce-la-reprise-de-la-confection-des-cartes-nationales-didentite-depuis-le-1er-avril/). [A security researcher confirmed genuine Senegalese birth records and identity cards among the samples the attackers published](https://www.darkreading.com/cyberattacks-data-breaches/hackers-breach-senegal-national-biometric-database). The interior minister [said in September 2026 that a general audit of the directorate's system had been engaged](https://www.vipeoples.net/Passeports-et-cartes-d-identite-Vers-la-fin-du-contrat-avec-l-operateur-malaisien-et-le-recours-a-l-expertise-nationale_a184204.html).
 
