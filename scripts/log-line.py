@@ -54,7 +54,8 @@ the share's `bill-notes.md`. A cap nobody counts drifts, so this one is counted 
 at the door.
 
 **The weekly usage rides after the time, in brackets** *(Bill, 2026-12-04)*:
-`2026-12-04 02:58 (12%) · **INDEX** · …`. It is read live from the endpoint `usage-log.py`
+`2026-12-04 02:58 (12%) [Opus 5.5] · **INDEX** · …`, the model in square brackets
+from the session's transcript *(Bill, 2026-12-04)*, `[script]` when no session wrote it. It is read live from the endpoint `usage-log.py`
 reads, whole percent of the account's week, when the line is written (an `--at` line too);
 an unreadable endpoint writes `(n/a)` and never stops the run. Lines before 2026-12-04
 carry none and are not backfilled.
@@ -103,7 +104,7 @@ PASS_RE = re.compile(r"^\w[\w-]*$")
 # A date-only stamp is normalised to that day's last minute rather than its first: an
 # unclocked line is written at the end of the work it describes, which is where the four
 # already sat relative to their own day.
-ENTRY_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?)(?: \([^)]*\))? · ")
+ENTRY_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?)(?: \([^)]*\))?(?: \[[^\]]*\])? · ")
 
 
 def entry_stamp(text: str) -> str:
@@ -120,7 +121,7 @@ STAMP_FMT = "%Y-%m-%d %H:%M"
 # lint-mirror-freshness the newest render line, and a month without a build must still
 # read as *no recent build*, not as *no build ever*.
 KEEP_DAYS = 31
-JOB_RE = re.compile(r"^\S+(?: \d{2}:\d{2})?(?: \([^)]*\))? · (?:\*\*)?(.+?)(?:\*\*)? · ")
+JOB_RE = re.compile(r"^\S+(?: \d{2}:\d{2})?(?: \([^)]*\))?(?: \[[^\]]*\])? · (?:\*\*)?(.+?)(?:\*\*)? · ")
 
 
 def week_usage() -> str:
@@ -135,6 +136,35 @@ def week_usage() -> str:
     except Exception:  # noqa: BLE001 — a log line is never lost to a usage reading
         week = None
     return "(n/a)" if week is None else f"({week:.0f}%)"
+
+def session_model() -> str:
+    """`[Opus 5.5]`: the model of this Claude Code session's newest reply, read from its transcript
+    (`CLAUDE_CODE_SESSION_ID`). `[script]` outside a session, `[?]` when the transcript says nothing."""
+    import glob
+    import json
+    sid = os.environ.get("CLAUDE_CODE_SESSION_ID")
+    if not sid:
+        return "[script]"
+    try:
+        path = glob.glob(os.path.join(os.path.expanduser("~"), ".claude", "projects", "*", sid + ".jsonl"))[0]
+        with open(path, "rb") as fh:
+            fh.seek(0, 2)
+            fh.seek(max(0, fh.tell() - 400_000))
+            tail = fh.read().decode("utf-8", "replace").splitlines()
+        for line in reversed(tail):
+            if '"model"' not in line:
+                continue
+            try:
+                model = (json.loads(line).get("message") or {}).get("model") or ""
+            except ValueError:
+                continue
+            if model.startswith("claude-"):
+                parts = model[len("claude-"):].split("-")
+                return "[" + parts[0].capitalize() + (" " + ".".join(parts[1:3]) if len(parts) > 1 else "") + "]"
+    except (IndexError, OSError):
+        pass
+    return "[?]"
+
 
 
 def prune(lines: list[str], at: int) -> int:
@@ -389,8 +419,8 @@ def main() -> int:
 
     # The job name is written bold and upper-case so a run stands out on a skim
     # (Bill, 2026-09-17); readers match it case-insensitively with or without the stars.
-    entry = "{:%Y-%m-%d %H:%M} {} · **{}** · {} · {}".format(
-        when, week_usage(), args.job.upper(), took, args.message.strip())
+    entry = "{:%Y-%m-%d %H:%M} {} {} · **{}** · {} · {}".format(
+        when, week_usage(), session_model(), args.job.upper(), took, args.message.strip())
     where = insert_at(lines, at, when)
     lines.insert(where, entry)
     if where != at + 1:
