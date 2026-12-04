@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-04
 period: 2026-11-01 to 2026-12-04
 place: ZAF
-ledger_rows: 81
+ledger_rows: 85
 not_held: 15
-record: bf423c0312c3
+record: 01c9b7f66d8b
 ---
 
 # News, Nov – Dec 2026
@@ -99,6 +99,44 @@ South Africa's Competition Commission announced on 18 November 2026 a settlement
 **[Government welcomes High Court ruling against pseudonymous Facebook account](https://www.gov.za/news/media-statements/government-welcomes-high-court-ruling-against-pseudonymous-facebook-account)** — South African Government, 26 November 2026
 
 On 24 November 2026 the High Court in Tshwane granted Justice Minister Mmamoloko Kubayi an interim order against the Facebook account "Baas Kruger". Its operators must remove specified posts. Meta must remove or restrict the content in South Africa until a final ruling. Government welcomed the order on 26 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">POPIA enforcement notices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parliament of the Republic of South Africa Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/PARLIAMENT-OF-THE-RSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
+
+POPIA notice to Parliament: no retention policy, no security governance, no staff training; first requested assessment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Shoprite Checkers Proprietary Limited Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
+
+POPIA notice to Shoprite over 2022 breach: never-changed shared S3 password, attacker not named to customers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South African Social Security Agency (SASSA) Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013 (Ref. OIA-12-24)](https://inforegulator.org.za/wp-content/uploads/2026/12/SASSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
+
+POPIA notice to SASSA: two security staff, no incident plan, 7.15m records overdue for destruction; 90 days.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media Statement: Information Regulator issues three enforcement notices following assessments of Shoprite Checkers, SASSA and Parliament](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)** — Information Regulator (South Africa), 4 December 2026
+
+Regulator's statement: POPIA notices to Shoprite, SASSA and Parliament; policy on paper is not compliance.
 
 </div>
 
@@ -504,6 +542,20 @@ Vodacom committed more than R1.2 billion of its own capital and operating expend
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Openserve annual fibre network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ITWeb TV: Openserve expands fibre ambitions with R2bn investment](https://www.itweb.co.za/article/itweb-tv-openserve-expands-fibre-ambitions-with-r2bn-investment/KA3WwMdzbGkvrydZ)** — ITWeb Africa, 4 December 2026
+
+R2.72bn network spend FY2026; AI fibre sensing, hyperscaler links and SADC carrier interconnection.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -729,6 +781,20 @@ In The Citizen, Johan van Graan argued that SIM cards registered in bulk to fals
 **[Government working on legislation to deactivate some phones in SA](https://www.citizen.co.za/news/kubayi-says-legislation-to-deactivate-some-phones-in-sa/)** — The Citizen, 19 November 2026
 
 South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026 that legislation is coming to deactivate untraceable basic phones. Mobile operators have until the end of November 2026 to bring SIM registration into RICA compliance. The committee also named a cap on SIMs registered per person and enforcement through Operation Shanela.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart ID Card access for naturalised citizens and permanent residents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Home Affairs launches next phase of Smart ID Card rollout for naturalised citizens and permanent residents](https://www.gov.za/news/media-statements/home-affairs-launches-next-phase-smart-id-card-rollout-naturalised-citizens)** — Department of Home Affairs, 4 December 2026
+
+From 2026-12-04 online biometric eligibility check; Green ID Book production ends 31 March 2027.
 
 </div>
 
@@ -1347,6 +1413,20 @@ Google Play, Unity and GameUp Academy opened a free five-month game development 
 **[Huawei SA, labour dept sign AI skills deal](https://www.itweb.co.za/article/huawei-sa-labour-dept-sign-ai-skills-deal/JN1gPvOARKVMjL6m)** — ITWeb South Africa, 1 December 2026
 
 Huawei South Africa and the Department of Employment and Labour signed a two-year memorandum of understanding on AI training on 1 December 2026. It covers senior civil servants and the public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Innovation Centres in public colleges</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputy Minister Yusuf Cassim launches Google Innovation Centre in Soweto, 4 Dec](https://www.gov.za/news/media-advisories/government-activities/deputy-minister-yusuf-cassim-launches-google-innovation)** — South African Government (Department of Higher Education and Training), 2 December 2026
+
+First of planned national network at South West Gauteng TVET; WeThinkCode_ delivers AI and software training.
 
 </div>
 
