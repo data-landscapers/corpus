@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZWE
-record: 3fb15322b659
+record: 763902d5eb71
 ---
 
 # News, Nov – Dec 2026
@@ -642,6 +642,22 @@ In November 2026 Kenya's Judiciary reported piloting Mahakama AI, an internal le
 **[Why Does Voice AI Still Struggle With Kenyans' Speech?](https://spectrum.ieee.org/swahili-speech-recognition)** — IEEE Spectrum, 24 November 2026
 
 A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. Models make more errors when Kenyans mix Swahili and English, use Sheng slang or speak amid noise. New datasets cited include African Next Voices, with 9,000 hours, and Google's Waxal, with 11,000.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya AI and Other Emerging Technologies Policy 2026</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Comesa races to harmonise AI rules as technology outpaces readiness](https://www.the-star.co.ke/business/markets/2026-12-03-comesa-races-to-harmonise-ai-rules-as-technology-outpaces-readiness)** — The Star (Kenya), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Comesa is drafting a regional AI strategy, model policy guidelines and a regulatory framework. They would cover its 21 member states. A workshop in Nairobi from 2 to 4 December 2026 is reviewing the drafts. They then go to Comesa's policy organs. The Star reports that Kenya's AI and Emerging Technologies Policy awaits Cabinet approval. Its launch is set for February 2027.
 
 </div>
 

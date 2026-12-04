@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: capacity.literacy
 places: CIV; COD; GMB; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
-record: 7b0ffc553496
+record: 109aa24f48aa
 ---
 
 # News, Nov – Dec 2026

@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: dpi.id
 places: AGO; BEN; BFA; CPV; COM; CIV; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 4e7b63e41120
+record: 445bda078674
 ---
 
 # News, Nov – Dec 2026
@@ -144,6 +144,14 @@ Burkina Faso began a mass biometric enrolment on 11 November 2026 to give each r
 **[Burkina : 1 449 volontaires formés pour réussir l'enrôlement national](https://libreinfo.net/burkina-1-449-volontaires-formes-pour-reussir-lenrolement-national/)** — Libreinfo.net, 23 November 2026
 
 Burkina Faso's digital transition ministry began training 1,449 volunteers on 19 November 2026 for the national unique identifier enrolment, with the course running to 27 November. They are 483 supervisors and 966 kit operators recruited through the national volunteer programme. Minister Aminata Zerbo visited the training on 22 November.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
+
+On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
 
 </div>
 

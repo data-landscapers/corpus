@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: infra.connect
 places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
-record: a2f863016309
+record: 001b6ad24b12
 ---
 
 # News, Nov – Dec 2026
@@ -1632,6 +1632,28 @@ SAEx East is planned as an all-wet subsea cable of about 11,700 km from Cape Tow
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom Northern Gauteng network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom Invests R1.2 Billion in Network Expansion Across Northern Gauteng](https://techafricanews.com/2026/12/03/vodacom-invests-r1-2-billion-network-expansion-northern-gauteng/)** — Tech Africa News, 3 December 2026
+
+Vodacom's Northern Gauteng region will invest more than R1.2 billion in network infrastructure in the 2027 financial year. R503 million goes to the radio access network, R84 million to the core and R55 million to energy. About 96 new sites and 210 upgrades are planned across Tshwane and North West, including Ratsegae, which had no Vodacom coverage.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom — Northern Gauteng network capital and operating expenditure, 2026](https://techafricanews.com/2026/12/03/vodacom-invests-r1-2-billion-network-expansion-northern-gauteng/)** — Vodacom, 3 December 2026
+
+Vodacom committed more than R1.2 billion of its own capital and operating expenditure to its Northern Gauteng region for the 2027 financial year, announced on 3 December 2026. The region covers the City of Tshwane and North West province. The money funds about 96 new sites and 210 upgraded ones.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1753,6 +1775,20 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Smart Devices Drive Automation in Tanzania](https://www.tcra.go.tz/news/smart-devices-drive-automation-in-tanzania)** — Tanzania Communications Regulatory Authority, 30 November 2026
 
 The Tanzania Communications Regulatory Authority's July-September 2026 statistics show WLAN devices on mobile networks up 295% between September 2024 and September 2026. Smartphone penetration was 47.9% in September 2026, against 33.9% in September 2024. IoT devices rose 55%, modems 45% and tablets 16.10%. Feature phone penetration fell from 84.84% to 83.76%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar government institutions connected to the broadband backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanzibar seeks to cut bureaucracy with digital services](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)** — The Citizen, 3 December 2026
+
+Zanzibar officials told the fifth Digital Infrastructure Stakeholders Conference that 112 government institutions are connected to the National ICT Broadband Backbone. More than 8,000 people have been trained at 11 ICT centres. The government plans over 100,000 household connections and a central data centre, and each sheha now holds a tablet for verifying residents.
 
 </div>
 

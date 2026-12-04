@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: gov.protect
-places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 7c2aaf96742d
+places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
+record: eaaa8ee56c21
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: 7c2aaf96742d
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -90,6 +92,20 @@ The eight members of Benin's data protection authority (APDP) took their oath be
 **[Dr Luciano Hounkponou re-elected President of Benin’s Data Protection Authority](https://techreviewafrica.com/news/8202/x)** — Tech Review Africa, 10 November 2026
 
 The eight councillors of Benin's Personal Data Protection Authority (APDP) were sworn in before the Supreme Court. At their first elective plenary of the authority's fourth term, they unanimously re-elected Luciano Hounkponou as president. Tech Review Africa reported this on 10 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection authority's 2027 strategic plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Travaux budgétaires à l’Assemblée nationale : L'Apdp réclame 785 millions F Cfa supplémentaires](https://www.lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-lapdp-reclame-785-millions-f-cfa-supplementaires)** — La Nation, 1 December 2026
+
+Benin's data protection authority, the Apdp, presented its 2027 budget to the National Assembly's budget committee. The framework letter allows FCFA 1,077,277,000, while the authority puts its needs at FCFA 1,862,348,000. It asked deputies for the FCFA 785,071,000 difference to fund a nine-axis 2027 strategic plan.
 
 </div>
 
@@ -186,6 +202,14 @@ Ethiopian Airlines told members on 18 November 2026 of a cybersecurity incident 
 **[Ethiopian Airlines Breach Puts 72-Hour Data Reporting Rule Under Scrutiny](https://cioafrica.co/ethiopian-airlines-breach-puts-72-hour-data-reporting-rule-under-scrutiny/)** — CIO Africa, 20 November 2026
 
 Ethiopian Airlines told ShebaMiles members on 18 November 2026 that unauthorised access to customer information had occurred. Addis Fortune reported on 19 November that fewer than 8,000 accounts were reached. Proclamation 1321/2024 requires notice to the Communications Authority within 72 hours, and the airline had not said whether it gave notice.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ShebaMiles Breach Tests Ethiopia's 72-hour Data Rule](https://addisfortune.news/shebamiles-breach-tests-ethiopias-72-hour-data-rule)** — Addis Fortune, 21 November 2026
+
+Hackers reached thousands of the 5.38 million accounts in Ethiopian Airlines' ShebaMiles programme. The airline spotted them on 17 November 2026. It notified the Ethiopian Communications Authority in writing that day and told members on 18 November. Ethiopia's data protection law requires a breach to be reported to the authority within 72 hours. The airline said it had found no evidence that financial information was accessed.
 
 </div>
 
@@ -480,6 +504,22 @@ The Global Privacy Assembly adopted a resolution on privacy-enhancing technologi
 **[INTIC reforça regulação do ecossistema digital com mais de 300 entidades registadas e operadores licenciados](https://revista.tempo.co.mz/intic-reforca-regulacao-do-ecossistema-digital-com-mais-de-300-entidades-registadas-e-operadores-licenciados)** — Revista Tempo, 24 November 2026
 
 Mozambique's ICT institute INTIC had registered over 300 electronic service intermediaries and platform operators by 24 November 2026. More than 50 of them hold licences. Registration began in October 2023 under Decree 59/2023, and licensing in January 2026 under Decree 44/2025.
+
+</div>
+
+</div>
+
+## Niger
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Justice ministry's data-protection remit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMMUNIQUÉ DU CONSEIL DES MINISTRES DU MARDI 01 DECEMBRE 2026](https://actuniger.com/politique/communique-du-conseil-des-ministres-du-mardi-01-decembre-2026.html)** — ActuNiger, 1 December 2026
+
+Niger's Council of Ministers met on 1 December 2026. It adopted a draft decree reorganising the Ministry of Justice. The ministry takes on the missions of HAPDP, the data protection authority. Decree 2026-310/PRN of 8 June 2026 had already transferred the authority to it. The council also adopted a draft decree reorganising the Ministry of Communication and New Information Technologies.
 
 </div>
 

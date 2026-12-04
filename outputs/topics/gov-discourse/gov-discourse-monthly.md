@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: gov.discourse
 places: BWA; CIV; EGY; ETH; GHA; MWI; NGA; TZA; ZMB
-record: 7d8ce1d78e3b
+record: 38b8f9bc5995
 ---
 
 # News, Nov – Dec 2026
@@ -150,6 +150,20 @@ The Independent National Electoral Commission endorsed a voluntary code of condu
 **[NIGERIA AI GOVERNANCE FORUM LAUNCHED AT ABUJA TECH WEEK 2026: A STRATEGIC CALL TO SHAPE NIGERIA'S AI FUTURE | Newspot Nigeria](https://newspotng.com/nigeria-ai-governance-forum-launched-at-abuja-tech-week-2026-a-strategic-call-to-shape-nigerias-ai-future/)** — Newspot Nigeria, 25 November 2026
 
 The Nigeria AI Governance Forum launched at Abuja Tech Week on 24 November 2026. An open letter to President Tinubu makes seven proposals on coordination under Pillar 5 of the national AI strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Home-grown Technology is Key to Building Trust in AI-Driven Future, NITDA Tells Stakeholders](https://nitda.gov.ng/home-grown-technology-is-key-to-building-trust-in-ai-driven-future-nitda-tells-stakeholders/10009/)** — National Information Technology Development Agency (NITDA), 3 December 2026
+
+At the opening of the Nigeria Internet Governance Forum 2026 in Abuja, the NITDA director general, Kashifu Inuwa Abdullahi, called for investment in indigenous technology and responsible innovation. His goodwill message, read by an agency director, said public trust in an AI-driven future depends on both. The forum's theme was trust in the age of intelligence.
 
 </div>
 

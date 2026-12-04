@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: fbdb036f6a80
+record: fd5e7f33cb2c
 ---
 
 # News, Nov – Dec 2026
@@ -196,6 +196,20 @@ Angola's Serviço de Migração e Estrangeiros has made border-visa applications
 **[Parlamento inaugura nova era de proximidade digital](https://www.parlamento.ao/noticias/72506)** — Assembleia Nacional de Angola, 27 November 2026
 
 Angola's National Assembly launched the O Meu Parlamento mobile app and a redesigned web portal on 26 November 2026. Citizens can follow the work of deputies and committees, consult laws and submit petitions, complaints and concerns. Both are available in Portuguese, English and French.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated government domains, e-mail and portals platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo vai renovar licenças de portais e e-mails do Estado por 1,3 milhões USD](https://www.novojornal.co.ao/politica/detalhe/governo-vai-renovar-licencas-de-portais-e-e-mails-do-estado-por-13-milhoes-usd-76429.html)** — Novo Jornal, 3 December 2026
+
+Angola's President authorised a simplified procurement to renew the licence for the government's integrated platform of domains, e-mail and portals, run by the Institute of Administrative Modernisation (IMA). The contract is worth USD 1.3 million, according to a presidential order seen by Novo Jornal on 3 December 2026. The newspaper found the government's official website offline that morning.
 
 </div>
 
@@ -1229,6 +1243,20 @@ Mali's trade directorate, the DGCC, launched the pilot phase of digital import c
 **[الزكاة عبر الهاتف: إطلاق منصة رقمية لإدارتها على بوابة «خدماتي»](https://madar.mr/mauritanie/mauritania-digital-zakat-platform-launch-khidmati-20261127)** — Madar, 27 November 2026
 
 Mauritania launched a digital zakat management platform on its Khidmati portal on 27 November 2026. Payers can settle zakat by mobile phone and e-wallet. The platform links to the civil register and the social registry to identify beneficiaries. No user or collection figures were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Khdamati remote transactions platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement d’un portail numérique dédié au secteur du travail offrant huit services en ligne sur la plateforme « Khidmati »](https://lequotidien.mr/lancement-dun-portail-numerique-dedie-au-secteur-du-travail-offrant-huit-services-en-ligne-sur-la-plateforme-khidmati/)** — Le Quotidien de Nouakchott, 3 December 2026
+
+Mauritania's ministries of digital transformation and of public service and labour launched a labour-sector portal on the national Khidmati public-services platform. It offers eight online services, including service certificates and retirement decisions for civil servants. Employers can file establishment-opening declarations online. The report of 3 December 2026 does not state the launch day.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: dpi.mis
-places: DZA; BEN; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: d88795008790
+places: DZA; BEN; BWA; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 3ea4644bfc2f
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: d88795008790
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -120,6 +122,30 @@ Benin's justice ministry received equipment worth $2.3 million funded by the Uni
 **[One platform for all? What Benin's e-tax rollout to small businesses can tell us about inclusive digital public infrastructure | ICTD](https://ictd.ac/general/benins-e-tax-rollout-small-businesses-digital-public-infrastructure/)** — International Centre for Tax and Development (ICTD), 19 November 2026
 
 Researchers at the International Centre for Tax and Development reported on 19 November 2026 on an October visit to small-business tax centres in Cotonou. Registration on the SIGIBé platform now requires the national identification number, and confirmation codes go by email. Many small taxpayers lack an email address, so help desks file for them.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lekgetho Live</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Notice: Value Added Tax Reverse Charged Supplies Reporting](https://www.burs.org.bw/images/Value%20Added%20Tax%20Reverse%20Charged%20Supplies.jpg)** — Botswana Unified Revenue Service, 3 November 2026
+
+On 3 November 2026 the Botswana Unified Revenue Service said an extended VAT 002 return is available. The new return covers reverse-charged supplies. Taxpayers who filed for the period ending October 2026 have until 28 November to amend their returns.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Botswana Tax Agency Issues Public Notice on VAT System Improvements for Remote Services, Reverse-Charging](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)** — Bloomberg Tax, 6 November 2026
+
+Bloomberg Tax reports a public notice from the Botswana Unified Revenue Service dated 3 November 2026. It covers changes to the Lekgetho Live VAT system, in effect from 1 November. Taxpayers can now file and pay VAT on remote services and on reverse-charged supplies. Those who filed for October 2026 have until 28 November to amend.
 
 </div>
 
@@ -265,6 +291,20 @@ Egypt's Ministry of Communications and Information Technology and the National P
 </div>
 
 ## Equatorial Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CONTFIN integrated financial management information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equatorial Guinea Economic Update 2026](https://documents1.worldbank.org/curated/en/099110226133018790/pdf/P512960-28d629a6-e6d1-4082-a028-96444ca40529.pdf)** — World Bank, 2 November 2026
+
+The World Bank published its fourth Equatorial Guinea Economic Update, with data as of 20 October 2026. It reports that CONTFIN, the integrated financial management system, is operational on Bioko. CONTFIN covers 10 to 15 percent of total spending. Expansion to the mainland is planned for 2026. A Treasury Single Account is being set up under a decree the Senate approved in November 2023.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

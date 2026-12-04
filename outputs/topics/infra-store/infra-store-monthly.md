@@ -1,16 +1,18 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: infra.store
-places: DZA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; NGA; SEN; SYC; ZAF; TZA; TGO
-record: 4185b7367352
+places: DZA; BWA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; TZA; TGO
+record: 5ea4e6e7e043
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -29,6 +31,8 @@ record: 4185b7367352
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -82,6 +86,22 @@ DZ Watch reported on 19 November 2026 that a consortium led by China Railway Con
 **[Décrets présidentiels n° 26-359, 26-362 et 26-363 : autorité nationale de certification électronique, agence nationale de développement des centres de données, agence nationale de développement des systèmes d'information et des solutions numériques](https://www.joradp.dz/FTP/jo-francais/2026/F2026081.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 22 November 2026
 
 Algeria published three presidential decrees in Journal officiel no. 81. They create agencies for data centres and for information systems and digital solutions under the digitalisation commission, and reorganise the national electronic certification authority.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mascom Cloud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mascom opens Gaborone cloud hub](https://itweb.africa/article/mascom-opens-gaborone-cloud-hub/JBwEr7n3jQgM6Db2)** — ITWeb Africa, 3 December 2026
+
+Mascom Wireless, Botswana's largest mobile operator, launched Mascom Cloud at its Mascom Tech Connect event, reported on 3 December 2026. The platform is hosted at the company's Tier III-certified data centre in Phakalane, Gaborone. It is aimed at businesses, government and organisations. Mascom says it is moving from connectivity provider to technology company.
 
 </div>
 
@@ -313,6 +333,22 @@ Construction began on an AI computing campus at Nouaceur on 25 November 2026. Th
 
 </div>
 
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centres licensed under the 2025 regulations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: More than 40 institutions already using electronic signatures](https://clubofmozambique.com/news/mozambique-more-than-40-institutions-already-using-electronic-signatures/)** — Club of Mozambique, 2 December 2026
+
+Mozambique's Prime Minister, Maria Benvinda Levi, said on 2 December 2026 that more than 40 institutions use advanced electronic signatures. Over 5,000 documents have been signed in the pilot of the digital certification system. The root certification authority was set up in June 2025. She said the cybersecurity and cybercrime laws are in force and a draft data protection law is before parliament. The government has licensed 10 new data centres.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -472,6 +508,20 @@ Cassava's AI factory has been at full capacity since 1 November 2026. It is a 3-
 **[Google outlines support for South Africa’s AI ambitions following Ramaphosa’s Silicon Valley visit](https://techreviewafrica.com/news/8471/google-outlines-support-for-south-africas-ai-ambitions-following-ramap)** — Tech Review Africa, 24 November 2026
 
 Google set out its support for South Africa's AI plans after hosting President Ramaphosa's delegation in Mountain View during his November 2026 Silicon Valley visit. Its offer includes public-sector services from its SITA-accredited Johannesburg cloud region and partnerships with 10 universities. Students get 12 months' free Gemini access, and each start-up accelerator finalist R1 million in equity-free funding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Teraco and NAPAfrica ownership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Berkshire Partners Announces Sale of Remaining Stake in Teraco to Digital Realty](https://www.businesswire.com/news/home/20261203711462/en/Berkshire-Partners-Announces-Sale-of-Remaining-Stake-in-Teraco-to-Digital-Realty)** — Berkshire Partners (Business Wire), 3 December 2026
+
+Berkshire Partners announced on 3 December 2026 that it has completed the sale of its remaining stake in Teraco, Africa's largest data centre operator, to Digital Realty. Berkshire invested in Teraco in 2019 and sold a majority stake to Digital Realty in January 2022. The terms were not disclosed.
 
 </div>
 

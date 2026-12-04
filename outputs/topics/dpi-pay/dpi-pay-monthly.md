@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 14d542aff752
+record: 6d54155af609
 ---
 
 # News, Nov – Dec 2026
@@ -874,6 +874,22 @@ ITWeb Africa reported on 30 November 2026 that disruptions began on 27 November 
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Precautionary suspension of online banking after the November 2026 cyber attacks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks: 6 arrested; 8 banks yet to restore online services - Sam George tells Parliament](https://www.graphic.com.gh/news/general-news/cyberattacks-6-arrested-8-banks-yet-to-restore-online-services-sam-george-tells-parliament.html)** — Graphic Online, 3 December 2026
+
+Ghana's communications minister, Samuel Nartey George, told Parliament on 3 December 2026 that six persons of interest were arrested in the previous 48 hours over the late-November cyberattacks. He said the Bank of Ghana and the GhIPSS interbank payment system were not compromised. Eight banks had yet to restore online services. Payment service providers and e-money issuers will be designated critical information infrastructure.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1630,6 +1646,20 @@ The National Bank of Rwanda and the National Bank of Cambodia launched a proof-o
 **[Rwanda and Cambodia Launched eKash-Bakong Trial for Faster Money Transfers](https://radiotv10.rw/en/rwanda-and-cambodia-launched-ekash-bakong-trial-for-faster-money-transfers/)** — RadioTV10, 15 November 2026
 
 The National Bank of Rwanda and the National Bank of Cambodia launched a proof-of-concept link between Cambodia's Bakong and Rwanda's eKash in Phnom Penh on 15 November 2026. Cambodian institutions can send money to Rwandan bank accounts and wallets through ACLEDA Bank and I&M Bank Rwanda. Reverse transfers, fees, limits and a public-access date were not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank digital currency proof of concept</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BNR ‘cautious’ as it continues with digital currency trials](https://www.newtimes.co.rw/article/40929/news/technology/bnr-cautious-as-it-continues-with-digital-currency-trials)** — The New Times, 3 December 2026
+
+The National Bank of Rwanda has completed the proof of concept for a central bank digital currency, Governor Soraya Hakuziyaremye told a joint sitting of Parliament on 2 December 2026. A pilot with citizens and businesses will run from January to December 2027. The bank has not decided whether to introduce a digital currency.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; EGY; GHA; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: 41ff65b00916
+record: f0c6f954cfc3
 ---
 
 # News, Nov – Dec 2026

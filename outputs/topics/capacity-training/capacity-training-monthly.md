@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: 2f2cf155d2f4
+record: b631594b10c1
 ---
 
 # News, Nov – Dec 2026

@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: tech.innovate
-places: BEN; BDI; CIV; COD; EGY; SWZ; ETH; GMB; GHA; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
-record: f530eacd945e
+places: BEN; BDI; CIV; COD; EGY; SWZ; ETH; GMB; GHA; MWI; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
+record: 43fc3bbd56ca
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: f530eacd945e
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -154,6 +156,20 @@ Djassao, a web platform from the Ivorian company Cedihome, gathers public and pr
 **[Côte d’Ivoire : Ivana Valera numérise le scoring et l'octroi de crédits](https://www.wearetech.africa/fr/fils/tech-stars/cote-d-ivoire-ivana-valera-numerise-le-scoring-et-loctroi-de-credits)** — wearetech.africa, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 Ivana Valera founded Faba Finance in Abidjan in 2025. Its mobile application lets individuals and small businesses simulate a loan and send the application remotely to partner banks and financial institutions. It targets slow and document-heavy credit procedures in West Africa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Digital Centers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orange Côte d'Ivoire Opens Fourth Orange Digital Center in Yamoussoukro](https://techafricanews.com/2026/12/03/orange-cote-divoire-opens-fourth-orange-digital-center-yamoussoukro/)** — Tech Africa News, 3 December 2026
+
+Orange Côte d'Ivoire opened its fourth Orange Digital Center on 1 December 2026, at the Institut National Polytechnique Félix Houphouët-Boigny in Yamoussoukro. It offers a free Code School, a FabLab and Orange Fab start-up support. The centre belongs to the DigiGreen & Agri project, backed by the EU Delegation, Germany's development ministry (BMZ) and Orange Middle East and Africa.
 
 </div>
 
@@ -306,6 +322,22 @@ The Gambia's first National Research and Innovation Fund round gave GMD15 millio
 **[Ghana Awards $100,000 to Ten Agritech Startups to Expand Agricultural Businesses](https://www.businesstechafrica.co.za/article/ghana-awards-100-000-to-ten-agritech-startups-to-expand-agricultural-businesses)** — Business Tech Africa, 9 November 2026
 
 The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US$100,000 in seed funding to ten Ghanaian agribusinesses in the 2026 AgriTech Challenge Pro. The winners were chosen from 15 finalists at a pitching event on 29 October 2026. They now enter the centre's incubation programme.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mvera Smart City, Dowa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt probes billions spent on Mvera Smart City](https://malawi24.com/2026/12/02/govt-probes-billions-spent-on-mvera-smart-city/)** — Malawi24, 2 December 2026
+
+Malawi's government has commissioned a forensic audit of the Mvera Smart City project in Dowa, the ICT minister, Shadric Namalomba, said. He said no decision on its future will be taken until the audit is complete. The communications regulator, MACRA, puts preparatory spending at about K4.2 billion, and says 207.53 of a targeted 1,000 hectares have been acquired.
 
 </div>
 

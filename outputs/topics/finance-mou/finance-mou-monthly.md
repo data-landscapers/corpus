@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: finance.mou
 places: BEN; BWA; BDI; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN
-record: a0d3fb680183
+record: bcad3389bbda
 ---
 
 # News, Nov – Dec 2026
@@ -226,6 +226,28 @@ Kenya welcomed South Korea's decision to extend its USD 1 billion EDCF loan fram
 **[Circle brings its stablecoin infrastructure ambitions to three African markets](https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/)** — TechCabal, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Circle, which issues the USDC stablecoin, signed a memorandum of understanding with the crypto platform Luno on 1 December 2026. It covers South Africa, Nigeria and Kenya. No product launch and no commitment to USDC payments in those countries was announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nairobi Securities Exchange-Circle memorandum on USDC and Arc</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya](https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya)** — Circle Internet Group, 3 December 2026
+
+The Nairobi Securities Exchange and Circle Internet Group signed a memorandum of understanding, announced on 3 December 2026. They will explore using USDC and Circle's Arc blockchain in Kenya's capital markets. The aim is faster cross-border flows, from funding to settlement and dividends to foreign investors. The release says the work depends on regulatory approval.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stablecoin issuer Circle targets Kenya’s capital markets in deal with Nairobi bourse](https://techcabal.com/2026/12/03/circle-nse-stock-market/)** — TechCabal, 3 December 2026
+
+Circle and the Nairobi Securities Exchange signed a memorandum of understanding on 3 December 2026 to explore using USDC and Circle's Arc blockchain. The uses are foreign-investor funding, securities settlement and dividend payments. It follows the exchange's July 2026 memorandum with Tether. TechCabal reports no amount, timeline or Kenyan licence.
 
 </div>
 

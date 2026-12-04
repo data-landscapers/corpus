@@ -1,10 +1,10 @@
 ---
 title: China activities — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: geopol.china
-places: ETH; GAB; TGO; ZMB
-record: c83b6777849c
+places: ETH; GAB; RWA; TGO; ZMB
+record: b33f4255bb1a
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: c83b6777849c
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -62,6 +64,22 @@ Gabon's government and Huawei signed three memoranda of understanding and a dona
 **[Gabon : Huawei et l’État concluent trois accords pour accélérer la transformation numérique du pays](https://gaboninfos.com/gabon-huawei-etat-concluent-trois-accords-accelerer-transformation-numerique-pays/)** — Gabon Infos, 9 November 2026
 
 Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese state and Huawei, signed in Shanghai. They cover fibre, Wi-Fi 6 and 5G for public universities, and AI training centres. The security accord covers smart urban surveillance, border-zone systems and linked security infrastructure.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic World Trade Platform partnership with Alibaba</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda, Chinese tech giant explore deeper cooperation](https://www.newtimes.co.rw/article/40927/news/technology/rwanda-chinese-tech-giant-explore-deeper-cooperation)** — The New Times, 3 December 2026
+
+Rwanda's ICT minister, Paula Musoni, met senior Alibaba Group officials on 2 December 2026 to discuss cooperation in fintech, cloud computing and artificial intelligence. The ministry described the talks as exploring opportunities. No agreement was reported.
 
 </div>
 

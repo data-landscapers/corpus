@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: infra.cybersec
-places: DZA; BWA; BFA; CPV; COG; CIV; DJI; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
-record: 13f2511e80cc
+places: DZA; BWA; BFA; CPV; COG; CIV; DJI; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
+record: 146ba9e50135
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,8 @@ record: 13f2511e80cc
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -136,6 +138,34 @@ A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the com
 **[Burkina : 261 millions FCFA perdus dans la cybercriminalité en octobre](https://fr.apanews.net/security/burkina-261-millions-fcfa-perdus-dans-la-cybercriminalite-en-octobre/)** — APAnews, 23 November 2026
 
 Burkina Faso's Ministry of Security said cybercrime caused 956 victims and losses above FCFA 261 million in October 2026. It recorded 615 ICT-enabled frauds, with mobile-money scams the largest group at 263 victims and over FCFA 104 million. The ministry reported 21 arrests, of whom 15 have been referred to court.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money theft through malicious phone apps</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Arnaque via Mobile money : plus de 100 victimes et un préjudice financier estimé à plus de 44 millions F CFA](https://www.sidwaya.info/2026/12/03/arnaque-via-mobile-money-plus-de-100-victimes-et-un-prejudice-financier-estime-a-plus-de-44-millions-f-cfa/)** — Sidwaya, 3 December 2026
+
+Burkina Faso's central cybercrime brigade (BCLCC) reported on 3 December 2026 about 100 victims and losses above FCFA 44 million from malicious phone apps that drain mobile-money wallets. It has identified 13 suspect apps and examined five in depth. They spread through social engineering and can intercept SMS messages and one-time codes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Burkina Faso anti-fraud cell and reporting line</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina/Cyber sécurité : Orange Burkina alerte sur la multiplication des cas d'arnaques](https://lefaso.net/spip.php?article151241)** — leFaso.net, 3 December 2026
+
+Orange Burkina Faso told journalists on 1 December 2026 that fraud against its subscribers is rising. The fraud uses social engineering and malware. Orange set up a cell to handle attacks and a free reporting line on 128. It updated its Maxi 2.0 platform with a randomised PIN keypad. It said 121 is its only secure calling number.
 
 </div>
 
@@ -277,6 +307,20 @@ On 30 November 2026 President Mahama directed a multi-agency task force to inves
 **[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
 
 Parts of Ghana's digital payment system were still offline on 2 December 2026, nearly a week after cyberattacks began. The Bank of Ghana has cut daily transaction limits and set limits for mobile money agents for the first time. The Communications Minister told Parliament the government knew who was behind the attacks, and did not name anyone.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Ghana iEnabler portal cyber attack</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[University of Ghana reports cyberattack on MIS portal, warns students and staff against sharing PINs](https://www.myjoyonline.com/university-of-ghana-reports-cyberattack-on-mis-portal-warns-students-and-staff-against-sharing-pins/)** — MyJoyOnline, 3 December 2026
+
+The University of Ghana's IT Directorate reported an automated attack on its iEnabler self-service portal. The attack ran from 30 November to 2 December 2026. A small number of staff and student accounts were accessed. Some staff received unsolicited PIN emails. The directorate said it contained the attack on 2 December. It found no evidence that its servers were compromised.
 
 </div>
 
@@ -559,6 +603,22 @@ Speakers at the 2026 Nigeria Internet Governance Forum in Abuja called for inves
 **[LA DCSSI LANCE SON NOUVEAU PORTAIL NUMÉRIQUE](https://stcc-ssi.sn/la-dcssi-lance-son-nouveau-portail-numerique/)** — Direction générale du Chiffre et de la Sécurité des Systèmes d’Information (DCSSI), 2 November 2026
 
 Senegal's cybersecurity directorate, the DCSSI, put online a new institutional portal. It incorporates the national single window for reporting cybersecurity incidents. The portal is open to administrations, businesses, organisations and citizens at jokkocyber-dcssi.sn.
+
+</div>
+
+</div>
+
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Road safety authority vehicle licensing system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Four Remanded As Police Close Case in SLRSA Fraud Trial - A-Z Multimedia Corporation](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/)** — A-Z Multimedia Corporation, 19 November 2026
+
+Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Road Safety Authority. They are accused of printing vehicle registration documents and RFID stickers without authority on 22 September 2026. The prosecution closed its case at Pademba Road Court in Freetown. The magistrate refused bail and adjourned the case to 23 November.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-04
+period: 2026-11-01 to 2026-12-04
 subject: gov.legislate
 places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
-record: 84a925062d2a
+record: f48ed6658bbf
 ---
 
 # News, Nov – Dec 2026
@@ -144,6 +144,20 @@ Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An a
 **[Les fintechs devront communiquer chaque mois aux Douanes camerounaises les données financières liées au commerce extérieur](https://www.digitalbusiness.africa/les-fintechs-devront-communiquer-chaque-mois-aux-douanes-camerounaises-les-donnees-financieres-liees-au-commerce-exterieur/)** — Digital Business Africa, 30 November 2026
 
 Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would oblige fintechs to send customs data on foreign-trade payments. The data would be due by the 15th of each month. Fintechs would also have to demand customs documents for import and export settlements. The stated aims are to fight customs fraud, money laundering and terrorist financing. The bill has not been enacted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tourist-tax collection by online booking platforms (draft 2027 finance law, article 221 bis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appartements meublés : Les plateformes numériques bientôt collectrices de la taxe sur les nuitées réservées en ligne au Cameroun](https://leconomie.info/article/appartements-meubles-les-plateformes-numeriques-bientot-collectrices-de-la-taxe-sur-les-nuitees-reservees-en-ligne-au-cameroun)** — Le quotidien L'Economie, 3 December 2026
+
+L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It would make online booking platforms collect the tourist tax on nights booked with non-professional hosts. A new article 221 bis of the tax code sets FCFA 2,000 a night for furnished lets. Platforms would remit monthly. Those that do not register with the tax authority could be banned from the market.
 
 </div>
 
@@ -634,6 +648,20 @@ Madagascar's National Assembly put off the vote on access-to-public-information 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on electronic communications and digital infrastructure</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi sur le numérique : Enjeux majeurs pour la 4e révolution industrielle](https://midi-madagasikara.mg/loi-sur-le-numerique-enjeux-majeurs-pour-la-4e-revolution-industrielle/)** — Midi Madagasikara, 3 December 2026
+
+Madagascar's Council of Ministers approved a revised bill on electronic communication and digital infrastructure around 1 December 2026. The government had withdrawn the earlier text from the National Assembly after the sector minister resigned. The bill would replace the 2005 law, and Midi Madagasikara notes that Madagascar ranks 184th of 193 countries for digital infrastructure.
+
+</div>
+
+</div>
 
 
 <div class="monthly-story" markdown="1">
