@@ -3,9 +3,9 @@ title: Zimbabwe — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: ZWE
-ledger_rows: 33
+ledger_rows: 35
 not_held: 5
-record: 052d611d03d4
+record: a97f6d07c251
 ---
 
 # News, Nov – Dec 2026
@@ -38,6 +38,8 @@ record: 052d611d03d4
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -117,6 +119,22 @@ POTRAZ, Zimbabwe's telecoms regulator, won the PICCASO Africa 2026 award for mos
 **[POTRAZ Puts Zimbabwe On Africa’s Digital Map](https://postonsunday.co.zw/2026/11/12/potraz-puts-zimbabwe-on-africas-digital-map/)** — Post On Sunday, 12 November 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
 
 </div>
 
@@ -311,6 +329,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Zimbabwe turns to AI and blockchain to unlock mineral wealth and curb smuggling](https://www.heraldonline.co.zw/zimbabwe-turns-to-ai-and-blockchain-to-unlock-mineral-wealth-and-curb-smuggling/)** — The Herald, 2 December 2026
 
 Zimbabwe's mines minister, Polite Kambamura, said on 1 December 2026 that a digital mineral information system will link to the mining cadastre and fiscal systems. AI-assisted exploration and blockchain traceability are proposed beside it. The aim is closer monitoring of output and less smuggling.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bulawayo City Council data link to the revenue authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BCC moves to link up with ZIMRA system for data sharing](https://news-days.com/bcc-moves-to-link-up-with-zimra-system-for-data-sharing/)** — NewsDay, 3 December 2026
+
+Council finance director's proposal of 14 Nov 2026 to share data with revenue authority for tax compliance.
 
 </div>
 
