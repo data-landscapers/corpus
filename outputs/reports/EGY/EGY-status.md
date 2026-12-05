@@ -1,12 +1,12 @@
 ---
 title: Egypt: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: EGY
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 10
-sources_cited: 275
+sources_cited: 276
 sections_written: 39
 not_established: 0
 acquire_lines: 60
@@ -239,7 +239,7 @@ The health ministry [launched DHIS2 as part of its national health information s
 
 Egypt [ranked 22nd on the World Bank's 2025 GovTech Maturity Index, up from 69th in 2022](https://gate.ahram.org.eg/News/5356100.aspx). It placed [95th of 193 states on the UN's 2024 E-Government Development Index](https://masaar.net/en/a-critical-reading-of-egypts-e-government-experience/).
 
-The Digital Egypt platform was [launched in 2020](https://egyptianstreets.com/2025/11/13/egypt-to-shift-public-services-to-digital-egypt-platform/). It had [13.7 million active users and 261 services in 29 packages in November 2026](https://cairoict.com/news/prime-minister-opens-the-30th-cairo-ict-as-egypt-sets-out-its-ai-targets). [Presidential directives of October 2026 target raising the services to 500 before the end of 2026, with all public services digitised within three years](https://www.egypttoday.com/Article/1/150233/Egypt-Forum-2026-outlines-sweeping-development-agenda-to-raise-living). [The forum's executive plan targets 300 services by 30 June 2027, at about EGP 4.2bn](https://www.youm7.com/story/2026/11/20/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-2026-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7625919) (November 2026).
+The Digital Egypt platform was [launched in 2020](https://egyptianstreets.com/2025/11/13/egypt-to-shift-public-services-to-digital-egypt-platform/). It had [13.7 million active users and 261 services in 29 packages in November 2026](https://cairoict.com/news/prime-minister-opens-the-30th-cairo-ict-as-egypt-sets-out-its-ai-targets). [A National Center for Social and Criminological Research survey of 2,000 citizens, reported in December 2026, found 43.9% using digital government services](https://www.almasryalyoum.com/news/details/4428052). [Use was highest at ages 18 to 35, rose with education and did not differ between men and women](https://www.almasryalyoum.com/news/details/4428052). [Presidential directives of October 2026 target raising the services to 500 before the end of 2026, with all public services digitised within three years](https://www.egypttoday.com/Article/1/150233/Egypt-Forum-2026-outlines-sweeping-development-agenda-to-raise-living). [The forum's executive plan targets 300 services by 30 June 2027, at about EGP 4.2bn](https://www.youm7.com/story/2026/11/20/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-2026-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7625919) (November 2026).
 
 [Nine commercial-registry services became available exclusively through Digital Egypt from 1 January 2026](https://gate.ahram.org.eg/News/5452906.aspx). [Environmental impact assessment files have gone only through the IDEIA platform since 1 November 2026](https://sis.gov.eg/en/media-center/news/egypt-launches-digital-environmental-impact-assessment-system-ends-paper-based-applications/). [Limited liability companies have been incorporated only on GAFI's portal since 3 August 2025](https://gate.ahram.org.eg/News/5259847.aspx). [Twenty-two notarial and property-registry services are on Digital Egypt, and a remote power of attorney for litigation was added on 7 November 2026](https://www.vetogate.com/5767586).
 
