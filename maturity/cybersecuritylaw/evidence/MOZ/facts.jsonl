@@ -23,3 +23,4 @@
 {"n": 92, "slug": "2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy", "facts": [], "systems": [], "note": "Nothing on a cybercrime or cybersecurity law."}
 {"n": 94, "slug": "2026-12-02-moz-intic-interoperability-framework-regulation-approved", "facts": [], "systems": [], "note": "Nothing on cybersecurity law."}
 {"n": 95, "slug": "2026-12-02-moz-more-than-40-institutions-already-using-electronic-signatures", "facts": [{"sub_indicator": "law", "aspect": "standing", "value": "in-force", "fact": "Prime Minister Levi highlighted the entry into force of the Cybersecurity and Cybercrime laws.", "as_of": "2026-12-02", "date_precision": "day", "system": "Cybersecurity and Cybercrime laws", "class": "law"}], "systems": [], "note": ""}
+{"n": 96, "slug": "2026-12-04-moz-com-tax-authority-digital-withholding-rules", "facts": [], "systems": [], "note": "No cybercrime or cybersecurity law is mentioned."}
