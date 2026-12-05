@@ -3,9 +3,9 @@ title: Liberia — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: LBR
-ledger_rows: 24
+ledger_rows: 25
 not_held: 6
-record: 3a797808c6cb
+record: a9c8e0c6c591
 ---
 
 # News, Nov – Dec 2026
@@ -223,6 +223,28 @@ Liberia's House of Representatives voted unanimously to reject a US$52 million b
 **[Liberian Parliament rejects $52M national digital ID contract proposal](https://www.biometricupdate.com/202611/liberian-parliament-rejects-52m-national-digital-id-contract-proposal)** — Biometric Update, 18 November 2026
 
 Liberia's House sent a $52 million biometric ID concession with Austria's OeSD International back to the president for renegotiation. A joint committee listed more than 40 deficiencies, including a PPCC order for open international bidding that was ignored. Minutes of a June meeting record World Bank officials' view that the existing ID system was a cheaper route.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: OeSD Concession Faces Senate Scrutiny as Lawmakers Weigh House Rejection](https://frontpageafricaonline.com/liberia-oesd-concession-faces-senate-scrutiny-as-lawmakers-weigh-house-rejection/)** — FrontPage Africa, 4 December 2026
+
+Senate hearing after House rejection; single-sourcing, ~US$19m data-centre charge, unfunded enrolment questioned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric Alien Resident Permit system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[House Holds Contec Global in Contempt](https://www.liberianobserver.com/politics/house-holds-contec-global-in-contempt/article_d6aec0ec-e3f3-4a7d-a3ca-d11455aa805c.html)** — Liberian Observer, 4 December 2026
+
+Contec-LIS partnership since October 2021 on biometric Alien Resident Permits; LRA staff collect permit fees.
 
 </div>
 
