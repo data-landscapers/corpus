@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: MAR
-ledger_rows: 35
+ledger_rows: 36
 not_held: 13
-record: 111e0526fe44
+record: 456d3ed41698
 ---
 
 # News, Nov – Dec 2026
@@ -586,20 +586,6 @@ Morocco's National Financial Intelligence Authority (ANRF) launched a tender, re
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Artificial intelligence inside sectoral systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[\[Tribune\] IA en sante: le modele montpellierain, une lecon pour Rabat](https://telquel.ma/2026/11/19/tribune-ia-en-sante-le-modele-montpellierain-une-lecon-pour-rabat_2018902)** — Telquel.ma, 19 November 2026
-
-A November 2026 TelQuel op-ed argues Morocco's Jazari institute network lacks a health strand. It cites Montpellier's hospital-led Alliance Santé IA as a model for a joint health and AI programme. It also reports AI-assisted ultrasound extending to 50 rural centres in Béni Mellal-Khénifra.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Judicial council circular 26/49 on AI use in courts</p>
 
 <div class="bulletin-item" markdown="1">
@@ -607,6 +593,20 @@ A November 2026 TelQuel op-ed argues Morocco's Jazari institute network lacks a 
 **[Morocco’s Judicial Council issues guidelines on AI use in courts, warns against reliance on automated decisions](https://en.hespress.com/150253-moroccos-judicial-council-issues-guidelines-on-ai-use-in-courts-warns-against-reliance-on-automated-decisions.html)** — Hespress English, 30 November 2026
 
 Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of AI in courts on 30 November 2026. The circular says AI must remain an assistive tool and must not replace judges. It stresses verification of outputs and protection of personal data and the confidentiality of files. The council is working with the public prosecution and the justice ministry on an integrated information system with a national judicial database. The circular coincided with a study day held with UNESCO and CEPEJ.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Portable ultrasound and AI breast-cancer screening study</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الذكاء الاصطناعي يواكب كشف السرطان](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%88%d8%a7%d9%83%d8%a8-%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b3%d8%b1%d8%b7%d8%a7%d9%86-1850770.html)** — Hespress, 5 December 2026
+
+IARC and Lalla Salma Foundation plan portable ultrasound and AI study; screening referral at 2.6% vs 5–7% expected.
 
 </div>
 
@@ -645,6 +645,20 @@ On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget
 **[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lower-secondary teachers who have used AI in their work (TALIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دراسة ترصد فجوة بين أساتذة الجامعات والثانويات بشأن الذكاء الاصطناعي](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%81%d8%ac%d9%88%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%a7%d8%aa%d8%b0%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-%d9%88%d8%a7-1850789.html)** — Hespress, 5 December 2026
+
+588 teachers: university staff accept AI marking more than secondary; TALIS 2024 puts Moroccan AI use at 26%.
 
 </div>
 
