@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: ZWE
-ledger_rows: 29
+ledger_rows: 33
 not_held: 5
-record: 6a983c4ac825
+record: 324f7c8f8b13
 ---
 
 # News, Nov – Dec 2026
@@ -54,6 +54,14 @@ Zimbabwe's Cabinet approved the National AI Charter on 17 November 2026, accordi
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe moves to regulate AI as Cabinet approves National AI Charter](https://www.heraldonline.co.zw/zimbabwe-moves-to-regulate-ai-as-cabinet-approves-national-ai-charter/)** — The Herald (Zimbabwe), 3 December 2026
+
+Charter creates AI Ombudsman and implementation office; AI4I grants to US$80,000; 395 5G base stations.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -65,6 +73,20 @@ Zimbabwe's Cabinet approved the National AI Charter on 17 November 2026, accordi
 **[Govt develops roadmap to implement National AI Strategy](https://www.heraldonline.co.zw/govt-develops-roadmap-to-implement-national-ai-strategy/)** — The Herald, 18 November 2026
 
 Zimbabwe's Ministry of ICT, Postal and Courier Services and UNESCO held a masterclass in Mutare, reported on 18 November 2026, to draft a roadmap for the National AI Strategy 2026-2030. The roadmap is to set actions, institutional responsibilities and timelines. President Mnangagwa launched the strategy in March 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial-intelligence ombudsman</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zimbabwe moves to regulate AI as Cabinet approves National AI Charter](https://www.heraldonline.co.zw/zimbabwe-moves-to-regulate-ai-as-cabinet-approves-national-ai-charter/)** — The Herald (Zimbabwe), 3 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -163,6 +185,34 @@ Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to 
 **[ICT Ministry welcomes 2027 Budget measures to reduce mobile phone costs](https://www.heraldonline.co.zw/ict-ministry-welcomes-2027-budget-measures-to-reduce-mobile-phone-costs/)** — The Herald, 2 December 2026
 
 Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G base stations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zimbabwe moves to regulate AI as Cabinet approves National AI Charter](https://www.heraldonline.co.zw/zimbabwe-moves-to-regulate-ai-as-cabinet-approves-national-ai-charter/)** — The Herald (Zimbabwe), 3 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ZARNet academic and research network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minister Mavetera challenges ZARNet to lead Zimbabwe’s AI revolution](https://www.heraldonline.co.zw/minister-mavetera-challenges-zarnet-to-lead-zimbabwes-ai-revolution/)** — The Herald (Zimbabwe), 3 December 2026
+
+Minister proposes shared AI compute for universities and a national research-data repository at ZARNet.
 
 </div>
 
@@ -485,6 +535,20 @@ Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-
 **[DHL, Zimbabwe train digital youth](https://itweb.africa/article/dhl-zimbabwe-train-digital-youth/mYZRXM9gKGAvOgA8)** — ITWeb Africa, 13 November 2026
 
 Zimbabwe's ICT ministry and DHL's Ubuntu Academy launched a three-month Digital Logistics Youth Training Programme for young people. Training covers logistics, AI and robotics, and is delivered through Zimpost digital centres with laptops from the regulator POTRAZ.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial-intelligence grand challenge</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zimbabwe moves to regulate AI as Cabinet approves National AI Charter](https://www.heraldonline.co.zw/zimbabwe-moves-to-regulate-ai-as-cabinet-approves-national-ai-charter/)** — The Herald (Zimbabwe), 3 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
