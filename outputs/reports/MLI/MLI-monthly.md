@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: MLI
-ledger_rows: 23
+ledger_rows: 26
 not_held: 1
-record: 9150f10e2386
+record: 36f09266e25a
 ---
 
 # News, Nov – Dec 2026
@@ -410,6 +410,8 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -428,10 +430,42 @@ The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Youth participation in governance project (AGRA-funded)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amélioration de la Participation des Jeunes aux processus de Gouvernance et de prise de décision politique : La Ministre Oumou SALL SECK lance un projet dédié](https://gouvernement.ml/amelioration-de-la-participation-des-jeunes-aux-processus-de-gouvernance-et-de-prise-de-decision-politique-la-ministre-oumou-sall-seck-lance-un-projet-dedie/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
+
+AGRA-backed project, Apr 2026 to Apr 2029; two digital platforms and market information systems planned.
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Teacher tablets under the MIQRA education project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation du Système Éducatif au Mali : Les enseignants du fondamental dotés de 15 000 tablettes](https://gouvernement.ml/digitalisation-du-systeme-educatif-au-mali-les-enseignants-du-fondamental-dotes-de-15-000-tablettes/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
+
+15,000 teacher tablets worth FCFA 1.6435bn, World Bank-financed via MIQRA; handed over 3 Dec 2026.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -445,6 +479,22 @@ The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget 
 **[Mali releases 2023–24 agricultural data under the 50x2030 Initiative](https://www.fao.org/in-action/agrisurvey/news/news-detail/mali-releases-2023-24-agricultural-data-under-the-50x2030-initiative/en)** — FAO, 3 November 2026
 
 FAO reported on 3 November 2026 that Mali published results of its 2023–24 agricultural survey, the first under the 50x2030 Initiative. The survey puts cultivated area at about 7.45 million hectares and cereal output at 8.84 million tonnes. Interactive tables are on Mali's national open data portal.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mali-Meteo national vigilance bulletin</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bulletin de vigilance nationale](https://malimeteo.ml/nos-produits/bulletin-de-vigilance-nationale/)** — MALI-METEO, 2 December 2026
+
+MALI-METEO's daily colour-coded vigilance bulletin; 695 issues listed, latest 2 Dec 2026.
 
 </div>
 
