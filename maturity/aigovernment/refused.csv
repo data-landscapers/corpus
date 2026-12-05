@@ -1,2 +1,4 @@
 iso3,n,source_slug,sub_indicator,aspect,value,as_of,system,removed,rule,refused_on
 COD,135,2025-02-25-cod-drc-the-government-adopts-the-information-system-for-monitoring-govern,govai,use,underway,2025-02-21,SISAG,COD-001,source,2026-10-24
+MAR,426,2025-04-11-mar-le-maroc-mise-sur-l-ia-pour-ameliorer-ses-previsions-meteo,govai,use,inservice,2025-04-11,DGM AI forecasting applications,,"ruled: the meteorology directorate's AI forecasting is AI inside a sector's system (climate), which the study notes as other; it is aisectoral's evidence (4c 2026-12-05)",2026-12-05
+ZWE,374,2026-11-22-zwe-mp-begs-government-to-waive-traffic-fines-cites-ai-system-errors,govai,use,inservice,2026-06,Smart Traffic Management System (STMS),,"ruled: the Home Affairs traffic-camera system issuing violation notices is a sector's system (policing), held in aisectoral as ZWE-001 and ZWE-007 (4c 2026-12-05)",2026-12-05

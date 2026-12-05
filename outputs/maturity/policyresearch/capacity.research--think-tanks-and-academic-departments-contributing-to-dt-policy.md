@@ -22,8 +22,8 @@ STISA-2034 and Agenda 2063's second ten-year plan ask for research systems funde
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 5 |
-| 3 Established | 19 |
-| 2 Nascent | 10 |
+| 3 Established | 20 |
+| 2 Nascent | 9 |
 | 1 Absent | 0 |
 | Unplaced | 6 |
 | No evidence | 14 |
@@ -104,6 +104,13 @@ A local think tank published a study on data protection law in 2024; a part in a
 - Think Tank Law and Technologies, a Kinshasa study bureau, published its first study on the legal framework for personal data protection in the DRC on 6 August 2024 ([source, 2024-08-06](https://www.africanewsrdc.net/actu/law-and-technologies-fait-des-recommandations-au-gouvernement-et-au-secteur-prive/)).
 - The ACP reports that the CES-UDPS (the UDPS scientific elite corps) held a scientific morning in Kinshasa on valuing Congolese data for locally adapted AI solutions, with Prof. Elysee Ilunga of ISTA speaking ([source, 2025-09-11](https://acp.cd/science-sante-environnement/kinshasa-sengager-dans-la-numerisation-des-services-publics-une-recommandation-dune-matinee-scientifique/)).
 - The Centre de recherche en sciences humaines (CRESH) in Kinshasa held a conference on digital technology and development in the Congolese context, including digital sovereignty, on 26 July 2024 ([source, 2024-07-26](https://www.reporter.cd/le-numerique-et-le-developpement-de-la-rdc-au-coeur-dun-debat-scientifique-au-centre-de-recherche-en-sciences-humaines-cresh/)).
+
+### Egypt: 3 Established
+
+A national research centre published a survey report on digital government services in 2026; no local research is known to have fed policy.
+
+- The National Center for Social and Criminological Research published the Egyptian Social Report, phase 2 volume 2, on digital transformation in Egyptians' lives, based on a field survey of 2,000 citizens ([source, 2026-12-03](https://www.almasryalyoum.com/news/details/4428052)).
+- A2K4D at the American University in Cairo, through its MENA Observatory on Responsible AI, held a multistakeholder roundtable on responsible AI in Egypt on 4 May 2025 ([source, 2025-05-04](https://menaobservatory.ai/en/blogs/84)).
 
 ### Ghana: 3 Established
 
@@ -201,13 +208,6 @@ A local researcher critiqued the digital code for parliament in 2024; published 
 Research on digital policy had begun in 2025; published research by a local institution is not on record.
 
 - Reporting says CITADEL, the AI-for-development centre of excellence at the Université Virtuelle du Burkina Faso, received about CAD 1 million from IDRC for a second, research/action-oriented phase (CITADEL 2.0) starting April 2025 ([source, 2025-04](https://lefaso.net/spip.php?article137461)).
-
-### Egypt: 2 Nascent
-
-A university centre held a roundtable on responsible AI in 2025; published research by a local institution has not been found.
-
-- A2K4D at the American University in Cairo, through its MENA Observatory on Responsible AI, held a multistakeholder roundtable on responsible AI in Egypt on 4 May 2025 ([source, 2025-05-04](https://menaobservatory.ai/en/blogs/84)).
-- Prime Minister Moustafa Madbouly appointed a new board for the Information and Decision Support Centre (IDSC), described as a think tank affiliated with the Cabinet, to guide its research agenda with an emphasis on digital transformation and AI-driven policy analysis ([source, 2025-03-13](https://en.amwalalghad.com/egypts-pm-overhauls-decision-making-centre-with-high-profile-expert-board/)).
 
 ### Eswatini: 2 Nascent
 

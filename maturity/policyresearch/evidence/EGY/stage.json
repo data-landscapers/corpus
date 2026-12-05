@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "research",
-      "stage": "2",
-      "research": "begun",
+      "stage": "3",
+      "research": "publishing",
       "policy": "",
       "standing": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-004;EGY-003",
-      "gaps": "No source found since November 2023 says a local institution has published research on digital policy.",
-      "note": "Reassessed 2026-11-12, no evidence to 2: A2K4D at the American University in Cairo held a roundtable on responsible AI in Egypt on 4 May 2025 through its MENA Observatory (EGY-004), so question 1 is met. No research on digital policy published by a local institution since November 2023 is held, so not 3.",
-      "as_at": "2026-11-12"
+      "stage_sources": "EGY-006;EGY-004",
+      "gaps": "No source found since November 2023 says local research fed a digital policy, law or strategy, or that a local research institution holds a standing advisory role in it.",
+      "note": "Reassessed 2026-12-05, 2 to 3: the National Center for Social and Criminological Research published the Egyptian Social Report on digital transformation in Egyptians' lives, from a field survey of 2,000 citizens, reported on 3 December 2026 (EGY-006). No local research is held feeding a digital policy, law or strategy, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

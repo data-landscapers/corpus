@@ -239,6 +239,7 @@ MUS,MyTGPT,Mauritius,localai,AI model service,Mauritius Telecom,,2026-07-16-maur
 MUS,Mauritius AI Registry,Mauritius,other,airegistry.mu,Mauritius Telecom,,2026-07-16-mauritius-telecom-allmyt-keynote-sovereign-ai-platformafrica
 MUS,AIRegistry.mu,Mauritius,other,web directory,Mauritius Telecom,,2026-07-12-mauritius-telecom-airegistry-mu-launch-journaldudimanche
 MUS,myt AI Cloud,Mauritius,localai,multi-model AI API with OpenAI-compatible endpoint,Mauritius Telecom,,2026-08-01-mus-myt-ai-cloud-and-the-shape-of-a-sovereign-platform
+MUS,Rose-Belle data centre GPUs,Mauritius,localai,NVIDIA H200 and B300 GPUs,Mauritius Telecom,Tier IV,2026-12-04-mus-lexpress-mauritius-telecom-ceo-bridging-africa-asia-rs20bn
 MWI,UNDP country-hosted AI compute,Malawi,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 MWI,MlimiVoice Malawi,Malawi,localai,,AGRA,,2026-08-14-gates-foundation-xaf-2026-lingua-africa
 MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,localai,forecast-in-a-box at DCCMS,"MET Norway with DCCMS, implemented via WMO",,2025-07-01-mwi-crews-ai-ew4all-pilot-note
@@ -361,6 +362,7 @@ TZA,HostAfrica Blackwell GPUs,HostAfrica Nvidia Blackwell GPUs,localai,Nvidia Bl
 TZA,CAIRI GPU workstation,Tanzania,localai,GPU workstation,Mzumbe University,,2026-04-01-tza-workshop-on-local-generative-ai-for-education-in-tanzania
 TZA,Airtel AI-powered spam alert service,Tanzania,other,,Airtel Africa,,2026-11-19-xaf-ecofin-ai-fraud-checks-block-real-customers
 TZA,Swahili Large Language Model,Tanzania,localai,,ICT Commission (ICTC),,2026-05-03-tza-government-develops-kiswahili-ai-model
+TZA,Kiswahili large language model,Tanzania,localai,,,,2026-12-03-tza-guardian-regional-ai-strategy-digital-roadmap-launch-dar
 UGA,openScopes AIDDiA,Uganda,localai,,Mbarara University of Science and Technology,,2026-09-23-zaf-uct-r101m-ai-microscopy-africa
 UGA,Sunflower,Uganda,localai,Alibaba Qwen 3,Ernest Mwebaze,,2026-08-07-asiae-chinese-open-source-ai-africa-developers
 UGA,Makerere AI Health Lab,Uganda,localai,,Makerere University,,2026-09-15-cipit-ai-east-africa-public-sector-regulatory-preparedness
