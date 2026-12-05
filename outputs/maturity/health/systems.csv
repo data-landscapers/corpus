@@ -308,6 +308,7 @@ CMR,Public health events notification system,,single-function,,Ministry of Publi
 CMR,Telemedicine platform,,enabling,,Ministry of Public Health,planned,2020-01-01-cmr-the-2020-2024-national-digital-health-strategic-plan
 CMR,SCANFORM,Cameroon,tracker,secured smartphones,Ministry of Public Health with ICAP,T3;T4,2026-08-07-cameroon-scanform-smartphones-health-data
 CMR,national DHIS2 instance,Cameroon,hmis,DHIS2,Ministry of Public Health,,2026-01-01-cmr-restructuring-national-health-information-system-software-to-improve-m
+CMR,DHIS2,système national d'information sanitaire (DHIS2),hmis,DHIS2,,,2025-11-03-cmr-vih-le-cameroun-muscle-sa-riposte-avec-le-nouvel-algorithme-de-depista
 COD,DHIS2,DHIS2,single-function,DHIS2,DRC government with Africa CDC,Ebola-affected health zones,2026-10-02-regional-sciencenigeria-africa-cdc-digital-tools-ebola-drc
 COD,Internet devices including Starlink systems,,enabling,Starlink,Africa CDC,Ebola-affected health zones,2026-10-02-regional-sciencenigeria-africa-cdc-digital-tools-ebola-drc
 COD,Visa Medical,Visa Medical,emr,Visa Medical (Kouma Academy),"Kouma Academy, with Sanofi",not stated for DR Congo; hospitals elsewhere,2026-08-13-guinea-kouma-academy-hospital-digitisation-financing
@@ -1038,6 +1039,7 @@ MAR,DEDALUS,one of four hospital information system (SIH intégré) solutions de
 MAR,NADIS,"NADIS, computerised patient record for HIV patients in the infectious diseases service",tracker,Nadis,,infectious diseases service of the CHU Mohammed VI,2024-05-29-mar-informatisation-du-dossier-medical-au-chu-mohammed-vi-avis-des-utilisa
 MAR,medical record application in maxillofacial surgery,computerised medical record database of the maxillofacial and aesthetic surgery service,emr,,,one service of the CHU Mohammed VI,2024-05-29-mar-informatisation-du-dossier-medical-au-chu-mohammed-vi-avis-des-utilisa
 MAR,HOSIX,"Système d'Information (HOSIX), holding the patient files of primary care users",emr,HOSIX,"Ministry of Health and Social Protection, Taounate provincial delegation","primary health care establishments, local emergency units, the reproductive health reference centre and birthing houses of Taounate province",2024-04-23-mar-details-de-l-avis-d-achat-prestation-d-assistance-technique-liee-au-sy
+MAR,échographie prénatale assistée par intelligence artificielle,MAR,tracker,,Ministère de la Santé et de la Protection Sociale,,2026-10-09-mar-echographie-prenatale-assistee-par-ia-le-maroc-etend-son-programme-pil
 MDG,DHIS2 Tracker,"DHIS2 Tracker (suivi individuel de la vaccination, PEV)",tracker,DHIS2 Tracker,"Ministère de la Santé Publique, with WHO support",pilot launched 9-10 June 2026 in the 20 Centres de Santé de Base and 54 private vaccination sites of Antananarivo-Renivohitra district; national extension planned,2026-08-01-who-dhis2-tracker-pilot-vaccination
 MDG,DHIS2 (surveillance de la résistance aux antimicrobiens),"plateforme DHIS2, indicateurs de surveillance de la RAM",single-function,DHIS2,"Ministère de la Santé Publique, under the World Bank-financed PPSB project with WHO technical support","not stated; indicators configured 29 March-3 April 2026, about 60 multisector users trained 20-24 April 2026",2026-08-01-who-dhis2-tracker-pilot-vaccination
 MDG,Vigimobile,Vigimobile (notification électronique des EMI et MAPI),single-function,Vigimobile,national pharmacovigilance system; training financed by WHO,central and regional trainers and pharmacovigilance focal points of all DRSP trained 22-24 April 2026,2026-08-01-who-dhis2-tracker-pilot-vaccination
@@ -1497,6 +1499,7 @@ SDN,eVIN,mobile application for health facilities to capture LMIS data,single-fu
 SDN,DHIS2,Sudan,hmis,DHIS2,Federal Ministry of Health,,2026-02-16-sdn-sudan-has-launched-a-five-year-digital-health-transformation-strategy
 SDN,Hospital Management System (HMS),Sudan HMS,emr,,Ministry of Health; Ministry of Digital Transformation and Communications,,2026-05-11-sdn-ministries-of-health-and-digital-transformation-launch-the-first-phase
 SDN,Facility Information System,Sudan,emr,,Ministry of Health with Ministry of Communications and Digital Transformation,,2026-07-29-sdn-almajd-230-e-health-services-digital-health-strategy
+SDN,DHIS2,SDN,hmis,DHIS2,Ministry of Health,,2026-12-04-sdn-health-ministry-dhis2-electronic-reporting-north-darfur
 SEN,dossier patient informatisé,dossier patient informatisé,emr,,,,2026-09-08-sen-leral-abdoulaye-ba-ia-outil-concret-dpg
 SEN,ANACoD3,outil d'analyse de la mortalité et des causes de décès (ANACoD3),single-function,ANACoD3 (WHO),"Ministère de la Santé et de l'Hygiène publique, Direction de la planification, de la recherche et des statistiques (DPRS)",,2026-07-24-lesoleil-anacod3-donnees-mortalite
 SEN,EHR (as named in the Stratégie Nationale de Santé Numérique),,emr,,CSSDOS named as lead unit for the strategy,,2026-07-23-ictworks-african-national-digital-health-strategies-2026
@@ -2129,6 +2132,9 @@ ZAF,District Health Information System (DHIS2/WebDHIS),"District Health Informat
 ZAF,National Department of Health Data Dictionary,National Department of Health Data Dictionary,exchange,,National Department of Health,,2024-11-29-zaf-quality-of-routine-health-data-in-dhis2-in-south-africa-eastern-cape-p
 ZAF,National Electronic Medical Record (EMR) system for PHC,National EMR for PHC,emr,,National Department of Health,,2026-06-29-zaf-pmg-nw2881-digital-health-hie-emr
 ZAF,Electronic medical record (EMR) system for Primary Health Care,South Africa,emr,,National Department of Health,T3;T4,2025-08-01-zaf-pmg-nw4628-hprs-biometric
+ZAF,Electronic Medical Record (EMR) system,Electronic Medical Record (EMR) system,emr,,Department of Health,Primary Health Care facilities,2026-05-01-zaf-question-no-3043-to-the-minister-of-health-nw3162e
+ZAF,e-Impilo,e-Impilo,emr,,National Department of Health,T3;T4,2025-11-01-zaf-south-africa-digital-health-case-study
+ZAF,District Health Information System,District Health Information System,hmis,,,,2025-11-01-zaf-south-africa-digital-health-case-study
 ZMB,SmartCare Pro,SmartCare Pro,emr,,Ministry of Health with Smart Zambia Institute,"more than 2,000 facilities (design scope as stated)",2026-07-16-zambia-govlink-private-4g-itweb
 ZMB,SmartCare 2.0,SmartCare 2.0,emr,,Ministry of Health with Smart Zambia Institute,hospital-focused version,2026-07-16-zambia-govlink-private-4g-itweb
 ZMB,GovLink Private 4G,GovLink,enabling,private 4G network,"Smart Zambia Institute, with IHM Southern Africa and the Ministry of Health","first connected: Ndola Teaching Hospital, Kitwe Teaching Hospital, Arthur Davison Children's Hospital",2026-07-16-zambia-govlink-private-4g-itweb
@@ -2233,3 +2239,4 @@ ZWE,Impilo,Zimbabwe,emr,Impilo,Ministry of Health and Child Care,T3;T4,2025-08-1
 ZWE,Impilo EHR,Zimbabwe,emr,,Ministry of Health and Child Care,T1;T3,2025-08-30-zwe-impilo-deployed-to-1-200-public-health-centres
 ZWE,Impilo,Zimbabwe,emr,Impilo,Ministry of Health and Child Care,,2025-02-05-zwe-zimbabwe-to-expand-electronic-health-records-to-500-more-facilities-in
 ZWE,Impilo,Zimbabwe,emr,,Ministry of Health and Child Care,,2026-12-01-zwe-ictworks-zwe-health-records
+ZWE,District Health Information System (DHIS) 1.4,ZWE,hmis,DHIS,Ministry of Health and Child Care,,2026-12-03-zwe-digitises-health-data

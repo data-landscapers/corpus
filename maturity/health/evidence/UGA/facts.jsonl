@@ -78,3 +78,4 @@
 {"n": 127, "slug": "2026-10-30-uga-uganda-looks-to-egypt-for-help-shaping-its-national-ai-strategy", "facts": [], "systems": [], "note": "Nothing stated on health data systems."}
 {"n": 130, "slug": "2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa", "facts": [], "systems": [], "note": "Document is about South Africa."}
 {"n": 131, "slug": "2025-12-12-uga-uict-graduates-600-as-leaders-push-for-a-digitally-skilled-uganda", "facts": [], "systems": [{"system": "iHMIS (Integrated Health Management Information System)", "country_label": "Uganda", "class": "hmis", "platform": "", "owner": "", "tiers": ""}], "note": "iHMIS is named, but no tiers, digitisation point, governance or clinic share is stated."}
+{"n": 134, "slug": "2026-08-26-uga-uganda-tests-ai-powered-tool-to-strengthen-community-level-disease-sur", "facts": [], "systems": [], "note": "eCHIS is a community health worker system; nothing stated on HMIS or EMR."}
