@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: MWI
-ledger_rows: 36
+ledger_rows: 37
 not_held: 28
-record: cc435be38522
+record: 1a00858ca77e
 ---
 
 # News, Nov – Dec 2026
@@ -389,6 +389,20 @@ An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi
 **[Businesses face December 31 deadline - Malawi24](https://malawi24.com/2026/11/16/businesses-face-december-31-deadline/)** — Malawi24, 16 November 2026
 
 Malawi's business registry CRIPC set a deadline of 31 December 2026 for every company, business name and incorporated trustee registered before its online portal to re-register on it. Older certificates without a QR code will stop being recognised by banks and regulators. Businesses that do not re-register face removal from the register.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land Information Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Land records go digital as ministry hands out plots and houses](https://www.nyasatimes.com/land-records-go-digital-as-ministry-hands-out-plots-and-houses/)** — Nyasa Times, 2 December 2026
+
+1.7 million manual land records digitised; 15 urban structure plans prepared, briefing on Oct–Nov 2026 work.
 
 </div>
 
