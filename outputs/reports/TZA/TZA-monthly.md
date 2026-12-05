@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: TZA
-ledger_rows: 44
+ledger_rows: 48
 not_held: 4
-record: 3bdfbaf1c4bd
+record: 12130acc8333
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: 3bdfbaf1c4bd
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -43,6 +45,22 @@ record: 3bdfbaf1c4bd
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Posts Corporation strategic plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania Post targets AI, drone deliveries in five-year strategy](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-post-targets-ai-drone-deliveries-in-five-year-strategy-11239286)** — The Citizen, 4 December 2026
+
+Ninth strategic plan 2026-2030: AI in systems, drone parcel delivery, ward and village services, staff digital academy.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -530,6 +548,20 @@ Airtel Money moved its Malawi and Tanzania mobile-money platforms onto Comviva's
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Clearing agents' compulsory digital payment system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eight clearing agents sue over proposed digital payment system](https://www.thecitizen.co.tz/tanzania/news/national/eight-clearing-agents-sue-over-proposed-digital-payment-system-11240376)** — The Citizen, 5 December 2026
+
+Eight firms contest 30% transaction charge, 25% to Capital Pay; Sh450m special damages sought; High Court, Dar es Salaam.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -649,6 +681,34 @@ Tanzania's Universal Communications Service Access Fund has committed TSh 4.3bn 
 **[MKAMA: TEHAMA NI CHACHU YA KUBORESHA HUDUMA ZA POSTA NCHINI](https://www.mawasiliano.go.tz/news/mkama-tehama-ni-chachu-ya-kuboresha-huduma-za-posta-nchini)** — Ministry of Communication and Information Technology (Tanzania), 28 November 2026
 
 Tanzania's Deputy Minister of Communication and Information Technology spoke on 26 November 2026 at the handover of ICT equipment from the Universal Communications Service Access Fund to the Tanzania Posts Corporation. He said postal operators worldwide are becoming hubs for digital services, e-commerce, financial services and e-government. He asked the corporation to use the equipment well.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Customs Agents Management System (TCAMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TAFFA yatangaza kuanza mfumo mpya wa TCAMS](https://www.mwananchi.co.tz/mw/uchaguzi/taffa-yatangaza-kuanza-mfumo-mpya-wa-tcams-11237030)** — Mwananchi, 3 December 2026
+
+Customs agents' management system goes live; 50 firms in first pilot after 28 Oct 2026 extraordinary meeting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar online work and residence permit applications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vibali vya kazi, ukaazi kutolewa mtandaoni kuanzia Juni 2027](https://www.mwananchi.co.tz/mw/zanzibar/habari/vibali-vya-kazi-ukaazi-kutolewa-mtandaoni-kuanzia-juni-2027-11240788)** — Mwananchi, 5 December 2026
+
+Zanzibar investment authority: all work and residence permit applications online by June 2027; appointment system first.
 
 </div>
 
