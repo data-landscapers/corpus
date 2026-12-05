@@ -3,9 +3,9 @@ title: Congo — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: COG
-ledger_rows: 19
+ledger_rows: 20
 not_held: 6
-record: c3cb61e3c47f
+record: 05f20e93b2f2
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: c3cb61e3c47f
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 </nav>
 
 ### Legislation and regulation
@@ -47,6 +49,30 @@ record: c3cb61e3c47f
 **[CONGO/DROIT À L’INFORMATION: LE FOSSÉ QUI MAINTIENT LA LUTTE CONTRE LA CORRUPTION À QUAI EN AFRIQUE CENTRALE](https://www.groupecongomedias.com/congo-droit-a-linformation-le-fosse-qui-maintient-la-lutte-contre-la-corruption-a-quai-en-afrique-centrale/)** — Groupe Congo Médias, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The Congolese group RPDH presented a report with Transparency International in Brazzaville on 20 November 2026 on access to information and anti-corruption in Central Africa. It calls on states in the region to enshrine access to information in general laws and enforce them. According to the catalogue entry, Angola alone in the region has such a law.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Brazzaville Declaration on AI in higher education</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle et enseignement supérieur : les pays d’Afrique centrale signent la Déclaration de Brazzaville](https://mesrsfp.gouv.td/2026/12/04/intelligence-artificielle-et-enseignement-superieur-les-pays-dafrique-centrale-signent-la-declaration-de-brazzaville/)** — Ministère de l’Enseignement supérieur du Tchad, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Six signatories incl. Congo, Chad, CAR; roadmap and IA-Sup Afrique centrale network to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les enjeux de l’IA dans l’enseignement supérieur : les États d’Afrique centrale adoptent un cadre commun pour une intégration responsable](http://www.adiac-congo.com/node/172672)** — Les Depeches de Brazzaville, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Brazzaville Declaration signed by six states; roadmap to 2029, BIA-SU network, academic data hosted in Africa.
 
 </div>
 
