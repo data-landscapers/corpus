@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: EGY
-ledger_rows: 63
+ledger_rows: 65
 not_held: 33
-record: 1bb2c0104c4d
+record: 46b99f95ce2b
 ---
 
 # News, Nov – Dec 2026
@@ -566,6 +566,20 @@ Fintechgate reported on 7 November 2026 that the head of Egypt's Financial Regul
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ePassport chip-read eKYC trial in the financial regulator's sandbox (Lumin Soft and Azimut Egypt)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt's FRA Grants 3-Month Extension for Lumin Soft and Azimut's ePassport Verification Trial](https://www.businesstec.news/25588)** — Business Tech News, 4 December 2026
+
+NFC chip-read eKYC trial extended after 33% of test sample; sandbox exit targeted 28 Feb 2027.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -829,6 +843,20 @@ An ITWeb Africa report of 30 November 2026 describes Cairo International Airport
 **[Egypt Sets Airport Rollout Dates for New Digital Visa System](https://techafricanews.com/2026/11/30/egypt-digital-visa-system-airport-rollout-dates/)** — Tech Africa News, 30 November 2026
 
 A Tourism Ministry circular reported on 30 November 2026 sets dates for extending Egypt's digital visa on arrival beyond Cairo, where it launched on 1 August 2026. Cairo Sphinx and Alexandria airports follow from 1 March 2027, and Luxor and Aswan from 1 October 2027. A QR code valid for seven days replaces the paper visa sticker.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citizen use of digital government services (social research centre survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«القومي للبحوث الجنائية»: 56.1% من المصريين لا يستخدمون الخدمات الحكومية الرقمية (تفاصيل)](https://www.almasryalyoum.com/news/details/4428052)** — Al-Masry Al-Youm, 3 December 2026
+
+Survey of 2,000: 43.9% use digital government services; health 71.4%, education 60.5% lead use.
 
 </div>
 
