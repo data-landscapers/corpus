@@ -3,9 +3,9 @@ title: Rwanda — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: RWA
-ledger_rows: 21
+ledger_rows: 23
 not_held: 7
-record: 1409be149e5f
+record: b950e05bd79e
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: 1409be149e5f
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Regional collaboration
@@ -96,6 +98,30 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 </div>
 
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media sector action plan for the UPR recommendations, 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media freedom: How Rwanda plans to implement UPR recommendations](https://www.newtimes.co.rw/article/40928/news/rwanda/media-freedom-how-rwanda-plans-to-implement-upr-recommendations)** — The New Times, 3 December 2026
+
+Draft plan: annual access-to-information scorecard; 26 of 28 recommendations supported; ATI enforcement gap.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annual scorecard proposed to track access to information compliance](https://www.newtimes.co.rw/article/40981/news/rwanda/annual-scorecard-proposed-to-track-access-to-information-compliance)** — The New Times, 5 December 2026
+
+Journalists on months-long waits; 2027-2031 media plan; RMC: no body now enforces the Access to Information Law.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -113,6 +139,30 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Communiqué of the Cabinet Meeting of 26 November 2026](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf)** — Office of the Prime Minister (Rwanda), 26 November 2026
 
 Rwanda's Cabinet was briefed on 26 November 2026 on mobile number portability, which includes mobile money wallets. It approved draft laws ratifying African Development Fund and AfDB loans for the Centre of Excellence for Biomedical Engineering and E-Health.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Bank — Rwanda, Centre of Excellence in Biomedical Engineering and E-Health phase 2, 2026](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — African Development Bank, 3 December 2026
+
+Commercial loan to the Government of Rwanda, 12 years incl. 7 grace at 3.94%; approved by MPs 3 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Fund — Rwanda, Centre of Excellence in Biomedical Engineering and E-Health phase 2, 2026](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — African Development Fund, 3 December 2026
+
+Concessional loan to the Government of Rwanda, 50 years incl. 10 grace at 1%; approved by MPs 3 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What to know as MPs approve Rwf103bn for volcano communities, Rwf43.6bn for health project](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — The New Times, 3 December 2026
+
+AfDB USD 5.21m and ADF UA 18m loans for e-health centre phase 2; EIB EUR 65m flood loan; 3 Dec 2026.
 
 </div>
 
@@ -317,6 +367,20 @@ RES Synesis, part of Gruppo RES, signed a memorandum with Rwanda's ICT ministry.
 **[Rwanda reviews progress of economy digitalisation programme](https://techreviewafrica.com/news/8577/rwanda-reviews-progress-of-economy-digitalisation-programme)** — Tech Review Africa, 30 November 2026
 
 Rwanda's ICT ministry and the Mastercard Foundation reviewed the second phase of the Rwanda Economy Digitalisation Programme on 24 November 2026. Cenfri presented results on data use in policy. Its examples were agriculture, food security, social protection and industry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Engineer certification codes on the Kubaka permit platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Engineering body plans digital tracking of construction projects, standardised fees](https://www.newtimes.co.rw/article/40963/news/featured/engineering-body-plans-digital-tracking-of-construction-projects-standardised-fees)** — The New Times, 4 December 2026
+
+KUBAKA permit link via engineer certification codes; post-occupancy checks; fee scale; 5,272 members.
 
 </div>
 
