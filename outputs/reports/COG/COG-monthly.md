@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: COG
-ledger_rows: 16
+ledger_rows: 19
 not_held: 6
-record: 9a0804812ad3
+record: 1ff1d5abc071
 ---
 
 # News, Nov – Dec 2026
@@ -79,6 +79,8 @@ The steering committee of Congo's digital acceleration project (PATN) approved a
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -134,6 +136,36 @@ Summarised under [New investments](#new-investments).
 
 </div>
 
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electricity Code (Loi 14-2003) review</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo : E2C décroche un prêt de 60 milliards FCFA auprès de cinq banques pour moderniser ses infrastructures](https://ecomatin.net/congo-e2c-decroche-un-pret-de-60-milliards-fcfa-aupres-de-cinq-banques-pour-moderniser-ses-infrastructures)** — EcoMatin, 4 December 2026
+
+XAF 60bn at 7% over ten years from five local banks led by BSCA; PAREL grid works in Brazzaville and Pointe-Noire.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electricity network improvement project (PAREL)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Congo : E2C décroche un prêt de 60 milliards FCFA auprès de cinq banques pour moderniser ses infrastructures](https://ecomatin.net/congo-e2c-decroche-un-pret-de-60-milliards-fcfa-aupres-de-cinq-banques-pour-moderniser-ses-infrastructures)** — EcoMatin, 4 December 2026
+
+Summarised under [Energy](#energy).
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -145,6 +177,20 @@ Summarised under [New investments](#new-investments).
 **[Congo (Rep. of the) - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/congo-rep-of-the/)** — International Telecommunication Union, 14 November 2026
 
 The minister told the ITU conference in Doha that the first seven digital public services open on 5 December 2026. Some fifty more follow in 2027. The national data centre is delivered at the end of November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
 
 </div>
 
