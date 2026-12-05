@@ -27,7 +27,9 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 one is a reason the next cycle may not run or the site may be stale: a close owed and not yet
 claimed, a cycle the trigger cannot judge, `logs/.hold-cycle` up, a build sentinel left
 behind, the newest BUILD or RENDER line `errored`, a deploy stuck, the OSINT mirror stale, the
-Corpus backup stale. **No gate open is the normal reading.**
+Corpus backup stale, the laptop up more than 36 hours *(Bill reboots daily, 2026-12-05: the
+kernel pools grow until the low-memory reaper kills the render; housekeeping 240)*. **No gate
+open is the normal reading.**
 
 It prints the reading and writes no file: `logs/status.md` went on 2026-12-04 (Bill).
 
@@ -121,8 +123,26 @@ def newest(job: str) -> str:
     return ""
 
 
+def uptime_hours() -> float | None:
+    """Hours since Windows booted, from GetTickCount64; None where that is not to hand."""
+    try:
+        import ctypes
+        k = ctypes.windll.kernel32
+        k.GetTickCount64.restype = ctypes.c_ulonglong
+        return k.GetTickCount64() / 3_600_000
+    except (AttributeError, OSError):
+        return None
+
+
+REBOOT_HOURS = 36
+
+
 def gates() -> list[str]:
     out = []
+    up = uptime_hours()
+    if up is not None and up > REBOOT_HOURS:
+        booted = dt.datetime.now() - dt.timedelta(hours=up)
+        out.append(f"no reboot in {up:.0f} hours (booted {booted:%d %b %H:%M}) — reboot the laptop")
     code, line = py("osint-cycle-ready.py")
     line = line.splitlines()[-1] if line else ""
     if code == 0:
