@@ -6,7 +6,7 @@ region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 6
-sources_cited: 223
+sources_cited: 224
 sections_written: 39
 not_established: 2
 acquire_lines: 45
@@ -56,6 +56,8 @@ Namibia has [no comprehensive data protection legislation and no data protection
 [Regional integration is one of Namibia's ten most improved governance measures in the 2024 IIAG, up 14.8 points over 2014-2023 to 64.7 out of 100 and 4th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-na.pdf). [Namibia ranks 6th of 54 for overall governance, on 63.9 against an African average of 49.3](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-na.pdf) (2023). [Its own score has fallen 3.3 points since 2014 while that average rose](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-na.pdf).
 
 [In June 2026 the ICT minister said Angola's sovereign data centre in Luanda had encouraged Namibia's own data-centre ambitions](https://itweb.africa/article/namibia-encouraged-by-angola-on-datacentre-establishment/JN1gPvOA8oPMjL6m).
+
+[On 5 December 2026 Namibia and eight other Southern African states adopted the Maseru Declaration on child online protection, a voluntary commitment that creates no legal obligations](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf). [It commits them to enforceable safety-by-design standards for platforms, app stores and AI providers, and to child online protection in national digital plans and budgets](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf).
 
 [An assessment of the legal, regulatory and institutional framework against the continental Protocol on Digital Trade went to a validation workshop in Windhoek, reported 5 October 2026](https://techreviewafrica.com/news/7567/x). [It is to feed a national digital trade action plan](https://techreviewafrica.com/news/7567/x).
 
