@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: NGA
-ledger_rows: 101
+ledger_rows: 106
 not_held: 8
-record: ce2fb85e9da7
+record: 0e019a3341b3
 ---
 
 # News, Nov – Dec 2026
@@ -690,6 +690,20 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos State unified fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos targets to double tech sector's GDP contribution by 2030](https://www.vanguardngr.com/2026/12/lagos-targets-to-double-tech-sectors-gdp-contribution-by-2030/)** — Vanguard, 4 December 2026
+
+2030 target to double tech's share of Lagos economy; Metro Fibre at 60% of 6,000 km; 300+ services on state portal.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1098,6 +1112,34 @@ UnionPay International has partnered with the Nigerian payments company ChamsSwi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mastercard and NELFUND student-financing memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mastercard Partners NELFUND to Digitise Student Financing in Nigeria](https://techafricanews.com/2026/12/04/mastercard-nelfund-digitise-student-financing-nigeria/)** — Tech Africa News, 4 December 2026
+
+MoU, no sum stated: tuition and upkeep payments; NELFUND at 1.6m students, about NGN 375bn disbursed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Payment Stack</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIBSS Payment Stack Processes N13tn in 258m Transactions](https://thewillnews.com/nibss-payment-stack-processes-n13tn-in-258m-transactions/)** — TheWill, 4 December 2026
+
+258m transactions, over NGN 13tn to 30 Nov 2026; NIP successor, ISO 20022; NPS Code planned, undated.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1255,6 +1297,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[PenCom Launches Digital Platform to Simplify Pension Transactions - Voice of Nigeria](https://von.gov.ng/pencom-launches-digital-platform-to-simplify-pension-transactions/)** — Voice of Nigeria, 2 December 2026
 
 Nigeria's National Pension Commission launched the Pension Contributor Administration System, known as PenCas, in Abuja. Holders of retirement savings accounts can register, recapture data and transfer accounts without visiting a pension fund administrator or the Commission's offices. The Director-General said industry assets exceed 32 trillion naira.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos State Digital Service Portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Lagos targets to double tech sector's GDP contribution by 2030](https://www.vanguardngr.com/2026/12/lagos-targets-to-double-tech-sectors-gdp-contribution-by-2030/)** — Vanguard, 4 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -1534,6 +1590,14 @@ Nigeria has mobilised 50,000 young people in the North-Central region for the iD
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Del-York, iDICE target 50,000 South-East youths for paid work](https://businessday.ng/news/article/del-york-idice-target-50000-south-east-youths-for-paid-work/)** — BusinessDay NG, 4 December 2026
+
+Training began 30 November 2026; 70,000 applications, 53.8% women, target 80% in verified paid work.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1623,6 +1687,20 @@ Google Play, Unity and GameUp Academy opened a free five-month game development 
 **[Niger Targets 35,000 Jobs For Vulnerable Groups](https://leadership.ng/niger-targets-35000-jobs-for-vulnerable-groups/)** — Leadership News, 28 November 2026
 
 Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. The TTS Nigeria initiative is led by Tech4Dev with Mastercard Foundation support. Of the jobs, 80 per cent are for women, 20 per cent for people with disabilities and 40 per cent for rural residents. The state IT agency says the first phase, an outsourcing policy framework, has begun.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iDICE Digital and Creative Skills Bootcamp</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[iDICE Launches Free Digital and Creative Skills Bootcamp for Young Nigerians: See How to Apply](https://msmeafricaonline.com/idice-launches-free-digital-and-creative-skills-bootcamp-for-young-nigerians-see-how-to-apply/)** — MSME Africa Online, 3 December 2026
+
+Virtual bootcamp for South-East and North-East youths aged 18-35; cohort 1 applications to 10 January 2027.
 
 </div>
 
