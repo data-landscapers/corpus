@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: GAB
 ledger_rows: 19
 not_held: 11
-record: cb762e4c602b
+record: f315e7b1332f
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 
 **[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
 
-Ministry account: presidential mission letter at COTECH, 2 Dec 2026; e-administration, coverage, sovereignty, skills.
+Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity. The last is a startups and digital-skills hub.
 
 </div>
 
@@ -94,7 +94,7 @@ Gabon's data protection authority, the APDPVP, held an awareness day in Port-Gen
 
 **[Données personnelles au Gabon, l'APDPVP renforce ses règles](https://www.tvplusafrique.com/a/vS8Xvgsr)** — TV+ Afrique, 3 December 2026
 
-Libreville workshop from 1 Dec 2026: facial recognition, cookies, profiling, blockchain; World Bank-backed.
+Gabon's data-protection authority, APDPVP, opened a consultation on new regulatory norms in Libreville on 1 December 2026. It runs under the World Bank-supported Gabon Digital programme. Topics include police use of facial recognition, impact assessments, cookies, profiling and blockchain processing.
 
 </div>
 
@@ -160,7 +160,7 @@ Gabon Fiber took over operation, maintenance and sales of the Lambaréné–Foug
 
 **[COOPÉRATION SÉCURITAIRE : Edgard MOUKOUMBI reçu en audience par le Président d'INTERPOL](https://interieur.gouv.ga/cooperation-securitaire-edgard-moukoumbi-recu-en-audience-par-le-president-dinterpol/)** — Ministère de l'Intérieur, de la Sécurité et de la Décentralisation (Gabon), 2 December 2026
 
-Interior minister meets INTERPOL president in Hong Kong, 2 Dec 2026; NEXUS platform move planned, Silver Notice.
+Gabon's Interior Minister, Edgard Moukoumbi, met INTERPOL's president in Hong Kong on 2 December 2026. They discussed border security and staff training. They also discussed a move next year to INTERPOL's new NEXUS information-sharing platform. A third topic was the use of a Silver Notice to trace assets tied to financial crime.
 
 </div>
 
@@ -176,7 +176,7 @@ Interior minister meets INTERPOL president in Hong Kong, 2 Dec 2026; NEXUS platf
 
 **[Gabon/Banque : la BCEG lance B-CASH, sa plateforme de mobile banking](https://agpgabon.ga/gabon-banque-la-bceg-lance-b-cash-sa-plateforme-de-mobile-banking/)** — Agence Gabonaise de Presse, 3 December 2026
 
-Launch at Omar Bongo University, 3 Dec 2026; minister Doumba ties it to informal-sector inclusion and tax base.
+The Gabonese bank BCEG launched a mobile banking platform, B-CASH, on 3 December 2026. The launch was at Omar Bongo University in Libreville. The digital economy minister said it could bring informal-sector workers into the formal financial system. He also said it could widen the tax base.
 
 </div>
 
@@ -184,7 +184,7 @@ Launch at Omar Bongo University, 3 Dec 2026; minister Doumba ties it to informal
 
 **[Gabon : le mobile banking pour formaliser une économie confrontée à la fracture numérique](https://www.wearetech.africa/fr/fils/actualites/finance/gabon-le-mobile-banking-pour-formaliser-une-economie-confrontee-a-la-fracture-numerique)** — We Are Tech Africa, 4 December 2026
 
-B-CASH USSD neobank vs informality: 86.5% informal jobs (ENEC 2024), 68% smartphone ownership (UNCDF 2025).
+The Banque pour le commerce et l'entrepreneuriat du Gabon launched B-CASH, a mobile banking platform, on 3 December 2026. It offers payments, deposits, withdrawals, savings and credit. It works on basic phones through USSD, without an internet connection. The digital economy minister said digital payments can widen the tax base. The bank aims the service at informal-sector traders and small businesses.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: BEN
 ledger_rows: 50
 not_held: 4
-record: f9070f296bd8
+record: 0b6274bc78c3
 ---
 
 # News, Nov – Dec 2026
@@ -216,7 +216,7 @@ Benin's data protection authority, the Apdp, presented its 2027 budget to the Na
 
 **[Lutte contre la corruption à l’ère du numérique: La Déclaration de Cotonou trace de nouvelles pistes d’action](https://www.lanation.bj/actualites/lutte-contre-la-corruption-a-lere-du-numerique-la-declaration-de-cotonou-trace-de-nouvelles-pistes-daction)** — La Nation, 4 December 2026
 
-Whistleblowing platforms, e-procurement, AI risk analysis, regional information exchange; Benin HCPC to implement.
+A conference on corruption in the digital era met in Cotonou from 1 to 3 December 2026 and adopted the Declaration of Cotonou. It calls for public whistleblowing platforms, regional information exchange, e-procurement and AI-based risk analysis with data-protection safeguards. Benin's anti-corruption high commission pledged to implement it, according to La Nation.
 
 </div>
 
@@ -590,7 +590,7 @@ The UN Department of Economic and Social Affairs published the full 2026 E-Gover
 
 **[EGDI 2026 : le Bénin entre dans le groupe des pays à « e-gouvernement » élevé](https://innovation.gouv.bj/actualites/265)** — Ministère de la Transformation Digitale et de l’Innovation (Bénin), 3 December 2026
 
-EGDI 0.4578 to 0.5594, rank 146th to 142nd; online-services index 0.7304, sixth in Africa.
+Benin's digital ministry reported on 3 December 2026 that the country joined the high group in the UN E-Government Survey. Its index rose from 0.4578 in 2024 to 0.5594, and its rank improved from 146th to 142nd of 194 countries. Its online-services index was 0.7304, sixth in Africa.
 
 </div>
 

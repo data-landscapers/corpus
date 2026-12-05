@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: COG
 ledger_rows: 19
 not_held: 6
-record: 1ff1d5abc071
+record: c3cb61e3c47f
 ---
 
 # News, Nov – Dec 2026
@@ -146,7 +146,7 @@ Summarised under [New investments](#new-investments).
 
 **[Congo : E2C décroche un prêt de 60 milliards FCFA auprès de cinq banques pour moderniser ses infrastructures](https://ecomatin.net/congo-e2c-decroche-un-pret-de-60-milliards-fcfa-aupres-de-cinq-banques-pour-moderniser-ses-infrastructures)** — EcoMatin, 4 December 2026
 
-XAF 60bn at 7% over ten years from five local banks led by BSCA; PAREL grid works in Brazzaville and Pointe-Noire.
+Congo's state power company E2C signed a ten-year loan of XAF 60 billion at 7 per cent with five local banks on 3 December 2026. The loan will fund the PAREL grid project. The project includes a 220 kV substation at Mpila. It also includes work on 130 substations in Brazzaville and Pointe-Noire.
 
 </div>
 
@@ -190,7 +190,7 @@ The minister told the ITU conference in Doha that the first seven digital public
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 

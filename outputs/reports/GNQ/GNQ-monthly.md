@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: GNQ
 ledger_rows: 17
 not_held: 6
-record: d831db244303
+record: 03b9b873db3c
 ---
 
 # News, Nov – Dec 2026
@@ -60,7 +60,7 @@ Equatorial Guinea's Interministerial Council approved draft instruments on elect
 
 **[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
 
-Council of 4 Dec 2026: e-communications, digital-services and cybersecurity laws; VUMAR; infrastructure sharing.
+Equatorial Guinea's Council of Ministers met under President Obiang Nguema Mbasogo on 4 December 2026. The reported agenda included an Electronic Communications Law, a Digital Services Law, a Cybersecurity and Information Security Law, a decree on shared access to telecoms infrastructure and the VUMAR maritime single window. The texts were presented, not adopted.
 
 </div>
 

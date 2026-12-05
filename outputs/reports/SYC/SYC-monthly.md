@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: SYC
 ledger_rows: 13
 not_held: 6
-record: bf0b96bd30e1
+record: 38fab4873717
 ---
 
 # News, Nov – Dec 2026
@@ -44,7 +44,7 @@ record: bf0b96bd30e1
 
 **[Cabinet Business - Wednesday 2nd December, 2026](https://statehouse.gov.sc/news/7398/cabinet-business-wednesday-2nd-december-2026)** — Office of the President, State House Seychelles, 2 December 2026
 
-OGP National Action Plan 2027-2028 approved with digital-participation commitment; President takes lead.
+Seychelles' Cabinet approved the third Open Government Partnership National Action Plan, for 2027 to 2028, on 2 December 2026. It has three commitments, including citizen engagement through digital platforms, and reports to Cabinet twice a year. The same sitting approved a local-government Strategic Plan for 2026 to 2030 that names digital transformation.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: CIV
 ledger_rows: 42
 not_held: 9
-record: aaa4769af2b3
+record: bc90d86a007e
 ---
 
 # News, Nov – Dec 2026
@@ -352,7 +352,7 @@ Cybastion and Cisco inaugurated a Security Operations Centre in Abidjan on 5 Nov
 
 **[Côte d’Ivoire : l’ANSSI appelle les organisations publiques et privées à renforcer leur résilience cyber](https://news.abidjan.net/articles/750295/cote-divoire-lanssi-appelle-les-organisations-publiques-et-privees-a-renforcer-leur-resilience-cyber)** — Abidjan.net News, 4 December 2026
 
-ANSSI presses RGSSI 2025 compliance, RSSI appointments and audit readiness; about 125 firms at APSI-CI event.
+Côte d'Ivoire's national information security agency, ANSSI, urged public and private organisations on 3 December 2026 to strengthen their cyber protection. It also urged them to prepare to comply with the 2025 general security regulation. Its deputy director general spoke at a first Cyber Immersion event in Abidjan. The APSI-CI professionals' association ran the event. He advised appointing an information security officer and preparing for audits.
 
 </div>
 
@@ -620,7 +620,7 @@ Orange Côte d'Ivoire opened its fourth Orange Digital Center on 1 December 2026
 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 

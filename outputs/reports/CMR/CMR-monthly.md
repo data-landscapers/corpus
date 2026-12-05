@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: CMR
 ledger_rows: 29
 not_held: 4
-record: 4995a2575f08
+record: 17e2a7ec055e
 ---
 
 # News, Nov – Dec 2026
@@ -318,7 +318,7 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender for
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -376,7 +376,7 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 
 **[VEHICLE CUSTOMS CLEARANCE: CIVIC AT FOREFRONT OF CUSTOMS MODERNISATION](https://www.cameroontradehub.cm/article/337/en)** — Cameroon National Shippers’ Council (Cameroon Trade Hub), 4 December 2026
 
-CIVIC replaces CIVIO imported-vehicle checks; linked to e-GUCE and CAMCIS; Douala seminar 27 October 2026.
+Cameroon's customs directorate held a seminar in Douala on 27 October 2026 on the CIVIC programme, which checks imported vehicles and replaces the earlier CIVIO system. Customs officials, SGS, the GUCE single window, customs brokers and importers took part. They discussed each party's duties and how to make declarations through e-GUCE and the CAMCIS customs system.
 
 </div>
 
@@ -390,7 +390,7 @@ CIVIC replaces CIVIO imported-vehicle checks; linked to e-GUCE and CAMCIS; Doual
 
 **[ADMINISTRATION PUBLIQUE : AIGLES, SMART CAMPUS ET BIOMÉTRIE AU CŒUR DES PRIORITÉS DE 2027...](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2409-oe-2)** — Ministry of Public Service and Administrative Reform (MINFOPRA, Cameroon), 4 December 2026
 
-PM's 2027 programme: CARTO-AIGLES interconnection, four Smart Campus sites, biometric attendance in every ministry.
+Cameroon's Prime Minister told the National Assembly on 3 December 2026 that automation in the AIGLES system had shortened processing of 9,947 civil-service career acts this year. His 2027 priorities are linking the CARTO and AIGLES applications. They also include opening four Smart Campus sites. A third is extending biometric attendance control to all ministries.
 
 </div>
 
@@ -466,7 +466,7 @@ Cameroon's finance ministry has collected 580,856 birth certificates of an expec
 
 **[Cameroon Defense forces inaugurate Digital personnel system](https://en.journalducameroun.com/cameroon-defense-forces-inaugurate-digital-personnel-system/)** — Journal du Cameroun, 3 December 2026
 
-Military personnel files move from paper to a centralised, automated HR platform; launched 2 December 2026.
+Cameroon's Ministry of Defence launched a computerised human-resources system for military personnel, called SIRH, in Yaoundé on 2 December 2026. It centralises personnel records and automates workflows that were previously kept on paper.
 
 </div>
 
@@ -540,7 +540,7 @@ Douala's urban community launched an online platform for urban-planning applicat
 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 

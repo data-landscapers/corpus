@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: TCD
 ledger_rows: 22
 not_held: 23
-record: 81f0ebf2a8e4
+record: 9d5c96c94e09
 ---
 
 # News, Nov – Dec 2026
@@ -224,7 +224,7 @@ Moov Money Chad launched international transfers on 25 November 2026. Customers 
 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -262,7 +262,7 @@ Chad's national investment and export agency, ANIE, signed an agreement with KON
 
 **[Le ministère de la Justice du Tchad lance un recensement biométrique des détenus](https://kumba.media/articles/le-ministere-de-la-justice-du-tchad-lance-un-recensement-biometrique-des-detenus-du-2-decembre-2026-au-30-mai-2027)** — KUMBA, 4 December 2026
 
-Fingerprints and photos of every detainee, 2 Dec 2026 to 30 May 2027; one national prison database.
+Chad's Ministry of Justice launched a national biometric census of detainees on 2 December 2026, which runs to 30 May 2027. The technical and scientific police collect fingerprints and photographs. The data goes into a single database covering every prison in the country.
 
 </div>
 
@@ -396,7 +396,7 @@ Summarised under [AI](#ai).
 
 **[Réfugiés : Les premières cartes biométriques délivrées au Tchad](https://www.atpe.td/refugies-les-premieres-cartes-biometriques-delivrees-au-tchad/)** — Agence Tchadienne de Presse Ecrite (ATPE), 4 December 2026
 
-ANATS cards with NNI; 15,000 refugees targeted by end-2026, 50,000 at close; service kiosks in camps.
+Chad held a ceremony on 4 December 2026 that the national press agency reports as the first issue of biometric identity cards to refugees. The cards carry a national identification number. The UNHCR-backed project aims to enrol 15,000 refugees by the end of 2026 and 50,000 by its close.
 
 </div>
 

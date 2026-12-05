@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: LBR
 ledger_rows: 24
 not_held: 6
-record: 2c65a5b77120
+record: 3a797808c6cb
 ---
 
 # News, Nov – Dec 2026
@@ -236,7 +236,7 @@ Liberia's House sent a $52 million biometric ID concession with Austria's OeSD I
 
 **[House Imposes Stringent Punishments On Contec Global Over Alleged False Claims](https://lina.micat.gov.lr/house-imposes-stringent-punishments-on-contec-global-over-alleged-false-claims/)** — Liberia News Agency, 4 December 2026
 
-Contempt sanctions after firm's entry claim; summoned over its role processing Liberian ID and official documents.
+Liberia's House of Representatives imposed contempt sanctions on Contec Global on 3 December 2026 and ordered the firm to publish apologies. The House had summoned it over national-security and financial concerns about its role in processing Liberian identification and official documents. The firm had claimed it was refused entry to the chamber.
 
 </div>
 
@@ -280,7 +280,7 @@ A consultant to the ECOWAS regional payment initiative has proposed that Nigeria
 
 **[Central Bank of Liberia Says Instant Payment System Processed over 5.2 billion Liberian Dollars](https://elbcnews.com/2026/12/02/central-bank-of-liberia-says-instant-payment-system-processed-over-5-2-billion-liberian-dollars/)** — Liberia Broadcasting System, 2 December 2026
 
-Over LRD 5.2bn and US$40.4m in 7 million-plus transactions since December 2025; mobile tax payments next.
+The Central Bank of Liberia said on 2 December 2026 that its instant payment system has processed over LRD 5.2 billion and US$40.4 million. That is in more than seven million transactions since launching in December 2025. Payment Systems Director Miatta Kuteh named a next step. It is tax payment by mobile phone, with the Ministry of Finance and the Liberia Revenue Authority.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: BFA
 ledger_rows: 25
 not_held: 6
-record: f87f5c1336d9
+record: 0b1ab4ac93bd
 ---
 
 # News, Nov – Dec 2026
@@ -54,7 +54,7 @@ Burkina Faso's Council of Ministers named the ten councillors of the first colle
 
 **[ARCOD : Les nouveaux membres prêtent serment et s’apprêtent à entrer en fonction](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)** — Burkina24, 4 December 2026
 
-Sworn in before the Constitutional Council on 4 December 2026; merged CSC and CIL regulator moves to operations.
+The members of ARCOD took their oath before the Constitutional Council in Ouagadougou on 4 December 2026 and took office. ARCOD is the authority formed by merging Burkina Faso's media regulator and its personal-data commission. Its president named the reorganisation of its services as a first priority.
 
 </div>
 
@@ -250,7 +250,7 @@ Orange Burkina Faso told journalists on 1 December 2026 that fraud against its s
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -394,7 +394,7 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 
 **[Burkina : Les donateurs de Faso Mêbo peuvent désormais suivre en ligne l’utilisation de leurs contributions sur « Sereya »](https://aib.bf/burkina-les-donateurs-de-faso-mebo-peuvent-desormais-suivre-en-ligne-lutilisation-de-leurs-contributions-sur-sereya/)** — Agence d’Information du Burkina (AIB), 3 December 2026
 
-ANPTIC platform on fasomebo.gov.bf tracks donated stocks, site needs and works; payments via Faso Arzeka.
+Burkina Faso's ANPTIC launched a platform called Sereya on 3 December 2026, hosted on the Faso Mêbo website. Donors can follow stocks, site needs and how their contributions are used. Payments go through Faso Arzeka.
 
 </div>
 

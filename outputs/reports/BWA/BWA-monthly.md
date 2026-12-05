@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: BWA
 ledger_rows: 26
 not_held: 5
-record: 60f95fb2d817
+record: 659b07389af7
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ Botswana Telecommunications Corporation and Starlink plan to launch a satellite-
 
 **[Digital Delta Data Centre strengthens digital infrastructure](https://www.mmegi.bw/ampArticle/124907)** — Mmegi Online, 3 December 2026
 
-BoFiNet CEO: Tier III, 400 racks, about 25% occupancy; IXP proof of concept with about seven peers since October 2026.
+BoFiNet's chief executive, Geoffrey Seleka, told Mmegi on 3 December 2026 that the Digital Delta Data Centre is about 25% occupied. The Tier III facility is designed for 400 racks. An internet exchange point proof of concept launched in October has about seven providers peering. Phase 2 and a second site outside Gaborone are planned.
 
 </div>
 
@@ -284,7 +284,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-SA, Mauritius, Zambia, Namibia in Africa’s EGDI top six; 26,684 Namibia–Botswana ID-card crossings in 2024/25.
+SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December 2026. It notes that South Africa, Mauritius, Zambia and Namibia are among Africa's top six. It also cites 26,684 crossings between Namibia and Botswana using ID cards in 2024/25. The figure comes from the Namibian Parliament's Home Affairs budget statement.
 
 </div>
 

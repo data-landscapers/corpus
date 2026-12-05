@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: EGY
 ledger_rows: 65
 not_held: 33
-record: 46b99f95ce2b
+record: 74440410bfba
 ---
 
 # News, Nov – Dec 2026
@@ -574,7 +574,7 @@ Fintechgate reported on 7 November 2026 that the head of Egypt's Financial Regul
 
 **[Egypt's FRA Grants 3-Month Extension for Lumin Soft and Azimut's ePassport Verification Trial](https://www.businesstec.news/25588)** — Business Tech News, 4 December 2026
 
-NFC chip-read eKYC trial extended after 33% of test sample; sandbox exit targeted 28 Feb 2027.
+Egypt's Financial Regulatory Authority sandbox extended by three months the live test of an NFC ePassport identity-verification solution from Lumin Soft and Azimut Egypt, reported on 4 December 2026. Some 33% of the test sample is complete. The sandbox exit is set for 28 February 2027, and commercial rollout needs further clearance.
 
 </div>
 
@@ -856,7 +856,7 @@ A Tourism Ministry circular reported on 30 November 2026 sets dates for extendin
 
 **[«القومي للبحوث الجنائية»: 56.1% من المصريين لا يستخدمون الخدمات الحكومية الرقمية (تفاصيل)](https://www.almasryalyoum.com/news/details/4428052)** — Al-Masry Al-Youm, 3 December 2026
 
-Survey of 2,000: 43.9% use digital government services; health 71.4%, education 60.5% lead use.
+Egypt's National Center for Social and Criminological Research published a survey report in December 2026. Of 2,000 citizens surveyed, 43.9% use digital government services and 56.1% do not. Use was highest among 18 to 35 year olds and rose with education level, with no difference between men and women.
 
 </div>
 

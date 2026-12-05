@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: SDN
 ledger_rows: 28
 not_held: 5
-record: f9c79f44db22
+record: cd92eabdd36e
 ---
 
 # News, Nov – Dec 2026
@@ -378,7 +378,7 @@ Sudan's General Directorate of Civil Registry says its engineers have restored t
 
 **[Livestock Minister discusses with the Minister of Digital Transformation ways to develop electronic services](https://citizen-sd.com/2026/12/livestock-minister-discusses-with-the-minister-of-digital-transformation-ways-to-develop-electronic-services-and-digitize-the-sector)** — The CITIZEN, 3 December 2026
 
-Joint committee on national livestock database, animal ID and tracking; ministry has eight Baladna outlets.
+Sudan's ministers of livestock and of digital transformation agreed on 3 December 2026 to form a joint technical committee. The committee will work on digitising livestock services. This includes a proposed national livestock database. It also includes a system to identify and track animals.
 
 </div>
 
@@ -482,7 +482,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Gedaref announces a digitalisation and AI directorate in its Health Ministry](https://www.suna.sd/posts/alkdarf-thtfy-balyom-alaaalmy-llhnds-altby-otaaln-mylad-adar-alrkmn-oalthkaaa-alastnaaay-505)** — Sudan News Agency (SUNA), 3 December 2026
 
-State health ministry creates digitalisation and AI directorate for diagnosis, treatment and facility management.
+The health ministry of Sudan's Gedaref State announced a new directorate for digitalisation and artificial intelligence on 3 December 2026. Its director general said it would apply technology to diagnosis, treatment and the management of health facilities. He spoke at an event for World Biomedical Engineering Day.
 
 </div>
 

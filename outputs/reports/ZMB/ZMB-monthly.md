@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: ZMB
 ledger_rows: 32
 not_held: 28
-record: 3d5d3db348d7
+record: a5559cdd6a35
 ---
 
 # News, Nov – Dec 2026
@@ -416,7 +416,7 @@ Zambia's Ministry of Home Affairs and Internal Security ended manual passport ap
 
 **[Zambia : Milupi Commissions Smart Office System At CAA](https://www.lusakatimes.com/2026/12/04/milupi-commissions-smart-office-system-at-caa/)** — Lusaka Times, 4 December 2026
 
-Smart Zambia's in-house e-correspondence system reaches CAA, third ministry body; government ERP planned.
+Zambia's transport minister, Charles Milupi, commissioned the Smart Office e-correspondence system at the Civil Aviation Authority on 4 December 2026. The Smart Zambia Institute built the system, and the authority is the third institution under the ministry to adopt it. The Cabinet Office announced a planned government ERP system.
 
 </div>
 
@@ -490,7 +490,7 @@ SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in 
 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 

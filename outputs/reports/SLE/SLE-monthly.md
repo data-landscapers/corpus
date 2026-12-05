@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: SLE
 ledger_rows: 29
 not_held: 4
-record: 1f9814c12197
+record: 6463d2908ac8
 ---
 
 # News, Nov – Dec 2026
@@ -262,7 +262,7 @@ Sierra Leone's planning ministry presented a review at the first Steering Commit
 
 **[RFP - Firm for Agriculture Digital Public Infrastructure (DPI)](https://www.ungm.org/Public/Notice/324646)** — United Nations Global Marketplace / UNDP, 3 December 2026
 
-UNDP tender for rice value-chain DPI MVP on the farmer registry; consent, credentials and data-exchange design.
+UNDP posted a request for proposals on the UN Global Marketplace in early December 2026. It seeks a firm to build an agriculture digital public infrastructure pilot in Sierra Leone, centred on the farmer registry for the rice value chain. The work includes transferring source code and documentation to government and UNDP teams.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: RWA
 ledger_rows: 21
 not_held: 7
-record: db259b71c5b3
+record: 1409be149e5f
 ---
 
 # News, Nov – Dec 2026
@@ -168,7 +168,7 @@ The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscrib
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -264,7 +264,7 @@ The National Bank of Rwanda has completed the proof of concept for a central ban
 
 **[Equity launches EMMA, turning everyday mobile transactions into seamless banking for everyone](https://www.newtimes.co.rw/article/40961/news/featured/equity-launches-emma-turning-everyday-mobile-transactions-into-seamless-banking-for-everyone)** — The New Times, 3 December 2026
 
-No-minimum-balance account on eKash via app or USSD; BNR: eKash 8.3m active, 84% of users targeted by fraud.
+Equity Bank Rwanda launched EMMA on 3 December 2026, a mobile banking platform built on the eKash interoperable payment system. Accounts open with a national, foreign or refugee ID and no minimum balance. At the launch the National Bank of Rwanda reported 8.3 million active eKash accounts at the end of October 2026.
 
 </div>
 
@@ -286,7 +286,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Rwanda's digital payments reach 341% of GDP as 84% of users face fraud attempts](https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/)** — Taarifa Rwanda, 4 December 2026
 
-E-payments 341% of GDP H1 2026; eKash 8.3m active; fraud cases down to 2,879 H1 2026; NPL 3.2%.
+National Bank of Rwanda Governor Soraya Hakuziyaremye spoke on 3 December 2026. She said electronic payments reached 341% of GDP in the first half of 2026. Six years earlier the figure was 78.2%. Active eKash accounts rose from 2 million in October 2025 to 8.3 million in October 2026. She also said that only 14% of adults have access to formal credit. She warned of greater fraud exposure.
 
 </div>
 
@@ -366,7 +366,7 @@ One year into a partnership between ALX, Anthropic and Rwanda's Ministry of Educ
 
 **[Rwanda AI Agency - Request for Quotations: Cloud and AI Model Services](https://cdn.igihe.com/rw/2026/12/Cloud-and-AI-Model-Services.pdf)** — Rwanda Artificial Intelligence Agency, 2 December 2026
 
-World Bank-financed RFQ for commercial LLM and cloud access to Dec 2027; quotes due 23 Dec 2026.
+The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 for consumption-based access to commercial large language models and cloud services, from contract signature to 31 December 2027. The work is for non-sensitive workloads, development and testing, and is financed by a World Bank project-preparation grant. Quotations are due by 23 December 2026, and foreign firms may bid.
 
 </div>
 

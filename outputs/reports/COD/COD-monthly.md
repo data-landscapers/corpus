@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: COD
 ledger_rows: 37
 not_held: 6
-record: 8098843d9a27
+record: c13081c04dbf
 ---
 
 # News, Nov – Dec 2026
@@ -212,7 +212,7 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -242,7 +242,7 @@ About 660,000 people exposed, 140,000 with health data, in 11 countries; platfor
 
 **[RDC : Les mesures du gouvernement pour la réforme du système fiscal](https://www.deskeco.com/2026/12/04/rdc-les-mesures-du-gouvernement-pour-la-reforme-du-systeme-fiscal)** — DeskEco, 4 December 2026
 
-Ten-year stability clauses, NIF as sole tax ID, single taxpayer portal by Dec 2027, unified revenue authority by 2030.
+The Democratic Republic of the Congo's finance minister announced 35 tax-reform measures for 2027 to 2030. He spoke at the close of an international tax round table on 3 December 2026. The measures include a single tax identification number for every taxpayer. They also include a single taxpayer portal. The first parts are due in December 2027. Revenue agencies are to be linked to banks and mobile-money operators. They are to be merged into one authority by 2030.
 
 </div>
 
@@ -256,7 +256,7 @@ Ten-year stability clauses, NIF as sole tax ID, single taxpayer portal by Dec 20
 
 **[Numérique : signature d'un protocole d’accord entre une agence nationale et la société Tridentity-RDC](https://acp.cd/economie/numerique-signature-dun-protocole-daccord-entre-une-agence-nationale-et-la-societe-tridentity-rdc/)** — Agence Congolaise de Presse (ACP), 4 December 2026
 
-Registration and subordinate-CA mandate for RDC-PASS operator; audits, SLAs, data-protection duties; ANCE sets rules.
+The DRC's electronic-certification authority, ANCE, signed a memorandum of understanding in Kinshasa on 3 December 2026 with Tridentity-RDC, operator of the RDC-PASS platform. Tridentity-RDC becomes the principal registration authority and a subordinate certification authority in the national digital trust chain. ANCE keeps exclusive power to set rules.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: TZA
 ledger_rows: 44
 not_held: 4
-record: bd32323f597c
+record: 3bdfbaf1c4bd
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Regional AI strategy, digital roadmap set for launch in Dar](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/regional-ai-strategy-digital-roadmap-set-for-launch-in-dar-2026-12-03-154531)** — The Guardian (Tanzania), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Launch due at Second Tanzania National AI Forum, 7-9 Dec 2026; Kiswahili LLM; 1,500 participants expected.
+The Guardian reported on 3 December 2026 that two strategies will be launched at Tanzania's Second National AI Forum. They are an East African AI strategy and a digital transformation strategy. The forum is in Dar es Salaam, from 7 to 9 December. It will also launch a Kiswahili large language model.
 
 </div>
 
@@ -122,7 +122,7 @@ Launch due at Second Tanzania National AI Forum, 7-9 Dec 2026; Kiswahili LLM; 1,
 
 **[Tanzania banks on AI to drive $1trillion economy ambition](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/tanzania-banks-on-ai-to-drive-1trillion-economy-ambition-2026-12-04-094358)** — The Guardian (Tanzania), 4 December 2026
 
-Five ICTC AI pillars; forum 7-9 Dec 2026 to launch East African AI strategy and a Kiswahili LLM.
+Dr Nkundwe Mwasaga of Tanzania's ICT Commission spoke at a press conference in Dar es Salaam on 3 December 2026. He set out five pillars for AI. They are skills, cybersecurity and public trust, digital infrastructure, the AI economy, and research and innovation. The pillars will feature at the National AI Forum from 7 to 9 December. The forum expects at least 1,500 participants.
 
 </div>
 
@@ -130,7 +130,7 @@ Five ICTC AI pillars; forum 7-9 Dec 2026 to launch East African AI strategy and 
 
 **[Tanzania eyes East Africa's AI leadership as regional strategy takes shape](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352)** — The Citizen (Tanzania), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-EAC AI strategy launch set for 7-9 Dec 2026 forum; TCRA Sept 2026: 64.7m internet subscriptions, 92.4% penetration.
+Tanzania will host the launch of the East African Artificial Intelligence Strategy and a Kiswahili AI system. The launch will be at its second national AI forum in Dar es Salaam, on 7 to 9 December 2026. The forum will also launch the East African Digital Transformation Strategy. The ICT Commission's director general set out the plans in a statement on 3 December 2026.
 
 </div>
 
@@ -416,7 +416,7 @@ On 18 November 2026 Tanzania's home affairs minister told operators to deactivat
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 

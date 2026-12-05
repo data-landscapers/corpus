@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: XAF
 ledger_rows: 93
 not_held: 3
-record: 3d90b61338cd
+record: fc72ad023ab1
 ---
 
 # News, Nov – Dec 2026
@@ -946,7 +946,7 @@ MoneyHash, a payment-orchestration company, has integrated Nigerian payments fir
 
 **[Business leaders push for digital interconnectivity to boost trade](https://www.kbc.co.ke/business-leaders-push-for-digital-interconnectivity-to-boost-trade/)** — Kenya Broadcasting Corporation, 4 December 2026
 
-AfricaNenda-convened DPI coalition, Kigali; payment-switch links, open finance roadmap, 12-month plan.
+Bank, fintech and payment-system chiefs formed the Africa DPI Private Sector Coalition at an inaugural CEO roundtable in Kigali. AfricaNenda convened it with Gates Foundation support, and James Mwangi of Equity Group chaired it. Its priorities include linking members' national payment switches and an open finance roadmap, under a 12-month work plan. The report is dated 4 December 2026.
 
 </div>
 
@@ -1362,7 +1362,7 @@ Omdia reported that African smartphone shipments fell 40% year on year in the th
 
 **[SheConnects Digital Accelerator: Africa announces finalists for second round of funding awards](https://www.care.org/media-and-press/sheconnects-digital-accelerator-africa-announces-finalists-for-second-round-of-funding-awards/)** — CARE, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
-Ten finalists in 11 countries for USD 500,000-1m grants; CARE, Gates and UPS foundations; awards early 2027.
+CARE named ten finalists on 2 December 2026 for the second round of SheConnects Digital Accelerator: Africa grants. The organisations work in 11 countries on digital skills linked to health and agriculture services for women. Grants of $500,000 to $1 million fund 18-month projects, and awardees are due to be announced in early 2027.
 
 </div>
 

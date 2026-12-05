@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: ZAF
 ledger_rows: 85
 not_held: 15
-record: 01c9b7f66d8b
+record: 9e1684a83c7b
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ On 24 November 2026 the High Court in Tshwane granted Justice Minister Mmamoloko
 
 **[Parliament of the Republic of South Africa Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/PARLIAMENT-OF-THE-RSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
 
-POPIA notice to Parliament: no retention policy, no security governance, no staff training; first requested assessment.
+South Africa's Information Regulator issued an enforcement notice to Parliament on 30 November 2026. It followed an assessment the regulator opened on its own initiative. The regulator found breaches of the conditions for lawful processing. It also found breaches of the duties to notify security compromises and to keep information confidential. The notice also faults Parliament's privacy policy, its handling of requests and its risk identification.
 
 </div>
 
@@ -120,7 +120,7 @@ POPIA notice to Parliament: no retention policy, no security governance, no staf
 
 **[Shoprite Checkers Proprietary Limited Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
 
-POPIA notice to Shoprite over 2022 breach: never-changed shared S3 password, attacker not named to customers.
+South Africa's Information Regulator signed an enforcement notice against Shoprite Checkers on 30 November 2026. It followed the regulator's own assessment of a 2022 data breach. The notice finds that a shared password on a cloud storage bucket was never changed. It also finds that the attacker was withheld from customers. Shoprite must carry out an impact assessment, set up a risk register and strengthen password rules within 31 days.
 
 </div>
 
@@ -128,7 +128,7 @@ POPIA notice to Shoprite over 2022 breach: never-changed shared S3 password, att
 
 **[South African Social Security Agency (SASSA) Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013 (Ref. OIA-12-24)](https://inforegulator.org.za/wp-content/uploads/2026/12/SASSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
 
-POPIA notice to SASSA: two security staff, no incident plan, 7.15m records overdue for destruction; 90 days.
+South Africa's Information Regulator issued a formal notice to the Social Security Agency on 30 November 2026. The notice is under the personal information law. It found only two staff on the security programme. It also found no incident response plan. The regulator gave the agency 90 days to comply.
 
 </div>
 
@@ -136,7 +136,7 @@ POPIA notice to SASSA: two security staff, no incident plan, 7.15m records overd
 
 **[Media Statement: Information Regulator issues three enforcement notices following assessments of Shoprite Checkers, SASSA and Parliament](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)** — Information Regulator (South Africa), 4 December 2026
 
-Regulator's statement: POPIA notices to Shoprite, SASSA and Parliament; policy on paper is not compliance.
+South Africa's Information Regulator announced on 4 December 2026 that it had issued enforcement notices on 30 November. They went to Shoprite Checkers, the Social Security Agency and Parliament, under the personal information law. At Shoprite the notice concerns an unimplemented password policy. At the agency it concerns weaknesses in the grant system. At Parliament it concerns a gap between policy and practice.
 
 </div>
 
@@ -550,7 +550,7 @@ Vodacom committed more than R1.2 billion of its own capital and operating expend
 
 **[ITWeb TV: Openserve expands fibre ambitions with R2bn investment](https://www.itweb.co.za/article/itweb-tv-openserve-expands-fibre-ambitions-with-r2bn-investment/KA3WwMdzbGkvrydZ)** — ITWeb Africa, 4 December 2026
 
-R2.72bn network spend FY2026; AI fibre sensing, hyperscaler links and SADC carrier interconnection.
+Openserve is Telkom's wholesale fibre business. On 4 December 2026 it said its annual fibre investment of over 2 billion rand is funding AI-based fibre sensing and automated fault handling. An executive told ITWeb TV that the sensing is meant to find faults before they interrupt customers. The company also cited hyperscaler network builds. It named carrier interconnection with Namibia, Zambia and Zimbabwe.
 
 </div>
 
@@ -794,7 +794,7 @@ South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026
 
 **[Home Affairs launches next phase of Smart ID Card rollout for naturalised citizens and permanent residents](https://www.gov.za/news/media-statements/home-affairs-launches-next-phase-smart-id-card-rollout-naturalised-citizens)** — Department of Home Affairs, 4 December 2026
 
-From 2026-12-04 online biometric eligibility check; Green ID Book production ends 31 March 2027.
+South Africa's Department of Home Affairs opened Smart ID Card applications to all naturalised citizens and permanent residents from 4 December 2026. Applicants must first pass a mandatory online biometric eligibility check. Production of the Green ID Book ends by 31 March 2027. The book stops being recognised on 31 March 2028.
 
 </div>
 
@@ -1426,7 +1426,7 @@ Huawei South Africa and the Department of Employment and Labour signed a two-yea
 
 **[Deputy Minister Yusuf Cassim launches Google Innovation Centre in Soweto, 4 Dec](https://www.gov.za/news/media-advisories/government-activities/deputy-minister-yusuf-cassim-launches-google-innovation)** — South African Government (Department of Higher Education and Training), 2 December 2026
 
-First of planned national network at South West Gauteng TVET; WeThinkCode_ delivers AI and software training.
+South Africa's Ministry of Higher Education and Training announced that Deputy Minister Yusuf Cassim would open a Google Innovation Centre on 4 December 2026. The centre is at South West Gauteng TVET College in Soweto. It is the first of a planned national network. It follows a March 2026 agreement between the department and Google. WeThinkCode_ will deliver software engineering and AI training on site.
 
 </div>
 

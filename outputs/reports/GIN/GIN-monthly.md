@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: GIN
 ledger_rows: 15
 not_held: 2
-record: ae3fcb136625
+record: e092d763d5e9
 ---
 
 # News, Nov – Dec 2026
@@ -216,7 +216,7 @@ Guinea's road-safety agency AGUISER trained police, gendarmes, civil-protection 
 
 **[Gestion numérique du casier judiciaire : les acteurs judiciaires en formation à Kindia](https://www.lerevelateur224.com/2026/12/04/gestion-numerique-du-casier-judiciaire-les-acteurs-judiciaires-en-formation-a-kindia/)** — Le Révélateur 224, 4 December 2026
 
-Prosecutors and registry heads trained on the national digital criminal-record platform, Kindia, 3 Dec 2026.
+Guinea's Ministry of Justice opened a training workshop in Kindia on 3 December 2026 for public prosecutors and court registry heads. It teaches them to use the national platform for the digital management of criminal records. The ministry says the platform will shorten the time taken to issue record extracts, which were handled on paper.
 
 </div>
 

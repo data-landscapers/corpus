@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: NGA
 ledger_rows: 106
 not_held: 8
-record: 0e019a3341b3
+record: 5fff3e1b55a9
 ---
 
 # News, Nov – Dec 2026
@@ -698,7 +698,7 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 **[Lagos targets to double tech sector's GDP contribution by 2030](https://www.vanguardngr.com/2026/12/lagos-targets-to-double-tech-sectors-gdp-contribution-by-2030/)** — Vanguard, 4 December 2026
 
-2030 target to double tech's share of Lagos economy; Metro Fibre at 60% of 6,000 km; 300+ services on state portal.
+Lagos State set a target on 3 December 2026 to double the technology sector's contribution to its economy by 2030. Governor Sanwo-Olu's deputy announced it at Art of Technology Lagos 8.0. The event reported the Lagos Metro Fibre Project at 60% of its 6,000 km target and more than 300 public services on the state portal.
 
 </div>
 
@@ -1120,7 +1120,7 @@ UnionPay International has partnered with the Nigerian payments company ChamsSwi
 
 **[Mastercard Partners NELFUND to Digitise Student Financing in Nigeria](https://techafricanews.com/2026/12/04/mastercard-nelfund-digitise-student-financing-nigeria/)** — Tech Africa News, 4 December 2026
 
-MoU, no sum stated: tuition and upkeep payments; NELFUND at 1.6m students, about NGN 375bn disbursed.
+Mastercard and the Nigerian Education Loan Fund signed a memorandum of understanding, reported on 4 December 2026, to digitise student financing. It covers tuition payments and upkeep disbursements. The fund says it has supported more than 1.6 million students, with about NGN 375 billion paid out. No amount is stated for the agreement.
 
 </div>
 
@@ -1134,7 +1134,7 @@ MoU, no sum stated: tuition and upkeep payments; NELFUND at 1.6m students, about
 
 **[NIBSS Payment Stack Processes N13tn in 258m Transactions](https://thewillnews.com/nibss-payment-stack-processes-n13tn-in-258m-transactions/)** — TheWill, 4 December 2026
 
-258m transactions, over NGN 13tn to 30 Nov 2026; NIP successor, ISO 20022; NPS Code planned, undated.
+NIBSS said its National Payment Stack had processed 258 million transactions worth over 13 trillion naira from launch to 30 November 2026. PalmPay and OPay each often pass one million transactions a day. NIBSS also announced a forthcoming NPS Code for paying without sharing account or phone numbers, with no launch date given.
 
 </div>
 
@@ -1594,7 +1594,7 @@ Nigeria has mobilised 50,000 young people in the North-Central region for the iD
 
 **[Del-York, iDICE target 50,000 South-East youths for paid work](https://businessday.ng/news/article/del-york-idice-target-50000-south-east-youths-for-paid-work/)** — BusinessDay NG, 4 December 2026
 
-Training began 30 November 2026; 70,000 applications, 53.8% women, target 80% in verified paid work.
+Nigeria's iDICE programme and Del-York Group began training more than 50,000 selected young people in the South-East on 30 November 2026. They were chosen from over 70,000 applications across 87 local government areas in five states, and 53.8% are women. The programme targets at least 80% in verified paid work.
 
 </div>
 
@@ -1700,7 +1700,7 @@ Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. T
 
 **[iDICE Launches Free Digital and Creative Skills Bootcamp for Young Nigerians: See How to Apply](https://msmeafricaonline.com/idice-launches-free-digital-and-creative-skills-bootcamp-for-young-nigerians-see-how-to-apply/)** — MSME Africa Online, 3 December 2026
 
-Virtual bootcamp for South-East and North-East youths aged 18-35; cohort 1 applications to 10 January 2027.
+Nigeria's iDICE programme has opened applications for the first cohort of a free skills bootcamp. It is open to people aged 18 to 35 in the South-East and North-East regions and is delivered online. Training runs on digital, creative and founders tracks.
 
 </div>
 

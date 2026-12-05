@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: SEN
 ledger_rows: 48
 not_held: 2
-record: b29058974a0a
+record: 806bf8570589
 ---
 
 # News, Nov – Dec 2026
@@ -154,7 +154,7 @@ Senegal's data protection authority, the CDP, opened the second workshop on its 
 
 **[Sénégal: Ousmane Thiongane, président de la CDP du pays — « Notre démarche repose sur un triptyque : prévenir par l'information, contrôler la conformité, puis corriger ou sanctionner »](https://fr.allafrica.com/stories/202612030410.html)** — Le Journal de l'Economie Sénégalaise (via allAfrica), 3 December 2026
 
-Data-protection bill still in administrative circuit, adds breach notification; CDP ties with BCEAO and OQSF.
+Ousmane Thiongane, president of Senegal's data-protection commission (CDP), gave an interview on the commission's approach. He describes its work as awareness-raising, compliance checks and sanctions under the 2008 data-protection law. He also addresses AI, mobile money and online lending applications, and co-operation with financial regulators including the BCEAO.
 
 </div>
 
@@ -260,7 +260,7 @@ Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed 
 
 **[Coopération numérique : le Sénégal et l’Union européenne accélèrent la mobilisation des investissements autour du New Deal technologique](https://espaceafrik.com/accueil/cooperation-numerique-le-senegal-et-lunion-europeenne-accelerent-la-mobilisation-des-investissements-autour-du-new-deal-technologique/)** — Espace Afrique, 4 December 2026
 
-16 projects needing 664bn FCFA pitched to European investors, 3 Dec 2026; fibre, digital ID, addressing, e-government.
+Senegal's telecoms and digital ministry presented 16 New Deal technologique projects to European investors at the Senegal Tech Business Day in Dakar on 3 December 2026. They need more than 664bn FCFA in further financing, within a 1,105bn FCFA envelope to 2034. No financier has committed.
 
 </div>
 
@@ -268,7 +268,7 @@ Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed 
 
 **[New Deal technologique : le Senegal doit encore trouver 664 milliards de FCFA](https://startupmedias.africa/articles/senegal-new-deal-technologique-664-milliards-fcfa-a-mobiliser)** — Startup Medias, 4 December 2026
 
-Residual need about 60% of 1,105bn FCFA envelope; 16 projects' list and costs unpublished; Sonatel pledge unclear.
+Startup Medias analysed on 4 December 2026 the financing still needed for Senegal's New Deal Technologique. By its own calculation the remaining 664 billion FCFA is about 60 per cent of a 1,105 billion FCFA envelope. The list and unit cost of the 16 projects have not been published.
 
 </div>
 
@@ -450,7 +450,7 @@ On 17 November 2026, Senegal's procurement regulator ARCOP met budget officials 
 
 **[Senegal adopts national framework to link digital health systems](https://apanews.net/senegal-adopts-national-framework-to-link-digital-health-systems/)** — APAnews, 4 December 2026
 
-CISIS first report presented 3 Dec 2026 by health ministry's CSSDOS; operational roadmap for 2027.
+Senegal's health ministry presented the first report of its National Interoperability Framework for Health Information Systems (CISIS) on 3 December 2026. The framework is meant to make public and private health facilities' systems compatible and to allow secure data sharing. Discussion at the meeting also covered an operational roadmap for 2027, as reported by APAnews.
 
 </div>
 

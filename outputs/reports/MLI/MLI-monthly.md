@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: MLI
 ledger_rows: 26
 not_held: 1
-record: 36f09266e25a
+record: 998aa7443dfd
 ---
 
 # News, Nov – Dec 2026
@@ -438,7 +438,7 @@ The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget 
 
 **[Amélioration de la Participation des Jeunes aux processus de Gouvernance et de prise de décision politique : La Ministre Oumou SALL SECK lance un projet dédié](https://gouvernement.ml/amelioration-de-la-participation-des-jeunes-aux-processus-de-gouvernance-et-de-prise-de-decision-politique-la-ministre-oumou-sall-seck-lance-un-projet-dedie/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
 
-AGRA-backed project, Apr 2026 to Apr 2029; two digital platforms and market information systems planned.
+Mali's Ministry of National Entrepreneurship, Employment and Vocational Training launched a youth governance project in Bamako on 2 December 2026, with the Alliance for a Green Revolution in Africa. It covers training for youth organisations on national policies. Two digital platforms and market information systems are among the planned components.
 
 </div>
 
@@ -454,7 +454,7 @@ AGRA-backed project, Apr 2026 to Apr 2029; two digital platforms and market info
 
 **[Digitalisation du Système Éducatif au Mali : Les enseignants du fondamental dotés de 15 000 tablettes](https://gouvernement.ml/digitalisation-du-systeme-educatif-au-mali-les-enseignants-du-fondamental-dotes-de-15-000-tablettes/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
 
-15,000 teacher tablets worth FCFA 1.6435bn, World Bank-financed via MIQRA; handed over 3 Dec 2026.
+Mali's education ministry handed 15,000 tablets to primary-school teachers on 3 December 2026. Each carries a ready-to-use teaching guide. The tablets cost FCFA 1.6435 billion, financed in full by the World Bank through the MIQRA education project, and the national pedagogy directorate will manage them.
 
 </div>
 
@@ -494,7 +494,7 @@ FAO reported on 3 November 2026 that Mali published results of its 2023–24 agr
 
 **[Bulletin de vigilance nationale](https://malimeteo.ml/nos-produits/bulletin-de-vigilance-nationale/)** — MALI-METEO, 2 December 2026
 
-MALI-METEO's daily colour-coded vigilance bulletin; 695 issues listed, latest 2 Dec 2026.
+MALI-METEO is the national weather service. It publishes a daily colour-coded vigilance bulletin on dangerous weather such as storms, strong winds and dust. The bulletin lists the regions affected. Its page lists 695 issues. The latest is dated 2 December 2026 and valid to 3 December.
 
 </div>
 

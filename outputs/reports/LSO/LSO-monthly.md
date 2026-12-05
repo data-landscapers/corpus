@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: LSO
 ledger_rows: 11
 not_held: 4
-record: f949efa095f7
+record: 22d0a1bdb40c
 ---
 
 # News, Nov – Dec 2026
@@ -172,7 +172,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Agencies commit to single portal to streamline cross-border trade](https://newsdayonline.co.ls/agencies-commit-to-single-portal-to-streamline-cross-border-trade/)** — Newsday, 3 December 2026
 
-Twelve agencies bound to data-sharing rules; 7,000 traders registered and 25,000 permit processes handled.
+Twelve Lesotho government agencies signed a memorandum of understanding on the Lesotho National Single Window on 1 December 2026. It binds them on sharing information and documents and on data integrity. The platform has registered at least 7,000 traders and agents and handled over 25,000 certificate, licence and permit processes since full rollout in January 2026.
 
 </div>
 

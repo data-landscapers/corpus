@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: MUS
 ledger_rows: 27
 not_held: 7
-record: 9a04edf9cff7
+record: b2ee21a4a05c
 ---
 
 # News, Nov – Dec 2026
@@ -180,7 +180,7 @@ Mauritius Telecom's chief executive Veemal Gungadin said the operator is committ
 
 **[U.S.-Africa Business Summit 2026: Questions à… Veemal Gungadin: «Renforcer la résilience de notre connectivité et le positionnement de Maurice entre les continents»](https://lexpress.mu/node/565446)** — L'Express (Maurice), 4 December 2026
 
-Rs 20bn over three years in four corridors; 5,000 trained with AWS, target 50,000; submarine cables a 2027 priority.
+Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 December 2026 of a Rs 20 billion, three-year investment programme. It covers submarine cables, fibre, 5G-Advanced, AI compute, sovereign cloud and start-ups. New submarine-cable investment is a priority for 2027.
 
 </div>
 
@@ -500,7 +500,7 @@ Defi Media listed commitments in the Mauritian government's 2025-2029 programme 
 
 **[Shakeel Mohamed : «Le Digital Twin sera bientôt une réalité à Maurice»](https://www.defimedia.info/shakeel-mohamed-le-digital-twin-sera-bientot-une-realite-maurice)** — Defimedia, 4 December 2026
 
-3D planning twin for developers to test plans against hazard and infrastructure layers; consultant recruitment under way.
+Mauritius's Ministry of Housing and Lands is developing a digital twin planning platform. It would layer water, electricity, natural-hazard, traffic, environment and agriculture data. Minister Shakeel Mohamed said on 3 December 2026 that a consultant is being recruited and that the platform should operate within six months of the contract.
 
 </div>
 

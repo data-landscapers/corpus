@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: BDI
 ledger_rows: 20
 not_held: 7
-record: ca3f91b08880
+record: 9a7c37fff5d8
 ---
 
 # News, Nov – Dec 2026
@@ -158,7 +158,7 @@ Burundi's finance ministry validated the installation of a new integrated public
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -246,7 +246,7 @@ The Bank of the Republic of Burundi posted its annual report on payment systems 
 
 **[‘Hauge Cash Hose’ rejoint d’autres opérateurs dans le Paiement électronique des impots et taxes](https://www.obr.bi/index.php/actualites/2675-hauge-cash-hose-rejoint-d-autres-operateurs-dans-le-paiement-electronique-des-impots-et-taxes)** — Office Burundais des Recettes (OBR), 2 December 2026
 
-OBR tax and non-tax payments through a microfinance network, no internet needed; fifth such operator.
+Hauge Family Microfinance launched Hauge Cash Hose on 2 December 2026. Taxpayers can pay Burundi Revenue Authority tax and non-tax revenues electronically without an internet connection, and collect the receipt at a microfinance office. It joins four other operators already offering electronic payment.
 
 </div>
 
@@ -260,7 +260,7 @@ OBR tax and non-tax payments through a microfinance network, no internet needed;
 
 **[Burundi connects payment institutions via BurundiPay](https://www.connectingafrica.com/financial-inclusion/burundi-connects-payment-institutions-via-burundipay)** — Connecting Africa, 4 December 2026
 
-40 of 78 institutions connected, 300,000+ users; BIF 1.5m monthly fine for laggards, per central bank.
+A Burundi central bank spokesperson gave figures on the BurundiPay instant-payment system. About 40 of 78 banks, microfinance institutions and payment providers had joined by December 2026. The system had more than 300,000 users. Institutions that have not connected face a fine of BIF 1.5 million a month.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: MWI
 ledger_rows: 37
 not_held: 28
-record: 1a00858ca77e
+record: 5da955f3e642
 ---
 
 # News, Nov – Dec 2026
@@ -402,7 +402,7 @@ Malawi's business registry CRIPC set a deadline of 31 December 2026 for every co
 
 **[Land records go digital as ministry hands out plots and houses](https://www.nyasatimes.com/land-records-go-digital-as-ministry-hands-out-plots-and-houses/)** — Nyasa Times, 2 December 2026
 
-1.7 million manual land records digitised; 15 urban structure plans prepared, briefing on Oct–Nov 2026 work.
+Malawi's Ministry of Lands, Housing and Urban Development has digitised 1.7 million manual land records. Minister Chimwemwe Chipungu reported this at a Lilongwe media briefing on 2 December 2026, covering the ministry's work in October and November.
 
 </div>
 

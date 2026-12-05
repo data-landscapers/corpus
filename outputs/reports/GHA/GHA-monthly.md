@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: GHA
 ledger_rows: 78
 not_held: 9
-record: c1b0d34ee6bc
+record: 494673858351
 ---
 
 # News, Nov – Dec 2026
@@ -1118,7 +1118,7 @@ AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI de
 
 **[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
 
-Cyber Security Authority, WHO and UNDP take digital health literacy and AI-rights sessions to Western Region schools.
+The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Security Authority, with WHO and UNDP support, has held community discussions in the Western Region in 2026. The topics were digital health literacy, digital rights and responsible AI use. The sessions are part of a project on using AI to improve health outcomes.
 
 </div>
 
@@ -1320,7 +1320,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[GMet commissions modern operational block to improve weather forecasting, alerting](https://gna.org.gh/2026/11/gmet-commissions-modern-operational-block-to-improve-weather-forecasting-alerting/)** — Ghana News Agency, 26 November 2026
 
-Central forecasting office with PUMA satellite receivers, built from GMet's own revenue; five radars still needed.
+The Ghana Meteorological Agency commissioned a refurbished and expanded operational building in Accra on 26 November 2026. Work on it began in the 1980s and stayed unfinished for more than four decades. It houses the forecasting units and a central forecasting office with satellite receiving stations, and has space for the Ghana Hydrological Authority and NADMO.
 
 </div>
 

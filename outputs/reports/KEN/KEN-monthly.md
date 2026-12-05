@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: KEN
 ledger_rows: 99
 not_held: 5
-record: 036ed9cac715
+record: 89314bb5125f
 ---
 
 # News, Nov – Dec 2026
@@ -360,7 +360,7 @@ Linda Omondi of CIPIT analysed the Central Bank of Kenya's draft AI guidance for
 
 **[IEBC's election technology tender row risks eroding public confidence, analysts warn](https://eastleighvoice.co.ke/news/430891/iebcs-election-technology-tender-row-risks-eroding-public-confidence-analysts-warn)** — The Eastleigh Voice, 3 December 2026
 
-Gachagua's bid figures and voter-register access claim; Kalonzo demands Miru bid be reconciled with Sh1.125bn notice.
+The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. They say a dispute over Kenya's election technology tender could erode confidence in the electoral commission. Former deputy president Rigathi Gachagua alleges pressure to award the contract to Miru Systems. The report presents this as an allegation.
 
 </div>
 
@@ -582,7 +582,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Kenya Moves to Resume Stalled Mobile Network Projects in Garissa](https://techafricanews.com/2026/12/04/kenya-resume-stalled-mobile-network-projects-garissa/)** — Tech Africa News, 4 December 2026
 
-Four Universal Service Fund mast sites stalled by security concerns; alternative locations and community siting agreed.
+The Communications Authority of Kenya met Garissa County security officials, contractors and communities to restart Universal Service Fund mobile network sites at Korisa, Qaramadha, Damajale and Warsame. The projects had stalled. The parties agreed to consider other mast locations. The report is dated 4 December 2026 and does not give the meeting date.
 
 </div>
 
@@ -724,7 +724,7 @@ A Multi-Agency Technical Committee chaired by ICT Principal Secretary John Tanui
 
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -962,7 +962,7 @@ London-based remittance platform Yousend launched in Kenya on 1 December 2026 in
 
 **[Pesalink woos M-Pesa for direct mobile-to-bank transfers](https://www.businessdailyafrica.com/bd/corporate/companies/pesalink-woos-m-pesa-for-direct-mobile-to-bank-transfers-11236822)** — Business Daily Africa, 3 December 2026
 
-IPSL seeks direct M-Pesa wallet-to-bank link in place of bank paybills; free lede only.
+Integrated Payment Services Limited runs Kenya's Pesalink interbank network. Business Daily reported on 3 December 2026 that it is seeking a partnership with Safaricom's M-Pesa. The aim is direct transfers between M-Pesa wallets and bank accounts. This would replace the current reliance on banks' paybill numbers.
 
 </div>
 
@@ -1270,7 +1270,7 @@ Kenya's Cabinet Secretary for Information, Communications and the Digital Econom
 
 **[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
 
-Phase II runs 2026-2029 on AI and data governance, digital jobs and DPI; GIZ, ESTDEV, Expertise France implement.
+Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
 
 </div>
 
@@ -1292,7 +1292,7 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 **[Kenya: Maraga-Led Coalition Threatens Court Action to Stop IEBC's Sh1.12bn Miru Election Technology Deal](https://allafrica.com/stories/202612040223.html)** — allAfrica (Capital FM), 4 December 2026
 
-Petition planned against Miru award; no DPIA, voter education data, source-code escrow and 45-day bid window demanded.
+The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3 December 2026. It said it would petition to nullify the IEBC's award of an election technology tender to Miru Systems of South Korea. It cited a KSh1.12 billion award against a reported KSh14 billion bid. It also cited the absence of a published Data Protection Impact Assessment. It objected as well to capturing voters' education level.
 
 </div>
 
@@ -1488,7 +1488,7 @@ Summarised under [AI](#ai).
 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -1534,7 +1534,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Investor Nominations Open for Kenyan Tech Ventures Under the Kenya Catalytic Jobs Fund](https://www.eabusinesstimes.com/investor-nominations-open-for-kenyan-tech-ventures-under-the-kenya-catalytic-jobs-fund/)** — The East African Business Times, 3 December 2026
 
-FCDO-funded fund takes investor nominations of Kenyan tech ventures for deal-closure help; closes 30 Dec 2026.
+The UK Foreign, Commonwealth and Development Office and its partners opened a call on 3 December 2026 under the Kenya Catalytic Jobs Fund. The call asks investors to nominate Kenyan tech ventures. Selected ventures receive technical assistance, such as financial models and legal fixes, to close investment deals. The call follows the launch of the fund's next phase on 19 November 2026. It closes on 30 December 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: NAM
 ledger_rows: 25
 not_held: 8
-record: db8c0365bb4e
+record: e642df13c4bb
 ---
 
 # News, Nov – Dec 2026
@@ -106,7 +106,7 @@ Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial 
 
 **[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a>
 
-SA, Mauritius, Zambia, Namibia in Africa’s EGDI top six; 26,684 Namibia–Botswana ID-card crossings in 2024/25.
+SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December 2026. It notes that South Africa, Mauritius, Zambia and Namibia are among Africa's top six. It also cites 26,684 crossings between Namibia and Botswana using ID cards in 2024/25. The figure comes from the Namibian Parliament's Home Affairs budget statement.
 
 </div>
 
@@ -202,7 +202,7 @@ The Bank of Namibia says N$50.3 million was reported lost to fraud from January 
 
 **[Great Things come From Tight Constraints](https://www.first.org/blog/20261204-great-things-come-from-tight-constraints)** — FIRST, 4 December 2026
 
-Five-person NAM-CSIRT, no Cybersecurity Act yet; sector info-sharing groups, first national cyber drill February 2027.
+FIRST, the global incident-response forum, published an interview on 4 December 2026 with Namibia's national CSIRT, a team of five. Namibia has no cybersecurity act, so the team issued non-binding National Incident Management Guidelines to help organisations write incident response plans. It also runs stakeholder sessions and tabletop exercises, and plans a first national cyber drill in February 2027.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: NER
 ledger_rows: 15
 not_held: 1
-record: 79793204229e
+record: 634b91a8582c
 ---
 
 # News, Nov – Dec 2026
@@ -124,7 +124,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 **[Identification biométrique : le Niger étudie le modèle e-ID du Togo](https://actulome.com/identification-biometrique-niger-modele-e-id-togo/)** — Actu Lomé, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
-Niger identification agency delegation at Togo's ANID; Togo e-ID past 6 million enrolled, World Bank-financed USD 72m.
+A delegation from Niger's national identification agency visited Lomé in the week of 3 December 2026 to study Togo's e-ID programme. Lieutenant-Colonel Ibrahim Dambadji Moussa led it, and Togo's national identification agency received it. The programme had registered more than 6 million people by the end of September 2026. No co-operation agreement was announced.
 
 </div>
 
@@ -218,7 +218,7 @@ Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 Novembe
 
 **[Modernisation postale et souveraineté numérique : Le Ministre Hamani Kargné effectue sa première visite officielle à Niger Poste](https://mcnti.gouv.ne/modernisation-postale-et-souverainete-numerique-le-ministre-hamani-kargne-effectue-sa-premiere-visite-officielle-a-niger-poste/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
 
-Minister's visit, 2 December 2026; Niger Poste reports CCP Mobile, merchant payments and in-house data hosting.
+Niger's Minister of Communication, Hamani Kargné, made his first official visit to the national postal operator, Niger Poste, on 2 December 2026. Managers told him of progress on mobile postal-account services, merchant payments and hosting data in-house.
 
 </div>
 
@@ -254,7 +254,7 @@ Niger's tourism and crafts minister launched a 72-hour digital skills course on 
 
 **[Niger Digital Day trains more than 874 young people in AI and digital skills across eight regions](https://techreviewafrica.com/news/8672/x)** — Tech Review Africa, 4 December 2026
 
-Third edition reaches all eight regions; 3,880 applications, 1,370 trained across three editions since 2022.
+The third Niger Digital Day, organised by the Digital Niger association, closed in Niamey on 28 and 29 November 2026. It trained more than 874 young people in AI and digital skills across all eight regions, from more than 3,880 applications. Tech Review Africa reported on 4 December that the programme has trained over 1,370 people since 2022.
 
 </div>
 

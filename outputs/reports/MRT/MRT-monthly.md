@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: MRT
 ledger_rows: 22
 not_held: 3
-record: 9f41b11898d4
+record: 89888e6fca4c
 ---
 
 # News, Nov – Dec 2026
@@ -72,7 +72,7 @@ On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretar
 
 **[مشاورات مع القطاع الخاص لإعداد الميثاق الرقمي وتحديد الأولويات الوطنية](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 3 December 2026
 
-Digital charter and AI priorities consultation with private sector and World Bank, 3 Dec 2026; EGDI rank 165 to 153.
+Mauritania's digital ministry held a private-sector round table in Nouakchott on 3 December 2026. A World Bank mission took part. The aim was to prepare a national digital charter and set AI priorities. Consultations with ministries the day before had listed digital projects and priority services. The minister said the country's UN e-government index score rose from 0.3491 in 2024 to 0.4972 in 2026. That moved it from rank 165 to 153.
 
 </div>
 
@@ -112,7 +112,7 @@ GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, 
 
 **[وزير التحول الرقمي وعصرنة الإدارة يعرض أمام لجنة المالية بالجمعية الوطنية مشروع ميزانية القطاع لسنة 2027](https://mtnima.gov.mr/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%88%d8%b9%d8%b5%d8%b1%d9%86%d8%a9-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d9%8a%d8%b9%d8%b1/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
-Draft 2027 allocation of 950,269,081 new ouguiya; minister before the Assembly finance committee, 1 Dec 2026.
+The minister for digital transformation and administrative modernisation presented his sector's 2027 draft budget to the National Assembly finance committee on 1 December 2026. The draft finance law allocates 950,269,081 new ouguiya to the ministry.
 
 </div>
 
@@ -338,7 +338,7 @@ Mauritania launched a digital zakat management platform on its Khidmati portal o
 
 **[إطلاق بوابة الوظيفة العمومية والعمل على منصة «خدماتي» بثماني خدمات رقمية](https://mtnima.gov.mr/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%88%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
-Eight e-services for civil servants and employers on Khidmati, launched 2 Dec 2026 by two ministries.
+Two Mauritanian ministers launched a public service and labour portal in Nouakchott on 2 December 2026. The portal sits on the national Khidmati e-services platform. It offers eight digital services. These include career records and service certificates for civil servants, and declarations by employers.
 
 </div>
 

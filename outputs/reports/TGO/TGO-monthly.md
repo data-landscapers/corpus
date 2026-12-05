@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: TGO
 ledger_rows: 28
 not_held: 15
-record: 85cbec26a19e
+record: e4778fd1754b
 ---
 
 # News, Nov – Dec 2026
@@ -88,7 +88,7 @@ Togo and the UN Economic Commission for Africa are holding a workshop in Lomé o
 
 **[IA et formation professionnelle : le Togo veut passer d'une technologie « subie » à une technologie « choisie »](https://auxnouvelles.tg/2026/12/03/ia-et-formation-professionnelle-le-togo-veut-passer-dune-technologie-subie-a-une-technologie-choisie/)** — Aux Nouvelles (Togo), 3 December 2026
 
-Draft ETFP AI policy in validation from 3 Dec 2026; three axes; OIF and IFEF backing; 93% use digital daily.
+Togo's education ministry put a draft national policy on AI in technical education and vocational training to stakeholders for validation. The two-day session in Lomé began on 3 December 2026. The International Organisation of La Francophonie is a partner in the project. The ministry's consultation found that 93% of those consulted use digital tools daily. It found that 95% had heard of AI.
 
 </div>
 
@@ -96,7 +96,7 @@ Draft ETFP AI policy in validation from 3 Dec 2026; three axes; OIF and IFEF bac
 
 **[Enseignement technique : le Togo prépare un cadre d’utilisation de l’IA](https://www.republiquetogolaise.tg/education/0412-12564-enseignement-technique-le-togo-prepare-un-cadre-d-utilisation-de-l-ia)** — Site officiel du Togo (République Togolaise), 4 December 2026
 
-Draft national ETFP AI policy put to stakeholder validation in Lome, 3 Dec 2026; action plan and monitoring set out.
+Togo's Ministry of National Education put a draft national policy on AI in technical education and vocational training to stakeholder validation in Lome from 3 December 2026. It sets principles, monitoring mechanisms and a costed action plan. A consultation found that 93% of actors use digital tools daily and 95% have heard of AI.
 
 </div>
 

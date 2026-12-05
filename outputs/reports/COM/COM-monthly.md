@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: COM
 ledger_rows: 10
 not_held: 22
-record: 3de5c9f9f616
+record: 94c6b4fa5c6d
 ---
 
 # News, Nov – Dec 2026
@@ -154,7 +154,7 @@ The steering committee of the Comoros E-administration project met on 26 Novembe
 
 **[Finances : le ministère engage la modernisation de ses infrastructures informatiques](https://alwatwan.net/economie/finances-le-minist%C3%A8re-engage-i-la-modernisation-de-ses-infrastructures-informatiques.html)** — Al-Watwan, 4 December 2026
 
-AFD-funded PAGF-SI cabling of 23 finance-ministry sites begins; Softnet to fit ~1,150 network points over 11 months.
+Comoros's finance ministry began network cabling of its 23 sites across the three islands in late November 2026, funded by the French development agency AFD. Softnet Technologies will install about 1,150 network points over eleven months. Infoset will deploy a network and security platform linking the sites to the administration's data centre.
 
 </div>
 
@@ -176,7 +176,7 @@ AFD-funded PAGF-SI cabling of 23 finance-ministry sites begins; Softnet to fit ~
 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -198,7 +198,7 @@ AFD-funded PAGF-SI cabling of 23 finance-ministry sites begins; Softnet to fit ~
 
 **[Recensement général de la population et de l'habitat (RGPH) : une phase pilote prévue avant le dénombrement général fin 2027](https://alwatwan.net/societe/recensement-g%C3%A9n%C3%A9ral-de-la-population-et-de-l%E2%80%99habitat-%28rgph%29-une-phase-pilote-pr%C3%A9vue-avant-le-d%C3%A9nombrement-g%C3%A9n%C3%A9ral-fin-2027.html)** — Al-Watwan, 4 December 2026
 
-Tablet pilot census Dec 2026-Jan 2027; full enumeration Sep-Dec 2027 with at least 1,500 agents.
+Organisers of Comoros's fifth census told the governor and prefects of Ngazidja on 3 December 2026 that a tablet-based pilot will run from December 2026 to January 2027. The general enumeration follows from September to December 2027. At least 1,500 enumerators, controllers and supervisors will be mobilised.
 
 </div>
 

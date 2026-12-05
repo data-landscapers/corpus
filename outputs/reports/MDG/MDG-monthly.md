@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: MDG
 ledger_rows: 22
 not_held: 5
-record: a0fc0823af4b
+record: 9fc6ee1000b8
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 **[Ausbau der Stromversorgung und Förderung der Digitalisierung - Zusätzliche Finanzierung](https://www.gtai.de/de/trade/madagaskar/entwicklungsprojekte/ausbau-der-stromversorgung-und-foerderung-der-digitalisierung-zusaetzliche-finanzierung-2047830)** — Germany Trade & Invest (GTAI), 3 December 2026
 
-USD 100m additional IBRD credit requested for DECIM (P178701); notice 3 Dec 2026, approval not reported.
+Madagascar has asked the World Bank for an additional USD 100 million IBRD credit for the Digital and Energy Connectivity for Inclusion project (DECIM). German trade agency GTAI logged the request on 3 December 2026. No approval has been reported.
 
 </div>
 
@@ -338,7 +338,7 @@ Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated publ
 
 **[Véhicules neufs: le certificat Modèle n° 1 devient 100 % électronique](https://newsmada.com/2026/12/04/vehicules-neufs-le-certificat-modele-n-1-devient-100-electronique/)** — Newsmada, 4 December 2026
 
-Paperless from 3 Dec 2026 via TradeNet; QR-code verification; extends 2023 used-vehicle dematerialisation.
+Madagascar's customs directorate began issuing the Modèle n° 1 registration certificate for imported new vehicles online on 3 December 2026. It runs on the GasyNet TradeNet platform, with QR-code verification and no paper or handwritten signature. Customs began issuing the certificate for used vehicles online in September 2023.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: MOZ
 ledger_rows: 35
 not_held: 16
-record: 6161fcdd7de6
+record: 19d26cabf29f
 ---
 
 # News, Nov – Dec 2026
@@ -666,7 +666,7 @@ Mozambique's communications regulator INCM and the Financial Sector Deepening Fo
 
 **[Um computador, uma janela para o futuro: intervenção do Presidente da República na cerimónia de entrega de computadores](https://presidencia.gov.mz/wp-content/uploads/2026/12/DISCURSO-DE-S.-EXCIA-PR-NA-CERIMONIA-DE-ENTREGA-DE-COMPUTADORES-041226.pdf)** — Presidência da República de Moçambique, 4 December 2026
 
-About 20,000 laptops to students in two years, 5,000 in 2025 and 15,000 in 2026; World Bank MozSkills support.
+President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had completed national distribution under the second edition of its one-computer-per-student programme for higher education. About 20,000 laptops were given out in two years, with World Bank support. The total was 5,000 in 2025 and 15,000 in 2026.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: MAR
 ledger_rows: 35
 not_held: 13
-record: 4baf7246ba95
+record: 111e0526fe44
 ---
 
 # News, Nov – Dec 2026
@@ -666,7 +666,7 @@ The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 mi
 
 **[Evaluation du système de management de la qualité de la Direction Générale de la Météorologie en vue du renouvellement de sa certification selon la norme ISO 9001 version 2015 (Marché à tranches conditionnelles).](https://www.marches-maroc.com/appels-d-offres/81924-93-2026-dgm-evaluation-du-systeme-de-management-de-la-qualite-de-la-direction-generale-de)** — Marchés-Maroc, 13 November 2026
 
-Tender 93/2026/DGM, est. MAD 239,700, to audit the met service for ISO 9001:2015 renewal; bids due 7 Dec 2026.
+Morocco's national meteorology directorate has put out an open tender. The tender is for an assessment of its quality-management system, ahead of renewing its ISO 9001:2015 certification. The notice is listed on the Marchés-Maroc aggregator. It gives an estimated budget of 239,700 dirhams. The bid deadline is 7 December 2026.
 
 </div>
 

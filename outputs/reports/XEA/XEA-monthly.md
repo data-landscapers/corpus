@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: XEA
 ledger_rows: 17
 not_held: 0
-record: b06b594b3322
+record: 91ea7b8a4f46
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ Somalia will start issuing the East African Community e-Passport in January 2027
 
 **[Multistakeholder Talks Shape East Africa’s AI Governance Agenda](https://www.kictanet.or.ke/east-africa-ai-governance-multistakeholder-igf-2026/)** — KICTANet, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-13th EAIGF, Kampala 2-3 Dec 2026; EAC AI strategy 2026-2031, draft regional data bill, tracker proposal.
+The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 December 2026. The Internet Society organised it with the East African Community and Uganda's Ministry of ICT. Officials, judges, regulators and legislators argued that AI rules need joint regional design. Delegates were asked to carry their conclusions to the global IGF in Nairobi. That meeting runs from 14 to 18 December.
 
 </div>
 

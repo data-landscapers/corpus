@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: CPV
 ledger_rows: 17
 not_held: 22
-record: e70ce12f9192
+record: 4179380df846
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ A Microsoft service failure from 17:00 on 12 November 2026 disrupted Cabo Verde 
 
 **[Arranque da Campanha Nacional sobre Cibersegurança](https://nosi.cv/pt/web/guest/w/arranque-da-campanha-nacional-sobre-cibersegun%C3%A7a)** — NOSi, 3 December 2026
 
-NOSi campaign with education ministry, DGTED and UNICEF, aimed chiefly at children and schools; launched 27 Nov 2026.
+NOSi, Cabo Verde's state IT agency, launched a National Cybersecurity Campaign in Praia on 27 November 2026. The education ministry, the digital-economy directorate DGTED and UNICEF joined it. It targets citizens and institutions, with a focus on children and schools, and includes talks by NOSi's security operations team.
 
 </div>
 
@@ -126,7 +126,7 @@ NOSi campaign with education ministry, DGTED and UNICEF, aimed chiefly at childr
 
 **[Orçamento da Administração Interna para 2027 aumenta 3,32% e Polícia Nacional recebe 66% da verba](https://www.inforpress.cv/en/orcamento-da-administracao-interna-para-2027-aumenta-3-32-e-policia-nacional-recebe-66-da-verba)** — Inforpress, 4 December 2026
 
-CVE 5,738.39m for 2027, 66% to the police; Cidade Segura phase three cameras and drones put at EUR 12m, China-financed.
+Cabo Verde's interior ministry presented its 2027 budget on 4 December 2026: CVE 5,738.39 million, up 3.32%, of which 66% goes to the National Police. The budget includes a third phase of the Cidade Segura video-surveillance project, with new cameras and drones, estimated at EUR 12 million and financed by China. Digital transformation is among the stated priorities.
 
 </div>
 
@@ -140,7 +140,7 @@ CVE 5,738.39m for 2027, 66% to the police; Cidade Segura phase three cameras and
 
 **[SISP regista incidente de segurança informática mas "serviços de pagamento não foram afectados"](https://www.expressodasilhas.cv/pais/2026/12/04/sisp-regista-incidente-de-seguranca-informatica-mas-servicos-de-pagamento-nao-foram-afectados/105824)** — Expresso das Ilhas, 4 December 2026
 
-Interbank switch says restricted set of card data from some banks involved; regulators notified, payments unaffected.
+Cabo Verde's interbank payments operator SISP reported an IT security incident on 4 December 2026. It said a limited set of card data from some banks was involved and that payment services were not affected. Regulators and network participants have been notified, and cardholders are advised to monitor their accounts.
 
 </div>
 
@@ -252,7 +252,7 @@ The Budget Support Group, co-chaired by Cabo Verde and Luxembourg, held a missio
 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -314,7 +314,7 @@ Cabo Verde launched an online portal for its labour inspectorate on 3 November 2
 
 **[Projecto Bendi Max aposta na inclusão digital e no crescimento dos negócios das rabidantes](https://inforpress.cv/pt/article-12658)** — Inforpress, 3 December 2026
 
-First 100 market traders graduate from AfDB-funded digital-literacy project; 250 women on four islands in phase one.
+By 3 December 2026 the first 100 market traders had graduated from Cabo Verde's Bendi Max digital-inclusion project on Santiago island. The African Development Bank funds the project. The first phase covers 250 women. They are on Santiago, Maio, Fogo and São Vicente.
 
 </div>
 

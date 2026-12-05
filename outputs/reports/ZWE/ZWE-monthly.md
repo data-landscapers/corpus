@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: ZWE
 ledger_rows: 33
 not_held: 5
-record: 324f7c8f8b13
+record: 052d611d03d4
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ Zimbabwe's Cabinet approved the National AI Charter on 17 November 2026, accordi
 
 **[Zimbabwe moves to regulate AI as Cabinet approves National AI Charter](https://www.heraldonline.co.zw/zimbabwe-moves-to-regulate-ai-as-cabinet-approves-national-ai-charter/)** — The Herald (Zimbabwe), 3 December 2026
 
-Charter creates AI Ombudsman and implementation office; AI4I grants to US$80,000; 395 5G base stations.
+Zimbabwe's ICT minister described on 2 December 2026 the bodies created by the National AI Charter, which Cabinet approved on 17 November 2026. They are a National Digital Regulatory Committee, an AI Strategy Implementation Office and an independent AI Ombudsman. The charter requires impact assessments for high-risk AI systems, and sector guidelines are due within 12 months.
 
 </div>
 
@@ -212,7 +212,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Minister Mavetera challenges ZARNet to lead Zimbabwe’s AI revolution](https://www.heraldonline.co.zw/minister-mavetera-challenges-zarnet-to-lead-zimbabwes-ai-revolution/)** — The Herald (Zimbabwe), 3 December 2026
 
-Minister proposes shared AI compute for universities and a national research-data repository at ZARNet.
+Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strategic plan review workshop. The Chronicle reported this on 3 December 2026. She asked ZARNet to offer shared AI computing to universities. She also asked it to build home-grown AI tools for education and to strengthen cybersecurity.
 
 </div>
 

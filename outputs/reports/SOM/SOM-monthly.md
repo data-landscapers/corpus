@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-05
 place: SOM
 ledger_rows: 21
 not_held: 1
-record: 812fbb4321f2
+record: 7a4be0e4020a
 ---
 
 # News, Nov – Dec 2026
@@ -258,7 +258,7 @@ Somalia's House of the People approved the federal government's 2025 audited acc
 
 **[Somali Banks Handle $2.4bn as Mobile Money Hits $13bn, Conference Hears](https://www.dawan.africa/news/somali-banks-handle-dollar24bn-as-mobile-money-hits-dollar13bn-conference-hears)** — Dawan Africa, 2 December 2026
 
-14 banks moved USD 2.4bn in H1 2026; mobile money USD 13bn incl. USD 6.8bn remittances, per banking conference.
+The fourth Somali Banking Association conference met in Mogadishu on 2 December 2026. Figures presented there showed that 14 banks handled $2.4 billion between January and June 2026. Mobile money services processed $13 billion over the year. Of that, $6.8 billion was remittances from abroad.
 
 </div>
 
