@@ -72,8 +72,10 @@ SECTOR = {
     "ZMB-003": "tax",
     "ZWE-001": "police", "ZWE-006": "health", "ZWE-007": "police",
     "ZWE-009": "",   # FAO names no operating body, so no public sector is shown
+    "EGY-022": "justice", "EGY-024": "customs", "ETH-019": "customs", "KEN-017": "health",
+    "MAR-019": "tax", "MAR-020": "customs", "MAR-021": "tax;customs", "MAR-023": "climate",
+    "MDG-010": "customs", "ZAF-010": "tax", "ZAF-012": "tax",
 }
-
 
 def stage(study: dict, rows: list[dict], as_at: dt.date, gaps: dict, empty: str, unplaced: str) -> dict:
     """Question 3 from the sectors the window's rows name between them; stage 5 needs three."""
