@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: TUN
-ledger_rows: 41
+ledger_rows: 44
 not_held: 4
-record: e10d62d01983
+record: e06df43e6da3
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: e10d62d01983
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
@@ -51,6 +53,22 @@ record: e10d62d01983
 **[مدير تنمية التجارة الإلكترونية والاقتصاد اللامادي بوزارة التجارة لـ«الصباح»: الاستراتيجية الوطنية للتجارة الإلكترونية ستكون جاهزة في مارس 2027](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1122969-%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7/)** — الصباح نيوز, 19 November 2026
 
 The trade ministry's e-commerce director said the consultancy work on Tunisia's national e-commerce strategy is due in March 2027. A ministerial council is to adopt the strategy in May 2027. National consultations set seven axes, including the legal framework, digital trust, cross-border trade and the AfCFTA digital trade protocol.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on labour relations on digital work platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الشؤون الاجتماعية: مشروع قانون جديد لتنظيم علاقات الشغل في 'الاقتصاد الرقمي'](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126364-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%a4%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%ac%d8%af/)** — Assabah News, 4 December 2026
+
+First draft sent to ministries; inspectors to get platform data access; limits on algorithmic hiring, firing; ILO study.
 
 </div>
 
@@ -189,6 +207,20 @@ Tunisia's health minister met Indonesia's ambassador on 20 November 2026 to disc
 **[سفيان الهميسي: 76 مليون دينار لتوسيع تغطية الاتصالات والتخلي عن الشبكة النحاسية قبل 2027](https://www.alchourouk.com/article/%D8%B3%D9%81%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D9%85%D9%8A%D8%B3%D9%8A-76-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D8%B3%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-2027)** — جريدة الشروق التونسية, 19 November 2026
 
 Tunisia's communication technologies minister told parliament on 19 November 2026 that TND 76 million from the ICT development fund will extend coverage. It targets areas outside operators' licence obligations, under a contract with Tunisie Telecom. The copper network is to be abandoned before December 2027. Population coverage exceeds 90% (2026). The 2027 finance bill exempts some satellite-internet equipment from customs duties.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electromagnetic-field exposure monitoring network (ANF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الوكالة الوطنية للترددات: مستويات التعرض للمجالات الكهرومغناطيسية في تونس آمنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126334-%d8%a7%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%aa%d8%b1%d8%af%d8%af%d8%a7%d8%aa-%d9%85%d8%b3%d8%aa%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa/)** — Assabah News, 4 December 2026
+
+Q3 2026 monitoring: 62.5% of readings under 4 V/m against 28 V/m limit; 16 probes in nine governorates.
 
 </div>
 
@@ -617,6 +649,20 @@ Tunisia's Court of Audit has approved a strategy for using AI that covers 46 pos
 **[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
 Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI risk targeting at the customs administration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قيس بن زايد: سيتم إدخال الذكاء الاصطناعي ضمن العمل الديواني خلال الأسبوع المقبل](https://radioexpressfm.com/ar/%d8%a7%d9%84%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/%d9%82%d9%8a%d8%b3-%d8%a8%d9%86-%d8%b2%d8%a7%d9%8a%d8%af-%d8%b3%d9%8a%d8%aa%d9%85-%d8%a5%d8%af%d8%ae%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9/)** — Radio Express FM, 1 December 2026
+
+Customs AI risk targeting due early December 2026 after 25%+ test gain; 231 AEO firms, ~18% of exports.
 
 </div>
 
