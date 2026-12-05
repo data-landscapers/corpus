@@ -3,9 +3,9 @@ title: Cameroon — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: CMR
-ledger_rows: 29
+ledger_rows: 33
 not_held: 4
-record: 17e2a7ec055e
+record: af42fc3ffc23
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 17e2a7ec055e
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -104,6 +106,42 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Cameroon FY2027 bill: FCFA 9,732.2bn, +10.4% on FY2026 law; fintechs to report trade payments to Customs monthly.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs declarations by cross-border e-commerce platforms (draft 2027 finance law, article 10)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs powers to use drones, cameras and geolocation devices (draft 2027 finance law, article 15)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -115,6 +153,14 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 **[Appartements meublés : Les plateformes numériques bientôt collectrices de la taxe sur les nuitées réservées en ligne au Cameroun](https://leconomie.info/article/appartements-meubles-les-plateformes-numeriques-bientot-collectrices-de-la-taxe-sur-les-nuitees-reservees-en-ligne-au-cameroun)** — Le quotidien L'Economie, 3 December 2026
 
 L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It would make online booking platforms collect the tourist tax on nights booked with non-professional hosts. A new article 221 bis of the tax code sets FCFA 2,000 a night for furnished lets. Platforms would remit monthly. Those that do not register with the tax authority could be banned from the market.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -145,6 +191,42 @@ Cameroon's regulator ART reported on 10 November 2026 on its quality-of-service 
 **[FOLLOW-UP ON THE IMPLEMENTATION OF MTN CAMEROON’S ROADMAP : ART ASSESSES PROGRESS AND REAFFIRMS ITS QUALITY OF SERVICE REQUIREMENTS](https://www.art.cm/en/article/follow-implementation-mtn-cameroon%E2%80%99s-roadmap-art-assesses-progress-and-reaffirms-its-quality)** — Agence de régulation des télécommunications (ART) Cameroun, 12 November 2026
 
 Cameroon's telecoms regulator ART and MTN Cameroon held a follow-up session in Yaoundé on 12 November 2026 on the quality-of-service roadmap agreed in Kribi. About 85% of the agreed actions were reported implemented. MTN said its 2026 investment plan was 78.6% executed, about CFAF 12.7 billion. It acknowledged that service remains below the desired level.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+</nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lands ministry cadastre modernisation programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications ministry digital-ecosystem programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
