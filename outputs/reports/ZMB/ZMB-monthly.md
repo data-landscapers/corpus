@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: ZMB
-ledger_rows: 29
+ledger_rows: 32
 not_held: 28
-record: 5e99bf09936b
+record: 3d5d3db348d7
 ---
 
 # News, Nov – Dec 2026
@@ -408,6 +408,34 @@ Zambia's Ministry of Home Affairs and Internal Security ended manual passport ap
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Enterprise Resource Planning (ERP) system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia : Milupi Commissions Smart Office System At CAA](https://www.lusakatimes.com/2026/12/04/milupi-commissions-smart-office-system-at-caa/)** — Lusaka Times, 4 December 2026
+
+Smart Zambia's in-house e-correspondence system reaches CAA, third ministry body; government ERP planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SMART Office Management System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zambia : Milupi Commissions Smart Office System At CAA](https://www.lusakatimes.com/2026/12/04/milupi-commissions-smart-office-system-at-caa/)** — Lusaka Times, 4 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -447,8 +475,26 @@ SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in 
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
 </nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-assisted medicine demand forecasting pilot (UNDP SDG Blockchain Accelerator)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+
+</div>
+
+</div>
 
 ### ICT Industry
 
