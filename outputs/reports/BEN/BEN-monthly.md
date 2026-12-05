@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: BEN
-ledger_rows: 50
+ledger_rows: 52
 not_held: 4
-record: 0b6274bc78c3
+record: a1334d2bcc02
 ---
 
 # News, Nov – Dec 2026
@@ -660,6 +660,20 @@ Benin's social security fund, the CNSS, said on 27 November 2026 that it will go
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs strategic plan 2027-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
+
+WCO chief's 30 Nov 2026 visit: Customs Web adds AI anomaly checks; GEOCONTROL geospatial op July 2026; 2027-29 plan.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -789,6 +803,20 @@ Benin's digital minister Mahuna Akplogan told the Cyber Africa Forum in Cotonou 
 **[Compte rendu du Conseil des Ministres du 02 déc. 2026](https://sgg.gouv.bj/cm/2026-12-02)** — Secrétariat Général du Gouvernement du Bénin, 2 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI inconsistency detection in the customs system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
