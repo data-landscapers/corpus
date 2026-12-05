@@ -46,6 +46,7 @@ BFA,WAEMU interoperable instant payment system (PI-SPI),PI-SPI pilot,other,,BCEA
 BFA,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Burkina Faso,crossborder,,,,2026-11-06-dpi-map-2026-11-12
 BFA,Faso Arzêka,Burkina Faso,other,,,,2026-11-06-dpi-map-2026-11-12
 BFA,PAPSS,Burkina Faso,crossborder,,Afreximbank,,2026-11-28-payx-papss-fintechs-wamu
+BFA,PI-SPI,Burkina Faso,crossborder,PI-SPI,BCEAO,,2026-12-04-xwa-bceao-pi-spi-activity-175-participants
 BWA,First Capital Bank cross-border payments platform,Botswana,crossborder,,First Capital Bank Botswana,,2026-03-09-first-capital-bank-rolls-out-instant-sadc-payments
 BWA,TCIB,Botswana,crossborder,cross-border payment scheme,PayInc,,2026-03-02-payinc-fcb-botswana-tcib-corridor-live-techafricanews
 BWA,SendHome,South Africa,crossborder,remittance service,,,2026-03-02-payinc-fcb-botswana-tcib-corridor-live-techafricanews
@@ -67,6 +68,7 @@ CIV,WAEMU interoperable instant payment system (PI-SPI),PI-SPI pilot,other,,BCEA
 CIV,PI-SPI,Cote d'Ivoire,crossborder,instant payment platform,BCEAO,,2026-11-03-xwa-launchbaseafrica-pi-spi-rocky-start
 CIV,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Cote d'Ivoire,crossborder,,,,2026-11-06-dpi-map-2026-11-12
 CIV,PI-SPI,UEMOA (all eight states),crossborder,"interoperable instant payment platform, 24/7",BCEAO,,2026-01-01-bceao-services-financiers-numeriques-uemoa-2024
+CIV,PI-SPI,Côte d'Ivoire,crossborder,PI-SPI,BCEAO,,2026-12-04-xwa-bceao-pi-spi-activity-175-participants
 CMR,REasy,Cameroon,crossborder,REasy payment infrastructure (CFA franc to yuan),REasy,,2026-10-06-cmr-businesstechafrica-reasy-agl-pilot-china-imports
 CMR,PAPSS,Cameroon,crossborder,pan-African payment and settlement system,Afreximbank,,2026-08-25-africtelegraph-papss-cemac-cameroun
 CMR,PAPSS,Cameroon,crossborder,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
@@ -361,6 +363,7 @@ NGA,PAPSS,Nigeria,crossborder,Pan-African Payment and Settlement System,PAPSS,,2
 NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,2026-07-01-nga-cbn-annual-report-2025
 NGA,PAPSS,Nigeria,crossborder,,,,2026-02-19-nga-digital-cross-border-payments-global-finance-and-economic-transformati
 NGA,National Payment Stack (NPS),Nigeria,other,NIBSS,NIBSS,,2026-12-04-nga-nibss-payment-stack-processes-n13tn-in-258m-transactions
+NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,2026-12-02-nga-cbn-circular-categorisation-fx-authorised-dealers
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
