@@ -1,12 +1,12 @@
 ---
 title: Mozambique: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: MOZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 8
-sources_cited: 285
+sources_cited: 286
 sections_written: 39
 not_established: 1
 acquire_lines: 48
@@ -343,7 +343,7 @@ The PSSB, Mozambique's flagship social transfer programme, [reached 709,028 bene
 ### Digital divides
 <!-- include.divides -->
 
-[Mozambique's June 2026 5G licences oblige operators to supply 710,000 subsidised smartphones to low-income users, small firms and students on instalment terms](https://clubofmozambique.com/news/mozambique-incm-awards-5g-licences-to-mobile-operators/). [The handsets are 420,000 4G and 290,000 5G](https://clubofmozambique.com/news/mozambique-incm-awards-5g-licences-to-mobile-operators/). [Internet access stood below a quarter of the population when the Internet for All project launched in December 2024](https://www.trade.gov/market-intelligence/mozambique-digital-transformation-strategy). [Only a minority of the population held a smartphone](https://digitalid.design/RIA%20docs/CIS_DigitalID_RIA_Mozambique_31.10.21.pdf) in 2021. [Internet access, cost and computer availability together form one of Mozambique's ten worst-scoring governance indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-mz.pdf) (2023).
+[Mozambique's June 2026 5G licences oblige operators to supply 710,000 subsidised smartphones to low-income users, small firms and students on instalment terms](https://clubofmozambique.com/news/mozambique-incm-awards-5g-licences-to-mobile-operators/). [The handsets are 420,000 4G and 290,000 5G](https://clubofmozambique.com/news/mozambique-incm-awards-5g-licences-to-mobile-operators/). [On 4 December 2026 President Chapo said about 20,000 higher-education students had received laptops in two years, 5,000 in 2025 and 15,000 in 2026](https://presidencia.gov.mz/wp-content/uploads/2026/12/DISCURSO-DE-S.-EXCIA-PR-NA-CERIMONIA-DE-ENTREGA-DE-COMPUTADORES-041226.pdf). [The World Bank supported the programme through its MozSkills project](https://presidencia.gov.mz/wp-content/uploads/2026/12/DISCURSO-DE-S.-EXCIA-PR-NA-CERIMONIA-DE-ENTREGA-DE-COMPUTADORES-041226.pdf). [Internet access stood below a quarter of the population when the Internet for All project launched in December 2024](https://www.trade.gov/market-intelligence/mozambique-digital-transformation-strategy). [Only a minority of the population held a smartphone](https://digitalid.design/RIA%20docs/CIS_DigitalID_RIA_Mozambique_31.10.21.pdf) in 2021. [Internet access, cost and computer availability together form one of Mozambique's ten worst-scoring governance indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-mz.pdf) (2023).
 
 [In 2018 GSMA found around 9 per cent of women in Mozambique using mobile internet, against 22 per cent of men](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2019/07/The-Mobile-Gender-Gap-in-Africa.pdf). [The mobile phone ownership gap was about 24 per cent in 2018, then the third largest among the African markets it surveyed](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2019/07/The-Mobile-Gender-Gap-in-Africa.pdf).
 
