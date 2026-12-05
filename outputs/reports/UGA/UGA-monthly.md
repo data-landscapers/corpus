@@ -3,9 +3,9 @@ title: Uganda — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: UGA
-ledger_rows: 46
+ledger_rows: 51
 not_held: 10
-record: 6c3b8b6f134f
+record: c1573dfe8c58
 ---
 
 # News, Nov – Dec 2026
@@ -91,6 +91,20 @@ An audit of 15 Ugandan ministries, departments and agencies, run from November 2
 **[Eight government institutions fail data protection audit](https://www.newvision.co.ug/category/news/eight-government-institutions-fail-data-prote-NV_244898_112026)** — New Vision, 26 November 2026
 
 Uganda's Personal Data Protection Office audited 15 public bodies between November 2025 and April 2026. Two were compliant, five partly compliant and eight non-compliant. The average rating was 63.71%. The results came at the launch of an audit manual built with World Bank support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online violence against female university students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Activists demand tougher laws as online violence targets female students, leaders](https://www.monitor.co.ug/uganda/news/national/activists-demand-tougher-laws-as-online-violence-targets-female-students-leaders-11239046)** — Daily Monitor, 4 December 2026
+
+WOUGNET 2026 study: 30% of female students face online violence; Facebook 23% of incidents; law reform urged.
 
 </div>
 
@@ -554,6 +568,34 @@ Summarised under [Standards](#standards).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital compliance system in the customs agents' licensing conditions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs agents protest URA licensing process](https://www.newvision.co.ug/category/business/customs-agents-protest-ura-licensing-process-NV_245297_122026)** — New Vision, 3 December 2026
+
+Agents to seek injunction over Sh5b threshold, CB11 bond, audited accounts and proposed digital compliance system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Balozi Integrated Foreign Affairs System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Foreign Affairs Ministry to Launch E-Balozi Digital System](https://nilepost.co.ug/news/392933/foreign-affairs-ministry-to-launch-e-balozi-digital-system)** — Nile Post, 5 December 2026
+
+Integrated Foreign Affairs System built with GovNet Services; links Kampala headquarters with missions abroad.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -706,6 +748,20 @@ The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint Laboratory on Natural Disaster Monitoring and Early Warning (Makerere University and Tsinghua University)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tayebwa Seeks China’s Help to Build Nationwide Disaster Early Warning System](https://nilepost.co.ug/news/392546/tayebwa-seeks-chinas-help-to-build-nationwide-disaster-early-warning-system)** — Nile Post, 3 December 2026
+
+Deputy Speaker asks Tsinghua team for national early warning system; joint disaster-monitoring lab at Makerere.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -774,6 +830,8 @@ Summarised under [Regional collaboration](#regional-collaboration).
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -817,6 +875,22 @@ The Uganda Bureau of Statistics launched its Fourth Plan for National Statistica
 **[Statistics - Uganda Bureau of Statistics](https://www.ubos.org/datasets/)** — Uganda Bureau of Statistics, 9 November 2026
 
 The Uganda Bureau of Statistics offers price indices and quarterly GDP and trade series as Excel tables. The price indices cover consumers, producers and construction, monthly. The newest posting, of 9 November 2026, is the Labour Market Survey report for July to September 2026.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Uganda National Integrated Early Warning System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tayebwa Seeks China’s Help to Build Nationwide Disaster Early Warning System](https://nilepost.co.ug/news/392546/tayebwa-seeks-chinas-help-to-build-nationwide-disaster-early-warning-system)** — Nile Post, 3 December 2026
+
+Summarised under [Research institutions](#research-institutions).
 
 </div>
 
