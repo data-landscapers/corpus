@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: LSO
-ledger_rows: 10
+ledger_rows: 11
 not_held: 4
-record: fe8c37ff13ad
+record: f949efa095f7
 ---
 
 # News, Nov – Dec 2026
@@ -159,6 +159,20 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 **[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Single Window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Agencies commit to single portal to streamline cross-border trade](https://newsdayonline.co.ls/agencies-commit-to-single-portal-to-streamline-cross-border-trade/)** — Newsday, 3 December 2026
+
+Twelve agencies bound to data-sharing rules; 7,000 traders registered and 25,000 permit processes handled.
 
 </div>
 
