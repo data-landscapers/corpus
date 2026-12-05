@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: GHA
-ledger_rows: 75
+ledger_rows: 78
 not_held: 9
-record: 4e098c8d5e1f
+record: c1b0d34ee6bc
 ---
 
 # News, Nov – Dec 2026
@@ -1110,6 +1110,20 @@ AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI de
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN AI health outcomes project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
+
+Cyber Security Authority, WHO and UNDP take digital health literacy and AI-rights sessions to Western Region schools.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -1262,6 +1276,8 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -1289,6 +1305,36 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Data Forum urges government to expedite Statistics Bill and National Statistics Fund](https://www.graphic.com.gh/business/business-news/data-forum-urges-government-to-expedite-statistics-bill-and-national-statistics-fund.html)** — Graphic Online, 20 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological agency central forecasting office</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GMet commissions modern operational block to improve weather forecasting, alerting](https://gna.org.gh/2026/11/gmet-commissions-modern-operational-block-to-improve-weather-forecasting-alerting/)** — Ghana News Agency, 26 November 2026
+
+Central forecasting office with PUMA satellite receivers, built from GMet's own revenue; five radars still needed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Weather radar network</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[GMet commissions modern operational block to improve weather forecasting, alerting](https://gna.org.gh/2026/11/gmet-commissions-modern-operational-block-to-improve-weather-forecasting-alerting/)** — Ghana News Agency, 26 November 2026
+
+Summarised under [Geospatial data](#geospatial-data).
 
 </div>
 
