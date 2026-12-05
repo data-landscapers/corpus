@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: NGA
-ledger_rows: 106
+ledger_rows: 118
 not_held: 8
-record: 5fff3e1b55a9
+record: c0b3cf484526
 ---
 
 # News, Nov – Dec 2026
@@ -203,6 +203,20 @@ The UK Foreign, Commonwealth and Development Office said at a workshop in Osogbo
 **[Nigeria to Tax Foreign AI and Digital Service Providers From 2027](https://techafricanews.com/2026/12/01/nigeria-to-tax-foreign-ai-and-digital-service-providers-from-2027/)** — Tech Africa News, 1 December 2026
 
 Nigeria signed the Income Tax (Significant Economic Presence) Order, 2026, reported on 1 December 2026. It extends income tax to non-resident digital providers earning at least NGN 100 million a year from Nigerian users. It takes effect on 1 January 2027, subject to publication, and covers AI, cloud, software and streaming providers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral Act 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statement of the National Democratic Institute Pre-Election Assessment Mission ahead of Nigeria 2027 General Elections](https://ndi.org/sites/default/files/2026-12/FINAL-Nigeria-2026-PEAM-Statement.pdf)** — National Democratic Institute, 5 December 2026
+
+12 recommendations: voter register, results upload to IReV, election violence, AI-based parallel counts.
 
 </div>
 
@@ -522,6 +536,28 @@ Mastercard and Nigeria's small business agency SMEDAN signed an MoU, announced a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Savanna Fibre Nigeria fibre-to-the-home network, Abuja</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Savanna Telecom (Africa) — Savanna Fibre Nigeria, Abuja fibre-to-the-home first phase, 2026](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Savanna Telecom (Africa) Limited, 1 November 2026
+
+Equity and debt committed to its Nigerian subsidiary; 138,000 Abuja homes; announced November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Savanna Enters Nigerian Market with $16 Million Investment to Connect 138,000 Homes in Abuja](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Punch, 4 December 2026
+
+USD 16m first phase for 138,000 Abuja homes; equity and debt secured; NCC licences held; launch early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Internet Exchange Point of Nigeria traffic</p>
 
 <div class="bulletin-item" markdown="1">
@@ -692,6 +728,42 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Guidelines on Spectrum Trading 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guidelines on Spectrum Trading, 2026](https://ncc.gov.ng/media/8950/view)** — Nigerian Communications Commission, 2 December 2026
+
+Replaces 2022 rules; spectrum transfer, lease and sharing, 1% admin fee, 70% net-proceeds charge with exception.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCC scraps 70% spectrum sale tax ahead of year-end deadline, easing path for Mafab-MTN 5G deal](https://businessday.ng/technology/article/ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path-for-mafab-mtn-5g-deal/)** — BusinessDay (Nigeria), 5 December 2026
+
+Waiver for auction-priced spectrum, 1% charge stays; 2022 rules replaced; Mafab 3.5 GHz to MTN pending.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spectrum Trading Guidelines 2022</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guidelines on Spectrum Trading, 2026](https://ncc.gov.ng/media/8950/view)** — Nigerian Communications Commission, 2 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Lagos State unified fibre network</p>
 
 <div class="bulletin-item" markdown="1">
@@ -699,6 +771,20 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 **[Lagos targets to double tech sector's GDP contribution by 2030](https://www.vanguardngr.com/2026/12/lagos-targets-to-double-tech-sectors-gdp-contribution-by-2030/)** — Vanguard, 4 December 2026
 
 Lagos State set a target on 3 December 2026 to double the technology sector's contribution to its economy by 2030. Governor Sanwo-Olu's deputy announced it at Art of Technology Lagos 8.0. The event reported the Lagos Metro Fibre Project at 60% of its 6,000 km target and more than 300 public services on the state portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Transfer of unused 5G spectrum and the review of underused holdings</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[NCC scraps 70% spectrum sale tax ahead of year-end deadline, easing path for Mafab-MTN 5G deal](https://businessday.ng/technology/article/ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path-for-mafab-mtn-5g-deal/)** — BusinessDay (Nigeria), 5 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -946,6 +1032,20 @@ Nigeria's National Identity Management Commission unveiled a national-identity-l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Downloadable digital replacement voter card</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Statement of the National Democratic Institute Pre-Election Assessment Mission ahead of Nigeria 2027 General Elections](https://ndi.org/sites/default/files/2026-12/FINAL-Nigeria-2026-PEAM-Statement.pdf)** — National Democratic Institute, 5 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1100,6 +1200,28 @@ AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Three-tier categorisation of foreign exchange authorised dealers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circular on the Categorisation of the Foreign Exchange Authorised Dealers Ecosystem](https://regalert.today/document/circular-on-the-categorisation-of-the-foreign-exchange-authorised-dealers-ecosys-a778b396-b638-4ad7-8915-a68862c41b5f)** — Central Bank of Nigeria, 2 December 2026
+
+Three FX dealer tiers open to fintechs; N20bn and N10bn non-bank capital; PAPSS transactions covered.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria: CBN Sets N20bn Capital Requirement for Non-Bank FX Dealers, Bars Overnight Positions](https://allafrica.com/stories/202612040635.html)** — ThisDay (via allAfrica), 4 December 2026
+
+Circular of 2 Dec 2026: N20bn/N10bn capital floors; USD 100,000 quarterly cap; real-time FIFX reporting; brokers barred.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">UnionPay e-commerce acceptance through ChamsSwitch</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1218,6 +1340,20 @@ In a Guardian opinion piece of 9 November 2026, Emmanuel Jonathan describes Rev3
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Avian Influenza Decision Support Tool (AI-DST)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigerian Government Deploys Predictive Tool To Prevent Avian Influenza](https://von.gov.ng/nigerian-government-deploys-predictive-tool-to-prevent-avian-influenza/)** — Voice of Nigeria, 12 November 2026
+
+FAO-backed avian influenza decision-support model piloted in Kano and Lagos; 1,096 outbreaks recorded 2015-2023.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Health Management Information System (DHIS2)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1304,6 +1440,20 @@ Nigeria's National Pension Commission launched the Pension Contributor Administr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Code of Conduct Bureau online asset declaration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CCB Deploys AI To Track Public Officers' Wealth, Targets Undeclared Assets](https://platformtimes.com.ng/ccb-deploys-ai-to-track-public-officers-wealth-targets-undeclared-assets/)** — Platform Times, 4 December 2026
+
+Online asset declaration ready for national rollout; AI in investigations; bureau budget up from N3bn to N15bn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Lagos State Digital Service Portal</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1311,6 +1461,34 @@ Nigeria's National Pension Commission launched the Pension Contributor Administr
 **[Lagos targets to double tech sector's GDP contribution by 2030](https://www.vanguardngr.com/2026/12/lagos-targets-to-double-tech-sectors-gdp-contribution-by-2030/)** — Vanguard, 4 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NCAA machine-readable smart-card licences (EMPIC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCAA to Replace Paper Documents with Readable Smart Card](https://www.thisdaylive.com/2026/12/04/ncaa-to-replace-paper-documents-with-readable-smart-card/)** — ThisDay, 4 December 2026
+
+Machine-readable licence cards via EMPIC platform; licensing, certification and surveillance digitised; no rollout date.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police Extract service on the POSSAP platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police scrap manual extract issuance, go fully digital December 4](https://www.vanguardngr.com/2026/12/police-scrap-manual-extract-issuance-go-fully-digital-december-4/)** — Vanguard, 4 December 2026
+
+Extracts only via possap.gov.ng from 4 Dec 2026; station paper process discontinued; public warned off intermediaries.
 
 </div>
 
@@ -1391,6 +1569,20 @@ Nigeria's anti-corruption commission ICPC and the IT agency NITDA launched a pil
 **[Ododo Launches ONE-GOV ERP, Sets New Standard for Digital Governance in Kogi Governor Directs MDAs to Adopt Platform, Distributes Thousands of Laptops, iPads to Officials — Kogi State Government](https://kogistate.gov.ng/ododo-launches-one-gov-erp-sets-new-standard-for-digital-governance-in-kogi-governor-directs-mdas-to-adopt-platform-distributes-thousands-of-laptops-ipads-to-officials/)** — Kogi State Government, 18 November 2026
 
 Kogi State Governor Ahmed Usman Ododo launched the ONE-GOV ERP platform in Lokoja on 17 November 2026. He directed all state ministries, departments and agencies to record their transactions and projects on it. It covers finance, staff, project monitoring and performance evaluation. Laptops and iPads were issued to officials.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos State Security Trust Fund surveillance drones</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos acquires high-capacity surveillance drones to strengthen security operations – LSSTF](https://www.vanguardngr.com/2026/12/lagos-acquires-high-capacity-surveillance-drones-to-strengthen-security-operations-lsstf/)** — Vanguard, 4 December 2026
+
+LSSTF drones for aerial surveillance and intelligence; showcase at 20th security town hall, 8 Dec 2026; cost undisclosed.
 
 </div>
 
