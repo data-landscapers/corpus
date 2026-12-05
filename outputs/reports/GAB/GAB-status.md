@@ -1,12 +1,12 @@
 ---
 title: Gabon: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: GAB
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 255
+sources_cited: 256
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -20,9 +20,9 @@ acquire_lines: 35
 
 The [World Bank's GovTech Maturity Index 2025 update](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) records a current national digital transformation strategy for Gabon. [Its whole-of-government approach to public sector digital transformation is only planned or in draft](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). On 3 April 2026 [the digital economy minister presented the orientations of a national digitalisation strategy to the state's information-system directors](https://www.gabonreview.com/transformation-numerique-de-letat-mark-alexandre-doumba-appelle-a-rompre-avec-les-initiatives-dispersees/). [Its five axes are regulation, infrastructure, digitised public services, local skills and data governance, with sector master plans to follow](https://www.gabonreview.com/transformation-numerique-de-letat-mark-alexandre-doumba-appelle-a-rompre-avec-les-initiatives-dispersees/). [A draft national digitalisation and innovation strategy was presented to the ministry's technical committee on 13 May 2026](https://agpgabon.ga/gabon-economie-numerique-tenue-de-la-3%e1%b5%89-reunion-du-cotech/). No strategy text has been found. [A ministry leads the work, and senior digital officials meet in a cross-government forum](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Progress against the transformation programme is reported internally and not published](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [The index records no government entity responsible for data governance and no data governance strategy or policy](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update).
 
-[A comité de pilotage held its fifth session in February 2026](https://www.gabonreview.com/egabon-gabon-digital-bilan-et-perspectives-du-5e-copil/). In June 2026 [a World Bank mission met ANINF to review e-Gabon's closure and Gabon Digital's execution](https://techreviewafrica.com/news/6010/agence-nationale-des-infrastructures-numeriques-et-des-frequences-aninf-and-world-bank-review-progress-on-e-gabon-and-gabon-digital-projects). [A presidential directive of 3 October 2025 called for the financial agencies to be digitised](https://www.ecofinagency.com/news/1801-52022-gabon-launches-integrated-digital-platform-for-public-finance-management). [The SecBOM cybersecurity initiative is driven from the Presidency and combines technical, legal-compliance and sovereigntist objectives](https://www.gabonreview.com/laninf-renforce-la-cybersecurite-nationale-avec-secbom/). In July 2026 [the ministry set its next-phase priorities: governance of digital projects, the GabIX exchange point, infrastructure, an institutional content strategy and digital diplomacy](https://techafricanews.com/2026/07/31/gabon-reviews-digital-transformation-progress-sets-new-priorities/).
+[A comité de pilotage held its fifth session in February 2026](https://www.gabonreview.com/egabon-gabon-digital-bilan-et-perspectives-du-5e-copil/). In June 2026 [a World Bank mission met ANINF to review e-Gabon's closure and Gabon Digital's execution](https://techreviewafrica.com/news/6010/agence-nationale-des-infrastructures-numeriques-et-des-frequences-aninf-and-world-bank-review-progress-on-e-gabon-and-gabon-digital-projects). [A presidential directive of 3 October 2025 called for the financial agencies to be digitised](https://www.ecofinagency.com/news/1801-52022-gabon-launches-integrated-digital-platform-for-public-finance-management). [The SecBOM cybersecurity initiative is driven from the Presidency and combines technical, legal-compliance and sovereigntist objectives](https://www.gabonreview.com/laninf-renforce-la-cybersecurite-nationale-avec-secbom/). On 2 December 2026 [the ministry's technical committee reviewed a presidential letter setting five digital objectives for 2027](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/). [They are online public services, national 4G, 5G and fibre coverage, data centres and cybersecurity, start-ups, and a skills centre](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/). The letter has not been found.
 
-[Public Administration is Gabon's lowest-ranked IIAG sub-category, at 38.4 of 100 in 2023 and 45th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ga.pdf). [Its overall governance score for 2023 is 46.6, 32nd of 54 and below the African average of 49.3](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ga.pdf).
+[Public Administration is Gabon's lowest-ranked IIAG sub-category, at 38.4 of 100 in 2023 and 45th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ga.pdf).
 
 ### Legislation and regulation
 <!-- gov.legislate -->
