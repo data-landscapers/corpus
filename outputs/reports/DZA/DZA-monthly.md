@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: DZA
-ledger_rows: 26
+ledger_rows: 29
 not_held: 6
-record: e20f6ac55433
+record: a05cfca96cb2
 ---
 
 # News, Nov – Dec 2026
@@ -298,6 +298,14 @@ Algeria's finance ministry said on 22 November 2026 that the minister has ordere
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie](https://www.echoroukonline.com/le-ministre-des-finances-met-en-avant-le-developpement-continu-des-indicateurs-du-e-paiement-en-algerie)** — Echorouk El Yawmi, 3 December 2026
+
+24m cards and 135,932 terminals at end-October 2026; web merchants' sales DZD 419bn in ten months, up from 145bn.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -309,6 +317,34 @@ Algeria's finance ministry said on 22 November 2026 that the minister has ordere
 **[La CNAS et Algérie Poste renforcent leur coopération dans le paiement électronique](https://www.expressdz.dz/2026/11/25/la-cnas-et-algerie-poste-renforcent-leur-cooperation-dans-le-paiement-electronique/)** — L’Express DZ, 25 November 2026
 
 Algeria's social insurance fund CNAS and Algerie Poste signed a framework agreement in Algiers on 24 November 2026. It covers electronic payment, interoperability and secured data exchange, and follows a 2024 agreement that supplied 58 payment terminals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Card payment ceilings for merchants and individuals</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie](https://www.echoroukonline.com/le-ministre-des-finances-met-en-avant-le-developpement-continu-des-indicateurs-du-e-paiement-en-algerie)** — Echorouk El Yawmi, 3 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Web merchants accepting electronic payment</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie](https://www.echoroukonline.com/le-ministre-des-finances-met-en-avant-le-developpement-continu-des-indicateurs-du-e-paiement-en-algerie)** — Echorouk El Yawmi, 3 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -510,6 +546,8 @@ The African Development Bank posted a contract award on 17 November 2026 for a s
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -523,6 +561,22 @@ The African Development Bank posted a contract award on 17 November 2026 for a s
 **[Full Text of the Council of Ministers Meeting Statement](http://news.radioalgerie.dz/en/node/98524)** — Algerian Radio, 8 November 2026
 
 At the Council of Ministers on 8 November 2026, President Abdelmadjid Tebboune told ministers to load their statistics onto a national digital platform. The platform belongs to the High Commission for Digitization. The meeting also ordered a statistics department for agriculture.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Forest-fire geographic database (forest directorate and space agency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المعركة المقبلة تصنعها التكنولوجيا.. كيف تعيد الجزائر بناء ما أفسدته الحرائق؟](https://www.echoroukonline.com/%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%84%d8%a9-%d8%aa%d8%b5%d9%86%d8%b9%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%83)** — Echorouk El Yawmi, 5 December 2026
+
+Forest service and space agency ASAL map 2026 burn scars by satellite; GIS fire database; call to link ORSEC to maps.
 
 </div>
 
