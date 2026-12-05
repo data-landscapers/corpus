@@ -1,12 +1,12 @@
 ---
 title: Mauritius: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: MUS
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 7
-sources_cited: 216
+sources_cited: 220
 sections_written: 39
 not_established: 1
 acquire_lines: 29
@@ -331,16 +331,18 @@ In 2025 the World Bank recorded [a digital skills strategy and programme for the
 ### Geospatial data
 <!-- data.geospatial -->
 
+[On 3 December 2026 the housing and lands minister announced a digital twin planning platform](https://www.defimedia.info/shakeel-mohamed-le-digital-twin-sera-bientot-une-realite-maurice). [Developers are to view their plans in three dimensions against water, electricity, hazard, traffic, environment and agriculture layers before applying for a permit](https://www.defimedia.info/shakeel-mohamed-le-digital-twin-sera-bientot-une-realite-maurice). [A consultant was being recruited, and the minister expected operation within six months of the contract](https://www.defimedia.info/shakeel-mohamed-le-digital-twin-sera-bientot-une-realite-maurice).
+
 [The cadastral database of the Land Administration, Valuation and Information Management System was built between 2006 and 2011](https://sinergise.com/sites/default/files/attachments/2016-03-LAVIMS-WorldBankConference.pdf). [It covers the whole island in digital aerial imagery](https://sinergise.com/sites/default/files/attachments/2016-03-LAVIMS-WorldBankConference.pdf). [Every land deed carries a mandatory Parcel Identification Number](https://sinergise.com/sites/default/files/attachments/2016-03-LAVIMS-WorldBankConference.pdf).
 
-[On 23 September 2026 the meteorological service validated a five-year plan for weather, climate and early-warning services](https://wmo.int/media/project-update/mauritius-meteorological-service-validates-five-year-strategic-plan-strengthen-weather-climate-and). [Its weather radar, built with Japanese grant aid to monitor cyclones, was evaluated after completion in 2022](https://www2.jica.go.jp/en/evaluation/pdf/2021_1560400_4_f.pdf).
+[On 23 September 2026 the meteorological service validated a five-year plan for weather, climate and early-warning services](https://wmo.int/media/project-update/mauritius-meteorological-service-validates-five-year-strategic-plan-strengthen-weather-climate-and). [Its weather radar, built with Japanese grant aid to monitor cyclones, was evaluated after completion in 2022](https://www2.jica.go.jp/en/evaluation/pdf/2021_1560400_4_f.pdf). [A Japanese technical-cooperation project that closed in June 2024 put a satellite rainfall map into the service's daily use](https://openjicareport.jica.go.jp/pdf/1000053426_01.pdf). [In April 2026 the acting director said forecasters relied on satellite images refreshed every 15 to 30 minutes](https://fr.allafrica.com/stories/202604020616.html). [He said some station observations fall short of the WMO's Global Basic Observation Network standard, so global forecasting models leave them out](https://fr.allafrica.com/stories/202604020616.html).
 
 ## Geopolitics
 
 ### US / hyperscaler activities
 <!-- geopol.usa -->
 
-[Mauritius Telecom signed a memorandum of understanding with Amazon Web Services on 16 July 2026](https://mitci.govmu.org/mitci/mauritius-to-join-america-india-connect-subsea-cable-programme-announces-pm-ramgoolam/). [It is aimed at skills, at helping businesses and public institutions turn ideas into solutions, and at a pathway to scale for local innovators](https://platformafrica.com/2026/07/16/from-connectivity-to-intelligence-how-mauritius-telecom-is-building-the-intelligent-layer-of-everyday-mauritius/). No value or binding deliverable has been disclosed. The operator and the cloud company [held an executive workshop on cloud, data and AI for more than 125 delegates of state-owned enterprises](https://lexpress.mu/node/563331) (2026).
+[Mauritius Telecom signed a memorandum of understanding with Amazon Web Services on 16 July 2026](https://mitci.govmu.org/mitci/mauritius-to-join-america-india-connect-subsea-cable-programme-announces-pm-ramgoolam/). [It is aimed at skills, at helping businesses and public institutions turn ideas into solutions, and at a pathway to scale for local innovators](https://platformafrica.com/2026/07/16/from-connectivity-to-intelligence-how-mauritius-telecom-is-building-the-intelligent-layer-of-everyday-mauritius/). No value or binding deliverable has been disclosed. The operator and the cloud company [held an executive workshop on cloud, data and AI for more than 125 delegates of state-owned enterprises](https://lexpress.mu/node/563331) (October 2026). [In December 2026 Mauritius Telecom's chief executive said more than 5,000 people had been trained with AWS, towards a target of 50,000](https://lexpress.mu/node/565446).
 
 [In February 2026 Mauritius Telecom said it had met NVIDIA's senior leadership while seeking accelerators](https://lexpress.mu/node/554669). [It returned to the same supplier in July](https://platformafrica.com/2026/07/16/from-connectivity-to-intelligence-how-mauritius-telecom-is-building-the-intelligent-layer-of-everyday-mauritius/). [On 16 July 2026 the Prime Minister announced that Mauritius will join the America-India Connect subsea cable programme](https://mitci.govmu.org/mitci/mauritius-to-join-america-india-connect-subsea-cable-programme-announces-pm-ramgoolam/). [It presents the island as a digital gateway on the Asia-Africa corridor](https://mitci.govmu.org/mitci/mauritius-to-join-america-india-connect-subsea-cable-programme-announces-pm-ramgoolam/).
 
@@ -377,4 +379,4 @@ No Gulf state, operator or investor was found holding a position in Mauritius's 
 
 [In August 2026 the parties to Mauritius's entry into the America-India Connect cable had signed a non-disclosure agreement, while negotiations with Google continued](https://journaldudimanche.com/google-amazon-et-maurice-les-coulisses-dun-tournant-numerique-majeur/). The terms of Mauritius Telecom's July 2026 memorandum with Amazon Web Services on data jurisdiction, portability and exit had not been published as at September 2026.
 
-[In February 2026 Mauritius Telecom asked NVIDIA for a few hundred B300 GPUs and was quoted about a year's lead time](https://lexpress.mu/node/554669). [In November 2026 its chief executive put the operator's commitment to AI infrastructure, including NVIDIA H200 and B300 platforms, at more than Rs 1 billion over the coming years](https://www.lemauricien.com/le-mauricien/veemal-gungadin-ceo-de-mauritius-telecom-lia-nouveau-moteur-de-croissance-pour-mt/723262/). [At the SADC summit in August 2026 the prime minister announced a carrier-neutral green data centre and a "Digital Embassy Village"](https://lexpress.mu/node/561649).
+[In February 2026 Mauritius Telecom asked NVIDIA for a few hundred B300 GPUs and was quoted about a year's lead time](https://lexpress.mu/node/554669). [In December 2026 its chief executive said H200 and B300 GPUs were in operation at its Rose-Belle data centre, on an investment of more than Rs 1 billion](https://lexpress.mu/node/565446). No vendor or independent confirmation has been found. [At the SADC summit in August 2026 the prime minister announced a carrier-neutral green data centre and a "Digital Embassy Village"](https://lexpress.mu/node/561649).
