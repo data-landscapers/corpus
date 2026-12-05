@@ -1,6 +1,6 @@
 ---
 title: Benin: status report
-compiled: 2026-12-02
+compiled: 2026-12-05
 place: BEN
 region: XWA
 built_by: STATUS-INIT
@@ -155,7 +155,7 @@ Domestic generation is almost entirely non-renewable: [renewable sources account
 
 [In August 2026 ASIN awarded MAPCOM Technologies, a Beninese integrator, a two-year XOF 154.7 million contract to maintain the national data centre and the state's interoperability and services platforms](https://lamarina.bj/2026/08/24/souverainete-tech-comment-la-sbin-sest-fait-evincer-dun-contrat-cle-de-lasin/). [The biometric passport renewal application was developed by an external vendor](https://www.biometricupdate.com/202512/seamfix-revealed-as-developer-of-benins-biometric-passport-renewal-app) (December 2025). [A national university of science, technology, engineering and mathematics, UNSTIM, was created in 2016](https://www.unstim.bj/d%C3%A9couverte-et-pr%C3%A9sentation). [The working developer base is small and still emerging](https://committers.top/benin.html) (2025).
 
-[Benin sat in the middle band of the UN E-Government Development Index in 2024](https://desapublications.un.org/sites/default/files/publications/2024-09/%28Web%20version%29%20E-Government%20Survey%202024%201392024.pdf). [A government strategy for public-sector digital skills covers advanced skills and basic digital literacy, with no results published against it](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) (2025). [The World Bank delivered 2,050 biometric enrolment terminals in October 2024 so that health facilities can register births directly](https://www.biometricupdate.com/202410/benin-receives-2050-biometric-terminals-from-world-bank-to-boost-civil-registration). [The University of Abomey-Calavi trained administrative staff across its faculties before moving document requests onto a single platform in July 2026](https://fraternite.bj/universite-dabomey-calavi-les-demandes-dactes-academiques-passent-desormais-par-la-plateforme-actia/).
+[In the UN E-Government Survey of November 2026 Benin entered the high group of the E-Government Development Index, from the middle group in 2024](https://desapublications.un.org/file/23141/download). [A government strategy for public-sector digital skills covers advanced skills and basic digital literacy, with no results published against it](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update) (2025). [The World Bank delivered 2,050 biometric enrolment terminals in October 2024 so that health facilities can register births directly](https://www.biometricupdate.com/202410/benin-receives-2050-biometric-terminals-from-world-bank-to-boost-civil-registration). [The University of Abomey-Calavi trained administrative staff across its faculties before moving document requests onto a single platform in July 2026](https://fraternite.bj/universite-dabomey-calavi-les-demandes-dactes-academiques-passent-desormais-par-la-plateforme-actia/).
 
 ### Cybersecurity
 <!-- infra.cybersec -->
@@ -242,7 +242,7 @@ In education, a [ministerial letter of February 2026 ordered every school direct
 
 [In 2025 the financial management system covered treasury operations and budget preparation for central government only](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [The treasury single account was only partly used by ministries, departments and agencies](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update), and [no interface linked the system to central bank systems](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [There was no public investment management system](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update).
 
-[Benin scored 0.4264 on the UN E-Government Development Index in 2024](https://desapublications.un.org/sites/default/files/publications/2024-09/%28Web%20version%29%20E-Government%20Survey%202024%201392024.pdf). [Public Administration was its most improved IIAG sub-category over 2014-2023, up 17.6 points to 69.3 out of 100 and 7th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bj.pdf).
+[In the UN E-Government Survey of November 2026 Benin's index rose from 0.4578 in 2024 to 0.5594, placing it 142nd of 194](https://desapublications.un.org/file/23141/download). [Public Administration was its most improved IIAG sub-category over 2014-2023, up 17.6 points to 69.3 out of 100 and 7th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bj.pdf).
 
 ## Digitalisation
 
