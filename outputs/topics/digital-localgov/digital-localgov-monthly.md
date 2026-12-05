@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; UGA
-record: 0d3f083fca06
+places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SDN; UGA
+record: 222962370710
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 0d3f083fca06
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -35,6 +37,8 @@ record: 0d3f083fca06
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
@@ -119,6 +123,22 @@ Chad's Ouaddai provincial council opened a workshop in Abeche on 17 November 202
 
 </div>
 
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Structured cabling for the finance ministry's 23 sites</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finances : le ministère engage la modernisation de ses infrastructures informatiques](https://alwatwan.net/economie/finances-le-minist%C3%A8re-engage-i-la-modernisation-de-ses-infrastructures-informatiques.html)** — Al-Watwan, 4 December 2026
+
+Comoros's finance ministry began network cabling of its 23 sites across the three islands in late November 2026, funded by the French development agency AFD. Softnet Technologies will install about 1,150 network points over eleven months. Infoset will deploy a network and security platform linking the sites to the administration's data centre.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -168,6 +188,20 @@ On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi rider
 **[Mekelle City Set to Join Ethiopia’s MESOB One-Stop Service Network as Preparations Advance](https://www.fanamc.com/english/mekelle-city-set-to-join-ethiopias-mesob-one-stop-service-network-as-preparations-advance/)** — Fana Media Corporation, 2 November 2026
 
 Ethiopia's MESOB chief executive said preparations have begun to open a one-stop service centre in Mekelle. There are 114 such centres nationally, which have served more than 2.7 million citizens. A head for the Mekelle centre has been appointed from 27 October 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telebirr payment for Harari municipal and land services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio Telecom Partners Harari Bureau to Expand Digital Payments in Ethiopia](https://techafricanews.com/2026/12/04/ethio-telecom-harari-digital-payments-ethiopia/)** — Tech Africa News, 4 December 2026
+
+Ethio telecom signed a partnership with the Harari Urban Development and Construction Bureau, reported on 4 December 2026. It will take municipal service payments onto its telebirr platform. The plan includes linking telebirr to the Harari Smart Land Management System. That system covers land administration, property registration, construction permits and government housing.
 
 </div>
 
@@ -362,6 +396,22 @@ Nigeria's anti-corruption commission ICPC and the IT agency NITDA launched a pil
 **[Ododo Launches ONE-GOV ERP, Sets New Standard for Digital Governance in Kogi Governor Directs MDAs to Adopt Platform, Distributes Thousands of Laptops, iPads to Officials — Kogi State Government](https://kogistate.gov.ng/ododo-launches-one-gov-erp-sets-new-standard-for-digital-governance-in-kogi-governor-directs-mdas-to-adopt-platform-distributes-thousands-of-laptops-ipads-to-officials/)** — Kogi State Government, 18 November 2026
 
 Kogi State Governor Ahmed Usman Ododo launched the ONE-GOV ERP platform in Lokoja on 17 November 2026. He directed all state ministries, departments and agencies to record their transactions and projects on it. It covers finance, staff, project monitoring and performance evaluation. Laptops and iPads were issued to officials.
+
+</div>
+
+</div>
+
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gedaref State health ministry digitalisation and AI directorate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gedaref announces a digitalisation and AI directorate in its Health Ministry](https://www.suna.sd/posts/alkdarf-thtfy-balyom-alaaalmy-llhnds-altby-otaaln-mylad-adar-alrkmn-oalthkaaa-alastnaaay-505)** — Sudan News Agency (SUNA), 3 December 2026
+
+The health ministry of Sudan's Gedaref State announced a new directorate for digitalisation and artificial intelligence on 3 December 2026. Its director general said it would apply technology to diagnosis, treatment and the management of health facilities. He spoke at an event for World Biomedical Engineering Day.
 
 </div>
 

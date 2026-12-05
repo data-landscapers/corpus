@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: dpi.id
-places: AGO; BEN; BFA; CPV; COM; CIV; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 445bda078674
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
+record: 0470cc02a113
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 445bda078674
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -104,6 +106,22 @@ Angola's government began preparing the official electoral registration of citiz
 **[Ouverture d'une période complémentaire d'enrôlement pour la preuve de vie](https://travail.gouv.bj/communiques/ouverture-dune-periode-complementaire-denrolement-pour-la-preuve-de-vie-6b0d42e21e18f)** — Ministère du Budget et de la Fonction Publique (Bénin), 30 November 2026
 
 Benin's budget and civil service ministry announced on 30 November 2026 a supplementary enrolment period for digitalised proof of life. It applies to pensioners of the national pension fund FNRB, in Benin and abroad. Enrolment runs to 11 December 2026. Pensioners who struggle online can get help from the treasury directorate DGTCP.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Omang as a travel document with Namibia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December 2026. It notes that South Africa, Mauritius, Zambia and Namibia are among Africa's top six. It also cites 26,684 crossings between Namibia and Botswana using ID cards in 2024/25. The figure comes from the Namibian Parliament's Home Affairs budget statement.
 
 </div>
 
@@ -231,6 +249,20 @@ Cote d'Ivoire's civil registration and identification office, ONECI, now enrols 
 **[الرقابة المالية : طفرة في استخدام التحقق الإلكتروني «e-KYC».. والتوسع في الهوية الرقمية يدعم تقديم الخدمات المالية غير المصرفي](https://www.fintechgate.net/256737)** — بوابة التكنولوجيا المالية, 7 November 2026
 
 Fintechgate reported on 7 November 2026 that the head of Egypt's Financial Regulatory Authority, Islam Azzam, cited over 1.727 million e-KYC verifications and about 862,000 digital contracts by the end of October 2026. The figures compare with 354,000 verifications and 190,000 contracts at the end of 2025. He spoke at Cairo ICT 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ePassport chip-read eKYC trial in the financial regulator's sandbox (Lumin Soft and Azimut Egypt)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt's FRA Grants 3-Month Extension for Lumin Soft and Azimut's ePassport Verification Trial](https://www.businesstec.news/25588)** — Business Tech News, 4 December 2026
+
+Egypt's Financial Regulatory Authority sandbox extended by three months the live test of an NFC ePassport identity-verification solution from Lumin Soft and Azimut Egypt, reported on 4 December 2026. Some 33% of the test sample is complete. The sandbox exit is set for 28 February 2027, and commercial rollout needs further clearance.
 
 </div>
 
@@ -427,6 +459,20 @@ Liberia's House of Representatives voted unanimously to reject a US$52 million b
 **[Liberian Parliament rejects $52M national digital ID contract proposal](https://www.biometricupdate.com/202611/liberian-parliament-rejects-52m-national-digital-id-contract-proposal)** — Biometric Update, 18 November 2026
 
 Liberia's House sent a $52 million biometric ID concession with Austria's OeSD International back to the president for renegotiation. A joint committee listed more than 40 deficiencies, including a PPCC order for open international bidding that was ignored. Minutes of a June meeting record World Bank officials' view that the existing ID system was a cheaper route.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Contec Global processing of identification and official documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[House Imposes Stringent Punishments On Contec Global Over Alleged False Claims](https://lina.micat.gov.lr/house-imposes-stringent-punishments-on-contec-global-over-alleged-false-claims/)** — Liberia News Agency, 4 December 2026
+
+Liberia's House of Representatives imposed contempt sanctions on Contec Global on 3 December 2026 and ordered the firm to publish apologies. The House had summoned it over national-security and financial concerns about its role in processing Liberian identification and official documents. The firm had claimed it was refused entry to the chamber.
 
 </div>
 
@@ -707,6 +753,20 @@ In The Citizen, Johan van Graan argued that SIM cards registered in bulk to fals
 **[Government working on legislation to deactivate some phones in SA](https://www.citizen.co.za/news/kubayi-says-legislation-to-deactivate-some-phones-in-sa/)** — The Citizen, 19 November 2026
 
 South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026 that legislation is coming to deactivate untraceable basic phones. Mobile operators have until the end of November 2026 to bring SIM registration into RICA compliance. The committee also named a cap on SIMs registered per person and enforcement through Operation Shanela.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart ID Card access for naturalised citizens and permanent residents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Home Affairs launches next phase of Smart ID Card rollout for naturalised citizens and permanent residents](https://www.gov.za/news/media-statements/home-affairs-launches-next-phase-smart-id-card-rollout-naturalised-citizens)** — Department of Home Affairs, 4 December 2026
+
+South Africa's Department of Home Affairs opened Smart ID Card applications to all naturalised citizens and permanent residents from 4 December 2026. Applicants must first pass a mandatory online biometric eligibility check. Production of the Green ID Book ends by 31 March 2027. The book stops being recognised on 31 March 2028.
 
 </div>
 

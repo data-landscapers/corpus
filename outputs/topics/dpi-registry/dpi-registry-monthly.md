@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: dpi.registry
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; UGA; ZWE
-record: 960f84bec11b
+record: 31f8ac4a9fbf
 ---
 
 # News, Nov – Dec 2026
@@ -234,6 +234,20 @@ Chad's investment and export agency ANIE signed a partnership with CASHI Tchad, 
 **[Tchad : Vers une simplification numérique des procédures de création d'entreprises](https://www.tachad.com/tchad-vers-une-simplification-numerique-des-procedures-de-creation-dentreprises/)** — Tachad, 20 November 2026
 
 Chad's national investment and export agency, ANIE, signed an agreement with KONOOM SA in N'Djamena on 19 November 2026. It integrates mobile payment into the digital one-stop shop for company creation. Entrepreneurs and investors will be able to pay registration fees online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric census of detainees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le ministère de la Justice du Tchad lance un recensement biométrique des détenus](https://kumba.media/articles/le-ministere-de-la-justice-du-tchad-lance-un-recensement-biometrique-des-detenus-du-2-decembre-2026-au-30-mai-2027)** — KUMBA, 4 December 2026
+
+Chad's Ministry of Justice launched a national biometric census of detainees on 2 December 2026, which runs to 30 May 2027. The technical and scientific police collect fingerprints and photographs. The data goes into a single database covering every prison in the country.
 
 </div>
 
@@ -534,6 +548,20 @@ Malawi's business registry CRIPC set a deadline of 31 December 2026 for every co
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land Information Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Land records go digital as ministry hands out plots and houses](https://www.nyasatimes.com/land-records-go-digital-as-ministry-hands-out-plots-and-houses/)** — Nyasa Times, 2 December 2026
+
+Malawi's Ministry of Lands, Housing and Urban Development has digitised 1.7 million manual land records. Minister Chimwemwe Chipungu reported this at a Lilongwe media briefing on 2 December 2026, covering the ministry's work in October and November.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -760,6 +788,20 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 **[السجل المدني يستعيد قاعدة البيانات بالكامل رغم خسائر الحرب ويعلن بدء التقديم الإلكتروني للأطفال](https://alwatannewssd.com/79500/)** — الوطن اليوم, 12 November 2026
 
 Sudan's General Directorate of Civil Registry says its engineers have restored the registry database in full. The war damaged its archives and offices in Khartoum, Gezira and Sennar. The directorate is widening electronic registration and will take applications for children online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National livestock database and animal identification and tracking system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Livestock Minister discusses with the Minister of Digital Transformation ways to develop electronic services](https://citizen-sd.com/2026/12/livestock-minister-discusses-with-the-minister-of-digital-transformation-ways-to-develop-electronic-services-and-digitize-the-sector)** — The CITIZEN, 3 December 2026
+
+Sudan's ministers of livestock and of digital transformation agreed on 3 December 2026 to form a joint technical committee. The committee will work on digitising livestock services. This includes a proposed national livestock database. It also includes a system to identify and track animals.
 
 </div>
 

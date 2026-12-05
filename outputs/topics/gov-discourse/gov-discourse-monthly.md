@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: gov.discourse
-places: BWA; CIV; EGY; ETH; GHA; MWI; NGA; TZA; ZMB
-record: 38b8f9bc5995
+places: BWA; CIV; EGY; ETH; GHA; KEN; MWI; NGA; TZA; ZMB
+record: 6b465a1b1d99
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 38b8f9bc5995
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -104,6 +106,22 @@ Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely 
 **[Afenyo-Markin calls for repeal of Section 208 of Criminal Offences Act](https://gna.org.gh/2026/11/afenyo-markin-calls-for-repeal-of-section-208-of-criminal-offences-act/)** — Ghana News Agency, 8 November 2026
 
 Minority Leader Alexander Afenyo-Markin called for repeal of Section 208 of Ghana's Criminal Offences Act on 7 November 2026, GNA reported. The section covers false news likely to cause alarm. The Minority is also weighing repeal of Section 76 of the Electronic Communications Act. The Minority Leader said defamation should be handled through civil action.
+
+</div>
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Allegations over the election results-transmission procurement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC's election technology tender row risks eroding public confidence, analysts warn](https://eastleighvoice.co.ke/news/430891/iebcs-election-technology-tender-row-risks-eroding-public-confidence-analysts-warn)** — The Eastleigh Voice, 3 December 2026
+
+The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. They say a dispute over Kenya's election technology tender could erode confidence in the electoral commission. Former deputy president Rigathi Gachagua alleges pressure to award the contract to Miru Systems. The report presents this as an allegation.
 
 </div>
 

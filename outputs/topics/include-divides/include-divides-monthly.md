@@ -1,16 +1,18 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: include.divides
-places: AGO; ERI; ETH; GHA; LBR; MUS; NAM; NGA; ZAF; SSD; TZA; ZWE
-record: b4b7c12f5178
+places: AGO; CPV; ERI; ETH; GHA; LBR; MLI; MUS; NAM; NGA; ZAF; SSD; TZA; ZWE
+record: 490c7a50ef9d
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eritrea">Eritrea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -19,6 +21,8 @@ record: b4b7c12f5178
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -46,6 +50,22 @@ record: b4b7c12f5178
 **[Angola seeks stronger technology, investment ties with Qatar: Minister](https://thepeninsulaqatar.com/article/10/11/2026/angola-seeks-stronger-technology-investment-ties-with-qatar-minister)** — The Peninsula Qatar, 10 November 2026
 
 Angola's minister Mário Oliveira invited Qatari investors into Angola's technology sector in November 2026. He spoke in an interview at the ITU Plenipotentiary Conference in Doha, The Peninsula reported. He said the Conecta Angola programme involves 71 small internet service providers, and ANGOSAT-2 serves Mozambique, Namibia, Zambia and South Africa. He added that the SADC Shared Satellite Programme, led by Angola, has secured eight ITU orbital positions.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bendi Max digital inclusion pilot for women traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projecto Bendi Max aposta na inclusão digital e no crescimento dos negócios das rabidantes](https://inforpress.cv/pt/article-12658)** — Inforpress, 3 December 2026
+
+By 3 December 2026 the first 100 market traders had graduated from Cabo Verde's Bendi Max digital-inclusion project on Santiago island. The African Development Bank funds the project. The first phase covers 250 women. They are on Santiago, Maio, Fogo and São Vicente.
 
 </div>
 
@@ -124,6 +144,22 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[Digital 2027: Liberia](https://datareportal.com/reports/digital-2027-liberia)** — DataReportal (Simon Kemp), 5 November 2026
 
 DataReportal published its Digital 2027 report for Liberia on 5 November 2026. It counts 1.90 million internet users at the end of 2026, a penetration of 32.2 per cent. It also counts 5.88 million mobile connections, equal to 99.9 per cent of the population, and 1.20 million social media identities.
+
+</div>
+
+</div>
+
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Teacher tablets under the MIQRA education project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation du Système Éducatif au Mali : Les enseignants du fondamental dotés de 15 000 tablettes](https://gouvernement.ml/digitalisation-du-systeme-educatif-au-mali-les-enseignants-du-fondamental-dotes-de-15-000-tablettes/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
+
+Mali's education ministry handed 15,000 tablets to primary-school teachers on 3 December 2026. Each carries a ready-to-use teaching guide. The tablets cost FCFA 1.6435 billion, financed in full by the World Bank through the MIQRA education project, and the national pedagogy directorate will manage them.
 
 </div>
 

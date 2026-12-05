@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: gov.legislate
 places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
-record: f48ed6658bbf
+record: e6e6f79208fc
 ---
 
 # News, Nov – Dec 2026
@@ -1128,6 +1128,44 @@ South Africa's Competition Commission announced on 18 November 2026 a settlement
 **[Government welcomes High Court ruling against pseudonymous Facebook account](https://www.gov.za/news/media-statements/government-welcomes-high-court-ruling-against-pseudonymous-facebook-account)** — South African Government, 26 November 2026
 
 On 24 November 2026 the High Court in Tshwane granted Justice Minister Mmamoloko Kubayi an interim order against the Facebook account "Baas Kruger". Its operators must remove specified posts. Meta must remove or restrict the content in South Africa until a final ruling. Government welcomed the order on 26 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">POPIA enforcement notices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Parliament of the Republic of South Africa Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/PARLIAMENT-OF-THE-RSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
+
+South Africa's Information Regulator issued an enforcement notice to Parliament on 30 November 2026. It followed an assessment the regulator opened on its own initiative. The regulator found breaches of the conditions for lawful processing. It also found breaches of the duties to notify security compromises and to keep information confidential. The notice also faults Parliament's privacy policy, its handling of requests and its risk identification.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Shoprite Checkers Proprietary Limited Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
+
+South Africa's Information Regulator signed an enforcement notice against Shoprite Checkers on 30 November 2026. It followed the regulator's own assessment of a 2022 data breach. The notice finds that a shared password on a cloud storage bucket was never changed. It also finds that the attacker was withheld from customers. Shoprite must carry out an impact assessment, set up a risk register and strengthen password rules within 31 days.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South African Social Security Agency (SASSA) Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013 (Ref. OIA-12-24)](https://inforegulator.org.za/wp-content/uploads/2026/12/SASSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
+
+South Africa's Information Regulator issued a formal notice to the Social Security Agency on 30 November 2026. The notice is under the personal information law. It found only two staff on the security programme. It also found no incident response plan. The regulator gave the agency 90 days to comply.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media Statement: Information Regulator issues three enforcement notices following assessments of Shoprite Checkers, SASSA and Parliament](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)** — Information Regulator (South Africa), 4 December 2026
+
+South Africa's Information Regulator announced on 4 December 2026 that it had issued enforcement notices on 30 November. They went to Shoprite Checkers, the Social Security Agency and Parliament, under the personal information law. At Shoprite the notice concerns an unimplemented password policy. At the agency it concerns weaknesses in the grant system. At Parliament it concerns a gap between policy and practice.
 
 </div>
 

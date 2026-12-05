@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: include.access
-places: AGO; BFA; CPV; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 1b3b6ef0f83c
+places: AGO; BFA; CPV; TCD; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 0bc2d10b962f
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 1b3b6ef0f83c
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -96,6 +98,22 @@ Burkina Faso's Ministry of Health has launched Lafiako, a digital platform for c
 **[Nova plataforma digital da IGT permite apresentar queixas laborais e solicitar serviços on-line – ministra](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)** — Inforpress, 3 November 2026
 
 Cabo Verde launched an online portal for its labour inspectorate on 3 November 2026. Workers and employers can file complaints, request interventions and submit declarations on it. The minister said the portal includes AI features and accessibility tools.
+
+</div>
+
+</div>
+
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee biometric identification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réfugiés : Les premières cartes biométriques délivrées au Tchad](https://www.atpe.td/refugies-les-premieres-cartes-biometriques-delivrees-au-tchad/)** — Agence Tchadienne de Presse Ecrite (ATPE), 4 December 2026
+
+Chad held a ceremony on 4 December 2026 that the national press agency reports as the first issue of biometric identity cards to refugees. The cards carry a national identification number. The UNHCR-backed project aims to enrol 15,000 refugees by the end of 2026 and 50,000 by its close.
 
 </div>
 
@@ -321,6 +339,20 @@ The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Youth participation in governance project (AGRA-funded)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amélioration de la Participation des Jeunes aux processus de Gouvernance et de prise de décision politique : La Ministre Oumou SALL SECK lance un projet dédié](https://gouvernement.ml/amelioration-de-la-participation-des-jeunes-aux-processus-de-gouvernance-et-de-prise-de-decision-politique-la-ministre-oumou-sall-seck-lance-un-projet-dedie/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
+
+Mali's Ministry of National Entrepreneurship, Employment and Vocational Training launched a youth governance project in Bamako on 2 December 2026, with the Alliance for a Green Revolution in Africa. It covers training for youth organisations on national policies. Two digital platforms and market information systems are among the planned components.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -340,6 +372,20 @@ Mozambique's communications regulator INCM and the FSDMoç foundation signed a t
 **[Mozambique regulator and FSDMoç sign three-year agreement to promote digital and financial inclusion](https://techreviewafrica.com/news/8587/x)** — Tech Review Africa, 1 December 2026
 
 Mozambique's communications regulator INCM and the Financial Sector Deepening Foundation (FSDMoç) signed a three-year memorandum of understanding in Maputo on 30 November 2026. It covers telecoms access in underserved areas, digital and financial literacy, consumer protection and startup experimentation. It renews a November 2019 agreement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">One Computer per Higher-Education Student programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Um computador, uma janela para o futuro: intervenção do Presidente da República na cerimónia de entrega de computadores](https://presidencia.gov.mz/wp-content/uploads/2026/12/DISCURSO-DE-S.-EXCIA-PR-NA-CERIMONIA-DE-ENTREGA-DE-COMPUTADORES-041226.pdf)** — Presidência da República de Moçambique, 4 December 2026
+
+President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had completed national distribution under the second edition of its one-computer-per-student programme for higher education. About 20,000 laptops were given out in two years, with World Bank support. The total was 5,000 in 2025 and 15,000 in 2026.
 
 </div>
 
@@ -382,6 +428,7 @@ Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Sto
 Seychelles stakeholders validated three commitments for the Third OGP National Action Plan on 20 November 2026. They cover an e-participation portal, an agriculture council and a National Integrity Coalition. Cabinet approval is next.
 
 </div>
+
 
 </div>
 

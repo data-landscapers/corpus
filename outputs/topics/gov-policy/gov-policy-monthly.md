@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: gov.policy
 places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TGO; TUN; ZMB; ZWE
-record: a92ff06f53a3
+record: bd7dabc0bb53
 ---
 
 # News, Nov – Dec 2026
@@ -353,6 +353,20 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidential mission letter setting digital priorities for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
+
+Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity. The last is a startups and digital-skills hub.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -488,6 +502,20 @@ UNCTAD says Mauritania's digital transformation ministry was to launch its Natio
 **[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
 
 On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretary restated the commission's support for the country. She said ESCWA is helping the digital transformation ministry with frameworks for classifying AI systems and guidelines on generative AI. It has also supported a review of the 2025-2028 digital strategy and the 2025-2029 AI strategy. The statement also covers financing, renewable energy and social protection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مشاورات مع القطاع الخاص لإعداد الميثاق الرقمي وتحديد الأولويات الوطنية](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 3 December 2026
+
+Mauritania's digital ministry held a private-sector round table in Nouakchott on 3 December 2026. A World Bank mission took part. The aim was to prepare a national digital charter and set AI priorities. Consultations with ministries the day before had listed digital projects and priority services. The minister said the country's UN e-government index score rose from 0.3491 in 2024 to 0.4972 in 2026. That moved it from rank 165 to 153.
 
 </div>
 
@@ -735,6 +763,28 @@ Togo and the UN Economic Commission for Africa are holding a workshop in Lomé o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National policy on artificial intelligence in technical and vocational education and training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA et formation professionnelle : le Togo veut passer d'une technologie « subie » à une technologie « choisie »](https://auxnouvelles.tg/2026/12/03/ia-et-formation-professionnelle-le-togo-veut-passer-dune-technologie-subie-a-une-technologie-choisie/)** — Aux Nouvelles (Togo), 3 December 2026
+
+Togo's education ministry put a draft national policy on AI in technical education and vocational training to stakeholders for validation. The two-day session in Lomé began on 3 December 2026. The International Organisation of La Francophonie is a partner in the project. The ministry's consultation found that 93% of those consulted use digital tools daily. It found that 95% had heard of AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Enseignement technique : le Togo prépare un cadre d’utilisation de l’IA](https://www.republiquetogolaise.tg/education/0412-12564-enseignement-technique-le-togo-prepare-un-cadre-d-utilisation-de-l-ia)** — Site officiel du Togo (République Togolaise), 4 December 2026
+
+Togo's Ministry of National Education put a draft national policy on AI in technical education and vocational training to stakeholder validation in Lome from 3 December 2026. It sets principles, monitoring mechanisms and a costed action plan. A consultation found that 93% of actors use digital tools daily and 95% have heard of AI.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -794,6 +844,7 @@ Zambia's Technology and Science Minister, Felix Mutati, proposed on 30 November 
 Zimbabwe's Cabinet approved the National AI Charter on 17 November 2026, according to the post-Cabinet briefing published on 18 November. The Charter is a governing framework for the National AI Strategy 2026-2030. It sets binding ethical principles, and oversight, coordination and complaints arrangements. A Cabinet committee had approved it on 21 October 2026.
 
 </div>
+
 
 </div>
 

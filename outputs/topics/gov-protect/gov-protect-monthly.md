@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: gov.protect
 places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: eaaa8ee56c21
+record: 5ddf3ce0f5d8
 ---
 
 # News, Nov – Dec 2026
@@ -125,6 +125,14 @@ Burkina Faso's Council of Ministers named the ten councillors of the first colle
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ARCOD : Les nouveaux membres prêtent serment et s’apprêtent à entrer en fonction](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)** — Burkina24, 4 December 2026
+
+The members of ARCOD took their oath before the Constitutional Council in Ouagadougou on 4 December 2026 and took office. ARCOD is the authority formed by merging Burkina Faso's media regulator and its personal-data commission. Its president named the reorganisation of its services as a first priority.
+
+</div>
+
 </div>
 
 ## Burundi
@@ -226,6 +234,20 @@ Hackers reached thousands of the 5.38 million accounts in Ethiopian Airlines' Sh
 **[Données personnelles : L'APDPVP sensibilise à Port-Gentil](https://www.union.sonapresse.com/fr/donnees-personnelles-lapdpvp-sensibilise-port-gentil)** — L'Union - Sonapresse, 12 November 2026
 
 Gabon's data protection authority, the APDPVP, held an awareness day in Port-Gentil on Tuesday 10 November 2026. Only 24 of about 300 businesses in the city are compliant with the data protection law. The authority's president, Joël Dominique Ledaga, reminded controllers of their obligations and citizens of their rights of access, rectification, objection and erasure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection authority's new regulatory norms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données personnelles au Gabon, l'APDPVP renforce ses règles](https://www.tvplusafrique.com/a/vS8Xvgsr)** — TV+ Afrique, 3 December 2026
+
+Gabon's data-protection authority, APDPVP, opened a consultation on new regulatory norms in Libreville on 1 December 2026. It runs under the World Bank-supported Gabon Digital programme. Topics include police use of facial recognition, impact assessments, cookies, profiling and blockchain processing.
 
 </div>
 
@@ -638,6 +660,20 @@ Senegal's data protection commission released its third-quarter 2026 notice on 2
 **[La CDP lance à Saly le deuxième atelier d'élaboration de son Plan stratégique de développement 2026-2028](https://www.cdp.sn/actualites/cfae8f7e-ec98-46e1-b0b5-2f52f31e635f)** — Commission de Protection des Données Personnelles (Sénégal), 30 November 2026
 
 Senegal's data protection authority, the CDP, opened the second workshop on its 2026-2028 strategic development plan at Saly on 30 November 2026. The workshop runs three days, with support from the Bureau Organisation et Méthodes. The CDP held a first workshop on 4-6 June 2026 and set up a steering committee on 7 July 2025. The plan is meant to serve as a results-based management tool.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill revising the personal data law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénégal: Ousmane Thiongane, président de la CDP du pays — « Notre démarche repose sur un triptyque : prévenir par l'information, contrôler la conformité, puis corriger ou sanctionner »](https://fr.allafrica.com/stories/202612030410.html)** — Le Journal de l'Economie Sénégalaise (via allAfrica), 3 December 2026
+
+Ousmane Thiongane, president of Senegal's data-protection commission (CDP), gave an interview on the commission's approach. He describes its work as awareness-raising, compliance checks and sanctions under the 2008 data-protection law. He also addresses AI, mobile money and online lending applications, and co-operation with financial regulators including the BCEAO.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: dpi.exchange
-places: DZA; BDI; CMR; TCD; CIV; DJI; EGY; GHA; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: f0c6f954cfc3
+places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
+record: e6608e68f1ac
 ---
 
 # News, Nov – Dec 2026
@@ -22,9 +22,17 @@ record: f0c6f954cfc3
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -135,6 +143,34 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Imported-vehicle control and identification programme (CIVIC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[VEHICLE CUSTOMS CLEARANCE: CIVIC AT FOREFRONT OF CUSTOMS MODERNISATION](https://www.cameroontradehub.cm/article/337/en)** — Cameroon National Shippers’ Council (Cameroon Trade Hub), 4 December 2026
+
+Cameroon's customs directorate held a seminar in Douala on 27 October 2026 on the CIVIC programme, which checks imported vehicles and replaces the earlier CIVIO system. Customs officials, SGS, the GUCE single window, customs brokers and importers took part. They discussed each party's duties and how to make declarations through e-GUCE and the CAMCIS customs system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interconnection of the CARTO and AIGLES public-service applications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ADMINISTRATION PUBLIQUE : AIGLES, SMART CAMPUS ET BIOMÉTRIE AU CŒUR DES PRIORITÉS DE 2027...](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2409-oe-2)** — Ministry of Public Service and Administrative Reform (MINFOPRA, Cameroon), 4 December 2026
+
+Cameroon's Prime Minister told the National Assembly on 3 December 2026 that automation in the AIGLES system had shortened processing of 9,947 civil-service career acts this year. His 2027 priorities are linking the CARTO and AIGLES applications. They also include opening four Smart Campus sites. A third is extending biometric attendance control to all ministries.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -178,6 +214,50 @@ Côte d'Ivoire's trade ministry launched online issuance of prior export authori
 **[Douanes : Le guichet unique électronique de Djibouti prend corps](https://www.adi.dj/public/article/139148)** — Agence Djiboutienne d’Information (ADI), 27 November 2026
 
 Djibouti's customs administration and its partners are to review the consultation report for the planned electronic single window, ADI reported on 27 November 2026. The partners include the Ministry of Commerce, the AfCFTA Secretariat and Korea's CUPIA. CUPIA has worked in Ethiopia, Tanzania and Ghana and carries much of the technical delivery.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DPCS and Ethio-Djibouti Railway system link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+The heads of Djibouti's port community system operator DPCS and the Ethio-Djibouti Railway met in Djibouti and discussed a system-to-system connection between the two. It would cover real-time train tracking, electronic manifests and digital exchange of freight documents. The agency ADI reported the meeting on 4 December 2026.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interconnection of the revenue agencies with banks and mobile-money operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : Les mesures du gouvernement pour la réforme du système fiscal](https://www.deskeco.com/2026/12/04/rdc-les-mesures-du-gouvernement-pour-la-reforme-du-systeme-fiscal)** — DeskEco, 4 December 2026
+
+The Democratic Republic of the Congo's finance minister announced 35 tax-reform measures for 2027 to 2030. He spoke at the close of an international tax round table on 3 December 2026. The measures include a single tax identification number for every taxpayer. They also include a single taxpayer portal. The first parts are due in December 2027. Revenue agencies are to be linked to banks and mobile-money operators. They are to be merged into one authority by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National electronic certification authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérique : signature d'un protocole d’accord entre une agence nationale et la société Tridentity-RDC](https://acp.cd/economie/numerique-signature-dun-protocole-daccord-entre-une-agence-nationale-et-la-societe-tridentity-rdc/)** — Agence Congolaise de Presse (ACP), 4 December 2026
+
+The DRC's electronic-certification authority, ANCE, signed a memorandum of understanding in Kinshasa on 3 December 2026 with Tridentity-RDC, operator of the RDC-PASS platform. Tridentity-RDC becomes the principal registration authority and a subordinate certification authority in the national digital trust chain. ANCE keeps exclusive power to set rules.
 
 </div>
 
@@ -243,6 +323,38 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 </div>
 
+## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djibouti port community system and Ethio-Djibouti Railway system link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+The heads of Djibouti's port community system operator DPCS and the Ethio-Djibouti Railway met in Djibouti and discussed a system-to-system connection between the two. It would cover real-time train tracking, electronic manifests and digital exchange of freight documents. The agency ADI reported the meeting on 4 December 2026.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Move to INTERPOL's NEXUS information-exchange platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COOPÉRATION SÉCURITAIRE : Edgard MOUKOUMBI reçu en audience par le Président d'INTERPOL](https://interieur.gouv.ga/cooperation-securitaire-edgard-moukoumbi-recu-en-audience-par-le-president-dinterpol/)** — Ministère de l'Intérieur, de la Sécurité et de la Décentralisation (Gabon), 2 December 2026
+
+Gabon's Interior Minister, Edgard Moukoumbi, met INTERPOL's president in Hong Kong on 2 December 2026. They discussed border security and staff training. They also discussed a move next year to INTERPOL's new NEXUS information-sharing platform. A third topic was the use of a Silver Notice to trace assets tied to financial crime.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -254,6 +366,22 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 **[Turn GH¢4.99trn MoMo data into credit for informal sector – BoG](https://gna.org.gh/2026/11/turn-gh%c2%a24-99trn-momo-data-into-credit-for-informal-sector-bog-2/)** — Ghana News Agency, 25 November 2026
 
 Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion in October 2026. The Bank of Ghana asked credit data providers to design products for informal traders. Credit bureau coverage rose from 33.2% in 2019 to 60% in December 2025.
+
+</div>
+
+</div>
+
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Single Window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Agencies commit to single portal to streamline cross-border trade](https://newsdayonline.co.ls/agencies-commit-to-single-portal-to-streamline-cross-border-trade/)** — Newsday, 3 December 2026
+
+Twelve Lesotho government agencies signed a memorandum of understanding on the Lesotho National Single Window on 1 December 2026. It binds them on sharing information and documents and on data integrity. The platform has registered at least 7,000 traders and agents and handled over 25,000 certificate, licence and permit processes since full rollout in January 2026.
 
 </div>
 
@@ -437,6 +565,20 @@ On 17 November 2026, Senegal's procurement regulator ARCOP met budget officials 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health-sector application of the national interoperability framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal adopts national framework to link digital health systems](https://apanews.net/senegal-adopts-national-framework-to-link-digital-health-systems/)** — APAnews, 4 December 2026
+
+Senegal's health ministry presented the first report of its National Interoperability Framework for Health Information Systems (CISIS) on 3 December 2026. The framework is meant to make public and private health facilities' systems compatible and to allow secure data sharing. Discussion at the meeting also covered an operational roadmap for 2027, as reported by APAnews.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -486,6 +628,20 @@ Sierra Leone's Ministry of Planning and Economic Development convened the first 
 **[Sierra Leone Seeks $18.2m to Improve National Data Systems](https://salonemessengers.com/sierra-leone-18-2m-national-data-systems/)** — Salone Messenger, 13 November 2026
 
 Sierra Leone's planning ministry presented a review at the first Steering Committee meeting of the Power of Data Initiative in Freetown on 13 November 2026. The review found that only 30% of existing data platforms share information effectively. It also found less than 1% of the national budget goes to data and statistics. The government proposed an investment of $18.2 million in national data systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rice value-chain agriculture DPI prototype (UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RFP - Firm for Agriculture Digital Public Infrastructure (DPI)](https://www.ungm.org/Public/Notice/324646)** — United Nations Global Marketplace / UNDP, 3 December 2026
+
+UNDP posted a request for proposals on the UN Global Marketplace in early December 2026. It seeks a firm to build an agriculture digital public infrastructure pilot in Sierra Leone, centred on the farmer registry for the rice value chain. The work includes transferring source code and documentation to government and UNDP teams.
 
 </div>
 

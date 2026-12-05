@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: infra.connect
-places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
-record: 001b6ad24b12
+places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
+record: cfd4b9869791
 ---
 
 # News, Nov – Dec 2026
@@ -49,6 +49,8 @@ record: 001b6ad24b12
 <a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -174,6 +176,20 @@ Botswana Telecommunications Corporation announced on 20 November 2026 a partners
 **[Starlink brings satellite-to-mobile to Botswana](https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V)** — ITWeb Africa, 20 November 2026
 
 Botswana Telecommunications Corporation and Starlink plan to launch a satellite-to-mobile service, BTC Satellite, commercially in early 2027, ITWeb Africa reported on 20 November 2026. The company says it will cover the whole country for standard 4G smartphones. The Democratic Republic of the Congo launched a similar service after an August 2026 partnership between Airtel Africa and SpaceX.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Delta IX</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Delta Data Centre strengthens digital infrastructure](https://www.mmegi.bw/ampArticle/124907)** — Mmegi Online, 3 December 2026
+
+BoFiNet's chief executive, Geoffrey Seleka, told Mmegi on 3 December 2026 that the Digital Delta Data Centre is about 25% occupied. The Tier III facility is designed for 400 racks. An internet exchange point proof of concept launched in October has about seven providers peering. Phase 2 and a second site outside Gaborone are planned.
 
 </div>
 
@@ -794,6 +810,21 @@ Wananchi Group, which owns Kenyan internet provider Zuku, reported a $2 million 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal Service Fund mobile network sites, Garissa County</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Moves to Resume Stalled Mobile Network Projects in Garissa](https://techafricanews.com/2026/12/04/kenya-resume-stalled-mobile-network-projects-garissa/)** — Tech Africa News, 4 December 2026
+
+The Communications Authority of Kenya met Garissa County security officials, contractors and communities to restart Universal Service Fund mobile network sites at Korisa, Qaramadha, Damajale and Warsame. The projects had stalled. The parties agreed to consider other mast locations. The report is dated 4 December 2026 and does not give the meeting date.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -840,6 +871,22 @@ Liberia has regained its voting rights in the African Telecommunications Union, 
 
 </div>
 
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G spectrum assignment roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Forum 5G tuniso-libyen : cap sur un numérique sécurisé](https://www.leconomistemaghrebin.com/2026/12/04/forum-5g-tuniso-libyen-cap-sur-un-numerique-securise/)** — L'Économiste Maghrébin, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+A Tunisia-Libya forum on 5G was held in Tunis on 2 and 3 December 2026. Speakers pressed for trusted vendors and cybersecurity in network procurement. Tunisia's frequency agency said fixed-wireless 5G subscriptions rose from about 9,400 in February 2025 to over 238,000 in January 2026. Libya's regulator set out a spectrum roadmap.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -865,6 +912,20 @@ A COMESA consultation on financing digital infrastructure met in Antananarivo fr
 **[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital and Energy Connectivity for Inclusion project (DECIM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ausbau der Stromversorgung und Förderung der Digitalisierung - Zusätzliche Finanzierung](https://www.gtai.de/de/trade/madagaskar/entwicklungsprojekte/ausbau-der-stromversorgung-und-foerderung-der-digitalisierung-zusaetzliche-finanzierung-2047830)** — Germany Trade & Invest (GTAI), 3 December 2026
+
+Madagascar has asked the World Bank for an additional USD 100 million IBRD credit for the Digital and Energy Connectivity for Inclusion project (DECIM). German trade agency GTAI logged the request on 3 December 2026. No approval has been reported.
 
 </div>
 
@@ -1318,6 +1379,20 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos State unified fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos targets to double tech sector's GDP contribution by 2030](https://www.vanguardngr.com/2026/12/lagos-targets-to-double-tech-sectors-gdp-contribution-by-2030/)** — Vanguard, 4 December 2026
+
+Lagos State set a target on 3 December 2026 to double the technology sector's contribution to its economy by 2030. Governor Sanwo-Olu's deputy announced it at Art of Technology Lagos 8.0. The event reported the Lagos Metro Fibre Project at 60% of its 6,000 km target and more than 300 public services on the state portal.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1654,6 +1729,20 @@ Vodacom committed more than R1.2 billion of its own capital and operating expend
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Openserve annual fibre network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ITWeb TV: Openserve expands fibre ambitions with R2bn investment](https://www.itweb.co.za/article/itweb-tv-openserve-expands-fibre-ambitions-with-r2bn-investment/KA3WwMdzbGkvrydZ)** — ITWeb Africa, 4 December 2026
+
+Openserve is Telkom's wholesale fibre business. On 4 December 2026 it said its annual fibre investment of over 2 billion rand is funding AI-based fibre sensing and automated fault handling. An executive told ITWeb TV that the sensing is meant to find faults before they interrupt customers. The company also cited hyperscaler network builds. It named carrier interconnection with Namibia, Zambia and Zimbabwe.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1923,6 +2012,22 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Cabinet establishes committee to tackle high data prices](https://hurumende.com/cabinet-establishes-committee-to-tackle-high-data-prices/)** — Hurumende, 1 December 2026
 
 Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to investigate the high cost of mobile data. Operators cite a reported 35 percent tax burden.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ZARNet academic and research network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minister Mavetera challenges ZARNet to lead Zimbabwe’s AI revolution](https://www.heraldonline.co.zw/minister-mavetera-challenges-zarnet-to-lead-zimbabwes-ai-revolution/)** — The Herald (Zimbabwe), 3 December 2026
+
+Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strategic plan review workshop. The Chronicle reported this on 3 December 2026. She asked ZARNet to offer shared AI computing to universities. She also asked it to build home-grown AI tools for education and to strengthen cybersecurity.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: finance.new
-places: DZA; BEN; COG; CIV; DJI; COD; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; ZAF; SDN; TZA
-record: 2a4173653869
+places: DZA; BEN; COG; CIV; DJI; COD; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; ZAF; SDN; TZA
+record: 4ee0715ed5dd
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 2a4173653869
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -376,6 +378,30 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 **[Communiqué of the Cabinet Meeting of 26 November 2026](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf)** — Office of the Prime Minister (Rwanda), 26 November 2026
 
 Rwanda's Cabinet was briefed on 26 November 2026 on mobile number portability, which includes mobile money wallets. It approved draft laws ratifying African Development Fund and AfDB loans for the Centre of Excellence for Biomedical Engineering and E-Health.
+
+</div>
+
+</div>
+
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technology strategy financing envelope</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération numérique : le Sénégal et l’Union européenne accélèrent la mobilisation des investissements autour du New Deal technologique](https://espaceafrik.com/accueil/cooperation-numerique-le-senegal-et-lunion-europeenne-accelerent-la-mobilisation-des-investissements-autour-du-new-deal-technologique/)** — Espace Afrique, 4 December 2026
+
+Senegal's telecoms and digital ministry presented 16 New Deal technologique projects to European investors at the Senegal Tech Business Day in Dakar on 3 December 2026. They need more than 664bn FCFA in further financing, within a 1,105bn FCFA envelope to 2034. No financier has committed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[New Deal technologique : le Senegal doit encore trouver 664 milliards de FCFA](https://startupmedias.africa/articles/senegal-new-deal-technologique-664-milliards-fcfa-a-mobiliser)** — Startup Medias, 4 December 2026
+
+Startup Medias analysed on 4 December 2026 the financing still needed for Senegal's New Deal Technologique. By its own calculation the remaining 664 billion FCFA is about 60 per cent of a 1,105 billion FCFA envelope. The list and unit cost of the 16 projects have not been published.
 
 </div>
 

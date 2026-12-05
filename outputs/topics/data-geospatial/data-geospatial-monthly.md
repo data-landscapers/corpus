@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: data.geospatial
-places: BDI; KEN; LBR; NGA; SYC
-record: f458f8a5deb0
+places: BDI; KEN; LBR; MLI; MUS; MAR; NGA; SYC; SSD
+record: 3698de10ec18
 ---
 
 # News, Nov – Dec 2026
@@ -16,9 +16,17 @@ record: f458f8a5deb0
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 </nav>
 
 ## Burundi
@@ -64,6 +72,54 @@ Expertise France's project page describes its part in the Data Governance in Afr
 **[SAP018: Enhancing Climate Information Systems for Resilient Development in Liberia (Liberia CIS)](https://www.greenclimate.fund/project/sap018)** — Green Climate Fund, 5 November 2026
 
 The Green Climate Fund approved project SAP018 on 13 November 2020, with the African Development Bank as accredited entity. It funds climate information and early-warning services in Liberia, aiming to reach 7.7 million people. The grant is USD 10 million of a USD 11.4 million total, and completion is set for October 2027.
+
+</div>
+
+</div>
+
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mali-Meteo national vigilance bulletin</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bulletin de vigilance nationale](https://malimeteo.ml/nos-produits/bulletin-de-vigilance-nationale/)** — MALI-METEO, 2 December 2026
+
+MALI-METEO is the national weather service. It publishes a daily colour-coded vigilance bulletin on dangerous weather such as storms, strong winds and dust. The bulletin lists the regions affected. Its page lists 695 issues. The latest is dated 2 December 2026 and valid to 3 December.
+
+</div>
+
+</div>
+
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Twin planning platform (Ministry of Housing and Lands)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Shakeel Mohamed : «Le Digital Twin sera bientôt une réalité à Maurice»](https://www.defimedia.info/shakeel-mohamed-le-digital-twin-sera-bientot-une-realite-maurice)** — Defimedia, 4 December 2026
+
+Mauritius's Ministry of Housing and Lands is developing a digital twin planning platform. It would layer water, electricity, natural-hazard, traffic, environment and agriculture data. Minister Shakeel Mohamed said on 3 December 2026 that a consultant is being recruited and that the platform should operate within six months of the contract.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological directorate ISO 9001 certification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Evaluation du système de management de la qualité de la Direction Générale de la Météorologie en vue du renouvellement de sa certification selon la norme ISO 9001 version 2015 (Marché à tranches conditionnelles).](https://www.marches-maroc.com/appels-d-offres/81924-93-2026-dgm-evaluation-du-systeme-de-management-de-la-qualite-de-la-direction-generale-de)** — Marchés-Maroc, 13 November 2026
+
+Morocco's national meteorology directorate has put out an open tender. The tender is for an assessment of its quality-management system, ahead of renewing its ISO 9001:2015 certification. The notice is listed on the Marchés-Maroc aggregator. It gives an estimated budget of 239,700 dirhams. The bid deadline is 7 December 2026.
 
 </div>
 
@@ -140,6 +196,22 @@ Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS E
 **[SMA Successfully Passes Surveillance Audit, Setting the Stage for Broader ISO Certification](https://www.meteo.sc/news/sma-successfully-passes-surveillance-audit-setting-the-stage-for-broader-iso-certification/)** — Seychelles Meteorological Authority, 4 November 2026
 
 The Seychelles Meteorological Authority said on 4 November 2026 that it passed an annual surveillance audit by the British Standards Institution, held on 3 and 4 November. The audit confirms its ISO 9001:2015 certification for aeronautical meteorological services. The authority plans to extend certification to its non-aviation services.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological forecasting and warning service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Weekly Weather Outlook, Monitoring and Forecast, 04 - 11 November 2026](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)** — South Sudan Meteorological Service, 1 November 2026
+
+The South Sudan Meteorological Service published a weekly outlook covering 4 to 11 November 2026. It reports rainfall observed between 24 and 31 October, gives county forecasts, and warns of heat stress on 4 and 5 November.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: fd5e7f33cb2c
+places: DZA; AGO; BEN; BWA; BFA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 35fd695c7e75
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: fd5e7f33cb2c
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -155,6 +157,14 @@ Algeria's High Commission for Digitalization put 14 CASNOS services on the Dzair
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Transport par tramway : 6 nouveaux services intégrés à Dzair Digital Services](https://www.horizons.dz/2026/12/transport-par-tramway-6-nouveaux-services-integres-a-dzair-digital-services/)** — Horizons, 2 December 2026
+
+Algeria's High Commission for Digitalisation added six services of the tramway operator SETRAM to the Dzair Digital Services portal, announced on 2 December 2026. They include online purchase and renewal of subscriptions, electronic payment and online complaints.
+
+</div>
+
 </div>
 
 ## Angola
@@ -261,6 +271,28 @@ On 17 November 2026 Benin's budget and civil service ministry presented a 2027 d
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EGDI 2026 : le Bénin entre dans le groupe des pays à « e-gouvernement » élevé](https://innovation.gouv.bj/actualites/265)** — Ministère de la Transformation Digitale et de l’Innovation (Bénin), 3 December 2026
+
+Benin's digital ministry reported on 3 December 2026 that the country joined the high group in the UN E-Government Survey. Its index rose from 0.4578 in 2024 to 0.5594, and its rank improved from 146th to 142nd of 194 countries. Its online-services index was 0.7304, sixth in Africa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Administrative Simplification Prize</p>
 
 <div class="bulletin-item" markdown="1">
@@ -334,6 +366,22 @@ Benin's social security fund, the CNSS, said on 27 November 2026 that it will go
 **[LEA, CEDA launch single digital portal to unlock 10,000 jobs for struggling SMMEs](https://www.sundaystandard.info/lea-ceda-launch-single-digital-portal-to-unlock-10000-jobs-for-struggling-smmes/)** — Sunday Standard, 30 November 2026
 
 Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop portal for citizen-owned small, medium and micro enterprises, reported on 30 November 2026. One shared digital profile is to replace separate applications. The target is 10,000 jobs by 2029.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SEREYA donation-tracking platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina : Les donateurs de Faso Mêbo peuvent désormais suivre en ligne l’utilisation de leurs contributions sur « Sereya »](https://aib.bf/burkina-les-donateurs-de-faso-mebo-peuvent-desormais-suivre-en-ligne-lutilisation-de-leurs-contributions-sur-sereya/)** — Agence d’Information du Burkina (AIB), 3 December 2026
+
+Burkina Faso's ANPTIC launched a platform called Sereya on 3 December 2026, hosted on the Faso Mêbo website. Donors can follow stocks, site needs and how their contributions are used. Payments go through Faso Arzeka.
 
 </div>
 
@@ -541,6 +589,7 @@ At a tax reform round table in Kinshasa on 1 December 2026, the DR Congo finance
 
 </div>
 
+
 </div>
 
 ## Egypt
@@ -647,6 +696,20 @@ A Tourism Ministry circular reported on 30 November 2026 sets dates for extendin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citizen use of digital government services (social research centre survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«القومي للبحوث الجنائية»: 56.1% من المصريين لا يستخدمون الخدمات الحكومية الرقمية (تفاصيل)](https://www.almasryalyoum.com/news/details/4428052)** — Al-Masry Al-Youm, 3 December 2026
+
+Egypt's National Center for Social and Criminological Research published a survey report in December 2026. Of 2,000 citizens surveyed, 43.9% use digital government services and 56.1% do not. Use was highest among 18 to 35 year olds and rose with education level, with no difference between men and women.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -718,6 +781,20 @@ Eswatini's Home Affairs Minister Pholile Shakantu told the portfolio committee t
 **[Ethiopian Government Electronic Services](https://www.eservices.gov.et/en)** — Government of Ethiopia, eServices portal, 1 November 2026
 
 Ethiopia's government eServices portal, captured in November 2026, offers public services through a single account. Users sign in with national ID authentication. They can pay online and download certificates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accounting and Auditing Board online licensing and services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Moves Accounting and Audit Licence Renewals Online, Targets 95% Remote Service Delivery](https://birrmetrics.com/ethiopia-moves-accounting-and-audit-licence/)** — Birr Metrics, 3 December 2026
+
+Ethiopia's Accounting and Auditing Board is moving professional licence renewals and six further services onto a digital platform, with renewals opening on 10 December 2026. It aims to serve 95% of users without an office visit. An online real-time business reporting system is also planned, with no date given.
 
 </div>
 
@@ -1015,6 +1092,29 @@ Kenya's Cabinet Secretary for Information, Communications and the Digital Econom
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
+
+Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Election technology tender award to Miru Systems</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Maraga-Led Coalition Threatens Court Action to Stop IEBC's Sh1.12bn Miru Election Technology Deal](https://allafrica.com/stories/202612040223.html)** — allAfrica (Capital FM), 4 December 2026
+
+The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3 December 2026. It said it would petition to nullify the IEBC's award of an election technology tender to Miru Systems of South Korea. It cited a KSh1.12 billion award against a reported KSh14 billion bid. It also cited the absence of a published Data Protection Impact Assessment. It objected as well to capturing voters' education level.
+
+</div>
+
 </div>
 
 ## Liberia
@@ -1177,6 +1277,20 @@ Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated publ
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Modèle n° 1 vehicle certificate on TradeNet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Véhicules neufs: le certificat Modèle n° 1 devient 100 % électronique](https://newsmada.com/2026/12/04/vehicules-neufs-le-certificat-modele-n-1-devient-100-electronique/)** — Newsmada, 4 December 2026
+
+Madagascar's customs directorate began issuing the Modèle n° 1 registration certificate for imported new vehicles online on 3 December 2026. It runs on the GasyNet TradeNet platform, with QR-code verification and no paper or handwritten signature. Customs began issuing the certificate for used vehicles online in September 2023.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -1236,6 +1350,21 @@ Mali's trade directorate, the DGCC, launched the pilot phase of digital import c
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digital zakat management platform on Khidmati</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1254,9 +1383,9 @@ Mauritania launched a digital zakat management platform on its Khidmati portal o
 
 <div class="bulletin-item" markdown="1">
 
-**[Lancement d’un portail numérique dédié au secteur du travail offrant huit services en ligne sur la plateforme « Khidmati »](https://lequotidien.mr/lancement-dun-portail-numerique-dedie-au-secteur-du-travail-offrant-huit-services-en-ligne-sur-la-plateforme-khidmati/)** — Le Quotidien de Nouakchott, 3 December 2026
+**[إطلاق بوابة الوظيفة العمومية والعمل على منصة «خدماتي» بثماني خدمات رقمية](https://mtnima.gov.mr/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%88%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
-Mauritania's ministries of digital transformation and of public service and labour launched a labour-sector portal on the national Khidmati public-services platform. It offers eight online services, including service certificates and retirement decisions for civil servants. Employers can file establishment-opening declarations online. The report of 3 December 2026 does not state the launch day.
+Two Mauritanian ministers launched a public service and labour portal in Nouakchott on 2 December 2026. The portal sits on the national Khidmati e-services platform. It offers eight digital services. These include career records and service certificates for civil servants, and declarations by employers.
 
 </div>
 

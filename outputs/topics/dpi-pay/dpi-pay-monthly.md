@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 6d54155af609
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 06a72af39a1b
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: 6d54155af609
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -329,6 +331,34 @@ The Bank of the Republic of Burundi posted its annual report on payment systems 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax payment by e-money and mobile channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘Hauge Cash Hose’ rejoint d’autres opérateurs dans le Paiement électronique des impots et taxes](https://www.obr.bi/index.php/actualites/2675-hauge-cash-hose-rejoint-d-autres-operateurs-dans-le-paiement-electronique-des-impots-et-taxes)** — Office Burundais des Recettes (OBR), 2 December 2026
+
+Hauge Family Microfinance launched Hauge Cash Hose on 2 December 2026. Taxpayers can pay Burundi Revenue Authority tax and non-tax revenues electronically without an internet connection, and collect the receipt at a microfinance office. It joins four other operators already offering electronic payment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BurundiPay national instant payment system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi connects payment institutions via BurundiPay](https://www.connectingafrica.com/financial-inclusion/burundi-connects-payment-institutions-via-burundipay)** — Connecting Africa, 4 December 2026
+
+A Burundi central bank spokesperson gave figures on the BurundiPay instant-payment system. About 40 of 78 banks, microfinance institutions and payment providers had joined by December 2026. The system had more than 300,000 users. Institutions that have not connected face a fine of BIF 1.5 million a month.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -370,6 +400,20 @@ Chad has no bank ombudsman yet, according to ATPE on 3 November 2026. Gabon laun
 **[Moov Money Tchad lance un service de transfert d’argent vers 27 pays africains et le reste du monde](https://tchadinfos.com/2026/11/25/moov-money-tchad-lance-un-service-de-transfert-dargent-vers-27-pays-africains-et-le-reste-du-monde/)** — Tchadinfos, 25 November 2026
 
 Moov Money Chad launched international transfers on 25 November 2026. Customers can send from a phone to mobile money accounts in 27 African countries. Transfers also reach bank accounts in the SEPA zone, Nigeria, Ghana and Kenya, with a 5.36% fee.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Payment-tracing pilot for malaria-campaign workers paid by mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -476,6 +520,20 @@ Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile
 **[UnionPay International Partners with East Africa Bank to Launch First Locally Issued Cards in Djibouti](https://techafricanews.com/2026/12/01/unionpay-international-partners-with-east-africa-bank-to-launch-first-locally-issued-cards-in-djibouti/)** — Tech Africa News, 1 December 2026
 
 UnionPay International and East Africa Bank launched the first locally issued UnionPay cards in Djibouti, reported on 1 December 2026. The cards are a virtual prepaid card and a physical debit card. They are aimed at trade and remittances linked to China along the Belt and Road corridor.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP and Stellar grant-disbursement pilot for civil society organisations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -698,6 +756,30 @@ PAPSS's November 2026 coverage report sets a cap of 80,000 birr per incoming pay
 **[Seven Banks Queue for Continental Payment, None Connected Yet](https://addisfortune.news/seven-banks-queue-for-continental-payment-none-connected-yet)** — Addis Fortune, 28 November 2026
 
 Addis Fortune reported on 28 November 2026 that PAPSS expects its first transactions with Ethiopian banks in the first quarter of 2027. Seven unnamed banks are preparing to join, and none is integrated yet. The National Bank of Ethiopia joined PAPSS on 15 October 2026.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">B-CASH mobile banking platform (BCEG)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Banque : la BCEG lance B-CASH, sa plateforme de mobile banking](https://agpgabon.ga/gabon-banque-la-bceg-lance-b-cash-sa-plateforme-de-mobile-banking/)** — Agence Gabonaise de Presse, 3 December 2026
+
+The Gabonese bank BCEG launched a mobile banking platform, B-CASH, on 3 December 2026. The launch was at Omar Bongo University in Libreville. The digital economy minister said it could bring informal-sector workers into the formal financial system. He also said it could widen the tax base.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon : le mobile banking pour formaliser une économie confrontée à la fracture numérique](https://www.wearetech.africa/fr/fils/actualites/finance/gabon-le-mobile-banking-pour-formaliser-une-economie-confrontee-a-la-fracture-numerique)** — We Are Tech Africa, 4 December 2026
+
+The Banque pour le commerce et l'entrepreneuriat du Gabon launched B-CASH, a mobile banking platform, on 3 December 2026. It offers payments, deposits, withdrawals, savings and credit. It works on basic phones through USSD, without an internet connection. The digital economy minister said digital payments can widen the tax base. The bank aims the service at informal-sector traders and small businesses.
 
 </div>
 
@@ -1102,6 +1184,20 @@ London-based remittance platform Yousend launched in Kenya on 1 December 2026 in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Direct link between PesaLink and M-Pesa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pesalink woos M-Pesa for direct mobile-to-bank transfers](https://www.businessdailyafrica.com/bd/corporate/companies/pesalink-woos-m-pesa-for-direct-mobile-to-bank-transfers-11236822)** — Business Daily Africa, 3 December 2026
+
+Integrated Payment Services Limited runs Kenya's Pesalink interbank network. Business Daily reported on 3 December 2026 that it is seeking a partnership with Safaricom's M-Pesa. The aim is direct transfers between M-Pesa wallets and bank accounts. This would replace the current reliance on banks' paybill numbers.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1143,6 +1239,20 @@ The Central Bank of Liberia placed Cititrust Savings and Loans and TipMe under r
 **[Nigeria, Ghana proposed as hosts for ECOWAS regional payment system](https://nairametrics.com/2026/11/18/nigeria-ghana-proposed-as-hosts-for-ecowas-regional-payment-system/)** — Nairametrics, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 A consultant to the ECOWAS regional payment initiative has proposed that Nigeria host instant payments, the BCEAO real-time gross settlement and Ghana the backup. Central Bank of Liberia Governor Henry Saamoi described the proposal in Balaclava, Mauritius, on 18 November 2026 and backed it. The settlement currency and operating details have not been decided.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pay Na-Na inclusive instant payment system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central Bank of Liberia Says Instant Payment System Processed over 5.2 billion Liberian Dollars](https://elbcnews.com/2026/12/02/central-bank-of-liberia-says-instant-payment-system-processed-over-5-2-billion-liberian-dollars/)** — Liberia Broadcasting System, 2 December 2026
+
+The Central Bank of Liberia said on 2 December 2026 that its instant payment system has processed over LRD 5.2 billion and US$40.4 million. That is in more than seven million transactions since launching in December 2025. Payment Systems Director Miatta Kuteh named a next step. It is tax payment by mobile phone, with the Ministry of Finance and the Liberia Revenue Authority.
 
 </div>
 
@@ -1474,6 +1584,20 @@ Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 Novembe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CCP Mobile postal financial service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernisation postale et souveraineté numérique : Le Ministre Hamani Kargné effectue sa première visite officielle à Niger Poste](https://mcnti.gouv.ne/modernisation-postale-et-souverainete-numerique-le-ministre-hamani-kargne-effectue-sa-premiere-visite-officielle-a-niger-poste/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
+
+Niger's Minister of Communication, Hamani Kargné, made his first official visit to the national postal operator, Niger Poste, on 2 December 2026. Managers told him of progress on mobile postal-account services, merchant payments and hosting data in-house.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -1627,6 +1751,34 @@ UnionPay International has partnered with the Nigerian payments company ChamsSwi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mastercard and NELFUND student-financing memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mastercard Partners NELFUND to Digitise Student Financing in Nigeria](https://techafricanews.com/2026/12/04/mastercard-nelfund-digitise-student-financing-nigeria/)** — Tech Africa News, 4 December 2026
+
+Mastercard and the Nigerian Education Loan Fund signed a memorandum of understanding, reported on 4 December 2026, to digitise student financing. It covers tuition payments and upkeep disbursements. The fund says it has supported more than 1.6 million students, with about NGN 375 billion paid out. No amount is stated for the agreement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Payment Stack</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIBSS Payment Stack Processes N13tn in 258m Transactions](https://thewillnews.com/nibss-payment-stack-processes-n13tn-in-258m-transactions/)** — TheWill, 4 December 2026
+
+NIBSS said its National Payment Stack had processed 258 million transactions worth over 13 trillion naira from launch to 30 November 2026. PalmPay and OPay each often pass one million transactions a day. NIBSS also announced a forthcoming NPS Code for paying without sharing account or phone numbers, with no launch date given.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1660,6 +1812,22 @@ The National Bank of Rwanda and the National Bank of Cambodia launched a proof-o
 **[BNR ‘cautious’ as it continues with digital currency trials](https://www.newtimes.co.rw/article/40929/news/technology/bnr-cautious-as-it-continues-with-digital-currency-trials)** — The New Times, 3 December 2026
 
 The National Bank of Rwanda has completed the proof of concept for a central bank digital currency, Governor Soraya Hakuziyaremye told a joint sitting of Parliament on 2 December 2026. A pilot with citizens and businesses will run from January to December 2027. The bank has not decided whether to introduce a digital currency.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Value of electronic payments as a share of GDP</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda's digital payments reach 341% of GDP as 84% of users face fraud attempts](https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/)** — Taarifa Rwanda, 4 December 2026
+
+National Bank of Rwanda Governor Soraya Hakuziyaremye spoke on 3 December 2026. She said electronic payments reached 341% of GDP in the first half of 2026. Six years earlier the figure was 78.2%. Active eKash accounts rose from 2 million in October 2025 to 8.3 million in October 2026. She also said that only 14% of adults have access to formal credit. She warned of greater fraud exposure.
 
 </div>
 
@@ -1760,6 +1928,20 @@ Africell's chief executive told Semafor on 30 November 2026 that the company pla
 **[Somalia Parliament Approves 2025 Accounts With First-Ever Clean Audit Opinion](https://www.dawan.africa/news/somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit-opinion)** — Dawan Africa, 2 December 2026
 
 Somalia's House of the People approved the federal government's 2025 audited accounts on 2 December 2026, by 175 votes to 4 with 5 abstentions. It is the first unqualified audit opinion in the country's history. The Accountant General credited IPSAS cash-basis accounting, the SFMIS financial system and the Treasury Single Account. The audit found seven revenue systems, including the e-Visa, not yet integrated with SFMIS.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money transaction value</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somali Banks Handle $2.4bn as Mobile Money Hits $13bn, Conference Hears](https://www.dawan.africa/news/somali-banks-handle-dollar24bn-as-mobile-money-hits-dollar13bn-conference-hears)** — Dawan Africa, 2 December 2026
+
+The fourth Somali Banking Association conference met in Mogadishu on 2 December 2026. Figures presented there showed that 14 banks handled $2.4 billion between January and June 2026. Mobile money services processed $13 billion over the year. Of that, $6.8 billion was remittances from abroad.
 
 </div>
 

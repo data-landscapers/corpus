@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: dpi.mis
-places: DZA; BEN; BWA; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 3ea4644bfc2f
+places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: d672151f062e
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 3ea4644bfc2f
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -146,6 +148,22 @@ On 3 November 2026 the Botswana Unified Revenue Service said an extended VAT 002
 **[Botswana Tax Agency Issues Public Notice on VAT System Improvements for Remote Services, Reverse-Charging](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)** — Bloomberg Tax, 6 November 2026
 
 Bloomberg Tax reports a public notice from the Botswana Unified Revenue Service dated 3 November 2026. It covers changes to the Lekgetho Live VAT system, in effect from 1 November. Taxpayers can now file and pay VAT on remote services and on reverse-charged supplies. Those who filed for October 2026 have until 28 November to amend.
+
+</div>
+
+</div>
+
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Defence ministry computerised human-resources system (SIRH)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon Defense forces inaugurate Digital personnel system](https://en.journalducameroun.com/cameroon-defense-forces-inaugurate-digital-personnel-system/)** — Journal du Cameroun, 3 December 2026
+
+Cameroon's Ministry of Defence launched a computerised human-resources system for military personnel, called SIRH, in Yaoundé on 2 December 2026. It centralises personnel records and automates workflows that were previously kept on paper.
 
 </div>
 
@@ -439,6 +457,20 @@ Ghana's Chief Justice said at the internal launch of the E-Justice Plus software
 **[Accidents de la circulation : l’AGUISER renforce le dispositif de collecte des données - Refletguinee](https://www.refletguinee.com/accidents-de-la-circulation-laguiser-renforce-le-dispositif-de-collecte-des-donnees/)** — Reflet Guinée, 24 November 2026
 
 Guinea's road-safety agency AGUISER trained police, gendarmes, civil-protection and health staff on 24-25 November 2026. The training covered ADAMS Guinée, its digital system for recording road accidents on phones and tablets. The system maps accident black spots and follows victims through health services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Criminal record digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gestion numérique du casier judiciaire : les acteurs judiciaires en formation à Kindia](https://www.lerevelateur224.com/2026/12/04/gestion-numerique-du-casier-judiciaire-les-acteurs-judiciaires-en-formation-a-kindia/)** — Le Révélateur 224, 4 December 2026
+
+Guinea's Ministry of Justice opened a training workshop in Kindia on 3 December 2026 for public prosecutors and court registry heads. It teaches them to use the national platform for the digital management of criminal records. The ministry says the platform will shorten the time taken to issue record extracts, which were handled on paper.
 
 </div>
 

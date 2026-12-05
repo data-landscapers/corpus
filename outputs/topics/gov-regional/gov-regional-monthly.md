@@ -1,15 +1,17 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: gov.regional
-places: BFA; BDI; TCD; CIV; DJI; EGY; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: 93d1dab7ac05
+places: BEN; BFA; BDI; TCD; CIV; DJI; EGY; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
+record: 15c1278128b9
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
@@ -70,6 +72,22 @@ record: 93d1dab7ac05
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 </nav>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cotonou Declaration on corruption in the digital era</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la corruption à l’ère du numérique: La Déclaration de Cotonou trace de nouvelles pistes d’action](https://www.lanation.bj/actualites/lutte-contre-la-corruption-a-lere-du-numerique-la-declaration-de-cotonou-trace-de-nouvelles-pistes-daction)** — La Nation, 4 December 2026
+
+A conference on corruption in the digital era met in Cotonou from 1 to 3 December 2026 and adopted the Declaration of Cotonou. It calls for public whistleblowing platforms, regional information exchange, e-procurement and AI-based risk analysis with data-protection safeguards. Benin's anti-corruption high commission pledged to implement it, according to La Nation.
+
+</div>
+
+</div>
 
 ## Burkina Faso
 
@@ -613,6 +631,20 @@ Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity-card crossings at the Botswana border</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a>
+
+SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December 2026. It notes that South Africa, Mauritius, Zambia and Namibia are among Africa's top six. It also cites 26,684 crossings between Namibia and Botswana using ID cards in 2024/25. The figure comes from the Namibian Parliament's Home Affairs budget statement.
+
+</div>
+
+</div>
+
 ## Niger
 
 <div class="monthly-story" markdown="1">
@@ -654,6 +686,20 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft digital a
 **[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identification-agency study visit to Togo's e-ID programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identification biométrique : le Niger étudie le modèle e-ID du Togo](https://actulome.com/identification-biometrique-niger-modele-e-id-togo/)** — Actu Lomé, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+A delegation from Niger's national identification agency visited Lomé in the week of 3 December 2026 to study Togo's e-ID programme. Lieutenant-Colonel Ibrahim Dambadji Moussa led it, and Togo's national identification agency received it. The programme had registered more than 6 million people by the end of September 2026. No co-operation agreement was announced.
 
 </div>
 
@@ -909,6 +955,22 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC digital transformation strategy</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania banks on AI to drive $1trillion economy ambition](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/tanzania-banks-on-ai-to-drive-1trillion-economy-ambition-2026-12-04-094358)** — The Guardian (Tanzania), 4 December 2026
+
+Dr Nkundwe Mwasaga of Tanzania's ICT Commission spoke at a press conference in Dar es Salaam on 3 December 2026. He set out five pillars for AI. They are skills, cybersecurity and public trust, digital infrastructure, the AI economy, and research and innovation. The pillars will feature at the National AI Forum from 7 to 9 December. The forum expects at least 1,500 participants.
+
+</div>
+
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -980,6 +1042,20 @@ The Uganda Communications Commission reported that ICT minister Justine Kasule L
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC data protection and cross-border data flows bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Multistakeholder Talks Shape East Africa’s AI Governance Agenda](https://www.kictanet.or.ke/east-africa-ai-governance-multistakeholder-igf-2026/)** — KICTANet, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 December 2026. The Internet Society organised it with the East African Community and Uganda's Ministry of ICT. Officials, judges, regulators and legislators argued that AI rules need joint regional design. Delegates were asked to carry their conclusions to the global IGF in Nairobi. That meeting runs from 14 to 18 December.
 
 </div>
 

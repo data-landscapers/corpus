@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: b631594b10c1
+record: 6dc453c27949
 ---
 
 # News, Nov – Dec 2026
@@ -523,6 +523,20 @@ Niger's tourism and crafts minister launched a 72-hour digital skills course on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Niger Digital Day skills caravan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger Digital Day trains more than 874 young people in AI and digital skills across eight regions](https://techreviewafrica.com/news/8672/x)** — Tech Review Africa, 4 December 2026
+
+The third Niger Digital Day, organised by the Digital Niger association, closed in Niamey on 28 and 29 November 2026. It trained more than 874 young people in AI and digital skills across all eight regions, from more than 3,880 applications. Tech Review Africa reported on 4 December that the programme has trained over 1,370 people since 2022.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -578,6 +592,14 @@ Nigeria's federal government recruited 50,000 young people in seven North-West s
 **[FG mobilises 50,000 North-Central youths for digital skills, employment programme](https://guardian.ng/news/fg-mobilises-50000-north-central-youths-for-digital-skills-employment-programme/)** — Guardian Nigeria, 2 December 2026
 
 Nigeria has mobilised 50,000 young people in the North-Central region for the iDICE Skills-to-Jobs Programme, reported on 2 December 2026. It trains for digital work, including business process outsourcing. The African Development Bank, the Agence française de développement and the Islamic Development Bank fund it. The Bank of Industry runs it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Del-York, iDICE target 50,000 South-East youths for paid work](https://businessday.ng/news/article/del-york-idice-target-50000-south-east-youths-for-paid-work/)** — BusinessDay NG, 4 December 2026
+
+Nigeria's iDICE programme and Del-York Group began training more than 50,000 selected young people in the South-East on 30 November 2026. They were chosen from over 70,000 applications across 87 local government areas in five states, and 53.8% are women. The programme targets at least 80% in verified paid work.
 
 </div>
 
@@ -670,6 +692,20 @@ Google Play, Unity and GameUp Academy opened a free five-month game development 
 **[Niger Targets 35,000 Jobs For Vulnerable Groups](https://leadership.ng/niger-targets-35000-jobs-for-vulnerable-groups/)** — Leadership News, 28 November 2026
 
 Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. The TTS Nigeria initiative is led by Tech4Dev with Mastercard Foundation support. Of the jobs, 80 per cent are for women, 20 per cent for people with disabilities and 40 per cent for rural residents. The state IT agency says the first phase, an outsourcing policy framework, has begun.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iDICE Digital and Creative Skills Bootcamp</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[iDICE Launches Free Digital and Creative Skills Bootcamp for Young Nigerians: See How to Apply](https://msmeafricaonline.com/idice-launches-free-digital-and-creative-skills-bootcamp-for-young-nigerians-see-how-to-apply/)** — MSME Africa Online, 3 December 2026
+
+Nigeria's iDICE programme has opened applications for the first cohort of a free skills bootcamp. It is open to people aged 18 to 35 in the South-East and North-East regions and is delivered online. Training runs on digital, creative and founders tracks.
 
 </div>
 
@@ -879,6 +915,20 @@ Google Play, Unity and GameUp Academy opened a free five-month game development 
 **[Huawei SA, labour dept sign AI skills deal](https://www.itweb.co.za/article/huawei-sa-labour-dept-sign-ai-skills-deal/JN1gPvOARKVMjL6m)** — ITWeb South Africa, 1 December 2026
 
 Huawei South Africa and the Department of Employment and Labour signed a two-year memorandum of understanding on AI training on 1 December 2026. It covers senior civil servants and the public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Innovation Centres in public colleges</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputy Minister Yusuf Cassim launches Google Innovation Centre in Soweto, 4 Dec](https://www.gov.za/news/media-advisories/government-activities/deputy-minister-yusuf-cassim-launches-google-innovation)** — South African Government (Department of Higher Education and Training), 2 December 2026
+
+South Africa's Ministry of Higher Education and Training announced that Deputy Minister Yusuf Cassim would open a Google Innovation Centre on 4 December 2026. The centre is at South West Gauteng TVET College in Soweto. It is the first of a planned national network. It follows a March 2026 agreement between the department and Google. WeThinkCode_ will deliver software engineering and AI training on site.
 
 </div>
 

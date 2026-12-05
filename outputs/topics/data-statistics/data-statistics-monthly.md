@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: data.statistics
-places: DZA; BWA; TCD; COG; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
-record: ac1e0587d0c1
+places: DZA; BWA; TCD; COM; COG; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
+record: c7dc3685030f
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: ac1e0587d0c1
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -116,6 +118,22 @@ Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone,
 **[Tchad : la Banque mondiale évalue les avancées du système statistique national](https://tchadinfos.com/2026/11/19/tchad-la-banque-mondiale-evalue-les-avancees-du-systeme-statistique-national/)** — Tchadinfos, 19 November 2026
 
 The World Bank's division director for Chad, Nicola Pontara, visited the statistics institute INSEED on 19 November 2026 to review the PHASAOC project. The Bank finances the project at USD 105 million. INSEED's director-general said work under way includes the third population census, an enterprise census and a consumption survey.
+
+</div>
+
+</div>
+
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fifth population and housing census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recensement général de la population et de l'habitat (RGPH) : une phase pilote prévue avant le dénombrement général fin 2027](https://alwatwan.net/societe/recensement-g%C3%A9n%C3%A9ral-de-la-population-et-de-l%E2%80%99habitat-%28rgph%29-une-phase-pilote-pr%C3%A9vue-avant-le-d%C3%A9nombrement-g%C3%A9n%C3%A9ral-fin-2027.html)** — Al-Watwan, 4 December 2026
+
+Organisers of Comoros's fifth census told the governor and prefects of Ngazidja on 3 December 2026 that a tablet-based pilot will run from December 2026 to January 2027. The general enumeration follows from September to December 2027. At least 1,500 enumerators, controllers and supervisors will be mobilised.
 
 </div>
 

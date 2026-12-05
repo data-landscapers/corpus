@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 subject: finance.budget
 places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB; ZWE
-record: 913c5d0e08be
+record: 9bd10a03e750
 ---
 
 # News, Nov – Dec 2026
@@ -151,9 +151,9 @@ Mali's universal access fund agency, AGEFAU, adopted a 2027 budget of FCFA 58.75
 
 <div class="bulletin-item" markdown="1">
 
-**[لجنة المالية بالجمعية الوطنية تناقش ميزانية وزارة التحول الرقمي لسنة 2027](https://ami.mr/category/أنشطة-برلمانية/article/208604-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التحول-الرقمي-لسنة-2027)** — Agence Mauritanienne d'Information (AMI), 1 December 2026
+**[وزير التحول الرقمي وعصرنة الإدارة يعرض أمام لجنة المالية بالجمعية الوطنية مشروع ميزانية القطاع لسنة 2027](https://mtnima.gov.mr/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%88%d8%b9%d8%b5%d8%b1%d9%86%d8%a9-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d9%8a%d8%b9%d8%b1/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
-The finance committee of Mauritania's National Assembly examined the 2027 budget of the Ministry of Digital Transformation and Administrative Modernisation on 1 December 2026. The budget bill allocates the ministry 950,269,081 ouguiya. The minister presented the spending lines to the committee.
+The minister for digital transformation and administrative modernisation presented his sector's 2027 draft budget to the National Assembly finance committee on 1 December 2026. The draft finance law allocates 950,269,081 new ouguiya to the ministry.
 
 </div>
 
