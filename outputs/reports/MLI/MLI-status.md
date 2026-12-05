@@ -1,12 +1,12 @@
 ---
 title: Mali: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: MLI
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 7
-sources_cited: 215
+sources_cited: 218
 sections_written: 39
 not_established: 4
 acquire_lines: 46
@@ -268,7 +268,7 @@ In 2024 [Mali's digital services were concentrated in Bamako and the major citie
 ### AI
 <!-- tech.ai -->
 
-In November 2025 [the tax authority described a planned data warehouse using business intelligence and AI tools to detect fraud](https://www.maliweb.net/interview/hamadou-fall-dianka-dg-des-impots-le-montant-des-recettes-electroniques-a-atteint-300-milliards-de-fcfa-en-2024-3111560.html), with no date attached. [On 21 September 2026 an artificial intelligence and robotics centre was inaugurated at Kati Sirakoro Niaré](https://burkina24.com/2026/09/21/nouvelles-technologies-le-mali-se-dote-dun-centre-dintelligence-artificielle-et-de-robotique/). [The 50-hectare, six-block site inaugurated in 2026 has a workshop for intelligent systems and was financed from the national budget at FCFA 3.3 billion](https://burkina24.com/2026/09/21/nouvelles-technologies-le-mali-se-dote-dun-centre-dintelligence-artificielle-et-de-robotique/).
+In November 2025 [the tax authority described a planned data warehouse using business intelligence and AI tools to detect fraud](https://www.maliweb.net/interview/hamadou-fall-dianka-dg-des-impots-le-montant-des-recettes-electroniques-a-atteint-300-milliards-de-fcfa-en-2024-3111560.html), with no date attached. [In January 2025 the UNICEF Venture Fund reported a trial of Map Action, a startup's app that uses AI to sort citizens' geolocated reports of pollution and flooding, with six Bamako municipalities](https://www.unicef.org/innovation/stories/community-generated-data-mali-boosts-climate-action-and-accountability). [The trial logged over 1,000 reports, of which the municipalities had resolved 159](https://www.unicef.org/innovation/stories/community-generated-data-mali-boosts-climate-action-and-accountability). [On 21 September 2026 an artificial intelligence and robotics centre was inaugurated at Kati Sirakoro Niaré](https://burkina24.com/2026/09/21/nouvelles-technologies-le-mali-se-dote-dun-centre-dintelligence-artificielle-et-de-robotique/). [The 50-hectare, six-block site inaugurated in 2026 has a workshop for intelligent systems and was financed from the national budget at FCFA 3.3 billion](https://burkina24.com/2026/09/21/nouvelles-technologies-le-mali-se-dote-dun-centre-dintelligence-artificielle-et-de-robotique/).
 
 [In November 2025 the private lab RobotsMali released a 612-hour transcribed Bambara speech dataset with recognition models](https://robotsmali.org/en/african-next-voices-robotsmali-releases-major-bambara-dataset-models-research-tools/). [In February 2025 it had released two open-source Bambara speech models trained on about 35 hours of audio](https://robotsmali.org/en/robotsmali-ai4d-lab-devoile-deux-modeles-open-source-pour-la-reconnaissance-vocale-en-bambara/).
 
@@ -369,6 +369,8 @@ In 2023 [data sharing between government bodies was ad hoc, with no overarching 
 <!-- data.geospatial -->
 
 In 2025 [Mali-Météo hosted the AgData Hub, which brings climate, soil and crop data together](https://sti-portal.fao.org/innovations/agdatahubs-mali-leveraging-digital-platforms-integrate-climate-soil-and-crop-data). [A separate farmer database drives input subsidy e-vouchers](https://sti-portal.fao.org/innovations/agdatahubs-mali-leveraging-digital-platforms-integrate-climate-soil-and-crop-data). [Both are standalone systems with no link to tax, land or civil registration](https://sti-portal.fao.org/innovations/agdatahubs-mali-leveraging-digital-platforms-integrate-climate-soil-and-crop-data). [On 10 March 2026 Mali-Météo commissioned receiving stations for Meteosat Third Generation data](https://fr.apanews.net/disasters/mali-meteo-dotee-dun-systeme-satellitaire-de-nouvelle-generation/), under the African Union's PUMA 2025 programme. In 2025 [a donor-backed scheme pairing SMS weather alerts with satellite-index crop insurance covered 6,322 farmers](https://www.luxaidbusiness4impact.lu/en/project/weather-alerts-and-insurance-for-resilient-farmers-in-mali/).
+
+In December 2025 [a flood forecasting and warning platform using remote sensing and a deep-learning hydrological model was launched for the commune of Koula](https://www.gwp.org/en/GWP-West-Africa/WE-ACT/News--Events/afcia-mali-official-launch-of-the-flood-forecasting-and-early-warning-platform-and-equipment-handover/). [Its experimental phase was set for the 2026 rainy season](https://www.gwp.org/en/GWP-West-Africa/WE-ACT/News--Events/afcia-mali-official-launch-of-the-flood-forecasting-and-early-warning-platform-and-equipment-handover/). [The Adaptation Fund financed the project at about USD 200,000, with work running from March 2024](https://www.gwp.org/en/GWP-West-Africa/WE-ACT/News--Events/real-time-mapping-of-flood-risk-in-mali-based-on-rainfall-forecasts-remote-sensing-and-deep-learning-afcia-mali-project/).
 
 ## Geopolitics
 
