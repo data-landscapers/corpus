@@ -1,12 +1,12 @@
 ---
 title: Somalia: status report
-compiled: 2026-12-04
+compiled: 2026-12-05
 place: SOM
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 244
+sources_cited: 245
 sections_written: 39
 not_established: 2
 acquire_lines: 38
@@ -182,7 +182,7 @@ In May 2025 NIRA's Director-General said HUBIYE, the Certificate Delivery System
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
 
-[Integration of the mobile money providers into SIPS remains outstanding, with no published date](https://sonna.so/en/article/Central-Bank-sets-out-plan-to-bring-banks-and-mobile-money-onto-one-payments-network) (July 2026). [Mobile money is worth roughly $8bn a year, about 36 per cent of GDP, across some 650 million transactions annually](https://techcabal.com/2026/01/07/how-ethiopia-somalia-and-djibouti-building-africas-digital-powerhouses/) (January 2026). [Private operators Hormuud and Telesom built it almost entirely](https://techcabal.com/2026/01/07/how-ethiopia-somalia-and-djibouti-building-africas-digital-powerhouses/). [The central bank's 2026 financial access survey, its first nationally representative one, found 87 per cent of adults using mobile money and 19 per cent holding a bank account](https://centralbank.gov.so/wp-content/uploads/2026/08/Somalia-Financial-Access-Survey-Report-2026.pdf).
+[Integration of the mobile money providers into SIPS remains outstanding, with no published date](https://sonna.so/en/article/Central-Bank-sets-out-plan-to-bring-banks-and-mobile-money-onto-one-payments-network) (July 2026). [Figures presented at the Somali Banking Association's conference on 2 December 2026 put mobile money transactions for the year at $13bn, $6.8bn of them transfers from abroad](https://www.dawan.africa/news/somali-banks-handle-dollar24bn-as-mobile-money-hits-dollar13bn-conference-hears). [The 14 banks handled $2.4bn in January to June 2026](https://www.dawan.africa/news/somali-banks-handle-dollar24bn-as-mobile-money-hits-dollar13bn-conference-hears). [Private operators Hormuud and Telesom built it almost entirely](https://techcabal.com/2026/01/07/how-ethiopia-somalia-and-djibouti-building-africas-digital-powerhouses/). [The central bank's 2026 financial access survey, its first nationally representative one, found 87 per cent of adults using mobile money and 19 per cent holding a bank account](https://centralbank.gov.so/wp-content/uploads/2026/08/Somalia-Financial-Access-Survey-Report-2026.pdf).
 
 [SIPS launched in January 2025 as the first nationwide instant payment system](https://www.fintechfutures.com/instant-real-time-payments/somalia-taps-bpc-to-launch-first-nationwide-instant-payment-system). [It carries instant transfers from mobile and banking apps and QR payments under a national standard, SOMQR](https://www.fintechfutures.com/instant-real-time-payments/somalia-taps-bpc-to-launch-first-nationwide-instant-payment-system). It is [operated by the Somalia Payment Switch, a joint venture between the Central Bank of Somalia and 13 commercial banks](https://sonna.so/en/article/Central-Bank-sets-out-plan-to-bring-banks-and-mobile-money-onto-one-payments-network). It [carries person-to-person, merchant, government-to-person and person-to-government payments](https://sonna.so/en/article/Central-Bank-sets-out-plan-to-bring-banks-and-mobile-money-onto-one-payments-network) (July 2026). [Business-facing services are in development](https://sonna.so/en/article/Central-Bank-sets-out-plan-to-bring-banks-and-mobile-money-onto-one-payments-network). The Central Bank [signed the Pan-African Payment and Settlement System membership agreement in March 2026 and is undertaking technical onboarding](https://sba.so/somalia-joins-the-pan-african-payment-and-settlement-system-papss/). [It is listed as "live soon"](https://sba.so/somalia-joins-the-pan-african-payment-and-settlement-system-papss/) (June 2026). [In 2024 the national payment system processed 1.28 million transactions worth US$1,939m, three-quarters of the value by real-time gross settlement](https://centralbank.gov.so/wp-content/uploads/2025/08/CBS-Annual-Report_2024_-28-July-2025-1.pdf).
 
