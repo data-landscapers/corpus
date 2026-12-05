@@ -1,12 +1,12 @@
 ---
 title: Sao Tome and Principe: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: STP
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-19
 intersections_read: 8
-sources_cited: 222
+sources_cited: 223
 sections_written: 39
 not_established: 0
 acquire_lines: 33
@@ -377,7 +377,7 @@ In March 2026 [the household budget survey returned to the field after nine year
 ### Geospatial data
 <!-- data.geospatial -->
 
-In June 2026 [a US$2.6 million investment was approved to upgrade two automatic weather stations and restore one upper-air station](https://www.un-soff.org/news/sao-tome-and-principe-dominican-republic-and-suriname-approved-for-soff-investment/). [It moves the country into the investment phase for global observation compliance](https://www.un-soff.org/news/sao-tome-and-principe-dominican-republic-and-suriname-approved-for-soff-investment/). In January 2026 [a present-weather sensor, redundant pressure sensors and a tide gauge were installed for Príncipe's meteorology delegation](https://rstp.st/2026/01/16/waca-oferece-materiais-a-delegacao-de-meteorologia-na-ilha-do-principe/). [The report calls the result the island's first complete aeronautical station](https://rstp.st/2026/01/16/waca-oferece-materiais-a-delegacao-de-meteorologia-na-ilha-do-principe/). [A May 2024 peer review of the meteorological service documents its forecasting, observation and warning capability and the satellite products it uses](https://www.un-soff.org/wp-content/uploads/2024/07/Sao-Tome-and-Principe_CHD.pdf).
+In June 2026 [a US$2.6 million investment was approved to upgrade two automatic weather stations and restore one upper-air station](https://www.un-soff.org/news/sao-tome-and-principe-dominican-republic-and-suriname-approved-for-soff-investment/). [It moves the country into the investment phase for global observation compliance](https://www.un-soff.org/news/sao-tome-and-principe-dominican-republic-and-suriname-approved-for-soff-investment/). In January 2026 [a present-weather sensor, redundant pressure sensors and a tide gauge were installed for Príncipe's meteorology delegation](https://rstp.st/2026/01/16/waca-oferece-materiais-a-delegacao-de-meteorologia-na-ilha-do-principe/). [The report calls the result the island's first complete aeronautical station](https://rstp.st/2026/01/16/waca-oferece-materiais-a-delegacao-de-meteorologia-na-ilha-do-principe/). [A May 2024 peer review of the meteorological service documents its forecasting, observation and warning capability and the satellite products it uses](https://www.un-soff.org/wp-content/uploads/2024/07/Sao-Tome-and-Principe_CHD.pdf). [In 2025 a regional early-warning project helped the national meteorological institute consolidate its strategic plan](https://crews-initiative.org/wp-content/uploads/2026/09/CREWS-Central-Africa-Project-Status-Report-Jan%E2%80%93Dec-2025.pdf). [The same project reports a multi-hazard early warning plan and budget developed for the country that year](https://crews-initiative.org/wp-content/uploads/2026/09/CREWS-Central-Africa-Project-Status-Report-Jan%E2%80%93Dec-2025.pdf).
 
 [In July 2018 the national working group used the Collect Earth tool to assess land cover and its change, one of three land-degradation indicators](https://www.unccd.int/sites/default/files/ldn_targets/2018-12/Sao%20Tome%20and%20Principe%20Country%20Report.pdf). No repeat assessment, national geospatial programme or agricultural monitoring product has been found.
 
