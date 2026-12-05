@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: SLE
-ledger_rows: 28
+ledger_rows: 29
 not_held: 4
-record: 72a266ac101b
+record: 1f9814c12197
 ---
 
 # News, Nov – Dec 2026
@@ -249,6 +249,20 @@ Sierra Leone's Ministry of Planning and Economic Development convened the first 
 **[Sierra Leone Seeks $18.2m to Improve National Data Systems](https://salonemessengers.com/sierra-leone-18-2m-national-data-systems/)** — Salone Messenger, 13 November 2026
 
 Sierra Leone's planning ministry presented a review at the first Steering Committee meeting of the Power of Data Initiative in Freetown on 13 November 2026. The review found that only 30% of existing data platforms share information effectively. It also found less than 1% of the national budget goes to data and statistics. The government proposed an investment of $18.2 million in national data systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rice value-chain agriculture DPI prototype (UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RFP - Firm for Agriculture Digital Public Infrastructure (DPI)](https://www.ungm.org/Public/Notice/324646)** — United Nations Global Marketplace / UNDP, 3 December 2026
+
+UNDP tender for rice value-chain DPI MVP on the farmer registry; consent, credentials and data-exchange design.
 
 </div>
 
