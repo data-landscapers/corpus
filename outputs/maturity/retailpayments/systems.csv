@@ -38,6 +38,7 @@ BDI,Lumicash,Burundi,retail,e-money,Lumicash S.U,,2026-02-09-bdi-liste-des-etabl
 BDI,Ecocash,Burundi,retail,e-money,Sasai Fintech Burundi SA,,2026-02-09-bdi-liste-des-etablissements-de-paiements
 BDI,LUMICASH,Burundi,other,,,,2025-08-01-bdi-lancement-du-paiement-des-impots-et-taxes-via-la-plateforme-cashtel-ce
 BDI,BurundiPay,BurundiPay,retail,,Banque de la Republique du Burundi,,2026-11-27-bdi-la-brb-tranquillise-les-commercants-sur-la-securite-des-transactions-via-burundi
+BDI,BurundiPay,Burundi,retail,,Bank of the Republic of Burundi,,2026-12-04-bdi-connectingafrica-burundi-connects-payment-institutions-via-burundipay
 BEN,PI-SPI,Benin,retail,,BCEAO,,2025-10-07-lancement-pi-spi-uemoa
 BEN,Mobile Money,Benin,retail,,,,2026-08-31-wearetech-benin-phital-azah-whatsapp-mobile-money
 BEN,PI-SPI,UEMOA (Benin),retail,instant payment platform,BCEAO,"banks, microfinance, e-money issuers, payment institutions",2026-05-29-pi-spi-banques-mobile-money-interconnectes
@@ -384,6 +385,7 @@ ETH,EthSwitch,Ethiopia,retail,,,,2026-11-26-xaf-afreximbank-pushes-african-banks
 ETH,mobile banking platforms,Ethiopia mobile banking,retail,,,,2026-11-26-eth-ethiopias-digital-finance-transactions-reach-11-trillion-birr-as-mobil
 ETH,EthioPay,Ethiopia,retail,,EthSwitch,,2026-11-27-eth-ethswitch-chief-urges-africa-to-phase-out-bilateral-payment-connection
 ETH,EthioPay-IPS,Ethiopia,retail,BPC SmartVista,EthSwitch,,2026-06-04-eth-ethiopay-ips-one-million-daily-transactions
+ETH,telebirr,Ethiopia,retail,mobile money,Ethio telecom,,2026-12-04-eth-ethio-telecom-harari-digital-payments
 GAB,MADIGIPAIE,Gabon,retail,QR code,,,2026-10-12-gab-biometricupdate-gabon-digital-payment-bill-beac-interoperability
 GAB,Madigipaie,Gabon,retail,QR code,Ministry of Digital Economy,,2026-07-07-gabon-lunion-madigipaie-libreville
 GAB,Madigipaie,GAB,retail,GIMAC QR code,Ministry of Digital Economy,,2026-03-01-gabon-madigipaie-taxigab
@@ -413,6 +415,7 @@ GAB,Airtel Money,Gabon,retail,,Airtel,,2026-11-18-businessday-africa-cross-borde
 GAB,CLIKPAY Money,CLIKPAY Money,retail,,CLIKPAY,,2024-01-25-gab-le-gabon-entend-accelerer-la-digitalisation-de-son-economie
 GAB,Moov Money,Gabon,other,mobile money,,,2026-11-12-gab-gabon-mediation-financiere-interview-la-mise-en-place-de-cette-nouvell
 GAB,Airtel Money,Gabon,other,mobile money,,,2026-11-12-gab-gabon-mediation-financiere-interview-la-mise-en-place-de-cette-nouvell
+GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
 GHA,Mobile money,Ghana,retail,,,,2026-09-24-gha-myjoyonline-mobile-money-transactions-gh3-8trn
 GHA,Mobile money,Ghana,retail,,,,2026-09-23-gha-bog-summary-economic-financial-data-september-2026
 GHA,Mobile money interoperability,Ghana,retail,,,,2026-09-23-gha-bog-summary-economic-financial-data-september-2026
@@ -562,6 +565,8 @@ KEN,Pesalink,Kenya,other,bank P2P transfers,Integrated Payment Services Limited 
 KEN,Fast Payment System,Kenya,other,planned real-time system,Central Bank of Kenya,,2025-01-06-ken-kenyan-banks-push-for-pesalink-upgrade-as-cbk-eyes-new-real-time-payme
 KEN,PesaLink,PesaLink,retail,IPSL,Kenya Bankers Association,,2026-11-19-ken-pesalink-wants-cheaper-payments-but-cannot-tell-banks-what-to-charge
 KEN,PostaPay,Kenya,retail,mobile app and USSD,Postal Corporation of Kenya,,2026-09-21-ken-posta-kenya-announces-plan-to-turn-post-offices-into-digital-hubs
+KEN,Pesalink,Kenya,other,interbank network,Integrated Payment Services Limited,,2026-12-03-ken-businessdaily-pesalink-woos-mpesa
+KEN,M-Pesa,Kenya,retail,mobile money,Safaricom,,2026-12-03-ken-businessdaily-pesalink-woos-mpesa
 LBR,Inclusive Instant Payment System,Liberia,retail,instant payment,Central Bank of Liberia,Lonestar MTN Mobile Money; Orange Money Liberia,2026-10-01-liberian-observer-liberia-instant-payment-system-5-3m-transactions
 LBR,Inclusive Instant Payment System (IIPS),Liberia,retail,Mojaloop,Central Bank of Liberia,,2026-09-26-lbr-finance-minister-washington-diaspora-payments
 LBR,National Electronic Payment Switch,Liberia,retail,,Government of Liberia,planned,2026-09-26-lbr-finance-minister-washington-diaspora-payments
@@ -826,6 +831,7 @@ NER,PI-SPI (Plateforme Interopérable du Système de Paiement Instantané),Niger
 NER,Mynita,Niger,other,,,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,Amanata,Niger,other,,,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,AmanaTa,AmanaTa,other,app,Amana Transfert d'Argent SA,,2026-11-13-ner-actuniger-soniloga-amana-guan-paiement-numerique
+NER,CCP Mobile,Niger,retail,,Niger Poste,,2026-12-03-ner-modernisation-postale-et-souverainete-numerique-le-ministre-hamani-ka
 NGA,National Payment Stack,NGA,retail,ISO 20022 payment rail,NIBSS,"banks, microfinance banks, fintechs, mobile money operators, PSPs",2026-09-30-nibss-national-payment-stack-hits-100m-transactions
 NGA,Nigeria Instant Payments (NIP),Nigeria,retail,instant payment system,NIBSS,,2025-12-23-siips-nigeria-instant-payments-2tn
 NGA,SmartCash Nigeria,Nigeria,retail,,Airtel Networks Limited,,2026-10-06-techcabal-airtel-money-ipo-nigeria-smartcash
@@ -851,6 +857,7 @@ NGA,Nigeria Mobile money,Nigeria,retail,,,,2026-11-06-dpi-map-2026-11-12
 NGA,eNaira (CBDC),Nigeria,other,,Central Bank of Nigeria,,2026-11-06-dpi-map-2026-11-12
 NGA,AfriGO,Nigeria,other,EMV contactless card scheme,CBN and NIBSS,,2026-11-21-nga-independent-afritech-afrigo-digital-transactions
 NGA,NIBSS instant payment infrastructure,Nigeria,retail,,NIBSS,,2026-11-21-nga-nigeria-must-leverage-digital-infrastructure-to-expand-economic-opportunities-ex
+NGA,National Payment Stack (NPS),Nigeria,other,NIBSS,NIBSS,,2026-12-04-nga-nibss-payment-stack-processes-n13tn-in-258m-transactions
 RWA,eKash,Rwanda,retail,National Instant Payment System,National Bank of Rwanda,,2026-10-09-bnr-moves-to-tackle-delayed-ekash-transfers
 RWA,eKash,Rwanda,retail,,National Bank of Rwanda,,2026-09-02-rwandas-new-ekash-payment-system-wins-praise-but-users-repor
 RWA,e-Kash,Rwanda,retail,common payment platform,,"banks, SACCOs, other financial service providers",2026-10-08-rwa-umunota-saccos-join-rwandas-e-kash-payment-system
@@ -882,6 +889,9 @@ RWA,Airtel Money,Rwanda,retail,,Airtel,,2026-11-18-businessday-africa-cross-bord
 RWA,Rwanda national instant payment infrastructure,Rwanda,retail,,,,2026-11-25-lbr-africanenda-ceo-hails-liberias-digital-payment-progress
 RWA,mobile money,Rwanda,retail,,MTN Rwandacell and Airtel Rwanda,,2026-11-26-rwa-telecom-market-faces-a-new-test-as-customers-gain-power-to-walk-away
 RWA,eKash National Payment System,eKash,retail,,,,2026-05-01-rwa-rwanda-and-koica-conclude-digital-ambassador-project-dap-at-96-6-imple
+RWA,eKash,Rwanda,retail,instant payment system,National Bank of Rwanda,,2026-12-04-rwa-rwanda-s-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-a
+RWA,eKash,Rwanda,retail,,,,2026-12-03-rwa-equity-launches-emma-turning-everyday-mobile-transactions-into-seamles
+RWA,EMMA,Rwanda,retail,mobile money,Equity Bank Rwanda,,2026-12-03-rwa-equity-launches-emma-turning-everyday-mobile-transactions-into-seamles
 SDN,Baladna Bibasata,Sudan,other,USSD via MTN Sudan,Albalad Bank,,2026-10-06-sdn-alwijha24-albalad-bank-mtn-ussd-baladna-bibasata
 SDN,Bankak,Sudan,retail,banking app,,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur
 SDN,Future Bank application,Sudan,retail,banking app,Future Bank,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur
@@ -998,6 +1008,7 @@ SOM,mobile money,Somalia,retail,,,,2026-04-02-som-promoting-innovation-and-digit
 SOM,SIPS,Somalia,retail,instant payment system,Central Bank of Somalia with private banks,,2025-01-22-som-sharaxaad-nidaamka-lacag-bixinta-sips-ee-somalia-laga-daahfuray
 SOM,SIPS,Somalia instant payment system,retail,ISO 20022,Somalia Payment Switch,,2026-07-23-som-somalias-instant-payment-system-powering-economy
 SOM,EVC Plus,Somalia,retail,mobile money,Hormuud Telecom,,2026-05-15-som-soomaaliya-ma-u-diyaarsan-tahay-nolol-aan-lacag-caddaan-ah-lahayn
+SOM,mobile money,Somalia,retail,,,,2026-12-02-som-somali-banks-handle-2-4bn-as-mobile-money-hits-13bn-conference-hears
 SSD,Sarafa,South Sudan,other,iOS app,Sarafa,,2026-03-30-sarafa-is-now-live-on-the-app-store
 SSD,National Payment System,South Sudan,other,,Bank of South Sudan,,2026-08-26-uk-south-sudan-fintech-cooperation-itweb
 SSD,MTN MoMo,South Sudan,retail,mobile money,MTN,,2026-08-24-mtn-momo-south-sudan-digital-finance-skills

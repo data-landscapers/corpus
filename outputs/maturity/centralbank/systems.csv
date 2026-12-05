@@ -25,6 +25,7 @@ BDI,National switch,BDI,oversight,,,,2025-09-29-burundi-digital-payments-growth-
 BDI,BurundiPay,Burundi,oversight,,Banque de la Republique du Burundi,,2026-11-02-bdi-penurie-de-cash-et-si-on-payait-enfin-avec-nos-telephones
 BDI,BurundiPay,BurundiPay,oversight,,Banque de la Republique du Burundi,,2026-11-27-bdi-la-brb-tranquillise-les-commercants-sur-la-securite-des-transactions-via-burundi
 BDI,PAPSS,Burundi,oversight,pan-African payment and settlement system,PAPSS,,2026-11-01-papss-payments-network-coverage-november-2026
+BDI,BurundiPay,Burundi,oversight,,Bank of the Republic of Burundi,,2026-12-04-bdi-connectingafrica-burundi-connects-payment-institutions-via-burundipay
 BEN,PI-SPI,UEMOA (Benin),other,instant payment platform,BCEAO,"banks, microfinance, e-money issuers, payment institutions",2026-05-29-pi-spi-banques-mobile-money-interconnectes
 BEN,PI-SPI,Benin,other,regional instant payment platform,BCEAO,,2026-04-02-bceao-connexion-pi-spi
 BEN,PI-SPI,Benin,other,,BCEAO,,2025-10-07-lancement-pi-spi-uemoa
@@ -137,6 +138,7 @@ CPV,SGDL,Cabo Verde,oversight,clearing and settlement,,,2026-09-25-cpv-mais-cabo
 CPV,STII,Cabo Verde,,,central bank,,2026-11-06-dpi-map-2026-11-12
 CPV,Sistema de Gestão de Depósitos e Liquidações (SGDL),Cabo Verde,other,,Banco de Cabo Verde,,2026-04-02-cpv-superintendencia-do-sistema-de-pagamentos
 CPV,SISP (Sociedade Interbancária e Sistemas de Pagamento),Cabo Verde,other,,,,2025-10-16-cpv-revisao-dos-regimes-juridicos-dos-servicos-de-pagamento
+CPV,STII (Sistema de Transferencias Imediatas e Inclusivas),Cabo Verde,other,instant payment infrastructure,Banco de Cabo Verde,,2026-12-04-cpv-bcv-xiii-encontro-governadores-bcplp
 DJI,PAPSS,Djibouti,other,,,,2024-01-01-siips-2024-djibouti-excerpt
 DJI,Système de Règlement Automatisé de Djibouti (SYRAD),Djibouti,other,,,,2024-01-01-siips-2024-djibouti-excerpt
 DJI,PAPSS,Djibouti,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
@@ -212,6 +214,7 @@ GAB,Gimac QR code,Gabon,other,Gimac,Gimac,,2025-06-17-gabon-payments-interoperab
 GAB,GIMACPAY,CEMAC,other,instant payment switch,"BEAC 99.2%, commercial banks 0.8%",direct and indirect,2023-11-01-state-of-inclusive-instant-payment-systems-2023-cemac-case-study
 GAB,MaDigiPaie,Gabon,other,GIMACPAY QR,BEAC / GIMAC,,2025-12-09-gimac-madigipaie-lancement-libreville
 GAB,GIMACPAY,Gabon,oversight,GIMAC,COBAC/GIMAC,,2024-05-01-gab-mobile-money-au-gabon-tr3-arcep-gabon
+GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
 GHA,Enhanced Payment Service Provider licence,Ghana,oversight,licence,Bank of Ghana,enhanced,2026-09-09-techcabal-dlocal-ghana-epsp-licence
 GHA,PAPSS,Ghana,oversight,,,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,Licence Passporting Framework,Ghana,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
@@ -329,6 +332,7 @@ LBR,PAPSS,Liberia,oversight,,Central Bank of Liberia as settlement agent,,2024-0
 LBR,TipMe,Liberia,other,payment service provider,TipMe Liberia Limited,,2026-11-01-lbr-cbl-cracks-down-on-cititrust-savings-loans-limited-tipme
 LBR,Pay-Na-Na (Inclusive Instant Payment System),Liberia,oversight,Mojaloop,Central Bank of Liberia,,2026-12-02-lbr-cbl-mojaloop-foundation-launch-hackathon-to-build-liberian-fintech-tal
 LBR,Pay Na-Na (Inclusive Instant Payment System),LBR,other,Mojaloop,Central Bank of Liberia,,2026-12-02-lbr-cbl-bets-on-homegrown-technology-to-transform-liberia-s-financial-sector
+LBR,instant payment system,Liberia,oversight,,Central Bank of Liberia,,2026-12-02-lbr-elbc-cbl-instant-payment-system-volumes
 LBY,LYPay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
@@ -488,6 +492,8 @@ RWA,eKash,Rwanda,other,RSwitch,RSwitch,,2026-11-09-rwa-early-lessons-from-rwanda
 RWA,eKash,Rwanda,other,,bank association,,2026-11-06-dpi-map-2026-11-12
 RWA,eKash,eKash,oversight,Mojaloop,RSwitch,,2025-12-01-rwa-collaboration-spotlight-ekash-independent-innovation-in-inclusive-inst
 RWA,PAPSS,Rwanda,oversight,pan-African payment and settlement system,PAPSS,,2026-06-01-papss-payments-network-coverage-june-2026
+RWA,eKash,Rwanda,oversight,national instant payment system,National Bank of Rwanda,,2026-12-04-rwa-rwanda-s-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-a
+RWA,Central bank digital currency (CBDC),Rwanda,other,,National Bank of Rwanda,,2026-12-03-rwa-bnr-cautious-as-it-continues-with-digital-currency-trials
 SDN,"Financial switch operators (Bright Technologies, Al-Asjad, Nahda, SudaPost)",SDN,oversight,,licensed by Central Bank of Sudan,,2026-07-04-cbos-revokes-al-asjad-payment-switch-licence
 SDN,PAPSS,Sudan,other,,,,2025-12-31-sudan-cbos-five-year-strategic-plan-2026-2030
 SDN,COMESA REPSS,Sudan,other,,,,2025-12-31-sudan-cbos-five-year-strategic-plan-2026-2030

@@ -8,6 +8,7 @@ AGO,SPTR,Angola,other,,BNA,,2026-07-16-bna-conclui-migracao-iso-20022
 AGO,Afrimoney,Angola,crossborder,Afrimoney,Africell,,2025-06-25-ago-angotic-2025-afrimoney-reforca-presenca-no-mercado-com-servico-de-reme
 AGO,TCIB,Angola,crossborder,,SADC,,2025-05-21-ago-aviso-n-o-03-2025-sistema-de-pagamentos-de-angola-participacao-no-sadc
 AGO,South Africa to Angola remittance corridor,Angola,crossborder,,,,2025-08-01-ago-remittance-prices-worldwide-sending-money-from-south-africa-to-angola
+AGO,Wazzam,AGO,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 BDI,East African Payment System,Burundi,crossborder,,,,2026-10-10-bdi-burunditimes-eapss-paiements
 BDI,BurundiPay,Burundi,other,,,,2026-08-19-channelafrica-burundi-comesa-payment-integration
 BDI,COMESA Regional Payment and Settlement System,COMESA,crossborder,,COMESA,,2026-08-19-channelafrica-burundi-comesa-payment-integration
@@ -92,6 +93,7 @@ COD,PAPSS,DR Congo,other,,Afreximbank,direct and indirect participants,2026-10-2
 COD,REPSS,Democratic Republic of Congo,crossborder,,COMESA Clearing House,wholesale,2026-09-25-cod-repss-drpp-awareness-workshop-democratic-republic-of-congo
 COD,DRPP,Democratic Republic of Congo,other,,COMESA Clearing House,"retail, piloted between Malawi and Zambia only",2026-09-25-cod-repss-drpp-awareness-workshop-democratic-republic-of-congo
 COD,PAPSS,DR Congo,other,Afreximbank,Afreximbank with the African Union and AfCFTA Secretariat,,2026-09-21-cod-dr-congo-targets-cheaper-intra-african-payments-with-papss-membership
+COD,Wazzam,COD,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 COG,DigiTransfer,Republic of Congo,crossborder,Android and iOS app over Visa and Mastercard networks,DigiPay Group and Belmoney,,2026-05-28-belmoney-digipay-instant-transfer-app-wearetech
 COG,DigiTransfer,Republic of Congo,crossborder,,DigiPay Group,,2026-05-28-belmoney-digipay-digitransfer-remittances-connectingafrica
 COG,Airtel Money,Airtel Money,crossborder,pawaPay,Airtel Money Africa,,2025-08-12-cog-airtel-money-africa-expands-pawapay-partnership-to-supercharge-imto-re
@@ -184,6 +186,7 @@ GAB,SYSTAC,Gabon,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-
 GAB,Clikpay Gabon S.A.,Gabon,other,,,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 GAB,MaDigiPaie,Gabon,other,GIMACPAY QR,Gabon with BEAC and GIMAC,,2025-12-23-gab-international-transfers-lift-gabons-mobile-money-activity-in-q2-2025
 GAB,"Mobile money (Moov Money, Airtel Money)",Gabon,other,,Moov Gabon Telecom; Airtel Gabon,,2025-08-21-gab-gabon-le-mobile-money-bondit-de-18-grace-aux-flux-venus-de-letranger
+GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
 GHA,PAPSS,Ghana,crossborder,,,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,Licence Passporting Framework,Ghana,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,PAPSS,Ghana,crossborder,,Afreximbank,,2026-10-13-gha-gna-bog-cross-border-payment-pilots-rwanda-nigeria
@@ -209,6 +212,7 @@ GMB,PAPSS,Gambia,crossborder,Pan-African Payment and Settlement System,PAPSS,"Pa
 GMB,Afrimoney,The Gambia,crossborder,Afrimoney,Africell,,2026-06-26-gmb-afrimoney-connects-the-gambia-and-sierra-leone-directly-in-historic-fi
 GMB,Gamswitch,Gambia,other,,,,2026-11-06-dpi-map-2026-11-12
 GMB,APS Wallet Instant GovPay,The Gambia,other,mobile wallet,APS Wallet,,2026-04-10-gmb-aps-wallet-powers-the-gambia-s-digital-future-with-govpay-partnership
+GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 GNB,PAPSS,Guinea-Bissau,crossborder,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 GNB,PI-SPI,GNB,other,instant payment switch,BCEAO,"banks, e-money issuers, payment institutions",2026-09-30-bceao-liste-participants-pi-spi-30-septembre-2026
 GNB,PI-SPI,GNB,other,instant payment switch,BCEAO,"banks, e-money issuers, payment institutions",2026-09-29-xwa-iafrikan-bceao-pi-spi-deadline
@@ -263,6 +267,7 @@ LSO,SADC-RTGS,Lesotho,crossborder,,,,2024-07-31-lso-position-paper-on-the-proces
 LSO,Common Monetary Area regional infrastructure payment system,Lesotho,crossborder,,Common Monetary Area regulators,,2024-04-15-lso-cbl-allays-fears-over-cross-border-eft-payments
 LSO,SADC-RTGS,Lesotho,crossborder,,South African Reserve Bank for SADC central banks,,2026-11-19-nam-namibian-banks-handle-25-of-sadc-payments
 LSO,TCIB,Lesotho,crossborder,immediate cross-border payment scheme,BankservAfrica,,2024-11-07-lso-cross-border-payments-at-the-speed-of-a-local-eft
+LSO,Cross-Border Interbank Payment System (CIPS),Lesotho,crossborder,CIPS,Standard Lesotho Bank (participant),,2026-12-03-lso-xinhua-standard-lesotho-bank-cips
 MAR,Thunes Direct Global Network,Morocco,crossborder,Thunes,Thunes,,2025-09-09-thunes-launches-real-time-payments-morocco
 MAR,PAPSS,Morocco,crossborder,,Afreximbank,,2025-07-07-papss-bank-al-maghrib-adhesion-17eme-pays-membre
 MAR,PAPSS,Morocco,crossborder,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026
@@ -355,6 +360,7 @@ NGA,PAPSS,Nigeria,other,,Afreximbank,,2025-10-22-nga-firstbank-integrates-papss-
 NGA,PAPSS,Nigeria,crossborder,Pan-African Payment and Settlement System,PAPSS,,2025-08-13-nga-fidelity-bank-launches-papss-to-enhance-cross-border-payments
 NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,2026-07-01-nga-cbn-annual-report-2025
 NGA,PAPSS,Nigeria,crossborder,,,,2026-02-19-nga-digital-cross-border-payments-global-finance-and-economic-transformati
+NGA,National Payment Stack (NPS),Nigeria,other,NIBSS,NIBSS,,2026-12-04-nga-nibss-payment-stack-processes-n13tn-in-258m-transactions
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -389,6 +395,7 @@ SLE,Afrimoney,Sierra Leone,crossborder,Afrimoney,Africell,,2026-06-26-gmb-afrimo
 SLE,Tranglo,Sierra Leone,crossborder,Tranglo payment hub,Tranglo,,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries
 SLE,Afrimoney Overseas Money,Sierra Leone,crossborder,USSD *161#,Afrimoney with BnB,,2025-05-27-sle-afrimoney-and-bnb-connect-to-promote-cross-border-transactions
 SLE,United Kingdom to Sierra Leone remittance corridor,Sierra Leone,crossborder,,,,2025-01-01-sle-remittance-prices-worldwide-sending-money-from-united-kingdom-to-sierr
+SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,PAPSS,Somalia,crossborder,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026
