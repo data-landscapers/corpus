@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: DJI
-ledger_rows: 17
+ledger_rows: 19
 not_held: 10
-record: 70b91467e686
+record: db8fb8d0a86f
 ---
 
 # News, Nov – Dec 2026
@@ -210,6 +210,20 @@ Djibouti's customs administration and its partners are to review the consultatio
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DPCS and Ethio-Djibouti Railway system link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+DPCS and EDR plan real-time train tracking, e-manifests and digital freight documents on the 750 km line.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -235,6 +249,20 @@ Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile
 **[UnionPay International Partners with East Africa Bank to Launch First Locally Issued Cards in Djibouti](https://techafricanews.com/2026/12/01/unionpay-international-partners-with-east-africa-bank-to-launch-first-locally-issued-cards-in-djibouti/)** — Tech Africa News, 1 December 2026
 
 UnionPay International and East Africa Bank launched the first locally issued UnionPay cards in Djibouti, reported on 1 December 2026. The cards are a virtual prepaid card and a physical debit card. They are aimed at trade and remittances linked to China along the Belt and Road corridor.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP and Stellar grant-disbursement pilot for civil society organisations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
 
 </div>
 
