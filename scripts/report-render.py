@@ -1232,7 +1232,7 @@ def monthly_body(unit, changed, ordered, subj, start, end):
         if len(item["published"]) == 10:
             head = bul.head_line(row, names)
         else:   # a month- or year-precision record prints the precision it has, not a padded day
-            head = (f"**[{bul.md_escape(row['title'])}]({row['url']})** — {row['publisher']}, "
+            head = (f"**[{bul.md_escape(row['title'])}]({link_target(row['url'])})** — {row['publisher']}, "
                     f"{row['published']} {bul.place_boxes(row, names)}").rstrip()
         out = [f'<div class="{cls}" markdown="1">', "", head, ""]
         if home is not None:

@@ -571,8 +571,13 @@ def place_boxes(row: dict, names: dict[str, str]) -> str:
         for c in boxed(row, names))
 
 
+def md_url(url: str) -> str:
+    """A URL safe inside `[text](...)`: a literal parenthesis closes the link early (`report-render.link_target`)."""
+    return url.replace("(", "%28").replace(")", "%29")
+
+
 def head_line(row: dict, names: dict[str, str]) -> str:
-    return (f"**[{md_escape(row['title'])}]({row['url']})** — {row['publisher']}, "
+    return (f"**[{md_escape(row['title'])}]({md_url(row['url'])})** — {row['publisher']}, "
             f"{long_date(row['published'])} {place_boxes(row, names)}").rstrip()
 
 
