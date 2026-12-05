@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: EGY
-ledger_rows: 65
-not_held: 33
-record: 74440410bfba
+ledger_rows: 68
+not_held: 32
+record: 1e9bf923adb9
 ---
 
 # News, Nov – Dec 2026
@@ -207,6 +207,20 @@ Egypt's Financial Regulatory Authority set a standard consumer finance contract 
 **[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
 
 Egypt's Financial Regulatory Authority announced on 29 November 2026 that it granted Flend a final licence for fintech-based SME finance and Lucky a temporary licence for fintech-based consumer finance. Lucky applied before Board Decision No. 43 of 2026 stopped new applications of that kind. Both firms handle electronic customer identification and contracting through named providers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunication Regulation Law 10 of 2003</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النائب أحمد سرحان يتقدم بمشروع قانون بتعديل قانون تنظيم الاتصالات](https://www.youm7.com/story/2026/12/5/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B3%D8%B1%D8%AD%D8%A7%D9%86-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA/7643922)** — Youm7, 5 December 2026
+
+Operator liability for SIM identity errors, consent before activation, no e-wallet on unverified numbers, NTRA fines.
 
 </div>
 
@@ -431,6 +445,20 @@ The Suez Canal Economic Zone and Telecom Egypt signed a co-operation agreement, 
 **[EU and EIB back Medusa to strengthen Mediterranean digital links and connect Jordan’s research community](https://www.eib.org/en/press/all/2026-426-eu-and-eib-back-medusa-to-strengthen-mediterranean-digital-links-and-connect-jordan-s-research-community)** — European Investment Bank, 19 November 2026
 
 The European Investment Bank announced on 19 November 2026 a EUR 11.1 million EU grant for the Medusa submarine cable's land extension from Port Said in Egypt to Jordan. EU grants for Medusa's research and education links now total EUR 51.1 million. An EIB loan of up to EUR 60 million also supports the system. The project aims to link about 500 institutions with European counterparts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sharm El-Sheikh–Ras Ghareb submarine cable</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt expands global connectivity with first submarine cable landing in Sharm El-Sheikh](https://mena.org.eg/en/news/egypt-expands-global-connectivity-first-3b8c6204-5366-439f-8078-d14f9859c19c)** — Middle East News Agency (MENA), 5 December 2026
+
+Telecom Egypt's 200 km Red Sea link to Ras Ghareb; first landing at new station; 15 subsea cables in its network.
 
 </div>
 
@@ -843,6 +871,20 @@ An ITWeb Africa report of 30 November 2026 describes Cairo International Airport
 **[Egypt Sets Airport Rollout Dates for New Digital Visa System](https://techafricanews.com/2026/11/30/egypt-digital-visa-system-airport-rollout-dates/)** — Tech Africa News, 30 November 2026
 
 A Tourism Ministry circular reported on 30 November 2026 sets dates for extending Egypt's digital visa on arrival beyond Cairo, where it launched on 1 August 2026. Cairo Sphinx and Alexandria airports follow from 1 March 2027, and Luxor and Aswan from 1 October 2027. A QR code valid for seven days replaces the paper visa sticker.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax Authority VAT return auto-fill from e-invoices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«الضرائب» تستهدف إدخال الذكاء الاصطناعي في الفحص خلال 2027](https://alborsaanews.com/2026/12/02/2010840)** — Al Borsa News, 2 December 2026
+
+AI in tax audits from 2027; VAT auto-fill from e-invoices in pilot; data linkage with 17 government bodies.
 
 </div>
 
