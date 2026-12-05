@@ -1,12 +1,12 @@
 ---
 title: Central African Republic: status report
-compiled: 2026-11-30
+compiled: 2026-12-05
 place: CAF
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-26
 intersections_read: 6
-sources_cited: 171
+sources_cited: 175
 sections_written: 39
 not_established: 1
 acquire_lines: 27
@@ -358,7 +358,7 @@ Across the 23 data categories Open Data Watch assessed in 2024, the average open
 ### Geospatial data
 <!-- data.geospatial -->
 
-[In April 2023 FAO trained ten agriculture ministry experts in using space-based data for agriculture and hydrometeorology](https://www.fao.org/geospatial/news/news-detail/FAO-Conducts-Training-in-Bangui-to-Enhance-Hydrological-and-Meteorological-Emergency-Management-Using-Space-Based-Data/en). [The aeronautical meteorological centre at Bangui airport lists satellite reception among its instruments](https://aim.asecna.aero/html/eAIP/FR-_04AD-2.FEFF-fr-FR.html) (August 2025). [Only 3 of the country's 14 synoptic weather stations were working in 2022, and there was no multi-hazard early warning system](https://unfccc.int/sites/default/files/resource/CAR-NAP-FR-web.pdf). [A continental research body projected the 2025 cassava harvest from satellite data](https://akademiya2063.org/publications/AAgWa%20Crop%20Production%20Forecasts/AAgWa%20Crop%20Production%20Forecasts%20Series%20No.%20306_Central%20African%20Republic%20-%20Cassava.pdf) (October 2025). No national Earth observation programme or geospatial data policy had been found as at November 2026.
+[In April 2023 FAO trained ten agriculture ministry experts in using space-based data for agriculture and hydrometeorology](https://www.fao.org/geospatial/news/news-detail/FAO-Conducts-Training-in-Bangui-to-Enhance-Hydrological-and-Meteorological-Emergency-Management-Using-Space-Based-Data/en). [A continental research body projected the 2025 cassava harvest from satellite data](https://akademiya2063.org/publications/AAgWa%20Crop%20Production%20Forecasts/AAgWa%20Crop%20Production%20Forecasts%20Series%20No.%20306_Central%20African%20Republic%20-%20Cassava.pdf) (October 2025). [The national meteorology directorate issues daily forecasts from national and satellite data, and alerts for heavy rain, storms and high winds](https://meteocentrafrique.com/services/m%C3%A9t%C3%A9o/) (2026). [Its bulletin of 17 October 2024 put the Oubangui river at a critical flood level and told riverside residents to leave](http://news.abangui.com/h/89634.html). [By 2025 a CAP warning composer in a regional climate information system carried the country's warnings](https://crews-initiative.org/wp-content/uploads/2026/09/CREWS-Central-Africa-Project-Status-Report-Jan%E2%80%93Dec-2025.pdf). [Only 3 of the country's 14 synoptic weather stations were working in 2022, and there was no multi-hazard early warning system](https://unfccc.int/sites/default/files/resource/CAR-NAP-FR-web.pdf). [The aeronautical meteorological centre at Bangui airport lists satellite reception among its instruments](https://aim.asecna.aero/html/eAIP/FR-_04AD-2.FEFF-fr-FR.html) (August 2025). [In March 2026 the directorate received a PUMA 2025 station for third-generation meteorological satellite data, and said it lacked qualified staff](https://santeverteinfo.com/2026/03/24/rca-une-nouvelle-station-meteorologique-pour-mieux-proteger-les-populations/). No national Earth observation programme or geospatial data policy had been found as at November 2026.
 
 ## Geopolitics
 
