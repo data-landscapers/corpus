@@ -1,6 +1,6 @@
 # Use of AI in sectoral management information systems: AI in sector systems
 
-*As at 2026-11-27.*
+*As at 2026-12-05.*
 
 ## The norm
 
@@ -11,18 +11,18 @@ The Continental AI Strategy asks for AI adopted in the core sectors, with nation
 | Stage | Answers |
 |---|---|
 | 1 Absent | A source from the past three years says no public sector's system uses AI. |
-| 2 Under way | Yes to 1 |
-| 3 In service | Yes to 2 |
-| 4 Several sectors | Yes to 3 |
-| 5 Results reported | Yes to 4: measured results, and AI in service in three or more sectors |
+| 2 Under way | Yes to 1: a pilot, test or build, or a tool released with its outputs to come |
+| 3 In service | Yes to 2: a public body uses the tool in its sector's work and it gives outputs |
+| 4 Several sectors | Yes to 3: AI in service in two or more sectors, counted across sources |
+| 5 Results reported | Yes to 4: a measured result of a tool in service, and AI in service in three or more sectors |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 10 |
-| 4 Operating | 9 |
-| 3 Established | 21 |
+| 4 Operating | 8 |
+| 3 Established | 22 |
 | 2 Nascent | 7 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -123,10 +123,10 @@ Uganda uses AI in tax, TB screening and the courts, and recovered revenue and sc
 
 ### Cameroon: 4 Operating
 
-Cameroon had AI in service in social insurance, schools and climate forecasting in 2026; no measured results of them have been found.
+Cameroon had AI in service in social insurance and climate forecasting in 2026; no measured results of them have been found.
 
-- Cameroon's secondary-education ministry (MINESEC) presented on 17 August 2026 the official integration of AI-generated simulations in secondary schools, with teacher demonstrations and more than 250 simulations produced, per MINESEC ([source, 2026-08-17](https://www.digitalbusiness.africa/e-education-cameroun-le-minesec-valide-la-simulation-ia-avantages-et-limites/)).
 - The CNPS director general said the pension fund runs a symbolic-AI system for automatic processing of old-age pension files, presented 17 February 2026 ([source, 2026-02-17](https://www.digitalbusiness.africa/cameroun-avancees-piliers-et-dangers-de-l-ia-presentes-a-un-atelier-du-minpostel-dedie-aux-administrations-publics/)).
+- CNPS Director General Mekulu Mvondo said AI tools in the national social insurance fund detect fraud by finding inconsistencies in declarations and contributions and calculate rights in real time ([source, 2026-02-17](https://theguardianpostcameroon.com/post/6734/en/homeat-govt-artificial-intelligence-workshop-cnps-director-general-showcases-ai-use-in-social-security-services)).
 - ONACC says its public climate-risk platform, launched 2026-01-14, uses a neural-network model to predict the evolution of climate parameters and anticipate hazards, and that simulations covering all of 2025 were run for Douala and Maroua ([source, 2026-01-14](https://africa24tv.com/cameroun-catastrophes-climatiques-une-plateforme-de-lonac-pour-anticiper-les-crises/)).
 
 ### Cote d'Ivoire: 4 Operating
@@ -157,13 +157,6 @@ The Gambia had AI in service in tax audits and university timetabling in 2025 an
 
 - The Gambia Revenue Authority now uses the Rental Tax Compliance System's ML-estimated rental values and compliance risk scores to prioritise property owner records for audit and visit, per the DIAL case study ([source, 2026-05-01](https://dial.global/wp-content/uploads/2026/05/AI-x-DPI-Case-study-The-Gambia.pdf)).
 - The Ministry of Higher Education unveiled the TITA mobile app on 2025-04-24 in Banjul, whose admin panel uses AI to generate institution-wide academic timetables automatically for tertiary institutions ([source, 2025-04-24](https://www.kerrfatou.com/gambias-higher-education-ministry-launches-innovative-tita-mobile-app-to-modernize-tertiary-institutions/)).
-
-### Namibia: 4 Operating
-
-Namibia had AI in service in TB screening and at a government school in 2025 and 2026; no measured results have been found.
-
-- Health Minister Esperance Luvindao said Namibia has introduced AI-powered digital chest X-ray technology for tuberculosis screening and early diagnosis, and that she was screened with it at a World TB Day event in Omusati ([source, 2025-03-28](https://web.archive.org/web/20250515164926/https://english.news.cn/africa/20250329/a143c7051c3f442db05e338cfee1f561/c.html)).
-- Two AI tutoring labs were launched on 21 September 2026 at Angra Pequena Senior Secondary School, a government school in Luderitz, where all 436 learners can access personalised tutoring and the 20 teachers have teaching-assistant support; YYeni AI says the programme was already operating before the launch, funded by BW Kudu and Namport ([source, 2026-09-21](https://aitsafrika.com/education/namibias-first-ai-tutoring-labs-launched-in-lderitz-nmh018656-3014-22949-22972)).
 
 ### Nigeria: 4 Operating
 
@@ -264,6 +257,12 @@ Mauritania's weather office has run an AI early-warning system since 2026; AI in
 An AI-enabled water leak reporting service of the water authority was in service in 2026; AI in a second sector's system is not known.
 
 - Minister Ramtohul said an AI-enabled water leakage reporting service of the Central Water Authority is available through the KOREK super app ([source, 2026-08-17](https://mitci.govmu.org/mitci/online-motor-vehicle-licence-system-launched-for-taxi-operators/)).
+
+### Namibia: 3 Established
+
+Namibia's health ministry had AI chest X-ray screening for TB in service in 2025; no second sector or measured results have been found.
+
+- Health Minister Esperance Luvindao said Namibia has introduced AI-powered digital chest X-ray technology for tuberculosis screening and early diagnosis, and that she was screened with it at a World TB Day event in Omusati ([source, 2025-03-28](https://web.archive.org/web/20250515164926/https://english.news.cn/africa/20250329/a143c7051c3f442db05e338cfee1f561/c.html)).
 
 ### Niger: 3 Established
 

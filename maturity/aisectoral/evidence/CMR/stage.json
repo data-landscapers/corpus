@@ -9,10 +9,10 @@
       "results": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-001;CMR-002;CMR-005",
+      "stage_sources": "CMR-002;CMR-003;CMR-005",
       "gaps": "No source found since October 2023 reports measured results of a sectoral AI system in service.",
-      "note": "The social insurance fund's AI (CMR-002, CMR-003), MINESEC's AI simulations in schools (CMR-001) and ONACC's neural-network climate forecast (CMR-005) are AI in service in three sectors, read across sources (ruling 170). No measured result of a system in service is reported, so not 5.",
-      "as_at": "2026-11-27"
+      "note": "The social insurance fund's AI (CMR-002, CMR-003) and ONACC's neural-network climate forecast (CMR-005) are AI in service in two sectors, read across sources (ruling 170). MINESEC's AI lesson simulations are a learning tool (ladder rewritten 2026-12-05), and no measured result of a system in service is reported, so not 5.",
+      "as_at": "2026-12-05"
     }
   ]
 }

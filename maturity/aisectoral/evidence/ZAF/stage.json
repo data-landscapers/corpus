@@ -12,7 +12,7 @@
       "stage_sources": "ZAF-001;ZAF-004;ZAF-007",
       "gaps": "AI is found in service in one sector only, tax; no source found shows it in service in a second.",
       "note": "Rebuild 2026-11-25, read afresh: SARS's AI refund-risk and compliance models are in service (ZAF-001, ZAF-004, ZAF-007), with refunds prevented measured (ZAF-003, ZAF-005). Tax is the only sector found, so the results cannot lift the cell past 3.",
-      "as_at": "2026-11-27"
+      "as_at": "2026-12-05"
     }
   ]
 }

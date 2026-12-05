@@ -143,3 +143,57 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-27,ZAF,tech.ai--use-of-ai-in-sectoral-management-information-systems,ruling,3,3,ZAF-001;ZAF-004;ZAF-007,"Bill's ruling 170: sectors are counted across sources, and stage 5 also needs AI in service in three or more sectors. AI is held in service in one sector only, so stage 3 stands."
 2026-11-27,ZMB,tech.ai--use-of-ai-in-sectoral-management-information-systems,ruling,3,3,ZMB-003;ZMB-004,"Bill's ruling 170: sectors are counted across sources, and stage 5 also needs AI in service in three or more sectors. AI is held in service in one sector only, so stage 3 stands."
 2026-11-28,EGY,tech.ai--use-of-ai-in-sectoral-management-information-systems,fact,4,5,EGY-001;EGY-006;EGY-007;EGY-022;EGY-023,"The ICT minister reported that the AI speech-to-text system launched in August 2025 at East Alexandria Court, for remote criminal hearings, exceeds 96% accuracy. That is a measured result, and AI is already in service in six sectors, so Egypt moves from stage 4 to 5."
+2026-12-05,AGO,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,AGO-002;AGO-004;AGO-007;AGO-010;AGO-011,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,BDI,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,2,2,BDI-002;BDI-001,Held at 2 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,BEN,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,BEN-005,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,BFA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,BFA-002,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,BWA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,BWA-004,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,CAF,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,CAF-002,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,CIV,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,CIV-003;CIV-001;CIV-002,"Held at 4: tax, health and land-cover mapping are three sectors; large language models writing performance reports are an office tool under the rewritten questions."
+2026-12-05,CMR,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,CMR-002;CMR-003;CMR-005,Held at 4: social insurance and climate forecasting are two sectors; the schools' AI lesson simulations are a learning tool under the rewritten questions.
+2026-12-05,COD,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,COD-007;COD-011,Held at 4 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,COG,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,no evidence,no evidence,,Held at no evidence under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,COM,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,2,2,COM-002;COM-001,Held at 2 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,CPV,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,CPV-001,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,DJI,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,DJI-003;DJI-001,Held at 4 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,DZA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,DZA-006;DZA-005;DZA-009;DZA-007,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,EGY,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,EGY-001;EGY-006;EGY-007;EGY-022;EGY-023,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,ERI,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,ERI-002,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,ETH,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,ETH-017;ETH-012;ETH-007;ETH-006,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,GAB,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,no evidence,no evidence,,Held at no evidence under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,GHA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,GHA-005;GHA-004;GHA-002;GHA-009,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,GIN,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,no evidence,no evidence,,Held at no evidence under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,GMB,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,GMB-001;GMB-002,Held at 4 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,GNB,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,no evidence,no evidence,,Held at no evidence under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,GNQ,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,2,2,GNQ-001;GNQ-002,Held at 2 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,KEN,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,KEN-005;KEN-007;KEN-012,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,LBR,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,LBR-002;LBR-003,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,LBY,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,2,2,LBY-001,Held at 2 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,LSO,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,LSO-002;LSO-005,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,MAR,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,MAR-013;MAR-012;MAR-008;MAR-009,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,MDG,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,MDG-008;MDG-005;MDG-001,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,MLI,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,no evidence,no evidence,,Held at no evidence under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,MOZ,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,2,2,MOZ-002;MOZ-001,Held at 2 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,MRT,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,MRT-002;MRT-001,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,MUS,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,MUS-003,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,MWI,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,MWI-007;MWI-006;MWI-004;MWI-003,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,NAM,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,3,NAM-005,"4 to 3: the tutoring labs at one Luderitz school are a learning tool, not the education ministry's system, under the rewritten questions, so TB screening is the one sector."
+2026-12-05,NER,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,NER-002,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,NGA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,NGA-009;NGA-003,Held at 4 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,RWA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,RWA-006;RWA-007,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,SDN,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,no evidence,no evidence,,Held at no evidence under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,SEN,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,SEN-002;SEN-006,Held at 4 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,SLE,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,SLE-001,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,SOM,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,SOM-001;SOM-002,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,SSD,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,SSD-001,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,STP,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,2,2,STP-001,Held at 2 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,SWZ,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,SWZ-002;SWZ-004;SWZ-005,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,SYC,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,SYC-004,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,TCD,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,no evidence,no evidence,,Held at no evidence under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,TGO,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,TGO-004;TGO-002;TGO-008,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,TUN,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,2,2,TUN-004;TUN-009;TUN-001,Held at 2 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,TZA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,TZA-002;TZA-001;TZA-004;TZA-009,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,UGA,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,5,5,UGA-006;UGA-005;UGA-002;UGA-007,Held at 5 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,ZAF,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,ZAF-001;ZAF-004;ZAF-007,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,ZMB,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,3,3,ZMB-003;ZMB-004,Held at 3 under questions 1 to 4 as rewritten 2026-12-05.
+2026-12-05,ZWE,tech.ai--use-of-ai-in-sectoral-management-information-systems,ladder,4,4,ZWE-007;ZWE-006,Held at 4 under questions 1 to 4 as rewritten 2026-12-05.

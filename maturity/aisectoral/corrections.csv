@@ -4,3 +4,6 @@ MOZ,003,use,inservice,removed,"MAZA IA is a learning tool built by MOZEDUCA with
 SEN,007,use,inservice,removed,"Supervised AI tools for pupils and teachers, unnamed and not shown working inside SIMEN or another sector system; learning tools are other (as MOZ 003); arrivals of 2026-11-03"
 TUN,003,use,inservice,revalued: use:underway,"The May 2026 communique reports the risk committee validating the module's integration; customs said in October 2026 it would enter operation at the end of November 2026; rebuild of 2026-11-25"
 MDG,009,use,inservice,removed,"A chatbot answering questions on customs procedures is a general enquiry tool, not AI inside the customs system; noted as other; arrivals of 2026-11-26"
+NAM,006,use,inservice,removed,"Ladder rewritten 2026-12-05: AI tutoring labs for learners at one school are a learning tool, not shown inside the education ministry's system; noted as other (as MOZ 003)"
+CMR,001,use,inservice,removed,"Ladder rewritten 2026-12-05: AI-generated simulations for lessons are learning content, not shown inside MINESEC's own system; noted as other (as SEN 007)"
+CIV,008,use,inservice,removed,"Ladder rewritten 2026-12-05: large language models writing customs and tax performance reports are a document tool for general administration; noted as other (as MDG 009)"

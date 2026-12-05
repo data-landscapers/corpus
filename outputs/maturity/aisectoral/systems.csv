@@ -32,7 +32,8 @@ CIV,mHealth One,Côte d'Ivoire,sectorai,mHealth (TICANALYSE),"Ministry of Health
 CIV,Pendulum AI forecasting,Cote d'Ivoire,sectorai,mSupply Mobile,Ministry of Health with Pendulum,,2024-04-15-civ-leveraging-dhis2-data-to-create-ai-driven-health-facility-forecasts-in
 CIV,Case Agri AI pilot,Cote d'Ivoire,sectorai,,,,2025-07-30-civ-mercredi-30-juillet-2025-seance-de-travail-de-la-task-force-ia-au-cent
 CIV,Douane Intelligente,Cote d'Ivoire,sectorai,Huawei,Direction Generale des Douanes,,2025-12-01-civ-modernisation-douaniere
-CMR,simulations générées par l'IA,Cameroun,sectorai,,MINESEC,,2026-08-19-dba-minesec-simulation-ia-e-education
+CIV,LLM performance reporting,Côte d'Ivoire,other,large language models,"customs and tax authorities, with Expertise France",,2026-11-17-xaf-expertise-france-data-governance-in-africa-initiative
+CMR,simulations générées par l'IA,Cameroun,other,,MINESEC,,2026-08-19-dba-minesec-simulation-ia-e-education
 CMR,CNPS automated pension-file processing,Cameroun,sectorai,,CNPS,,2026-02-17-digitalbusiness-africa-minpostel-atelier-ia-administrations
 CMR,CNPS AI tools,Cameroon,sectorai,MA CNPS A MOI,CNPS,,2026-02-26-cmr-at-gov-t-artificial-intelligence-workshop-cnps-director-general-showca
 CMR,Machine-learning tax fraud detection system,Cameroon,sectorai,"XGBoost, Random Forest, SVM, Isolation Forest, autoencoders","University researchers (Ngaoundere, Dschang, ESSCA)",,2026-08-27-cmr-cameroon-built-ai-claims-97-2-precision-in-tax-fraud-detection-but-rev
@@ -198,7 +199,7 @@ NAM,Remote Sensing Agricultural Services Agreement crop monitoring system,Namibi
 NAM,AI agricultural monitoring programme,Namibia,sectorai,6th Grain Corporation,"Ministry of Agriculture, Fisheries, Water and Land Reform",,2026-08-17-namibia-agriculture-ai-deal-6th-grain-transparency
 NAM,CAD4TB,Namibia,sectorai,,Delft Imaging,,2026-02-15-nam-namibia-occurrence-of-asymptomatic-tb-in-active-case-finding-campaign
 NAM,AI-aided digital chest X-ray TB screening,Namibia,sectorai,,Ministry of Health and Social Services,,2025-03-29-nam-namibia-deploys-ai-powered-tb-screening-to-strengthen-public-health-re
-NAM,AI tutoring labs (Project Aristotle),Namibia,sectorai,YYeni AI,"YYeni AI, funded by BW Kudu and Namport",,2026-10-21-nam-namibia-s-first-ai-tutoring-labs-launched-in-luderitz
+NAM,AI tutoring labs (Project Aristotle),Namibia,other,YYeni AI,"YYeni AI, funded by BW Kudu and Namport",,2026-10-21-nam-namibia-s-first-ai-tutoring-labs-launched-in-luderitz
 NER,ILLIMI Niger,Niger,sectorai,digital data platform with AI tools,"UN Resident Coordinator's Office with HACP, MISPAT, DGPPD, CASEFSE, INS, ANSI",,2025-11-05-illimi-niger-lancement
 NER,Rayuwa,Niger,sectorai,Android app (Play Store),Agence de Developpement Numerique (ADN),,2025-08-29-ner-adn-rayuwa-ai-platform-training
 NER,Illimi,Niger,sectorai,toll-free voice companion (IVR) with retrieval-based LLM,"ANAJJ, Ministry of Justice",,2025-11-01-ner-a-voice-first-ai-service-for-people-centred-justice-in-niger
