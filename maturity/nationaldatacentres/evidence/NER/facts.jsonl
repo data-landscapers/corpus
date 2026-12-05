@@ -12,3 +12,4 @@
 {"n": 100, "slug": "2026-11-24-ner-transformation-numerique-ia-et-souverainete-des-donnees", "facts": [], "systems": [], "note": "No nationally owned data centre for hire is stated."}
 {"n": 102, "slug": "2025-02-27-ner-niger-digitalisation-et-datacenter-les-priorites-du-numerique", "facts": [], "systems": [], "note": "The national data centre is under construction; none in service is stated."}
 {"n": 103, "slug": "2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional", "facts": [], "systems": [{"system": "national data centre for public data", "country_label": "Niger", "class": "other", "platform": "", "owner": "government", "tiers": ""}], "note": "The national data centre is under construction, not in service, and no hosting of state data is stated."}
+{"n": 108, "slug": "2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}

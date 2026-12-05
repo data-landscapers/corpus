@@ -68,6 +68,7 @@ BWA,BTCL Cloud Connect,BTCL Cloud Connect,other,,BTC Limited (BTCL),,2024-08-28-
 BWA,Digital Delta Data Centre,Digital Delta Data Centre,datacentre,,BoFiNet,internationally accredited (stated by the minister),2024-03-14-bwa-more-funds-for-ict-infrastructure-segokgo
 BWA,Digital Delta Data Centre,Botswana,datacentre,,Botswana Fibre Networks (BoFiNet),Tier III,2025-10-01-bwa-bofinet-s-digital-delta-data-centre-achieves-tier-iii-certification-fr
 BWA,Government data centre (Department of Shared Digital Services),Botswana,datacentre,,Government of Botswana,,2026-11-16-gov-bw-shared-digital-services
+BWA,Digital Delta Data Centre,Botswana,datacentre,colocation,BoFiNet,Tier III,2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure
 CAF,Centre National de Données (planned under CCIS-AMINI MoU),CAF,other,,,,2026-09-29-caf-journaldebangui-touadera-amini-ia-donnees
 CIV,"State-owned data centre (Cybastion, planned 2027)",,other,,Government of Cote d'Ivoire,,2026-09-09-dcd-ivory-coast-state-owned-data-center-2027
 CIV,Raxio CIV1,Raxio CIV1,datacentre,,Raxio Group,,2026-08-25-raxio-civ1-data-centre-cote-divoire
@@ -565,6 +566,7 @@ MAR,Nexus AI Factory,MAR,other,HPC data center (planned),Nexus Core Systems,,202
 MAR,Nexus AI Factory,MAR,other,HPC data center (planned),Nexus Core Systems,,2026-04-08-mtnra-nexus-ai-factory-plateform-maroc
 MAR,Nexus AI Factory,MAR,other,HPC data center (planned),"Consortium led by Nexus Core Systems (Lloyds Capital, NAVER Cloud, Maroc Telecom backing)",,2025-06-18-nexus-core-lloyds-consortium-500mw-ai-factory
 MAR,Maroc Data Center (Temara),Morocco,datacentre,,Maroc Data Center,,2025-07-18-mar-data-centers-au-maroc-comment-ca-marche
+MAR,DGM data centre,Maroc,other,,Direction Générale de la Météorologie,TIER III,2026-03-19-mar-23-mars-2026-journee-meteorologique-mondiale-observer-aujourd-hui-prot
 MDG,STELLARIX data centres (Galaxy Andraharo; Analakely),Nos Datacenters,datacentre,,STELLARIX,"described as Tier III ready, not certified",2025-12-11-stellarix-colocation-housing-antananarivo
 MDG,MRTAM project data centre (centre de gestion de donnees),MDG,other,,"Government of Madagascar (Ministry of Digital Development), as project owner",,2022-12-17-teamgasy-mrtam-security-equipment-handover
 MDG,State network modernisation project data center,MDG,other,,,,2020-06-09-agenceecofin-madagascar-huawei-exim-state-telecom-network-modernisation
@@ -632,6 +634,8 @@ MUS,Rogers Capital Technology Services data centre,,other,,Rogers Capital,,2025-
 MUS,Emtel data centre,,other,,Emtel,,2025-01-01-mauritius-data-centre-market-report
 MUS,Mauritius Telecom Tier IV data centre expansion,MUS,other,,Mauritius Telecom,"Tier IV (planned expansion, no facility named)",2025-12-08-mauritius-telecom-connect-strategy-launch-techafricanews
 MUS,"GOC Tier IV data centre, Rose-Belle",Mauritius,other,,Government Online Centre,Tier IV,2025-07-01-mus-mitci-goc-tier-iv-rose-belle-dr
+MUS,Rose-Belle data centre,Mauritius,other,Tier IV data centre,Mauritius Telecom,Tier IV,2026-12-04-mus-lexpress-mauritius-telecom-ceo-bridging-africa-asia-rs20bn
+MUS,Emtel Arsenal data centre,Mauritius,datacentre,,Emtel,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
 MWI,ESCOM Data Centre,National Data Centre in Blantyre / ESCOM Data Centre,datacentre,,ESCOM (Optic Fibre Communications business),private and government customers,2025-10-07-mwi-escom-itu-africa-broadband-mapping-presentation
 MWI,National Data Centre,National Data Centre,datacentre,Huawei,Government of Malawi; operated with Ministry of Information and ESCOM,,2024-02-10-data-centre-gets-overwhelming-response-from-mdas-private-sector
 MWI,Lilongwe data centre,another facility being constructed in Lilongwe,other,,,,2024-02-10-data-centre-gets-overwhelming-response-from-mdas-private-sector
