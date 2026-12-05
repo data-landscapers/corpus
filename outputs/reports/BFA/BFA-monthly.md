@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: BFA
-ledger_rows: 23
+ledger_rows: 25
 not_held: 6
-record: ce317181cee5
+record: f87f5c1336d9
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,14 @@ record: ce317181cee5
 **[ARCOD : Les dix membres du collège des conseillers nommés](https://lefaso.net/spip.php?article150924=)** — leFaso.net, 20 November 2026
 
 Burkina Faso's Council of Ministers named the ten councillors of the first college of ARCOD, the merged media and personal-data regulator, on 19 November 2026. Four come from the former Conseil supérieur de la communication and six are new. Organic law of 3 August 2026 sets non-renewable five-year terms.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ARCOD : Les nouveaux membres prêtent serment et s’apprêtent à entrer en fonction](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)** — Burkina24, 4 December 2026
+
+Sworn in before the Constitutional Council on 4 December 2026; merged CSC and CIL regulator moves to operations.
 
 </div>
 
@@ -234,6 +242,20 @@ Orange Burkina Faso told journalists on 1 December 2026 that fraud against its s
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -242,6 +264,8 @@ Orange Burkina Faso told journalists on 1 December 2026 that fraud against its s
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Digital Identity and CRVS
@@ -355,6 +379,22 @@ A Burkina Faso parliamentary mission on civil registration was shown the VENEEM 
 **[Modernisation de l’état civil : À Réo, Ténado et Poa, la digitalisation face aux défis de sa mise en œuvre](https://www.assembleenationale.bf/997)** — Assemblée législative du peuple, 24 November 2026
 
 Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-registration platform sits idle in Réo. The commune lacks reliable internet, and staff in secondary centres still work on paper. Ténado's civil-status office has three staff, and Poa's digitised registers are not yet used on any platform.
+
+</div>
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SEREYA donation-tracking platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina : Les donateurs de Faso Mêbo peuvent désormais suivre en ligne l’utilisation de leurs contributions sur « Sereya »](https://aib.bf/burkina-les-donateurs-de-faso-mebo-peuvent-desormais-suivre-en-ligne-lutilisation-de-leurs-contributions-sur-sereya/)** — Agence d’Information du Burkina (AIB), 3 December 2026
+
+ANPTIC platform on fasomebo.gov.bf tracks donated stocks, site needs and works; payments via Faso Arzeka.
 
 </div>
 
