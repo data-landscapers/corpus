@@ -3,9 +3,9 @@ title: Chad — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: TCD
-ledger_rows: 22
+ledger_rows: 24
 not_held: 23
-record: 9d5c96c94e09
+record: 98fb8ebc6d55
 ---
 
 # News, Nov – Dec 2026
@@ -225,6 +225,34 @@ Moov Money Chad launched international transfers on 25 November 2026. Customers 
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile Money : le Tchad veut lever la taxe de 0,2% fixée aux utilisateurs](https://lendjampost.com/mobile-money-le-tchad-veut-lever-la-taxe-de-02-fixee-aux-utilisateurs/)** — Le N'Djam Post, 4 December 2026
+
+Finance bill art. 36 ends levy 1 Jan 2027; commissions to bear VAT; 6.25m accounts at end-2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax on electronic and mobile-money transfers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mobile Money : le Tchad veut lever la taxe de 0,2% fixée aux utilisateurs](https://lendjampost.com/mobile-money-le-tchad-veut-lever-la-taxe-de-02-fixee-aux-utilisateurs/)** — Le N'Djam Post, 4 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
