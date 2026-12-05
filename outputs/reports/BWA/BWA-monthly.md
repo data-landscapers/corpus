@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: BWA
-ledger_rows: 23
+ledger_rows: 26
 not_held: 5
-record: 5c6dd5a2a499
+record: 60f95fb2d817
 ---
 
 # News, Nov – Dec 2026
@@ -170,7 +170,35 @@ Botswana Telecommunications Corporation and Starlink plan to launch a satellite-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Delta IX</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Delta Data Centre strengthens digital infrastructure](https://www.mmegi.bw/ampArticle/124907)** — Mmegi Online, 3 December 2026
+
+BoFiNet CEO: Tier III, 400 racks, about 25% occupancy; IXP proof of concept with about seven peers since October 2026.
+
+</div>
+
+</div>
+
 ### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Delta Data Centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digital Delta Data Centre strengthens digital infrastructure](https://www.mmegi.bw/ampArticle/124907)** — Mmegi Online, 3 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -221,6 +249,8 @@ Botswana's communications regulator is drafting Child Online Protection Guidelin
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -239,6 +269,22 @@ Botswana's communications regulator is drafting Child Online Protection Guidelin
 **[Botswana moves to establish National Data Exchange Hub](https://dailynews.gov.bw/news-detail/94332)** — Botswana Press Agency (BOPA) / Daily News, 26 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Omang as a travel document with Namibia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+SA, Mauritius, Zambia, Namibia in Africa’s EGDI top six; 26,684 Namibia–Botswana ID-card crossings in 2024/25.
 
 </div>
 
