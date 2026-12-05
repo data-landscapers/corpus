@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: NAM
-ledger_rows: 23
+ledger_rows: 25
 not_held: 8
-record: 62a02c9e460c
+record: db8c0365bb4e
 ---
 
 # News, Nov – Dec 2026
@@ -98,6 +98,20 @@ Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity-card crossings at the Botswana border</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a>
+
+SA, Mauritius, Zambia, Namibia in Africa’s EGDI top six; 26,684 Namibia–Botswana ID-card crossings in 2024/25.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -175,6 +189,20 @@ Namibia's bankers' association and central bank opened a fraud and cybersecurity
 **[Bank of Namibia: N$50.3 million lost to fraud](https://www.namibian.com.na/bank-of-namibia-n50-3-million-lost-to-fraud/)** — The Namibian, 25 November 2026
 
 The Bank of Namibia says N$50.3 million was reported lost to fraud from January to October 2026, down from over N$65 million a year earlier. A TransUnion survey found 65% of Namibians had been targeted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cyber drill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Great Things come From Tight Constraints](https://www.first.org/blog/20261204-great-things-come-from-tight-constraints)** — FIRST, 4 December 2026
+
+Five-person NAM-CSIRT, no Cybersecurity Act yet; sector info-sharing groups, first national cyber drill February 2027.
 
 </div>
 
