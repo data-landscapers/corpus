@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 9
-sources_cited: 283
+sources_cited: 284
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -103,7 +103,7 @@ Rwanda's own money carries 45.6 per cent of the digital lines in the 2026/27 fin
 ### New investments
 <!-- finance.new -->
 
-[On 20 August 2026 the Chamber of Deputies approved two financing agreements worth a combined RWF 279 billion](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [They fund broadband expansion and a labour-market information system among other measures](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [On 13 November 2026 Rwanda signed African Development Bank Group loans for the second phase of a biomedical engineering and e-health centre, with no amount stated](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf).
+[On 20 August 2026 the Chamber of Deputies approved two financing agreements worth a combined RWF 279 billion](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [They fund broadband expansion and a labour-market information system among other measures](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [On 13 November 2026 Rwanda signed African Development Bank Group loans for a biomedical engineering and e-health centre](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf). [MPs approved them on 3 December 2026, about RWF 43.6 billion in all](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project).
 
 [In 2022 the Mastercard Foundation committed $275.7 million to a partnership with Carnegie Mellon University and the government, running to 2035](https://www.cmu.edu/news/stories/archives/2022/september/carnegie-mellon-university-and-mastercard-foundation-partner-to-drive-youth-led-digital). [Of it, $175 million endows CMU-Africa in Kigali and $100.7 million funds a centre for inclusive digital transformation](https://www.cmu.edu/news/stories/archives/2022/september/carnegie-mellon-university-and-mastercard-foundation-partner-to-drive-youth-led-digital) (2022).
 
@@ -112,7 +112,7 @@ Rwanda's own money carries 45.6 per cent of the digital lines in the 2026/27 fin
 [AFD made its first sovereign digital-transformation loan to Rwanda in 2023, a concessional EUR 37,000,000 for e-government including Irembo](https://www.afd.fr/en/actualites/more-rwandan-public-services-are-going-digital-support-afd). [KOICA grants paid for the Revenue Authority's electronic billing system in 2018, for $6 million](https://www.minecofin.gov.rw/news-detail/rwanda-and-korea-sign-us-6-million-to-develop-effective-taxation-system), and [ICT capacity at the Standards Board in 2024, for $8 million](https://www.newtimes.co.rw/article/18071/news/featured/rsb-koica-launch-8-million-project-to-boost-technology-in-advancing-rwandas-industrial-standardisation). [KfW funds an ICT Facility of EUR 12,500,000 from 2021](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202068492) and [a second phase of EUR 10,010,000 from 2022](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202169324). [JICA signed a JPY 2,009,000,000 grant in October 2023 for traffic control at twenty Kigali intersections](https://www.jica.go.jp/english/information/press/2023/20231010_42.html).
 
 <!-- derived -->
-In all, 182 distinct commitments are on the record, starting between 2015 and 2026, with funding windows running to 2035 (December 2026). Twenty-three are active, 12 have closed, two are approved and 145 carry no recorded status. Most are grants, 171 of them, alongside seven loans, two technical assistance projects, one guarantee and one of unrecorded type. Counted by number rather than by value, the most frequent financiers are Korea's KOICA with 67 commitments and USAID with 35, ahead of the Gates Foundation with nine and the Mastercard Foundation with seven.
+In all, 184 commitments are on the record, starting between 2015 and 2026, with funding windows running to 2035 (December 2026). Twenty-three are active, 12 have closed, four are approved and 145 carry no recorded status. Most are grants, 171 of them, alongside nine loans, two technical assistance projects, one guarantee and one of unrecorded type. Counted by number rather than by value, the most frequent financiers are Korea's KOICA with 67 commitments and USAID with 35, ahead of the Gates Foundation with nine and the Mastercard Foundation with seven.
 
 ## ICT Infrastructure
 
