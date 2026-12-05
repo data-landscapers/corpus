@@ -22,8 +22,8 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 |---|---|
 | 5 Mature | 7 |
 | 4 Operating | 24 |
-| 3 Established | 14 |
-| 2 Nascent | 8 |
+| 3 Established | 15 |
+| 2 Nascent | 7 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 1 |
@@ -360,6 +360,13 @@ Seychelles signed a digital trade memorandum with the African free trade area's 
 
 - A memorandum of understanding on digital trade was signed between the AfCFTA secretariat, Quest Ghana Limited and the government of Seychelles during the AfCFTA secretary general's visit shortly before 17 March 2026, positioning Seychelles as the AfCFTA digital trade hub; the exact signing date is not given, so the article's publication month is used ([source, 2026-03](https://www.nation.sc/articles/29842/seychelles-set-to-become-digital-trade-hub-of-afcfta)).
 
+### Somalia: 3 Established
+
+A regional digital market committee met in Mogadishu in December 2026; Somalia had not put East Africa's shared roaming area into effect.
+
+- IGAD states that it convened the 4th Steering Committee meeting of the Horn of Africa Digital Market Integration Project in Mogadishu, Somalia, on 3-4 December 2026 ([source, 2026-12-03](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)).
+- The National Communications Authority held a national consultation with licensed operators on Somalia's roadmap for joining the East African Community's One Network Area, a phased alignment of national laws and tariffs with regional standards; adoption is described as still to be completed ([source, 2025-09-18](https://nca.gov.so/national-communications-authority-conducts-consultation-on-somalias-adoption-of-the-one-network-area-ona/)).
+
 ### South Africa: 3 Established
 
 South Africa signed a digital cooperation declaration with Eswatini in 2025; nothing agreed is known to be in effect.
@@ -406,13 +413,6 @@ Sao Tome and Principe joined the Central African regulators' assembly in 2026 an
 
 - AUDA-NEPAD launched its Programme for African Developing Island Economies on 24 July 2026 at an African Union ministerial segment in Abidjan, with Sao Tome and Principe named among the seven island states joining a framework that has digital transformation as one of six pillars ([source, 2026-07-24](https://www.nepad.org/news/auda-nepad-launches-first-continental-programme-dedicated-africas-island-economies)).
 - Sao Tome and Principe was among six countries whose policymakers and experts attended the Second Lusophone Africa Data Governance Workshop in Luanda on 15-17 June 2026, co-hosted by Angola's data protection agency, Smart Africa, the World Bank, CETIC.br and UNESCO; attendance only, no agreement signed (the document is dated 28 July 2026, the event June) ([source, 2026-06](https://www.unesco.org/en/articles/advancing-data-infrastructure-and-governance-lusophone-africa-regional-workshop-concludes-luanda)).
-
-### Somalia: 2 Nascent
-
-Somalia consulted operators in 2025 on East Africa's shared roaming area but had not joined by 2026; no agreement, hosted meeting or seat is known.
-
-- The National Communications Authority held a national consultation with licensed operators on Somalia's roadmap for joining the East African Community's One Network Area, a phased alignment of national laws and tariffs with regional standards; adoption is described as still to be completed ([source, 2025-09-18](https://nca.gov.so/national-communications-authority-conducts-consultation-on-somalias-adoption-of-the-one-network-area-ona/)).
-- An EAC ICT and performance management professional told an EALA oversight meeting that Somalia had yet to implement the 2014 One Network Area roaming framework, though it had formally committed to aligning its domestic regulations with it ([source, 2026-11-03](https://www.the-star.co.ke/news/2026-11-03-eac-moves-to-slash-cross-border-call-data-charges)).
 
 ### Sudan: 2 Nascent
 

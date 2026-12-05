@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "cooperation",
-      "stage": "2",
-      "part": "member",
+      "stage": "3",
+      "part": "active",
       "effect": "none",
       "cap": "",
       "flags": "",
-      "stage_sources": "SOM-001;SOM-003",
-      "gaps": "No source found dates an agreement signed, a meeting hosted or chaired, or a seat won, in the last three years.",
-      "note": "Somalia takes part through its regulator's One Network Area consultation (SOM-001), and an EAC official said in November 2026 it had yet to put the framework into effect (SOM-003). No agreement signed, meeting hosted or chaired, or seat won is dated in the last three years, so not 3.",
-      "as_at": "2026-11-28"
+      "stage_sources": "SOM-007;SOM-001",
+      "gaps": "No source found says a thing the country agreed has been put into effect.",
+      "note": "IGAD's steering committee for its Horn of Africa digital market project met in Mogadishu on 3 and 4 December 2026, a meeting of an African body held in Somalia. Somalia had not put the One Network Area roaming framework into effect, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }
