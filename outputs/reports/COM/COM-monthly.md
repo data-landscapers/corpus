@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: COM
-ledger_rows: 7
+ledger_rows: 10
 not_held: 22
-record: e268db05a733
+record: 3de5c9f9f616
 ---
 
 # News, Nov – Dec 2026
@@ -16,6 +16,12 @@ record: e268db05a733
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -127,6 +133,72 @@ On 13 November 2026 the Comoros customs director general, Djaanfar Salim Allaoui
 **[Projet E-administration : 80 % des activités prévues ont été « réalisées ou sont en cours de réalisation »](https://alwatwan.net/societe/projet-e-administration-i-80-des-activit%C3%A9s-pr%C3%A9vues-ont-%C3%A9t%C3%A9-%C2%ABr%C3%A9alis%C3%A9es-ou-sont-en-cours-de-r%C3%A9alisation%C2%BB.html)** — Al-Watwan, 1 December 2026
 
 The steering committee of the Comoros E-administration project met on 26 November 2026. It reported that about 80% of planned activities were done or under way. 46 human resources staff have been trained. The EUR 2 million project runs to April 2028, and a civil service HR information system is in preparation.
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Structured cabling for the finance ministry's 23 sites</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finances : le ministère engage la modernisation de ses infrastructures informatiques](https://alwatwan.net/economie/finances-le-minist%C3%A8re-engage-i-la-modernisation-de-ses-infrastructures-informatiques.html)** — Al-Watwan, 4 December 2026
+
+AFD-funded PAGF-SI cabling of 23 finance-ministry sites begins; Softnet to fit ~1,150 network points over 11 months.
+
+</div>
+
+</div>
+
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
+</nav>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP and Plastiks blockchain plastic-recovery pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fifth population and housing census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recensement général de la population et de l'habitat (RGPH) : une phase pilote prévue avant le dénombrement général fin 2027](https://alwatwan.net/societe/recensement-g%C3%A9n%C3%A9ral-de-la-population-et-de-l%E2%80%99habitat-%28rgph%29-une-phase-pilote-pr%C3%A9vue-avant-le-d%C3%A9nombrement-g%C3%A9n%C3%A9ral-fin-2027.html)** — Al-Watwan, 4 December 2026
+
+Tablet pilot census Dec 2026-Jan 2027; full enumeration Sep-Dec 2027 with at least 1,500 agents.
 
 </div>
 
