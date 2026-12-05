@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: SEN
-ledger_rows: 45
+ledger_rows: 48
 not_held: 2
-record: cd4e663ac2b9
+record: b29058974a0a
 ---
 
 # News, Nov – Dec 2026
@@ -146,6 +146,20 @@ Senegal's data protection authority, the CDP, opened the second workshop on its 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill revising the personal data law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sénégal: Ousmane Thiongane, président de la CDP du pays — « Notre démarche repose sur un triptyque : prévenir par l'information, contrôler la conformité, puis corriger ou sanctionner »](https://fr.allafrica.com/stories/202612030410.html)** — Le Journal de l'Economie Sénégalaise (via allAfrica), 3 December 2026
+
+Data-protection bill still in administrative circuit, adds breach notification; CDP ties with BCEAO and OQSF.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -168,6 +182,8 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -229,6 +245,30 @@ Senegal's telecoms ministry and Sonatel held the first follow-up committee of th
 **[Sénégal : Sonatel renforce son implication dans le New Deal Technologique](https://www.wearetech.africa/fr/fils/actualites/tech/senegal-sonatel-renforce-son-implication-dans-le-new-deal-technologique)** — wearetech.africa, 30 November 2026
 
 Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed a three-year memorandum of understanding on 27 November 2026. It covers the four strategic axes of the New Deal Technologique and a fifth on valorising public digital assets. Sonatel is to help mobilise financing.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technology strategy financing envelope</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération numérique : le Sénégal et l’Union européenne accélèrent la mobilisation des investissements autour du New Deal technologique](https://espaceafrik.com/accueil/cooperation-numerique-le-senegal-et-lunion-europeenne-accelerent-la-mobilisation-des-investissements-autour-du-new-deal-technologique/)** — Espace Afrique, 4 December 2026
+
+16 projects needing 664bn FCFA pitched to European investors, 3 Dec 2026; fibre, digital ID, addressing, e-government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[New Deal technologique : le Senegal doit encore trouver 664 milliards de FCFA](https://startupmedias.africa/articles/senegal-new-deal-technologique-664-milliards-fcfa-a-mobiliser)** — Startup Medias, 4 December 2026
+
+Residual need about 60% of 1,105bn FCFA envelope; 16 projects' list and costs unpublished; Sonatel pledge unclear.
 
 </div>
 
@@ -397,6 +437,20 @@ Senegal's cybersecurity directorate, the DCSSI, put online a new institutional p
 **[ARTICULATION ENTRE PLANIFICATION DES MARCHÉS ET PROGRAMMATION BUDGÉTAIRE : Les modalités d’interconnexion entre APPEL et SYSBUDGED mobilisent plusieurs services de l’administration budgétaire](https://arcop.sn/2026/11/24/articulation-entre-planification-des-marches-et-programmation-budgetaire-les-modalites-dinterconnexion-entre-appel-et-sysbudged-mobilisent-plusieurs-services-de-ladministration-bud/)** — Autorite de Regulation de la Commande Publique (ARCOP), 24 November 2026
 
 On 17 November 2026, Senegal's procurement regulator ARCOP met budget officials on linking its APPEL platform to SYSBUDGED. The workshop mapped procurement plans held on APPEL to in-year budget programming tools. Data security and traceability were discussed; implementation terms remain to be set.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health-sector application of the national interoperability framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal adopts national framework to link digital health systems](https://apanews.net/senegal-adopts-national-framework-to-link-digital-health-systems/)** — APAnews, 4 December 2026
+
+CISIS first report presented 3 Dec 2026 by health ministry's CSSDOS; operational roadmap for 2027.
 
 </div>
 
