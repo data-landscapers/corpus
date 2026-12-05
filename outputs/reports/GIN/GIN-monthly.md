@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: GIN
-ledger_rows: 14
+ledger_rows: 15
 not_held: 2
-record: a29c2b3a3534
+record: ae3fcb136625
 ---
 
 # News, Nov – Dec 2026
@@ -203,6 +203,20 @@ Guineenne de Monetique shareholders met on 25 November 2026. They heard that Nim
 **[Accidents de la circulation : l’AGUISER renforce le dispositif de collecte des données - Refletguinee](https://www.refletguinee.com/accidents-de-la-circulation-laguiser-renforce-le-dispositif-de-collecte-des-donnees/)** — Reflet Guinée, 24 November 2026
 
 Guinea's road-safety agency AGUISER trained police, gendarmes, civil-protection and health staff on 24-25 November 2026. The training covered ADAMS Guinée, its digital system for recording road accidents on phones and tablets. The system maps accident black spots and follows victims through health services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Criminal record digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gestion numérique du casier judiciaire : les acteurs judiciaires en formation à Kindia](https://www.lerevelateur224.com/2026/12/04/gestion-numerique-du-casier-judiciaire-les-acteurs-judiciaires-en-formation-a-kindia/)** — Le Révélateur 224, 4 December 2026
+
+Prosecutors and registry heads trained on the national digital criminal-record platform, Kindia, 3 Dec 2026.
 
 </div>
 
