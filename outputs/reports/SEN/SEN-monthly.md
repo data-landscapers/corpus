@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: SEN
-ledger_rows: 48
+ledger_rows: 55
 not_held: 2
-record: 806bf8570589
+record: 38fc76580d8c
 ---
 
 # News, Nov – Dec 2026
@@ -25,6 +25,8 @@ record: 806bf8570589
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
@@ -40,6 +42,8 @@ record: 806bf8570589
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -171,6 +175,44 @@ Ousmane Thiongane, president of Senegal's data-protection commission (CDP), gave
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police request to TikTok to remove irregular-migration content</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Migration irrégulière : sur requête de la police sénégalaise, TikTok commence à supprimer des vidéos](https://www.seneweb.com/fr/news/Societe/migration-irreguliere-sur-requete-de-la-police-senegalaise-tiktok-commence-a-supprimer-des-videos_n_999005533.html)** — Seneweb, 4 December 2026
+
+TikTok confirms removals; PM threatens firm measures; 551,812 Senegal videos removed April-June 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vidéos de migrants en pleine mer : comment la Police nationale a saisi TikTok pour obtenir leur retrait ?](https://lesoleil.sn/societe/videos-de-migrants-en-pleine-mer-comment-la-police-nationale-a-saisi-tiktok-pour-obtenir-leur-retrait/)** — Le Soleil, 4 December 2026
+
+Request sent 30 Nov 2026 under Law 2005-06; priority reporting channel sought; spokesman wants law revised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TikTok videos removed in Senegal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Migration irrégulière : sur requête de la police sénégalaise, TikTok commence à supprimer des vidéos](https://www.seneweb.com/fr/news/Societe/migration-irreguliere-sur-requete-de-la-police-senegalaise-tiktok-commence-a-supprimer-des-videos_n_999005533.html)** — Seneweb, 4 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
@@ -584,6 +626,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree creating the land administration directorate-general (DGCAF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration foncière : les Domaines et le Cadastre détachés de la DGID](https://lesoleil.sn/actualites/economie/administration-fonciere-les-domaines-et-le-cadastre-detaches-de-la-dgid/)** — Le Soleil, 5 December 2026
+
+New DGCAF under finance ministry takes land databases and applications; digital complaint tracking required.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -724,6 +780,20 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sprout AI climate-information chatbot (ANACIM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
+
+Mercy Corps-backed workshop on Ag Data Hub platform and Sprout AI WhatsApp chatbot for farmers and herders, 24 Nov 2026.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -763,6 +833,20 @@ The African Development Bank rated Senegal's Diamniadio Digital Technology Park 
 **[Goin’ Digital Demo Day: 21 Senegalese start-ups in Dakar](https://www.socialnetlink.org/2026/11/20/goin-digital-demo-day-21-senegalese-startups/)** — Socialnetlink, 20 November 2026
 
 Senegal's digital economy ministry announced a demo day in Dakar on 24 November 2026. It closes an incubation programme for 21 start-ups run from May to October. The ministry reports that 47.6% are women-led and EUR 100,000 in seed funding has been disbursed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EtriLabs EdTech accelerator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dakar accueille la 3e Conférence EdTech UEMOA 2026](https://lesoleil.sn/actualites/economie/dakar-accueille-la-3e-conference-edtech-uemoa-2026/)** — Le Soleil, 3 December 2026
+
+EtriLabs-run Mastercard Foundation EdTech Fellowship: 36 startups backed in Benin and Senegal over three years.
 
 </div>
 
@@ -808,12 +892,36 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 </div>
 
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#digital-divides">Digital divides</a>
+</nav>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Micro-entrepreneurs using a mobile phone for business, by sex</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supporting women micro-entrepreneurs in LMICs to use mobile phones for business: 10 things we learned](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/supporting-women-micro-entrepreneurs-in-lmics-to-use-mobile-phones-for-business-10-things-we-learned/)** — GSMA, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Lessons from research in 10 LMICs; in Senegal 49% of women vs 74% of men phone users use it for business.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -857,6 +965,22 @@ The open data licence of Senegal's national statistics agency, ANSD, grants a fr
 **[Ziguinchor : un centre d’accès des données statistiques inauguré à la bibliothèque de l’Université Assane Seck](https://aps.sn/ziguinchor-un-centre-dacces-des-donnees-statistiques-inaugure-a-la-bibliotheque-de-luniversite-assane-seck/)** — APS, 18 November 2026
 
 Senegal's statistics agency ANSD opened a data access centre in the Assane Seck University library in Ziguinchor on 18 November 2026. Students and researchers get free, secure access to national survey and census microdata. It is the agency's second centre in a university library, after Dakar.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ag Data Hub agroclimatic data platform (ANACIM)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
+
+Summarised under [AI](#ai).
 
 </div>
 
