@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: LBY
-ledger_rows: 18
+ledger_rows: 19
 not_held: 3
-record: 4d586c24c859
+record: b6ea8752f65c
 ---
 
 # News, Nov – Dec 2026
@@ -83,8 +83,26 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G spectrum assignment roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Forum 5G tuniso-libyen : cap sur un numérique sécurisé](https://www.leconomistemaghrebin.com/2026/12/04/forum-5g-tuniso-libyen-cap-sur-un-numerique-securise/)** — L'Économiste Maghrébin, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+Trusted-vendor push in Tunis; Tunisian 5G FWA 9,400 to 238,000 subscriptions; Libyan regulator's 5G spectrum roadmap.
+
+</div>
+
+</div>
 
 ### Cybersecurity
 
