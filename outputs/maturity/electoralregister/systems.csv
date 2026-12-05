@@ -87,6 +87,9 @@ KEN,Birth registration e-service,Kenya,other,e-birth register,State Department f
 KEN,Biometric Voter Registration System (BVR),Kenya,electoral,"laptop, fingerprint scanner and camera kits",Independent Electoral and Boundaries Commission,,2026-11-16-iebc-biometric-voter-registration-bvr
 KEN,Kenya Integrated Election Management System (KIEMS),KIEMS,electoral,Smartmatic,Independent Electoral and Boundaries Commission,,2026-11-26-kenya-court-asked-to-block-smartmatic-election-tech-award
 KEN,biometric voter registration software (IEBC tender IEBC/OIT/001A/2026-2027),Kenya,electoral,Miru Systems,IEBC,,2026-12-04-ken-maraga-coalition-threatens-court-action-iebc-miru-election-technology-deal
+KEN,Kenya Integrated Election Management System (Kiems),Kenya,electoral,Smartmatic (service agreement since expired; replacement being procured),Independent Electoral and Boundaries Commission,,2026-12-04-ken-iebc-picks-bidder-in-election-technology-tender
+KEN,Smartmatic system software,KEN,electoral,Smartmatic,Independent Electoral and Boundaries Commission,,2026-12-04-ken-iebc-warned-of-legal-backlash-on-smartmatic-system
+KEN,Kenya Integrated Election Management System (KIEMS),KEN,electoral,Smartmatic (2017 and 2022),IEBC,,2026-12-05-ken-ethekon-defends-election-technology-tender
 LBR,NEC voter registration system,Liberia,electoral,biometric voter registration,National Elections Commission,,2025-06-01-nir-relevance-national-special-elections
 LBR,National Identification Registry (NIR),Liberia,other,biometric national ID,National Identification Registry,,2025-06-01-nir-relevance-national-special-elections
 LBR,Biometric voter registry,Liberia,electoral,Laxton and Neurotechnology,National Elections Commission,,2024-11-11-lbr-liberia-eyes-biometrics-for-voter-authentication
@@ -144,6 +147,9 @@ NGA,Bimodal Voter Accreditation System (BVAS),Nigeria,electoral,,INEC,,2026-11-2
 NGA,INEC biometric voter registration,Nigeria,electoral,,INEC,,2026-12-02-nga-voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on
 NGA,Bimodal Voter Accreditation System (BVAS),Nigeria,other,,INEC,,2026-12-02-nga-voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on
 NGA,INEC Result Viewing Portal (IReV),Nigeria,other,,INEC,,2026-12-02-nga-voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on
+NGA,voter register,Nigeria,electoral,,Independent National Electoral Commission (INEC),,2026-12-05-nga-2027-ndi-raises-concerns-sets-6-targets-for-inec
+NGA,Continuous Voter Registration,NGA,electoral,,INEC,,2026-12-04-nga-fake-news-disinformation-invisible-threats-to-2027-elections-igp-disu
+NGA,National Register of Voters,Nigeria,electoral,,Independent National Electoral Commission,,2026-12-03-nga-2027-inec-warns-against-ai-misinformation-seeks-stronger-media-partner
 RWA,amatora.nec.gov.rw,Rwanda,electoral,,National Electoral Commission,,2024-05-18-rwa-rwandainnigeria-diaspora-voter-registration
 RWA,voter register,Rwanda,electoral,,National Electoral Commission,,2024-06-30-rwa-9-7-mln-people-eligible-to-vote-in-rwanda-election-electoral-body
 SEN,ECOWAS biometric ID card,Senegal,other,,,,2025-02-18 Senegal targets 3M ECOWAS biometric ID holders for voter registration
