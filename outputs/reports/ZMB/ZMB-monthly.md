@@ -3,9 +3,9 @@ title: Zambia — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: ZMB
-ledger_rows: 32
+ledger_rows: 37
 not_held: 28
-record: a5559cdd6a35
+record: 4720da603b00
 ---
 
 # News, Nov – Dec 2026
@@ -16,6 +16,8 @@ record: a5559cdd6a35
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#finance">Finance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -78,6 +80,36 @@ Zambia's Technology and Science Minister, Felix Mutati, proposed on 30 November 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Mobile money levy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
+
+Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries lines for digital ID and government digitalisation, and says 572 services have been onboarded to date.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yochosela, high mobile money levies threaten cashless agenda - Association](https://diggers.news/business/2026/12/04/yochosela-high-mobile-money-levies-threaten-cashless-agenda-association/)** — News Diggers, 4 December 2026
+
+Levy doubles in every band: K0.32 to K0.64 up to K150, K8 to K16 at K5,000-10,000; operators warn of return to cash.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt to table mobile money tax Bills in Parley](https://diggers.news/local/2026/12/05/govt-to-table-mobile-money-tax-bills-in-parley/)** — News Diggers, 5 December 2026
+
+Nine Bills for first reading 7-18 Dec 2026, Mobile Money Transaction Levy (Amendment) among them; House to sit Mondays.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Dedicated artificial-intelligence legislation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -101,6 +133,20 @@ Zambia's Minister of Technology and Science, Felix Mutati, visited the Absa Inno
 **[Zambia: First Regional Validation Workshop on Digital Inclusion](https://www.africa-newsroom.com/press/zambia-first-regional-validation-workshop-on-digital-inclusion?lang=en)** — Africa Newsroom (Ministry of Technology and Science, Zambia), 4 November 2026
 
 Zambia, COMESA and the World Bank held the first regional validation workshop of the IDEA programme in Chongwe on 3-5 November 2026. Member states reviewed a draft regional digital inclusion strategy and action plan; validation is not reported. Zambia put its fibre backbone at over 42,000 km, against about 15,000 km in 2021.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
 
 </div>
 
@@ -146,6 +192,20 @@ A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two wee
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online posts under the Penal Code sedition provisions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police nab Kasonde Mwenda over 'seditious' Facebook posts](https://diggers.news/local/2026/12/04/police-nab-kasonde-mwenda-over-seditious-facebook-posts/)** — News Diggers, 4 December 2026
+
+Penal Code s.57(1)(b) and 60(1)(e) charges over posts of 24 Oct-3 Nov 2026; opposition EFF leader on police bond.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -158,11 +218,11 @@ A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two wee
 
 <p class="monthly-story__name">Proposed 2027 allocation for digitalising government services</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
 
-Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries lines for digital ID and government digitalisation, and says 572 services have been onboarded to date.
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -171,6 +231,28 @@ Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries
 **[Zambia accelerates national digital ID plans](https://africabriefing.com/zambia-accelerates-national-digital-id-plans/)** — Africa Briefing, 25 November 2026
 
 Zambia's 2027 budget proposal earmarks ZK367.8 million ($17.8 million) for digital ID. Africa Briefing reports 572 of 1,578 government services integrated, a UNDP memorandum of understanding without new funding, and continuing gaps in registration and data protection.
+
+</div>
+
+</div>
+
+## ICT Infrastructure
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+</nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Upgrade of all 2G sites to at least 4G</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We plan to upgrade all 2G sites countrywide to 4G - Mutati](https://diggers.news/local/2026/12/03/we-plan-to-upgrade-all-2g-sites-countrywide-to-4g-mutati/)** — News Diggers, 3 December 2026
+
+All 2G sites to move to at least 4G under a 2024 policy directive; Zamtel already upgrading over 500 sites.
 
 </div>
 
@@ -326,6 +408,20 @@ Zambia began training social welfare officers in digital literacy on 1 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cheque clearing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BAZ Urges Businesses To Adopt Cashless Payment Systems](https://www.lusakatimes.com/2026/12/04/baz-urges-businesses-to-adopt-cashless-payment-systems/)** — Lusaka Times, 4 December 2026
+
+Cheque phase-out done; national QR code system in preparation; traders want mobile-money withdrawal charges added.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -352,7 +448,7 @@ Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's E
 
 **[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
 
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
