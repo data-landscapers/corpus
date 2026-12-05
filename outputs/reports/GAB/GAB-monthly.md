@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: GAB
-ledger_rows: 15
+ledger_rows: 19
 not_held: 11
-record: a13d388f868c
+record: cb762e4c602b
 ---
 
 # News, Nov – Dec 2026
@@ -56,6 +56,20 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidential mission letter setting digital priorities for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
+
+Ministry account: presidential mission letter at COTECH, 2 Dec 2026; e-administration, coverage, sovereignty, skills.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -67,6 +81,20 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 **[Données personnelles : L'APDPVP sensibilise à Port-Gentil](https://www.union.sonapresse.com/fr/donnees-personnelles-lapdpvp-sensibilise-port-gentil)** — L'Union - Sonapresse, 12 November 2026
 
 Gabon's data protection authority, the APDPVP, held an awareness day in Port-Gentil on Tuesday 10 November 2026. Only 24 of about 300 businesses in the city are compliant with the data protection law. The authority's president, Joël Dominique Ledaga, reminded controllers of their obligations and citizens of their rights of access, rectification, objection and erasure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data protection authority's new regulatory norms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données personnelles au Gabon, l'APDPVP renforce ses règles](https://www.tvplusafrique.com/a/vS8Xvgsr)** — TV+ Afrique, 3 December 2026
+
+Libreville workshop from 1 Dec 2026: facial recognition, cookies, profiling, blockchain; World Bank-backed.
 
 </div>
 
@@ -113,10 +141,54 @@ Gabon Fiber took over operation, maintenance and sales of the Lambaréné–Foug
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Move to INTERPOL's NEXUS information-exchange platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COOPÉRATION SÉCURITAIRE : Edgard MOUKOUMBI reçu en audience par le Président d'INTERPOL](https://interieur.gouv.ga/cooperation-securitaire-edgard-moukoumbi-recu-en-audience-par-le-president-dinterpol/)** — Ministère de l'Intérieur, de la Sécurité et de la Décentralisation (Gabon), 2 December 2026
+
+Interior minister meets INTERPOL president in Hong Kong, 2 Dec 2026; NEXUS platform move planned, Silver Notice.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">B-CASH mobile banking platform (BCEG)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon/Banque : la BCEG lance B-CASH, sa plateforme de mobile banking](https://agpgabon.ga/gabon-banque-la-bceg-lance-b-cash-sa-plateforme-de-mobile-banking/)** — Agence Gabonaise de Presse, 3 December 2026
+
+Launch at Omar Bongo University, 3 Dec 2026; minister Doumba ties it to informal-sector inclusion and tax base.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon : le mobile banking pour formaliser une économie confrontée à la fracture numérique](https://www.wearetech.africa/fr/fils/actualites/finance/gabon-le-mobile-banking-pour-formaliser-une-economie-confrontee-a-la-fracture-numerique)** — We Are Tech Africa, 4 December 2026
+
+B-CASH USSD neobank vs informality: 86.5% informal jobs (ENEC 2024), 68% smartphone ownership (UNCDF 2025).
+
+</div>
+
+</div>
 
 ### Sectoral management information systems
 
