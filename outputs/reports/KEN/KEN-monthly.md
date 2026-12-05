@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: KEN
-ledger_rows: 99
+ledger_rows: 105
 not_held: 5
-record: 89314bb5125f
+record: d14d22eada8c
 ---
 
 # News, Nov – Dec 2026
@@ -81,6 +81,22 @@ ITWeb reported on 6 November 2026 that Kenya's Information and Communications (A
 **[Sh500m fines, parental consent: MPs' tough new rules for children, social media giants](https://nation.africa/kenya/news/sh500m-fines-parental-consent-mps-tough-new-rules-for-children-social-media-giants-5662440)** — Daily Nation, 8 November 2026
 
 The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje tabled the Online Safety Bill, 2026 in the National Assembly. The bill requires parental consent for under-18s and age verification on regulated services. Fines reach KES 500 million or 10 per cent of turnover.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Memorandum on the Online Safety Bill, 2026 (National Assembly Bill No. 69 of 2026)](https://www.kictanet.or.ke/document/memorandum-online-safety-bill-2026-national-assembly-bill-69/)** — KICTANet, 1 December 2026
+
+16 proposals: no client-side scanning, ID-free age checks, capped civil penalties, court order before any blocking.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI speeds online abuse of women, panel warns](https://www.kictanet.or.ke/ai-speeds-online-abuse-of-women-panel-warns/)** — KICTANet, 3 December 2026
+
+Webinar 2 Dec 2026: 26% of women report tech-facilitated violence (2025/26 KDHS); Online Safety Bill scope faulted.
 
 </div>
 
@@ -305,6 +321,20 @@ Kenya's Office of the Data Protection Commissioner issued a Guidance Note on Eme
 **[Guidance Notes on Privacy-Enhancing Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-PRIVACY-ENHANCING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
 
 Kenya's Office of the Data Protection Commissioner issued its Guidance Notes on Privacy-Enhancing Technologies in November 2026, one of three notes issued together. They cover anonymisation and pseudonymisation, encryption and differential privacy, including the risk of re-identification.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Women experiencing technology-facilitated violence</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AI speeds online abuse of women, panel warns](https://www.kictanet.or.ke/ai-speeds-online-abuse-of-women-panel-warns/)** — KICTANet, 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -569,6 +599,34 @@ Wananchi Group, which owns Kenyan internet provider Zuku, reported a $2 million 
 **[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Superhighway fibre and hotspot targets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nyanza Digital Summit 2026 Concludes with Call for Stronger Partnerships to Drive Digital Innovation](https://www.ict.go.ke/nyanza-digital-summit-2026-concludes-call-stronger-partnerships-drive-digital-innovation)** — Ministry of Information, Communications and the Digital Economy (Kenya), 4 December 2026
+
+40,000 km of 100,000 km fibre target laid; 520 Jitume hubs operating; 150 digital-skills graduates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and fixed termination rates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Good news after CA ordered to cut cross network call charges](https://www.standardmedia.co.ke/business/article/2001563609/good-news-after-ca-ordered-to-cut-cross-network-call-charges)** — The Standard, 4 December 2026
+
+Justice Aburili orders CA to cut MTR and FTR from Sh0.41 to Sh0.06 per minute; Omtatah petition upheld.
 
 </div>
 
@@ -968,6 +1026,34 @@ Integrated Payment Services Limited runs Kenya's Pesalink interbank network. Bus
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-Pesa Hakikisha recipient-name confirmation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Women Are Walking Away from Digital Finance](https://www.cigionline.org/articles/african-women-are-walking-away-from-digital-finance/)** — Centre for International Governance Innovation (CIGI), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+Fraud and weak redress drive women off mobile money; M-Pesa Hakikisha cut daily reversals 12,000 to 4,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pochi La Biashara</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supporting women micro-entrepreneurs in LMICs to use mobile phones for business: 10 things we learned](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/supporting-women-micro-entrepreneurs-in-lmics-to-use-mobile-phones-for-business-10-things-we-learned/)** — GSMA, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Lessons from research in 10 LMICs; in Senegal 49% of women vs 74% of men phone users use it for business.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1007,6 +1093,28 @@ Kenya's ICT Authority issued an international tender on 17 November 2026. The sy
 **[Consultancy Services for the Comprehensive Assessment of the National Land Information Management System (Ardhisasa)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484656)** — World Bank (Kenya State Department for Lands and Physical Planning), 30 November 2026
 
 Kenya's State Department for Lands published a request for expressions of interest on 30 November 2026. It seeks an independent assessment of the Ardhisasa land information system. The assessment covers architecture, interoperability, workflows, data, infrastructure and cybersecurity. The World Bank-financed HOFLASI project (P513352) pays for it. The notice states no sum.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Continuous voter registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC picks bidder in election technology tender amid storm](https://nation.africa/kenya/news/politics/iebc-picks-bidder-in-election-technology-tender-amid-storm-11238970)** — Daily Nation, 4 December 2026
+
+Six bidders, 14-day standstill; Smartmatic Sh17.65bn bid evaluated at Sh2.69bn; 25.3m voters registered.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC warned of legal backlash on Smartmatic system in by-election](https://www.standardmedia.co.ke/politics/article/2001563605/iebc-warned-of-legal-backlash-on-smartmatic-system-in-by-election)** — The Standard, 4 December 2026
+
+Voter registration runs on Smartmatic software; Migwani by-election 12 Jan 2027; IP rights bar server access.
 
 </div>
 
@@ -1214,13 +1322,45 @@ Kenya's Ministry of Information, Communications and the Digital Economy joined t
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Election technology contract award to Smartmatic</p>
+<p class="monthly-story__name">Election technology tender award to Miru Systems</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Kenya court asked to block Smartmatic election tech award](https://www.biometricupdate.com/202611/kenya-court-asked-to-block-smartmatic-election-tech-award)** — Biometric Update, 26 November 2026
 
 Kenya's High Court agreed to hear urgently a petition against the IEBC's award of a KSh 17.6 billion (USD 136 million) election technology contract to Smartmatic. The petition cites a US bribery indictment and a rival bid KSh 3 billion lower. Directions are set for 30 November.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IEBC's election technology tender row risks eroding public confidence, analysts warn](https://eastleighvoice.co.ke/news/430891/iebcs-election-technology-tender-row-risks-eroding-public-confidence-analysts-warn)** — The Eastleigh Voice, 3 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IEBC picks bidder in election technology tender amid storm](https://nation.africa/kenya/news/politics/iebc-picks-bidder-in-election-technology-tender-amid-storm-11238970)** — Daily Nation, 4 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Maraga-Led Coalition Threatens Court Action to Stop IEBC's Sh1.12bn Miru Election Technology Deal](https://allafrica.com/stories/202612040223.html)** — allAfrica (Capital FM), 4 December 2026
+
+The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3 December 2026. It said it would petition to nullify the IEBC's award of an election technology tender to Miru Systems of South Korea. It cited a KSh1.12 billion award against a reported KSh14 billion bid. It also cited the absence of a published Data Protection Impact Assessment. It objected as well to capturing voters' education level.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethekon on election’s tech tender, criticism and IEBC’s tight timelines](https://nation.africa/kenya/news/politics/ethekon-on-election-s-tech-tender-criticism-and-iebc-s-tight-timelines-11239976)** — Daily Nation, 5 December 2026
+
+Intent-to-award notice sent to Miru on 30 Nov 2026; 14-day standstill; High Court case, no conservatory orders.
 
 </div>
 
@@ -1271,28 +1411,6 @@ Kenya's Cabinet Secretary for Information, Communications and the Digital Econom
 **[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
 
 Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Election technology tender award to Miru Systems</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[IEBC's election technology tender row risks eroding public confidence, analysts warn](https://eastleighvoice.co.ke/news/430891/iebcs-election-technology-tender-row-risks-eroding-public-confidence-analysts-warn)** — The Eastleigh Voice, 3 December 2026
-
-Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya: Maraga-Led Coalition Threatens Court Action to Stop IEBC's Sh1.12bn Miru Election Technology Deal](https://allafrica.com/stories/202612040223.html)** — allAfrica (Capital FM), 4 December 2026
-
-The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3 December 2026. It said it would petition to nullify the IEBC's award of an election technology tender to Miru Systems of South Korea. It cited a KSh1.12 billion award against a reported KSh14 billion bid. It also cited the absence of a published Data Protection Impact Assessment. It objected as well to capturing voters' education level.
 
 </div>
 
@@ -1573,6 +1691,20 @@ Kenya's State Department for MSMEs launched the NYOTA AGPO Digital Training Prog
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jitume Digital Enablement Programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Nyanza Digital Summit 2026 Concludes with Call for Stronger Partnerships to Drive Digital Innovation](https://www.ict.go.ke/nyanza-digital-summit-2026-concludes-call-stronger-partnerships-drive-digital-innovation)** — Ministry of Information, Communications and the Digital Economy (Kenya), 4 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
