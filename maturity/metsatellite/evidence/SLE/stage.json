@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-001",
-      "gaps": "Nothing found says the PUMA station has been installed or that the weather service uses satellite data.",
-      "note": "The African Union Commission lists Sierra Leone pending under a signed contract for all 49 member states (May 2026): a station contracted answers question 1. Nothing says it is installed or used.",
-      "as_at": "2026-12-04"
+      "stage_sources": "SLE-002;SLE-001",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The Sierra Leone Meteorological Agency shows Meteosat products on its own site (2026), and showing satellite products is using them. No source ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

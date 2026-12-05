@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNB-001",
-      "gaps": "No source found since November 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "INM-GB installed a PUMA2025 station receiving MTG data in August 2026. No source says its forecasts use the data, and each step must be met on its own evidence.",
-      "as_at": "2026-12-04"
+      "stage_sources": "GNB-003;GNB-001",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "INM-GB shows Meteosat imagery and nowcasting products on its own site (May 2026), and installed a PUMA2025 station in August 2026. No source ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

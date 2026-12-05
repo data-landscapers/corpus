@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-001",
-      "gaps": "No source found since October 2023 says: does it use it in forecasts.",
-      "note": "The ClimSA/PUMA2025 station was installed at Roberts International Airport in October 2025. Nothing says it is used in forecasts yet.",
-      "as_at": "2026-12-04"
+      "stage_sources": "LBR-003;LBR-001",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The Liberia Meteorological Service says its daily forecast uses satellite imagery (October 2026), and its PUMA2025 station was installed in October 2025. No source ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

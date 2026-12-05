@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-002",
-      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "The African Union Commission lists a PUMA station installed in Madagascar as at May 2026, so question 1 is answered. Use in cyclone forecasting rests on a 2019 fact, outside the window.",
-      "as_at": "2026-12-04"
+      "stage_sources": "MDG-003;MDG-002",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The DGM's operational forecasting service said in May 2026 that it uses Meteosat Third Generation imagery to track cyclones and for weather briefings. No source in the window ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

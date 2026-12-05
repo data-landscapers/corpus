@@ -1,18 +1,18 @@
 {
- "iso3": "AGO",
- "cells": [
-  {
-   "sub_indicator": "agrisat",
-   "stage": "2",
-   "service": "underway",
-   "published": "",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "AGO-003;AGO-001",
-   "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
-   "note": "Angola's ANGEO-1 programme and the AgriWatch agreement of September 2025 show a service being prepared. No source shows a government farming service running, so not 3.",
-   "as_at": "2026-11-23"
-  }
- ]
+  "iso3": "AGO",
+  "cells": [
+    {
+      "sub_indicator": "agrisat",
+      "stage": "3",
+      "service": "inservice",
+      "published": "",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "AGO-005;AGO-006;AGO-003",
+      "gaps": "No source found since October 2023 says a government satellite-based farming service publishes bulletins, maps or forecasts on a schedule.",
+      "note": "The national space programme office GGPEN and MIT launched a drought tool in 2025 that uses satellite images to monitor drought weekly in southern Angola, a government service for part of the country. No source says it publishes on a schedule, so not 4.",
+      "as_at": "2026-12-05"
+    }
+  ]
 }

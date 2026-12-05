@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-003",
-      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "The African Union Commission lists a PUMA station installed in Namibia as at May 2026, so question 1 is answered. Nothing since 2018 says how the service uses satellite data.",
-      "as_at": "2026-12-04"
+      "stage_sources": "NAM-004;NAM-003",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The Namibia Meteorological Service carries a satellite image page on its own site (August 2026), and showing satellite products is using them. No source ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

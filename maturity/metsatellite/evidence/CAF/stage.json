@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "unplaced",
-      "stream": "",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "No source found since November 2023 says the national weather service itself receives satellite data.",
-      "note": "Bangui's station is ASECNA's, listed among its airport centre's equipment, not the national weather service's. Nothing held says the national service receives satellite data.",
-      "as_at": "2026-12-04"
+      "stage_sources": "CAF-003;CAF-002",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The meteorology directorate's own site says its daily forecasts rest on national and satellite data (2026), and a PUMA 2025 station was handed to it in March 2026. Its alerts are not said to draw on satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

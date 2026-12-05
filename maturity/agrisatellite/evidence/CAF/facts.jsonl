@@ -2,3 +2,7 @@
 {"n": 15, "slug": "2026-10-14-caf-acdd-immersion-senum-transformation-numerique", "facts": [], "systems": [], "note": "Document states no fact for this study."}
 {"n": 16, "slug": "2021-04-19-caf-wfp-analyse-satellitaire-surfaces-cultivees", "facts": [], "systems": [{"system": "WFP satellite analysis of cropped areas", "country_label": "Central African Republic", "class": "other", "platform": "high-resolution satellite imagery", "owner": "World Food Programme", "tiers": ""}], "note": "WFP's own satellite analysis of cropped area in 7 sub-prefectures; no government or national service is stated."}
 {"n": 28, "slug": "2026-11-25-xaf-amini-wants-to-turn-africa-s-paper-archives-into-data-for-ai", "facts": [], "systems": [], "note": "Nothing on satellite data in farming."}
+{"n": 29, "slug": "2026-03-24-caf-rca-une-nouvelle-station-meteorologique-pour-mieux-proteger-les-popula", "facts": [], "systems": [], "note": "No farming use of satellite data is stated."}
+{"n": 30, "slug": "2026-01-01-caf-meteo-services-direction-generale-meteorologie", "facts": [], "systems": [], "note": "Document says nothing on farming use of satellite data."}
+{"n": 31, "slug": "2025-06-02-caf-republique-centrafricaine-les-inondations-meurtrieres-a-bangui-menacen", "facts": [], "systems": [], "note": "Met directorate bulletins and rainfall figures; no satellite or farming use stated."}
+{"n": 32, "slug": "2024-10-18-caf-centrafrique-le-gouvernement-alerte-sur-le-risque-d-inondations-devast", "facts": [], "systems": [], "note": "Nothing stated that answers the study."}

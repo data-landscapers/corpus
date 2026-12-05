@@ -22,8 +22,8 @@ The African Space Strategy asks that space-derived products be used for decision
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 9 |
-| 3 Established | 11 |
-| 2 Nascent | 25 |
+| 3 Established | 12 |
+| 2 Nascent | 24 |
 | 1 Absent | 0 |
 | Unplaced | 4 |
 | No evidence | 5 |
@@ -102,6 +102,14 @@ A farming service using satellite data was in use in 2025; regular published out
 - The CGIAR tool series says the WaPOR-based Water Use Tool is used by the WaPOR Digital Unit at the Ministry of Agriculture and Rural Development, hosted by its Department of Statistics and Strategies, and uses 20 m WaPOR satellite data to compute dekadal irrigation water use and map irrigated and rainfed parcels, with a dashboard for the Mitidja West scheme ([source, 2025-01-01](https://cgspace.cgiar.org/server/api/core/bitstreams/ecbc9233-d7ab-4c68-ac2b-4ce6928ecb05/content)).
 - Les Enjeux Eco reports the agriculture ministry's secretary general saying satellite imagery from the Algerian Space Agency let Algeria control the locust invasion, with 23,000 hectares treated preventively and eight field teams deployed in the south ([source, 2025-02-02](https://lesenjeuxeco.dz/lutte-antiacridienne-lasal-met-son-imagerie-satellitaire-au-service-de-la-clcpro/)).
 
+### Angola: 3 Established
+
+A government drought tool has used satellite images to monitor southern Angola weekly since 2025; no source found says it publishes on a schedule.
+
+- The government's GGPEN and MIT launched in 2025 a tool, funded by Angola and NASA, that combines satellite images and scientific data to monitor drought weekly in southern Angola ([source, 2025](https://pti.ao/ggpen-inamet-e-sasscal-concordam-em-partilhar-dados-de-satelite-para-o-combate-a-seca/)).
+- GGPEN, INAMET and SASSCAL signed a memorandum on 27 January 2026 to share satellite data and develop drought-forecasting systems ([source, 2026-01-27](https://pti.ao/ggpen-inamet-e-sasscal-concordam-em-partilhar-dados-de-satelite-para-o-combate-a-seca/)).
+- The National Space Program's Earth observation component, built around the ANGEO-1 satellite, is described as focused on environmental monitoring, precision agriculture, natural resource management and disaster prevention ([source, 2026-03-16](https://www.wearetech.africa/en/fils-uk/news/tech/angola-launches-259-million-earth-observation-satellite-project)).
+
 ### Cameroon: 3 Established
 
 In 2026 the climate observatory launched a satellite-based drought early warning platform; a publishing schedule is not known.
@@ -166,13 +174,6 @@ National technicians made satellite crop maps for the agriculture ministry in 20
 
 - EO Handbook 2026 reports that by 2025 Zimbabwean technicians at ZCHPC operated Sen4Stat to produce national crop type maps and maize acreage estimates for the agriculture ministry and ZIMSTAT, and a field-level drought monitoring tool was automated in 2025 ([source, 2025](https://eohandbook.com/adaptation/part2/zimbabwes-national-eo-assisted-crop-monitoring/)).
 - FAO says its EOSTAT system helps Zimbabwe generate crop and yield estimates from satellite data with over 80 percent accuracy and tracks droughts and floods in real time, and a Ministry early warning specialist describes it as modernising agricultural monitoring ([source, 2025-07-11](https://www.fao.org/africa/news-stories/news-detail/from-soil-to-systems--how-zimbabwe-is-scaling-innovation-for-food-security-and-rural-transformation/en)).
-
-### Angola: 2 Nascent
-
-Satellite data was being put to use in farming in 2026; a service in use is not on record.
-
-- The National Space Program's Earth observation component, built around the ANGEO-1 satellite, is described as focused on environmental monitoring, precision agriculture, natural resource management and disaster prevention ([source, 2026-03-16](https://www.wearetech.africa/en/fils-uk/news/tech/angola-launches-259-million-earth-observation-satellite-project)).
-- Digital Earth Africa and SASSCAL agreed to build the AgriWatch dashboard on DE Africa Earth-observation products for crop-cycle, rangeland and rainfall monitoring, with AgriWatch covering this country among the six SASSCAL states ([source, 2025-09-01](https://digitalearthafrica.org/en_za/growing-resilience-together-digital-earth-africa-and-sasscal-collaborate-on-agriwatch/)).
 
 ### Benin: 2 Nascent
 

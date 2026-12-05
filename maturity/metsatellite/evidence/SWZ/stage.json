@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-001",
-      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "The African Union Commission lists a PUMA station installed in Eswatini as at May 2026, so question 1 is answered. Nothing says the service uses the data.",
-      "as_at": "2026-12-04"
+      "stage_sources": "SWZ-002;SWZ-001",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The Eswatini Meteorological Service issued EUMETSAT satellite images with a thunderstorm update on 1 November 2026. Its warnings are not said to draw on satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CAF,metsat,stream,coverage,underway,2025-08-07,CAF-001,,
+CAF,metsat,stream,coverage,inservice,2026,CAF-003,CAF-002=underway;CAF-001=underway,
 CAF,metsat,warnings,coverage,,,,,nothing found
 CAF,metsat,certified,coverage,,,,,nothing found

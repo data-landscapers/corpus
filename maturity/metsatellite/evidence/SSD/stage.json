@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SSD-001",
-      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts as established practice.",
-      "note": "Restaged 2026-11-11 on Bill's ruling (message 125): a pilot and training do not make established use. Forecasters trained in 2025 began a pilot of daily forecasts verified against EUMETSAT data (SSD-001), so stage 2.",
-      "as_at": "2026-12-04"
+      "stage_sources": "SSD-004",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "The South Sudan Meteorological Service printed satellite and gauge-estimated rainfall in its own weekly outlook for 4 to 11 November 2026, which is use beyond the 2025 pilot. No source ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

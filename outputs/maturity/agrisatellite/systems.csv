@@ -7,6 +7,7 @@ AGO,ANGEO-1,Angola,other,"Earth observation satellite, built by Airbus Defence a
 AGO,AngoSat-2,Angola,other,telecommunications satellite,Angola,national,2026-03-17-angola-launches-259-million-earth-observation-satellite-project
 AGO,ANGEO-1 Earth Observation Satellite System,Angola,other,Earth-observation satellite built by Airbus,Government of Angola,,2025-01-01-societe-generale-ago-2025-angola-earth-observation-satellite-bw02
 AGO,Viva Seguros yield index insurance,Viva Seguros yield index insurance,other,,Viva Seguros,,2024-08-28-ago-os-dados-sao-um-calcanhar-de-aquiles-em-angola
+AGO,GGPEN-MIT drought decision-support tool,Angola,agrisat,,GGPEN,,2026-01-28-ago-ggpen-inamet-e-sasscal-concordam-em-partilhar-dados-de-satelite-para-o
 BDI,IGEBU Service de Cartographie,Burundi,agrisat,"ArcGIS, QGIS, remote sensing, drones",Institut Géographique du Burundi (IGEBU),national,2026-08-28-igebu-service-de-cartographie
 BDI,RGPHAE census cartography database,Burundi,other,ArcGIS Pro,Bureau Central du Recensement with IGEBU,national,2026-02-09-aco-burundi-cartographie-censitaire-apurement-base-rgphae
 BDI,EOSDA Crop Monitoring,Burundi,agrisat,EOSDA Crop Monitoring,Enabel (PAIOSA programme),,2023-11-16-bdi-enabel-integrates-sat-and-drone-data-to-boost-agriculture
@@ -19,6 +20,7 @@ BWA,CHIRPS / CHIRTS,Botswana,other,satellite-derived gridded rainfall and temper
 BWA,CHIRPS,Botswana,other,satellite rainfall estimates,"USGS and Climate Hazards Group, UC Santa Barbara",,2026-03-20-drought-regionalization-chirps-satellite-data
 BWA,AgriWatch,BWA,agrisat,dashboard,SASSCAL,,2025-09-05-digital-earth-africa-sasscal-collaborate-on-agriwatch
 BWA,FAO GIEWS Country Brief,Botswana,agrisat,cb.apps.fao.org,FAO GIEWS,,2025-04-30-bwa-fao-giews-country-brief-on-botswana
+BWA,TGAS,Botswana,agrisat,,Department of Meteorological Services,,2024-01-26-bwa-china-helps-botswana-fight-climate-change
 CAF,"Bangui/M'Poko Centre Meteorologique Principal (SADIS, METEOSAT MSG reception)",CAF,other,"SADIS, METEOSAT (MSG)",ASECNA,,2025-08-07-asecna-eaip-feff-bangui-mpoko-met
 CIV,SODEXAM Direction de la Météorologie Nationale,Côte d'Ivoire,other,,SODEXAM,,2026-08-11-cote-divoire-sodexam-jool-international-convention-meteo-satellite-ia
 CIV,Space Agency of Côte d'Ivoire (ASCI),Côte d'Ivoire,other,,Ministry of Higher Education and Scientific Research,,2026-08-28-spaceinafrica-cote-divoire-asci-dg-ouattara

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-TGO,metsat,stream,coverage,underway,2026-05-12,TGO-001,,
-TGO,metsat,warnings,coverage,,,,,nothing found
+TGO,metsat,stream,coverage,inservice,2026-09-02,TGO-002;TGO-004,TGO-001=underway,
+TGO,metsat,warnings,coverage,issued,2026-09-02,TGO-003;TGO-005,,
 TGO,metsat,certified,coverage,,,,,nothing found

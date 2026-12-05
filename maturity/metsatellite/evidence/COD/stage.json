@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-001;COD-002",
-      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "Held at 2, housekeeping 71: COD-001 and COD-002 show METTELSAT's PUMA station receiving EUMETCast in 2024, revalued to underway as reception, not use in forecasts. No source says its forecasts use the data, and ruling 114 needs each step shown.",
-      "as_at": "2026-12-04"
+      "stage_sources": "COD-003;COD-001;COD-002",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "METTELSAT shows Meteosat products on its own site (2026), and showing satellite products is using them; its PUMA station received EUMETCast in 2024. No source ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

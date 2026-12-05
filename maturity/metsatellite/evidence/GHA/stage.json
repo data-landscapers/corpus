@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "certified",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-003",
-      "gaps": "No source found since October 2023 says GMet uses satellite data in its forecasts; the 2022 account of nowcasts for early warning is older than three years.",
-      "note": "GMet received PUMA-2025 and ClimSA stations giving it MTG data in November 2025, so question 1 is answered; receiving the data and training staff are not use in forecasts (ladder rewritten 2026-12-04). Its ISO 9001 re-certification (2025) cannot count until that step is met.",
-      "as_at": "2026-12-04"
+      "stage_sources": "GHA-007;GHA-006",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "GMet's forecasting deputy director pointed the public to satellite imagery on the agency's website (March 2025), and a 2024 reviewer credited its better forecasts to satellite data. No source in the window ties its warnings to satellite data, so its ISO 9001 re-certification (2025) cannot count yet.",
+      "as_at": "2026-12-05"
     }
   ]
 }

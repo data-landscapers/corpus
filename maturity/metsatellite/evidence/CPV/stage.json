@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "unplaced",
-      "stream": "",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether the national weather service receives or uses satellite data.",
-      "note": "The KNMI diagnostic of September 2023 is now older than three years. Nothing newer is held.",
-      "as_at": "2026-12-04"
+      "stage_sources": "CPV-003",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "INMG's president said in August 2025 that the institute uses satellite images and models for its forecasts. She also said it issued no official alert for that storm, and nothing newer ties its warnings to satellite data, so not 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }

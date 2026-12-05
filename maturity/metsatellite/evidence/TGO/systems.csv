@@ -1,2 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 TGO,Togo Data Lab MOSAIKS,Togo,other,MOSAIKS satellite imagery models,Ministry of Digital Economy with CEGA,,2025-07-25-tgo-togo-and-uc-berkeley-a-data-science-alliance-to-build-a-dynamic-west-a
+TGO,ANAMET CAP rain alert,Togo,metsat,meteotogo.tg,ANAMET,,2026-09-02-tgo-message-dalerte-de-pluie
+TGO,ANAMET CAP rain alert,Togo,metsat,meteotogo.tg,ANAMET,,2026-07-03-tgo-activites-pluvio-orageuses-moderees-a-fortes-sur-la-zone-nord

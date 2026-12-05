@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
-      "warnings": "",
+      "stage": "4",
+      "stream": "inservice",
+      "warnings": "issued",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-001",
-      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts.",
-      "note": "The African Union Commission lists a PUMA station installed in Togo as at May 2026, so question 1 is answered. Nothing says the service uses the data.",
-      "as_at": "2026-12-04"
+      "stage_sources": "TGO-002;TGO-003;TGO-004;TGO-005",
+      "gaps": "No source found since October 2023 says the weather service holds ISO 9001 certification.",
+      "note": "ANAMET issued rain alerts in July and September 2026 based on its analysis of satellite images, which answers questions 2 and 3. No source says it holds ISO 9001 certification, so not 5.",
+      "as_at": "2026-12-05"
     }
   ]
 }
