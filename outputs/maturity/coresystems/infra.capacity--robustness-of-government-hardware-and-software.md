@@ -21,11 +21,11 @@ The African Charter on the Values and Principles of Public Service and Administr
 | Stage | Countries |
 |---|---|
 | 5 Mature | 4 |
-| 4 Operating | 2 |
+| 4 Operating | 3 |
 | 3 Established | 10 |
-| 2 Nascent | 16 |
+| 2 Nascent | 17 |
 | 1 Absent | 0 |
-| Unplaced | 11 |
+| Unplaced | 9 |
 | No evidence | 11 |
 
 ## Countries
@@ -78,6 +78,14 @@ Finance, tax and payroll systems in use, one renewed in 2026; no published map o
 - SIGFIP went live on 15 January 2026, moving Gabon from fragmented systems to one integrated platform (Ecofin Agency) ([source, 2026-01-15](https://www.ecofinagency.com/news/1801-52022-gabon-launches-integrated-digital-platform-for-public-finance-management)).
 - SIGFIP, launched 15 January 2026, centralises the state's tax, customs and non-tax revenue collection and payments in a single database with a single payment interface (Ecofin Agency) ([source, 2026-01-15](https://www.ecofinagency.com/news/1801-52022-gabon-launches-integrated-digital-platform-for-public-finance-management)).
 - The Fichier unique de référence, in operation for about twenty years, is the application the public service ministry currently uses to manage state human resources and feeds the Solde payroll, though it has coding malfunctions that leave regularised situations invisible to payroll (L'Union, 27 August 2026; meeting of 25 August 2026) ([source, 2026-08-25](https://union.sonapresse.com/fr/fonction-publique-redynamiser-le-fichier-unique-de-reference)).
+
+### South Africa: 4 Operating
+
+Finance, tax and payroll run on computer systems, and the accounting system was upgraded in 2025; no published map of government systems has been found.
+
+- National Treasury's Accountant-General reports that BAS Version 6, re-implemented with version 6 of the standard chart of accounts, was in service in all 162 national and provincial departments by 9 June 2025: 151 closed their May 2025 books on it and 11 were force-closed ([source, 2025-06-09](https://archive.treasury.gov.za/legislation/pfma/circulars/Circular%202B%20of%202025%2026%20Post%20Implementation%20Update%20BAS%20V6%20Circular_Update_June2025.pdf)).
+- SARS auto-assessed more than 6.9 million tax returns through its eFiling and assessment systems by 30 September 2026, 20% more than a year earlier, and paid R33 billion in refunds to 3.1 million taxpayers ([source, 2026-09-30](https://www.itweb.co.za/article/sarss-expanded-auto-assessments-pay-off/kYbe9MXbjykvAWpG)).
+- DPSA Circular 36 of 2025 directs all national and provincial departments to verify every person on their payroll and update records on the HR and payroll management systems, naming PERSAL/PERSOL ([source, 2025-09-07](https://www.dpsa.gov.za/dpsa2g/documents/ep/2025/Circular%20on%20Mandatory%20Physical%20Verification%20of%20Personnel%20on%20the%20Human%20Resource%20and%20Payroll%20Systems%20and%20Updating%20of%20Electronic%20RecordsX.pdf)).
 
 ### Chad: 3 Established
 
@@ -167,9 +175,15 @@ The Treasury system has run state spending since 2023 and tax runs on computer s
 
 ### Botswana: 2 Nascent
 
-The government budgets and pays through a computer system by 2025; no source found says whether tax and payroll do too.
+The government budgets and pays through a computer system by 2025 and collects VAT on one by 2026; no source found says whether payroll does.
 
 - Botswana's Minister of Communications and Innovation told Parliament on 18 March 2025 that the Government Accounting and Budgeting System (GABS), after technical faults disrupted payments across all ministries, departments and agencies, was fixed in December 2024 and has since run at full capacity for over 20,000 users without user rationing ([source, 2025-03-18](https://dailynews.gov.bw/news-detail/85274)).
+
+### Cameroon: 2 Nascent
+
+The government budgets and pays through a computer system by 2025, and payroll runs on one; no source found says whether tax does.
+
+- The Direction Générale du Budget says PROBMIS has been in production since 2013 and that spending documents such as purchase orders, fund-release decisions and commitment slips are now generated via PROBMIS-Web, centrally and in deconcentrated areas ([source, 2025-06](https://www.dgb.cm/renforcer-lappropriation-de-probmis-web-les-recommandations-cles-des-controleurs-financiers-regionaux-et-departementaux-du-sud-est-nord/)).
 
 ### Cape Verde: 2 Nascent
 
@@ -273,12 +287,6 @@ No source found from 2023 or later says the government's financial system is in 
 
 Not established: No source found from 2023 or later says the government's financial management system is in use.
 
-### Cameroon: Unplaced
-
-No source found from 2023 or later says the government's financial system is in use, so no stage is set.
-
-Not established: No source found from 2023 or later says the government's financial management system is in use. Tax is not held either.
-
 ### Guinea-Bissau: Unplaced
 
 Guinea-Bissau's new civil-service payroll platform went live in 2024; no source found says the financial management system is in use, so no stage is set.
@@ -308,12 +316,6 @@ Not established: No source found from 2023 or later says the government's financ
 No source found from 2023 or later says the government's financial system is in use, so no stage is set.
 
 Not established: No source found from 2023 or later says the government's financial management system is in use.
-
-### South Africa: Unplaced
-
-No source found from 2023 or later says the government's financial system is in use, so no stage is set.
-
-Not established: No source found from 2023 or later says the government's financial management system is in use; tax and payroll systems are.
 
 ### Sudan: Unplaced
 

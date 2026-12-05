@@ -3,18 +3,18 @@
   "cells": [
     {
       "sub_indicator": "core",
-      "stage": "unplaced",
-      "finance": "",
+      "stage": "2",
+      "finance": "inuse",
       "revenue": "",
       "payroll": "inuse",
       "renewed": "",
       "architecture": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "No source found from 2023 or later says the government's financial management system is in use. Tax is not held either.",
-      "note": "Payroll runs on SIGIPES and ANTILOPE (November 2024) and AIGLE (2025-26), but the only finance fact is from 2020, outside the three years. No rung is answered without the money.",
-      "as_at": "2026-12-03"
+      "stage_sources": "CMR-006",
+      "gaps": "No source found from 2023 or later says the tax system is in use.",
+      "note": "The budget directorate said in June 2025 that spending documents are generated in PROBMIS-Web, centrally and in the regions, so the money runs on a system (CMR-006). Payroll is on systems too, but no source on tax is held, so not 3.",
+      "as_at": "2026-12-05"
     }
   ]
 }

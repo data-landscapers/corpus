@@ -5,16 +5,16 @@
       "sub_indicator": "core",
       "stage": "2",
       "finance": "inuse",
-      "revenue": "",
+      "revenue": "inuse",
       "payroll": "",
       "renewed": "",
       "architecture": "",
       "cap": "",
       "flags": "",
       "stage_sources": "BWA-001",
-      "gaps": "No source found from 2023 or later says both the tax system and the payroll are in use.",
-      "note": "Counted from the four questions by study-ladder-coresystems.py.",
-      "as_at": "2026-12-03"
+      "gaps": "No source found from 2023 or later says the payroll is in use.",
+      "note": "The tax service's November 2026 notice shows VAT filed and paid on Lekgetho Live (BWA-003), so tax joins the finance system (BWA-001). No payroll source is held, so not 3.",
+      "as_at": "2026-12-05"
     }
   ]
 }
