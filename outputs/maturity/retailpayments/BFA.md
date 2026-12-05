@@ -6,7 +6,7 @@
 
 **Between providers.** [In September 2026 Orange said Max It is interconnected with almost all the country's banks for transfers between bank accounts and Orange Money](<https://burkina24.com/2026/09/21/orange-burkina-faso-lance-la-nouvelle-version-de-son-application-max-it/>). [The BCEAO's PI-SPI instant payment platform, launched on 30 September 2025, connects banks, e-money institutions and payment institutions](<https://lefaso.net/spip.php?article147670>). [By 24 June 2026, 80 were connected](<https://lefaso.net/spip.php?article147670>).
 
-**National switch.** PI-SPI, the BCEAO's regional switch for the eight WAEMU states, [carries transfers between banks, financial institutions and e-money operators around the clock; Orange Money was among nine Burkinabè institutions authorised on it in February 2026](<https://lefaso.net/spip.php?article144889>). A fully functional regional switch counts as the country's own.
+**National switch.** PI-SPI, the BCEAO's regional switch for the eight WAEMU states, [carries transfers between banks, financial institutions and e-money operators around the clock; Orange Money was among nine Burkinabè institutions authorised on it in February 2026](<https://lefaso.net/spip.php?article144889>). A fully functional regional switch counts as the country's own. The BCEAO says that on 2 December 2026 [PI-SPI carried about 250,000 transactions a day worth over FCFA 13 billion](<https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree>) across the union.
 
 ***Also on file***. [Faso Arzêka](<https://www.wearetech.africa/en/fils-uk/solutions/burkina-faso-launches-digital-payment-platform-to-streamline-government-services>).
 

@@ -91,3 +91,4 @@
 {"n": 525, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
 {"n": 527, "slug": "2025-11-19-eth-ethiopia-and-development-partners-relaunch-public-financial-management", "facts": [], "systems": [], "note": "Not mentioned."}
 {"n": 529, "slug": "2026-12-04-eth-ethio-telecom-harari-digital-payments", "facts": [], "systems": [{"system": "telebirr", "country_label": "Ethiopia", "class": "retail", "platform": "mobile money", "owner": "Ethio telecom", "tiers": ""}], "note": "Refused at stage 4c: the Harari partnership is a plan for payments through telebirr, with no dated delivery; telebirr's service is already held."}
+{"n": 530, "slug": "2026-12-05-eth-reporter-ethiopia-revised-gdp-base-year", "facts": [], "systems": [], "note": "Digital financial services mentioned only as activity newly counted in GDP; no service or switch described."}
