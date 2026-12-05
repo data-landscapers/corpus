@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: XAF
-ledger_rows: 91
+ledger_rows: 93
 not_held: 3
-record: 148f88433529
+record: 3d90b61338cd
 ---
 
 # News, Nov – Dec 2026
@@ -938,6 +938,20 @@ MoneyHash, a payment-orchestration company, has integrated Nigerian payments fir
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa DPI Private Sector Coalition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Business leaders push for digital interconnectivity to boost trade](https://www.kbc.co.ke/business-leaders-push-for-digital-interconnectivity-to-boost-trade/)** — Kenya Broadcasting Corporation, 4 December 2026
+
+AfricaNenda-convened DPI coalition, Kigali; payment-switch links, open finance roadmap, 12-month plan.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1335,6 +1349,20 @@ Tech Africa News reported on 19 November 2026 the International Telecommunicatio
 **[African smartphone shipments plunge 40%](https://www.itweb.africa/article/african-smartphone-shipments-plunge-40/xA9POvNEnGVqo4J8)** — ITWeb Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Omdia reported that African smartphone shipments fell 40% year on year in the third quarter of 2026. They fell to 13.7 million units from 22.8 million. Omdia forecasts a 23% fall for 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SheConnects Digital Accelerator: Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SheConnects Digital Accelerator: Africa announces finalists for second round of funding awards](https://www.care.org/media-and-press/sheconnects-digital-accelerator-africa-announces-finalists-for-second-round-of-funding-awards/)** — CARE, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+Ten finalists in 11 countries for USD 500,000-1m grants; CARE, Gates and UPS foundations; awards early 2027.
 
 </div>
 
