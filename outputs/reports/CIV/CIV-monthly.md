@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: CIV
-ledger_rows: 40
+ledger_rows: 42
 not_held: 9
-record: b86b8c92cd6b
+record: aaa4769af2b3
 ---
 
 # News, Nov – Dec 2026
@@ -344,6 +344,20 @@ Cybastion and Cisco inaugurated a Security Operations Centre in Abidjan on 5 Nov
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ANSSI approval of trusted service providers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : l’ANSSI appelle les organisations publiques et privées à renforcer leur résilience cyber](https://news.abidjan.net/articles/750295/cote-divoire-lanssi-appelle-les-organisations-publiques-et-privees-a-renforcer-leur-resilience-cyber)** — Abidjan.net News, 4 December 2026
+
+ANSSI presses RGSSI 2025 compliance, RSSI appointments and audit readiness; about 125 firms at APSI-CI event.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -593,6 +607,20 @@ Ivana Valera founded Faba Finance in Abidjan in 2025. Its mobile application let
 **[Orange Côte d'Ivoire Opens Fourth Orange Digital Center in Yamoussoukro](https://techafricanews.com/2026/12/03/orange-cote-divoire-opens-fourth-orange-digital-center-yamoussoukro/)** — Tech Africa News, 3 December 2026
 
 Orange Côte d'Ivoire opened its fourth Orange Digital Center on 1 December 2026, at the Institut National Polytechnique Félix Houphouët-Boigny in Yamoussoukro. It offers a free Code School, a FabLab and Orange Fab start-up support. The centre belongs to the DigiGreen & Agri project, backed by the EU Delegation, Germany's development ministry (BMZ) and Orange Middle East and Africa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP blockchain traceability pilot for biomass plant residues</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+26 UN teams, pilots incl. Kenya, Somalia, Cameroon, Comoros; acceleration to Apr 2027, pilots to June 2027.
 
 </div>
 
