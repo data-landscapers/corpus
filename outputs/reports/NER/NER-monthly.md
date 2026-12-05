@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: NER
-ledger_rows: 11
+ledger_rows: 15
 not_held: 1
-record: e7861f1eb274
+record: 79793204229e
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: e7861f1eb274
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -114,6 +116,20 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identification-agency study visit to Togo's e-ID programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identification biométrique : le Niger étudie le modèle e-ID du Togo](https://actulome.com/identification-biometrique-niger-modele-e-id-togo/)** — Actu Lomé, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+Niger identification agency delegation at Togo's ANID; Togo e-ID past 6 million enrolled, World Bank-financed USD 72m.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -194,6 +210,20 @@ Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 Novembe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CCP Mobile postal financial service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernisation postale et souveraineté numérique : Le Ministre Hamani Kargné effectue sa première visite officielle à Niger Poste](https://mcnti.gouv.ne/modernisation-postale-et-souverainete-numerique-le-ministre-hamani-kargne-effectue-sa-premiere-visite-officielle-a-niger-poste/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
+
+Minister's visit, 2 December 2026; Niger Poste reports CCP Mobile, merchant payments and in-house data hosting.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -211,6 +241,42 @@ Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 Novembe
 **[Niger : 350 artisans de trois régions à l'école de l'utilisation du numérique dans leurs métiers](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/)** — Agence Nigérienne de Presse, 17 November 2026
 
 Niger's tourism and crafts minister launched a 72-hour digital skills course on 17 November 2026 for 350 artisans from Niamey, Dosso and Tillaberi. UNDP funds it. It is the first phase of a planned 900, and a computer room is to be built at the Wadata craft village.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Niger Digital Day skills caravan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger Digital Day trains more than 874 young people in AI and digital skills across eight regions](https://techreviewafrica.com/news/8672/x)** — Tech Review Africa, 4 December 2026
+
+Third edition reaches all eight regions; 3,880 applications, 1,370 trained across three editions since 2022.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Niger Digital Day skills caravan</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Niger Digital Day trains more than 874 young people in AI and digital skills across eight regions](https://techreviewafrica.com/news/8672/x)** — Tech Review Africa, 4 December 2026
+
+Summarised under [Training and skills](#training-and-skills).
 
 </div>
 
