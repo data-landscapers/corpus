@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-03-cmr-cameroon-defense-forces-inaugurate-digital-personnel-system",
+ "facts": [],
+ "systems": [
+  {
+   "system": "SIRH",
+   "country_label": "Computerized Human Resources System",
+   "class": "personnel",
+   "platform": "",
+   "owner": "Ministry of Defence",
+   "tiers": ""
+  }
+ ],
+ "note": "Personnel system, not a station record of reports or cases."
+}
