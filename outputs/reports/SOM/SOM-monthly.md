@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: SOM
-ledger_rows: 20
+ledger_rows: 21
 not_held: 1
-record: 130c0a7e030b
+record: 812fbb4321f2
 ---
 
 # News, Nov – Dec 2026
@@ -245,6 +245,20 @@ Somalia will start issuing the East African Community e-Passport in January 2027
 **[Somalia Parliament Approves 2025 Accounts With First-Ever Clean Audit Opinion](https://www.dawan.africa/news/somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit-opinion)** — Dawan Africa, 2 December 2026
 
 Somalia's House of the People approved the federal government's 2025 audited accounts on 2 December 2026, by 175 votes to 4 with 5 abstentions. It is the first unqualified audit opinion in the country's history. The Accountant General credited IPSAS cash-basis accounting, the SFMIS financial system and the Treasury Single Account. The audit found seven revenue systems, including the e-Visa, not yet integrated with SFMIS.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money transaction value</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somali Banks Handle $2.4bn as Mobile Money Hits $13bn, Conference Hears](https://www.dawan.africa/news/somali-banks-handle-dollar24bn-as-mobile-money-hits-dollar13bn-conference-hears)** — Dawan Africa, 2 December 2026
+
+14 banks moved USD 2.4bn in H1 2026; mobile money USD 13bn incl. USD 6.8bn remittances, per banking conference.
 
 </div>
 
