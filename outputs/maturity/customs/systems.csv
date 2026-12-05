@@ -31,6 +31,7 @@ BEN,GUCE,Benin,other,,,,2026-11-12-ben-transit-transport-digitalisation-quatre-c
 BEN,SIGMAT national node,SIGMAT,customs,ECOWAS SIGMAT,Benin Customs Administration,,2026-11-17-tma-benin-digital-backbone-customs-servers-handover
 BEN,Customs Webb,Benin,customs,Webb Fontaine,Benin customs,,2025-04-30-ben-interview-avec-anicet-houngbo-le-benin-un-modele-numerique-pour-l-afri
 BEN,GUCE,Benin,customs,Webb Fontaine,,,2025-04-30-ben-interview-avec-anicet-houngbo-le-benin-un-modele-numerique-pour-l-afri
+BEN,Customs Web,Benin,customs,,Direction Générale des Douanes,,2026-12-02-ben-cooperation-douaniere-internationale-le-secretaire-general-de-l-omd-sa
 BFA,Sydonia World,Burkina Faso,customs,ASYCUDA World,Direction generale des douanes,,2018-05-16-bfa-otr-togo-burkina-transit-interconnection
 BFA,Sydonia World,Burkina Faso,customs,ASYCUDA World,Direction generale des douanes,,2019-11-25-bfa-economistefaso-sydonia-world-online
 BFA,Sylvie 2,Burkina Faso,customs,,Direction generale des douanes / SOGESY,,2025-02-18-bfa-jumelages-sylvie-2-launch
@@ -89,6 +90,8 @@ CMR,CAMCIS,CAMCIS,customs,,Cameroon customs,,2026-06-08-cmr-cameroun-tchad-les-d
 CMR,CAMCIS,Cameroon,customs,,Directorate General of Customs,,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation
 CMR,e-GUCE,Cameroon,customs,,GUCE,,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation
 CMR,CIVIC,Cameroon,other,,Directorate General of Customs,,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation
+CMR,CAMCIS (Cameroon Customs Information System),Cameroon,customs,CAMCIS,Cameroon Customs,,2026-06-23-cmr-scanner-inspection-of-containers-developments-technological-innovation
+CMR,Single Window for External Trade,Cameroon,customs,,,,2026-06-23-cmr-scanner-inspection-of-containers-developments-technological-innovation
 COD,SYDONIA World,COD,customs,SYDONIA World,DGDA,,2026-09-17-cod-desknews-paluku-omc-dematerialisation-commerce-exterieur
 COD,Guichet unique intégral du commerce extérieur,COD,customs,,,,2026-09-17-cod-desknews-paluku-omc-dematerialisation-commerce-exterieur
 COD,SYDONIA World,COD,customs,SYDONIA World,DGDA,,2026-01-09-rdc-guce-dgda-transmission-electronique-obligatoire
@@ -195,6 +198,7 @@ GHA,SIGMAT,Ghana,customs,ECOWAS,ECOWAS Commission,,2025-07-31-civ-technical-miss
 GHA,Integrated Customs Management System (ICUMS),Ghana,customs,,Ghana Revenue Authority,,2020-10-01-gha-gra-icums-external-user-guide
 GHA,SIGMAT,SIGMAT,customs,,ECOWAS Commission,,2025-12-11-bfa-sigmat-connecting-corridors-unlocking-futures
 GHA,Integrated Customs Management System (ICUMS),Ghana,customs,,Ghana Revenue Authority,,2024-02-12-gha-ghana-revenue-authority-completes-study-on-ghana-s-port-clearance
+GHA,Integrated Customs Management System (ICUMS),Ghana,customs,,Ghana Revenue Authority,,2026-03-30-gha-customs-ai-rakes-in-millions-a-day-revenue-projected-to-increase-with
 GIN,GUCEG,Guinean Single Window for Foreign Trade,customs,,,,2026-06-26-guceg-impact-360-sept-ans-guichet-unique
 GIN,Port Community System (PCS),Port Community System,other,,,,2026-06-26-guceg-impact-360-sept-ans-guichet-unique
 GIN,SIGMAT,Interconnected System for the Management of Goods in Transit,customs,,ECOWAS Commission,,2025-11-05-ecowas-sigmat-cote-divoire-guinea-liberia
@@ -258,6 +262,7 @@ KEN,National Electronic Single Window System,NESWS / Trade Facilitation Platform
 KEN,iCMS,Integrated Customs Management System,customs,,Kenya Revenue Authority,,2024-11-14-ken-kra-system-downtimes-irke-traders-demand-improvement
 KEN,KenTrade Trade Facilitation Platform,KenTrade,other,,,,2024-11-14-ken-kra-system-downtimes-irke-traders-demand-improvement
 KEN,iCMS,Integrated Customs Management System,customs,,Kenya Revenue Authority,,2024-11-06-ken-mombasa-port-operations-hit-by-kra-system-outage
+KEN,Integrated Customs Management System (ICMS),KEN,customs,,Kenya Revenue Authority,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
 LBR,ASYCUDA,Automated System for Customs Data,customs,ASYCUDA 4.4,Liberia Revenue Authority,major customs and border locations,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
 LBR,LITAS,Liberia Integrated Tax Administration System,other,,Liberia Revenue Authority,regional tax offices,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
 LBR,ASYCUDA World,Liberia,customs,ASYCUDA World,,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
@@ -531,6 +536,7 @@ UGA,ASYCUDA World,ASYCUDA World (URA),customs,ASYCUDA World,Uganda Revenue Autho
 UGA,ASYCUDA World,Uganda,customs,ASYCUDA World,Uganda Revenue Authority,,2023-09-01-uga-ura-newsletter-july-september-2023
 UGA,Uganda Electronic Single Window (UeSW),Uganda,customs,,Uganda Revenue Authority,,2023-09-01-uga-ura-newsletter-july-september-2023
 UGA,Regional Electronic Cargo Tracking System (RECTS),Uganda,other,,Uganda Revenue Authority,,2023-09-01-uga-ura-newsletter-july-september-2023
+UGA,Automated System for Customs Data (ASYCUDA),Uganda,customs,ASYCUDA,Uganda Revenue Authority,,2026-12-03-uga-customs-agents-ura-licensing-digital-compliance
 ZAF,Single Window Portal,South Africa,customs,,SARS,,2023-10-05-zaf-sars-customs-single-window-solution
 ZAF,SARS customs management system,South Africa,customs,,SARS,,2013-08-22-zaf-sars-customs-modernisation-implementation
 ZAF,Vehicle Targeting System (VTS),South Africa,other,International Vehicle Identification Desk application,Border Management Authority,,2026-10-19-zaf-bma-vehicle-targeting-system-digital-border
@@ -545,6 +551,7 @@ ZMB,ASYCUDA World,Zambia,customs,ASYCUDA,Zambia Revenue Authority,,2026-10-20-zm
 ZMB,ASY5,Zambia,customs,ASYCUDA,Zambia Revenue Authority,,2026-10-20-zmb-zambia-advances-customs-system-upgrade-to-improve-trade-processing
 ZMB,Zambia Revenue Authority customs system,Zambia,customs,,Zambia Revenue Authority,,2025-12-24-mwi-zambia-and-malawi-live-customs-data-exchange-to-speed-up-trade-and-str
 ZMB,ASYCUDAWorld,ASYCUDAWorld,customs,ASYCUDA,Zambia Revenue Authority,,2024-05-30-zmb-zra-pilots-asycuda-advanced-cargo-information-airports
+ZMB,ASYCUDA,Zambia,customs,ASYCUDA,Zambia Revenue Authority,,2026-10-22-zmb-smarter-customs-management-in-zambia-building-from-learnings-in-paragu
 ZWE,COMESA Electronic Single Window System,Zimbabwe,other,,COMESA,,2026-04-01-zwe-comesa-trade-customs-division
 ZWE,COMESA Electronic Certificate of Origin (e-CO),Zimbabwe,other,,COMESA,,2026-04-01-zwe-comesa-trade-customs-division
 ZWE,Zimbabwe Electronic Single Window,Zimbabwe,customs,,ZIMRA,,2023-01-01-zwe-zimra-electronic-single-window-system
