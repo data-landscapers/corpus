@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: ETH
-ledger_rows: 30
+ledger_rows: 34
 not_held: 5
-record: a1cb5b51b4c0
+record: 77faa5cb7b93
 ---
 
 # News, Nov – Dec 2026
@@ -294,9 +294,25 @@ Ethiopia's Information Network Security Administration (INSA) and the University
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -305,6 +321,22 @@ Ethiopia's Information Network Security Administration (INSA) and the University
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djibouti port community system and Ethio-Djibouti Railway system link</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+DPCS and EDR plan real-time train tracking, e-manifests and digital freight documents on the 750 km line.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -414,6 +446,20 @@ Ethiopia's government eServices portal, captured in November 2026, offers public
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accounting and Auditing Board online licensing and services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Moves Accounting and Audit Licence Renewals Online, Targets 95% Remote Service Delivery](https://birrmetrics.com/ethiopia-moves-accounting-and-audit-licence/)** — Birr Metrics, 3 December 2026
+
+Renewals open 10 Dec 2026 on digital platform with six more services; real-time reporting system planned.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -433,6 +479,20 @@ Ethiopia's government eServices portal, captured in November 2026, offers public
 **[Mekelle City Set to Join Ethiopia’s MESOB One-Stop Service Network as Preparations Advance](https://www.fanamc.com/english/mekelle-city-set-to-join-ethiopias-mesob-one-stop-service-network-as-preparations-advance/)** — Fana Media Corporation, 2 November 2026
 
 Ethiopia's MESOB chief executive said preparations have begun to open a one-stop service centre in Mekelle. There are 114 such centres nationally, which have served more than 2.7 million citizens. A head for the Mekelle centre has been appointed from 27 October 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telebirr payment for Harari municipal and land services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio Telecom Partners Harari Bureau to Expand Digital Payments in Ethiopia](https://techafricanews.com/2026/12/04/ethio-telecom-harari-digital-payments-ethiopia/)** — Tech Africa News, 4 December 2026
+
+telebirr to integrate with Harari Smart Land Management System; land, permit and housing payments move off cash.
 
 </div>
 
