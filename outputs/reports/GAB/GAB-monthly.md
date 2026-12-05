@@ -3,9 +3,9 @@ title: Gabon — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: GAB
-ledger_rows: 19
+ledger_rows: 20
 not_held: 11
-record: f315e7b1332f
+record: 4c863b882246
 ---
 
 # News, Nov – Dec 2026
@@ -38,6 +38,8 @@ record: f315e7b1332f
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -64,7 +66,7 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 
 **[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
 
-Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity. The last is a startups and digital-skills hub.
+Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity, startups, and a national digital-skills hub.
 
 </div>
 
@@ -111,6 +113,22 @@ Gabon's data-protection authority, APDPVP, opened a consultation on new regulato
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Apic Vérif fact-checking initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sveltana Ntsame Ndong : "Lutter contre les fake news, c'est protéger la démocratie"](https://union.sonapresse.com/fr/sveltana-ntsame-ndong-lutter-contre-les-fake-news-cest-proteger-la-democratie)** — L'Union - Sonapresse, 3 December 2026
+
+Apic Gabon spokesperson on Apic Vérif, the journalists' association's fact-checking initiative.
 
 </div>
 
