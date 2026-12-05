@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "no evidence",
-      "use": "",
+      "stage": "2",
+      "use": "underway",
       "sectors": "",
       "results": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether a public sector's system uses AI.",
-      "note": "Rebuild 2026-11-25, read afresh: no evidence row is held for this country on the sub-indicator, so no stage is set.",
+      "stage_sources": "MLI-002;MLI-001",
+      "gaps": "No source found says an AI tool is in service in a public sector's system.",
+      "note": "Six Bamako municipalities trialled an app with AI sorting of reports (MLI-001), and an AI flood platform was launched for Koula with its trial phase still to come (MLI-002). Tools are under way and none in service, so 2.",
       "as_at": "2026-12-05"
     }
   ]

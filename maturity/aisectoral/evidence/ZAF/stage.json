@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "3",
+      "stage": "4",
       "use": "inservice",
-      "sectors": "",
+      "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-001;ZAF-004;ZAF-007",
-      "gaps": "AI is found in service in one sector only, tax; no source found shows it in service in a second.",
-      "note": "Rebuild 2026-11-25, read afresh: SARS's AI refund-risk and compliance models are in service (ZAF-001, ZAF-004, ZAF-007), with refunds prevented measured (ZAF-003, ZAF-005). Tax is the only sector found, so the results cannot lift the cell past 3.",
+      "stage_sources": "ZAF-015;ZAF-004;ZAF-007",
+      "gaps": "AI is found in service in two sectors, tax and health; stage 5 needs a third beside the measured results.",
+      "note": "The tax authority's AI models (ZAF-004, ZAF-007) and the health department's AI-read TB X-rays (ZAF-015) put AI in service in two sectors, with measured results (ZAF-005, ZAF-016). Stage 5 also needs a third sector, so 4.",
       "as_at": "2026-12-05"
     }
   ]

@@ -6,12 +6,12 @@
       "stage": "3",
       "use": "inservice",
       "sectors": "",
-      "results": "",
+      "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "MDG-008;MDG-005;MDG-001",
-      "gaps": "AI is found in service in one sector only, customs; no source found shows it in service in a second. No measured result of the customs tools has been found.",
-      "note": "Rebuild 2026-11-25, read afresh: customs runs the AI-based Enhanced Risk Assessment tool (MDG-008, MDG-001) and the SVO invoice-checking agent (MDG-005). Customs is the only sector, and the judiciary's AI tools are under evaluation, so 3.",
+      "gaps": "AI is found in service in one sector only, customs; no source found shows it in service in a second. The tax system's AI is reported only as being integrated step by step.",
+      "note": "Customs runs AI risk targeting and invoice checks (MDG-008, MDG-005, MDG-001) and reports a revenue gain (MDG-013). Customs is the only sector plainly in service, so 3.",
       "as_at": "2026-12-05"
     }
   ]

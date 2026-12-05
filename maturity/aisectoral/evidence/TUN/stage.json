@@ -9,9 +9,9 @@
       "results": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-004;TUN-009;TUN-001",
-      "gaps": "No source found says an AI tool is in service: customs' May 2026 communique announced the machine-learning module's integration, and customs said in October 2026 that it would enter operation at the end of November 2026.",
-      "note": "Rebuild 2026-11-25, read afresh: the May 2026 communique (TUN-003) reports the module's official integration, but customs said on 9 and 12 October 2026 (TUN-004, TUN-009, TUN-001) that AI targeting would enter operation at the end of November. The newest facts put the tool before service, so 2.",
+      "stage_sources": "TUN-013;TUN-004;TUN-009",
+      "gaps": "No source found says an AI tool is in service: on 1 December 2026 customs said trials of its AI targeting were finished and it was about to start.",
+      "note": "Customs said on 1 December 2026 that trials of AI risk targeting were finished and use was about to begin (TUN-013). The newest fact puts the tool before service, so 2.",
       "as_at": "2026-12-05"
     }
   ]

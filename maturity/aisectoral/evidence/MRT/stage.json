@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "3",
+      "stage": "4",
       "use": "inservice",
-      "sectors": "",
+      "sectors": "several",
       "results": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-002;MRT-001",
-      "gaps": "AI is found in service in one sector only, weather and climate early warning; no source found shows it in service in a second.",
-      "note": "Rebuild 2026-11-25, read afresh: the meteorological office's AI early-warning system with UNDP produces risk scores in production (MRT-002) and serves cooperatives (MRT-001). The farm and education tools are pilots, so 3.",
+      "stage_sources": "MRT-008;MRT-002;MRT-001",
+      "gaps": "No source found since October 2023 reports measured results of a sectoral AI system in service.",
+      "note": "The weather early-warning system (MRT-002, MRT-001) and the health insurance fund's AI error-checking application, launched in November 2025 (MRT-008), put AI in service in two sectors. No measured results are reported, so not 5.",
       "as_at": "2026-12-05"
     }
   ]

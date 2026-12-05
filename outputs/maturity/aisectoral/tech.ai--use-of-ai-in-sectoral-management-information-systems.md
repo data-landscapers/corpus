@@ -21,12 +21,12 @@ The Continental AI Strategy asks for AI adopted in the core sectors, with nation
 | Stage | Countries |
 |---|---|
 | 5 Mature | 10 |
-| 4 Operating | 8 |
-| 3 Established | 22 |
-| 2 Nascent | 7 |
+| 4 Operating | 10 |
+| 3 Established | 20 |
+| 2 Nascent | 8 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
-| No evidence | 7 |
+| No evidence | 6 |
 
 ## Countries
 
@@ -123,7 +123,7 @@ Uganda uses AI in tax, TB screening and the courts, and recovered revenue and sc
 
 ### Cameroon: 4 Operating
 
-Cameroon had AI in service in social insurance and climate forecasting in 2026; no measured results of them have been found.
+Cameroon had AI in service in social insurance, climate, customs and health by 2026; no measured results have been found.
 
 - The CNPS director general said the pension fund runs a symbolic-AI system for automatic processing of old-age pension files, presented 17 February 2026 ([source, 2026-02-17](https://www.digitalbusiness.africa/cameroun-avancees-piliers-et-dangers-de-l-ia-presentes-a-un-atelier-du-minpostel-dedie-aux-administrations-publics/)).
 - CNPS Director General Mekulu Mvondo said AI tools in the national social insurance fund detect fraud by finding inconsistencies in declarations and contributions and calculate rights in real time ([source, 2026-02-17](https://theguardianpostcameroon.com/post/6734/en/homeat-govt-artificial-intelligence-workshop-cnps-director-general-showcases-ai-use-in-social-security-services)).
@@ -158,6 +158,14 @@ The Gambia had AI in service in tax audits and university timetabling in 2025 an
 - The Gambia Revenue Authority now uses the Rental Tax Compliance System's ML-estimated rental values and compliance risk scores to prioritise property owner records for audit and visit, per the DIAL case study ([source, 2026-05-01](https://dial.global/wp-content/uploads/2026/05/AI-x-DPI-Case-study-The-Gambia.pdf)).
 - The Ministry of Higher Education unveiled the TITA mobile app on 2025-04-24 in Banjul, whose admin panel uses AI to generate institution-wide academic timetables automatically for tertiary institutions ([source, 2025-04-24](https://www.kerrfatou.com/gambias-higher-education-ministry-launches-innovative-tita-mobile-app-to-modernize-tertiary-institutions/)).
 
+### Mauritania: 4 Operating
+
+Mauritania had AI in service in weather warnings and health insurance by 2026; no measured results have been found.
+
+- The director general of the National Health Insurance Fund (CNAM) said the services launched include an application using artificial intelligence to quickly identify faults, errors and inaccuracies, easing the work of a directorate that handles thousands of files daily ([source, 2025-11-28](https://ami.mr/fr/archives/284154)).
+- PANEOTECH says HydroMet AI, an LSTM and SWAT early warning system, is in production for UNDP Mauritania with the National Meteorological Office and Civil Security, producing graded WARNING or CRITICAL risk scores for floods, droughts, heatwaves and storms in the Senegal River Valley ([source, 2026-02-13](https://paneo.tech/projects/mr-hydromet-ai)).
+- The Office National de la Météorologie and UNDP run an AI-based agrometeorological early warning system whose services already benefit 20 women's cooperatives in Rosso, AMI reports; UNDP's sustainable development unit head says it supports yield estimates, climate risk forecasting and early crop disease diagnosis ([source, 2026-01-14](https://ami.mr/fr/archives/287234)).
+
 ### Nigeria: 4 Operating
 
 Nigeria uses AI in customs clearance and in mapping poverty for social welfare; no measured results of them have been found.
@@ -171,6 +179,14 @@ Senegal had AI in service in tax fraud detection and disease surveillance in 202
 
 - The DGID says its Datamining project uses data analysis and AI for tax anomaly and fraud detection, with a data-science cell and the ASREF app tracking intelligence use ([source, 2025-01-30](https://www.impact.sn/SENEGAL-La-DGID-se-convertit-au-numerique-pour-des-pratiques-fiscales-plus-efficaces_a51008.html)).
 - AI4PEP Senegal says its AI-powered intersectoral platform for community-based zoonotic disease surveillance has gone live, with three functions Taggàt, Jottali and Gëstu ([source, 2025-02-25](https://ai4pep.org/ai4pep-senegal-launches-plateforme-3s-one-health/)).
+
+### South Africa: 4 Operating
+
+South Africa had AI in service in tax and TB screening by 2026, with results reported; a third sector is not known.
+
+- The Global Fund says the National Department of Health has adopted digital chest X-ray with AI computer-aided detection for TB screening, deployed since 2020 with Global Fund support in 15 movable containers and 23 mobile vans ([source, 2025-11](https://www.theglobalfund.org/media/x1dh0ls4/publication_south-africa-digital-health_casestudy_en.pdf)).
+- SARS says its artificial intelligence fraud-risk detection and verification work in tax refunds is operating, with the report crediting it with preventing the outflow of over R417 billion in impermissible refunds since 2020 ([source, 2025-03](https://www.sars.gov.za/wp-content/uploads/Docs/StratAnnualPerfplans/Strategic-Plan-End-Term-Report-2020-2025.pdf)).
+- Sars says machine-learning models in its compliance operations rank cases by collection probability and flag taxpayers to register or under-declaring income, passing risk signals to case selection ([source, 2026-06-18](https://techcentral.co.za/ai-is-now-hunting-tax-cheats-in-south-africa/282852/)).
 
 ### Zimbabwe: 4 Operating
 
@@ -239,18 +255,11 @@ AI chest X-ray reading served TB screening in hospitals in 2024-25; no source fo
 
 ### Madagascar: 3 Established
 
-Madagascar's customs has run AI risk targeting and invoice checks since 2025; AI in service in a second sector is not known.
+Madagascar's customs ran AI risk targeting in 2025 and reported higher revenue; AI in service in a second sector is not known.
 
 - Madagascar's customs director general told an IMF panel on 27 March 2025 that the AI-based Enhanced Risk Assessment tool, with a data warehouse operational since late 2024, analyses millions of Sydonia records, with automated controls cutting clearance times and predictive analysis strengthening the fight against fraud ([source, 2025-03-27](https://www.douanes.gov.mg/la-douane-malagasy-un-modele-regional-dans-lusage-de-la-donnee-et-de-lia/)).
 - Madagascar's customs directorate says it launched on 7 October 2025 the generative-AI agent SVO, which automatically analyses invoices and detects manipulations, inconsistencies and false invoices to strengthen the fight against fraud ([source, 2025-10-07](https://www.douanes.gov.mg/lagent-svo-deploye-la-douane-franchit-une-nouvelle-etape/)).
 - Midi Madagasikara says Malagasy customs presented results obtained through its Enhanced Risk Assessment (ERA) smart targeting system at an IMF panel ([source, 2025](https://midi-madagasikara.mg/douanes-madagascar-un-modele-dans-lutilisation-de-lintelligence-artificielle/)).
-
-### Mauritania: 3 Established
-
-Mauritania's weather office has run an AI early-warning system since 2026; AI in service in a second sector is not known.
-
-- PANEOTECH says HydroMet AI, an LSTM and SWAT early warning system, is in production for UNDP Mauritania with the National Meteorological Office and Civil Security, producing graded WARNING or CRITICAL risk scores for floods, droughts, heatwaves and storms in the Senegal River Valley ([source, 2026-02-13](https://paneo.tech/projects/mr-hydromet-ai)).
-- The Office National de la Météorologie and UNDP run an AI-based agrometeorological early warning system whose services already benefit 20 women's cooperatives in Rosso, AMI reports; UNDP's sustainable development unit head says it supports yield estimates, climate risk forecasting and early crop disease diagnosis ([source, 2026-01-14](https://ami.mr/fr/archives/287234)).
 
 ### Mauritius: 3 Established
 
@@ -295,14 +304,6 @@ An AI early-warning system has served a state disaster ministry since 2024; AI i
 
 - Shaqodoon says its AI early warning system SAADAAL, which detects early signals of droughts and floods from environmental and climate data, is deployed with Southwest State's Ministry of Humanitarian Affairs and Disaster Management in real disaster preparedness workflows rather than left as a pilot ([source, 2026-04-29](https://shaqodoon.org/news/bbc-news-features-saadaal-shaqodoons-ai-powered-early-warning-system-protecting-somali-farmers-from-climate-disasters)).
 - Diginomica reports that the Shaqodoon Organization's AI-enhanced Saadaal early-warning system, rolled out in April 2024, runs weather and historical data through an AI agent to produce reports for the Ministry of Humanitarian Affairs and Disaster Management in a south-western state, which sends toll-free voice alerts to communities and farmers ([source, 2024-04](https://diginomica.com/using-ai-support-people-and-services-during-natural-disasters)).
-
-### South Africa: 3 Established
-
-South Africa's revenue service used AI against fraudulent tax refunds in 2025; no source found shows AI in service in another sector.
-
-- SARS says machine learning and AI models manage the risk of impermissible or fraudulent refunds on returns submitted online ([source, 2025-07-20](https://www.sanews.gov.za/south-africa/over-5-million-taxpayers-auto-assessed-2025-filing-season-gets-underway)).
-- SARS says its artificial intelligence fraud-risk detection and verification work in tax refunds is operating, with the report crediting it with preventing the outflow of over R417 billion in impermissible refunds since 2020 ([source, 2025-03](https://www.sars.gov.za/wp-content/uploads/Docs/StratAnnualPerfplans/Strategic-Plan-End-Term-Report-2020-2025.pdf)).
-- Sars says machine-learning models in its compliance operations rank cases by collection probability and flag taxpayers to register or under-declaring income, passing risk signals to case selection ([source, 2026-06-18](https://techcentral.co.za/ai-is-now-hunting-tax-cheats-in-south-africa/282852/)).
 
 ### South Sudan: 3 Established
 
@@ -352,6 +353,13 @@ An AI system for education was being developed in 2024; none in service is on re
 
 - ICESCO says an initiative with Libya's Ministry of Education launched in Tripoli includes developing a system for integrating AI into the educational process ([source, 2024-07-17](https://icesco.org/en/2024/07/17/launch-of-new-initiative-to-integrate-foresight-and-artificial-intelligence-into-educational-process-in-libya-in-partnership-with-icesco/)).
 
+### Mali: 2 Nascent
+
+Mali had AI tools on trial for environmental reports and flood warnings in 2025; none in service has been found.
+
+- Global Water Partnership West Africa reports the launch in Mali of a flood forecasting and early warning platform for the commune of Koula, described as using artificial intelligence and remote sensing, with an experimental phase scheduled for the 2026 rainy season ([source, 2025-12-16](https://www.gwp.org/en/GWP-West-Africa/WE-ACT/News--Events/afcia-mali-official-launch-of-the-flood-forecasting-and-early-warning-platform-and-equipment-handover/)).
+- UNICEF's Office of Innovation reports that six Bamako municipalities were participating in a trial of Map Action's environmental reporting app, whose AI categorizes incidents and prioritizes possible responses, and that a revised version was still in trials in Bamako ([source, 2025-01-08](https://www.unicef.org/innovation/stories/community-generated-data-mali-boosts-climate-action-and-accountability)).
+
 ### Mozambique: 2 Nascent
 
 An AI tool for a public sector's system was under way in 2024; none in service is on record.
@@ -367,11 +375,11 @@ An AI health screening tool for border points of entry was being piloted in 2026
 
 ### Tunisia: 2 Nascent
 
-Customs said in October 2026 that AI risk targeting would enter use at the end of November; nothing found shows an AI tool in service.
+Customs said in December 2026 that AI risk targeting was about to start; nothing found shows an AI tool in service.
 
+- Colonel Qais Ben Zayed of Tunisian Customs said the customs directorate had finished trials and tests of AI in its risk management and declaration targeting system, with results more than 25% better in tests, and the headline reports him saying AI will enter customs work the following week ([source, 2026-12-01](https://radioexpressfm.com/ar/%d8%a7%d9%84%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/%d9%82%d9%8a%d8%b3-%d8%a8%d9%86-%d8%b2%d8%a7%d9%8a%d8%af-%d8%b3%d9%8a%d8%aa%d9%85-%d8%a5%d8%af%d8%ae%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9/)).
 - Tunisian Customs said on 9 October 2026 that AI integrated into its risk-management and selectivity system should enter operation at the end of November 2026 to target high-risk declarations, per Colonel-Major Kais Ben Zayed ([source, 2026-10-09](https://fr.allafrica.com/stories/202610090629.html)).
 - A Tunisian customs official said on 9 October 2026 that AI in the customs risk-management and selectivity system will enter use at the end of November, and the finance ministry and customs recently disclosed trials and projects using AI to target declarations ([source, 2026-10-09](https://www.radionationale.tn/article/6ac89e5024f658fa460a9f66/%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF-%D9%82%D9%8A%D8%B3-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%B3%D9%8A%D9%81%D8%B9%D9%84-%D9%85%D9%88%D9%81%D9%89-%D8%B4%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1)).
-- Tunisian Customs spokesman Chokri Jabri said on 12 October 2026 that customs is about to integrate AI to adapt risk-targeting criteria automatically and that first trials improved targeting quality by 20 to 25 percent, with AI also to analyse container-scanner images ([source, 2026-10-12](https://businessnews.com.tn/2026/10/12/douane-lintelligence-artificielle-bientot-utilisee-pour-detecter-les-fraudes-et-controler-les-marchandises/1422415/)).
 
 ### Chad: No evidence
 
@@ -398,12 +406,6 @@ Nothing found names AI in a sector's public system or says there is none, so no 
 Not established: Nothing found says whether a public sector's system uses AI.
 
 ### Guinea-Bissau: No evidence
-
-Nothing found names AI in a sector's public system or says there is none, so no stage is set.
-
-Not established: Nothing found says whether a public sector's system uses AI.
-
-### Mali: No evidence
 
 Nothing found names AI in a sector's public system or says there is none, so no stage is set.
 
