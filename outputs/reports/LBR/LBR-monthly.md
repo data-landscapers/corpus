@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: LBR
-ledger_rows: 22
+ledger_rows: 24
 not_held: 6
-record: 8f5ea28a7409
+record: 2c65a5b77120
 ---
 
 # News, Nov – Dec 2026
@@ -228,6 +228,20 @@ Liberia's House sent a $52 million biometric ID concession with Austria's OeSD I
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Contec Global processing of identification and official documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[House Imposes Stringent Punishments On Contec Global Over Alleged False Claims](https://lina.micat.gov.lr/house-imposes-stringent-punishments-on-contec-global-over-alleged-false-claims/)** — Liberia News Agency, 4 December 2026
+
+Contempt sanctions after firm's entry claim; summoned over its role processing Liberian ID and official documents.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -253,6 +267,20 @@ The Central Bank of Liberia placed Cititrust Savings and Loans and TipMe under r
 **[Nigeria, Ghana proposed as hosts for ECOWAS regional payment system](https://nairametrics.com/2026/11/18/nigeria-ghana-proposed-as-hosts-for-ecowas-regional-payment-system/)** — Nairametrics, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 A consultant to the ECOWAS regional payment initiative has proposed that Nigeria host instant payments, the BCEAO real-time gross settlement and Ghana the backup. Central Bank of Liberia Governor Henry Saamoi described the proposal in Balaclava, Mauritius, on 18 November 2026 and backed it. The settlement currency and operating details have not been decided.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pay Na-Na inclusive instant payment system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central Bank of Liberia Says Instant Payment System Processed over 5.2 billion Liberian Dollars](https://elbcnews.com/2026/12/02/central-bank-of-liberia-says-instant-payment-system-processed-over-5-2-billion-liberian-dollars/)** — Liberia Broadcasting System, 2 December 2026
+
+Over LRD 5.2bn and US$40.4m in 7 million-plus transactions since December 2025; mobile tax payments next.
 
 </div>
 
