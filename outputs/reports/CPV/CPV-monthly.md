@@ -3,9 +3,9 @@ title: Cape Verde — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: CPV
-ledger_rows: 17
+ledger_rows: 19
 not_held: 22
-record: 4179380df846
+record: a125ade9712d
 ---
 
 # News, Nov – Dec 2026
@@ -151,6 +151,8 @@ Cabo Verde's interbank payments operator SISP reported an IT security incident o
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 </nav>
 
@@ -165,6 +167,36 @@ Cabo Verde's interbank payments operator SISP reported an IT security incident o
 **[SISP autorizada a gerir assinaturas eletrónicas remotas em Cabo Verde](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)** — A Semana, 1 December 2026
 
 Cabo Verde's regulator authorised SISP to manage remote electronic signatures, according to a report of 1 December 2026. The authorisation runs for three years and was published in the Boletim Oficial. It falls under the 2023 law on the validity of electronic documents and electronic identification.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EasyLink vinti4 payment-link service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Compras nas redes sociais: facilidade nos pagamentos contrasta com a desconfiança nos vendedores](https://expressodasilhas.cv/economia/2026/12/03/compras-nas-redes-sociais-facilidade-nos-pagamentos-contrasta-com-a-desconfianca-nos-vendedores/105795)** — Expresso das Ilhas, 3 December 2026
+
+SISP EasyLink vinti4 at 290+ active merchants; BCV October 2026: CVE 22.1bn credit transfers, CVE 9.8bn card purchases.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet banking, Televinti4 and credit-transfer use</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Compras nas redes sociais: facilidade nos pagamentos contrasta com a desconfiança nos vendedores](https://expressodasilhas.cv/economia/2026/12/03/compras-nas-redes-sociais-facilidade-nos-pagamentos-contrasta-com-a-desconfianca-nos-vendedores/105795)** — Expresso das Ilhas, 3 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
