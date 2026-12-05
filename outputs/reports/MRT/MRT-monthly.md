@@ -3,9 +3,9 @@ title: Mauritania — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: MRT
-ledger_rows: 22
+ledger_rows: 23
 not_held: 3
-record: 89888e6fca4c
+record: 9a7d1f7c9e5e
 ---
 
 # News, Nov – Dec 2026
@@ -339,6 +339,20 @@ Mauritania launched a digital zakat management platform on its Khidmati portal o
 **[إطلاق بوابة الوظيفة العمومية والعمل على منصة «خدماتي» بثماني خدمات رقمية](https://mtnima.gov.mr/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%88%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
 Two Mauritanian ministers launched a public service and labour portal in Nouakchott on 2 December 2026. The portal sits on the national Khidmati e-services platform. It offers eight digital services. These include career records and service certificates for civil servants, and declarations by employers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mining ministry's platform tracking mining companies' commitments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mines : six permis retirés grâce à une nouvelle plateforme de suivi des engagements des sociétés](https://lequotidien.mr/mines-six-permis-retires-grace-a-une-nouvelle-plateforme-de-suivi-des-engagements-des-societes/)** — Le Quotidien de Nouakchott, 3 December 2026
+
+Six mining permits withdrawn once platform went live; second platform tracks industrial licence changes.
 
 </div>
 
