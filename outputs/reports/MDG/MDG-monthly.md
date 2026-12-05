@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: MDG
-ledger_rows: 20
+ledger_rows: 22
 not_held: 5
-record: 1afb56b66d27
+record: a0fc0823af4b
 ---
 
 # News, Nov – Dec 2026
@@ -176,6 +176,20 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital and Energy Connectivity for Inclusion project (DECIM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ausbau der Stromversorgung und Förderung der Digitalisierung - Zusätzliche Finanzierung](https://www.gtai.de/de/trade/madagaskar/entwicklungsprojekte/ausbau-der-stromversorgung-und-foerderung-der-digitalisierung-zusaetzliche-finanzierung-2047830)** — Germany Trade & Invest (GTAI), 3 December 2026
+
+USD 100m additional IBRD credit requested for DECIM (P178701); notice 3 Dec 2026, approval not reported.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -311,6 +325,20 @@ Madagascar's Ministry of Transport and Meteorology opened a free online platform
 **[Dette publique : Lancement du SIG-DP pour renforcer la transparence et l’efficacité des dépenses](https://midi-madagasikara.mg/dette-publique-lancement-du-sig-dp-pour-renforcer-la-transparence-et-lefficacite-des-depenses/)** — Midi Madagasikara, 28 November 2026
 
 Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated public-debt management system, on 27 November 2026. Built with African Development Bank support, it brings external-financing and domestic-debt data onto one platform. A draft decree would require public entities and executing agencies to use it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Modèle n° 1 vehicle certificate on TradeNet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Véhicules neufs: le certificat Modèle n° 1 devient 100 % électronique](https://newsmada.com/2026/12/04/vehicules-neufs-le-certificat-modele-n-1-devient-100-electronique/)** — Newsmada, 4 December 2026
+
+Paperless from 3 Dec 2026 via TradeNet; QR-code verification; extends 2023 used-vehicle dematerialisation.
 
 </div>
 
