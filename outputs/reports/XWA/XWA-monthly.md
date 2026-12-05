@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: XWA
-ledger_rows: 32
+ledger_rows: 34
 not_held: 1
-record: 043288d005fe
+record: cb031fbdb3d1
 ---
 
 # News, Nov – Dec 2026
@@ -242,6 +242,20 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Banking Commission circular on the cybersecurity of banks and financial companies (011-2026/CB/CS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circulaire n° 011-2026/CB/CS relative au dispositif de cybersécurité des établissements agréés et des compagnies financières dans l’UMOA](https://www.cb-umoa.org/sites/default/files/2026-12/CIRCULAIRE%20N%C2%B0%20011-2026-CB-CS%20RELATIVE%20AU%20DISPOSITIF%20DE%20CYBERSECURITE%20DES%20ETABLISSEMENTS%20AGREES%20ET%20DES%20COMPAGNIES%20FINANCIERES%20DANS%20LUMOA.pdf)** — Commission Bancaire de l’UMOA, 1 December 2026
+
+Bank and e-money cyber rules from 1 Jan 2027: CISO, 36-hour major-incident notice, 18 months to comply.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">ECOWAS Directive C/DIR.1/08/11 on Fighting Cyber Crime</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -432,6 +446,14 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
+
+175 participants; ~250,000 transactions a day worth FCFA 13bn+ at 2 Dec 2026; Burkina Treasury joins Côte d'Ivoire's.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -457,6 +479,20 @@ Wave had 25 million active accounts as at November 2026, its regional public pol
 **[Fintech : L’interopérabilité à l’épreuve des usages](https://cadreco.media/innovation-technologie/2026/fintech-linteroperabilite-a-lepreuve-des-usages)** — CADRECO, 28 November 2026
 
 At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown from 45 to about 175 participants. Regional interoperability is expected on 1 June 2027. The rules provide for single-licence passporting, and a central complaints platform is being set up.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PI-SPI (UEMOA interoperable instant-payment platform)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
