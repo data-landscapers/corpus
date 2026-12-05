@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: SSD
-ledger_rows: 7
+ledger_rows: 9
 not_held: 9
-record: 6e8f643f7087
+record: 2cc6c3dcccec
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,20 @@ Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibr
 **[Central Bank and National Communication Authority sign MoU on digital security](https://www.onecitizendaily.com/index.php/2026/11/05/central-bank-and-national-communication-authority-sign-mou-on-digital-security/)** — One Citizen Daily, 5 November 2026
 
 The Bank of South Sudan and the National Communication Authority signed an updated memorandum on digital financial services on 4 November 2026. It revises their 2018 agreement. It provides for information sharing, joint supervision and enforcement, and stronger consumer protection and cybersecurity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
 
 </div>
 
@@ -162,6 +176,8 @@ MTN South Sudan and UNHCR launched the first phase of a partnership on 1 Decembe
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### Open data
@@ -175,6 +191,22 @@ MTN South Sudan and UNHCR launched the first phase of a partnership on 1 Decembe
 **[Reports](https://mofp.gov.ss/publications/reports)** — Ministry of Finance and Planning, Republic of South Sudan, 1 November 2026
 
 South Sudan's Ministry of Finance and Planning lists 130 documents on its reports page. The newest is dated 28 November 2026. The first page includes the draft budget book for FY2025-26 and World Bank safeguard plans. It also carries a notice on a biometric headcount of public servants.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological forecasting and warning service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Weekly Weather Outlook, Monitoring and Forecast, 04 - 11 November 2026](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)** — South Sudan Meteorological Service, 1 November 2026
+
+SSMS weekly bulletin: observed rainfall 24-31 October, county forecasts and heat-stress alerts for 4-11 November 2026.
 
 </div>
 
