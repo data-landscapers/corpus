@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: DZA
 ledger_rows: 26
 not_held: 6
-record: e0058f9a3ac3
+record: 10df0b2371a8
 ---
 
 # News, Nov – Dec 2026
@@ -423,6 +423,14 @@ An expert of Algeria's High Commission for Digitisation said on 19 November 2026
 **[Dzair Digital Services: Integration of 14 New CASNOS Digital Services | Algerian Radio](https://news.radioalgerie.dz/en/node/99841)** — Radio Algérienne, 25 November 2026
 
 Algeria's High Commission for Digitalization put 14 CASNOS services on the Dzair Digital Services portal on 24 November 2026. CASNOS is the social security fund for the self-employed. The services run from appeals and pension certificates to contribution declarations, online payment and appointments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transport par tramway : 6 nouveaux services intégrés à Dzair Digital Services](https://www.horizons.dz/2026/12/transport-par-tramway-6-nouveaux-services-integres-a-dzair-digital-services/)** — Horizons, 2 December 2026
+
+SETRAM subscriptions, e-payment and complaints added to the national portal; HCN communique, 2 Dec 2026.
 
 </div>
 
