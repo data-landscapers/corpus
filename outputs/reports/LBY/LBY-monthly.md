@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: LBY
-ledger_rows: 19
+ledger_rows: 20
 not_held: 3
-record: 17fe77478272
+record: df3be988e1b9
 ---
 
 # News, Nov – Dec 2026
@@ -267,6 +267,20 @@ Libya's Deputy Prime Minister, Salem al-Zadma, launched phase two of the General
 **[وزير العمل والتأهيل يبحث مع رئيس مصلحة الجوازات تفعيل الربط الإلكتروني وتوحيد الإجراءات](https://www.labour.gov.ly/media/news/34)** — Ministry of Labour and Rehabilitation (Libya), 30 November 2026
 
 Libya's labour minister, Ali al-Abed, met the head of the Passports Authority in Tripoli on 30 November 2026. They discussed electronic linkage and data exchange on foreign-labour procedures. The minister cited a proposed single window joining the labour ministry, the passports authority and other bodies. They also discussed residence permits for foreign workers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed national financial technology company</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير المالية المصري لـ«أبوغفة»: مستعدون للتعاون في رقمنة وحوكمة إدارة المالية العامة](https://alwasat.ly/news/487433)** — Alwasat (Bawabat Al-Wasat), 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Treasury single account, e-payment and data exchange; Libya proposes national fintech firm modelled on e-finance.
 
 </div>
 
