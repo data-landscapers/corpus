@@ -1,12 +1,12 @@
 ---
 title: Niger: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: NER
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 233
+sources_cited: 235
 sections_written: 39
 not_established: 1
 acquire_lines: 33
@@ -312,7 +312,7 @@ That single licence is the joint-smallest payment-institution sector in the unio
 
 [Codeloccol, Niger's first coding school, opened with a Fab Lab at the Cité de l'Innovation de Sadoré in 2022](https://en.innovando.news/cite-innovation-sadore-hub-niger-technology/). [The incubator CIPMEN has combined incubation with training since 2014](https://www.wearetech.africa/fr/fils/tech-stars/cipmen-un-incubateur-d-entreprises-qui-stimule-l-innovation-et-l-entrepreneuriat-au-niger). [In August 2026 an Airtel Africa Foundation course trained women in agri-food processing and pottery in Zinder in digital financial tools](https://techafricanews.com/2026/08/28/airtel-africa-foundation-expands-financial-inclusion-support-for-women/). [In May 2026 the smart-villages project called for a firm to source, train and carry young digital talent under contract for ANSI](https://www.nigermarches.com/appel_d_offre/recrutement-dune-firme-pour-le-programme-de-developpement-et-retention-des-talents-numeriques-via-assistance-technique/). [On 8 September 2026 Algérie Télécom agreed to set up a skills centre at the national telecoms school](https://anp.ne/cooperation-algerie-telecom-signe-deux-conventions-de-partenariat-avec-niger-telecom-et-escep-niger/). [Niamey hosted the 13th AfricaCERT Handshake symposium in July 2025, opened by the Prime Minister](https://www.lesahel.org/13e-edition-du-symposium-africacert-handshake-2025-le-niger-au-coeur-de-la-strategie-numerique-africaine/).
 
-[By April 2026 the African Girls Can Code Initiative had trained 200 girls from Niamey, Maradi and Dosso in coding camps run by ANSI](https://mcnti.gouv.ne/african-girls-can-code-le-ministre-adji-ali-salatou-remet-100-ordinateurs-aux-futures-championnes-du-numerique/). [UN Women implements it with Belgian funding](https://mcnti.gouv.ne/african-girls-can-code-le-ministre-adji-ali-salatou-remet-100-ordinateurs-aux-futures-championnes-du-numerique/). [On 17 November 2026 the tourism and crafts ministry opened a 72-hour digital course for 350 artisans of Niamey, Dosso and Tillabéri](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/). [It is the first phase of a UNDP-backed programme for 900 artisans and tourism workers in all eight regions](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/).
+[By April 2026 the African Girls Can Code Initiative had trained 200 girls from Niamey, Maradi and Dosso in coding camps run by ANSI](https://mcnti.gouv.ne/african-girls-can-code-le-ministre-adji-ali-salatou-remet-100-ordinateurs-aux-futures-championnes-du-numerique/). [UN Women implements it with Belgian funding](https://mcnti.gouv.ne/african-girls-can-code-le-ministre-adji-ali-salatou-remet-100-ordinateurs-aux-futures-championnes-du-numerique/). [On 17 November 2026 the tourism and crafts ministry opened a 72-hour digital course for 350 artisans of Niamey, Dosso and Tillabéri](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/). [It is the first phase of a UNDP-backed programme for 900 artisans and tourism workers in all eight regions](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/). [The third Niger Digital Day, run by the Digital Niger association, trained more than 874 young people in AI and digital skills in all eight regions, closing in Niamey on 29 November 2026](https://techreviewafrica.com/news/8672/x).
 
 ### Research institutions
 <!-- capacity.research -->
@@ -384,7 +384,7 @@ Imagery has steered a public payment once: [a satellite water-requirement index 
 
 [In 2026 the smart-villages project sought a firm to collect georeferenced cadastral and urban data on 15,000 plots at Bangoula, for the national E-Cadastre platform](https://www.nigermarches.com/appel_d_offre/recrutement-dun-cabinet-consortium-charge-de-la-collecte-des-donnees-cadastrales-et-urbanistiques-numeriques-georeferencees-sur-le-site-pilote-des-15-000-parcelles-de-bangoula/). [By May 2019 more than 30 Niamey subdivisions had been digitised, with a GIS application planned for land titles](https://www.lesahel.org/dispositif-institutionnel-damelioration-du-climat-des-affaires-au-niger-le-transfert-de-propriete-un-indicateur-dans-la-mise-en-oeuvre-des-reformes-engagees/).
 
-[In February 2024 the meteorology directorate ran the WRF forecast model four times a day at 4 km over Niger on its own 288-core high-performance computer](https://climateservices.it/wp-content/uploads/2026/06/SLAPIS_Rapport-F1_022024_Niamey.pdf), [with power cuts and unstable internet the main difficulties](https://climateservices.it/wp-content/uploads/2026/06/SLAPIS_Rapport-F1_022024_Niamey.pdf).
+[In February 2024 the meteorology directorate ran the WRF forecast model four times a day at 4 km over Niger on its own 288-core high-performance computer](https://climateservices.it/wp-content/uploads/2026/06/SLAPIS_Rapport-F1_022024_Niamey.pdf), [with power cuts and unstable internet the main difficulties](https://climateservices.it/wp-content/uploads/2026/06/SLAPIS_Rapport-F1_022024_Niamey.pdf). [In May 2026 the SLAPIS Sahel project transferred the Italian MOLOCH model to the directorate's cluster, nesting 3 km inside 9 km](https://climateservices.it/wp-content/uploads/2026/06/SLAPIS-Sahel_Rapport-avancement-PNT-Juin-2026.pdf). [Faults between the cluster's nodes still slowed its runs](https://climateservices.it/wp-content/uploads/2026/06/SLAPIS-Sahel_Rapport-avancement-PNT-Juin-2026.pdf).
 
 ## Geopolitics
 
