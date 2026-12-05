@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: BDI
-ledger_rows: 17
+ledger_rows: 20
 not_held: 7
-record: 66b78a753f0a
+record: ca3f91b08880
 ---
 
 # News, Nov – Dec 2026
@@ -112,6 +112,8 @@ Burundi's finance and digital economy ministry signed a memorandum with Russia's
 <a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Energy
@@ -141,6 +143,22 @@ Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar po
 **[Burundi : Le nouveau Système Intégré de Gestion des Finances publiques installé](https://www.digitalbusiness.africa/burundi-le-nouveau-systeme-integre-de-gestion-des-finances-publiques-installe/)** — Digital Business Africa, 18 November 2026
 
 Burundi's finance ministry validated the installation of a new integrated public financial management system on 17 November 2026. It replaces SIGEFI. The SNDI MediaBox consortium is delivering it over 18 months, aligned with the World Bank-financed PAFEN project.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
 
 </div>
 
@@ -215,6 +233,34 @@ Summarised under [Data Exchange](#data-exchange).
 **[Rapport annuel sur les systèmes et moyens de paiement et leur surveillance 2025](https://www.brb.bi/sites/default/files/2026-11/RAPPORT%20ANNUEL%20SUR%20LES%20SYSTEMES%20ET%20MOYENS%20DE%20PAIEMENT%20ET%20LEUR%20SURVEILLANCE%202025.pdf)** — Banque de la République du Burundi, 1 November 2026
 
 The Bank of the Republic of Burundi posted its annual report on payment systems and their oversight for 2025 in November 2026. It records national switch volume down 31.7% and 7 of 15 banks connected. It lists ISO 20022 and instant-payment go-lives as planned for 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax payment by e-money and mobile channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘Hauge Cash Hose’ rejoint d’autres opérateurs dans le Paiement électronique des impots et taxes](https://www.obr.bi/index.php/actualites/2675-hauge-cash-hose-rejoint-d-autres-operateurs-dans-le-paiement-electronique-des-impots-et-taxes)** — Office Burundais des Recettes (OBR), 2 December 2026
+
+OBR tax and non-tax payments through a microfinance network, no internet needed; fifth such operator.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BurundiPay national instant payment system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burundi connects payment institutions via BurundiPay](https://www.connectingafrica.com/financial-inclusion/burundi-connects-payment-institutions-via-burundipay)** — Connecting Africa, 4 December 2026
+
+40 of 78 institutions connected, 300,000+ users; BIF 1.5m monthly fine for laggards, per central bank.
 
 </div>
 
