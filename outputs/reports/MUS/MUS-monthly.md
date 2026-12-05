@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: MUS
-ledger_rows: 25
+ledger_rows: 27
 not_held: 7
-record: 6fe668451b6b
+record: 9a04edf9cff7
 ---
 
 # News, Nov – Dec 2026
@@ -173,6 +173,14 @@ Mauritius Telecom announced on 25 November 2026 that it had raised speeds on its
 **[Veemal Gungadin, CEO de Mauritius Telecom : « L’IA, nouveau moteur de croissance pour MT »](https://www.lemauricien.com/le-mauricien/veemal-gungadin-ceo-de-mauritius-telecom-lia-nouveau-moteur-de-croissance-pour-mt/723262/)** — Le Mauricien, 15 November 2026
 
 Mauritius Telecom's chief executive Veemal Gungadin said the operator is committing over Rs 1 billion to AI computing. This includes NVIDIA H200 and B300 platforms. The My.TLearn AI tutor is planned for a first large rollout in 2027, from Grade 9. 5G covers about 93% of the population.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S.-Africa Business Summit 2026: Questions à… Veemal Gungadin: «Renforcer la résilience de notre connectivité et le positionnement de Maurice entre les continents»](https://lexpress.mu/node/565446)** — L'Express (Maurice), 4 December 2026
+
+Rs 20bn over three years in four corridors; 5,000 trained with AWS, target 50,000; submarine cables a 2027 priority.
 
 </div>
 
@@ -462,6 +470,8 @@ Mauritius launched the Assisted Digital Access Scheme at Montagne Blanche on 2 D
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### Open data
@@ -480,11 +490,45 @@ Defi Media listed commitments in the Mauritian government's 2025-2029 programme 
 
 </div>
 
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Twin planning platform (Ministry of Housing and Lands)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Shakeel Mohamed : «Le Digital Twin sera bientôt une réalité à Maurice»](https://www.defimedia.info/shakeel-mohamed-le-digital-twin-sera-bientot-une-realite-maurice)** — Defimedia, 4 December 2026
+
+3D planning twin for developers to test plans against hazard and infrastructure layers; consultant recruitment under way.
+
+</div>
+
+</div>
+
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#india-activities">India activities</a>
 </nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Amazon Web Services memorandum</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[U.S.-Africa Business Summit 2026: Questions à… Veemal Gungadin: «Renforcer la résilience de notre connectivité et le positionnement de Maurice entre les continents»](https://lexpress.mu/node/565446)** — L'Express (Maurice), 4 December 2026
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+</div>
 
 ### India activities
 
