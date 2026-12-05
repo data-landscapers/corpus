@@ -151,6 +151,7 @@ COD,National ID card (ONIP),Carte d'identite,idsystem,,ONIP,,2024-04-26-cod-rdc-
 COD,DRCPass,DRC,other,Trident Digital Tech (Web 3.0 / blockchain),"Ministry of Posts, Telecommunications and ICT (PPP with Trident)",,2026-01-26-cod-identification-numerique-97-1-millions-dinvestissements-pour-deployer
 COD,DRC Pass / Tridentity,Democratic Republic of the Congo,idsystem,Tridentity,,,2026-11-06-dpi-map-2026-11-12
 COD,Fichier de Référence de l'Administration publique (FRAP),FRAP,other,"HID DigitalPersona fingerprint readers, PVC cards","Direction de gestion de la base des données numériques des ressources humaines de l'État et de recensement (DBDR), Ministry of Civil Service",,2026-11-30-cod-identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau
+COD,Système national d'identification de la population (SNIP),COD,idsystem,Margins ID Group (technical partner),ONIP,,2026-12-04-cod-onip-le-lancement-des-operations-didentification-nationale-confirme-po
 COG,Carte nationale d'identite informatisee et securisee,COG,idsystem,,Ministry of Interior,,2024-11-21-decret-2024-2692-carte-nationale-identite-informatisee
 COG,passeport biometrique / titre de voyage de refugie (decret 2020-601),COG,other,,Ministry of Foreign Affairs,,2026-02-07-aci-remise-passeports-biometriques-aux-refugies
 COG,Numéro d'Identification Unique (NIU),Congo,idsystem,,Ministère des Finances,,2025-10-23 Congo relaunches NIU biometric unique-ID card production
@@ -373,6 +374,7 @@ LBR,National Identification (ID) cards,Liberia,other,,,,2025-02-01-lbr-president
 LBR,National Identification Registry,Liberia,other,,NIR,,2026-11-18-lbr-biometricupdate-parliament-rejects-52m-national-id-contract
 LBR,National Identification Registry biometric platform,Liberia,idsystem,Techno Brain,National Identification Registry,,2026-11-18-lbr-house-endorses-committees-report-rejecting-oesd-nir-concession-agreement
 LBR,National Identification Registry,Liberia,idsystem,,National Identification Registry,,2026-12-01-lbr-nir-documents-burkinabe-migrants
+LBR,biometric national identification concession,Liberia,idsystem,,National Identification Registry; OeSD International GmbH proposed as concessionaire,,2026-12-04-lbr-oesd-id-concession-faces-senate-scrutiny
 LBY,National Number (الرقم الوطني),Libya,idsystem,unified electronic civil status system,Civil Status Authority (مصلحة الأحوال المدنية),,2026-09-27-lby-alwasat-national-number-fraud-civil-registry
 LBY,National Number system,Libya,idsystem,,Civil Registry Authority,,2026-04-19-fake-national-numbers-for-sale-alwasat
 LBY,National Identification Number,Libya,idsystem,,Civil Registry Authority,,2026-01-02-attorney-general-civil-registry-id-fraud-crackdown-libyaherald
@@ -843,6 +845,7 @@ ZAF,EMCS 2.0,"Electronic Movement Control System 2.0 (biometric border control, 
 ZAF,digital ID,Digital ID,idsystem,,Department of Home Affairs,,2025-02-11-zaf-dha-home-affairs-walks-the-talk-on-digital-transformation
 ZAF,Smart ID,South Africa,idsystem,,Department of Home Affairs,,2026-12-01-zaf-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches
 ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,,2026-12-04-zaf-gov-za-home-affairs-smart-id-naturalised-citizens-rollout
+ZAF,Home Affairs fingerprint database,Department of Home Affairs fingerprint database,idsystem,,Department of Home Affairs,,2025-11-01-zaf-south-africa-digital-health-case-study
 ZMB,Integrated National Registration Information System (INRIS),Zambia,idsystem,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
 ZMB,MOSIP-based digital ID,Zambia,idsystem,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
 ZMB,INRIS,Zambia,idsystem,,"Department of National Registration, Passport and Citizenship",,2025-12-28 Over 1.3 Million Citizens Enrolled on INRIS
