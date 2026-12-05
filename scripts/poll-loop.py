@@ -143,8 +143,8 @@ def open_claude(title: str, prompt: str, model: str = "sonnet") -> None:
 
     The session name carries the start time, so /resume tells one night's cycle from another.
     **The model is named on the command line, not left to the account default** *(Bill,
-    2026-11-30)*: Sonnet unless the caller steps up. The cycle tab stays on Opus until
-    housekeeping 105 has compared a week's spend and failures and moved it."""
+    2026-11-30)*: Sonnet, the cycle tab included *(Bill, 2026-12-05)*; the step-ups are the
+    agents in `.claude/agents/`, not the tab."""
     name = f"{title.lower()}-{dt.datetime.now():%m%d-%H%M}"
     # The key is read inside the tab, so it never appears on a command line. `\;` because wt.exe
     # reads a bare `;` as the end of its own subcommand.
@@ -222,7 +222,7 @@ def tick() -> tuple[str, bool]:
     code, out = run("scripts/osint-cycle-ready.py", "--claim")
     first = out.splitlines()[0] if out else ""
     if code == 0:
-        open_claude("CORPUS-CYCLE", "/cycle", model="opus")
+        open_claude("CORPUS-CYCLE", "/cycle")
         return f"cycle started in a new tab — {first}{note}", True
     if code == 2:
         alert("critical", out)
