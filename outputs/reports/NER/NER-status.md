@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 235
+sources_cited: 236
 sections_written: 39
 not_established: 1
 acquire_lines: 33
@@ -268,7 +268,7 @@ That single licence is the joint-smallest payment-institution sector in the unio
 ### AI
 <!-- tech.ai -->
 
-[On the Africa AI Governance Index 2026, Niger ranked 42nd of 54 states with 0.73 out of 4, in the Nascent tier](https://www.aipolicy.africa/country-profiles/niger). [The index found no adopted national AI strategy, no AI-specific law and no AI budget](https://www.aipolicy.africa/country-profiles/niger). [In August 2025 the meteorology, water and plant-protection services were trained on Rayuwa, a text and voice assistant with image-based crop diagnosis](https://adn.ne/formation-rayuwa-ladn-renforce-les-capacites-des-institutions-techniques-pour-une-agriculture-plus-resiliente/). Its operator's institutional status is not stated, and no user count has been published. [Researchers published Feriji, the first French-Zarma parallel corpus and glossary, in 2024](https://aclanthology.org/2024.acl-srw.1/). [SALAN, published in May 2026, holds more than 2,000 hours of audio in eight of the country's languages](https://aclanthology.org/2026.lrec-1.460.pdf). [It includes 110 hours of verified Zarma and Hausa transcripts](https://aclanthology.org/2026.lrec-1.460.pdf).
+[On the Africa AI Governance Index 2026, Niger ranked 42nd of 54 states with 0.73 out of 4, in the Nascent tier](https://www.aipolicy.africa/country-profiles/niger). [The index found no adopted national AI strategy, no AI-specific law and no AI budget](https://www.aipolicy.africa/country-profiles/niger). [In August 2025 the meteorology, water and plant-protection services were trained on Rayuwa, a text and voice assistant with image-based crop diagnosis](https://adn.ne/formation-rayuwa-ladn-renforce-les-capacites-des-institutions-techniques-pour-une-agriculture-plus-resiliente/). Its operator's institutional status is not stated, and no user count has been published. [Since 2022 the national tuberculosis programme's ReCAM project has screened prisoners, mining communities, refugees and migrants with portable X-ray read by CAD4TB detection software](https://delftimaging.com/resources/webinars/expanding-tb-screening-in-niger-mass-case-finding-with-cad4tb-in-niamey/). [Its coordinator reported 7,262 new cases diagnosed in five regions from 2023 to early 2025, 25.1 per cent of national notifications in 2024](https://delftimaging.com/resources/webinars/expanding-tb-screening-in-niger-mass-case-finding-with-cad4tb-in-niamey/). [Researchers published Feriji, the first French-Zarma parallel corpus and glossary, in 2024](https://aclanthology.org/2024.acl-srw.1/). [SALAN, published in May 2026, holds more than 2,000 hours of audio in eight of the country's languages](https://aclanthology.org/2026.lrec-1.460.pdf). [It includes 110 hours of verified Zarma and Hausa transcripts](https://aclanthology.org/2026.lrec-1.460.pdf).
 
 ### ICT Industry
 <!-- tech.industry -->
