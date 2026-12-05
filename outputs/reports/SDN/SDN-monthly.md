@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: SDN
-ledger_rows: 26
+ledger_rows: 28
 not_held: 5
-record: a08228d7da22
+record: f9c79f44db22
 ---
 
 # News, Nov – Dec 2026
@@ -370,6 +370,20 @@ Sudan's General Directorate of Civil Registry says its engineers have restored t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National livestock database and animal identification and tracking system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Livestock Minister discusses with the Minister of Digital Transformation ways to develop electronic services](https://citizen-sd.com/2026/12/livestock-minister-discusses-with-the-minister-of-digital-transformation-ways-to-develop-electronic-services-and-digitize-the-sector)** — The CITIZEN, 3 December 2026
+
+Joint committee on national livestock database, animal ID and tracking; ministry has eight Baladna outlets.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -455,6 +469,20 @@ Sudan's state minister of finance briefed finance departments, the tax chamber a
 **[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gedaref State health ministry digitalisation and AI directorate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gedaref announces a digitalisation and AI directorate in its Health Ministry](https://www.suna.sd/posts/alkdarf-thtfy-balyom-alaaalmy-llhnds-altby-otaaln-mylad-adar-alrkmn-oalthkaaa-alastnaaay-505)** — Sudan News Agency (SUNA), 3 December 2026
+
+State health ministry creates digitalisation and AI directorate for diagnosis, treatment and facility management.
 
 </div>
 
