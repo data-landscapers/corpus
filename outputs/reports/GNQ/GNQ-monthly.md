@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: GNQ
 ledger_rows: 17
 not_held: 6
-record: 75874e6c9afc
+record: d831db244303
 ---
 
 # News, Nov – Dec 2026
@@ -56,6 +56,14 @@ Equatorial Guinea's Interministerial Council approved draft instruments on elect
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
+
+Council of 4 Dec 2026: e-communications, digital-services and cybersecurity laws; VUMAR; infrastructure sharing.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -70,6 +78,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -79,6 +95,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -129,6 +153,14 @@ Equatorial Guinea's Vice-President Nguema Obiang Mangue gave GETESA until Februa
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -185,6 +217,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
