@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: MOZ
-ledger_rows: 34
+ledger_rows: 35
 not_held: 16
-record: e0089573016f
+record: 6161fcdd7de6
 ---
 
 # News, Nov – Dec 2026
@@ -653,6 +653,20 @@ Mozambique's communications regulator INCM and the FSDMoç foundation signed a t
 **[Mozambique regulator and FSDMoç sign three-year agreement to promote digital and financial inclusion](https://techreviewafrica.com/news/8587/x)** — Tech Review Africa, 1 December 2026
 
 Mozambique's communications regulator INCM and the Financial Sector Deepening Foundation (FSDMoç) signed a three-year memorandum of understanding in Maputo on 30 November 2026. It covers telecoms access in underserved areas, digital and financial literacy, consumer protection and startup experimentation. It renews a November 2019 agreement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">One Computer per Higher-Education Student programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Um computador, uma janela para o futuro: intervenção do Presidente da República na cerimónia de entrega de computadores](https://presidencia.gov.mz/wp-content/uploads/2026/12/DISCURSO-DE-S.-EXCIA-PR-NA-CERIMONIA-DE-ENTREGA-DE-COMPUTADORES-041226.pdf)** — Presidência da República de Moçambique, 4 December 2026
+
+About 20,000 laptops to students in two years, 5,000 in 2025 and 15,000 in 2026; World Bank MozSkills support.
 
 </div>
 
