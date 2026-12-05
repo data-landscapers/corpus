@@ -306,7 +306,7 @@ In 2026 Niger suspended nine foreign outlets and charged journalists and a lawye
 
 ### Rwanda: 1 Absent
 
-ARTICLE 19 said in November 2025 that independent news sites remained blocked in Rwanda; no public criticism of policy inside the country has been found.
+Independent news sites were reported still blocked in November 2025; in December 2026 the media commission's head criticised limits on free expression.
 
 - ARTICLE 19 told the UPR pre-session on 27 November 2025 that independent online news sites including The Rwandan and Le Prophete, and local diaspora platforms, remain blocked; it does not say who ordered the block ([source, 2025-11-27](https://upr-info.org/sites/default/files/country-document/2025-12/Rwanda_Article_19_statement.pdf)).
 
