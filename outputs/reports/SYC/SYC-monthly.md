@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: SYC
-ledger_rows: 11
+ledger_rows: 13
 not_held: 6
-record: 78c2ed210ffa
+record: bf0b96bd30e1
 ---
 
 # News, Nov – Dec 2026
@@ -29,8 +29,40 @@ record: 78c2ed210ffa
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ministry of Local Government and Inner Islands Strategic Plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabinet Business - Wednesday 2nd December, 2026](https://statehouse.gov.sc/news/7398/cabinet-business-wednesday-2nd-december-2026)** — Office of the President, State House Seychelles, 2 December 2026
+
+OGP National Action Plan 2027-2028 approved with digital-participation commitment; President takes lead.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Government Partnership Third National Action Plan 2027-2028</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cabinet Business - Wednesday 2nd December, 2026](https://statehouse.gov.sc/news/7398/cabinet-business-wednesday-2nd-december-2026)** — Office of the President, State House Seychelles, 2 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -221,6 +253,14 @@ Seychelles is seeking a 12-month adviser to help its Procurement Oversight Unit 
 **[Open Government Reform: Seychelles Advances Plans to Strengthen Food Security, Citizen Participation and Public Accountability](https://www.statehouse.gov.sc/news/7387/open-government-reform-seychelles-advances-plans-to-strengthen-food-security-citizen-participation-and-public-accountability)** — Office of the President (State House Seychelles), 26 November 2026
 
 Seychelles stakeholders validated three commitments for the Third OGP National Action Plan on 20 November 2026. They cover an e-participation portal, an agriculture council and a National Integrity Coalition. Cabinet approval is next.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cabinet Business - Wednesday 2nd December, 2026](https://statehouse.gov.sc/news/7398/cabinet-business-wednesday-2nd-december-2026)** — Office of the President, State House Seychelles, 2 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
