@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: XAF
-ledger_rows: 93
+ledger_rows: 101
 not_held: 3
-record: fc72ad023ab1
+record: 645125ef6702
 ---
 
 # News, Nov – Dec 2026
@@ -201,6 +201,48 @@ The media regulators' networks REFRAM and RIARC closed their second forum with M
 **[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 This opinion piece says Ghana should take the African Union chair in about nine weeks. The handover is due at the Assembly session of 30 to 31 January 2027. In February 2026 the AU Assembly urged members to ratify five AfCFTA protocols by the end of 2026, Digital Trade among them. Each protocol needs 22 ratifications. The author says the counts are not public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC audited accounts for 2022</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC accounts reclassified US$504,238 liability as grant income](https://newsghana.com.gh/afrinic-accounts-reclassified-us504238-liability-as-grant-income/)** — NewsGhana, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
+
+2022 accounts approved May 2026; US$754,238 grant and legal-cost income, about 65% of surplus; litigant's documents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Network of African Communication Regulatory Authorities (RIARC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : la 12ᵉ CIRCAF et le Forum sur le numérique clôturés à N’Djaména](https://manara.td/tchad-la-12%e1%b5%89-circaf-et-le-forum-sur-le-numerique-clotures-a-ndjamena/)** — Manara Radio Télévision, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Permanent Contact Committee with platforms set up; HAMA's Halimé Assadya Ali takes two-year RIARC presidency.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Permanent Contact Committee for the regulators' dialogue with digital platforms</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tchad : la 12ᵉ CIRCAF et le Forum sur le numérique clôturés à N’Djaména](https://manara.td/tchad-la-12%e1%b5%89-circaf-et-le-forum-sur-le-numerique-clotures-a-ndjamena/)** — Manara Radio Télévision, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -604,6 +646,20 @@ Anadolu reports that Starlink reached 300,000 African subscribers by June 2026, 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Azercosmos Azconnexus satellite broadband platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Azercosmos launches upgraded Azconnexus platform in Africa](https://www.advanced-television.com/2026/12/04/azercosmos-launches-upgraded-azconnexus-platform-in-africa/)** — Advanced Television, 4 December 2026
+
+Azerspace-1 broadband in four packages for African government and corporate buyers; shown at Africa Tech Festival.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -687,6 +743,20 @@ Airtel Africa has extended its partnership with BICS, reported on 24 November 20
 **[Russian Cyber: Fingers in Many a Foreign Pie](https://cepa.org/article/russian-cyber-fingers-in-many-a-foreign-pie/)** — Center for European Policy Analysis (CEPA), 30 November 2026
 
 CEPA analysts argue in a piece of 30 November 2026 that Russia is using cybersecurity firms to embed its technology and training in African and Asian states. They cite a Kaspersky agreement with Smart Africa. They also cite Kaspersky's place in the African Network of Cybersecurity Authorities, launched in February 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Financial Sector Cybersecurity Excellence Center (AFICEC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Ghana to host new Africa cybersecurity hub](https://afi-global.org/news/bank-of-ghana-to-host-new-africa-cybersecurity-hub/)** — Alliance for Financial Inclusion, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+AFICEC: cyber-threat sharing for African central banks under AfPI; phase one from first half of 2027.
 
 </div>
 
@@ -1050,6 +1120,20 @@ UNECA held a webinar on 30 November 2026 on its draft report on digital public i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA member states with investment portals and online single windows</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMESA Attracts USD$36bn in FDI as Manufacturing and Investment Facilitation Gain Momentum](https://www.comesa.int/comesa-attracts-usd36bn-in-fdi-as-manufacturing-and-investment-facilitation-gain-momentum/)** — COMESA, 4 December 2026
+
+20 of 21 states with investment portals, 8 with online single windows; FDI USD 36bn in 2025; full report attached.
+
+</div>
+
+</div>
+
 ### National statistics
 
 <div class="monthly-story" markdown="1">
@@ -1197,6 +1281,8 @@ The African Union and the European Union agreed seven joint initiatives at their
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
 
@@ -1316,6 +1402,22 @@ Summarised under [Research institutions](#research-institutions).
 
 </div>
 
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Disability Protocol (Protocol on the Rights of Persons with Disabilities in Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom Group, Safaricom Ethiopia and African Union Commission to discuss digital accessibility ahead of International Day of Persons with Disabilities](https://www.vodacom.com/news-article.php?articleID=17174)** — Vodacom Group, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+Vodacom's own release on the 2 Dec 2026 webinar; AUC cites African Disability Protocol Article 15 on ICT.
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -1363,6 +1465,20 @@ Omdia reported that African smartphone shipments fell 40% year on year in the th
 **[SheConnects Digital Accelerator: Africa announces finalists for second round of funding awards](https://www.care.org/media-and-press/sheconnects-digital-accelerator-africa-announces-finalists-for-second-round-of-funding-awards/)** — CARE, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
 CARE named ten finalists on 2 December 2026 for the second round of SheConnects Digital Accelerator: Africa grants. The organisations work in 11 countries on digital skills linked to health and agriculture services for women. Grants of $500,000 to $1 million fund 18-month projects, and awardees are due to be announced in early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gender gap in account ownership in Sub-Saharan Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Women Are Walking Away from Digital Finance](https://www.cigionline.org/articles/african-women-are-walking-away-from-digital-finance/)** — Centre for International Governance Innovation (CIGI), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+Fraud and weak redress drive women off mobile money; M-Pesa Hakikisha cut daily reversals 12,000 to 4,000.
 
 </div>
 
