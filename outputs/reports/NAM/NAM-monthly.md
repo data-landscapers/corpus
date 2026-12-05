@@ -3,9 +3,9 @@ title: Namibia — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: NAM
-ledger_rows: 25
+ledger_rows: 27
 not_held: 8
-record: e642df13c4bb
+record: 257449cc433c
 ---
 
 # News, Nov – Dec 2026
@@ -107,6 +107,20 @@ Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial 
 **[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a>
 
 SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December 2026. It notes that South Africa, Mauritius, Zambia and Namibia are among Africa's top six. It also cites 26,684 crossings between Namibia and Botswana using ID cards in 2024/25. The figure comes from the Namibian Parliament's Home Affairs budget statement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
 
 </div>
 
@@ -357,6 +371,20 @@ Namibia's Ministry of Finance told the Namibia Fraud & Cybersecurity Summit on 2
 **[Online Monitoring Dashboard Ready, NPC Tells Prime Minister](https://www.caprivivision.com/online-monitoring-dashboard-ready-npc-tells-prime-minister/)** — Caprivi Vision, 14 November 2026
 
 Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 November 2026 that its online dashboard for NDP6 projects is complete but not yet live. Built with the University of Namibia, it will let the public track projects and compare capital spending with budgets. Slow progress reports from ministries and agencies are holding it back.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gambling Board online licensing platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minister Challenges New Gambling Board to Strengthen Regulation and Accountability](https://www.namibian.com.na/minister-challenges-new-gambling-board-to-strengthen-regulation-and-accountability/)** — The Namibian, 3 December 2026
+
+Induction speech, 1 December 2026: online licensing platform, digital monitoring, age and ID checks for online betting.
 
 </div>
 
