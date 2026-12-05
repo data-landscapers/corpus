@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: ZAF
-ledger_rows: 85
+ledger_rows: 88
 not_held: 15
-record: 9e1684a83c7b
+record: e366038eb35a
 ---
 
 # News, Nov – Dec 2026
@@ -213,6 +213,28 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Children Lead the Call for Safer Online Spaces as South Africa Backs Regional Action](https://dsdnews.org/children-lead-the-call-for-safer-online-spaces-as-south-africa-backs-regional-action/)** — DSDnews, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+No social-media ban for children; SAPS-commissioned UNISA study to shape national model; SADC children's AI forum backed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
 
 </div>
 
@@ -644,6 +666,20 @@ Summarised under [Energy](#energy).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Energy availability factor</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SA pitches power surplus to data centre investors](https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/)** — The National (South Africa), 5 December 2026
+
+Ramokgopa: 8GW deficit to 4GW surplus; Eskom 6,624MW spare; DBSA sees IT load 435MW (2024) to 829MW (2029).
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -721,6 +757,14 @@ Purple Group restored the core EasyEquities platforms on 2 December 2026 after a
 **[Hackers target schools: Parents' data exposed in D6 cyber breach](https://www.citizen.co.za/lifestyle/technology/hackers-target-schools-parents-data-exposed-d6-cyber-breach/)** — The Citizen, 2 December 2026
 
 Attackers reached information on the parent portal of D6, a school messaging platform used by about 2,500 South African schools. The chief executive said the data exposed was mainly that of parents and guardians. Fewer than 5% of schools were directly affected, he said. D6 closed the route used and asked an outside firm to test the portal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers demand millions after d6 data breach](https://www.citizen.co.za/lifestyle/technology/hackers-demand-millions-after-d6-data-breach/)** — The Citizen, 4 December 2026
+
+Multi-million-rand ransom demanded, threat to publish stolen data; d6 refuses to pay, works with forensic specialists.
 
 </div>
 
@@ -1191,6 +1235,20 @@ Summarised under [Standards](#standards).
 **[Opening address by Minister Blade Nzimande at Science Forum South Africa 2026](https://www.dsti.gov.za/speeches/opening-address-by-south-africa-s-minister-of-science-technology-and-innovation-prof-blade-nzimande-at-science-forum-south-africa-2026-csir-international-convention-centre-1-december-2026)** — Department of Science, Technology and Innovation, 1 December 2026
 
 South Africa's science minister opened Science Forum South Africa on 1 December 2026. His department is drafting a national AI strategy framework with the University of Johannesburg and the CSIR. He called for sovereign computing capacity and data governance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Netcare clinical AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Private hospitals look to AI to ease pressure](https://www.timeslive.co.za/news/business/2026-12-05-private-hospitals-look-to-ai-to-ease-pressure/)** — TimesLIVE (Sunday Times), 5 December 2026
+
+Netcare: 1,000+ clinicians on AI note-taking, seven AI models, R881m saved vs R670m digitisation spend since 2022.
 
 </div>
 
