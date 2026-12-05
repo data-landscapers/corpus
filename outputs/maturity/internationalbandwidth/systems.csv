@@ -441,6 +441,8 @@ EGY,Red2Med,Red2Med,other,Red Sea Subsea Festoon + Internet Corridor of Egypt,Te
 EGY,Regional Data Hub 2 (RDH 2),Regional Data Hub 2,other,,Telecom Egypt,,2024-11-18 Telecom Egypt Regional Data Hub 2 awarded Tier III design certification
 EGY,Africa-1,Egypt,other,submarine cable,Africa-1 consortium,,2024-11-06-egy-telecom-egypt-africa-1-cable-lands-ras-ghareb
 EGY,Medusa,Medusa Submarine Cable System (Port Said landing),route,,AFR-IX Telecom,,2026-11-19-egy-eu-eib-medusa-submarine-cable
+EGY,Telecom Egypt international infrastructure network,Egypt,route,,Telecom Egypt,,2026-12-05-egy-egypt-expands-global-connectivity-with-first-submarine-cable-landing-i
+EGY,Sharm El-Sheikh–Ras Ghareb submarine cable,Egypt,other,,Telecom Egypt,,2026-12-05-egy-egypt-expands-global-connectivity-with-first-submarine-cable-landing-i
 ERI,2Africa,2AFRICA,other,submarine cable,Meta-led consortium,Red Sea eastern part planned; does not land in Eritrea,2024-06-10-cable-firms-eye-eritrea-red-sea-houthi-attacks
 ERI,Trans Europe Asia System (TEAS),TEAS,other,subsea and terrestrial cable,Cinturion Group,"planned; Israel, Saudi Arabia, UAE, not Eritrea",2024-06-10-cable-firms-eye-eritrea-red-sea-houthi-attacks
 ERI,2Africa,2Africa Cable,other,submarine cable,"consortium incl. Facebook, Vodafone, MTN, China Mobile",planned for service 2023 at time of writing; no commitment to serve Asmara,2021-06-21-world-bank-overview-digital-development-horn-of-africa-eritrea
@@ -805,6 +807,9 @@ MUS,T4,T4,other,,Mauritius Telecom,,2025-07-16-hyperscale-data-hub-data-centres-
 MUS,America-India Connect,,other,,Google,,2026-02-22-lexpress-mauritius-seeks-b300-gpus
 MUS,fifth submarine cable (unnamed),,other,,,,2025-07-01-xalam-mauritius-data-center-market-briefing
 MUS,T4,Mauritius,other,submarine cable,Mauritius Telecom,,2024-05-05-mus-internet-et-telecommunications-un-nouveau-cable-sous-marin-de-fibre-op
+MUS,METISS,Mauritius,route,,,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
+MUS,SAFE,Mauritius,route,,,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
+MUS,Lion/Lion 2,Mauritius,route,,,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
 MWI,Umoja,Umoja,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,2Africa,2Africa,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,Airtel Malawi Tanzania protection link,"Additional protection capacity on its fibre link from Tanzania, to be completed by end January 2025",other,,Airtel Malawi,,2025-01-20-mwi-techafrica-airtel-international-fibre-links
@@ -1388,6 +1393,10 @@ ZAF,2Africa,2Africa,route,,,,2026-11-23-ken-subseacables-beck-equiano-2africa-da
 ZAF,ReuNION,ReuNION proposed cable to South Africa (survey permit to 23 May 2027; not in service),other,,Orange,,2026-11-24-zaf-la-reunion-issues-reunion-survey-permit
 ZAF,ReuNION,Reunion Cable System (survey authorised to 23 May 2027; not in service),other,,Orange,,2026-11-19-zaf-prefet-reunion-arrete-2149-2026-etude-cable-reunion
 ZAF,SAEx East subsea cable,South Africa,other,,SAEx International Management Limited and IDC,,2026-11-30-sa-revives-plans-for-r12-5bn-undersea-internet-cable-to-asia
+ZAF,Equiano,South Africa,route,,,,2026-12-05-zaf-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future
+ZAF,2Africa,South Africa,route,,,,2026-12-05-zaf-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future
+ZAF,WACS,South Africa,route,,,,2026-12-05-zaf-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future
+ZAF,submarine cables landing on the East and West Coast,South Africa,route,,,,2026-12-05-zaf-sa-pitches-power-surplus-to-data-centre-investors
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2025-09-22 Google plans to build four subsea cable connectivity hubs for Africa
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2024-05-28 Google invests in terrestrial-subsea cable linking Kenya to Australia
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2026-06-03 Submarine cables serving Africa
