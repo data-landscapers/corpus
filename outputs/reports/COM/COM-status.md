@@ -1,12 +1,12 @@
 ---
 title: Comoros: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: COM
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 10
-sources_cited: 206
+sources_cited: 207
 sections_written: 39
 not_established: 1
 acquire_lines: 24
@@ -359,7 +359,7 @@ The deepest split in Comoros runs between its own islands: [electricity access o
 ### National statistics
 <!-- data.statistics -->
 
-[Comoros launched its fifth general population and housing census on 5 June 2026](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/lancement-du-5%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population-.html). [A pilot enumeration was set for September 2026 and the main count for September 2027](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/lancement-du-5%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population-.html). [In August 2026 a retreat finalised its methodological and digital instruments, replacing paper enumeration with tablets](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/rgph-5-lancement-de-la-finalisation-des-outils-m%C3%A9thodologiques-et-num%C3%A9riques-19385.html). [In April 2026 INSEED trained staff in GIS cartography with ESRI under the STATCAP-KM programme](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/rgph-2027-l%E2%80%99inseed-amorce-son-virage-au-num%C3%A9rique-.html).
+[Comoros launched its fifth general population and housing census on 5 June 2026](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/lancement-du-5%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population-.html). [At the launch a pilot enumeration was set for September 2026](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/lancement-du-5%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population-.html). [On 3 December 2026 the census organisers put a tablet pilot in December 2026 to January 2027, and the general count in September to December 2027](https://alwatwan.net/societe/recensement-g%C3%A9n%C3%A9ral-de-la-population-et-de-l%E2%80%99habitat-%28rgph%29-une-phase-pilote-pr%C3%A9vue-avant-le-d%C3%A9nombrement-g%C3%A9n%C3%A9ral-fin-2027.html). [They plan to recruit at least 1,500 enumerators, controllers and supervisors](https://alwatwan.net/societe/recensement-g%C3%A9n%C3%A9ral-de-la-population-et-de-l%E2%80%99habitat-%28rgph%29-une-phase-pilote-pr%C3%A9vue-avant-le-d%C3%A9nombrement-g%C3%A9n%C3%A9ral-fin-2027.html). [In August 2026 a retreat finalised its methodological and digital instruments, replacing paper enumeration with tablets](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/rgph-5-lancement-de-la-finalisation-des-outils-m%C3%A9thodologiques-et-num%C3%A9riques-19385.html). [In April 2026 INSEED trained staff in GIS cartography with ESRI under the STATCAP-KM programme](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/rgph-2027-l%E2%80%99inseed-amorce-son-virage-au-num%C3%A9rique-.html).
 
 [The World Bank's Statistical Performance Indicators record a population census within ten years and an agricultural census within twenty, but no business census](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023). [They record three or more household surveys, two health surveys and two labour force surveys in the past decade](https://www.worldbank.org/en/programs/statistical-performance-indicators). [They record no agricultural or business survey](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Products score 70-89% and data use 50-69%, against 20-49% for data infrastructure, the weakest pillar](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023). [Data services and data sources return no score](https://www.worldbank.org/en/programs/statistical-performance-indicators).
 
