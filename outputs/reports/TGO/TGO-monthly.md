@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: TGO
-ledger_rows: 27
+ledger_rows: 28
 not_held: 15
-record: 2eb5c2f9dd3c
+record: 85cbec26a19e
 ---
 
 # News, Nov – Dec 2026
@@ -75,6 +75,28 @@ Togo's communication regulator, HARC, called on content creators, bloggers and i
 **[Togo: ECA supports transition towards a new National E-Commerce strategy](https://www.uneca.org/stories/togo-eca-supports-transition-towards-new-national-e-commerce-strategy)** — UN Economic Commission for Africa, 30 November 2026
 
 Togo and the UN Economic Commission for Africa are holding a workshop in Lomé on 1 and 2 December 2026. It reviews the National E-Commerce Strategy 2022-2026 and sets priorities for 2027-2031. The new strategy is to align with the ECOWAS e-commerce strategy and the AfCFTA Digital Trade Protocol.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National policy on artificial intelligence in technical and vocational education and training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA et formation professionnelle : le Togo veut passer d'une technologie « subie » à une technologie « choisie »](https://auxnouvelles.tg/2026/12/03/ia-et-formation-professionnelle-le-togo-veut-passer-dune-technologie-subie-a-une-technologie-choisie/)** — Aux Nouvelles (Togo), 3 December 2026
+
+Draft ETFP AI policy in validation from 3 Dec 2026; three axes; OIF and IFEF backing; 93% use digital daily.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Enseignement technique : le Togo prépare un cadre d’utilisation de l’IA](https://www.republiquetogolaise.tg/education/0412-12564-enseignement-technique-le-togo-prepare-un-cadre-d-utilisation-de-l-ia)** — Site officiel du Togo (République Togolaise), 4 December 2026
+
+Draft national ETFP AI policy put to stakeholder validation in Lome, 3 Dec 2026; action plan and monitoring set out.
 
 </div>
 
