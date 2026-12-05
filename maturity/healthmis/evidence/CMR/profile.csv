@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CMR,hmis,system,coverage,inservice,2024,CMR-001;CMR-004,,
-CMR,hmis,linked,coverage,linked,2022,CMR-003,,nothing dated since 2023-11-07
-CMR,hmis,completeness,coverage,published,2022,CMR-002,,nothing dated since 2023-11-07
+CMR,hmis,system,coverage,inservice,2025-10-29,CMR-001;CMR-004;CMR-005,,
+CMR,hmis,linked,coverage,linked,2022,CMR-003,,nothing dated since 2023-12-05
+CMR,hmis,completeness,coverage,published,2022,CMR-002,,nothing dated since 2023-12-05

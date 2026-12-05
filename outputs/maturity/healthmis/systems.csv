@@ -48,6 +48,7 @@ CIV,mHealth community platform,Côte d'Ivoire,other,mHealth (TICANALYSE),mHealth
 CMR,DHIS2,DHIS2,other,DHIS2,,,2025-11-11 Assessing the landscape of digital health implementation for data services in Cameroon
 CMR,DHIS2,Cameroun,hmis,DHIS2,Ministere de la Sante Publique,"facilities, districts, regions, national",2023-03-20-cmr-minsante-bulletin-epidemiologique-annuel-2022
 CMR,EWARS,Cameroun,other,EWARS,Ministere de la Sante Publique,districts,2023-03-20-cmr-minsante-bulletin-epidemiologique-annuel-2022
+CMR,DHIS2,système national d'information sanitaire (DHIS2),hmis,DHIS2,,,2025-11-03-cmr-vih-le-cameroun-muscle-sa-riposte-avec-le-nouvel-algorithme-de-depista
 COD,DHIS2 Tracker (Ebola configuration),DRC,other,DHIS2,Ministry of Health with HISP DRC,provincial response teams,2026-06-02-dhis2-africa-cdc-ebola-outbreak-response-toolkit
 COD,national DHIS2 system,DRC,hmis,DHIS2,,"health facilities, health zones, province",2026-04-22-dhis2-community-surveillance-mpox-sud-kivu
 COD,Mpox surveillance mobile/web app connected to DHIS2,"South Kivu, DRC",other,"Flutter/Vue.js, ODK, DHIS2 REST API",Provincial Health Division Sud-Kivu,3 health zones,2026-04-22-dhis2-community-surveillance-mpox-sud-kivu
@@ -96,6 +97,7 @@ ETH,ECHIS,Ethiopia,other,,Ministry of Health,T4,2026-04-11-eth-ministry-rolls-ou
 ETH,national HMIS,Ethiopia HMIS,hmis,,Ministry of Health,,2023-11-08-crs-1601-2023010475-01-2023-dup-2-0-workstream-2-2-digital-tools-and-data-use
 ETH,national HMIS,Ethiopia national HMIS,hmis,,Ministry of Health,,2023-11-08-iati-dac-1601-inv-046277-dup-2-0-workstream-2-2-digital-tools-and-data-use-capabiliti
 ETH,DHIS2,Ethiopia,hmis,DHIS2,Federal Ministry of Health,,2024-10-24-eth-strengthening-ethiopia-s-health-information-system-a-journey-to-unifie
+ETH,electronic community health information system (eCHIS),Ethiopia,other,,,,2025-10-31-eth-new-study-confirms-artificial-intelligence-boosts-malaria-diagnosis-ac
 GAB,DHIS2,Gabon,hmis,DHIS2,,,2025-06-03-dhis2-officially-launched-gabon
 GAB,DHIS2 Tracker,Gabon,hmis,DHIS2,Ministry of Health,,2026-06-18-gabon-premier-pays-afrique-francophone-dhis2-tracker
 GAB,eGabon-SIS,Gabon,hmis,,,,2026-07-23-ictworks-african-national-digital-health-strategies-2026
@@ -231,6 +233,7 @@ SDN,Hospital Management System (HMS),Sudan,other,,Ministry of Health and Ministr
 SDN,DHIS2,Sudan,hmis,DHIS2,,,2025-12-01-sudan-health-information-systems-needs-limitations
 SDN,Hospital Management System (HMS),Sudan HMS,hmis,,Ministry of Health; Ministry of Digital Transformation and Communications,,2026-05-11-sdn-ministries-of-health-and-digital-transformation-launch-the-first-phase
 SDN,DHIS2,Sudan,hmis,DHIS2,Federal Ministry of Health,,2026-08-12-sdn-suna-gedaref-dhis2-national-training-second-round
+SDN,DHIS2,SDN,hmis,DHIS2,Ministry of Health,,2026-12-04-sdn-health-ministry-dhis2-electronic-reporting-north-darfur
 SEN,DHIS2,Senegal,hmis,DHIS2,Ministry of Health,"facility, district, region, national",2025-01-01-sen-rapport-d-analyse-analyse-des-indicateurs-de-sante-reproductive-matern
 SEN,DHIS2,Senegal,hmis,DHIS2,MSAS,,2024-01-01-sen-digitalisation-de-certains-systemes-et-services-de-sante
 SEN,DHIS2 for Education,Senegal,other,DHIS2,Ministry of Education,two districts,2024-01-01-dhis2-education-senegal
@@ -306,7 +309,9 @@ UGA,eCHIS,electronic Community Health Information System,other,,"Ministry of Hea
 UGA,NIRA CRVS system,NIRA civil registration platform,other,,NIRA,national,2026-03-10-uga-civil-registration-and-vital-statistics-uganda-progress-report-october
 UGA,District Health Information System adapted for education (DHIS2),Uganda,other,DHIS2,University of Oslo (research implementer),,2023-12-18-crs-301-20230103130002-2023-empowering-districts-and-schools-with-data-a-digit
 UGA,iHMIS (Integrated Health Management Information System),Uganda,hmis,,,,2025-12-12-uga-uict-graduates-600-as-leaders-push-for-a-digitally-skilled-uganda
+UGA,electronic Community Health Information System (eCHIS),Uganda,other,,,,2026-08-26-uga-uganda-tests-ai-powered-tool-to-strengthen-community-level-disease-sur
 ZAF,DHIS,South Africa,hmis,DHIS,National Department of Health,,2011-07-01-zaf-ndoh-dhmis-policy
+ZAF,District Health Information System,District Health Information System,hmis,,,,2025-11-01-zaf-south-africa-digital-health-case-study
 ZMB,DHIS2,Zambia,hmis,DHIS2,Ministry of Health,"facility, district, province, national",2025-01-01-zmb-zambia-analysis-of-reproductive-maternal-newborn-child-and-adolescent
 ZMB,DHIS2-based health management information system,Zambia,hmis,DHIS2,Ministry of Health,national,2025-04-01-zambia-digital-health-case-study
 ZMB,SmartCare / SmartCare Pro,Zambia,other,,Ministry of Health,877 health facilities,2025-04-01-zambia-digital-health-case-study
@@ -326,3 +331,4 @@ ZWE,NHIS,NHIS Zimbabwe,hmis,DHIS2,Ministry of Health and Child Care,,2026-06-30-
 ZWE,HMIS,Zimbabwe,hmis,,Ministry of Health and Child Care,,2026-01-01-zwe-from-paper-to-digital-in-a-resource-limited-setting-a-case-study-of-zi
 ZWE,"National Health Data Warehouse ingestion (FHIR/REST, ETL/ELT)",Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-ingestion-fhir-integration-and-etl-
 ZWE,National Health Data Warehouse (NHDWH),Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics
+ZWE,national health information system,ZWE,hmis,,,,2026-12-03-zwe-digitises-health-data
