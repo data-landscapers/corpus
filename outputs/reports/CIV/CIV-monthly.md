@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: CIV
-ledger_rows: 42
+ledger_rows: 44
 not_held: 9
-record: bc90d86a007e
+record: c418720e9eca
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: bc90d86a007e
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -516,6 +518,20 @@ UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI monitoring of national parks and reserves (OIPR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Surveillance des aires protégées : la Côte d'Ivoire mise sur l'intelligence artificielle pour protéger ses parcs et réserves](https://www.environnement.gouv.ci/actualite/surveillance-des-aires-protegees-la-cote-divoire-mise-sur-lintelligence-artificielle-pour-proteger-ses-parcs-et-reserves-678)** — Ministère de l'Environnement et de la Transition Écologique, 1 December 2026
+
+OIPR MoU with Althoum Group and SupPlant: FCFA 9.64bn AI monitoring of 2.52m ha of parks, pilot in Comoé.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -791,6 +807,28 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
 
 The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ADEA education and skills data programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
+
+ENSEA course, Yamoussoukro, 23 Nov-18 Dec 2026; ADEA-Mastercard Foundation programme, first cohort of 11 countries.
 
 </div>
 
