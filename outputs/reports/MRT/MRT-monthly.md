@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: MRT
-ledger_rows: 20
+ledger_rows: 22
 not_held: 3
-record: e64a7b4213ac
+record: 9f41b11898d4
 ---
 
 # News, Nov – Dec 2026
@@ -64,6 +64,20 @@ On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretar
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مشاورات مع القطاع الخاص لإعداد الميثاق الرقمي وتحديد الأولويات الوطنية](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 3 December 2026
+
+Digital charter and AI priorities consultation with private sector and World Bank, 3 Dec 2026; EGDI rank 165 to 153.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -96,9 +110,9 @@ GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, 
 
 <div class="bulletin-item" markdown="1">
 
-**[لجنة المالية بالجمعية الوطنية تناقش ميزانية وزارة التحول الرقمي لسنة 2027](https://ami.mr/category/أنشطة-برلمانية/article/208604-لجنة-المالية-بالجمعية-الوطنية-تناقش-ميزانية-وزارة-التحول-الرقمي-لسنة-2027)** — Agence Mauritanienne d'Information (AMI), 1 December 2026
+**[وزير التحول الرقمي وعصرنة الإدارة يعرض أمام لجنة المالية بالجمعية الوطنية مشروع ميزانية القطاع لسنة 2027](https://mtnima.gov.mr/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%88%d8%b9%d8%b5%d8%b1%d9%86%d8%a9-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d9%8a%d8%b9%d8%b1/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
-The finance committee of Mauritania's National Assembly examined the 2027 budget of the Ministry of Digital Transformation and Administrative Modernisation on 1 December 2026. The budget bill allocates the ministry 950,269,081 ouguiya. The minister presented the spending lines to the committee.
+Draft 2027 allocation of 950,269,081 new ouguiya; minister before the Assembly finance committee, 1 Dec 2026.
 
 </div>
 
@@ -282,6 +296,28 @@ Mauritania's education ministry opened a workshop in Tekant on 11 November 2026.
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[مشاورات مع القطاع الخاص لإعداد الميثاق الرقمي وتحديد الأولويات الوطنية](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 3 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digital zakat management platform on Khidmati</p>
 
 <div class="bulletin-item" markdown="1">
@@ -300,9 +336,9 @@ Mauritania launched a digital zakat management platform on its Khidmati portal o
 
 <div class="bulletin-item" markdown="1">
 
-**[Lancement d’un portail numérique dédié au secteur du travail offrant huit services en ligne sur la plateforme « Khidmati »](https://lequotidien.mr/lancement-dun-portail-numerique-dedie-au-secteur-du-travail-offrant-huit-services-en-ligne-sur-la-plateforme-khidmati/)** — Le Quotidien de Nouakchott, 3 December 2026
+**[إطلاق بوابة الوظيفة العمومية والعمل على منصة «خدماتي» بثماني خدمات رقمية](https://mtnima.gov.mr/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%88%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
-Mauritania's ministries of digital transformation and of public service and labour launched a labour-sector portal on the national Khidmati public-services platform. It offers eight online services, including service certificates and retirement decisions for civil servants. Employers can file establishment-opening declarations online. The report of 3 December 2026 does not state the launch day.
+Eight e-services for civil servants and employers on Khidmati, launched 2 Dec 2026 by two ministries.
 
 </div>
 
