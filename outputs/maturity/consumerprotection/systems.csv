@@ -1,6 +1,7 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 AGO,SPTR,Angola,other,,BNA,,2026-07-16-bna-conclui-migracao-iso-20022
 AGO,Portal do Consumidor Bancário,Angola,protection,online portal,Banco Nacional de Angola,,2020-11-03-ago-angop-bna-portal-consumidor-reclamacoes
+AGO,Wazzam,AGO,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 BDI,Regulation No 001/2019,Burundi,protection,,Bank of the Republic of Burundi,,2019-07-12-bdi-burundieco-brb-reglement-protection-consommateurs
 BDI,Circulaire N° 01/2020 (sanctions matrix under Règlement N° 001/2019),Burundi,protection,,Banque de la République du Burundi,,2020-05-29-bdi-brb-circulaire-01-2020-sanctions-protection
 BEN,OQSF,Benin,protection,,Government of Benin,,2025-07-29-gab-mobile-money-transactions-echouees
@@ -32,6 +33,7 @@ CMR,Matricule Unique,Cameroon,other,school card platform (carte scolaire),Minist
 COD,LOBA,DR Congo,other,WhatsApp chatbot and COMCO mobile app,Ministry of National Economy / Competition Commission (COMCO),,2026-10-05-cod-minecon-communique-163-loba-protection-consommateurs
 COD,FlashApp,DRC,other,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,Loba,DRC,other,"digital complaints tool, launch announced",Ministry of National Economy,,2026-04-26-cod-monnaie-mobile-en-rdc-le-gouvernement-clarifie-sur-la-regulation-des-t
+COD,Wazzam,COD,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 COG,DigiTransfer,Republic of Congo,other,Android and iOS app over Visa and Mastercard networks,DigiPay Group and Belmoney,,2026-05-28-belmoney-digipay-instant-transfer-app-wearetech
 COG,Observatoire des plaintes des consommateurs,Congo,protection,,ARPCE,,2022-10-27-cog-ciomag-arpce-plaintes-services-financiers
 CPV,Gabinete de Supervisao Comportamental,Cabo Verde,protection,,Banco de Cabo Verde,,2026-08-17-cpv-relatorio-do-gabinete-de-supervisao-comportamental-2025
@@ -49,6 +51,7 @@ GAB,Mediation financiere,Gabon,protection,,CNEF,,2026-10-19-gab-mediation-financ
 GAB,Moov Money,Gabon,other,mobile money,,,2026-11-12-gab-gabon-mediation-financiere-interview-la-mise-en-place-de-cette-nouvell
 GAB,Airtel Money,Gabon,other,mobile money,,,2026-11-12-gab-gabon-mediation-financiere-interview-la-mise-en-place-de-cette-nouvell
 GAB,Médiation financière nationale,Gabon,protection,mediation scheme,"CNEF (supervised by COBAC, CIMA, COSUMAF)",,2026-10-27-gab-gabon-un-dispositif-de-mediation-financiere-pour-regler-les-litiges-a
+GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
 GHA,Directive for Digital Credit Service Providers,Ghana,protection,,Bank of Ghana,,2026-08-03-bank-of-ghana-notice-25-publication-unlicensed-dcsps
 GHA,Directive for Digital Credit Service Providers in Ghana,,protection,,Bank of Ghana,,2026-09-08-bog-notice-29-unlicensed-digital-credit-service-providers
 GHA,Directive for Digital Credit Service Providers in Ghana,Ghana,protection,,Bank of Ghana,,2026-10-06-gha-bog-notice-36-unlicensed-digital-credit-providers
@@ -56,10 +59,12 @@ GHA,mobile money,Ghana,other,,,,2026-08-19-graphic-bog-digital-transaction-data-
 GHA,e-cedi,Ghana,other,,Bank of Ghana,,2026-08-19-graphic-bog-digital-transaction-data-sme-financing
 GHA,Digital Credit Service Providers Directive,Ghana,protection,,Bank of Ghana,,2026-08-19-graphic-bog-digital-transaction-data-sme-financing
 GHA,Bank of Ghana directive on digital credit service provision,Ghana,protection,,Bank of Ghana,,2025-10-01-gha-bog-eoco-crack-down-on-400-illegal-online-lenders
+GHA,Bank of Ghana customer complaints channel,Ghana,protection,,Bank of Ghana,,2026-12-04-gha-over-200000-attempts-to-breach-financial-systems-in-a-day-bo
 GMB,Competition and Consumer Protection Commission Bill 2026,GMB,other,,National Assembly of The Gambia,,2026-09-15-gmb-mansabanko-competition-consumer-protection-commission-bill-second-reading
 GMB,PAPSS,Gambia,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 GMB,Regulation for the Provision of Retail Payment Service 2023,The Gambia,protection,,Central Bank of The Gambia,,2025-03-01-gmb-gccpc-digital-market-study-report
 GMB,Consumer Protection Tribunal,The Gambia,protection,,Gambia Competition and Consumer Protection Commission,,2025-03-01-gmb-gccpc-digital-market-study-report
+GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
 KEN,CBK digital credit provider licensing,Kenya,protection,,Central Bank of Kenya,,2026-09-30-ken-itweb-cbk-licenses-29-digital-lenders
 KEN,Financial Consumer Protection Framework (draft),Kenya,protection,,"Consumer Protection Framework Technical Working Group (CBK, CMA, IRA, RBA, SASRA, CA, CAK)",,2026-03-01-ken-draft-financial-consumer-protection-framework
@@ -131,6 +136,7 @@ SEN,Wave,Wave,other,,Wave,,2026-09-23-sen-seneweb-mobile-money-paiement-establis
 SEN,Mixx,Senegal,other,mobile money,AXIAN,,2026-09-04-ecofinagency-afdb-axian-women-digital-finance
 SEN,Max it,Senegal,other,,Sonatel,,2026-07-15-wearetech-sonatel-maxit-brt
 SEN,OQSF (Observatoire de la Qualité des Services Financiers),Senegal,protection,,,,2025-10-30-sen-numerique-transparence-sur-les-tarifs-prise-en-charge-des-reclamations
+SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SOM,Telecommunications Consumer Protection Regulations,Somalia,other,,National Communications Authority,,2026-07-08-somalia-nca-consumer-protection-regulation-public-consultation
 SOM,Telecom Consumer Protection Regulation (draft),Somalia,other,,National Communications Authority,,2026-02-16-somalia-nca-telecom-consumer-protection-consultation
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
