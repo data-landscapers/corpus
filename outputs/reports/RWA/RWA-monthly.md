@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: RWA
-ledger_rows: 17
+ledger_rows: 21
 not_held: 7
-record: 87c664e98180
+record: db259b71c5b3
 ---
 
 # News, Nov – Dec 2026
@@ -122,6 +122,8 @@ Rwanda's Cabinet was briefed on 26 November 2026 on mobile number portability, w
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -151,6 +153,22 @@ Rwanda's Cabinet decided on 26 November 2026 that subscribers may change operato
 **[Why govt will allow users to switch networks without changing numbers](https://www.newtimes.co.rw/article/40855/news/technology/why-govt-will-allow-users-to-switch-networks-without-changing-numbers/amp)** — The New Times, 30 November 2026
 
 The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscribers will be able to switch operators and keep their numbers from January 2027. End-to-end testing is complete. Porting is free. A subscriber must present a National ID, or a TIN for companies, at the new operator's service point. The subscriber then confirms by sending 'PORT' to 4444 and receives a new SIM.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
 
 </div>
 
@@ -238,6 +256,42 @@ The National Bank of Rwanda has completed the proof of concept for a central ban
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EMMA mobile banking platform (Equity Bank Rwanda)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equity launches EMMA, turning everyday mobile transactions into seamless banking for everyone](https://www.newtimes.co.rw/article/40961/news/featured/equity-launches-emma-turning-everyday-mobile-transactions-into-seamless-banking-for-everyone)** — The New Times, 3 December 2026
+
+No-minimum-balance account on eKash via app or USSD; BNR: eKash 8.3m active, 84% of users targeted by fraud.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Value of electronic payments as a share of GDP</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Equity launches EMMA, turning everyday mobile transactions into seamless banking for everyone](https://www.newtimes.co.rw/article/40961/news/featured/equity-launches-emma-turning-everyday-mobile-transactions-into-seamless-banking-for-everyone)** — The New Times, 3 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda's digital payments reach 341% of GDP as 84% of users face fraud attempts](https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/)** — Taarifa Rwanda, 4 December 2026
+
+E-payments 341% of GDP H1 2026; eKash 8.3m active; fraud cases down to 2,879 H1 2026; NPL 3.2%.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -299,6 +353,20 @@ The Rwanda AI Agency invited bids for agentic-AI proofs of concept on three gove
 **[Rwanda tests AI education tool](https://itweb.africa/article/rwanda-tests-ai-education-tool/kLgB17ezQr2M59N4)** — ITWeb Africa, 27 November 2026
 
 One year into a partnership between ALX, Anthropic and Rwanda's Ministry of Education, 85% of a first cohort of 146 teachers had completed AI Career Essentials training. Up to 2,000 educators are to follow. Findings from the pilot are to inform Rwanda's national policy on AI in education.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cloud and AI model services procurement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda AI Agency - Request for Quotations: Cloud and AI Model Services](https://cdn.igihe.com/rw/2026/12/Cloud-and-AI-Model-Services.pdf)** — Rwanda Artificial Intelligence Agency, 2 December 2026
+
+World Bank-financed RFQ for commercial LLM and cloud access to Dec 2027; quotes due 23 Dec 2026.
 
 </div>
 
