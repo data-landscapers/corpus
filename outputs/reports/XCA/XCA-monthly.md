@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: XCA
 ledger_rows: 4
 not_held: 0
-record: 4fd812ad2bd8
+record: 8f4469a992b7
 ---
 
 # News, Nov – Dec 2026
@@ -42,13 +42,37 @@ The central bank BEAC opened an international selection, funded from its own res
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Brazzaville Declaration and regional roadmap 2027-2029 on AI in higher education</p>
+<p class="monthly-story__name">Brazzaville Declaration and regional roadmap on AI in higher education</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Congo/Éducation : L’intégration responsable de l’intelligence artificielle au cœur d’une conférence à Brazzaville](https://www.aci.cg/congo-education-lintegration-responsable-de-lintelligence-artificielle-au-coeur-dune-conference-a-brazzaville/)** — Agence Congolaise d'Information (ACI), 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a>
 
 Congo's higher education minister, Delphine Edith Emmanuel, opened a conference on artificial intelligence in universities in Brazzaville on 2 December 2026. Officials and academics from six Central African countries attended. The three-day meeting is to adopt a Brazzaville Declaration and a regional roadmap for 2027 to 2029. It is also to launch a Central African network on AI in higher education.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afrique centrale/Éducation : Adoption d’une déclaration pour encadrer l’intégration de l’intelligence artificielle dans l’enseignement supérieur](https://www.aci.cg/afrique-centrale-education-adoption-dune-declaration-pour-encadrer-lintegration-de-lintelligence-artificielle-dans-lenseignement-superieur/)** — Agence Congolaise d'Information, 4 December 2026
+
+Six signatory states; regional roadmap 2026-2029; Iasu Afrique centrale network; generative-AI rules for academia.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle et enseignement supérieur : les pays d’Afrique centrale signent la Déclaration de Brazzaville](https://mesrsfp.gouv.td/2026/12/04/intelligence-artificielle-et-enseignement-superieur-les-pays-dafrique-centrale-signent-la-declaration-de-brazzaville/)** — Ministère de l’Enseignement supérieur du Tchad, 4 December 2026
+
+Six signatories incl. Congo, Chad, CAR; roadmap and IA-Sup Afrique centrale network to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les enjeux de l’IA dans l’enseignement supérieur : les États d’Afrique centrale adoptent un cadre commun pour une intégration responsable](http://www.adiac-congo.com/node/172672)** — Les Depeches de Brazzaville, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a>
+
+Brazzaville Declaration signed by six states; roadmap to 2029, BIA-SU network, academic data hosted in Africa.
 
 </div>
 
