@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-02
-period: 2026-11-01 to 2026-12-02
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: XEA
-ledger_rows: 16
+ledger_rows: 17
 not_held: 0
-record: 0321296d0b92
+record: b06b594b3322
 ---
 
 # News, Nov – Dec 2026
@@ -177,6 +177,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Somalia to Begin Issuing East African Community E-Passport in January 2027](https://www.eac.int/press-releases/148-immigration-and-labour/3632-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027)** — East African Community, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
 
 Somalia will start issuing the East African Community e-Passport in January 2027, its Chief of Immigration said in Kampala on 26 November 2026. The passport will be linked to the national ID system, now required for a passport. Burundi, Kenya, Rwanda, Uganda and Tanzania already issue it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC electronic KYC standard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Multistakeholder Talks Shape East Africa’s AI Governance Agenda](https://www.kictanet.or.ke/east-africa-ai-governance-multistakeholder-igf-2026/)** — KICTANet, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+13th EAIGF, Kampala 2-3 Dec 2026; EAC AI strategy 2026-2031, draft regional data bill, tracker proposal.
 
 </div>
 
