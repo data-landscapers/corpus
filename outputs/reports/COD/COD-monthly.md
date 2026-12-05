@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: COD
-ledger_rows: 37
+ledger_rows: 39
 not_held: 6
-record: c13081c04dbf
+record: a3515fdfcc81
 ---
 
 # News, Nov – Dec 2026
@@ -97,6 +97,20 @@ The DRC digital economy ministry and the telecoms regulator ARPTC opened a works
 **[Du 03 au 05 novembre 2026 : l’ARPTC travaille d’arrache-pied pour doter le Code du Numérique des mesures d’application](https://lequotidienrdc.com/du-03-au-05-novembre-2026-larptc-travaille-darrache-pied-pour-doter-le-code-du-numerique-des-mesures-dapplication/)** — Le Quotidien RDC, 4 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Décret 23/13 creating the successor regulator ARPTIC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARPTC laisse place à l’ARPTIC: Félix Tshisekedi nomme Sandra Tshibonge Mbiya et Damien Kayindo Wa Katsuva, PCA et DG](https://actualite.cd/2026/12/05/larptc-laisse-place-larptic-felix-tshisekedi-nomme-sandra-tshibonge-mbiya-et-damien)** — ACTUALITE.CD, 5 December 2026
+
+New regulator's board named by ordinance read 4 Dec 2026; outgoing ARPTC heads moved to FDSU and SCPT.
 
 </div>
 
@@ -223,6 +237,8 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -257,6 +273,22 @@ The Democratic Republic of the Congo's finance minister announced 35 tax-reform 
 **[Numérique : signature d'un protocole d’accord entre une agence nationale et la société Tridentity-RDC](https://acp.cd/economie/numerique-signature-dun-protocole-daccord-entre-une-agence-nationale-et-la-societe-tridentity-rdc/)** — Agence Congolaise de Presse (ACP), 4 December 2026
 
 The DRC's electronic-certification authority, ANCE, signed a memorandum of understanding in Kinshasa on 3 December 2026 with Tridentity-RDC, operator of the RDC-PASS platform. Tridentity-RDC becomes the principal registration authority and a subordinate certification authority in the national digital trust chain. ANCE keeps exclusive power to set rules.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second national identification and card issuance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ONIP: le lancement des opérations d’identification nationale confirmé pour décembre 2026, avec Kinshasa comme province pilote](https://actualite.cd/2026/12/04/onip-le-lancement-des-operations-didentification-nationale-confirme-pour-decembre-2026)** — ACTUALITE.CD, 4 December 2026
+
+Margins ID PPP signed 1 Jun 2026; central-site financing agreed 21 Oct; phased provincial rollout after Kinshasa.
 
 </div>
 
