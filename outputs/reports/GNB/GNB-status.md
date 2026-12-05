@@ -1,12 +1,12 @@
 ---
 title: Guinea-Bissau: status report
-compiled: 2026-12-03
+compiled: 2026-12-05
 place: GNB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-27
 intersections_read: 22
-sources_cited: 190
+sources_cited: 191
 sections_written: 39
 not_established: 2
 acquire_lines: 31
@@ -384,7 +384,7 @@ In 2018 the strategy described sectoral statistical production outside education
 ### Geospatial data
 <!-- data.geospatial -->
 
-[Between 21 and 25 August 2026 the national meteorological institute installed and accepted a CLIMSA/PUMA2025 receiving station](https://meteoguinebissau.gw/noticias/nova-esta%C3%A7%C3%A3o-climsa-e-puma2025/). [The African Union supplied it with European Union support under the ClimSA programme](https://meteoguinebissau.gw/noticias/nova-esta%C3%A7%C3%A3o-climsa-e-puma2025/). [It takes Meteosat Third Generation data from EUMETSAT in near real time, at intervals of up to 10 minutes and 1 km resolution](https://meteoguinebissau.gw/noticias/nova-esta%C3%A7%C3%A3o-climsa-e-puma2025/).
+[Between 21 and 25 August 2026 the national meteorological institute installed and accepted a CLIMSA/PUMA2025 receiving station](https://meteoguinebissau.gw/noticias/nova-esta%C3%A7%C3%A3o-climsa-e-puma2025/). [The African Union supplied it with European Union support under the ClimSA programme](https://meteoguinebissau.gw/noticias/nova-esta%C3%A7%C3%A3o-climsa-e-puma2025/). [It takes Meteosat Third Generation data from EUMETSAT in near real time, at intervals of up to 10 minutes and 1 km resolution](https://meteoguinebissau.gw/noticias/nova-esta%C3%A7%C3%A3o-climsa-e-puma2025/). [The institute's website publishes Meteosat SEVIRI colour composites, blended satellite precipitation maps and thunderstorm nowcasts](https://meteoguinebissau.gw/imagens-de-satelite/).
 
 [A peer review in July 2024 found that the institute operated no automatic weather stations](https://www.un-soff.org/wp-content/uploads/2026/02/Guinea-Bissau-CountryHydrometDiagnostic.pdf). [Very few of its meteorological, climatological and agrometeorological stations were fully operational](https://www.un-soff.org/wp-content/uploads/2026/02/Guinea-Bissau-CountryHydrometDiagnostic.pdf). [It rated the institute level 1 overall, the bottom of the Country Hydromet Diagnostics scale, with four elements at level 2](https://www.un-soff.org/wp-content/uploads/2026/02/Guinea-Bissau-CountryHydrometDiagnostic.pdf). [It found technical infrastructure not adapted to digitalisation](https://www.un-soff.org/wp-content/uploads/2026/02/Guinea-Bissau-CountryHydrometDiagnostic.pdf). [No private-sector provider of meteorological observations or data services operates in the country](https://www.un-soff.org/wp-content/uploads/2026/02/Guinea-Bissau-CountryHydrometDiagnostic.pdf). [INM-GB is a semi-autonomous body under the Ministry of Transport, Communications and Digital Economy, which holds the digital portfolio](https://www.un-soff.org/wp-content/uploads/2026/02/Guinea-Bissau-CountryHydrometDiagnostic.pdf). [It has been a World Meteorological Organization member since 13 January 1978](https://www.un-soff.org/wp-content/uploads/2026/02/Guinea-Bissau-CountryHydrometDiagnostic.pdf). [FAO’s Global Information and Early Warning System publishes satellite-derived agricultural indicators for the country, from METOP and ECMWF inputs over the latest 36 months](https://www.fao.org/giews/earthobservation/country/index.jsp?code=GNB&lang=en). [Three seasonal indicators cover two crop seasons: the Agricultural Stress Index, Drought Intensity and the Weighted Mean Vegetation Health Index](https://www.fao.org/giews/earthobservation/country/index.jsp?code=GNB&lang=en). [Five non-seasonal ones include NDVI anomaly, vegetation and health condition indices and estimated precipitation, over cropland and grassland masks](https://www.fao.org/giews/earthobservation/country/index.jsp?code=GNB&lang=en). [FAO states that its seasonal indicators may diverge from local conditions because of limits in its crop phenology and crop mask data](https://www.fao.org/giews/earthobservation/country/index.jsp?code=GNB&lang=en). [Climate-health tooling drawing on global temperature, humidity, heat-stress and precipitation data sat on a DHIS2 testing instance in July 2026](https://dhis2.org/climate/country-profiles/guinea-bissau/).
 
