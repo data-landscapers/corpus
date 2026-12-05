@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: BEN
-ledger_rows: 48
+ledger_rows: 50
 not_held: 4
-record: a0b223ed03b6
+record: f9070f296bd8
 ---
 
 # News, Nov – Dec 2026
@@ -38,6 +38,8 @@ record: a0b223ed03b6
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
@@ -199,6 +201,22 @@ The eight councillors of Benin's Personal Data Protection Authority (APDP) were 
 **[Travaux budgétaires à l’Assemblée nationale : L'Apdp réclame 785 millions F Cfa supplémentaires](https://www.lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-lapdp-reclame-785-millions-f-cfa-supplementaires)** — La Nation, 1 December 2026
 
 Benin's data protection authority, the Apdp, presented its 2027 budget to the National Assembly's budget committee. The framework letter allows FCFA 1,077,277,000, while the authority puts its needs at FCFA 1,862,348,000. It asked deputies for the FCFA 785,071,000 difference to fund a nine-axis 2027 strategic plan.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cotonou Declaration on corruption in the digital era</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la corruption à l’ère du numérique: La Déclaration de Cotonou trace de nouvelles pistes d’action](https://www.lanation.bj/actualites/lutte-contre-la-corruption-a-lere-du-numerique-la-declaration-de-cotonou-trace-de-nouvelles-pistes-daction)** — La Nation, 4 December 2026
+
+Whistleblowing platforms, e-procurement, AI risk analysis, regional information exchange; Benin HCPC to implement.
 
 </div>
 
@@ -551,6 +569,28 @@ The digital agency ASIN announced a new version of the service-public.bj portal 
 **[Etude du projet de budget 2027 à l'Assemblée nationale: Les grands chantiers pour moderniser l'administration publique](https://www.lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-les-grands-chantiers-pour-moderniser-ladministration-publique)** — La Nation, 18 November 2026
 
 On 17 November 2026 Benin's budget and civil service ministry presented a 2027 draft budget of FCFA 18.61bn to the Assembly's budget committee. This is 51.40% above the 2026 revised finance law. The increase goes to four investment projects, including PCATNAP for digital transformation of public administration and the P3MAP modernisation project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EGDI 2026 : le Bénin entre dans le groupe des pays à « e-gouvernement » élevé](https://innovation.gouv.bj/actualites/265)** — Ministère de la Transformation Digitale et de l’Innovation (Bénin), 3 December 2026
+
+EGDI 0.4578 to 0.5594, rank 146th to 142nd; online-services index 0.7304, sixth in Africa.
 
 </div>
 
