@@ -22,8 +22,8 @@ The Malabo Convention's third chapter commits each party to legal measures again
 |---|---|
 | 5 Mature | 13 |
 | 4 Operating | 11 |
-| 3 Established | 26 |
-| 2 Nascent | 4 |
+| 3 Established | 25 |
+| 2 Nascent | 5 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 0 |
@@ -310,12 +310,6 @@ Ley 7/2024 is in force; in September 2026 the vice-president's lawyers filed fou
 - The Government stated that Ley 7/2024 of 23 December 2024, regulating social networks, computer crimes and cybercrime, is fully in force ([source, 2026-07-01](https://www.guineaecuatorialpress.com/noticias/el_gobierno_recuerda_la_plena_vigencia_de_la_ley_que_regula_el_uso_de_las_redes_sociales_los_delitos_informaticos_y_la_ciber_delincuencia)).
 - A law firm acting for vice-president Teodoro Nguema Obiang Mangue grounded complaints on articles 2, 50 and 60 of Ley 7/2024 on social networks, computer crimes and cybercrime, treated as applicable law in Equatorial Guinea ([source, 2026-09-16](https://www.guineaecuatorialpress.com/noticias/el_despacho_que_representa_a_se_nguema_obiang_mangue_explica_las_acciones_contra_diadario_rombe_y_otras_tres_personas)).
 
-### Eritrea: 3 Established
-
-Eritrea's Penal Code, read in 2020, covers computer offences in place of a cybercrime act; no use of it is known.
-
-- The Council of Europe cybercrime office's legal profile, version of 5 May 2020, maps Eritrea's Penal Code (Art. 374 unauthorized use of a computer, covering access, interception, data and system interference, and Art. 298 violation of privacy) to the Budapest Convention's offence articles as its domestic equivalent, and lists Eritrea as not a signatory; it gives no separate cybercrime act ([source, 2020-05-05](https://rm.coe.int/octocom-legal-profile-eritrea/16809efad6)).
-
 ### Gabon: 3 Established
 
 A cybersecurity and cybercrime law, numbered 027/2023, was in force in 2025; no use of it against anyone is known.
@@ -389,6 +383,13 @@ Cybercrime offences in the criminal code, amended 2021, are in force, and offici
 
 - A POTRAZ official said Zimbabwe's Cybersecurity Act incorporates cybercrime definitions alongside cybersecurity provisions in one piece of legislation ([source, 2026-10-15](https://www.heraldonline.co.zw/potraz-moves-to-tighten-cybersecurity-for-critical-infrastructure/)).
 - POTRAZ's Director General stated on 24 January 2026 that Zimbabwe has no standalone cyber crimes act, and that cybercrime offences (hacking, data interference, cyber-bullying, child abuse material and others, ss.163-168) are in force in Part VIII of the Criminal Law (Codification and Reform) Act [Chapter 9:23], as amended in 2021 ([source, 2026-01-24](https://news.pindula.co.zw/2026/01/25/there-is-no-separate-cyber-crimes-act-in-zimbabwe-potraz/)).
+
+### Eritrea: 2 Nascent
+
+Eritrea's 2015 Penal Code holds its computer offences but is not yet in force; no cybercrime act is known.
+
+- The African Committee of Experts on the Rights and Welfare of the Child notes with concern that Eritrea's 2015 Penal Code, which holds its computer offences, has not yet been enacted, and recommends timelines for its enactment ([source, 2026-07-22](https://reporting.acerwc.africa/sites/default/files/2026-07/503.26_Eritrea%20Concluding%20Observations%2022.07.2026.pdf)).
+- The Council of Europe cybercrime office's legal profile, version of 5 May 2020, maps Eritrea's Penal Code (Art. 374 unauthorized use of a computer, covering access, interception, data and system interference, and Art. 298 violation of privacy) to the Budapest Convention's offence articles as its domestic equivalent, and lists Eritrea as not a signatory; it gives no separate cybercrime act ([source, 2020-05-05](https://rm.coe.int/octocom-legal-profile-eritrea/16809efad6)).
 
 ### Guinea-Bissau: 2 Nascent
 

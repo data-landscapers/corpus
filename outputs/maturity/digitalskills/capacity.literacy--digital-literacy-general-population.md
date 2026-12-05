@@ -22,8 +22,8 @@ The Digital Transformation Strategy asks for 300 million Africans a year trained
 |---|---|
 | 5 Mature | 1 |
 | 4 Operating | 3 |
-| 3 Established | 20 |
-| 2 Nascent | 23 |
+| 3 Established | 21 |
+| 2 Nascent | 22 |
 | 1 Absent | 0 |
 | Unplaced | 4 |
 | No evidence | 3 |
@@ -70,6 +70,13 @@ The 7-77 programme trained 1,166 online and hundreds in person in several wilaya
 Burundi's digital ministry trained 102 girls from all provinces in digital skills in 2025; no survey measures the share.
 
 - The ministry in charge of the digital economy, with UN Women Burundi and Belgian funding, launched phase III of the AGCCI coding camps on 25 September 2025, training 102 girls aged 17-25 from all provinces in digital literacy and coding, with telecentres supported at Bubanza, Kirundo and Ruyigi ([source, 2025-09-25](https://web.archive.org/web/20251206054725/https://abpinfo.bi/2025/09/30/la-promotion-des-competences-numeriques-des-jeunes-filles-burundaises-une-priorite)).
+
+### Cape Verde: 3 Established
+
+A government digital-literacy project graduated 100 women traders in two towns in 2026; the share of people with digital skills is not known.
+
+- Project coordinator Juvenal Carvalho said Bendi Max, a digital-literacy project for women traders funded by the African Development Bank and run by the public enterprise agency Pro-Empresa through the Cabo Verde Digital programme as a Government tool, graduated 100 women on Santiago, taught in two classes in Praia and one in Assomada, in a first phase of 250 women on four islands ([source, 2026-12-03](https://inforpress.cv/pt/article-12658)).
+- The Cabo Verde government launched the Skodji Digital programme to train up to 3,000 young people in digital skills, with 1,050 participants in the first phase and applications open to 25 February ([source, 2026-01](https://www.wearetech.africa/en/fils-uk/news/tech/cabo-verde-bets-on-digital-skills-to-tackle-youth-unemployment)).
 
 ### Cote d'Ivoire: 3 Established
 
@@ -226,13 +233,6 @@ The ICT agency and posts ministry launched digital-skills campaigns for young pe
 
 - MINPOSTEL reports the minister launched on 11 June 2025 a Digital Citizenship Festival, organised by CODAM Technologies under ministry patronage within the national cybersecurity campaign, aiming to train 50,000 young people through regional and national events with hands-on workshops; no number trained is stated ([source, 2025-06-11](https://www.minpostel.gov.cm/index.php/en/actualites/508-national-campaign-to-promote-cybersecurity)).
 - ANTIC launched the sixth edition of the Cameroon Digital Skills Campaign in Douala, a three-day event with over 100 students ([source, 2024-07](https://theguardianpostcameroon.com/post/3519/en/homeat-launch-of-cameroon-digital-skills-campaign-antic-dg-calls-for-investments-in-digital-education-of-youth)).
-
-### Cape Verde: 2 Nascent
-
-The government launched a digital-skills programme for 3,000 young people in 2026; a count of people trained has not been found.
-
-- The Cabo Verde government launched the Skodji Digital programme to train up to 3,000 young people in digital skills, with 1,050 participants in the first phase and applications open to 25 February ([source, 2026-01](https://www.wearetech.africa/en/fils-uk/news/tech/cabo-verde-bets-on-digital-skills-to-tackle-youth-unemployment)).
-- The document says the World Bank-financed Digital Cabo Verde Project supports WebLab Phase II to train youth and women in digital skills (coding, robotics), aiming to certify 25,000 youth with 50% female participation ([source, 2024](https://www.caboverdeexpert.com/cabo-verde-digital-operational-nucleus-for-the-information-society-nosi/)).
 
 ### Chad: 2 Nascent
 

@@ -164,6 +164,7 @@ BWA,"Orange Botswana tier three facility, Gaborone",Botswana,datacentre,,Orange 
 BWA,Government data centre (Department of Shared Digital Services),Botswana,other,,Government of Botswana,,2026-11-16-gov-bw-shared-digital-services
 BWA,NGARi+ Thor sovereign appliance,"Gaborone, BUAN (planned, not a data centre for hire)",other,NVIDIA Jetson AGX Thor,BUAN (donated),,2026-08-01-bwa-ngari-botswana-the-setswana-ai-commons
 BWA,Mascom Cloud,Botswana,datacentre,,Mascom Wireless,Tier III,2026-12-03-bwa-mascom-opens-gaborone-cloud-hub
+BWA,Digital Delta Data Centre,Botswana,datacentre,"colocation, 400 racks designed, about 25% occupied",BoFiNet,Tier III (Uptime Institute certified),2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure
 CAF,ECCAS regional data centre project,,other,,ECCAS,,2026-08-25-pida-eccas-data-centre-infrastructures-digital-economy
 CAF,National Tier III data centre (Huawei),centre de données national,other,Huawei,State,state,2026-06-03-huawei-egovernance-partnership-four-axes-mbetimedia
 CAF,National Tier III data centre (Huawei),centre de données national,other,Huawei,State,state,2026-05-27-huawei-tier-iii-data-centre-egov-modernisation-agenceecofin
@@ -1227,6 +1228,7 @@ MAR,Jazari Root sovereign data centre,Morocco,other,,Jazari Root,,2026-10-30-mar
 MAR,Dakhla green data centre mega campus,MAR,other,,,,2026-01-13-mar-intelligence-artificielle-un-prompt-made-in-morocco
 MAR,Rabat 50 MW data centre and sovereign cloud,MAR,other,,,,2026-01-13-mar-intelligence-artificielle-un-prompt-made-in-morocco
 MAR,Benguerir data centre extension,MAR,other,,UM6P,,2026-01-13-mar-intelligence-artificielle-un-prompt-made-in-morocco
+MAR,DGM data centre,Maroc,other,,Direction Générale de la Météorologie,TIER III,2026-03-19-mar-23-mars-2026-journee-meteorologique-mondiale-observer-aujourd-hui-prot
 MDG,PRODIGY Tsimbazaza primary data centre,Data Center principal Tsimbazaza,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,PRODIGY Iavoloha secondary data centre,Data Center secondaire Iavoloha,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,STELLARIX data centres (Galaxy Andraharo; Analakely),Nos Datacenters,datacentre,,STELLARIX,"described as Tier III ready, not certified",2025-12-11-stellarix-colocation-housing-antananarivo
@@ -1367,6 +1369,7 @@ MUS,Emtel Data Centre,Emtel Data Centre,other,,Emtel Ltd,,2026-06-30-mus-list-of
 MUS,"Mauritius Telecom data centres (Rose Belle, Rose Hill)",Mauritius Telecom data centres,other,,Mauritius Telecom Ltd,,2026-06-30-mus-list-of-msb-registered-firms-as-at-30-june-2026
 MUS,Mauritius Telecom Rose Belle data centre,Mauritius,datacentre,,Mauritius Telecom,Tier IV (as stated),2025-12-31-mus-mauritius-itci-minister-tours-mauritius-telecom-s-tier-iv-data-centre
 MUS,Government Data Centre,Government Data Centre,other,,government,,2026-11-15-mus-defimedia-microsoft-365-outage-digital-dependence
+MUS,Rose-Belle data centre,Mauritius,other,Tier IV data centre,Mauritius Telecom,Tier IV,2026-12-04-mus-lexpress-mauritius-telecom-ceo-bridging-africa-asia-rs20bn
 MWI,"OCL Tier 3 data centre, Kanengo",MWI,datacentre,,TNM (acquired from OpenConnect Limited),,2026-09-11-tnm-malawi-ocl-data-centre-cloud-infrastructure
 MWI,"TNM data centre, Limbe",MWI,other,,TNM,,2026-09-11-tnm-malawi-ocl-data-centre-cloud-infrastructure
 MWI,"CTN AI-enabled edge data centre, Lilongwe",MWI,other,,Converged Technology Networks,,2026-09-09-mwi-linkedin-longwe-ctn-ai-edge-data-centres

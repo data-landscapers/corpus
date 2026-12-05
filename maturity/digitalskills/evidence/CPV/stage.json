@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "2",
-      "training": "underway",
+      "stage": "3",
+      "training": "inservice",
       "measured": "",
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CPV-002;CPV-004",
-      "gaps": "No source found since October 2023 says a government digital-skills programme for the public is in service and has trained a stated number of people.",
-      "note": "The government launched Skodji Digital in January 2026 to train up to 3,000 young people, with 1,050 in its first phase. No count of people who completed training has been found, so not stage 3.",
-      "as_at": "2026-12-02"
+      "stage_sources": "CPV-010;CPV-002",
+      "gaps": "No source found since October 2023 gives a measured share of people with basic digital skills.",
+      "note": "Bendi Max, run by the public agency Pro-Empresa under the government's Cabo Verde Digital programme, graduated 100 women traders taught in Praia and Assomada in December 2026, a government programme counted in two places. No survey share has been found, so not stage 4.",
+      "as_at": "2026-12-05"
     }
   ]
 }
