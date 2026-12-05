@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: MUS
-ledger_rows: 27
+ledger_rows: 30
 not_held: 7
-record: b2ee21a4a05c
+record: 4e8e60d75a29
 ---
 
 # News, Nov – Dec 2026
@@ -216,10 +216,26 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber@86999 cybercrime reporting unit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres : Cyber@86999 remplace MAUCORS+ dès le 10 décembre](https://lexpress.mu/s/cyber-at-86999-remplace-maucors-des-le-10-decembre-565459)** — L'Express (Maurice), 4 December 2026
+
+ICT ministry unit live 10 December 2026 as national cybercrime reporting and victim-support platform.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -235,6 +251,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Analysis, Design, Implementation and Commissioning of a Higher Education Data Lake: Addendum No 2](https://publicprocurement.govmu.org/publicprocurement/wp-content/uploads/2026/11/Addendum_No_2__Data_Lake_19_11_2026.pdf)** — Higher Education Commission, Mauritius, 19 November 2026
 
 The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November 2026 to its data lake tender, answering 120 bidder queries. Hosting outside Mauritius needs the Commission's prior written approval and compliance with section 36 of the Data Protection Act 2017. The Commission provides no inventory of its systems, so bidders price from stated planning assumptions.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blink payment service (Emtel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S.-Africa Business Summit : Questions à... Marcelo Aleman : «Maurice peut aujourd’hui devenir la plateforme numérique de l’Afrique»](https://lexpress.mu/node/565468)** — L'Express (Maurice), 5 December 2026
+
+Emtel CEO on sovereign cloud, Blink payments and a US$100-150m cable to Singapore or Malaysia.
 
 </div>
 
@@ -409,6 +441,20 @@ Mauritius's ICT minister, Avinash Ramtohul, launched the National AI Learning Pl
 **[Mauritius pushes AI literacy, and forthcoming AI Act](https://itweb.africa/article/mauritius-pushes-ai-literacy-and-forthcoming-ai-act/4r1lyMR9xZm7pmda)** — ITWeb Africa, 1 December 2026
 
 Mauritius launched a national AI learning portal, AI for All and Inclusion, on 30 November 2026. It offers courses in Mauritian Creole, English and French and aims to train 50,000 people in 2026-2027. A minister announced plans for an AI Act.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Innovation Lab, Ebene Cybercity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interview : Ruben Ramdhony : «Intelizans artifisiel li pa enn lamod»](https://lexpress.mu/node/565470)** — L'Express (Maurice), 5 December 2026
+
+AI4AI: free Infosys platform, Cybercity AI Lab with Rs 1.6m Stem Power kit, micro-credentials planned.
 
 </div>
 
