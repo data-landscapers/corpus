@@ -3,9 +3,9 @@ title: East Africa — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: XEA
-ledger_rows: 17
+ledger_rows: 18
 not_held: 0
-record: 91ea7b8a4f46
+record: 6441021d2c8b
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,20 @@ Uganda's parliamentary Committee on Foreign Affairs said only Uganda and Rwanda 
 **[EAC moves to slash cross-border call, data charges](https://www.the-star.co.ke/news/2026-11-03-eac-moves-to-slash-cross-border-call-data-charges)** — The Star (Kenya), 3 November 2026
 
 A proposed EAC regulation would cut the retail voice roaming cap from 10 to 5.9 US cents a minute. Retail data would be capped at US$2.72 per GB. The Council of Ministers has yet to approve it. Six of the eight Partner States apply the 2014 One Network Area framework; DRC and Somalia do not.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Horn of Africa Digital Market Integration (HDMI) Project, Phase I</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGAD Strengthens Regional Digital Integration Through the Horn of Africa Digital Market Integration Project](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)** — IGAD, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
+
+Fourth HDMI steering committee, Mogadishu 3-4 Dec 2026; AfDB mid-term review and 2027 work plan reviewed.
 
 </div>
 
@@ -235,6 +249,14 @@ The EAC Secretariat and Estonia's ESTDEV signed a cooperation agreement under th
 **[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EAC launches Regional Youth in Agribusiness Portal to connect young people to markets and opportunities](https://thecooperator.news/eac-launches-regional-youth-in-agribusiness-portal-to-connect-young-people-to-markets-and-opportunities/)** — The Cooperator News, 3 December 2026
+
+2,965 users by 31 Oct 2026, 10,000 targeted by mid-2027; built with AGRA, launched in Kampala.
 
 </div>
 
