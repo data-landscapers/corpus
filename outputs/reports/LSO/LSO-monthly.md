@@ -3,9 +3,9 @@ title: Lesotho — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: LSO
-ledger_rows: 11
+ledger_rows: 12
 not_held: 4
-record: 22d0a1bdb40c
+record: 38eb0017c90a
 ---
 
 # News, Nov – Dec 2026
@@ -97,6 +97,28 @@ Lesotho signed the Final Acts of ITU PP-26 in Doha and joined the ATU Council, a
 **[Lesotho signed ITU PP-26 Final Acts and secured African representation in shaping Africa's digital development priorities](https://www.gov.ls/development/lesotho-signed-itu-pp-26-final-acts-and-secured-african-representation-in-shaping-africas-digital-development-priorities/)** — Government of Lesotho, 30 November 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Children Lead the Call for Safer Online Spaces as South Africa Backs Regional Action](https://dsdnews.org/children-lead-the-call-for-safer-online-spaces-as-south-africa-backs-regional-action/)** — DSDnews, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+No social-media ban for children; SAPS-commissioned UNISA study to shape national model; SADC children's AI forum backed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
 
 </div>
 
