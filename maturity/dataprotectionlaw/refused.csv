@@ -27,6 +27,7 @@ KEN,638,2026-11-29-ken-ai-budget-gap-raises-election-preparedness-fears,general,
 KEN,649,2026-12-02-ken-kenya-parliament-approves-lydia-sitieinei-s-appointment-as-data-commis,general,authority,constituted,2026-12-02,Office of the Data Protection Commissioner,KEN-086,system,2026-12-02
 KEN,651,2026-12-01-ken-mystery-of-camera-hats-who-is-recording-kenyans-and-why,general,authority,constituted,2026-11,Office of the Data Protection Commissioner,KEN-086,system,2026-12-02
 KEN,659,2026-12-02-civ-caf-2026-souverainete-numerique-proteger-les-donnees-critiques-sans-fr,general,regulations,issued,2021,2021 data protection regulation,KEN-091,"ruled: a passing citation of the 2021 regulations, already held as issued (4c 2026-12-02)",2026-12-02
+KEN,672,2026-12-04-ken-maraga-coalition-threatens-court-action-iebc-miru-election-technology-deal,general,standing,in-force,2026-12-03,"Data Protection Act, 2019",,"ruled: a coalition's legal argument, not a statement of the Act's standing; in force already held (4c 2026-12-05)",2026-12-05
 LBR,142,2026-11-02-lbr-concerns-mount-over-nir-us-52m-biometric-id-concession-jeopardizing-jo,general,standing,enacted,2026-03,Personal Data Protection and Privacy Act,LBR-139,source,2026-11-08
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,application,activity,2026-07-28,CNDP communique on AI and personal data,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as MAR-006",2026-10-23
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,authority,constituted,2026-07-28,CNDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MAR-005",2026-10-23
@@ -42,6 +43,7 @@ MAR,296,2026-04-03-mar-upsilon-transfert-international-donnees-personnelles,gene
 MLI,101,2025-05-26-mli-intelligence-artificielle-au-mali-ou-en-est-on-aujourd-hui,general,authority,constituted,2025-02,APDP-Mali,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MLI-001",2026-10-23
 MLI,131,2025-08-04-mli-usurpation-des-donnees-nina-sur-les-cartes-sim-le-ministere-des-tics-l,general,authority,constituted,2025-08,APDP,MLI-047,system,2026-11-09
 MLI,132,2025-08-02-mli-identification-des-puces-orange-mali-stupefaction-et-coleres,general,authority,constituted,2025-07-29,APDP,MLI-047,system,2026-11-09
+MLI,186,2026-12-04-mli-cotonou-l-apdp-du-mali-partage-son-experience-sur-le-droit-du-numeriq,general,authority,constituted,2026-12-01,APDP,MLI-047,system,2026-12-05
 MWI,143,2025-01-01-mwi-malawi-financial-sector-use-of-national-digital-identity,general,authority,constituted,2025,MACRA,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MWI-002",2026-10-23
 MWI,247,2026-12-01-mwi-strengthening-institutional-capacity-for-effective-data-protection-in,general,standing,in-force,2026-09,"Data Protection Act, 2024",MWI-041,"ruled: restates the Act's duties, already held as in force (4c 2026-12-02)",2026-12-02
 MWI,248,2025-01-01-mwi-promotion-of-digital-literacy-rights-and-inclusion-mw0018,general,standing,enacted,2024,"Data Protection Act, 2024",MWI-044,"ruled: an OGP page dated 2024 giving enacted, superseded by the in-force rows of 2026 (4c 2026-12-02)",2026-12-02
@@ -82,5 +84,10 @@ ZAF,506,2026-10-22-armco-superlite-email-account-incident-notice,general,standin
 ZAF,507,2026-10-05-ciro-coffee-boutique-ecommerce-breach-notice,general,standing,in-force,2026-10-05,POPIA,ZAF-063,system,2026-12-04
 ZAF,508,2026-09-25-insurers-carry-the-can-for-mip-breach-regulators-say,general,standing,in-force,2026-09-25,POPIA,ZAF-063,system,2026-12-04
 ZAF,509,2026-05-12-zaf-iol-durban-hospital-ransomware-ahmed-al-kadi,general,standing,in-force,2026-05-12,POPIA,ZAF-063,system,2026-12-04
+ZAF,513,2026-12-04-zaf-inforeg-media-statement-enforcement-notices-shoprite-sassa-parliament,general,authority,constituted,2026-12-04,Information Regulator (South Africa),ZAF-069,system,2026-12-05
+ZAF,514,2026-11-30-zaf-inforeg-enforcement-notice-shoprite-checkers,general,authority,constituted,2026-11-30,Information Regulator (South Africa),ZAF-069,system,2026-12-05
+ZAF,514,2026-11-30-zaf-inforeg-enforcement-notice-shoprite-checkers,general,standing,in-force,2026-11-30,Protection of Personal Information Act 4 of 2013,ZAF-067,system,2026-12-05
+ZAF,517,2026-12-04-zaf-telegraph-information-regulator-enforcement-notices-shoprite-sassa-parliament,general,application,applied,2026-11-30,Information Regulator,,"ruled: restates the Regulator's own statement of 2026-12-04, taken from the same night (cite-through) (4c 2026-12-05)",2026-12-05
+ZAF,517,2026-12-04-zaf-telegraph-information-regulator-enforcement-notices-shoprite-sassa-parliament,general,authority,constituted,2026-11-30,Information Regulator,,"ruled: restates the Regulator's own statement of 2026-12-04, taken from the same night (cite-through) (4c 2026-12-05)",2026-12-05
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,authority,constituted,2026-12-01,POTRAZ,ZWE-078,system,2026-12-02
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,standing,in-force,2022-03,Cyber and Data Protection Act,ZWE-086,system,2026-12-02

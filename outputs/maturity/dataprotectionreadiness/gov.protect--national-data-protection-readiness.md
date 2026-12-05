@@ -22,8 +22,8 @@ The African Union's Data Policy Framework, endorsed by the Executive Council in 
 |---|---|
 | 5 Mature | 12 |
 | 4 Operating | 18 |
-| 3 Established | 8 |
-| 2 Nascent | 4 |
+| 3 Established | 9 |
+| 2 Nascent | 3 |
 | 1 Absent | 12 |
 | Unplaced | 0 |
 | No evidence | 0 |
@@ -145,12 +145,13 @@ Law in force since 2018; the authority published figures for its decisions in 20
 
 ### Burkina Faso: 4 Operating
 
-Law in force since 2021; authority working, its merged successor given a president in October 2026; no ruling against an organisation is known.
+Law in force since 2021; authority working, its merged successor in office since December 2026; no ruling against an organisation has been found.
 
 - On 1 July 2025 the Prime Minister launched a series of CIL awareness sessions on personal data protection for ministries and public institutions, starting at the Primature, following the third national data protection day of 25-30 March 2025 ([source, 2025-07-01](https://www.sidwaya.info/protection-des-donnees-a-caractere-personnel-le-premier-ministre-sonne-la-mobilisation-au-sein-de-ladministration/)).
 - At that session the CIL validated its public report for 2024, described as covering outreach on law n°001-2021/AN, compliance controls, and the handling of complaints and authorisation requests, with no counts given ([source, 2025-06-26](https://cil.bf/?p=1506)).
 - leFaso.net reports that by decree of 16 October 2026 Wendingoudi Louis Modeste Ouedraogo, until then president of the CSC, was named president of the new authority formed by merging the CSC and the data-protection commission CIL ([source, 2026-10-16](https://lefaso.net/spip.php?article150089)).
 - Burkina Faso's Council of Ministers on 19 November 2026 named the ten councillors of ARCOD's first college under organic law 038-2026/ALP of 3 August 2026, after its president was appointed by decree on 16 October 2026 (leFaso.net) ([source, 2026-11-19](https://lefaso.net/spip.php?article150924=)).
+- The members of ARCOD, the merged communication and personal data authority, were named and sworn in on 4 December 2026 and entered office, Burkina24 reports ([source, 2026-12-04](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)).
 
 ### Cape Verde: 4 Operating
 
@@ -297,6 +298,13 @@ A data protection law is in force; the authority it creates has not been appoint
 - The article says Lesotho enacted the Data Protection Act in 2011, which remains the cornerstone of its data protection framework ([source, 2026-03-27](https://digitalrightsalliance.africa/exploring-the-data-protection-and-data-governance-challenges-and-opportunities-in-lesotho/)).
 - The African Union's status list of 2 February 2026 records that Lesotho ratified or acceded to the Malabo Convention on 2025-02-05 and deposited its instrument on 2025-02-16 ([source, 2025-02-05](https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION_0.pdf)).
 
+### Liberia: 3 Established
+
+A data protection law is in force from 2026, and the information commission became the authority in November 2026; no work under it is known.
+
+- The Ministry of Gender, Children and Social Protection said on 13 September 2026 that it is aware of its responsibilities under Liberia's Data Protection and Privacy Act, and that it took part in validating the legal framework ([source, 2026-09-13](https://smartnewsliberia.com/mgcsp-admits-authentic-beneficiary-data-leaked-launches-internal-investigation/)).
+- The Independent Information Commission, led by Information Commissioner Joash T. Hodges and Executive Director Lorpu P. Page, acts as Liberia's designated Data Protection Authority, with a mandate to develop regulations, monitor compliance, handle complaints and enforce the Personal Data Protection and Privacy Act (GNN Liberia) ([source, 2026-11-25](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/)).
+
 ### Madagascar: 3 Established
 
 A 2015 law is in force and its authority was sworn in during August 2025; no ruling against an organisation is known.
@@ -348,13 +356,6 @@ A law has been in force since 2016, but its authority was not appointed as of 20
 
 - Law Lab Africa's dossier says Law No. 1/2016 on the Protection of Personal Data is in force in Equatorial Guinea ([source, 2026-10-23](https://research.lawlab.africa/equatorial-guinea/)).
 - Ley Núm. 1/2016 of 22 July 2016, sanctioned and promulgated by the President, sets rules for personal data processing in the public and private sectors and enters into force twenty days after its publication in the Boletín Oficial del Estado (date taken from the law's own date, 22 July 2016) ([source, 2016-07-22](https://blog.africadataprotection.org/wp-content/uploads/2024/10/Guinee-equatoriale-ley-1-2.016-de-proteccion-de-datos.pdf)).
-
-### Liberia: 2 Nascent
-
-A data protection law is in force from 2026; no authority is known to be working and no ruling against an organisation is known.
-
-- The Ministry of Gender, Children and Social Protection said on 13 September 2026 that it is aware of its responsibilities under Liberia's Data Protection and Privacy Act, and that it took part in validating the legal framework ([source, 2026-09-13](https://smartnewsliberia.com/mgcsp-admits-authentic-beneficiary-data-leaked-launches-internal-investigation/)).
-- The printed Act, approved 9 March 2026 and printed 23 March 2026, takes effect on publication into handbills (s.44), and s.41 gives existing businesses one year from the effective date to comply ([source, 2026-03-23](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf)).
 
 ### Burundi: 1 Absent
 

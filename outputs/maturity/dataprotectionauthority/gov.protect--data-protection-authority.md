@@ -61,6 +61,8 @@ South Africa has an authority that has fined and ruled against organisations sin
 
 - The Information Regulator reports that in 2024/25 it received 1355 POPIA complaints, up 30 percent on the year before, and that 745 of them were resolved ([source, 2025-03-31](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
 - The Information Regulator, through its spokesperson, confirmed it had received no section 22 security compromise notification from the Gauteng Department of e-Government and said it would assess the matter on receipt and engage the department if none came ([source, 2026-10-01](https://www.itweb.co.za/article/e-panic-button-security-flaw-sparks-legislature-probe/mYZRXv9gbV4MOgA8)).
+- The Information Regulator says it issued POPIA enforcement notices on 30 November 2026 to Shoprite Checkers, SASSA and Parliament after assessments ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)).
+- The Information Regulator found Shoprite Checkers in breach of POPIA sections 19 and 22 over a never-changed shared S3 password and ordered remedial steps within 31 days ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)).
 
 ### Angola: 4 Operating
 
@@ -147,11 +149,12 @@ Benin's data protection authority was sitting in 2026, with officers sworn in; a
 
 ### Burkina Faso: 3 Established
 
-Burkina Faso has an authority, active in 2026; no ruling against an organisation is known, and no figures it publishes are known.
+Burkina Faso's merged regulator took office in December 2026; no ruling against an organisation, and no figures it publishes, have been found.
 
 - Burkina Faso's Council of Ministers on 19 November 2026 named the ten councillors of ARCOD's first college under organic law 038-2026/ALP of 3 August 2026, after its president was appointed by decree on 16 October 2026 (leFaso.net) ([source, 2026-11-19](https://lefaso.net/spip.php?article150924=)).
 - Burkina Faso named Wendingoudi Louis Modeste Ouédraogo, until then president of the Conseil supérieur de la communication, president of the regulator formed by merging the CSC with the Commission de l'informatique et des libertés, by decree of 16 October 2026, per leFaso.net ([source, 2026-10-16](https://lefaso.net/spip.php?article150089)).
 - The CIL (Commission de l'Informatique et des Libertés) publishes a form for applications to authorise a transfer of personal data to a foreign country ([source, 2026-09](https://cil.bf/wp-content/uploads/2026/09/FORMULAIRE_ANNEXE-TRANSFERT-DE-DONNEES-A-LETRANGER-1.pdf)).
+- The new members of ARCOD, the authority regulating communication and personal data processing formed by merging the CSC and the CIL, were sworn in before the Constitutional Council on 4 December 2026 and entered office, Burkina24 reports ([source, 2026-12-04](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)).
 
 ### Cape Verde: 3 Established
 

@@ -136,6 +136,8 @@ South Africa's Protection of Personal Information Act, 2013 has been in force si
 - Regulations relating to the Processing of Data Subjects' Health Information by Certain Responsible Parties, 2026, made under section 112(2)(c) of POPIA, were published in Government Gazette 54268 on 6 March 2026 and commence on publication ([source, 2026-03-06](https://www.gov.za/sites/default/files/gcis_document/202603/54268gon7198.pdf)).
 - The Information Regulator's annual report for the year ended 31 March 2025 states it is an independent body established under section 39 of POPIA, with a chairperson and members who held 4 ordinary and 40 special meetings in 2024/25 ([source, 2025-03-31](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
 - The Information Regulator reports that in 2024/25 it received 1355 POPIA complaints, up 30 percent on the year before, and that 745 of them were resolved ([source, 2025-03-31](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
+- The Information Regulator says it issued POPIA enforcement notices on 30 November 2026 to Shoprite Checkers, SASSA and Parliament, finding failures to secure personal information ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)).
+- The Information Regulator ordered Shoprite Checkers to carry out an impact assessment, fix password controls and notify data subjects naming the attacker, within 31 days, for breaches of POPIA sections 19 and 22 ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)).
 
 ### Botswana: 4 Operating
 
@@ -283,7 +285,7 @@ Algeria's 2018 data protection law has been in force since 2023 and its authorit
 
 ### Burkina Faso: 3 Established
 
-Burkina Faso has a 2021 data protection law and a new regulator named in 2026; no source found says whether any sanction has been imposed.
+Burkina Faso has a 2021 data protection law and a new regulator in office since December 2026; no sanction under the law has been found.
 
 *Under revision; Advancing.*
 
@@ -295,6 +297,7 @@ Burkina Faso has a 2021 data protection law and a new regulator named in 2026; n
 - The CIL president announced on 18 March 2025 the third national data protection day, planned for 25-30 March 2025, and handed the Prime Minister the CIL's 2022 activity report ([source, 2025-03-18](https://www.sidwaya.info/journee-nationale-de-protection-des-donnees-a-caractere-personnel-la-cil-sollicite-laccompagnement-du-premier-ministre/)).
 - By communiqué of 24 December 2024 the CIL warned that repeated posting of people's images on social media without consent violates law n°001-2021/AN and the penal code; the report adds that the CIL did not make a report public in 2024 ([source, 2024-12-24](https://burkina24.com/2025/02/11/droits-numeriques-au-burkina-faso-le-centre-national-de-presse-norbert-zongo-presente-son-rapport-2024/)).
 - Burkina Faso's Council of Ministers on 19 November 2026 named the ten councillors of ARCOD's first college under organic law 038-2026/ALP of 3 August 2026, after its president was appointed by decree on 16 October 2026 (leFaso.net) ([source, 2026-11-19](https://lefaso.net/spip.php?article150924=)).
+- ARCOD, the merged communication and personal data authority, had its members appointed and sworn in before the Constitutional Council on 4 December 2026 and they entered office, Burkina24 reports ([source, 2026-12-04](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)).
 
 ### Burundi: 3 Established
 

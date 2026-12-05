@@ -8,10 +8,10 @@
       "rulings": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-014;ZAF-028",
+      "stage_sources": "ZAF-014;ZAF-028;ZAF-069;ZAF-070",
       "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py.",
-      "as_at": "2026-10-17"
+      "note": "The Regulator is constituted and publishes a count of complaints resolved for 2024/25, so stage 5. Its enforcement notices of 30 November 2026 to Shoprite Checkers, SASSA and Parliament (ZAF-069, ZAF-070) add rulings against named organisations.",
+      "as_at": "2026-12-05"
     }
   ]
 }

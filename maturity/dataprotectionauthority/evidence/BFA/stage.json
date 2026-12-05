@@ -8,10 +8,10 @@
       "rulings": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BFA-022;BFA-017;BFA-016",
+      "stage_sources": "BFA-022;BFA-017;BFA-016;BFA-024",
       "gaps": "No ruling of the authority against a named organisation in the last three years has been found.",
-      "note": "Stage 3: ARCOD, the regulator merging the commission with the communication council, had its president named on 16 October 2026 and its ten councillors on 19 November 2026. No ruling against a named organisation is held, so stage 4 is not met.",
-      "as_at": "2026-11-21"
+      "note": "Stage 3: ARCOD, the regulator merging the commission with the communication council, had its president named on 16 October 2026 and its members sworn in on 4 December 2026. No ruling against a named organisation is held, so stage 4 is not met.",
+      "as_at": "2026-12-05"
     }
   ]
 }
