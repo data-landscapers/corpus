@@ -3,9 +3,9 @@ title: Madagascar — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: MDG
-ledger_rows: 22
+ledger_rows: 23
 not_held: 5
-record: 9fc6ee1000b8
+record: 5e8c0d070d2d
 ---
 
 # News, Nov – Dec 2026
@@ -383,6 +383,20 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 **[Madagascar mise sur les Digital Centers pour renforcer les compétences numériques des jeunes](https://www.wearetech.africa/fr/fils/actualites/tech/madagascar-mise-sur-les-digital-centers-pour-renforcer-les-competences-numeriques-des-jeunes)** — wearetech.africa, 30 November 2026
 
 Construction of a Digital Center funded by the World Bank's DECIM project began in Antsiranana on 28 November 2026, two weeks after Mahajanga. Four more centres are in preparation. The report cites the World Bank estimate that 230 million jobs in Africa will need digital skills by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ampela Online digital-skills programme for women entrepreneurs (Yas)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ampela Online : 150 femmes entrepreneures formées au numérique pour développer leurs activités](https://midi-madagasikara.mg/ampela-online-150-femmes-entrepreneures-formees-au-numerique-pour-developper-leurs-activites/)** — Midi Madagasikara, 4 December 2026
+
+Yas Madagascar's free two-month course certifies first 150 women entrepreneurs, 3 Dec 2026.
 
 </div>
 
