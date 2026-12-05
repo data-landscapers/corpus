@@ -3,9 +3,9 @@ title: Burkina Faso — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: BFA
-ledger_rows: 25
+ledger_rows: 27
 not_held: 6
-record: 0b1ab4ac93bd
+record: 195424564b0c
 ---
 
 # News, Nov – Dec 2026
@@ -346,6 +346,20 @@ Burkina Faso's tax directorate (DGI) announced that from 1 January 2027 large an
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional instant-payment rail</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+175 participants; ~250,000 transactions a day worth FCFA 13bn+ at 2 Dec 2026; Burkina Treasury joins Côte d'Ivoire's.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -385,6 +399,20 @@ Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-reg
 </div>
 
 ### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs container scanners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bureau de Douane Bobo-Gare : un nouveau scanner pour accélérer les contrôles et renforcer la sécurité](https://www.sidwaya.info/2026/12/03/bureau-de-douane-bobo-gare-un-nouveau-scanner-pour-accelerer-les-controles-et-renforcer-la-securite/)** — Sidwaya, 3 December 2026
+
+In service 2 Dec 2026; at least 50 trucks a day; Dakola scanner ready, more units ordered for other sites.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
