@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: MOZ
-ledger_rows: 35
+ledger_rows: 39
 not_held: 16
-record: 19d26cabf29f
+record: de56c92148f7
 ---
 
 # News, Nov – Dec 2026
@@ -170,6 +170,20 @@ Mozambique's Council of Ministers approved the Regulation of the Interoperabilit
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax Authority Notice 11/2026 on digital goods and services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: Tax Authority sets withholding rules for digital goods and services](https://clubofmozambique.com/news/mozambique-tax-authority-sets-withholding-rules-for-digital-goods-and-services/)** — Club of Mozambique, 4 December 2026
+
+AT Notice 11/2026: payment intermediaries withhold 16% VAT and 10% IRPS/IRPC; crypto, SaaS, cloud and streaming covered.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -197,6 +211,20 @@ Mozambique's ICT institute INTIC had registered over 300 electronic service inte
 **[Moçambique integra Grupo de Trabalho Regional da SADC sobre Protecção de Dados](https://intic.gov.mz/mocambique-integra-grupo-de-trabalho-regional-da-sadc-sobre-proteccao-de-dados/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 27 November 2026
 
 The SADC Data Protection Working Group met virtually on 24 November 2026 and chose Mauritius as chair and Zimbabwe as vice-chair. It agreed to draft terms of reference for ministers to approve, expected in June 2027. Mozambique's data protection agency said the country's personal data protection bill is scheduled for the current Assembly session.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
 
 </div>
 
@@ -295,6 +323,20 @@ DataReportal published its Digital 2027 report for Mozambique on 5 November 2026
 **[Mozambique Launches System to Audit Mobile Tariffs](https://techafricanews.com/2026/12/02/mozambique-incm-launches-tariff-audit-system/)** — Tech Africa News, 2 December 2026
 
 Mozambique's communications regulator, INCM, has launched a system that lets it monitor mobile operators' tariffs, bundles and promotions on a continuing basis. It has also capped each operator at 70 packages. Voice, data and SMS bundles are now sold in set denominations from 1 to 1,000 meticais.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INCM US$35 million telecoms infrastructure plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: INCM announces US$35 million telecoms investment, 5G expansion and data-monitoring system](https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/)** — Club of Mozambique, 4 December 2026
+
+US$35m infrastructure plan; 2G–4G expansion by 2030, 5G for provincial capitals; data-billing audit live.
 
 </div>
 
@@ -577,6 +619,20 @@ Mozambique's PROSPERA project, launched on 11 November 2026, connects farmers wi
 </nav>
 
 ### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI for Early Action (AIRA) hotline surveillance tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI for Early Action in Mozambique (AIRA): early findings from the first year](https://hss.afro.who.int/events/resources/ai-for-early-action-mozambique.pdf)** — VillageReach, 2 November 2026
+
+MISAU-owned AI reads AlôVida hotline calls for outbreak signals; 73,134 calls analysed, live tests Nov 2026–May 2027.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
