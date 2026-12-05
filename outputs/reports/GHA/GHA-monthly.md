@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-05
 period: 2026-11-01 to 2026-12-05
 place: GHA
-ledger_rows: 78
+ledger_rows: 82
 not_held: 9
-record: 494673858351
+record: e6780e66322e
 ---
 
 # News, Nov – Dec 2026
@@ -247,6 +247,34 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 **[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 This opinion piece says Ghana should take the African Union chair in about nine weeks. The handover is due at the Assembly session of 30 to 31 January 2027. In February 2026 the AU Assembly urged members to ratify five AfCFTA protocols by the end of 2026, Digital Trade among them. Each protocol needs 22 ratifications. The author says the counts are not public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Financial Sector Cybersecurity Excellence Center (AFICEC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Ghana to host new Africa cybersecurity hub](https://afi-global.org/news/bank-of-ghana-to-host-new-africa-cybersecurity-hub/)** — Alliance for Financial Inclusion, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+AFICEC: cyber-threat sharing for African central banks under AfPI; phase one from first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Kingdom cybersecurity cooperation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana, Nigeria prosecutors train to tackle AI-generated digital evidence](https://www.graphic.com.gh/news/general-news/ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digital-evidence.html)** — Graphic Online, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Accra workshop 23-27 Nov 2026 by Commonwealth Secretariat and CSA, UK-funded; best-practice guide to follow.
 
 </div>
 
@@ -499,6 +527,22 @@ Ghana's Communications Minister told Parliament on 1 December 2026 that the gove
 **[Ghana Establishes Task Force to Strengthen Financial Sector Cybersecurity](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/)** — Tech Africa News, 2 December 2026
 
 Ghana has set up a Banking and Finance Sector Incident Investigation Task Force, led by the Communications Minister and coordinated by the Cyber Security Authority. Members include the Bank of Ghana, GhIPSS, law enforcement and intelligence bodies. Agreed measures include round-the-clock transaction monitoring and short verification delays in instant interbank payments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banking cyberattack suspects remanded into custody as investigations continue – CSA](https://www.myjoyonline.com/banking-cyberattack-suspects-remanded-into-custody-as-investigations-continue-csa/)** — MyJoyOnline, 5 December 2026
+
+Six suspects held by court order pending probe; CSA promises serious disclosures in report to the President.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks: Attack targeted payment service providers, not individual depositors – CSA](https://www.myjoyonline.com/cyberattacks-attack-targeted-payment-service-providers-not-individual-depositors-csa/)** — MyJoyOnline, 5 December 2026
+
+CSA, 5 Dec 2026; over 193 institutions designated critical information infrastructure; Tier One providers only.
 
 </div>
 
@@ -904,6 +948,20 @@ Ghana's communications minister, Samuel Nartey George, told Parliament on 3 Dece
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prepaid electricity vending (ECG Power App)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECG apologises to customers over prepaid vending disruption, begins refunds](https://www.myjoyonline.com/ecg-apologises-to-customers-over-prepaid-vending-disruption-begins-refunds/)** — MyJoyOnline, 3 December 2026
+
+Prepayment system failure of 2 Dec 2026 fixed; refunds via ECG Power App, bank and telco buyers sent to vendors.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1267,6 +1325,20 @@ A flood early-warning project led by the Trans-African Hydro-Meteorological Obse
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rural telephony and digital inclusion project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC](https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/)** — MyJoyOnline, 5 December 2026
+
+GH¢45m in 2027 Budget against GH¢1bn+ need for 3G-to-4G upgrade, per Huawei estimate; Finance Ministry asked for more.
 
 </div>
 
