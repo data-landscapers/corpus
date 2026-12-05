@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-05
+period: 2026-11-01 to 2026-12-05
 place: COD
-ledger_rows: 34
+ledger_rows: 37
 not_held: 6
-record: b733e432c6da
+record: 8098843d9a27
 ---
 
 # News, Nov – Dec 2026
@@ -146,6 +146,8 @@ The Democratic Republic of the Congo's Council of Ministers adopted a bill ratif
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -200,9 +202,27 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 
 </div>
 
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+About 660,000 people exposed, 140,000 with health data, in 11 countries; platform offline, attacker unknown.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -211,6 +231,36 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interconnection of the revenue agencies with banks and mobile-money operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : Les mesures du gouvernement pour la réforme du système fiscal](https://www.deskeco.com/2026/12/04/rdc-les-mesures-du-gouvernement-pour-la-reforme-du-systeme-fiscal)** — DeskEco, 4 December 2026
+
+Ten-year stability clauses, NIF as sole tax ID, single taxpayer portal by Dec 2027, unified revenue authority by 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National electronic certification authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérique : signature d'un protocole d’accord entre une agence nationale et la société Tridentity-RDC](https://acp.cd/economie/numerique-signature-dun-protocole-daccord-entre-une-agence-nationale-et-la-societe-tridentity-rdc/)** — Agence Congolaise de Presse (ACP), 4 December 2026
+
+Registration and subordinate-CA mandate for RDC-PASS operator; audits, SLAs, data-protection duties; ANCE sets rules.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
@@ -469,6 +519,14 @@ The DR Congo foreign ministry moved the deadline of its EU-supported digital mas
 **[Table ronde du système fiscal en RDC : le gouvernement envisage de réduire les 695 prélèvements fiscaux et parafiscaux — Infos.CD](https://infos.cd/actualite/table-ronde-du-systeme-fiscal-en-rdc-le-gouvernement-envisage-de-reduire-les-695-prelevements-fiscaux-et-parafiscaux/66266/)** — Infos.CD, 1 December 2026
 
 At a tax reform round table in Kinshasa on 1 December 2026, the DR Congo finance minister said the Federation of Enterprises counts 695 taxes and levies. He said there is no unique taxpayer identifier and revenue systems do not interoperate. A single filing portal is planned. Tax stands at 12.9% of GDP.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[RDC : Les mesures du gouvernement pour la réforme du système fiscal](https://www.deskeco.com/2026/12/04/rdc-les-mesures-du-gouvernement-pour-la-reforme-du-systeme-fiscal)** — DeskEco, 4 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
