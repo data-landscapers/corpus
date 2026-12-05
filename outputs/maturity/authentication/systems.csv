@@ -148,6 +148,8 @@ COD,Autorite nationale de certification electronique,RDC,authentication,,Ministe
 COD,DRCPass,DRC,other,Trident Digital Tech (Web 3.0 / blockchain),"Ministry of Posts, Telecommunications and ICT (PPP with Trident)",,2026-01-26-cod-identification-numerique-97-1-millions-dinvestissements-pour-deployer
 COD,Trident digital authentication platform,DR Congo,authentication,blockchain,"Trident (vendor), for the Office of the President",national,2024-12-19-cod-dr-congo-contracts-trident-to-implement-national-digital-govt-project
 COD,Autorite de certification electronique,Autorite de certification electronique,authentication,,Government of DRC (created by decree),,2026-11-17-cod-kibassa-investors-data-center-cdn-dot-cd
+COD,RDC-PASS,COD,authentication,RDC-PASS,Tridentity-RDC,,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale
+COD,ANCE,COD,authentication,national certification authority,state,,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale
 COG,NIU (numero d'identification unique),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,CNI (carte nationale d'identite),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,NIU (Numero d'identification unique),Congo,other,,"Ministere des finances, du budget et du portefeuille public",,2025-10-23-cog-relance-des-operations-de-production-de-la-carte-niu
@@ -176,6 +178,8 @@ CPV,ID.GOV.CV,Cabo Verde,authentication,"mobile wallet app (iOS, Android)",Gover
 CPV,SNIAC,Sistema Nacional de Identificação e Autenticação Civil,other,,NOSi,,2024-06-22-cpv-nosi-e-os-seus-25-anos
 CPV,SNIAC,Cabo Verde,authentication,,IMIJ,,2026-05-18-cpv-cabo-verde-em-destaque-na-id4africa-2026-sniac-apresentado-como-motor
 CPV,SIJ - Sistema de Informação da Justiça,Cabo Verde,other,,IMIJ / Ministério da Justiça,,2025-12-17-cpv-juvenal-pereira-presidente-do-imij-sij-ja-chegou-a-todas-as-comarcas-n
+CPV,Autentika,Cabo Verde,other,,,,2026-12-04-cpv-bcv-workshop-identidade-digital-eid
+CPV,Chave Móvel Digital,Cabo Verde,other,,,,2026-12-04-cpv-bcv-workshop-identidade-digital-eid
 DJI,carte nationale d'identité biométrique,Djibouti,other,,Direction générale de la Population et de la Famille,,2026-07-23-lanation-dgpf-administration-modernisee-interconnectee
 DJI,ID Mobile,Djibouti,other,,Direction générale de la Population et de la Famille,,2026-07-23-lanation-dgpf-administration-modernisee-interconnectee
 DJI,système d'interopérabilité (DGPF),Djibouti,other,,Direction générale de la Population et de la Famille,"public administrations, banks, social protection bodies",2026-07-23-lanation-dgpf-administration-modernisee-interconnectee
@@ -843,6 +847,8 @@ SOM,NIRA electronic ID verification,NIRA,authentication,,NIRA,,2026-04-01-som-4-
 SOM,Hubiye eKYC platform,Hubiye eKYC platform,authentication,,NIRA,,2026-04-02-som-promoting-innovation-and-digital-transformation-in-somalia
 SOM,eAqoonsi,eAqoonsi,authentication,,NIRA,,2025-03-27-som-shortcut-to-a-brighter-future-how-technology-is-transforming-education
 SOM,Hubiye,SOM,authentication,,NIRA,,2026-09-01-som-somalia-to-link-government-payroll-to-national-id-system-in-bid-to-tig
+SOM,National Digital Trust System (NDTS),Somalia,other,QR code and verification portal,Oshen Labs (private),,2026-12-04-som-biometricupdate-oshen-labs-ndts-academic-credential-verification
+SOM,Hubiye,Somalia,authentication,,,,2026-12-03-xaf-undp-sdg-blockchain-accelerator-third-cohort
 SSD,"Directorate of Civil Registry, Nationality, Passports and Immigration digital registry",South Sudan,other,,"Directorate of Civil Registry, Nationality, Passports and Immigration",,2026-07-28-civil-registry-digital-system-birth-death-marriage
 SSD,Personal identity card (Butaka Shakhsia),South Sudan,other,,"Directorate of Civil Registry, Nationality, Passport and Immigration (DNPI)",,"2026-01-16 Juba - Passport, ID card issuance resumes"
 STP,"STP Digital Identity (bilhete de identidade, digital ID)",STP,other,Verifiable Credentials Infrastructure by Ooru,INIC and DGRN,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
@@ -1041,6 +1047,7 @@ ZAF,Online Verification Service,South Africa,authentication,National Population 
 ZAF,Live Capture,South Africa,authentication,HANIS/ABIS,Department of Home Affairs,,2025-11-05-zaf-question-nw4978-to-the-minister-of-home-affairs
 ZAF,EMCS 2.0,South Africa,other,,Border Management Authority,,2026-11-24-zaf-no-budget-for-digital-border-control-at-land-ports-as-sa-faces-busy-festive-
 ZAF,MyMzansi digital ID prototype,South Africa,authentication,MyMzansi app,Government of South Africa,,2026-11-29-africas-digital-id-revolution-mass-surveillance
+ZAF,myhomeaffairsonline online eligibility verification,South Africa,authentication,myhomeaffairsonline.dha.gov.za,Department of Home Affairs,,2026-12-04-zaf-gov-za-home-affairs-smart-id-naturalised-citizens-rollout
 ZMB,FISP e-Voucher,Zambia,other,,Ministry of Agriculture,,2026-01-28-zambia-fisp-e-voucher-pdu
 ZMB,SmartCarePro Electronic Health Record System,Zambia,other,MOSIP integration,SMART Zambia,,2025-01-17 Zambia Advances Digital ID System with MOSIP Training for Healthcare Integration
 ZMB,MOSIP-based eKYC system,Zambia,other,MOSIP,SMART Zambia,,2025-01-17 Zambia Advances Digital ID System with MOSIP Training for Healthcare Integration

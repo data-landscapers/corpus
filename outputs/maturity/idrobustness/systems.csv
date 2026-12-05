@@ -170,6 +170,8 @@ CPV,Cartao Nacional de Identificacao (CNI),CPV,idsystem,,,,2024-01-01-cni-fees-a
 CPV,SNIAC,Sistema Nacional de Identificação e Autenticação Civil,other,,NOSi,,2024-06-22-cpv-nosi-e-os-seus-25-anos
 CPV,National Civil Identification and Authentication System,Cabo Verde,idsystem,,,,2024-06-16-cpv-ecowas-conducts-advocacy-on-the-deployment-of-the-ecowas-national-biom
 CPV,SNIAC,Cabo Verde,idsystem,,IMIJ,,2026-05-18-cpv-cabo-verde-em-destaque-na-id4africa-2026-sniac-apresentado-como-motor
+CPV,CNI,Cabo Verde,other,,,,2026-12-04-cpv-bcv-workshop-identidade-digital-eid
+CPV,SNIAC,Cabo Verde,other,,,,2026-12-04-cpv-bcv-workshop-identidade-digital-eid
 DJI,Numero National d'Identification (NNI) / Registre national des personnes physiques,Djibouti,idsystem,,DGPF,biometric national ID card,2026-07-23-lanation-carte-nationale-identite-biometrique
 DJI,Carte nationale d'identite biometrique,Djibouti,idsystem,,DGPF,,2026-07-23-lanation-dgpf-administration-modernisee-interconnectee
 DJI,ID Mobile,Djibouti,other,mobile phone,DGPF,in preparation,2026-07-23-lanation-dgpf-administration-modernisee-interconnectee
@@ -525,6 +527,7 @@ NER,National Register of Persons (RNP),RNP,idsystem,MOSIP integration,Ministry o
 NER,WURI-Niger,Projet d'identification unique en Afrique de l'Ouest pour l'intégration et l'inclusion régionale,idsystem,,Ministère de l'Intérieur,,2024-09-16-ner-celebration-de-la-journee-internationale-de-l-identification-id-day-20
 NER,WURI Niger identification system,Niger,idsystem,,Ministry of the Interior,,2024-11-05-ner-atelier-du-projet-wuri-niger-le-projet-restitue-les-travaux-d-enregist
 NER,AES national biometric identity card,Niger,idsystem,,Ministry of the Interior,,2026-04-25-ner-niger-lancement-officiel-de-la-carte-d-identite-nationale-biometrique
+NER,national biometric identification project,Niger,idsystem,,Agence nationale d'enregistrement et d'identification des personnes physiques,,2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo
 NGA,National Identification Number (NIN),Nigeria,idsystem,,NIMC,,2026-10-14-nga-techcabal-nimc-identity-database-locally-hosted
 NGA,National Identification Number (NIN) and National e-ID Card,Nigeria,idsystem,,NIMC,,2026-09-16-nga-thisday-fg-december-deadline-95-percent-nin-coverage
 NGA,National Identification Number (NIN),Nigeria,idsystem,,NIMC,,2026-09-07-nigeria-nin-62-5-million-gap-world-bank-id4d
@@ -661,6 +664,7 @@ SOM,Somali National ID system (NIRA),Somalia,idsystem,,NIRA,,2024-08-26-som-soma
 SOM,Somali national ID card,Somalia,idsystem,,Immigration and Citizenship Agency,,2026-11-26-som-somalia-unveils-new-eac-aligned-passport-in-uganda
 SOM,National ID,Somalia,idsystem,,,,2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027
 SOM,HALMEEL (National Unified Public Service Delivery Centre),Somalia,idsystem,,"Federal Government of Somalia, Ministry of Interior",,2026-11-30-som-interior-minister-visits-halmeel-centre-integrated-service
+SOM,national digital ID,Somalia,idsystem,,NIRA,,2026-12-04-som-biometricupdate-oshen-labs-ndts-academic-credential-verification
 SSD,"Directorate of Civil Registry, Nationality, Passports and Immigration digital registry",South Sudan,other,,"Directorate of Civil Registry, Nationality, Passports and Immigration",,2026-07-28-civil-registry-digital-system-birth-death-marriage
 SSD,National ID,South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passport and Immigration",,2026-05-08-govt-procures-5-machine-systems-id-passport-onecitizendaily
 SSD,National ID card,South Sudan,idsystem,,,,2026-10-12-ssd-nec-chiefs-verify-voters-without-ids
@@ -736,6 +740,7 @@ TGO,e-ID Togo,e-ID Togo (NIU),idsystem,,ANID,,2026-10-23-tgo-identification-biom
 TGO,Togo national electronic identification (EID) platform on MOSIP,Togo,idsystem,MOSIP,ANID,,2025-10-30-sen-senegal-and-togo-strengthen-cooperation-on-digital-identity-systems
 TGO,e-ID Togo (NIU),Agence Nationale d'Identification (ANID),idsystem,MOSIP,ANID,,2025-08-25-tgo-e-id-togo-et-protection-des-donnees-personnelles-le-togo-a-fait-le-cho
 TGO,e-ID Togo,Togo,idsystem,,ANID,,2025-05-24-tgo-identification-biometrique-au-togo-un-projet-d-inclusion-sociale-pour
+TGO,e-ID,Togo,idsystem,,ANID,,2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo
 TUN,Biometric national identity card,Tunisia,idsystem,,Ministry of Interior,,2024-04-23 Tunisia - Biometric ID card and passport usage to begin in H1 2025
 TUN,Biometric ID (chip-enabled biometric identity card),Tunisia,idsystem,,Ministry of Interior,,2024-03-07 Eight years in the making - Tunisia's Biometric ID and Passport Bills risk rights
 TUN,Biometric Passport,Tunisia,other,,Ministry of Interior,,2024-03-07 Eight years in the making - Tunisia's Biometric ID and Passport Bills risk rights
@@ -837,6 +842,7 @@ ZAF,Smart ID,South Africa,idsystem,bank branches,Department of Home Affairs,,202
 ZAF,EMCS 2.0,"Electronic Movement Control System 2.0 (biometric border control, live at three airports since August 2026)",other,,Border Management Authority,,2026-11-24-zaf-no-budget-for-digital-border-control-at-land-ports-as-sa-faces-busy-festive-
 ZAF,digital ID,Digital ID,idsystem,,Department of Home Affairs,,2025-02-11-zaf-dha-home-affairs-walks-the-talk-on-digital-transformation
 ZAF,Smart ID,South Africa,idsystem,,Department of Home Affairs,,2026-12-01-zaf-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches
+ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,,2026-12-04-zaf-gov-za-home-affairs-smart-id-naturalised-citizens-rollout
 ZMB,Integrated National Registration Information System (INRIS),Zambia,idsystem,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
 ZMB,MOSIP-based digital ID,Zambia,idsystem,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
 ZMB,INRIS,Zambia,idsystem,,"Department of National Registration, Passport and Citizenship",,2025-12-28 Over 1.3 Million Citizens Enrolled on INRIS
