@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: LBY
 ledger_rows: 20
 not_held: 3
-record: df3be988e1b9
+record: 649cafafe420
 ---
 
 # News, Nov – Dec 2026
@@ -280,7 +280,7 @@ Libya's labour minister, Ali al-Abed, met the head of the Passports Authority in
 
 **[وزير المالية المصري لـ«أبوغفة»: مستعدون للتعاون في رقمنة وحوكمة إدارة المالية العامة](https://alwasat.ly/news/487433)** — Alwasat (Bawabat Al-Wasat), 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-Treasury single account, e-payment and data exchange; Libya proposes national fintech firm modelled on e-finance.
+Egypt's finance minister, Ahmed Kouchouk, offered to help Libya's Government of National Unity digitise public financial management, according to a statement of 5 December 2026. The offer covers a treasury single account and electronic payment and collection. He also welcomed a Libyan proposal for a national fintech company modelled on Egypt's e-finance.
 
 </div>
 

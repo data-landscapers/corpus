@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: gov.regional
-places: BEN; BFA; BDI; TCD; CIV; DJI; EGY; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: 15c1278128b9
+places: BEN; BWA; BFA; BDI; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: f5bf35dc2dce
 ---
 
 # News, Nov – Dec 2026
@@ -12,17 +12,23 @@ record: 15c1278128b9
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#congo">Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -39,6 +45,8 @@ record: 15c1278128b9
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -71,6 +79,8 @@ record: 15c1278128b9
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Benin
@@ -84,6 +94,22 @@ record: 15c1278128b9
 **[Lutte contre la corruption à l’ère du numérique: La Déclaration de Cotonou trace de nouvelles pistes d’action](https://www.lanation.bj/actualites/lutte-contre-la-corruption-a-lere-du-numerique-la-declaration-de-cotonou-trace-de-nouvelles-pistes-daction)** — La Nation, 4 December 2026
 
 A conference on corruption in the digital era met in Cotonou from 1 to 3 December 2026 and adopted the Declaration of Cotonou. It calls for public whistleblowing platforms, regional information exchange, e-procurement and AI-based risk analysis with data-protection safeguards. Benin's anti-corruption high commission pledged to implement it, according to La Nation.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -211,6 +237,30 @@ Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU
 
 </div>
 
+## Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Brazzaville Declaration on AI in higher education</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle et enseignement supérieur : les pays d’Afrique centrale signent la Déclaration de Brazzaville](https://mesrsfp.gouv.td/2026/12/04/intelligence-artificielle-et-enseignement-superieur-les-pays-dafrique-centrale-signent-la-declaration-de-brazzaville/)** — Ministère de l’Enseignement supérieur du Tchad, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Six Central African states signed the Brazzaville Declaration on AI in higher education after a conference held from 2 to 4 December 2026. A roadmap and a regional network are to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les enjeux de l’IA dans l’enseignement supérieur : les États d’Afrique centrale adoptent un cadre commun pour une intégration responsable](http://www.adiac-congo.com/node/172672)** — Les Depeches de Brazzaville, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Six Central African states adopted a declaration on AI in higher education in December 2026. The Brazzaville Declaration has a roadmap running to 2029. Signatories agree to draw up national policies and add AI training to courses. They also plan a regional academic network.
+
+</div>
+
+</div>
+
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
@@ -301,6 +351,22 @@ At its third ordinary session in Doha on 26 November 2026, the Council of Arab C
 
 </div>
 
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -385,6 +451,34 @@ This opinion piece says Ghana should take the African Union chair in about nine 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Financial Sector Cybersecurity Excellence Center (AFICEC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Ghana to host new Africa cybersecurity hub](https://afi-global.org/news/bank-of-ghana-to-host-new-africa-cybersecurity-hub/)** — Alliance for Financial Inclusion, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Bank of Ghana has been selected to host an African cybersecurity centre for the financial sector, announced in December 2026. It will share threat information among central banks and regulators. The first phase is due in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Kingdom cybersecurity cooperation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana, Nigeria prosecutors train to tackle AI-generated digital evidence](https://www.graphic.com.gh/news/general-news/ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digital-evidence.html)** — Graphic Online, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Prosecutors and investigators from Ghana and Nigeria trained in Accra from 23 to 27 November 2026 on digital evidence, including AI-generated material. The Commonwealth Secretariat and Ghana's Cyber Security Authority organised the UK-funded workshop.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -447,6 +541,30 @@ WCO News published an account by Revenue Services Lesotho of a joint time releas
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Children Lead the Call for Safer Online Spaces as South Africa Backs Regional Action](https://dsdnews.org/children-lead-the-call-for-safer-online-spaces-as-south-africa-backs-regional-action/)** — DSDnews, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+South Africa told a regional meeting in Maseru on 5 December 2026 that it will not ban children from social media. Social Development Minister Dina Pule backed a children's AI advisory forum for the Southern African region. She said technology companies are responsible for protecting child users.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -488,6 +606,22 @@ Libya's communications authority joined senior officials' talks in Tunis before 
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -615,6 +749,20 @@ The SADC Data Protection Working Group met virtually on 24 November 2026 and cho
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -640,6 +788,20 @@ Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial 
 **[Four SADC Countries Rank Among Africa’s Top Six for Digital Government](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/)** — SekoTech, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a>
 
 SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December 2026. It notes that South Africa, Mauritius, Zambia and Namibia are among Africa's top six. It also cites 26,684 crossings between Namibia and Botswana using ID cards in 2024/25. The figure comes from the Namibian Parliament's Home Affairs budget statement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -863,6 +1025,20 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Horn of Africa Digital Market Integration (HDMI) Project, Phase I</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGAD Strengthens Regional Digital Integration Through the Horn of Africa Digital Market Integration Project](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)** — IGAD, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+IGAD's steering committee for the Horn of Africa digital market project met in Mogadishu on 3 and 4 December 2026. It reviewed progress, an African Development Bank mid-term review and the 2027 work plan. The project covers Djibouti, Ethiopia, Somalia and South Sudan.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -904,6 +1080,28 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Children Lead the Call for Safer Online Spaces as South Africa Backs Regional Action](https://dsdnews.org/children-lead-the-call-for-safer-online-spaces-as-south-africa-backs-regional-action/)** — DSDnews, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+South Africa told a regional meeting in Maseru on 5 December 2026 that it will not ban children from social media. Social Development Minister Dina Pule backed a children's AI advisory forum for the Southern African region. She said technology companies are responsible for protecting child users.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -1072,6 +1270,36 @@ The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 Decembe
 **[Zambia: First Regional Validation Workshop on Digital Inclusion](https://www.africa-newsroom.com/press/zambia-first-regional-validation-workshop-on-digital-inclusion?lang=en)** — Africa Newsroom (Ministry of Technology and Science, Zambia), 4 November 2026
 
 Zambia, COMESA and the World Bank held the first regional validation workshop of the IDEA programme in Chongwe on 3-5 November 2026. Member states reviewed a draft regional digital inclusion strategy and action plan; validation is not reported. Zambia put its fibre backbone at over 42,000 km, against about 15,000 km in 2021.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maseru Declaration on child online protection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 

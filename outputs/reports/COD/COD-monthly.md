@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: COD
 ledger_rows: 39
 not_held: 6
-record: a3515fdfcc81
+record: 6996ea004600
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[L’ARPTC laisse place à l’ARPTIC: Félix Tshisekedi nomme Sandra Tshibonge Mbiya et Damien Kayindo Wa Katsuva, PCA et DG](https://actualite.cd/2026/12/05/larptc-laisse-place-larptic-felix-tshisekedi-nomme-sandra-tshibonge-mbiya-et-damien)** — ACTUALITE.CD, 5 December 2026
 
-New regulator's board named by ordinance read 4 Dec 2026; outgoing ARPTC heads moved to FDSU and SCPT.
+A presidential ordinance read on 4 December 2026 named the board of ARPTIC, which replaces DR Congo's telecoms regulator ARPTC. Sandra Tshibonge Mbiya is chair and Damien Kayindo Wa Katsuva is director general. The new authority sits under the minister for posts and telecommunications.
 
 </div>
 
@@ -288,7 +288,7 @@ The DRC's electronic-certification authority, ANCE, signed a memorandum of under
 
 **[ONIP: le lancement des opérations d’identification nationale confirmé pour décembre 2026, avec Kinshasa comme province pilote](https://actualite.cd/2026/12/04/onip-le-lancement-des-operations-didentification-nationale-confirme-pour-decembre-2026)** — ACTUALITE.CD, 4 December 2026
 
-Margins ID PPP signed 1 Jun 2026; central-site financing agreed 21 Oct; phased provincial rollout after Kinshasa.
+DR Congo's identification office confirmed that national ID enrolment will open in Kinshasa in December 2026 before moving to other provinces. It cites a partnership contract with Ghana's Margins ID Group signed on 1 June 2026.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 35fd695c7e75
+record: 6c41fe34a3ec
 ---
 
 # News, Nov – Dec 2026
@@ -355,6 +355,20 @@ Benin's social security fund, the CNSS, said on 27 November 2026 that it will go
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs strategic plan 2027-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
+
+The World Customs Organization's secretary general visited Benin Customs on 30 November 2026. The administration presented its digital modernisation, including AI checks for anomalies in its customs system.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -372,6 +386,20 @@ Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop po
 </div>
 
 ## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs container scanners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bureau de Douane Bobo-Gare : un nouveau scanner pour accélérer les contrôles et renforcer la sécurité](https://www.sidwaya.info/2026/12/03/bureau-de-douane-bobo-gare-un-nouveau-scanner-pour-accelerer-les-controles-et-renforcer-la-securite/)** — Sidwaya, 3 December 2026
+
+Burkina Faso's finance minister put a container scanner into service at the Bobo-Gare customs office on 2 December 2026. It can handle at least 50 trucks a day. A second scanner is ready at Dakola.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -691,6 +719,20 @@ An ITWeb Africa report of 30 November 2026 describes Cairo International Airport
 **[Egypt Sets Airport Rollout Dates for New Digital Visa System](https://techafricanews.com/2026/11/30/egypt-digital-visa-system-airport-rollout-dates/)** — Tech Africa News, 30 November 2026
 
 A Tourism Ministry circular reported on 30 November 2026 sets dates for extending Egypt's digital visa on arrival beyond Cairo, where it launched on 1 August 2026. Cairo Sphinx and Alexandria airports follow from 1 March 2027, and Luxor and Aswan from 1 October 2027. A QR code valid for seven days replaces the paper visa sticker.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax Authority VAT return auto-fill from e-invoices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«الضرائب» تستهدف إدخال الذكاء الاصطناعي في الفحص خلال 2027](https://alborsaanews.com/2026/12/02/2010840)** — Al Borsa News, 2 December 2026
+
+Egypt's Tax Authority said in December 2026 that it plans to use AI in tax audits from 2027 to select cases for field inspection. It is also piloting value added tax returns filled automatically from electronic invoices.
 
 </div>
 
@@ -1053,13 +1095,31 @@ Kenya's Ministry of Information, Communications and the Digital Economy joined t
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Election technology contract award to Smartmatic</p>
+<p class="monthly-story__name">Election technology tender award to Miru Systems</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Kenya court asked to block Smartmatic election tech award](https://www.biometricupdate.com/202611/kenya-court-asked-to-block-smartmatic-election-tech-award)** — Biometric Update, 26 November 2026
 
 Kenya's High Court agreed to hear urgently a petition against the IEBC's award of a KSh 17.6 billion (USD 136 million) election technology contract to Smartmatic. The petition cites a US bribery indictment and a rival bid KSh 3 billion lower. Directions are set for 30 November.
+
+</div>
+
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Maraga-Led Coalition Threatens Court Action to Stop IEBC's Sh1.12bn Miru Election Technology Deal](https://allafrica.com/stories/202612040223.html)** — allAfrica (Capital FM), 4 December 2026
+
+The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3 December 2026. It said it would petition to nullify the IEBC's award of an election technology tender to Miru Systems of South Korea. It cited a KSh1.12 billion award against a reported KSh14 billion bid. It also cited the absence of a published Data Protection Impact Assessment. It objected as well to capturing voters' education level.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethekon on election’s tech tender, criticism and IEBC’s tight timelines](https://nation.africa/kenya/news/politics/ethekon-on-election-s-tech-tender-criticism-and-iebc-s-tight-timelines-11239976)** — Daily Nation, 5 December 2026
+
+Kenya's electoral commission chair, Erastus Ethekon, confirmed that Miru Systems was notified on 30 November 2026 of an intended award for election technology. A 14-day standstill follows. A High Court challenge had produced no order halting the process.
 
 </div>
 
@@ -1097,21 +1157,6 @@ Kenya's Cabinet Secretary for Information, Communications and the Digital Econom
 **[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
 
 Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Election technology tender award to Miru Systems</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya: Maraga-Led Coalition Threatens Court Action to Stop IEBC's Sh1.12bn Miru Election Technology Deal](https://allafrica.com/stories/202612040223.html)** — allAfrica (Capital FM), 4 December 2026
-
-The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3 December 2026. It said it would petition to nullify the IEBC's award of an election technology tender to Miru Systems of South Korea. It cited a KSh1.12 billion award against a reported KSh14 billion bid. It also cited the absence of a published Data Protection Impact Assessment. It objected as well to capturing voters' education level.
 
 </div>
 
@@ -1214,6 +1259,20 @@ Libya's Deputy Prime Minister, Salem al-Zadma, launched phase two of the General
 **[وزير العمل والتأهيل يبحث مع رئيس مصلحة الجوازات تفعيل الربط الإلكتروني وتوحيد الإجراءات](https://www.labour.gov.ly/media/news/34)** — Ministry of Labour and Rehabilitation (Libya), 30 November 2026
 
 Libya's labour minister, Ali al-Abed, met the head of the Passports Authority in Tripoli on 30 November 2026. They discussed electronic linkage and data exchange on foreign-labour procedures. The minister cited a proposed single window joining the labour ministry, the passports authority and other bodies. They also discussed residence permits for foreign workers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed national financial technology company</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير المالية المصري لـ«أبوغفة»: مستعدون للتعاون في رقمنة وحوكمة إدارة المالية العامة](https://alwasat.ly/news/487433)** — Alwasat (Bawabat Al-Wasat), 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Egypt's finance minister, Ahmed Kouchouk, offered to help Libya's Government of National Unity digitise public financial management, according to a statement of 5 December 2026. The offer covers a treasury single account and electronic payment and collection. He also welcomed a Libyan proposal for a national fintech company modelled on Egypt's e-finance.
 
 </div>
 
@@ -1391,6 +1450,20 @@ Two Mauritanian ministers launched a public service and labour portal in Nouakch
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mining ministry's platform tracking mining companies' commitments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mines : six permis retirés grâce à une nouvelle plateforme de suivi des engagements des sociétés](https://lequotidien.mr/mines-six-permis-retires-grace-a-une-nouvelle-plateforme-de-suivi-des-engagements-des-societes/)** — Le Quotidien de Nouakchott, 3 December 2026
+
+Mauritania's mining ministry has put into service a platform that tracks mining companies' commitments, according to a December 2026 report. The minister said its activation had already led to six permits being withdrawn.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -1498,6 +1571,20 @@ Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gambling Board online licensing platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minister Challenges New Gambling Board to Strengthen Regulation and Accountability](https://www.namibian.com.na/minister-challenges-new-gambling-board-to-strengthen-regulation-and-accountability/)** — The Namibian, 3 December 2026
+
+Namibia's tourism minister asked the new Gambling Board on 1 December 2026 to prioritise an online licensing platform and digital monitoring. The minister also called for stronger age and identity checks as online betting grows.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -1509,6 +1596,49 @@ Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 
 **[PenCom Launches Digital Platform to Simplify Pension Transactions - Voice of Nigeria](https://von.gov.ng/pencom-launches-digital-platform-to-simplify-pension-transactions/)** — Voice of Nigeria, 2 December 2026
 
 Nigeria's National Pension Commission launched the Pension Contributor Administration System, known as PenCas, in Abuja. Holders of retirement savings accounts can register, recapture data and transfer accounts without visiting a pension fund administrator or the Commission's offices. The Director-General said industry assets exceed 32 trillion naira.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Code of Conduct Bureau online asset declaration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CCB Deploys AI To Track Public Officers' Wealth, Targets Undeclared Assets](https://platformtimes.com.ng/ccb-deploys-ai-to-track-public-officers-wealth-targets-undeclared-assets/)** — Platform Times, 4 December 2026
+
+Nigeria's Code of Conduct Bureau said in December 2026 that its online asset declaration platform is ready for national rollout. Its chairman said AI is already supporting investigations and will be fully deployed soon. The bureau is still putting infrastructure in place.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NCAA machine-readable smart-card licences (EMPIC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCAA to Replace Paper Documents with Readable Smart Card](https://www.thisdaylive.com/2026/12/04/ncaa-to-replace-paper-documents-with-readable-smart-card/)** — ThisDay, 4 December 2026
+
+The Nigeria Civil Aviation Authority said in December 2026 that it will replace paper aviation licence booklets with machine-readable smart cards. The change is part of digitising licensing and surveillance. No rollout date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police Extract service on the POSSAP platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police scrap manual extract issuance, go fully digital December 4](https://www.vanguardngr.com/2026/12/police-scrap-manual-extract-issuance-go-fully-digital-december-4/)** — Vanguard, 4 December 2026
+
+The Nigeria Police Force moved applications for police extracts wholly online from 4 December 2026. Applicants use its POSSAP platform, and stations no longer run the paper process.
 
 </div>
 
@@ -1539,6 +1669,20 @@ RES Synesis, part of Gruppo RES, signed a memorandum with Rwanda's ICT ministry.
 **[Rwanda reviews progress of economy digitalisation programme](https://techreviewafrica.com/news/8577/rwanda-reviews-progress-of-economy-digitalisation-programme)** — Tech Review Africa, 30 November 2026
 
 Rwanda's ICT ministry and the Mastercard Foundation reviewed the second phase of the Rwanda Economy Digitalisation Programme on 24 November 2026. Cenfri presented results on data use in policy. Its examples were agriculture, food security, social protection and industry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Engineer certification codes on the Kubaka permit platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Engineering body plans digital tracking of construction projects, standardised fees](https://www.newtimes.co.rw/article/40963/news/featured/engineering-body-plans-digital-tracking-of-construction-projects-standardised-fees)** — The New Times, 4 December 2026
+
+The Institute of Engineering Rwanda set out plans in December 2026. It would link its professional register to the KUBAKA building permit portal. Codes would tie each registered engineer to a project. Digital progress reports would follow at key stages.
 
 </div>
 
@@ -1968,6 +2112,34 @@ Tanzania's Deputy Minister of Communication and Information Technology spoke on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Customs Agents Management System (TCAMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TAFFA yatangaza kuanza mfumo mpya wa TCAMS](https://www.mwananchi.co.tz/mw/uchaguzi/taffa-yatangaza-kuanza-mfumo-mpya-wa-tcams-11237030)** — Mwananchi, 3 December 2026
+
+The Tanzania Freight Forwarders Association announced in December 2026 the start of a management system for customs agents, with 50 firms in a first pilot. It told members who had not registered to do so.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar online work and residence permit applications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vibali vya kazi, ukaazi kutolewa mtandaoni kuanzia Juni 2027](https://www.mwananchi.co.tz/mw/zanzibar/habari/vibali-vya-kazi-ukaazi-kutolewa-mtandaoni-kuanzia-juni-2027-11240788)** — Mwananchi, 5 December 2026
+
+Zanzibar's investment promotion authority says all work and residence permit applications will be made online by June 2027. Its executive director, Saleh Saad Mohammed, said on 5 December 2026 that an appointment system had already been prepared.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -2126,6 +2298,35 @@ Tunisia's insurance regulator, the Comité général des assurances, has moved i
 **[What Dr Aminah Zawedde leaves behind at the ICT ministry](https://pmldaily.com/news/world/2026/11/what-dr-aminah-zawedde-leaves-behind-at-the-ict-ministry.html)** — PML Daily, 10 November 2026
 
 Uganda's President moved ICT Permanent Secretary Aminah Zawedde to the Office of the Prime Minister on 9 November 2026, PML Daily reported. The profile relays ministry figures. The Government Digital Registry listed about 743 systems in May 2026. The ICT budget rose from about UGX 104bn in FY2022/23 to about UGX 490bn this year.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital compliance system in the customs agents' licensing conditions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs agents protest URA licensing process](https://www.newvision.co.ug/category/business/customs-agents-protest-ura-licensing-process-NV_245297_122026)** — New Vision, 3 December 2026
+
+Ugandan customs agents resolved in December 2026 to seek a court injunction against new licensing conditions from the Revenue Authority. They object to a Sh5 billion financial threshold and a proposed digital compliance system. The authority defends the conditions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Balozi Integrated Foreign Affairs System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Foreign Affairs Ministry to Launch E-Balozi Digital System](https://nilepost.co.ug/news/392933/foreign-affairs-ministry-to-launch-e-balozi-digital-system)** — Nile Post, 5 December 2026
+
+Uganda's Foreign Affairs Ministry says it will launch E-Balozi, a system to automate its work and link headquarters with missions abroad. It was developed with GovNet Services, a Ugandan company. The ministry announced the launch in a statement dated 4 December 2026.
 
 </div>
 

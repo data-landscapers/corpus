@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: finance.new
 places: DZA; BEN; COG; CIV; DJI; COD; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; ZAF; SDN; TZA
-record: 4ee0715ed5dd
+record: 0b92b1483056
 ---
 
 # News, Nov – Dec 2026
@@ -378,6 +378,30 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 **[Communiqué of the Cabinet Meeting of 26 November 2026](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf)** — Office of the Prime Minister (Rwanda), 26 November 2026
 
 Rwanda's Cabinet was briefed on 26 November 2026 on mobile number portability, which includes mobile money wallets. It approved draft laws ratifying African Development Fund and AfDB loans for the Centre of Excellence for Biomedical Engineering and E-Health.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Bank — Rwanda, Centre of Excellence in Biomedical Engineering and E-Health phase 2, 2026](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — African Development Bank, 3 December 2026
+
+Rwandan MPs approved a US$5.21 million African Development Bank loan on 3 December 2026 for a biomedical engineering and e-health centre. It funds the second phase, repayable over 12 years at 3.94%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Development Fund — Rwanda, Centre of Excellence in Biomedical Engineering and E-Health phase 2, 2026](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — African Development Fund, 3 December 2026
+
+Rwandan MPs approved an African Development Fund loan of 18 million units of account on 3 December 2026. It funds the second phase of a biomedical engineering and e-health centre, over 50 years at 1%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What to know as MPs approve Rwf103bn for volcano communities, Rwf43.6bn for health project](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — The New Times, 3 December 2026
+
+Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fund the second phase of an e-health and biomedical engineering centre. A separate European Investment Bank loan of €65 million is for flood and erosion protection in the north.
 
 </div>
 

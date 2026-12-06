@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: finance.budget
 places: BEN; CIV; LBR; MLI; MRT; MAR; MOZ; SEN; SYC; SDN; TUN; ZMB; ZWE
-record: 9bd10a03e750
+record: 5991642cb427
 ---
 
 # News, Nov – Dec 2026
@@ -292,13 +292,6 @@ Tunisia's communication technologies minister presented a 2027 budget of TND 1.0
 
 <p class="monthly-story__name">Proposed 2027 allocation for digitalising government services</p>
 
-<div class="bulletin-item" markdown="1">
-
-**[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
-
-Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries lines for digital ID and government digitalisation, and says 572 services have been onboarded to date.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 

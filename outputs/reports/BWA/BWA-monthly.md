@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: BWA
 ledger_rows: 27
 not_held: 5
-record: 2aedbdeb3319
+record: 39302fb2367f
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Botswana opened validation of its draft National Data Policy and National Data S
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 

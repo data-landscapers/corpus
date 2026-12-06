@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: XAF
 ledger_rows: 101
 not_held: 3
-record: 645125ef6702
+record: 62e02b72698e
 ---
 
 # News, Nov – Dec 2026
@@ -214,7 +214,7 @@ This opinion piece says Ghana should take the African Union chair in about nine 
 
 **[AFRINIC accounts reclassified US$504,238 liability as grant income](https://newsghana.com.gh/afrinic-accounts-reclassified-us504238-liability-as-grant-income/)** — NewsGhana, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-2022 accounts approved May 2026; US$754,238 grant and legal-cost income, about 65% of surplus; litigant's documents.
+AFRINIC's 2022 accounts, approved in May 2026, booked as grant income US$504,238 previously carried as a liability. With US$250,000 towards legal costs, the sums equal about 65% of the African internet registry's surplus. The notes do not name the funders; the documents came from a litigant, Cloud Innovation.
 
 </div>
 
@@ -228,7 +228,7 @@ This opinion piece says Ghana should take the African Union chair in about nine 
 
 **[Tchad : la 12ᵉ CIRCAF et le Forum sur le numérique clôturés à N’Djaména](https://manara.td/tchad-la-12%e1%b5%89-circaf-et-le-forum-sur-le-numerique-clotures-a-ndjamena/)** — Manara Radio Télévision, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Permanent Contact Committee with platforms set up; HAMA's Halimé Assadya Ali takes two-year RIARC presidency.
+African communication regulators ended their 12th conference in N'Djamena on 4 December 2026. They set up a permanent committee for dialogue with digital platforms. Halimé Assadya Ali, president of Chad's media authority, was elected to lead their network for two years.
 
 </div>
 
@@ -654,7 +654,7 @@ Anadolu reports that Starlink reached 300,000 African subscribers by June 2026, 
 
 **[Azercosmos launches upgraded Azconnexus platform in Africa](https://www.advanced-television.com/2026/12/04/azercosmos-launches-upgraded-azconnexus-platform-in-africa/)** — Advanced Television, 4 December 2026
 
-Azerspace-1 broadband in four packages for African government and corporate buyers; shown at Africa Tech Festival.
+Azerbaijan's space agency, Azercosmos, announced in December 2026 an upgraded online platform for selling satellite broadband in Africa. Government and corporate customers can choose among four packages on the Azerspace-1 satellite and request a quotation.
 
 </div>
 
@@ -756,7 +756,7 @@ CEPA analysts argue in a piece of 30 November 2026 that Russia is using cybersec
 
 **[Bank of Ghana to host new Africa cybersecurity hub](https://afi-global.org/news/bank-of-ghana-to-host-new-africa-cybersecurity-hub/)** — Alliance for Financial Inclusion, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-AFICEC: cyber-threat sharing for African central banks under AfPI; phase one from first half of 2027.
+The Bank of Ghana has been selected to host an African cybersecurity centre for the financial sector, announced in December 2026. It will share threat information among central banks and regulators. The first phase is due in the first half of 2027.
 
 </div>
 
@@ -1128,7 +1128,7 @@ UNECA held a webinar on 30 November 2026 on its draft report on digital public i
 
 **[COMESA Attracts USD$36bn in FDI as Manufacturing and Investment Facilitation Gain Momentum](https://www.comesa.int/comesa-attracts-usd36bn-in-fdi-as-manufacturing-and-investment-facilitation-gain-momentum/)** — COMESA, 4 December 2026
 
-20 of 21 states with investment portals, 8 with online single windows; FDI USD 36bn in 2025; full report attached.
+A December 2026 report for COMESA puts foreign direct investment in the bloc at US$36 billion in 2025. UN Trade and Development prepared it. It reports investment portals in 20 of 21 member states and online single windows in eight.
 
 </div>
 
@@ -1412,7 +1412,7 @@ Summarised under [Research institutions](#research-institutions).
 
 **[Vodacom Group, Safaricom Ethiopia and African Union Commission to discuss digital accessibility ahead of International Day of Persons with Disabilities](https://www.vodacom.com/news-article.php?articleID=17174)** — Vodacom Group, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
-Vodacom's own release on the 2 Dec 2026 webinar; AUC cites African Disability Protocol Article 15 on ICT.
+Vodacom Group, Safaricom Ethiopia and the African Union Commission held a webinar on 2 December 2026 on digital access for people with disabilities. Vodacom's release calls for accessibility to be built into products from the start.
 
 </div>
 
@@ -1478,7 +1478,7 @@ CARE named ten finalists on 2 December 2026 for the second round of SheConnects 
 
 **[African Women Are Walking Away from Digital Finance](https://www.cigionline.org/articles/african-women-are-walking-away-from-digital-finance/)** — Centre for International Governance Innovation (CIGI), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
-Fraud and weak redress drive women off mobile money; M-Pesa Hakikisha cut daily reversals 12,000 to 4,000.
+An opinion article of December 2026 argues that fraud and weak redress drive women off digital finance. This covers mobile money and online banking in Africa. Women remain 25% less likely than men to have digital banking accounts, it reports.
 
 </div>
 

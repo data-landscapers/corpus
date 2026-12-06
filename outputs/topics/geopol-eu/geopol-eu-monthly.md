@@ -1,10 +1,10 @@
 ---
 title: EU activities — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: geopol.eu
 places: EGY; KEN
-record: a593c5cbe425
+record: d8e699dfc934
 ---
 
 # News, Nov – Dec 2026

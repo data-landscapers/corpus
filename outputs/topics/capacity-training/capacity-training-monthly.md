@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: 6dc453c27949
+record: ff225f44d166
 ---
 
 # News, Nov – Dec 2026
@@ -445,6 +445,20 @@ Construction of a Digital Center funded by the World Bank's DECIM project began 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ampela Online digital-skills programme for women entrepreneurs (Yas)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ampela Online : 150 femmes entrepreneures formées au numérique pour développer leurs activités](https://midi-madagasikara.mg/ampela-online-150-femmes-entrepreneures-formees-au-numerique-pour-developper-leurs-activites/)** — Midi Madagasikara, 4 December 2026
+
+Yas Madagascar certified the first 150 women entrepreneurs from its free digital-skills course on 3 December 2026. The two-month Ampela Online programme covers digital business, social media promotion and customer relations.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -502,6 +516,20 @@ Mauritius launched the free AI4AI national learning platform in English, French 
 **[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lower-secondary teachers who have used AI in their work (TALIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دراسة ترصد فجوة بين أساتذة الجامعات والثانويات بشأن الذكاء الاصطناعي](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%81%d8%ac%d9%88%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%a7%d8%aa%d8%b0%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-%d9%88%d8%a7-1850789.html)** — Hespress, 5 December 2026
+
+A study of 588 Moroccan teachers found university staff more willing than secondary teachers to use AI for assessing students' work. It was published in Discover Education and did not test how accurately the tool marks. The sample was not representative of all teachers.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: include.access
 places: AGO; BFA; CPV; TCD; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 0bc2d10b962f
+record: b3056b83f838
 ---
 
 # News, Nov – Dec 2026

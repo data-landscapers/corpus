@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: CPV
 ledger_rows: 19
 not_held: 22
-record: a125ade9712d
+record: d4375eeb0fa6
 ---
 
 # News, Nov – Dec 2026
@@ -182,7 +182,7 @@ Cabo Verde's regulator authorised SISP to manage remote electronic signatures, a
 
 **[Compras nas redes sociais: facilidade nos pagamentos contrasta com a desconfiança nos vendedores](https://expressodasilhas.cv/economia/2026/12/03/compras-nas-redes-sociais-facilidade-nos-pagamentos-contrasta-com-a-desconfianca-nos-vendedores/105795)** — Expresso das Ilhas, 3 December 2026
 
-SISP EasyLink vinti4 at 290+ active merchants; BCV October 2026: CVE 22.1bn credit transfers, CVE 9.8bn card purchases.
+A Cabo Verde report of December 2026 finds some social media sellers still rely on bank transfers and cash despite online payment options. The EasyLink payment-link service of the payments operator SISP had more than 290 active merchants.
 
 </div>
 

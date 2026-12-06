@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: UGA
 ledger_rows: 51
 not_held: 10
-record: c1573dfe8c58
+record: 9d1d726324fe
 ---
 
 # News, Nov – Dec 2026
@@ -104,7 +104,7 @@ Uganda's Personal Data Protection Office audited 15 public bodies between Novemb
 
 **[Activists demand tougher laws as online violence targets female students, leaders](https://www.monitor.co.ug/uganda/news/national/activists-demand-tougher-laws-as-online-violence-targets-female-students-leaders-11239046)** — Daily Monitor, 4 December 2026
 
-WOUGNET 2026 study: 30% of female students face online violence; Facebook 23% of incidents; law reform urged.
+A 2026 study by the Women of Uganda Network found 30% of surveyed female university students had faced online violence. Sharing intimate images without consent was the commonest abuse. The network is calling for legal reform.
 
 </div>
 
@@ -576,7 +576,7 @@ Summarised under [Standards](#standards).
 
 **[Customs agents protest URA licensing process](https://www.newvision.co.ug/category/business/customs-agents-protest-ura-licensing-process-NV_245297_122026)** — New Vision, 3 December 2026
 
-Agents to seek injunction over Sh5b threshold, CB11 bond, audited accounts and proposed digital compliance system.
+Ugandan customs agents resolved in December 2026 to seek a court injunction against new licensing conditions from the Revenue Authority. They object to a Sh5 billion financial threshold and a proposed digital compliance system. The authority defends the conditions.
 
 </div>
 
@@ -590,7 +590,7 @@ Agents to seek injunction over Sh5b threshold, CB11 bond, audited accounts and p
 
 **[Foreign Affairs Ministry to Launch E-Balozi Digital System](https://nilepost.co.ug/news/392933/foreign-affairs-ministry-to-launch-e-balozi-digital-system)** — Nile Post, 5 December 2026
 
-Integrated Foreign Affairs System built with GovNet Services; links Kampala headquarters with missions abroad.
+Uganda's Foreign Affairs Ministry says it will launch E-Balozi, a system to automate its work and link headquarters with missions abroad. It was developed with GovNet Services, a Ugandan company. The ministry announced the launch in a statement dated 4 December 2026.
 
 </div>
 
@@ -756,7 +756,7 @@ The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a
 
 **[Tayebwa Seeks China’s Help to Build Nationwide Disaster Early Warning System](https://nilepost.co.ug/news/392546/tayebwa-seeks-chinas-help-to-build-nationwide-disaster-early-warning-system)** — Nile Post, 3 December 2026
 
-Deputy Speaker asks Tsinghua team for national early warning system; joint disaster-monitoring lab at Makerere.
+Uganda's Deputy Speaker, Thomas Tayebwa, asked a Tsinghua University delegation on 3 December 2026 to help build a national disaster warning system. The university's research centre is working with Makerere on a joint monitoring laboratory.
 
 </div>
 

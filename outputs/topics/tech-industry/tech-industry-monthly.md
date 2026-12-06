@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: tech.industry
 places: BEN; CPV; EGY; GMB; GIN; KEN; MAR; SLE; ZAF; TGO; ZMB
-record: 25df046f2273
+record: 716b1c8f26bc
 ---
 
 # News, Nov – Dec 2026

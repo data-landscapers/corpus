@@ -1,10 +1,10 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: infra.energy
-places: BDI; MOZ; SLE
-record: ec5cd573caa5
+places: BDI; MOZ; SLE; ZAF
+record: 721df51d7ac4
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: ec5cd573caa5
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-africa">South Africa</a>
 </nav>
 
 ## Burundi
@@ -60,6 +62,22 @@ Mozambique's energy ministry launched the National Geospatial Least-Cost Electri
 **[Government Announces Partnership to Integrate Energy and Telecommunications Infrastructure, Reduce Connectivity Costs and Expand Digital Access](https://mocti.gov.sl/government-announces-partnership-to-integrate-energy-and-telecommunications-infrastructure-reduce-connectivity-costs-and-expand-digital-access/)** — Ministry of Communication, Technology and Innovation, Sierra Leone, 20 November 2026
 
 Sierra Leone's ministries of energy and of communication, technology and innovation signed a memorandum of understanding with Aton Path LLC, announced at WAIIS 2026 on 20 November 2026. The firm will help draw up a national master plan for energy, telecoms and digital infrastructure. The plan aims to move telecom sites from diesel to grid power.
+
+</div>
+
+</div>
+
+## South Africa
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Energy availability factor</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SA pitches power surplus to data centre investors](https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/)** — The National (South Africa), 5 December 2026
+
+South Africa's electricity minister, Kgosientsho Ramokgopa, pitched the country's spare power to data-centre investors in December 2026. He said an 8GW deficit had become a 4GW surplus. The Development Bank of Southern Africa forecasts data-centre load rising from 435MW in 2024 to 829MW in 2029.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: XEA
 ledger_rows: 18
 not_held: 0
-record: 6441021d2c8b
+record: bf50e4f5629a
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ A proposed EAC regulation would cut the retail voice roaming cap from 10 to 5.9 
 
 **[IGAD Strengthens Regional Digital Integration Through the Horn of Africa Digital Market Integration Project](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)** — IGAD, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
 
-Fourth HDMI steering committee, Mogadishu 3-4 Dec 2026; AfDB mid-term review and 2027 work plan reviewed.
+IGAD's steering committee for the Horn of Africa digital market project met in Mogadishu on 3 and 4 December 2026. It reviewed progress, an African Development Bank mid-term review and the 2027 work plan. The project covers Djibouti, Ethiopia, Somalia and South Sudan.
 
 </div>
 
@@ -256,7 +256,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[EAC launches Regional Youth in Agribusiness Portal to connect young people to markets and opportunities](https://thecooperator.news/eac-launches-regional-youth-in-agribusiness-portal-to-connect-young-people-to-markets-and-opportunities/)** — The Cooperator News, 3 December 2026
 
-2,965 users by 31 Oct 2026, 10,000 targeted by mid-2027; built with AGRA, launched in Kampala.
+The East African Community launched a portal for young people in agribusiness in Kampala in December 2026. Built with AGRA, it offers jobs, training, mentoring and a marketplace. It targets 10,000 users by mid-2027.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 06a72af39a1b
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 75d97decdf67
 ---
 
 # News, Nov – Dec 2026
@@ -63,6 +63,8 @@ record: 06a72af39a1b
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -156,6 +158,7 @@ On 18 November 2026 Algeria's government reviewed its roadmap for modernising el
 Algeria's finance ministry said on 22 November 2026 that the minister has ordered 180,000 electronic payment terminals deployed across the wilayas. They are to be in service by 22 January 2027. The public banks' networks will deploy them with the banks' association, ABEF. Progress will be checked weekly.
 
 </div>
+
 
 </div>
 
@@ -310,6 +313,20 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 **[Communiqué DGI : Facturation électronique certifiée obligatoire pour les grandes entreprises dès le 1er janvier 2027](https://burkina24.com/2026/11/04/communique-dgi-facturation-electronique-certifiee-obligatoire-pour-les-grandes-entreprises-des-le-1er-janvier-2027-2/)** — Burkina24, 4 November 2026
 
 Burkina Faso's tax directorate (DGI) announced that from 1 January 2027 large and medium enterprises must issue every invoice through a certified electronic invoicing system (SECeF). The rule rests on article 564-2 of the Code général des impôts. Suppliers face fines per invoice and possible closure; clients may lose their VAT deduction.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional instant-payment rail</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+West Africa's central bank reported on its instant payment platform, PI-SPI, in December 2026. It had 175 participants a month after new e-money rules took effect. Daily transactions stood at about 250,000 on 2 December. Their value was over FCFA 13 billion.
 
 </div>
 
@@ -972,6 +989,20 @@ Ghana's communications minister, Samuel Nartey George, told Parliament on 3 Dece
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prepaid electricity vending (ECG Power App)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECG apologises to customers over prepaid vending disruption, begins refunds](https://www.myjoyonline.com/ecg-apologises-to-customers-over-prepaid-vending-disruption-begins-refunds/)** — MyJoyOnline, 3 December 2026
+
+The Electricity Company of Ghana apologised on 3 December 2026 after a system fault stopped customers buying prepaid credit. It is refunding those debited through its own app. Bank and telecom buyers were referred to those providers.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1193,6 +1224,34 @@ London-based remittance platform Yousend launched in Kenya on 1 December 2026 in
 **[Pesalink woos M-Pesa for direct mobile-to-bank transfers](https://www.businessdailyafrica.com/bd/corporate/companies/pesalink-woos-m-pesa-for-direct-mobile-to-bank-transfers-11236822)** — Business Daily Africa, 3 December 2026
 
 Integrated Payment Services Limited runs Kenya's Pesalink interbank network. Business Daily reported on 3 December 2026 that it is seeking a partnership with Safaricom's M-Pesa. The aim is direct transfers between M-Pesa wallets and bank accounts. This would replace the current reliance on banks' paybill numbers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-Pesa Hakikisha recipient-name confirmation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Women Are Walking Away from Digital Finance](https://www.cigionline.org/articles/african-women-are-walking-away-from-digital-finance/)** — Centre for International Governance Innovation (CIGI), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+An opinion article of December 2026 argues that fraud and weak redress drive women off digital finance. This covers mobile money and online banking in Africa. Women remain 25% less likely than men to have digital banking accounts, it reports.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pochi La Biashara</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supporting women micro-entrepreneurs in LMICs to use mobile phones for business: 10 things we learned](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/supporting-women-micro-entrepreneurs-in-lmics-to-use-mobile-phones-for-business-10-things-we-learned/)** — GSMA, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+GSMA set out lessons in December 2026 from research in ten low and middle-income countries on women running very small businesses. In nine of them, women were less likely than men to use a mobile phone for business.
 
 </div>
 
@@ -1437,6 +1496,22 @@ Eight civil registry centres visited in Commune IV of Bamako have been using dig
 **[شراكة بين "مصرفي" و"Remitly" لتسهيل تحويل الأموال لموريتانيا](https://alakhbar.info/6b08886e43e3f40001c8fdf0/)** — Alakhbar (الأخبار), 26 November 2026
 
 Alakhbar reported on 26 November 2026 that a Mauritanian bank's Masrvi app has partnered with Remitly. The partnership lets people send money from the United States to Mauritania.
+
+</div>
+
+</div>
+
+## Mauritius
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blink payment service (Emtel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S.-Africa Business Summit : Questions à... Marcelo Aleman : «Maurice peut aujourd’hui devenir la plateforme numérique de l’Afrique»](https://lexpress.mu/node/565468)** — L'Express (Maurice), 5 December 2026
+
+In an interview, Emtel chief executive Marcelo Aleman argued that Mauritius can become a digital platform for Africa. He named digital payments, sovereign cloud, a data centre and cybersecurity as the company's growth areas. He said the country still needs more energy and computing capacity.
 
 </div>
 
@@ -1732,6 +1807,28 @@ The Nigerian Revenue Service has set deadlines for virtual asset service provide
 **[AfriTech 6.0: AfriGO Urges Shift From Bank Account Expansion To Active Digital Transactions](https://independent.ng/afritech-6-0-afrigo-urges-shift-from-bank-account-expansion-to-active-digital-transactions/)** — Independent Newspaper Nigeria, 21 November 2026
 
 AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is nearing 10 million issued cards after less than two years of core operations. It is integrating the national identity commission's multipurpose ID card with its payment infrastructure. AfriGO's executive director said the next task for financial inclusion is usage rather than access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Three-tier categorisation of foreign exchange authorised dealers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circular on the Categorisation of the Foreign Exchange Authorised Dealers Ecosystem](https://regalert.today/document/circular-on-the-categorisation-of-the-foreign-exchange-authorised-dealers-ecosys-a778b396-b638-4ad7-8915-a68862c41b5f)** — Central Bank of Nigeria, 2 December 2026
+
+The Central Bank of Nigeria introduced three categories of foreign exchange dealer on 2 December 2026. Payment companies and fintechs may apply. Non-bank dealers need at least N20 billion or N10 billion in capital, depending on category.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria: CBN Sets N20bn Capital Requirement for Non-Bank FX Dealers, Bars Overnight Positions](https://allafrica.com/stories/202612040635.html)** — ThisDay (via allAfrica), 4 December 2026
+
+Nigeria's central bank opened the official foreign exchange market to fintechs and payment firms in a circular of 2 December 2026. Dealers in the three-tier framework must report transactions in real time. Existing non-bank approvals lapse on 28 February 2027.
 
 </div>
 
@@ -2125,6 +2222,20 @@ Airtel Money moved its Malawi and Tanzania mobile-money platforms onto Comviva's
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Clearing agents' compulsory digital payment system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eight clearing agents sue over proposed digital payment system](https://www.thecitizen.co.tz/tanzania/news/national/eight-clearing-agents-sue-over-proposed-digital-payment-system-11240376)** — The Citizen, 5 December 2026
+
+Eight Tanzanian clearing and forwarding firms have gone to the High Court over a proposed compulsory digital payment system, according to a December 2026 report. They contest a 30% charge on transactions, mostly going to Capital Pay, and seek Sh450 million in special damages. The agents' association is among the defendants.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -2370,6 +2481,20 @@ Zambia's Ministry of Finance and National Planning said it is exploring digital 
 **[Government Trains Social Welfare Officers](https://www.lusakatimes.com/2026/12/01/government-trains-social-welfare-officers/)** — Lusaka Times, 1 December 2026
 
 Zambia began training social welfare officers in digital literacy on 1 December 2026. The training supports digital payment of the Social Cash Transfer, which the government says 99.9 percent of beneficiaries have migrated to.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cheque clearing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BAZ Urges Businesses To Adopt Cashless Payment Systems](https://www.lusakatimes.com/2026/12/04/baz-urges-businesses-to-adopt-cashless-payment-systems/)** — Lusaka Times, 4 December 2026
+
+The Bankers Association of Zambia urged businesses and traders in December 2026 to accept cashless payments now that cheques are phased out. It said a national QR code system is being prepared.
 
 </div>
 

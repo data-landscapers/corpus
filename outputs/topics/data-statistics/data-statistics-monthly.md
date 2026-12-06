@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: data.statistics
-places: DZA; BWA; TCD; COM; COG; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
-record: c7dc3685030f
+places: DZA; BWA; TCD; COM; COG; CIV; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
+record: 833131ca7886
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: c7dc3685030f
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -155,6 +157,22 @@ Congo's statistics institute and MTN Congo agreed to form a joint working group,
 
 </div>
 
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ADEA education and skills data programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
+
+Côte d'Ivoire's education ministry is training 320 staff in education statistics in Yamoussoukro from 23 November to 18 December 2026. The national statistics school certifies the course. It forms part of a data programme run by ADEA and the Mastercard Foundation.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -192,6 +210,14 @@ UN DESA's Statistics Division and Eurostat released TDT, an open-source platform
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National accounts rebased to 2024/25</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2017 EFY GDP Rebasing: High Level Report](https://gdp.mons.gov.et/rebased-gdp-report-2017-efy.pdf)** — Ministry of National Strategy, Ethiopia, 1 November 2026
+
+Ethiopia's Ministry of National Strategy reported in November 2026 that rebasing raised 2024/25 nominal GDP by 59.21%, to ETB 24.03 trillion. The new series counts digital financial services for the first time.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 

@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 0470cc02a113
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
+record: 161f282ef22e
 ---
 
 # News, Nov – Dec 2026
@@ -23,6 +23,8 @@ record: 0470cc02a113
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -232,6 +234,22 @@ UCL's Institute for Innovation and Public Purpose released its DPI Map dataset o
 **[Réforme de la CNI : L’ONECI ouvre ses accès aux enfants de 5 ans](https://www.linfodrome.com/societe/127887-reforme-de-la-cni-l-oneci-ouvre-ses-acces-aux-enfants-de-5-ans)** — Linfodrome, 21 November 2026
 
 Cote d'Ivoire's civil registration and identification office, ONECI, now enrols children from age 5 for the national identity card. The file needs an original nationality certificate and a birth extract under two years old. It also needs a copy of a parent's identity document and an enrolment stamp of FCFA 5,000.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second national identification and card issuance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ONIP: le lancement des opérations d’identification nationale confirmé pour décembre 2026, avec Kinshasa comme province pilote](https://actualite.cd/2026/12/04/onip-le-lancement-des-operations-didentification-nationale-confirme-pour-decembre-2026)** — ACTUALITE.CD, 4 December 2026
+
+DR Congo's identification office confirmed that national ID enrolment will open in Kinshasa in December 2026 before moving to other provinces. It cites a partnership contract with Ghana's Margins ID Group signed on 1 June 2026.
 
 </div>
 
@@ -459,6 +477,28 @@ Liberia's House of Representatives voted unanimously to reject a US$52 million b
 **[Liberian Parliament rejects $52M national digital ID contract proposal](https://www.biometricupdate.com/202611/liberian-parliament-rejects-52m-national-digital-id-contract-proposal)** — Biometric Update, 18 November 2026
 
 Liberia's House sent a $52 million biometric ID concession with Austria's OeSD International back to the president for renegotiation. A joint committee listed more than 40 deficiencies, including a PPCC order for open international bidding that was ignored. Minutes of a June meeting record World Bank officials' view that the existing ID system was a cheaper route.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: OeSD Concession Faces Senate Scrutiny as Lawmakers Weigh House Rejection](https://frontpageafricaonline.com/liberia-oesd-concession-faces-senate-scrutiny-as-lawmakers-weigh-house-rejection/)** — FrontPage Africa, 4 December 2026
+
+Liberian Senate committees examined the national ID concession with OeSD International on 2 December 2026, after the House rejected it in November. Senators questioned the single-sourcing, a data-centre charge of about US$19 million and enrolment costs left to government.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric Alien Resident Permit system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[House Holds Contec Global in Contempt](https://www.liberianobserver.com/politics/house-holds-contec-global-in-contempt/article_d6aec0ec-e3f3-4a7d-a3ca-d11455aa805c.html)** — Liberian Observer, 4 December 2026
+
+Liberia's House held Contec Global in contempt on 3 December 2026 and ordered a public apology over a letter alleging discrimination at the Capitol. The company had been invited to answer on its partnership with the immigration service.
 
 </div>
 

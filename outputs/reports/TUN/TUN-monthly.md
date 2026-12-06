@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: TUN
 ledger_rows: 44
 not_held: 4
-record: e06df43e6da3
+record: 3516947ba121
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ The trade ministry's e-commerce director said the consultancy work on Tunisia's 
 
 **[وزير الشؤون الاجتماعية: مشروع قانون جديد لتنظيم علاقات الشغل في 'الاقتصاد الرقمي'](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126364-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%a4%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%ac%d8%af/)** — Assabah News, 4 December 2026
 
-First draft sent to ministries; inspectors to get platform data access; limits on algorithmic hiring, firing; ILO study.
+Tunisia's social affairs minister said on 4 December 2026 that a draft law on digital platform work had gone to ministries for comment. It would give labour inspectors access to platform data and limit purely algorithmic hiring and dismissal.
 
 </div>
 
@@ -220,7 +220,7 @@ Tunisia's communication technologies minister told parliament on 19 November 202
 
 **[الوكالة الوطنية للترددات: مستويات التعرض للمجالات الكهرومغناطيسية في تونس آمنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126334-%d8%a7%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%aa%d8%b1%d8%af%d8%af%d8%a7%d8%aa-%d9%85%d8%b3%d8%aa%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa/)** — Assabah News, 4 December 2026
 
-Q3 2026 monitoring: 62.5% of readings under 4 V/m against 28 V/m limit; 16 probes in nine governorates.
+Tunisia's frequency agency reported in November 2026 that public exposure to electromagnetic fields stayed well below limits from July to September. Of readings from 16 probes, 62.5% were under 4 volts per metre, against a limit of 28.
 
 </div>
 
@@ -662,7 +662,7 @@ Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis o
 
 **[قيس بن زايد: سيتم إدخال الذكاء الاصطناعي ضمن العمل الديواني خلال الأسبوع المقبل](https://radioexpressfm.com/ar/%d8%a7%d9%84%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/%d9%82%d9%8a%d8%b3-%d8%a8%d9%86-%d8%b2%d8%a7%d9%8a%d8%af-%d8%b3%d9%8a%d8%aa%d9%85-%d8%a5%d8%af%d8%ae%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9/)** — Radio Express FM, 1 December 2026
 
-Customs AI risk targeting due early December 2026 after 25%+ test gain; 231 AEO firms, ~18% of exports.
+A Tunisian customs officer said on 1 December 2026 that AI would be added the following week to the targeting of risky declarations. He said tests had improved results by more than 25%. He also said 231 firms hold authorised economic operator status.
 
 </div>
 

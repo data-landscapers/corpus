@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: dpi.mis
 places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: d672151f062e
+record: 91d93dc3179a
 ---
 
 # News, Nov – Dec 2026
@@ -715,6 +715,20 @@ Google.org gave Nigerian health-technology firm Helium Health a US$2.5 million g
 **[Rev360: Reimagining tax administration for a digital Nigeria](https://guardian.ng/opinion/rev360-reimagining-tax-administration-for-a-digital-nigeria-2/)** — The Guardian Nigeria, 9 November 2026
 
 In a Guardian opinion piece of 9 November 2026, Emmanuel Jonathan describes Rev360, the Nigeria Revenue Service's digital tax platform, which went live on 30 April 2026. It has separate portals for taxpayers, tax consultants, government agencies and software developers, and a workspace for staff. The piece argues that adoption now matters more than the launch.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Avian Influenza Decision Support Tool (AI-DST)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigerian Government Deploys Predictive Tool To Prevent Avian Influenza](https://von.gov.ng/nigerian-government-deploys-predictive-tool-to-prevent-avian-influenza/)** — Voice of Nigeria, 12 November 2026
+
+Nigeria is piloting a tool to predict avian influenza outbreaks. The pilot is in Kano and Lagos, with support from the Food and Agriculture Organisation. The chief veterinary officer spoke on 9 November 2026. He said patchy reporting of bird deaths could weaken its accuracy.
 
 </div>
 

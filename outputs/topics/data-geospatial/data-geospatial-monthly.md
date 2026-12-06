@@ -1,15 +1,17 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: data.geospatial
-places: BDI; KEN; LBR; MLI; MUS; MAR; NGA; SYC; SSD
-record: 3698de10ec18
+places: DZA; BDI; KEN; LBR; MLI; MUS; MAR; NGA; SYC; SSD
+record: d1b1e5340d03
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
@@ -28,6 +30,22 @@ record: 3698de10ec18
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 </nav>
+
+## Algeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Forest-fire geographic database (forest directorate and space agency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المعركة المقبلة تصنعها التكنولوجيا.. كيف تعيد الجزائر بناء ما أفسدته الحرائق؟](https://www.echoroukonline.com/%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%84%d8%a9-%d8%aa%d8%b5%d9%86%d8%b9%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%83)** — Echorouk El Yawmi, 5 December 2026
+
+An Algerian press report of December 2026 describes satellite mapping of areas burnt that year. The forest service and the space agency ASAL did the work. The report calls for linking the national emergency plan, ORSEC, to digital maps to guide restoration.
+
+</div>
+
+</div>
 
 ## Burundi
 

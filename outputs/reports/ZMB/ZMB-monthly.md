@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: ZMB
 ledger_rows: 37
 not_held: 28
-record: 4720da603b00
+record: 78bfff1ca10f
 ---
 
 # News, Nov – Dec 2026
@@ -94,7 +94,7 @@ Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries
 
 **[Yochosela, high mobile money levies threaten cashless agenda - Association](https://diggers.news/business/2026/12/04/yochosela-high-mobile-money-levies-threaten-cashless-agenda-association/)** — News Diggers, 4 December 2026
 
-Levy doubles in every band: K0.32 to K0.64 up to K150, K8 to K16 at K5,000-10,000; operators warn of return to cash.
+Zambia's Mobile Money Business Association warned in December 2026 that a proposed doubling of the mobile money levy could push users back to cash. The increase, in the 2027 budget, applies to every transaction band.
 
 </div>
 
@@ -102,7 +102,7 @@ Levy doubles in every band: K0.32 to K0.64 up to K150, K8 to K16 at K5,000-10,00
 
 **[Govt to table mobile money tax Bills in Parley](https://diggers.news/local/2026/12/05/govt-to-table-mobile-money-tax-bills-in-parley/)** — News Diggers, 5 December 2026
 
-Nine Bills for first reading 7-18 Dec 2026, Mobile Money Transaction Levy (Amendment) among them; House to sit Mondays.
+Zambia's government plans to bring nine Bills for first reading between 7 and 18 December 2026. They include an amendment to the mobile money transaction levy.
 
 </div>
 
@@ -146,7 +146,7 @@ Zambia, COMESA and the World Bank held the first regional validation workshop of
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -200,7 +200,7 @@ A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two wee
 
 **[Police nab Kasonde Mwenda over 'seditious' Facebook posts](https://diggers.news/local/2026/12/04/police-nab-kasonde-mwenda-over-seditious-facebook-posts/)** — News Diggers, 4 December 2026
 
-Penal Code s.57(1)(b) and 60(1)(e) charges over posts of 24 Oct-3 Nov 2026; opposition EFF leader on police bond.
+Zambia's police said on 3 December 2026 that they had charged opposition party leader Kasonde Mwenda with seditious practices over Facebook posts from 24 October to 3 November. He has been released on police bond.
 
 </div>
 
@@ -252,7 +252,7 @@ Zambia's 2027 budget proposal earmarks ZK367.8 million ($17.8 million) for digit
 
 **[We plan to upgrade all 2G sites countrywide to 4G - Mutati](https://diggers.news/local/2026/12/03/we-plan-to-upgrade-all-2g-sites-countrywide-to-4g-mutati/)** — News Diggers, 3 December 2026
 
-All 2G sites to move to at least 4G under a 2024 policy directive; Zamtel already upgrading over 500 sites.
+Zambia's technology minister, Felix Mutati, told Parliament in December 2026 that the government plans to upgrade all 2G sites to at least 4G through mobile operators. He said Zamtel is already upgrading more than 500 sites.
 
 </div>
 
@@ -416,7 +416,7 @@ Zambia began training social welfare officers in digital literacy on 1 December 
 
 **[BAZ Urges Businesses To Adopt Cashless Payment Systems](https://www.lusakatimes.com/2026/12/04/baz-urges-businesses-to-adopt-cashless-payment-systems/)** — Lusaka Times, 4 December 2026
 
-Cheque phase-out done; national QR code system in preparation; traders want mobile-money withdrawal charges added.
+The Bankers Association of Zambia urged businesses and traders in December 2026 to accept cashless payments now that cheques are phased out. It said a national QR code system is being prepared.
 
 </div>
 

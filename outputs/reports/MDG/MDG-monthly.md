@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: MDG
 ledger_rows: 23
 not_held: 5
-record: 5e8c0d070d2d
+record: a0f22a7da7ba
 ---
 
 # News, Nov – Dec 2026
@@ -396,7 +396,7 @@ Construction of a Digital Center funded by the World Bank's DECIM project began 
 
 **[Ampela Online : 150 femmes entrepreneures formées au numérique pour développer leurs activités](https://midi-madagasikara.mg/ampela-online-150-femmes-entrepreneures-formees-au-numerique-pour-developper-leurs-activites/)** — Midi Madagasikara, 4 December 2026
 
-Yas Madagascar's free two-month course certifies first 150 women entrepreneurs, 3 Dec 2026.
+Yas Madagascar certified the first 150 women entrepreneurs from its free digital-skills course on 3 December 2026. The two-month Ampela Online programme covers digital business, social media promotion and customer relations.
 
 </div>
 

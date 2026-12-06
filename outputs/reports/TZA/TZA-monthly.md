@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: TZA
 ledger_rows: 48
 not_held: 4
-record: 12130acc8333
+record: e362cd38814a
 ---
 
 # News, Nov – Dec 2026
@@ -56,7 +56,7 @@ record: 12130acc8333
 
 **[Tanzania Post targets AI, drone deliveries in five-year strategy](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-post-targets-ai-drone-deliveries-in-five-year-strategy-11239286)** — The Citizen, 4 December 2026
 
-Ninth strategic plan 2026-2030: AI in systems, drone parcel delivery, ward and village services, staff digital academy.
+Tanzania Posts Corporation plans to use AI and deliver parcels by drone under its 2026 to 2030 strategy. The Postmaster General said on 4 December 2026 that digital services would also reach wards and villages.
 
 </div>
 
@@ -556,7 +556,7 @@ Airtel Money moved its Malawi and Tanzania mobile-money platforms onto Comviva's
 
 **[Eight clearing agents sue over proposed digital payment system](https://www.thecitizen.co.tz/tanzania/news/national/eight-clearing-agents-sue-over-proposed-digital-payment-system-11240376)** — The Citizen, 5 December 2026
 
-Eight firms contest 30% transaction charge, 25% to Capital Pay; Sh450m special damages sought; High Court, Dar es Salaam.
+Eight Tanzanian clearing and forwarding firms have gone to the High Court over a proposed compulsory digital payment system, according to a December 2026 report. They contest a 30% charge on transactions, mostly going to Capital Pay, and seek Sh450 million in special damages. The agents' association is among the defendants.
 
 </div>
 
@@ -694,7 +694,7 @@ Tanzania's Deputy Minister of Communication and Information Technology spoke on 
 
 **[TAFFA yatangaza kuanza mfumo mpya wa TCAMS](https://www.mwananchi.co.tz/mw/uchaguzi/taffa-yatangaza-kuanza-mfumo-mpya-wa-tcams-11237030)** — Mwananchi, 3 December 2026
 
-Customs agents' management system goes live; 50 firms in first pilot after 28 Oct 2026 extraordinary meeting.
+The Tanzania Freight Forwarders Association announced in December 2026 the start of a management system for customs agents, with 50 firms in a first pilot. It told members who had not registered to do so.
 
 </div>
 
@@ -708,7 +708,7 @@ Customs agents' management system goes live; 50 firms in first pilot after 28 Oc
 
 **[Vibali vya kazi, ukaazi kutolewa mtandaoni kuanzia Juni 2027](https://www.mwananchi.co.tz/mw/zanzibar/habari/vibali-vya-kazi-ukaazi-kutolewa-mtandaoni-kuanzia-juni-2027-11240788)** — Mwananchi, 5 December 2026
 
-Zanzibar investment authority: all work and residence permit applications online by June 2027; appointment system first.
+Zanzibar's investment promotion authority says all work and residence permit applications will be made online by June 2027. Its executive director, Saleh Saad Mohammed, said on 5 December 2026 that an appointment system had already been prepared.
 
 </div>
 

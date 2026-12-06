@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: EGY
 ledger_rows: 68
 not_held: 32
-record: 1e9bf923adb9
+record: a70af14f6bc4
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ Egypt's Financial Regulatory Authority announced on 29 November 2026 that it gra
 
 **[النائب أحمد سرحان يتقدم بمشروع قانون بتعديل قانون تنظيم الاتصالات](https://www.youm7.com/story/2026/12/5/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B3%D8%B1%D8%AD%D8%A7%D9%86-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA/7643922)** — Youm7, 5 December 2026
 
-Operator liability for SIM identity errors, consent before activation, no e-wallet on unverified numbers, NTRA fines.
+Egyptian MP Ahmed Sarhan has tabled a bill to amend the 2003 telecommunications law. Operators would share liability for identity-check errors and need documented consent before activating a line. E-wallets would be barred on unverified numbers, and the telecom regulator could fine per line.
 
 </div>
 
@@ -458,7 +458,7 @@ The European Investment Bank announced on 19 November 2026 a EUR 11.1 million EU
 
 **[Egypt expands global connectivity with first submarine cable landing in Sharm El-Sheikh](https://mena.org.eg/en/news/egypt-expands-global-connectivity-first-3b8c6204-5366-439f-8078-d14f9859c19c)** — Middle East News Agency (MENA), 5 December 2026
 
-Telecom Egypt's 200 km Red Sea link to Ras Ghareb; first landing at new station; 15 subsea cables in its network.
+Telecom Egypt has landed a Red Sea submarine cable of about 200 km linking Sharm El-Sheikh and Ras Ghareb, it was reported on 5 December 2026. The company owns it outright. It is the first cable to land at the new Sharm El-Sheikh station.
 
 </div>
 
@@ -884,7 +884,7 @@ A Tourism Ministry circular reported on 30 November 2026 sets dates for extendin
 
 **[«الضرائب» تستهدف إدخال الذكاء الاصطناعي في الفحص خلال 2027](https://alborsaanews.com/2026/12/02/2010840)** — Al Borsa News, 2 December 2026
 
-AI in tax audits from 2027; VAT auto-fill from e-invoices in pilot; data linkage with 17 government bodies.
+Egypt's Tax Authority said in December 2026 that it plans to use AI in tax audits from 2027 to select cases for field inspection. It is also piloting value added tax returns filled automatically from electronic invoices.
 
 </div>
 

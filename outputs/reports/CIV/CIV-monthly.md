@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: CIV
 ledger_rows: 44
 not_held: 9
-record: c418720e9eca
+record: 748b1b306f69
 ---
 
 # News, Nov – Dec 2026
@@ -526,7 +526,7 @@ UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run l
 
 **[Surveillance des aires protégées : la Côte d'Ivoire mise sur l'intelligence artificielle pour protéger ses parcs et réserves](https://www.environnement.gouv.ci/actualite/surveillance-des-aires-protegees-la-cote-divoire-mise-sur-lintelligence-artificielle-pour-proteger-ses-parcs-et-reserves-678)** — Ministère de l'Environnement et de la Transition Écologique, 1 December 2026
 
-OIPR MoU with Althoum Group and SupPlant: FCFA 9.64bn AI monitoring of 2.52m ha of parks, pilot in Comoé.
+Côte d'Ivoire's parks agency signed an agreement in December 2026 with Althoum Group and SupPlant for AI monitoring of protected areas. The programme is valued at about FCFA 9.64 billion and starts with a pilot in Comoé National Park.
 
 </div>
 
@@ -828,7 +828,7 @@ The national universal service agency ANSUT launched Côte d'Ivoire's subsidised
 
 **[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
 
-ENSEA course, Yamoussoukro, 23 Nov-18 Dec 2026; ADEA-Mastercard Foundation programme, first cohort of 11 countries.
+Côte d'Ivoire's education ministry is training 320 staff in education statistics in Yamoussoukro from 23 November to 18 December 2026. The national statistics school certifies the course. It forms part of a data programme run by ADEA and the Mastercard Foundation.
 
 </div>
 

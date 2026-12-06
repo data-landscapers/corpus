@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: capacity.research
 places: BFA; CAF; ETH; KEN; MWI; MRT; ZAF; UGA
-record: 2f085b144186
+record: ee35164e3359
 ---
 
 # News, Nov – Dec 2026
@@ -164,6 +164,20 @@ South Africa's science minister Blade Nzimande tied the country's AI work to the
 **[Ubuntu in Action: MAREN and RENU Sign MoU to Advance Research and Education in Africa!](https://maren.ac.mw/ubuntu-in-action-maren-and-renu-sign-mou-to-advance-research-and-education-in-africa/)** — MAREN, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
 The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a memorandum of understanding at UbuntuNet-Connect 2026 in Lilongwe. The chief executives, Solomon Dindi and Nicholas Mbonimpa, signed it. It covers institutional collaboration and the sharing of knowledge and experience.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint Laboratory on Natural Disaster Monitoring and Early Warning (Makerere University and Tsinghua University)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tayebwa Seeks China’s Help to Build Nationwide Disaster Early Warning System](https://nilepost.co.ug/news/392546/tayebwa-seeks-chinas-help-to-build-nationwide-disaster-early-warning-system)** — Nile Post, 3 December 2026
+
+Uganda's Deputy Speaker, Thomas Tayebwa, asked a Tsinghua University delegation on 3 December 2026 to help build a national disaster warning system. The university's research centre is working with Makerere on a joint monitoring laboratory.
 
 </div>
 

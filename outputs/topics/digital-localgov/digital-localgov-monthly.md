@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: digital.localgov
 places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SDN; UGA
-record: 222962370710
+record: 8d7f2d8f657a
 ---
 
 # News, Nov – Dec 2026
@@ -396,6 +396,20 @@ Nigeria's anti-corruption commission ICPC and the IT agency NITDA launched a pil
 **[Ododo Launches ONE-GOV ERP, Sets New Standard for Digital Governance in Kogi Governor Directs MDAs to Adopt Platform, Distributes Thousands of Laptops, iPads to Officials — Kogi State Government](https://kogistate.gov.ng/ododo-launches-one-gov-erp-sets-new-standard-for-digital-governance-in-kogi-governor-directs-mdas-to-adopt-platform-distributes-thousands-of-laptops-ipads-to-officials/)** — Kogi State Government, 18 November 2026
 
 Kogi State Governor Ahmed Usman Ododo launched the ONE-GOV ERP platform in Lokoja on 17 November 2026. He directed all state ministries, departments and agencies to record their transactions and projects on it. It covers finance, staff, project monitoring and performance evaluation. Laptops and iPads were issued to officials.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos State Security Trust Fund surveillance drones</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos acquires high-capacity surveillance drones to strengthen security operations – LSSTF](https://www.vanguardngr.com/2026/12/lagos-acquires-high-capacity-surveillance-drones-to-strengthen-security-operations-lsstf/)** — Vanguard, 4 December 2026
+
+Lagos State's Security Trust Fund said in December 2026 that it has bought high-capacity surveillance drones for security agencies. It plans to show them on 8 December 2026. The number, cost and supplier were not stated.
 
 </div>
 

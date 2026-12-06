@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: MRT
 ledger_rows: 23
 not_held: 3
-record: 9a7d1f7c9e5e
+record: 71cc0c321ddf
 ---
 
 # News, Nov – Dec 2026
@@ -352,7 +352,7 @@ Two Mauritanian ministers launched a public service and labour portal in Nouakch
 
 **[Mines : six permis retirés grâce à une nouvelle plateforme de suivi des engagements des sociétés](https://lequotidien.mr/mines-six-permis-retires-grace-a-une-nouvelle-plateforme-de-suivi-des-engagements-des-societes/)** — Le Quotidien de Nouakchott, 3 December 2026
 
-Six mining permits withdrawn once platform went live; second platform tracks industrial licence changes.
+Mauritania's mining ministry has put into service a platform that tracks mining companies' commitments, according to a December 2026 report. The minister said its activation had already led to six permits being withdrawn.
 
 </div>
 

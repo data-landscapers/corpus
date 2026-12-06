@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: SEN
 ledger_rows: 55
 not_held: 2
-record: 38fc76580d8c
+record: 7323bb9a471f
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Migration irrégulière : sur requête de la police sénégalaise, TikTok commence à supprimer des vidéos](https://www.seneweb.com/fr/news/Societe/migration-irreguliere-sur-requete-de-la-police-senegalaise-tiktok-commence-a-supprimer-des-videos_n_999005533.html)** — Seneweb, 4 December 2026
 
-TikTok confirms removals; PM threatens firm measures; 551,812 Senegal videos removed April-June 2026.
+TikTok said in December 2026 that it had begun removing videos that breach its rules, after Senegal's police complained about irregular migration content. The Prime Minister has threatened firm measures against social networks. Civil society and digital sector figures disagree on whether blocking would be right.
 
 </div>
 
@@ -198,7 +198,7 @@ TikTok confirms removals; PM threatens firm measures; 551,812 Senegal videos rem
 
 **[Vidéos de migrants en pleine mer : comment la Police nationale a saisi TikTok pour obtenir leur retrait ?](https://lesoleil.sn/societe/videos-de-migrants-en-pleine-mer-comment-la-police-nationale-a-saisi-tiktok-pour-obtenir-leur-retrait/)** — Le Soleil, 4 December 2026
 
-Request sent 30 Nov 2026 under Law 2005-06; priority reporting channel sought; spokesman wants law revised.
+Senegal's police asked TikTok on 30 November 2026 to remove videos promoting sea crossings to the Canary Islands, citing a 2005 trafficking law. They also sought a priority reporting channel. The police spokesman wants the law revised to cover such promotion.
 
 </div>
 
@@ -634,7 +634,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Administration foncière : les Domaines et le Cadastre détachés de la DGID](https://lesoleil.sn/actualites/economie/administration-fonciere-les-domaines-et-le-cadastre-detaches-de-la-dgid/)** — Le Soleil, 5 December 2026
 
-New DGCAF under finance ministry takes land databases and applications; digital complaint tracking required.
+Senegal's President signed a decree, reported in December 2026, creating a directorate for state land and the cadastre, separate from the tax directorate. Land databases and applications move to the new body under the finance ministry. It must run a digital system for tracking complaints.
 
 </div>
 
@@ -788,7 +788,7 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 
 **[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
 
-Mercy Corps-backed workshop on Ag Data Hub platform and Sprout AI WhatsApp chatbot for farmers and herders, 24 Nov 2026.
+Senegal's meteorological agency held a workshop on 24 November 2026, under a Mercy Corps project, on two digital tools. One is a data platform for agriculture and climate information. The other is an AI chatbot on WhatsApp for farmers and herders.
 
 </div>
 
@@ -846,7 +846,7 @@ Senegal's digital economy ministry announced a demo day in Dakar on 24 November 
 
 **[Dakar accueille la 3e Conférence EdTech UEMOA 2026](https://lesoleil.sn/actualites/economie/dakar-accueille-la-3e-conference-edtech-uemoa-2026/)** — Le Soleil, 3 December 2026
 
-EtriLabs-run Mastercard Foundation EdTech Fellowship: 36 startups backed in Benin and Senegal over three years.
+Dakar hosted the third West African education technology conference on 2 and 3 December 2026. The organiser, EtriLabs, reports that a Mastercard Foundation fellowship has supported 36 start-ups in Benin and Senegal over three years.
 
 </div>
 
@@ -908,7 +908,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Supporting women micro-entrepreneurs in LMICs to use mobile phones for business: 10 things we learned](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/supporting-women-micro-entrepreneurs-in-lmics-to-use-mobile-phones-for-business-10-things-we-learned/)** — GSMA, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Lessons from research in 10 LMICs; in Senegal 49% of women vs 74% of men phone users use it for business.
+GSMA set out lessons in December 2026 from research in ten low and middle-income countries on women running very small businesses. In nine of them, women were less likely than men to use a mobile phone for business.
 
 </div>
 

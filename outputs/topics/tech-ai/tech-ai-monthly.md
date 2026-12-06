@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZMB; ZWE
-record: 3ec64a4a5e4c
+record: 061d1328efa4
 ---
 
 # News, Nov – Dec 2026
@@ -297,6 +297,20 @@ UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run l
 **[Cabinet national Étude de faisabilité Volet1- Positionnement, hub virtuel](https://www.ungm.org/Public/Notice/322234)** — UNDP (via UNGM), 11 November 2026
 
 UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run lot 1 of a feasibility study for a national AI and innovation centre. The lot covers the centre's positioning, service offer, virtual hub, use cases, institutional model and data governance. The tender documents require a UNDP supplier login.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI monitoring of national parks and reserves (OIPR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Surveillance des aires protégées : la Côte d'Ivoire mise sur l'intelligence artificielle pour protéger ses parcs et réserves](https://www.environnement.gouv.ci/actualite/surveillance-des-aires-protegees-la-cote-divoire-mise-sur-lintelligence-artificielle-pour-proteger-ses-parcs-et-reserves-678)** — Ministère de l'Environnement et de la Transition Écologique, 1 December 2026
+
+Côte d'Ivoire's parks agency signed an agreement in December 2026 with Althoum Group and SupPlant for AI monitoring of protected areas. The programme is valued at about FCFA 9.64 billion and starts with a pilot in Comoé National Park.
 
 </div>
 
@@ -849,20 +863,6 @@ Morocco's National Financial Intelligence Authority (ANRF) launched a tender, re
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Artificial intelligence inside sectoral systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[\[Tribune\] IA en sante: le modele montpellierain, une lecon pour Rabat](https://telquel.ma/2026/11/19/tribune-ia-en-sante-le-modele-montpellierain-une-lecon-pour-rabat_2018902)** — Telquel.ma, 19 November 2026
-
-A November 2026 TelQuel op-ed argues Morocco's Jazari institute network lacks a health strand. It cites Montpellier's hospital-led Alliance Santé IA as a model for a joint health and AI programme. It also reports AI-assisted ultrasound extending to 50 rural centres in Béni Mellal-Khénifra.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Judicial council circular 26/49 on AI use in courts</p>
 
 <div class="bulletin-item" markdown="1">
@@ -875,7 +875,35 @@ Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Portable ultrasound and AI breast-cancer screening study</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الذكاء الاصطناعي يواكب كشف السرطان](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%88%d8%a7%d9%83%d8%a8-%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b3%d8%b1%d8%b7%d8%a7%d9%86-1850770.html)** — Hespress, 5 December 2026
+
+Morocco's Lalla Salma Foundation and the International Agency for Research on Cancer plan a breast cancer study. It will test portable ultrasound and AI for early detection. A May 2026 assessment found 2.6% of screened women referred for diagnosis. The expected range was 5% to 7%.
+
+</div>
+
+</div>
+
 ## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI for Early Action (AIRA) hotline surveillance tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI for Early Action in Mozambique (AIRA): early findings from the first year](https://hss.afro.who.int/events/resources/ai-for-early-action-mozambique.pdf)** — VillageReach, 2 November 2026
+
+A first-year review published in November 2026 describes an AI system that reads calls to Mozambique's health hotline for signs of outbreaks and rumours. Ministry staff check every possible alert, and the Health Ministry owns the data. Callers' names and numbers are not used.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1054,6 +1082,20 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sprout AI climate-information chatbot (ANACIM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
+
+Senegal's meteorological agency held a workshop on 24 November 2026, under a Mercy Corps project, on two digital tools. One is a data platform for agriculture and climate information. The other is an AI chatbot on WhatsApp for farmers and herders.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -1187,6 +1229,20 @@ South Africa's science minister opened Science Forum South Africa on 1 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Netcare clinical AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Private hospitals look to AI to ease pressure](https://www.timeslive.co.za/news/business/2026-12-05-private-hospitals-look-to-ai-to-ease-pressure/)** — TimesLIVE (Sunday Times), 5 December 2026
+
+Netcare said in December 2026 that more than 1,000 of its clinicians use AI to take consultation notes. The South African hospital group is also building seven models to predict patient outcomes. It reports R881m in savings and avoided costs since 2022, against R670m invested.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1289,6 +1345,20 @@ Tunisia's Court of Audit has approved a strategy for using AI that covers 46 pos
 **[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
 Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI risk targeting at the customs administration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قيس بن زايد: سيتم إدخال الذكاء الاصطناعي ضمن العمل الديواني خلال الأسبوع المقبل](https://radioexpressfm.com/ar/%d8%a7%d9%84%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/%d9%82%d9%8a%d8%b3-%d8%a8%d9%86-%d8%b2%d8%a7%d9%8a%d8%af-%d8%b3%d9%8a%d8%aa%d9%85-%d8%a5%d8%af%d8%ae%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9/)** — Radio Express FM, 1 December 2026
+
+A Tunisian customs officer said on 1 December 2026 that AI would be added the following week to the targeting of risky declarations. He said tests had improved results by more than 25%. He also said 231 firms hold authorised economic operator status.
 
 </div>
 

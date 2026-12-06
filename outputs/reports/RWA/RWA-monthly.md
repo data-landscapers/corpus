@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: RWA
 ledger_rows: 23
 not_held: 7
-record: b950e05bd79e
+record: fd318d6a2adc
 ---
 
 # News, Nov – Dec 2026
@@ -108,7 +108,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Media freedom: How Rwanda plans to implement UPR recommendations](https://www.newtimes.co.rw/article/40928/news/rwanda/media-freedom-how-rwanda-plans-to-implement-upr-recommendations)** — The New Times, 3 December 2026
 
-Draft plan: annual access-to-information scorecard; 26 of 28 recommendations supported; ATI enforcement gap.
+A committee presented a draft Rwandan media action plan on 2 December 2026 to carry out UN human rights review recommendations. It proposes an annual scorecard on public bodies' compliance with access-to-information law. In July 2026 the country supported 26 of 28 press-freedom recommendations.
 
 </div>
 
@@ -116,7 +116,7 @@ Draft plan: annual access-to-information scorecard; 26 of 28 recommendations sup
 
 **[Annual scorecard proposed to track access to information compliance](https://www.newtimes.co.rw/article/40981/news/rwanda/annual-scorecard-proposed-to-track-access-to-information-compliance)** — The New Times, 5 December 2026
 
-Journalists on months-long waits; 2027-2031 media plan; RMC: no body now enforces the Access to Information Law.
+A draft Rwandan media action plan for 2027 to 2031 proposes an annual scorecard on public bodies' compliance with access-to-information law. Journalists report waiting months for answers. The Rwanda Media Commission says no institution now enforces the law.
 
 </div>
 
@@ -146,7 +146,7 @@ Rwanda's Cabinet was briefed on 26 November 2026 on mobile number portability, w
 
 **[African Development Bank — Rwanda, Centre of Excellence in Biomedical Engineering and E-Health phase 2, 2026](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — African Development Bank, 3 December 2026
 
-Commercial loan to the Government of Rwanda, 12 years incl. 7 grace at 3.94%; approved by MPs 3 Dec 2026.
+Rwandan MPs approved a US$5.21 million African Development Bank loan on 3 December 2026 for a biomedical engineering and e-health centre. It funds the second phase, repayable over 12 years at 3.94%.
 
 </div>
 
@@ -154,7 +154,7 @@ Commercial loan to the Government of Rwanda, 12 years incl. 7 grace at 3.94%; ap
 
 **[African Development Fund — Rwanda, Centre of Excellence in Biomedical Engineering and E-Health phase 2, 2026](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — African Development Fund, 3 December 2026
 
-Concessional loan to the Government of Rwanda, 50 years incl. 10 grace at 1%; approved by MPs 3 Dec 2026.
+Rwandan MPs approved an African Development Fund loan of 18 million units of account on 3 December 2026. It funds the second phase of a biomedical engineering and e-health centre, over 50 years at 1%.
 
 </div>
 
@@ -162,7 +162,7 @@ Concessional loan to the Government of Rwanda, 50 years incl. 10 grace at 1%; ap
 
 **[What to know as MPs approve Rwf103bn for volcano communities, Rwf43.6bn for health project](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — The New Times, 3 December 2026
 
-AfDB USD 5.21m and ADF UA 18m loans for e-health centre phase 2; EIB EUR 65m flood loan; 3 Dec 2026.
+Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fund the second phase of an e-health and biomedical engineering centre. A separate European Investment Bank loan of €65 million is for flood and erosion protection in the north.
 
 </div>
 
@@ -380,7 +380,7 @@ Rwanda's ICT ministry and the Mastercard Foundation reviewed the second phase of
 
 **[Engineering body plans digital tracking of construction projects, standardised fees](https://www.newtimes.co.rw/article/40963/news/featured/engineering-body-plans-digital-tracking-of-construction-projects-standardised-fees)** — The New Times, 4 December 2026
 
-KUBAKA permit link via engineer certification codes; post-occupancy checks; fee scale; 5,272 members.
+The Institute of Engineering Rwanda set out plans in December 2026. It would link its professional register to the KUBAKA building permit portal. Codes would tie each registered engineer to a project. Digital progress reports would follow at key stages.
 
 </div>
 

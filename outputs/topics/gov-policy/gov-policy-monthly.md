@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: gov.policy
-places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TGO; TUN; ZMB; ZWE
-record: bd7dabc0bb53
+places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 4563d3f97624
 ---
 
 # News, Nov – Dec 2026
@@ -53,6 +53,8 @@ record: bd7dabc0bb53
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -361,7 +363,7 @@ Gabon's digital economy ministry and UNDP held a working session on 27 November 
 
 **[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
 
-Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity. The last is a startups and digital-skills hub.
+Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity, startups, and a national digital-skills hub.
 
 </div>
 
@@ -714,6 +716,22 @@ South Africa's regulator ICASA published a Discussion Document on 30 October 202
 **[Private Sector Engagement Strategy Sudan](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_private_sector_report.pdf)** — UNDP, 1 November 2026
 
 UNDP published a private sector engagement strategy for Sudan covering 2026 to 2028. It treats small businesses, farmers, traders and diaspora-linked firms as central to recovery from the conflict that began in April 2023. Its entry points are access to finance, renewable energy for productive use, skills training, joint public and private action, and diaspora investment.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Posts Corporation strategic plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania Post targets AI, drone deliveries in five-year strategy](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-post-targets-ai-drone-deliveries-in-five-year-strategy-11239286)** — The Citizen, 4 December 2026
+
+Tanzania Posts Corporation plans to use AI and deliver parcels by drone under its 2026 to 2030 strategy. The Postmaster General said on 4 December 2026 that digital services would also reach wards and villages.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: ZAF
 ledger_rows: 88
 not_held: 15
-record: e366038eb35a
+record: 07b5f5557113
 ---
 
 # News, Nov – Dec 2026
@@ -226,7 +226,7 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 **[Children Lead the Call for Safer Online Spaces as South Africa Backs Regional Action](https://dsdnews.org/children-lead-the-call-for-safer-online-spaces-as-south-africa-backs-regional-action/)** — DSDnews, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-No social-media ban for children; SAPS-commissioned UNISA study to shape national model; SADC children's AI forum backed.
+South Africa told a regional meeting in Maseru on 5 December 2026 that it will not ban children from social media. Social Development Minister Dina Pule backed a children's AI advisory forum for the Southern African region. She said technology companies are responsible for protecting child users.
 
 </div>
 
@@ -234,7 +234,7 @@ No social-media ban for children; SAPS-commissioned UNISA study to shape nationa
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -674,7 +674,7 @@ Summarised under [Energy](#energy).
 
 **[SA pitches power surplus to data centre investors](https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/)** — The National (South Africa), 5 December 2026
 
-Ramokgopa: 8GW deficit to 4GW surplus; Eskom 6,624MW spare; DBSA sees IT load 435MW (2024) to 829MW (2029).
+South Africa's electricity minister, Kgosientsho Ramokgopa, pitched the country's spare power to data-centre investors in December 2026. He said an 8GW deficit had become a 4GW surplus. The Development Bank of Southern Africa forecasts data-centre load rising from 435MW in 2024 to 829MW in 2029.
 
 </div>
 
@@ -764,7 +764,7 @@ Attackers reached information on the parent portal of D6, a school messaging pla
 
 **[Hackers demand millions after d6 data breach](https://www.citizen.co.za/lifestyle/technology/hackers-demand-millions-after-d6-data-breach/)** — The Citizen, 4 December 2026
 
-Multi-million-rand ransom demanded, threat to publish stolen data; d6 refuses to pay, works with forensic specialists.
+The school communication platform d6 disclosed a ransom demand in December 2026. It says attackers who took parent and guardian data demanded millions of rand. They threatened to publish it. The South African firm will not pay and is working with forensic specialists.
 
 </div>
 
@@ -1248,7 +1248,7 @@ South Africa's science minister opened Science Forum South Africa on 1 December 
 
 **[Private hospitals look to AI to ease pressure](https://www.timeslive.co.za/news/business/2026-12-05-private-hospitals-look-to-ai-to-ease-pressure/)** — TimesLIVE (Sunday Times), 5 December 2026
 
-Netcare: 1,000+ clinicians on AI note-taking, seven AI models, R881m saved vs R670m digitisation spend since 2022.
+Netcare said in December 2026 that more than 1,000 of its clinicians use AI to take consultation notes. The South African hospital group is also building seven models to predict patient outcomes. It reports R881m in savings and avoided costs since 2022, against R670m invested.
 
 </div>
 

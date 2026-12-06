@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: MOZ
 ledger_rows: 39
 not_held: 16
-record: de56c92148f7
+record: 6bdefab43d48
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ Mozambique's Council of Ministers approved the Regulation of the Interoperabilit
 
 **[Mozambique: Tax Authority sets withholding rules for digital goods and services](https://clubofmozambique.com/news/mozambique-tax-authority-sets-withholding-rules-for-digital-goods-and-services/)** — Club of Mozambique, 4 December 2026
 
-AT Notice 11/2026: payment intermediaries withhold 16% VAT and 10% IRPS/IRPC; crypto, SaaS, cloud and streaming covered.
+Mozambique's Tax Authority issued rules on 4 December 2026 requiring payment intermediaries to withhold tax on digital goods and services. The rates are 16% for value added tax and 10% for income taxes. Cryptocurrencies, cloud and streaming are covered.
 
 </div>
 
@@ -224,7 +224,7 @@ The SADC Data Protection Working Group met virtually on 24 November 2026 and cho
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine states commit to safety-by-design duties, AI companion risk checks and child reporting routes; non-binding.
+Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -336,7 +336,7 @@ Mozambique's communications regulator, INCM, has launched a system that lets it 
 
 **[Mozambique: INCM announces US$35 million telecoms investment, 5G expansion and data-monitoring system](https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/)** — Club of Mozambique, 4 December 2026
 
-US$35m infrastructure plan; 2G–4G expansion by 2030, 5G for provincial capitals; data-billing audit live.
+Mozambique's communications regulator announced a US$35 million telecoms infrastructure plan, reported in December 2026. It aims to widen 2G to 4G coverage by 2030 and bring 5G to provincial capitals. A system to check operators' data billing is now live.
 
 </div>
 
@@ -628,7 +628,7 @@ Mozambique's PROSPERA project, launched on 11 November 2026, connects farmers wi
 
 **[AI for Early Action in Mozambique (AIRA): early findings from the first year](https://hss.afro.who.int/events/resources/ai-for-early-action-mozambique.pdf)** — VillageReach, 2 November 2026
 
-MISAU-owned AI reads AlôVida hotline calls for outbreak signals; 73,134 calls analysed, live tests Nov 2026–May 2027.
+A first-year review published in November 2026 describes an AI system that reads calls to Mozambique's health hotline for signs of outbreaks and rumours. Ministry staff check every possible alert, and the Health Ministry owns the data. Callers' names and numbers are not used.
 
 </div>
 

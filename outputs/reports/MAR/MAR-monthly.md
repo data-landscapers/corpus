@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: MAR
 ledger_rows: 36
 not_held: 13
-record: 456d3ed41698
+record: d16f79033d65
 ---
 
 # News, Nov – Dec 2026
@@ -606,7 +606,7 @@ Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of A
 
 **[الذكاء الاصطناعي يواكب كشف السرطان](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%88%d8%a7%d9%83%d8%a8-%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b3%d8%b1%d8%b7%d8%a7%d9%86-1850770.html)** — Hespress, 5 December 2026
 
-IARC and Lalla Salma Foundation plan portable ultrasound and AI study; screening referral at 2.6% vs 5–7% expected.
+Morocco's Lalla Salma Foundation and the International Agency for Research on Cancer plan a breast cancer study. It will test portable ultrasound and AI for early detection. A May 2026 assessment found 2.6% of screened women referred for diagnosis. The expected range was 5% to 7%.
 
 </div>
 
@@ -658,7 +658,7 @@ The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 mi
 
 **[دراسة ترصد فجوة بين أساتذة الجامعات والثانويات بشأن الذكاء الاصطناعي](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%81%d8%ac%d9%88%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%a7%d8%aa%d8%b0%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-%d9%88%d8%a7-1850789.html)** — Hespress, 5 December 2026
 
-588 teachers: university staff accept AI marking more than secondary; TALIS 2024 puts Moroccan AI use at 26%.
+A study of 588 Moroccan teachers found university staff more willing than secondary teachers to use AI for assessing students' work. It was published in Discover Education and did not test how accurately the tool marks. The sample was not representative of all teachers.
 
 </div>
 

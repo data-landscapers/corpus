@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: SOM
 ledger_rows: 22
 not_held: 1
-record: 8f0959328317
+record: ed83b0ffe851
 ---
 
 # News, Nov – Dec 2026
@@ -120,7 +120,7 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 
 **[IGAD Strengthens Regional Digital Integration Through the Horn of Africa Digital Market Integration Project](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)** — IGAD, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Fourth HDMI steering committee, Mogadishu 3-4 Dec 2026; AfDB mid-term review and 2027 work plan reviewed.
+IGAD's steering committee for the Horn of Africa digital market project met in Mogadishu on 3 and 4 December 2026. It reviewed progress, an African Development Bank mid-term review and the 2027 work plan. The project covers Djibouti, Ethiopia, Somalia and South Sudan.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: GAB
 ledger_rows: 20
 not_held: 11
-record: 4c863b882246
+record: 5b8e929a5826
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Sveltana Ntsame Ndong : "Lutter contre les fake news, c'est protéger la démocratie"](https://union.sonapresse.com/fr/sveltana-ntsame-ndong-lutter-contre-les-fake-news-cest-proteger-la-democratie)** — L'Union - Sonapresse, 3 December 2026
 
-Apic Gabon spokesperson on Apic Vérif, the journalists' association's fact-checking initiative.
+In December 2026 the spokesperson of Gabon's communication professionals' association, Apic, described its fact-checking initiative, Apic Vérif. The association trains journalists to verify and source information and asks the public to check before sharing.
 
 </div>
 

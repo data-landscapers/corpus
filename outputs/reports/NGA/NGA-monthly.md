@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: NGA
 ledger_rows: 118
 not_held: 8
-record: c0b3cf484526
+record: c33f8278b95c
 ---
 
 # News, Nov – Dec 2026
@@ -216,7 +216,7 @@ Nigeria signed the Income Tax (Significant Economic Presence) Order, 2026, repor
 
 **[Statement of the National Democratic Institute Pre-Election Assessment Mission ahead of Nigeria 2027 General Elections](https://ndi.org/sites/default/files/2026-12/FINAL-Nigeria-2026-PEAM-Statement.pdf)** — National Democratic Institute, 5 December 2026
 
-12 recommendations: voter register, results upload to IReV, election violence, AI-based parallel counts.
+A National Democratic Institute mission visited Nigeria from 1 to 5 December 2026, ahead of the 2027 elections. It found that registrations carrying AI-generated photographs had undermined confidence in the voter register. It reports that the electoral commission's biometric checks removed 1,608,660 invalid or duplicate new registrants.
 
 </div>
 
@@ -542,7 +542,7 @@ Mastercard and Nigeria's small business agency SMEDAN signed an MoU, announced a
 
 **[Savanna Telecom (Africa) — Savanna Fibre Nigeria, Abuja fibre-to-the-home first phase, 2026](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Savanna Telecom (Africa) Limited, 1 November 2026
 
-Equity and debt committed to its Nigerian subsidiary; 138,000 Abuja homes; announced November 2026.
+Savanna Telecom (Africa) announced in November 2026 a US$16 million first phase of home fibre in Abuja. It is aimed at 138,000 homes and funded by committed equity and debt. Commercial service is expected in early 2027.
 
 </div>
 
@@ -550,7 +550,7 @@ Equity and debt committed to its Nigerian subsidiary; 138,000 Abuja homes; annou
 
 **[Savanna Enters Nigerian Market with $16 Million Investment to Connect 138,000 Homes in Abuja](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Punch, 4 December 2026
 
-USD 16m first phase for 138,000 Abuja homes; equity and debt secured; NCC licences held; launch early 2027.
+Savanna Telecom (Africa) announced in November 2026 a US$16 million first phase of fibre to 138,000 homes in Abuja, its entry into Nigeria. The company says funding and licences are in place. It expects to start service in early 2027.
 
 </div>
 
@@ -734,7 +734,7 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 **[Guidelines on Spectrum Trading, 2026](https://ncc.gov.ng/media/8950/view)** — Nigerian Communications Commission, 2 December 2026
 
-Replaces 2022 rules; spectrum transfer, lease and sharing, 1% admin fee, 70% net-proceeds charge with exception.
+Nigeria's communications regulator replaced its 2022 spectrum trading rules on 2 December 2026. Operators may transfer, lease or share spectrum with approval, for a 1% fee. A 70% charge on net proceeds applies to administratively assigned spectrum, with an exception for auction-based prices.
 
 </div>
 
@@ -742,7 +742,7 @@ Replaces 2022 rules; spectrum transfer, lease and sharing, 1% admin fee, 70% net
 
 **[NCC scraps 70% spectrum sale tax ahead of year-end deadline, easing path for Mafab-MTN 5G deal](https://businessday.ng/technology/article/ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path-for-mafab-mtn-5g-deal/)** — BusinessDay (Nigeria), 5 December 2026
 
-Waiver for auction-priced spectrum, 1% charge stays; 2022 rules replaced; Mafab 3.5 GHz to MTN pending.
+Nigeria's communications regulator has waived its 70% charge on spectrum sale proceeds where the seller originally paid an auction-equivalent price. A 1% administrative charge remains. The change affects a proposed transfer of Mafab's 5G spectrum to MTN before a 31 December 2026 deadline for using assigned frequencies.
 
 </div>
 
@@ -1206,7 +1206,7 @@ AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is
 
 **[Circular on the Categorisation of the Foreign Exchange Authorised Dealers Ecosystem](https://regalert.today/document/circular-on-the-categorisation-of-the-foreign-exchange-authorised-dealers-ecosys-a778b396-b638-4ad7-8915-a68862c41b5f)** — Central Bank of Nigeria, 2 December 2026
 
-Three FX dealer tiers open to fintechs; N20bn and N10bn non-bank capital; PAPSS transactions covered.
+The Central Bank of Nigeria introduced three categories of foreign exchange dealer on 2 December 2026. Payment companies and fintechs may apply. Non-bank dealers need at least N20 billion or N10 billion in capital, depending on category.
 
 </div>
 
@@ -1214,7 +1214,7 @@ Three FX dealer tiers open to fintechs; N20bn and N10bn non-bank capital; PAPSS 
 
 **[Nigeria: CBN Sets N20bn Capital Requirement for Non-Bank FX Dealers, Bars Overnight Positions](https://allafrica.com/stories/202612040635.html)** — ThisDay (via allAfrica), 4 December 2026
 
-Circular of 2 Dec 2026: N20bn/N10bn capital floors; USD 100,000 quarterly cap; real-time FIFX reporting; brokers barred.
+Nigeria's central bank opened the official foreign exchange market to fintechs and payment firms in a circular of 2 December 2026. Dealers in the three-tier framework must report transactions in real time. Existing non-bank approvals lapse on 28 February 2027.
 
 </div>
 
@@ -1346,7 +1346,7 @@ In a Guardian opinion piece of 9 November 2026, Emmanuel Jonathan describes Rev3
 
 **[Nigerian Government Deploys Predictive Tool To Prevent Avian Influenza](https://von.gov.ng/nigerian-government-deploys-predictive-tool-to-prevent-avian-influenza/)** — Voice of Nigeria, 12 November 2026
 
-FAO-backed avian influenza decision-support model piloted in Kano and Lagos; 1,096 outbreaks recorded 2015-2023.
+Nigeria is piloting a tool to predict avian influenza outbreaks. The pilot is in Kano and Lagos, with support from the Food and Agriculture Organisation. The chief veterinary officer spoke on 9 November 2026. He said patchy reporting of bird deaths could weaken its accuracy.
 
 </div>
 
@@ -1446,7 +1446,7 @@ Nigeria's National Pension Commission launched the Pension Contributor Administr
 
 **[CCB Deploys AI To Track Public Officers' Wealth, Targets Undeclared Assets](https://platformtimes.com.ng/ccb-deploys-ai-to-track-public-officers-wealth-targets-undeclared-assets/)** — Platform Times, 4 December 2026
 
-Online asset declaration ready for national rollout; AI in investigations; bureau budget up from N3bn to N15bn.
+Nigeria's Code of Conduct Bureau said in December 2026 that its online asset declaration platform is ready for national rollout. Its chairman said AI is already supporting investigations and will be fully deployed soon. The bureau is still putting infrastructure in place.
 
 </div>
 
@@ -1474,7 +1474,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[NCAA to Replace Paper Documents with Readable Smart Card](https://www.thisdaylive.com/2026/12/04/ncaa-to-replace-paper-documents-with-readable-smart-card/)** — ThisDay, 4 December 2026
 
-Machine-readable licence cards via EMPIC platform; licensing, certification and surveillance digitised; no rollout date.
+The Nigeria Civil Aviation Authority said in December 2026 that it will replace paper aviation licence booklets with machine-readable smart cards. The change is part of digitising licensing and surveillance. No rollout date was given.
 
 </div>
 
@@ -1488,7 +1488,7 @@ Machine-readable licence cards via EMPIC platform; licensing, certification and 
 
 **[Police scrap manual extract issuance, go fully digital December 4](https://www.vanguardngr.com/2026/12/police-scrap-manual-extract-issuance-go-fully-digital-december-4/)** — Vanguard, 4 December 2026
 
-Extracts only via possap.gov.ng from 4 Dec 2026; station paper process discontinued; public warned off intermediaries.
+The Nigeria Police Force moved applications for police extracts wholly online from 4 December 2026. Applicants use its POSSAP platform, and stations no longer run the paper process.
 
 </div>
 
@@ -1582,7 +1582,7 @@ Kogi State Governor Ahmed Usman Ododo launched the ONE-GOV ERP platform in Lokoj
 
 **[Lagos acquires high-capacity surveillance drones to strengthen security operations – LSSTF](https://www.vanguardngr.com/2026/12/lagos-acquires-high-capacity-surveillance-drones-to-strengthen-security-operations-lsstf/)** — Vanguard, 4 December 2026
 
-LSSTF drones for aerial surveillance and intelligence; showcase at 20th security town hall, 8 Dec 2026; cost undisclosed.
+Lagos State's Security Trust Fund said in December 2026 that it has bought high-capacity surveillance drones for security agencies. It plans to show them on 8 December 2026. The number, cost and supplier were not stated.
 
 </div>
 

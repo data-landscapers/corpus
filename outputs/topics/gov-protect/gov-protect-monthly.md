@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: gov.protect
 places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 5ddf3ce0f5d8
+record: a6ab50fcd7a1
 ---
 
 # News, Nov – Dec 2026
@@ -807,6 +807,20 @@ An audit of 15 Ugandan ministries, departments and agencies, run from November 2
 **[Eight government institutions fail data protection audit](https://www.newvision.co.ug/category/news/eight-government-institutions-fail-data-prote-NV_244898_112026)** — New Vision, 26 November 2026
 
 Uganda's Personal Data Protection Office audited 15 public bodies between November 2025 and April 2026. Two were compliant, five partly compliant and eight non-compliant. The average rating was 63.71%. The results came at the launch of an audit manual built with World Bank support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online violence against female university students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Activists demand tougher laws as online violence targets female students, leaders](https://www.monitor.co.ug/uganda/news/national/activists-demand-tougher-laws-as-online-violence-targets-female-students-leaders-11239046)** — Daily Monitor, 4 December 2026
+
+A 2026 study by the Women of Uganda Network found 30% of surveyed female university students had faced online violence. Sharing intimate images without consent was the commonest abuse. The network is calling for legal reform.
 
 </div>
 

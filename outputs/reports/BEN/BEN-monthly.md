@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: BEN
 ledger_rows: 52
 not_held: 4
-record: a1334d2bcc02
+record: 8213e59dce30
 ---
 
 # News, Nov – Dec 2026
@@ -668,7 +668,7 @@ Benin's social security fund, the CNSS, said on 27 November 2026 that it will go
 
 **[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
 
-WCO chief's 30 Nov 2026 visit: Customs Web adds AI anomaly checks; GEOCONTROL geospatial op July 2026; 2027-29 plan.
+The World Customs Organization's secretary general visited Benin Customs on 30 November 2026. The administration presented its digital modernisation, including AI checks for anomalies in its customs system.
 
 </div>
 

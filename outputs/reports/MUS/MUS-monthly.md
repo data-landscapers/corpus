@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: MUS
 ledger_rows: 30
 not_held: 7
-record: 4e8e60d75a29
+record: 94850965cd1c
 ---
 
 # News, Nov – Dec 2026
@@ -224,7 +224,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Conseil des ministres : Cyber@86999 remplace MAUCORS+ dès le 10 décembre](https://lexpress.mu/s/cyber-at-86999-remplace-maucors-des-le-10-decembre-565459)** — L'Express (Maurice), 4 December 2026
 
-ICT ministry unit live 10 December 2026 as national cybercrime reporting and victim-support platform.
+Mauritius will open Cyber@86999, an ICT ministry unit for reporting cybercrime and helping victims, on 10 December 2026. It replaces the MAUCORS+ service and covers Mauritius and Rodrigues.
 
 </div>
 
@@ -266,7 +266,7 @@ The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November
 
 **[U.S.-Africa Business Summit : Questions à... Marcelo Aleman : «Maurice peut aujourd’hui devenir la plateforme numérique de l’Afrique»](https://lexpress.mu/node/565468)** — L'Express (Maurice), 5 December 2026
 
-Emtel CEO on sovereign cloud, Blink payments and a US$100-150m cable to Singapore or Malaysia.
+In an interview, Emtel chief executive Marcelo Aleman argued that Mauritius can become a digital platform for Africa. He named digital payments, sovereign cloud, a data centre and cybersecurity as the company's growth areas. He said the country still needs more energy and computing capacity.
 
 </div>
 
@@ -454,7 +454,7 @@ Mauritius launched a national AI learning portal, AI for All and Inclusion, on 3
 
 **[Interview : Ruben Ramdhony : «Intelizans artifisiel li pa enn lamod»](https://lexpress.mu/node/565470)** — L'Express (Maurice), 5 December 2026
 
-AI4AI: free Infosys platform, Cybercity AI Lab with Rs 1.6m Stem Power kit, micro-credentials planned.
+An AI expert at Mauritius's technology ministry, Ruben Ramdhony, describes the free AI4AI learning platform launched on 30 November 2026. Its foundation courses are in Mauritian Creole and run on a platform that Infosys provides at no charge. Twelve further courses are planned, mainly in English.
 
 </div>
 

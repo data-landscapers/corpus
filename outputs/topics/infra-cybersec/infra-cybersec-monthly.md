@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: infra.cybersec
 places: DZA; BWA; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
-record: 905832aee94a
+record: 2cfc46fb9157
 ---
 
 # News, Nov – Dec 2026
@@ -446,6 +446,22 @@ On 30 November 2026 President Mahama directed a multi-agency task force to inves
 
 
 
+<div class="bulletin-item" markdown="1">
+
+**[Banking cyberattack suspects remanded into custody as investigations continue – CSA](https://www.myjoyonline.com/banking-cyberattack-suspects-remanded-into-custody-as-investigations-continue-csa/)** — MyJoyOnline, 5 December 2026
+
+A court has remanded six suspects arrested over attacks on Ghana's payment service providers while investigations continue. The Cyber Security Authority said on 5 December 2026 that a report would go to the President from the following week.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattacks: Attack targeted payment service providers, not individual depositors – CSA](https://www.myjoyonline.com/cyberattacks-attack-targeted-payment-service-providers-not-individual-depositors-csa/)** — MyJoyOnline, 5 December 2026
+
+Ghana's Cyber Security Authority said on 5 December 2026 that, as far as is known, the recent attacks targeted payment service providers, not individual depositors. Some online payment platforms remain suspended while agencies investigate. The authority says more than 193 institutions are designated critical information infrastructure.
+
+</div>
+
 </div>
 
 
@@ -649,6 +665,21 @@ Mauritania's Ministry of Digital Transformation signed a memorandum of understan
 **[Highlights of Cabinet Meeting - Friday 06 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2006%20November%202026.pdf)** — Prime Minister's Office, Mauritius, 6 November 2026
 
 Mauritius's Cabinet agreed on 6 November 2026 that the ICT ministry will sign a cybercrime memorandum with India's Ministry of Home Affairs. It covers removal of unlawful content, legal cooperation, operational support and threats to critical information infrastructure. Cabinet also approved an Indian memorandum on a cell-broadcast disaster early-warning system, to be deployed by C-DOT.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber@86999 cybercrime reporting unit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conseil des ministres : Cyber@86999 remplace MAUCORS+ dès le 10 décembre](https://lexpress.mu/s/cyber-at-86999-remplace-maucors-des-le-10-decembre-565459)** — L'Express (Maurice), 4 December 2026
+
+Mauritius will open Cyber@86999, an ICT ministry unit for reporting cybercrime and helping victims, on 10 December 2026. It replaces the MAUCORS+ service and covers Mauritius and Rodrigues.
 
 </div>
 
@@ -899,6 +930,14 @@ Purple Group restored the core EasyEquities platforms on 2 December 2026 after a
 **[Hackers target schools: Parents' data exposed in D6 cyber breach](https://www.citizen.co.za/lifestyle/technology/hackers-target-schools-parents-data-exposed-d6-cyber-breach/)** — The Citizen, 2 December 2026
 
 Attackers reached information on the parent portal of D6, a school messaging platform used by about 2,500 South African schools. The chief executive said the data exposed was mainly that of parents and guardians. Fewer than 5% of schools were directly affected, he said. D6 closed the route used and asked an outside firm to test the portal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers demand millions after d6 data breach](https://www.citizen.co.za/lifestyle/technology/hackers-demand-millions-after-d6-data-breach/)** — The Citizen, 4 December 2026
+
+The school communication platform d6 disclosed a ransom demand in December 2026. It says attackers who took parent and guardian data demanded millions of rand. They threatened to publish it. The South African firm will not pay and is working with forensic specialists.
 
 </div>
 

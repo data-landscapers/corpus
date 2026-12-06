@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: tech.innovate
 places: BEN; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
-record: f61b94ae4580
+record: bf5a322dbcc5
 ---
 
 # News, Nov – Dec 2026
@@ -544,6 +544,20 @@ The African Development Bank rated Senegal's Diamniadio Digital Technology Park 
 **[Goin’ Digital Demo Day: 21 Senegalese start-ups in Dakar](https://www.socialnetlink.org/2026/11/20/goin-digital-demo-day-21-senegalese-startups/)** — Socialnetlink, 20 November 2026
 
 Senegal's digital economy ministry announced a demo day in Dakar on 24 November 2026. It closes an incubation programme for 21 start-ups run from May to October. The ministry reports that 47.6% are women-led and EUR 100,000 in seed funding has been disbursed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EtriLabs EdTech accelerator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dakar accueille la 3e Conférence EdTech UEMOA 2026](https://lesoleil.sn/actualites/economie/dakar-accueille-la-3e-conference-edtech-uemoa-2026/)** — Le Soleil, 3 December 2026
+
+Dakar hosted the third West African education technology conference on 2 and 3 December 2026. The organiser, EtriLabs, reports that a Mastercard Foundation fellowship has supported 36 start-ups in Benin and Senegal over three years.
 
 </div>
 

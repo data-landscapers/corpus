@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: infra.connect
-places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZWE
-record: cfd4b9869791
+places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: b914ca77b174
 ---
 
 # News, Nov – Dec 2026
@@ -93,6 +93,8 @@ record: cfd4b9869791
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
@@ -563,6 +565,20 @@ The European Investment Bank announced on 19 November 2026 a EUR 11.1 million EU
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sharm El-Sheikh–Ras Ghareb submarine cable</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt expands global connectivity with first submarine cable landing in Sharm El-Sheikh](https://mena.org.eg/en/news/egypt-expands-global-connectivity-first-3b8c6204-5366-439f-8078-d14f9859c19c)** — Middle East News Agency (MENA), 5 December 2026
+
+Telecom Egypt has landed a Red Sea submarine cable of about 200 km linking Sharm El-Sheikh and Ras Ghareb, it was reported on 5 December 2026. The company owns it outright. It is the first cable to land at the new Sharm El-Sheikh station.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -810,6 +826,34 @@ Wananchi Group, which owns Kenyan internet provider Zuku, reported a $2 million 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Superhighway fibre and hotspot targets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nyanza Digital Summit 2026 Concludes with Call for Stronger Partnerships to Drive Digital Innovation](https://www.ict.go.ke/nyanza-digital-summit-2026-concludes-call-stronger-partnerships-drive-digital-innovation)** — Ministry of Information, Communications and the Digital Economy (Kenya), 4 December 2026
+
+Kenya's ICT principal secretary told a summit in Siaya in December 2026 that more than 40,000 km of a targeted 100,000 km of fibre had been laid. He said 520 digital hubs are operating. The summit also graduated 150 digital-skills trainees.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and fixed termination rates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Good news after CA ordered to cut cross network call charges](https://www.standardmedia.co.ke/business/article/2001563609/good-news-after-ca-ordered-to-cut-cross-network-call-charges)** — The Standard, 4 December 2026
+
+Kenya's High Court ruled on 3 December 2026 that the Communications Authority's Sh0.41-a-minute termination rate was unconstitutional. It ordered a cut to Sh0.06, the figure in the authority's own 2022 cost study. Senator Okiya Omtatah brought the petition.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1177,6 +1221,20 @@ Mozambique's communications regulator, INCM, has launched a system that lets it 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INCM US$35 million telecoms infrastructure plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: INCM announces US$35 million telecoms investment, 5G expansion and data-monitoring system](https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/)** — Club of Mozambique, 4 December 2026
+
+Mozambique's communications regulator announced a US$35 million telecoms infrastructure plan, reported in December 2026. It aims to widen 2G to 4G coverage by 2030 and bring 5G to provincial capitals. A system to check operators' data billing is now live.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -1208,6 +1266,28 @@ PowerCom's chief executive told a GIPF investment symposium in Windhoek on 12 No
 </div>
 
 ## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Savanna Fibre Nigeria fibre-to-the-home network, Abuja</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Savanna Telecom (Africa) — Savanna Fibre Nigeria, Abuja fibre-to-the-home first phase, 2026](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Savanna Telecom (Africa) Limited, 1 November 2026
+
+Savanna Telecom (Africa) announced in November 2026 a US$16 million first phase of home fibre in Abuja. It is aimed at 138,000 homes and funded by committed equity and debt. Commercial service is expected in early 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Savanna Enters Nigerian Market with $16 Million Investment to Connect 138,000 Homes in Abuja](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Punch, 4 December 2026
+
+Savanna Telecom (Africa) announced in November 2026 a US$16 million first phase of fibre to 138,000 homes in Abuja, its entry into Nigeria. The company says funding and licences are in place. It expects to start service in early 2027.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1378,6 +1458,8 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1915,6 +1997,20 @@ Tunisia's communication technologies minister told parliament on 19 November 202
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electromagnetic-field exposure monitoring network (ANF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الوكالة الوطنية للترددات: مستويات التعرض للمجالات الكهرومغناطيسية في تونس آمنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126334-%d8%a7%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%aa%d8%b1%d8%af%d8%af%d8%a7%d8%aa-%d9%85%d8%b3%d8%aa%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa/)** — Assabah News, 4 December 2026
+
+Tunisia's frequency agency reported in November 2026 that public exposure to electromagnetic fields stayed well below limits from July to September. Of readings from 16 probes, 62.5% were under 4 volts per metre, against a limit of 28.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -1996,6 +2092,22 @@ Uganda launched its first submarine fibre-optic cable under Lake Victoria, the D
 **[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Upgrade of all 2G sites to at least 4G</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We plan to upgrade all 2G sites countrywide to 4G - Mutati](https://diggers.news/local/2026/12/03/we-plan-to-upgrade-all-2g-sites-countrywide-to-4g-mutati/)** — News Diggers, 3 December 2026
+
+Zambia's technology minister, Felix Mutati, told Parliament in December 2026 that the government plans to upgrade all 2G sites to at least 4G through mobile operators. He said Zamtel is already upgrading more than 500 sites.
 
 </div>
 

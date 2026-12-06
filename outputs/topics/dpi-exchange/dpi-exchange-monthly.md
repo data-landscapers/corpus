@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: e6608e68f1ac
+record: 03d64679fdd8
 ---
 
 # News, Nov – Dec 2026
@@ -811,6 +811,20 @@ UNDP's Zimbabwe office published a request for proposals, reference UNDP-ZWE-021
 **[Zimbabwe turns to AI and blockchain to unlock mineral wealth and curb smuggling](https://www.heraldonline.co.zw/zimbabwe-turns-to-ai-and-blockchain-to-unlock-mineral-wealth-and-curb-smuggling/)** — The Herald, 2 December 2026
 
 Zimbabwe's mines minister, Polite Kambamura, said on 1 December 2026 that a digital mineral information system will link to the mining cadastre and fiscal systems. AI-assisted exploration and blockchain traceability are proposed beside it. The aim is closer monitoring of output and less smuggling.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bulawayo City Council data link to the revenue authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BCC moves to link up with ZIMRA system for data sharing](https://news-days.com/bcc-moves-to-link-up-with-zimra-system-for-data-sharing/)** — NewsDay, 3 December 2026
+
+Bulawayo City Council is moving to link its systems with Zimbabwe's revenue authority to share data and improve tax compliance. Its finance director put the proposal to council on 14 November 2026.
 
 </div>
 

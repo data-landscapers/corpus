@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: CMR
 ledger_rows: 33
 not_held: 4
-record: af42fc3ffc23
+record: c8e66ad2d6b6
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 
 **[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
 
-Cameroon FY2027 bill: FCFA 9,732.2bn, +10.4% on FY2026 law; fintechs to report trade payments to Customs monthly.
+Cameroon's finance bill for 2027, published in December 2026, balances the state budget at FCFA 9,732.2 billion, 10.4% above the 2026 law. It would require payment and money-transfer firms to send Customs monthly data on clients' foreign-trade payments. Customs officers could use drones, cameras and geolocation devices.
 
 </div>
 

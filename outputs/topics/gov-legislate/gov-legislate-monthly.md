@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: gov.legislate
-places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; UGA; ZMB
-record: e6e6f79208fc
+places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
+record: f80b33538acc
 ---
 
 # News, Nov – Dec 2026
@@ -67,6 +67,8 @@ record: e6e6f79208fc
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -147,7 +149,10 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 
 </div>
 
+
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -160,6 +165,7 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It would make online booking platforms collect the tourist tax on nights booked with non-professional hosts. A new article 221 bis of the tax code sets FCFA 2,000 a night for furnished lets. Platforms would remit monthly. Those that do not register with the tax authority could be banned from the market.
 
 </div>
+
 
 </div>
 
@@ -261,6 +267,20 @@ The DRC digital economy ministry and the telecoms regulator ARPTC opened a works
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Décret 23/13 creating the successor regulator ARPTIC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARPTC laisse place à l’ARPTIC: Félix Tshisekedi nomme Sandra Tshibonge Mbiya et Damien Kayindo Wa Katsuva, PCA et DG](https://actualite.cd/2026/12/05/larptc-laisse-place-larptic-felix-tshisekedi-nomme-sandra-tshibonge-mbiya-et-damien)** — ACTUALITE.CD, 5 December 2026
+
+A presidential ordinance read on 4 December 2026 named the board of ARPTIC, which replaces DR Congo's telecoms regulator ARPTC. Sandra Tshibonge Mbiya is chair and Damien Kayindo Wa Katsuva is director general. The new authority sits under the minister for posts and telecommunications.
+
+</div>
 
 </div>
 
@@ -381,6 +401,20 @@ Egypt's Financial Regulatory Authority set a standard consumer finance contract 
 **[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
 
 Egypt's Financial Regulatory Authority announced on 29 November 2026 that it granted Flend a final licence for fintech-based SME finance and Lucky a temporary licence for fintech-based consumer finance. Lucky applied before Board Decision No. 43 of 2026 stopped new applications of that kind. Both firms handle electronic customer identification and contracting through named providers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunication Regulation Law 10 of 2003</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النائب أحمد سرحان يتقدم بمشروع قانون بتعديل قانون تنظيم الاتصالات](https://www.youm7.com/story/2026/12/5/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B3%D8%B1%D8%AD%D8%A7%D9%86-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA/7643922)** — Youm7, 5 December 2026
+
+Egyptian MP Ahmed Sarhan has tabled a bill to amend the 2003 telecommunications law. Operators would share liability for identity-check errors and need documented consent before activating a line. E-wallets would be barred on unverified numbers, and the telecom regulator could fine per line.
 
 </div>
 
@@ -563,6 +597,22 @@ ITWeb reported on 6 November 2026 that Kenya's Information and Communications (A
 **[Sh500m fines, parental consent: MPs' tough new rules for children, social media giants](https://nation.africa/kenya/news/sh500m-fines-parental-consent-mps-tough-new-rules-for-children-social-media-giants-5662440)** — Daily Nation, 8 November 2026
 
 The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje tabled the Online Safety Bill, 2026 in the National Assembly. The bill requires parental consent for under-18s and age verification on regulated services. Fines reach KES 500 million or 10 per cent of turnover.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Memorandum on the Online Safety Bill, 2026 (National Assembly Bill No. 69 of 2026)](https://www.kictanet.or.ke/document/memorandum-online-safety-bill-2026-national-assembly-bill-69/)** — KICTANet, 1 December 2026
+
+KICTANet asked Kenya's National Assembly in December 2026 for 16 changes to the Online Safety Bill, 2026. They include excluding private messages, age checks without government identity documents and a High Court order before any service is blocked.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI speeds online abuse of women, panel warns](https://www.kictanet.or.ke/ai-speeds-online-abuse-of-women-panel-warns/)** — KICTANet, 3 December 2026
+
+Speakers at a KICTANet webinar on 2 December 2026 warned that AI makes fake images and voices of women quick to produce. Kenya's 2025/26 health survey found 26% of women aged 15 to 49 had experienced technology-facilitated violence.
 
 </div>
 
@@ -807,6 +857,20 @@ Mozambique's Council of Ministers approved the Regulation of the Interoperabilit
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax Authority Notice 11/2026 on digital goods and services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: Tax Authority sets withholding rules for digital goods and services](https://clubofmozambique.com/news/mozambique-tax-authority-sets-withholding-rules-for-digital-goods-and-services/)** — Club of Mozambique, 4 December 2026
+
+Mozambique's Tax Authority issued rules on 4 December 2026 requiring payment intermediaries to withhold tax on digital goods and services. The rates are 16% for value added tax and 10% for income taxes. Cryptocurrencies, cloud and streaming are covered.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -926,6 +990,20 @@ The UK Foreign, Commonwealth and Development Office said at a workshop in Osogbo
 **[Nigeria to Tax Foreign AI and Digital Service Providers From 2027](https://techafricanews.com/2026/12/01/nigeria-to-tax-foreign-ai-and-digital-service-providers-from-2027/)** — Tech Africa News, 1 December 2026
 
 Nigeria signed the Income Tax (Significant Economic Presence) Order, 2026, reported on 1 December 2026. It extends income tax to non-resident digital providers earning at least NGN 100 million a year from Nigerian users. It takes effect on 1 January 2027, subject to publication, and covers AI, cloud, software and streaming providers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral Act 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statement of the National Democratic Institute Pre-Election Assessment Mission ahead of Nigeria 2027 General Elections](https://ndi.org/sites/default/files/2026-12/FINAL-Nigeria-2026-PEAM-Statement.pdf)** — National Democratic Institute, 5 December 2026
+
+A National Democratic Institute mission visited Nigeria from 1 to 5 December 2026, ahead of the 2027 elections. It found that registrations carrying AI-generated photographs had undermined confidence in the voter register. It reports that the electoral commission's biometric checks removed 1,608,660 invalid or duplicate new registrants.
 
 </div>
 
@@ -1217,6 +1295,22 @@ The Bank of Tanzania is reviewing its National Payment System regulatory framewo
 
 </div>
 
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on labour relations on digital work platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الشؤون الاجتماعية: مشروع قانون جديد لتنظيم علاقات الشغل في 'الاقتصاد الرقمي'](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126364-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%a4%d9%88%d9%86-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%ac%d8%af/)** — Assabah News, 4 December 2026
+
+Tunisia's social affairs minister said on 4 December 2026 that a draft law on digital platform work had gone to ministries for comment. It would give labour inspectors access to platform data and limit purely algorithmic hiring and dismissal.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -1248,6 +1342,36 @@ Over 4,500 public Wi-Fi operators have sought community internet licences or age
 </div>
 
 ## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money levy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
+
+Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries lines for digital ID and government digitalisation, and says 572 services have been onboarded to date.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yochosela, high mobile money levies threaten cashless agenda - Association](https://diggers.news/business/2026/12/04/yochosela-high-mobile-money-levies-threaten-cashless-agenda-association/)** — News Diggers, 4 December 2026
+
+Zambia's Mobile Money Business Association warned in December 2026 that a proposed doubling of the mobile money levy could push users back to cash. The increase, in the 2027 budget, applies to every transaction band.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt to table mobile money tax Bills in Parley](https://diggers.news/local/2026/12/05/govt-to-table-mobile-money-tax-bills-in-parley/)** — News Diggers, 5 December 2026
+
+Zambia's government plans to bring nine Bills for first reading between 7 and 18 December 2026. They include an amendment to the mobile money transaction levy.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

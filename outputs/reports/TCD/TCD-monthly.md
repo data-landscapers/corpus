@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: TCD
 ledger_rows: 24
 not_held: 23
-record: 98fb8ebc6d55
+record: c2d0e44bd80e
 ---
 
 # News, Nov – Dec 2026
@@ -238,7 +238,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Mobile Money : le Tchad veut lever la taxe de 0,2% fixée aux utilisateurs](https://lendjampost.com/mobile-money-le-tchad-veut-lever-la-taxe-de-02-fixee-aux-utilisateurs/)** — Le N'Djam Post, 4 December 2026
 
-Finance bill art. 36 ends levy 1 Jan 2027; commissions to bear VAT; 6.25m accounts at end-2024.
+Chad's 2027 finance bill, awaiting promulgation in December 2026, repeals the 0.2% tax on mobile money transfers and withdrawals from 1 January 2027. Operators' commissions become subject to value added tax.
 
 </div>
 

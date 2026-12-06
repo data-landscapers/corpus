@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: XWA
 ledger_rows: 34
 not_held: 1
-record: cb031fbdb3d1
+record: f84227fc70b4
 ---
 
 # News, Nov – Dec 2026
@@ -248,7 +248,7 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 
 **[Circulaire n° 011-2026/CB/CS relative au dispositif de cybersécurité des établissements agréés et des compagnies financières dans l’UMOA](https://www.cb-umoa.org/sites/default/files/2026-12/CIRCULAIRE%20N%C2%B0%20011-2026-CB-CS%20RELATIVE%20AU%20DISPOSITIF%20DE%20CYBERSECURITE%20DES%20ETABLISSEMENTS%20AGREES%20ET%20DES%20COMPAGNIES%20FINANCIERES%20DANS%20LUMOA.pdf)** — Commission Bancaire de l’UMOA, 1 December 2026
 
-Bank and e-money cyber rules from 1 Jan 2027: CISO, 36-hour major-incident notice, 18 months to comply.
+The West African Monetary Union's Banking Commission adopted minimum cybersecurity rules on 1 December 2026 for banks, payment and e-money firms. They apply from 1 January 2027, and major incidents must be reported within 10 hours. Institutions have 18 months to comply fully.
 
 </div>
 
@@ -450,7 +450,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
-175 participants; ~250,000 transactions a day worth FCFA 13bn+ at 2 Dec 2026; Burkina Treasury joins Côte d'Ivoire's.
+West Africa's central bank reported on its instant payment platform, PI-SPI, in December 2026. It had 175 participants a month after new e-money rules took effect. Daily transactions stood at about 250,000 on 2 December. Their value was over FCFA 13 billion.
 
 </div>
 

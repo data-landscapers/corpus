@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: ETH
 ledger_rows: 34
 not_held: 5
-record: e71b14e6ad52
+record: 828d7c4c6e32
 ---
 
 # News, Nov – Dec 2026
@@ -674,7 +674,7 @@ UNCDF's AIRADE project published a baseline of its pilot regions on 13 November 
 
 **[2017 EFY GDP Rebasing: High Level Report](https://gdp.mons.gov.et/rebased-gdp-report-2017-efy.pdf)** — Ministry of National Strategy, Ethiopia, 1 November 2026
 
-Rebased 2024/25 GDP at ETB 24.03 trillion, 59.21% above old series; digital financial services first counted.
+Ethiopia's Ministry of National Strategy reported in November 2026 that rebasing raised 2024/25 nominal GDP by 59.21%, to ETB 24.03 trillion. The new series counts digital financial services for the first time.
 
 </div>
 

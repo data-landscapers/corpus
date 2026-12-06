@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: GHA
 ledger_rows: 82
 not_held: 9
-record: e6780e66322e
+record: f335e48fac30
 ---
 
 # News, Nov – Dec 2026
@@ -260,7 +260,7 @@ This opinion piece says Ghana should take the African Union chair in about nine 
 
 **[Bank of Ghana to host new Africa cybersecurity hub](https://afi-global.org/news/bank-of-ghana-to-host-new-africa-cybersecurity-hub/)** — Alliance for Financial Inclusion, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-AFICEC: cyber-threat sharing for African central banks under AfPI; phase one from first half of 2027.
+The Bank of Ghana has been selected to host an African cybersecurity centre for the financial sector, announced in December 2026. It will share threat information among central banks and regulators. The first phase is due in the first half of 2027.
 
 </div>
 
@@ -274,7 +274,7 @@ AFICEC: cyber-threat sharing for African central banks under AfPI; phase one fro
 
 **[Ghana, Nigeria prosecutors train to tackle AI-generated digital evidence](https://www.graphic.com.gh/news/general-news/ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digital-evidence.html)** — Graphic Online, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Accra workshop 23-27 Nov 2026 by Commonwealth Secretariat and CSA, UK-funded; best-practice guide to follow.
+Prosecutors and investigators from Ghana and Nigeria trained in Accra from 23 to 27 November 2026 on digital evidence, including AI-generated material. The Commonwealth Secretariat and Ghana's Cyber Security Authority organised the UK-funded workshop.
 
 </div>
 
@@ -534,7 +534,7 @@ Ghana has set up a Banking and Finance Sector Incident Investigation Task Force,
 
 **[Banking cyberattack suspects remanded into custody as investigations continue – CSA](https://www.myjoyonline.com/banking-cyberattack-suspects-remanded-into-custody-as-investigations-continue-csa/)** — MyJoyOnline, 5 December 2026
 
-Six suspects held by court order pending probe; CSA promises serious disclosures in report to the President.
+A court has remanded six suspects arrested over attacks on Ghana's payment service providers while investigations continue. The Cyber Security Authority said on 5 December 2026 that a report would go to the President from the following week.
 
 </div>
 
@@ -542,7 +542,7 @@ Six suspects held by court order pending probe; CSA promises serious disclosures
 
 **[Cyberattacks: Attack targeted payment service providers, not individual depositors – CSA](https://www.myjoyonline.com/cyberattacks-attack-targeted-payment-service-providers-not-individual-depositors-csa/)** — MyJoyOnline, 5 December 2026
 
-CSA, 5 Dec 2026; over 193 institutions designated critical information infrastructure; Tier One providers only.
+Ghana's Cyber Security Authority said on 5 December 2026 that, as far as is known, the recent attacks targeted payment service providers, not individual depositors. Some online payment platforms remain suspended while agencies investigate. The authority says more than 193 institutions are designated critical information infrastructure.
 
 </div>
 
@@ -956,7 +956,7 @@ Ghana's communications minister, Samuel Nartey George, told Parliament on 3 Dece
 
 **[ECG apologises to customers over prepaid vending disruption, begins refunds](https://www.myjoyonline.com/ecg-apologises-to-customers-over-prepaid-vending-disruption-begins-refunds/)** — MyJoyOnline, 3 December 2026
 
-Prepayment system failure of 2 Dec 2026 fixed; refunds via ECG Power App, bank and telco buyers sent to vendors.
+The Electricity Company of Ghana apologised on 3 December 2026 after a system fault stopped customers buying prepaid credit. It is refunding those debited through its own app. Bank and telecom buyers were referred to those providers.
 
 </div>
 
@@ -1338,7 +1338,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC](https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/)** — MyJoyOnline, 5 December 2026
 
-GH¢45m in 2027 Budget against GH¢1bn+ need for 3G-to-4G upgrade, per Huawei estimate; Finance Ministry asked for more.
+Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural telephony sites to 4G needs more than GH¢1 billion. The 2027 budget allocates GH¢45 million. The fund has asked the Finance Ministry for more.
 
 </div>
 

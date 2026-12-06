@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: KEN
 ledger_rows: 105
 not_held: 5
-record: d14d22eada8c
+record: 72bd744a774d
 ---
 
 # News, Nov – Dec 2026
@@ -88,7 +88,7 @@ The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje t
 
 **[Memorandum on the Online Safety Bill, 2026 (National Assembly Bill No. 69 of 2026)](https://www.kictanet.or.ke/document/memorandum-online-safety-bill-2026-national-assembly-bill-69/)** — KICTANet, 1 December 2026
 
-16 proposals: no client-side scanning, ID-free age checks, capped civil penalties, court order before any blocking.
+KICTANet asked Kenya's National Assembly in December 2026 for 16 changes to the Online Safety Bill, 2026. They include excluding private messages, age checks without government identity documents and a High Court order before any service is blocked.
 
 </div>
 
@@ -96,7 +96,7 @@ The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje t
 
 **[AI speeds online abuse of women, panel warns](https://www.kictanet.or.ke/ai-speeds-online-abuse-of-women-panel-warns/)** — KICTANet, 3 December 2026
 
-Webinar 2 Dec 2026: 26% of women report tech-facilitated violence (2025/26 KDHS); Online Safety Bill scope faulted.
+Speakers at a KICTANet webinar on 2 December 2026 warned that AI makes fake images and voices of women quick to produce. Kenya's 2025/26 health survey found 26% of women aged 15 to 49 had experienced technology-facilitated violence.
 
 </div>
 
@@ -612,7 +612,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Nyanza Digital Summit 2026 Concludes with Call for Stronger Partnerships to Drive Digital Innovation](https://www.ict.go.ke/nyanza-digital-summit-2026-concludes-call-stronger-partnerships-drive-digital-innovation)** — Ministry of Information, Communications and the Digital Economy (Kenya), 4 December 2026
 
-40,000 km of 100,000 km fibre target laid; 520 Jitume hubs operating; 150 digital-skills graduates.
+Kenya's ICT principal secretary told a summit in Siaya in December 2026 that more than 40,000 km of a targeted 100,000 km of fibre had been laid. He said 520 digital hubs are operating. The summit also graduated 150 digital-skills trainees.
 
 </div>
 
@@ -626,7 +626,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Good news after CA ordered to cut cross network call charges](https://www.standardmedia.co.ke/business/article/2001563609/good-news-after-ca-ordered-to-cut-cross-network-call-charges)** — The Standard, 4 December 2026
 
-Justice Aburili orders CA to cut MTR and FTR from Sh0.41 to Sh0.06 per minute; Omtatah petition upheld.
+Kenya's High Court ruled on 3 December 2026 that the Communications Authority's Sh0.41-a-minute termination rate was unconstitutional. It ordered a cut to Sh0.06, the figure in the authority's own 2022 cost study. Senator Okiya Omtatah brought the petition.
 
 </div>
 
@@ -1034,7 +1034,7 @@ Integrated Payment Services Limited runs Kenya's Pesalink interbank network. Bus
 
 **[African Women Are Walking Away from Digital Finance](https://www.cigionline.org/articles/african-women-are-walking-away-from-digital-finance/)** — Centre for International Governance Innovation (CIGI), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
-Fraud and weak redress drive women off mobile money; M-Pesa Hakikisha cut daily reversals 12,000 to 4,000.
+An opinion article of December 2026 argues that fraud and weak redress drive women off digital finance. This covers mobile money and online banking in Africa. Women remain 25% less likely than men to have digital banking accounts, it reports.
 
 </div>
 
@@ -1048,7 +1048,7 @@ Fraud and weak redress drive women off mobile money; M-Pesa Hakikisha cut daily 
 
 **[Supporting women micro-entrepreneurs in LMICs to use mobile phones for business: 10 things we learned](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/supporting-women-micro-entrepreneurs-in-lmics-to-use-mobile-phones-for-business-10-things-we-learned/)** — GSMA, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Lessons from research in 10 LMICs; in Senegal 49% of women vs 74% of men phone users use it for business.
+GSMA set out lessons in December 2026 from research in ten low and middle-income countries on women running very small businesses. In nine of them, women were less likely than men to use a mobile phone for business.
 
 </div>
 
@@ -1106,7 +1106,7 @@ Kenya's State Department for Lands published a request for expressions of intere
 
 **[IEBC picks bidder in election technology tender amid storm](https://nation.africa/kenya/news/politics/iebc-picks-bidder-in-election-technology-tender-amid-storm-11238970)** — Daily Nation, 4 December 2026
 
-Six bidders, 14-day standstill; Smartmatic Sh17.65bn bid evaluated at Sh2.69bn; 25.3m voters registered.
+Kenya's electoral commission said in December 2026 that it has a preferred bidder for election technology but declined to name it. Six companies bid, and unsuccessful ones have 14 days to challenge. The opposition accuses the commission's leadership of favouring Miru Systems.
 
 </div>
 
@@ -1114,7 +1114,7 @@ Six bidders, 14-day standstill; Smartmatic Sh17.65bn bid evaluated at Sh2.69bn; 
 
 **[IEBC warned of legal backlash on Smartmatic system in by-election](https://www.standardmedia.co.ke/politics/article/2001563605/iebc-warned-of-legal-backlash-on-smartmatic-system-in-by-election)** — The Standard, 4 December 2026
 
-Voter registration runs on Smartmatic software; Migwani by-election 12 Jan 2027; IP rights bar server access.
+Constitutional lawyers and analysts warned in December 2026 that Kenya's use of Smartmatic software for voter registration carries legal risks. The company's intellectual property rights prevent access to servers. A by-election in Migwani on 12 January 2027 is seen as a further test.
 
 </div>
 
@@ -1360,7 +1360,7 @@ The People's Coalition on Electoral Reforms, chaired by David Maraga, spoke on 3
 
 **[Ethekon on election’s tech tender, criticism and IEBC’s tight timelines](https://nation.africa/kenya/news/politics/ethekon-on-election-s-tech-tender-criticism-and-iebc-s-tight-timelines-11239976)** — Daily Nation, 5 December 2026
 
-Intent-to-award notice sent to Miru on 30 Nov 2026; 14-day standstill; High Court case, no conservatory orders.
+Kenya's electoral commission chair, Erastus Ethekon, confirmed that Miru Systems was notified on 30 November 2026 of an intended award for election technology. A 14-day standstill follows. A High Court challenge had produced no order halting the process.
 
 </div>
 

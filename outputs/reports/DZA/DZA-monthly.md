@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: DZA
 ledger_rows: 29
 not_held: 6
-record: a05cfca96cb2
+record: 723be2cd69d7
 ---
 
 # News, Nov – Dec 2026
@@ -302,7 +302,7 @@ Algeria's finance ministry said on 22 November 2026 that the minister has ordere
 
 **[Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie](https://www.echoroukonline.com/le-ministre-des-finances-met-en-avant-le-developpement-continu-des-indicateurs-du-e-paiement-en-algerie)** — Echorouk El Yawmi, 3 December 2026
 
-24m cards and 135,932 terminals at end-October 2026; web merchants' sales DZD 419bn in ten months, up from 145bn.
+Algeria's finance minister said on 2 December 2026 that electronic cards passed 24 million at end-October. Payment terminals reached 135,932. Sales by approved web merchants were DZD 419 billion in ten months, against DZD 145 billion in 2025.
 
 </div>
 
@@ -576,7 +576,7 @@ At the Council of Ministers on 8 November 2026, President Abdelmadjid Tebboune t
 
 **[المعركة المقبلة تصنعها التكنولوجيا.. كيف تعيد الجزائر بناء ما أفسدته الحرائق؟](https://www.echoroukonline.com/%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%84%d8%a9-%d8%aa%d8%b5%d9%86%d8%b9%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%83)** — Echorouk El Yawmi, 5 December 2026
 
-Forest service and space agency ASAL map 2026 burn scars by satellite; GIS fire database; call to link ORSEC to maps.
+An Algerian press report of December 2026 describes satellite mapping of areas burnt that year. The forest service and the space agency ASAL did the work. The report calls for linking the national emergency plan, ORSEC, to digital maps to guide restoration.
 
 </div>
 

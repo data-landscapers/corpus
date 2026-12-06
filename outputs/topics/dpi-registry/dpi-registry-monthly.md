@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: dpi.registry
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; UGA; ZWE
-record: 31f8ac4a9fbf
+record: 1f6344f07836
 ---
 
 # News, Nov – Dec 2026
@@ -461,6 +461,28 @@ Kenya's State Department for Lands published a request for expressions of intere
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Continuous voter registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC picks bidder in election technology tender amid storm](https://nation.africa/kenya/news/politics/iebc-picks-bidder-in-election-technology-tender-amid-storm-11238970)** — Daily Nation, 4 December 2026
+
+Kenya's electoral commission said in December 2026 that it has a preferred bidder for election technology but declined to name it. Six companies bid, and unsuccessful ones have 14 days to challenge. The opposition accuses the commission's leadership of favouring Miru Systems.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC warned of legal backlash on Smartmatic system in by-election](https://www.standardmedia.co.ke/politics/article/2001563605/iebc-warned-of-legal-backlash-on-smartmatic-system-in-by-election)** — The Standard, 4 December 2026
+
+Constitutional lawyers and analysts warned in December 2026 that Kenya's use of Smartmatic software for voter registration carries legal risks. The company's intellectual property rights prevent access to servers. A by-election in Migwani on 12 January 2027 is seen as a further test.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -724,6 +746,21 @@ Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy AP
 **[Les instances de gouvernance de l’audit physique et biométrique des agents territoriaux installées - APS](https://aps.sn/les-instances-de-gouvernance-de-laudit-physique-et-biometrique-des-agents-territoriaux-installees/)** — Agence de presse sénégalaise (APS), 10 November 2026
 
 Senegal launched a physical and biometric audit of local-government staff on 10 November 2026, installing the bodies that will govern it, APS reported. The aim is a secure database of agents, interoperable with territorial HR information systems, with lists certified by local executives. Minister Moussa Balla Fofana cited a 2022 diagnostic counting 18,716 agents in 601 local authorities.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree creating the land administration directorate-general (DGCAF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration foncière : les Domaines et le Cadastre détachés de la DGID](https://lesoleil.sn/actualites/economie/administration-fonciere-les-domaines-et-le-cadastre-detaches-de-la-dgid/)** — Le Soleil, 5 December 2026
+
+Senegal's President signed a decree, reported in December 2026, creating a directorate for state land and the cadastre, separate from the tax directorate. Land databases and applications move to the new body under the finance ministry. It must run a digital system for tracking complaints.
 
 </div>
 

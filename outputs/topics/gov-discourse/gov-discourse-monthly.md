@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: gov.discourse
-places: BWA; CIV; EGY; ETH; GHA; KEN; MWI; NGA; TZA; ZMB
-record: 6b465a1b1d99
+places: BWA; CIV; EGY; ETH; GAB; GHA; KEN; MWI; NGA; RWA; SEN; TZA; ZMB
+record: 20bb801d8112
 ---
 
 # News, Nov – Dec 2026
@@ -18,6 +18,8 @@ record: 6b465a1b1d99
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
@@ -25,6 +27,10 @@ record: 6b465a1b1d99
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -90,6 +96,22 @@ Mahmoud Ibrahim Abu al-Dahab, president of Egypt's Council of State, said on 8 N
 **[Ethiopia suspends The Reporter indefinitely in escalating assault on independent media](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/)** — Committee to Protect Journalists, 5 November 2026
 
 Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely on 2 November 2026, covering its print editions and digital platforms. The regulator cited reports harming national interests but named no specific article, CPJ reported on 5 November. CPJ called for the suspension to be lifted.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Apic Vérif fact-checking initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sveltana Ntsame Ndong : "Lutter contre les fake news, c'est protéger la démocratie"](https://union.sonapresse.com/fr/sveltana-ntsame-ndong-lutter-contre-les-fake-news-cest-proteger-la-democratie)** — L'Union - Sonapresse, 3 December 2026
+
+In December 2026 the spokesperson of Gabon's communication professionals' association, Apic, described its fact-checking initiative, Apic Vérif. The association trains journalists to verify and source information and asks the public to check before sharing.
 
 </div>
 
@@ -187,6 +209,47 @@ At the opening of the Nigeria Internet Governance Forum 2026 in Abuja, the NITDA
 
 </div>
 
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media sector action plan for the UPR recommendations, 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media freedom: How Rwanda plans to implement UPR recommendations](https://www.newtimes.co.rw/article/40928/news/rwanda/media-freedom-how-rwanda-plans-to-implement-upr-recommendations)** — The New Times, 3 December 2026
+
+A committee presented a draft Rwandan media action plan on 2 December 2026 to carry out UN human rights review recommendations. It proposes an annual scorecard on public bodies' compliance with access-to-information law. In July 2026 the country supported 26 of 28 press-freedom recommendations.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annual scorecard proposed to track access to information compliance](https://www.newtimes.co.rw/article/40981/news/rwanda/annual-scorecard-proposed-to-track-access-to-information-compliance)** — The New Times, 5 December 2026
+
+A draft Rwandan media action plan for 2027 to 2031 proposes an annual scorecard on public bodies' compliance with access-to-information law. Journalists report waiting months for answers. The Rwanda Media Commission says no institution now enforces the law.
+
+</div>
+
+</div>
+
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police request to TikTok to remove irregular-migration content</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Vidéos de migrants en pleine mer : comment la Police nationale a saisi TikTok pour obtenir leur retrait ?](https://lesoleil.sn/societe/videos-de-migrants-en-pleine-mer-comment-la-police-nationale-a-saisi-tiktok-pour-obtenir-leur-retrait/)** — Le Soleil, 4 December 2026
+
+Senegal's police asked TikTok on 30 November 2026 to remove videos promoting sea crossings to the Canary Islands, citing a 2005 trafficking law. They also sought a priority reporting channel. The police spokesman wants the law revised to cover such promotion.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -230,6 +293,20 @@ The Zambia Police Service charged Newton Kasonso, 49, with three offences. They 
 **[I was drunk, forgive me daddy HH, TikToker pleads as court jails him](https://diggers.news/courts/2026/11/26/i-was-drunk-forgive-me-daddy-hh-tiktoker-pleads-as-court-jails-him/)** — News Diggers, 26 November 2026
 
 A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two weeks in prison. Chief Resident Magistrate Nthandose Chabala passed the sentence. Mwansa pleaded guilty to using a computer system for an offence under the Cyber Crimes Act. The charge concerned remarks insulting President Hakainde Hichilema in a TikTok live broadcast between 1 and 8 September 2026. Only an excerpt of the report was captured.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online posts under the Penal Code sedition provisions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police nab Kasonde Mwenda over 'seditious' Facebook posts](https://diggers.news/local/2026/12/04/police-nab-kasonde-mwenda-over-seditious-facebook-posts/)** — News Diggers, 4 December 2026
+
+Zambia's police said on 3 December 2026 that they had charged opposition party leader Kasonde Mwenda with seditious practices over Facebook posts from 24 October to 3 November. He has been released on police bond.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 subject: capacity.literacy
 places: CIV; COD; GMB; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
-record: bab261d53e33
+record: 62d6882d503c
 ---
 
 # News, Nov – Dec 2026
@@ -197,6 +197,20 @@ Mauritius's ICT minister, Avinash Ramtohul, launched the National AI Learning Pl
 **[Mauritius pushes AI literacy, and forthcoming AI Act](https://itweb.africa/article/mauritius-pushes-ai-literacy-and-forthcoming-ai-act/4r1lyMR9xZm7pmda)** — ITWeb Africa, 1 December 2026
 
 Mauritius launched a national AI learning portal, AI for All and Inclusion, on 30 November 2026. It offers courses in Mauritian Creole, English and French and aims to train 50,000 people in 2026-2027. A minister announced plans for an AI Act.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Innovation Lab, Ebene Cybercity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interview : Ruben Ramdhony : «Intelizans artifisiel li pa enn lamod»](https://lexpress.mu/node/565470)** — L'Express (Maurice), 5 December 2026
+
+An AI expert at Mauritius's technology ministry, Ruben Ramdhony, describes the free AI4AI learning platform launched on 30 November 2026. Its foundation courses are in Mauritian Creole and run on a platform that Infosys provides at no charge. Twelve further courses are planned, mainly in English.
 
 </div>
 
