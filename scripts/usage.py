@@ -13,7 +13,8 @@ Columns, newest row first. Percentages are points of the one account's week.
 - **Day** — from the last poll's `End` to this poll's `Start`, all of it logged to CORPUS. No time
   is given: readings cannot say how long anyone worked.
 - **Budget** — 14 points a day from Friday: Friday 14 up to Thursday 98. The week turns at
-  Thursday 19:00 UTC.
+  Thursday 19:00 UTC. A poll always finishes the day after it starts, so its row carries that
+  next day's budget *(Bill, 2026-12-06)*.
 - A blank is not known; `~` is an estimate.
 
 Exit: 0 always; an unreadable endpoint leaves blanks and never stops a cycle.
@@ -83,6 +84,12 @@ def budget(at: dt.datetime) -> str:
     return str(14 * day)
 
 
+def finish_budget(began: dt.datetime) -> str:
+    """A poll's budget: the day after it started, read at noon, before any Thursday reset."""
+    nxt = dt.datetime.strptime(local_date(began), "%Y-%m-%d") + dt.timedelta(days=1, hours=12)
+    return budget(nxt)
+
+
 def rows() -> list[dict]:
     if not os.path.exists(OUT):
         return []
@@ -149,7 +156,7 @@ def handover(now: dt.datetime, week: float | None) -> None:
             os.remove(PRERESET)
     table.insert(0, {"Date": date, "Type": "Poll", "Start": pct(start),
                      "OSINT usage": used(start, week),
-                     "OSINT time": span(began, now) if began else "", "Budget": budget(now)})
+                     "OSINT time": span(began, now) if began else "", "Budget": finish_budget(began or now)})
     with open(PENDING, "w", encoding="utf-8") as fh:
         json.dump({"sweep": began and began.strftime(STAMP), "at": now.strftime(STAMP), "week": week}, fh)
     save(table, "handover")
