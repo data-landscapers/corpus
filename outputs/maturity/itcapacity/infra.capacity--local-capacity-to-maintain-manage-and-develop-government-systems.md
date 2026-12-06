@@ -271,7 +271,7 @@ A government technology body runs systems for the rest of government by 2025; no
 
 A government technology body runs systems for the rest of government by 2026; no in-house build is known since 2023.
 
-- INAGE's service catalogue, retrieved 2026-08-08, lists server rental, application hosting, application development and government network connection (GovNET, MoRENet) as services for public bodies; the date is the retrieval date ([source, 2026-08-08](https://www.inage.gov.mz/?p=2697)).
+- INAGE's service catalogue, retrieved 2026-08-08, lists server rental, application hosting, application development and government network connection (GovNET, MoRENet) as services for public bodies; the date is the retrieval date ([source, 2026-08-08](https://web.archive.org/web/20250421095033/https://www.inage.gov.mz/?p=2697)).
 - INTIC says the SCDM digital signature system is implemented and managed by Mozambican professionals, cutting dependence on external consultants ([source, 2025-01-14](https://intic.gov.mz/sistema-de-certificacao-digital-mocambique-registou-crescimento-na-adesao-de-assinaturas-electronicas-em-2024/)).
 - INTIC offers the SCDM signature service free to government, and more than 10 public institutions use it ([source, 2025-01-14](https://intic.gov.mz/sistema-de-certificacao-digital-mocambique-registou-crescimento-na-adesao-de-assinaturas-electronicas-em-2024/)).
 

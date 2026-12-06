@@ -170,7 +170,7 @@ A labour inspection portal launched in November 2026 supports screen readers, an
 The national disability agency was building a sign language app and accessible ID apps in 2024; no rule in force has been found.
 
 - The National Agency for Persons with Disabilities held a workshop on its sign-language survey to digitise the Djiboutian sign language dictionary, and is finalising a Play Store app to learn the language ([source, 2024-07-02](https://www.lanation.dj/anph-mieux-comprendre-lusage-et-la-connaissance-des-langues-des-signes-parmi-les-personnes-malentendantes/)).
-- An October 2024 concept note by the national disability agency (ANPH) presents the Mobile ID launch and a hackathon to build Mobile ID applications that improve access to public services for persons with disabilities ([source, 2024-10](https://evenement.anph.dj/pdf/note.pdf)).
+- An October 2024 concept note by the national disability agency (ANPH) presents the Mobile ID launch and a hackathon to build Mobile ID applications that improve access to public services for persons with disabilities ([source, 2024-10](https://web.archive.org/web/20241110151124/https://evenement.anph.dj/pdf/note.pdf)).
 
 ### Eswatini: 2 Nascent
 
