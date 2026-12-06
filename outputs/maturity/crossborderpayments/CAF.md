@@ -6,7 +6,7 @@
 
 **Regional system.** [The Central African Republic is one of six CEMAC states on GIMACPAY, the regional platform](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>). Its interoperable QR Code standard was launched on 29 July 2026. [GIMAC operates GIMACPAY, the CEMAC regional payment platform in which the Central African Republic takes part](<https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025>).
 
-**Volumes reported.** [The Central African Republic made 7,924 international transfers worth CFA 101 billion in 2023, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
+**Volumes reported.** [The Central African Republic sent 8,021 transfers outside CEMAC worth CFA 90 billion in 2023 and received 7,924 worth CFA 101 billion, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
 
 ***Also on file***. None found.
 

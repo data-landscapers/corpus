@@ -6,7 +6,7 @@
 
 **Regional system.** Cameroon is one of six CEMAC states on [GIMACPAY, the regional payment platform](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>). On 29 July 2026 the central bank BEAC [launched an interoperable QR code](<https://www.gabonreview.com/cemac-moins-de-cash-plus-de-numerique-la-beac-deploie-le-qr-code-interoperable/>) that any bank or microfinance app in the zone can read. Regional payments are routed and cleared through GIMAC. In June 2026 PAPSS listed Cameroon as [reachable only through partners](<https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf>), with no direct participant.
 
-**Volumes reported.** [Cameroon made 71,845 international transfers worth CFA 3,360 billion in 2023, up from 45,373 in 2022, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
+**Volumes reported.** [Cameroon sent 45,373 transfers outside CEMAC worth CFA 2,736 billion in 2023 and received 71,845 worth CFA 3,360 billion, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
 
 ***Also on file***. [Gimacpay](<https://lejour.cm/mobile-money-gimacpay-franchit-la-barre-des-600-milliards-fcfa-de-transactions/>).
 

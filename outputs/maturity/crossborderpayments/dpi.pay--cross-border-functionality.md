@@ -59,7 +59,7 @@ Cross-border digital payment volumes or costs were reported in 2023.
 
 - Cameroon is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026 ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
 - BEAC launched on 29 July 2026 an interoperable QR code letting any bank or microfinance app in the CEMAC read a merchant code in any member country, with regional operations routed and cleared via GIMAC ([source, 2026-07-29](https://www.gabonreview.com/cemac-moins-de-cash-plus-de-numerique-la-beac-deploie-le-qr-code-interoperable/)).
-- BEAC's payment services report gives Cameroon's international transfers in 2023, made essentially through SWIFT, as 71,845 worth FCFA 3,360,006,273,163, against 45,373 worth FCFA 2,735,664,830,953 in 2022 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
+- BEAC's payment services report gives Cameroon's transfers outside CEMAC in 2023, made essentially through SWIFT, as 45,373 sent worth FCFA 2,735,664,830,953 and 71,845 received worth FCFA 3,360,006,273,163 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
 
 ### Central African Republic: 5 Mature
 
@@ -67,7 +67,7 @@ Cross-border digital payment volumes or costs were reported in 2023.
 
 - The Central African Republic is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026 ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
 - The Central African Republic takes part in GIMACPAY, the CEMAC regional payment platform operated by GIMAC ([source, 2025](https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025)).
-- BEAC's payment services report gives the Central African Republic's international transfers in 2023, made essentially through SWIFT, as 7,924 worth FCFA 100,526,931,052, against 8,021 worth FCFA 90,256,104,500 in 2022 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
+- BEAC's payment services report gives the Central African Republic's transfers outside CEMAC in 2023, made essentially through SWIFT, as 8,021 sent worth FCFA 90,256,104,500 and 7,924 received worth FCFA 100,526,931,052 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
 
 ### Chad: 5 Mature
 
@@ -75,7 +75,7 @@ Cross-border digital payment volumes or costs were reported in 2023.
 
 - Airtel Money and Moov Money in Chad operate interoperability via GIMACPAY in the CEMAC zone, per Tchadinfos ([source, 2026-09-04](https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/)).
 - Chad is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026 ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
-- BEAC's payment services report gives Chad's international transfers in 2023, made essentially through SWIFT, as 9,072 worth FCFA 48,497,086,512, against 25,200 worth FCFA 421,685,029,584 in 2022 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
+- BEAC's payment services report gives Chad's transfers outside CEMAC in 2023, made essentially through SWIFT, as 25,200 sent worth FCFA 421,685,029,584 and 9,072 received worth FCFA 48,497,086,512 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
 
 ### Congo: 5 Mature
 
@@ -83,7 +83,7 @@ Cross-border digital payment volumes or costs were reported in 2023.
 
 - GIMAC says GIMAC Pay, launched from 2020, lets Congolese mobile accounts send money in real time to mobile accounts and bank accounts elsewhere in the CEMAC and receive money from abroad ([source, 2026-06](https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/)).
 - GIMAC says Congo takes part in the GIMAC Pay regional payment ecosystem, in which four of ten Congolese banks are integrated and Mobile Money Congo is a key partner ([source, 2026-06](https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/)).
-- BEAC's payment services report gives Congo's international transfers in 2023, made essentially through SWIFT, as 15,145 worth FCFA 468,957,979,291, against 11,878 worth FCFA 522,153,128,614 in 2022 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
+- BEAC's payment services report gives Congo's transfers outside CEMAC in 2023, made essentially through SWIFT, as 11,878 sent worth FCFA 522,153,128,614 and 15,145 received worth FCFA 468,957,979,291 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
 
 ### Cote d'Ivoire: 5 Mature
 
@@ -100,7 +100,7 @@ Cross-border digital payment volumes or costs were reported in 2023.
 
 - Equatorial Guinea is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026 ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
 - Equatorial Guinea takes part in GIMACPAY, the CEMAC regional payment platform operated by GIMAC ([source, 2025](https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025)).
-- BEAC's payment services report gives Equatorial Guinea's international transfers in 2023, made essentially through SWIFT, as 8,930 worth FCFA 303,462,601,066, against 46,532 worth FCFA 1,975,170,590,361 in 2022 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
+- BEAC's payment services report gives Equatorial Guinea's transfers outside CEMAC in 2023, made essentially through SWIFT, as 46,532 sent worth FCFA 1,975,170,590,361 and 8,930 received worth FCFA 303,462,601,066 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
 
 ### Eswatini: 5 Mature
 
@@ -116,7 +116,7 @@ Cross-border digital payment volumes or costs were reported in 2023.
 
 - Gabon is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026 ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
 - BEAC launched on 29 July 2026 an interoperable QR code letting any bank or microfinance app in the CEMAC read a merchant code in any member country, with regional operations routed and cleared via GIMAC ([source, 2026-07-29](https://www.gabonreview.com/cemac-moins-de-cash-plus-de-numerique-la-beac-deploie-le-qr-code-interoperable/)).
-- BEAC's payment services report gives Gabon's international transfers in 2023, made essentially through SWIFT, as 21,080 worth FCFA 2,198,926,042,377, against 33,386 worth FCFA 1,014,677,595,368 in 2022 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
+- BEAC's payment services report gives Gabon's transfers outside CEMAC in 2023, made essentially through SWIFT, as 33,386 sent worth FCFA 1,014,677,595,368 and 21,080 received worth FCFA 2,198,926,042,377 (Tableau 14) ([source, 2023](https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf)).
 
 ### Gambia: 5 Mature
 

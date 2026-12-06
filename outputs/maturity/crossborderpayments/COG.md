@@ -6,7 +6,7 @@
 
 **Regional system.** Congo is one of six CEMAC states on [GIMACPAY, the regional payment platform](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>), whose interoperable QR code was launched on 29 July 2026. Airtel says its [transfers to the 31 countries run over GIMAC Pay](<https://www.agenceecofin.com/actualites-finance/1706-129266-airtel-money-elargit-ses-services-au-dela-de-la-cemac-et-connecte-31-pays-d-afrique>). In July 2026 the central bank BEAC [joined PAPSS](<https://www.agenceecofin.com/actualites-finance/1007-140077-les-banques-de-la-cemac-seront-integrees-au-systeme-de-paiement-papss-d-ici-fin-2026>), with CEMAC banks to be connected by the end of 2026. [GIMAC says four of ten Congolese banks are integrated into it](<https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/>).
 
-**Volumes reported.** [Congo made 15,145 international transfers worth CFA 469 billion in 2023, up from 11,878 in 2022, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
+**Volumes reported.** [Congo sent 11,878 transfers outside CEMAC worth CFA 522 billion in 2023 and received 15,145 worth CFA 469 billion, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
 
 ***Also on file***. [Airtel Money](<https://www.connectingafrica.com/mobile-money/airtel-money-pawapay-enable-remittances-for-seven-african-countries>).
 

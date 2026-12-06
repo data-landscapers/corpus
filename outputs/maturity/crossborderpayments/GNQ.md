@@ -6,7 +6,7 @@
 
 **Regional system.** [Equatorial Guinea is one of six CEMAC states on GIMACPAY, the regional platform whose interoperable QR Code standard was launched on 29 July 2026](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>). [Equatorial Guinea takes part in GIMACPAY, the CEMAC regional payment platform operated by GIMAC](<https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025>). [AfricaNenda says Equatorial Guinea is one of the six CEMAC states served by GIMACPAY, a regional interoperability platform in service](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>).
 
-**Volumes reported.** [Equatorial Guinea made 8,930 international transfers worth CFA 303 billion in 2023, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
+**Volumes reported.** [Equatorial Guinea sent 46,532 transfers outside CEMAC worth CFA 1,975 billion in 2023 and received 8,930 worth CFA 303 billion, the BEAC says](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>).
 
 ***Also on file***. [BANGE MOBILE GE](<https://realequatorialguinea.com/economia/bange-lanza-bange-mobile-ge-la-nueva-app-que-facilita-pagos-y-servicios-financieros-en-guinea-ecuatorial/>).
 
