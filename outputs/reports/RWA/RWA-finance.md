@@ -1,6 +1,6 @@
 ---
 title: Rwanda: finance
-compiled: 2026-12-03
+compiled: 2026-12-06
 place: RWA
 ---
 
@@ -9,8 +9,8 @@ place: RWA
 <div class="table-scroll"><table class="pivot">
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
+<tr><th scope="row">Training and skills</th><td class="num">10</td><td class="num">276</td><td class="num">3</td><td class="num">11</td><td class="num">&lt;1</td><td class="num">15</td><td class="num total">315</td></tr>
 <tr><th scope="row">Connectivity</th><td class="num">300</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num zero"></td><td class="num total">303</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">10</td><td class="num">276</td><td class="num">3</td><td class="num">11</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">300</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">31</td><td class="num">13</td><td class="num">41</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">86</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">27</td><td class="num zero"></td><td class="num zero"></td><td class="num">15</td><td class="num">14</td><td class="num">13</td><td class="num total">70</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">8</td><td class="num">1</td><td class="num">1</td><td class="num total">60</td></tr>
@@ -33,10 +33,10 @@ place: RWA
 <tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">72</td><td class="num">49</td><td class="num">48</td><td class="num total">1,028</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">72</td><td class="num">49</td><td class="num">63</td><td class="num total">1,043</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/all-finance.html">Full table &mdash; 301 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/all-finance.html">Full table &mdash; 303 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/RWA/RWA-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -77,8 +77,8 @@ place: RWA
 <div class="table-scroll"><table class="pivot">
 <thead><tr><th scope="col">Topic (USDm)</th><th class="num">-2022</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num total">Total</th></tr></thead>
 <tbody>
+<tr><th scope="row">Training and skills</th><td class="num">10</td><td class="num">276</td><td class="num">3</td><td class="num">11</td><td class="num zero"></td><td class="num">15</td><td class="num total">315</td></tr>
 <tr><th scope="row">Connectivity</th><td class="num">300</td><td class="num">1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">301</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">10</td><td class="num">276</td><td class="num">3</td><td class="num">11</td><td class="num zero"></td><td class="num zero"></td><td class="num total">300</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">31</td><td class="num">13</td><td class="num">41</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">84</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">6</td><td class="num">29</td><td class="num">14</td><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num total">56</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">36</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">36</td></tr>
@@ -99,10 +99,10 @@ place: RWA
 <tr><th scope="row">Geospatial data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">30</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">889</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">454</td><td class="num">345</td><td class="num">59</td><td class="num">30</td><td class="num">1</td><td class="num">15</td><td class="num total">904</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 182 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 184 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/RWA/RWA-nonstate.csv" download>&darr; Download CSV</a>
 </div>
