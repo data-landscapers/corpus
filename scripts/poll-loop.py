@@ -25,7 +25,8 @@ Claude is opened only for work, in a new tab:
   the one thing that does.
 
 **The night's first tick closes Claude Code, Obsidian, Excel and Word** (`close-apps.py`; Bill,
-2026-12-02), once a night, before any tab of its own is open.
+2026-12-02), once a night, before any tab of its own is open. It also starts `memory-watch.ps1`,
+a reading every 20 seconds until 07:00 under `%LOCALAPPDATA%\corpus-memory\` (housekeeping 240).
 
 Each tick also runs `traffic.py pull`, which keeps Cloudflare's request log, and
 `link-check.py run`, a slice of the catalogue's source links, and `osint-backup.py run`, which
@@ -184,6 +185,14 @@ def tick() -> tuple[str, bool]:
         _, closed = run("scripts/close-apps.py")
         if closed:
             note += f" · {closed.splitlines()[-1]}"
+        # A memory reading every 20 seconds until 07:00, detached, so the minute of a low-memory
+        # kill has one (housekeeping 240). A failure to start it is a note, never a stop.
+        try:
+            subprocess.Popen(["pwsh", "-NoProfile", "-File", os.path.join(ROOT, "scripts", "memory-watch.ps1"),
+                              "-Until", "07:00"], cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
+                             stderr=subprocess.DEVNULL, creationflags=0x00000008 | 0x08000000)
+        except OSError as exc:
+            note += f" · memory watch not started: {exc}"
 
     code, line = run("scripts/deploy-state.py", "--fix", "--quiet")
     text = deploy_messages()

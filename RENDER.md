@@ -18,6 +18,8 @@ last_reviewed: 2026-09-20
 
 **RENDER puts no question mid-stream.** A run finishes or fails; a failure is an error it cannot get past, never a decision it would rather Bill made. Where it wants his attention it finishes the job and writes a block in `C:\CORPUS\manage\bill-notes.md`. **RENDER judges nothing about its input** — fitness to publish is BUILD's — and its one hard stop is Step 0.
 
+**From Step 3 on, each step is its own foreground call, never one background script** *(housekeeping 240)*: Claude Code stops an idle session's background commands when memory runs low, which killed four renders. Step 2 may run in the background if it would pass ten minutes.
+
 ## Step 0 — a finished build behind you, then a clean tree
 
 Stamp the clock before the gate, so a Step 0 stop logs a duration:
