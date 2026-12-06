@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: TGO
-ledger_rows: 28
+ledger_rows: 31
 not_held: 15
-record: e4778fd1754b
+record: e272ce6b73ef
 ---
 
 # News, Nov – Dec 2026
@@ -211,6 +211,8 @@ Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -231,6 +233,50 @@ Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on
 **[Togo : e-Vital, un projet pour moderniser l’enregistrement des naissances et des décès](https://togoscoop.tg/togo-e-vita-un-projet-pour-moderniser-lenregistrement-des-naissances-et-des-deces/)** — Togo Scoop Info, 5 November 2026
 
 Officials met in Lomé on 5 and 6 November 2026 to validate the tools of the e-Vital project. Health facilities will record births and deaths and send them electronically to civil-status offices. The pilot covers four communes, funded by Vital Strategies for one year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Inter-ministerial order on health and civil-registration information-system interoperability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : santé et état civil, vers une meilleure coordination pour l’enregistrement des naissances et des décès](https://levisionnaire.tg/togo-sante-et-etat-civil-vers-une-meilleure-coordination-pour-lenregistrement-des-naissances-et-des-deces/)** — Le Visionnaire, 5 December 2026
+
+Draft inter-ministerial order on health and civil-registry data interoperability validated 4 Dec 2026; awaits signature.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Numero d'identification unique and the biometric identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identification Biométrique : Le Togo s'impose comme référence auprès du Niger](https://ledefenseurinfo.tg/identification-biometrique-le-togo-simpose-comme-reference-aupres-du-niger/)** — Le Défenseur Info, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Niger's ANEI studies Togo's ANID, 2-5 Dec 2026; both on MOSIP under World Bank WURI; Togo cites 6.9m enrolled.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unique identification numbers held</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Identification Biométrique : Le Togo s'impose comme référence auprès du Niger](https://ledefenseurinfo.tg/identification-biometrique-le-togo-simpose-comme-reference-aupres-du-niger/)** — Le Défenseur Info, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: SSD
-ledger_rows: 9
+ledger_rows: 10
 not_held: 9
-record: c3f5152f1eb6
+record: 70aea5883410
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: c3f5152f1eb6
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
+<a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
@@ -21,6 +23,28 @@ record: c3f5152f1eb6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
+
+## Governance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#regional-collaboration">Regional collaboration</a>
+</nav>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">One Network Area roaming framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudanese lawmakers call for harmonized EAC mobile voice and data tariffs](https://eyeradio.org/south-sudanese-lawmakers-call-for-harmonized-eac-mobile-voice-and-data-tariffs/)** — Eye Radio, 5 December 2026
+
+South Sudan ONA voice rate 10 US cents a minute, incoming roaming free; some Ugandan, Rwandan operators cheaper.
+
+</div>
+
+</div>
 
 ## ICT Infrastructure
 

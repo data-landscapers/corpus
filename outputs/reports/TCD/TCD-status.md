@@ -1,12 +1,12 @@
 ---
 title: Chad: status report
-compiled: 2026-12-05
+compiled: 2026-12-06
 place: TCD
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 10
-sources_cited: 236
+sources_cited: 237
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -185,7 +185,7 @@ In June 2026 the government [rejected fuel supply as a justification for poor ne
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
 
-Chad now has [three licensed payment institutions: Airtel Money, licensed in 2023, the domestic fintech Konoom in 2025 and Moov Money Tchad in 2026](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/). [With them, oversight of the mass-market mobile-money rails migrates from the telecoms regulator to the regional banking supervisor COBAC](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/). [The COBAC licence carries bank-grade capital, solvency, cybersecurity-audit and client-money obligations](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/).
+Chad now has [three licensed payment institutions: Airtel Money, licensed in 2023, the domestic fintech Konoom in 2025 and Moov Money Tchad in 2026](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/). [With them, oversight of the mass-market mobile-money rails migrates from the telecoms regulator to the regional banking supervisor COBAC](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/). [The COBAC licence carries bank-grade capital, solvency, cybersecurity-audit and client-money obligations](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/). [The money-transfer firm NITA Tchad launched on 6 June 2026, saying it held a payment-institution licence and over 100 agencies in more than 60 towns](https://dari-infos.com/nita-tchad-lance-officiellement-ses-activites-et-ambitionne-de-renforcer-linclusion-financiere-a-travers-le-pays/).
 
 [Active mobile money use runs at about 13% of the population (2025), against 55% in Cameroon](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/mobile-operator-partnerships-driving-connectivity-for-refugees-and-host-communities-in-chad/). [BEAC recorded FCFA 526.7 billion of mobile transactions in Chad at end-2024](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/). Bank rails score [9.0 out of 100 on the Ibrahim Index's access to banking measure, 43rd of 54 (2023)](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-td.pdf). [The wallets carry transfers, merchant payments and bills — electricity, water, school fees (2024)](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf).
 

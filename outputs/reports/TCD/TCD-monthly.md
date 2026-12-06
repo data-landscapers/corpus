@@ -3,9 +3,9 @@ title: Chad — News, Nov – Dec 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 place: TCD
-ledger_rows: 24
+ledger_rows: 25
 not_held: 23
-record: c2d0e44bd80e
+record: c4e5b5beb183
 ---
 
 # News, Nov – Dec 2026
@@ -246,6 +246,20 @@ Chad's 2027 finance bill, awaiting promulgation in December 2026, repeals the 0.
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Standardised electronic transfers for provincial funding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : vers un approvisionnement régulier des provinces grâce aux virements électroniques](https://www.alwihdainfo.com/tchad-vers-un-approvisionnement-regulier-des-provinces-grace-aux-virements-electroniques/)** — Alwihda Info, 4 December 2026
+
+Finance minister plans standardised e-transfers to fund provinces; aims at traceability after abuses in old system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Tax on electronic and mobile-money transfers</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -291,6 +305,14 @@ Chad's national investment and export agency, ANIE, signed an agreement with KON
 **[Le ministère de la Justice du Tchad lance un recensement biométrique des détenus](https://kumba.media/articles/le-ministere-de-la-justice-du-tchad-lance-un-recensement-biometrique-des-detenus-du-2-decembre-2026-au-30-mai-2027)** — KUMBA, 4 December 2026
 
 Chad's Ministry of Justice launched a national biometric census of detainees on 2 December 2026, which runs to 30 May 2027. The technical and scientific police collect fingerprints and photographs. The data goes into a single database covering every prison in the country.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : lancement d’un recensement biométrique des détenus dans toutes les maisons d’arrêt](https://fr.apanews.net/news/tchad-lancement-dun-recensement-biometrique-des-detenus-dans-toutes-les-maisons-darret/)** — APAnews, 4 December 2026
+
+Justice circular: 2 Dec 2026 to 30 May 2027, feeds national criminal database; lawyer asks to cover intelligence cells.
 
 </div>
 

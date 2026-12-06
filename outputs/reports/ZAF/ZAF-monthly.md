@@ -4,8 +4,8 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 place: ZAF
 ledger_rows: 88
-not_held: 15
-record: 07b5f5557113
+not_held: 14
+record: d8bf8ba48e6a
 ---
 
 # News, Nov – Dec 2026
