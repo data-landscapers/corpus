@@ -870,7 +870,7 @@ LSO,hosting,Communications regulator,communications-regulator,Lesotho Communicat
 LSO,hosting,Anti-corruption commission,,Directorate on Corruption and Economic Offences,line,lso-2026-311-02-02-431018
 LSO,deal-recipient,Private Sector,,"Sub-Saharan Africa (XSS); recipient organisation not named, recipient unspecified",no line,
 LSO,deal-recipient,Public Sector,,Kingdom of Lesotho,no line,
-LSO,deal-recipient,Unknown,,"Lesotho (LSO); recipient organisation not named, recipient unspecified",no line,
+LSO,deal-recipient,Multilateral,,"Lesotho (LSO); recipient organisation not named, recipient unspecified",no line,
 MAR,hosting,Parliament,,Chambre des Représentants,line,mar-2024-03-102-00-40-mdd
 MAR,hosting,Parliament,,Chambre des Conseillers,no line,
 MAR,hosting,Foreign Affairs,,Ministère des Affaires étrangères,line,mar-2024-03-102-00-40-mdd
@@ -1190,6 +1190,7 @@ NGA,hosting,Communications regulator,communications-regulator,Nigerian Communica
 NGA,hosting,Audit office,,Office of the Auditor-General for the Federation,line,nga-2024-0140001001-ergp15205425
 NGA,hosting,Anti-corruption commission,,Economic and Financial Crimes Commission,line,nga-2024-0111009001-ergp15206146
 NGA,hosting,Anti-corruption commission,,Independent Corrupt Practices Commission,no line,
+NGA,deal-recipient,Private Sector,,Savanna Fibre Nigeria Limited,no line,
 NGA,deal-recipient,Multilateral,,"NGA; UNDP, named as transaction receiver",no line,
 NGA,deal-recipient,Unknown,,NGA; ASF (named as transaction receiver and implementing participant; not resolved to an entity slug),no line,
 NGA,deal-recipient,Private Sector,,Nomba,no line,
@@ -1254,6 +1255,7 @@ RWA,hosting,Cybersecurity agency / National CERT,cybersecurity,National Cyber Se
 RWA,hosting,Communications regulator,communications-regulator,Rwanda Utilities Regulatory Authority,no line,
 RWA,hosting,Audit office,,Office of the Auditor General of State Finances,no line,
 RWA,hosting,Anti-corruption commission,,Office of the Ombudsman,no line,
+RWA,deal-recipient,Public Sector,,Government of Rwanda,no line,
 RWA,deal-recipient,Unknown,,RWA; no transaction receiver named,no line,
 RWA,deal-recipient,Private Sector,,"RWA; CHARIS UNMANNED AERIAL SOLUTIONS LTD, named as transaction receiver",no line,
 RWA,deal-recipient,Unknown,,"RWA; Centre for the Fourth Industrial Revolution, named as transaction receiver",no line,
