@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-010",
+      "stage_sources": "CAF-010;CAF-014",
       "gaps": "",
-      "note": "First pass: counted from the four questions by study-ladder-retailpayments.py.",
-      "as_at": "2026-10-18"
+      "note": "GIMACPAY, the CEMAC regional switch, connects banks and mobile money wallets in each member state, and 2026 sources show it still carrying payments for them, so 5 (Bill, 2026-12-01, message 201).",
+      "as_at": "2026-12-06"
     }
   ]
 }

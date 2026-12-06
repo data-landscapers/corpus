@@ -1,6 +1,6 @@
 # P2P, P2G and P2B functionality: p2p, p2g and p2b functionality
 
-*As at 2026-11-07.*
+*As at 2026-12-06.*
 
 ## The norm
 
@@ -14,7 +14,7 @@ The African Union's Digital Transformation Strategy asks for interoperable e-mon
 | 2 Starting | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Interoperable | Yes to 3 |
-| 5 One switch | Yes to 4 |
+| 5 One switch | Yes to 4: one switch in service moves money between wallets and bank accounts |
 
 ## Countries by stage
 
@@ -37,6 +37,7 @@ A national switch connected Algerie Poste and bank accounts in 2025.
 - The ministry says a mobile switch was launched that lets banks' and Algerie Poste's clients make payments and transfers instantly by QR code, with no launch date given ([source, 2025-04](https://www.mpt.gov.dz/achievements/)).
 - Alger 16 reports interbank QR code and P2P payments under DZ Mob Pay run on the interoperability of the national mobile switch put in service in June 2024 ([source, 2026-06](https://alger16.dz/?p=65795)).
 - Algérie Éco, citing GIE Monétique, says DZ Mob Pay interbank payments rest on the national mobile switch put in service in June 2024, with seven pilot banks ([source, 2025-12](https://algerie-eco.com/2026/02/18/algerie-le-montant-des-paiements-electroniques-sest-eleve-a-939-milliards-de-dinars-en-2025-46/)).
+- The GIE Monetique director says bank mobile solutions integrated into the Switch mobile give interoperability between mobile payment solutions, and interbank mobile payment was officially launched a few months ago with seven pilot banks ([source, 2026](https://www.elmoudjahid.dz/fr/economie/assia-benchabla-queiroz-directrice-du-gie-de-nombreux-obstacles-entravent-le-paiement-electronique-en-algerie-236510)).
 
 ### Angola: 5 Mature
 
@@ -73,18 +74,21 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including Cameroon ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
+- The CEMAC QR Code standard, launched 29 July 2026 across six states including Cameroon, lets a client with a bank account, mobile money wallet or microfinance account pay by scan whatever their institution ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
 
 ### Central African Republic: 5 Mature
 
 A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including the Central African Republic ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
+- Biometric Update reports BEAC launched in July 2026 a CEMAC QR code system letting merchant payments cross participating banks and mobile money wallets, cleared through GIMAC ([source, 2026-07](https://www.biometricupdate.com/202609/beac-lays-foundation-for-interoperable-payments-across-central-africa)).
 
 ### Chad: 5 Mature
 
 A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including Chad ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
+- Airtel Money and Moov Money offer interoperability via GIMACPAY across the CEMAC zone, per Tchadinfos ([source, 2026-09-04](https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/)).
 
 ### Comoros: 5 Mature
 
@@ -98,6 +102,7 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including the Republic of Congo ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
+- The CEMAC QR Code standard, launched 29 July 2026 across six states including Congo, lets a client with a bank account, mobile money wallet or microfinance account pay by scan whatever their institution ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
 
 ### Cote d'Ivoire: 5 Mature
 
@@ -118,6 +123,7 @@ A national switch connected mobile money wallets and bank accounts in 2025.
 A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including Equatorial Guinea ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
+- Biometric Update reports BEAC launched in July 2026 a CEMAC QR code system letting merchant payments cross participating banks and mobile money wallets, cleared through GIMAC ([source, 2026-07](https://www.biometricupdate.com/202609/beac-lays-foundation-for-interoperable-payments-across-central-africa)).
 
 ### Eswatini: 5 Mature
 
@@ -138,6 +144,7 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including Gabon ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
+- The CEMAC QR Code standard, launched 29 July 2026 across six states including Gabon, lets a client with a bank account, mobile money wallet or microfinance account pay by scan whatever their institution ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
 
 ### Gambia: 5 Mature
 

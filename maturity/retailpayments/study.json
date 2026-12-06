@@ -90,9 +90,9 @@
     "A mobile money or e-money service is licensed or piloted, with none yet in service.",
     "A mobile money or e-money service is in service.",
     "Payments between different mobile money providers, or between wallets and banks, are in service.",
-    "A national switch, or a fully functional regional switch serving the country, connects mobile money wallets and bank accounts, in service."
+    "One switch in service moves money between mobile money or e-money wallets and bank accounts: a national switch, or a regional one that the country's banks and wallet providers are on. A switch for cards or banks alone, one with no wallet provider or no bank yet connected, or two or more of which none serves every service, does not count."
    ],
-   "criteria_of": "baa4ab6e305c"
+   "criteria_of": "433c7e583d15"
   }
  ],
  "classes": [
@@ -143,7 +143,7 @@
   }
  ],
  "flags": [],
- "searched": "2026-11-13",
+ "searched": "2026-12-06",
  "ladder": {
   "counter": "first",
   "sub": "retail",
@@ -156,5 +156,6 @@
   },
   "empty": "Nothing found names a mobile money service, or says there is none.",
   "unplaced": "Nothing found since October 2023 says whether mobile money is in service."
- }
+ },
+ "ladder_rewritten": "2026-12-06"
 }

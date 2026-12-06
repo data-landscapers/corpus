@@ -1,17 +1,18 @@
 {
- "iso3": "LBY",
- "cells": [
-  {
-   "sub_indicator": "retail",
-   "stage": "3",
-   "service": "inservice",
-   "interop": "",
-   "switch": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBY-005;LBY-001",
-   "gaps": "No source found since October 2023 says payments between providers, or between wallets and banks, are in service.",
-   "note": "First pass: counted from the four questions by study-ladder-retailpayments.py."
-  }
- ]
+  "iso3": "LBY",
+  "cells": [
+    {
+      "sub_indicator": "retail",
+      "stage": "3",
+      "service": "inservice",
+      "interop": "",
+      "switch": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBY-005;LBY-001",
+      "gaps": "No source found since October 2023 says payments between providers, or between wallets and banks, are in service.",
+      "note": "Ladder reread: a mobile money or e-money service is in service, but no payment between providers or with banks is shown, so 3.",
+      "as_at": "2026-12-06"
+    }
+  ]
 }

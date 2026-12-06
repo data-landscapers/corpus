@@ -1,17 +1,18 @@
 {
- "iso3": "GAB",
- "cells": [
-  {
-   "sub_indicator": "retail",
-   "stage": "5",
-   "service": "inservice",
-   "interop": "interop",
-   "switch": "national",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GAB-013",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-retailpayments.py."
-  }
- ]
+  "iso3": "GAB",
+  "cells": [
+    {
+      "sub_indicator": "retail",
+      "stage": "5",
+      "service": "inservice",
+      "interop": "interop",
+      "switch": "national",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GAB-013;GAB-015",
+      "gaps": "",
+      "note": "GIMACPAY, the CEMAC regional switch, connects banks and mobile money wallets in each member state, and 2026 sources show it still carrying payments for them, so 5 (Bill, 2026-12-01, message 201).",
+      "as_at": "2026-12-06"
+    }
+  ]
 }

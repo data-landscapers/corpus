@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-019;DZA-005;DZA-010",
+      "stage_sources": "DZA-019;DZA-005;DZA-010;DZA-007",
       "gaps": "",
-      "note": "Reassessed on DZA-019 (April 2025): the post ministry says the national mobile switch carries instant payments between clients of the banks and of Algerie Poste, whose accounts the study counts as mobile money, so question 4 is met and the stage is 5.",
-      "as_at": "2026-11-07"
+      "note": "The national mobile switch carries instant payments between clients of banks and of Algerie Poste (DZA-019), and banks' mobile payment solutions are integrated into it (DZA-007), so question 4 is met and the stage is 5.",
+      "as_at": "2026-12-06"
     }
   ]
 }
