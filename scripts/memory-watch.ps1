@@ -1,17 +1,15 @@
-<#
-memory-watch.ps1 — log the laptop's memory every 20 seconds through the night (housekeeping 240).
-
-Claude Code stops an idle session's background commands when it judges the system critically
-low on memory; four renders died that way between 29 Nov and 6 Dec 2026, and on 6 Dec the
-machine showed 14.8 GB free five seconds after the kill. This keeps the reading the run never
-had: one CSV row per sample, so the minute of a kill can be read against what held the memory.
-
-`scripts/poll-loop.py` starts it, detached, on the night's first tick. Output goes outside both
-repositories — %LOCALAPPDATA%\corpus-memory\YYYY-MM-DD.csv, the date the evening falls on — and
-files older than 30 days are deleted at start. It reports and never acts.
-
-    pwsh -NoProfile -File scripts/memory-watch.ps1 -Until 07:00
-#>
+# memory-watch.ps1 — log the laptop's memory every 20 seconds through the night (housekeeping 240).
+#
+# Claude Code stops an idle session's background commands when it judges the system critically
+# low on memory; four renders died that way between 29 Nov and 6 Dec 2026, and on 6 Dec the
+# machine showed 14.8 GB free five seconds after the kill. This keeps the reading the run never
+# had: one CSV row per sample, so the minute of a kill can be read against what held the memory.
+#
+# `scripts/poll-loop.py` starts it, detached, on the night's first tick. Output goes outside both
+# repositories — %LOCALAPPDATA%\corpus-memory\YYYY-MM-DD.csv, the date the evening falls on — and
+# files older than 30 days are deleted at start. It reports and never acts.
+#
+#     pwsh -NoProfile -File scripts/memory-watch.ps1 -Until 07:00
 param([string]$Until = "07:00", [int]$Every = 20)
 
 $dir = Join-Path $env:LOCALAPPDATA "corpus-memory"
