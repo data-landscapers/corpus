@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZMB; ZWE
-record: 061d1328efa4
+record: 3dba850a2492
 ---
 
 # News, Nov – Dec 2026
@@ -677,6 +677,21 @@ A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Artificial Intelligence Bill 2026</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy](https://iafrica.com/kenyan-senate-committee-recommends-shelving-ai-bill-in-favour-of-national-policy/)** — iAfrica, 4 December 2026
+
+Report tabled 7 Oct; second reading listed 26 Nov, outcome unpublished by 1 Dec; High Court deadline 13 May 2027.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -704,6 +719,20 @@ Comesa is drafting a regional AI strategy, model policy guidelines and a regulat
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Health AI Sandbox</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya and Google DeepMind Explore AI Solutions to Strengthen Healthcare Delivery](https://health.go.ke/kenya-and-google-deepmind-explore-ai-solutions-strengthen-healthcare-delivery)** — Ministry of Health (Kenya), 5 December 2026
+
+Talks of 3 Dec 2026 on a proposed Kenya Health AI Sandbox; maternal health, surveillance, supply chains; data ownership.
 
 </div>
 

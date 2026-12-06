@@ -3,14 +3,16 @@ title: National statistics — News, November – December 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: data.statistics
-places: DZA; BWA; TCD; COM; COG; CIV; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
-record: 833131ca7886
+places: DZA; AGO; BWA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
+record: a472d6aa988a
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -21,6 +23,8 @@ record: 833131ca7886
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -66,6 +70,22 @@ record: 833131ca7886
 **[Full Text of the Council of Ministers Meeting Statement](http://news.radioalgerie.dz/en/node/98524)** — Algerian Radio, 8 November 2026
 
 At the Council of Ministers on 8 November 2026, President Abdelmadjid Tebboune told ministers to load their statistics onto a national digital platform. The platform belongs to the High Commission for Digitization. The meeting also ordered a statistics department for agriculture.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lobito corridor transport observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
 
 </div>
 
@@ -168,6 +188,22 @@ Congo's statistics institute and MTN Congo agreed to form a joint working group,
 **[Education nationale : Le MENAET renforce les capacités de 320 agents en analyse des données statistiques](https://www.linfodrome.com/societe/128406-education-nationale-le-menaet-renforce-les-capacites-de-320-agents-en-analyse-des-donnees-statistiques)** — Linfodrome, 5 December 2026
 
 Côte d'Ivoire's education ministry is training 320 staff in education statistics in Yamoussoukro from 23 November to 18 December 2026. The national statistics school certifies the course. It forms part of a data programme run by ADEA and the Mastercard Foundation.
+
+</div>
+
+</div>
+
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lobito corridor transport observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
 
 </div>
 

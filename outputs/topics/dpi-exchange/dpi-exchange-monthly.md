@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: 03d64679fdd8
+record: 2c74c391a2e8
 ---
 
 # News, Nov – Dec 2026
@@ -258,6 +258,14 @@ The Democratic Republic of the Congo's finance minister announced 35 tax-reform 
 **[Numérique : signature d'un protocole d’accord entre une agence nationale et la société Tridentity-RDC](https://acp.cd/economie/numerique-signature-dun-protocole-daccord-entre-une-agence-nationale-et-la-societe-tridentity-rdc/)** — Agence Congolaise de Presse (ACP), 4 December 2026
 
 The DRC's electronic-certification authority, ANCE, signed a memorandum of understanding in Kinshasa on 3 December 2026 with Tridentity-RDC, operator of the RDC-PASS platform. Tridentity-RDC becomes the principal registration authority and a subordinate certification authority in the national digital trust chain. ANCE keeps exclusive power to set rules.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : l'ANCE fait de RDC-PASS une autorité d'enregistrement principale et une autorité de certification subordonnée dans la chaîne de confiance numérique](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6Ii9NTGxFSThGSzNraThLVnp3WlptTUE9PSIsInZhbHVlIjoiQ2RaSWR6WFpDYjVmN3ppYjNqc3hMUT09IiwibWFjIjoiNDE4MGQ3MjcwYTU3ZWJhMjYxZDU3NDdkYzNiYjY4NmRjZTIzYTRjZmZkNGY1YzBmZmQ2MWMyMWY4NmI2MTUyOSIsInRhZyI6IiJ9)** — Ministère de l'Économie numérique (RDC), 4 December 2026
+
+Ministry release: RDC-PASS operator named principal registration authority and subordinate CA; ANCE keeps rule-setting.
 
 </div>
 
@@ -690,6 +698,20 @@ The South African Revenue Service said it signed an agreement with the Zambia Re
 **[Togo : e-Vital, un projet pour moderniser l’enregistrement des naissances et des décès](https://togoscoop.tg/togo-e-vita-un-projet-pour-moderniser-lenregistrement-des-naissances-et-des-deces/)** — Togo Scoop Info, 5 November 2026
 
 Officials met in Lomé on 5 and 6 November 2026 to validate the tools of the e-Vital project. Health facilities will record births and deaths and send them electronically to civil-status offices. The pilot covers four communes, funded by Vital Strategies for one year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Inter-ministerial order on health and civil-registration information-system interoperability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : santé et état civil, vers une meilleure coordination pour l’enregistrement des naissances et des décès](https://levisionnaire.tg/togo-sante-et-etat-civil-vers-une-meilleure-coordination-pour-lenregistrement-des-naissances-et-des-deces/)** — Le Visionnaire, 5 December 2026
+
+Draft inter-ministerial order on health and civil-registry data interoperability validated 4 Dec 2026; awaits signature.
 
 </div>
 

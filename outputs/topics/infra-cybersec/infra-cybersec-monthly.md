@@ -3,8 +3,8 @@ title: Cybersecurity — News, November – December 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: infra.cybersec
-places: DZA; BWA; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
-record: 2cfc46fb9157
+places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZWE
+record: af1c3386538a
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 2cfc46fb9157
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -283,6 +285,22 @@ Cabo Verde's interbank payments operator SISP reported an IT security incident o
 
 </div>
 
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cybersecurity strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assises de validation de la Stratégie nationale de cybersécurité de la République centrafricaine](https://acdd.gouv.cf/article.php?slug=assises-de-validation-de-la-strategie-nationale-de-cybersecurite-de-la-republique-centrafricaine)** — Agence Centrafricaine de Développement du Digital (ACDD), 4 December 2026
+
+Bangui, 3-4 Dec 2026; strategy, roadmap and 2027-2031 action plan; World Bank-financed via PGNSP.
+
+</div>
+
+</div>
+
 ## Congo
 
 <div class="monthly-story" markdown="1">
@@ -521,6 +539,28 @@ Kenya's National Cybersecurity Agency Board, chaired by Martin Koyabe, was inaug
 **[Launch of the SecureKE/Konza Sovereign Security Operations Centre (SOC)](https://ict.go.ke/launch-securekekonza-sovereign-security-operations-centre-soc)** — Ministry of Information, Communications and the Digital Economy (Kenya), 10 November 2026
 
 Kenya's ICT Principal Secretary, John Tanui, launched the SecureKE/Konza Sovereign Security Operations Centre, reported on 10 November 2026. The centre is a partnership between the Konza Technopolis Development Authority and SecureKE. It offers public and private institutions continuous monitoring, threat detection, incident investigation and coordinated response, according to the ICT ministry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Security Operations Centre (GOVSOC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Authority Specific Procurement Notice: RFP KE-ICTA-571743-NC-RFP, Government Security Operations Center (KDEAP)](https://gaa.go.ke/sites/default/files/2026-11/ICTA%20Request%20For%20Proposals%20Without%20Prequalification%20for%20Supply%2C%20Delivery%2C%20Integration%2C%20Support%2C%20Capacity%20Building%20and%20Maintenance%20Support%20of%20Hardware%2C%20Analyst%20Compute%2C%20SOC-Security%20Software%20and%20Technology%20Tools.pdf)** — Information and Communications Technology Authority (Kenya), 17 November 2026
+
+ICTA seeks a Government SOC at Telposta Towers: World Bank KDEAP loans, bids due 7 Jan 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Tenders World Bank-Funded Government Cyber Defence Hub](https://siliconafrica.org/kenya-icta-govsoc-tender/)** — Silicon Africa, 5 December 2026
+
+ICT Authority RFP KE-ICTA-571743, closes 7 Jan 2027; 35-week build, five years' support; value undisclosed.
 
 </div>
 

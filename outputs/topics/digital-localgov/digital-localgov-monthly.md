@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: digital.localgov
 places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SDN; UGA
-record: 8d7f2d8f657a
+record: bd38f3b84a46
 ---
 
 # News, Nov – Dec 2026
@@ -410,6 +410,20 @@ Kogi State Governor Ahmed Usman Ododo launched the ONE-GOV ERP platform in Lokoj
 **[Lagos acquires high-capacity surveillance drones to strengthen security operations – LSSTF](https://www.vanguardngr.com/2026/12/lagos-acquires-high-capacity-surveillance-drones-to-strengthen-security-operations-lsstf/)** — Vanguard, 4 December 2026
 
 Lagos State's Security Trust Fund said in December 2026 that it has bought high-capacity surveillance drones for security agencies. It plans to show them on 8 December 2026. The number, cost and supplier were not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zamfara State House of Assembly automated chambers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GBB automates Zamfara Assembly chambers to boost digital governance](https://guardian.ng/technology/gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance/)** — The Guardian Nigeria, 6 December 2026
+
+Commissioned in Gusau 4 Dec 2026; follows GBB's Federal Executive Council chamber; no cost disclosed.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: gov.legislate
 places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: f80b33538acc
+record: 1179008cabd7
 ---
 
 # News, Nov – Dec 2026
@@ -153,6 +153,21 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 </div>
 
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Excise duty on telecoms and internet turnover (draft 2027 finance law, General Tax Code article 142)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms au Cameroun : la hausse du droit d'accises vise 20 milliards FCFA en 2027, mais à quel prix ?](https://ecofinances.net/2026/12/05/telecoms-au-cameroun-la-hausse-du-droit-daccises-a-5-vise-20-milliards-fcfa-en-2027-mais-a-quel-prix/)** — Eco Finances, 5 December 2026
+
+Draft 2027 budget lifts telecoms excise from 2% to 3.5% of turnover; about FCFA 20bn expected; price pass-through risk.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -649,6 +664,20 @@ The VASP Act has been in operation since Legal Notice 134 of 22 July 2026. All v
 **[Kenya enforces mandatory crypto licensing](https://itweb.africa/article/kenya-enforces-mandatory-crypto-licensing/DZQ587V8WxkqzXy2)** — ITWeb Africa, 16 November 2026
 
 The Central Bank of Kenya and the Capital Markets Authority require every virtual-asset business to apply for a licence. Their joint notice is dated 13 November 2026. It confirms the VASP Regulations 2026 were gazetted on 22 July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Equipment Disposal, Recycling and Reuse Bill 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
+
+AI Bill 2026 committee report tabled 7 Oct 2026, Bill still at second reading; e-waste bill at Committee of the Whole.
 
 </div>
 

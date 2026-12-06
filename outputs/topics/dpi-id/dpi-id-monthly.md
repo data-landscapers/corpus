@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 161f282ef22e
+record: 18ba8a049dc4
 ---
 
 # News, Nov – Dec 2026
@@ -661,6 +661,20 @@ Jigawa State in Nigeria launched a 90-day National Identification Number enrolme
 **[FG links digital identity to consumer credit drive, targets 50% access by 2030](https://businessday.ng/bd-weekender/tech/article/fg-links-digital-identity-to-consumer-credit-drive-targets-50-access-by-2030/)** — BusinessDay, 1 December 2026
 
 Nigeria's National Identity Management Commission unveiled a national-identity-linked credit card at the National Consumer Credit Summit in Abuja on 30 November 2026. It is tied to a presidential target of formal credit access for 50 percent of the working population by 2030. CREDICORP reported reaching 502,177 Nigerians.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Norwegian Refugee Council participant identity verification platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Development of digital identity verification platform and mobile application for project participant verification](https://www.nrc.no/tender/development-of-digital-identity-verification-platform-and-mobile-application-for-project-participant-verification)** — Norwegian Refugee Council (NRC), 1 December 2026
+
+Abuja tender 42/NRC-NAT/NG/2026 for real-time ID checks on aid recipients; bids close 8 Dec, award 15 Dec 2026.
 
 </div>
 

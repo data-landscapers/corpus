@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: CAF
 ledger_rows: 6
 not_held: 5
-record: 5d38d733950a
+record: f6e72b493382
 ---
 
 # News, Nov – Dec 2026
@@ -40,7 +40,7 @@ record: 5d38d733950a
 
 **[Assises de validation de la Stratégie nationale de cybersécurité de la République centrafricaine](https://acdd.gouv.cf/article.php?slug=assises-de-validation-de-la-strategie-nationale-de-cybersecurite-de-la-republique-centrafricaine)** — Agence Centrafricaine de Développement du Digital (ACDD), 4 December 2026
 
-Bangui, 3-4 Dec 2026; strategy, roadmap and 2027-2031 action plan; World Bank-financed via PGNSP.
+The Central African Republic held validation sessions in Bangui on 3 and 4 December 2026. They covered its national cybersecurity strategy, with a roadmap and a 2027 to 2031 action plan. The digital economy ministry organised them, and the World Bank financed them.
 
 </div>
 
@@ -64,7 +64,7 @@ Bangui, 3-4 Dec 2026; strategy, roadmap and 2027-2031 action plan; World Bank-fi
 
 **[Diaspo-Pay Solution + : une entreprise centrafricaine prépare son lancement entre Bangui et la diaspora](https://startupmedias.africa/articles/diaspo-pay-solution-transfert-argent-diaspora)** — Startup Médias, 4 December 2026
 
-Remittance and e-money start-up registered in Bangui 23 Nov 2026; awaiting COBAC approval; Nîmes to follow.
+Diaspo-Pay Solution +, a remittance venture, said on 1 December 2026 that it will start in Bangui before opening in Nîmes, France. Its Central African company was registered in Bangui on 23 November 2026 and still awaits a licence.
 
 </div>
 

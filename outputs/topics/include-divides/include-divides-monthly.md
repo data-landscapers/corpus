@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: include.divides
 places: AGO; CPV; ERI; ETH; GHA; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; TZA; ZWE
-record: 352cf5d36c80
+record: 3ce06e8ad6ae
 ---
 
 # News, Nov – Dec 2026
@@ -133,6 +133,22 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers launches digital economy programme for Ghanaian youth with disabilities](https://gna.org.gh/2026/12/sightsavers-launches-digital-economy-programme-for-ghanaian-youth-with-disabilities/)** — Ghana News Agency, 5 December 2026
+
+About 3,000 Ghanaian youth with disabilities, 70% women; Cisco-certified training via IT Bridge Academy; Accra launch.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers launches Digital Futures to train 3,000 young Ghanaians with disabilities](https://3news.com/tech/sightsavers-digital-economy-programme-youth-disabilities)** — 3News, 6 December 2026
+
+About 3,000 places, 70% for young women; University of Ghana residential academy from January 2027; funding undisclosed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -144,6 +160,14 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC](https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/)** — MyJoyOnline, 5 December 2026
 
 Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural telephony sites to 4G needs more than GH¢1 billion. The 2027 budget allocates GH¢45 million. The fund has asked the Finance Ministry for more.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[GH¢45m budget allocation inadequate for GIFEC's rural 4G upgrade plan - Rashid Tanko Computer](https://www.myjoyonline.com/gh%C2%A245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/)** — MyJoyOnline, 6 December 2026
+
+About 460 of 2,016 sites still in construction; all due by year-end; GIFEC audit of facilities; Oti Region visit.
 
 </div>
 
@@ -252,6 +276,14 @@ Omdia reported that African smartphone shipments fell 40% year on year in the th
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Group to train 3,500 PWDs in digital skills](https://punchng.com/group-to-train-3500-pwds-in-digital-skills/)** — Punch Newspapers, 5 December 2026
+
+Nigeria share: 3,500 of 12,000; seven in ten female; Cisco-certified academy in Kano and Lagos; 96 prior graduates.
 
 </div>
 

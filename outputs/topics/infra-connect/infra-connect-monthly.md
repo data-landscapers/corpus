@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: infra.connect
 places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b914ca77b174
+record: 55c18d3873c2
 ---
 
 # News, Nov – Dec 2026
@@ -574,6 +574,14 @@ The European Investment Bank announced on 19 November 2026 a EUR 11.1 million EU
 **[Egypt expands global connectivity with first submarine cable landing in Sharm El-Sheikh](https://mena.org.eg/en/news/egypt-expands-global-connectivity-first-3b8c6204-5366-439f-8078-d14f9859c19c)** — Middle East News Agency (MENA), 5 December 2026
 
 Telecom Egypt has landed a Red Sea submarine cable of about 200 km linking Sharm El-Sheikh and Ras Ghareb, it was reported on 5 December 2026. The company owns it outright. It is the first cable to land at the new Sharm El-Sheikh station.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Egypt Expands Its Subsea Network Across Sinai with First-Ever Cable Landing in Sharm El Sheikh](https://ir.te.eg/en/CorporateNews/PressRelease/10249/Telecom-Egypt-Expands-Its-Subsea-Network-Across-Sinai-with-First-Ever-Cable-Landing-in-Sharm-El-Sheikh)** — Telecom Egypt, 5 December 2026
+
+200 km repeaterless cable to Ras Ghareb, laid with Power Sub Link; Taba extension due 2027; 15 subsea systems.
 
 </div>
 

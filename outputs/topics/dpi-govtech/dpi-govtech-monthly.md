@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 6c41fe34a3ec
+record: 7cee158cd133
 ---
 
 # News, Nov – Dec 2026
@@ -220,6 +220,14 @@ Angola's National Assembly launched the O Meu Parlamento mobile app and a redesi
 **[Governo vai renovar licenças de portais e e-mails do Estado por 1,3 milhões USD](https://www.novojornal.co.ao/politica/detalhe/governo-vai-renovar-licencas-de-portais-e-e-mails-do-estado-por-13-milhoes-usd-76429.html)** — Novo Jornal, 3 December 2026
 
 Angola's President authorised a simplified procurement to renew the licence for the government's integrated platform of domains, e-mail and portals, run by the Institute of Administrative Modernisation (IMA). The contract is worth USD 1.3 million, according to a presidential order seen by Novo Jornal on 3 December 2026. The newspaper found the government's official website offline that morning.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://topangola.com/politica/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado)** — Top Angola, 4 December 2026
+
+Despacho Presidencial 437/26 of 1 Dec 2026 authorises IMA-run domains, e-mail and portals licence procurement.
 
 </div>
 
@@ -1162,6 +1170,34 @@ Phase II of the Digital Transformation Center in Kenya was launched with Germany
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online driving-licence renewal and application service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Driving Schools Issues NTSA 7-Day Ultimatum Over Shutdown Affecting 3,000 Driving Schools](https://www.hivileo.co.ke/kenya-driving-schools-association-gives-ntsa-7-days-to-restore-ecitizen-access-for-3000-driving-schools)** — Hivileo, 6 December 2026
+
+Schools locked out since 25 Oct 2026; 10,000+ students unable to book tests; records lost in TIMS-eCitizen migration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Services available through eCitizen</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Francis Meja digitised NTSA, ending early-morning queues to 99.9% of services online](https://peopledaily.digital/news/how-francis-meja-digitised-ntsa-ending-early-morning-queues-to-99-9-of-services-online)** — People Daily, 6 December 2026
+
+eCitizen at 25,000+ services, about 500,000 daily visits, up to Ksh1bn a day per ICT PS; NTSA among 2014 pilots.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1639,6 +1675,20 @@ The Nigeria Civil Aviation Authority said in December 2026 that it will replace 
 **[Police scrap manual extract issuance, go fully digital December 4](https://www.vanguardngr.com/2026/12/police-scrap-manual-extract-issuance-go-fully-digital-december-4/)** — Vanguard, 4 December 2026
 
 The Nigeria Police Force moved applications for police extracts wholly online from 4 December 2026. Applicants use its POSSAP platform, and stations no longer run the paper process.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maritime Electronic Management System (MEMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIMASA to roll out AI-powered MEMS to digitise maritime regulation, boost revenue](https://thenationonlineng.net/nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue/)** — The Nation, 6 December 2026
+
+PPP with concessionaire RDC MEMS; digital registry, payment desk, verification; NIN checks; phased rollout, no date.
 
 </div>
 

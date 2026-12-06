@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: AGO
 ledger_rows: 15
 not_held: 6
-record: 42302c6b798a
+record: a1cc71ab5fd5
 ---
 
 # News, Nov – Dec 2026
@@ -200,7 +200,7 @@ Angola's President authorised a simplified procurement to renew the licence for 
 
 **[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://topangola.com/politica/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado)** — Top Angola, 4 December 2026
 
-Despacho Presidencial 437/26 of 1 Dec 2026 authorises IMA-run domains, e-mail and portals licence procurement.
+President João Lourenço authorised a simplified procurement on 1 December 2026, by Presidential Order 437/26. It covers licensing an integrated platform for government domains, email and portals. The order delegates the procedure to the director-general of the Institute of Administrative Modernisation.
 
 </div>
 
@@ -306,7 +306,7 @@ Angola's minister Mário Oliveira invited Qatari investors into Angola's technol
 
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
+Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
 
 </div>
 

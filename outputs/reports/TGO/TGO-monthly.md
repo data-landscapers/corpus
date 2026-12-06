@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: TGO
 ledger_rows: 31
 not_held: 15
-record: e272ce6b73ef
+record: f523610d56fb
 ---
 
 # News, Nov – Dec 2026
@@ -246,7 +246,7 @@ Officials met in Lomé on 5 and 6 November 2026 to validate the tools of the e-V
 
 **[Togo : santé et état civil, vers une meilleure coordination pour l’enregistrement des naissances et des décès](https://levisionnaire.tg/togo-sante-et-etat-civil-vers-une-meilleure-coordination-pour-lenregistrement-des-naissances-et-des-deces/)** — Le Visionnaire, 5 December 2026
 
-Draft inter-ministerial order on health and civil-registry data interoperability validated 4 Dec 2026; awaits signature.
+Togo's territorial administration and health ministries met in Lomé on 4 December 2026, with UNICEF support, on linking health facilities and civil registration. The aim is to speed up the declaration of births and deaths.
 
 </div>
 
@@ -262,7 +262,7 @@ Draft inter-ministerial order on health and civil-registry data interoperability
 
 **[Identification Biométrique : Le Togo s'impose comme référence auprès du Niger](https://ledefenseurinfo.tg/identification-biometrique-le-togo-simpose-comme-reference-aupres-du-niger/)** — Le Défenseur Info, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-Niger's ANEI studies Togo's ANID, 2-5 Dec 2026; both on MOSIP under World Bank WURI; Togo cites 6.9m enrolled.
+A delegation from Niger's national identification agency ANEI visited Lomé from 2 to 5 December 2026 to study Togo's biometric identification system. Togo has registered 6.9 million people since 2020, and both countries build on the MOSIP platform.
 
 </div>
 

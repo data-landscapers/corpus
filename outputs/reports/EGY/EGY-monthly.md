@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: EGY
 ledger_rows: 69
 not_held: 32
-record: 7fc94d41c552
+record: 269bfc68a149
 ---
 
 # News, Nov – Dec 2026
@@ -466,7 +466,7 @@ Telecom Egypt has landed a Red Sea submarine cable of about 200 km linking Sharm
 
 **[Telecom Egypt Expands Its Subsea Network Across Sinai with First-Ever Cable Landing in Sharm El Sheikh](https://ir.te.eg/en/CorporateNews/PressRelease/10249/Telecom-Egypt-Expands-Its-Subsea-Network-Across-Sinai-with-First-Ever-Cable-Landing-in-Sharm-El-Sheikh)** — Telecom Egypt, 5 December 2026
 
-200 km repeaterless cable to Ras Ghareb, laid with Power Sub Link; Taba extension due 2027; 15 subsea systems.
+Telecom Egypt completed landings of its Sharm El Sheikh to Ras Ghareb subsea cable on 5 December 2026. The cable is about 200 km long and is the first at the new Sharm El Sheikh landing point.
 
 </div>
 
@@ -1246,7 +1246,7 @@ Egypt's Personal Data Protection Centre, part of the communications ministry, ra
 
 **[وزير الشباب والرياضة يطلق مبادرة «عبور» لتمكين 30 ألف شاب وشابة باستثمارات 90 مليون جنيه](https://www.newsroom.info/492532)** — Newsroom.info, 6 December 2026
 
-MoU with Etisalat Misr and Almentor; EGP 90m; 50+ tracks incl. AI and data analysis; free data bundle, skills passport.
+Egypt's Ministry of Youth and Sports signed an agreement with Etisalat Misr and Almentor. It launches the Obour initiative to train 30,000 young people in practical and digital skills. Total investment is EGP 90 million. Participants receive a free three-month data bundle.
 
 </div>
 

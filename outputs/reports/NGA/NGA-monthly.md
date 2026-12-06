@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: NGA
 ledger_rows: 122
 not_held: 8
-record: 1ccaa8df16ce
+record: bb6dda9ceb1a
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ The Nigeria Data Protection Commission held a Regulatory Sandbox Co-Creation Wor
 
 **[French Embassy backs NDPC regulatory sandbox to drive responsible digital innovation in Nigeria](https://businessday.ng/bd-weekender/article/french-embassy-backs-ndpc-regulatory-sandbox-to-drive-responsible-digital-innovation-in-nigeria/)** — BusinessDay NG, 5 December 2026
 
-Experimental Regulation Programme: three tracks, pilots from January 2027, 30-60-day tests; NDPA ss. 5, 6, 24 basis.
+The French Embassy and the Nigeria Data Protection Commission held a workshop in Lagos on 30 November 2026 to design a data protection regulatory sandbox. An Expertise France specialist led it, drawing on European Union and CNIL practice.
 
 </div>
 
@@ -1048,7 +1048,7 @@ Nigeria's National Identity Management Commission unveiled a national-identity-l
 
 **[Development of digital identity verification platform and mobile application for project participant verification](https://www.nrc.no/tender/development-of-digital-identity-verification-platform-and-mobile-application-for-project-participant-verification)** — Norwegian Refugee Council (NRC), 1 December 2026
 
-Abuja tender 42/NRC-NAT/NG/2026 for real-time ID checks on aid recipients; bids close 8 Dec, award 15 Dec 2026.
+The Norwegian Refugee Council's Abuja office opened a national tender on 30 November 2026. It seeks a platform and mobile app to verify humanitarian project participants' identity during field registration. Bids close on 8 December, and the award is due on 15 December 2026.
 
 </div>
 
@@ -1524,7 +1524,7 @@ The Nigeria Police Force moved applications for police extracts wholly online fr
 
 **[NIMASA to roll out AI-powered MEMS to digitise maritime regulation, boost revenue](https://thenationonlineng.net/nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue/)** — The Nation, 6 December 2026
 
-PPP with concessionaire RDC MEMS; digital registry, payment desk, verification; NIN checks; phased rollout, no date.
+NIMASA said it will introduce the Maritime Electronic Management System. Its concessionaire, RDC MEMS Project Limited, builds it under a public-private partnership. It covers registration, licensing and payments for vessels, companies and seafarers. Rollout is phased, and no start date was given.
 
 </div>
 
@@ -1632,7 +1632,7 @@ Lagos State's Security Trust Fund said in December 2026 that it has bought high-
 
 **[GBB automates Zamfara Assembly chambers to boost digital governance](https://guardian.ng/technology/gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance/)** — The Guardian Nigeria, 6 December 2026
 
-Commissioned in Gusau 4 Dec 2026; follows GBB's Federal Executive Council chamber; no cost disclosed.
+Galaxy Backbone delivered automated legislative chambers for the Zamfara State House of Assembly, commissioned in Gusau on 4 December 2026. No cost or contract terms were given.
 
 </div>
 
@@ -1956,7 +1956,7 @@ Nigeria's iDICE programme has opened applications for the first cohort of a free
 
 **[NAFEST Career Centre connects 3,000 youths to 24 career services](https://www.vanguardngr.com/2026/12/nafest-career-centre-connects-3000-youths-to-24-career-services/)** — Vanguard, 4 December 2026
 
-Nearly 3,000 youths, 24 providers, Enugu 23-27 November 2026; GIZ Tech4Youth digital-skills showcase.
+A career centre at the National Festival of Arts and Culture in Enugu ran from 23 to 27 November 2026. It reached nearly 3,000 young Nigerians through 24 service providers. TechQuest STEM Academy ran it with GIZ and the Enugu Job Centre.
 
 </div>
 
@@ -2040,7 +2040,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Group to train 3,500 PWDs in digital skills](https://punchng.com/group-to-train-3500-pwds-in-digital-skills/)** — Punch Newspapers, 5 December 2026
 
-Nigeria share: 3,500 of 12,000; seven in ten female; Cisco-certified academy in Kano and Lagos; 96 prior graduates.
+Sightsavers announced a four-and-a-half-year programme to give digital and entrepreneurship training to 3,500 young Nigerians with disabilities. The Mastercard Foundation supports it, and seven in ten beneficiaries are expected to be women.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: GHA
 ledger_rows: 82
 not_held: 9
-record: 8ca49c52fb6b
+record: 3c03daff9778
 ---
 
 # News, Nov – Dec 2026
@@ -1332,7 +1332,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Sightsavers launches digital economy programme for Ghanaian youth with disabilities](https://gna.org.gh/2026/12/sightsavers-launches-digital-economy-programme-for-ghanaian-youth-with-disabilities/)** — Ghana News Agency, 5 December 2026
 
-About 3,000 Ghanaian youth with disabilities, 70% women; Cisco-certified training via IT Bridge Academy; Accra launch.
+Sightsavers launched Digital Futures in Accra on 5 December 2026, with Mastercard Foundation support. It will give Cisco-certified digital and business training to about 3,000 young Ghanaians with disabilities, seven in ten of them women.
 
 </div>
 
@@ -1340,7 +1340,7 @@ About 3,000 Ghanaian youth with disabilities, 70% women; Cisco-certified trainin
 
 **[Sightsavers launches Digital Futures to train 3,000 young Ghanaians with disabilities](https://3news.com/tech/sightsavers-digital-economy-programme-youth-disabilities)** — 3News, 6 December 2026
 
-About 3,000 places, 70% for young women; University of Ghana residential academy from January 2027; funding undisclosed.
+Sightsavers launched Digital Futures in Accra on 5 December 2026, offering free training to about 3,000 young Ghanaians with disabilities over four and a half years. A nine-month residential academy at the University of Ghana starts in January 2027.
 
 </div>
 
@@ -1362,7 +1362,7 @@ Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural 
 
 **[GH¢45m budget allocation inadequate for GIFEC's rural 4G upgrade plan - Rashid Tanko Computer](https://www.myjoyonline.com/gh%C2%A245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/)** — MyJoyOnline, 6 December 2026
 
-About 460 of 2,016 sites still in construction; all due by year-end; GIFEC audit of facilities; Oti Region visit.
+GIFEC's chief executive, Rashid Tanko Computer, said GH¢45 million in the 2027 Budget falls short. He put the cost of upgrading rural telephony sites from 3G to 4G at over GH¢1 billion. About 460 of 2,016 sites in the current project remain unfinished.
 
 </div>
 

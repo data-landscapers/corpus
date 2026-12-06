@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: KEN
 ledger_rows: 111
 not_held: 5
-record: cf6596b6832e
+record: 2845d76fcccf
 ---
 
 # News, Nov – Dec 2026
@@ -146,7 +146,7 @@ The Central Bank of Kenya and the Capital Markets Authority require every virtua
 
 **[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
 
-AI Bill 2026 committee report tabled 7 Oct 2026, Bill still at second reading; e-waste bill at Committee of the Whole.
+The Kenyan Senate's bills tracker, updated on 27 November 2026, lists each bill with its sponsor and readings. It records the Artificial Intelligence Bill, 2026, as awaiting second reading. Senator Karen Nyamu sponsors it, and an ICT committee report was tabled on 7 October 2026.
 
 </div>
 
@@ -744,7 +744,7 @@ Kenya's ICT Principal Secretary, John Tanui, launched the SecureKE/Konza Soverei
 
 **[ICT Authority Specific Procurement Notice: RFP KE-ICTA-571743-NC-RFP, Government Security Operations Center (KDEAP)](https://gaa.go.ke/sites/default/files/2026-11/ICTA%20Request%20For%20Proposals%20Without%20Prequalification%20for%20Supply%2C%20Delivery%2C%20Integration%2C%20Support%2C%20Capacity%20Building%20and%20Maintenance%20Support%20of%20Hardware%2C%20Analyst%20Compute%2C%20SOC-Security%20Software%20and%20Technology%20Tools.pdf)** — Information and Communications Technology Authority (Kenya), 17 November 2026
 
-ICTA seeks a Government SOC at Telposta Towers: World Bank KDEAP loans, bids due 7 Jan 2027.
+Kenya's ICT Authority issued a request for proposals on 17 November 2026 for hardware, security software, support and training for a Government Security Operations Centre. The World Bank finances it through the Kenya Digital Economy Acceleration Project.
 
 </div>
 
@@ -752,7 +752,7 @@ ICTA seeks a Government SOC at Telposta Towers: World Bank KDEAP loans, bids due
 
 **[Kenya Tenders World Bank-Funded Government Cyber Defence Hub](https://siliconafrica.org/kenya-icta-govsoc-tender/)** — Silicon Africa, 5 December 2026
 
-ICT Authority RFP KE-ICTA-571743, closes 7 Jan 2027; 35-week build, five years' support; value undisclosed.
+Kenya's ICT Authority issued a World Bank-funded request for proposals on 17 November 2026 for a Government Security Operations Centre at Telposta Towers, Nairobi. Proposals close on 7 January 2027, and the contract value is not public.
 
 </div>
 
@@ -1460,7 +1460,7 @@ Phase II of the Digital Transformation Center in Kenya was launched with Germany
 
 **[Driving Schools Issues NTSA 7-Day Ultimatum Over Shutdown Affecting 3,000 Driving Schools](https://www.hivileo.co.ke/kenya-driving-schools-association-gives-ntsa-7-days-to-restore-ecitizen-access-for-3000-driving-schools)** — Hivileo, 6 December 2026
 
-Schools locked out since 25 Oct 2026; 10,000+ students unable to book tests; records lost in TIMS-eCitizen migration.
+The Kenya Driving Schools Association gave NTSA seven days on 5 December 2026 to restore eCitizen access. More than 3,000 driving schools have been locked out since 25 October. The association threatens a constitutional petition. It says driver records went missing in the data migration.
 
 </div>
 
@@ -1474,7 +1474,7 @@ Schools locked out since 25 Oct 2026; 10,000+ students unable to book tests; rec
 
 **[How Francis Meja digitised NTSA, ending early-morning queues to 99.9% of services online](https://peopledaily.digital/news/how-francis-meja-digitised-ntsa-ending-early-morning-queues-to-99-9-of-services-online)** — People Daily, 6 December 2026
 
-eCitizen at 25,000+ services, about 500,000 daily visits, up to Ksh1bn a day per ICT PS; NTSA among 2014 pilots.
+Principal Secretary John Tanui said on 6 December 2026 that three NTSA services were among the first ten piloted on eCitizen in 2014. Francis Meja, now chairperson of the Public Service Commission, led NTSA then. The services covered provisional licences, driving tests and licence issue.
 
 </div>
 
@@ -1614,7 +1614,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy](https://iafrica.com/kenyan-senate-committee-recommends-shelving-ai-bill-in-favour-of-national-policy/)** — iAfrica, 4 December 2026
 
-Report tabled 7 Oct; second reading listed 26 Nov, outcome unpublished by 1 Dec; High Court deadline 13 May 2027.
+The Senate's ICT committee tabled a report on 7 October 2026. It recommends that the Senate not proceed with the Artificial Intelligence Bill, 2026, until a national AI policy is final. The Bill was listed for second reading on 26 November. No outcome had been published by 1 December.
 
 </div>
 
@@ -1706,7 +1706,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Kenya and Google DeepMind Explore AI Solutions to Strengthen Healthcare Delivery](https://health.go.ke/kenya-and-google-deepmind-explore-ai-solutions-strengthen-healthcare-delivery)** — Ministry of Health (Kenya), 5 December 2026
 
-Talks of 3 Dec 2026 on a proposed Kenya Health AI Sandbox; maternal health, surveillance, supply chains; data ownership.
+Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google DeepMind delegation on 3 December 2026. They discussed AI-ready digital health infrastructure and a proposed Kenya Health AI Sandbox for testing AI tools.
 
 </div>
 

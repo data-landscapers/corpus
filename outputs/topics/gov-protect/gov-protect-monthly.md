@@ -3,8 +3,8 @@ title: Data protection — News, November – December 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: gov.protect
-places: DZA; BEN; BFA; BDI; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: a6ab50fcd7a1
+places: DZA; BEN; BFA; BDI; CMR; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
+record: c28db0153156
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: a6ab50fcd7a1
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -146,6 +148,23 @@ The members of ARCOD took their oath before the Constitutional Council in Ouagad
 **[Burundi faces data protection test as EAC advances regional rules](https://www.burunditimes.com/burundi-faces-data-protection-test-as-eac-advances-regional-rules/)** — Burundi Times, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Burundi's Council of Ministers approved on 18 November 2026, subject to adjustments, a draft decree setting up the Personal Data Protection Agency under Law No. 1/03 of 10 March 2026. EAC experts met in Moshi on 17-21 November to draft a regional bill on cross-border data flows. The bill is due for consolidation by 15 February 2027.
+
+</div>
+
+</div>
+
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax administration real-time access to client data (draft 2027 finance law, article L 48 quater)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
+
+Art. 13 fintech customs reporting; L 48 quater gives tax office real-time client data, no consent; FICOBA.
 
 </div>
 
@@ -630,6 +649,14 @@ An opinion piece of 30 November 2026 says unclear rules on cross-border data flo
 **[Nigeria Data Protection Commission holds regulatory sandbox workshop to balance innovation and compliance](https://techreviewafrica.com/news/8593/x)** — Tech Review Africa, 1 December 2026
 
 The Nigeria Data Protection Commission held a Regulatory Sandbox Co-Creation Workshop with the French Embassy, reported on 1 December 2026. Its commissioner described the sandbox as a supervised testing environment under the Data Protection Act 2023. The commission aims to move the sandbox from discussion to implementation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[French Embassy backs NDPC regulatory sandbox to drive responsible digital innovation in Nigeria](https://businessday.ng/bd-weekender/article/french-embassy-backs-ndpc-regulatory-sandbox-to-drive-responsible-digital-innovation-in-nigeria/)** — BusinessDay NG, 5 December 2026
+
+Experimental Regulation Programme: three tracks, pilots from January 2027, 30-60-day tests; NDPA ss. 5, 6, 24 basis.
 
 </div>
 

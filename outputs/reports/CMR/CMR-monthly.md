@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: CMR
 ledger_rows: 38
 not_held: 4
-record: fc68a1312415
+record: 249f21f4e9f6
 ---
 
 # News, Nov – Dec 2026
@@ -162,7 +162,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Télécoms au Cameroun : la hausse du droit d'accises vise 20 milliards FCFA en 2027, mais à quel prix ?](https://ecofinances.net/2026/12/05/telecoms-au-cameroun-la-hausse-du-droit-daccises-a-5-vise-20-milliards-fcfa-en-2027-mais-a-quel-prix/)** — Eco Finances, 5 December 2026
 
-Draft 2027 budget lifts telecoms excise from 2% to 3.5% of turnover; about FCFA 20bn expected; price pass-through risk.
+Cameroon's draft 2027 finance law would raise the excise duty on electronic communications services from 2% to 3.5% of pre-tax turnover. The government expects about FCFA 20 billion from it in 2027.
 
 </div>
 
@@ -208,7 +208,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
 
-Art. 13 fintech customs reporting; L 48 quater gives tax office real-time client data, no consent; FICOBA.
+Cameroon's draft 2027 finance law, published in early December 2026, would require fintech operators to send customs each month the details of payments linked to their clients' imports and exports. Parliament has yet to pass it.
 
 </div>
 

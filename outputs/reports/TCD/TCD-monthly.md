@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: TCD
 ledger_rows: 25
 not_held: 23
-record: c4e5b5beb183
+record: 2eadfcf7f9a8
 ---
 
 # News, Nov – Dec 2026
@@ -252,7 +252,7 @@ Chad's 2027 finance bill, awaiting promulgation in December 2026, repeals the 0.
 
 **[Tchad : vers un approvisionnement régulier des provinces grâce aux virements électroniques](https://www.alwihdainfo.com/tchad-vers-un-approvisionnement-regulier-des-provinces-grace-aux-virements-electroniques/)** — Alwihda Info, 4 December 2026
 
-Finance minister plans standardised e-transfers to fund provinces; aims at traceability after abuses in old system.
+Chad's finance minister, Tahir Hamid Nguilin, announced on 4 December 2026 a planned return to regular funding of the provinces through standardised electronic transfers. He said digitalisation would improve tracing of spending and control of provincial budgets.
 
 </div>
 
@@ -312,7 +312,7 @@ Chad's Ministry of Justice launched a national biometric census of detainees on 
 
 **[Tchad : lancement d’un recensement biométrique des détenus dans toutes les maisons d’arrêt](https://fr.apanews.net/news/tchad-lancement-dun-recensement-biometrique-des-detenus-dans-toutes-les-maisons-darret/)** — APAnews, 4 December 2026
 
-Justice circular: 2 Dec 2026 to 30 May 2027, feeds national criminal database; lawyer asks to cover intelligence cells.
+Chad began a national biometric census of prisoners on 2 December 2026, to run until 30 May 2027. A circular from the justice minister sends police forensic teams into every prison. They will register detainees for the national criminal database.
 
 </div>
 

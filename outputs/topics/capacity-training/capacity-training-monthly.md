@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: ff225f44d166
+record: d07faeaa8b27
 ---
 
 # News, Nov – Dec 2026
@@ -272,6 +272,20 @@ The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 mi
 **[الاتصالات: تدريب كوادر متخصصة لدعم تطبيق قانون حماية البيانات الشخصية - اليوم السابع](https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7639168)** — Youm7, 1 December 2026
 
 Egypt's Personal Data Protection Centre, part of the communications ministry, ran the second round of a training programme for data protection officers on 29 and 30 November 2026 in Giza. The German development agency GIZ supported it, with the firm PrivacyRules. It prepares staff to help organisations meet Law 151 of 2020 and its executive regulations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Obour youth digital-skills initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الشباب والرياضة يطلق مبادرة «عبور» لتمكين 30 ألف شاب وشابة باستثمارات 90 مليون جنيه](https://www.newsroom.info/492532)** — Newsroom.info, 6 December 2026
+
+MoU with Etisalat Misr and Almentor; EGP 90m; 50+ tracks incl. AI and data analysis; free data bundle, skills passport.
 
 </div>
 
@@ -734,6 +748,20 @@ Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. T
 **[iDICE Launches Free Digital and Creative Skills Bootcamp for Young Nigerians: See How to Apply](https://msmeafricaonline.com/idice-launches-free-digital-and-creative-skills-bootcamp-for-young-nigerians-see-how-to-apply/)** — MSME Africa Online, 3 December 2026
 
 Nigeria's iDICE programme has opened applications for the first cohort of a free skills bootcamp. It is open to people aged 18 to 35 in the South-East and North-East regions and is delivered online. Training runs on digital, creative and founders tracks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tech4Youth digital-skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NAFEST Career Centre connects 3,000 youths to 24 career services](https://www.vanguardngr.com/2026/12/nafest-career-centre-connects-3000-youths-to-24-career-services/)** — Vanguard, 4 December 2026
+
+Nearly 3,000 youths, 24 providers, Enugu 23-27 November 2026; GIZ Tech4Youth digital-skills showcase.
 
 </div>
 

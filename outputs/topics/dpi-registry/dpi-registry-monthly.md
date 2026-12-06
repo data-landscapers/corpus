@@ -4,7 +4,7 @@ compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 subject: dpi.registry
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; UGA; ZWE
-record: 1f6344f07836
+record: b5424398e798
 ---
 
 # News, Nov – Dec 2026
@@ -248,6 +248,14 @@ Chad's national investment and export agency, ANIE, signed an agreement with KON
 **[Le ministère de la Justice du Tchad lance un recensement biométrique des détenus](https://kumba.media/articles/le-ministere-de-la-justice-du-tchad-lance-un-recensement-biometrique-des-detenus-du-2-decembre-2026-au-30-mai-2027)** — KUMBA, 4 December 2026
 
 Chad's Ministry of Justice launched a national biometric census of detainees on 2 December 2026, which runs to 30 May 2027. The technical and scientific police collect fingerprints and photographs. The data goes into a single database covering every prison in the country.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : lancement d’un recensement biométrique des détenus dans toutes les maisons d’arrêt](https://fr.apanews.net/news/tchad-lancement-dun-recensement-biometrique-des-detenus-dans-toutes-les-maisons-darret/)** — APAnews, 4 December 2026
+
+Justice circular: 2 Dec 2026 to 30 May 2027, feeds national criminal database; lawyer asks to cover intelligence cells.
 
 </div>
 

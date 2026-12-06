@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: COD
 ledger_rows: 41
 not_held: 6
-record: 4e060cae568c
+record: babe8fdc988b
 ---
 
 # News, Nov – Dec 2026
@@ -280,7 +280,7 @@ The DRC's electronic-certification authority, ANCE, signed a memorandum of under
 
 **[Économie numérique : l'ANCE fait de RDC-PASS une autorité d'enregistrement principale et une autorité de certification subordonnée dans la chaîne de confiance numérique](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6Ii9NTGxFSThGSzNraThLVnp3WlptTUE9PSIsInZhbHVlIjoiQ2RaSWR6WFpDYjVmN3ppYjNqc3hMUT09IiwibWFjIjoiNDE4MGQ3MjcwYTU3ZWJhMjYxZDU3NDdkYzNiYjY4NmRjZTIzYTRjZmZkNGY1YzBmZmQ2MWMyMWY4NmI2MTUyOSIsInRhZyI6IiJ9)** — Ministère de l'Économie numérique (RDC), 4 December 2026
 
-Ministry release: RDC-PASS operator named principal registration authority and subordinate CA; ANCE keeps rule-setting.
+The DRC's electronic-certification authority ANCE signed an agreement in Kinshasa on 3 December 2026 naming Tridentity RDC, operator of the RDC-PASS platform, as principal registration authority and subordinate certification authority. ANCE keeps exclusive power to set the rules.
 
 </div>
 
@@ -766,7 +766,7 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
+Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: GAB
 ledger_rows: 22
 not_held: 11
-record: d8595fe93ef1
+record: ed584533b824
 ---
 
 # News, Nov – Dec 2026
@@ -364,7 +364,7 @@ ST DIGITAL Gabon and Huawei Technologies Gabon signed a memorandum of understand
 
 **[Gabon : un pôle d’excellence en vue pour renforcer la formation aux métiers du numérique](https://www.agenceecofin.com/actualites-industries/0412-144083-gabon-un-pole-dexcellence-en-vue-pour-renforcer-la-formation-aux-metiers-du-numerique)** — Agence Ecofin, 4 December 2026
 
-Skills-hub directive at COTECH, 2 Dec 2026; ARCEP-INPTIC subsidy convention June 2026; youth jobless 36.3% (2025).
+President Brice Clotaire Oligui Nguema asked the digital economy ministry to set up a centre of excellence for digital skills, one of five objectives for the sector in 2027. The technical committee discussed it on 2 December 2026.
 
 </div>
 
