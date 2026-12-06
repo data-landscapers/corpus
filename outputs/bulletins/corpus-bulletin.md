@@ -704,7 +704,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[دراسة ترصد فجوة بين أساتذة الجامعات والثانويات بشأن الذكاء الاصطناعي](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%81%d8%ac%d9%88%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%a7%d8%aa%d8%b0%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-%d9%88%d8%a7-1850789.html)** — Hespress, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-A study of 588 Moroccan teachers found university staff more willing than secondary teachers to use AI for assessing students' work. It was published in Discover Education and did not test how accurately the tool marks. The sample was not representative of all teachers. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
+A study of 588 Moroccan teachers found university staff more willing than secondary teachers to use AI for assessing students' work. It was published in Discover Education. The sample was not representative of all teachers. <span class="bulletin-item__also">*Also under [Training and skills](#training-and-skills).*</span>
 
 </div>
 
