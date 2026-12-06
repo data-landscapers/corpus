@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 place: KEN
-ledger_rows: 105
+ledger_rows: 111
 not_held: 5
-record: 72bd744a774d
+record: cf6596b6832e
 ---
 
 # News, Nov – Dec 2026
@@ -133,6 +133,20 @@ The VASP Act has been in operation since Legal Notice 134 of 22 July 2026. All v
 **[Kenya enforces mandatory crypto licensing](https://itweb.africa/article/kenya-enforces-mandatory-crypto-licensing/DZQ587V8WxkqzXy2)** — ITWeb Africa, 16 November 2026
 
 The Central Bank of Kenya and the Capital Markets Authority require every virtual-asset business to apply for a licence. Their joint notice is dated 13 November 2026. It confirms the VASP Regulations 2026 were gazetted on 22 July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Equipment Disposal, Recycling and Reuse Bill 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
+
+AI Bill 2026 committee report tabled 7 Oct 2026, Bill still at second reading; e-waste bill at Committee of the Whole.
 
 </div>
 
@@ -717,6 +731,28 @@ Kenya's National Cybersecurity Agency Board, chaired by Martin Koyabe, was inaug
 **[Launch of the SecureKE/Konza Sovereign Security Operations Centre (SOC)](https://ict.go.ke/launch-securekekonza-sovereign-security-operations-centre-soc)** — Ministry of Information, Communications and the Digital Economy (Kenya), 10 November 2026
 
 Kenya's ICT Principal Secretary, John Tanui, launched the SecureKE/Konza Sovereign Security Operations Centre, reported on 10 November 2026. The centre is a partnership between the Konza Technopolis Development Authority and SecureKE. It offers public and private institutions continuous monitoring, threat detection, incident investigation and coordinated response, according to the ICT ministry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Security Operations Centre (GOVSOC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Authority Specific Procurement Notice: RFP KE-ICTA-571743-NC-RFP, Government Security Operations Center (KDEAP)](https://gaa.go.ke/sites/default/files/2026-11/ICTA%20Request%20For%20Proposals%20Without%20Prequalification%20for%20Supply%2C%20Delivery%2C%20Integration%2C%20Support%2C%20Capacity%20Building%20and%20Maintenance%20Support%20of%20Hardware%2C%20Analyst%20Compute%2C%20SOC-Security%20Software%20and%20Technology%20Tools.pdf)** — Information and Communications Technology Authority (Kenya), 17 November 2026
+
+ICTA seeks a Government SOC at Telposta Towers: World Bank KDEAP loans, bids due 7 Jan 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Tenders World Bank-Funded Government Cyber Defence Hub](https://siliconafrica.org/kenya-icta-govsoc-tender/)** — Silicon Africa, 5 December 2026
+
+ICT Authority RFP KE-ICTA-571743, closes 7 Jan 2027; 35-week build, five years' support; value undisclosed.
 
 </div>
 
@@ -1416,6 +1452,34 @@ Phase II of the Digital Transformation Center in Kenya was launched with Germany
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online driving-licence renewal and application service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Driving Schools Issues NTSA 7-Day Ultimatum Over Shutdown Affecting 3,000 Driving Schools](https://www.hivileo.co.ke/kenya-driving-schools-association-gives-ntsa-7-days-to-restore-ecitizen-access-for-3000-driving-schools)** — Hivileo, 6 December 2026
+
+Schools locked out since 25 Oct 2026; 10,000+ students unable to book tests; records lost in TIMS-eCitizen migration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Services available through eCitizen</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Francis Meja digitised NTSA, ending early-morning queues to 99.9% of services online](https://peopledaily.digital/news/how-francis-meja-digitised-ntsa-ending-early-morning-queues-to-99-9-of-services-online)** — People Daily, 6 December 2026
+
+eCitizen at 25,000+ services, about 500,000 daily visits, up to Ksh1bn a day per ICT PS; NTSA among 2014 pilots.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1536,6 +1600,28 @@ A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kenya Artificial Intelligence Bill 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy](https://iafrica.com/kenyan-senate-committee-recommends-shelving-ai-bill-in-favour-of-national-policy/)** — iAfrica, 4 December 2026
+
+Report tabled 7 Oct; second reading listed 26 Nov, outcome unpublished by 1 Dec; High Court deadline 13 May 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Government AI Bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1607,6 +1693,20 @@ Summarised under [AI](#ai).
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Health AI Sandbox</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya and Google DeepMind Explore AI Solutions to Strengthen Healthcare Delivery](https://health.go.ke/kenya-and-google-deepmind-explore-ai-solutions-strengthen-healthcare-delivery)** — Ministry of Health (Kenya), 5 December 2026
+
+Talks of 3 Dec 2026 on a proposed Kenya Health AI Sandbox; maternal health, surveillance, supply chains; data ownership.
 
 </div>
 

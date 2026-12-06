@@ -3,9 +3,9 @@ title: Cameroon — News, Nov – Dec 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 place: CMR
-ledger_rows: 33
+ledger_rows: 38
 not_held: 4
-record: c8e66ad2d6b6
+record: fc68a1312415
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: c8e66ad2d6b6
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
@@ -146,6 +148,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Excise duty on telecoms and internet turnover (draft 2027 finance law, General Tax Code article 142)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms au Cameroun : la hausse du droit d'accises vise 20 milliards FCFA en 2027, mais à quel prix ?](https://ecofinances.net/2026/12/05/telecoms-au-cameroun-la-hausse-du-droit-daccises-a-5-vise-20-milliards-fcfa-en-2027-mais-a-quel-prix/)** — Eco Finances, 5 December 2026
+
+Draft 2027 budget lifts telecoms excise from 2% to 3.5% of turnover; about FCFA 20bn expected; price pass-through risk.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Tourist-tax collection by online booking platforms (draft 2027 finance law, article 221 bis)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -161,6 +185,30 @@ L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It 
 **[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax administration real-time access to client data (draft 2027 finance law, article L 48 quater)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
+
+Art. 13 fintech customs reporting; L 48 quater gives tax office real-time client data, no consent; FICOBA.
 
 </div>
 
@@ -508,6 +556,50 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Stamp duty on cash payments of FCFA 100,000 or more (draft 2027 finance law, article 470 ter)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Withholding tax on fintech commissions (draft 2027 finance law, article 21 ter)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -533,6 +625,28 @@ News du Cameroun reported that by September 2026 only 60 of 432 principal civil 
 **[Cameroon to verify over 580,000 birth certificates in family allowance audit](https://www.biometricupdate.com/202611/cameroon-to-verify-over-580000-birth-certificates-in-family-allowance-audit)** — Biometric Update, 26 November 2026
 
 Cameroon's finance ministry has collected 580,856 birth certificates of an expected 968,275 for its family allowance audit. A second phase will check them against civil registration centres with BUNEC. The ministry projects a saving of FCFA 27.9 billion a year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FICOBA file of bank, payment and electronic-money accounts (draft 2027 finance law, article L 48 quinquies)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 

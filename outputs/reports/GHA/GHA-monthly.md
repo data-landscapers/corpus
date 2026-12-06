@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-06
 place: GHA
 ledger_rows: 82
 not_held: 9
-record: f335e48fac30
+record: 8ca49c52fb6b
 ---
 
 # News, Nov – Dec 2026
@@ -1328,6 +1328,22 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers launches digital economy programme for Ghanaian youth with disabilities](https://gna.org.gh/2026/12/sightsavers-launches-digital-economy-programme-for-ghanaian-youth-with-disabilities/)** — Ghana News Agency, 5 December 2026
+
+About 3,000 Ghanaian youth with disabilities, 70% women; Cisco-certified training via IT Bridge Academy; Accra launch.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sightsavers launches Digital Futures to train 3,000 young Ghanaians with disabilities](https://3news.com/tech/sightsavers-digital-economy-programme-youth-disabilities)** — 3News, 6 December 2026
+
+About 3,000 places, 70% for young women; University of Ghana residential academy from January 2027; funding undisclosed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1339,6 +1355,14 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[Over GH¢1bn needed to upgrade 2,016 rural telephony sites to 4G – GIFEC](https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/)** — MyJoyOnline, 5 December 2026
 
 Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural telephony sites to 4G needs more than GH¢1 billion. The 2027 budget allocates GH¢45 million. The fund has asked the Finance Ministry for more.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[GH¢45m budget allocation inadequate for GIFEC's rural 4G upgrade plan - Rashid Tanko Computer](https://www.myjoyonline.com/gh%C2%A245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/)** — MyJoyOnline, 6 December 2026
+
+About 460 of 2,016 sites still in construction; all due by year-end; GIFEC audit of facilities; Oti Region visit.
 
 </div>
 

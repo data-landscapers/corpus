@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 place: COD
-ledger_rows: 39
+ledger_rows: 41
 not_held: 6
-record: 6996ea004600
+record: 4e060cae568c
 ---
 
 # News, Nov – Dec 2026
@@ -276,9 +276,31 @@ The DRC's electronic-certification authority, ANCE, signed a memorandum of under
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : l'ANCE fait de RDC-PASS une autorité d'enregistrement principale et une autorité de certification subordonnée dans la chaîne de confiance numérique](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6Ii9NTGxFSThGSzNraThLVnp3WlptTUE9PSIsInZhbHVlIjoiQ2RaSWR6WFpDYjVmN3ppYjNqc3hMUT09IiwibWFjIjoiNDE4MGQ3MjcwYTU3ZWJhMjYxZDU3NDdkYzNiYjY4NmRjZTIzYTRjZmZkNGY1YzBmZmQ2MWMyMWY4NmI2MTUyOSIsInRhZyI6IiJ9)** — Ministère de l'Économie numérique (RDC), 4 December 2026
+
+Ministry release: RDC-PASS operator named principal registration authority and subordinate CA; ANCE keeps rule-setting.
+
+</div>
+
 </div>
 
 ### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RDC-PASS national digital identity platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Économie numérique : l'ANCE fait de RDC-PASS une autorité d'enregistrement principale et une autorité de certification subordonnée dans la chaîne de confiance numérique](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6Ii9NTGxFSThGSzNraThLVnp3WlptTUE9PSIsInZhbHVlIjoiQ2RaSWR6WFpDYjVmN3ppYjNqc3hMUT09IiwibWFjIjoiNDE4MGQ3MjcwYTU3ZWJhMjYxZDU3NDdkYzNiYjY4NmRjZTIzYTRjZmZkNGY1YzBmZmQ2MWMyMWY4NmI2MTUyOSIsInRhZyI6IiJ9)** — Ministère de l'Économie numérique (RDC), 4 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -729,8 +751,26 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lobito corridor transport observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
+
+</div>
+
+</div>
 
 ### Open data
 

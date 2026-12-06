@@ -3,9 +3,9 @@ title: Gabon — News, Nov – Dec 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 place: GAB
-ledger_rows: 20
+ledger_rows: 22
 not_held: 11
-record: 5b8e929a5826
+record: d8595fe93ef1
 ---
 
 # News, Nov – Dec 2026
@@ -351,6 +351,42 @@ The mayor of Libreville launched a pilot digital enrolment of traders at the Mon
 **[Gabon Taps Huawei, ST DIGITAL to Build Digital Skills Training Centre](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-taps-huawei-st-digital-to-build-digital-skills-training-centre)** — We Are Tech, 6 November 2026
 
 ST DIGITAL Gabon and Huawei Technologies Gabon signed a memorandum of understanding in Shanghai on 4 November 2026 to set up a National Talent Training Centre. It will train Gabonese technicians and instructors in networking, cybersecurity, cloud computing, AI, 4G mobile networks and fibre optics. The signing took place during President Oligui Nguema's visit to China.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ARCEP subsidy convention for INPTIC's modernisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon : un pôle d’excellence en vue pour renforcer la formation aux métiers du numérique](https://www.agenceecofin.com/actualites-industries/0412-144083-gabon-un-pole-dexcellence-en-vue-pour-renforcer-la-formation-aux-metiers-du-numerique)** — Agence Ecofin, 4 December 2026
+
+Skills-hub directive at COTECH, 2 Dec 2026; ARCEP-INPTIC subsidy convention June 2026; youth jobless 36.3% (2025).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital centre of excellence</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Gabon : un pôle d’excellence en vue pour renforcer la formation aux métiers du numérique](https://www.agenceecofin.com/actualites-industries/0412-144083-gabon-un-pole-dexcellence-en-vue-pour-renforcer-la-formation-aux-metiers-du-numerique)** — Agence Ecofin, 4 December 2026
+
+Summarised under [Training and skills](#training-and-skills).
 
 </div>
 

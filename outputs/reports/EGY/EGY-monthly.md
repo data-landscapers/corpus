@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-06
 period: 2026-11-01 to 2026-12-06
 place: EGY
-ledger_rows: 68
+ledger_rows: 69
 not_held: 32
-record: a70af14f6bc4
+record: 7fc94d41c552
 ---
 
 # News, Nov – Dec 2026
@@ -459,6 +459,14 @@ The European Investment Bank announced on 19 November 2026 a EUR 11.1 million EU
 **[Egypt expands global connectivity with first submarine cable landing in Sharm El-Sheikh](https://mena.org.eg/en/news/egypt-expands-global-connectivity-first-3b8c6204-5366-439f-8078-d14f9859c19c)** — Middle East News Agency (MENA), 5 December 2026
 
 Telecom Egypt has landed a Red Sea submarine cable of about 200 km linking Sharm El-Sheikh and Ras Ghareb, it was reported on 5 December 2026. The company owns it outright. It is the first cable to land at the new Sharm El-Sheikh station.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Egypt Expands Its Subsea Network Across Sinai with First-Ever Cable Landing in Sharm El Sheikh](https://ir.te.eg/en/CorporateNews/PressRelease/10249/Telecom-Egypt-Expands-Its-Subsea-Network-Across-Sinai-with-First-Ever-Cable-Landing-in-Sharm-El-Sheikh)** — Telecom Egypt, 5 December 2026
+
+200 km repeaterless cable to Ras Ghareb, laid with Power Sub Link; Taba extension due 2027; 15 subsea systems.
 
 </div>
 
@@ -1225,6 +1233,20 @@ The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 mi
 **[الاتصالات: تدريب كوادر متخصصة لدعم تطبيق قانون حماية البيانات الشخصية - اليوم السابع](https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/7639168)** — Youm7, 1 December 2026
 
 Egypt's Personal Data Protection Centre, part of the communications ministry, ran the second round of a training programme for data protection officers on 29 and 30 November 2026 in Giza. The German development agency GIZ supported it, with the firm PrivacyRules. It prepares staff to help organisations meet Law 151 of 2020 and its executive regulations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Obour youth digital-skills initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الشباب والرياضة يطلق مبادرة «عبور» لتمكين 30 ألف شاب وشابة باستثمارات 90 مليون جنيه](https://www.newsroom.info/492532)** — Newsroom.info, 6 December 2026
+
+MoU with Etisalat Misr and Almentor; EGP 90m; 50+ tracks incl. AI and data analysis; free data bundle, skills passport.
 
 </div>
 

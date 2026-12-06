@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-04
-period: 2026-11-01 to 2026-12-04
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: AGO
-ledger_rows: 14
+ledger_rows: 15
 not_held: 6
-record: 1ff42b6873ba
+record: 42302c6b798a
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 1ff42b6873ba
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## ICT Infrastructure
@@ -194,6 +196,14 @@ Angola's President authorised a simplified procurement to renew the licence for 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://topangola.com/politica/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado)** — Top Angola, 4 December 2026
+
+Despacho Presidencial 437/26 of 1 Dec 2026 authorises IMA-run domains, e-mail and portals licence procurement.
+
+</div>
+
 </div>
 
 ## Digitalisation
@@ -275,6 +285,28 @@ Angola's 2027 budget proposal would raise its Angola Online free internet points
 **[Angola seeks stronger technology, investment ties with Qatar: Minister](https://thepeninsulaqatar.com/article/10/11/2026/angola-seeks-stronger-technology-investment-ties-with-qatar-minister)** — The Peninsula Qatar, 10 November 2026
 
 Angola's minister Mário Oliveira invited Qatari investors into Angola's technology sector in November 2026. He spoke in an interview at the ITU Plenipotentiary Conference in Doha, The Peninsula reported. He said the Conecta Angola programme involves 71 small internet service providers, and ANGOSAT-2 serves Mozambique, Namibia, Zambia and South Africa. He added that the SADC Shared Satellite Programme, led by Angola, has secured eight ITU orbital positions.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lobito corridor transport observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
 
 </div>
 

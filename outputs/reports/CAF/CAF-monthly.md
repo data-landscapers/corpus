@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-06
+period: 2026-11-01 to 2026-12-06
 place: CAF
-ledger_rows: 4
+ledger_rows: 6
 not_held: 5
-record: f0fda1ea2978
+record: 5d38d733950a
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: f0fda1ea2978
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
+<a href="#ict-infrastructure">ICT Infrastructure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
@@ -22,11 +24,51 @@ record: f0fda1ea2978
 <a href="#geopolitics">Geopolitics</a>
 </nav>
 
+## ICT Infrastructure
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#cybersecurity">Cybersecurity</a>
+</nav>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cybersecurity strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assises de validation de la Stratégie nationale de cybersécurité de la République centrafricaine](https://acdd.gouv.cf/article.php?slug=assises-de-validation-de-la-strategie-nationale-de-cybersecurite-de-la-republique-centrafricaine)** — Agence Centrafricaine de Développement du Digital (ACDD), 4 December 2026
+
+Bangui, 3-4 Dec 2026; strategy, roadmap and 2027-2031 action plan; World Bank-financed via PGNSP.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 </nav>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diaspo-Pay Solution + remittance and e-money service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Diaspo-Pay Solution + : une entreprise centrafricaine prépare son lancement entre Bangui et la diaspora](https://startupmedias.africa/articles/diaspo-pay-solution-transfert-argent-diaspora)** — Startup Médias, 4 December 2026
+
+Remittance and e-money start-up registered in Bangui 23 Nov 2026; awaiting COBAC approval; Nîmes to follow.
+
+</div>
+
+</div>
 
 ### Registries
 
