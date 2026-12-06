@@ -8,7 +8,7 @@ status: in force from R162 (strategic review 8); edited once on Bill's R155 line
 
 # The maturity paragraph
 
-Bill ruled the shape on 26 November 2026 (R153). **He raised the length to 60 to 130 words the same day, when R162 ran.** `calibration-zaf-governance.md` beside this file holds 29 paragraphs written to the shape by hand. The labelled evidence, written under `writer-brief.md`, sits in a fold below it. Read the prose sheet, `X:\documentation\prose-style.md`, last.
+Bill ruled the shape on 26 November 2026 (R153). **He raised the length to 60 to 130 words the same day, when R162 ran.** `calibration-zaf-governance.md` beside this file holds 29 paragraphs written to the shape by hand. The labelled evidence, written under `writer-brief.md`, sits in a fold below it. Read the prose sheet, `C:\CORPUS\documentation\prose-style.md`, last.
 
 ## What you are given
 

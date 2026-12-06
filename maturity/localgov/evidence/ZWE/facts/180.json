@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-03-zwe-bulawayo-council-zimra-data-sharing",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Bulawayo City Council information systems link with ZIMRA (proposed)",
+   "country_label": "Zimbabwe",
+   "class": "application",
+   "platform": "",
+   "owner": "Bulawayo City Council",
+   "tiers": "city council"
+  }
+ ],
+ "note": "A proposed data-sharing link between a city council's systems and the revenue authority; no data connection at the council's office is stated."
+}

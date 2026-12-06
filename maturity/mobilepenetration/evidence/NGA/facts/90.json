@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-05-nga-ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path",
+ "facts": [],
+ "systems": [
+  {
+   "system": "4G network coverage",
+   "country_label": "slightly more than 80 per cent of the population",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  },
+  {
+   "system": "5G network coverage",
+   "country_label": "approximately 13 per cent as of April 2026",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "No figure for the share of people who own a mobile phone; only network coverage and 5G market share."
+}

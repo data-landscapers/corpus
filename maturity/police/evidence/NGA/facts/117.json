@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-04-nga-police-scrap-manual-extract-issuance-go-fully-digital-december-4",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Police Specialised Services Automation Project (POSSAP)",
+   "country_label": "Nigeria",
+   "class": "public",
+   "platform": "POSSAP",
+   "owner": "Nigeria Police Force",
+   "tiers": ""
+  }
+ ],
+ "note": "Covers the public's online application for Police Extracts, a portal for certificates; nothing on stations making digital records of reports or cases."
+}

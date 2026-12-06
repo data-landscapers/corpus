@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-03-gha-ignore-electronic-traffic-tickets-and-pay-1-more-daily-from-",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Electronic Notices of Violation",
+   "country_label": "Ghana",
+   "class": "single-function",
+   "platform": "",
+   "owner": "Motor Traffic and Transport Department, Ghana Police Service",
+   "tiers": ""
+  }
+ ],
+ "note": "Covers electronic traffic tickets and fines only, a single function; nothing on stations making digital records of reports or cases."
+}
