@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: SLE
-ledger_rows: 29
+ledger_rows: 30
 not_held: 4
-record: 6463d2908ac8
+record: 8b348eec95b9
 ---
 
 # News, Nov – Dec 2026
@@ -295,6 +295,20 @@ Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to 
 **[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank of Sierra Leone regulatory sandbox</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank Governor Outlines Five Priorities for Sierra Leone's FinTech Growth](https://sierraloaded.sl/news/bank-sierra-leone-governor-innova-financial/)** — SierraLoaded, 4 December 2026
+
+Sandbox: 50-plus applications, about 10 graduates; risk-based regulation, investment, consumer protection, cybersecurity.
 
 </div>
 
@@ -593,6 +607,22 @@ Sierra Leone deployed more than 70 independent monitors in 32 teams as counting 
 **[UNFPA and Stats SL Deploy Independent Census Observers](https://sierraleone.unfpa.org/en/news/unfpa-and-stats-sl-deploy-independent-census-observers)** — UNFPA Sierra Leone, 1 December 2026
 
 UNFPA and Statistics Sierra Leone briefed more than 70 independent census monitors on 1 December 2026. They will work in 32 teams across all 16 districts during the country's first fully digital census. Enumeration starts on 2 December 2026, and monitoring covers coverage, tablet use and enumeration-area boundaries.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chief Minister Hails 2026 Census, Says Government Funded 95% of Exercise](https://sierraloaded.sl/news/chief-minister-hails-ongoing-census/)** — SierraLoaded, 4 December 2026
+
+Government pays 95% of census cost, UNFPA about US$3m; digital enumeration maps eyed for national postcode system.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Census 2026: APC Raises Alarm Over 2,551 Unvisited Enumeration Areas](https://sierraloaded.sl/news/apc-census-flag-2551-unvisited-areas/)** — SierraLoaded, 5 December 2026
+
+Opposition monitors: listing under 30% at count start; Tonkolili 744 unvisited areas; tablet, GPS, geo-fence faults.
 
 </div>
 
