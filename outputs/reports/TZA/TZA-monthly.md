@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: TZA
-ledger_rows: 48
+ledger_rows: 49
 not_held: 4
-record: e362cd38814a
+record: 65d8fe441672
 ---
 
 # News, Nov – Dec 2026
@@ -513,6 +513,20 @@ Tanzania's National Identification Authority unveiled a next-generation national
 **[Zanzibar seeks to cut bureaucracy with digital services](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)** — The Citizen, 3 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BRIDGE Tanzania project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SERIKALI NA UMOJA WA ULAYA ZAJADILI UTEKELEZAJI WA MRADI WA BRIDGE - TZ](https://www.mawasiliano.go.tz/news/serikali-na-umoja-wa-ulaya-zajadili-utekelezaji-wa-mradi-wa-bridge-tz)** — Ministry of Communication and Information Technology (Tanzania), 4 December 2026
+
+Ministry, EU and UNICEF executive committee on BRIDGE Tanzania; legal identity and data exchange via RITA, NIDA, NECTA.
 
 </div>
 
