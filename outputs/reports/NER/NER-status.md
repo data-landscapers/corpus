@@ -1,12 +1,12 @@
 ---
 title: Niger: status report
-compiled: 2026-12-06
+compiled: 2026-12-07
 place: NER
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 238
+sources_cited: 239
 sections_written: 39
 not_established: 1
 acquire_lines: 33
@@ -320,6 +320,8 @@ That single licence is the joint-smallest payment-institution sector in the unio
 <!-- capacity.research -->
 
 Niger ranked [132nd in WIPO's Global Innovation Index 2024](https://www.wipo.int/edocs/gii-ranking/2024/ne.pdf), near the bottom of the ranked economies.
+
+[On 5 December 2026 Abdou Moumouni University launched Edu Niger, a national digital library built by its mathematics and computing department](https://www.lesahel.org/innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliotheque-numerique-edu-niger/). [It holds theses, dissertations, scientific articles and past baccalauréat papers, readable offline inside its app, with an AI research assistant](https://www.lesahel.org/innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliotheque-numerique-edu-niger/).
 
 ## Inclusion
 

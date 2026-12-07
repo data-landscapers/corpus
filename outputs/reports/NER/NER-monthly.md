@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: NER
-ledger_rows: 15
+ledger_rows: 16
 not_held: 1
-record: 634b91a8582c
+record: f6f1be6d4b43
 ---
 
 # News, Nov – Dec 2026
@@ -228,6 +228,8 @@ Niger's Minister of Communication, Hamani Kargné, made his first official visit
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -255,6 +257,22 @@ Niger's tourism and crafts minister launched a 72-hour digital skills course on 
 **[Niger Digital Day trains more than 874 young people in AI and digital skills across eight regions](https://techreviewafrica.com/news/8672/x)** — Tech Review Africa, 4 December 2026
 
 The third Niger Digital Day, organised by the Digital Niger association, closed in Niamey on 28 and 29 November 2026. It trained more than 874 young people in AI and digital skills across all eight regions, from more than 3,880 applications. Tech Review Africa reported on 4 December that the programme has trained over 1,370 people since 2022.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Edu Niger national digital library</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovation technologique : L’Université Abdou Moumouni lance la bibliothèque numérique Edu Niger](https://www.lesahel.org/innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliotheque-numerique-edu-niger/)** — Le Sahel, 7 December 2026
+
+Edu Niger launched 5 December 2026: theses, past exam papers offline in-app, AI assistant; built by FAST-UAM.
 
 </div>
 
