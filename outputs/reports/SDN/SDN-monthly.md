@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: SDN
-ledger_rows: 28
+ledger_rows: 29
 not_held: 5
-record: cd92eabdd36e
+record: b7244b0c6911
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: cd92eabdd36e
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 </nav>
 
 ## Governance
@@ -527,6 +529,28 @@ Sudan's Data and Artificial Intelligence Authority is building a shared AI labor
 **[Digital finance skills urgently needed to keep economic transactions going and protect individual incomes during Sudan's war, UNDP assessment finds](https://www.undp.org/arab-states/press-releases/digital-finance-skills-urgently-needed-keep-economic-transactions-going-and-protect-individual-incomes-during-sudans-war)** — United Nations Development Programme, 12 November 2026
 
 UNDP published an assessment of digital financial literacy in Sudan on 5 November 2026. It surveyed 152 people in River Nile, Kassala and Gedaref; the sample is not nationally representative. Of these, 78% own a phone but only 44% have a bank account, 36% a mobile payment app and 10% a digital wallet. UNDP found that wallets from different providers often cannot pay one another.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#digital-divides">Digital divides</a>
+</nav>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National financial inclusion strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السودان ومصر يتفقان على دعم إطلاق أول استراتيجية وطنية للشمول المالي في 2027](https://sudantribune.com/article/322093)** — Sudan Tribune, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Egyptian central bank support for Sudan's first financial inclusion strategy, launch due 2027; inclusion 10% (2021).
 
 </div>
 
