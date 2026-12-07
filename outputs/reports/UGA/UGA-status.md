@@ -1,12 +1,12 @@
 ---
 title: Uganda: status report
-compiled: 2026-12-03
+compiled: 2026-12-07
 place: UGA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 13
-sources_cited: 317
+sources_cited: 318
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -198,7 +198,7 @@ NIRA [acknowledged on 9 February 2026 that QR-code functionality was not yet int
 
 From 1 January 2027 [Ugandans may withdraw no more than UGX 50 million a day and UGX 250 million a week in cash over the counter](https://www.newvision.co.ug/category/news/bou-sets-cash-withdrawal-limits-for-individua-NV_234854_062026). [From 2027 businesses may withdraw no more than UGX 500 million a day and UGX 2.5 billion a week](https://www.newvision.co.ug/category/news/bou-sets-cash-withdrawal-limits-for-individua-NV_234854_062026). [The limits are set by a Bank of Uganda circular of 29 May 2026, written expressly to push volume onto mobile and internet banking and RTGS](https://www.newvision.co.ug/category/news/bou-sets-cash-withdrawal-limits-for-individua-NV_234854_062026). [The same circular halves interbank cheque limits, from UGX 10 million to UGX 5 million and from US$2,750 to US$1,375](https://www.newvision.co.ug/category/news/bou-sets-cash-withdrawal-limits-for-individua-NV_234854_062026) (June 2026).
 
-[Electronic money transactions reached UGX 366 trillion on 9.1 billion transactions in the year to December 2025, up 28% in value](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_April_2026_e3db7a74e9.pdf). [The banks' shared agent platform carried UGX 37.5 trillion across 23,173 agents](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_April_2026_e3db7a74e9.pdf) (2025). [Active debit cards rose 6.7% to 3.8 million in the year to September 2025](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_January_2026_323ddf468b.pdf). [Over the same year internet banking users fell 1.8% to 0.9 million and mobile banking users rose 27.3% to 2.6 million](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_January_2026_323ddf468b.pdf) (September 2025). [Financial inclusion stood at 70% and the central bank's e-payments index at 37% in FY2024/25](https://ubc.go.ug/2025/10/06/bous-new-payment-system-cuts-delays-and-boosts-e-money-by-28-6) (2025).
+[Mobile money transactions reached UGX 421.0 trillion on 9.7 billion transactions in FY2025/26, up 29.1% in value, with 37.8 million customers active over 90 days](https://bou.or.ug/uploads/Bank_of_Uganda_Statistical_Abstract_2026_8e648dd8f0.pdf) (June 2026). [The banks' shared agent platform carried UGX 37.5 trillion across 23,173 agents](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_April_2026_e3db7a74e9.pdf) (2025). [Active debit cards rose 6.7% to 3.8 million in the year to September 2025](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_January_2026_323ddf468b.pdf). [Over the same year internet banking users fell 1.8% to 0.9 million and mobile banking users rose 27.3% to 2.6 million](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_January_2026_323ddf468b.pdf) (September 2025). [Financial inclusion stood at 70% and the central bank's e-payments index at 37% in FY2024/25](https://ubc.go.ug/2025/10/06/bous-new-payment-system-cuts-delays-and-boosts-e-money-by-28-6) (2025).
 
 [MTN Uganda counted 15.5 million fintech subscribers in the nine months to September 2026, up 8.6% on a year earlier](https://www.mtn.co.ug/wp-content/uploads/sites/7/2026/11/MTN-Uganda-Limited-Earnings-Release-Q3-2026.pdf). [Shareholders approved separating the business into a standalone fintech in July 2025](https://itweb.africa/article/mtn-uganda-to-list-momo-fintech-unit/WnpNgM21gQw7VrGd). [In the first half of 2026 fintech revenue of Ush580.6 billion overtook data revenue for the first time](https://itweb.africa/article/mtn-group-opcos-deliver-double-digit-growth/GxwQDM1DPdW7lPVo). In September 2026 [62.12 million mobile money accounts were registered and 39.10 million had been active in the prior 90 days](https://www.monitor.co.ug/uganda/business/markets/mobile-money-accounts-hit-62m-but-23m-go-three-months-without-transacting--5677234). [Mobile money services were down for two days around the 15 January 2026 poll and were restored on 20 January](https://www.newvision.co.ug/category/business/mobile-money-services-fully-restored-after-el-NV_226542).
 
