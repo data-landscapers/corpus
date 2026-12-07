@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: DZA
-ledger_rows: 29
+ledger_rows: 30
 not_held: 6
-record: 723be2cd69d7
+record: 3fedc1ce4ef2
 ---
 
 # News, Nov – Dec 2026
@@ -467,6 +467,20 @@ Algeria's High Commission for Digitalization put 14 CASNOS services on the Dzair
 **[Transport par tramway : 6 nouveaux services intégrés à Dzair Digital Services](https://www.horizons.dz/2026/12/transport-par-tramway-6-nouveaux-services-integres-a-dzair-digital-services/)** — Horizons, 2 December 2026
 
 Algeria's High Commission for Digitalisation added six services of the tramway operator SETRAM to the Dzair Digital Services portal, announced on 2 December 2026. They include online purchase and renewal of subscriptions, electronic payment and online complaints.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitised processing of postal-account transfers in the treasuries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rencontre régionale sur la numérisation et la sécurisation du traitement des virements financiers](https://www.lnr-dz.com/2026/12/05/rencontre-regionale-sur-la-numerisation-et-la-securisation-du-traitement-des-virements-financiers/)** — La Nouvelle République Algérie, 5 December 2026
+
+Tlemcen treasury meeting presents new digitised CCP transfer process to public accountants of four wilayas.
 
 </div>
 
