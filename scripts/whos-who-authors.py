@@ -143,6 +143,11 @@ def whole_org(org: str) -> bool:
 def build(dry: bool = False) -> int:
     cat, res = W.catalogue(), W.Resolver()
     pubs = {r["domain"]: r for r in csv.DictReader(open(PUBLICATIONS, encoding="utf-8-sig"))}
+    # Distinct outlets sharing a name would fold into one body by slug. Each is named here with
+    # the country that keeps the bare slug (the entity tag); the others take their country in
+    # the slug (claim audit 2026-12-07, f8802fcbb0). Only true namesakes: one outlet with
+    # domains in several countries (Bizcommunity) stays one body.
+    namesakes = {"The Citizen": "TZA", "Daily Nation": "KEN"}
     roles = roles_in_raw()
     drops, rows = collections.Counter(), []
     for url, item in cat.items():
@@ -195,7 +200,9 @@ def build(dry: bool = False) -> int:
                     drops["repository copy with no journal named"] += 1
                     continue
             pos = "Journalist" if pub["kind"] in JOURNALIST_KINDS else "Author"
-            rows.append([url, name, pos, outlet, "", "holds", year, "", W.EV.slugify(outlet), place])
+            home = namesakes.get(outlet)
+            slug = W.EV.slugify(f"{outlet} {place}" if home and place and place != home else outlet)
+            rows.append([url, name, pos, outlet, "", "holds", year, "", slug, place])
     print(f"{len(rows)} author rows from {len({r[0] for r in rows})} sources; "
           f"{sum(1 for r in rows if r[2] not in W.AUTHOR_POSITIONS)} with a stated post; "
           f"{len({r[8] for r in rows})} organisations")

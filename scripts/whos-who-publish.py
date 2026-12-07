@@ -203,6 +203,11 @@ def build() -> dict:
         for fs, forms, parts in same_titles(fs, orgs[canon]["name"]):
             position = best(forms, parts)
             alike = pool[(pid, canon, parts[position])]
+            # A form naming a country the year's own sources do not name is another year's
+            # post, not this year's wording (claim audit 2026-12-07, c42c8bde5b: Guinea-Bissau's
+            # 2023 *Representante* shown as *Zimbabwe Representative*).
+            own = set().union(*(places_in(t) for t in forms))
+            alike = collections.Counter({t: n for t, n in alike.items() if places_in(t) <= own})
             if len(alike) > 1:
                 position = best(alike, {t: parts[position] for t in alike})
             shown[(pid, canon, year, position)].extend(fs)
@@ -211,6 +216,11 @@ def build() -> dict:
     rows.sort(key=lambda x: (W.fold(x["name"]), x["y0"], W.fold(x["organisation"]),
                              W.fold(x["position"])))
     return finish(rows, people, aliases, orgs, places, dropped)
+
+
+def places_in(t: str) -> set[str]:
+    """The country words a written position names (`title_parts` drops them)."""
+    return {w for w in re.findall(r"\w+", W.fold(t)) if w in W.CTOK}
 
 
 def same_titles(fs: list, organisation: str):
