@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: MDG
-ledger_rows: 23
+ledger_rows: 24
 not_held: 5
-record: a0f22a7da7ba
+record: 5db76bd541ed
 ---
 
 # News, Nov – Dec 2026
@@ -110,6 +110,14 @@ Madagascar's Council of Ministers approved a revised bill on electronic communic
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi sur le numérique : Les députés devant une responsabilité historique, selon Jonah Andrianantoanina](https://midi-madagasikara.mg/projet-de-loi-sur-le-numerique-les-deputes-devant-une-responsabilite-historique-selon-jonah-andrianantoanina/)** — Midi Madagasikara, 7 December 2026
+
+Bill 052/2026: 150 articles, ends monopolies, local data hosting, 70% of fund to rural access; CREM economist urges MPs.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -195,6 +203,8 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -213,6 +223,22 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 **[IDENTITÉ NUMÉRIQUE – Près de sept millions de personnes enrôlées dans le cadre du projet “Izaho Tokana”](https://www.2424.mg/identite-numerique-pres-de-sept-millions-de-personnes-enrolees-dans-le-cadre-du-projet-izaho-tokana)** — 2424.mg, 4 November 2026
 
 Madagascar's interior minister said on national television on 1 November 2026 that just under seven million adults have completed biometric enrolment under Izaho Tokana, the unique digital identifier project. Phase 2.0 resumed in September 2026 under the DECIM project, after PRODIGY closed in June. It begins in 16 districts and aims for 10 million enrolled by July 2027.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money and PAMF microfinance integration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[M-BANKING - Les transferts entre comptes bancaires et mobile money accessibles](https://www.lexpress.mg/2026/12/m-banking-les-transferts-entre-comptes.html)** — L'Express de Madagascar, 7 December 2026
+
+Instant bank-to-wallet via chatbot, wallet-to-bank via USSD, 24/7, no account linking; cash-in/out at PAMF branches.
 
 </div>
 
