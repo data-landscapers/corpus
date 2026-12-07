@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: XAF
-ledger_rows: 101
+ledger_rows: 106
 not_held: 3
-record: 62e02b72698e
+record: c9728ffad7c4
 ---
 
 # News, Nov – Dec 2026
@@ -201,6 +201,20 @@ The media regulators' networks REFRAM and RIARC closed their second forum with M
 **[Lead By Example: What Ghana Can Do At Home Before It Chairs The African Union](https://thechronicle.com.gh/lead-by-example-what-ghana-can-do-at-home-before-it-chairs-the-african-union/)** — The Ghanaian Chronicle, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 This opinion piece says Ghana should take the African Union chair in about nine weeks. The handover is due at the Assembly session of 30 to 31 January 2027. In February 2026 the AU Assembly urged members to ratify five AfCFTA protocols by the end of 2026, Digital Trade among them. Each protocol needs 22 ratifications. The author says the counts are not public.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central African regional framework on cross-border data flows</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who Governs AI in Africa?](https://projectbyprojects.org/2026/12/04/who-governs-ai-in-africa/)** — Project by Projects, 4 December 2026
+
+Year-end read: AU drafts, ECCAS data framework, Kenya algorithm ruling, INEC AI rules; procurement as sovereignty tool.
 
 </div>
 
@@ -506,6 +520,34 @@ Summarised under [AI](#ai).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Action plan and investment and financing plan for the AU Continental AI Strategy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Who Governs AI in Africa?](https://projectbyprojects.org/2026/12/04/who-governs-ai-in-africa/)** — Project by Projects, 4 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AU Guidelines on AI Governance and Regulation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Who Governs AI in Africa?](https://projectbyprojects.org/2026/12/04/who-governs-ai-in-africa/)** — Project by Projects, 4 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -773,6 +815,20 @@ The Bank of Ghana has been selected to host an African cybersecurity centre for 
 **[AfCFTA: Digital Trade Platforms Can Unlock Opportunities](https://newtelegraphng.com/afcfta-digital-trade-platforms-can-unlock-opportunities-for-small-traders-sirali/)** — New Telegraph, 20 November 2026
 
 Erick Sirali of TradeMark Africa argued in a column, reported on 20 November 2026, that digital trade platforms should be designed around small traders. He said the iSOKO platform has passed 100,000 users. He also said trade formalities in systems TradeMark Africa supports fell from an average of 97 hours in 2017 to 31 hours in 2023.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Continental data governance frameworks</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Who Governs AI in Africa?](https://projectbyprojects.org/2026/12/04/who-governs-ai-in-africa/)** — Project by Projects, 4 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -1667,6 +1723,20 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 **[Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m](https://disruptafrica.com/2026/12/01/pan-african-vc-form-loftyinc-capital-closes-alpha-fund-at-over-60m/)** — Disrupt Africa, 1 December 2026
 
 LoftyInc Capital closed its Alpha Fund above US$60 million, reported on 1 December 2026. FMO anchored the first close in March 2025. Proparco, IFC and Bpifrance are among later investors in the fund, which backs late-seed African start-ups.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Development finance disbursed to African data and statistics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The PARIS21 Partner Report on Support to Statistics 2026: Investing in Data Systems under Pressure](https://www.paris21.org/knowledge-base/press-2026-paris21-partner-report-support-statistics-2026-investing-data-systems)** — PARIS21, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Statistics aid USD 1.46bn in 2024; Africa USD 675m (46%), Kenya top at USD 47m; commitments down 28%.
 
 </div>
 
