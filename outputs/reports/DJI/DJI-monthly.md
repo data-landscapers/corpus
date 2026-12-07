@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: DJI
-ledger_rows: 19
+ledger_rows: 21
 not_held: 10
-record: 7a70a66c9df1
+record: 8b1d5529478c
 ---
 
 # News, Nov – Dec 2026
@@ -177,6 +177,34 @@ Djibouti plans to connect 104 more public sites to fibre by December 2026, among
 **[70 % d’internautes, 350 km de fibre, 95 % de couverture mobile : Djibouti met ses chiffres sur la table à l'UIT](https://www.adi.dj/article/139096)** — Agence Djiboutienne d'Information (ADI), 12 November 2026
 
 Djibouti's communications and telecoms minister, Mohamed Abdoulkader Moussa, spoke at the ITU Plenipotentiary Conference in Doha on 11 November 2026. He said nearly 70% of the population is online and mobile coverage is close to 95%. He said about 350 kilometres of fibre are being deployed northwards under the EARDIP project. He called for developing countries to take part in digital governance decisions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CyberSafe online-content reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Un clic, une menace, une vie bouleversée](https://www.lanation.dj/un-clic-une-menace-une-vie-bouleversee/)** — La Nation, 7 December 2026
+
+Pupils' mock trial at Justice Week; decree 2023-109 duties on ISPs and CyberSafe reporting platform recalled.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree 2023-109 on protecting minors from online dangers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Un clic, une menace, une vie bouleversée](https://www.lanation.dj/un-clic-une-menace-une-vie-bouleversee/)** — La Nation, 7 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
