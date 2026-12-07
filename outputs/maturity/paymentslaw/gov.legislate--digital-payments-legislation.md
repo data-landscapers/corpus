@@ -20,8 +20,8 @@ Article 15 of the AfCFTA Digital Trade Protocol and its Annex on Cross-Border Di
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 18 |
-| 4 Operating | 31 |
+| 5 Mature | 19 |
+| 4 Operating | 30 |
 | 3 Established | 4 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
@@ -47,6 +47,14 @@ Burkina Faso is under the regional central bank's 2024 payment rules, which lice
 - A BCEAO decision published on 25 June 2026 set 30 September 2026 as the deadline for banks, e-money institutions and payment institutions of the WAEMU to complete connection to PI-SPI and open services to the public ([source, 2026-06-25](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)).
 - Per the BCEAO list at 31 August 2026 reported here, two payment institutions hold a licence in Burkina Faso, among 34 across the Union ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
 - The BCEAO says payment institutions are licensed under Instruction n°001-01-2024 on payment services in the UMOA, and counts 34 licensed in the Union at 31 August 2026 ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+
+### Burundi: 5 Mature
+
+Burundi's 2018 payment system law licenses non-bank providers; since May 2026 banks and mobile money operators must join BurundiPay by 5 September 2026.
+
+- The BRB says all licensed banks, microfinance institutions and mobile money transfer operators must integrate with BurundiPay by 5 September 2026 or face sanctions ([source, 2026-05-06](https://burundi-eco.com/burundipay-pour-moderniser-le-systeme-de-paiement-au-burundi/)).
+- The central bank's register shows licensed payment institutions that are not banks, including e-money issuers Lumicash, Ecocash and Cashtel, with licence numbers and approval dates ([source, 2026-02-09](https://www.brb.bi/en/node/2928)).
+- The BRB's payments director says banks, microfinance institutions and mobile money operators must join BurundiPay under the regulation the central bank has published, with sanctions for non-compliance ([source, 2026-05-06](https://burundi-eco.com/burundipay-pour-moderniser-le-systeme-de-paiement-au-burundi/)).
 
 ### Cote d'Ivoire: 5 Mature
 
@@ -199,7 +207,7 @@ Angola's 2020 payment system law is in force and since 2022 lets non-bank compan
 
 - Aviso n.º 1/26 of 28 January 2026 provides that only payment service companies authorised by the Banco Nacional de Angola under Lei n.º 40/20 may act as non-bank acquirers of payment terminals (TPA) and ATMs ([source, 2026-01-28](https://lex.ao/docs/banco-nacional-de-angola/2026/aviso-n-o-1-26-de-28-de-janeiro/)).
 - Expansão reports that 16 payment service providers, including telecom operators Africell and Unitel, are authorised by BNA to issue e-money ([source, 2024-08](https://www.expansao.co.ao/empresas/detalhe/dezasseis-empresas-autorizadas-pelo-bna-a-emitir-moeda-electronica-62475.html)).
-- Banco Nacional de Angola Aviso n.º 1/26 of 28 January 2026, made under article 6 of Lei n.º 40/20 of 16 December 2020 (Lei do Sistema de Pagamentos de Angola), enters into force on publication and repeals Aviso n.º 15/22 on non-bank acquirers and sub-acquirers ([source, 2026-01-28](https://lex.ao/docs/banco-nacional-de-angola/2026/aviso-n-o-1-26-de-28-de-janeiro/)).
+- The Banco Nacional de Angola, acting under Circular Letter 01/DCF/2022 of 3 February, said payment services are legally reserved to licensed and supervised entities ([source, 2026-06-30](https://www.angola24horas.com/sociedade/item/34587-bna-proibe-oito-entidades-de-exercer-actividades-financeiras-e-alerta-para-riscos)).
 
 ### Botswana: 4 Operating
 
@@ -208,14 +216,6 @@ Botswana's electronic payment regulations, amended in April 2026, license paymen
 - The Bank of Botswana states the 2026 amendment clarifies which entities may be licensed to offer electronic payment services, and tells the public to use licensed payment service providers; the release does not say the licensees are non-banks, so this rests on a licensing regime in force from 2 April 2026 ([source, 2026-04-02](https://www.bankofbotswana.bw/sites/default/files/press-release-files/Implementation%20of%20the%20Electronic%20Payment%20Services%20%28Amendment%29%20Regulations%2C%202026.pdf)).
 - The amended regulations require any person operating an electronic payment service, including e-money issuance and money or value transfer services, to hold a Bank of Botswana licence and be a company incorporated in Botswana and limited by share capital, and state they do not apply to banks licensed under the Banking Act; unlicensed operation carries a fine up to P1 000 000 or five years ([source, 2026-04-02](https://www.bankofbotswana.bw/sites/default/files/Electronic%20Payment%20Services%20(Amendment)%20Regulations%2C%202026.pdf)).
 - Mmegi reports the Bank of Botswana said its amendments to the Electronic Payment Services (EPS) regulations came into effect on 2 April 2026, and that under the regulations operating an EPS without a Bank licence carries a P1 million fine and or five years' imprisonment ([source, 2026-04-02](https://www.mmegi.bw/business/bob-electronic-money-regulations-gather-pace/news)).
-
-### Burundi: 4 Operating
-
-Burundi's 2018 payment system law is in force, and a 2024 regulation licenses non-bank payment institutions; no rule to connect providers is known.
-
-- The central bank's register shows licensed payment institutions that are not banks, including e-money issuers Lumicash, Ecocash and Cashtel, with licence numbers and approval dates ([source, 2026-02-09](https://www.brb.bi/en/node/2928)).
-- Under Règlement n°002/2024 the central bank licenses payment institutions (établissements de paiement), which the framework lists apart from commercial banks and microfinance institutions as operators of e-money platforms, and it requires every licensed payment service provider to be inspected on site at least every two years ([source, 2024](https://www.brb.bi/sites/default/files/2025-11/CADRE%20DE%20SURVEILLANCE%20DE%20SYSTEME%20DE%20PAIEMENT%20%2020%20NOV%202025.pdf)).
-- The framework cites Règlement n°002/2024, revising Règlement n°001/2017 on payment services and payment institutions, which says no one may provide payment services without the central bank's licence; its date within 2024 is not given ([source, 2024](https://www.brb.bi/sites/default/files/2025-11/CADRE%20DE%20SURVEILLANCE%20DE%20SYSTEME%20DE%20PAIEMENT%20%2020%20NOV%202025.pdf)).
 
 ### Cameroon: 4 Operating
 
@@ -245,7 +245,7 @@ The Central African Republic is under the 2018 regional payment services regulat
 Chad is under the 2018 regional payment services regulation, with three non-banks licensed by 2026; no rule requiring providers to connect is known.
 
 - Moov Money Tchad SA, a telecom subsidiary, holds a COBAC payment-establishment licence with FCFA 500 million minimum paid-up capital, confirmed in Maroc Telecom's half-year report of 22 July 2026, the third non-bank in Chad so licensed ([source, 2026-07-22](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/)).
-- Tchadinfos reports that on 18 February 2026 the Finance ministry signed conventions with Moov Money, Airtel Money, Konoom and Cashi, describing two as mobile telephone operators and two (Konoom and Cashi) as payment establishments; it does not name the licensing rules or state licensing ([source, 2026-02-18](https://tchadinfos.com/2026/02/18/digitalisation-des-paiements-publics-le-ministere-des-finances-signe-des-partenariats-avec-des-operateurs-de-mobile-money/)).
+- NITA Transfert d'Argent Tchad's managing director said at its 6 June 2026 launch that the company has obtained official approval as a payment institution ([source, 2026-06-06](https://dari-infos.com/nita-tchad-lance-officiellement-ses-activites-et-ambitionne-de-renforcer-linclusion-financiere-a-travers-le-pays/)).
 - The CEMAC regulation of 21 December 2018 on payment services replaced the 2011 e-money rules, which had covered e-money issuance only, and is the framework under which Chad's payment establishments are licensed (L'Economie, 29 July 2026) ([source, 2018-12-21](https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/)).
 
 ### Comoros: 4 Operating
@@ -314,7 +314,7 @@ Central bank decisions from 2015 license non-bank e-money companies; as of 2026 
 Kenya's 2011 payment system act and 2014 regulations authorise mobile money operators; a replacement bill was published for comment in September 2026.
 
 - In a speech published 13 March 2026, the National Bank of Rwanda says the passporting MoU covers payment service providers licensed by the Central Bank of Kenya as home supervisor ([source, 2026-03-13](https://www.bis.org/speeches/20260313-signing-mou-between-central-bank-kenya-and-national-bank-rwanda)).
-- The CBK page states that mobile phone money transfer operators are authorised as Payment Service Providers under the National Payment System Act 2011 and Regulations 2014, in categories including e-money issuer and small money issuer; the page is dated only 2026 (published date used) ([source, 2014](https://web.archive.org/web/20260913085804/https://www.centralbank.go.ke/national-payments-system/)).
+- Capital FM reports the Central Bank of Kenya issued Tanda, a fintech, an eMoney Issuer License, the sixth approval issued ([source, 2024-03-14](https://capitalfm.africa/tanda-obtains-emoney-issuer-license-from-cbk/)).
 - Bowmans describes the National Payment System Act, Cap. 491A as the current Act, which commenced in 2014 and which the 2026 Bill would repeal; it also refers to current regulations under it on suspension and revocation of licences ([source, 2026-09-30](https://bowmanslaw.com/insights/kenya-national-payment-system-bill-2026-proposes-comprehensive-overhaul-of-the-payments-regulatory-framework/)).
 
 ### Liberia: 4 Operating

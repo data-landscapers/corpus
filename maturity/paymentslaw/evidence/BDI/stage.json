@@ -1,16 +1,17 @@
 {
- "iso3": "BDI",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "4",
-   "standing": "in-force",
-   "reach": "non-bank",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "BDI-005;BDI-004;BDI-003",
-   "gaps": "No rule held requires mobile money providers and banks to connect to each other or to a national or regional switch.",
-   "note": "Counted from the four questions by study-ladder-paymentslaw.py."
-  }
- ]
+  "iso3": "BDI",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "reach": "connect",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "BDI-007;BDI-005;BDI-006",
+      "gaps": "Nothing on the four questions.",
+      "note": "Counted from the four questions by study-ladder-paymentslaw.py.",
+      "as_at": "2026-12-07"
+    }
+  ]
 }
