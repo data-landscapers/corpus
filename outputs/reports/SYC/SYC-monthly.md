@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: SYC
-ledger_rows: 13
+ledger_rows: 14
 not_held: 6
-record: 38fab4873717
+record: fee9c319f230
 ---
 
 # News, Nov – Dec 2026
@@ -231,6 +231,20 @@ Seychelles soft-launched the SeyAlert emergency app on 30 October 2026, after we
 **[Republic of Seychelles E-Procurement Expert – Technical Assistance for the Implementation and Institutionalization of the National E-Procurement System](https://www.pou.gov.sc/tenders/consultancies/1875-republic-of-seychelles-e-procurement-expert-technical-assistance-for-the-implementation-and-institutionalization-of-the-national-e-procurement-system)** — Procurement Oversight Unit, Seychelles, 24 November 2026
 
 Seychelles is seeking a 12-month adviser to help its Procurement Oversight Unit implement a national e-procurement system. The government has applied for an African Development Bank grant from its Middle-Income Country Technical Assistance Fund. Expressions of interest are due by 7 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory e-invoicing system (Seychelles Revenue Commission)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Citizens' Budget 2027](https://www.finance.gov.sc/wp-content/uploads/2026/12/261207-Citizens-Budget-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles, 7 December 2026
+
+First-ever plain-language budget: SR 13.50bn spending, SR 649.8m deficit; e-invoicing, online business registry in 2027.
 
 </div>
 
