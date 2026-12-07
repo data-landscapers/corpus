@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: SEN
-ledger_rows: 56
+ledger_rows: 57
 not_held: 2
-record: d3cac57e7b76
+record: 4c7e0caade12
 ---
 
 # News, Nov – Dec 2026
@@ -509,6 +509,36 @@ Senegal's health ministry presented the first report of its National Interoperab
 **[État civil : 77 % des 629 centres déjà équipés du logiciel de gestion, selon le directeur général de l’ANEC - APS](https://aps.sn/etat-civil-77-des-629-centres-deja-equipes-du-logiciel-de-gestion-selon-le-directeur-general-de-lanec/)** — Agence de Presse Sénégalaise (APS), 16 November 2026
 
 Senegal's civil registry agency ANEC said on 16 November 2026 that its certified civil-status software is in 77% of the 629 centres at home. It will extend to consular posts abroad from early 2027, and the diaspora function is built and awaiting tests. National consultations on civil status are set for 5 to 12 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fraude à l’état civil : « Un enjeu de souveraineté nationale », alerte le directeur général de l’ANEC](https://www.seneweb.com/fr/news/Societe/fraude-a-letat-civil-un-enjeu-de-souverainete-nationale-alerte-le-directeur-general-de-lanec_n_999005754.html)** — Seneweb, 7 December 2026
+
+ANEC chief frames civil-status fraud as national security; ten 2027 priorities incl. LGEC rollout, interoperability.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernisation de l’état civil: Moussa Bala Fofana annonce la généralisation du processus](https://lesoleil.sn/societe/modernisation-de-letat-civil-moussa-bala-fofana-annonce-la-generalisation-du-processus/)** — Le Soleil, 7 December 2026
+
+Nearly 20m acts indexed, 18.2m events, 400 centres equipped under EU-backed Nekkal; Khombole held up as model commune.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Live civil-registration database load</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Modernisation de l’état civil: Moussa Bala Fofana annonce la généralisation du processus](https://lesoleil.sn/societe/modernisation-de-letat-civil-moussa-bala-fofana-annonce-la-generalisation-du-processus/)** — Le Soleil, 7 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
