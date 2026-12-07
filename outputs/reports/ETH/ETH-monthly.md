@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: ETH
-ledger_rows: 34
+ledger_rows: 36
 not_held: 5
-record: 828d7c4c6e32
+record: c89e97b384a8
 ---
 
 # News, Nov – Dec 2026
@@ -414,6 +414,20 @@ Addis Fortune reported on 28 November 2026 that PAPSS expects its first transact
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch Interoperable Merchant Port</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Abay Bank launches collateral-free digital loans, diaspora remittance app and Fayda-based remote account opening](https://www.fintechgate.net/259276)** — Fintech Gate, 5 December 2026
+
+Fayda-verified remote account opening; collateral-free loans; remittance app; merchant portal on EthSwitch.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -425,6 +439,20 @@ Addis Fortune reported on 28 November 2026 that PAPSS expects its first transact
 **[Oromia Supreme Court partners Ethiopian AI Institute to modernise judicial services](https://techreviewafrica.com/news/8120/oromia-supreme-court-partners-ethiopian-ai-institute-to-modernise-judicial-services)** — Tech Review Africa, 4 November 2026
 
 The Oromia Supreme Court and the Ethiopian Artificial Intelligence Institute reviewed their joint projects on 4 November 2026. The Institute is building Smart Court systems for the court's operations. The two bodies set frameworks to extend the partnership.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital excise stamp and track-and-trace system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoR set to launch digital excise stamp system this month](https://www.capitalethiopia.com/2026/12/06/mor-set-to-launch-digital-excise-stamp-system-this-month/)** — Capital Newspaper, 6 December 2026
+
+Ethiopia's Ministry of Revenues is expected to launch its digital excise tax stamp system by the end of December 2026. The date is a benchmark under the IMF programme. The launch was first planned for March 2026. Procurement and integration problems caused the delay.
 
 </div>
 
