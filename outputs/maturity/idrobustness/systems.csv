@@ -152,6 +152,7 @@ COD,DRCPass,DRC,other,Trident Digital Tech (Web 3.0 / blockchain),"Ministry of P
 COD,DRC Pass / Tridentity,Democratic Republic of the Congo,idsystem,Tridentity,,,2026-11-06-dpi-map-2026-11-12
 COD,Fichier de Référence de l'Administration publique (FRAP),FRAP,other,"HID DigitalPersona fingerprint readers, PVC cards","Direction de gestion de la base des données numériques des ressources humaines de l'État et de recensement (DBDR), Ministry of Civil Service",,2026-11-30-cod-identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau
 COD,Système national d'identification de la population (SNIP),COD,idsystem,Margins ID Group (technical partner),ONIP,,2026-12-04-cod-onip-le-lancement-des-operations-didentification-nationale-confirme-po
+COD,ONIP national identification programme,DR Congo,idsystem,,ONIP,,2026-12-05-cod-identification-nationale-operations-lancees-a-kinshasa-avant-extension-dans-tout
 COG,Carte nationale d'identite informatisee et securisee,COG,idsystem,,Ministry of Interior,,2024-11-21-decret-2024-2692-carte-nationale-identite-informatisee
 COG,passeport biometrique / titre de voyage de refugie (decret 2020-601),COG,other,,Ministry of Foreign Affairs,,2026-02-07-aci-remise-passeports-biometriques-aux-refugies
 COG,Numéro d'Identification Unique (NIU),Congo,idsystem,,Ministère des Finances,,2025-10-23 Congo relaunches NIU biometric unique-ID card production
@@ -530,6 +531,7 @@ NER,WURI-Niger,Projet d'identification unique en Afrique de l'Ouest pour l'inté
 NER,WURI Niger identification system,Niger,idsystem,,Ministry of the Interior,,2024-11-05-ner-atelier-du-projet-wuri-niger-le-projet-restitue-les-travaux-d-enregist
 NER,AES national biometric identity card,Niger,idsystem,,Ministry of the Interior,,2026-04-25-ner-niger-lancement-officiel-de-la-carte-d-identite-nationale-biometrique
 NER,national biometric identification project,Niger,idsystem,,Agence nationale d'enregistrement et d'identification des personnes physiques,,2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo
+NER,ANEI national identification project,Niger,idsystem,MOSIP (World Bank WURI),Agence nationale de l'enregistrement et de l'identification des personnes physiques (ANEI),,2026-12-04-tgo-identification-biometrique-le-togo-s-impose-comme-reference-aupres-du-niger
 NGA,National Identification Number (NIN),Nigeria,idsystem,,NIMC,,2026-10-14-nga-techcabal-nimc-identity-database-locally-hosted
 NGA,National Identification Number (NIN) and National e-ID Card,Nigeria,idsystem,,NIMC,,2026-09-16-nga-thisday-fg-december-deadline-95-percent-nin-coverage
 NGA,National Identification Number (NIN),Nigeria,idsystem,,NIMC,,2026-09-07-nigeria-nin-62-5-million-gap-world-bank-id4d
@@ -743,6 +745,7 @@ TGO,Togo national electronic identification (EID) platform on MOSIP,Togo,idsyste
 TGO,e-ID Togo (NIU),Agence Nationale d'Identification (ANID),idsystem,MOSIP,ANID,,2025-08-25-tgo-e-id-togo-et-protection-des-donnees-personnelles-le-togo-a-fait-le-cho
 TGO,e-ID Togo,Togo,idsystem,,ANID,,2025-05-24-tgo-identification-biometrique-au-togo-un-projet-d-inclusion-sociale-pour
 TGO,e-ID,Togo,idsystem,,ANID,,2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo
+TGO,ANID national biometric ID system,Togo,idsystem,MOSIP (World Bank WURI),Agence nationale d'identification (ANID),,2026-12-04-tgo-identification-biometrique-le-togo-s-impose-comme-reference-aupres-du-niger
 TUN,Biometric national identity card,Tunisia,idsystem,,Ministry of Interior,,2024-04-23 Tunisia - Biometric ID card and passport usage to begin in H1 2025
 TUN,Biometric ID (chip-enabled biometric identity card),Tunisia,idsystem,,Ministry of Interior,,2024-03-07 Eight years in the making - Tunisia's Biometric ID and Passport Bills risk rights
 TUN,Biometric Passport,Tunisia,other,,Ministry of Interior,,2024-03-07 Eight years in the making - Tunisia's Biometric ID and Passport Bills risk rights
