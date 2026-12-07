@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: ZMB
-ledger_rows: 37
+ledger_rows: 38
 not_held: 28
-record: 78bfff1ca10f
+record: 783648426e29
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: 78bfff1ca10f
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -679,6 +681,28 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[Zambia Plans 10 Million More Smartphones in Five-Year Digital Push](https://www.ecofinagency.com/news-digital/0611-60555-zambia-plans-10-million-more-smartphones-in-five-year-digital-push)** — Ecofin Agency, 6 November 2026
 
 Zambia's Technology and Science Minister Felix Mutati set a target of 10 million additional smartphones over five years, towards broadband access for 80% of the population. He spoke at a meeting with Airtel Zambia on 5 November 2026. Airtel cited ZICTA figures of 12.4 million smartphone connections out of about 27 million (reported 6 November 2026).
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lobito corridor transport observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
 
 </div>
 
