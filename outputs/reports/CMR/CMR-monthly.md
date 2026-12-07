@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: CMR
-ledger_rows: 38
+ledger_rows: 39
 not_held: 4
-record: 249f21f4e9f6
+record: 6657f09a9ae6
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 249f21f4e9f6
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
@@ -209,6 +211,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
 
 Cameroon's draft 2027 finance law, published in early December 2026, would require fintech operators to send customs each month the details of payments linked to their clients' imports and exports. Parliament has yet to pass it.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC free roaming</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Gabon–Cameroon roaming at local rates from 10 Nov 2026; ARTAC: 2 of 213 links live in April 2024.
 
 </div>
 
