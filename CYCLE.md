@@ -31,6 +31,10 @@ last_reviewed: 2026-10-03
 
 **In a cycle there is no repair at the seam.** The cycle stops, does not render, and **does not re-attempt the build**. Log the render half as not run, write the message, stand down. The cycle is finished later by a plain `RENDER.md` run.
 
+## Usage never shortens a cycle
+
+**A cycle works every step whole: stage 4 the full work order, 3a its two hours** *(Bill, 2026-12-07)*. The nightly usage figure is a floor to reach, never a ceiling to stop under, and no run can read live usage anyway. On 6 December a cycle stopped stage 4 at 15 of 53 units and skipped 3a "to keep usage near the target", using 1 point of 6 available.
+
 ## The run
 
 0. **`python scripts/usage.py handover`** first (`manage/usage.csv`).
