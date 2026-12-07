@@ -241,7 +241,7 @@ Government data was published for download on the Page Nationale Recapitulative 
 
 Two public bodies published agricultural data for download on one ministry hub in 2026; no open licence is on record.
 
-- The Ministry of Agriculture's National Agri Data Hub lists 1,910 datasets in RDF and JSON-LD formats, with no data licence stated ([source, 2026-06-13](https://data.moa.gov.et/dataset/)).
+- The Ministry of Agriculture's National Agri Data Hub lists 1,910 datasets in RDF and JSON-LD formats, with no data licence stated ([source, 2026-06-13](https://web.archive.org/web/20260613004216/https://data.moa.gov.et/dataset/)).
 - The Ethiopian Statistics Service says its dissemination office manages the national data dissemination platforms including STATBANK, microdata repositories and web portals, and provides Public Use Files for public access; as_of is the document's published date, as it describes the service running ([source, 2026-05-06](https://ess.gov.et/about-ess/departments/statistical-data-dissemination-and-access/)).
 
 ### Gabon: 2 Nascent

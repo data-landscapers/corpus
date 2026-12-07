@@ -8,6 +8,6 @@
 
 **Share reported.** No source found since October 2023 gives a figure for revenue paid electronically. The nearest fact found: [in August 2026 about 16 institutions were in the pipeline for the unified payment platform](<https://addisfortune.news/fed-tests-a-payment-window-for-the-whole-government-starting-with-health>).
 
-***Also on file***. [e-Gov / MESOB one-stop centres](<https://www.ena.et/web/eng/w/eng_7884567>); [Federal Government Electronic Payment Directive 71/2020](<https://www.mofed.gov.et/media/filer_public/7e/a5/7ea5bf66-de9b-447d-b34d-8ca9667ddf50/1069_2017_yamanegesete_maseriyaa_beetoce_faqaade_katasathaacawe_yakefeyaa_agalegelote_sachiwoce_kefeyaa_yamiqabalubatene.pdf>).
+***Also on file***. [e-Gov / MESOB one-stop centres](<https://web.archive.org/web/20251209213039/https://www.ena.et/web/eng/w/eng_7884567>); [Federal Government Electronic Payment Directive 71/2020](<https://www.mofed.gov.et/media/filer_public/7e/a5/7ea5bf66-de9b-447d-b34d-8ca9667ddf50/1069_2017_yamanegesete_maseriyaa_beetoce_faqaade_katasathaacawe_yakefeyaa_agalegelote_sachiwoce_kefeyaa_yamiqabalubatene.pdf>).
 
 ***Not found***. No source found since October 2023 says the main federal taxes are filed and paid electronically; the e-tax extension of January 2024 was an announcement. No figure for revenue paid electronically has been found.

@@ -142,7 +142,7 @@ Final results of the RGPH-3 2024 were published in 2026; no household survey pub
 
 The 2017 census's third report volume is published; no national household survey with results since 2023 is known.
 
-- The Ministry of Economic Planning and Development's documents page lists 'The 2017 Population and Housing Census Volume 3' among its publications, a report volume of the 2017 census; the page gives no release date, so the page's 2026 date is used ([source, 2026](https://www.gov.sz/index.php/news-and-events-sp-12117351)).
+- The Ministry of Economic Planning and Development's documents page lists 'The 2017 Population and Housing Census Volume 3' among its publications, a report volume of the 2017 census; the page gives no release date, so the page's 2026 date is used ([source, 2026](https://web.archive.org/web/20260124171726/https://www.gov.sz/index.php/news-and-events-sp-12117351)).
 - The minister said the last population and housing census was conducted in 2017 and was the country's first digital census ([source, 2017](https://times.co.sz/27831/news/ministry-unfpa-launch-population-housing-economic-census/)).
 
 ### Ghana: 4 Operating

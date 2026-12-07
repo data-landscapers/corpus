@@ -8,6 +8,6 @@
 
 **Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact: [from October 2024 Ethiopian customers could receive transfers from M-Pesa Kenya](<https://www.connectingafrica.com/mobile-money/safaricom-enables-m-pesa-transfers-between-kenya-ethiopia>).
 
-***Also on file***. [National Digital Payment Strategy 2026-2030](<https://www.ena.et/web/eng/w/eng_7884567>); [PAPSS](<https://www.afreximbank.com/ethiopia-joins-papss-network-as-national-bank-of-ethiopia-and-papss-announce-the-2nd-edition-of-cowry-in-addis-ababa/>).
+***Also on file***. [National Digital Payment Strategy 2026-2030](<https://web.archive.org/web/20251209213039/https://www.ena.et/web/eng/w/eng_7884567>); [PAPSS](<https://www.afreximbank.com/ethiopia-joins-papss-network-as-national-bank-of-ethiopia-and-papss-announce-the-2nd-edition-of-cowry-in-addis-ababa/>).
 
 ***Not found***. No source found says an Ethiopian institution is a live PAPSS participant that can send as well as receive, or is live on another regional system.
