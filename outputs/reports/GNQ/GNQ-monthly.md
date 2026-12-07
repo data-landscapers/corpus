@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: GNQ
-ledger_rows: 17
+ledger_rows: 18
 not_held: 6
-record: 03b9b873db3c
+record: 939524aa3594
 ---
 
 # News, Nov – Dec 2026
@@ -189,6 +189,8 @@ Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -243,6 +245,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[El Ejecutivo aprueba la segunda propuesta para la modernización integral de CNEDOGE](https://www.guineaecuatorialpress.com/noticias/el_ejecutivo_aprueba_la_segunda_propuesta_para_la_modernizacion_integral_de_cnedoge)** — Oficina de Información y Prensa de Guinea Ecuatorial, 12 November 2026
 
 Equatorial Guinea's government approved on 11 November 2026 the second of three investment options to modernise CNEDOGE, which issues national identity documents and passports. The plan renews servers, storage, security, networks, power supply and biometric capture and issuing equipment, much of it in service since 2017. The initial invoice was revised 40% downward; the amount is not stated.
+
+</div>
+
+</div>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Money transfer operators (Gajo Money, M-Line, Rosa Money)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Usuarios de Rosa Money denuncian más de un mes de dificultades para retirar su dinero en Bata](https://ahoraeg.com/sociedad/2026/12/07/usuarios-de-rosa-money-denuncian-mas-de-un-mes-de-dificultades-para-retirar-su-dinero-en-bata/)** — AHORAEG, 7 December 2026
+
+Over a month of cash shortages and closed agencies; no company word on cause or restoration date.
 
 </div>
 
