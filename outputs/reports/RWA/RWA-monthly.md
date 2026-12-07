@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: RWA
-ledger_rows: 23
+ledger_rows: 25
 not_held: 7
-record: fd318d6a2adc
+record: b86d52908713
 ---
 
 # News, Nov – Dec 2026
@@ -63,6 +63,20 @@ Rwanda Cooperation and Liberia's Ministry of Local Government signed a five-year
 **[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA model digital inclusion policy and regulatory framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMESA advances regional digital inclusion framework at Kigali validation workshop](https://rwandainspirer.com/comesa-advances-regional-digital-inclusion-framework-at-kigali-validation-workshop/)** — Rwanda Inspirer, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Second validation workshop, Kigali, 7 Dec 2026; IDEA programme USD 2.48bn; Rwanda targets 85% digital inclusion by 2029.
 
 </div>
 
@@ -337,6 +351,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Rwanda's digital payments reach 341% of GDP as 84% of users face fraud attempts](https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/)** — Taarifa Rwanda, 4 December 2026
 
 National Bank of Rwanda Governor Soraya Hakuziyaremye spoke on 3 December 2026. She said electronic payments reached 341% of GDP in the first half of 2026. Six years earlier the figure was 78.2%. Active eKash accounts rose from 2 million in October 2025 to 8.3 million in October 2026. She also said that only 14% of adults have access to formal credit. She warned of greater fraud exposure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eKash Request to Pay and interoperable QR payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt plans eKash upgrade for merchant, bill payments](https://www.newtimes.co.rw/article/40992/news/economy/govt-plans-ekash-upgrade-for-merchant-bill-payments)** — The New Times, 6 December 2026
+
+Request to Pay and interoperable QR planned; 8.88m users by 2 Dec 2026; Rwf20 cap on transfers up to Rwf10m.
 
 </div>
 
