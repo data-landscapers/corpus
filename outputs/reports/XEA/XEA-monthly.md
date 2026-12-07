@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: XEA
-ledger_rows: 18
+ledger_rows: 21
 not_held: 0
-record: bf50e4f5629a
+record: 96b12ce0d809
 ---
 
 # News, Nov – Dec 2026
@@ -74,6 +74,20 @@ IGAD's steering committee for the Horn of Africa digital market project met in M
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA Model Policy and Regulatory Framework for Digital Inclusion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMESA advances regional digital inclusion framework at Kigali validation workshop](https://rwandainspirer.com/comesa-advances-regional-digital-inclusion-framework-at-kigali-validation-workshop/)** — Rwanda Inspirer, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Second validation workshop, Kigali, 7 Dec 2026; IDEA programme USD 2.48bn; Rwanda targets 85% digital inclusion by 2029.
+
+</div>
+
+</div>
+
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
@@ -109,6 +123,22 @@ The EAC Council of Ministers met for the 48th time on 30 November 2026. It adopt
 **[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Launch at Second EAC Digital Leaders Forum, Dar es Salaam; Tanzania unveils Jamii LLM, Jamii App, Jamii Pay.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+DPI Acceleration Mechanism in preparation; EAC trade $156.6bn (2025); Tanzania's Jamii LLM, App and Pay showcased.
 
 </div>
 
@@ -163,6 +193,36 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kiswahili Trust Mark for language technologies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kiswahili’s move into AI brings language quality into regional technology policy](https://inafrika.co.tz/kiswahili-ai-standards-east-african-commission/)** — InAfrika, 7 December 2026
+
+Analysis: proposed Kiswahili Trust Mark only begun; Oct 2026 ministers ordered AI certification benchmarks.
 
 </div>
 
@@ -347,6 +407,20 @@ Fifteen COMESA member states validated a Regional Digital Inclusion Strategy and
 **[European Union — TradeMark Africa, Horn of Africa green and digital trade corridor action, 2026](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — European Union, 1 November 2026
 
 The European Union committed EUR 20 million in 2026 to a four-year Horn of Africa trade programme. TradeMark Africa implements it with Ethiopia, Djibouti and Somalia, covering digital trade systems and greener freight.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC Digital Public Infrastructure Acceleration Mechanism</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
