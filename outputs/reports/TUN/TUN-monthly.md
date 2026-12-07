@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: TUN
-ledger_rows: 44
+ledger_rows: 45
 not_held: 4
-record: 3516947ba121
+record: 325b190a0378
 ---
 
 # News, Nov – Dec 2026
@@ -405,6 +405,20 @@ On 18 November 2026 Tunisia's education minister told parliament that school-lif
 **[Agriculture : la Tunisie prépare une plateforme numérique dédiée aux sols](https://www.webmanagercenter.com/2026/12/01/578402/agriculture-la-tunisie-prepare-une-plateforme-numerique-dediee-aux-sols/)** — Webmanagercenter, 1 December 2026
 
 Tunisia held a national workshop on 30 November 2026 to draft a roadmap for a unified national soil information system. It forms part of the FAO SoilFER-VACS project, which Japan funds.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SINDA 2 customs information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Douane tunisienne célèbre 70 ans de tunisification et accélère sa transition numérique](https://www.tunisienumerique.com/la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique/)** — Tunisie Numérique, 6 December 2026
+
+Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA 2 information system should begin in January 2027. It aims at paperless procedures through electronic signature. It also plans a unified digital space linking ministries and traders.
 
 </div>
 
