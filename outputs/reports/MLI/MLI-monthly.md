@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: MLI
-ledger_rows: 26
+ledger_rows: 27
 not_held: 1
-record: 998aa7443dfd
+record: 6964625d1f17
 ---
 
 # News, Nov – Dec 2026
@@ -293,6 +293,20 @@ Mali's Justice Minister, Mamoudou Kassogué, announced that the e-justice platfo
 **[Abdoulaye Imrane Toure  sur la modernisation de l'administration domaniale et foncière : "A travers ce portail électronique, notre ambition est de rapprocher davantage l'Administration foncière des citoyens"](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)** — Maliweb (Aujourd'hui-Mali), 28 November 2026
 
 Mali's land and cadastre directorate launched a website and an online services portal on 19 November 2026, according to a report of 28 November. The minister for urban planning and land said the portal is meant to bring land administration closer to citizens. The report presents it as one step in a wider land modernisation effort.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Agency for the Security of Civil Status Documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sécurisation de l’état civil : le Ministre Coulibaly ouvre la première session du Conseil d’administration de l’ANSAEC](https://matd.gouv.ml/securisation-de-letat-civil-le-ministre-coulibaly-ouvre-la-premiere-session-du-conseil-dadministration-de-lansaec)** — Ministère de l’Administration territoriale et de la Décentralisation (Mali), 4 December 2026
+
+First ANSAEC board session, 3 Dec 2026; 2027 budget, organisational framework and own-revenue plan on agenda.
 
 </div>
 
