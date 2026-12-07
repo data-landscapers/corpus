@@ -1,0 +1,15 @@
+{
+ "slug": "2026-07-15-bdi-burundipay-a-solution-to-boost-financial-inclusion-in-burundi",
+ "facts": [],
+ "systems": [
+  {
+   "system": "BurundiPay",
+   "country_label": "Burundi",
+   "class": "other",
+   "platform": "instant payment system",
+   "owner": "Bank of the Republic of Burundi",
+   "tiers": ""
+  }
+ ],
+ "note": "B2B payments through BurundiPay are not e-procurement."
+}

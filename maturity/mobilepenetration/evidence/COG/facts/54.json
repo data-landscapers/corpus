@@ -1,0 +1,15 @@
+{
+ "slug": "2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Mobile telephony penetration",
+   "country_label": "95.2% mobile telephony penetration, 2025 (subscriptions)",
+   "class": "other",
+   "platform": "",
+   "owner": "ARPCE",
+   "tiers": ""
+  }
+ ],
+ "note": "The 95.2% is subscription penetration, not the share of people who own a phone."
+}
