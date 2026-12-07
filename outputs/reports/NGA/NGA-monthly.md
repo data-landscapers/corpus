@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: NGA
-ledger_rows: 122
+ledger_rows: 130
 not_held: 8
-record: bb6dda9ceb1a
+record: 0ece4c105ddb
 ---
 
 # News, Nov – Dec 2026
@@ -217,6 +217,56 @@ Nigeria signed the Income Tax (Significant Economic Presence) Order, 2026, repor
 **[Statement of the National Democratic Institute Pre-Election Assessment Mission ahead of Nigeria 2027 General Elections](https://ndi.org/sites/default/files/2026-12/FINAL-Nigeria-2026-PEAM-Statement.pdf)** — National Democratic Institute, 5 December 2026
 
 A National Democratic Institute mission visited Nigeria from 1 to 5 December 2026, ahead of the 2027 elections. It found that registrations carrying AI-generated photographs had undermined confidence in the voter register. It reports that the electoral commission's biometric checks removed 1,608,660 invalid or duplicate new registrants.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SERAP suit on NERSI relief disclosure (FHC/ABJ/CS/2976/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NERSI: SERAP sues Humanitarian Ministry over failure to disclose details of ₦50,000 relief payments, beneficiaries](https://www.vanguardngr.com/2026/12/nersi-serap-sues-humanitarian-ministry-over-failure-to-disclose-details-of-%e2%82%a650000-relief-payments-beneficiaries/)** — Vanguard, 6 December 2026
+
+Suit FHC/ABJ/CS/2976/2026 seeks beneficiary lists, payment-provider contracts and personal-data safeguards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybercrimes (Amendment) Act 2024</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alleged Cybercrime: Over 15 CSOs Call For Release Of Soyombo, Ojukwu](https://www.channelstv.com/2026/12/07/alleged-cybercrime-over-15-csos-call-for-release-of-soyombo-ojukwu/)** — Channels TV, 7 December 2026
+
+19 CSOs ask Attorney-General to drop five-count case; repeal of Cybercrimes Act s.24 sought; trial 8 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orelope-Adefulire, Ojukwu and Soyombo: Where Does Investigative Journalism End and Cyberbullying Begin](https://www.thisdaylive.com/2026/12/07/orelope-adefulire-ojukwu-and-soyombo-where-does-investigative-journalism-end-and-cyberbullying-begin/)** — ThisDay, 7 December 2026
+
+1 Dec 2026 arraignment: Ojukwu hospitalised, Soyombo remanded at Kuje; cyberstalking charges over SDG-office stories.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Customs Service Act 2023</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs seeks N’Assembly review of 2023 law as AfCFTA, digital trade expose gaps](https://businessday.ng/news/article/customs-seeks-nassembly-review-of-2023-law-as-afcfta-digital-trade-expose-gaps/)** — BusinessDay, 7 December 2026
+
+Adeniyi cites border connectivity gaps, system downtime, B'Odogwu uptake; Senate customs committee backs review.
 
 </div>
 
@@ -459,6 +509,28 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[National Council on Health approves 2026 national telemedicine guidelines](https://fmino.gov.ng/national-council-on-health-approves-2026-national-telemedicine-guidelines/)** — Federal Ministry of Information and National Orientation, 23 November 2026
 
 Nigeria's federal health ministry, states and the FCT are to adopt national telemedicine guidelines approved in November 2026. The National Council on Health approved them at its 67th meeting in Nasarawa, held 16-20 November 2026. The council named gaps in governance, interoperability, data protection and cybersecurity, and recommended budget lines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NCC interconnection quality-of-service business rules 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communications Networks Interconnection Regulations - Business Rules 2026](https://ncc.gov.ng/sites/default/files/2026-12/Business-Rules-for-Interconnection-of-Networks-Regulations-2026.pdf)** — Nigerian Communications Commission, 1 December 2026
+
+Interconnect KPIs: route availability 99.99%, congestion 0.5% max, CLI spoofing 0.1% cap, direct-link E1 thresholds.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCC Sets New Business Rules for Telecoms Operators to Boost Service Quality](https://www.thisdaylive.com/2026/12/07/ncc-sets-new-business-rules-for-telecoms-operators-to-boost-service-quality/)** — ThisDay, 7 December 2026
+
+Interconnection KPIs: ASR 35%+ mobile, 40%+ fixed; congestion 0.5% max; route availability 99.99%; erlang floors.
 
 </div>
 
@@ -1068,6 +1140,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NIMC as national root certification authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIMC targets January 2027 rollout of 20-year digital certification infrastructure](https://businessday.ng/bd-weekender/tech/article/nimc-targets-january-2027-rollout-of-20-year-digital-certification-infrastructure/)** — BusinessDay (Nigeria), 7 December 2026
+
+PKI keys valid 20 years, certificates via NINAuth; ISO 27001, 22301 and 27701 certified after Apr-Oct 2026 audit.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1314,6 +1400,14 @@ INEC said on 11 November 2026 that it had flagged 54 registration personnel in 1
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[INEC to replace stolen PVCs with downloadable version](https://www.vanguardngr.com/2026/12/inec-to-replace-stolen-pvcs-with-downloadable-version/)** — Vanguard, 5 December 2026
+
+820 cards stolen in Bauchi deactivated; downloadable PVC under Electoral Act 2026 s.18(1); 4m+ register entries removed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1325,6 +1419,20 @@ INEC said on 11 November 2026 that it had flagged 54 registration personnel in 1
 **[The Government of Nigeria and UNHCR launch the Digital Gateway to expand access to services for displaced and stateless people](https://www.unhcr.org/africa/news/press-releases/government-nigeria-and-unhcr-launch-digital-gateway-expand-access-services)** — UNHCR, 23 November 2026
 
 UNHCR announced on 23 November 2026 that Nigeria and UNHCR launched the Digital Gateway. It is an online service for refugee and asylum-seeker pre-registration, appointments and record updates. It starts in Abuja with the national refugee commission.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NFIU Trust Registration Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NFIU Unveils Trust Portal to Tackle Wealth Concealment, Other Financial Crimes](https://www.thisdaylive.com/2026/12/07/nfiu-unveils-trust-portal-to-tackle-wealth-concealment-other-financial-crimes/)** — ThisDay, 7 December 2026
+
+Digital trust register naming beneficial owners, Legal Arrangements Regulations 2024; FATF Immediate Outcome 5.
 
 </div>
 
@@ -1525,6 +1633,20 @@ The Nigeria Police Force moved applications for police extracts wholly online fr
 **[NIMASA to roll out AI-powered MEMS to digitise maritime regulation, boost revenue](https://thenationonlineng.net/nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue/)** — The Nation, 6 December 2026
 
 NIMASA said it will introduce the Maritime Electronic Management System. Its concessionaire, RDC MEMS Project Limited, builds it under a public-private partnership. It covers registration, licensing and payments for vessels, companies and seafarers. Rollout is phased, and no start date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Plateau State AI surveillance cameras (5,000)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plateau killings expose eight-month delay in Tinubu’s 5,000 AI camera promise](https://businessday.ng/technology/article/plateau-killings-expose-eight-month-delay-in-tinubus-5000-ai-camera-promise/)** — BusinessDay (Nigeria), 7 December 2026
+
+Directive of 2 Apr 2026 still at BPP final procurement on 6 Dec 2026; cost, contractor and schedule undisclosed.
 
 </div>
 
@@ -1957,6 +2079,20 @@ Nigeria's iDICE programme has opened applications for the first cohort of a free
 **[NAFEST Career Centre connects 3,000 youths to 24 career services](https://www.vanguardngr.com/2026/12/nafest-career-centre-connects-3000-youths-to-24-career-services/)** — Vanguard, 4 December 2026
 
 A career centre at the National Festival of Arts and Culture in Enugu ran from 23 to 27 November 2026. It reached nearly 3,000 young Nigerians through 24 service providers. TechQuest STEM Academy ran it with GIZ and the Enugu Job Centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Code Anambra digital skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Anambra launches digital skills programme for 1m people](https://www.vanguardngr.com/2026/12/anambra-launches-digital-skills-programme-for-1m-people/)** — Vanguard, 6 December 2026
+
+Code Anambra Cohort 2: 5,000 trainees, AI compulsory; four months' training plus two of mentorship; 13.7ha SID site.
 
 </div>
 
