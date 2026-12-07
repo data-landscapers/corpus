@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: GAB
-ledger_rows: 22
+ledger_rows: 28
 not_held: 11
-record: ed584533b824
+record: 913b003cbc96
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: ed584533b824
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -72,6 +74,22 @@ Gabon's digital economy ministry reported that its technical committee met on 2 
 
 </div>
 
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulatory status of crypto-assets in the CEMAC zone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Libreville, 5 Dec 2026; COSUMAF, BGFIBank, UBA at crypto event; COBAC ban since May 2022 vs COSUMAF PSAN status.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -102,6 +120,20 @@ Gabon's data-protection authority, APDPVP, opened a consultation on new regulato
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection authority inspection after the FINAM breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaque contre FINAM : l’APDPVP annonce un contrôle des installations informatiques](https://www.gabonreview.com/cyberattaque-contre-finam-lapdpvp-annonce-un-controle-des-installations-informatiques/)** — GabonReview, 7 December 2026
+
+Ransomware hit 30 Apr 2026; breach notified under Law 025/2023 art. 79; APDPVP plans on-site inspection.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -118,6 +150,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Free roaming under the One Africa Network and the CEMAC roaming regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Gabon–Cameroon roaming at local rates from 10 Nov 2026; ARTAC: 2 of 213 links live in April 2024.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -129,6 +175,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Sveltana Ntsame Ndong : "Lutter contre les fake news, c'est protéger la démocratie"](https://union.sonapresse.com/fr/sveltana-ntsame-ndong-lutter-contre-les-fake-news-cest-proteger-la-democratie)** — L'Union - Sonapresse, 3 December 2026
 
 In December 2026 the spokesperson of Gabon's communication professionals' association, Apic, described its fact-checking initiative, Apic Vérif. The association trains journalists to verify and source information and asks the public to check before sharing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arrests and prosecutions over online speech</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Éric Otsetse et Gide Ondo Ndong : une incarcération qui enflamme la toile](https://union.sonapresse.com/fr/eric-otsetse-et-gide-ondo-ndong-une-incarceration-qui-enflamme-la-toile)** — L'Union - Sonapresse, 5 December 2026
+
+Provisional detention 30 November over video on Housing Minister Mays Mouissi's assets; online speech debate.
 
 </div>
 
@@ -151,6 +211,20 @@ In December 2026 the spokesperson of Gabon's communication professionals' associ
 **[Fibre optique : le Gabon confie l’exploitation du réseau Lambaréné–Mouila à Gabon Fiber](https://techies.ga/article/fibre-optique-le-gabon-confie-lexploitation-du-reseau-lambarenemouila-a-gabon-fiber)** — Techies, 16 November 2026
 
 Gabon Fiber took over operation, maintenance and sales of the Lambaréné–Fougamou–Mouila fibre section on 16 November 2026, under a partnership concluded on 14 September 2026. Digital-economy minister Mark-Alexandre Doumba said the Moov Africa Gabon Telecom partnership raised FCFA 3 billion without state budget funds. It is meant to extend the national backbone from 1,782 to 3,433 km.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Canal+ Telecom (CanalBox) fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Canal+ Telecom Gabon : 80 % de fibre optique déployés en 10 ans et un bilan 2026 satisfaisant](https://union.sonapresse.com/fr/canal-telecom-gabon-80-de-fibre-optique-deployes-en-10-ans-et-un-bilan-2026-satisfaisant)** — L'Union - Sonapresse, 7 December 2026
+
+225,000 premises in Libreville, 45,000 in Port-Gentil; social-media suspension hit revenue; 70% incident resolution.
 
 </div>
 
@@ -293,6 +367,20 @@ Gabon's civil-service minister, Laurence Ndong, met the World Bank's representat
 **[Gabon/Digitalisation : « REGULATOUR », une solution numérique pour moderniser le secteur artisanal](https://agpgabon.ga/gabon-digitalisation-regulatour-une-solution-numerique-pour-moderniser-le-secteur-artisanal/)** — Agence Gabonaise de Presse, 28 November 2026
 
 Gabon's ministers for the digital economy and for tourism and crafts presented REGULATOUR on 27 November 2026. The platform, built by the national digital infrastructure agency, is meant to simplify artisans' administrative procedures. The date and venue of its official launch have not been announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic monitoring of offenders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Surpopulation carcérale et bracelet électronique : le Gabon prépare l’exécution des peines hors de prison](https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/)** — GabonReview, 6 December 2026
+
+CFA 3 billion operator investment; Libreville pilot; ten-year transfer to state; enabling law in drafting.
 
 </div>
 
