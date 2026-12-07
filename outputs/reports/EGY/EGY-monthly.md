@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: EGY
-ledger_rows: 69
+ledger_rows: 73
 not_held: 32
-record: 269bfc68a149
+record: 392cc9653201
 ---
 
 # News, Nov – Dec 2026
@@ -404,6 +404,8 @@ Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 t
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -499,6 +501,22 @@ Raya Holding said on 29 November 2026 that Raya Data Center will buy all of GPX 
 **[Raya Holding — acquisition of GPX Egypt, 2026](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Raya Holding for Financial Investments, 29 November 2026
 
 Raya Holding, through its Raya Data Center subsidiary, signed definitive agreements to acquire 100 per cent of GPX Egypt in a USD 145m equity transaction, announced on 29 November 2026. Africa50 is a strategic partner, with its contribution not stated. Closing is expected in the first half of 2027.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian Financial Cybersecurity Framework (EG-FinCSF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[البنك المركزي يُطلق الإصدار الثاني من الإطار الشامل للأمن السيبراني للقطاع المصرفي والمالي](https://www.youm7.com/story/2026/12/6/البنك-المركزي-يُطلق-الإصدار-الثاني-من-الإطار-الشامل-للأمن-السيبراني/7644664)** — Al-Youm7 (Youm7), 6 December 2026
+
+EG-FinCSF v2.0: 388 controls drawn from 38+ international standards; three-stage risk-based assessment; grace period.
 
 </div>
 
@@ -1106,6 +1124,20 @@ Egyptian MP Bassam El-Sawaf has tabled a 28-article bill on digital education an
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI platform for flagging online risks to children (member's proposal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt considers AI system for responding to online risks to children](https://techacrossafrica.com/2026/12/07/egypt-considers-ai-system-for-responding-to-online-risks-to-children/)** — Tech Across Africa, 7 December 2026
+
+MP Zeinab Bashier's proposal; human review, audits and appeals; private chats excluded; pilot before rollout.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1153,6 +1185,34 @@ Telecom Egypt's revenue for the first nine months of 2026 rose 19% year on year 
 **[Egypt’s ICT Minister inaugurates iQor delivery centre as company plans $100m investment](https://techreviewafrica.com/news/8513/egypt-s-ict-minister-inaugurates-iqor-delivery-centre-as-company-plans-100m-investment)** — Tech Review Africa, 26 November 2026
 
 Egypt's ICT minister, Raafat Hendy, inaugurated a delivery centre in New Cairo run by US outsourcing firm iQor. The centre employs about 500 people serving clients in eight languages. iQor says it plans a further $100 million investment over five to seven years, after $15 million committed in 2025 and 2026. The inauguration date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Noventiq Cairo office</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Noventiq ouvre un bureau au Caire et veut doubler ses effectifs en Égypte](https://www.wearetech.africa/fr/fils/breves/breves-simple/noventiq-ouvre-un-bureau-au-caire-et-veut-doubler-ses-effectifs-en-egypte)** — wearetech.africa, 7 December 2026
+
+Egypt headcount to double from about 100 to 200; 400 Egyptian clients; Saudi market in view.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WORX AI 720 on Aurai Box, AI platform for financial services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cubic and Link Datacenter Launch Egypt’s First Sovereign AI Ecosystem for Financial Services](https://techafricanews.com/2026/12/07/cubic-link-datacenter-egypt-sovereign-ai-financial-services/)** — Tech Africa News, 7 December 2026
+
+WORX AI 720 on Aurai Box; on-premise or Egypt-hosted, offline-capable AI for banks and insurers.
 
 </div>
 
