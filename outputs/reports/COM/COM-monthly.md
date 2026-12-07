@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-05
-period: 2026-11-01 to 2026-12-05
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: COM
 ledger_rows: 10
 not_held: 22
-record: 94c6b4fa5c6d
+record: c89eb878749f
 ---
 
 # News, Nov – Dec 2026
@@ -101,6 +101,14 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 **[Les Comores disposent désormais de leurs codes postaux](https://coji-comores.km/actualite?slug=les-comores-disposent-desormais-de-leurs-codes-postaux)** — Ministere des Postes, des Telecommunications, de l'Economie numerique et de la Transparence (Comores), 30 November 2026
 
 The Comoros postal and telecommunications ministry and the Ngazidja governorate presented a new postal code system on 19 November 2026. They did so at Mrodjou, before the island's mayors and prefect. The codes follow Universal Postal Union standards and have five digits starting 99. On Ngazidja they run from 99300 to 99556 and cover 212 localities in 14 circonscriptions. Street names and house numbers come next, then extension to Anjouan and Moheli.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Codes postaux : Mohéli entre dans une nouvelle ère d’identification territoriale](https://lagazettedescomores.com/société/codes-postaux-mohéli-entre-dans-une-nouvelle-ère-d’identification-territoriale-.html)** — La Gazette des Comores, 7 December 2026
+
+Postal-code booklet handed to Moheli mayors 2 Dec 2026; street addressing next, national coverage targeted by end-2027.
 
 </div>
 
