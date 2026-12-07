@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: KEN
-ledger_rows: 111
+ledger_rows: 118
 not_held: 5
-record: 2845d76fcccf
+record: 1f344bb2d1a0
 ---
 
 # News, Nov – Dec 2026
@@ -408,6 +408,14 @@ The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. Th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gachagua vows January protests over proposed 2027 elections technology](https://www.standardmedia.co.ke/politics/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology)** — The Standard, 6 December 2026
+
+January 2027 street protests and IEBC march planned; Miru accused of past rigging in Philippines, Iraq, DRC.
+
+</div>
+
 </div>
 
 ## Finance
@@ -592,6 +600,28 @@ Savanna Telecom announced plans on 17 November 2026 for one million more fibre h
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kenya Power power-line fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Request for Expression of Interest: Strategic Partnerships for Nationwide Fibre Infrastructure Commercialisation, Wholesale Connectivity and Digital Inclusion (KP1/1/3A/4/1/EOI/001/26-27)](https://kplc.co.ke/storage/01M86WRBCWRA7Z2XTND2NPVEQR.pdf)** — Kenya Power and Lighting Company Plc, 24 November 2026
+
+Open-access, wholesale-only market sounding, not a tender; IRUs to 20 years; responses by 16 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Power eyes more companies to lease fibre capacity](https://www.businessdailyafrica.com/bd/corporate/technology/kenya-power-eyes-more-companies-to-lease-fibre-capacity-11242500)** — Business Daily (Kenya), 7 December 2026
+
+8,000 km of power-line fibre offered to ISPs, bids close 16 Dec 2026; leasing revenue Sh1.39bn in FY to June 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Zuku fixed internet (Wananchi Group)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -627,6 +657,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Nyanza Digital Summit 2026 Concludes with Call for Stronger Partnerships to Drive Digital Innovation](https://www.ict.go.ke/nyanza-digital-summit-2026-concludes-call-stronger-partnerships-drive-digital-innovation)** — Ministry of Information, Communications and the Digital Economy (Kenya), 4 December 2026
 
 Kenya's ICT principal secretary told a summit in Siaya in December 2026 that more than 40,000 km of a targeted 100,000 km of fibre had been laid. He said 520 digital hubs are operating. The summit also graduated 150 digital-skills trainees.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chirchir unveils Sh5 trillion infrastructure plan for next decade](https://www.the-star.co.ke/news/2026-12-07-chirchir-unveils-sh5-trillion-infrastructure-plan-for-next-decade)** — The Star (Kenya), 7 December 2026
+
+14,367 km more fibre, 4,182 public Wi-Fi hotspots, 5,865 public institutions connected; roads, energy, dams.
 
 </div>
 
@@ -1090,6 +1128,20 @@ GSMA set out lessons in December 2026 from research in ten low and middle-income
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Circle's proposed Nairobi operations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya engages Circle on proposed Nairobi operations to drive digital finance and stablecoin infrastructure](https://techreviewafrica.com/news/8701/kenya-engages-circle-on-proposed-nairobi-operations-to-drive-digital-finance-and-stablecoin-infrastructure)** — Tech Review Africa, 7 December 2026
+
+Treasury CS Mbadi backs Circle's Nairobi presence; stablecoins for National Infrastructure Fund; VASP Act issues open.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1480,6 +1532,48 @@ Principal Secretary John Tanui said on 6 December 2026 that three NTSA services 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Instant Fines Traffic Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NTSA turns to cameras, social media to hunt traffic offenders](https://nation.africa/kenya/news/ntsa-turns-to-cameras-social-media-to-hunt-traffic-offenders-11242020)** — Daily Nation, 7 December 2026
+
+1.76m violations logged Oct-Nov 2026; tribunal halts licence suspensions 2 Dec; in-house Smart Enforcement App.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NTSA Intelligent Road Safety Management System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[NTSA turns to cameras, social media to hunt traffic offenders](https://nation.africa/kenya/news/ntsa-turns-to-cameras-social-media-to-hunt-traffic-offenders-11242020)** — Daily Nation, 7 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NTSA Smart Enforcement App</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[NTSA turns to cameras, social media to hunt traffic offenders](https://nation.africa/kenya/news/ntsa-turns-to-cameras-social-media-to-hunt-traffic-offenders-11242020)** — Daily Nation, 7 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1758,6 +1852,20 @@ The UK Foreign, Commonwealth and Development Office and its partners opened a ca
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malaica maternal e-health service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Malaica supports women from pregnancy to the first months of motherhood](https://www.wearetech.africa/fr/fils/solutions/kenya-malaica-accompagne-les-femmes-de-la-grossesse-aux-premiers-mois-de-maternite)** — wearetech.africa, 7 December 2026
+
+Nairobi maternal e-health startup; USD 1m pre-seed (2024), 1,800+ women enrolled by April 2025; AI risk flagging.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1865,8 +1973,26 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Publication of National Assembly electronic voting records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond the Debate: Kenya's 13th Parliament Faces Accountability Test](https://mzalendo.com/media-centre/posts/beyond-the-debate-13th-parliament-accountability/)** — Mzalendo Trust, 6 December 2026
+
+Only 162 of 347 MPs' Finance Bill 2026 votes public; 425 of 715 statements unanswered; full 74-page scorecard held.
+
+</div>
+
+</div>
 
 ### Geospatial data
 
