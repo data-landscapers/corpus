@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: BFA
 ledger_rows: 28
 not_held: 6
-record: 36fe5afcc93c
+record: 124bb3342ca0
 ---
 
 # News, Nov – Dec 2026
@@ -338,7 +338,7 @@ On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier r
 
 **[Legal identity for displaced people in West and Central Africa – From reform to effective access: turning political commitment into protection outcomes](https://www.nrc.no/resources/briefing-notes/legal-identity-for-displaced-people-in-west-and-central-africa)** — Norwegian Refugee Council, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-Eight-country review of birth-registration and ID barriers for refugees, IDPs and returnees; reform entry points.
+The Norwegian Refugee Council published a briefing note on legal identity for displaced people on 1 December 2026. It draws on research in eight West and Central African countries. It describes the barriers to birth certificates, identity cards and other civil documents. It asks governments and donors to strengthen civil registration where people are displaced, and to remove legal, administrative and financial barriers.
 
 </div>
 

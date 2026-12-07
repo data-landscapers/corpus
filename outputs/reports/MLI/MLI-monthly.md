@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: MLI
 ledger_rows: 27
 not_held: 1
-record: 6964625d1f17
+record: f89658427315
 ---
 
 # News, Nov – Dec 2026
@@ -306,7 +306,7 @@ Mali's land and cadastre directorate launched a website and an online services p
 
 **[Sécurisation de l’état civil : le Ministre Coulibaly ouvre la première session du Conseil d’administration de l’ANSAEC](https://matd.gouv.ml/securisation-de-letat-civil-le-ministre-coulibaly-ouvre-la-premiere-session-du-conseil-dadministration-de-lansaec)** — Ministère de l’Administration territoriale et de la Décentralisation (Mali), 4 December 2026
 
-First ANSAEC board session, 3 Dec 2026; 2027 budget, organisational framework and own-revenue plan on agenda.
+Mali's minister of territorial administration opened the first board session of ANSAEC, the civil-registration security agency, on 3 December 2026. He named three priorities: secure procedures and information systems, digitised services, and coordination with local authorities. The board had the 2027 budget, the agency's organisational framework and an own-revenue plan before it.
 
 </div>
 

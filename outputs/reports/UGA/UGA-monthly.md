@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: UGA
 ledger_rows: 54
 not_held: 10
-record: 73e7d0cbe64e
+record: 217985247694
 ---
 
 # News, Nov – Dec 2026
@@ -318,7 +318,7 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 **[Talking Points - Official Opening of the Visa Uganda Office | Kampala](https://bou.or.ug/uploads/Talking_Points_Visa_Uganda_Office_Opening_7b9c8f7575.pdf)** — Bank of Uganda, 26 November 2026
 
-Governor's own text: payments data for MSME credit; UGX 326tn mobile money FY2024/25; NPL 2.67% June 2026.
+The Bank of Uganda governor opened Visa's permanent Kampala office on 26 November 2026. He urged Visa to use payments data, with consent and privacy safeguards, to widen credit to small firms, and said the bank is advancing the National Payment Switch and an instant-payments blueprint. He put reported cybercrime cases at 474 in 2024 and 412 in 2025.
 
 </div>
 
@@ -418,7 +418,7 @@ Uganda's National Information Technology Authority completed the key-generation 
 
 **[Statistical Abstract 2026](https://bou.or.ug/uploads/Bank_of_Uganda_Statistical_Abstract_2026_8e648dd8f0.pdf)** — Bank of Uganda, 1 November 2026
 
-Mobile money UGX 421.0tn in FY2025/26 (+29.1%); 37.8m active users, 1.25m agents; RTGS, ACH, card series.
+The Bank of Uganda published its Statistical Abstract 2026 in November 2026. Its payment-systems chapter reports mobile money worth UGX 421.0 trillion in FY2025/26, up 29.1%, with 37.8 million active users and 1.25 million agents. It also carries series for RTGS, ACH and card channels for 2021 to 2025.
 
 </div>
 

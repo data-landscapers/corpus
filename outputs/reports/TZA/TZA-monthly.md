@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: TZA
 ledger_rows: 49
 not_held: 4
-record: 65d8fe441672
+record: 4f1119fef069
 ---
 
 # News, Nov – Dec 2026
@@ -526,7 +526,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[SERIKALI NA UMOJA WA ULAYA ZAJADILI UTEKELEZAJI WA MRADI WA BRIDGE - TZ](https://www.mawasiliano.go.tz/news/serikali-na-umoja-wa-ulaya-zajadili-utekelezaji-wa-mradi-wa-bridge-tz)** — Ministry of Communication and Information Technology (Tanzania), 4 December 2026
 
-Ministry, EU and UNICEF executive committee on BRIDGE Tanzania; legal identity and data exchange via RITA, NIDA, NECTA.
+Tanzania's communications ministry met the European Union and UNICEF in Dar es Salaam on the BRIDGE Tanzania project, reported on 4 December 2026. The deputy permanent secretary said the government is building one digital system for data exchange between institutions. It is also meant to help people obtain legal identity. RITA, NIDA and NECTA are among the partners.
 
 </div>
 

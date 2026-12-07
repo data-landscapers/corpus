@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: XAF
 ledger_rows: 106
 not_held: 3
-record: c9728ffad7c4
+record: 724f80c2bf8f
 ---
 
 # News, Nov – Dec 2026
@@ -214,7 +214,7 @@ This opinion piece says Ghana should take the African Union chair in about nine 
 
 **[Who Governs AI in Africa?](https://projectbyprojects.org/2026/12/04/who-governs-ai-in-africa/)** — Project by Projects, 4 December 2026
 
-Year-end read: AU drafts, ECCAS data framework, Kenya algorithm ruling, INEC AI rules; procurement as sovereignty tool.
+Project by Projects published a year-end review of AI governance in Africa on 4 December 2026, following its October mapping. It surveys African Union drafts, a Central African data framework, a Kenyan court ruling on an algorithm and Nigerian electoral commission AI rules. It treats public procurement as a tool of sovereignty.
 
 </div>
 
@@ -1736,7 +1736,7 @@ LoftyInc Capital closed its Alpha Fund above US$60 million, reported on 1 Decemb
 
 **[The PARIS21 Partner Report on Support to Statistics 2026: Investing in Data Systems under Pressure](https://www.paris21.org/knowledge-base/press-2026-paris21-partner-report-support-statistics-2026-investing-data-systems)** — PARIS21, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Statistics aid USD 1.46bn in 2024; Africa USD 675m (46%), Kenya top at USD 47m; commitments down 28%.
+PARIS21 posted its Partner Report on Support to Statistics 2026 on 2 December 2026. It puts disbursements for data and statistics at USD 1.46 billion in 2024, of which Africa received USD 675 million, 46% of the total and 32% more than in 2023. Kenya was the largest country recipient at USD 47 million, and commitments fell 28%.
 
 </div>
 

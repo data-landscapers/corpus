@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: SOM
 ledger_rows: 23
 not_held: 1
-record: 5822ab73b3de
+record: 90fc3ddfe1e2
 ---
 
 # News, Nov – Dec 2026
@@ -354,7 +354,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Galmudug Launches eBusiness System to Streamline Business Registration and Licensing](https://sonna.so/en/article/Galmudug-Launches-eBusiness-System-to-Streamline-Business-Registration-and-Licensing)** — SONNA, 5 December 2026
 
-State-level online registration and licensing with official business database; investment law in train.
+The leader of Somalia's Galmudug State launched an electronic business registration and licensing system in Dhusamareb, reported by SONNA on 5 December 2026. It creates an official database of businesses operating in the state. The federal commerce minister attended, and the state is also implementing an investment law.
 
 </div>
 

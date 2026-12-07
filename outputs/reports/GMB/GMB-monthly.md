@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: GMB
 ledger_rows: 18
 not_held: 2
-record: ea8734298155
+record: 7a46cbe15675
 ---
 
 # News, Nov – Dec 2026
@@ -60,7 +60,7 @@ The Gambia Bureau of Statistics said at a national forum opened on 18 November 2
 
 **[Net Rights Coalition urges the Gambian government to uphold digital rights ahead of the 2026 presidential election](https://paradigmhq.org/net-rights-coalition-urges-the-gambian-government-to-uphold-digital-rights-ahead-of-the-2026-presidential-election/)** — Paradigm Initiative, 4 December 2026
 
-13 signatories; no repeat of the 2016 shutdown, ACHPR Resolution 580; voter data under the 2025 data protection Act.
+The Net Rights Coalition urged the Gambian government on 4 December 2026 to uphold digital rights at the next day's presidential election. Its 13 signatories called for voter data to be protected under the Personal Data Protection and Privacy Act 2025. They asked for no repeat of the 2016 internet shutdown. They also asked that measures against misinformation not justify censorship or arbitrary arrests.
 
 </div>
 
@@ -130,7 +130,7 @@ Summarised under [New investments](#new-investments).
 
 **[Special Report: Comcach introduces Gambia’s first Visa-linked mobile wallet card](https://thepoint.gm/africa/gambia/national-news/special-report-comcach-introduces-gambias-first-visa-linked-mobile-wallet-card)** — The Point, 13 November 2026
 
-Comium's wallet issues Visa-linked prepaid card via a licensed partner bank; 100+ billers, 20+ licensed wallets.
+Comcach, the mobile money platform of the telecom operator Comium, introduced the Comcach e-Visa Card in The Gambia, reported on 13 November 2026. It is a Visa-linked prepaid card issued through a licensed partner bank. Comcach's managing director said the country has more than 20 licensed mobile wallets.
 
 </div>
 

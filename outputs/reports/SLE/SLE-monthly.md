@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: SLE
 ledger_rows: 30
 not_held: 4
-record: 8b348eec95b9
+record: c3ad6b6311f3
 ---
 
 # News, Nov – Dec 2026
@@ -308,7 +308,7 @@ Africell's chief executive told Semafor on 30 November 2026 that the company pla
 
 **[Bank Governor Outlines Five Priorities for Sierra Leone's FinTech Growth](https://sierraloaded.sl/news/bank-sierra-leone-governor-innova-financial/)** — SierraLoaded, 4 December 2026
 
-Sandbox: 50-plus applications, about 10 graduates; risk-based regulation, investment, consumer protection, cybersecurity.
+The Governor of the Bank of Sierra Leone set out five fintech priorities at Innovation Spotlight 2026, reported on 4 December 2026. They include risk-based regulation, investment, consumer protection and cybersecurity. He said the bank's regulatory sandbox had received more than 50 applications and graduated about 10 businesses.
 
 </div>
 
@@ -614,7 +614,7 @@ UNFPA and Statistics Sierra Leone briefed more than 70 independent census monito
 
 **[Chief Minister Hails 2026 Census, Says Government Funded 95% of Exercise](https://sierraloaded.sl/news/chief-minister-hails-ongoing-census/)** — SierraLoaded, 4 December 2026
 
-Government pays 95% of census cost, UNFPA about US$3m; digital enumeration maps eyed for national postcode system.
+Sierra Leone's Chief Minister said on 4 December 2026 that the Government had paid 95% of the cost of the 2026 census, the first mainly state-financed one. UNFPA contributed about US$3 million. He said the digital enumeration maps could support a future national postcode system.
 
 </div>
 
@@ -622,7 +622,7 @@ Government pays 95% of census cost, UNFPA about US$3m; digital enumeration maps 
 
 **[Census 2026: APC Raises Alarm Over 2,551 Unvisited Enumeration Areas](https://sierraloaded.sl/news/apc-census-flag-2551-unvisited-areas/)** — SierraLoaded, 5 December 2026
 
-Opposition monitors: listing under 30% at count start; Tonkolili 744 unvisited areas; tablet, GPS, geo-fence faults.
+The opposition All Peoples Congress census technical committee released a monitoring report on 3 December 2026. It says 2,551 enumeration areas in nine districts were unvisited by the close of the first day of enumeration, 2 December, with Tonkolili accounting for 744. It also reports household listing below 30% and tablet, GPS and geo-fence faults. These are the party's claims.
 
 </div>
 

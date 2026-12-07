@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: DZA
 ledger_rows: 30
 not_held: 6
-record: 3fedc1ce4ef2
+record: 0797ef66a8d9
 ---
 
 # News, Nov – Dec 2026
@@ -480,7 +480,7 @@ Algeria's High Commission for Digitalisation added six services of the tramway o
 
 **[Rencontre régionale sur la numérisation et la sécurisation du traitement des virements financiers](https://www.lnr-dz.com/2026/12/05/rencontre-regionale-sur-la-numerisation-et-la-securisation-du-traitement-des-virements-financiers/)** — La Nouvelle République Algérie, 5 December 2026
 
-Tlemcen treasury meeting presents new digitised CCP transfer process to public accountants of four wilayas.
+Algeria's treasury held a regional meeting in Tlemcen on digitising and securing financial transfers, reported on 5 December 2026. It presented the new process for postal-account (CCP) transfers to public accountants and hospital directors. Four wilayas took part: Tlemcen, Naâma, Sidi Bel Abbès and Aïn Témouchent. The wali tied the change to budget and accounting reforms.
 
 </div>
 

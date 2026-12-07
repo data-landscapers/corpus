@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: MWI
 ledger_rows: 39
 not_held: 28
-record: 41f9a25cddd3
+record: de39ed8e514b
 ---
 
 # News, Nov – Dec 2026
@@ -654,7 +654,7 @@ Refugees International reviews a UNHCR pilot of parametric drought insurance for
 
 **[MBC goes mobile with MBC Plus, but Namalomba says most Malawians are still offline](https://nyasatimes.com/mbc-goes-mobile-with-mbc-plus-but-namalomba-says-most-malawians-are-still-offline/)** — Nyasa Times, 5 December 2026
 
-State broadcaster's app launched 4 Dec 2026; minister puts smartphone access at 30%, internet at 12%.
+The Malawi Broadcasting Corporation launched the MBC Plus mobile app in Blantyre on 4 December 2026. It carries MBC television and radio. The information minister said only 30% of Malawians have smartphones and 12% have internet access, so the app reaches a small share of the population.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: SEN
 ledger_rows: 56
 not_held: 2
-record: e68344e1df22
+record: d3cac57e7b76
 ---
 
 # News, Nov – Dec 2026
@@ -994,7 +994,7 @@ Summarised under [AI](#ai).
 
 **[Senegal, Canada explore cooperation in geomatics and GeoAI](https://www.techreviewafrica.com/news/8670/senegal-canada-explore-cooperation-in-geomatics-and-geoai)** — Tech Review Africa, 4 December 2026
 
-Geomatics coordination group meets Canadian ambassador after NRCan technical-assistance mission; no agreement yet.
+Senegal's inter-institutional geomatics coordination group met Canada's ambassador, reported on 4 December 2026. The meeting, chaired by the head of Sénégal Numérique SA, followed a technical-assistance mission by Natural Resources Canada. The two sides discussed new cooperation in geomatics and GeoAI, and the report records no agreement.
 
 </div>
 

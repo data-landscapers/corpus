@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: CPV
 ledger_rows: 19
 not_held: 22
-record: 3be5ef303f98
+record: 02c7d760ef91
 ---
 
 # News, Nov – Dec 2026
@@ -148,7 +148,7 @@ Cabo Verde's interbank payments operator SISP reported an IT security incident o
 
 **[Comunicado do Banco de Cabo Verde sobre incidente de segurança na rede vinti4 (SISP)](https://www.bcv.cv/pt/O%20Banco/Sala%20de%20Imprensa/Arquivo/Paginas/Comunicado-5-de-dezembro-de-2026.aspx)** — Banco de Cabo Verde, 5 December 2026
 
-Central bank statement: payments unaffected; banks applying fraud controls; BCV monitoring under oversight powers.
+The Banco de Cabo Verde issued a statement on 5 December 2026 on a security incident at SISP, which runs the vinti4 card network. Banks have been told and have applied fraud controls and monitoring to cards and payment accounts. Payment services were not affected. The central bank will keep watching the case under its oversight powers.
 
 </div>
 

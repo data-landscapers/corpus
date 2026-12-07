@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: ETH
 ledger_rows: 36
 not_held: 5
-record: c89e97b384a8
+record: 2770f7311a96
 ---
 
 # News, Nov – Dec 2026
@@ -422,7 +422,7 @@ Addis Fortune reported on 28 November 2026 that PAPSS expects its first transact
 
 **[Abay Bank launches collateral-free digital loans, diaspora remittance app and Fayda-based remote account opening](https://www.fintechgate.net/259276)** — Fintech Gate, 5 December 2026
 
-Fayda-verified remote account opening; collateral-free loans; remittance app; merchant portal on EthSwitch.
+Abay Bank of Ethiopia launched four digital services on 5 December 2026. They are remote account opening verified through the Fayda national digital ID, the Abay Derash collateral-free digital loan, the AbayRemit diaspora remittance app and a merchant portal. The merchant portal runs on EthSwitch's interoperable payment infrastructure.
 
 </div>
 

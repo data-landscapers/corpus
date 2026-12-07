@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-07
 place: MUS
 ledger_rows: 32
 not_held: 7
-record: 9029027c5918
+record: 117fe1cfdb10
 ---
 
 # News, Nov – Dec 2026
@@ -498,7 +498,7 @@ Mauritius launched the free AI4AI national learning platform in English, French 
 
 **[Highlights of Cabinet Meeting – Friday 04 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2004%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 4 December 2026
 
-Data and AI sovereignty joint statement for US-Africa summit; 5,000 Google certificates MoU; Cyber@86999 unit.
+The Mauritius Cabinet agreed on 4 December 2026 to endorse a non-binding Joint Statement on Data and AI Sovereignty at the US-Africa Business Summit, 6 to 9 December 2026. The statement covers trusted cross-border hosting and cooperation between data protection authorities. Cabinet also approved an ICT ministry agreement with Google for 5,000 Google Career Certificates.
 
 </div>
 
