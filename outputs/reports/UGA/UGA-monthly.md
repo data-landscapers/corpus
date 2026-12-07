@@ -3,9 +3,9 @@ title: Uganda — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: UGA
-ledger_rows: 54
+ledger_rows: 57
 not_held: 10
-record: 217985247694
+record: 211737c05a37
 ---
 
 # News, Nov – Dec 2026
@@ -636,12 +636,22 @@ Uganda's Foreign Affairs Ministry says it will launch E-Balozi, a system to auto
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Uganda Digitises Diplomatic Services to Improve Assistance to Citizens Abroad](https://nilepost.co.ug/news/393210/uganda-digitises-diplomatic-services-to-improve-assistance-to-citizens-abroad)** — Nile Post, 7 December 2026
+
+Piloted in five of 39 missions; consular, legal-service and diplomatic-protocol requests handled online.
+
+</div>
+
 </div>
 
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -663,6 +673,22 @@ NITA-U began training IT officers from 145 districts on a new district website t
 **[Uganda Trains District IT Officers to Improve Government Website Security](https://techafricanews.com/2026/11/30/uganda-trains-district-it-officers-government-website-security/)** — Tech Africa News, 30 November 2026
 
 Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT4Farmers digital advisory initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Let's reinvent agricultural extension for digital age](https://www.standardmedia.co.ke/article/2001563728/let-s-reinvent-agricultural-extension-for-digital-age)** — The Standard, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+One extension officer per ~1,380 farmers, 6,000 in some counties; Uganda's levy-funded ICT4Farmers trained 102,005.
 
 </div>
 
@@ -837,6 +863,34 @@ Uganda's NITA-U invited bids on 9 November 2026 for telecentre infrastructure an
 **[MTN Uganda Teams Up with MOGO to Offer Smartphone Financing Plans](https://www.telecomreviewafrica.com/articles/telecom-operators/29523-mtn-uganda-teams-up-with-mogo-to-offer-smartphone-financing-plans/)** — Africa Telecom Review, 27 November 2026
 
 MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel smartphones. Repayment runs up to 52 weeks, with 3GB of monthly data for three months. MOGO says it has financed more than 300,000 smartphones in Uganda since April 2025. It says only 38% of internet-capable devices in Uganda are smartphones.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Karis TeleMed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[US backs Museveni economic transformation agenda](https://www.newvision.co.ug/category/health/us-backs-museveni-economic-transformation-age-NV_245433_122026)** — New Vision, 7 December 2026
+
+Karis TeleMed launched in Kira, 4 Dec 2026; WhatsApp voice and video consults incl. mental health; US envoy present.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safe Hands, Secure Delivery postal and courier campaign</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC Moves to Shield Online Shoppers From Lost Goods and Delivery Disputes](https://nilepost.co.ug/news/393207/ucc-moves-to-shield-online-shoppers-from-lost-goods-and-delivery-disputes)** — Nile Post, 7 December 2026
+
+Safe Hands, Secure Delivery campaign launched in Gulu; licensed couriers, redress for lost e-commerce goods.
 
 </div>
 
