@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: SOM
-ledger_rows: 22
+ledger_rows: 23
 not_held: 1
-record: ed83b0ffe851
+record: 5822ab73b3de
 ---
 
 # News, Nov – Dec 2026
@@ -341,6 +341,20 @@ Somalia's civil aviation authority launched the first phase of SOFIA, an online 
 **[Somalia Parliament Approves 2025 Accounts With First-Ever Clean Audit Opinion](https://www.dawan.africa/news/somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit-opinion)** — Dawan Africa, 2 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Galmudug eBusiness registration and licensing system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Galmudug Launches eBusiness System to Streamline Business Registration and Licensing](https://sonna.so/en/article/Galmudug-Launches-eBusiness-System-to-Streamline-Business-Registration-and-Licensing)** — SONNA, 5 December 2026
+
+State-level online registration and licensing with official business database; investment law in train.
 
 </div>
 
