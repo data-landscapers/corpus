@@ -267,6 +267,8 @@ COG,2Africa,Congo,route,submarine cable,Meta,,2025-02-17-cog-itinerance-internat
 COG,WACS,West Africa Cable System,route,,,,2026-11-19-cog-wacs-subsea-cable-returns-online
 COG,WACS,Congo,route,submarine cable,Congo Telecom,,2026-11-23-cog-congo-la-panne-du-cable-wacs-a-mis-a-l-epreuve-la-resilience-des-reseaux-in
 COG,2Africa,Congo,route,submarine cable,Congo Telecom capacity,,2026-11-23-cog-congo-la-panne-du-cable-wacs-a-mis-a-l-epreuve-la-resilience-des-reseaux-in
+COG,WACS,WACS,route,,,,2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension
+COG,2Africa,2Africa,route,,,,2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension
 COM,2Africa,2Africa,route,,,,2026-01-01-comores-cables-technologies
 COM,EASSy,EASSy,other,,,,2026-01-01-comores-cables-technologies
 COM,FLY-LION3,FLY-LION3,other,,,,2026-01-01-comores-cables-technologies
@@ -443,6 +445,7 @@ EGY,Africa-1,Egypt,other,submarine cable,Africa-1 consortium,,2024-11-06-egy-tel
 EGY,Medusa,Medusa Submarine Cable System (Port Said landing),route,,AFR-IX Telecom,,2026-11-19-egy-eu-eib-medusa-submarine-cable
 EGY,Telecom Egypt international infrastructure network,Egypt,route,,Telecom Egypt,,2026-12-05-egy-egypt-expands-global-connectivity-with-first-submarine-cable-landing-i
 EGY,Sharm El-Sheikh–Ras Ghareb submarine cable,Egypt,other,,Telecom Egypt,,2026-12-05-egy-egypt-expands-global-connectivity-with-first-submarine-cable-landing-i
+EGY,Sharm El Sheikh-Ras Ghareb Subsea Cable System,Egypt,other,"repeaterless subsea cable, about 200 km",Telecom Egypt,,2026-12-05-egy-telecom-egypt-first-subsea-cable-landing-sharm-el-sheikh
 ERI,2Africa,2AFRICA,other,submarine cable,Meta-led consortium,Red Sea eastern part planned; does not land in Eritrea,2024-06-10-cable-firms-eye-eritrea-red-sea-houthi-attacks
 ERI,Trans Europe Asia System (TEAS),TEAS,other,subsea and terrestrial cable,Cinturion Group,"planned; Israel, Saudi Arabia, UAE, not Eritrea",2024-06-10-cable-firms-eye-eritrea-red-sea-houthi-attacks
 ERI,2Africa,2Africa Cable,other,submarine cable,"consortium incl. Facebook, Vodafone, MTN, China Mobile",planned for service 2023 at time of writing; no commitment to serve Asmara,2021-06-21-world-bank-overview-digital-development-horn-of-africa-eritrea
