@@ -60,3 +60,7 @@
 {"n": 264, "slug": "2023-12-15-ner-guichet-unique-du-commerce-exterieur-au-niger-les-procedures-dimport-e", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 267, "slug": "2024-11-07-ner-niamey-celebre-l-inclusion-numerique-de-150-jeunes", "facts": [], "systems": [], "note": "Document is about a youth computing and financial inclusion training; it states nothing this study asks."}
 {"n": 274, "slug": "2026-12-03-ner-modernisation-postale-et-souverainete-numerique-le-ministre-hamani-ka", "facts": [], "systems": [], "note": "Document states nothing on cross-border payments."}
+{"n": 276, "slug": "2026-09-22-ner-post-emoney-niger-poste-simplifie-vos-paiements-au-quotidien", "facts": [], "systems": [], "note": "No cross-border channel stated."}
+{"n": 277, "slug": "2026-06-29-ner-listes-des-etablissements-agrees-de-l-umoa-niger", "facts": [], "systems": [], "note": "The register lists money transfer institutions but names no corridor or regional payment system in service."}
+{"n": 278, "slug": "2026-02-06-ner-bank-to-wallet-avec-amana-le-lancement", "facts": [], "systems": [], "note": "Document describes a domestic transfer only; no cross-border corridor."}
+{"n": 279, "slug": "2023-12-23-ner-ccp-mobile-une-plateforme-de-transactions-financieres-mise-au-point-pa", "facts": [], "systems": [], "note": "Diaspora top-ups by Visa or Mastercard name no corridor."}

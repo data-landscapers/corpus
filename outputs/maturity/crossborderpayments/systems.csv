@@ -61,6 +61,8 @@ CAF,GIMACPAY,Central African Republic,crossborder,GIMAC,GIMAC,,2026-04-08-beac-r
 CAF,SYSTAC,Central African Republic,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
 CAF,GIMACPAY,Central African Republic,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 CAF,SYSTAC,Central African Republic,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+CAF,GIMACPAY,Central African Republic,crossborder,,,,2026-05-04-caf-la-reponse-que-vous-attendiez-depuis-4-jours-est-la
+CAF,GIMACPAY,Central African Republic,crossborder,interoperable merchant payment,GIMAC,,2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant
 CIV,SimoCash,Cote d'Ivoire,crossborder,"mobile app (Android, iOS)",SimoCash,,2026-07-29-avec-simocash-l-ivoirien-wilfried-kouame-interconnecte-les-reseaux-d-argent-mobile
 CIV,PI-SPI,WAEMU,other,interoperable instant payment platform,BCEAO,,2026-10-08-xwa-bceao-communique-connexion-tresors-publics-pi-spi
 CIV,PI-SPI,UEMOA,crossborder,instant payment platform,BCEAO,,2026-05-06-uemoa-interoperabilite-paiements-obligatoire-fratmat
@@ -85,6 +87,8 @@ CMR,GIMACPAY,Cameroon,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-servi
 CMR,SYSTAC,Cameroon,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 CMR,Mobile Money Corporation Ltd,Cameroon,other,,,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 CMR,PAPSS,Cameroon,other,Afreximbank,Afreximbank,,2026-08-25-cmr-zlecaf-le-deploiement-bancaire-partiel-du-papss-d-afreximbank-en-cemac
+CMR,GIMACPAY,Cameroon,crossborder,interoperable merchant payment,GIMAC,,2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant
+CMR,GIMACPAY,CEMAC (Cameroon),crossborder,,GIMAC,,2025-08-25-cmr-africanenda-gimac-building-an-inclusive-payment-ecosystem-in-central-a
 COD,"Visa, M-PESA Africa and Onafriq stablecoin pilot",DR Congo,crossborder,stablecoin,"Visa, M-PESA Africa, Onafriq",,2026-07-06-visa-mpesa-onafriq-stablecoin-pilot-drc-techafricanews
 COD,Visa Pay,DR Congo,crossborder,Onafriq API,Visa,,2026-07-02 Visa tests stablecoins in DRC for cross-border payments (The EastAfrican)
 COD,PAPSS,Democratic Republic of the Congo,crossborder,,Afreximbank,,2026-09-22-cod-standard-drc-joins-papss
@@ -111,6 +115,7 @@ COG,SYSTAC,Congo,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiemen
 COG,GIMACPAY,Congo,crossborder,GIMAC,GIMAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 COG,SYSTAC,Congo,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 COG,GIMACPAY,Congo,crossborder,,GIMAC,,2026-11-24-cog-gimacpay-needs-stronger-governance-to-earn-top-inclusivity-rating-repo
+COG,GIMACPAY,Congo,crossborder,interoperable merchant payment,GIMAC,,2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant
 COM,PAPSS,Comoros,crossborder,Pan-African Payment and Settlement System,Afreximbank / African Union,,2024-08-23 Central Bank of Comoros commences PAPSS implementation
 COM,Mvola Comores,Comoros,crossborder,mobile money,Telma Comores,,2024-02-22-com-transfert-d-argent-mvola-comores-lance-de-nouveaux-services
 COM,MVola,Comoros,crossborder,mobile money,Telco Money S.A. (Yas),,2025-01-16-com-mvola-particuliers
@@ -189,6 +194,9 @@ GAB,Clikpay Gabon S.A.,Gabon,other,,,,2024-01-01-xca-beac-rapport-services-de-pa
 GAB,MaDigiPaie,Gabon,other,GIMACPAY QR,Gabon with BEAC and GIMAC,,2025-12-23-gab-international-transfers-lift-gabons-mobile-money-activity-in-q2-2025
 GAB,"Mobile money (Moov Money, Airtel Money)",Gabon,other,,Moov Gabon Telecom; Airtel Gabon,,2025-08-21-gab-gabon-le-mobile-money-bondit-de-18-grace-aux-flux-venus-de-letranger
 GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
+GAB,GIMACPAY,Gabon,crossborder,Ecobank Mobile,GIMAC,,2026-05-27-gab-gimacpay-est-desormais-disponible-sur-lapplication-ecobank-mobile
+GAB,GIMACPAY,Gabon,crossborder,GIMACPAY,Gimac,,2024-07-09-gab-bgfimobile-les-innovations-a-decouvrir
+GAB,GIMACPAY,Gabon,crossborder,interoperable merchant payment,GIMAC,,2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant
 GHA,PAPSS,Ghana,crossborder,,,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,Licence Passporting Framework,Ghana,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,PAPSS,Ghana,crossborder,,Afreximbank,,2026-10-13-gha-gna-bog-cross-border-payment-pilots-rwanda-nigeria
@@ -277,6 +285,8 @@ MAR,PAPSS,Morocco,crossborder,regional payment and settlement system,Afreximbank
 MAR,Mastercard Move,Morocco,other,Mastercard,Groupe BCP,,2024-12-10-mar-paiements-transfrontaliers-mastercard-move-et-le-groupe-bcp-s-associen
 MAR,Tranglo Connect,Tranglo,crossborder,,Tranglo,,2024-10-03-mar-tranglo-launches-bank-account-transfers-in-morocco
 MAR,Switch Al Maghrib,Morocco,other,,,,2026-11-06-dpi-map-2026-11-12
+MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
+MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MDG,MVola,Madagascar,other,mobile wallet,Axian Digibank & Fintech,,2025-11-27-mastercard-axian-partnership
 MDG,MVola,Madagascar,other,mobile money,Telma Madagascar,,2023-10-26-mdg-expression-mfs-africa-mvola-remittances
 MDG,MVola,Madagascar,other,mobile money,Telma,,2024-02-09-mdg-madagascarnewsroom-thunes-mvola-remittance
@@ -502,6 +512,8 @@ ZAF,TCIB,South Africa,crossborder,regional real-time low-value scheme,,,2026-09-
 ZAF,PayShap,South Africa,other,,,,2026-11-06-dpi-map-2026-11-12
 ZAF,Real Time Clearing (RTC),South Africa,other,,,,2026-11-06-dpi-map-2026-11-12
 ZAF,TCIB,South Africa,crossborder,immediate cross-border payment scheme,BankservAfrica,,2024-11-07-lso-cross-border-payments-at-the-speed-of-a-local-eft
+ZAF,SADC-RTGS,South Africa,other,regional RTGS,SADC,,2026-01-01-zaf-powering-payments-reform
+ZAF,TCIB,South Africa,other,regional instant payment system,,,2026-01-01-zaf-powering-payments-reform
 ZMB,CIPS,Cross-Border Interbank Payment System,crossborder,,China,,2026-09-23-zmb-rmb-payment-system-china-cips
 ZMB,SADC-RTGS,Zambia,crossborder,RTGS,South African Reserve Bank (operator),,2026-07-29-sadc-rtgs-currencies-centralbanking
 ZMB,TCIB,Zambia,other,SADC,SADC,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
