@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: ZAF
-ledger_rows: 88
+ledger_rows: 97
 not_held: 14
-record: d8bf8ba48e6a
+record: 3f01a280ce4b
 ---
 
 # News, Nov – Dec 2026
@@ -235,6 +235,14 @@ South Africa told a regional meeting in Maseru on 5 December 2026 that it will n
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+UNICEF: children of seven states presented recommendations in the Maseru Declaration, 4-5 December 2026.
 
 </div>
 
@@ -578,6 +586,34 @@ Openserve is Telkom's wholesale fibre business. On 4 December 2026 it said its a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SITA and Limpopo Connexion infrastructure-sharing partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SITA and Limpopo Connexion begin work towards a partnership on connectivity, data centre and cloud services for government](https://southafricatoday.net/technology/sita-and-limpopo-connexion-begin-work-towards-a-partnership-on-connectivity-data-centre-and-cloud-services-for-government/)** — South Africa Today (SITA / Limpopo Connexion statement), 7 December 2026
+
+90-day joint task team under Treasury Instruction Note 13; possible MOU; SITA network spans 8,215 government sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telkom universal service and access obligations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA amends Telkom's universal service and access obligations](https://www.icasa.org.za/news/2026/icasa-amends-telkoms-universal-service-and-access-obligations)** — Independent Communications Authority of South Africa (ICASA), 7 December 2026
+
+Telkom to connect 171 Thusong Service Centres at 30 Mbps with public Wi-Fi within three years; approved 20 October 2026.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -631,6 +667,20 @@ Google set out its support for South Africa's AI plans after hosting President R
 **[Berkshire Partners Announces Sale of Remaining Stake in Teraco to Digital Realty](https://www.businesswire.com/news/home/20261203711462/en/Berkshire-Partners-Announces-Sale-of-Remaining-Stake-in-Teraco-to-Digital-Realty)** — Berkshire Partners (Business Wire), 3 December 2026
 
 Berkshire Partners announced on 3 December 2026 that it has completed the sale of its remaining stake in Teraco, Africa's largest data centre operator, to Digital Realty. Berkshire invested in Teraco in 2019 and sold a majority stake to Digital Realty in January 2022. The terms were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chartwell data-centre application, Johannesburg</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huge Joburg data centre plan sparks opposition as residents fear infrastructure strain](https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/)** — Daily Maverick, 6 December 2026
+
+Schools, residents and Foxglove object to 57,523m² Chartwell campus; 120 MVA power, water and jobs claims disputed.
 
 </div>
 
@@ -770,6 +820,36 @@ The school communication platform d6 disclosed a ransom demand in December 2026.
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Transnet Port Terminals cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’exploitant des ports sud-africains déclare un cas de force majeure après une cyberattaque](https://www.seneweb.com/fr/news/Afrique/lexploitant-des-ports-sud-africains-declare-un-cas-de-force-majeure-apres-une-cyberattaque_n_999005686.html)** — Seneweb, 6 December 2026
+
+Malware forced terminal-system shutdown at all five container terminals; company data not compromised, Transnet says.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supply chain backlogs amid Transnet security incident](https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8)** — ITWeb South Africa, 7 December 2026
+
+NAVIS terminal system isolated; minister Creecy confirms recovery complete and phased restoration under way.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transnet begins restoring port operations after cyberattack disruption](https://www.timeslive.co.za/news/south-africa/2026-12-07-transnet-begins-restoring-port-operations-after-cyberattack-disruption/)** — TimesLIVE (Sunday Times), 7 December 2026
+
+Navis system isolated after malware; force majeure at five container terminals; no data compromise found.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -839,6 +919,34 @@ South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026
 **[Home Affairs launches next phase of Smart ID Card rollout for naturalised citizens and permanent residents](https://www.gov.za/news/media-statements/home-affairs-launches-next-phase-smart-id-card-rollout-naturalised-citizens)** — Department of Home Affairs, 4 December 2026
 
 South Africa's Department of Home Affairs opened Smart ID Card applications to all naturalised citizens and permanent residents from 4 December 2026. Applicants must first pass a mandatory online biometric eligibility check. Production of the Green ID Book ends by 31 March 2027. The book stops being recognised on 31 March 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic travel authorisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Online travel system set for land ports](https://www.itweb.co.za/article/online-travel-system-set-for-land-ports/O2rQGqAE1jWqd1ea)** — ITWeb South Africa, 7 December 2026
+
+ETA to expand over 12 months; 240,000 applications processed, 31,000 rejected; border targeting centre unveiled.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SARS facial biometric verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Facial Biometric Verification Strengthens Protection of Taxpayer Profiles](https://www.sars.gov.za/latest-news/facial-biometric-verification-strengthens-protection-of-taxpayer-profiles/)** — South African Revenue Service, 7 December 2026
+
+Liveness-checked face capture first for fraud-flagged profiles; all eFiling users to follow in batches.
 
 </div>
 
@@ -1086,6 +1194,42 @@ North West Provincial Government's e-Recruitment platform goes live on 1 Decembe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Border Management Authority National Border Targeting Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Home Affairs and BMA launch central command centre to monitor these five ports](https://www.citizen.co.za/news/home-affairs-and-bma-launch-central-command-centre-to-monitor-these-five-ports/)** — The Citizen, 7 December 2026
+
+Command centre watches OR Tambo and four land ports; vehicle tracking at nine ports; EMCS 2.0 targets missed.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Online travel system set for land ports](https://www.itweb.co.za/article/online-travel-system-set-for-land-ports/O2rQGqAE1jWqd1ea)** — ITWeb South Africa, 7 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Border Management Authority Vehicle Targeting System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Home Affairs and BMA launch central command centre to monitor these five ports](https://www.citizen.co.za/news/home-affairs-and-bma-launch-central-command-centre-to-monitor-these-five-ports/)** — The Citizen, 7 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1235,6 +1379,20 @@ Summarised under [Standards](#standards).
 **[Opening address by Minister Blade Nzimande at Science Forum South Africa 2026](https://www.dsti.gov.za/speeches/opening-address-by-south-africa-s-minister-of-science-technology-and-innovation-prof-blade-nzimande-at-science-forum-south-africa-2026-csir-international-convention-centre-1-december-2026)** — Department of Science, Technology and Innovation, 1 December 2026
 
 South Africa's science minister opened Science Forum South Africa on 1 December 2026. His department is drafting a national AI strategy framework with the University of Johannesburg and the CSIR. He called for sovereign computing capacity and data governance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SARS Modernisation 3.0</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SARS RFP 24/2026: Appointment of a Lead Implementation Partner to support the SARS Modernisation 3.0 Transformation Programme (Main RFP Document)](https://www.sars.gov.za/wp-content/uploads/Embargo/Tenders/2026/RFP24-2026.zip)** — South African Revenue Service, 4 December 2026
+
+Lead partner orchestrates but does not build core tech; separate ICT partners to come; closes 18 January 2027.
 
 </div>
 
