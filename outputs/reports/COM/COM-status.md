@@ -1,12 +1,12 @@
 ---
 title: Comoros: status report
-compiled: 2026-12-05
+compiled: 2026-12-07
 place: COM
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 10
-sources_cited: 207
+sources_cited: 209
 sections_written: 39
 not_established: 1
 acquire_lines: 24
@@ -191,7 +191,7 @@ The World Bank [set out about US$5m of additional financing for the Comoros Sola
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
 
-[The Banque Centrale des Comores launched four payment systems at a ceremony on 4 May 2026](https://banque-comores.km/article/show/ceremonie-de-lancement-des-nouveaux-moyens-de-paiement): [KomorPay/ATS, Mali Ya Wakazi, Komor Switch and the public securities market](https://banque-comores.km/uploads/BCC-livret%283%29.pdf). [Komor Switch runs in three phases: card withdrawal at any ATM, then instant bank-to-mobile-money transfer, then card and phone payment at any merchant](https://banque-comores.km/article/show/ceremonie-de-lancement-des-nouveaux-moyens-de-paiement).
+[The Banque Centrale des Comores launched four payment systems at a ceremony on 4 May 2026](https://banque-comores.km/article/show/ceremonie-de-lancement-des-nouveaux-moyens-de-paiement): [KomorPay/ATS, Mali Ya Wakazi, Komor Switch and the public securities market](https://banque-comores.km/uploads/BCC-livret%283%29.pdf). [Komor Switch runs in three phases: card withdrawal at any ATM, then instant bank-to-mobile-money transfer, then card and phone payment at any merchant](https://banque-comores.km/article/show/ceremonie-de-lancement-des-nouveaux-moyens-de-paiement). [BIC-Comores linked its accounts to MVola wallets in both directions on 2 February 2024](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/partenariat-bic-comores-/-mvola-un-nouveau-service-pour-faciliter-les-transactions-financi%C3%A8res-.html), and [Exim Bank Comores advertised the same link in January 2026](https://fr.linkedin.com/posts/exim-bank-comores_eximbank-banktowallet-wallettobank-activity-7413930580674859008-86Q7).
 
 [PayLogic announced on 16 February 2025 that it would build the national interoperable payment switch](https://www.wearetech.africa/en/fils-uk/news/tech/comoros-deploys-digital-payment-switch). [A World Bank status report in March 2025 put its completion at end-May 2025, with a pilot and instant payments still to come](https://documents1.worldbank.org/curated/en/099033125133030976/pdf/P166193-c1f6fb2c-e0a1-4329-bac2-c53bef500942.pdf). [The switch went live in August 2025, interconnecting banks, microfinance institutions and mobile-money operators](https://www.wearetech.africa/en/fils-uk/news/tech/comoros-adopts-a-national-system-for-digital-payments).
 
