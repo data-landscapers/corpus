@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: GMB
-ledger_rows: 16
+ledger_rows: 18
 not_held: 2
-record: 1827d6a7c0bc
+record: ea8734298155
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: 1827d6a7c0bc
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Legislation and regulation
@@ -43,6 +45,22 @@ record: 1827d6a7c0bc
 **[Gambia’s 20-Year-Old Statistics Law Can’t Handle AI and Data Revolution, GBoS Warns](https://alkambatimes.com/gambias-20-year-old-statistics-law-cant-handle-ai-and-data-revolution-gbos-warns/)** — The Alkamba Times, 19 November 2026
 
 The Gambia Bureau of Statistics said at a national forum opened on 18 November 2026 that the Statistics Act 2005 is no longer fit for purpose. It wants a revised law in place next year. It says the Act sets no clear duty to share data and no common standards across ministries. The National Statistics Council asked for stable budget funding for the Bureau.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Election-period internet shutdowns</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Net Rights Coalition urges the Gambian government to uphold digital rights ahead of the 2026 presidential election](https://paradigmhq.org/net-rights-coalition-urges-the-gambian-government-to-uphold-digital-rights-ahead-of-the-2026-presidential-election/)** — Paradigm Initiative, 4 December 2026
+
+13 signatories; no repeat of the 2016 shutdown, ACHPR Resolution 580; voter data under the 2025 data protection Act.
 
 </div>
 
@@ -99,6 +117,20 @@ The African Development Bank posted an expression of interest on 6 November 2026
 **[EOI - Gambia - Capacity Development to Effectively Perform Oversight Functions Over Fintech - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-capacity-development-effectively-98329)** — African Development Bank, 6 November 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Comcach e-Visa Card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Special Report: Comcach introduces Gambia’s first Visa-linked mobile wallet card](https://thepoint.gm/africa/gambia/national-news/special-report-comcach-introduces-gambias-first-visa-linked-mobile-wallet-card)** — The Point, 13 November 2026
+
+Comium's wallet issues Visa-linked prepaid card via a licensed partner bank; 100+ billers, 20+ licensed wallets.
 
 </div>
 
