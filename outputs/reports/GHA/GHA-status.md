@@ -1,12 +1,12 @@
 ---
 title: Ghana: status report
-compiled: 2026-12-06
+compiled: 2026-12-07
 place: GHA
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 15
-sources_cited: 386
+sources_cited: 387
 sections_written: 39
 not_established: 0
 acquire_lines: 60
@@ -78,7 +78,7 @@ The [5G licence terms of July 2026 set cell-edge download speeds, verified by dr
 ### Public debate and participation in policymaking
 <!-- gov.discourse -->
 
-On [5 August 2026 the Right to Information Commission fined 254 ministries, departments, agencies and assemblies GH₵20,000 each](https://www.graphic.com.gh/news/general-news/upsa-37-military-hospital-among-254-public-institutions-fined-by-rti-commission-over-report-delays.html). They had missed the deadline for 2025 annual reports under the Right to Information Act 2019. In 2025 the World Bank found the [law in force with a working mechanism for requesting public records](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). The 2024 Ibrahim Index scores both [accessibility of public records](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gh.pdf) and [their disclosure](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gh.pdf) at around half marks (2023).
+On [5 August 2026 the Right to Information Commission fined 254 ministries, departments, agencies and assemblies GH₵20,000 each](https://www.graphic.com.gh/news/general-news/upsa-37-military-hospital-among-254-public-institutions-fined-by-rti-commission-over-report-delays.html). They had missed the deadline for 2025 annual reports under the Right to Information Act 2019. By July 2025 the commission had [imposed GH₵5.6 million in penalties and collected about GH₵3.5 million](https://www.myjoyonline.com/wp-content/uploads/2025/09/SAGA-OVER-RTI_ONLINE-COPY-1.pdf). The 2024 Ibrahim Index scores both [accessibility of public records](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gh.pdf) and [their disclosure](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gh.pdf) at around half marks (2023).
 
 In 2025 Ghana had [no national online consultation or e-participation channel](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). It had [no feedback mechanism through which service complaints reach government and are answered](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). In July 2026 the communications ministry [took industry comment on a draft digital-economy fund bill at a stakeholder session](https://amchamghana.org/2026/07/30/amcham-ghana-joins-key-stakeholder-talks-on-new-digital-economy-fund/). The cybersecurity amendment consultation [drew over 272 memos by December 2025](https://techfocus24.com/communication-ministry-seeks-private-sector-input-on-cybersecurity-act/). The communications regulator must [hold public hearings on first-instance licence applications and publish licence terms](https://nca.org.gh/wp-content/uploads/2023/04/NCA-Electronic-Communications-Act-775.pdf).
 
