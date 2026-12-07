@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: MUS
-ledger_rows: 30
+ledger_rows: 32
 not_held: 7
-record: 94850965cd1c
+record: 9029027c5918
 ---
 
 # News, Nov – Dec 2026
@@ -490,6 +490,20 @@ Mauritius launched the free AI4AI national learning platform in English, French 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Career Certificates memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Highlights of Cabinet Meeting – Friday 04 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2004%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 4 December 2026
+
+Data and AI sovereignty joint statement for US-Africa summit; 5,000 Google certificates MoU; Cyber@86999 unit.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -558,6 +572,8 @@ Mauritius's Ministry of Housing and Lands is developing a digital twin planning 
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#india-activities">India activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
 
 ### US / hyperscaler activities
@@ -587,6 +603,22 @@ Summarised under [Data Storage](#data-storage).
 **[Highlights of Cabinet Meeting - Friday 06 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2006%20November%202026.pdf)** — Prime Minister's Office, Mauritius, 6 November 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+### Digital sovereignty
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint Statement on Data and AI Sovereignty (US-Africa Business Summit)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Highlights of Cabinet Meeting – Friday 04 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2004%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 4 December 2026
+
+Summarised under [Training and skills](#training-and-skills).
 
 </div>
 
