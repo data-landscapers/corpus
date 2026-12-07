@@ -40,3 +40,4 @@
 {"n": 200, "slug": "2026-11-26-mrt-remitly", "facts": [], "systems": [], "note": "Document states no central bank role."}
 {"n": 201, "slug": "2026-07-18-mrt-la-banque-centrale-de-mauritanie-bcm-a-presente-un-premier-bilan-de-la", "facts": [], "systems": [], "note": "States no payments mandate, licensing, switch or PAPSS role for the central bank."}
 {"n": 204, "slug": "2026-02-10-mrt-mauritania-customs-regulations", "facts": [], "systems": [], "note": "Nothing stated."}
+{"n": 209, "slug": "2025-01-16-mrt-moov-money-mauritel-gimtel-interconnexion-applications-bancaires", "facts": [], "systems": [{"system": "GIMTEL interoperability platform", "country_label": "Mauritania", "class": "other", "platform": "", "owner": "GIMTEL", "tiers": ""}], "note": "No central bank role stated."}
