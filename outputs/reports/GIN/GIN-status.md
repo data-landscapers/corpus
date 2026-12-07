@@ -1,12 +1,12 @@
 ---
 title: Guinea: status report
-compiled: 2026-12-05
+compiled: 2026-12-07
 place: GIN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 252
+sources_cited: 256
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -339,6 +339,8 @@ Guinea [ranked 133rd of 139 economies in the 2025 Global Innovation Index](https
 <!-- data.open -->
 
 [Guinea's Journal Officiel went online in June 2025 as a free legal gazette](https://mediaguinee.com/2025/06/digitalisation-le-journal-officiel-passe-au-numerique-une-innovation-du-secretariat-general-du-gouvernemente/). [It carries more than 1,100 issues and over 6,000 legal texts](https://mediaguinee.com/2025/06/digitalisation-le-journal-officiel-passe-au-numerique-une-innovation-du-secretariat-general-du-gouvernemente/).
+
+[Loi L/2020/027/AN on the right of access to public information was promulgated on 6 January 2021](https://legisguinee.com/textes/decret-2021-010-promulgation-loi-2020-027). [In 2023 a civil-society report to the UN anti-corruption review found the law weakly applied, little known and undercut by officials withholding information](https://uncaccoalition.org/resources/uncacparallelreportguinea/). [In its 2023 return to UNESCO's access-to-information survey, Guinea reported that the law's oversight body published no annual report for 2022 and kept no request or appeal statistics](https://www.unesco.org/sites/default/files/medias/fichiers/2024/10/Guinea_SDG16102_2023.pdf). [An EU-funded snapshot of February 2026 found the law unenforced in practice](https://eusee.hivos.org/assets/2026/03/EES-Guinee-FR-2026-clean-en-GB1.pdf).
 
 [Accessibility of Public Records scored 33.1 of 100 in 2023, 23rd of 54, up 6.6 points over 2014-2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf). [Disclosure of Public Records scored 17.3 of 100 in 2023, 43rd of 54, among Guinea's ten worst indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf). [It gained 1.5 points over the same decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf).
 
