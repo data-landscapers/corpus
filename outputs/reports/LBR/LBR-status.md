@@ -1,12 +1,12 @@
 ---
 title: Liberia: status report
-compiled: 2026-12-05
+compiled: 2026-12-07
 place: LBR
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 8
-sources_cited: 254
+sources_cited: 256
 sections_written: 39
 not_established: 2
 acquire_lines: 60
@@ -372,14 +372,14 @@ The Public Procurement and Concessions Commission [runs an e-GP Clinic twice a w
 
 The 2024 Ibrahim Index scores [disclosure of public records at 44.1 out of 100 and accessibility at 41.3 (2023)](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-lr.pdf). [They rank 13th and 16th of 54 African states, up 11.9 and 10.1 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-lr.pdf).
 
-In the 2024 Open Data Inventory Liberia's [social statistics score between 3.0 and 4.5 out of 10 for openness](https://odin.opendatawatch.com/data). Its [economic and financial statistics score between 3.5 and 5.0, labour statistics highest and balance of payments lowest](https://odin.opendatawatch.com/data). [Agriculture, at 2.5, is the weakest category scored at all, against 4.0 for the built environment](https://odin.opendatawatch.com/data). The same assessment [returns no score for six further categories, among them energy, crime and justice, and education outcomes](https://odin.opendatawatch.com/data).
+In the 2024 Open Data Inventory Liberia's [social statistics score between 3.0 and 4.5 out of 10 for openness](https://odin.opendatawatch.com/data). Its [economic and financial statistics score between 3.5 and 5.0, labour statistics highest and balance of payments lowest](https://odin.opendatawatch.com/data). [Agriculture, at 2.5, is the weakest category scored](https://odin.opendatawatch.com/data). The same assessment [returns no score for six further categories, among them energy, crime and justice, and education outcomes](https://odin.opendatawatch.com/data).
 
 <!-- derived -->
 No data category in that assessment scores above 5.0 out of 10.
 
 No adoption of [the Ministry of Posts and Telecommunications' National Data Governance Policy of March 2026](https://web.archive.org/web/20260519193620/https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf) has been found, and no open data policy has been found. In June 2026 the statistics institute [adopted the CC BY 4.0 licence for its data](https://liberia.opendataforafrica.org/atrwrfc). [The procurement commission publishes tenders and awards from the e-GP system as open-licensed open contracting data, with no contract-stage records](https://data.open-contracting.org/en/publication/156) (November 2026). [Liberia launched an EITI data portal in 2025, consolidating historic extractive-industry disclosures on revenues, production and exports](https://eiti.org/sites/default/files/EITI%20Progress%20Report%202025.pdf). [The finance ministry's Liberia Development Dashboard has published development-partner funding and results since 2020](https://odi.org/en/insights/improving-development-outcomes-in-liberia-the-liberia-development-dashboard/). [A digital beneficial ownership register under the Liberia Business Registry](https://eiti.org/news/liberia-launches-new-digital-beneficial-ownership-register) dates from 2023.
 
-[The Independent Information Commission set up under the Freedom of Information Act 2010 also takes the data-protection mandate](https://web.archive.org/web/20260519193620/https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf). [The data-protection Act has been in force since March 2026](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf). The commission's October 2026 survey in Grand Gedeh County [found 87.6% of 1,875 respondents had never heard of the 2010 Act and 85.3% did not know how to file a request](https://analystliberiaonline.com/iic-proposes-regional-hub-grand-gedeh-survey-backs-decentralized-access/). [The press union cited a commission audit in October 2026 finding that 78 of 103 assessed public bodies had not appointed the information officer the Act requires](https://analystliberiaonline.com/pul-accuses-boakai-gol-says-csa-pact-upends-foi-demands-nda-rescission/).
+[The Independent Information Commission set up under the Freedom of Information Act 2010 also takes the data-protection mandate](https://web.archive.org/web/20260519193620/https://mopt.gov.lr/wp-content/uploads/2022/06/2026-Liberia-Data-Governance-Policy-REVISED-CIPESA-1.pdf). [The data-protection Act has been in force since March 2026](https://mopt.gov.lr/wp-content/uploads/2026/09/An_Act_For_The_Collection_Processing_-Transmission_-Storage_-Protection_-And_Use_Of_Personal-_Information_In_Liberia_Printed_Version_20260323_063904.pdf). The commission's October 2026 Grand Gedeh County survey [found 87.6% of 1,875 respondents had never heard of the 2010 Act and 85.3% did not know how to file a request](https://analystliberiaonline.com/iic-proposes-regional-hub-grand-gedeh-survey-backs-decentralized-access/). [The commission's 2024 audit found 78 of 103 assessed public bodies without the information officer the Act requires](https://analystliberiaonline.com/foi-commission-alarms-over-low-compliance-commissioner-hodges-says-govt-institutions-unlikely-compliant/). [In November 2026 the commission's compliance register counted 46 of 124 public institutions meeting their recorded obligations](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/). [It is connecting public bodies to infoLiberia.org, an online request platform](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/) (November 2026). [In October 2026 it ordered the Environmental Protection Agency to release records refused to The DayLight, and fined it L$9,000](https://thedaylight.org/2026/10/11/the-daylight-wins-transparency-battle-against-epa/).
 
 ### Geospatial data
 <!-- data.geospatial -->

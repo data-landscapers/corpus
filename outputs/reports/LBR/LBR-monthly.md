@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: LBR
-ledger_rows: 25
+ledger_rows: 29
 not_held: 6
-record: 1a3ba5fb89ca
+record: 4bcf0f6f37ab
 ---
 
 # News, Nov – Dec 2026
@@ -31,12 +31,30 @@ record: 1a3ba5fb89ca
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information commission five-year strategic plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IIC Moves To Strengthen Public Access To Information](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/)** — GNN Liberia, 18 November 2026
+
+National FOI compliance scorecard planned; 46 of 124 bodies compliant (37.1%); infoLiberia.org request platform.
+
+</div>
+
+</div>
 
 ### Data protection
 
@@ -308,6 +326,20 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital customs payments through the national switch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Freeport Of Monrovia Congestion Crisis: Paying Twice As APMT’s Monopoly, Silted Channels And Slow Customs Are Pushing Up The Cost Of Goods For Liberians](https://frontpageafricaonline.com/freeport-of-monrovia-congestion-crisis-paying-twice-as-apmts-monopoly-silted-channels-and-slow-customs-are-pushing-up-the-cost-of-goods-for-liberians/)** — FrontPage Africa, 7 December 2026
+
+Digital customs payments via National Switch due 1 January 2027; no Freeport containers scanned, scanner not installed.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -396,6 +428,20 @@ The Ministry of Mines and Energy says its online mining licence and permit syste
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">infoLiberia.org online information request platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IIC Moves To Strengthen Public Access To Information](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/)** — GNN Liberia, 18 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -455,6 +501,20 @@ The Central Bank of Liberia and the Mojaloop Foundation launched the Mojaloop In
 **[Liberia Regains ATU Voting Rights After U.S.$400k Debt Waiver](https://allafrica.com/stories/202611090734.html)** — The Liberian Investigator via allAfrica, 9 November 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public bodies meeting their obligations on the information commission's compliance register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IIC Moves To Strengthen Public Access To Information](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/)** — GNN Liberia, 18 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
