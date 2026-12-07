@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: BWA
 ledger_rows: 27
 not_held: 5
-record: 39302fb2367f
+record: aeb26f53f39f
 ---
 
 # News, Nov – Dec 2026
@@ -227,6 +227,14 @@ Summarised under [Connectivity](#connectivity).
 **[Mascom opens Gaborone cloud hub](https://itweb.africa/article/mascom-opens-gaborone-cloud-hub/JBwEr7n3jQgM6Db2)** — ITWeb Africa, 3 December 2026
 
 Mascom Wireless, Botswana's largest mobile operator, launched Mascom Cloud at its Mascom Tech Connect event, reported on 3 December 2026. The platform is hosted at the company's Tier III-certified data centre in Phakalane, Gaborone. It is aimed at businesses, government and organisations. Mascom says it is moving from connectivity provider to technology company.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mascom Enters Cloud Computing Market With Locally Hosted Enterprise Solution](https://na.co.bw/mascom-enters-cloud-computing-market-with-locally-hosted-enterprise-solution/)** — News&All Botswana, 6 December 2026
+
+Mascom Wireless launched Mascom Cloud in Botswana, offering infrastructure, platform, backup and software services and disaster recovery from local hosting. A finance ministry official said local cloud capacity would help retain expertise and support data sovereignty.
 
 </div>
 
