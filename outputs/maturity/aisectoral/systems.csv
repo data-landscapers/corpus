@@ -155,6 +155,9 @@ KEN,CAD4TB,"AI-assisted digital chest X-ray for TB screening, Turkana",sectorai,
 KEN,Machine learning tax assessment model,KEN,sectorai,,Government of Kenya,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
 KEN,Social Health Authority premium assessment model,KEN,sectorai,,Social Health Authority,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
 KEN,Hustler Fund credit scoring system,KEN,sectorai,,Hustler Fund,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
+KEN,Kenya Health AI Sandbox,Kenya,other,,Ministry of Health,,2026-12-05-ken-moh-kenya-google-deepmind-health-ai-sandbox
+KEN,AI-assisted health screening and outbreak prediction tools,Kenya,sectorai,,public health teams,,2026-12-04-ken-vellum-kenya-digital-health-push-hinges-on-data-trust
+KEN,Social Health Authority algorithmic means-testing,SHA means-testing mechanism,other,,Social Health Authority,,2026-12-04-xaf-who-governs-ai-in-africa
 LBR,Automated Decision Management System (ADMS),Liberia,sectorai,cloud-based,Environmental Protection Agency,"national, 15 counties",2026-04-06-liberia-epa-reoi-automated-decision-management-system-climate-services
 LBR,qXR v3.2,Liberia,sectorai,AI chest X-ray interpretation,"James Jenkins Dossen Hospital, Maryland County; NLTCP; Partners In Health Liberia",one hospital,2025-10-25-lbr-honored-to-share-our-findings-at-the-4th-international-conference-on-p
 LBR,AI X-ray machines for TB screening,Liberia,sectorai,AI-enabled X-ray,Ministry of Health,"TB Annex, JFK Medical Center, Redemption Hospital, C. H. Rennie Hospital",2024-08-26-lbr-first-lady-dedicates-four-ai-x-ray-machines-for-tb-diagnosis
@@ -256,6 +259,7 @@ NGA,National Agro-Productivity System (NAPS),NAPS,sectorai,,Nigerian government 
 NGA,NORA,"Anambra State, Nigeria",other,smart.anambrastate.gov.ng,Anambra State ICT Agency,,2026-11-13-nga-meet-nora-anambra-s-ai-powered-guide-to-government-information-and-ser
 NGA,DAWN AI Study,Nigeria,other,Meta Llama,,,2026-11-25-xaf-meta-launches-us-700-000-ai-grant-to-support-innovation-across-africa
 NGA,B'Odogwu,B'Odogwu,sectorai,,Nigeria Customs Service,,2026-10-21-nga-design-and-implementation-of-customs-risk-management-systems
+NGA,MEMS Compass,Nigeria,other,MEMS,NIMASA,,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue
 RWA,Horizon1000,Rwanda,sectorai,,Gates Foundation and OpenAI,primary healthcare clinics,2026-01-22 Gates Foundation and OpenAI Commit $50m to AI-Powered Health Systems in Africa
 RWA,Kubaka.gov.rw,Rwanda,other,national building permits platform,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
 RWA,Chidi,Rwanda,sectorai,Anthropic Claude model,ALX,pilot with educators and higher learning institutions,2025-11-18-rwa-alx-anthropic-and-the-government-of-rwanda-launch-landmark-ai-learning
@@ -321,6 +325,7 @@ TUN,AI platform for reading radiology images,TUN,sectorai,,Ministry of Health,,2
 TUN,AI in retinal imaging,TUN,sectorai,,Ministry of Health,,2025-11-02-tun-le-ministere-de-la-sante-integre-lintelligence-artificielle-dans-limag
 TUN,AI interpretation of brain CT scans,TUN,sectorai,,La Rabta hospital,,2025-06-06-tun-lintelligence-artificielle-fait-son-entree-dans-limagerie-medicale-a-l
 TUN,Préservation de l’eau,TUN,sectorai,,Faculté des Sciences de Tunis; CRDA Manouba and Gabès,,2025-09-26-tun-manouba-lia-au-service-du-projet-pilote-intelligent-la-preservation-de
+TUN,AI risk analysis,Tunisia,sectorai,,Tunisian Customs,,2026-12-06-tun-la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique
 TZA,e-IDSR,Tanzania,other,DHIS2,Ministry of Health,,2025-03-31-tza-dhis2-ai-alert-triage-surveillance
 TZA,Event-based surveillance (EBS) with AI triage tool,Tanzania,sectorai,DHIS2,Ministry of Health,,2025-03-31-tza-dhis2-ai-alert-triage-surveillance
 TZA,IDRAS,Tanzania,sectorai,,Tanzania Revenue Authority,,2026-01-27-tza-mfumo-wa-idras-kuunganishwa-na-ai-kulinda-taarifa-binafsi
