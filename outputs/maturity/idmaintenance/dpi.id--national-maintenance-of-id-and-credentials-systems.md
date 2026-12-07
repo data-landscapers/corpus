@@ -23,8 +23,8 @@ The African Union's interoperability framework asks that countries own and opera
 | 5 Mature | 7 |
 | 4 Operating | 3 |
 | 3 Established | 30 |
-| 2 Nascent | 6 |
-| 1 Absent | 1 |
+| 2 Nascent | 7 |
+| 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 6 |
 
@@ -322,6 +322,12 @@ A move to national operation of the ID system was under way in 2026.
 - Al-Watwan reports that the Comoros interior minister said GenKey took over production of biometric passports and national identity cards on 31 March 2026 from Semlex, with a transfer of skills to national staff and progressive national appropriation of biometric data ([source, 2026-03-31](https://alwatwan.net/societe/production-de-documents-biom%C3%A9triques-genkey-succ%C3%A8de-officiellement-%C3%A0-semlex.html)).
 - Al-Watwan reports that on 24 March 2026 Semlex, producer of Comoros' biometric ID cards and passports since 2007, handed the data to the government, that Dutch firm GenKey takes over production and management of the documents, and that the Interior Ministry calls the handover control of the state's identification resources, with data hosted in Comoros ([source, 2026-03-24](https://alwatwan.net/societe/confection-des-papiers-biom%C3%A9triques-i-semlex-remet-les-donn%C3%A9es-au-gouvernement.html)).
 
+### DR Congo: 2 Nascent
+
+In December 2026 the ID office said a partnership would build national skills while it runs data collection; a foreign supplier still runs the system.
+
+- ACP reports an ONIP communique saying the public-private partnership with Ghana's Margins ID Group mobilises financial and technical resources while strengthening national skills, with ONIP running data collection and number attribution ([source, 2026-12-05](https://acp.cd/nation/identification-nationale-operations-lancees-a-kinshasa-avant-extension-dans-toutes-les-provinces/)).
+
 ### Guinea: 2 Nascent
 
 Guinea was training national staff to take over its ID system in 2026; a national authority running it day to day is not known.
@@ -347,12 +353,6 @@ A move to national operation of the ID system was under way in 2026.
 
 - SZI National Coordinator Percy Chinyama says the system is being implemented by Zambians in a home-grown approach, with an international system integrator being sought to provide additional expertise, and open standards so Zambia is not locked in ([source, 2026-03-24](https://www.biometricupdate.com/202603/zambia-looking-for-mosip-system-integrator-to-support-digital-id-project)).
 - The Smart Zambia Institute has begun engaging an international partner to strengthen local capacity; its coordinator says the system will be developed by Zambians with the partner's technical support ([source, 2026-03-22](https://znbc.co.zm/?p=11892)).
-
-### DR Congo: 1 Absent
-
-A 2024 source says a foreign supplier runs the national ID system.
-
-- Under the 20-year contract the IDEMIA/Afritech consortium produces the cards, manages the general population file and builds and operates the identification centres, per BBC News Afrique ([source, 2024-05-14](https://www.bbc.com/afrique/articles/cy633p6ezq1o)).
 
 ### Lesotho: Unplaced
 
