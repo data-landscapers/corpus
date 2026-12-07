@@ -1,12 +1,12 @@
 ---
 title: Somalia: status report
-compiled: 2026-12-05
+compiled: 2026-12-07
 place: SOM
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 247
+sources_cited: 248
 sections_written: 39
 not_established: 2
 acquire_lines: 38
@@ -195,7 +195,7 @@ The [non-formalised, non-security wage bill fell from 36.3 per cent in 2021 to 0
 
 [Between April and September 2025 the electoral commission registered roughly 919,000 to one million voters in Mogadishu and Banadir](https://somalipublicagenda.org/voter-registration-in-mogadishu-process-public-perceptions-challenges-and-the-way-forward/). [It registered about 216,000 in Galmudug ahead of a vote set for 20 July 2026; Puntland and Jubaland stayed outside](https://somalipublicagenda.org/voter-registration-in-mogadishu-process-public-perceptions-challenges-and-the-way-forward/). [Registration uses the commission's own biometric fingerprint capture, on infrastructure built by NOVA GROUP](https://somalipublicagenda.org/wp-content/uploads/2025/12/Voter-Registration-in-Mogadishu-SPA_Policy_Paper_11_2025_ENGLISH1.pdf) (2025). [Registrants present a passport, national ID card or birth certificate](https://somalipublicagenda.org/wp-content/uploads/2025/12/Voter-Registration-in-Mogadishu-SPA_Policy_Paper_11_2025_ENGLISH1.pdf).
 
-[Since March 2022 the commerce ministry has run an online business registration and licensing portal, built with IFC and World Bank support and extended to Jubaland in 2024](https://www.ifc.org/en/stories/2022/going-digital-makes-life-easier-for-somalia-s-business-owners). [The 2024/25 establishment census counted roughly 48,000 formal business establishments](https://nbs.gov.so/wp-content/uploads/2026/01/Somalia-Business-Establishment-Analysis-Bookle.pdf).
+[Since March 2022 the commerce ministry has run an online business registration and licensing portal, built with IFC and World Bank support and extended to Jubaland in 2024](https://www.ifc.org/en/stories/2022/going-digital-makes-life-easier-for-somalia-s-business-owners). [In December 2026 Galmudug State launched its own electronic business registration and licensing system](https://sonna.so/en/article/Galmudug-Launches-eBusiness-System-to-Streamline-Business-Registration-and-Licensing). [The 2024/25 establishment census counted roughly 48,000 formal business establishments](https://nbs.gov.so/wp-content/uploads/2026/01/Somalia-Business-Establishment-Analysis-Bookle.pdf).
 
 [In September 2025 the Unified Social Registry was operational and used to target Baxnaano cash-transfer beneficiaries](https://documents1.worldbank.org/curated/en/099091225094544977/pdf/P171346-464b2c0e-d5b8-4fa1-8de9-4d3ad770e905.pdf). [Targeting combines a proxy means test with district distress ratings built from food insecurity, malnutrition and rural concentration](https://documents1.worldbank.org/curated/en/099091225094544977/pdf/P171346-464b2c0e-d5b8-4fa1-8de9-4d3ad770e905.pdf). [In October 2025 linking it to the national identification system was planned but not yet operational](https://reliefweb.int/attachments/57fd1c05-6b3f-4612-b5d3-9c3ebe7ad1f5/REVISED%20Somalia%20HCT%20Policy%20on%20Registration%20Targeting%20Data%20Sharing%20and%20Referrals_Oct%202025.pdf). [The Revenue Directorate runs a digital tax administration for individual and corporate taxpayers, alongside the Somali Customs Automated System](https://www.revenuedirectorate.gov.so/rules-and-regulations) (2025).
 
