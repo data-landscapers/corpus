@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: XWA
-ledger_rows: 34
+ledger_rows: 38
 not_held: 1
-record: f84227fc70b4
+record: db28e3d4afae
 ---
 
 # News, Nov – Dec 2026
@@ -90,10 +90,36 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS Directive Governing Electronic Communications in West Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cédéao : le numérique et l’intégration énergétique au cœur des échanges parlementaires à Abuja](https://lenouveaureporter.com/cedeao-le-numerique-et-lintegration-energetique-au-coeur-des-echanges-parlementaires-a-abuja/)** — Le Nouveau Reporter, 5 December 2026
+
+New data-protection, roaming, e-communications and cybersecurity acts reviewed; enforcement in states the hurdle.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ECOWAS urges member states to regulate digital service providers to curb consumer exploitation](https://ahotoronline.com/ecowas-urges-member-states-to-regulate-digital-service-providers-to-curb-consumer-exploitation/)** — Ahotor 92.3 FM, 6 December 2026
+
+Gazetting of digital rules expected Jan 2027; 3–4 years to transpose; 2027 gap analysis, support 2028–2030.
+
+</div>
+
+</div>
+
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ai">AI</a>
 </nav>
@@ -123,6 +149,68 @@ ECOWAS Commission President Birame Diop presented the 2026-2030 Strategic Plan t
 **[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS 2026 digital instruments on open data, digital governance, roaming and cybersecurity</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cédéao : le numérique et l’intégration énergétique au cœur des échanges parlementaires à Abuja](https://lenouveaureporter.com/cedeao-le-numerique-et-lintegration-energetique-au-coeur-des-echanges-parlementaires-a-abuja/)** — Le Nouveau Reporter, 5 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ECOWAS urges member states to regulate digital service providers to curb consumer exploitation](https://ahotoronline.com/ecowas-urges-member-states-to-regulate-digital-service-providers-to-curb-consumer-exploitation/)** — Ahotor 92.3 FM, 6 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UEMOA merger-control regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : Les ministres du commerce réunis à Ouagadougou pour renforcer le contrôle de la concurrence](https://lefaso.net/spip.php?article151322)** — leFaso.net, 7 December 2026
+
+Ten draft acts to replace 2002 texts; FCFA 10bn and 20bn notification thresholds; Ouagadougou, 7 Dec 2026.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS Supplementary Act on the Protection of Personal Data</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cédéao : le numérique et l’intégration énergétique au cœur des échanges parlementaires à Abuja](https://lenouveaureporter.com/cedeao-le-numerique-et-lintegration-energetique-au-coeur-des-echanges-parlementaires-a-abuja/)** — Le Nouveau Reporter, 5 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ECOWAS urges member states to regulate digital service providers to curb consumer exploitation](https://ahotoronline.com/ecowas-urges-member-states-to-regulate-digital-service-providers-to-curb-consumer-exploitation/)** — Ahotor 92.3 FM, 6 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
