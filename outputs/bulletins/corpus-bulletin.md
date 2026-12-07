@@ -3,7 +3,7 @@ type: bulletin
 title: Bulletin
 subtitle: Last updated 06-12-2026 at 21:14 — Covering sources published on 6 December 2026
 window_start: 2026-12-06
-window_end: 2026-12-06
+window_end: 2026-12-07
 items: 18
 collected_to: 2026-12-06 21:14
 compiled: 2026-12-06 21:26
