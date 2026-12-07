@@ -8,7 +8,7 @@
    "use": "",
    "cap": "",
    "flags": "",
-   "stage_sources": "SLE-003",
+   "stage_sources": "SLE-005",
    "gaps": "No source found says a national AI strategy is adopted and still running.",
    "note": "Counted from the four questions by study-ladder-aistrategy.py."
   }

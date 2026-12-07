@@ -2,54 +2,54 @@ iso3,stage,standing,use,stage_sources
 AGO,2,draft,,AGO-001
 BDI,2,draft,,BDI-001
 BEN,3,adopted,,BEN-003;BEN-007
-BFA,2,draft,,BFA-001
-BWA,2,draft,,BWA-002
+BFA,2,draft,,BFA-005
+BWA,2,draft,,BWA-004
 CAF,2,draft,,CAF-001
-CIV,3,adopted,,CIV-005;CIV-006
-CMR,3,adopted,,CMR-002;CMR-005
+CIV,2,draft,,CIV-017
+CMR,2,draft,,CMR-009
 COD,2,draft,,COD-001
 COG,2,draft,,COG-001
-COM,1,none,,COM-001
+COM,1,none,,COM-001;COM-002
 CPV,2,draft,,CPV-001
-DJI,3,adopted,,DJI-001
-DZA,4,adopted,body,DZA-002;DZA-004;DZA-001
-EGY,4,adopted,body,EGY-002;EGY-004;EGY-001
+DJI,2,draft,,DJI-001
+DZA,2,draft,,DZA-024
+EGY,4,adopted,body,EGY-023;EGY-002;EGY-031
 ERI,1,none,,ERI-001
 ETH,4,adopted,body,ETH-003;ETH-006;ETH-005
-GAB,2,draft,,GAB-005
-GHA,3,adopted,,GHA-023;GHA-024
-GIN,3,adopted,,GIN-002
+GAB,2,draft,,GAB-008
+GHA,3,adopted,,GHA-040;GHA-037
+GIN,2,draft,,GIN-004
 GMB,2,draft,,GMB-001
-GNB,no evidence,,,
+GNB,1,none,,GNB-001
 GNQ,no evidence,,,
-KEN,4,adopted,body,KEN-002;KEN-018
+KEN,4,adopted,body,KEN-002;KEN-040;KEN-045
 LBR,no evidence,,,
 LBY,3,adopted,,LBY-001;LBY-005
-LSO,2,draft,,LSO-001
-MAR,2,draft,,MAR-001
+LSO,3,adopted,,LSO-009;LSO-010
+MAR,2,draft,,MAR-004
 MDG,no evidence,,,
-MLI,no evidence,,,
+MLI,1,none,,MLI-003
 MOZ,2,draft,,MOZ-001
-MRT,3,adopted,,MRT-002;MRT-001
-MUS,4,adopted,body,MUS-002;MUS-010
+MRT,2,draft,,MRT-002
+MUS,4,adopted,body,MUS-002;MUS-020;MUS-010
 MWI,2,draft,,MWI-003
 NAM,2,draft,,NAM-006
 NER,no evidence,,,
-NGA,2,draft,,NGA-002
+NGA,2,draft,,NGA-016
 RWA,4,adopted,body,RWA-008;RWA-013;RWA-004
 SDN,no evidence,,,
-SEN,3,adopted,,SEN-001
-SLE,2,draft,,SLE-003
-SOM,1,none,,SOM-001
-SSD,no evidence,,,
-STP,1,none,,STP-001;STP-003
+SEN,2,draft,,SEN-001
+SLE,2,draft,,SLE-005
+SOM,2,draft,,SOM-002
+SSD,unplaced,,,
+STP,unplaced,,,
 SWZ,2,draft,,SWZ-001
-SYC,no evidence,,,
+SYC,4,adopted,body,SYC-003;SYC-005;SYC-002
 TCD,2,draft,,TCD-003
 TGO,2,draft,,TGO-001
-TUN,2,draft,,TUN-001
+TUN,3,adopted,,TUN-013
 TZA,2,draft,,TZA-003
 UGA,2,draft,,UGA-001
-ZAF,2,draft,,ZAF-032;ZAF-010
-ZMB,4,adopted,body,ZMB-003;ZMB-004
-ZWE,5,adopted,funded,ZWE-023;ZWE-015
+ZAF,2,draft,,ZAF-044;ZAF-010
+ZMB,2,draft,,ZMB-014
+ZWE,5,adopted,funded,ZWE-023;ZWE-017;ZWE-015

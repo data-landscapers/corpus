@@ -65,6 +65,7 @@ Kenya's AI strategy for 2025 to 2030 has had a cabinet committee steering it sin
 Mauritius launched a national AI strategy for 2025 to 2029 in April 2026 and has an AI unit; no source reports public money for it.
 
 - The minister said Mauritius established an AI Unit in December 2025 to complement the AI Strategy and support AI advancement ([source, 2025-12](https://cajnewsafrica.com/2026/08/21/mauritius-commissions-pioneering-ai-innovation-lab/)).
+- UNESCO says the 2018 National AI Strategy led to the setup of the Mauritius Emerging Technologies Council (METC), the leading institution for AI awareness and development ([source, 2025-12](https://www.unesco.org/ethics-ai/en/mauritius)).
 - CIPIT's July 2026 report assesses the AI strategies of seven countries including Mauritius, treating Mauritius's as an existing national AI strategy; the document gives no adoption date, so its published date of 2026-07 is used ([source, 2026-07](https://cipit.strathmore.edu/wp-content/uploads/2026/07/AIIPin-Africa-Final.pdf)).
 
 ### Rwanda: 4 Operating
@@ -280,7 +281,7 @@ Senegal's digital ministry launched a 2024 to 2028 AI strategy in September 2023
 
 Sierra Leone was developing its first national AI strategy with the World Bank in 2026; no source found says how far it has gone.
 
-- An opinion column in The Calabash Newspaper of 21 September 2026 states that the Ministry of Communication, Technology and Innovation is developing the country's first National AI Strategy in collaboration with the World Bank ([source, 2026-09-21](https://thecalabashnewspaper.com/archives/64686)).
+- Minister Salima Monorma Bah said on 24 September 2026 that Sierra Leone is developing a National Artificial Intelligence Strategy, guided by a recently completed AI Diagnostics and Readiness Assessment Report ([source, 2026-09-24](https://a-zsl.com/sierra-leone-moves-towards-context-specific-national-ai-strategy/)).
 
 ### Somalia: 2 Nascent
 
