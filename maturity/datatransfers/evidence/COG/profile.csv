@@ -1,3 +1,5 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-COG,rule,standing,coverage,in-force,2025-03-29,COG-001,,
-COG,rule,use,coverage,,,,,nothing found
+COG,rule,standing,coverage,in-force,2025-03-29,COG-001;COG-005,,
+COG,rule,open,coverage,,,,,nothing found
+COG,rule,route,coverage,,,,,nothing found
+COG,rule,africa,coverage,ratified,2026-02-02,COG-003;COG-004,COG-002=signed,
