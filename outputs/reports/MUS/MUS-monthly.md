@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: MUS
-ledger_rows: 32
+ledger_rows: 33
 not_held: 7
-record: 117fe1cfdb10
+record: 073e6ce5e2c4
 ---
 
 # News, Nov – Dec 2026
@@ -98,6 +98,14 @@ Cloud Innovation rejected AFRINIC's demand, made through the receiver's notice o
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC issues deepen as Cloud Innovation sues directors, seeks $5m damages over appointments](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html)** — ITREALMS, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Case SC/COM/PWS/000914/2026 listed 27 Nov; challenges director appointments, claims US$5m from eight defendants.
+
+</div>
+
 </div>
 
 ## Finance
@@ -157,6 +165,20 @@ Mauritius's ICTA set up a multi-stakeholder committee to speed up mobile mast in
 **[Mauritius Telecom Upgrades Fibre Internet Speeds for 300,000 Households](https://techafricanews.com/2026/11/26/mauritius-telecom-upgrades-fibre-internet-speeds-for-300000-households/)** — Tech Africa News, 26 November 2026
 
 Mauritius Telecom announced on 25 November 2026 that it had raised speeds on its residential fibre packages at no extra charge, reaching nearly 300,000 households. Some packages are two to three times faster. Customers on higher-speed packages also receive faster uploads and larger data allowances. The upgrades took effect on 25 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mauritius Africa-Asia Cable (MAAC) to America-India Connect</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius unveils the Mauritius Africa-Asia Cable connecting to the America-India Connect Initiative](https://platformafrica.com/2026/12/07/mauritius-unveils-the-mauritius-africa-asia-cable-connecting-to-the-america-india-connect-initiative/)** — Platform Africa, 7 December 2026
+
+Mauritius Telecom and Emtel invest equally; link to Google's America-India Connect enters delivery after July pledge.
 
 </div>
 
