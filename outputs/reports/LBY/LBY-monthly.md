@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: LBY
-ledger_rows: 20
+ledger_rows: 21
 not_held: 3
-record: 649cafafe420
+record: feb9fcc34a9e
 ---
 
 # News, Nov – Dec 2026
@@ -99,6 +99,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Forum 5G tuniso-libyen : cap sur un numérique sécurisé](https://www.leconomistemaghrebin.com/2026/12/04/forum-5g-tuniso-libyen-cap-sur-un-numerique-securise/)** — L'Économiste Maghrébin, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 A Tunisia-Libya forum on 5G was held in Tunis on 2 and 3 December 2026. Speakers pressed for trusted vendors and cybersecurity in network procurement. Tunisia's frequency agency said fixed-wireless 5G subscriptions rose from about 9,400 in February 2025 to over 238,000 in January 2026. Libya's regulator set out a spectrum roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medusa submarine cable</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Medusa Project’s submarine cable landing operations enter execution phase](https://libyaherald.com/2026/12/medusa-projects-submarine-cable-landing-operations-enter-execution-phase/)** — Libya Herald, 7 December 2026
+
+LITC vessel leaves Tripoli to begin Medusa cable landing off Misrata; system 8,700 km, 20 Tbps per fibre pair.
 
 </div>
 
