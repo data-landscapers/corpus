@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: XNA
-ledger_rows: 4
+ledger_rows: 5
 not_held: 0
-record: 2ea2d91058ce
+record: abded45c9c7f
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,20 @@ A UN commission session in Tunis on 4 and 5 November 2026 discussed a second Ara
 **[منتدى يوصي بتحديث التشريعات الرقمية](https://www.hespress.com/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d9%8a%d9%88%d8%b5%d9%8a-%d8%a8%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-1839671.html)** — Hespress, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 The tenth North Africa Internet Governance Forum met in Rabat on 12 and 13 November 2026. Participants recommended updating digital legislation. They asked for AI, data science and cybersecurity in school and university curricula. They also called for incubators, funding and tax incentives for local AI tools in Arabic and Amazigh.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arab League guides on combating digital crime and on safe social-media use by young people</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجامعة العربية تبحث إعداد دليلين لمكافحة الجرائم الرقمية وحماية الناشئين](https://www.wam.ae/ar/article/c3mraih-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AF%D9%84%D9%8A%D9%84%D9%8A%D9%86-%D9%84%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85)** — Emirates News Agency (WAM), 7 December 2026
+
+Experts draft digital-crime security guide and youth social-media safety guide; mandated by ministers 4 Nov 2026.
 
 </div>
 
