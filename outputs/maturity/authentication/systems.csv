@@ -150,6 +150,7 @@ COD,Trident digital authentication platform,DR Congo,authentication,blockchain,"
 COD,Autorite de certification electronique,Autorite de certification electronique,authentication,,Government of DRC (created by decree),,2026-11-17-cod-kibassa-investors-data-center-cdn-dot-cd
 COD,RDC-PASS,COD,authentication,RDC-PASS,Tridentity-RDC,,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale
 COD,ANCE,COD,authentication,national certification authority,state,,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale
+COD,RDC-PASS,COD,authentication,RDC-PASS,Tridentity RDC,"principal registration authority, subordinate certification authority",2026-12-04-cod-economie-numerique-l-ance-fait-de-rdc-pass-une-autorite-d-enregistrement-princip
 COG,NIU (numero d'identification unique),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,CNI (carte nationale d'identite),Congo,other,,,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,NIU (Numero d'identification unique),Congo,other,,"Ministere des finances, du budget et du portefeuille public",,2025-10-23-cog-relance-des-operations-de-production-de-la-carte-niu
@@ -254,6 +255,7 @@ EGY,Digital Identity app,Egypt,authentication,Digital Egypt,Ministry of Communic
 EGY,National real-estate number,Egypt,other,,Ministry of Communications and Information Technology,,2025-06-01-egy-almasryalyoum-mcit-minister-national-real-estate-number
 EGY,Digify Egypt,Egypt,other,electronic customer identification,Digify Egypt (private),,2026-11-29-egy-fra-approves-two-companies-financial-technology
 EGY,Nafeza,Egypt,other,national electronic trade single window,Egyptian Customs Authority / Ministry of Finance,,2025-11-14-egy-finance-minister-the-advance-cargo-information-aci-system-for-air-ship
+EGY,منظومة الهوية الرقمية (digital identity system),EGY,other,,Ministry of Communications and Information Technology,,2026-12-05-egy-mp-bill-amend-telecom-law-sim-identity
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda (eSignet),Faydaverse,,2026-10-09-eth-biometricupdate-fayda-developer-sandbox
 ETH,Fayda eKYC,Ethiopia,other,Fayda,Ethiopia National ID Program (now Faydaverse),,2026-08-24-fayda-digital-id-49-1m-enrolments-ethiopia-biometricupdate
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda,FaydaVerse,,2026-10-03-banks-baulk-at-a-bill-from-public-id-that-turns-commercial
@@ -309,6 +311,8 @@ ETH,Fayda,Ethiopia,authentication,,,,2024-11-30-shega-nbe-fayda-deadline-bank-ac
 ETH,Fayda,Ethiopia,other,,,,2026-11-19-eth-ethswitch-merchant-trust-instant-payments
 ETH,FaydaPass,Ethiopia,authentication,Fayda digital ID,Faydaverse,,2026-11-22-eth-capital-faydapass-government-documents-digital-wallet
 ETH,Fayda digital ID,Ethiopia,other,,,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
+ETH,Fayda,Ethiopia,authentication,,,,2026-12-05-eth-abay-bank-launches-collateral-free-digital-loans-diaspora-remittance-a
+ETH,Interoperable Merchant Port,Ethiopia,other,,EthSwitch,,2026-12-05-eth-abay-bank-launches-collateral-free-digital-loans-diaspora-remittance-a
 GAB,Declaration unique des salaires (DUS),Gabon,other,Gabon Connect (built with Ika Technology),"DGI, CNSS, CNAMGS",,2026-04-29-gabon-dus-tournant-numerique-transparence-salariale
 GAB,Registre biometrique des personnes physiques (RBPP),Gabon,other,,Government of Gabon (Ministry of Interior),,2025-06-23-gabon-legal-digital-id-three-projects
 GAB,Systeme national d'identite digitale (SNID),Gabon,other,,ANINF / Government of Gabon,,2025-06-23-gabon-legal-digital-id-three-projects
@@ -947,6 +951,7 @@ TUN,Service national de l'identite numerique,Tunisia,authentication,national dig
 TUN,CGA insurance intermediary licensing platform,Tunisia,other,online licensing portal,Comite general des assurances,,2026-11-25-tun-transformation-digitale-le-comit-g-n-ral-des-assurances-d-mat-rialise
 TUN,MobileID,Tunisia,authentication,,,,2026-08-15-tun-conseil-ministeriel
 TUN,SINDA II,Tunisia,other,Netcompany Intrasoft,Tunisian customs,,2025-03-01-tun-sinda-ii-new-customs-information-system-testing-phase
+TUN,SINDA 2 electronic signature,Tunisia,other,SINDA 2,Tunisian Customs,,2026-12-06-tun-la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique
 TZA,e-KYC against the NIDA database,TZA,other,NIDA database,National Identification Authority (NIDA),,2026-07-28-tanzania-financial-inclusion-expands-usage-gap-next-challenge
 TZA,NIDA institution connections,TZA,other,NIDA,National Identification Authority (NIDA),,2025-04-14-nida-kutoa-namba-watoto-wageni-jamii-namba
 TZA,SIM card registration,Tanzania,other,,TCRA,,2026-09-17-tza-dailynews-unclaimed-ids-law-in-offing

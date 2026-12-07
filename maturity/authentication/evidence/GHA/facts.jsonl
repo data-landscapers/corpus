@@ -129,3 +129,6 @@
 {"n": 542, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Research RFP; states nothing about an authentication service."}
 {"n": 545, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
 {"n": 547, "slug": "2026-12-03-techcabal-moneyhash-paystack-partnership", "facts": [], "systems": [], "note": "Private payment orchestration partnership; nothing stated on this."}
+{"n": 549, "slug": "2026-12-04-gha-ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digit", "facts": [], "systems": [], "note": "No authentication, e-signature or digital ID service is stated."}
+{"n": 550, "slug": "2026-12-04-gha-ghanas-banks-digitised-faster-than-theyre-secured-a-warning", "facts": [], "systems": [], "note": "Only recommends multi-factor login for bank staff; no authentication service stated."}
+{"n": 551, "slug": "2026-03-01-gha-fintech-sector-report-2025-full-year", "facts": [], "systems": [], "note": "Mentions e-KYC and KYC authentication services of licensed providers only; no state-accepted authentication service stated."}
