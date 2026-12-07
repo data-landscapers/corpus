@@ -1,12 +1,12 @@
 ---
 title: Zambia: status report
-compiled: 2026-12-05
+compiled: 2026-12-07
 place: ZMB
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 7
-sources_cited: 246
+sources_cited: 247
 sections_written: 39
 not_established: 2
 acquire_lines: 49
@@ -53,7 +53,7 @@ acquire_lines: 49
 ### Regional collaboration
 <!-- gov.regional -->
 
-[Lusaka hosted a COMESA and World Bank regional AI workshop in July 2026](https://techafricanews.com/2026/07/14/zambia-and-comesa-launch-ai-initiative-to-advance-regional-digital-transformation/). [It was launched as a first step toward a COMESA Regional AI Strategy, framed against policy fragmentation across the bloc](https://techafricanews.com/2026/07/14/zambia-and-comesa-launch-ai-initiative-to-advance-regional-digital-transformation/). [On 5 December 2026 Zambia and eight other Southern African states adopted the Maseru Declaration on child online protection, a voluntary commitment rather than a binding instrument](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf).
+[Lusaka hosted a COMESA and World Bank regional AI workshop in July 2026](https://techafricanews.com/2026/07/14/zambia-and-comesa-launch-ai-initiative-to-advance-regional-digital-transformation/). [It was launched as a first step toward a COMESA Regional AI Strategy, framed against policy fragmentation across the bloc](https://techafricanews.com/2026/07/14/zambia-and-comesa-launch-ai-initiative-to-advance-regional-digital-transformation/). [In Maseru on 5 December 2026 children from seven SADC states, Zambia among them, presented the Maseru Declaration on child online protection](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens). [Its text lists Zambia and eight other states in its signature block and creates no legal obligations](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf). [UNICEF does not say that governments signed it](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens).
 
 [In 2025 Zambia was piloting cross-border mutual recognition of national IDs and ID verification with COMESA and neighbouring IDEA countries including Angola, the DRC and Malawi](https://documents1.worldbank.org/curated/en/099012025023033676/pdf/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.pdf). [Formal cross-border interoperability of the digital ID was not yet implemented](https://documents1.worldbank.org/curated/en/099012025023033676/pdf/P505094-630a5ef9-d23a-4221-b7c8-397c94a90b4d.pdf). [Zambia has an identity memorandum of understanding with Ethiopia, drawing on the Fayda system, chosen because it is domestically developed](https://www.biometricupdate.com/202510/zambia-plans-domestic-digital-id-development-with-help-from-international-partners).
 
