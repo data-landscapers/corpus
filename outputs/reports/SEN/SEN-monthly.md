@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: SEN
-ledger_rows: 55
+ledger_rows: 56
 not_held: 2
-record: 7323bb9a471f
+record: e68344e1df22
 ---
 
 # News, Nov – Dec 2026
@@ -981,6 +981,20 @@ Senegal's statistics agency ANSD opened a data access centre in the Assane Seck 
 **[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
 
 Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Canadian geomatics technical-assistance partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal, Canada explore cooperation in geomatics and GeoAI](https://www.techreviewafrica.com/news/8670/senegal-canada-explore-cooperation-in-geomatics-and-geoai)** — Tech Review Africa, 4 December 2026
+
+Geomatics coordination group meets Canadian ambassador after NRCan technical-assistance mission; no agreement yet.
 
 </div>
 
