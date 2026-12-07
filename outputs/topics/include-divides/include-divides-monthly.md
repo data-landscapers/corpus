@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: include.divides
-places: AGO; CPV; ERI; ETH; GHA; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; TZA; ZWE
-record: 3ce06e8ad6ae
+places: AGO; CPV; CIV; ERI; ETH; GHA; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; TZA; ZWE
+record: f8ae27ce99fb
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 3ce06e8ad6ae
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eritrea">Eritrea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -68,6 +70,22 @@ Angola's minister Mário Oliveira invited Qatari investors into Angola's technol
 **[Projecto Bendi Max aposta na inclusão digital e no crescimento dos negócios das rabidantes](https://inforpress.cv/pt/article-12658)** — Inforpress, 3 December 2026
 
 By 3 December 2026 the first 100 market traders had graduated from Cabo Verde's Bendi Max digital-inclusion project on Santiago island. The African Development Bank funds the project. The first phase covers 250 women. They are on Santiago, Maio, Fogo and São Vicente.
+
+</div>
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange financing line for Women Investment Club entrepreneurs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : Orange lance une ligne annuelle de 250 millions FCFA pour les femmes entrepreneures du WIC](https://www.agenceecofin.com/actualites-services/0612-144128-cote-d-ivoire-orange-lance-une-ligne-annuelle-de-250-millions-fcfa-pour-les-femmes-entrepreneures-du-wic)** — Agence Ecofin, 6 December 2026
+
+Orange Côte d'Ivoire, Orange Money and Orange Bank Africa signed an agreement on 4 December 2026 with the Women Investment Club for an annual FCFA 250 million financing line for women-led businesses. Terms were not disclosed.
 
 </div>
 
@@ -137,7 +155,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Sightsavers launches digital economy programme for Ghanaian youth with disabilities](https://gna.org.gh/2026/12/sightsavers-launches-digital-economy-programme-for-ghanaian-youth-with-disabilities/)** — Ghana News Agency, 5 December 2026
 
-About 3,000 Ghanaian youth with disabilities, 70% women; Cisco-certified training via IT Bridge Academy; Accra launch.
+Sightsavers launched Digital Futures in Accra on 5 December 2026, with Mastercard Foundation support. It will give Cisco-certified digital and business training to about 3,000 young Ghanaians with disabilities, seven in ten of them women.
 
 </div>
 
@@ -145,7 +163,7 @@ About 3,000 Ghanaian youth with disabilities, 70% women; Cisco-certified trainin
 
 **[Sightsavers launches Digital Futures to train 3,000 young Ghanaians with disabilities](https://3news.com/tech/sightsavers-digital-economy-programme-youth-disabilities)** — 3News, 6 December 2026
 
-About 3,000 places, 70% for young women; University of Ghana residential academy from January 2027; funding undisclosed.
+Sightsavers launched Digital Futures in Accra on 5 December 2026, offering free training to about 3,000 young Ghanaians with disabilities over four and a half years. A nine-month residential academy at the University of Ghana starts in January 2027.
 
 </div>
 
@@ -167,7 +185,7 @@ Ghana's communications investment fund, GIFEC, says upgrading about 2,016 rural 
 
 **[GH¢45m budget allocation inadequate for GIFEC's rural 4G upgrade plan - Rashid Tanko Computer](https://www.myjoyonline.com/gh%C2%A245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/)** — MyJoyOnline, 6 December 2026
 
-About 460 of 2,016 sites still in construction; all due by year-end; GIFEC audit of facilities; Oti Region visit.
+GIFEC's chief executive, Rashid Tanko Computer, said GH¢45 million in the 2027 Budget falls short. He put the cost of upgrading rural telephony sites from 3G to 4G at over GH¢1 billion. About 460 of 2,016 sites in the current project remain unfinished.
 
 </div>
 
@@ -283,7 +301,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Group to train 3,500 PWDs in digital skills](https://punchng.com/group-to-train-3500-pwds-in-digital-skills/)** — Punch Newspapers, 5 December 2026
 
-Nigeria share: 3,500 of 12,000; seven in ten female; Cisco-certified academy in Kano and Lagos; 96 prior graduates.
+Sightsavers announced a four-and-a-half-year programme to give digital and entrepreneurship training to 3,500 young Nigerians with disabilities. The Mastercard Foundation supports it, and seven in ten beneficiaries are expected to be women.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 7cee158cd133
+record: 622d69204b24
 ---
 
 # News, Nov – Dec 2026
@@ -167,6 +167,20 @@ Algeria's High Commission for Digitalisation added six services of the tramway o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitised processing of postal-account transfers in the treasuries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rencontre régionale sur la numérisation et la sécurisation du traitement des virements financiers](https://www.lnr-dz.com/2026/12/05/rencontre-regionale-sur-la-numerisation-et-la-securisation-du-traitement-des-virements-financiers/)** — La Nouvelle République Algérie, 5 December 2026
+
+Algeria's treasury held a regional meeting in Tlemcen on digitising and securing financial transfers, reported on 5 December 2026. It presented the new process for postal-account (CCP) transfers to public accountants and hospital directors. Four wilayas took part: Tlemcen, Naâma, Sidi Bel Abbès and Aïn Témouchent. The wali tied the change to budget and accounting reforms.
+
+</div>
+
+</div>
+
 ## Angola
 
 <div class="monthly-story" markdown="1">
@@ -227,7 +241,7 @@ Angola's President authorised a simplified procurement to renew the licence for 
 
 **[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://topangola.com/politica/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado)** — Top Angola, 4 December 2026
 
-Despacho Presidencial 437/26 of 1 Dec 2026 authorises IMA-run domains, e-mail and portals licence procurement.
+President João Lourenço authorised a simplified procurement on 1 December 2026, by Presidential Order 437/26. It covers licensing an integrated platform for government domains, email and portals. The order delegates the procedure to the director-general of the Institute of Administrative Modernisation.
 
 </div>
 
@@ -1178,7 +1192,7 @@ Phase II of the Digital Transformation Center in Kenya was launched with Germany
 
 **[Driving Schools Issues NTSA 7-Day Ultimatum Over Shutdown Affecting 3,000 Driving Schools](https://www.hivileo.co.ke/kenya-driving-schools-association-gives-ntsa-7-days-to-restore-ecitizen-access-for-3000-driving-schools)** — Hivileo, 6 December 2026
 
-Schools locked out since 25 Oct 2026; 10,000+ students unable to book tests; records lost in TIMS-eCitizen migration.
+The Kenya Driving Schools Association gave NTSA seven days on 5 December 2026 to restore eCitizen access. More than 3,000 driving schools have been locked out since 25 October. The association threatens a constitutional petition. It says driver records went missing in the data migration.
 
 </div>
 
@@ -1192,7 +1206,7 @@ Schools locked out since 25 Oct 2026; 10,000+ students unable to book tests; rec
 
 **[How Francis Meja digitised NTSA, ending early-morning queues to 99.9% of services online](https://peopledaily.digital/news/how-francis-meja-digitised-ntsa-ending-early-morning-queues-to-99-9-of-services-online)** — People Daily, 6 December 2026
 
-eCitizen at 25,000+ services, about 500,000 daily visits, up to Ksh1bn a day per ICT PS; NTSA among 2014 pilots.
+Principal Secretary John Tanui said on 6 December 2026 that three NTSA services were among the first ten piloted on eCitizen in 2014. Francis Meja, now chairperson of the Public Service Commission, led NTSA then. The services covered provisional licences, driving tests and licence issue.
 
 </div>
 
@@ -1688,7 +1702,7 @@ The Nigeria Police Force moved applications for police extracts wholly online fr
 
 **[NIMASA to roll out AI-powered MEMS to digitise maritime regulation, boost revenue](https://thenationonlineng.net/nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue/)** — The Nation, 6 December 2026
 
-PPP with concessionaire RDC MEMS; digital registry, payment desk, verification; NIN checks; phased rollout, no date.
+NIMASA said it will introduce the Maritime Electronic Management System. Its concessionaire, RDC MEMS Project Limited, builds it under a public-private partnership. It covers registration, licensing and payments for vessels, companies and seafarers. Rollout is phased, and no start date was given.
 
 </div>
 

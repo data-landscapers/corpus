@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: gov.protect
 places: DZA; BEN; BFA; BDI; CMR; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: c28db0153156
+record: 278e94e131d0
 ---
 
 # News, Nov – Dec 2026
@@ -164,7 +164,7 @@ Burundi's Council of Ministers approved on 18 November 2026, subject to adjustme
 
 **[Cameroun : les fintech déclareraient leurs flux à la douane](https://notreafrik.com/fintech-douane-cameroun/)** — NotreAfrik, 6 December 2026
 
-Art. 13 fintech customs reporting; L 48 quater gives tax office real-time client data, no consent; FICOBA.
+Cameroon's draft 2027 finance law, published in early December 2026, would require fintech operators to send customs each month the details of payments linked to their clients' imports and exports. Parliament has yet to pass it.
 
 </div>
 
@@ -656,7 +656,7 @@ The Nigeria Data Protection Commission held a Regulatory Sandbox Co-Creation Wor
 
 **[French Embassy backs NDPC regulatory sandbox to drive responsible digital innovation in Nigeria](https://businessday.ng/bd-weekender/article/french-embassy-backs-ndpc-regulatory-sandbox-to-drive-responsible-digital-innovation-in-nigeria/)** — BusinessDay NG, 5 December 2026
 
-Experimental Regulation Programme: three tracks, pilots from January 2027, 30-60-day tests; NDPA ss. 5, 6, 24 basis.
+The French Embassy and the Nigeria Data Protection Commission held a workshop in Lagos on 30 November 2026 to design a data protection regulatory sandbox. An Expertise France specialist led it, drawing on European Union and CNIL practice.
 
 </div>
 

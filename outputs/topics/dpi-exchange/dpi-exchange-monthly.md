@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: 2c74c391a2e8
+record: c0ec0bd3d3af
 ---
 
 # News, Nov – Dec 2026
@@ -265,7 +265,7 @@ The DRC's electronic-certification authority, ANCE, signed a memorandum of under
 
 **[Économie numérique : l'ANCE fait de RDC-PASS une autorité d'enregistrement principale et une autorité de certification subordonnée dans la chaîne de confiance numérique](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6Ii9NTGxFSThGSzNraThLVnp3WlptTUE9PSIsInZhbHVlIjoiQ2RaSWR6WFpDYjVmN3ppYjNqc3hMUT09IiwibWFjIjoiNDE4MGQ3MjcwYTU3ZWJhMjYxZDU3NDdkYzNiYjY4NmRjZTIzYTRjZmZkNGY1YzBmZmQ2MWMyMWY4NmI2MTUyOSIsInRhZyI6IiJ9)** — Ministère de l'Économie numérique (RDC), 4 December 2026
 
-Ministry release: RDC-PASS operator named principal registration authority and subordinate CA; ANCE keeps rule-setting.
+The DRC's electronic-certification authority ANCE signed an agreement in Kinshasa on 3 December 2026 naming Tridentity RDC, operator of the RDC-PASS platform, as principal registration authority and subordinate certification authority. ANCE keeps exclusive power to set the rules.
 
 </div>
 
@@ -711,7 +711,7 @@ Officials met in Lomé on 5 and 6 November 2026 to validate the tools of the e-V
 
 **[Togo : santé et état civil, vers une meilleure coordination pour l’enregistrement des naissances et des décès](https://levisionnaire.tg/togo-sante-et-etat-civil-vers-une-meilleure-coordination-pour-lenregistrement-des-naissances-et-des-deces/)** — Le Visionnaire, 5 December 2026
 
-Draft inter-ministerial order on health and civil-registry data interoperability validated 4 Dec 2026; awaits signature.
+Togo's territorial administration and health ministries met in Lomé on 4 December 2026, with UNICEF support, on linking health facilities and civil registration. The aim is to speed up the declaration of births and deaths.
 
 </div>
 

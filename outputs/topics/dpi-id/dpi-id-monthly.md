@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 18ba8a049dc4
+record: 0045c929aec7
 ---
 
 # News, Nov – Dec 2026
@@ -172,6 +172,20 @@ Burkina Faso's digital transition ministry began training 1,449 volunteers on 19
 **[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
 
 On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Birth certificate as a condition of primary-school enrolment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Legal identity for displaced people in West and Central Africa – From reform to effective access: turning political commitment into protection outcomes](https://www.nrc.no/resources/briefing-notes/legal-identity-for-displaced-people-in-west-and-central-africa)** — Norwegian Refugee Council, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+The Norwegian Refugee Council published a briefing note on legal identity for displaced people on 1 December 2026. It draws on research in eight West and Central African countries. It describes the barriers to birth certificates, identity cards and other civil documents. It asks governments and donors to strengthen civil registration where people are displaced, and to remove legal, administrative and financial barriers.
 
 </div>
 
@@ -674,7 +688,7 @@ Nigeria's National Identity Management Commission unveiled a national-identity-l
 
 **[Development of digital identity verification platform and mobile application for project participant verification](https://www.nrc.no/tender/development-of-digital-identity-verification-platform-and-mobile-application-for-project-participant-verification)** — Norwegian Refugee Council (NRC), 1 December 2026
 
-Abuja tender 42/NRC-NAT/NG/2026 for real-time ID checks on aid recipients; bids close 8 Dec, award 15 Dec 2026.
+The Norwegian Refugee Council's Abuja office opened a national tender on 30 November 2026. It seeks a platform and mobile app to verify humanitarian project participants' identity during field registration. Bids close on 8 December, and the award is due on 15 December 2026.
 
 </div>
 
@@ -875,6 +889,21 @@ Tanzania's National Identification Authority unveiled a new national ID card and
 **[Tanzania unveils next-generation national eID and NIDA wallet](https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/)** — Identity Week, 30 November 2026
 
 Tanzania's National Identification Authority unveiled a next-generation national eID card and the NIDA Wallet, reported on 30 November 2026. Prime Minister Mwigulu Nchemba attended the ceremony. EMPTECH is the technology partner. NIDA cites five personalisation machines producing 2,800 cards an hour. Wallet integration of health insurance, driving licences and transport is to be phased in.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BRIDGE Tanzania project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SERIKALI NA UMOJA WA ULAYA ZAJADILI UTEKELEZAJI WA MRADI WA BRIDGE - TZ](https://www.mawasiliano.go.tz/news/serikali-na-umoja-wa-ulaya-zajadili-utekelezaji-wa-mradi-wa-bridge-tz)** — Ministry of Communication and Information Technology (Tanzania), 4 December 2026
+
+Tanzania's communications ministry met the European Union and UNICEF in Dar es Salaam on the BRIDGE Tanzania project, reported on 4 December 2026. The deputy permanent secretary said the government is building one digital system for data exchange between institutions. It is also meant to help people obtain legal identity. RITA, NIDA and NECTA are among the partners.
 
 </div>
 

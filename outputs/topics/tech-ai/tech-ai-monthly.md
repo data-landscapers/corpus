@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZMB; ZWE
-record: 3dba850a2492
+record: 73e3d0c37247
 ---
 
 # News, Nov – Dec 2026
@@ -686,7 +686,7 @@ A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. 
 
 **[Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy](https://iafrica.com/kenyan-senate-committee-recommends-shelving-ai-bill-in-favour-of-national-policy/)** — iAfrica, 4 December 2026
 
-Report tabled 7 Oct; second reading listed 26 Nov, outcome unpublished by 1 Dec; High Court deadline 13 May 2027.
+The Senate's ICT committee tabled a report on 7 October 2026. It recommends that the Senate not proceed with the Artificial Intelligence Bill, 2026, until a national AI policy is final. The Bill was listed for second reading on 26 November. No outcome had been published by 1 December.
 
 </div>
 
@@ -732,7 +732,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Kenya and Google DeepMind Explore AI Solutions to Strengthen Healthcare Delivery](https://health.go.ke/kenya-and-google-deepmind-explore-ai-solutions-strengthen-healthcare-delivery)** — Ministry of Health (Kenya), 5 December 2026
 
-Talks of 3 Dec 2026 on a proposed Kenya Health AI Sandbox; maternal health, surveillance, supply chains; data ownership.
+Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, met a Google DeepMind delegation on 3 December 2026. They discussed AI-ready digital health infrastructure and a proposed Kenya Health AI Sandbox for testing AI tools.
 
 </div>
 

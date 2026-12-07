@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: include.access
 places: AGO; BFA; CPV; TCD; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: b3056b83f838
+record: 13685d8454b4
 ---
 
 # News, Nov – Dec 2026
@@ -318,6 +318,20 @@ A seminar in Benghazi on 28 November 2026 discussed digital access for people wi
 **[Insuring the Excluded: Lessons from Malawi’s Parametric Insurance Pilot for Refugees](https://www.refugeesinternational.org/reports-briefs/insuring-the-excluded-lessons-from-malawis-parametric-insurance-pilot-for-refugees/)** — Refugees International, 1 November 2026
 
 Refugees International reviews a UNHCR pilot of parametric drought insurance for refugees in Malawi. The African Risk Capacity policy paid out after the 2023/24 El Niño drought, mainly in Dzaleka camp. About 2,160 households got around US$100 each. SIM registration rules keep many refugees off mobile money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MBC Plus app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MBC goes mobile with MBC Plus, but Namalomba says most Malawians are still offline](https://nyasatimes.com/mbc-goes-mobile-with-mbc-plus-but-namalomba-says-most-malawians-are-still-offline/)** — Nyasa Times, 5 December 2026
+
+The Malawi Broadcasting Corporation launched the MBC Plus mobile app in Blantyre on 4 December 2026. It carries MBC television and radio. The information minister said only 30% of Malawians have smartphones and 12% have internet access, so the app reaches a small share of the population.
 
 </div>
 

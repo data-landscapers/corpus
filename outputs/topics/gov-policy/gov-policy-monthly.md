@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: gov.policy
 places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 4563d3f97624
+record: 4514c696f46d
 ---
 
 # News, Nov – Dec 2026

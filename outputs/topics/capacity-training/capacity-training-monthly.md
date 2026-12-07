@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: d07faeaa8b27
+record: f185ba99d45c
 ---
 
 # News, Nov – Dec 2026
@@ -285,7 +285,7 @@ Egypt's Personal Data Protection Centre, part of the communications ministry, ra
 
 **[وزير الشباب والرياضة يطلق مبادرة «عبور» لتمكين 30 ألف شاب وشابة باستثمارات 90 مليون جنيه](https://www.newsroom.info/492532)** — Newsroom.info, 6 December 2026
 
-MoU with Etisalat Misr and Almentor; EGP 90m; 50+ tracks incl. AI and data analysis; free data bundle, skills passport.
+Egypt's Ministry of Youth and Sports signed an agreement with Etisalat Misr and Almentor. It launches the Obour initiative to train 30,000 young people in practical and digital skills. Total investment is EGP 90 million. Participants receive a free three-month data bundle.
 
 </div>
 
@@ -514,6 +514,20 @@ Mauritius Telecom and AWS launched the myt Learning Hub, a free online portal fo
 **[Plateforme nationale d'apprentissage : L'IA désormais accessible en KM](https://lexpress.mu/s/lia-desormais-accessible-en-km-565282)** — L'Express (Maurice), 30 November 2026
 
 Mauritius launched the free AI4AI national learning platform in English, French and Kreol Morisien, according to a report of 30 November 2026. The platform aims to train 50,000 citizens in AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Career Certificates memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Highlights of Cabinet Meeting – Friday 04 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2004%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 4 December 2026
+
+The Mauritius Cabinet agreed on 4 December 2026 to endorse a non-binding Joint Statement on Data and AI Sovereignty at the US-Africa Business Summit, 6 to 9 December 2026. The statement covers trusted cross-border hosting and cooperation between data protection authorities. Cabinet also approved an ICT ministry agreement with Google for 5,000 Google Career Certificates.
 
 </div>
 
@@ -761,7 +775,7 @@ Nigeria's iDICE programme has opened applications for the first cohort of a free
 
 **[NAFEST Career Centre connects 3,000 youths to 24 career services](https://www.vanguardngr.com/2026/12/nafest-career-centre-connects-3000-youths-to-24-career-services/)** — Vanguard, 4 December 2026
 
-Nearly 3,000 youths, 24 providers, Enugu 23-27 November 2026; GIZ Tech4Youth digital-skills showcase.
+A career centre at the National Festival of Arts and Culture in Enugu ran from 23 to 27 November 2026. It reached nearly 3,000 young Nigerians through 24 service providers. TechQuest STEM Academy ran it with GIZ and the Enugu Job Centre.
 
 </div>
 

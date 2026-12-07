@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: dpi.registry
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; UGA; ZWE
-record: b5424398e798
+record: 6570e14b14b5
 ---
 
 # News, Nov – Dec 2026
@@ -255,7 +255,7 @@ Chad's Ministry of Justice launched a national biometric census of detainees on 
 
 **[Tchad : lancement d’un recensement biométrique des détenus dans toutes les maisons d’arrêt](https://fr.apanews.net/news/tchad-lancement-dun-recensement-biometrique-des-detenus-dans-toutes-les-maisons-darret/)** — APAnews, 4 December 2026
 
-Justice circular: 2 Dec 2026 to 30 May 2027, feeds national criminal database; lawyer asks to cover intelligence cells.
+Chad began a national biometric census of prisoners on 2 December 2026, to run until 30 May 2027. A circular from the justice minister sends police forensic teams into every prison. They will register detainees for the national criminal database.
 
 </div>
 
@@ -617,6 +617,20 @@ Mali's Justice Minister, Mamoudou Kassogué, announced that the e-justice platfo
 **[Abdoulaye Imrane Toure  sur la modernisation de l'administration domaniale et foncière : "A travers ce portail électronique, notre ambition est de rapprocher davantage l'Administration foncière des citoyens"](https://www.maliweb.net/immobilierdomaines-fonciers/abdoulaye-imrane-toure-sur-la-modernisation-de-ladministration-3121975.html)** — Maliweb (Aujourd'hui-Mali), 28 November 2026
 
 Mali's land and cadastre directorate launched a website and an online services portal on 19 November 2026, according to a report of 28 November. The minister for urban planning and land said the portal is meant to bring land administration closer to citizens. The report presents it as one step in a wider land modernisation effort.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Agency for the Security of Civil Status Documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sécurisation de l’état civil : le Ministre Coulibaly ouvre la première session du Conseil d’administration de l’ANSAEC](https://matd.gouv.ml/securisation-de-letat-civil-le-ministre-coulibaly-ouvre-la-premiere-session-du-conseil-dadministration-de-lansaec)** — Ministère de l’Administration territoriale et de la Décentralisation (Mali), 4 December 2026
+
+Mali's minister of territorial administration opened the first board session of ANSAEC, the civil-registration security agency, on 3 December 2026. He named three priorities: secure procedures and information systems, digitised services, and coordination with local authorities. The board had the 2027 budget, the agency's organisational framework and an own-revenue plan before it.
 
 </div>
 

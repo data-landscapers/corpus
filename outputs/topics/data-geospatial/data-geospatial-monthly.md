@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: data.geospatial
-places: DZA; BDI; KEN; LBR; MLI; MUS; MAR; NGA; SYC; SSD
-record: d1b1e5340d03
+places: DZA; BDI; KEN; LBR; MLI; MUS; MAR; NGA; SEN; SYC; SSD
+record: f0050c9fe13c
 ---
 
 # News, Nov – Dec 2026
@@ -25,6 +25,8 @@ record: d1b1e5340d03
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -198,6 +200,22 @@ ECOWAS convened a technical meeting in Abuja from 18 to 20 November 2026 to vali
 **[NASRDA backs ECOWAS plans for West Africa’s first regional Earth observation satellite](https://www.techreviewafrica.com/news/8400/nasrda-backs-ecowas-plans-for-west-africas-first-regional-earth-observation-satellite)** — Tech Review Africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS Earth observation satellite, after an ECOWAS technical experts' meeting, reported on 19 November 2026. Its director-general linked the project to data sovereignty, disaster response, agriculture and environmental monitoring. No decision or figure was reported, and the meeting date is not stated.
+
+</div>
+
+</div>
+
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Canadian geomatics technical-assistance partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal, Canada explore cooperation in geomatics and GeoAI](https://www.techreviewafrica.com/news/8670/senegal-canada-explore-cooperation-in-geomatics-and-geoai)** — Tech Review Africa, 4 December 2026
+
+Senegal's inter-institutional geomatics coordination group met Canada's ambassador, reported on 4 December 2026. The meeting, chaired by the head of Sénégal Numérique SA, followed a technical-assistance mission by Natural Resources Canada. The two sides discussed new cooperation in geomatics and GeoAI, and the report records no agreement.
 
 </div>
 

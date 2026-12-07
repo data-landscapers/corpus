@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: infra.connect
 places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 55c18d3873c2
+record: 3f32618eae29
 ---
 
 # News, Nov – Dec 2026
@@ -581,7 +581,7 @@ Telecom Egypt has landed a Red Sea submarine cable of about 200 km linking Sharm
 
 **[Telecom Egypt Expands Its Subsea Network Across Sinai with First-Ever Cable Landing in Sharm El Sheikh](https://ir.te.eg/en/CorporateNews/PressRelease/10249/Telecom-Egypt-Expands-Its-Subsea-Network-Across-Sinai-with-First-Ever-Cable-Landing-in-Sharm-El-Sheikh)** — Telecom Egypt, 5 December 2026
 
-200 km repeaterless cable to Ras Ghareb, laid with Power Sub Link; Taba extension due 2027; 15 subsea systems.
+Telecom Egypt completed landings of its Sharm El Sheikh to Ras Ghareb subsea cable on 5 December 2026. The cable is about 200 km long and is the first at the new Sharm El Sheikh landing point.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: data.statistics
-places: DZA; AGO; BWA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZWE
-record: a472d6aa988a
+places: DZA; AGO; BWA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZMB; ZWE
+record: a0db0b595da2
 ---
 
 # News, Nov – Dec 2026
@@ -56,6 +56,8 @@ record: a472d6aa988a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
@@ -85,7 +87,7 @@ At the Council of Ministers on 8 November 2026, President Abdelmadjid Tebboune t
 
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
+Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
 
 </div>
 
@@ -203,7 +205,7 @@ Côte d'Ivoire's education ministry is training 320 staff in education statistic
 
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-EU-funded EUR 5m regional TA project; Expertise France, GIZ, Enabel; observatory specialist to start Feb 2027.
+Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
 
 </div>
 
@@ -475,6 +477,22 @@ UNFPA and Statistics Sierra Leone briefed more than 70 independent census monito
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Chief Minister Hails 2026 Census, Says Government Funded 95% of Exercise](https://sierraloaded.sl/news/chief-minister-hails-ongoing-census/)** — SierraLoaded, 4 December 2026
+
+Sierra Leone's Chief Minister said on 4 December 2026 that the Government had paid 95% of the cost of the 2026 census, the first mainly state-financed one. UNFPA contributed about US$3 million. He said the digital enumeration maps could support a future national postcode system.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Census 2026: APC Raises Alarm Over 2,551 Unvisited Enumeration Areas](https://sierraloaded.sl/news/apc-census-flag-2551-unvisited-areas/)** — SierraLoaded, 5 December 2026
+
+The opposition All Peoples Congress census technical committee released a monitoring report on 3 December 2026. It says 2,551 enumeration areas in nine districts were unvisited by the close of the first day of enumeration, 2 December, with Tonkolili accounting for 744. It also reports household listing below 30% and tablet, GPS and geo-fence faults. These are the party's claims.
+
+</div>
+
 </div>
 
 ## Tunisia
@@ -518,6 +536,22 @@ Enabel published tender TZA25001-10032 on 6 November 2026 for technical assistan
 **[UBOS Unveils New Data Strategy to Support Uganda's Tenfold Economic Growth Ambition](https://nilepost.co.ug/news/387592/ubos-unveils-new-data-strategy-to-support-ugandas-tenfold-economic-growth-ambition)** — Nile Post, 15 November 2026
 
 The Uganda Bureau of Statistics launched its Fourth Plan for National Statistical Development, Strategic Plan IV and new Service Delivery Standards during Africa Statistics Week 2026. The standards set response times for users' data requests. State Minister Lugoloobi said data use in decision-making remains inadequate.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lobito corridor transport observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
 
 </div>
 

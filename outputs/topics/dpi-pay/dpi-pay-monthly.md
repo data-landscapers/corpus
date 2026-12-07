@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: a0d544d7411b
+record: e1d677639b6c
 ---
 
 # News, Nov – Dec 2026
@@ -404,7 +404,7 @@ UBA Cameroun told customers it now applies a special charge of FCFA 4 per transa
 
 **[Diaspo-Pay Solution + : une entreprise centrafricaine prépare son lancement entre Bangui et la diaspora](https://startupmedias.africa/articles/diaspo-pay-solution-transfert-argent-diaspora)** — Startup Médias, 4 December 2026
 
-Remittance and e-money start-up registered in Bangui 23 Nov 2026; awaiting COBAC approval; Nîmes to follow.
+Diaspo-Pay Solution +, a remittance venture, said on 1 December 2026 that it will start in Bangui before opening in Nîmes, France. Its Central African company was registered in Bangui on 23 November 2026 and still awaits a licence.
 
 </div>
 
@@ -463,7 +463,7 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 
 **[Tchad : vers un approvisionnement régulier des provinces grâce aux virements électroniques](https://www.alwihdainfo.com/tchad-vers-un-approvisionnement-regulier-des-provinces-grace-aux-virements-electroniques/)** — Alwihda Info, 4 December 2026
 
-Finance minister plans standardised e-transfers to fund provinces; aims at traceability after abuses in old system.
+Chad's finance minister, Tahir Hamid Nguilin, announced on 4 December 2026 a planned return to regular funding of the provinces through standardised electronic transfers. He said digitalisation would improve tracing of spending and control of provincial budgets.
 
 </div>
 
@@ -811,6 +811,20 @@ Addis Fortune reported on 28 November 2026 that PAPSS expects its first transact
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch Interoperable Merchant Port</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Abay Bank launches collateral-free digital loans, diaspora remittance app and Fayda-based remote account opening](https://www.fintechgate.net/259276)** — Fintech Gate, 5 December 2026
+
+Abay Bank of Ethiopia launched four digital services on 5 December 2026. They are remote account opening verified through the Fayda national digital ID, the Abay Derash collateral-free digital loan, the AbayRemit diaspora remittance app and a merchant portal. The merchant portal runs on EthSwitch's interoperable payment infrastructure.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -836,6 +850,20 @@ The Banque pour le commerce et l'entrepreneuriat du Gabon launched B-CASH, a mob
 </div>
 
 ## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Comcach e-Visa Card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Special Report: Comcach introduces Gambia’s first Visa-linked mobile wallet card](https://thepoint.gm/africa/gambia/national-news/special-report-comcach-introduces-gambias-first-visa-linked-mobile-wallet-card)** — The Point, 13 November 2026
+
+Comcach, the mobile money platform of the telecom operator Comium, introduced the Comcach e-Visa Card in The Gambia, reported on 13 November 2026. It is a Visa-linked prepaid card issued through a licensed partner bank. Comcach's managing director said the country has more than 20 licensed mobile wallets.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2042,6 +2070,20 @@ PosteFinances Senegal selected PaySky to build a single digital banking app, acc
 **[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank of Sierra Leone regulatory sandbox</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank Governor Outlines Five Priorities for Sierra Leone's FinTech Growth](https://sierraloaded.sl/news/bank-sierra-leone-governor-innova-financial/)** — SierraLoaded, 4 December 2026
+
+The Governor of the Bank of Sierra Leone set out five fintech priorities at Innovation Spotlight 2026, reported on 4 December 2026. They include risk-based regulation, investment, consumer protection and cybersecurity. He said the bank's regulatory sandbox had received more than 50 applications and graduated about 10 businesses.
 
 </div>
 

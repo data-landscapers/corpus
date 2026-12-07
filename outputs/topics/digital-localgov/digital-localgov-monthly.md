@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SDN; UGA
-record: bd38f3b84a46
+places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SOM; SDN; UGA
+record: ae4f07e72bb1
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: bd38f3b84a46
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -423,7 +425,23 @@ Lagos State's Security Trust Fund said in December 2026 that it has bought high-
 
 **[GBB automates Zamfara Assembly chambers to boost digital governance](https://guardian.ng/technology/gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance/)** — The Guardian Nigeria, 6 December 2026
 
-Commissioned in Gusau 4 Dec 2026; follows GBB's Federal Executive Council chamber; no cost disclosed.
+Galaxy Backbone delivered automated legislative chambers for the Zamfara State House of Assembly, commissioned in Gusau on 4 December 2026. No cost or contract terms were given.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Galmudug eBusiness registration and licensing system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Galmudug Launches eBusiness System to Streamline Business Registration and Licensing](https://sonna.so/en/article/Galmudug-Launches-eBusiness-System-to-Streamline-Business-Registration-and-Licensing)** — SONNA, 5 December 2026
+
+The leader of Somalia's Galmudug State launched an electronic business registration and licensing system in Dhusamareb, reported by SONNA on 5 December 2026. It creates an official database of businesses operating in the state. The federal commerce minister attended, and the state is also implementing an investment law.
 
 </div>
 

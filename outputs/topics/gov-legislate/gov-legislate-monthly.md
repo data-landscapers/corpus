@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: gov.legislate
 places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: 1179008cabd7
+record: 8e4a2720e53c
 ---
 
 # News, Nov – Dec 2026
@@ -163,7 +163,7 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 
 **[Télécoms au Cameroun : la hausse du droit d'accises vise 20 milliards FCFA en 2027, mais à quel prix ?](https://ecofinances.net/2026/12/05/telecoms-au-cameroun-la-hausse-du-droit-daccises-a-5-vise-20-milliards-fcfa-en-2027-mais-a-quel-prix/)** — Eco Finances, 5 December 2026
 
-Draft 2027 budget lifts telecoms excise from 2% to 3.5% of turnover; about FCFA 20bn expected; price pass-through risk.
+Cameroon's draft 2027 finance law would raise the excise duty on electronic communications services from 2% to 3.5% of pre-tax turnover. The government expects about FCFA 20 billion from it in 2027.
 
 </div>
 
@@ -677,7 +677,7 @@ The Central Bank of Kenya and the Capital Markets Authority require every virtua
 
 **[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
 
-AI Bill 2026 committee report tabled 7 Oct 2026, Bill still at second reading; e-waste bill at Committee of the Whole.
+The Kenyan Senate's bills tracker, updated on 27 November 2026, lists each bill with its sponsor and readings. It records the Artificial Intelligence Bill, 2026, as awaiting second reading. Senator Karen Nyamu sponsors it, and an ICT committee report was tabled on 7 October 2026.
 
 </div>
 

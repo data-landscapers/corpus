@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: gov.discourse
-places: BWA; CIV; EGY; ETH; GAB; GHA; KEN; MWI; NGA; RWA; SEN; TZA; ZMB
-record: 20bb801d8112
+places: BWA; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; NGA; RWA; SEN; TZA; ZMB
+record: abb642d2bdf5
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 20bb801d8112
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -112,6 +114,22 @@ Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely 
 **[Sveltana Ntsame Ndong : "Lutter contre les fake news, c'est protéger la démocratie"](https://union.sonapresse.com/fr/sveltana-ntsame-ndong-lutter-contre-les-fake-news-cest-proteger-la-democratie)** — L'Union - Sonapresse, 3 December 2026
 
 In December 2026 the spokesperson of Gabon's communication professionals' association, Apic, described its fact-checking initiative, Apic Vérif. The association trains journalists to verify and source information and asks the public to check before sharing.
+
+</div>
+
+</div>
+
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Election-period internet shutdowns</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Net Rights Coalition urges the Gambian government to uphold digital rights ahead of the 2026 presidential election](https://paradigmhq.org/net-rights-coalition-urges-the-gambian-government-to-uphold-digital-rights-ahead-of-the-2026-presidential-election/)** — Paradigm Initiative, 4 December 2026
+
+The Net Rights Coalition urged the Gambian government on 4 December 2026 to uphold digital rights at the next day's presidential election. Its 13 signatories called for voter data to be protected under the Personal Data Protection and Privacy Act 2025. They asked for no repeat of the 2016 internet shutdown. They also asked that measures against misinformation not justify censorship or arbitrary arrests.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: dpi.mis
 places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 91d93dc3179a
+record: 3eee398b6d39
 ---
 
 # News, Nov – Dec 2026
@@ -381,6 +381,20 @@ Nhlangano is the first end-user site for the inpatient and maternity module, wit
 **[Oromia Supreme Court partners Ethiopian AI Institute to modernise judicial services](https://techreviewafrica.com/news/8120/oromia-supreme-court-partners-ethiopian-ai-institute-to-modernise-judicial-services)** — Tech Review Africa, 4 November 2026
 
 The Oromia Supreme Court and the Ethiopian Artificial Intelligence Institute reviewed their joint projects on 4 November 2026. The Institute is building Smart Court systems for the court's operations. The two bodies set frameworks to extend the partnership.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital excise stamp and track-and-trace system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoR set to launch digital excise stamp system this month](https://www.capitalethiopia.com/2026/12/06/mor-set-to-launch-digital-excise-stamp-system-this-month/)** — Capital Newspaper, 6 December 2026
+
+Ethiopia's Ministry of Revenues is expected to launch its digital excise tax stamp system by the end of December 2026. The date is a benchmark under the IMF programme. The launch was first planned for March 2026. Procurement and integration problems caused the delay.
 
 </div>
 
@@ -1041,6 +1055,20 @@ On 18 November 2026 Tunisia's education minister told parliament that school-lif
 **[Agriculture : la Tunisie prépare une plateforme numérique dédiée aux sols](https://www.webmanagercenter.com/2026/12/01/578402/agriculture-la-tunisie-prepare-une-plateforme-numerique-dediee-aux-sols/)** — Webmanagercenter, 1 December 2026
 
 Tunisia held a national workshop on 30 November 2026 to draft a roadmap for a unified national soil information system. It forms part of the FAO SoilFER-VACS project, which Japan funds.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SINDA 2 customs information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Douane tunisienne célèbre 70 ans de tunisification et accélère sa transition numérique](https://www.tunisienumerique.com/la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique/)** — Tunisie Numérique, 6 December 2026
+
+Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA 2 information system should begin in January 2027. It aims at paperless procedures through electronic signature. It also plans a unified digital space linking ministries and traders.
 
 </div>
 

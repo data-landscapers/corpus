@@ -1,10 +1,10 @@
 ---
 title: China activities — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: geopol.china
 places: ETH; GAB; RWA; TGO; ZMB
-record: 8788f1a9e380
+record: 97f728c48b51
 ---
 
 # News, Nov – Dec 2026

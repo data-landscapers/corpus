@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 2006f09e37d0
+record: c31d7d85866a
 ---
 
 # News, Nov – Dec 2026
@@ -1119,7 +1119,7 @@ Nine Southern African states adopted the Maseru Declaration on child online prot
 
 **[South Sudanese lawmakers call for harmonized EAC mobile voice and data tariffs](https://eyeradio.org/south-sudanese-lawmakers-call-for-harmonized-eac-mobile-voice-and-data-tariffs/)** — Eye Radio, 5 December 2026
 
-South Sudan ONA voice rate 10 US cents a minute, incoming roaming free; some Ugandan, Rwandan operators cheaper.
+South Sudan has cut regional voice call rates under the EAC One Network Area to 10 US cents a minute. It has also removed charges on incoming roaming calls. South Sudanese members of the East African Legislative Assembly called for harmonised voice and data tariffs.
 
 </div>
 
