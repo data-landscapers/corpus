@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: CIV
-ledger_rows: 44
+ledger_rows: 45
 not_held: 9
-record: 748b1b306f69
+record: 29db4c1dd123
 ---
 
 # News, Nov – Dec 2026
@@ -758,6 +758,8 @@ Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -807,6 +809,22 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
 
 The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange financing line for Women Investment Club entrepreneurs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : Orange lance une ligne annuelle de 250 millions FCFA pour les femmes entrepreneures du WIC](https://www.agenceecofin.com/actualites-services/0612-144128-cote-d-ivoire-orange-lance-une-ligne-annuelle-de-250-millions-fcfa-pour-les-femmes-entrepreneures-du-wic)** — Agence Ecofin, 6 December 2026
+
+Orange Côte d'Ivoire, Orange Money and Orange Bank Africa signed an agreement on 4 December 2026 with the Women Investment Club for an annual FCFA 250 million financing line for women-led businesses. Terms were not disclosed.
 
 </div>
 
