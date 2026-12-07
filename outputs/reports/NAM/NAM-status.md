@@ -1,12 +1,12 @@
 ---
 title: Namibia: status report
-compiled: 2026-12-05
+compiled: 2026-12-07
 place: NAM
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 6
-sources_cited: 224
+sources_cited: 225
 sections_written: 39
 not_established: 2
 acquire_lines: 45
@@ -57,7 +57,7 @@ Namibia has [no comprehensive data protection legislation and no data protection
 
 [In June 2026 the ICT minister said Angola's sovereign data centre in Luanda had encouraged Namibia's own data-centre ambitions](https://itweb.africa/article/namibia-encouraged-by-angola-on-datacentre-establishment/JN1gPvOA8oPMjL6m).
 
-[On 5 December 2026 Namibia and eight other Southern African states adopted the Maseru Declaration on child online protection](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf). [It is voluntary and creates no legal obligations](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf). [It commits them to enforceable safety-by-design standards for platforms, app stores and AI providers](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf). [It also commits them to child protection in digital plans and budgets](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf).
+[In Maseru on 5 December 2026 children from seven SADC states, Namibia not among them, presented the Maseru Declaration on child online protection](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens). [Its text lists Namibia and eight other states in its signature block, commits them to safety-by-design standards for services children use and creates no legal obligations](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf). No government signature had been found as at 7 December 2026.
 
 [An assessment of the legal, regulatory and institutional framework against the continental Protocol on Digital Trade went to a validation workshop in Windhoek](https://techreviewafrica.com/news/7567/x). [The workshop was reported on 5 October 2026](https://techreviewafrica.com/news/7567/x). [It is to feed a national digital trade action plan](https://techreviewafrica.com/news/7567/x).
 
