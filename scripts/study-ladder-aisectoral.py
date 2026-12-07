@@ -77,7 +77,7 @@ SECTOR = {
     "MDG-010": "customs", "ZAF-010": "tax", "ZAF-012": "tax",
     "AGO-012": "tax", "AGO-014": "health", "CMR-006": "customs", "CMR-007": "health", "DJI-006": "transport",
     "ETH-021": "health", "GHA-014": "health", "GHA-015": "customs", "KEN-019": "tax", "KEN-020": "health",
-    "KEN-022": "health", "KEN-025": "health", "MAR-025": "health", "MDG-012": "customs", "MRT-008": "health",
+    "KEN-022": "health", "KEN-025": "health", "KEN-026": "health", "MAR-025": "health", "MDG-012": "customs", "MRT-008": "health",
     "MWI-010": "health", "SWZ-007": "health", "SWZ-008": "health", "TGO-010": "tax", "TZA-010": "health",
     "UGA-012": "health", "ZAF-014": "health", "ZAF-015": "health",
 }
