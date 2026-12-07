@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: MWI
-ledger_rows: 38
+ledger_rows: 39
 not_held: 28
-record: d5e72ea57fd1
+record: 41f9a25cddd3
 ---
 
 # News, Nov – Dec 2026
@@ -641,6 +641,20 @@ The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a
 **[Insuring the Excluded: Lessons from Malawi’s Parametric Insurance Pilot for Refugees](https://www.refugeesinternational.org/reports-briefs/insuring-the-excluded-lessons-from-malawis-parametric-insurance-pilot-for-refugees/)** — Refugees International, 1 November 2026
 
 Refugees International reviews a UNHCR pilot of parametric drought insurance for refugees in Malawi. The African Risk Capacity policy paid out after the 2023/24 El Niño drought, mainly in Dzaleka camp. About 2,160 households got around US$100 each. SIM registration rules keep many refugees off mobile money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MBC Plus app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MBC goes mobile with MBC Plus, but Namalomba says most Malawians are still offline](https://nyasatimes.com/mbc-goes-mobile-with-mbc-plus-but-namalomba-says-most-malawians-are-still-offline/)** — Nyasa Times, 5 December 2026
+
+State broadcaster's app launched 4 Dec 2026; minister puts smartphone access at 30%, internet at 12%.
 
 </div>
 
