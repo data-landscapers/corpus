@@ -1,12 +1,12 @@
 ---
 title: Angola: status report
-compiled: 2026-12-06
+compiled: 2026-12-07
 place: AGO
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-04
 intersections_read: 12
-sources_cited: 314
+sources_cited: 315
 sections_written: 39
 not_established: 0
 acquire_lines: 47
@@ -379,7 +379,7 @@ Education is [Angola's worst-scoring sub-category in the 2024 Ibrahim Index of A
 
 [On Open Data Watch's 2024 Open Data Inventory, balance of payments and international trade each score 6 out of 10](https://odin.opendatawatch.com/data). [Pollution scores 2.5, and agriculture, energy and price statistics each score 3](https://odin.opendatawatch.com/data). [Social statistics, among them population, poverty, health and education outcomes, fall between 3 and 4.5](https://odin.opendatawatch.com/data). [The 2025 Open Budget Survey, covering documents to the end of 2024, scored budget transparency at 38 out of 100, where 61 counts as sufficient](https://internationalbudget.org/sites/default/files/country-surveys-pdfs/2025/open-budget-survey-angola-2025-en.pdf). [It found the audit report kept for internal use and asked for budget documents in machine-readable formats, not only PDFs](https://internationalbudget.org/sites/default/files/country-surveys-pdfs/2025/open-budget-survey-angola-2025-en.pdf).
 
-[In 2025 the GovTech assessment rated a right to information law as in force and effective](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [The law is Lei n.º 11/02 of 16 August 2002, the Lei de Acesso aos Documentos Administrativos](https://angolex.com/paginas/leis/lei-de-acesso-aos-documentos-administrativos-11a-02a.html). No implementing regulation, oversight body or request statistics under it have been published. [In 2025 the electronic procurement system published both tender notices and awarded contracts](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Multicaixa runs a public statistics portal carrying monthly terminal counts, transaction volumes and values by channel](https://multicaixa.ao/indicadores/) (2026).
+[In 2025 the GovTech assessment rated a right to information law as in force and effective](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [The law is Lei n.º 11/02 of 16 August 2002, the Lei de Acesso aos Documentos Administrativos](https://angolex.com/paginas/leis/lei-de-acesso-aos-documentos-administrativos-11a-02a.html). [A UN anti-corruption review of July 2023 found that it names a monitoring committee to oversee it](https://www.unodc.org/documents/treaties/UNCAC/WorkingGroups/ImplementationReviewGroup/4-8September2023/CAC-COSP-IRG-II-41-Add.7/CAC-COSP-IRG-II-41-Add.7-E.pdf). [The review found no specific procedure for enforcement or appeal, and asked Angola to put the law into operation](https://www.unodc.org/documents/treaties/UNCAC/WorkingGroups/ImplementationReviewGroup/4-8September2023/CAC-COSP-IRG-II-41-Add.7/CAC-COSP-IRG-II-41-Add.7-E.pdf). No implementing regulation or request statistics under it have been found. [In 2025 the electronic procurement system published both tender notices and awarded contracts](https://www.worldbank.org/en/programs/govtech/gtmi-2025-update). [Multicaixa runs a public statistics portal carrying monthly terminal counts, transaction volumes and values by channel](https://multicaixa.ao/indicadores/) (2026).
 
 ### Geospatial data
 <!-- data.geospatial -->
