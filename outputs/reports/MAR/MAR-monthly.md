@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: MAR
-ledger_rows: 36
+ledger_rows: 38
 not_held: 13
-record: d16f79033d65
+record: 5bb77e7d8ce1
 ---
 
 # News, Nov – Dec 2026
@@ -38,6 +38,8 @@ record: d16f79033d65
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Legislation and regulation
@@ -65,6 +67,20 @@ Morocco's national information-security directorate, the DGSSI, is preparing 15 
 **[Santé numérique : une même donnée, deux usages](https://telquel.ma/2026/11/17/sante-numerique-une-meme-donnee-deux-usages_2018589)** — TelQuel, 17 November 2026
 
 Morocco's government council adopted draft law 52-26 on the integrated national health information system on 22 July 2026. It is before the House of Representatives' social sectors committee. The text would create a shared medical record, a health identifier and interoperability between systems. A dedicated agency would lead. TelQuel notes that one clinical act serves both patient care and insurance reimbursement. A commentator asks that the two purposes be kept distinct.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government artificial-intelligence framework bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle : le Maroc peaufine un projet de loi pour 2027](https://ledesk.ma/2026/12/07/intelligence-artificielle-le-maroc-peaufine-un-projet-de-loi-pour-2027/)** — Le Desk, 7 December 2026
+
+Rahhou to MPs, 7 Dec 2026: EU-inspired AI bill in 2027; open-source national LLM with Amazigh; sovereign AI platform.
 
 </div>
 
@@ -111,6 +127,22 @@ Morocco's public prosecution authority and France's Justice Ministry signed a de
 **[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public debate on regulating app-based passenger transport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اعتداء على سائق تطبيق ذكي يوحد المهنيين حول ضرورة التقنين بالمغرب](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%b0%d9%83%d9%8a-%d9%8a%d9%88%d8%ad%d8%af-%d8%a7%d9%84%d9%85%d9%87%d9%86-1851417.html)** — Hespress, 6 December 2026
+
+Casablanca taxi drivers assault ride-hailing driver; unions press government to regulate app transport.
 
 </div>
 
