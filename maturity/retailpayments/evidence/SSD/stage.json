@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "3",
+      "stage": "4",
       "service": "inservice",
-      "interop": "",
+      "interop": "interop",
       "switch": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SSD-006;SSD-001",
-      "gaps": "No source found since October 2023 says payments between providers, or between wallets and banks, are in service.",
-      "note": "Ladder reread: a mobile money or e-money service is in service, but no payment between providers or with banks is shown, so 3.",
-      "as_at": "2026-12-06"
+      "stage_sources": "SSD-014;SSD-013;SSD-006",
+      "gaps": "No source found since October 2023 says a national switch connects wallets and bank accounts.",
+      "note": "Ecobank South Sudan says customers move funds between Ecobank accounts and MTN Mobile Money wallets by USSD (SSD-014, February 2025), so 4. No source names a national switch joining wallets and banks, so not 5.",
+      "as_at": "2026-12-07"
     }
   ]
 }

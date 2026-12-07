@@ -20,9 +20,9 @@ The African Union's Digital Transformation Strategy asks for interoperable e-mon
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 35 |
-| 4 Operating | 8 |
-| 3 Established | 11 |
+| 5 Mature | 36 |
+| 4 Operating | 9 |
+| 3 Established | 9 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -259,6 +259,14 @@ A national switch connected mobile money wallets and bank accounts in 2026.
 - Guleid Osman writes that the Central Bank of Somalia launched the Somali Payment Switch and SIPS, which it states connects banks, mobile wallets and points of sale in real time ([source, 2026-09-20](https://www.hiiraan.com/op4/2026/Sep/206320/strengthening_somalias_central_bank_and_securing_the_future_of_digital_payments.aspx)).
 - TechCabal says the Central Bank of Somalia launched the national Somalia Instant Payment System in early 2025 to link mobile wallets and the banking sector ([source, 2025](https://techcabal.com/2026/01/07/how-ethiopia-somalia-and-djibouti-building-africas-digital-powerhouses/)).
 
+### Sudan: 5 Mature
+
+Wallet users could send money to and from all banks in 2026, over a national switch joining wallets and banks.
+
+- Cashi's blog describes EBS as Sudan's national payment switch through which bank accounts and Cashi wallets exchange transfers, with Omdurman National Bank connected to Cashi directly ([source, 2026-10-06](https://getcashi.com/en/blog/what-is-ebs-and-bban)).
+- Cashi's blog says customers of Bank of Khartoum (Bankak) and Faisal Islamic Bank (Fawry) top up Cashi wallets by interbank transfer routed over the EBS switch using a 14-digit BBAN ([source, 2026-10-06](https://getcashi.com/en/blog/what-is-ebs-and-bban)).
+- Sudani Fintech says Sah users can transfer to and from all banks in Sudan using the BBAN ([source, 2026-04-14](https://www.sudatel.sd/en/news-and-announcement/sudani-fintech-launches-sah-platform/)).
+
 ### Tanzania: 5 Mature
 
 A national switch connected mobile money wallets and bank accounts in 2025.
@@ -315,12 +323,21 @@ Payments between mobile money providers or with banks were in service in 2026; n
 - Gasy Money users can transfer money to another Gasy Money account, a bank account or Airtel Money, per Newsmada ([source, 2026-09-21](https://newsmada.com/2026/09/21/gasy-money-bgfibank-madagascar-reinvente-le-mobile-banking/)).
 - BGFIBank Madagasikara's Gasy Money app, presented on a Friday before 22 September 2026, currently allows national money transfers in partnership with the country's mobile phone operators, for bank clients, other banks' clients and people without an account ([source, 2026-09-18](https://midi-madagasikara.mg/mobile-banking-gasy-money-entre-dans-la-course-de-la-finance-digitale/)).
 
-### Sudan: 4 Operating
+### South Africa: 4 Operating
 
-Wallet users could send money to and from all banks in 2026; whether a national switch joins wallets and banks is not known.
+Mobile money wallets could be funded in real time from bank accounts in 2024; whether a national switch joins wallets and banks is not known.
 
-- Sudani Fintech says Sah users can transfer to and from all banks in Sudan using the BBAN ([source, 2026-04-14](https://www.sudatel.sd/en/news-and-announcement/sudani-fintech-launches-sah-platform/)).
-- Sudan Horizon says the BBAN service lets Bede wallet users send and receive funds across all Sudanese banks ([source, 2026-10-13](https://sudanhorizon.com/bede-sudan-launches-bban-service-to-strengthen-banking-integration-and-expand-digital-transaction/)).
+- Business Day reports MTN MoMo recently became the first nonbank to join PayShap, funding wallets in real time from bank accounts through Investec and Electrum ([source, 2024-05-03](https://www.businessday.co.za/bd/companies/telecoms-and-technology/2024-05-03-qa-with-bradwin-roper-inside-mtns-deal-with-payshap/)).
+- Business Day reports MTN South Africa's MoMo mobile money unit operates a wallet service in South Africa, with MTN stating that 85% of customers who fund their wallets spend on the platform ([source, 2024-05-03](https://www.businessday.co.za/bd/companies/telecoms-and-technology/2024-05-03-qa-with-bradwin-roper-inside-mtns-deal-with-payshap/)).
+- ASAPP says it has proposed to the SARB how existing acquiring infrastructure could extend PayShap merchant acceptance and support wider adoption of instant payments ([source, 2026-09-28](https://marketingspread.co.za/payment-challengers-move-from-consultation-to-action-with-proposals-for-sas-payments-future-2/)).
+
+### South Sudan: 4 Operating
+
+Mobile money wallets could send money to and from bank accounts in 2025; whether a national switch joins wallets and banks is not known.
+
+- Ecobank South Sudan says its partnership with MTN lets customers transfer between Ecobank accounts and MTN Mobile Money wallets via USSD *200#, after linking the account, which may need a branch visit ([source, 2025-02-21](https://www.linkedin.com/posts/ecobank-southsudan_ecobank-pushandpull-southsudan-activity-7298626046336086017-sl7g)).
+- Ecobank South Sudan's post says MTN Mobile Money wallets are in use and customers can move funds between them and Ecobank accounts ([source, 2025-02-21](https://www.linkedin.com/posts/ecobank-southsudan_ecobank-pushandpull-southsudan-activity-7298626046336086017-sl7g)).
+- The article describes rules for operating electronic money systems in South Sudan, with transaction limits by customer tier and agent reporting, implying mobile money services are in operation ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
 
 ### Uganda: 4 Operating
 
@@ -387,20 +404,6 @@ Mobile money or e-money was in service in 2025; no source found reports payments
 An e-money wallet was in service in 2024; whether payments move between providers or with banks is not known.
 
 - Seychelles Nation reports Nebula FinTech launched its eboo e-money wallet app (individual and business versions) on the iOS and Google Play stores, live on 30-31 January 2024 ([source, 2024-01-30](https://www.nation.sc/articles/20931/nebula-fintech-limited-launches-new-online-payment-platform)).
-
-### South Africa: 3 Established
-
-Mobile money or e-money was in service in 2026; no source found reports payments between providers.
-
-- ASAPP says it has proposed to the SARB how existing acquiring infrastructure could extend PayShap merchant acceptance and support wider adoption of instant payments ([source, 2026-09-28](https://marketingspread.co.za/payment-challengers-move-from-consultation-to-action-with-proposals-for-sas-payments-future-2/)).
-- ITWeb reports that Samsung Wallet users in South Africa can now pay by scanning QR codes through EFT Corp's Scan to Pay, which is accepted at more than 600 000 locations ([source, 2026-08-31](https://www.itweb.co.za/article/samsung-sa-expands-digital-wallet-ecosystem/xA9POvNE6n8qo4J8)).
-
-### South Sudan: 3 Established
-
-Mobile money or e-money was in service in 2026; no source found reports payments between providers.
-
-- The article describes rules for operating electronic money systems in South Sudan, with transaction limits by customer tier and agent reporting, implying mobile money services are in operation ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
-- MTN MoMo, a mobile money service, trained 1,225 South Sudanese entrepreneurs to accept digital payments, sell airtime and provide cash-in services, per Tech Africa News ([source, 2026-08-24](https://techafricanews.com/2026/08/24/mtn-momo-equips-1225-entrepreneurs-digital-finance-skills/)).
 
 ### Tunisia: 3 Established
 

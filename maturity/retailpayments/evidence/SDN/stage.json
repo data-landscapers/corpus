@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "4",
+      "stage": "5",
       "service": "inservice",
       "interop": "interop",
-      "switch": "",
+      "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "SDN-013;SDN-005",
-      "gaps": "No source found since October 2023 says a national switch connects wallets and bank accounts; EBS's switch is described for banks, with 2021 figures and no wallet named (SDN-017), and its new switch was still to launch in July 2026 (SDN-015).",
-      "note": "Sah and the Bede wallet let users send and receive funds across all Sudanese banks in 2026, so 4. The switch EBS runs is not shown joining wallets and banks, so not 5.",
-      "as_at": "2026-12-06"
+      "stage_sources": "SDN-025;SDN-024;SDN-013",
+      "gaps": "EBS's switch role for wallets rests on one wallet provider's own account (SDN-025); no other source names wallets on it.",
+      "note": "Cashi, a wallet provider, describes EBS as the national payment switch through which bank accounts and its wallets exchange transfers, with Bank of Khartoum and Faisal Islamic Bank top-ups routed over it (SDN-025, SDN-024, October 2026), so 5.",
+      "as_at": "2026-12-07"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "3",
+      "stage": "4",
       "service": "inservice",
-      "interop": "",
+      "interop": "interop",
       "switch": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-005;ZAF-001",
-      "gaps": "No source found since October 2023 says payments between providers, or between wallets and banks, are in service.",
-      "note": "Ladder reread: a mobile money or e-money service is in service, but no payment between providers or with banks is shown, so 3.",
-      "as_at": "2026-12-06"
+      "stage_sources": "ZAF-013;ZAF-012;ZAF-005",
+      "gaps": "No source found since October 2023 says one switch moves money between mobile money wallets and bank accounts: PayShap admits banks only and one wallet reaches it through a partner bank (ZAF-013).",
+      "note": "MTN's MoMo wallets are funded in real time from bank accounts through PayShap, via a partner bank (ZAF-013, May 2024), so 4. PayShap admits banks only, so not 5.",
+      "as_at": "2026-12-07"
     }
   ]
 }

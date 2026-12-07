@@ -13,3 +13,7 @@ NER,Mynita,Niger,other,,,,2026-03-31-ner-point-de-presse-a-la-direction-generale
 NER,Amanata,Niger,other,,,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,AmanaTa,AmanaTa,other,app,Amana Transfert d'Argent SA,,2026-11-13-ner-actuniger-soniloga-amana-guan-paiement-numerique
 NER,CCP Mobile,Niger,retail,,Niger Poste,,2026-12-03-ner-modernisation-postale-et-souverainete-numerique-le-ministre-hamani-ka
+NER,Bank2Wallet,Niger,retail,MyBOA to AMANA account,BOA-NIGER and AMANA Transfert d'Argent,,2026-02-06-ner-bank-to-wallet-avec-amana-le-lancement
+NER,Post eMoney,Niger,retail,NIGER POSTE branch network,NIGER POSTE,,2026-09-22-ner-post-emoney-niger-poste-simplifie-vos-paiements-au-quotidien
+NER,Airtel Money Niger,Niger,retail,,Airtel Money Niger,,2026-06-29-ner-listes-des-etablissements-agrees-de-l-umoa-niger
+NER,CCP Mobile,Niger,retail,mobile app aggregator,Niger Poste,,2023-12-23-ner-ccp-mobile-une-plateforme-de-transactions-financieres-mise-au-point-pa
