@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: CIV
-ledger_rows: 45
+ledger_rows: 47
 not_held: 9
-record: 29db4c1dd123
+record: 1bfa3535fb05
 ---
 
 # News, Nov – Dec 2026
@@ -355,6 +355,34 @@ Cybastion and Cisco inaugurated a Security Operations Centre in Abidjan on 5 Nov
 **[Côte d’Ivoire : l’ANSSI appelle les organisations publiques et privées à renforcer leur résilience cyber](https://news.abidjan.net/articles/750295/cote-divoire-lanssi-appelle-les-organisations-publiques-et-privees-a-renforcer-leur-resilience-cyber)** — Abidjan.net News, 4 December 2026
 
 Côte d'Ivoire's national information security agency, ANSSI, urged public and private organisations on 3 December 2026 to strengthen their cyber protection. It also urged them to prepare to comply with the 2025 general security regulation. Its deputy director general spoke at a first Cyber Immersion event in Abidjan. The APSI-CI professionals' association ran the event. He advised appointing an information security officer and preparing for audits.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sextortion convictions under the cybercrime law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ivorian and Nigerian Men Arrested and Prosecuted for International Financially Motivated 'Sextortion' and Money Laundering Schemes Resulting in Deaths of American Children](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)** — US Department of Justice, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+DOJ, 4 December 2026: Ivorian sentences of 10-20 years, two Nigerian extraditions, Operation Global Guardian.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial prosecutor's sextortion task force</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité et sextorsion : 17 suspects interpellés à Abobo, avec l’appui du FBI](https://www.fratmat.info/article/2646858/societe/cybercriminalite-et-sextorsion-17-suspects-interpelles-a-abobo-avec-lappui-du-fbi)** — Fraternite Matin, 7 December 2026
+
+Abobo raid 5 Dec 2026; over 29 held since August; prosecutor's task force with PLCC, USPG-PPEF and FBI support.
 
 </div>
 
