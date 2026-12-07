@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: TGO
-ledger_rows: 31
+ledger_rows: 33
 not_held: 15
-record: f523610d56fb
+record: 4edaf4739acc
 ---
 
 # News, Nov – Dec 2026
@@ -32,6 +32,8 @@ record: f523610d56fb
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 </nav>
@@ -97,6 +99,36 @@ Togo's education ministry put a draft national policy on AI in technical educati
 **[Enseignement technique : le Togo prépare un cadre d’utilisation de l’IA](https://www.republiquetogolaise.tg/education/0412-12564-enseignement-technique-le-togo-prepare-un-cadre-d-utilisation-de-l-ia)** — Site officiel du Togo (République Togolaise), 4 December 2026
 
 Togo's Ministry of National Education put a draft national policy on AI in technical education and vocational training to stakeholder validation in Lome from 3 December 2026. It sets principles, monitoring mechanisms and a costed action plan. A consultation found that 93% of actors use digital tools daily and 95% have heard of AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's online-content monitoring platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réseaux sociaux au Togo : La HARC veut encadrer l’espace numérique dès 2027](https://oriinfos.com/reseaux-sociaux-au-togo-la-harc-veut-encadrer-lespace-numerique-des-2027/)** — Öri Infos, 6 December 2026
+
+Monitoring platform, rules for influencers and unlicensed web TV and radio, awareness campaigns, journalist training.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's rules for influencers and unlicensed web TV and radio</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Réseaux sociaux au Togo : La HARC veut encadrer l’espace numérique dès 2027](https://oriinfos.com/reseaux-sociaux-au-togo-la-harc-veut-encadrer-lespace-numerique-des-2027/)** — Öri Infos, 6 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
