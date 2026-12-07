@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: DZA
-ledger_rows: 30
+ledger_rows: 31
 not_held: 6
-record: 0797ef66a8d9
+record: e6618a2acd79
 ---
 
 # News, Nov – Dec 2026
@@ -111,12 +111,30 @@ Algeria is in advanced talks with the World Bank on a start-up financing initiat
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite-ISP (NGSO) licensing — two licences</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms, superintelligence, cybersécurité : les États-Unis discutent avec l’Algérie](https://www.wearetech.africa/fr/fils/actualites/tech/telecoms-superintelligence-cybersecurite-les-etats-unis-discutent-avec-l-algerie)** — wearetech.africa, 7 December 2026
+
+US chargé d'affaires and telecoms minister discuss NGSO satellites and critical infrastructure, 3 Dec 2026; no deal.
+
+</div>
+
+</div>
 
 ### Data Storage
 
@@ -306,6 +324,44 @@ Algeria's finance minister said on 2 December 2026 that electronic cards passed 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[قفزة مرتقبة في عدد التجار المعنيين بالدفع الإلكتروني](https://www.echoroukonline.com/قفزة-مرتقبة-في-عدد-التجار-المعنيين-بال)** — Echorouk El Yawmi, 7 December 2026
+
+ABEF: 10m of 24m cards active (Oct 2026); 300,000 card-accepting merchants expected within two months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Card payment ceilings for merchants and individuals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paiement électronique : le ministre des Finances demande le relèvement des plafonds de paiement par carte CIB | Radio Algérienne](https://news.radioalgerie.dz/fr/node/99635)** — Radio Algérienne, 23 November 2026
+
+Algeria's Finance Minister instructed the banks' association ABEF and the interbank payment operator SATIM, in correspondence No. 3090 of 22 November 2026, to prepare higher CIB card payment ceilings for individuals and businesses. They must send a joint proposal within fifteen days, with limits by customer category and channel and a deployment timetable. The current ceilings are not stated.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie](https://www.echoroukonline.com/le-ministre-des-finances-met-en-avant-le-developpement-continu-des-indicateurs-du-e-paiement-en-algerie)** — Echorouk El Yawmi, 3 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الدفع الإلكتروني.. سقوف جديدة تصل إلى 50 مليون دينار و180 ألف جهاز قبل جانفي](https://www.echoroukonline.com/الدفع-الإلكتروني-سقوف-جديدة-تصل-إلى-50-م)** — Echorouk El Yawmi, 7 December 2026
+
+BNA sets DZD 500,000 daily card limit for individuals, DZD 20m monthly for firms; BEA raises weekly limits.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -317,20 +373,6 @@ Algeria's finance minister said on 2 December 2026 that electronic cards passed 
 **[La CNAS et Algérie Poste renforcent leur coopération dans le paiement électronique](https://www.expressdz.dz/2026/11/25/la-cnas-et-algerie-poste-renforcent-leur-cooperation-dans-le-paiement-electronique/)** — L’Express DZ, 25 November 2026
 
 Algeria's social insurance fund CNAS and Algerie Poste signed a framework agreement in Algiers on 24 November 2026. It covers electronic payment, interoperability and secured data exchange, and follows a 2024 agreement that supplied 58 payment terminals.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Card payment ceilings for merchants and individuals</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Le ministre des Finances met en avant le développement continu des indicateurs du e-paiement en Algérie](https://www.echoroukonline.com/le-ministre-des-finances-met-en-avant-le-developpement-continu-des-indicateurs-du-e-paiement-en-algerie)** — Echorouk El Yawmi, 3 December 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -421,6 +463,14 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[High Commission for Digitization Trains Officials in Electronic Verification](https://dzwatch.dz/en/algeria/high-commission-for-digitization-trains-officials-in-electronic-verification)** — DZ Watch, 3 November 2026
 
 Algeria's High Commission for Digitization trained information system officials in verifying documents issued through the national government services portal. Administrations can then accept those documents without asking citizens for new paper copies.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تحريات في صحة الوثائق الإلكترونية بقطاع التربية](https://www.echoroukonline.com/تحريات-في-صحة-الوثائق-الإلكترونية-بقط)** — Echorouk El Yawmi, 6 December 2026
+
+Schools to name verification agents on auth-doc.dzds.dz by 8 Dec 2026, under ministry letter No. 976.
 
 </div>
 
