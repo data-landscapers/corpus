@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: BFA
-ledger_rows: 27
+ledger_rows: 28
 not_held: 6
-record: cfed56ca72bf
+record: 36fe5afcc93c
 ---
 
 # News, Nov – Dec 2026
@@ -325,6 +325,20 @@ Burkina Faso's digital transition ministry began training 1,449 volunteers on 19
 **[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
 
 On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Birth certificate as a condition of primary-school enrolment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Legal identity for displaced people in West and Central Africa – From reform to effective access: turning political commitment into protection outcomes](https://www.nrc.no/resources/briefing-notes/legal-identity-for-displaced-people-in-west-and-central-africa)** — Norwegian Refugee Council, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Eight-country review of birth-registration and ID barriers for refugees, IDPs and returnees; reform entry points.
 
 </div>
 
