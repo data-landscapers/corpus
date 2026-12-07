@@ -3,9 +3,9 @@ title: Gambia — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: GMB
-ledger_rows: 18
+ledger_rows: 19
 not_held: 2
-record: 7a46cbe15675
+record: c92fa017a822
 ---
 
 # News, Nov – Dec 2026
@@ -161,6 +161,20 @@ Africell's chief executive told Semafor on 30 November 2026 that the company pla
 **[Ministry Updates Public on National Land Policy Implementation](https://senigambia.com/ministry-updates-public-on-national-land-policy-implementation/)** — Senigambia, 9 November 2026
 
 The Gambia's lands ministry briefed the press on National Land Policy implementation on 9 November 2026. Dr Samba Sowe heads the Land Policy Implementation Unit. Sowe said work began in January 2026, after President Adama Barrow launched the policy in December 2025. The alpha version of a National Land Information System is complete and in testing. A contractor is setting up a centre to digitise historical land records.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supplementary voter registration records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WANEP flags election disruptions, false claims & rising tensions in presidential polls](https://thepoint.gm/africa/gambia/national-news/wanep-flags-election-disruptions-false-claims-and-rising-tensions-in-presidential-polls)** — The Point, 7 December 2026
+
+24 false claims tracked by DUBAWA; 169 of 476 voting reports saw registered voters turned away; 1,357 stations observed.
 
 </div>
 
