@@ -3,9 +3,9 @@ title: Tunisia — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: TUN
-ledger_rows: 45
+ledger_rows: 47
 not_held: 4
-record: 325b190a0378
+record: 97c78cd90cdf
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 325b190a0378
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -221,6 +223,20 @@ Tunisia's communication technologies minister told parliament on 19 November 202
 **[الوكالة الوطنية للترددات: مستويات التعرض للمجالات الكهرومغناطيسية في تونس آمنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126334-%d8%a7%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%aa%d8%b1%d8%af%d8%af%d8%a7%d8%aa-%d9%85%d8%b3%d8%aa%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa/)** — Assabah News, 4 December 2026
 
 Tunisia's frequency agency reported in November 2026 that public exposure to electromagnetic fields stayed well below limits from July to September. Of readings from 16 probes, 62.5% were under 4 volts per metre, against a limit of 28.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G commercial service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les abonnements à l'internet fixe 5G en hausse de 183,4 %](https://www.mosaiquefm.net/fr/national-tunisie/1539586/les-abonnements-a-l-internet-fixe-5g-en-hausse-de-183-4)** — Mosaique FM, 7 December 2026
+
+456,224 subscriptions end-Oct 2026 vs 160,967 a year earlier; INT data; base up 48-fold since Feb 2025.
 
 </div>
 
@@ -707,6 +723,28 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 **[75 startups et 11 plans régionaux pour booster l’emploi en Tunisie](https://www.leconomistemaghrebin.com/2026/11/29/75-startups-et-11-plans-regionaux-pour-booster-lemploi-en-tunisie/)** — L’Économiste Maghrébin, 29 November 2026
 
 The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-based startups, according to a KOICA statement reported on 29 November 2026. Eleven regional employment plans have been launched, with a target of covering all 24 governorates by the end of 2027. A digital tool is planned to track progress. No funding amount is given.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-commerce for services expert certification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إسناد شهادات اعتماد لـ 16 خبيرا تونسيا في مجال التجارة الإلكترونية](https://www.alchourouk.com/article/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%84%D9%80-16-%D8%AE%D8%A8%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9)** — Al Chourouk, 7 December 2026
+
+Eight-month GIZ–ITC programme; 110 firms supported; EU- and BMZ-funded MENA digital trade project.
 
 </div>
 
