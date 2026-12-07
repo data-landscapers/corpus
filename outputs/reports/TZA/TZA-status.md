@@ -1,12 +1,12 @@
 ---
 title: Tanzania: status report
-compiled: 2026-12-05
+compiled: 2026-12-07
 place: TZA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 12
-sources_cited: 310
+sources_cited: 311
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -59,8 +59,7 @@ The [Personal Data Protection Act No. 11 of 2022](https://www.mawasiliano.go.tz/
 
 [In October 2025 the state operator and the Congolese fibre company officialised a cable from Kigoma to Kalemie under Lake Tanganyika](https://afriqueitnews.com/tech-media/rdc-tanzanie-interconnexion-fibre-optique-pourrait-transformer-region/). [Its Kigoma land works were 5% complete in August 2026, with completion expected in April 2027](https://www.mawasiliano.go.tz/news/naibu-waziri-mkama-akagua-mradi-wa-mkongo-wa-taifa-kuunganisha-tanzania-na-drc).
 
-[East African Community ministers adopted a regional AI strategy and a regional digital transformation strategy on 31 October 2026](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352). [Their formal launch is set for Tanzania's second national AI forum in Dar es Salaam on 7–9 December 2026](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/regional-ai-strategy-digital-roadmap-set-for-launch-in-dar-2026-12-03-154531).
-
+[East African Community ministers adopted a regional AI strategy and a regional digital transformation strategy on 31 October 2026](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352). [Both were launched in Dar es Salaam on 7 December 2026, the digital strategy covering 2026–2031](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html).
 [In August 2025 officials placed the country's data-governance work inside the African Union Data Policy Framework of 2022](https://www.mwananchi.co.tz/mw/habari/kitaifa/tanzania-yajipanga-ukinara-ulinzi-wa-data-uchumi-wa-kidijitali-afrika-5173946). [At the Geneva Global Dialogue on AI Governance in July 2026, Tanzania called for global AI rules that do not leave developing countries behind](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-calls-for-stronger-global-cooperation-on-ai-governance-5520194). [Tanzania scored 57.2 out of 100 for regional integration in 2023, 15th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-tz.pdf), up 1.5 points over the decade.
 
 ### Standards
@@ -292,7 +291,7 @@ Outside Tanzania's cities, births are captured digitally at [registration points
 
 [The judiciary has piloted AI transcription and translation of dictated judgments across 11 judicial zones since 2024](https://dailynews.co.tz/courts-adopt-ai-integrated-data-systems/). [The e-Government Authority's Msaada AI assistant is in use on the tourist board's website and the public service feedback system](https://www.ega.go.tz/news/e-ga-yaendeleza-ubunifu-wa-mifumo-inayotumia-akili-unde-2). [The revenue authority has used AI to flag duplicated electronic tax-stamp codes since November 2023](https://dailynews.co.tz/ai-transforms-tras-measures-to-curb-falsified-electronic-stamps/). [Its integrated revenue system has carried an AI assistant for taxpayer queries since its February 2026 go-live](https://www.mwananchi.co.tz/mw/habari/kitaifa/mfumo-wa-idras-kuunganishwa-na-ai-kulinda-taarifa-binafsi-5339964). [In September 2025 the President's Office told internal auditors to use AI cautiously](https://www.thecitizen.co.tz/tanzania/news/national/government-urges-public-institutions-to-strengthen-cyber-security-systems-5203444).
 
-[In July 2026 the communications ministry announced work on JAMII AI, a Kiswahili large language model](https://www.mawasiliano.go.tz/news/tanzania-yaonesha-mafanikio-ya-utekelezaji-wa-akili-unde-ai-katika-mkutano-wa-kimataifa-wa-waico-2026). [On 3 December 2026 the ICT Commission said the model would be launched at the second national AI forum in Dar es Salaam on 7–9 December 2026](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/tanzania-banks-on-ai-to-drive-1trillion-economy-ambition-2026-12-04-094358). [Officials argued that month that under-publication by Tanzanian experts leaves health AI trained on European and United States material](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-steps-up-ai-drive-in-healthcare-amid-data-privacy-push-5542208).
+[In July 2026 the communications ministry announced work on JAMII AI, a Kiswahili large language model](https://www.mawasiliano.go.tz/news/tanzania-yaonesha-mafanikio-ya-utekelezaji-wa-akili-unde-ai-katika-mkutano-wa-kimataifa-wa-waico-2026). [On 3 December 2026 the ICT Commission said the model would be launched at the second national AI forum in Dar es Salaam](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/tanzania-banks-on-ai-to-drive-1trillion-economy-ambition-2026-12-04-094358). [Opening the forum on 7 December, the ICT minister said the government is developing the model, named Jamii LLM](https://www.mawasiliano.go.tz/news/minister-mazana-ict-and-artificial-intelligence-to-drive-east-africa-s-development-and-economic-growth). [Officials argued that month that under-publication by Tanzanian experts leaves health AI trained on European and United States material](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-steps-up-ai-drive-in-healthcare-amid-data-privacy-push-5542208).
 
 ### ICT Industry
 <!-- tech.industry -->

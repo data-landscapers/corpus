@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: TZA
-ledger_rows: 49
+ledger_rows: 52
 not_held: 4
-record: 4f1119fef069
+record: 2bebfbf89fe4
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC digital transformation strategy</p>
+<p class="monthly-story__name">EAC regional AI strategy</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -138,17 +138,25 @@ The Guardian reported on 3 December 2026 that two strategies will be launched at
 
 <div class="bulletin-item" markdown="1">
 
-**[Tanzania banks on AI to drive $1trillion economy ambition](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/tanzania-banks-on-ai-to-drive-1trillion-economy-ambition-2026-12-04-094358)** — The Guardian (Tanzania), 4 December 2026
+**[Tanzania eyes East Africa's AI leadership as regional strategy takes shape](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352)** — The Citizen (Tanzania), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Dr Nkundwe Mwasaga of Tanzania's ICT Commission spoke at a press conference in Dar es Salaam on 3 December 2026. He set out five pillars for AI. They are skills, cybersecurity and public trust, digital infrastructure, the AI economy, and research and innovation. The pillars will feature at the National AI Forum from 7 to 9 December. The forum expects at least 1,500 participants.
+Tanzania will host the launch of the East African Artificial Intelligence Strategy and a Kiswahili AI system. The launch will be at its second national AI forum in Dar es Salaam, on 7 to 9 December 2026. The forum will also launch the East African Digital Transformation Strategy. The ICT Commission's director general set out the plans in a statement on 3 December 2026.
 
 </div>
 
 <div class="bulletin-item" markdown="1">
 
-**[Tanzania eyes East Africa's AI leadership as regional strategy takes shape](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352)** — The Citizen (Tanzania), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+**[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Tanzania will host the launch of the East African Artificial Intelligence Strategy and a Kiswahili AI system. The launch will be at its second national AI forum in Dar es Salaam, on 7 to 9 December 2026. The forum will also launch the East African Digital Transformation Strategy. The ICT Commission's director general set out the plans in a statement on 3 December 2026.
+Launch at Second EAC Digital Leaders Forum, Dar es Salaam; Tanzania unveils Jamii LLM, Jamii App, Jamii Pay.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+DPI Acceleration Mechanism in preparation; EAC trade $156.6bn (2025); Tanzania's Jamii LLM, App and Pay showcased.
 
 </div>
 
@@ -156,7 +164,7 @@ Tanzania will host the launch of the East African Artificial Intelligence Strate
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC regional AI strategy</p>
+<p class="monthly-story__name">EAC Regional Digital Transformation Strategy 2026-2031</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -166,9 +174,47 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania banks on AI to drive $1trillion economy ambition](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/tanzania-banks-on-ai-to-drive-1trillion-economy-ambition-2026-12-04-094358)** — The Guardian (Tanzania), 4 December 2026
+
+Dr Nkundwe Mwasaga of Tanzania's ICT Commission spoke at a press conference in Dar es Salaam on 3 December 2026. He set out five pillars for AI. They are skills, cybersecurity and public trust, digital infrastructure, the AI economy, and research and innovation. The pillars will feature at the National AI Forum from 7 to 9 December. The forum expects at least 1,500 participants.
+
+</div>
+
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Tanzania eyes East Africa's AI leadership as regional strategy takes shape](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352)** — The Citizen (Tanzania), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC Digital Public Infrastructure Acceleration Mechanism</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
@@ -381,6 +427,20 @@ The Tanzania Communications Regulatory Authority's July-September 2026 statistic
 **[Zanzibar seeks to cut bureaucracy with digital services](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-seeks-to-cut-bureaucracy-with-digital-services-11236842)** — The Citizen, 3 December 2026
 
 Zanzibar officials told the fifth Digital Infrastructure Stakeholders Conference that 112 government institutions are connected to the National ICT Broadband Backbone. More than 8,000 people have been trained at 11 ICT centres. The government plans over 100,000 household connections and a central data centre, and each sheha now holds a tablet for verifying residents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GIGA Tanzania school connectivity project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania, ITU advance school connectivity plans through GIGA Co-Design Workshop](https://techreviewafrica.com/news/8711/tanzania-itu-advance-school-connectivity-plans-through-giga-co-design-workshop)** — Tech Review Africa, 7 December 2026
+
+Five-day TCRA-ITU workshop, Dar es Salaam, 30 Nov-4 Dec 2026; school-network modelling with UCSAF, eGA, TTCL.
 
 </div>
 
@@ -728,6 +788,36 @@ Zanzibar's investment promotion authority says all work and residence permit app
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jamii App</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAZIRI MAZANA: TEHAMA NA AKILI UNDE KUWA CHACHU YA MAENDELEO NA UCHUMI WA AFRIKA MASHARIKI](https://www.mawasiliano.go.tz/news/minister-mazana-ict-and-artificial-intelligence-to-drive-east-africa-s-development-and-economic-growth)** — Ministry of Communication and Information Technology (Tanzania), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Forum opening speech: Jamii LLM in Kiswahili, Jamii App and Pay; Digital Economy Strategy 2024-2034.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -762,7 +852,7 @@ Tanzania's Universal Communications Service Access Fund and the Tanzania Agricul
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Kiswahili large language model</p>
+<p class="monthly-story__name">Jamii LLM, a Kiswahili large language model</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -785,6 +875,30 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Tanzania eyes East Africa's AI leadership as regional strategy takes shape](https://www.thecitizen.co.tz/tanzania/business/tanzania-eyes-east-africa-s-ai-leadership-as-regional-strategy-takes-shape-11239352)** — The Citizen (Tanzania), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[WAZIRI MAZANA: TEHAMA NA AKILI UNDE KUWA CHACHU YA MAENDELEO NA UCHUMI WA AFRIKA MASHARIKI](https://www.mawasiliano.go.tz/news/minister-mazana-ict-and-artificial-intelligence-to-drive-east-africa-s-development-and-economic-growth)** — Ministry of Communication and Information Technology (Tanzania), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
