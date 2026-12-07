@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-07
+period: 2026-11-01 to 2026-12-07
 place: CPV
 ledger_rows: 19
 not_held: 22
-record: d4375eeb0fa6
+record: 3be5ef303f98
 ---
 
 # News, Nov – Dec 2026
@@ -141,6 +141,14 @@ Cabo Verde's interior ministry presented its 2027 budget on 4 December 2026: CVE
 **[SISP regista incidente de segurança informática mas "serviços de pagamento não foram afectados"](https://www.expressodasilhas.cv/pais/2026/12/04/sisp-regista-incidente-de-seguranca-informatica-mas-servicos-de-pagamento-nao-foram-afectados/105824)** — Expresso das Ilhas, 4 December 2026
 
 Cabo Verde's interbank payments operator SISP reported an IT security incident on 4 December 2026. It said a limited set of card data from some banks was involved and that payment services were not affected. Regulators and network participants have been notified, and cardholders are advised to monitor their accounts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comunicado do Banco de Cabo Verde sobre incidente de segurança na rede vinti4 (SISP)](https://www.bcv.cv/pt/O%20Banco/Sala%20de%20Imprensa/Arquivo/Paginas/Comunicado-5-de-dezembro-de-2026.aspx)** — Banco de Cabo Verde, 5 December 2026
+
+Central bank statement: payments unaffected; banks applying fraud controls; BCV monitoring under oversight powers.
 
 </div>
 
