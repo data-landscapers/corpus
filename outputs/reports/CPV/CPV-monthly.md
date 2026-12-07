@@ -3,9 +3,9 @@ title: Cape Verde — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: CPV
-ledger_rows: 19
+ledger_rows: 21
 not_held: 22
-record: 02c7d760ef91
+record: e388e66d8511
 ---
 
 # News, Nov – Dec 2026
@@ -162,6 +162,8 @@ The Banco de Cabo Verde issued a statement on 5 December 2026 on a security inci
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Digital Identity and CRVS
@@ -210,6 +212,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCN digital account opening over WhatsApp</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clientes do BCN já podem abrir contas sem se deslocar a um balcão](https://www.anacao.cv/noticia/2026/12/07/clientes-do-bcn-ja-podem-abrir-contas-sem-se-deslocar-a-um-balcao/)** — A Nacao, 7 December 2026
+
+BCN launches WhatsApp account opening 7 Dec 2026; no branch visit needed; pitched as financial inclusion.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -221,6 +237,22 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[São Filipe: Projecto de toponímia avança para associação de nomes às vias, largos e praças do município](https://www.balai.cv/noticias/sao-filipe-projecto-de-toponimia-avanca-para-associacao-de-nomes-as-vias-largos-e-pracas-do-municipio/)** — Balai (Inforpress), 17 November 2026
 
 The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working session for 19 November 2026. It was to consider matching inventoried place names to the municipality's streets, squares and plazas. The project is run with Cabo Verde's postal service, which has agreed to support street signs and house numbering.
+
+</div>
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sistema Banco do Tesouro (Treasury Bank System)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde cria Banco do Tesouro para reforçar controlo dos recursos públicos](https://expressodasilhas.cv/economia/2026/12/07/cabo-verde-cria-banco-do-tesouro-para-reforcar-controlo-dos-recursos-publicos/105850)** — Expresso das Ilhas, 7 December 2026
+
+Finance ministry brings state bodies' and SOEs' bank accounts under Treasury platform; UNDP-supported; no new bank.
 
 </div>
 
