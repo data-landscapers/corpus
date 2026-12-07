@@ -49,7 +49,7 @@ abrema,ABREMA,full,4
 absa,Absa Group,full,3
 absa-bank-botswana,Absa Bank Botswana,full,3
 absa-bank-ghana,Absa Bank Ghana,full,2
-absa-bank-kenya,Absa Bank Kenya,full,3
+absa-bank-kenya,Absa Bank Kenya,full,4
 absucep-benin,ABSUCEP,full,1
 abu-dhabi-fund-for-development,Abu Dhabi Fund for Development,full,1
 abu-dhabi-health-data-services,Abu Dhabi Health Data Services,full,1
@@ -308,6 +308,7 @@ african-capital-alliance,African Capital Alliance,full,4
 african-center-for-economic-transformation,African Center for Economic Transformation,full,4
 african-center-for-equitable-development,African Center for Equitable Development,full,3
 african-centre-for-biodiversity,African Centre for Biodiversity,full,2
+african-centre-for-justice-and-peace-studies,African Centre for Justice and Peace Studies,full,1
 african-centre-for-technology-studies,African Centre for Technology Studies,full,2
 african-christian-democratic-party,African Christian Democratic Party,full,1
 african-commission,African Commission,full,10
@@ -449,6 +450,7 @@ agra,AGRA. Il,full,1
 agrhymet,AGRHYMET,full,4
 agricultural-bank-of-egypt,Agricultural Bank of Egypt,full,1
 agricultural-bank-of-sudan,Agricultural Bank of Sudan,full,1
+agricultural-development-bank-ghana,Agricultural Development Bank,full,1
 agricultural-information-management-system-sadc,SADC Agricultural Information Management System,full,1
 agricultural-marketing-authority-zimbabwe,Agricultural Marketing Authority,full,1
 agricultural-research-center-libya,Libyan Agricultural Research Center,full,1
@@ -463,6 +465,7 @@ agritex-zimbabwe,AGRITEX,full,1
 agrofresh-ug,Agrofresh UG,full,1
 agropole-centre-senegal,Agropole Centre,full,1
 agt-angola,AGT PCA,full,1
+agt-guinea,AGT AJE,full,1
 aguiduten,AGUIDUTEN,full,1
 aguinaldo-jaime,Aguinaldo Jaime,full,1
 aguipe-guinea,AGUIPE,full,1
@@ -537,7 +540,7 @@ aisino-corporation,Aisino,full,1
 aivancity,Aivancity,full,1
 aka-partners,AKA Partners,full,2
 akademiya2063,AKADEMIYA2063,full,3
-akamai,Akamai,full,5
+akamai,Akamai,full,6
 akiba-international,AKIBA International,full,1
 akieni-academy,Akieni Academy,full,1
 akinwumi-adesina,Akinwumi Adesina,full,1
@@ -703,7 +706,7 @@ anaden,ANADEN,full,6
 anader-cote-divoire,ANADER,full,1
 anafic-guinea,ANAFIC,full,5
 anagrasc-burkina-faso,ANAGRASC,full,1
-anaip-burkina-faso,ANAIP,full,2
+anaip-burkina-faso,ANAIP,full,3
 anajj-niger,ANAJJ,full,1
 analysys-mason,Analysys Mason,full,3
 anambra-state-government,Anambra State Government,full,1
@@ -774,6 +777,7 @@ aninf,ANINF,full,1
 aninf-gabon,ANINF,full,11
 anip-benin,ANIP BJ,full,5
 aniweb,ANIWEB,full,1
+anlc-pbg-guinea,ANLC-PBG,full,1
 anm-benin,I'ANM,full,1
 anm-guinea,ANM Guinea,full,1
 anme,I’ANME,full,1
@@ -873,6 +877,7 @@ apis-growth-fund-ii,Apis Growth Fund II,full,1
 apis-growth-fund-ii-lp,Apis Growth Fund II LP,full,1
 apis-growth-markets-fund-iii,Apis Growth Markets Fund III,full,2
 apis-partners,Apis Partners,full,1
+apm-terminals,APM Terminals,full,1
 apmf,L'APMF,full,1
 apni,Under APNI,full,1
 apnic,APNIC,full,1
@@ -914,13 +919,13 @@ arcep-burkina,ARCEP,full,1
 arcep-burkina-faso,ARCEP Burkina Faso,full,3
 arcep-central-african-republic,ARCEP,full,9
 arcep-chad,ARCEP Chad,full,1
-arcep-gabon,ARCEP Gabon,full,4
+arcep-gabon,ARCEP Gabon,full,3
 arcep-niger,ARCEP Niger,full,4
 arcep-togo,ARCEP,full,11
 arcgis,ArcGIS,full,1
 arch-benin,Projet ARCH,full,3
 archimedes-group,Archimedes Group,full,1
-arcod-burkina-faso,ARCOD,full,8
+arcod-burkina-faso,ARCOD,full,9
 arcop-niger,ARCOP,full,1
 arcop-senegal,ARCOP,full,11
 arcop-togo,ARCOP Togo,full,1
@@ -963,7 +968,7 @@ arseg-angola,ARSEG,full,3
 arsel-cameroon,ARSEL,full,7
 arso,ISO and ARSO,full,2
 art-cameroon,ART du Cameroun,full,2
-artac,ARTAC,full,11
+artac,ARTAC,full,12
 artao,ARTAO,full,1
 artci,ARTCI,full,8
 artec-madagascar,ARTEC,full,10
@@ -1003,6 +1008,7 @@ assembleia-nacional-angola,Assembleia Nacional,full,8
 assembleia-nacional-de-sao-tome-e-principe,DIÁRIO da Assembleia Nacional,full,1
 asset-forfeiture-unit,Asset Forfeiture Unit,full,1
 associacao-angolana-de-internet,Associação Angolana de Internet,partial,1
+association-des-juristes-maliennes,Association des Juristes Maliennes,full,1
 association-espoir,Association Espoir,full,1
 association-femmes-amies-benin,Association des Femmes,partial,1
 association-for-educational-assessment-in-africa,Association for Educational Assessment,full,1
@@ -1253,7 +1259,7 @@ bcrg,La BCRG,full,3
 bcstp,BCSTP,full,5
 bcx,Altron and BCX,full,1
 bdixp,BDIXP,full,1
-beac,La BEAC,full,5
+beac,La BEAC,full,4
 beacon-power-services,Beacon Power Services,full,1
 bede-wallet,Bede' Digital Wallet,full,1
 bedigital,BeDigital,full,2
@@ -1299,7 +1305,7 @@ bgb-solutions,BGB SOLUTIONS S.A,full,1
 bgfi-bank,BGFI Bank,full,1
 bgfi-services,BGFI Services,full,1
 bgfibank-cameroun,BGFIBank Cameroun,full,5
-bgfibank-gabon,BGFIBank,full,1
+bgfibank-gabon,BGFIBank Gabon,full,1
 bgfibank-madagascar,BGFIBank Madagascar,full,1
 bgk,Bank Gospodarstwa Krajowego,acronym,2
 bharti-airtel,Bharti Airtel Telecom,full,1
@@ -1326,6 +1332,7 @@ biofund-mozambique,BIOFUND,full,1
 biomedical-research-and-training-institute,Biomedical Research and Training Institute,full,1
 bipa-namibia,Business and Intellectual Property Authority,acronym,6
 births-and-deaths-registry-ghana,Births and Deaths Registry of Ghana,full,1
+bisigi-africa,BISIGI Africa,full,1
 bistp,BISTP,full,2
 bitdeer,Bitdeer,full,2
 bitlipa,BitLipa,full,1
@@ -1369,7 +1376,6 @@ bmce-bank,BMCE Bank,full,1
 bmi-ci-finances,BMI-CI FINANCES,full,1
 bmi-techknowledge-group,BMI TechKnowledge Group,full,2
 bmi-wfs,BMI-WFS,full,1
-bmz,BMZ-funded,full,1
 bn-gpb-burkina-faso,BN-GPB,full,1
 bna-angola,Banco Nacional de Angola,acronym,8
 bnb,Afrimoney and BnB,full,1
@@ -1403,7 +1409,9 @@ bongohive,BongoHive,full,4
 bonisa-applied-insights,Bonisa Applied Insights,full,1
 boost-africa,Boost Africa,full,1
 border-management-authority,Border Management Authority,full,11
+borders-haulage-services,Borders Haulage Services Limited,full,1
 borlli-michel-jonas-some,Borlli Michel Jonas Somé,full,1
+borno-state-investment-promotion-agency,Borno State Investment Promotion Agency,full,1
 borough-of-kru-town,Borough of Kru Town,full,1
 bosso,Bosso,full,1
 boston-consulting-group,Boston Consulting Group,full,4
@@ -1440,7 +1448,7 @@ botswana-public-service-college,Botswana Public Service College,full,1
 botswana-qualifications-authority,Botswana Qualifications Authority,full,1
 botswana-savings-bank,Botswana Savings Bank,full,1
 botswana-speaks,Botswana Speaks,full,1
-botswana-stock-exchange,Botswana Stock Exchange,full,1
+botswana-stock-exchange,Botswana Stock Exchange,full,2
 botswana-tech-fund,Botswana Tech Fund,full,6
 botswana-telecommunications-corporation,Botswana Telecommunications Corporation,full,5
 botswana-unified-revenue-service,Botswana Unified Revenue Service,full,5
@@ -1461,7 +1469,7 @@ bpifrance,Bpifrance,full,6
 bpr-bank-rwanda,BPR Bank Rwanda,full,1
 brac-university,BRAC University,full,1
 brad-smith,Brad Smith,full,2
-brain-builders-youth-development-initiative,Brain Builders Youth Development Initiative,full,1
+brain-builders-youth-development-initiative,Brain Builders Youth Development Initiative,full,2
 brainsat,BrainSAT,full,1
 branch-international,Branch International,full,1
 brarudi,Brarudi,full,1
@@ -1590,7 +1598,7 @@ cafi-project-lesotho,CAFI Project,full,2
 cafrad,CAFRAD,full,2
 cagecfi,CAGECFI,full,1
 caict,CAICT,full,2
-caidp,CAIDP,full,9
+caidp,CAIDP,full,11
 caidp-cote-divoire,CAIDP,full,2
 caiga,Continental Africa Internet Governance Architecture,acronym,1
 caimex,CAIMEx,full,3
@@ -1726,7 +1734,7 @@ ccpac,Ccpac,full,1
 ccpe-zon,CCPE-ZON,full,1
 cct-uemoa,CCT-UEMOA,full,1
 cdac-network,CDAC Network,full,2
-cdai-morocco,La CDAI,full,1
+cdai-morocco,La CDAI,full,2
 cdc-ci,CDC-CI,full,5
 cdc-us,US CDC,full,2
 cdd-ghana,CDD-Ghana,full,1
@@ -1772,6 +1780,7 @@ celtiis,Celtiis,full,6
 celtiis-cash,Celtiis Cash. Malgré,full,1
 cemac,CEMAC,full,11
 cemastea,CEMASTEA,full,3
+cemesp-liberia,CEMESP,full,1
 cemiride,CEMIRIDE,full,1
 cena-benin,La Cena,full,1
 cena-senegal,La CENA,full,1
@@ -1790,7 +1799,7 @@ ceni-togo,Commission Electorale Nationale Independante,acronym,1
 cenored,CENORED,full,1
 cenou-guinea,CENOU,full,1
 cenou-mali,CENOU,full,1
-cental-liberia,CENTAL,full,1
+cental-liberia,CENTAL,full,3
 centenary-bank,Centenary Bank,full,1
 centenary-bank-malawi,Centenary Bank,full,1
 centenary-group,Centenary,full,5
@@ -1806,7 +1815,7 @@ centif-togo,CENTIF-Togo,full,1
 central-african-backbone,Central African Backbone,full,6
 central-african-republic,Central African Republic,full,2
 central-agency-for-organization-and-administration-egypt,Central Agency for Organization and Administration,full,1
-central-bank-of-egypt,Central Bank of Egypt,full,6
+central-bank-of-egypt,Central Bank of Egypt,full,4
 central-bank-of-eswatini,Central Bank of Eswatini,full,12
 central-bank-of-kenya,Central Bank of Kenya,full,10
 central-bank-of-lesotho,Central Bank of Lesotho,full,11
@@ -1815,7 +1824,7 @@ central-bank-of-libya,Central Bank of Libya,full,7
 central-bank-of-seychelles,Central Bank of Seychelles,full,10
 central-bank-of-somalia,Central Bank of Somalia,full,12
 central-bank-of-somaliland,Central Bank of Somaliland,full,1
-central-bank-of-sudan,Central Bank of Sudan,full,8
+central-bank-of-sudan,Central Bank of Sudan,full,7
 central-bank-of-the-gambia,Central Bank of The Gambia,full,12
 central-bank-of-tunisia,Central Bank of Tunisia,full,3
 central-bank-sao-tome,Central Bank,full,2
@@ -1847,7 +1856,7 @@ centre-for-high-performance-computing,Centre for High-Performance Computing,full
 centre-for-inclusive-development,Centre for Inclusive Development,full,1
 centre-for-innovative-teaching-and,Centre for Innovative Teaching and Learning,full,1
 centre-for-internet-and-society,Centre for Internet and Society,full,5
-centre-for-law-and-democracy,Centre for Law and Democracy,full,3
+centre-for-law-and-democracy,Centre for Law and Democracy,full,4
 centre-for-multilateral-affairs,Centre for Multilateral Affairs,full,1
 centre-for-open-societal-systems,Centre for Open Societal Systems,full,2
 centre-for-peace-democratic-governance-and-development,Democratic Governance and Development,partial,1
@@ -1956,7 +1965,7 @@ china-daily,China Daily,full,1
 china-development-bank,China Development Bank,full,6
 china-disabled-persons-federation,China Disabled Persons' Federation,full,1
 china-electronics-standardization-institute,China Electronics Standardization Institute,full,1
-china-eximbank,China Eximbank,full,4
+china-eximbank,China Eximbank,full,3
 china-international-development-cooperation-agency,China International Development Cooperation Agency,full,4
 china-land-satellite-remote-sensing-application-center,China's Land Satellite Remote Sensing Application,partial,1
 china-law-society,China Law Society,full,1
@@ -2006,7 +2015,7 @@ ciaaf,CiAAF,full,1
 ciar-mali,CIAR-Mali,full,7
 cib-aes,CIB-AES,full,6
 cibertec-gnq,CIBERTEC,full,1
-cicg,Le CICG,full,3
+cicg,Le CICG,full,2
 cicos,CICOS,full,2
 cidca-china,China International Development Cooperation Agency,acronym,1
 ciddh-cote-divoire,CIDDH,full,1
@@ -2036,7 +2045,7 @@ cips,China Interbank Payments System,acronym,1
 cipstp,CIPSTP,full,3
 cirad,CIRAD,full,6
 cirano,CIRANO,full,1
-circle,Circle,full,11
+circle,Circle,full,12
 circles,Circles,full,1
 circuit-notion,Circuit Notion,full,1
 cirt-madagascar,Computer Incident Response Team,acronym,4
@@ -2056,9 +2065,10 @@ citizen-support-portal-mauritius,CITIZEN SUPPORT PORTAL,full,1
 citizen-wallet-botswana,Citizen Wallet,full,1
 citizens-advocacy-network-sierra-leone,Citizens Advocacy Network,full,1
 citizens-coalition-for-change,CITIZENS Coalition for Change,full,1
+city-boy-movement,Ehigiator The City Boy Movement,full,1
 city-of-bulawayo,City of Bulawayo,full,1
 city-of-cape-town,City of Cape Town,full,10
-city-of-johannesburg,City of Johannesburg,full,2
+city-of-johannesburg,City of Johannesburg,full,3
 city-of-tshwane,City of Tshwane,full,3
 city-of-windhoek,City of Windhoek,full,5
 city-power,City Power,full,1
@@ -2146,6 +2156,7 @@ cnar-congo,CNAR. Congo,full,1
 cnar-togo,LA CNAR,full,2
 cnarr-chad,CNARR,full,9
 cnas,La CNAS,full,3
+cnc-djibouti,CNC. Cette,full,1
 cnc-togo,CNC-Togo,full,1
 cncci,CNCCI,full,2
 cncmut-togo,CNCMUT,full,1
@@ -2240,7 +2251,7 @@ com-work-comoros,Com'Work,full,1
 comcach,Comcach,full,1
 comcec,COMCEC,full,1
 comco-drc,COMCO,full,2
-comesa,COMESA,full,8
+comesa,COMESA,full,9
 comesa-business-council,COMESA Business Council,full,2
 comesa-clearing-house,COMESA Clearing House,full,5
 comesa-competition-and-consumer-commission,COMESA Competition and Consumer Commission,full,3
@@ -2280,6 +2291,7 @@ committee-to-protect-journalists,Protect Journalists,partial,9
 common-monetary-area,Common Monetary Area,full,1
 common-sense-austria,Common Sense. Ce,partial,1
 commonwealth,Commonwealth,full,1
+commonwealth-foundation,Commonwealth Foundation,full,1
 commonwealth-human-rights-initiative,Commonwealth Human Rights Initiative,full,2
 commonwealth-of-learning,Commonwealth of Learning,full,2
 commonwealth-parliamentary-association,Commonwealth Parliamentary Association,full,1
@@ -2402,6 +2414,7 @@ conselho-superior-de-estatistica-mozambique,Conselho Superior de Estatística,pa
 conservator-of-mortgages-mauritius,Conservator of Mortgages,full,1
 conservatoria-do-registo-predial-angola,Registo Predial,partial,3
 conservatoria-registo-entidades-legais-mozambique,Registo de Entidades Legais,partial,3
+consolidated-data-storage,Consolidated Data Storage,full,1
 consortium-of-ethiopian-human-rights-organisations,Consortium of Ethiopian Human Rights Organisations,full,1
 constituency-development-fund-zambia,Constituency Development Fund,full,1
 constitutional-appointments-authority-seychelles,Constitutional Appointments Authority,full,2
@@ -2450,6 +2463,7 @@ corporate-stack-solutions,Corporate Stack Solutions,full,1
 correios-de-angola,Correios de Angola,full,1
 correios-de-cabo-verde,Correios de Cabo Verde,full,2
 correios-de-sao-tome-e-principe,Correios,full,1
+corruption-watch-ghana,Corruption Watch,full,1
 corte-suprema-de-justicia-gnq,Corte Suprema de Justicia,full,1
 corus-international,Corus International URL,full,1
 cosase-uganda,COSASE,full,3
@@ -2462,7 +2476,7 @@ cost-infrastructure-transparency-initiative,Infrastructure Transparency Initiati
 cost-uganda,CoST Uganda,full,1
 costa-congo,Costa,full,1
 costech-tanzania,COSTECH,full,4
-cosumaf,COSUMAF,full,3
+cosumaf,COSUMAF,full,4
 cotag-togo,COTAG,full,1
 cote-divoire-space-agency,African Space Agency,full,1
 cotia-togo,CoTIA,full,1
@@ -2547,6 +2561,7 @@ crpd,CRPD and WCAG,full,1
 crse-senegal,La CRSE,full,1
 crtean,CRTEAN Admin,full,1
 crts-morocco,CRTS and CESBIO,full,1
+crypto-afrique-futur,Crypto Afrique Futur,full,1
 crystal-mind,Crystal Mind,full,1
 crystal-pay,Crystal Pay,full,1
 csa-ghana,Cyber Security Authority,acronym,10
@@ -2578,6 +2593,7 @@ ctm360,CTM360,full,1
 cto-forum-algeria,CTO Forum Algeria,full,1
 ctop-togo,La CTOP,full,1
 cube-togo,UniPod and CUBE,full,1
+cubic-information-systems,Cubic Information Systems,full,1
 cupia,Customs UNI-PASS International Agency,acronym,2
 curdes-burundi,CURDES,full,1
 curriculum-development-centre-zambia,CURRICULUM DEVELOPMENT CENTRE LUSAKA,full,1
@@ -2784,7 +2800,7 @@ department-of-shared-digital-services-botswana,Sections The Department of Shared
 department-of-small-business-development-south-africa,Department of Small Business Development,full,1
 department-of-social-development-south-africa,Department of Social Development,full,6
 department-of-sport-arts-and-culture-south-africa,Minister of Sport Arts and Culture,partial,1
-department-of-state-services,Department of State Services,full,5
+department-of-state-services,Department of State Services,full,7
 department-of-the-surveyor-general-zimbabwe,Department of Surveyor-General,full,1
 department-of-transport-south-africa,Department of Transport,full,3
 department-of-veterinary-services-botswana,Department of Veterinary Services,full,1
@@ -3001,7 +3017,7 @@ directorate-general-of-taxes-algeria,Directorate General of Taxes,full,1
 directorate-general-of-the-budget-cameroon,Directorate General of Budget,full,1
 directorate-of-criminal-investigations-kenya,Directorate of Criminal Investigations,full,3
 directorate-of-immigration-services-kenya,Directorate of Immigration Services,full,2
-directorate-of-intelligence-and-security-botswana,Directorate of Intelligence and Security,full,2
+directorate-of-intelligence-and-security-botswana,Directorate of Intelligence and Security,full,3
 directorate-of-public-service-management-botswana,Directorate of Public Service Management,full,4
 disability-trust-fund-malawi,Disability Trust Fund,full,1
 disaster-management-authority-lesotho,Disaster Management Authority,full,2
@@ -3079,7 +3095,7 @@ dpa-southern-africa,Distributed Power Africa,acronym,1
 dpga,Digital Public Goods Alliance,acronym,3
 dpi-centre-ltd,DPI Centre Ltd,full,1
 dpi-roadmap-playbook,DPI Roadmap Playbook,full,1
-dpi4africa,DPI4Africa,full,2
+dpi4africa,DPI4Africa,full,3
 dpm-congo,La DPM,full,1
 dpme-south-africa,Achieved DPME,full,1
 dpmis,DPMIS,full,1
@@ -3115,13 +3131,13 @@ dtic-south-africa,Dtic. Alli,full,1
 dtps,Department of Telecommunications and Postal Services,acronym,5
 dtser-angola,DTSER,full,1
 dubass-synergy-multi-services,Dubass Synergy Multi-Services Limited,full,1
-dubawa,DUBAWA,full,3
+dubawa,DUBAWA,full,4
 dube-tradeport,Dube TradePort,full,1
 dukingire-isi-yacu,Dukingire Isi Yacu,full,2
 dundal-systems,Dundal Systems,full,1
 durban-high-court,Durban High Court,full,1
 dure-technologies,Dure Technologies,full,1
-dvla-ghana,Driver and Vehicle Licensing Authority,acronym,5
+dvla-ghana,Driver and Vehicle Licensing Authority,acronym,6
 dvv-international,DVV International,full,1
 dxc-technology-morocco,DXC Technology Morocco,full,1
 dynah-solani,Dynah Solani,full,1
@@ -3174,7 +3190,7 @@ e-utatuzi-tanzania,Utatuzi,full,1
 e-vbab-network-project,VBAB Network Project Following,full,1
 e2c-congo,E2C and MEH,full,1
 ea-ready,EA-READY,full,1
-eac,East African Community,acronym,11
+eac,East African Community,acronym,10
 eac-common-market-protocol,EAC Common Market Protocol,full,2
 eac-cross-border-payment-masterplan,EAC Cross-border Payment Masterplan,full,1
 eacbond,EACBond,full,1
@@ -3204,7 +3220,7 @@ ebenezer-boffour,Ebenezer Boffour,full,2
 ebenezer-sasu,Ebenezer Sasu,full,1
 ebid,ECOWAS Bank for Investment and Development,acronym,2
 ebios-risk-manager,EBIOS-RISK MANAGER,full,1
-ebonyi-state-government,Ebonyi State Government,full,1
+ebonyi-state-government,Ebonyi State Government,full,2
 ebrd,European Bank for Reconstruction and Development,acronym,8
 ebs-sudan,Electronic Banking Services,acronym,1
 ebus-xpress-kiira,EBus Xpress Kiira Ltd,full,1
@@ -3259,7 +3275,7 @@ ecowas,ECOWAS,full,10
 ecowas-court-of-justice,ECOWAS Court of Justice,full,5
 ecowas-data-protection-act,ECOWAS Data Protection Act,full,1
 ecowas-isac,ECOWAS-ISAC,full,1
-ecowas-parliament,ECOWAS Parliament,full,2
+ecowas-parliament,ECOWAS Parliament,full,3
 ecowas-regional-competition-authority,ECOWAS Regional Competition Authority,full,1
 ecowas-regional-cybersecurity-coordination-mechanism,Regional Cybersecurity Coordination Mechanism. On Gender,full,1
 ecowas-revised-supplementary-act-personal-data,Revised Supplementary Act,partial,1
@@ -3362,6 +3378,7 @@ eimc-botswana,Education Infrastructure and Management Company,acronym,2
 eimpa,Eswatini Institute of Management and Public Administration,acronym,1
 eipr,Egyptian Initiative for Personal Rights,acronym,5
 eisa,About EISA,full,1
+eitesal,EiTESAL,full,1
 eiti,EITI Report,full,8
 eiti-gabon,EITI Gabon,full,2
 eiti-liberia,Liberia EITI,full,2
@@ -3428,7 +3445,7 @@ employment-equity-commission-namibia,EMPLOYMENT EQUITY COMMISSION,full,1
 empowering-districts-and-schools-with-data,Empowering Districts and Schools,partial,1
 emptech,EMPTECH,full,2
 emsy-capital,Emsy Capital,full,2
-emtel,Emtel,full,8
+emtel,Emtel,full,9
 ena-burundi,ENA du Burundi,full,1
 ena-senegal,ENA URL,full,1
 enabel,Enabel,full,10
@@ -3629,7 +3646,7 @@ ethiopian-electric-utility,Ethiopian Electric Utility,full,3
 ethiopian-federal-police,Ethiopian Federal Police,full,2
 ethiopian-human-rights-commission,Ethiopian Human Rights Commission,full,2
 ethiopian-institute-of-agricultural-research,Ethiopian Institute of Agricultural Research,full,4
-ethiopian-institution-of-the-ombudsman,ETHIOPIAN INSTITUTION OF THE OMBUDSMAN,full,1
+ethiopian-institution-of-the-ombudsman,Ethiopian Institution of Ombudsman,full,2
 ethiopian-intellectual-property-authority,Ethiopian Intellectual Property Authority,full,2
 ethiopian-investment-commission,Ethiopian Investment Commission,full,6
 ethiopian-investment-holdings,Ethiopian Investment Holdings,full,11
@@ -3758,7 +3775,7 @@ fasu,Le FASU,full,1
 fasuce-congo,Fasuce,full,5
 fatca,Foreign Account Tax Compliance Act,acronym,1
 fate-foundation,FATE Foundation,full,5
-fatf,Financial Action Task Force,acronym,9
+fatf,Financial Action Task Force,acronym,10
 fatoumata-komah,Fatoumata Komah,full,1
 fatourati,Fatourati,full,1
 fauree-link-gh-limited,Fauree Link GH Limited,full,1
@@ -3772,7 +3789,7 @@ fayda,Fayda,full,8
 faydaverse,Faydaverse,full,5
 fbc-bank,FBC Bank,full,1
 fbc-holdings,FBC Bank,full,1
-fbi,Federal Bureau of Investigation,acronym,4
+fbi,Federal Bureau of Investigation,acronym,5
 fccpc,Federal Competition and Consumer Protection Commission,acronym,10
 fcdo,FCDO and IDRC,full,1
 fcmb,First City Monument Bank,acronym,1
@@ -3798,9 +3815,8 @@ federal-ministry-of-communications,Federal Ministry of Communications,full,1
 federal-ministry-of-finance-nigeria,Federal Ministry of Finance,full,4
 federal-ministry-of-health-and-social-welfare-nigeria,Federal Ministry of Health and Social Welfare of Nigeria,full,1
 federal-ministry-of-housing-and-urban-development-nigeria,Federal Ministry of Housing and Urban Development,full,4
-federal-ministry-of-humanitarian-affairs-nigeria,Federal Ministry of Humanitarian Affairs,full,1
 federal-ministry-of-industry-trade-and-investment-nigeria,Federal Ministry of Industry,partial,1
-federal-ministry-of-justice-nigeria,Federal Ministry of Justice,full,3
+federal-ministry-of-justice-nigeria,Federal Ministry of Justice,full,4
 federal-ministry-of-police-affairs,Ministry of Police Affairs,partial,3
 federal-ministry-of-transportation-nigeria,Federal Ministry of Transportation,full,1
 federal-ministry-of-youth-development-nigeria,Federal Ministry of Youth Development,full,1
@@ -3843,7 +3859,9 @@ fibertime,Fibertime,full,1
 fid,Le FID,full,1
 fid-madagascar,Le FID,full,3
 fida-kenya,Fida-Kenya,full,1
+fida-nigeria,FIDA Nigeria,full,1
 fidelity-bank,Fidelity Bank,full,2
+fidelity-bank-ghana,Fidelity Bank Ghana,full,1
 fidelity-bank-nigeria,Fidelity Bank,full,1
 fidelity-printers-and-refiners,Fidelity Printers and Refiners,full,1
 fidh,La FIDH,full,2
@@ -3855,6 +3873,7 @@ fiiapp,FIIAPP,full,3
 filipe-monteiro,Filipe Monteiro,full,1
 film-and-publication-board-south-africa,Film and Publication Board,full,5
 finacard,Finacard,full,1
+finam,FINAM,full,1
 finance-trust-bank,Finance Trust Bank,full,1
 financecom,FinanceCom,full,1
 financial-crimes-commission-mauritius,Financial Crimes Commission,full,6
@@ -3994,7 +4013,8 @@ forum-of-incident-response-and-security-teams,Forum of Incident Response and Sec
 forvis-mazars,Forvis Mazars,full,5
 foster-moore,Foster Moore,full,2
 foundation-for-digital-justice,Foundation for Digital Justice,full,2
-foundation-for-investigative-journalism,Foundation for Investigative Journalism,full,2
+foundation-for-investigative-journalism,Foundation for Investigative Journalism,full,6
+foundation-for-socio-economic-justice,Foundation for Socio Economic Justice,full,1
 foundation-for-space-development-africa,Foundation for Space Development Africa,full,1
 foundation-for-youth-initiative-south-sudan,Foundation for Youth Initiative,full,1
 founders-factory-africa,Founders Factory Africa,full,1
@@ -4168,6 +4188,7 @@ geant,GEANT,full,5
 geapp,Global Energy Alliance for People and Planet,acronym,1
 gebeya,Gebeya,full,4
 gecam,GECAM,full,1
+geci-karuri-sebina,Geci Karuri-Sebina,full,1
 gecol,GECOL,full,3
 gecomsa-gnq,GECOMSA,full,3
 geda-guinea,GEDA Publié,full,1
@@ -4285,7 +4306,7 @@ ghana-national-research-fund,Ghana National Research Fund,full,1
 ghana-news-agency,Ghana News Agency,full,1
 ghana-nlp,Ghana NLP,full,1
 ghana-open-data-initiative,Ghana Open Data Initiative,full,1
-ghana-police-service,Ghana Police Service,full,4
+ghana-police-service,Ghana Police Service,full,5
 ghana-ports-harbours-authority,Ghana Ports and Harbours Authority,full,3
 ghana-post-company-limited,Ghana Post,full,2
 ghana-refugee-board,Ghana Refugee Board,full,7
@@ -4341,6 +4362,7 @@ globacom,Globacom,full,6
 global-affairs-canada,Global Affairs Canada,full,6
 global-africa-business-initiative,Global Africa Business Initiative,full,2
 global-ai-capacity-development-network,Global AI Capacity Development Network,full,1
+global-btp-drone-center-bf,Global BTP Drone Center BF,full,1
 global-center-ai-governance,AI Governance,partial,2
 global-centre-for-rehumanising-democracy,Global Centre for Rehumanising Democracy,full,1
 global-centre-on-ai-governance,AI Governance,partial,1
@@ -4370,6 +4392,7 @@ global-green-growth-institute,Global Green Growth Institute,full,5
 global-health-advocacy-incubator,Global Health Advocacy Incubator,full,2
 global-human-rights-defence,GLOBAL HUMAN RIGHTS DEFENCE,full,1
 global-impact,Global Impact,full,4
+global-independent-connect,Global Independent Connect,full,1
 global-innovation-fund,Global Innovation Fund,full,1
 global-innovation-index,Global Innovation Index,full,10
 global-innovations-bank,Global Innovations Bank,full,1
@@ -4468,7 +4491,7 @@ government-of-lesotho,Government of Lesotho,full,4
 government-of-liberia,Government of Liberia,full,3
 government-of-madagascar,Government of Madagascar,full,1
 government-of-malawi,Government of Malawi,full,7
-government-of-mali,Government of Mali,full,2
+government-of-mali,Government of Mali,full,1
 government-of-mauritania,Government of Mauritania,full,1
 government-of-mauritius,Government of Mauritius,full,2
 government-of-morocco,Head of Government,full,1
@@ -4717,7 +4740,7 @@ high-court-of-uganda,High Court of Uganda,full,1
 high-court-of-zambia,HIGH COURT FOR ZAMBIA,full,1
 higher-education-act-2017-mauritius,HIGHER EDUCATION ACT,partial,1
 higher-education-authority-zambia,Higher Education Authority,full,1
-higher-education-commission-mauritius,Higher Education Commission,full,8
+higher-education-commission-mauritius,Higher Education Commission,full,9
 higher-education-council-rwanda,Higher Education Council,full,2
 higher-education-loans-board-kenya,Higher Education Loans Board,full,1
 hiil,HiiL Niger,full,1
@@ -4787,10 +4810,11 @@ hp-inc,HP Inc,full,1
 hpaz-zimbabwe,Health Professions Authority of Zimbabwe,acronym,1
 hpcsa,Health Professions Council of South Africa,acronym,2
 hps,Hightech Payment Systems,acronym,1
+hpu-madagascar,HPU Madagascar,full,1
 hse-center-for-african-studies,HSE Center for African Studies,full,4
 hse-university-russia,HSE University,partial,1
 hta-group-ltd,Helios Towers Africa,acronym,2
-huawei,Huawei,full,11
+huawei,Huawei,full,10
 hub-ivoire-tech,Hub Ivoire Tech,full,3
 hub-telecom,Hub Telecom,full,1
 hub2,Africa. HUB2,full,1
@@ -4851,7 +4875,7 @@ ibrahima-nour-eddine-diagne,Ibrahima Nour Eddine Diagne,full,1
 icann,Internet Corporation for Assigned Names and Numbers,acronym,2
 icao,International Civil Aviation Organization,acronym,4
 icap-at-columbia-university,Columbia University,partial,1
-icasa,Independent Communications Authority of South Africa,acronym,6
+icasa,Independent Communications Authority of South Africa,acronym,7
 icasees,ICASEES,full,11
 icbc,Industrial and Commercial Bank of China,acronym,5
 iccat,ICCAT,full,2
@@ -5008,7 +5032,7 @@ impact-hub-bissau,Impact Hub Bissau,full,2
 impact-hub-harare,Impact Hub Harare,full,1
 impact-kenya,IMPACT Kenya,full,1
 impact-network,Impact Network,full,1
-imperial-college-london,Imperial College London,full,1
+imperial-college-london,Imperial College London,full,2
 implats,Implats,full,1
 importers-exporters-association-ghana,Importers and Exporters Association of Ghana,full,1
 imprensa-nacional-angola,Imprensa Nacional,full,2
@@ -5040,10 +5064,10 @@ inddl-madagascar,INDDL,full,2
 independent-broadcasting-authority-zambia,Independent Broadcasting Authority,full,2
 independent-commission-against-corruption-mauritius,Independent Commission Against Corruption,full,1
 independent-complaints-commission-malawi,Malawi. The Independent Complaints Commission,full,1
-independent-electoral-and-boundaries-commission,Independent Electoral and Boundaries Commission,full,7
+independent-electoral-and-boundaries-commission,Independent Electoral and Boundaries Commission,full,8
 independent-electoral-commission-botswana,Independent Electoral Commission,full,4
 independent-electoral-commission-lesotho,Lesotho Independent Electoral Commission,full,1
-independent-information-commission-liberia,Independent Information Commission,full,7
+independent-information-commission-liberia,Independent Information Commission,full,11
 independent-patriots-for-change,Independent Patriots for Change,full,2
 independent-policing-oversight-authority,Independent Policing Oversight Authority,full,3
 independent-procurement-review-panel-sierra-leone,Independent Procurement Review Panel,full,2
@@ -5090,9 +5114,10 @@ infohighway,InfoHighway,full,5
 informa-markets,Informa Markets. For Tanzania,full,1
 informatics-governance-forum,Informatics Governance Forum,full,2
 information-and-communications-university-zambia,Information and Communications University,full,1
-information-commission-gambia,Information Commission of The Gambia,full,2
-information-commission-seychelles,Information Commission of Seychelles,full,3
+information-commission-gambia,Information Commission of The Gambia,full,3
+information-commission-seychelles,Information Commission of Seychelles,full,2
 information-data-protection-commission-botswana,Information and Data Protection Commission,full,8
+information-regulator-south-africa,Information Regulator,full,11
 information-systems-security-agency,Information Systems Security Agency,full,1
 infoset,INFOSET,full,1
 infosi,INFOSI,full,10
@@ -5192,6 +5217,7 @@ institute-for-development-sierra-leone,Institute for Development,full,1
 institute-for-development-studies-university-of-nairobi,Institute for Development Studies,partial,1
 institute-for-economic-justice,Institute for Economic Justice,full,8
 institute-for-fiscal-studies,Institute for Fiscal Studies,full,2
+institute-for-peace-and-security-studies,Institute for Peace and Security Studies,full,1
 institute-for-progress,Institute for Progress,full,1
 institute-for-security-studies,Institute for Security Studies,full,1
 institute-for-strategic-dialogue,Institute for Strategic Dialogue,full,1
@@ -5276,7 +5302,7 @@ international-labour-organization,International Labour Organization,full,3
 international-livestock-research-institute,International Livestock Research Institute,full,1
 international-maritime-organization,International Maritime Organisation,partial,1
 international-mauritania-telecom,International Mauritania Telecom,full,7
-international-media-support,International Media Support,full,2
+international-media-support,International Media Support,full,3
 international-medical-corps,International Medical Corps,full,1
 international-olympic-committee,International Olympic Committee,full,1
 international-organization-for-migration,International Organization for Migration,full,3
@@ -5292,7 +5318,7 @@ international-solar-alliance,International Solar Alliance,full,3
 international-space-university,International Space University,full,2
 international-telecommunication-union,International Telecommunication Union,full,7
 international-telecommunications-satellite-organization,International Telecommunications Satellite Organization,full,1
-international-trade-centre,International Trade Centre,full,11
+international-trade-centre,International Trade Centre,full,10
 international-union-against-tuberculosis-and-lung-disease,International Union Against Tuberculosis and Lung Disease,full,2
 international-vehicle-identification-desk,International Vehicle Identification Desk,full,1
 internet-governance-forum,Internet Governance Forum,full,2
@@ -5362,7 +5388,7 @@ ippc,International Plant Protection Convention,acronym,1
 ippd,Integrated Personnel Payroll Database,acronym,1
 ippis-nigeria,Integrated Personnel and Payroll Information System,acronym,7
 ippis-rwanda,IPPIS Rwanda,full,1
-ippr-namibia,Institute for Public Policy Research,acronym,9
+ippr-namibia,Institute for Public Policy Research,acronym,10
 ipres,IPRES,full,2
 ipres-senegal,IPRES,full,1
 ipris,France. IPRis,full,1
@@ -5412,7 +5438,9 @@ isoc-togo,ISOC Togo,full,2
 isocel,ISOCEL,full,2
 ispa-drc,Internet Service Provider Association,acronym,2
 ispa-south-africa,Internet Service Providers’ Association,acronym,4
+ispaj,ISPAJ,full,1
 ispau,Internet Service Providers Association of Uganda,acronym,2
+ispeka,ISPEKA,full,1
 ispon,ISPON,full,1
 isra-senegal,ISRA. Despite,full,1
 israel-aerospace-industries,Israel Aerospace Industries,full,4
@@ -5438,11 +5466,11 @@ italy,Italy,full,5
 itana,Itana,full,3
 itel-angola,ITEL. Nessa,full,1
 iti-egypt,Information Technology Institute,acronym,2
-itida-egypt,Information Technology Industry Development Agency,acronym,6
+itida-egypt,Information Technology Industry Development Agency,acronym,7
 itie-niger,ITIE Niger,full,2
 itie-rdc,ITIE-RDC,full,3
 its-engineering,FS Engineering,full,1
-itu,International Telecommunication Union,acronym,8
+itu,International Telecommunication Union,acronym,7
 iunetworks,IUNetworks,full,1
 ivanhoe-mines,Ivanhoe Mines,full,1
 ivoire-gov-tech-lab,Ivoire Gov Tech Lab,full,1
@@ -5648,6 +5676,7 @@ kaoun-international,KAOUN International,full,1
 karaar-digital-address,Karaar Digital Address,full,1
 karim-khattaby,Karim Khattaby,full,1
 karim-medjani,Karim Medjani,full,1
+karis-medical,Karis Medical,full,1
 karity-group,Karity,full,2
 karpowership,Karpowership,full,1
 kartapay,Kartapay,full,1
@@ -5740,6 +5769,7 @@ kenya-space-agency,Kenya Space Agency,full,6
 kenya-statistics-bill-2026,STATISTICS BILL,partial,2
 kenya-union-of-journalists,Kenya Union of Journalists,full,1
 kenya-urban-roads-authority,Kenya Urban Roads Authority,full,1
+kenya-women-parliamentary-association,Kenya Women Parliamentary Association,full,1
 kepaletswe-somolekae,Kepaletswe Somolekae,full,1
 kepios,Kepios,full,8
 kepss,Kenya Electronic Payment and Settlement System,acronym,1
@@ -5951,18 +5981,19 @@ lazarus-chakwera,Lazarus McCarthy Chakwera,full,1
 lbc-global,LBC URL,full,1
 lcttfa,LCTTFA,full,1
 le-partenariat-centre-gaia,Le Partenariat Centre Gaïa,partial,1
-league-of-arab-states,League of Arab States,full,6
+league-of-arab-states,League of Arab States,full,5
 leap-ghana,Livelihood Empowerment Against Poverty,acronym,6
 leapfrog-investments,LeapFrog Investments,full,1
 learning-upgrade,Learning Upgrade,full,1
 leatherback,Leatherback,full,3
 lebara,Lebara,full,2
 leegoud,Leegoud,full,2
+legal-aid-forum-rwanda,Legal Aid Forum,full,1
 legal-and-human-rights-centre,Legal and Human Rights Centre,full,1
 legal-and-tax-services,Legal&Tax Services,full,1
 legal-interact,Legal Interact,full,1
 legal-metrology-services-mauritius,Legal Metrology Services,full,2
-legal-resources-centre,Legal Resources Centre,full,5
+legal-resources-centre,Legal Resources Centre,full,6
 legal-resources-centre-ghana,Legal Resources Centre,full,1
 legis360,Legis360,full,1
 legislative-assembly-of-the-people-burkina-faso,Legislative Assembly,partial,1
@@ -6006,7 +6037,7 @@ liae-eritrea,Library and Information Association of Eritrea,acronym,1
 liber-technologie,Liber Technologie,full,1
 liber-technologies,Liber Technologies,full,3
 liberia-agency-for-community-empowerment,Liberia Agency for Community Empowerment,full,1
-liberia-anti-corruption-commission,Liberia Anti-Corruption Commission,full,6
+liberia-anti-corruption-commission,Liberia Anti-Corruption Commission,full,7
 liberia-business-registry,Liberia Business Registry,full,6
 liberia-country-focus-report-2026-afdb,Liberia Country Focus Report,partial,1
 liberia-country-strategy-paper-2026-2031-afdb,AfDB Liberia Country Strategy Paper,partial,2
@@ -6028,7 +6059,7 @@ liberia-refugee-repatriation-and-resettlement-commission,Liberia Refugee Repatri
 liberia-revenue-authority,Liberia Revenue Authority,full,8
 liberia-standards-authority,Liberia Standards Authority,full,2
 liberia-technology-summit-2026,Liberia Technology Summit,partial,4
-liberia-telecommunications-authority,Liberia Telecommunications Authority,full,1
+liberia-telecommunications-authority,Liberia Telecommunications Authority,full,2
 liberia-trade-information-portal,Liberia Trade Information Portal,full,1
 liberia-urban-resilience-project,Liberia Urban Resilience Project,full,1
 liberian-geographical-society,Liberian Geographical Society,full,1
@@ -6060,6 +6091,7 @@ libyan-export-development-authority,Libyan Export Development Authority,full,2
 libyan-general-union-chambers-of-commerce,General Union of Chambers of Commerce The Libyan,full,1
 libyan-innovation-digital-lab,Libya The Libyan Innovation Digital Lab,full,1
 libyan-international-company-for-technology,Libyan International Company for Technology,full,1
+libyan-international-telecom-company,Libyan International Telecom Company,full,1
 libyan-ports-company-libya,Libyan Ports Company,full,2
 libyan-spider,Libyan Spider,full,3
 libyan-tax-authority,Libyan Tax Authority,full,3
@@ -6081,9 +6113,11 @@ liksoft,LIKSOFT,full,1
 liliane-fonds,Liliane Fonds,full,1
 lillian-barnard,Ms Lillian Barnard,full,1
 lilongwe-city-council,Lilongwe City Council,full,3
+limpopo-connexion,Limpopo Connexion,full,1
 lims-malawi,Land Information Management System,acronym,5
 linagora,LINAGORA,full,1
 lingoai,LingoAI,full,1
+link-datacenter,Link Datacenter,full,1
 linkedin,LinkedIn,full,5
 linkwise-group,LinkWise,full,2
 linx-mombasa,LINX Mombasa,full,2
@@ -6183,6 +6217,7 @@ maadi-technology-park,Maadi Technology Park,full,1
 maaif-uganda,MAAIF,full,1
 maamba-energy,Maamba Energy,full,1
 maastricht-school-of-management,Maastricht School of Management,full,1
+maccon-investment-holdings,Maccon Investment Holdings,full,1
 machel-fidus-association,Machel Fidus Association,full,1
 machrou3i,Machrou3i,full,1
 macmillan-keck,Macmillan Keck,full,1
@@ -6235,6 +6270,7 @@ makoura-ouatara,Makoura Ouatara,full,1
 makuta,Makuta,full,1
 malabo-convention,Malabo Convention,full,8
 malagasy-red-cross,Malagasy Red Cross,full,1
+malaica,Malaica,full,1
 malaria-consortium,Malaria Consortium,full,2
 malawi-broadcasting-corporation,Malawi Broadcasting Corporation,full,2
 malawi-bureau-of-standards,Malawi Bureau of Standards,full,4
@@ -6387,7 +6423,7 @@ mauritius-research-and-innovation-council,Mauritius Research and Innovation Coun
 mauritius-revenue-authority,Mauritius Revenue Authority,full,9
 mauritius-society-of-authors,Mauritius Society of Authors,full,1
 mauritius-standards-bureau,Mauritius Standards Bureau,full,7
-mauritius-telecom,Mauritius Telecom,full,10
+mauritius-telecom,Mauritius Telecom,full,11
 mauritius-telecom-foundation,Mauritius Telecom Foundation,full,1
 mawazo-institute,Mawazo Institute,full,1
 mawingu,Mawingu,full,1
@@ -6399,6 +6435,7 @@ maxam-angola,MAXAM,full,1
 maxbit,Maxbit,full,1
 mayelia-mobility,Mayelia Mobility,full,1
 mayfair-insurance-congo,Mayfair Insurance Congo,full,1
+mays-mouissi,Mays Mouissi,full,1
 maziv,Maziv,full,2
 mbabane-municipal-council,Municipal Council of Mbabane,full,2
 mbale-ict-hub,Mbale ICT Hub,full,1
@@ -6418,7 +6455,7 @@ mcenda-chad,MCENDA,full,1
 mcert-malawi,Malawi Computer Emergency Response Team,acronym,1
 mcipme-guinea,MCIPME. Pensée,full,1
 mcirmn-algeria,Le MCIRMN,full,1
-mcit-egypt,Ministry of Communications and Information Technology,acronym,4
+mcit-egypt,Ministry of Communications and Information Technology,acronym,5
 mckinsey,McKinsey,full,3
 mcnti-niger,MCNTI,full,1
 mcpt-djibouti,Le MCPT,full,1
@@ -6443,6 +6480,7 @@ medhat-elhusseiny,Dr. Medhat ElHusseiny,full,1
 media-alliance-of-zimbabwe,Media Alliance of Zimbabwe,full,2
 media-and-digital-institute-togo,Media and Digital Institute,full,1
 media-and-information-commission-zimbabwe,Media and Information Commission,full,1
+media-association-of-puntland,Media Association of Puntland,full,1
 media-authority-south-sudan,Media Authority,full,2
 media-box-burundi,Media Box,full,1
 media-council-of-kenya,Media Council of Kenya,full,5
@@ -6467,7 +6505,7 @@ mediterrania-capital-partners,Mediterrania Capital Partners,full,1
 medlitics,Medlitics,full,1
 medscheme,Medscheme,full,1
 medusa-africa,MEDUSA AFRICA,full,2
-medusa-submarine-cable,Medusa Submarine Cable System,full,6
+medusa-submarine-cable,Medusa Submarine Cable System,full,5
 medusalocker,MedusaLocker,full,1
 medwaka,Medwaka,full,1
 medyc,Medyc,full,1
@@ -6534,7 +6572,7 @@ mettelsat,METTELSAT,full,7
 meyng,MEYNG,full,2
 mezzanine,Mezzanine,full,1
 mfs-africa,MFS Africa,full,2
-mfwa,Media Foundation For West Africa,acronym,1
+mfwa,Media Foundation for West Africa,acronym,3
 mg-ministry-energy-hydrocarbons,Ministry of Energy and Hydrocarbons,partial,1
 mgcas-mozambique,MGCAS,full,1
 miarakap,Miarakap,full,3
@@ -6549,7 +6587,7 @@ micit,MICIT,full,1
 microdiag,Microdiag,full,1
 micronics-consulting,Micronics Consulting Limited,full,1
 micropay-uganda,MicroPay Uganda,full,1
-microsoft,Microsoft,full,11
+microsoft,Microsoft,full,9
 microsoft-africa-development-centre,Microsoft Africa Development Centre,full,1
 microsoft-ai-access-principles,Microsoft's AI Access Principles,full,1
 microsoft-azure,Microsoft Azure,full,1
@@ -6582,6 +6620,7 @@ millicent-okumu,Millicent Okumu,full,1
 millicom,Millicom,full,3
 milsat-technologies,Milsat Technologies,full,4
 mimosa-mine,Mimosa Mine,full,1
+mimosa-networks,Mimosa Networks,full,1
 minae-madagascar,MINAE,full,2
 minagri-rwanda,MINAGRI,full,1
 minaloc-rwanda,MINALOC,full,8
@@ -6714,6 +6753,7 @@ ministry-of-communication-technologies-tunisia,Ministry of Communication Technol
 ministry-of-communications-and-informatics-libya,Communications and Informatics,partial,1
 ministry-of-communications-and-innovation-botswana,Ministry of Communications and Innovation of Botswana,full,1
 ministry-of-community-development-and-social-services-zambia,Ministry of Community Development and Social Services,full,5
+ministry-of-culture-and-information-sudan,Minister of Culture and Information,partial,1
 ministry-of-defence-and-veterans-affairs-namibia,Minister of Defence and Veterans Affairs,partial,2
 ministry-of-defence-justice-and-security-botswana,Minister of Defence Security and Justice,partial,1
 ministry-of-defence-nigeria,Ministry of Defence,full,3
@@ -6799,7 +6839,7 @@ ministry-of-finance-mozambique,Ministry of Finance,full,1
 ministry-of-finance-namibia,Ministry of Finance,full,5
 ministry-of-finance-national-planning-and-trade-seychelles,National Planning and Trade,partial,3
 ministry-of-finance-planning-and-economic-development-uganda,Planning and Economic Development,partial,1
-ministry-of-finance-seychelles,Ministry of Finance,full,8
+ministry-of-finance-seychelles,Ministry of Finance,full,9
 ministry-of-finance-sierra-leone,Finance Ministry,full,1
 ministry-of-finance-tanzania,Ministry of Finance,full,5
 ministry-of-finance-uganda,Uganda Ministry of Finance,full,1
@@ -6911,6 +6951,7 @@ ministry-of-information-communication-technology-and-postal-services-south-sudan
 ministry-of-information-eritrea,Eritrea Ministry Of Information,full,1
 ministry-of-information-gambia,Ministry of Information,full,3
 ministry-of-information-media-and-broadcasting-services-gambia,Media and Broadcasting Services,partial,4
+ministry-of-information-puntland,Puntland Ministry of Information,full,1
 ministry-of-information-somalia,Somalia’s Ministry of Information,full,2
 ministry-of-information-south-sudan,Ministry of Information,full,2
 ministry-of-infrastructure-and-transport-sudan,Ministry of Infrastructure and Transport,full,1
@@ -6941,8 +6982,8 @@ ministry-of-justice-cameroon,Ministry of Justice,full,2
 ministry-of-justice-comoros,Ministry of Justice,full,1
 ministry-of-justice-egypt,Justice Ministry,full,1
 ministry-of-justice-eswatini,Ministry of Justice,full,1
-ministry-of-justice-ethiopia,Ministry of Justice,full,8
-ministry-of-justice-gambia,Ministry of Justice,full,3
+ministry-of-justice-ethiopia,Ministry of Justice,full,9
+ministry-of-justice-gambia,Ministry of Justice,full,4
 ministry-of-justice-legal-and-parliamentary-affairs-zimbabwe,Legal and Parliamentary Affairs,partial,1
 ministry-of-justice-libya,Ministry of Justice,full,1
 ministry-of-justice-mali,Ministry of Justice,full,2
@@ -7121,7 +7162,7 @@ mionjo-madagascar,Projet MIONJO,full,1
 mip-holdings,MIP Holdings,full,5
 mira-pesquisa,MIRA Pesquisa,full,2
 mireme-mozambique,MIREME,full,2
-miru-systems,Miru Systems,full,5
+miru-systems,Miru Systems,full,6
 misa,Media Institute of Southern Africa,acronym,2
 misa-malawi,MISA Malawi,full,1
 misa-mozambique,Media Institute of Southern Africa,acronym,1
@@ -7364,7 +7405,7 @@ myriad,Myriad,full,1
 mytgpt,MyTGPT,full,1
 mytochondria,Mytochondria,full,1
 mzalendo,Mzalendo,full,2
-mzalendo-trust,Mzalendo Trust,full,4
+mzalendo-trust,Mzalendo Trust,full,5
 mzansi-mind,Mzansi Mind,full,1
 mzansidata,MzansiData,full,1
 mzansisat,MzansiSat,full,1
@@ -7397,10 +7438,11 @@ nahcon,NAHCON,full,2
 naicom,NAICOM,full,2
 nairahost,NairaHost,full,1
 nairobi-city-county-government,Nairobi City County Government,full,1
+nairobi-international-financial-centre-authority,Nairobi International Financial Center Authority,partial,1
 nairobi-securities-exchange,Nairobi Securities Exchange,full,6
 nakawa-vocational-training-institute,Nakawa Vocational Training Institute. Nakayima,full,1
 naked-insurance,Naked Insurance,full,2
-nakuru-county-government,County Government of Nakuru,full,2
+nakuru-county-government,County Government of Nakuru,full,3
 nala,Africa. NALA,full,1
 nam-csirt,Cyber Security Incident Response Team,acronym,1
 namati,Namati,full,1
@@ -7477,7 +7519,7 @@ national-artificial-intelligence-strategy-mozambique,National Artificial Intelli
 national-assembly-burundi,National Assembly of Burundi,full,1
 national-assembly-cote-divoire,National Assembly,full,1
 national-assembly-gambia,National Assembly of The Gambia,full,2
-national-assembly-kenya,National Assembly,full,4
+national-assembly-kenya,National Assembly,full,5
 national-assembly-lesotho,National Assembly Phone,full,1
 national-assembly-library-trust-fund,National Assembly Library Trust Fund,full,1
 national-assembly-mauritius,National Assembly,full,2
@@ -7753,6 +7795,7 @@ national-training-academy-egypt,National Training Academy,full,1
 national-transformation-plan-somalia,National Transformation Plan,full,1
 national-transit-authority-liberia,National Transit Authority,full,1
 national-transitional-council-libya,National Transitional Council,full,1
+national-treasury-kenya,National Treasury,full,9
 national-tuberculosis-leprosy-elimination-programme-malawi,Leprosy and Elimination Programme,partial,1
 national-tuberculosis-programme-car,National Tuberculosis Programme Department of CAR,full,1
 national-union-of-somali-journalists,National Union of Somali Journalists,full,3
@@ -7784,7 +7827,7 @@ nca-south-sudan,National Communication Authority,acronym,1
 ncai-egypt,National Council for Artificial Intelligence,acronym,8
 ncair,National Centre for Artificial Intelligence and Robotics,acronym,9
 ncba-bank,NCBA Bank,full,1
-ncc,Nigerian Communications Commission,acronym,11
+ncc,Nigerian Communications Commission,acronym,10
 ncci-namibia,Namibia Chamber of Commerce and Industry,acronym,1
 ncdc-nigeria,DG of NCDC,full,1
 ncfec,National Consumer Financial Education Committee,acronym,1
@@ -7798,7 +7841,7 @@ ncws,National Council of Women Societies,acronym,1
 ndaga-muntu,Ndaga Muntu,full,3
 ndarama-technologies,Ndarama Technologies,full,2
 ndasc-gambia,National Digital Addressing Steering Committee,acronym,1
-nddc,Niger Delta Development Commission,acronym,1
+nddc,Niger Delta Development Commission,acronym,2
 ndiaye-dia,Ndiaye Dia,full,1
 ndjoni-sango,Ndjoni Sango,full,1
 ndpc,Nigeria Data Protection Commission,acronym,11
@@ -7809,6 +7852,7 @@ nearpays,Nearpays,full,1
 nebrata-consulting,NEBRATA Consulting,full,1
 nebula-fintech-seychelles,Nebula Fintech Limited,full,3
 nec,NEC Corporation,full,2
+nec-africa,NEC Africa,full,1
 necta,NECTA,full,1
 nedapay,NedaPay,full,1
 nedbank,Nedbank,full,8
@@ -7847,6 +7891,7 @@ network-and-security-consulting-mauritius,Security Consulting Ltd,partial,1
 network-international,Network International,full,5
 never-again-rwanda,Never Again Rwanda,full,1
 new-america,America,full,2
+new-cognito,Cognito,full,1
 new-commons,Commons,full,1
 new-deal-technologique,Deal Technologique,full,5
 new-development-bank,Development Bank,full,2
@@ -7858,7 +7903,7 @@ new-urban-communities-authority-egypt,Urban Communities Authority,full,3
 new-york-university,York University,full,1
 new-zealand-companies-office,Zealand Companies Office,full,1
 newsday-media,Newsday Media,full,1
-newseta,NewSETA,full,1
+newseta,NewSETA,full,3
 next-media-group,Next Media Park,full,1
 next-media-uganda,Next Media,full,1
 next-wave-fund,Next Wave Fund,full,1
@@ -7909,7 +7954,7 @@ nigeria,Nigeria,full,1
 nigeria-afcfta-coordination-office,Nigeria AfCFTA Coordination Office,full,1
 nigeria-artificial-intelligence-collective,Nigeria Artificial Intelligence Collective Industry,full,2
 nigeria-customs-service,Nigeria Customs Service,full,11
-nigeria-cybercrimes-act-2024,Cybercrimes Act,partial,3
+nigeria-cybercrimes-act-2024,Cybercrimes Act,partial,4
 nigeria-data-protection-act-2023,Nigeria Data Protection Act,partial,11
 nigeria-data-protection-commission,Nigeria Data Protection Commission,full,1
 nigeria-digital-postcode-system,Digital Postcode System,full,1
@@ -7923,7 +7968,7 @@ nigeria-internet-governance-forum,Nigeria Internet Governance Forum,full,1
 nigeria-internet-registration-association,Nigeria Internet Registration Association,full,1
 nigeria-national-single-window,Nigeria’s National Single Window,full,3
 nigeria-payments-system-vision-2028,Nigeria Payments System Vision,partial,1
-nigeria-police-force,Nigeria Police Force,full,7
+nigeria-police-force,Nigeria Police Force,full,6
 nigeria-police-trust-fund,Nigeria Police Trust Fund,full,2
 nigeria-revenue-service,Nigeria Revenue Service,full,9
 nigeria-shippers-council,Nigeria Shippers Council,full,1
@@ -7935,7 +7980,7 @@ nigerian-bar-association,Nigerian Bar Association,full,2
 nigerian-correctional-service,Nigerian Correctional Service,full,1
 nigerian-digital-exchange,Nigerian Digital Exchange,full,2
 nigerian-exchange,Nigerian Exchange,full,2
-nigerian-guild-of-editors,Nigerian Guild of Editors,full,1
+nigerian-guild-of-editors,Nigerian Guild of Editors,full,2
 nigerian-immigration-service,Nigerian Immigration Service,full,2
 nigerian-institute-of-advanced-legal-studies,Nigerian Institute of Advanced Legal Studies,full,1
 nigerian-institute-of-international-affairs,Nigerian Institute of International Affairs,full,1
@@ -8044,6 +8089,7 @@ novartis,Novartis,full,1
 novastar-ventures,Novastar Ventures,full,1
 novastar-ventures-africa-fund-ii,Novastar Ventures Africa Fund II,full,1
 novation-city,Novation City,full,2
+noventiq,Noventiq,full,1
 novian,Novian,full,1
 novissi,Novissi,full,7
 npc-nigeria,National Population Commission,acronym,8
@@ -8089,7 +8135,7 @@ nuvem-nacional-de-angola,Nuvem Nacional de Angola,full,3
 nuvexa,Nuvexa,full,1
 nuvion,Nuvion,full,2
 nvccz,National Venture Capital Company of Zimbabwe,acronym,3
-nvidia,Nvidia,full,6
+nvidia,Nvidia,full,7
 nxtra-africa,Africa. Nxtra,full,1
 nyaho-medical-centre,Nyaho Medical Centre,full,1
 nyandarua-county-government,Nyandarua County,partial,1
@@ -8276,6 +8322,7 @@ oneid,OneID,full,1
 onepower-lesotho,OnePower Lesotho,full,1
 oneweb,OneWeb,full,2
 onf-burkina-faso,ONF-BF,full,1
+onimed,ONIMED,full,1
 onip-drc,L’ONIP,full,2
 onix-data-centres,Onix Data Centres,full,1
 online-telecom-egypt,Online Telecom,full,1
@@ -8360,7 +8407,7 @@ oqsf-senegal,OQSF-SN,full,1
 oqsf-togo,OQSF-TG,full,1
 ora-technologies,Ora Technologies,full,1
 orabank,Orabank,full,5
-oracle,Oracle,full,7
+oracle,Oracle,full,8
 orange,Orange,full,6
 orange-bank-africa,Orange Bank Africa,full,4
 orange-bissau,Orange Bissau,full,6
@@ -8423,6 +8470,7 @@ orphanet,Orphanet,full,1
 ortel-gnq,ORTEL,full,11
 oshen-labs,Oshen Labs,full,1
 osiane,OSIANE,full,1
+ossap-sdgs-nigeria,OSSAP-SDGs,full,1
 osun-state-government,Osun State Government,full,1
 otam-mauritius,Outsourcing and Telecommunications Association of Mauritius,acronym,1
 otc-tunisia,OTC. Il,full,1
@@ -8506,7 +8554,7 @@ pamfp-gnq,PAMFP,full,3
 pamif,PAMIF,full,2
 pamod-amarakoon,Pamod Amarakoon,full,1
 pan-african-lawyers-union,Pan African Lawyers Union,full,2
-pan-african-parliament,Pan-African Parliament,full,5
+pan-african-parliament,Pan-African Parliament,full,6
 pan-atlantic-university-foundation,Pan-Atlantic University Foundation,full,4
 pandemic-fund,Pandemic Fund,full,5
 paneotech,PANEOTECH,full,1
@@ -8515,10 +8563,10 @@ pant-togo,Le PANT,full,1
 paositra-finances,Paositra Finances,full,1
 paositra-malagasy,Paositra Malagasy,full,2
 pape-ngor-thiaw,Pape Ngor Thiaw,full,1
-papss,Pan-African Payment and Settlement System,acronym,10
+papss,Pan-African Payment and Settlement System,acronym,9
 papsscard,PAPSSCARD,full,1
 papu,Pan-African Postal Union,acronym,1
-paradigm-initiative,Paradigm Initiative,full,11
+paradigm-initiative,Paradigm Initiative,full,12
 paradigm-tower-ventures-paradigm-infrastructure,Paradigm Tower Ventures,partial,1
 parae,PARAE,full,8
 paratus,Paratus,full,11
@@ -8656,6 +8704,7 @@ personal-data-protection-office-uganda,Uganda Personal Data Protection Office,fu
 personnel-management-office-gambia,Personnel Management Office,full,4
 persons-with-disability-advisory-council-lesotho,Disability Advisory Council,partial,2
 pertsol,PertSol,full,1
+pesa,Pesa Card,full,1
 pesa-print,Pesa Print,full,1
 pesaflow,Pesaflow,full,5
 pesalink,Pesalink,full,9
@@ -8740,7 +8789,7 @@ policy-center-for-the-new-south,Policy Center,full,1
 policy-innovation-centre-nigeria,Policy Innovation Centre,full,3
 policy-innovation-lab-stellenbosch-university,Policy Innovation Lab,partial,2
 policy-studies-institute-ethiopia,Policy Studies Institute,full,1
-pollicy,Pollicy,full,5
+pollicy,Pollicy,full,6
 polmed,Polmed,full,1
 polychain-capital,Polychain Capital,full,1
 polytech,Polytech,full,1
@@ -8812,7 +8861,7 @@ presidency-egypt,Presidency,full,2
 presidency-namibia,Presidency,full,2
 presidency-nigeria,Presidency,full,1
 presidency-of-egypt,Presidency,full,1
-presidency-of-senegal,Senegalese Presidency,full,1
+presidency-of-senegal,Presidency,full,1
 presidency-of-the-republic-cameroon,PRESIDENCY,full,2
 president-office-public-service-management-and-good-governance-tanzania,Public Service Management and Good Governance,partial,3
 presidential-advisory-team-capital-market,Presidential Advisory Team,partial,1
@@ -8824,7 +8873,7 @@ presidential-food-systems-coordinating-unit,Presidential Food Systems Coordinati
 presidential-hotline-south-africa,Presidential Hotline,full,2
 presidential-technical-committee-on-land-reforms,Presidential Technical Committee,partial,1
 presight,Presight,full,6
-press-union-of-liberia,Press Union of Liberia,full,5
+press-union-of-liberia,Press Union of Liberia,full,6
 pressone,PressOne,full,1
 presto-libya,Presto,full,2
 pride-bank-uganda,Pride Bank,full,1
@@ -8860,7 +8909,7 @@ procasef,PROCASEF,full,10
 procuradoria-geral-da-republica-angola,Procuradoria-Geral da República,partial,2
 procurement-oversight-unit-seychelles,Procurement Oversight Unit,full,1
 procurement-policy-office-mauritius,Mauritius. Procurement Policy Office,full,1
-procurement-policy-unit-namibia,Procurement Policy Unit,full,2
+procurement-policy-unit-namibia,Procurement Policy Unit,full,3
 prodeg-togo,ProDeG IV,full,2
 prodege-gnq,PRODEGE,full,5
 prodevelop,Prodevelop,full,1
@@ -9028,8 +9077,9 @@ rand-water,Rand Water,full,1
 rank,Rank Perks,full,1
 rank-microfinance-bank,Rank Microfinance Bank,full,1
 ransomhouse,RansomHouse,full,2
-rapdp,RAPDP,full,9
+rapdp,RAPDP,full,8
 rapid-support-forces,Rapid Support Forces,full,11
+rare-disease-ghana-initiative,Rare Disease Ghana Initiative,full,1
 rascom,RASCOM,full,1
 rasha-hassan,Rasha Hassan,full,1
 rashmi-metaliks-group,Rashmi Metaliks,full,1
@@ -9053,6 +9103,7 @@ rbrnc-madagascar,Le RBRNC,full,1
 rca-ai-pioneers,RCA AI Pioneers,full,1
 rccm-togo,Le RCCM,full,1
 rcmrd,Regional Centre for Mapping of Resources for Development,acronym,8
+rcs-angola,RCS Angola,full,1
 rd-technologies,RD Technologies,full,1
 rdc-pass,RDC-PASS,full,5
 reach52,Reach52,full,1
@@ -9152,6 +9203,7 @@ renoka,ReNOKA,full,1
 rent-control-department-ghana,Rent Control Department,full,1
 renu,Research and Education Network for Uganda,acronym,6
 repoa,REPOA,full,2
+repss,REPSS,full,1
 res-synesis,RES Synesis,full,1
 res4africa-foundation,RES4Africa Foundation,full,1
 resade,RESADE,full,1
@@ -9239,6 +9291,7 @@ roland-berger,Roland Berger,full,1
 roma-school-kenya,Roma School,full,1
 romuald-wadagni,Romuald Wadagni,full,2
 rongo-university,Rongo University,full,1
+rosa-money,Rosa Money,full,1
 roscosmos,Roscosmos,full,1
 rose-mutiso,Rose Mutiso,full,1
 rose-pola-pricemou,Rose Pola Pricemou,full,5
@@ -9450,7 +9503,7 @@ sapo,South African Post Office,acronym,6
 saps,South African Police Service,acronym,8
 sarb,South African Reserve Bank,acronym,8
 sarmap,Sarmap,full,1
-sars,South African Revenue Service,acronym,12
+sars,South African Revenue Service,acronym,11
 sartify,Sartify,full,1
 sasai-econet-financial-services-lesotho,Sasai Econet Financial Services,full,3
 sasai-money-transfer,Sasai Money Transfer,full,2
@@ -9536,7 +9589,7 @@ section-des-comptes-mali,Section des Comptes,full,2
 secu-pass-mali,SECU-PASS MALI,full,1
 secureke,SecureKE,full,2
 securinets,Securinets,full,1
-securiport,Securiport,full,4
+securiport,Securiport,full,5
 securities-and-exchange-commission-nigeria,Securities and Exchange Commission,full,4
 securoute,SECUROUTE,full,3
 sedfa,Small Enterprise Development Finance Agency,acronym,1
@@ -9575,7 +9628,7 @@ senapiq-sao-tome,SENAPIQ,full,1
 senapiq-stp,SENAPIQ STP,full,1
 senarec,SENAREC,full,2
 senat-cote-divoire,DU SENAT,full,1
-senate-kenya,Senate,full,1
+senate-kenya,Senate,full,2
 senate-liberia,Senate,full,1
 senate-of-eswatini,Senate,full,3
 senate-of-kenya,Senate,full,8
@@ -9595,7 +9648,7 @@ sentimbre,SenTimbre,full,2
 senum-sa,SENUM,full,5
 sepe-angola,O SEPE,full,1
 seraj-islamic-bank,Seraj Islamic Bank,full,1
-serap,Socio-Economic Rights and Accountability Project,acronym,6
+serap,Socio-Economic Rights and Accountability Project,acronym,8
 serenea-group,SERENEA Group,full,1
 serensic-africa,Serensic,full,1
 sernic-mozambique,SERNIC,full,2
@@ -9660,6 +9713,7 @@ she-powers-africa-digital-academy,Powers Africa Digital Academy,full,1
 shecode-ai,CEO of SheCode.ai,full,1
 shega-llc,Shega,full,1
 shein,Shein,full,2
+shekel-mobility,Shekel Mobility,full,2
 shenzhen-lemi-technology,Shenzhen Lemi Technology,full,1
 sheriff-adedokun,Sheriff Olayinka Adedokun,full,1
 shifo-foundation,Shifo Foundation,full,1
@@ -9779,6 +9833,7 @@ sita,State Information Technology Agency,acronym,7
 sivis,SIVIS. Elle,full,1
 sixp,SIXP Sudan,full,1
 sixp-gambia,Future of SIXP,full,1
+sixpoint-capital,SixPoint Capital,full,2
 sixty60,Sixty60,full,1
 skills-for-youth,Skills for Youth,full,1
 skld-integrated-services,SKLD Integrated Services Limited,full,1
@@ -9796,7 +9851,7 @@ sloane-capital,Sloane Capital,full,1
 slomoes-corporation,Slomoes,full,1
 slren,Sierra Leone Research and Education Network,acronym,3
 small-media-foundation,Small Media Foundation,full,1
-smart-africa,Smart Africa,full,10
+smart-africa,Smart Africa,full,9
 smart-africa-data-exchange,Smart Africa Data Exchange,full,1
 smart-africa-digital-academy,Smart Africa Digital Academy,full,8
 smart-africa-trust-alliance,Smart Africa Trust Alliance,full,2
@@ -9894,7 +9949,7 @@ solid-sa,SOLID,full,1
 solidar-tunisia,Solidar Tunisia,full,1
 soliton-telmec,Soliton Telmec,full,1
 solly-malatsi,Solly Malatsi,full,9
-solution-innovation-district-anambra,Solution Innovation District,partial,1
+solution-innovation-district-anambra,Solution Innovation District,partial,2
 solvinity,Solvinity,full,1
 solwezi-municipal-council,Solwezi Municipal Council,full,1
 som-cirt,SOM-CIRT,full,1
@@ -9989,7 +10044,7 @@ south-sudan-meteorological-services,South Sudan Meteorological Services,full,5
 south-sudan-national-police-service,South Sudan National Police Service,full,6
 south-sudan-national-revenue-authority,National Revenue Authority,full,2
 south-sudan-public-grievance-chamber,Public Grievance Chamber,full,1
-southern-africa-litigation-centre,Southern Africa Litigation Centre,full,2
+southern-africa-litigation-centre,Southern Africa Litigation Centre,full,3
 southern-delta-university,Southern Delta University,full,1
 southern-district-council-botswana,Southern District Council,full,1
 southern-sudan-legislative-assembly,Southern Sudan Legislative Assembly,full,3
@@ -10045,7 +10100,7 @@ stanbic-ibtc,Stanbic IBTC,full,2
 stanchion-payments,Stanchion Payments,full,1
 standard-bank,Standard Bank,full,8
 standard-bank-angola,O Standard Bank de Angola,full,1
-standard-chartered,Standard Chartered Bank,full,1
+standard-chartered,Standard Chartered,full,1
 standard-chartered-foundation,Egypt Standard Chartered Foundation,full,1
 standard-chartered-uganda,Standard Chartered Bank Uganda,full,3
 standard-lesotho-bank,Standard Lesotho Bank,full,5
@@ -10164,6 +10219,7 @@ sudan-cybercrime-law-2008,Cybercrime Law,partial,1
 sudan-family-support-program,Sudan Family Support Program,full,3
 sudan-humanitarian-fund,Sudan Humanitarian Fund,full,1
 sudan-judiciary,Judiciary,full,1
+sudan-media-reform-committee,Sudan Media Reform Committee,full,1
 sudan-meteorological-authority,Sudan Meteorological Authority,full,6
 sudan-ministry-of-agriculture-irrigation,Ministry of Agriculture and Irrigation,full,2
 sudan-ministry-of-interior,Sudan Ministry of Interior,full,1
@@ -10201,7 +10257,7 @@ sungrow,Sungrow,full,1
 sunucorp,SunuCorp,full,1
 supplant,SupPlant,full,1
 supreme-council-for-cybersecurity-egypt,Supreme Cybersecurity Council,full,1
-supreme-council-for-media-regulation-egypt,Supreme Council for Media Regulation,full,5
+supreme-council-for-media-regulation-egypt,Supreme Council for Media Regulation,full,4
 supreme-council-of-digital-society-egypt,Supreme Council of Digital Society,full,2
 supreme-council-of-universities-egypt,Supreme Council of Universities,full,2
 supreme-court-of-equatorial-guinea,Supreme Court of Justice,full,1
@@ -10541,7 +10597,7 @@ tlg-capital,TLG Capital,full,1
 tlou-energy,Tlou Energy,full,4
 tlscontact,TLSCONTACT,full,1
 tm-forum,TM Forum,full,1
-tmcel,Tmcel,full,9
+tmcel,Tmcel,full,10
 tmg,Telecommunication Media Group,acronym,1
 tmoney-togo,Tmoney,full,1
 tmras-nigeria,Treasury Management and Revenue Assurance System’for,acronym,1
@@ -10605,12 +10661,14 @@ transforme-rdc,TRANSFORME-RDC,full,1
 transition-digitale-2030,Transition Digitale,partial,2
 transland,Transland,full,1
 transmedia,Transmedia,full,1
-transnet,Transnet,full,1
+transnet,Transnet,full,4
+transnet-port-terminals,Transnet Port Terminals,full,1
 transparency-international,Transparency International,full,4
 transparency-international-defence-and-security,Transparency International Defence and Security,full,1
 transparency-international-defence-security,Transparency International Defence and Security,full,1
 transparency-international-rwanda,Transparency International Rwanda,full,1
 transparency-international-zambia,Transparency International Zambia,full,2
+transport-licensing-appeals-board,Transport Licensing Appeals Board,full,1
 transsion,Transsion,full,3
 transunion,TransUnion,full,2
 transunion-namibia,TransUnion Namibia,full,1
@@ -10639,6 +10697,7 @@ tribunal-de-commerce-ouagadougou,Tribunal de Commerce de Ouagadougou,full,1
 tribunal-de-contas-angola,Angola Tribunal de Contas,full,1
 tribunal-de-contas-cabo-verde,Tribunal de Contas,partial,1
 tribunal-de-contas-sao-tome,O Tribunal de Contas,full,1
+tribunal-de-cuentas-guinea-ecuatorial,El Tribunal de Cuentas,partial,1
 tribunal-de-grande-instance-ouaga-i-burkina-faso,Tribunal de Grande Instance Ouaga,full,1
 tribunal-de-paix-kinshasa-gombe,Tribunal de Paix de Kinshasa,partial,1
 tribunal-dona-ana-joaquina,Tribunal Dona Ana Joaquina,full,1
@@ -10654,6 +10713,7 @@ trilinear-technologies,Trilinear Technologies,full,1
 trinity-college-dublin,Trinity College Dublin,full,1
 trinity-technologies-south-sudan,Trinity Technologies,full,1
 tripoli-chamber-of-commerce,Tripoli Chamber of Commerce,full,1
+trm-labs,TRM Labs,full,2
 troy-fitrell,Abidjan. Troy Fitrell,full,1
 truecaller,Truecaller,full,4
 truedare-investment-limited,Truedare Investment Limited,full,1
@@ -10730,7 +10790,7 @@ ucesa,UCESA,full,1
 uchat-africa,UChat Africa,full,1
 uclg-africa,UCLG Africa,full,1
 ucloud,UCloud,full,1
-ucsaf,Universal Communications Service Access Fund,acronym,6
+ucsaf,Universal Communications Service Access Fund,acronym,7
 ucusaf,Uganda Communications Universal Service and Access Fund,acronym,10
 udacity,Udacity,full,2
 udecom,UDECOM,full,2
@@ -10748,7 +10808,7 @@ uganda-catholic-medical-bureau,Uganda Catholic Medical Bureau,full,1
 uganda-christian-university,Uganda Christian University,full,1
 uganda-civil-aviation-authority,Uganda Civil Aviation Authority,full,1
 uganda-clearing-industry-and-forwarding-association,Uganda Clearing Industry and Forwarding Association,full,1
-uganda-communications-commission,Uganda Communications Commission,full,9
+uganda-communications-commission,Uganda Communications Commission,full,8
 uganda-digital-acceleration-project,Uganda Digital Acceleration Project,full,6
 uganda-digital-government-strategy,Uganda Digital Government Strategy,full,1
 uganda-e-gif,Government Interoperability Framework,acronym,5
@@ -10763,6 +10823,7 @@ uganda-media-centre,Media Centre,full,1
 uganda-medical-and-dental-practitioners-council,Uganda Medical and Dental Practitioners Council,full,1
 uganda-microfinance-regulatory-authority,Uganda Microfinance Regulatory Authority,full,3
 uganda-ministry-of-ict,Ministry of ICT,full,1
+uganda-muslim-supreme-council,Uganda Muslim Supreme Council,full,1
 uganda-national-ai-strategy,National AI Strategy,full,1
 uganda-national-bureau-of-standards,Uganda National Bureau of Standards,full,5
 uganda-national-institute-for-teacher-education,Uganda National Institute for Teacher Education,full,1
@@ -10793,7 +10854,7 @@ uimo-angola,Unidade de Intermediação da Mão de Obra,acronym,1
 uixp,UIXP.The,full,1
 uk-africa-cyber-programme,Africa Cyber Programme,full,1
 uk-centre-for-ecology-and-hydrology,UK Centre for Ecology,partial,1
-uk-fcdo,UK FCDO,full,1
+uk-fcdo,UK-FCDO,full,1
 uk-home-office,Home Office,full,1
 uk-met-office,UK Met Office,full,4
 uk-ncsc,NCSC and CA,full,1
@@ -10817,7 +10878,7 @@ un-lesotho,United Nations,acronym,1
 un-trade-and-development,UN Trade And Development,full,2
 un-women-national-statistics-institutes,National Statistics Institutes,partial,1
 un-working-group-on-mercenaries,UN Working Group,partial,1
-uncac-coalition,UNCAC Coalition,full,1
+uncac-coalition,UNCAC Coalition,full,3
 unccd,UNCCD,full,2
 uncdf,United Nations Capital Development Fund,acronym,8
 uncitral,UNCITRAL,full,3
@@ -10825,7 +10886,7 @@ unconnected-org,Unconnected.org,full,1
 uncovr,Uncovr,full,1
 unctad,UNCTAD,full,8
 unctad-asycuda-programme,ASYCUDA Programme,partial,1
-undp,United Nations Development Programme,acronym,7
+undp,United Nations Development Programme,acronym,6
 undp-country-offices,UNDP Country Offices,full,1
 undp-liberia,United Nations Development Programme,acronym,1
 undp-madagascar,United Nations Development Programme,acronym,1
@@ -10844,7 +10905,7 @@ unesco-iicba,UNESCO IICBA,full,5
 unesco-iite,UNESCO IITE,full,3
 unesco-institute-for-statistics,UNESCO Institute for Statistics,full,12
 unfccc,UNFCCC,full,1
-unfpa,UNFPA,full,8
+unfpa,UNFPA,full,7
 unfpa-gambia,UNFPA,full,1
 unfpa-tunisia,UNFPA,full,2
 unge-gnq,Universidad Nacional de Guinea Ecuatorial,acronym,4
@@ -10961,6 +11022,7 @@ universite-omar-bongo,Université Omar Bongo,partial,2
 universite-polytechnique-de-bingerville,Université Polytechnique de Bingerville,partial,2
 universite-protestante-de-lubumbashi,Université Protestante de Lubumbashi,partial,1
 universite-virtuelle-de-tunis,Université Virtuelle de Tunis,partial,3
+university-college-hospital-ibadan,University College Hospital,partial,1
 university-of-abomey-calavi,University of Abomey-Calavi,full,1
 university-of-antananarivo,University of Antananarivo,full,1
 university-of-applied-science-engineering-and-technology-gambia,University of Applied Science,partial,1
@@ -11021,7 +11083,7 @@ unlocking-data-initiative,Unlocking Data Initiative,full,3
 unma-uganda,Uganda National Meteorological Authority,acronym,6
 unmiss,UNMISS,full,7
 unnamed-nigerian-telecoms-company,Unnamed Nigerian,partial,1
-unodc,UNODC,full,6
+unodc,UNODC,full,7
 unoosa,United Nations Office for Outer Space Affairs,acronym,1
 unops,United Nations Office for Project Services,acronym,5
 unossc,United Nations Office for South-South Cooperation,acronym,1
@@ -11049,6 +11111,7 @@ urtel-mali,URTEL,full,1
 us-census-bureau,US Census Bureau,full,1
 us-chamber-of-commerce,U.S. Chamber of Commerce,full,2
 us-china-economic-and-security-review-commission,US-China Economic and Security Review Commission,full,1
+us-congress,Congress,full,1
 us-department-of-commerce,US Department of Commerce,full,2
 us-department-of-energy,Department of Energy,full,1
 us-department-of-state,Department of State,full,1
@@ -11059,6 +11122,7 @@ us-embassy-malawi,US Embassy,full,1
 us-embassy-sao-tome,U.S. Embassy,full,2
 us-embassy-zimbabwe,US Embassy,full,1
 us-fcc,Federal Communications Commission,acronym,3
+us-international-development-finance-corporation,U.S. International Development Finance Corporation,full,2
 us-international-trade-administration,International Trade Administration,full,1
 us-nigeria-commercial-and-investment-partnership,Commercial and Investment Partnership,full,1
 us-state-department,US State Department,full,1
@@ -11124,6 +11188,7 @@ vertiv,Vertiv,full,12
 verto,Verto,full,1
 verve,Verve,full,2
 verxid-technologies,Verxid Technologies,full,1
+veta-tanzania,Veta Iringa,full,1
 vexa,Coega and Vexa,full,1
 vezopay,VezoPay,full,1
 vfd-group,VFD Group,full,1
@@ -11219,7 +11284,7 @@ wacren,WACREN,full,12
 wacs,West Africa Cable System,acronym,2
 wacsi,West Africa Civil Society Institute,acronym,3
 waec,West African Examinations Council,acronym,2
-waemu,West African Economic and Monetary Union,acronym,2
+waemu,West African Economic and Monetary Union,acronym,1
 wafd-party-egypt,Wafd Party,full,1
 wagner-group,Wagner,full,1
 wahda-bank,Wahda Bank,full,2
@@ -11235,6 +11300,7 @@ wamda,Wamda,full,1
 wami,West African Monetary Institute,acronym,2
 wamkele-mene,Wamkele Mene,full,7
 wananchi-group,Wananchi,full,3
+wanep,WANEP,full,1
 wanep-togo,WANEP-Togo,full,1
 wang-xiaohong,Wang Xiaohong,full,1
 wapis,West African Police Information System,acronym,5
@@ -11334,7 +11400,7 @@ workers-compensation-fund-control-board-zambia,Workers' Compensation Fund Contro
 workers-compensation-fund-tanzania,Worker Compensation Fund,partial,1
 workke,WorkKE,full,1
 workonline-communications,Workonline Communications,full,2
-world-bank,World Bank,full,3
+world-bank,World Bank,full,4
 world-bank-digital-development-partnership,World Bank Digital Development Partnership,full,1
 world-bank-group-id4d-initiative,World Bank Group ID4D Initiative,full,1
 world-benchmarking-alliance,World Benchmarking Alliance,full,1
@@ -11403,7 +11469,7 @@ yellow-light-taxi-association,Yellow Light Taxi Association,full,1
 yellowwoods,Yellowwoods,full,1
 yenga,YENGA,full,1
 yevgeniy-prigozhin,Yevgeniy Prigozhin,full,1
-yiaga-africa,Yiaga Africa,full,7
+yiaga-africa,Yiaga Africa,full,8
 yieldera,Yieldera,full,1
 yijhssi,YIJHSSI,full,1
 yobe-state-government,Yobe State Government,full,1
@@ -11416,6 +11482,7 @@ yousend,Yousend,full,1
 youssouf-sissoko,Youssouf Sissoko,full,1
 youth-and-society-malawi,Youth and Society,full,1
 youth-enterprise-fund-eswatini,Youth Enterprise Fund,full,1
+youth4youth-africa,Youth4Youth Africa,full,1
 yoya-technologies,Yoya Technologies Ltd,full,1
 yulcom-technologies,YULCOM Technologies,full,1
 yves-yoboue,Yves Yoboue,full,1
