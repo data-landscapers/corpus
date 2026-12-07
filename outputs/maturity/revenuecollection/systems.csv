@@ -213,6 +213,8 @@ MAR,Simpl,Morocco,revenue,web (J2EE),Direction generale des impots,,2024-09-03-m
 MAR,ANCFCC electronic payment of registration fees,Morocco,revenue,,ANCFCC,,2025-03-25-mar-ledesk-conservation-fonciere-paiement-electronique
 MAR,Electronic payment of fines,Morocco,revenue,,Ministry of Justice,,2024-07-15-mar-morocco-s-justice-ministry-to-integrate-artificial-intelligence-in-cou
 MAR,SIMPL,Morocco,other,web,DGI,,2026-07-04-mar-impots-91-4-des-recettes-fiscales-encaissees-par-telepaiement-en-2025
+MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
+MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MDG,SAFI (Système d'Administration Fiscale Intégré),Madagascar,revenue,,Tax administration (DGI),,2025-09-19-safi-mise-en-production-moov-mg
 MDG,e-Facturation,Madagascar,other,central tax-administration platform with API links to approved third-party systems,Tax administration,pilot with large enterprises first,2025-08-08-e-facturation-numerique-2424-mg
 MDG,SIGRNF,Madagascar,revenue,mobile banking and mobile money,Ministere de l'Economie et des Finances,,2025-05-09-sigrnf-lancement-mef-gov-mg
@@ -282,6 +284,7 @@ NGA,Remita,Remita,other,Remita rails,Remita,,2026-09-23-papss-remita-super-app
 NGA,TaxPro Max,TaxPro Max,revenue,,FIRS,,2025-04-30-nga-etn-firs-banks-close-accounts-taxpro-max
 NGA,e-tax card,Nigeria,revenue,ATM/debit card online payment,,,2010-01-01-nga-cbn-draft-guidelines-e-payment-taxes
 NGA,Electronic Fiscal System (EFS) e-invoicing,Nigeria,other,,FIRS,,2025-08-11-nga-mtn-ihs-huawei-adopt-nigeria-s-new-e-fiscal-platform-for-tax-payments
+NGA,MEMS,Nigeria,revenue,MEMS,NIMASA,,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue
 RWA,eKash,Rwanda,other,"open-source, AfricaNenda-supported",National Bank of Rwanda via RSwitch,,2026-07-27-rwanda-unifies-digital-payments-national-launch-ekash
 RWA,M-Declaration,Rwanda,revenue,mobile dial-in,Rwanda Revenue Authority,,2013-12-31-rwa-worldbank-m-declaration-small-businesses
 RWA,e-filing,Rwanda,revenue,online,Rwanda Revenue Authority,,2013-12-31-rwa-worldbank-m-declaration-small-businesses
