@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
-      "reach": "applied",
+      "reach": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-005;ZWE-001;ZWE-002",
-      "gaps": "No count or date of the Zimbabwe Media Commission's release orders has been found.",
-      "note": "MISA Zimbabwe's 2024 annual report says the Zimbabwe Media Commission has issued release orders to public institutions under the Act. Orders by the oversight body reported for 2024 meet the top rung, though none is dated or counted.",
-      "as_at": "2026-10-20"
+      "stage_sources": "ZWE-002;ZWE-001",
+      "gaps": "No dated decision of the Zimbabwe Media Commission or a court on a request, and no figures of requests from the Commission's own report, in the last three years.",
+      "note": "The Freedom of Information Act 2020 is in force and its General Regulations were made in 2021, which answers question 3. MISA Zimbabwe's chairperson says the Media Commission has issued release orders, but names no order, date or request, so question 4 is not answered.",
+      "as_at": "2026-12-07"
     }
   ]
 }

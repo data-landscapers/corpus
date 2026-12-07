@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-accesstoinformationlaw.md — the twenty-sixth maturity study: the access to information law, in four questions
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-07
 status: run 2026-10-13 on Bill's word; staged as at 2026-09-30, written, rendered and on the soft-launch map; waits for Bill to accept
 ---
 
@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is there an access to information law, or a draft of one? | A bill or draft published, validated, out for consultation, before cabinet or parliament, or passed, or a law made. A law only announced, planned or called for is not a yes |
 | 2 | Is that law in force? | A law, ordinance or decree with the force of law in force that gives a right to ask public bodies for information. A bill or draft is not a yes |
 | 3 | Has it been put to work: rules made under it, or the body that oversees it set up? | A dated decree, regulation or order made under the law; or the information commission or commissioner the law provides for appointed; or an existing body the law names, such as an ombudsman or a human rights commission, reported as having taken up the job |
-| 4 | Has it been applied in the last three years? | A dated decision, order or penalty by the oversight body or a court on a request made under the law; or a report by the oversight body giving the number of requests or complaints. A rule made under the law is not a yes *(Bill, 2026-11-16, message 130)* |
+| 4 | Has it been applied in the last three years? | A decision, order or penalty under the law, by a court or by an oversight body still in place, dated and naming the request or the body it ruled on; or figures of requests or complaints from the oversight body's own report or the government's official return, as §3 sets out |
 
 ## 3. The ladders
 
@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Preparing | Yes to 1: a bill or draft, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
 | 4 Operating | Yes to 1, 2 and 3: rules made under it, or its oversight body set up |
-| 5 Mature | Yes to all four: the law applied in the last three years |
+| 5 Mature | Yes to all four: a dated decision under the law on a named request or body, or the oversight body's own figures, in the last three years |
 
 - **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: a commission ruling on a request no longer shows the law is in force or the commission set up.
 - **Questions 1 to 3 have no time limit**; a law stands, with its year, until a dated source says it is repealed, replaced, suspended or struck down.
@@ -67,6 +67,14 @@ Asked in order. Each is answered with a date and a link.
 `study.json` holds this as two aspects: `standing` (`in-force`, `draft`, `none`) for questions 1 and 2, and `reach` (`applied`, `rules`, `none`) for 3 and 4.
 
 - **Only the body's own figures** *(Bill, messages 154 and 156)*: a count spoken at an event does not answer question 4, nor do appeals to a body since closed.
+
+**What answers question 4** *(rewritten 2026-12-07, R185: agreement 95%, 6 rulings, all on this rung)*: the law applied in the three years to the as-at, shown one of two ways.
+
+- **A decision**: an order, finding or penalty under the law, by a court or by the oversight body, dated, and naming the request it ruled on or the public body it ruled against. Any source may report it. A statement that the body issues orders or has handled complaints, with none dated or named, is not a decision.
+- **Figures**: a count of requests, appeals or complaints for a stated period, from the oversight body's own report or the government's official return, such as its answer to UNESCO's SDG 16.10.2 survey. A count spoken at an event, a training or an interview is not.
+- **The body must still be in place at the as-at**: a closed body's decisions and figures no longer show the law applied. A court's decision stands on its own.
+- A rule, guideline or form made under the law, a budget, training, or the body merely existing answers question 3 only.
+- **Zimbabwe moved 5 to 4 on the rewrite**: MISA Zimbabwe's chairperson said the Media Commission has issued release orders, with no order dated or request named.
 
 ## 4. The norm
 
@@ -95,6 +103,7 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 - **Laws held only as long texts were not opened.** Today's stages: `assessment.csv`.
 - **Tokens: about 36 million at the map**, ceiling 45 million.
 - [x] **Rulings 154, 156 applied** 2026-11-30: TUN and GMB 5 to 4.
+- [x] **Rung 5 rewritten** 2026-12-07 (R185): 54 cells restaged `--kind ladder`, ZWE 5 to 4.
 
 ## Boundary
 

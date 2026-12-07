@@ -50,3 +50,57 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-30,TUN,gov.legislate--access-to-information-legislation,ruling,5,4,TUN-002;TUN-004;TUN-008,"Bill's ruling 156: the oversight body closed in August 2025, so its 2023 appeals no longer show the law applied; 5 to 4."
 2026-11-30,GMB,gov.legislate--access-to-information-legislation,ruling,5,4,GMB-020;GMB-004;GMB-008,Bill's ruling 154: a chairperson's spoken count of complaints is not an oversight body's report; 5 to 4.
 2026-11-30,CIV,gov.legislate--access-to-information-legislation,ruling,5,5,CIV-019;CIV-018;CIV-006,"Bill's ruling 154: the 45 referrals reported at a press training no longer count; the 2023 UNESCO return's 14 appeals, 10 granted, hold 5."
+2026-12-07,AGO,gov.legislate--access-to-information-legislation,ladder,3,3,AGO-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,BDI,gov.legislate--access-to-information-legislation,ladder,2,2,BDI-002;BDI-003,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,BEN,gov.legislate--access-to-information-legislation,ladder,4,4,BEN-004;BEN-005,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,BFA,gov.legislate--access-to-information-legislation,ladder,4,4,BFA-002;BFA-003,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,BWA,gov.legislate--access-to-information-legislation,ladder,3,3,BWA-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,CAF,gov.legislate--access-to-information-legislation,ladder,no evidence,no evidence,,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,CIV,gov.legislate--access-to-information-legislation,ladder,5,5,CIV-019;CIV-018;CIV-006,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,CMR,gov.legislate--access-to-information-legislation,ladder,2,2,CMR-001;CMR-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,COD,gov.legislate--access-to-information-legislation,ladder,2,2,COD-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,COG,gov.legislate--access-to-information-legislation,ladder,1,1,COG-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,COM,gov.legislate--access-to-information-legislation,ladder,1,1,COM-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,CPV,gov.legislate--access-to-information-legislation,ladder,3,3,CPV-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,DJI,gov.legislate--access-to-information-legislation,ladder,2,2,DJI-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,DZA,gov.legislate--access-to-information-legislation,ladder,1,1,DZA-002;DZA-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,EGY,gov.legislate--access-to-information-legislation,ladder,2,2,EGY-001;EGY-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,ERI,gov.legislate--access-to-information-legislation,ladder,1,1,ERI-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,ETH,gov.legislate--access-to-information-legislation,ladder,3,3,ETH-003;ETH-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,GAB,gov.legislate--access-to-information-legislation,ladder,1,1,GAB-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,GHA,gov.legislate--access-to-information-legislation,ladder,5,5,GHA-003;GHA-005;GHA-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,GIN,gov.legislate--access-to-information-legislation,ladder,3,3,GIN-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,GMB,gov.legislate--access-to-information-legislation,ladder,4,4,GMB-020;GMB-004;GMB-008,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,GNB,gov.legislate--access-to-information-legislation,ladder,2,2,GNB-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,GNQ,gov.legislate--access-to-information-legislation,ladder,2,2,GNQ-001;GNQ-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,KEN,gov.legislate--access-to-information-legislation,ladder,5,5,KEN-011;KEN-005;KEN-006,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,LBR,gov.legislate--access-to-information-legislation,ladder,5,5,LBR-013;LBR-002;LBR-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,LBY,gov.legislate--access-to-information-legislation,ladder,2,2,LBY-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,LSO,gov.legislate--access-to-information-legislation,ladder,2,2,LSO-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,MAR,gov.legislate--access-to-information-legislation,ladder,4,4,MAR-003;MAR-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,MDG,gov.legislate--access-to-information-legislation,ladder,2,2,MDG-001;MDG-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,MLI,gov.legislate--access-to-information-legislation,ladder,3,3,MLI-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,MOZ,gov.legislate--access-to-information-legislation,ladder,5,5,MOZ-001;MOZ-002;MOZ-003,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,MRT,gov.legislate--access-to-information-legislation,ladder,2,2,MRT-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,MUS,gov.legislate--access-to-information-legislation,ladder,1,1,MUS-003;MUS-004;MUS-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,MWI,gov.legislate--access-to-information-legislation,ladder,5,5,MWI-006;MWI-002;MWI-004,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,NAM,gov.legislate--access-to-information-legislation,ladder,4,4,NAM-002;NAM-004,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,NER,gov.legislate--access-to-information-legislation,ladder,3,3,NER-001;NER-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,NGA,gov.legislate--access-to-information-legislation,ladder,5,5,NGA-005;NGA-007;NGA-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,RWA,gov.legislate--access-to-information-legislation,ladder,3,3,RWA-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,SDN,gov.legislate--access-to-information-legislation,ladder,3,3,SDN-002;SDN-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,SEN,gov.legislate--access-to-information-legislation,ladder,4,4,SEN-005;SEN-015;SEN-012,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,SLE,gov.legislate--access-to-information-legislation,ladder,5,5,SLE-014;SLE-017;SLE-011,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,SOM,gov.legislate--access-to-information-legislation,ladder,2,2,SOM-001;SOM-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,SSD,gov.legislate--access-to-information-legislation,ladder,4,4,SSD-004;SSD-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,STP,gov.legislate--access-to-information-legislation,ladder,2,2,STP-005;STP-002;STP-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,SWZ,gov.legislate--access-to-information-legislation,ladder,no evidence,no evidence,,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,SYC,gov.legislate--access-to-information-legislation,ladder,5,5,SYC-006;SYC-008;SYC-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,TCD,gov.legislate--access-to-information-legislation,ladder,2,2,TCD-003;TCD-004,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,TGO,gov.legislate--access-to-information-legislation,ladder,4,4,TGO-001;TGO-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,TUN,gov.legislate--access-to-information-legislation,ladder,4,4,TUN-002;TUN-004;TUN-008,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,TZA,gov.legislate--access-to-information-legislation,ladder,3,3,TZA-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,UGA,gov.legislate--access-to-information-legislation,ladder,5,5,UGA-004;UGA-007;UGA-002,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,ZAF,gov.legislate--access-to-information-legislation,ladder,5,5,ZAF-003;ZAF-010;ZAF-001,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,ZMB,gov.legislate--access-to-information-legislation,ladder,4,4,ZMB-012;ZMB-006;ZMB-007,The test for the law applied was reworded and the cell reread against it.
+2026-12-07,ZWE,gov.legislate--access-to-information-legislation,ladder,5,4,ZWE-002;ZWE-001,"The test for the law applied was reworded to ask for a dated decision on a named request or the oversight body's own figures; a general statement that the Media Commission issues release orders no longer meets it, 5 to 4."

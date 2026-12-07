@@ -1,5 +1,5 @@
 study,key,indicator_id,last_reviewed,minutes,tokens,staged,agreement,rulings
-accesstoinformationlaw,law,gov.legislate--access-to-information-legislation,2026-11-22,11,60,194,95,6
+accesstoinformationlaw,law,gov.legislate--access-to-information-legislation,2026-12-07,19,58,128,95,0
 addressregister,address,dpi.registry--address-register,2026-11-22,11,60,122,100,2
 admindata,admin,data.statistics--statistics-from-administrative-data,2026-11-27,31,84,74,50,0
 agrisatellite,agrisat,data.geospatial--agricultural-use-of-satellite-data,2026-11-23,15,69,168,95,6

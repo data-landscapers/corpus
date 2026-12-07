@@ -1,6 +1,6 @@
 # Access to information legislation: access to information law
 
-*As at 2026-11-30.*
+*As at 2026-12-07.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 2 Preparing | Yes to 1: a bill or draft, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
 | 4 Operating | Yes to 1, 2 and 3: rules made under it, or its oversight body set up |
-| 5 Mature | Yes to all four: the law applied in the last three years |
+| 5 Mature | Yes to all four: a dated decision under the law on a named request or body, or the oversight body's own figures, in the last three years |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 12 |
-| 4 Operating | 10 |
+| 5 Mature | 11 |
+| 4 Operating | 11 |
 | 3 Established | 10 |
 | 2 Nascent | 14 |
 | 1 Absent | 6 |
@@ -118,14 +118,6 @@ Uganda's Access to Information Act has had regulations since 2011 and the High C
 - AFIC's May 2024 presentation says the Access to Information Act (2005) has Regulations (2011) that specify the information citizens can request and the exemptions ([source, 2011](https://www.africafoicentre.org/access-to-information-in-uganda-prospects-and-hurdles/)).
 - The High Court of Uganda (Civil Division) on 7 August 2026 allowed UNEB's appeal against a Chief Magistrates Court order, made on a complaint against an information officer's decision under the ATIA, that had compelled release of a candidate's examination scripts, and set aside UGX 12,000,000 damages ([source, 2026-08-07](https://www.mmaks.co.ug/articles/2026/08/21/examination-scripts-are-personal-data-high-court-sets-aside-order-compelling)).
 
-### Zimbabwe: 5 Mature
-
-Zimbabwe's 2020 Freedom of Information Act is in force, and its oversight commission issued release orders, reported in 2024; no source found says how many.
-
-- MISA Zimbabwe's chairperson says the Zimbabwe Media Commission has issued release orders to public institutions that must provide the information requested under the Freedom of Information Act; no number or date of orders is given ([source, 2024](https://zimbabwe.misa.org/2025/04/26/misa-zimbabwe-2024-annual-report-now-available/)).
-- This is the text of the Freedom of Information Act, 2020 (Chapter 10:33), which gives a right to ask public entities for information; it was published and commenced on 1 July 2020 and repeals the Access to Information and Protection of Privacy Act ([source, 2020-07-01](https://zimlii.org/akn/zw/act/2020/1/eng@2020-07-01)).
-- The joint UPR submission says the Freedom of Information Act was operationalised through implementing regulations, citing the Freedom of Information (General) Regulations 2021, SI 229 of 2021; the document is dated July 2026 and the regulations' year is 2021 ([source, 2021](https://cipesa.org/wp-content/files/Zimbabwe_UPR_Review.pdf)).
-
 ### Benin: 4 Operating
 
 Benin's 2015 code gives limited access rights, overseen by three existing bodies in 2022; no source found reports a decision on a request since.
@@ -199,6 +191,13 @@ Zambia's 2023 Access to Information Act came into force in June 2024, with regul
 - The Human Rights Commission says the Access to Information Act, No. 24 of 2023, came into force on 25 June 2024 under Statutory Instrument No. 35 of 2024 ([source, 2024-06-25](https://hrc.org.zm/wp-content/uploads/2026/01/2026.01.08-HRC-Statement-on-ATI.pdf)).
 - The permanent secretary says the Access to Information Regulations, 2025 (SI No. 56 of 2025) were signed on 29 August 2025 ([source, 2025-08-29](https://diggers.news/local/2026/07/25/were-in-the-final-stage-of-operationalising-the-ati-act-govt/)).
 - The permanent secretary says the Access to Information Guidelines were published on 5 December 2025 through Gazette Notice No. 1624 of 2025; the Act's rules were still being finalised by the Ministry of Justice for the Chief Justice's signature in July 2026 ([source, 2025-12-05](https://diggers.news/local/2026/07/25/were-in-the-final-stage-of-operationalising-the-ati-act-govt/)).
+
+### Zimbabwe: 4 Operating
+
+Zimbabwe's 2020 Freedom of Information Act is in force with regulations made in 2021; no dated decision under it has been found.
+
+- The joint UPR submission says the Freedom of Information Act was operationalised through implementing regulations, citing the Freedom of Information (General) Regulations 2021, SI 229 of 2021; the document is dated July 2026 and the regulations' year is 2021 ([source, 2021](https://cipesa.org/wp-content/files/Zimbabwe_UPR_Review.pdf)).
+- This is the text of the Freedom of Information Act, 2020 (Chapter 10:33), which gives a right to ask public entities for information; it was published and commenced on 1 July 2020 and repeals the Access to Information and Protection of Privacy Act ([source, 2020-07-01](https://zimlii.org/akn/zw/act/2020/1/eng@2020-07-01)).
 
 ### Angola: 3 Established
 
