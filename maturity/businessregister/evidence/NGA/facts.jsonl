@@ -21,3 +21,4 @@
 {"n": 101, "slug": "2026-10-21-nga-design-and-implementation-of-customs-risk-management-systems", "facts": [], "systems": [], "note": "Nothing stated on this study's questions."}
 {"n": 106, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Names no business register."}
 {"n": 107, "slug": "2026-12-01-xaf-siips-2027-rfp-ws1-consent-based-data-exchange-landscape", "facts": [], "systems": [], "note": "Request for proposals for a research study; the only Nigeria statement is that open banking go-live was deferred, which this study does not ask."}
+{"n": 110, "slug": "2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue", "facts": [], "systems": [{"system": "MEMS digital registry", "country_label": "Nigeria", "class": "other", "platform": "MEMS", "owner": "NIMASA", "tiers": ""}], "note": "A maritime-sector registry only, not the company register."}
