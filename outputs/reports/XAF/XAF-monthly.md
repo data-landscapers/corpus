@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: XAF
-ledger_rows: 106
+ledger_rows: 109
 not_held: 3
-record: 724f80c2bf8f
+record: b9caae40763c
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,14 @@ record: 724f80c2bf8f
 **[Our four steps against AFRINIC’s Receiver](https://cloudinnovation.org/newsroom/afrinic-receiver-conduct-steps/)** — Cloud Innovation Ltd, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
 Cloud Innovation Ltd says it will act against AfriNIC's Receiver. A legal notice of 29 October 2026 sought its removal from the members' register. It will seek the Receiver's removal, file an insolvency complaint and notify the Registrar of Companies. It will also ask the Prime Minister to investigate more than 2,000 members it says were left off.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC issues deepen as Cloud Innovation sues directors, seeks $5m damages over appointments](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html)** — ITREALMS, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
+
+Case SC/COM/PWS/000914/2026 listed 27 Nov; challenges director appointments, claims US$5m from eight defendants.
 
 </div>
 
@@ -262,10 +270,26 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA EGEE-ICT harmonised ICT frameworks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[COMESA Pushes for Harmonised Digital Rules Across 29 States](https://www.comesa.int/comesa-pushes-for-harmonised-digital-rules-across-29-states/)** — COMESA, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Livingstone EGEE-ICT workshop, 7 Dec 2026; EU-funded frameworks on licensing, data protection, PKI, e-commerce.
+
+</div>
+
+</div>
+
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -285,6 +309,22 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[COMESA Introduces New Rules To Regulate Digital Markets And Business Mergers](https://businesspulse360.com/article/comesa-introduces-new-rules-to-regulate-digital-markets-and-business-mergers)** — Business Pulse 360, 5 November 2026
 
 COMESA's competition commission said on 5 November 2026 that digital mergers worth at least USD 250 million now fall within its jurisdiction. The rules come from regulations adopted in December 2025, which replaced those of 2004. They also set a general financial threshold of USD 60 million and add market inquiry powers. Guidelines are being revised.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NADPA-RAPDP strategic plan 2026-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[كوت ديفوار: الشبكة الإفريقية لهيئات حماية المعطيات الشخصية NADPA-RAPDP تشيد بعمل الأمانة الدائمة للـCNDP](https://ti9atouna.ma/10951.html)** — ثقتنا (Ti9atouna), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Fifth executive bureau, Assinie, 7-9 Dec 2026; 2026-2029 strategic plan under review; next General Assembly in Zimbabwe.
 
 </div>
 
@@ -1255,6 +1295,8 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 <nav class="article-toc monthly-subnav" aria-label="Topics under Coordination and collaboration">
 <a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
@@ -1271,6 +1313,30 @@ Space in Africa released its African Satellite Manufacturing and Launch Market R
 **[African Union Concludes 6th Ordinary Session of the Specialized Technical Committee on Education, Science and Technology](https://au.int/en/pressreleases/20261109/african-union-concludes-6th-ordinary-session-specialized-technical-committee)** — African Union Commission, 9 November 2026
 
 Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ATU Africa Innovation Challenge</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ATU calls for greater focus on household connectivity as Africa marks 49th Telecommunications and ICT Day](https://techreviewafrica.com/news/8736/atu-calls-for-greater-focus-on-household-connectivity-as-africa-marks-49th-telecommunications-and-ict-day)** — Tech Review Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+Harare commemoration; Zimbabwe ICT minister and POTRAZ speak; Kezias Kazuba Mwale to succeed Omo as ATU head.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
+
+Zimbabwe Q2 2026: rural 4G 63.5%, active subscriptions -1.69%; call for African AI and Cybersecurity Assurance Lab.
 
 </div>
 
