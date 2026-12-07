@@ -3,9 +3,9 @@ title: Botswana — News, Nov – Dec 2026
 compiled: 2026-12-07
 period: 2026-11-01 to 2026-12-07
 place: BWA
-ledger_rows: 27
+ledger_rows: 29
 not_held: 5
-record: aeb26f53f39f
+record: 0c9209e62438
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: aeb26f53f39f
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
@@ -54,6 +56,22 @@ Botswana opened validation of its draft National Data Policy and National Data S
 
 </div>
 
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parliamentary Committee on Intelligence and Security</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who is watching the spies?](https://www.sundaystandard.info/who-is-watching-the-spies/)** — Sunday Standard, 7 December 2026
+
+Nine-member PCIS named 15 July, not yet convened; DIS surveillance purchases unscrutinised by MPs.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -65,6 +83,14 @@ Botswana opened validation of its draft National Data Policy and National Data S
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+UNICEF: children of seven states presented recommendations in the Maseru Declaration, 4-5 December 2026.
 
 </div>
 
@@ -432,6 +458,8 @@ Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop po
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 </nav>
 
 ### AI
@@ -473,6 +501,22 @@ The Ayre Index of youth AI readiness was launched at the November 2026 Commonwea
 **[Amini wants to turn Africa’s paper archives into data for AI ](https://techcabal.com/2026/11/25/amini-africa-paper-archives-data-ai/)** — TechCabal, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Amini released Soma-1X Lite, an open-weight model with two billion parameters that converts scanned paper records into machine-readable data, as reported on 25 November 2026. The company is digitising Botswana's geological archives with the Ministry of Minerals and Energy. The Central African Republic is to follow.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BTCL citizen-only shareholding restriction</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BTCL seeks to open shareholding to foreign investors?](https://www.sundaystandard.info/btcl-seeks-to-open-shareholding-to-foreign-investors/)** — Sunday Standard, 7 December 2026
+
+Citizen-only ownership and trading of BSE-listed shares may go to shareholders; liquidity and valuation concerns.
 
 </div>
 

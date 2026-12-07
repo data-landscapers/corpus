@@ -6,7 +6,7 @@ region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 237
+sources_cited: 239
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -398,7 +398,7 @@ Botswana ranked [87th of 139 economies in WIPO's Global Innovation Index 2025](h
 ### Open data
 <!-- data.open -->
 
-[The Access to Information Act (No. 16 of 2024) was enacted in 2024](https://web.archive.org/web/20260808194639/https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act). [It had not been brought into force in August 2026, its commencement still on notice](https://web.archive.org/web/20260808194639/https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act).
+[On 28 August 2026 the government published an order bringing one definition in the Access to Information Act, that of "public authority", into operation from 1 September 2026](https://elaws.gov.bw/PDF/Bulletin/2026subsidiarypdf/127.pdf). [The Act (No. 16 of 2024) was enacted in 2024 with its commencement left on notice](https://web.archive.org/web/20260808194639/https://botswanalaws.com/consolidated-statutes/acts-on-notice/2024/access-to-information-act). [No other commencement order for the Act appears in the index of 2026 statutory instruments, which ran to number 172 in December](https://www.botswanalaws.com/bulletin-2026/).
 
 [In 2023 Disclosure of Public Records scored 34.3 out of 100 on the Ibrahim Index, 24th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf). [It had fallen 6.7 points over 2014-2023 and ranks among the country's ten worst-scoring indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf). [Accessibility of Public Records stood at 45.0, 13th of 54 and down 2.4 points](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf).
 
