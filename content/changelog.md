@@ -1,5 +1,6 @@
 ## 8 December 2026
 
+- Who's Who now lists the writer of a guest column or opinion piece as *Contributing author*, not *Journalist*. Only the outlet's own reporting is listed under *Journalist*.
 - Who's Who now lists people who wrote a report for an organisation, with no post stated, as *Contributing author* rather than *Author*. A row no longer suggests that an outside writer is on the publisher's staff.
 - Southern African reports no longer say that governments adopted or signed the Maseru Declaration on child online protection. No government signature is confirmed, and UNICEF presents the text as children's recommendations.
 - Statements drawn from the World Bank's 2025 GovTech Maturity Index in 35 country reports now cite its dataset rather than its landing page. Each link now opens the survey answers the statement rests on.

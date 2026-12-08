@@ -22,13 +22,22 @@ country; `whos-who-orgs.py` and `whos-who-people.py` read them beside the cache.
 - **Repositories and platforms.** A copy on `doi.org`, PubMed Central or the like is placed
   at the journal the catalogue's `publisher` names (`journal`); a post on LinkedIn or Medium
   gets no default row, since *Author* there reads as staff.
+- **A contributed piece is not staff work** *(Bill, 2026-12-08)*. A *Journalist* default
+  row is listed in `contributed.csv`, and the page shows it as *Contributing author*, when the
+  piece passes one of three tests: its URL sits in an opinion section (`SECTION`); its last
+  lines carry an opinion desk's tag line, *The writer is…* or *views expressed are the
+  author's* (`TAGLINE`); or its last lines describe the author by name in a post that is not
+  the press's, *Dr Tuwilika Nafuka is a medical doctor…* (`bio_line`). The stored position
+  stays *Journalist*, since a person's anchor hashes it (`whos-who-people.py`). First run:
+  137 of 12,014 sources, a hand sample showing no staff piece among them.
 - **Year** is the source's publication year, tense `holds`. No year, no row.
 - **Skipped and counted:** a source whose domain has no `publications.csv` row, a wikilinked
   author with no row in Corpus's `lookups/entity-names.csv` (one with a row, `[[bill]]` on Bill's
   own pieces, is listed under its display name: bill-notes 147), a name outside 2–6 words.
 
-Reads `raw/` only for `author_roles:`, which the catalogue does not carry. Writes
-`build/whos-who/authors.csv` (untracked; rebuilt each night by `rebuild.py` stage 2e).
+Reads `raw/` for `author_roles:`, which the catalogue does not carry, and for a *Journalist*
+row's closing lines. Writes `build/whos-who/authors.csv` and `contributed.csv` (untracked;
+rebuilt each night by `rebuild.py` stage 2e).
 """
 from __future__ import annotations
 
@@ -70,6 +79,19 @@ REPOSITORIES = {"doi.org", "nih.gov", "researchgate.net", "ssrn.com", "zenodo.or
 # Platforms where anyone posts: *Author* at LinkedIn reads as an employee, so no default row.
 PLATFORMS = {"linkedin.com", "medium.com", "youtube.com", "scribd.com", "x.com", "twitter.com",
              "facebook.com", "substack.com", "instagram.com", "tiktok.com"}
+# A contributed piece: an opinion section in the URL, an opinion desk's tag line, or a closing
+# line describing the author in a post that is not the press's. *Blog*, *analysis* and
+# *features* are left out: news sites file reporting under them.
+SECTION = re.compile(r"/(opinions?|op-?eds?|thought-leaders?|columnists?|commentary|viewpoints?|"
+                     r"letters|tribunes?|chroniques?|guest-?(?:column|post|writer)s?)(?:/|-|$)", re.I)
+TAGLINE = re.compile(r"\bthe (?:writer|author|columnist)s? (?:is|are|was|,)|writes? in (?:his|her|their) "
+                     r"(?:personal|own) capacity|views expressed[^.\n]{0,80}(?:author|writer)|"
+                     r"(?:are|is) the (?:author|writer)['’]s own|l['’]auteur est|cette tribune|"
+                     r"opinions? exprimées", re.I)
+PRESS = re.compile(r"\b(?:reporter|journalist|correspondent|editor|staff writer|news ?writer|"
+                   r"journaliste|rédact)", re.I)
+HONORIFIC = r"(?:Dr\.?|Prof\.?|Professor|Mr\.?|Ms\.?|Mrs\.?|Eng\.?)?\s*"
+TAIL_LINES = 6
 SLD = {"co", "com", "org", "net", "gov", "gouv", "edu", "ac", "or", "go", "mil", "sch", "ne", "web"}
 
 _spec = importlib.util.spec_from_file_location("whos_who_cache", W.ROOT / "scripts" / "whos-who-cache.py")
@@ -119,6 +141,34 @@ def roles_in_raw() -> dict[str, list[tuple[str, str, str]]]:
     return out
 
 
+def bio_line(tail: list[str], name: str) -> bool:
+    """A closing line naming the author, first or last name, as holding a post not the press's."""
+    keys = {name.split()[0], name.split()[-1]}
+    for line in tail:
+        s = line.strip(" *_>|")
+        if any(re.match(HONORIFIC + re.escape(k) + r"\b", s) for k in keys) \
+                and re.search(r"\b(?:is|serves as|works as|est)\s+(?:a|an|the|un|une|le|la|currently|also)\b", s[:200]) \
+                and not PRESS.search(s):
+            return True
+    return False
+
+
+def contributed_test(url: str, path: str, name: str) -> str:
+    """Which test makes the piece contributed: section, tagline, bio, or empty."""
+    if SECTION.search(url):
+        return "section"
+    try:
+        text = (MIRROR / path).read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return ""
+    body = text.split("\n---\n", 1)[1] if "\n---\n" in text else ""
+    body = re.sub(r"(?s)<!--.*?-->", "", body)
+    tail = [ln for ln in body.strip().splitlines() if ln.strip()][-TAIL_LINES:]
+    if TAGLINE.search("\n".join(tail)):
+        return "tagline"
+    return "bio" if bio_line(tail, name) else ""
+
+
 def author_fault(pos: str) -> str | None:
     """The cache's position test without its role word: the roles list is officeholders',
     and a piece's *Business Editor* or *Senior Lecturer* is the post it states (Bill: a
@@ -149,7 +199,7 @@ def build(dry: bool = False) -> int:
     # domains in several countries (Bizcommunity) stays one body.
     namesakes = {"The Citizen": "TZA", "Daily Nation": "KEN"}
     roles = roles_in_raw()
-    drops, rows = collections.Counter(), []
+    drops, rows, pieces = collections.Counter(), [], []
     for url, item in cat.items():
         if not item.get("author"):
             continue
@@ -203,13 +253,20 @@ def build(dry: bool = False) -> int:
             home = namesakes.get(outlet)
             slug = W.EV.slugify(f"{outlet} {place}" if home and place and place != home else outlet)
             rows.append([url, name, pos, outlet, "", "holds", year, "", slug, place])
+            if pos == "Journalist":
+                test = contributed_test(url, item.get("path") or "", name)
+                if test:
+                    pieces.append([url, slug, test])
     print(f"{len(rows)} author rows from {len({r[0] for r in rows})} sources; "
           f"{sum(1 for r in rows if r[2] not in W.AUTHOR_POSITIONS)} with a stated post; "
           f"{len({r[8] for r in rows})} organisations")
+    print(f"{len({p[0] for p in pieces})} contributed pieces shown as Contributing author: "
+          + ", ".join(f"{k} {v}" for k, v in collections.Counter(p[2] for p in pieces).most_common()))
     for k, v in drops.most_common():
         print(f"  skipped {v:5d}  {k}")
     if not dry:
         W.write_csv(OUT, W.AUTHOR_COLS, [dict(zip(W.AUTHOR_COLS, r)) for r in rows])
+        W.write_csv(W.CONTRIBUTED, W.CONTRIBUTED_COLS, [dict(zip(W.CONTRIBUTED_COLS, p)) for p in pieces])
         print(f"wrote {OUT.relative_to(W.ROOT)}")
     return 0
 

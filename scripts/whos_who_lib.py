@@ -55,6 +55,24 @@ AUTHOR_POSITIONS = {"Journalist", "Author"}
 # (Yves Akaffou at International IDEA, CORPUS housekeeping 115). Renamed at publish only,
 # since the position is part of a person's anchor (`whos-who-people.py`).
 AUTHOR_SHOWN = {"Author": "Contributing author"}
+# The pieces an outlet published but did not write: a *Journalist* default row there is shown
+# as *Contributing author* too (`whos-who-authors.py` → `contributed`). Keyed by source and
+# outlet slug, so only the author's own row is renamed. Untracked, rebuilt with AUTHORS.
+CONTRIBUTED = ROOT / "build" / "whos-who" / "contributed.csv"
+CONTRIBUTED_COLS = ["source_url", "slug", "test"]
+
+
+def contributed() -> set[tuple[str, str]]:
+    if not CONTRIBUTED.exists():
+        return set()
+    return {(r["source_url"], r["slug"]) for r in read_csv(CONTRIBUTED, CONTRIBUTED_COLS)}
+
+
+def shown_position(position: str, source_url: str, slug: str, pieces: set) -> str:
+    """The post as the page shows it: a default author row reads as a contributor, not staff."""
+    if position == "Journalist" and (source_url, slug) in pieces:
+        return "Contributing author"
+    return AUTHOR_SHOWN.get(position, position)
 
 _spec = importlib.util.spec_from_file_location("entity_variants", ROOT / "scripts" / "entity-variants.py")
 EV = importlib.util.module_from_spec(_spec)

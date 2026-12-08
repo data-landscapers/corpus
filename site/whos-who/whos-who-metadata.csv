@@ -1,7 +1,7 @@
 ﻿field,meaning
 name,"The person's name, in the fullest form the sources give."
 year,"The year the source attests, or the term it states (2015–2019). Not a term of office."
-position,The title as the source gives it. (former) marks a source describing a past holder. Journalist or Contributing author: the person wrote the source and it states no post.
+position,"The title as the source gives it. (former) marks a source describing a past holder. Journalist: wrote the source for the outlet. Contributing author: wrote it as a guest, and it states no post."
 organisation,"The organisation, under the name it had. Government bodies carry their country."
 country,"The organisation's country, or its region for a regional or global body. Not the person's nationality."
 source_url,"The publisher's own pages making the statement, separated by '; '."

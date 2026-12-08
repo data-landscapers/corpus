@@ -81,8 +81,8 @@ FIELDS = [
     ("year", "The year the source attests, or the term it states (2015–2019). "
              "Not a term of office."),
     ("position", "The title as the source gives it. (former) marks a source describing "
-                 "a past holder. Journalist or Contributing author: the person wrote the "
-                 "source and it states no post."),
+                 "a past holder. Journalist: wrote the source for the outlet. Contributing "
+                 "author: wrote it as a guest, and it states no post."),
     ("organisation", "The organisation, under the name it had. Government bodies carry "
                      "their country."),
     ("country", "The organisation's country, or its region for a regional or global body. "
@@ -101,8 +101,14 @@ def year_of(r: dict) -> str:
     return f"{y}–{z}" if z and z != y else y
 
 
+PIECES: set | None = None
+
+
 def position_of(r: dict) -> str:
-    p = W.AUTHOR_SHOWN.get(r["position"], r["position"])
+    global PIECES
+    if PIECES is None:
+        PIECES = W.contributed()
+    p = W.shown_position(r["position"], r["source_url"], r["slug"], PIECES)
     return f"{p} (former)" if r["tense"] == "held" and not r["year_to"] else p
 
 
