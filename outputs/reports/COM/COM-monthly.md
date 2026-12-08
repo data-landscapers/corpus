@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: COM
 ledger_rows: 10
 not_held: 22
-record: c89eb878749f
+record: 51b8012376ff
 ---
 
 # News, Nov – Dec 2026
@@ -108,7 +108,7 @@ The Comoros postal and telecommunications ministry and the Ngazidja governorate 
 
 **[Codes postaux : Mohéli entre dans une nouvelle ère d’identification territoriale](https://lagazettedescomores.com/société/codes-postaux-mohéli-entre-dans-une-nouvelle-ère-d’identification-territoriale-.html)** — La Gazette des Comores, 7 December 2026
 
-Postal-code booklet handed to Moheli mayors 2 Dec 2026; street addressing next, national coverage targeted by end-2027.
+Comoros extended its postal code system to Mohéli on 2 December 2026, presenting the island's code booklet to mayors and prefects. A street and house addressing phase has opened, which the ministry aims to complete nationally by the end of 2027. A census is due in February 2027.
 
 </div>
 

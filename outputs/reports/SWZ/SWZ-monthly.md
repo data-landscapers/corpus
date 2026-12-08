@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: SWZ
 ledger_rows: 19
 not_held: 3
-record: d392c03e91e1
+record: 7ae248f4d89c
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Eswatini's Ministry of Health launched a Health Strategic Information Strategy a
 
 **[DPM reports on child online safety summit](https://times.co.sz/50006/news/dpm-reports-on-child-online-safety-summit/)** — Times of Eswatini, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a>
 
-Eswatini delegation report: ESCCOM online safety guidelines and toll-free line; declaration said not yet drafted.
+Eswatini's Deputy Prime Minister, Thulisile Dladla, reported on the child online safety summit in Lesotho. She said the communications commission, ESCCOM, has online safety guidelines and a toll-free line for children. She also said the summit's declaration had not yet been drafted or presented.
 
 </div>
 
@@ -80,7 +80,7 @@ Eswatini delegation report: ESCCOM online safety guidelines and toll-free line; 
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+A Maseru Declaration on child online protection, dated 5 December 2026, lists nine Southern African states in its signature block, but no government signature is confirmed. UNICEF presents it as children's recommendations. The non-binding text calls for enforceable safety-by-design standards, risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -96,7 +96,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-UNICEF: children of seven states presented recommendations in the Maseru Declaration, 4-5 December 2026.
+UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
 
 </div>
 

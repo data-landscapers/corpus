@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: digital.localgov
 places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SOM; SDN; UGA
-record: ae4f07e72bb1
+record: 6e1d38cbb894
 ---
 
 # News, Nov – Dec 2026

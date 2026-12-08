@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: infra.cybersec
-places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZWE
-record: ae2322827be8
+places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZWE
+record: d1d020033c24
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: ae2322827be8
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -367,6 +369,34 @@ Côte d'Ivoire's national information security agency, ANSSI, urged public and p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sextortion convictions under the cybercrime law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ivorian and Nigerian Men Arrested and Prosecuted for International Financially Motivated 'Sextortion' and Money Laundering Schemes Resulting in Deaths of American Children](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)** — US Department of Justice, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+The US Justice Department on 4 December 2026 described sextortion cases pursued with Côte d'Ivoire and Nigeria. It said Ivorian courts imposed 10-year sentences in June and July and 20-year sentences on 22 October. Nigeria extradited two suspects to the United States in August.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial prosecutor's sextortion task force</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité et sextorsion : 17 suspects interpellés à Abobo, avec l’appui du FBI](https://www.fratmat.info/article/2646858/societe/cybercriminalite-et-sextorsion-17-suspects-interpelles-a-abobo-avec-lappui-du-fbi)** — Fraternite Matin, 7 December 2026
+
+Police arrested 17 suspected members of a sextortion and cybercrime network in Abobo, Abidjan, on 5 December 2026. The national financial prosecutor said this brings arrests in the inquiry since August to more than 29. The FBI collaborated, and the suspects are presumed innocent.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -394,6 +424,22 @@ Djibouti's communications and telecoms minister, Mohamed Abdoulkader Moussa, spo
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian Financial Cybersecurity Framework (EG-FinCSF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[البنك المركزي يُطلق الإصدار الثاني من الإطار الشامل للأمن السيبراني للقطاع المصرفي والمالي](https://www.youm7.com/story/2026/12/6/البنك-المركزي-يُطلق-الإصدار-الثاني-من-الإطار-الشامل-للأمن-السيبراني/7644664)** — Al-Youm7 (Youm7), 6 December 2026
+
+The Central Bank of Egypt launched version 2.0 of its cybersecurity framework for banks and the financial sector, Youm7 reported on 6 December 2026. It has 388 security controls drawn from more than 38 international standards and a three-stage, risk-based assessment. Institutions have a grace period before it applies.
 
 </div>
 
@@ -984,6 +1030,36 @@ Attackers reached information on the parent portal of D6, a school messaging pla
 **[Hackers demand millions after d6 data breach](https://www.citizen.co.za/lifestyle/technology/hackers-demand-millions-after-d6-data-breach/)** — The Citizen, 4 December 2026
 
 The school communication platform d6 disclosed a ransom demand in December 2026. It says attackers who took parent and guardian data demanded millions of rand. They threatened to publish it. The South African firm will not pay and is working with forensic specialists.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Transnet Port Terminals cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’exploitant des ports sud-africains déclare un cas de force majeure après une cyberattaque](https://www.seneweb.com/fr/news/Afrique/lexploitant-des-ports-sud-africains-declare-un-cas-de-force-majeure-apres-une-cyberattaque_n_999005686.html)** — Seneweb, 6 December 2026
+
+South Africa's state logistics company Transnet declared force majeure on 6 December 2026 after a cyberattack disrupted its five container terminals. It said malware detected on 4 December led it to shut down its terminal operating system as a precaution. The company said the threat was contained and company data were not compromised.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supply chain backlogs amid Transnet security incident](https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8)** — ITWeb South Africa, 7 December 2026
+
+ITWeb reports that malicious software disrupted South Africa's state-run container terminals. Transnet gave no timeline for full restoration of the affected systems. Transport minister Barbara Creecy said recovery work on the Navis system was complete and phased restoration was under way. A Stellenbosch University researcher warned of knock-on effects for fuel, medicine and retail imports and for farm exports.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transnet begins restoring port operations after cyberattack disruption](https://www.timeslive.co.za/news/south-africa/2026-12-07-transnet-begins-restoring-port-operations-after-cyberattack-disruption/)** — TimesLIVE (Sunday Times), 7 December 2026
+
+Transnet Port Terminals declared force majeure across its five container terminals after malware detected on 4 December 2026 led it to isolate its Navis terminal operating system. Phased restoration began on 7 December, starting with Pier 1 of the Durban Container Terminal. Transnet said preliminary assessments had found no evidence of compromised company data.
 
 </div>
 

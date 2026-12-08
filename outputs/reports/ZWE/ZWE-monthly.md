@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: ZWE
 ledger_rows: 42
 not_held: 5
-record: b69d5871fb5e
+record: 9687c6eea598
 ---
 
 # News, Nov – Dec 2026
@@ -136,7 +136,7 @@ Summarised under [Data protection](#data-protection).
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+A Maseru Declaration on child online protection, dated 5 December 2026, lists nine Southern African states in its signature block, but no government signature is confirmed. UNICEF presents it as children's recommendations. The non-binding text calls for enforceable safety-by-design standards, risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -144,7 +144,7 @@ Nine Southern African states adopted the Maseru Declaration on child online prot
 
 **[Child protection an investment in Africa's future — VP Chiwenga](https://www.heraldonline.co.zw/child-protection-an-investment-in-africas-future-vp-chiwenga/)** — The Herald, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Zimbabwe cites Child Online Protection Policy 2026–2030 and Cyber and Data Protection Act; 57% birth registration.
+Zimbabwe's Vice-President Constantino Chiwenga told a regional World Children's Day event in Lesotho on 5 December 2026 that online safety is central to Africa's development. The Herald reports that Zimbabwe cited its Child Online Protection Policy for 2026 to 2030. The government has also announced work towards supporting legislation.
 
 </div>
 
@@ -152,7 +152,7 @@ Zimbabwe cites Child Online Protection Policy 2026–2030 and Cyber and Data Pro
 
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-UNICEF: children of seven states presented recommendations in the Maseru Declaration, 4-5 December 2026.
+UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
 
 </div>
 
@@ -264,7 +264,7 @@ Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strateg
 
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Zimbabwe Q2 2026: rural 4G 63.5%, active subscriptions -1.69%; call for African AI and Cybersecurity Assurance Lab.
+Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for affordable broadband in every African household. She said 4G reached 96% of Zimbabwe's urban population and 63.5% of its rural population. She also proposed that African states consider a laboratory to test imported AI models before use.
 
 </div>
 
@@ -278,7 +278,7 @@ Zimbabwe Q2 2026: rural 4G 63.5%, active subscriptions -1.69%; call for African 
 
 **[Zimbabwe makes major demand as Starlink prepares 2027 expansion](https://www.thesouthafrican.com/technology/zimbabwe-makes-major-demand-as-starlink-prepares-2027-expansion/)** — The South African, 7 December 2026
 
-Government seeks local point of presence and local data storage; ground station Q1 2027; 104,000+ subscribers.
+Zimbabwe's ICT minister, Tatenda Mavetera, said the government has asked Starlink to set up a local point of presence. Data would be stored locally and open to checks. Starlink is preparing a ground station in the country for the first quarter of 2027. Ministry figures put its subscribers above 104,000 in the second quarter of 2026, about 20% up on the first.
 
 </div>
 

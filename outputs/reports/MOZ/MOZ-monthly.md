@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: MOZ
 ledger_rows: 43
 not_held: 16
-record: b870a152ac20
+record: 13aeadf181ef
 ---
 
 # News, Nov – Dec 2026
@@ -208,7 +208,7 @@ Mozambique's ICT institute INTIC had registered over 300 electronic service inte
 
 **[Governo insta jovens a adoptarem cultura de segurança digital](https://aimnews.org/2026/12/07/governo-insta-jovens-a-adoptarem-cultura-de-seguranca-digital/)** — AIM (Agência de Informação de Moçambique), 7 December 2026
 
-Data protection bill due in Assembly's VI Ordinary Session; 39,625 cyber incidents in 2025, 78% payment fraud.
+Mozambique's communications minister spoke on 7 December 2026 about the Personal Data Protection bill, already lodged in parliament. The minister said it is due for consideration in the current legislature's sixth ordinary session. Public prosecutor data count 39,625 cyber incidents in 2025, 78% of them payment and computer fraud.
 
 </div>
 
@@ -238,7 +238,7 @@ The SADC Data Protection Working Group met virtually on 24 November 2026 and cho
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+A Maseru Declaration on child online protection, dated 5 December 2026, lists nine Southern African states in its signature block, but no government signature is confirmed. UNICEF presents it as children's recommendations. The non-binding text calls for enforceable safety-by-design standards, risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -246,7 +246,7 @@ Nine Southern African states adopted the Maseru Declaration on child online prot
 
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-UNICEF: children of seven states presented recommendations in the Maseru Declaration, 4-5 December 2026.
+UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
 
 </div>
 
@@ -372,7 +372,7 @@ Mozambique's communications regulator announced a US$35 million telecoms infrast
 
 **[Mozambique advances 5G, 4G and rural connectivity expansion with major infrastructure investments in 2026](https://techreviewafrica.com/news/8723/mozambique-advances-5g-4g-and-rural-connectivity-expansion-with-major-infrastructure-investments-in-2026)** — Tech Review Africa, 7 December 2026
 
-900 5G and 225 4G base stations across Tmcel, Vodacom, Movitel; 300 World Bank towers, 600 more on China Exim tender.
+Mozambique's communications regulator set out targets of 900 5G and 225 4G base stations in its 2026 annual review, Tech Review Africa reported on 7 December. Operators have been selected for at least 300 World Bank-funded towers. A tender for about 600 rural towers, financed by China's Exim Bank, is under evaluation.
 
 </div>
 
@@ -808,7 +808,7 @@ INTIC took part in the formal kick-off of Mozambique's national household and in
 
 **[Mozambique centralises data to combat money laundering](https://clubofmozambique.com/news/mozambique-centralises-data-to-combat-money-laundering/)** — Club of Mozambique, 7 December 2026
 
-AML CONNECT statistics system under Resolution 95/2026; all AML/CFT bodies must share data after FATF grey-list exit.
+Mozambique has approved AML CONNECT, a national system for statistics on money laundering and terrorist financing, by Resolution 95/2026. All institutions in the national prevention system must supply and update data, Club of Mozambique reported on 7 December 2026. The country left the Financial Action Task Force grey list in October 2025.
 
 </div>
 

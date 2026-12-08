@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; ZMB; ZWE
-record: f185ba99d45c
+places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
+record: 5692ceded2b4
 ---
 
 # News, Nov – Dec 2026
@@ -67,6 +67,8 @@ record: f185ba99d45c
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -781,6 +783,20 @@ A career centre at the National Festival of Arts and Culture in Enugu ran from 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Code Anambra digital skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Anambra launches digital skills programme for 1m people](https://www.vanguardngr.com/2026/12/anambra-launches-digital-skills-programme-for-1m-people/)** — Vanguard, 6 December 2026
+
+Anambra State in Nigeria has launched the second phase of a digital skills programme that targets one million people, Vanguard reported on 6 December 2026. This cohort will train 5,000 participants, with AI compulsory. Training lasts four months, followed by two months of mentorship.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1045,6 +1061,22 @@ Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania
 **[PROGRAMME SIFA : 1 000 jeunes formés aux compétences numériques au Togo](https://www.education.gouv.tg/programme-sifa-1-000-jeunes-formes-aux-competences-numeriques-au-togo/)** — Ministère de l'Education Nationale, 3 November 2026
 
 Togo's education ministry reported that 1,000 young people have been trained in digital skills under the African Union's Skills Initiative for Africa. AUDA-NEPAD runs the programme with German funding through KfW, and the firm SAYNA operates it in Togo. Training covers ten digital trades and is delivered through 15 public and private hubs in all five regions.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-commerce for services expert certification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إسناد شهادات اعتماد لـ 16 خبيرا تونسيا في مجال التجارة الإلكترونية](https://www.alchourouk.com/article/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%84%D9%80-16-%D8%AE%D8%A8%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9)** — Al Chourouk, 7 December 2026
+
+Sixteen Tunisian specialists in e-commerce for services received certification on 7 December 2026, after more than eight months of training. They supported 110 firms with online selling and access to digital markets. The European Union and Germany's development ministry co-fund the regional project, which GIZ and the International Trade Centre implement.
 
 </div>
 

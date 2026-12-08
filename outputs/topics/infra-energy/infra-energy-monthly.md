@@ -1,10 +1,10 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: infra.energy
 places: BDI; MOZ; SLE; ZAF
-record: 0a817264537e
+record: 5443776b6e34
 ---
 
 # News, Nov – Dec 2026

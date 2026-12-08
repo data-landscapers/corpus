@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: SYC
 ledger_rows: 14
 not_held: 6
-record: fee9c319f230
+record: b5e1fe568775
 ---
 
 # News, Nov – Dec 2026
@@ -244,7 +244,7 @@ Seychelles is seeking a 12-month adviser to help its Procurement Oversight Unit 
 
 **[Citizens' Budget 2027](https://www.finance.gov.sc/wp-content/uploads/2026/12/261207-Citizens-Budget-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles, 7 December 2026
 
-First-ever plain-language budget: SR 13.50bn spending, SR 649.8m deficit; e-invoicing, online business registry in 2027.
+Seychelles' finance ministry published what it calls the country's first Citizens' Budget on 7 December 2026. It sets 2027 spending at SCR 13.50 billion, with a deficit of SCR 649.8 million. It plans electronic invoicing linked to the revenue commission and online business registration in 2027.
 
 </div>
 

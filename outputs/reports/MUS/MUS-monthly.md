@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: MUS
 ledger_rows: 33
 not_held: 7
-record: 073e6ce5e2c4
+record: 8bb3cb005b6c
 ---
 
 # News, Nov – Dec 2026
@@ -102,7 +102,7 @@ Cloud Innovation rejected AFRINIC's demand, made through the receiver's notice o
 
 **[AFRINIC issues deepen as Cloud Innovation sues directors, seeks $5m damages over appointments](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html)** — ITREALMS, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Case SC/COM/PWS/000914/2026 listed 27 Nov; challenges director appointments, claims US$5m from eight defendants.
+Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed on 27 November 2026, challenging the appointment of AFRINIC directors. It claims US$5 million from eight defendants. The claim has not been decided.
 
 </div>
 
@@ -178,7 +178,7 @@ Mauritius Telecom announced on 25 November 2026 that it had raised speeds on its
 
 **[Mauritius unveils the Mauritius Africa-Asia Cable connecting to the America-India Connect Initiative](https://platformafrica.com/2026/12/07/mauritius-unveils-the-mauritius-africa-asia-cable-connecting-to-the-america-india-connect-initiative/)** — Platform Africa, 7 December 2026
 
-Mauritius Telecom and Emtel invest equally; link to Google's America-India Connect enters delivery after July pledge.
+Mauritius unveiled the landing station of the Mauritius Africa-Asia Cable on 7 December 2026. Mauritius Telecom and Emtel invested equally in the subsea link, which connects to Google's America-India Connect network.
 
 </div>
 

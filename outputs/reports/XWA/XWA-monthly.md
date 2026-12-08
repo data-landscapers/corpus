@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: XWA
 ledger_rows: 38
 not_held: 1
-record: db28e3d4afae
+record: 3bee867678df
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 **[Cédéao : le numérique et l’intégration énergétique au cœur des échanges parlementaires à Abuja](https://lenouveaureporter.com/cedeao-le-numerique-et-lintegration-energetique-au-coeur-des-echanges-parlementaires-a-abuja/)** — Le Nouveau Reporter, 5 December 2026
 
-New data-protection, roaming, e-communications and cybersecurity acts reviewed; enforcement in states the hurdle.
+At its 2026 second ordinary session in Abuja, the ECOWAS Parliament discussed new regional instruments on data protection, mobile roaming, electronic communications and cybersecurity. Le Nouveau Reporter says applying common rules in member states remains difficult. Members raised high roaming costs and states' capacity to counter cyber threats.
 
 </div>
 
@@ -106,7 +106,7 @@ New data-protection, roaming, e-communications and cybersecurity acts reviewed; 
 
 **[ECOWAS urges member states to regulate digital service providers to curb consumer exploitation](https://ahotoronline.com/ecowas-urges-member-states-to-regulate-digital-service-providers-to-curb-consumer-exploitation/)** — Ahotor 92.3 FM, 6 December 2026
 
-Gazetting of digital rules expected Jan 2027; 3–4 years to transpose; 2027 gap analysis, support 2028–2030.
+The ECOWAS commissioner responsible for digitalisation, Amin Amidu Sulemani, addressed the ECOWAS Parliament. He urged member states on 4 December 2026 to strengthen regulation of digital service providers. He said states would have three to four years to write the regional digital instruments into national law once published.
 
 </div>
 
@@ -186,7 +186,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[UEMOA : Les ministres du commerce réunis à Ouagadougou pour renforcer le contrôle de la concurrence](https://lefaso.net/spip.php?article151322)** — leFaso.net, 7 December 2026
 
-Ten draft acts to replace 2002 texts; FCFA 10bn and 20bn notification thresholds; Ouagadougou, 7 Dec 2026.
+Trade ministers of the West African Economic and Monetary Union (UEMOA) met in Ouagadougou on 7 December 2026. They met to examine and adopt draft rules on merger control. The Commission says the 2002 competition texts no longer cope with changes that include the economy's digital transformation. leFaso.net did not report the outcome.
 
 </div>
 

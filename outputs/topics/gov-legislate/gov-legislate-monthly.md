@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: gov.legislate
-places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: 8e4a2720e53c
+places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
+record: 2eb1beed6cf3
 ---
 
 # News, Nov – Dec 2026
@@ -29,6 +29,8 @@ record: 8e4a2720e53c
 <a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -484,6 +486,22 @@ The directive bars anyone involved in preparing a bid from taking part in that t
 
 </div>
 
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulatory status of crypto-assets in the CEMAC zone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gabon and UBA Gabon attended a crypto-asset event in Libreville on 5 December 2026. The regional Banking Commission has barred credit and payment institutions from holding crypto-assets since May 2022. The report records no new decision.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -740,6 +758,14 @@ Madagascar's Council of Ministers approved a revised bill on electronic communic
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi sur le numérique : Les députés devant une responsabilité historique, selon Jonah Andrianantoanina](https://midi-madagasikara.mg/projet-de-loi-sur-le-numerique-les-deputes-devant-une-responsabilite-historique-selon-jonah-andrianantoanina/)** — Midi Madagasikara, 7 December 2026
+
+The economist Jonah Andrianantoanina has urged Madagascar's deputies to give priority to bill 052/2026 on electronic communications, Midi Madagasikara reported on 7 December 2026. The 150-article bill would replace the 2005 framework and end monopolies and exclusive rights. It also contains provisions on hosting data collected in Madagascar.
+
+</div>
+
 </div>
 
 
@@ -814,6 +840,20 @@ Morocco's national information-security directorate, the DGSSI, is preparing 15 
 **[Santé numérique : une même donnée, deux usages](https://telquel.ma/2026/11/17/sante-numerique-une-meme-donnee-deux-usages_2018589)** — TelQuel, 17 November 2026
 
 Morocco's government council adopted draft law 52-26 on the integrated national health information system on 22 July 2026. It is before the House of Representatives' social sectors committee. The text would create a shared medical record, a health identifier and interoperability between systems. A dedicated agency would lead. TelQuel notes that one clinical act serves both patient care and insurance reimbursement. A commentator asks that the two purposes be kept distinct.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government artificial-intelligence framework bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle : le Maroc peaufine un projet de loi pour 2027](https://ledesk.ma/2026/12/07/intelligence-artificielle-le-maroc-peaufine-un-projet-de-loi-pour-2027/)** — Le Desk, 7 December 2026
+
+Morocco's AI minister, Ahmed Rahhou, told the Chamber of Representatives on 7 December 2026 that an AI bill would come next year. Drawing on the EU AI Act, it would sort uses into prohibited, closely regulated and encouraged. He also set out plans for an open-source national language model covering Amazigh. The plans also include a sovereign AI platform for government. He gave no timetable or budget for these plans.
 
 </div>
 
@@ -1033,6 +1073,56 @@ Nigeria signed the Income Tax (Significant Economic Presence) Order, 2026, repor
 **[Statement of the National Democratic Institute Pre-Election Assessment Mission ahead of Nigeria 2027 General Elections](https://ndi.org/sites/default/files/2026-12/FINAL-Nigeria-2026-PEAM-Statement.pdf)** — National Democratic Institute, 5 December 2026
 
 A National Democratic Institute mission visited Nigeria from 1 to 5 December 2026, ahead of the 2027 elections. It found that registrations carrying AI-generated photographs had undermined confidence in the voter register. It reports that the electoral commission's biometric checks removed 1,608,660 invalid or duplicate new registrants.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SERAP suit on NERSI relief disclosure (FHC/ABJ/CS/2976/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NERSI: SERAP sues Humanitarian Ministry over failure to disclose details of ₦50,000 relief payments, beneficiaries](https://www.vanguardngr.com/2026/12/nersi-serap-sues-humanitarian-ministry-over-failure-to-disclose-details-of-%e2%82%a650000-relief-payments-beneficiaries/)** — Vanguard, 6 December 2026
+
+The rights group SERAP has sued Nigeria's humanitarian affairs ministry for details of the NGN 50,000 relief payment programme, Vanguard reported on 6 December 2026. The suit at the Federal High Court in Abuja seeks records on beneficiary selection and payments. It also seeks contracts with digital financial service providers and the safeguards for beneficiaries' personal data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybercrimes (Amendment) Act 2024</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alleged Cybercrime: Over 15 CSOs Call For Release Of Soyombo, Ojukwu](https://www.channelstv.com/2026/12/07/alleged-cybercrime-over-15-csos-call-for-release-of-soyombo-ojukwu/)** — Channels TV, 7 December 2026
+
+Nineteen civil society organisations asked Nigeria's Attorney-General on 7 December 2026 to take over and discontinue the cybercrime prosecution of journalists Daniel Ojukwu and Fisayo Soyombo. They also asked the National Assembly to repeal Section 24 of the Cybercrimes Act. Trial was set for 8 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Orelope-Adefulire, Ojukwu and Soyombo: Where Does Investigative Journalism End and Cyberbullying Begin](https://www.thisdaylive.com/2026/12/07/orelope-adefulire-ojukwu-and-soyombo-where-does-investigative-journalism-end-and-cyberbullying-begin/)** — ThisDay, 7 December 2026
+
+ThisDay reports that journalist Daniel Ojukwu collapsed at his arraignment in Abuja on 1 December 2026. Fisayo Soyombo, founder of the Foundation for Investigative Journalism, was remanded in custody. The charges concern reports published in 2023 and 2024 on spending by the presidential office on the Sustainable Development Goals. The feature questions the use of cybercrime law against such reporting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Customs Service Act 2023</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs seeks N’Assembly review of 2023 law as AfCFTA, digital trade expose gaps](https://businessday.ng/news/article/customs-seeks-nassembly-review-of-2023-law-as-afcfta-digital-trade-expose-gaps/)** — BusinessDay, 7 December 2026
+
+On 7 December 2026 the head of the Nigeria Customs Service asked the National Assembly to review the 2023 act governing the service. He said the African Continental Free Trade Area and new forms of digital trade had overtaken some provisions. The Senate customs committee chair backed a review.
 
 </div>
 

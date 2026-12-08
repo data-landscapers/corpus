@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: data.statistics
-places: DZA; AGO; BWA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZMB; ZWE
-record: a0db0b595da2
+places: DZA; AGO; BWA; BFA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MLI; MOZ; NAM; NER; NGA; SEN; SLE; TUN; UGA; ZMB; ZWE
+record: 380b177891ca
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: a0db0b595da2
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -126,6 +128,22 @@ Acting President Ndaba Gaolathe launched Statistics Botswana's 2026–2030 corpo
 **[Botswana positions data as diamonds](https://www.itweb.africa/article/botswana-positions-data-as-diamonds/xnklOqz1Xx3M4Ymz)** — ITWeb Africa, 12 November 2026
 
 Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone, ITWeb reported on 12 November 2026; the launch date is not stated. The plan, themed 'From Data Producer to Data Leader', covers data governance, modernised information systems and the use of AI and machine learning. Vice President and Finance Minister Ndaba Gaolathe launched it.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artisanal gold production study</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : La production artisanale d'or estimée à 32,5 tonnes en 2025](https://lefaso.net/spip.php?article151330)** — leFaso.net, 7 December 2026
+
+Burkina Faso's statistics institute, INSD, put artisanal gold output at 32.5 tonnes in 2025, in results presented on 7 December 2026. It revised 2024 output to 25.1 tonnes, against 10.7 tonnes carried in the national accounts on a 2017 survey baseline. Data collection covered 318 sites and 9,740 miners between April and June 2026.
 
 </div>
 
@@ -342,6 +360,20 @@ FAO reported on 3 November 2026 that Mali published results of its 2023–24 agr
 **[Levantamento Nacional Vai Identificar Desigualdades No Acesso Às Tic’S E Orientar Políticas De Inclusão Digital](https://intic.gov.mz/levantamento-nacional-vai-identificar-desigualdades-no-acesso-as-tics-e-orientar-politicas-de-inclusao-digital/)** — INTIC (Mozambique), 30 November 2026
 
 INTIC took part in the formal kick-off of Mozambique's national household and individual ICT survey, reported on 30 November 2026. The national statistics institute INE, the regulator INCM and PADIM are also involved. The sample is estimated at 4,844 households and up to 9,688 individuals, interviewed by tablet. Expected outputs are a validated dataset, an indicator matrix and an analytical report.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AML CONNECT national statistics system for money laundering and terrorist financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique centralises data to combat money laundering](https://clubofmozambique.com/news/mozambique-centralises-data-to-combat-money-laundering/)** — Club of Mozambique, 7 December 2026
+
+Mozambique has approved AML CONNECT, a national system for statistics on money laundering and terrorist financing, by Resolution 95/2026. All institutions in the national prevention system must supply and update data, Club of Mozambique reported on 7 December 2026. The country left the Financial Action Task Force grey list in October 2025.
 
 </div>
 

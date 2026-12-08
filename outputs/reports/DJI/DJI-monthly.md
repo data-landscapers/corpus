@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: DJI
 ledger_rows: 21
 not_held: 10
-record: 8b1d5529478c
+record: 3b0df08e68fd
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ Djibouti's communications and telecoms minister, Mohamed Abdoulkader Moussa, spo
 
 **[Un clic, une menace, une vie bouleversée](https://www.lanation.dj/un-clic-une-menace-une-vie-bouleversee/)** — La Nation, 7 December 2026
 
-Pupils' mock trial at Justice Week; decree 2023-109 duties on ISPs and CyberSafe reporting platform recalled.
+Secondary school pupils staged a mock trial on cyberharassment at the launch of Djibouti's second National Justice Week on 6 December 2026, La Nation reports. The article recalls that decree 2023-109 places reporting and content-removal duties on internet providers. The CyberSafe platform takes public reports of online threats, extortion and child sexual exploitation.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: GAB
 ledger_rows: 28
 not_held: 11
-record: 913b003cbc96
+record: 982a23cf391b
 ---
 
 # News, Nov – Dec 2026
@@ -84,7 +84,7 @@ Gabon's digital economy ministry reported that its technical committee met on 2 
 
 **[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-Libreville, 5 Dec 2026; COSUMAF, BGFIBank, UBA at crypto event; COBAC ban since May 2022 vs COSUMAF PSAN status.
+Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gabon and UBA Gabon attended a crypto-asset event in Libreville on 5 December 2026. The regional Banking Commission has barred credit and payment institutions from holding crypto-assets since May 2022. The report records no new decision.
 
 </div>
 
@@ -128,7 +128,7 @@ Gabon's data-protection authority, APDPVP, opened a consultation on new regulato
 
 **[Cyberattaque contre FINAM : l’APDPVP annonce un contrôle des installations informatiques](https://www.gabonreview.com/cyberattaque-contre-finam-lapdpvp-annonce-un-controle-des-installations-informatiques/)** — GabonReview, 7 December 2026
 
-Ransomware hit 30 Apr 2026; breach notified under Law 025/2023 art. 79; APDPVP plans on-site inspection.
+Gabon's data protection authority, APDPVP, announced on 7 December 2026 an on-site inspection of the microfinance lender FINAM. FINAM had notified the authority under Law 025/2023 of a ransomware attack that encrypted its production environment on 30 April 2026.
 
 </div>
 
@@ -158,7 +158,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 
 **[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
-Gabon–Cameroon roaming at local rates from 10 Nov 2026; ARTAC: 2 of 213 links live in April 2024.
+Subscribers of the four main mobile operators in Gabon and Cameroon have paid local rates across the border since 10 November 2026. Actu241 reports the change. Regional regulators had counted only two of 213 planned operator links across the Central African economic community in April 2024.
 
 </div>
 
@@ -188,7 +188,7 @@ In December 2026 the spokesperson of Gabon's communication professionals' associ
 
 **[Éric Otsetse et Gide Ondo Ndong : une incarcération qui enflamme la toile](https://union.sonapresse.com/fr/eric-otsetse-et-gide-ondo-ndong-une-incarceration-qui-enflamme-la-toile)** — L'Union - Sonapresse, 5 December 2026
 
-Provisional detention 30 November over video on Housing Minister Mays Mouissi's assets; online speech debate.
+Online activist Éric Otsetse and Gide Ondo Ndong were placed in ten-day provisional detention in Libreville on 30 November 2026. The case follows a 9 November video questioning Housing Minister Mays Mouissi, including about his property. The detention has reopened debate on freedom of expression online.
 
 </div>
 
@@ -224,7 +224,7 @@ Gabon Fiber took over operation, maintenance and sales of the Lambaréné–Foug
 
 **[Canal+ Telecom Gabon : 80 % de fibre optique déployés en 10 ans et un bilan 2026 satisfaisant](https://union.sonapresse.com/fr/canal-telecom-gabon-80-de-fibre-optique-deployes-en-10-ans-et-un-bilan-2026-satisfaisant)** — L'Union - Sonapresse, 7 December 2026
 
-225,000 premises in Libreville, 45,000 in Port-Gentil; social-media suspension hit revenue; 70% incident resolution.
+Canal+ Telecom Gabon said on 4 December 2026 that its fibre network reaches over 225,000 homes and businesses in Libreville and 45,000 in Port-Gentil. It says this covers more than 80% of both cities. The company also said the suspension of social networks in 2026 reduced its revenue.
 
 </div>
 
@@ -380,7 +380,7 @@ Gabon's ministers for the digital economy and for tourism and crafts presented R
 
 **[Surpopulation carcérale et bracelet électronique : le Gabon prépare l’exécution des peines hors de prison](https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/)** — GabonReview, 6 December 2026
 
-CFA 3 billion operator investment; Libreville pilot; ten-year transfer to state; enabling law in drafting.
+The Gabonese Electronic Monitoring Centre presented a national electronic tagging scheme for offenders to the justice minister on 4 December 2026. A commission is drafting the enabling law. The plan involves a CFA 3 billion operator investment, a Libreville pilot and transfer to the state after ten years.
 
 </div>
 

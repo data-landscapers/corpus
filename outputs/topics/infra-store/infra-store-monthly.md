@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: infra.store
 places: DZA; BWA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; TZA; TGO
-record: 3275383bd4dd
+record: ef9742379b32
 ---
 
 # News, Nov – Dec 2026
@@ -538,6 +538,20 @@ Google set out its support for South Africa's AI plans after hosting President R
 **[Berkshire Partners Announces Sale of Remaining Stake in Teraco to Digital Realty](https://www.businesswire.com/news/home/20261203711462/en/Berkshire-Partners-Announces-Sale-of-Remaining-Stake-in-Teraco-to-Digital-Realty)** — Berkshire Partners (Business Wire), 3 December 2026
 
 Berkshire Partners announced on 3 December 2026 that it has completed the sale of its remaining stake in Teraco, Africa's largest data centre operator, to Digital Realty. Berkshire invested in Teraco in 2019 and sold a majority stake to Digital Realty in January 2022. The terms were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chartwell data-centre application, Johannesburg</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Huge Joburg data centre plan sparks opposition as residents fear infrastructure strain](https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/)** — Daily Maverick, 6 December 2026
+
+Six schools, residents, a church and the group Foxglove objected on 14 October 2026 to an application for a 42,723m² data centre at Chartwell, north of Johannesburg. It forms part of a 57,523m² campus needing a 120 MVA electricity allocation. The city said on 6 December that the application will go to its Municipal Planning Tribunal.
 
 </div>
 

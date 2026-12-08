@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: SDN
 ledger_rows: 29
 not_held: 5
-record: b7244b0c6911
+record: 3c769bef6231
 ---
 
 # News, Nov – Dec 2026
@@ -550,7 +550,7 @@ UNDP published an assessment of digital financial literacy in Sudan on 5 Novembe
 
 **[السودان ومصر يتفقان على دعم إطلاق أول استراتيجية وطنية للشمول المالي في 2027](https://sudantribune.com/article/322093)** — Sudan Tribune, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-Egyptian central bank support for Sudan's first financial inclusion strategy, launch due 2027; inclusion 10% (2021).
+The Central Bank of Sudan said on 7 December 2026 that it had agreed with the Central Bank of Egypt on technical support and capacity building for Sudan's first national financial inclusion strategy. The strategy is due for launch in 2027. The cooperation falls under the two banks' financial inclusion memorandum and includes payment systems.
 
 </div>
 

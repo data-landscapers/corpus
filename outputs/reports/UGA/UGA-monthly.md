@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: UGA
 ledger_rows: 57
 not_held: 10
-record: 211737c05a37
+record: e4febbaa2ff5
 ---
 
 # News, Nov – Dec 2026
@@ -640,7 +640,7 @@ Uganda's Foreign Affairs Ministry says it will launch E-Balozi, a system to auto
 
 **[Uganda Digitises Diplomatic Services to Improve Assistance to Citizens Abroad](https://nilepost.co.ug/news/393210/uganda-digitises-diplomatic-services-to-improve-assistance-to-citizens-abroad)** — Nile Post, 7 December 2026
 
-Piloted in five of 39 missions; consular, legal-service and diplomatic-protocol requests handled online.
+Uganda's Ministry of Foreign Affairs is rolling out E-Balozi, Nile Post reported on 7 December 2026. The system puts consular, legal-service and diplomatic-protocol requests online. It has been piloted in five diplomatic missions, with plans to extend it to all 39.
 
 </div>
 
@@ -688,7 +688,7 @@ Summarised under [Standards](#standards).
 
 **[Let's reinvent agricultural extension for digital age](https://www.standardmedia.co.ke/article/2001563728/let-s-reinvent-agricultural-extension-for-digital-age)** — The Standard, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-One extension officer per ~1,380 farmers, 6,000 in some counties; Uganda's levy-funded ICT4Farmers trained 102,005.
+In an opinion piece in The Standard, consultant Joshua Wathanga argues that Kenya should combine extension officers with digital advisory services. He cites a figure of about 1,380 farmers per officer nationally. He proposes shared national data systems and use of the Universal Service Fund for rural services.
 
 </div>
 
@@ -876,7 +876,7 @@ MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel sm
 
 **[US backs Museveni economic transformation agenda](https://www.newvision.co.ug/category/health/us-backs-museveni-economic-transformation-age-NV_245433_122026)** — New Vision, 7 December 2026
 
-Karis TeleMed launched in Kira, 4 Dec 2026; WhatsApp voice and video consults incl. mental health; US envoy present.
+Karis Medical launched a telemedicine service in Kira Municipality, Uganda, on 4 December 2026. The US Chargé d'Affaires attended. The company says anyone with a smartphone can reach its clinicians by WhatsApp voice or video, including for mental health care.
 
 </div>
 
@@ -890,7 +890,7 @@ Karis TeleMed launched in Kira, 4 Dec 2026; WhatsApp voice and video consults in
 
 **[UCC Moves to Shield Online Shoppers From Lost Goods and Delivery Disputes](https://nilepost.co.ug/news/393207/ucc-moves-to-shield-online-shoppers-from-lost-goods-and-delivery-disputes)** — Nile Post, 7 December 2026
 
-Safe Hands, Secure Delivery campaign launched in Gulu; licensed couriers, redress for lost e-commerce goods.
+The Uganda Communications Commission launched a postal and courier campaign, Safe Hands, Secure Delivery, in Gulu City, Nile Post reported on 7 December 2026. It urges online buyers and sellers to use licensed operators. The commission says customers will have a channel for compensation claims over lost or delayed goods.
 
 </div>
 

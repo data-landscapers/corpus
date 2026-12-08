@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: MDG
 ledger_rows: 24
 not_held: 5
-record: 5db76bd541ed
+record: 5435c4991c10
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ Madagascar's Council of Ministers approved a revised bill on electronic communic
 
 **[Projet de loi sur le numérique : Les députés devant une responsabilité historique, selon Jonah Andrianantoanina](https://midi-madagasikara.mg/projet-de-loi-sur-le-numerique-les-deputes-devant-une-responsabilite-historique-selon-jonah-andrianantoanina/)** — Midi Madagasikara, 7 December 2026
 
-Bill 052/2026: 150 articles, ends monopolies, local data hosting, 70% of fund to rural access; CREM economist urges MPs.
+The economist Jonah Andrianantoanina has urged Madagascar's deputies to give priority to bill 052/2026 on electronic communications, Midi Madagasikara reported on 7 December 2026. The 150-article bill would replace the 2005 framework and end monopolies and exclusive rights. It also contains provisions on hosting data collected in Madagascar.
 
 </div>
 
@@ -238,7 +238,7 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 
 **[M-BANKING - Les transferts entre comptes bancaires et mobile money accessibles](https://www.lexpress.mg/2026/12/m-banking-les-transferts-entre-comptes.html)** — L'Express de Madagascar, 7 December 2026
 
-Instant bank-to-wallet via chatbot, wallet-to-bank via USSD, 24/7, no account linking; cash-in/out at PAMF branches.
+The microfinance institution PAMF and Airtel Money have launched instant transfers between bank accounts and mobile wallets in Madagascar, L'Express de Madagascar reported on 7 December 2026. PAMF clients send money to wallets through a chatbot on Messenger or WhatsApp. Airtel Money users pay into PAMF accounts from a USSD menu.
 
 </div>
 

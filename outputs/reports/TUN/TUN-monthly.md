@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: TUN
 ledger_rows: 47
 not_held: 4
-record: 97c78cd90cdf
+record: 801374607e0f
 ---
 
 # News, Nov – Dec 2026
@@ -236,7 +236,7 @@ Tunisia's frequency agency reported in November 2026 that public exposure to ele
 
 **[Les abonnements à l'internet fixe 5G en hausse de 183,4 %](https://www.mosaiquefm.net/fr/national-tunisie/1539586/les-abonnements-a-l-internet-fixe-5g-en-hausse-de-183-4)** — Mosaique FM, 7 December 2026
 
-456,224 subscriptions end-Oct 2026 vs 160,967 a year earlier; INT data; base up 48-fold since Feb 2025.
+Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, up 183.4% from 160,967 a year earlier, according to the regulator, INT. The total was 9,425 in February 2025.
 
 </div>
 
@@ -744,7 +744,7 @@ The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-bas
 
 **[إسناد شهادات اعتماد لـ 16 خبيرا تونسيا في مجال التجارة الإلكترونية](https://www.alchourouk.com/article/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%84%D9%80-16-%D8%AE%D8%A8%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9)** — Al Chourouk, 7 December 2026
 
-Eight-month GIZ–ITC programme; 110 firms supported; EU- and BMZ-funded MENA digital trade project.
+Sixteen Tunisian specialists in e-commerce for services received certification on 7 December 2026, after more than eight months of training. They supported 110 firms with online selling and access to digital markets. The European Union and Germany's development ministry co-fund the regional project, which GIZ and the International Trade Centre implement.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: LBR
 ledger_rows: 29
 not_held: 6
-record: 4bcf0f6f37ab
+record: f9f99227ffd7
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ record: 4bcf0f6f37ab
 
 **[IIC Moves To Strengthen Public Access To Information](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/)** — GNN Liberia, 18 November 2026
 
-National FOI compliance scorecard planned; 46 of 124 bodies compliant (37.1%); infoLiberia.org request platform.
+Liberia's Independent Information Commission announced plans for a freedom of information compliance scorecard, GNN Liberia reported on 18 November 2026. Its register showed that 46 of 124 public institutions had met their recorded obligations. The commission also said it is bringing more institutions onto its online request platform, infoLiberia.org.
 
 </div>
 
@@ -334,7 +334,7 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 
 **[Freeport Of Monrovia Congestion Crisis: Paying Twice As APMT’s Monopoly, Silted Channels And Slow Customs Are Pushing Up The Cost Of Goods For Liberians](https://frontpageafricaonline.com/freeport-of-monrovia-congestion-crisis-paying-twice-as-apmts-monopoly-silted-channels-and-slow-customs-are-pushing-up-the-cost-of-goods-for-liberians/)** — FrontPage Africa, 7 December 2026
 
-Digital customs payments via National Switch due 1 January 2027; no Freeport containers scanned, scanner not installed.
+Liberia's Customs Commissioner says digital customs payments through the National Switch will start on 1 January 2027. The revenue authority's head acknowledged that no containers are scanned at the Freeport of Monrovia. He told a Senate hearing the scanner has not been installed.
 
 </div>
 

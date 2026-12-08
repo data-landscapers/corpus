@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: TZA
 ledger_rows: 52
 not_held: 4
-record: 2bebfbf89fe4
+record: 0c8b797b3c5a
 ---
 
 # News, Nov – Dec 2026
@@ -148,7 +148,7 @@ Tanzania will host the launch of the East African Artificial Intelligence Strate
 
 **[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Launch at Second EAC Digital Leaders Forum, Dar es Salaam; Tanzania unveils Jamii LLM, Jamii App, Jamii Pay.
+The East African Community launched its Digital Transformation Strategy 2026–2031 and a regional AI strategy. The launch was in Dar es Salaam on 7 December 2026. At the same forum, a Tanzanian minister announced three national platforms: Jamii LLM, Jamii App and Jamii Pay.
 
 </div>
 
@@ -156,7 +156,7 @@ Launch at Second EAC Digital Leaders Forum, Dar es Salaam; Tanzania unveils Jami
 
 **[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-DPI Acceleration Mechanism in preparation; EAC trade $156.6bn (2025); Tanzania's Jamii LLM, App and Pay showcased.
+The East African Community presented its AI and digital transformation strategies at a joint regional digital and AI forum that opened in Dar es Salaam on 7 December 2026. It said it is preparing a mechanism to accelerate digital public infrastructure and is assessing its AI infrastructure needs. Tanzania showcased its Jamii language model, app and payment system.
 
 </div>
 
@@ -440,7 +440,7 @@ Zanzibar officials told the fifth Digital Infrastructure Stakeholders Conference
 
 **[Tanzania, ITU advance school connectivity plans through GIGA Co-Design Workshop](https://techreviewafrica.com/news/8711/tanzania-itu-advance-school-connectivity-plans-through-giga-co-design-workshop)** — Tech Review Africa, 7 December 2026
 
-Five-day TCRA-ITU workshop, Dar es Salaam, 30 Nov-4 Dec 2026; school-network modelling with UCSAF, eGA, TTCL.
+Tanzania's communications regulator and the International Telecommunication Union held a school connectivity workshop in Dar es Salaam from 30 November to 4 December 2026. National institutions worked through infrastructure modelling under the Giga Tanzania Project. The report records no decision.
 
 </div>
 
@@ -812,7 +812,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[WAZIRI MAZANA: TEHAMA NA AKILI UNDE KUWA CHACHU YA MAENDELEO NA UCHUMI WA AFRIKA MASHARIKI](https://www.mawasiliano.go.tz/news/minister-mazana-ict-and-artificial-intelligence-to-drive-east-africa-s-development-and-economic-growth)** — Ministry of Communication and Information Technology (Tanzania), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Forum opening speech: Jamii LLM in Kiswahili, Jamii App and Pay; Digital Economy Strategy 2024-2034.
+Tanzania's communications minister, Beng'i Mazana Issa, opened the East Africa Digital Leaders Forum in Dar es Salaam, the ministry reported on 7 December 2026. The minister said the government is developing the Jamii App and Jamii Pay platforms. It is also developing Jamii LLM, an AI system using Kiswahili. The speech also called on East African Community states to cooperate on connected digital systems.
 
 </div>
 

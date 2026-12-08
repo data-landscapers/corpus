@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 0045c929aec7
+record: 8a8da8fe49bb
 ---
 
 # News, Nov – Dec 2026
@@ -694,6 +694,21 @@ The Norwegian Refugee Council's Abuja office opened a national tender on 30 Nove
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NIMC as national root certification authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIMC targets January 2027 rollout of 20-year digital certification infrastructure](https://businessday.ng/bd-weekender/tech/article/nimc-targets-january-2027-rollout-of-20-year-digital-certification-infrastructure/)** — BusinessDay (Nigeria), 7 December 2026
+
+Nigeria's identity commission, NIMC, said its public key infrastructure will be fully operational by January 2027. Signing keys will be valid for 20 years. BusinessDay reports that the commission also received ISO 27001, 22301 and 27701 certification after an audit between April and October 2026.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -739,6 +754,15 @@ The registry directorate handed over biometric enrolment kits for missions in Ga
 Senegal's civil registry agency ANEC said on 16 November 2026 that its certified civil-status software is in 77% of the 629 centres at home. It will extend to consular posts abroad from early 2027, and the diaspora function is built and awaiting tests. National consultations on civil status are set for 5 to 12 December 2026.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fraude à l’état civil : « Un enjeu de souveraineté nationale », alerte le directeur général de l’ANEC](https://www.seneweb.com/fr/news/Societe/fraude-a-letat-civil-un-enjeu-de-souverainete-nationale-alerte-le-directeur-general-de-lanec_n_999005754.html)** — Seneweb, 7 December 2026
+
+The head of Senegal's civil registration agency, ANEC, said on 5 December 2026 that civil registration fraud can harm national security. Among ten priorities for 2027, he listed wider use of the agency's registry software and the Sama État Civil platform, and links with other state systems. National consultations on civil registration are due on 10 and 11 December.
+
+</div>
+
 
 </div>
 
@@ -835,6 +859,34 @@ South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026
 **[Home Affairs launches next phase of Smart ID Card rollout for naturalised citizens and permanent residents](https://www.gov.za/news/media-statements/home-affairs-launches-next-phase-smart-id-card-rollout-naturalised-citizens)** — Department of Home Affairs, 4 December 2026
 
 South Africa's Department of Home Affairs opened Smart ID Card applications to all naturalised citizens and permanent residents from 4 December 2026. Applicants must first pass a mandatory online biometric eligibility check. Production of the Green ID Book ends by 31 March 2027. The book stops being recognised on 31 March 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic travel authorisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Online travel system set for land ports](https://www.itweb.co.za/article/online-travel-system-set-for-land-ports/O2rQGqAE1jWqd1ea)** — ITWeb South Africa, 7 December 2026
+
+South Africa's home affairs minister Leon Schreiber said on 6 December 2026 that the Electronic Travel Authorisation, live at four airports, will be expanded over the next 12 months. He said it had processed more than 240,000 applications and rejected more than 31,000. He also unveiled a National Border Targeting Centre for five ports of entry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SARS facial biometric verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Facial Biometric Verification Strengthens Protection of Taxpayer Profiles](https://www.sars.gov.za/latest-news/facial-biometric-verification-strengthens-protection-of-taxpayer-profiles/)** — South African Revenue Service, 7 December 2026
+
+The South African Revenue Service began the next phase of facial biometric identity verification on 7 December 2026. It applies first to taxpayer profiles flagged after digital fraud or possible compromise, with all eFiling users to follow in batches. The check uses a live image and a liveness test on eFiling, the mobile app or branch kiosks.
 
 </div>
 

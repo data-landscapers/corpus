@@ -1,10 +1,10 @@
 ---
 title: Rural digital data capture — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: digital.rural
-places: BDI; ETH; MOZ; NGA; TZA; ZMB; ZWE
-record: 10edbda061ed
+places: BDI; ETH; MOZ; NGA; TZA; UGA; ZMB; ZWE
+record: aa4c75fd57af
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 10edbda061ed
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -100,6 +102,22 @@ First City Monument Bank (FCMB) and Mastercard launched AgroPass in Lagos, built
 **[Five-year deal to bring digital technology closer to farmers](https://www.thecitizen.co.tz/tanzania/news/national/five-year-deal-to-bring-digital-technology-closer-to-farmers-5683386)** — The Citizen, 25 November 2026
 
 Tanzania's Universal Communications Service Access Fund and the Tanzania Agricultural Research Institute signed a five-year memorandum of understanding on 24 November 2026. It covers connectivity and digital tools for the institute's 21 research centres and 25 sub-centres. The stated aim is for research findings and crop-disease warnings to reach rural farmers faster.
+
+</div>
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT4Farmers digital advisory initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Let's reinvent agricultural extension for digital age](https://www.standardmedia.co.ke/article/2001563728/let-s-reinvent-agricultural-extension-for-digital-age)** — The Standard, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+In an opinion piece in The Standard, consultant Joshua Wathanga argues that Kenya should combine extension officers with digital advisory services. He cites a figure of about 1,380 farmers per officer nationally. He proposes shared national data systems and use of the Universal Service Fund for rural services.
 
 </div>
 

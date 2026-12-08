@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: tech.innovate
 places: BEN; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
-record: 1f3fcba83d20
+record: b8fac83db0de
 ---
 
 # News, Nov – Dec 2026
@@ -408,6 +408,20 @@ The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US
 **[Investor Nominations Open for Kenyan Tech Ventures Under the Kenya Catalytic Jobs Fund](https://www.eabusinesstimes.com/investor-nominations-open-for-kenyan-tech-ventures-under-the-kenya-catalytic-jobs-fund/)** — The East African Business Times, 3 December 2026
 
 The UK Foreign, Commonwealth and Development Office and its partners opened a call on 3 December 2026 under the Kenya Catalytic Jobs Fund. The call asks investors to nominate Kenyan tech ventures. Selected ventures receive technical assistance, such as financial models and legal fixes, to close investment deals. The call follows the launch of the fund's next phase on 19 November 2026. It closes on 30 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malaica maternal e-health service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Malaica supports women from pregnancy to the first months of motherhood](https://www.wearetech.africa/fr/fils/solutions/kenya-malaica-accompagne-les-femmes-de-la-grossesse-aux-premiers-mois-de-maternite)** — wearetech.africa, 7 December 2026
+
+WeAreTech Africa profiles Malaica, a Nairobi company founded in 2022 that combines remote support from midwives with clinical care before, during and after pregnancy. It announced US$1 million in pre-seed funding in July 2024. An investor, Madiro, said more than 1,800 women were enrolled in April 2025.
 
 </div>
 

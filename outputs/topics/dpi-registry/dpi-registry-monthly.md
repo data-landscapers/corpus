@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: dpi.registry
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; UGA; ZWE
-record: 6570e14b14b5
+record: 6d552a1c877f
 ---
 
 # News, Nov – Dec 2026
@@ -289,6 +289,14 @@ The Comoros postal and telecommunications ministry and the Ngazidja governorate 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Codes postaux : Mohéli entre dans une nouvelle ère d’identification territoriale](https://lagazettedescomores.com/société/codes-postaux-mohéli-entre-dans-une-nouvelle-ère-d’identification-territoriale-.html)** — La Gazette des Comores, 7 December 2026
+
+Comoros extended its postal code system to Mohéli on 2 December 2026, presenting the island's code booklet to mayors and prefects. A street and house addressing phase has opened, which the ministry aims to complete nationally by the end of 2027. A census is due in February 2027.
+
+</div>
+
 </div>
 
 ## DR Congo
@@ -376,6 +384,20 @@ Eswatini's World Bank-financed youth project EYEOP has begun field data collecti
 **[Ministry Updates Public on National Land Policy Implementation](https://senigambia.com/ministry-updates-public-on-national-land-policy-implementation/)** — Senigambia, 9 November 2026
 
 The Gambia's lands ministry briefed the press on National Land Policy implementation on 9 November 2026. Dr Samba Sowe heads the Land Policy Implementation Unit. Sowe said work began in January 2026, after President Adama Barrow launched the policy in December 2025. The alpha version of a National Land Information System is complete and in testing. A contractor is setting up a centre to digitise historical land records.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supplementary voter registration records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WANEP flags election disruptions, false claims & rising tensions in presidential polls](https://thepoint.gm/africa/gambia/national-news/wanep-flags-election-disruptions-false-claims-and-rising-tensions-in-presidential-polls)** — The Point, 7 December 2026
+
+The West Africa Network for Peacebuilding said its partner DUBAWA tracked 24 false or misleading claims online around The Gambia's presidential election of 5 December 2026. They included an audio message threatening violence and claims about endorsements and results. The network described voting as generally orderly and warned that unofficial figures during collation heightened tension.
 
 </div>
 
@@ -727,6 +749,14 @@ INEC said on 11 November 2026 that it had flagged 54 registration personnel in 1
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[INEC to replace stolen PVCs with downloadable version](https://www.vanguardngr.com/2026/12/inec-to-replace-stolen-pvcs-with-downloadable-version/)** — Vanguard, 5 December 2026
+
+Nigeria's electoral commission, INEC, deactivated about 820 permanent voter cards stolen in Bauchi State and will issue affected voters downloadable versions under the Electoral Act 2026. Its chairman announced this on 4 December 2026. He also said more than four million invalid and duplicate entries had been removed from the voters' register.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -738,6 +768,20 @@ INEC said on 11 November 2026 that it had flagged 54 registration personnel in 1
 **[The Government of Nigeria and UNHCR launch the Digital Gateway to expand access to services for displaced and stateless people](https://www.unhcr.org/africa/news/press-releases/government-nigeria-and-unhcr-launch-digital-gateway-expand-access-services)** — UNHCR, 23 November 2026
 
 UNHCR announced on 23 November 2026 that Nigeria and UNHCR launched the Digital Gateway. It is an online service for refugee and asylum-seeker pre-registration, appointments and record updates. It starts in Abuja with the national refugee commission.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NFIU Trust Registration Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NFIU Unveils Trust Portal to Tackle Wealth Concealment, Other Financial Crimes](https://www.thisdaylive.com/2026/12/07/nfiu-unveils-trust-portal-to-tackle-wealth-concealment-other-financial-crimes/)** — ThisDay, 7 December 2026
+
+The Nigerian Financial Intelligence Unit has launched an online portal for registering trusts and other legal arrangements, ThisDay reported on 7 December 2026. It records information including who ultimately owns or controls them, for use by competent authorities. The unit says it replaces a largely manual process.
 
 </div>
 

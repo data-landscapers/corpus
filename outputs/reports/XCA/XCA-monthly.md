@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: XCA
 ledger_rows: 6
 not_held: 0
-record: 06228a3dd480
+record: c494bbce9e94
 ---
 
 # News, Nov – Dec 2026
@@ -36,7 +36,7 @@ record: 06228a3dd480
 
 **[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Gabon–Cameroon roaming at local rates from 10 Nov 2026; ARTAC: 2 of 213 links live in April 2024.
+Subscribers of the four main mobile operators in Gabon and Cameroon have paid local rates across the border since 10 November 2026. Actu241 reports the change. Regional regulators had counted only two of 213 planned operator links across the Central African economic community in April 2024.
 
 </div>
 
@@ -60,7 +60,7 @@ Gabon–Cameroon roaming at local rates from 10 Nov 2026; ARTAC: 2 of 213 links 
 
 **[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
-Libreville, 5 Dec 2026; COSUMAF, BGFIBank, UBA at crypto event; COBAC ban since May 2022 vs COSUMAF PSAN status.
+Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gabon and UBA Gabon attended a crypto-asset event in Libreville on 5 December 2026. The regional Banking Commission has barred credit and payment institutions from holding crypto-assets since May 2022. The report records no new decision.
 
 </div>
 

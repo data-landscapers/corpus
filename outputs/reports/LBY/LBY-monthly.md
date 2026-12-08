@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: LBY
 ledger_rows: 21
 not_held: 3
-record: feb9fcc34a9e
+record: 8a323b0bbb3c
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ A Tunisia-Libya forum on 5G was held in Tunis on 2 and 3 December 2026. Speakers
 
 **[Medusa Project’s submarine cable landing operations enter execution phase](https://libyaherald.com/2026/12/medusa-projects-submarine-cable-landing-operations-enter-execution-phase/)** — Libya Herald, 7 December 2026
 
-LITC vessel leaves Tripoli to begin Medusa cable landing off Misrata; system 8,700 km, 20 Tbps per fibre pair.
+Libya's LITC said on 7 December 2026 that a Medusa cable vessel had been authorised to leave Tripoli the previous day to begin landing operations off Misrata. The work follows the shore-end landing at Benghazi in October 2026.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: SEN
 ledger_rows: 57
 not_held: 2
-record: 4c7e0caade12
+record: 5b55a843a271
 ---
 
 # News, Nov – Dec 2026
@@ -516,7 +516,7 @@ Senegal's civil registry agency ANEC said on 16 November 2026 that its certified
 
 **[Fraude à l’état civil : « Un enjeu de souveraineté nationale », alerte le directeur général de l’ANEC](https://www.seneweb.com/fr/news/Societe/fraude-a-letat-civil-un-enjeu-de-souverainete-nationale-alerte-le-directeur-general-de-lanec_n_999005754.html)** — Seneweb, 7 December 2026
 
-ANEC chief frames civil-status fraud as national security; ten 2027 priorities incl. LGEC rollout, interoperability.
+The head of Senegal's civil registration agency, ANEC, said on 5 December 2026 that civil registration fraud can harm national security. Among ten priorities for 2027, he listed wider use of the agency's registry software and the Sama État Civil platform, and links with other state systems. National consultations on civil registration are due on 10 and 11 December.
 
 </div>
 
@@ -524,7 +524,7 @@ ANEC chief frames civil-status fraud as national security; ten 2027 priorities i
 
 **[Modernisation de l’état civil: Moussa Bala Fofana annonce la généralisation du processus](https://lesoleil.sn/societe/modernisation-de-letat-civil-moussa-bala-fofana-annonce-la-generalisation-du-processus/)** — Le Soleil, 7 December 2026
 
-Nearly 20m acts indexed, 18.2m events, 400 centres equipped under EU-backed Nekkal; Khombole held up as model commune.
+Senegal's local government minister launched the fourth national civil registration week at Khombole on 5 December 2026. He reported nearly 20 million records indexed in the national civil status register and 400 equipped registration centres. He said the next challenge is to extend modernisation across the whole country.
 
 </div>
 

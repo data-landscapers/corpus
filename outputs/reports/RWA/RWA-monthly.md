@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: RWA
 ledger_rows: 25
 not_held: 7
-record: b86d52908713
+record: 496757e5c7f6
 ---
 
 # News, Nov – Dec 2026
@@ -76,7 +76,7 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 **[COMESA advances regional digital inclusion framework at Kigali validation workshop](https://rwandainspirer.com/comesa-advances-regional-digital-inclusion-framework-at-kigali-validation-workshop/)** — Rwanda Inspirer, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Second validation workshop, Kigali, 7 Dec 2026; IDEA programme USD 2.48bn; Rwanda targets 85% digital inclusion by 2029.
+A COMESA workshop to validate a draft model policy and regulatory framework for digital inclusion opened in Kigali on 7 December 2026. The draft covers affordable broadband, regulatory alignment, cybersecurity and data governance, among other subjects. A Rwandan ICT ministry official cited a national target of 85% digital inclusion by 2029.
 
 </div>
 
@@ -364,7 +364,7 @@ National Bank of Rwanda Governor Soraya Hakuziyaremye spoke on 3 December 2026. 
 
 **[Govt plans eKash upgrade for merchant, bill payments](https://www.newtimes.co.rw/article/40992/news/economy/govt-plans-ekash-upgrade-for-merchant-bill-payments)** — The New Times, 6 December 2026
 
-Request to Pay and interoperable QR planned; 8.88m users by 2 Dec 2026; Rwf20 cap on transfers up to Rwf10m.
+The National Bank of Rwanda plans to add Request to Pay and interoperable QR code payments to eKash, its national payment system. The services, covering merchant, government and bill payments, are to be rolled out progressively. The bank reported 8.88 million eKash users by 2 December 2026.
 
 </div>
 

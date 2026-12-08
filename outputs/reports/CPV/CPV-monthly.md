@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: CPV
 ledger_rows: 21
 not_held: 22
-record: e388e66d8511
+record: 812909d91216
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Clientes do BCN já podem abrir contas sem se deslocar a um balcão](https://www.anacao.cv/noticia/2026/12/07/clientes-do-bcn-ja-podem-abrir-contas-sem-se-deslocar-a-um-balcao/)** — A Nacao, 7 December 2026
 
-BCN launches WhatsApp account opening 7 Dec 2026; no branch visit needed; pitched as financial inclusion.
+Banco Cabo-verdiano de Negócios launched account opening over WhatsApp on 7 December 2026. Customers no longer need to visit a branch to open an account.
 
 </div>
 
@@ -252,7 +252,7 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 
 **[Cabo Verde cria Banco do Tesouro para reforçar controlo dos recursos públicos](https://expressodasilhas.cv/economia/2026/12/07/cabo-verde-cria-banco-do-tesouro-para-reforcar-controlo-dos-recursos-publicos/105850)** — Expresso das Ilhas, 7 December 2026
 
-Finance ministry brings state bodies' and SOEs' bank accounts under Treasury platform; UNDP-supported; no new bank.
+Cabo Verde's finance ministry launched the Treasury Bank System project on 7 December 2026, with financial support from UNDP. The centralised platform is to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury. The Treasury director-general said it does not create a new bank.
 
 </div>
 

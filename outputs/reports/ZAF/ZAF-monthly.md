@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: ZAF
 ledger_rows: 97
 not_held: 14
-record: 3f01a280ce4b
+record: 98c8300e6ca7
 ---
 
 # News, Nov – Dec 2026
@@ -234,7 +234,7 @@ South Africa told a regional meeting in Maseru on 5 December 2026 that it will n
 
 **[The Maseru Declaration: Making Child Online Protection a Policy Priority in Southern Africa](https://www.unicef.org/zambia/media/10121/file/Maseru%20Declaration%20on%20Child%20Online%20Protection_5%20Dec%202026.pdf.pdf)** — UNICEF, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Nine Southern African states adopted the Maseru Declaration on child online protection on 5 December 2026. The non-binding text commits them to enforceable safety-by-design standards for platforms, app stores and AI providers. It also calls for risk checks on AI companions and free reporting routes for children.
+A Maseru Declaration on child online protection, dated 5 December 2026, lists nine Southern African states in its signature block, but no government signature is confirmed. UNICEF presents it as children's recommendations. The non-binding text calls for enforceable safety-by-design standards, risk checks on AI companions and free reporting routes for children.
 
 </div>
 
@@ -242,7 +242,7 @@ Nine Southern African states adopted the Maseru Declaration on child online prot
 
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-UNICEF: children of seven states presented recommendations in the Maseru Declaration, 4-5 December 2026.
+UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
 
 </div>
 
@@ -594,7 +594,7 @@ Openserve is Telkom's wholesale fibre business. On 4 December 2026 it said its a
 
 **[SITA and Limpopo Connexion begin work towards a partnership on connectivity, data centre and cloud services for government](https://southafricatoday.net/technology/sita-and-limpopo-connexion-begin-work-towards-a-partnership-on-connectivity-data-centre-and-cloud-services-for-government/)** — South Africa Today (SITA / Limpopo Connexion statement), 7 December 2026
 
-90-day joint task team under Treasury Instruction Note 13; possible MOU; SITA network spans 8,215 government sites.
+South Africa's State Information Technology Agency and Limpopo Connexion have set up a task team on sharing connectivity, data-centre and cloud infrastructure for the provincial government. It is to report within 90 days, according to their statement published on 7 December 2026. A memorandum of understanding could follow if a lawful basis is confirmed.
 
 </div>
 
@@ -608,7 +608,7 @@ Openserve is Telkom's wholesale fibre business. On 4 December 2026 it said its a
 
 **[ICASA amends Telkom's universal service and access obligations](https://www.icasa.org.za/news/2026/icasa-amends-telkoms-universal-service-and-access-obligations)** — Independent Communications Authority of South Africa (ICASA), 7 December 2026
 
-Telkom to connect 171 Thusong Service Centres at 30 Mbps with public Wi-Fi within three years; approved 20 October 2026.
+South Africa's communications regulator ICASA announced new universal service obligations for Telkom on 7 December 2026, approved on 20 October. Telkom must connect 171 Thusong government service centres at 30 Mbps or more, with public Wi-Fi. The work is due within three years of the effective date unless ICASA approves an extension.
 
 </div>
 
@@ -680,7 +680,7 @@ Berkshire Partners announced on 3 December 2026 that it has completed the sale o
 
 **[Huge Joburg data centre plan sparks opposition as residents fear infrastructure strain](https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/)** — Daily Maverick, 6 December 2026
 
-Schools, residents and Foxglove object to 57,523m² Chartwell campus; 120 MVA power, water and jobs claims disputed.
+Six schools, residents, a church and the group Foxglove objected on 14 October 2026 to an application for a 42,723m² data centre at Chartwell, north of Johannesburg. It forms part of a 57,523m² campus needing a 120 MVA electricity allocation. The city said on 6 December that the application will go to its Municipal Planning Tribunal.
 
 </div>
 
@@ -828,7 +828,7 @@ The school communication platform d6 disclosed a ransom demand in December 2026.
 
 **[L’exploitant des ports sud-africains déclare un cas de force majeure après une cyberattaque](https://www.seneweb.com/fr/news/Afrique/lexploitant-des-ports-sud-africains-declare-un-cas-de-force-majeure-apres-une-cyberattaque_n_999005686.html)** — Seneweb, 6 December 2026
 
-Malware forced terminal-system shutdown at all five container terminals; company data not compromised, Transnet says.
+South Africa's state logistics company Transnet declared force majeure on 6 December 2026 after a cyberattack disrupted its five container terminals. It said malware detected on 4 December led it to shut down its terminal operating system as a precaution. The company said the threat was contained and company data were not compromised.
 
 </div>
 
@@ -836,7 +836,7 @@ Malware forced terminal-system shutdown at all five container terminals; company
 
 **[Supply chain backlogs amid Transnet security incident](https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8)** — ITWeb South Africa, 7 December 2026
 
-NAVIS terminal system isolated; minister Creecy confirms recovery complete and phased restoration under way.
+ITWeb reports that malicious software disrupted South Africa's state-run container terminals. Transnet gave no timeline for full restoration of the affected systems. Transport minister Barbara Creecy said recovery work on the Navis system was complete and phased restoration was under way. A Stellenbosch University researcher warned of knock-on effects for fuel, medicine and retail imports and for farm exports.
 
 </div>
 
@@ -844,7 +844,7 @@ NAVIS terminal system isolated; minister Creecy confirms recovery complete and p
 
 **[Transnet begins restoring port operations after cyberattack disruption](https://www.timeslive.co.za/news/south-africa/2026-12-07-transnet-begins-restoring-port-operations-after-cyberattack-disruption/)** — TimesLIVE (Sunday Times), 7 December 2026
 
-Navis system isolated after malware; force majeure at five container terminals; no data compromise found.
+Transnet Port Terminals declared force majeure across its five container terminals after malware detected on 4 December 2026 led it to isolate its Navis terminal operating system. Phased restoration began on 7 December, starting with Pier 1 of the Durban Container Terminal. Transnet said preliminary assessments had found no evidence of compromised company data.
 
 </div>
 
@@ -932,7 +932,7 @@ South Africa's Department of Home Affairs opened Smart ID Card applications to a
 
 **[Online travel system set for land ports](https://www.itweb.co.za/article/online-travel-system-set-for-land-ports/O2rQGqAE1jWqd1ea)** — ITWeb South Africa, 7 December 2026
 
-ETA to expand over 12 months; 240,000 applications processed, 31,000 rejected; border targeting centre unveiled.
+South Africa's home affairs minister Leon Schreiber said on 6 December 2026 that the Electronic Travel Authorisation, live at four airports, will be expanded over the next 12 months. He said it had processed more than 240,000 applications and rejected more than 31,000. He also unveiled a National Border Targeting Centre for five ports of entry.
 
 </div>
 
@@ -946,7 +946,7 @@ ETA to expand over 12 months; 240,000 applications processed, 31,000 rejected; b
 
 **[Facial Biometric Verification Strengthens Protection of Taxpayer Profiles](https://www.sars.gov.za/latest-news/facial-biometric-verification-strengthens-protection-of-taxpayer-profiles/)** — South African Revenue Service, 7 December 2026
 
-Liveness-checked face capture first for fraud-flagged profiles; all eFiling users to follow in batches.
+The South African Revenue Service began the next phase of facial biometric identity verification on 7 December 2026. It applies first to taxpayer profiles flagged after digital fraud or possible compromise, with all eFiling users to follow in batches. The check uses a live image and a liveness test on eFiling, the mobile app or branch kiosks.
 
 </div>
 
@@ -1202,7 +1202,7 @@ North West Provincial Government's e-Recruitment platform goes live on 1 Decembe
 
 **[Home Affairs and BMA launch central command centre to monitor these five ports](https://www.citizen.co.za/news/home-affairs-and-bma-launch-central-command-centre-to-monitor-these-five-ports/)** — The Citizen, 7 December 2026
 
-Command centre watches OR Tambo and four land ports; vehicle tracking at nine ports; EMCS 2.0 targets missed.
+South Africa's Home Affairs department and Border Management Authority launched a National Border Targeting Centre on 6 December 2026, The Citizen reported. It will initially monitor OR Tambo airport and the Lebombo, Beitbridge, Oshoek and Maseru Bridge land ports.
 
 </div>
 
@@ -1392,7 +1392,7 @@ South Africa's science minister opened Science Forum South Africa on 1 December 
 
 **[SARS RFP 24/2026: Appointment of a Lead Implementation Partner to support the SARS Modernisation 3.0 Transformation Programme (Main RFP Document)](https://www.sars.gov.za/wp-content/uploads/Embargo/Tenders/2026/RFP24-2026.zip)** — South African Revenue Service, 4 December 2026
 
-Lead partner orchestrates but does not build core tech; separate ICT partners to come; closes 18 January 2027.
+The South African Revenue Service advertised a tender on 4 December 2026 for a lead partner to coordinate its Modernisation 3.0 programme. The contract runs for three years, with an option of two more. Separate technology partners will build the systems, and bids close on 18 January 2027.
 
 </div>
 

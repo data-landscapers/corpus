@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: XEA
 ledger_rows: 21
 not_held: 0
-record: 96b12ce0d809
+record: 1428d08f85af
 ---
 
 # News, Nov – Dec 2026
@@ -82,7 +82,7 @@ IGAD's steering committee for the Horn of Africa digital market project met in M
 
 **[COMESA advances regional digital inclusion framework at Kigali validation workshop](https://rwandainspirer.com/comesa-advances-regional-digital-inclusion-framework-at-kigali-validation-workshop/)** — Rwanda Inspirer, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Second validation workshop, Kigali, 7 Dec 2026; IDEA programme USD 2.48bn; Rwanda targets 85% digital inclusion by 2029.
+A COMESA workshop to validate a draft model policy and regulatory framework for digital inclusion opened in Kigali on 7 December 2026. The draft covers affordable broadband, regulatory alignment, cybersecurity and data governance, among other subjects. A Rwandan ICT ministry official cited a national target of 85% digital inclusion by 2029.
 
 </div>
 
@@ -130,7 +130,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[EAC moves to accelerate digital transformation with two regional strategies](https://www.therespondents.co.tz/2026/12/eac-moves-to-accelerate-digital.html)** — The Respondent Online, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Launch at Second EAC Digital Leaders Forum, Dar es Salaam; Tanzania unveils Jamii LLM, Jamii App, Jamii Pay.
+The East African Community launched its Digital Transformation Strategy 2026–2031 and a regional AI strategy. The launch was in Dar es Salaam on 7 December 2026. At the same forum, a Tanzanian minister announced three national platforms: Jamii LLM, Jamii App and Jamii Pay.
 
 </div>
 
@@ -138,7 +138,7 @@ Launch at Second EAC Digital Leaders Forum, Dar es Salaam; Tanzania unveils Jami
 
 **[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-DPI Acceleration Mechanism in preparation; EAC trade $156.6bn (2025); Tanzania's Jamii LLM, App and Pay showcased.
+The East African Community presented its AI and digital transformation strategies at a joint regional digital and AI forum that opened in Dar es Salaam on 7 December 2026. It said it is preparing a mechanism to accelerate digital public infrastructure and is assessing its AI infrastructure needs. Tanzania showcased its Jamii language model, app and payment system.
 
 </div>
 
@@ -222,7 +222,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Kiswahili’s move into AI brings language quality into regional technology policy](https://inafrika.co.tz/kiswahili-ai-standards-east-african-commission/)** — InAfrika, 7 December 2026
 
-Analysis: proposed Kiswahili Trust Mark only begun; Oct 2026 ministers ordered AI certification benchmarks.
+An InAfrika analysis examines the proposed Kiswahili Trust Mark for assessing language technologies, presented in July 2026 as work just beginning. It reports that East African Community ministers directed work on Kiswahili AI certification benchmarks in October 2026. The author says testing, review and reassessment rules still need to be set.
 
 </div>
 

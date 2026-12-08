@@ -1,16 +1,18 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: tech.industry
-places: BEN; CPV; EGY; GMB; GIN; KEN; MAR; SLE; ZAF; TGO; ZMB
-record: 4e2bed3112ad
+places: BEN; BWA; CPV; EGY; GMB; GIN; KEN; MAR; SLE; ZAF; TGO; ZMB
+record: 73589a2b3b3a
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -44,6 +46,22 @@ record: 4e2bed3112ad
 **[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BTCL citizen-only shareholding restriction</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BTCL seeks to open shareholding to foreign investors?](https://www.sundaystandard.info/btcl-seeks-to-open-shareholding-to-foreign-investors/)** — Sunday Standard, 7 December 2026
+
+Botswana Telecommunications Corporation could soon ask shareholders to consider removing the rule limiting ownership and trading of its shares to citizens, Sunday Standard reported on 7 December 2026. The change would open the listed stock to foreign investors.
 
 </div>
 
@@ -112,6 +130,34 @@ Telecom Egypt's revenue for the first nine months of 2026 rose 19% year on year 
 **[Egypt’s ICT Minister inaugurates iQor delivery centre as company plans $100m investment](https://techreviewafrica.com/news/8513/egypt-s-ict-minister-inaugurates-iqor-delivery-centre-as-company-plans-100m-investment)** — Tech Review Africa, 26 November 2026
 
 Egypt's ICT minister, Raafat Hendy, inaugurated a delivery centre in New Cairo run by US outsourcing firm iQor. The centre employs about 500 people serving clients in eight languages. iQor says it plans a further $100 million investment over five to seven years, after $15 million committed in 2025 and 2026. The inauguration date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Noventiq Cairo office</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Noventiq ouvre un bureau au Caire et veut doubler ses effectifs en Égypte](https://www.wearetech.africa/fr/fils/breves/breves-simple/noventiq-ouvre-un-bureau-au-caire-et-veut-doubler-ses-effectifs-en-egypte)** — wearetech.africa, 7 December 2026
+
+IT services provider Noventiq has opened a Cairo office, according to a report of 7 December 2026. It plans to double its Egyptian staff from about 100 to 200 specialists. The company aims to export technology services from Egypt and says it serves 400 Egyptian clients.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WORX AI 720 on Aurai Box, AI platform for financial services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cubic and Link Datacenter Launch Egypt’s First Sovereign AI Ecosystem for Financial Services](https://techafricanews.com/2026/12/07/cubic-link-datacenter-egypt-sovereign-ai-financial-services/)** — Tech Africa News, 7 December 2026
+
+Cubic Information Systems and Link Datacenter have launched an AI offering for banks and insurers in Egypt. Their announcement calls it the country's first sovereign system of its kind. Institutions can run it in their own data centres or on Link's infrastructure in Egypt.
 
 </div>
 

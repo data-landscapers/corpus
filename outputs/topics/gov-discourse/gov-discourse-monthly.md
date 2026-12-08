@@ -1,16 +1,18 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: gov.discourse
-places: BWA; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; NGA; RWA; SEN; TZA; ZMB
-record: abb642d2bdf5
+places: BWA; BFA; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; MAR; NGA; RWA; SEN; TZA; ZMB
+record: 1825d2d60b08
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -27,6 +29,8 @@ record: abb642d2bdf5
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -50,6 +54,22 @@ record: abb642d2bdf5
 **[Government commits to curb pseudo social media accounts](https://dailynews.gov.bw/news-detail/94384)** — DailyNews (BOPA), 1 December 2026
 
 Botswana's government told Parliament on 1 December 2026 that it has no law requiring mandatory verification of social media accounts. It relies on the police Cyber Forensics Branch to enforce the 2018 Cybercrime and Computer Related Crimes Act. It also relies on the branch to involve Meta in identifying anonymous accounts.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Organic law on social-media regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : l’ARCOD prête serment, les internautes de 5 000 abonnés concernés](https://www.scoop-afrique.com/articles/burkina-faso-arcod-serment-regulation-medias-internautes-decembre-2026)** — Scoop Afrique, 6 December 2026
+
+Members of Burkina Faso's new communication and data protection regulator, ARCOD, were sworn in on 4 December 2026, Scoop Afrique reports. Its founding law, adopted in August, brings under its authority the publications of internet users with at least 5,000 followers. The penalties for those users were not detailed at the ceremony.
 
 </div>
 
@@ -119,6 +139,20 @@ In December 2026 the spokesperson of Gabon's communication professionals' associ
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arrests and prosecutions over online speech</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Éric Otsetse et Gide Ondo Ndong : une incarcération qui enflamme la toile](https://union.sonapresse.com/fr/eric-otsetse-et-gide-ondo-ndong-une-incarceration-qui-enflamme-la-toile)** — L'Union - Sonapresse, 5 December 2026
+
+Online activist Éric Otsetse and Gide Ondo Ndong were placed in ten-day provisional detention in Libreville on 30 November 2026. The case follows a 9 November video questioning Housing Minister Mays Mouissi, including about his property. The detention has reopened debate on freedom of expression online.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -165,6 +199,14 @@ The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. Th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gachagua vows January protests over proposed 2027 elections technology](https://www.standardmedia.co.ke/politics/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology)** — The Standard, 6 December 2026
+
+Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6 December 2026 to organise street protests in January 2027. The aim is to stop Miru Systems technology being used in the 2027 General Election. He alleged that the technology had been associated with electoral manipulation in other countries.
+
+</div>
+
 </div>
 
 ## Malawi
@@ -178,6 +220,22 @@ The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. Th
 **[MALAWI LAUNCHES 2026–2029 OPEN GOVERNMENT PARTNERSHIP NATIONAL ACTION PLAN](https://www.malawivoice.com/2026/11/18/malawi-launches-2026-2029-open-government-partnership-national-action-plan/)** — Malawi Voice, 18 November 2026
 
 Malawi launched its 2026-2029 Open Government Partnership National Action Plan in Lilongwe on 18 November 2026. Justice Minister Charles Mhango presented it. It has 11 commitments across five areas, including anti-corruption, fiscal openness and digital governance.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public debate on regulating app-based passenger transport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اعتداء على سائق تطبيق ذكي يوحد المهنيين حول ضرورة التقنين بالمغرب](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%b0%d9%83%d9%8a-%d9%8a%d9%88%d8%ad%d8%af-%d8%a7%d9%84%d9%85%d9%87%d9%86-1851417.html)** — Hespress, 6 December 2026
+
+A video showed taxi drivers in Casablanca assaulting a ride-hailing driver in his car on 5 December 2026, Hespress reports. Transport unions condemned the attack and called on the authorities to regulate the sector. One union leader said the app companies operate without legal authorisation.
 
 </div>
 

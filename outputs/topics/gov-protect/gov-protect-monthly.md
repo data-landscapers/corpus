@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: gov.protect
-places: DZA; BEN; BFA; BDI; CMR; CIV; EGY; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 278e94e131d0
+places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
+record: 973c89e5f223
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 278e94e131d0
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -23,6 +25,8 @@ record: 278e94e131d0
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -108,6 +112,22 @@ The eight councillors of Benin's Personal Data Protection Authority (APDP) were 
 **[Travaux budgétaires à l’Assemblée nationale : L'Apdp réclame 785 millions F Cfa supplémentaires](https://www.lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-lapdp-reclame-785-millions-f-cfa-supplementaires)** — La Nation, 1 December 2026
 
 Benin's data protection authority, the Apdp, presented its 2027 budget to the National Assembly's budget committee. The framework letter allows FCFA 1,077,277,000, while the authority puts its needs at FCFA 1,862,348,000. It asked deputies for the FCFA 785,071,000 difference to fund a nine-axis 2027 strategic plan.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parliamentary Committee on Intelligence and Security</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who is watching the spies?](https://www.sundaystandard.info/who-is-watching-the-spies/)** — Sunday Standard, 7 December 2026
+
+Botswana's parliamentary committee on intelligence and security had not met since its nine members were named on 15 July 2026, the Sunday Standard reported on 7 December. It is the only route for MPs to examine the Directorate of Intelligence and Security. The paper notes that researchers have linked Botswana to commercial surveillance technology.
 
 </div>
 
@@ -202,6 +222,22 @@ Egypt's Financial Regulatory Authority issued Circular No. 11 of 2026, announced
 
 </div>
 
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ESCCOM children's online safety guidelines and toll-free reporting line</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DPM reports on child online safety summit](https://times.co.sz/50006/news/dpm-reports-on-child-online-safety-summit/)** — Times of Eswatini, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a>
+
+Eswatini's Deputy Prime Minister, Thulisile Dladla, reported on the child online safety summit in Lesotho. She said the communications commission, ESCCOM, has online safety guidelines and a toll-free line for children. She also said the summit's declaration had not yet been drafted or presented.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -267,6 +303,20 @@ Gabon's data protection authority, the APDPVP, held an awareness day in Port-Gen
 **[Données personnelles au Gabon, l'APDPVP renforce ses règles](https://www.tvplusafrique.com/a/vS8Xvgsr)** — TV+ Afrique, 3 December 2026
 
 Gabon's data-protection authority, APDPVP, opened a consultation on new regulatory norms in Libreville on 1 December 2026. It runs under the World Bank-supported Gabon Digital programme. Topics include police use of facial recognition, impact assessments, cookies, profiling and blockchain processing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection authority inspection after the FINAM breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaque contre FINAM : l’APDPVP annonce un contrôle des installations informatiques](https://www.gabonreview.com/cyberattaque-contre-finam-lapdpvp-annonce-un-controle-des-installations-informatiques/)** — GabonReview, 7 December 2026
+
+Gabon's data protection authority, APDPVP, announced on 7 December 2026 an on-site inspection of the microfinance lender FINAM. FINAM had notified the authority under Law 025/2023 of a ransomware attack that encrypted its production environment on 30 April 2026.
 
 </div>
 
@@ -545,6 +595,20 @@ The Global Privacy Assembly adopted a resolution on privacy-enhancing technologi
 **[INTIC reforça regulação do ecossistema digital com mais de 300 entidades registadas e operadores licenciados](https://revista.tempo.co.mz/intic-reforca-regulacao-do-ecossistema-digital-com-mais-de-300-entidades-registadas-e-operadores-licenciados)** — Revista Tempo, 24 November 2026
 
 Mozambique's ICT institute INTIC had registered over 300 electronic service intermediaries and platform operators by 24 November 2026. More than 50 of them hold licences. Registration began in October 2023 under Decree 59/2023, and licensing in January 2026 under Decree 44/2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Personal Data Protection Law (draft)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo insta jovens a adoptarem cultura de segurança digital](https://aimnews.org/2026/12/07/governo-insta-jovens-a-adoptarem-cultura-de-seguranca-digital/)** — AIM (Agência de Informação de Moçambique), 7 December 2026
+
+Mozambique's communications minister spoke on 7 December 2026 about the Personal Data Protection bill, already lodged in parliament. The minister said it is due for consideration in the current legislature's sixth ordinary session. Public prosecutor data count 39,625 cyber incidents in 2025, 78% of them payment and computer fraud.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: TGO
 ledger_rows: 33
 not_held: 15
-record: 4edaf4739acc
+record: 14a45528b3bd
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ Togo's Ministry of National Education put a draft national policy on AI in techn
 
 **[Réseaux sociaux au Togo : La HARC veut encadrer l’espace numérique dès 2027](https://oriinfos.com/reseaux-sociaux-au-togo-la-harc-veut-encadrer-lespace-numerique-des-2027/)** — Öri Infos, 6 December 2026
 
-Monitoring platform, rules for influencers and unlicensed web TV and radio, awareness campaigns, journalist training.
+Togo's media regulator, HARC, has made social media regulation a priority for 2027, Öri Infos reported on 6 December 2026. Its plans include an online content monitoring platform. They also cover rules for influencers and unauthorised web television and radio, public awareness campaigns and ethics training for journalists.
 
 </div>
 

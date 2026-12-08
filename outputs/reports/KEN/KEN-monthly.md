@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: KEN
 ledger_rows: 118
 not_held: 5
-record: 1f344bb2d1a0
+record: 50be1fa328fa
 ---
 
 # News, Nov – Dec 2026
@@ -412,7 +412,7 @@ The Eastleigh Voice reported on 3 December 2026 that analysts warn of a risk. Th
 
 **[Gachagua vows January protests over proposed 2027 elections technology](https://www.standardmedia.co.ke/politics/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology)** — The Standard, 6 December 2026
 
-January 2027 street protests and IEBC march planned; Miru accused of past rigging in Philippines, Iraq, DRC.
+Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6 December 2026 to organise street protests in January 2027. The aim is to stop Miru Systems technology being used in the 2027 General Election. He alleged that the technology had been associated with electoral manipulation in other countries.
 
 </div>
 
@@ -606,7 +606,7 @@ Savanna Telecom announced plans on 17 November 2026 for one million more fibre h
 
 **[Request for Expression of Interest: Strategic Partnerships for Nationwide Fibre Infrastructure Commercialisation, Wholesale Connectivity and Digital Inclusion (KP1/1/3A/4/1/EOI/001/26-27)](https://kplc.co.ke/storage/01M86WRBCWRA7Z2XTND2NPVEQR.pdf)** — Kenya Power and Lighting Company Plc, 24 November 2026
 
-Open-access, wholesale-only market sounding, not a tender; IRUs to 20 years; responses by 16 December 2026.
+Kenya Power has invited expressions of interest in dark fibre, wholesale capacity and colocation on its network of over 8,000 km of power-line fibre. The notice, dated 24 November 2026 on its procurement listing, seeks to establish demand by route and area. Responses are due on 16 December.
 
 </div>
 
@@ -614,7 +614,7 @@ Open-access, wholesale-only market sounding, not a tender; IRUs to 20 years; res
 
 **[Kenya Power eyes more companies to lease fibre capacity](https://www.businessdailyafrica.com/bd/corporate/technology/kenya-power-eyes-more-companies-to-lease-fibre-capacity-11242500)** — Business Daily (Kenya), 7 December 2026
 
-8,000 km of power-line fibre offered to ISPs, bids close 16 Dec 2026; leasing revenue Sh1.39bn in FY to June 2026.
+Kenya Power is inviting more internet service providers to lease capacity on its 8,000 km of fibre, Business Daily reported on 7 December 2026. Proposals are due by 16 December. Its revenue from leasing fibre and poles fell from KES 1.48 billion to KES 1.39 billion in the year to June 2026.
 
 </div>
 
@@ -664,7 +664,7 @@ Kenya's ICT principal secretary told a summit in Siaya in December 2026 that mor
 
 **[Chirchir unveils Sh5 trillion infrastructure plan for next decade](https://www.the-star.co.ke/news/2026-12-07-chirchir-unveils-sh5-trillion-infrastructure-plan-for-next-decade)** — The Star (Kenya), 7 December 2026
 
-14,367 km more fibre, 4,182 public Wi-Fi hotspots, 5,865 public institutions connected; roads, energy, dams.
+Cabinet Secretary Davis Chirchir set out Kenya's infrastructure plans on 7 December 2026. He estimated a need of about Sh5 trillion over ten years. On digital infrastructure, he cited 14,367 km of additional fibre and 4,182 public Wi-Fi hotspots. He also cited internet connections for 5,865 public institutions.
 
 </div>
 
@@ -1136,7 +1136,7 @@ GSMA set out lessons in December 2026 from research in ten low and middle-income
 
 **[Kenya engages Circle on proposed Nairobi operations to drive digital finance and stablecoin infrastructure](https://techreviewafrica.com/news/8701/kenya-engages-circle-on-proposed-nairobi-operations-to-drive-digital-finance-and-stablecoin-infrastructure)** — Tech Review Africa, 7 December 2026
 
-Treasury CS Mbadi backs Circle's Nairobi presence; stablecoins for National Infrastructure Fund; VASP Act issues open.
+Treasury Cabinet Secretary John Mbadi supported stablecoin company Circle's proposed presence in Kenya at talks with its chief executive, according to Special Envoy on Technology Philip Thigo. Discussions, reported on 7 December 2026, covered possible financing for the National Infrastructure Fund. Further technical talks are to address outstanding regulatory matters.
 
 </div>
 
@@ -1540,7 +1540,7 @@ Principal Secretary John Tanui said on 6 December 2026 that three NTSA services 
 
 **[NTSA turns to cameras, social media to hunt traffic offenders](https://nation.africa/kenya/news/ntsa-turns-to-cameras-social-media-to-hunt-traffic-offenders-11242020)** — Daily Nation, 7 December 2026
 
-1.76m violations logged Oct-Nov 2026; tribunal halts licence suspensions 2 Dec; in-house Smart Enforcement App.
+Kenya's National Transport and Safety Authority recorded 1,760,184 traffic violations through its digital system in October and November 2026, Daily Nation reported. On 2 December the Transport Licensing Appeals Board temporarily barred it from suspending licences over unpaid fines. The case is due to be heard on 9 December.
 
 </div>
 
@@ -1860,7 +1860,7 @@ The UK Foreign, Commonwealth and Development Office and its partners opened a ca
 
 **[Kenya: Malaica supports women from pregnancy to the first months of motherhood](https://www.wearetech.africa/fr/fils/solutions/kenya-malaica-accompagne-les-femmes-de-la-grossesse-aux-premiers-mois-de-maternite)** — wearetech.africa, 7 December 2026
 
-Nairobi maternal e-health startup; USD 1m pre-seed (2024), 1,800+ women enrolled by April 2025; AI risk flagging.
+WeAreTech Africa profiles Malaica, a Nairobi company founded in 2022 that combines remote support from midwives with clinical care before, during and after pregnancy. It announced US$1 million in pre-seed funding in July 2024. An investor, Madiro, said more than 1,800 women were enrolled in April 2025.
 
 </div>
 
@@ -1988,7 +1988,7 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 
 **[Beyond the Debate: Kenya's 13th Parliament Faces Accountability Test](https://mzalendo.com/media-centre/posts/beyond-the-debate-13th-parliament-accountability/)** — Mzalendo Trust, 6 December 2026
 
-Only 162 of 347 MPs' Finance Bill 2026 votes public; 425 of 715 statements unanswered; full 74-page scorecard held.
+Mzalendo Trust's 2026 Parliamentary Scorecard, released on 6 December, reports gaps in published voting records on the Finance Bill 2026. It found only 162 of 347 MPs' electronic votes publicly available. It also says 425 of 715 National Assembly statements needing a Government response were unanswered.
 
 </div>
 

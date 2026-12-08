@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: NER
 ledger_rows: 16
 not_held: 1
-record: f6f1be6d4b43
+record: 925f0b20bf97
 ---
 
 # News, Nov – Dec 2026
@@ -272,7 +272,7 @@ The third Niger Digital Day, organised by the Digital Niger association, closed 
 
 **[Innovation technologique : L’Université Abdou Moumouni lance la bibliothèque numérique Edu Niger](https://www.lesahel.org/innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliotheque-numerique-edu-niger/)** — Le Sahel, 7 December 2026
 
-Edu Niger launched 5 December 2026: theses, past exam papers offline in-app, AI assistant; built by FAST-UAM.
+Niger's Université Abdou Moumouni launched Edu Niger on 5 December 2026, a national digital library built by its mathematics and computing department. It offers theses, dissertations and past baccalauréat papers for offline reading in the app, with an AI research assistant. Content in national languages is planned.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: GMB
 ledger_rows: 19
 not_held: 2
-record: c92fa017a822
+record: c7c8694af4af
 ---
 
 # News, Nov – Dec 2026
@@ -174,7 +174,7 @@ The Gambia's lands ministry briefed the press on National Land Policy implementa
 
 **[WANEP flags election disruptions, false claims & rising tensions in presidential polls](https://thepoint.gm/africa/gambia/national-news/wanep-flags-election-disruptions-false-claims-and-rising-tensions-in-presidential-polls)** — The Point, 7 December 2026
 
-24 false claims tracked by DUBAWA; 169 of 476 voting reports saw registered voters turned away; 1,357 stations observed.
+The West Africa Network for Peacebuilding said its partner DUBAWA tracked 24 false or misleading claims online around The Gambia's presidential election of 5 December 2026. They included an audio message threatening violence and claims about endorsements and results. The network described voting as generally orderly and warned that unofficial figures during collation heightened tension.
 
 </div>
 

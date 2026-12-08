@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: DZA
 ledger_rows: 31
 not_held: 6
-record: e6618a2acd79
+record: f2830bffa23d
 ---
 
 # News, Nov – Dec 2026
@@ -130,7 +130,7 @@ Algeria is in advanced talks with the World Bank on a start-up financing initiat
 
 **[Télécoms, superintelligence, cybersécurité : les États-Unis discutent avec l’Algérie](https://www.wearetech.africa/fr/fils/actualites/tech/telecoms-superintelligence-cybersecurite-les-etats-unis-discutent-avec-l-algerie)** — wearetech.africa, 7 December 2026
 
-US chargé d'affaires and telecoms minister discuss NGSO satellites and critical infrastructure, 3 Dec 2026; no deal.
+The US chargé d'affaires met Algeria's posts and telecommunications minister on 3 December 2026. According to the US embassy, they discussed superintelligence, non-geostationary satellite networks and the protection of critical infrastructure. No agreement or investment was announced.
 
 </div>
 
@@ -328,7 +328,7 @@ Algeria's finance minister said on 2 December 2026 that electronic cards passed 
 
 **[قفزة مرتقبة في عدد التجار المعنيين بالدفع الإلكتروني](https://www.echoroukonline.com/قفزة-مرتقبة-في-عدد-التجار-المعنيين-بال)** — Echorouk El Yawmi, 7 December 2026
 
-ABEF: 10m of 24m cards active (Oct 2026); 300,000 card-accepting merchants expected within two months.
+Algeria's banks association, ABEF, said 10 million of the country's 24 million bank cards were active at the end of October 2026. It projected that merchants accepting cards would rise from about 135,000 to more than 300,000 within two months. A 180,000-terminal rollout launched on 22 November is proceeding. ABEF also announced a project with SATIM to issue international cards. The project would also process international transactions in Algeria.
 
 </div>
 
@@ -358,7 +358,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[الدفع الإلكتروني.. سقوف جديدة تصل إلى 50 مليون دينار و180 ألف جهاز قبل جانفي](https://www.echoroukonline.com/الدفع-الإلكتروني-سقوف-جديدة-تصل-إلى-50-م)** — Echorouk El Yawmi, 7 December 2026
 
-BNA sets DZD 500,000 daily card limit for individuals, DZD 20m monthly for firms; BEA raises weekly limits.
+Algeria's public banks began raising CIB card payment ceilings, Echorouk reported on 7 December 2026, after the finance minister's instruction of 22 November. BNA set limits of DZD 500,000 a day for individuals and DZD 20 million a month for professionals and firms. A parallel instruction requires public banks to deploy 180,000 payment terminals before 22 January 2027.
 
 </div>
 
@@ -470,7 +470,7 @@ Algeria's High Commission for Digitization trained information system officials 
 
 **[تحريات في صحة الوثائق الإلكترونية بقطاع التربية](https://www.echoroukonline.com/تحريات-في-صحة-الوثائق-الإلكترونية-بقط)** — Echorouk El Yawmi, 6 December 2026
 
-Schools to name verification agents on auth-doc.dzds.dz by 8 Dec 2026, under ministry letter No. 976.
+Education directorates in Algeria's wilayas have told school heads to appoint agents to verify electronically issued administrative documents, Echorouk reported on 6 December 2026. The deadline was 8 December. Agents need accounts on the national government digital services portal to use the verification platform.
 
 </div>
 

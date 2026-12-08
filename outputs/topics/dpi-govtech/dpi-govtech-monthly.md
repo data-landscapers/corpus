@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; BFA; CMR; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 622d69204b24
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 67f80d622288
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 622d69204b24
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -116,6 +118,14 @@ record: 622d69204b24
 **[High Commission for Digitization Trains Officials in Electronic Verification](https://dzwatch.dz/en/algeria/high-commission-for-digitization-trains-officials-in-electronic-verification)** — DZ Watch, 3 November 2026
 
 Algeria's High Commission for Digitization trained information system officials in verifying documents issued through the national government services portal. Administrations can then accept those documents without asking citizens for new paper copies.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تحريات في صحة الوثائق الإلكترونية بقطاع التربية](https://www.echoroukonline.com/تحريات-في-صحة-الوثائق-الإلكترونية-بقط)** — Echorouk El Yawmi, 6 December 2026
+
+Education directorates in Algeria's wilayas have told school heads to appoint agents to verify electronically issued administrative documents, Echorouk reported on 6 December 2026. The deadline was 8 December. Agents need accounts on the national government digital services portal to use the verification platform.
 
 </div>
 
@@ -437,6 +447,20 @@ Burkina Faso's ANPTIC launched a platform called Sereya on 3 December 2026, host
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Justice online services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amendes pénales : 5 274 174 993 F CFA recouvrés au 31 octobre 2026](https://www.sidwaya.info/2026/12/06/amendes-penales-5-274-174-993-f-cfa-recouvres-au-31-octobre-2026/)** — Sidwaya, 6 December 2026
+
+Burkina Faso's justice ministry reviewed its work to 31 October 2026 at a sector council on 4 December, Sidwaya reported. It reported deploying an electronic prison visiting permit platform in seven courts and prisons. It also reported a new platform for property declarations at the agency managing seized assets.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -462,6 +486,22 @@ Cameroon's civil service ministry held a validation meeting on 10 November 2026 
 **[Marchés publics : 20 acteurs du Littoral mis au numérique](https://www.cameroon-tribune.cm/article.html/82737/fr.html/marches-publics-20-acteurs-du-littoral-mis-au-numerique)** — Cameroon Tribune, 18 November 2026
 
 The Littoral regional centre of Cameroon's public procurement regulator began training 20 procurement actors in Douala on 16 November 2026. The course covers the Pridesoft e-procurement system, with the aim of better tracking of procedures and stronger transparency.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sistema Banco do Tesouro (Treasury Bank System)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde cria Banco do Tesouro para reforçar controlo dos recursos públicos](https://expressodasilhas.cv/economia/2026/12/07/cabo-verde-cria-banco-do-tesouro-para-reforcar-controlo-dos-recursos-publicos/105850)** — Expresso das Ilhas, 7 December 2026
+
+Cabo Verde's finance ministry launched the Treasury Bank System project on 7 December 2026, with financial support from UNDP. The centralised platform is to bring the bank accounts of ministries, state bodies and public enterprises under the Treasury. The Treasury director-general said it does not create a new bank.
 
 </div>
 
@@ -933,6 +973,20 @@ Gabon's civil-service minister, Laurence Ndong, met the World Bank's representat
 **[Gabon/Digitalisation : « REGULATOUR », une solution numérique pour moderniser le secteur artisanal](https://agpgabon.ga/gabon-digitalisation-regulatour-une-solution-numerique-pour-moderniser-le-secteur-artisanal/)** — Agence Gabonaise de Presse, 28 November 2026
 
 Gabon's ministers for the digital economy and for tourism and crafts presented REGULATOUR on 27 November 2026. The platform, built by the national digital infrastructure agency, is meant to simplify artisans' administrative procedures. The date and venue of its official launch have not been announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic monitoring of offenders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Surpopulation carcérale et bracelet électronique : le Gabon prépare l’exécution des peines hors de prison](https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/)** — GabonReview, 6 December 2026
+
+The Gabonese Electronic Monitoring Centre presented a national electronic tagging scheme for offenders to the justice minister on 4 December 2026. A commission is drafting the enabling law. The plan involves a CFA 3 billion operator investment, a Libreville pilot and transfer to the state after ten years.
 
 </div>
 
@@ -1708,6 +1762,20 @@ NIMASA said it will introduce the Maritime Electronic Management System. Its con
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Plateau State AI surveillance cameras (5,000)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plateau killings expose eight-month delay in Tinubu’s 5,000 AI camera promise](https://businessday.ng/technology/article/plateau-killings-expose-eight-month-delay-in-tinubus-5000-ai-camera-promise/)** — BusinessDay (Nigeria), 7 December 2026
+
+Communications minister Bosun Tijani said on 6 December 2026 that procurement of AI-enabled surveillance cameras for Plateau State was at its final stage, with funding available. The President ordered more than 5,000 cameras on 2 April. Tijani said implementation was planned to start before the end of 2026, but disclosed no cost or contractors.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1837,6 +1905,20 @@ Seychelles soft-launched the SeyAlert emergency app on 30 October 2026, after we
 **[Republic of Seychelles E-Procurement Expert – Technical Assistance for the Implementation and Institutionalization of the National E-Procurement System](https://www.pou.gov.sc/tenders/consultancies/1875-republic-of-seychelles-e-procurement-expert-technical-assistance-for-the-implementation-and-institutionalization-of-the-national-e-procurement-system)** — Procurement Oversight Unit, Seychelles, 24 November 2026
 
 Seychelles is seeking a 12-month adviser to help its Procurement Oversight Unit implement a national e-procurement system. The government has applied for an African Development Bank grant from its Middle-Income Country Technical Assistance Fund. Expressions of interest are due by 7 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory e-invoicing system (Seychelles Revenue Commission)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Citizens' Budget 2027](https://www.finance.gov.sc/wp-content/uploads/2026/12/261207-Citizens-Budget-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles, 7 December 2026
+
+Seychelles' finance ministry published what it calls the country's first Citizens' Budget on 7 December 2026. It sets 2027 spending at SCR 13.50 billion, with a deficit of SCR 649.8 million. It plans electronic invoicing linked to the revenue commission and online business registration in 2027.
 
 </div>
 
@@ -2204,6 +2286,22 @@ Zanzibar's investment promotion authority says all work and residence permit app
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jamii App</p>
+
+
+
+<div class="bulletin-item" markdown="1">
+
+**[WAZIRI MAZANA: TEHAMA NA AKILI UNDE KUWA CHACHU YA MAENDELEO NA UCHUMI WA AFRIKA MASHARIKI](https://www.mawasiliano.go.tz/news/minister-mazana-ict-and-artificial-intelligence-to-drive-east-africa-s-development-and-economic-growth)** — Ministry of Communication and Information Technology (Tanzania), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Tanzania's communications minister, Beng'i Mazana Issa, opened the East Africa Digital Leaders Forum in Dar es Salaam, the ministry reported on 7 December 2026. The minister said the government is developing the Jamii App and Jamii Pay platforms. It is also developing Jamii LLM, an AI system using Kiswahili. The speech also called on East African Community states to cooperate on connected digital systems.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -2391,6 +2489,14 @@ Ugandan customs agents resolved in December 2026 to seek a court injunction agai
 **[Foreign Affairs Ministry to Launch E-Balozi Digital System](https://nilepost.co.ug/news/392933/foreign-affairs-ministry-to-launch-e-balozi-digital-system)** — Nile Post, 5 December 2026
 
 Uganda's Foreign Affairs Ministry says it will launch E-Balozi, a system to automate its work and link headquarters with missions abroad. It was developed with GovNet Services, a Ugandan company. The ministry announced the launch in a statement dated 4 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda Digitises Diplomatic Services to Improve Assistance to Citizens Abroad](https://nilepost.co.ug/news/393210/uganda-digitises-diplomatic-services-to-improve-assistance-to-citizens-abroad)** — Nile Post, 7 December 2026
+
+Uganda's Ministry of Foreign Affairs is rolling out E-Balozi, Nile Post reported on 7 December 2026. The system puts consular, legal-service and diplomatic-protocol requests online. It has been piloted in five diplomatic missions, with plans to extend it to all 39.
 
 </div>
 

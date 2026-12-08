@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: f6653122db47
+record: 8a4a88325317
 ---
 
 # News, Nov – Dec 2026
@@ -388,6 +388,28 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[National Council on Health approves 2026 national telemedicine guidelines](https://fmino.gov.ng/national-council-on-health-approves-2026-national-telemedicine-guidelines/)** — Federal Ministry of Information and National Orientation, 23 November 2026
 
 Nigeria's federal health ministry, states and the FCT are to adopt national telemedicine guidelines approved in November 2026. The National Council on Health approved them at its 67th meeting in Nasarawa, held 16-20 November 2026. The council named gaps in governance, interoperability, data protection and cybersecurity, and recommended budget lines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NCC interconnection quality-of-service business rules 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communications Networks Interconnection Regulations - Business Rules 2026](https://ncc.gov.ng/sites/default/files/2026-12/Business-Rules-for-Interconnection-of-Networks-Regulations-2026.pdf)** — Nigerian Communications Commission, 1 December 2026
+
+The Nigerian Communications Commission issued business rules in December 2026 setting service quality thresholds where operators' networks interconnect. They include an answer-seizure ratio of at least 35%, congestion of at most 0.5% and route availability of at least 99.99%. Spoofing of caller identity is capped at 0.1%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCC Sets New Business Rules for Telecoms Operators to Boost Service Quality](https://www.thisdaylive.com/2026/12/07/ncc-sets-new-business-rules-for-telecoms-operators-to-boost-service-quality/)** — ThisDay, 7 December 2026
+
+ThisDay reports that the Nigerian Communications Commission has published business rules on service quality at points where operators' networks interconnect. They set a call answer ratio of at least 35% for mobile operators and 40% for fixed lines. Call congestion is capped at 0.5%, and route availability must be at least 99.99%.
 
 </div>
 

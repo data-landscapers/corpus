@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: dpi.pay
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e1d677639b6c
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: ecf553a25de0
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: e1d677639b6c
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
@@ -37,6 +39,8 @@ record: e1d677639b6c
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -59,6 +63,8 @@ record: e1d677639b6c
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -161,6 +167,37 @@ Algeria's finance ministry said on 22 November 2026 that the minister has ordere
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[قفزة مرتقبة في عدد التجار المعنيين بالدفع الإلكتروني](https://www.echoroukonline.com/قفزة-مرتقبة-في-عدد-التجار-المعنيين-بال)** — Echorouk El Yawmi, 7 December 2026
+
+Algeria's banks association, ABEF, said 10 million of the country's 24 million bank cards were active at the end of October 2026. It projected that merchants accepting cards would rise from about 135,000 to more than 300,000 within two months. A 180,000-terminal rollout launched on 22 November is proceeding. ABEF also announced a project with SATIM to issue international cards. The project would also process international transactions in Algeria.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Card payment ceilings for merchants and individuals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paiement électronique : le ministre des Finances demande le relèvement des plafonds de paiement par carte CIB | Radio Algérienne](https://news.radioalgerie.dz/fr/node/99635)** — Radio Algérienne, 23 November 2026
+
+Algeria's Finance Minister instructed the banks' association ABEF and the interbank payment operator SATIM, in correspondence No. 3090 of 22 November 2026, to prepare higher CIB card payment ceilings for individuals and businesses. They must send a joint proposal within fifteen days, with limits by customer category and channel and a deployment timetable. The current ceilings are not stated.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[الدفع الإلكتروني.. سقوف جديدة تصل إلى 50 مليون دينار و180 ألف جهاز قبل جانفي](https://www.echoroukonline.com/الدفع-الإلكتروني-سقوف-جديدة-تصل-إلى-50-م)** — Echorouk El Yawmi, 7 December 2026
+
+Algeria's public banks began raising CIB card payment ceilings, Echorouk reported on 7 December 2026, after the finance minister's instruction of 22 November. BNA set limits of DZD 500,000 a day for individuals and DZD 20 million a month for professionals and firms. A parallel instruction requires public banks to deploy 180,000 payment terminals before 22 January 2027.
+
+</div>
 
 </div>
 
@@ -389,6 +426,22 @@ A Burundi central bank spokesperson gave figures on the BurundiPay instant-payme
 **[Fiscalité bancaire : UBA Cameroun intègre le prélèvement de 4 FCFA à ses transactions numériques](https://leconomie.info/article/fiscalite-bancaire-uba-cameroun-integre-le-prelevement-de-4-fcfa-a-ses-transactions-numeriques)** — Le quotidien L'Economie, 20 November 2026
 
 UBA Cameroun told customers it now applies a special charge of FCFA 4 per transaction on its digital channels. These are debit and prepaid cards, the Leo assistant, internet banking and Push & Pull. The charge comes from the 2025 finance law, article 228 quinquies of the tax code, in force since 1 January 2025.
+
+</div>
+
+</div>
+
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCN digital account opening over WhatsApp</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clientes do BCN já podem abrir contas sem se deslocar a um balcão](https://www.anacao.cv/noticia/2026/12/07/clientes-do-bcn-ja-podem-abrir-contas-sem-se-deslocar-a-um-balcao/)** — A Nacao, 7 December 2026
+
+Banco Cabo-verdiano de Negócios launched account opening over WhatsApp on 7 December 2026. Customers no longer need to visit a branch to open an account.
 
 </div>
 
@@ -730,6 +783,22 @@ The Central Bank of Egypt announced on 23 November 2026 that payment card tokeni
 **[محافظ بنك السودان المركزي توقع مذكرة تفاهم مع محافظ البنك المركزي المصري](https://cbos.gov.sd/ar/news/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%85%D8%B9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A)** — Central Bank of Sudan, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
 
 The central banks of Sudan and Egypt signed a memorandum of understanding in Cairo on 26 November 2026. It covers settlement of trade payments, exchange of supervisory data and cooperation on payment systems.
+
+</div>
+
+</div>
+
+## Equatorial Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Money transfer operators (Gajo Money, M-Line, Rosa Money)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Usuarios de Rosa Money denuncian más de un mes de dificultades para retirar su dinero en Bata](https://ahoraeg.com/sociedad/2026/12/07/usuarios-de-rosa-money-denuncian-mas-de-un-mes-de-dificultades-para-retirar-su-dinero-en-bata/)** — AHORAEG, 7 December 2026
+
+Rosa Money customers in Bata, Equatorial Guinea, say they have been unable to withdraw money received through the service for more than a month. AhoraEG reported this on 7 December 2026. Customers cite agencies that were closed or without cash, and say the company has given no cause or restoration date.
 
 </div>
 
@@ -1318,6 +1387,20 @@ GSMA set out lessons in December 2026 from research in ten low and middle-income
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Circle's proposed Nairobi operations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya engages Circle on proposed Nairobi operations to drive digital finance and stablecoin infrastructure](https://techreviewafrica.com/news/8701/kenya-engages-circle-on-proposed-nairobi-operations-to-drive-digital-finance-and-stablecoin-infrastructure)** — Tech Review Africa, 7 December 2026
+
+Treasury Cabinet Secretary John Mbadi supported stablecoin company Circle's proposed presence in Kenya at talks with its chief executive, according to Special Envoy on Technology Philip Thigo. Discussions, reported on 7 December 2026, covered possible financing for the National Infrastructure Fund. Further technical talks are to address outstanding regulatory matters.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1378,6 +1461,20 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital customs payments through the national switch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Freeport Of Monrovia Congestion Crisis: Paying Twice As APMT’s Monopoly, Silted Channels And Slow Customs Are Pushing Up The Cost Of Goods For Liberians](https://frontpageafricaonline.com/freeport-of-monrovia-congestion-crisis-paying-twice-as-apmts-monopoly-silted-channels-and-slow-customs-are-pushing-up-the-cost-of-goods-for-liberians/)** — FrontPage Africa, 7 December 2026
+
+Liberia's Customs Commissioner says digital customs payments through the National Switch will start on 1 January 2027. The revenue authority's head acknowledged that no containers are scanned at the Freeport of Monrovia. He told a Senate hearing the scanner has not been installed.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -1389,6 +1486,22 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 **[Wahda Bank picks Backbase for digital banking](https://www.thepaypers.com/fintech/news/wahda-bank-selects-backbase-for-digital-banking-platform-in-libya)** — The Paypers, 5 November 2026
 
 Libya's Wahda Bank selected Backbase to build its digital banking platform, reported on 5 November 2026. Business banking goes live first in 2027, with online account opening by electronic identity verification. Retail banking for more than 500,000 customers follows, with links to the LYPay and OnePay instant payment systems.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Money and PAMF microfinance integration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[M-BANKING - Les transferts entre comptes bancaires et mobile money accessibles](https://www.lexpress.mg/2026/12/m-banking-les-transferts-entre-comptes.html)** — L'Express de Madagascar, 7 December 2026
+
+The microfinance institution PAMF and Airtel Money have launched instant transfers between bank accounts and mobile wallets in Madagascar, L'Express de Madagascar reported on 7 December 2026. PAMF clients send money to wallets through a chatbot on Messenger or WhatsApp. Airtel Money users pay into PAMF accounts from a USSD menu.
 
 </div>
 
@@ -1690,6 +1803,20 @@ Namibia's Ministry of Finance told the Namibia Fraud & Cybersecurity Summit on 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cash acceptance limit at Natis offices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RA resumes Karibib driving tests, introduces cash limits at Natis offices](https://www.namibian.com.na/ra-resumes-karibib-driving-tests-introduces-cash-limits-at-natis-offices/)** — The Namibian, 7 December 2026
+
+Namibia's Roads Authority has limited cash payments to N$5,000 at 11 vehicle and traffic registration (Natis) offices from 1 December 2026. Larger sums must be paid by card or electronic transfer. The authority says the measure supports a move towards a cashless economy.
+
+</div>
+
+</div>
+
 ## Niger
 
 <div class="monthly-story" markdown="1">
@@ -1986,6 +2113,20 @@ The National Bank of Rwanda has completed the proof of concept for a central ban
 **[Rwanda's digital payments reach 341% of GDP as 84% of users face fraud attempts](https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/)** — Taarifa Rwanda, 4 December 2026
 
 National Bank of Rwanda Governor Soraya Hakuziyaremye spoke on 3 December 2026. She said electronic payments reached 341% of GDP in the first half of 2026. Six years earlier the figure was 78.2%. Active eKash accounts rose from 2 million in October 2025 to 8.3 million in October 2026. She also said that only 14% of adults have access to formal credit. She warned of greater fraud exposure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eKash Request to Pay and interoperable QR payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt plans eKash upgrade for merchant, bill payments](https://www.newtimes.co.rw/article/40992/news/economy/govt-plans-ekash-upgrade-for-merchant-bill-payments)** — The New Times, 6 December 2026
+
+The National Bank of Rwanda plans to add Request to Pay and interoperable QR code payments to eKash, its national payment system. The services, covering merchant, government and bill payments, are to be rolled out progressively. The bank reported 8.88 million eKash users by 2 December 2026.
 
 </div>
 

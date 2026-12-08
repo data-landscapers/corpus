@@ -1,16 +1,18 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: include.divides
-places: AGO; CPV; CIV; ERI; ETH; GHA; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; TZA; ZWE
-record: f8ae27ce99fb
+places: AGO; BFA; CPV; CIV; ERI; ETH; GHA; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
+record: c67bf06493c7
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -38,6 +40,8 @@ record: f8ae27ce99fb
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
@@ -54,6 +58,22 @@ record: f8ae27ce99fb
 **[Angola seeks stronger technology, investment ties with Qatar: Minister](https://thepeninsulaqatar.com/article/10/11/2026/angola-seeks-stronger-technology-investment-ties-with-qatar-minister)** — The Peninsula Qatar, 10 November 2026
 
 Angola's minister Mário Oliveira invited Qatari investors into Angola's technology sector in November 2026. He spoke in an interview at the ITU Plenipotentiary Conference in Doha, The Peninsula reported. He said the Conecta Angola programme involves 71 small internet service providers, and ANGOSAT-2 serves Mozambique, Namibia, Zambia and South Africa. He added that the SADC Shared Satellite Programme, led by Angola, has secured eight ITU orbital positions.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Entry price of home fibre (Orange Burkina Faso)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optique : Orange Burkina Faso double le débit de la connexion et introduit de nouvelles offres](https://lefaso.net/spip.php?article151314)** — leFaso.net, 7 December 2026
+
+Orange Burkina Faso announced that it is doubling the speed of its entry fibre plan from 2 December 2026. The plan moves to 100 Mbps at an unchanged FCFA 14,900. A new home offer, Laadia, gives 20 Mbps at FCFA 9,900 a month.
 
 </div>
 
@@ -358,6 +378,22 @@ MTN South Sudan and UNHCR launched the first phase of a partnership on 1 Decembe
 **[MTN, UNHCR Partner To Expand Digital Access For Refugees And Host Communities](https://ssbc.gov.ss/news-detail.php?cat=news&id=1096)** — South Sudan Broadcasting Corporation (SSBC), 1 December 2026
 
 MTN South Sudan and UNHCR launched the first phase of a partnership on 1 December 2026. It provides 2,500 subsidised smartphones to refugees, returnees and host community members at Gorom refugee settlement in Juba. It also provides digital hubs, internet bundles and skills training.
+
+</div>
+
+</div>
+
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National financial inclusion strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السودان ومصر يتفقان على دعم إطلاق أول استراتيجية وطنية للشمول المالي في 2027](https://sudantribune.com/article/322093)** — Sudan Tribune, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+The Central Bank of Sudan said on 7 December 2026 that it had agreed with the Central Bank of Egypt on technical support and capacity building for Sudan's first national financial inclusion strategy. The strategy is due for launch in 2027. The cooperation falls under the two banks' financial inclusion memorandum and includes payment systems.
 
 </div>
 

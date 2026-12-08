@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: GNQ
 ledger_rows: 18
 not_held: 6
-record: 939524aa3594
+record: a922f1746690
 ---
 
 # News, Nov – Dec 2026
@@ -260,7 +260,7 @@ Equatorial Guinea's government approved on 11 November 2026 the second of three 
 
 **[Usuarios de Rosa Money denuncian más de un mes de dificultades para retirar su dinero en Bata](https://ahoraeg.com/sociedad/2026/12/07/usuarios-de-rosa-money-denuncian-mas-de-un-mes-de-dificultades-para-retirar-su-dinero-en-bata/)** — AHORAEG, 7 December 2026
 
-Over a month of cash shortages and closed agencies; no company word on cause or restoration date.
+Rosa Money customers in Bata, Equatorial Guinea, say they have been unable to withdraw money received through the service for more than a month. AhoraEG reported this on 7 December 2026. Customers cite agencies that were closed or without cash, and say the company has given no cause or restoration date.
 
 </div>
 

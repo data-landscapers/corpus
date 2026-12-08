@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: capacity.research
-places: BFA; CAF; ETH; KEN; MWI; MRT; ZAF; UGA
-record: a5c343a77e28
+places: BFA; CAF; ETH; KEN; MWI; MRT; NER; ZAF; UGA
+record: a8a99114b78d
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: a5c343a77e28
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -118,6 +120,22 @@ The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a
 **[Mauritanie : l’enseignement supérieur accélère sa transformation numérique](https://www.agenceecofin.com/actualites-numerique/1611-143447-mauritanie-l-enseignement-superieur-accelere-sa-transformation-numerique)** — Agence Ecofin, 16 November 2026
 
 The University of Nouakchott and the operator Moov Mauritel signed a framework partnership agreement on 12 November 2026. It covers very-high-speed internet and fibre on campus, 5G, a smart campus with IoT services, and support for doctoral research and internships. No cost or timeline was reported.
+
+</div>
+
+</div>
+
+## Niger
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Edu Niger national digital library</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovation technologique : L’Université Abdou Moumouni lance la bibliothèque numérique Edu Niger](https://www.lesahel.org/innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliotheque-numerique-edu-niger/)** — Le Sahel, 7 December 2026
+
+Niger's Université Abdou Moumouni launched Edu Niger on 5 December 2026, a national digital library built by its mathematics and computing department. It offers theses, dissertations and past baccalauréat papers for offline reading in the app, with an AI research assistant. Content in national languages is planned.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: MAR
 ledger_rows: 38
 not_held: 13
-record: 5bb77e7d8ce1
+record: 75bec78ac76a
 ---
 
 # News, Nov – Dec 2026
@@ -80,7 +80,7 @@ Morocco's government council adopted draft law 52-26 on the integrated national 
 
 **[Intelligence artificielle : le Maroc peaufine un projet de loi pour 2027](https://ledesk.ma/2026/12/07/intelligence-artificielle-le-maroc-peaufine-un-projet-de-loi-pour-2027/)** — Le Desk, 7 December 2026
 
-Rahhou to MPs, 7 Dec 2026: EU-inspired AI bill in 2027; open-source national LLM with Amazigh; sovereign AI platform.
+Morocco's AI minister, Ahmed Rahhou, told the Chamber of Representatives on 7 December 2026 that an AI bill would come next year. Drawing on the EU AI Act, it would sort uses into prohibited, closely regulated and encouraged. He also set out plans for an open-source national language model covering Amazigh. The plans also include a sovereign AI platform for government. He gave no timetable or budget for these plans.
 
 </div>
 
@@ -142,7 +142,7 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 
 **[اعتداء على سائق تطبيق ذكي يوحد المهنيين حول ضرورة التقنين بالمغرب](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%b0%d9%83%d9%8a-%d9%8a%d9%88%d8%ad%d8%af-%d8%a7%d9%84%d9%85%d9%87%d9%86-1851417.html)** — Hespress, 6 December 2026
 
-Casablanca taxi drivers assault ride-hailing driver; unions press government to regulate app transport.
+A video showed taxi drivers in Casablanca assaulting a ride-hailing driver in his car on 5 December 2026, Hespress reports. Transport unions condemned the attack and called on the authorities to regulate the sector. One union leader said the app companies operate without legal authorisation.
 
 </div>
 

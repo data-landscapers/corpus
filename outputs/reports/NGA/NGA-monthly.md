@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: NGA
 ledger_rows: 130
 not_held: 8
-record: 0ece4c105ddb
+record: f60d6feae982
 ---
 
 # News, Nov – Dec 2026
@@ -230,7 +230,7 @@ A National Democratic Institute mission visited Nigeria from 1 to 5 December 202
 
 **[NERSI: SERAP sues Humanitarian Ministry over failure to disclose details of ₦50,000 relief payments, beneficiaries](https://www.vanguardngr.com/2026/12/nersi-serap-sues-humanitarian-ministry-over-failure-to-disclose-details-of-%e2%82%a650000-relief-payments-beneficiaries/)** — Vanguard, 6 December 2026
 
-Suit FHC/ABJ/CS/2976/2026 seeks beneficiary lists, payment-provider contracts and personal-data safeguards.
+The rights group SERAP has sued Nigeria's humanitarian affairs ministry for details of the NGN 50,000 relief payment programme, Vanguard reported on 6 December 2026. The suit at the Federal High Court in Abuja seeks records on beneficiary selection and payments. It also seeks contracts with digital financial service providers and the safeguards for beneficiaries' personal data.
 
 </div>
 
@@ -244,7 +244,7 @@ Suit FHC/ABJ/CS/2976/2026 seeks beneficiary lists, payment-provider contracts an
 
 **[Alleged Cybercrime: Over 15 CSOs Call For Release Of Soyombo, Ojukwu](https://www.channelstv.com/2026/12/07/alleged-cybercrime-over-15-csos-call-for-release-of-soyombo-ojukwu/)** — Channels TV, 7 December 2026
 
-19 CSOs ask Attorney-General to drop five-count case; repeal of Cybercrimes Act s.24 sought; trial 8 December.
+Nineteen civil society organisations asked Nigeria's Attorney-General on 7 December 2026 to take over and discontinue the cybercrime prosecution of journalists Daniel Ojukwu and Fisayo Soyombo. They also asked the National Assembly to repeal Section 24 of the Cybercrimes Act. Trial was set for 8 December.
 
 </div>
 
@@ -252,7 +252,7 @@ Suit FHC/ABJ/CS/2976/2026 seeks beneficiary lists, payment-provider contracts an
 
 **[Orelope-Adefulire, Ojukwu and Soyombo: Where Does Investigative Journalism End and Cyberbullying Begin](https://www.thisdaylive.com/2026/12/07/orelope-adefulire-ojukwu-and-soyombo-where-does-investigative-journalism-end-and-cyberbullying-begin/)** — ThisDay, 7 December 2026
 
-1 Dec 2026 arraignment: Ojukwu hospitalised, Soyombo remanded at Kuje; cyberstalking charges over SDG-office stories.
+ThisDay reports that journalist Daniel Ojukwu collapsed at his arraignment in Abuja on 1 December 2026. Fisayo Soyombo, founder of the Foundation for Investigative Journalism, was remanded in custody. The charges concern reports published in 2023 and 2024 on spending by the presidential office on the Sustainable Development Goals. The feature questions the use of cybercrime law against such reporting.
 
 </div>
 
@@ -266,7 +266,7 @@ Suit FHC/ABJ/CS/2976/2026 seeks beneficiary lists, payment-provider contracts an
 
 **[Customs seeks N’Assembly review of 2023 law as AfCFTA, digital trade expose gaps](https://businessday.ng/news/article/customs-seeks-nassembly-review-of-2023-law-as-afcfta-digital-trade-expose-gaps/)** — BusinessDay, 7 December 2026
 
-Adeniyi cites border connectivity gaps, system downtime, B'Odogwu uptake; Senate customs committee backs review.
+On 7 December 2026 the head of the Nigeria Customs Service asked the National Assembly to review the 2023 act governing the service. He said the African Continental Free Trade Area and new forms of digital trade had overtaken some provisions. The Senate customs committee chair backed a review.
 
 </div>
 
@@ -522,7 +522,7 @@ Nigeria's federal health ministry, states and the FCT are to adopt national tele
 
 **[Communications Networks Interconnection Regulations - Business Rules 2026](https://ncc.gov.ng/sites/default/files/2026-12/Business-Rules-for-Interconnection-of-Networks-Regulations-2026.pdf)** — Nigerian Communications Commission, 1 December 2026
 
-Interconnect KPIs: route availability 99.99%, congestion 0.5% max, CLI spoofing 0.1% cap, direct-link E1 thresholds.
+The Nigerian Communications Commission issued business rules in December 2026 setting service quality thresholds where operators' networks interconnect. They include an answer-seizure ratio of at least 35%, congestion of at most 0.5% and route availability of at least 99.99%. Spoofing of caller identity is capped at 0.1%.
 
 </div>
 
@@ -530,7 +530,7 @@ Interconnect KPIs: route availability 99.99%, congestion 0.5% max, CLI spoofing 
 
 **[NCC Sets New Business Rules for Telecoms Operators to Boost Service Quality](https://www.thisdaylive.com/2026/12/07/ncc-sets-new-business-rules-for-telecoms-operators-to-boost-service-quality/)** — ThisDay, 7 December 2026
 
-Interconnection KPIs: ASR 35%+ mobile, 40%+ fixed; congestion 0.5% max; route availability 99.99%; erlang floors.
+ThisDay reports that the Nigerian Communications Commission has published business rules on service quality at points where operators' networks interconnect. They set a call answer ratio of at least 35% for mobile operators and 40% for fixed lines. Call congestion is capped at 0.5%, and route availability must be at least 99.99%.
 
 </div>
 
@@ -1148,7 +1148,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[NIMC targets January 2027 rollout of 20-year digital certification infrastructure](https://businessday.ng/bd-weekender/tech/article/nimc-targets-january-2027-rollout-of-20-year-digital-certification-infrastructure/)** — BusinessDay (Nigeria), 7 December 2026
 
-PKI keys valid 20 years, certificates via NINAuth; ISO 27001, 22301 and 27701 certified after Apr-Oct 2026 audit.
+Nigeria's identity commission, NIMC, said its public key infrastructure will be fully operational by January 2027. Signing keys will be valid for 20 years. BusinessDay reports that the commission also received ISO 27001, 22301 and 27701 certification after an audit between April and October 2026.
 
 </div>
 
@@ -1404,7 +1404,7 @@ INEC said on 11 November 2026 that it had flagged 54 registration personnel in 1
 
 **[INEC to replace stolen PVCs with downloadable version](https://www.vanguardngr.com/2026/12/inec-to-replace-stolen-pvcs-with-downloadable-version/)** — Vanguard, 5 December 2026
 
-820 cards stolen in Bauchi deactivated; downloadable PVC under Electoral Act 2026 s.18(1); 4m+ register entries removed.
+Nigeria's electoral commission, INEC, deactivated about 820 permanent voter cards stolen in Bauchi State and will issue affected voters downloadable versions under the Electoral Act 2026. Its chairman announced this on 4 December 2026. He also said more than four million invalid and duplicate entries had been removed from the voters' register.
 
 </div>
 
@@ -1432,7 +1432,7 @@ UNHCR announced on 23 November 2026 that Nigeria and UNHCR launched the Digital 
 
 **[NFIU Unveils Trust Portal to Tackle Wealth Concealment, Other Financial Crimes](https://www.thisdaylive.com/2026/12/07/nfiu-unveils-trust-portal-to-tackle-wealth-concealment-other-financial-crimes/)** — ThisDay, 7 December 2026
 
-Digital trust register naming beneficial owners, Legal Arrangements Regulations 2024; FATF Immediate Outcome 5.
+The Nigerian Financial Intelligence Unit has launched an online portal for registering trusts and other legal arrangements, ThisDay reported on 7 December 2026. It records information including who ultimately owns or controls them, for use by competent authorities. The unit says it replaces a largely manual process.
 
 </div>
 
@@ -1646,7 +1646,7 @@ NIMASA said it will introduce the Maritime Electronic Management System. Its con
 
 **[Plateau killings expose eight-month delay in Tinubu’s 5,000 AI camera promise](https://businessday.ng/technology/article/plateau-killings-expose-eight-month-delay-in-tinubus-5000-ai-camera-promise/)** — BusinessDay (Nigeria), 7 December 2026
 
-Directive of 2 Apr 2026 still at BPP final procurement on 6 Dec 2026; cost, contractor and schedule undisclosed.
+Communications minister Bosun Tijani said on 6 December 2026 that procurement of AI-enabled surveillance cameras for Plateau State was at its final stage, with funding available. The President ordered more than 5,000 cameras on 2 April. Tijani said implementation was planned to start before the end of 2026, but disclosed no cost or contractors.
 
 </div>
 
@@ -2092,7 +2092,7 @@ A career centre at the National Festival of Arts and Culture in Enugu ran from 2
 
 **[Anambra launches digital skills programme for 1m people](https://www.vanguardngr.com/2026/12/anambra-launches-digital-skills-programme-for-1m-people/)** — Vanguard, 6 December 2026
 
-Code Anambra Cohort 2: 5,000 trainees, AI compulsory; four months' training plus two of mentorship; 13.7ha SID site.
+Anambra State in Nigeria has launched the second phase of a digital skills programme that targets one million people, Vanguard reported on 6 December 2026. This cohort will train 5,000 participants, with AI compulsory. Training lasts four months, followed by two months of mentorship.
 
 </div>
 

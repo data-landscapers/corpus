@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: include.access
 places: AGO; BFA; CPV; TCD; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 13685d8454b4
+record: a8862fd5e395
 ---
 
 # News, Nov – Dec 2026
@@ -548,6 +548,34 @@ MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel sm
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Karis TeleMed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[US backs Museveni economic transformation agenda](https://www.newvision.co.ug/category/health/us-backs-museveni-economic-transformation-age-NV_245433_122026)** — New Vision, 7 December 2026
+
+Karis Medical launched a telemedicine service in Kira Municipality, Uganda, on 4 December 2026. The US Chargé d'Affaires attended. The company says anyone with a smartphone can reach its clinicians by WhatsApp voice or video, including for mental health care.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safe Hands, Secure Delivery postal and courier campaign</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC Moves to Shield Online Shoppers From Lost Goods and Delivery Disputes](https://nilepost.co.ug/news/393207/ucc-moves-to-shield-online-shoppers-from-lost-goods-and-delivery-disputes)** — Nile Post, 7 December 2026
+
+The Uganda Communications Commission launched a postal and courier campaign, Safe Hands, Secure Delivery, in Gulu City, Nile Post reported on 7 December 2026. It urges online buyers and sellers to use licensed operators. The commission says customers will have a channel for compensation claims over lost or delayed goods.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -577,5 +605,6 @@ Zambia's Technology and Science Minister Felix Mutati set a target of 10 million
 Zimbabwe's Cabinet approved the Q2 2026 postal and telecommunications sector report, reported on 1 December 2026. Mobile voice traffic rose 10.19% to 5.12 billion minutes. Data traffic rose 6.92% to a record 191.73 petabytes.
 
 </div>
+
 
 </div>

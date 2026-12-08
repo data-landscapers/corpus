@@ -1,16 +1,18 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: data.open
-places: BWA; CAF; TCD; COD; GNB; LBY; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 1c175fb3c2e2
+places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBY; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
+record: 9a252150c858
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -19,6 +21,8 @@ record: 1c175fb3c2e2
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea-bissau">Guinea-Bissau</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -52,6 +56,30 @@ record: 1c175fb3c2e2
 **[National Statistics are no longer locked away in dense PDF reports](https://www.linkedin.com/posts/statistics-botswana_openaccessweek-costofknowledge-statisticsbotswana-activity-7528040024047693824-8brg)** — Statistics Botswana (LinkedIn), 1 November 2026
 
 Statistics Botswana launched an interactive statistics dashboard during Open Access Week 2026, in a LinkedIn post from November 2026. The post says active users of its data portal rose 60.8% in a year.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Extractive Industries Transparency Initiative membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso withdraws from the EITI](https://eiti.org/news/burkina-faso-withdraws-eiti)** — EITI International Secretariat, 4 December 2026
+
+Burkina Faso withdrew from the Extractive Industries Transparency Initiative by letter of 3 December 2026. It cited a reorganisation to strengthen national control over mining revenues. The initiative's secretariat said the country had published mining production, export, contract and revenue data since joining in 2009.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Pourquoi Ouagadougou quitte l'ITIE après 17 ans de coopération transparente ?](https://www.linfodrome.com/economie/128454-burkina-faso-pourquoi-ouagadougou-quitte-l-itie-apres-17-ans-de-cooperation-transparente)** — Linfodrome, 7 December 2026
+
+Burkina Faso's government gave notice of withdrawal from the Extractive Industries Transparency Initiative in a letter dated 3 December 2026. It cited an institutional reorganisation to strengthen national control of mining revenue. The initiative's board chair said she regretted the decision, Linfodrome reports.
 
 </div>
 
@@ -116,6 +144,22 @@ The Democratic Republic of the Congo's environment ministry runs an open data pa
 **[Guinea-Bissau Data Portal - Terms of use](https://guinebissau.opendataforafrica.org/legal/TermsOfUse)** — African Development Bank — Guinea-Bissau Data Portal, 11 November 2026
 
 The terms of use for Guinea-Bissau's data on the African Development Bank's High Fives application allow free copying and reuse, commercial or not, with attribution in the metadata. The Bank gives no warranty and may withdraw access at any time. No standard licence is named (checked 11 November 2026).
+
+</div>
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Publication of National Assembly electronic voting records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond the Debate: Kenya's 13th Parliament Faces Accountability Test](https://mzalendo.com/media-centre/posts/beyond-the-debate-13th-parliament-accountability/)** — Mzalendo Trust, 6 December 2026
+
+Mzalendo Trust's 2026 Parliamentary Scorecard, released on 6 December, reports gaps in published voting records on the Finance Bill 2026. It found only 162 of 347 MPs' electronic votes publicly available. It also says 425 of 715 National Assembly statements needing a Government response were unanswered.
 
 </div>
 

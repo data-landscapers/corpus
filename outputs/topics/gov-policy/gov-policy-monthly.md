@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: gov.policy
-places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 4514c696f46d
+places: BEN; BWA; CMR; COM; CIV; COD; EGY; SWZ; GAB; GHA; GIN; LSO; LBR; MDG; MWI; MRT; MOZ; NAM; NER; NGA; SEN; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 9554689a6d18
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: 4514c696f46d
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -425,6 +427,22 @@ Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable c
 
 </div>
 
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information commission five-year strategic plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IIC Moves To Strengthen Public Access To Information](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/)** — GNN Liberia, 18 November 2026
+
+Liberia's Independent Information Commission announced plans for a freedom of information compliance scorecard, GNN Liberia reported on 18 November 2026. Its register showed that 46 of 124 public institutions had met their recorded obligations. The commission also said it is bringing more institutions onto its online request platform, infoLiberia.org.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -798,6 +816,20 @@ Togo's education ministry put a draft national policy on AI in technical educati
 **[Enseignement technique : le Togo prépare un cadre d’utilisation de l’IA](https://www.republiquetogolaise.tg/education/0412-12564-enseignement-technique-le-togo-prepare-un-cadre-d-utilisation-de-l-ia)** — Site officiel du Togo (République Togolaise), 4 December 2026
 
 Togo's Ministry of National Education put a draft national policy on AI in technical education and vocational training to stakeholder validation in Lome from 3 December 2026. It sets principles, monitoring mechanisms and a costed action plan. A consultation found that 93% of actors use digital tools daily and 95% have heard of AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's online-content monitoring platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réseaux sociaux au Togo : La HARC veut encadrer l’espace numérique dès 2027](https://oriinfos.com/reseaux-sociaux-au-togo-la-harc-veut-encadrer-lespace-numerique-des-2027/)** — Öri Infos, 6 December 2026
+
+Togo's media regulator, HARC, has made social media regulation a priority for 2027, Öri Infos reported on 6 December 2026. Its plans include an online content monitoring platform. They also cover rules for influencers and unauthorised web television and radio, public awareness campaigns and ethics training for journalists.
 
 </div>
 

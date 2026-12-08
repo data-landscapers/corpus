@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: XAF
 ledger_rows: 109
 not_held: 3
-record: b9caae40763c
+record: 73523ea4f356
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ Cloud Innovation Ltd says it will act against AfriNIC's Receiver. A legal notice
 
 **[AFRINIC issues deepen as Cloud Innovation sues directors, seeks $5m damages over appointments](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html)** — ITREALMS, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Case SC/COM/PWS/000914/2026 listed 27 Nov; challenges director appointments, claims US$5m from eight defendants.
+Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed on 27 November 2026, challenging the appointment of AFRINIC directors. It claims US$5 million from eight defendants. The claim has not been decided.
 
 </div>
 
@@ -278,7 +278,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[COMESA Pushes for Harmonised Digital Rules Across 29 States](https://www.comesa.int/comesa-pushes-for-harmonised-digital-rules-across-29-states/)** — COMESA, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Livingstone EGEE-ICT workshop, 7 Dec 2026; EU-funded frameworks on licensing, data protection, PKI, e-commerce.
+COMESA urged member states to align their digital policies and regulations at a workshop that opened in Livingstone, Zambia, on 7 December 2026. The frameworks under discussion include telecommunications licensing, e-commerce, data protection and public key infrastructure. The European Union funds the programme.
 
 </div>
 
@@ -324,7 +324,7 @@ COMESA's competition commission said on 5 November 2026 that digital mergers wor
 
 **[كوت ديفوار: الشبكة الإفريقية لهيئات حماية المعطيات الشخصية NADPA-RAPDP تشيد بعمل الأمانة الدائمة للـCNDP](https://ti9atouna.ma/10951.html)** — ثقتنا (Ti9atouna), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-Fifth executive bureau, Assinie, 7-9 Dec 2026; 2026-2029 strategic plan under review; next General Assembly in Zimbabwe.
+The African network of data protection authorities, RAPDP-NADPA, opened an executive bureau meeting in Assinie, Côte d'Ivoire. It runs from 7 to 9 December 2026, Ti9atouna reports. The agenda includes the 2026–2029 strategic plan and budget proposals. The next general assembly is due in Zimbabwe.
 
 </div>
 
@@ -1328,7 +1328,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[ATU calls for greater focus on household connectivity as Africa marks 49th Telecommunications and ICT Day](https://techreviewafrica.com/news/8736/atu-calls-for-greater-focus-on-household-connectivity-as-africa-marks-49th-telecommunications-and-ict-day)** — Tech Review Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
-Harare commemoration; Zimbabwe ICT minister and POTRAZ speak; Kezias Kazuba Mwale to succeed Omo as ATU head.
+The African Telecommunications Union spoke at Africa's Telecommunications and ICT Day in Harare. It urged action on the barriers keeping households offline despite network coverage. Its Secretary General, John Omo, said basic fixed broadband in Africa costs six times the international affordability target.
 
 </div>
 
@@ -1336,7 +1336,7 @@ Harare commemoration; Zimbabwe ICT minister and POTRAZ speak; Kezias Kazuba Mwal
 
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
-Zimbabwe Q2 2026: rural 4G 63.5%, active subscriptions -1.69%; call for African AI and Cybersecurity Assurance Lab.
+Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for affordable broadband in every African household. She said 4G reached 96% of Zimbabwe's urban population and 63.5% of its rural population. She also proposed that African states consider a laboratory to test imported AI models before use.
 
 </div>
 

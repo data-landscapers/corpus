@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: CIV
 ledger_rows: 47
 not_held: 9
-record: 1bfa3535fb05
+record: a6f4a7d8e58b
 ---
 
 # News, Nov – Dec 2026
@@ -368,7 +368,7 @@ Côte d'Ivoire's national information security agency, ANSSI, urged public and p
 
 **[Ivorian and Nigerian Men Arrested and Prosecuted for International Financially Motivated 'Sextortion' and Money Laundering Schemes Resulting in Deaths of American Children](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)** — US Department of Justice, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-DOJ, 4 December 2026: Ivorian sentences of 10-20 years, two Nigerian extraditions, Operation Global Guardian.
+The US Justice Department on 4 December 2026 described sextortion cases pursued with Côte d'Ivoire and Nigeria. It said Ivorian courts imposed 10-year sentences in June and July and 20-year sentences on 22 October. Nigeria extradited two suspects to the United States in August.
 
 </div>
 
@@ -382,7 +382,7 @@ DOJ, 4 December 2026: Ivorian sentences of 10-20 years, two Nigerian extradition
 
 **[Cybercriminalité et sextorsion : 17 suspects interpellés à Abobo, avec l’appui du FBI](https://www.fratmat.info/article/2646858/societe/cybercriminalite-et-sextorsion-17-suspects-interpelles-a-abobo-avec-lappui-du-fbi)** — Fraternite Matin, 7 December 2026
 
-Abobo raid 5 Dec 2026; over 29 held since August; prosecutor's task force with PLCC, USPG-PPEF and FBI support.
+Police arrested 17 suspected members of a sextortion and cybercrime network in Abobo, Abidjan, on 5 December 2026. The national financial prosecutor said this brings arrests in the inquiry since August to more than 29. The FBI collaborated, and the suspects are presumed innocent.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZMB; ZWE
-record: 73e3d0c37247
+record: f227b501fb1e
 ---
 
 # News, Nov – Dec 2026
@@ -500,6 +500,20 @@ Egypt's National Council for AI published a first government-wide policy on resp
 **[ننشر نص مشروع قانون بشأن تنظيم التعليم الرقمي واستخدامات الذكاء الاصطناعي](https://www.parlgate.com/96873)** — بوابة البرلمان, 22 November 2026
 
 Egyptian MP Bassam El-Sawaf has tabled a 28-article bill on digital education and AI in schools and universities. Parliament Gate published the text on 22 November 2026. It provides for human review of AI-based decisions, student data protection and a three-year rollout.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI platform for flagging online risks to children (member's proposal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt considers AI system for responding to online risks to children](https://techacrossafrica.com/2026/12/07/egypt-considers-ai-system-for-responding-to-online-risks-to-children/)** — Tech Across Africa, 7 December 2026
+
+An Egyptian parliamentary committee has approved a proposal to study an AI platform that identifies online risks to children, Tech Across Africa reported on 7 December 2026. MP Zeinab Bashier's proposal includes human review and excludes private and encrypted communications. A feasibility study and pilot would come before any general rollout.
 
 </div>
 
@@ -1253,6 +1267,20 @@ President Ramaphosa said on 28 November 2026 that South Africa's planned AI fund
 **[Opening address by Minister Blade Nzimande at Science Forum South Africa 2026](https://www.dsti.gov.za/speeches/opening-address-by-south-africa-s-minister-of-science-technology-and-innovation-prof-blade-nzimande-at-science-forum-south-africa-2026-csir-international-convention-centre-1-december-2026)** — Department of Science, Technology and Innovation, 1 December 2026
 
 South Africa's science minister opened Science Forum South Africa on 1 December 2026. His department is drafting a national AI strategy framework with the University of Johannesburg and the CSIR. He called for sovereign computing capacity and data governance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SARS Modernisation 3.0</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SARS RFP 24/2026: Appointment of a Lead Implementation Partner to support the SARS Modernisation 3.0 Transformation Programme (Main RFP Document)](https://www.sars.gov.za/wp-content/uploads/Embargo/Tenders/2026/RFP24-2026.zip)** — South African Revenue Service, 4 December 2026
+
+The South African Revenue Service advertised a tender on 4 December 2026 for a lead partner to coordinate its Modernisation 3.0 programme. The contract runs for three years, with an option of two more. Separate technology partners will build the systems, and bids close on 18 January 2027.
 
 </div>
 

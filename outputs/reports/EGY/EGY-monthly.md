@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: EGY
 ledger_rows: 73
 not_held: 32
-record: 392cc9653201
+record: 76e8b50da0ea
 ---
 
 # News, Nov – Dec 2026
@@ -516,7 +516,7 @@ Raya Holding, through its Raya Data Center subsidiary, signed definitive agreeme
 
 **[البنك المركزي يُطلق الإصدار الثاني من الإطار الشامل للأمن السيبراني للقطاع المصرفي والمالي](https://www.youm7.com/story/2026/12/6/البنك-المركزي-يُطلق-الإصدار-الثاني-من-الإطار-الشامل-للأمن-السيبراني/7644664)** — Al-Youm7 (Youm7), 6 December 2026
 
-EG-FinCSF v2.0: 388 controls drawn from 38+ international standards; three-stage risk-based assessment; grace period.
+The Central Bank of Egypt launched version 2.0 of its cybersecurity framework for banks and the financial sector, Youm7 reported on 6 December 2026. It has 388 security controls drawn from more than 38 international standards and a three-stage, risk-based assessment. Institutions have a grace period before it applies.
 
 </div>
 
@@ -1132,7 +1132,7 @@ Egyptian MP Bassam El-Sawaf has tabled a 28-article bill on digital education an
 
 **[Egypt considers AI system for responding to online risks to children](https://techacrossafrica.com/2026/12/07/egypt-considers-ai-system-for-responding-to-online-risks-to-children/)** — Tech Across Africa, 7 December 2026
 
-MP Zeinab Bashier's proposal; human review, audits and appeals; private chats excluded; pilot before rollout.
+An Egyptian parliamentary committee has approved a proposal to study an AI platform that identifies online risks to children, Tech Across Africa reported on 7 December 2026. MP Zeinab Bashier's proposal includes human review and excludes private and encrypted communications. A feasibility study and pilot would come before any general rollout.
 
 </div>
 
@@ -1198,7 +1198,7 @@ Egypt's ICT minister, Raafat Hendy, inaugurated a delivery centre in New Cairo r
 
 **[Noventiq ouvre un bureau au Caire et veut doubler ses effectifs en Égypte](https://www.wearetech.africa/fr/fils/breves/breves-simple/noventiq-ouvre-un-bureau-au-caire-et-veut-doubler-ses-effectifs-en-egypte)** — wearetech.africa, 7 December 2026
 
-Egypt headcount to double from about 100 to 200; 400 Egyptian clients; Saudi market in view.
+IT services provider Noventiq has opened a Cairo office, according to a report of 7 December 2026. It plans to double its Egyptian staff from about 100 to 200 specialists. The company aims to export technology services from Egypt and says it serves 400 Egyptian clients.
 
 </div>
 
@@ -1212,7 +1212,7 @@ Egypt headcount to double from about 100 to 200; 400 Egyptian clients; Saudi mar
 
 **[Cubic and Link Datacenter Launch Egypt’s First Sovereign AI Ecosystem for Financial Services](https://techafricanews.com/2026/12/07/cubic-link-datacenter-egypt-sovereign-ai-financial-services/)** — Tech Africa News, 7 December 2026
 
-WORX AI 720 on Aurai Box; on-premise or Egypt-hosted, offline-capable AI for banks and insurers.
+Cubic Information Systems and Link Datacenter have launched an AI offering for banks and insurers in Egypt. Their announcement calls it the country's first sovereign system of its kind. Institutions can run it in their own data centres or on Link's infrastructure in Egypt.
 
 </div>
 

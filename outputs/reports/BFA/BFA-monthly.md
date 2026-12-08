@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 place: BFA
 ledger_rows: 33
 not_held: 6
-record: e1d1c64e08c4
+record: a84dc8f26bc1
 ---
 
 # News, Nov – Dec 2026
@@ -142,7 +142,7 @@ The digital ministers of Burkina Faso, Mali and Niger approved a draft framework
 
 **[Burkina Faso : l’ARCOD prête serment, les internautes de 5 000 abonnés concernés](https://www.scoop-afrique.com/articles/burkina-faso-arcod-serment-regulation-medias-internautes-decembre-2026)** — Scoop Afrique, 6 December 2026
 
-Article 5 of loi organique 038-2026/ALP puts accounts with 5,000+ followers under ARCOD; eleven members sworn in.
+Members of Burkina Faso's new communication and data protection regulator, ARCOD, were sworn in on 4 December 2026, Scoop Afrique reports. Its founding law, adopted in August, brings under its authority the publications of internet users with at least 5,000 followers. The penalties for those users were not detailed at the ceremony.
 
 </div>
 
@@ -470,7 +470,7 @@ Burkina Faso's ANPTIC launched a platform called Sereya on 3 December 2026, host
 
 **[Amendes pénales : 5 274 174 993 F CFA recouvrés au 31 octobre 2026](https://www.sidwaya.info/2026/12/06/amendes-penales-5-274-174-993-f-cfa-recouvres-au-31-octobre-2026/)** — Sidwaya, 6 December 2026
 
-e-permis de communiquer in seven courts and prisons; ANAGRASC property-declaration platform launched; to 31 Oct 2026.
+Burkina Faso's justice ministry reviewed its work to 31 October 2026 at a sector council on 4 December, Sidwaya reported. It reported deploying an electronic prison visiting permit platform in seven courts and prisons. It also reported a new platform for property declarations at the agency managing seized assets.
 
 </div>
 
@@ -622,7 +622,7 @@ Summarised under [Access to services](#access-to-services).
 
 **[Fibre optique : Orange Burkina Faso double le débit de la connexion et introduit de nouvelles offres](https://lefaso.net/spip.php?article151314)** — leFaso.net, 7 December 2026
 
-From 2 Dec 2026; Laadia 20 Mbps at FCFA 9,900 a month; entry tier 50 to 100 Mbps at FCFA 14,900.
+Orange Burkina Faso announced that it is doubling the speed of its entry fibre plan from 2 December 2026. The plan moves to 100 Mbps at an unchanged FCFA 14,900. A new home offer, Laadia, gives 20 Mbps at FCFA 9,900 a month.
 
 </div>
 
@@ -646,7 +646,7 @@ From 2 Dec 2026; Laadia 20 Mbps at FCFA 9,900 a month; entry tier 50 to 100 Mbps
 
 **[Burkina Faso : La production artisanale d'or estimée à 32,5 tonnes en 2025](https://lefaso.net/spip.php?article151330)** — leFaso.net, 7 December 2026
 
-INSD survey of 318 sites; 2024 output revised to 25.1 t from 7.1-10.9 t in official series; 2017 baseline replaced.
+Burkina Faso's statistics institute, INSD, put artisanal gold output at 32.5 tonnes in 2025, in results presented on 7 December 2026. It revised 2024 output to 25.1 tonnes, against 10.7 tonnes carried in the national accounts on a 2017 survey baseline. Data collection covered 318 sites and 9,740 miners between April and June 2026.
 
 </div>
 
@@ -662,7 +662,7 @@ INSD survey of 318 sites; 2024 output revised to 25.1 t from 7.1-10.9 t in offic
 
 **[Burkina Faso withdraws from the EITI](https://eiti.org/news/burkina-faso-withdraws-eiti)** — EITI International Secretariat, 4 December 2026
 
-Withdrawal notified by letter of 3 December 2026 after 17 years; EITI says its door remains open.
+Burkina Faso withdrew from the Extractive Industries Transparency Initiative by letter of 3 December 2026. It cited a reorganisation to strengthen national control over mining revenues. The initiative's secretariat said the country had published mining production, export, contract and revenue data since joining in 2009.
 
 </div>
 
@@ -670,7 +670,7 @@ Withdrawal notified by letter of 3 December 2026 after 17 years; EITI says its d
 
 **[Burkina Faso : Pourquoi Ouagadougou quitte l'ITIE après 17 ans de coopération transparente ?](https://www.linfodrome.com/economie/128454-burkina-faso-pourquoi-ouagadougou-quitte-l-itie-apres-17-ans-de-cooperation-transparente)** — Linfodrome, 7 December 2026
 
-Letter of 3 Dec 2026 after 17 years; national mechanism to replace it; EITI regrets, leaves door open to reapply.
+Burkina Faso's government gave notice of withdrawal from the Extractive Industries Transparency Initiative in a letter dated 3 December 2026. It cited an institutional reorganisation to strengthen national control of mining revenue. The initiative's board chair said she regretted the decision, Linfodrome reports.
 
 </div>
 

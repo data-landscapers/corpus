@@ -1,15 +1,17 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-08
+period: 2026-11-01 to 2026-12-08
 subject: infra.connect
-places: AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 3f32618eae29
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 502c8dbe2c85
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
@@ -98,6 +100,22 @@ record: 3f32618eae29
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
+
+## Algeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite-ISP (NGSO) licensing — two licences</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms, superintelligence, cybersécurité : les États-Unis discutent avec l’Algérie](https://www.wearetech.africa/fr/fils/actualites/tech/telecoms-superintelligence-cybersecurite-les-etats-unis-discutent-avec-l-algerie)** — wearetech.africa, 7 December 2026
+
+The US chargé d'affaires met Algeria's posts and telecommunications minister on 3 December 2026. According to the US embassy, they discussed superintelligence, non-geostationary satellite networks and the protection of critical infrastructure. No agreement or investment was announced.
+
+</div>
+
+</div>
 
 ## Angola
 
@@ -680,6 +698,20 @@ Gabon Fiber took over operation, maintenance and sales of the Lambaréné–Foug
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Canal+ Telecom (CanalBox) fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Canal+ Telecom Gabon : 80 % de fibre optique déployés en 10 ans et un bilan 2026 satisfaisant](https://union.sonapresse.com/fr/canal-telecom-gabon-80-de-fibre-optique-deployes-en-10-ans-et-un-bilan-2026-satisfaisant)** — L'Union - Sonapresse, 7 December 2026
+
+Canal+ Telecom Gabon said on 4 December 2026 that its fibre network reaches over 225,000 homes and businesses in Libreville and 45,000 in Port-Gentil. It says this covers more than 80% of both cities. The company also said the suspension of social networks in 2026 reduced its revenue.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -822,6 +854,28 @@ Savanna Telecom announced plans on 17 November 2026 for one million more fibre h
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kenya Power power-line fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Request for Expression of Interest: Strategic Partnerships for Nationwide Fibre Infrastructure Commercialisation, Wholesale Connectivity and Digital Inclusion (KP1/1/3A/4/1/EOI/001/26-27)](https://kplc.co.ke/storage/01M86WRBCWRA7Z2XTND2NPVEQR.pdf)** — Kenya Power and Lighting Company Plc, 24 November 2026
+
+Kenya Power has invited expressions of interest in dark fibre, wholesale capacity and colocation on its network of over 8,000 km of power-line fibre. The notice, dated 24 November 2026 on its procurement listing, seeks to establish demand by route and area. Responses are due on 16 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Power eyes more companies to lease fibre capacity](https://www.businessdailyafrica.com/bd/corporate/technology/kenya-power-eyes-more-companies-to-lease-fibre-capacity-11242500)** — Business Daily (Kenya), 7 December 2026
+
+Kenya Power is inviting more internet service providers to lease capacity on its 8,000 km of fibre, Business Daily reported on 7 December 2026. Proposals are due by 16 December. Its revenue from leasing fibre and poles fell from KES 1.48 billion to KES 1.39 billion in the year to June 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Zuku fixed internet (Wananchi Group)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -844,6 +898,14 @@ Wananchi Group, which owns Kenyan internet provider Zuku, reported a $2 million 
 **[Nyanza Digital Summit 2026 Concludes with Call for Stronger Partnerships to Drive Digital Innovation](https://www.ict.go.ke/nyanza-digital-summit-2026-concludes-call-stronger-partnerships-drive-digital-innovation)** — Ministry of Information, Communications and the Digital Economy (Kenya), 4 December 2026
 
 Kenya's ICT principal secretary told a summit in Siaya in December 2026 that more than 40,000 km of a targeted 100,000 km of fibre had been laid. He said 520 digital hubs are operating. The summit also graduated 150 digital-skills trainees.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chirchir unveils Sh5 trillion infrastructure plan for next decade](https://www.the-star.co.ke/news/2026-12-07-chirchir-unveils-sh5-trillion-infrastructure-plan-for-next-decade)** — The Star (Kenya), 7 December 2026
+
+Cabinet Secretary Davis Chirchir set out Kenya's infrastructure plans on 7 December 2026. He estimated a need of about Sh5 trillion over ten years. On digital infrastructure, he cited 14,367 km of additional fibre and 4,182 public Wi-Fi hotspots. He also cited internet connections for 5,865 public institutions.
 
 </div>
 
@@ -934,6 +996,20 @@ Liberia has regained its voting rights in the African Telecommunications Union, 
 **[Forum 5G tuniso-libyen : cap sur un numérique sécurisé](https://www.leconomistemaghrebin.com/2026/12/04/forum-5g-tuniso-libyen-cap-sur-un-numerique-securise/)** — L'Économiste Maghrébin, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 A Tunisia-Libya forum on 5G was held in Tunis on 2 and 3 December 2026. Speakers pressed for trusted vendors and cybersecurity in network procurement. Tunisia's frequency agency said fixed-wireless 5G subscriptions rose from about 9,400 in February 2025 to over 238,000 in January 2026. Libya's regulator set out a spectrum roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medusa submarine cable</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Medusa Project’s submarine cable landing operations enter execution phase](https://libyaherald.com/2026/12/medusa-projects-submarine-cable-landing-operations-enter-execution-phase/)** — Libya Herald, 7 December 2026
+
+Libya's LITC said on 7 December 2026 that a Medusa cable vessel had been authorised to leave Tripoli the previous day to begin landing operations off Misrata. The work follows the shore-end landing at Benghazi in October 2026.
 
 </div>
 
@@ -1069,6 +1145,20 @@ Malawi's ICT minister, Shadric Namalomba, said the government is exploring the e
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NEC Africa fixed-wireless 4G and 5G expansion programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NEC Africa drives R9m regional 4G and 5G expansion in Malawi](https://www.itweb.africa/article/nec-africa-drives-r9m-regional-4g-and-5g-expansion-in-malawi/rxP3jqBEJLWMA2ye)** — ITWeb Africa, 7 December 2026
+
+NEC Africa says it has agreed a R9 million 4G and 5G fixed-wireless expansion for an unnamed Malawian operator with over six million subscribers, ITWeb reported on 7 December 2026. New deployment areas include Mzuzu. A security upgrade valued at about US$500,000 is still under evaluation.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1162,6 +1252,20 @@ Mauritius's ICTA set up a multi-stakeholder committee to speed up mobile mast in
 **[Mauritius Telecom Upgrades Fibre Internet Speeds for 300,000 Households](https://techafricanews.com/2026/11/26/mauritius-telecom-upgrades-fibre-internet-speeds-for-300000-households/)** — Tech Africa News, 26 November 2026
 
 Mauritius Telecom announced on 25 November 2026 that it had raised speeds on its residential fibre packages at no extra charge, reaching nearly 300,000 households. Some packages are two to three times faster. Customers on higher-speed packages also receive faster uploads and larger data allowances. The upgrades took effect on 25 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mauritius Africa-Asia Cable (MAAC) to America-India Connect</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritius unveils the Mauritius Africa-Asia Cable connecting to the America-India Connect Initiative](https://platformafrica.com/2026/12/07/mauritius-unveils-the-mauritius-africa-asia-cable-connecting-to-the-america-india-connect-initiative/)** — Platform Africa, 7 December 2026
+
+Mauritius unveiled the landing station of the Mauritius Africa-Asia Cable on 7 December 2026. Mauritius Telecom and Emtel invested equally in the subsea link, which connects to Google's America-India Connect network.
 
 </div>
 
@@ -1833,6 +1937,34 @@ Openserve is Telkom's wholesale fibre business. On 4 December 2026 it said its a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SITA and Limpopo Connexion infrastructure-sharing partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SITA and Limpopo Connexion begin work towards a partnership on connectivity, data centre and cloud services for government](https://southafricatoday.net/technology/sita-and-limpopo-connexion-begin-work-towards-a-partnership-on-connectivity-data-centre-and-cloud-services-for-government/)** — South Africa Today (SITA / Limpopo Connexion statement), 7 December 2026
+
+South Africa's State Information Technology Agency and Limpopo Connexion have set up a task team on sharing connectivity, data-centre and cloud infrastructure for the provincial government. It is to report within 90 days, according to their statement published on 7 December 2026. A memorandum of understanding could follow if a lawful basis is confirmed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telkom universal service and access obligations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA amends Telkom's universal service and access obligations](https://www.icasa.org.za/news/2026/icasa-amends-telkoms-universal-service-and-access-obligations)** — Independent Communications Authority of South Africa (ICASA), 7 December 2026
+
+South Africa's communications regulator ICASA announced new universal service obligations for Telkom on 7 December 2026, approved on 20 October. Telkom must connect 171 Thusong government service centres at 30 Mbps or more, with public Wi-Fi. The work is due within three years of the effective date unless ICASA approves an extension.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1973,6 +2105,20 @@ Zanzibar officials told the fifth Digital Infrastructure Stakeholders Conference
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GIGA Tanzania school connectivity project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania, ITU advance school connectivity plans through GIGA Co-Design Workshop](https://techreviewafrica.com/news/8711/tanzania-itu-advance-school-connectivity-plans-through-giga-co-design-workshop)** — Tech Review Africa, 7 December 2026
+
+Tanzania's communications regulator and the International Telecommunication Union held a school connectivity workshop in Dar es Salaam from 30 November to 4 December 2026. National institutions worked through infrastructure modelling under the Giga Tanzania Project. The report records no decision.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -2014,6 +2160,20 @@ Tunisia's communication technologies minister told parliament on 19 November 202
 **[الوكالة الوطنية للترددات: مستويات التعرض للمجالات الكهرومغناطيسية في تونس آمنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1126334-%d8%a7%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%aa%d8%b1%d8%af%d8%af%d8%a7%d8%aa-%d9%85%d8%b3%d8%aa%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa/)** — Assabah News, 4 December 2026
 
 Tunisia's frequency agency reported in November 2026 that public exposure to electromagnetic fields stayed well below limits from July to September. Of readings from 16 probes, 62.5% were under 4 volts per metre, against a limit of 28.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G commercial service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les abonnements à l'internet fixe 5G en hausse de 183,4 %](https://www.mosaiquefm.net/fr/national-tunisie/1539586/les-abonnements-a-l-internet-fixe-5g-en-hausse-de-183-4)** — Mosaique FM, 7 December 2026
+
+Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, up 183.4% from 160,967 a year earlier, according to the regulator, INT. The total was 9,425 in February 2025.
 
 </div>
 
@@ -2148,6 +2308,34 @@ Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to 
 **[Minister Mavetera challenges ZARNet to lead Zimbabwe’s AI revolution](https://www.heraldonline.co.zw/minister-mavetera-challenges-zarnet-to-lead-zimbabwes-ai-revolution/)** — The Herald (Zimbabwe), 3 December 2026
 
 Zimbabwe's ICT minister, Tatenda Mavetera, spoke at the ZARNet 2026-2030 strategic plan review workshop. The Chronicle reported this on 3 December 2026. She asked ZARNet to offer shared AI computing to universities. She also asked it to build home-grown AI tools for education and to strengthen cybersecurity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet penetration rate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for affordable broadband in every African household. She said 4G reached 96% of Zimbabwe's urban population and 63.5% of its rural population. She also proposed that African states consider a laboratory to test imported AI models before use.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink satellite service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe makes major demand as Starlink prepares 2027 expansion](https://www.thesouthafrican.com/technology/zimbabwe-makes-major-demand-as-starlink-prepares-2027-expansion/)** — The South African, 7 December 2026
+
+Zimbabwe's ICT minister, Tatenda Mavetera, said the government has asked Starlink to set up a local point of presence. Data would be stored locally and open to checks. Starlink is preparing a ground station in the country for the first quarter of 2027. Ministry figures put its subscribers above 104,000 in the second quarter of 2026, about 20% up on the first.
 
 </div>
 
