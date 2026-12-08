@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-08
 period: 2026-11-01 to 2026-12-08
 place: MAR
-ledger_rows: 38
+ledger_rows: 59
 not_held: 13
-record: 75bec78ac76a
+record: 3f8b831f91ec
 ---
 
 # News, Nov – Dec 2026
@@ -27,20 +27,78 @@ record: 75bec78ac76a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
 
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Development Commission (decree 2.23.951)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">New Development Model</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Telecom and digital-inclusion audit 2018-2025: universal service fund spent under 7% a year, MDH3,964m balance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications sector general orientation note</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[التحول الرقمي وتدبير نظم المعلومات.. المجلس الأعلى للحسابات يوصي باستكمال الإطار الاستراتيجي لقطاع المواصلات](https://www.medi1news.com/ar/article/418851.html)** — Medi1News, 8 December 2026
+
+Telecom framework stale since 2023; 4G covers 52% of territory; 16.5% interact digitally with administrations.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -86,6 +144,28 @@ Morocco's AI minister, Ahmed Rahhou, told the Chamber of Representatives on 7 De
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital administration bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration: cinq mesures pour accélérer la transformation numérique et intégrer l’IA](https://fr.le360.ma/economie/administration-cinq-mesures-pour-accelerer-la-transformation-numerique-et-integrer-lia_H3JY6GVSUNC7VKRJQJVR5IZKMI/)** — Le360, 8 December 2026
+
+Rahhou to MPs, 7 Dec 2026: draft law 12-24 on digital service, binding Idarati, single digital account, Dar Al Mouwaten.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[نموذج لغوي وطني ومنصة سيادية.. الحكومة تكشف خطتها لتقنين الذكاء الاصطناعي وحماية المعطيات](https://al3omk.com/1217587.html)** — Al3omk, 8 December 2026
+
+Five administration workstreams; draft law 12.24 on digital services still pending; Idarati made binding reference.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -97,6 +177,20 @@ Morocco's AI minister, Ahmed Rahhou, told the Chamber of Representatives on 7 De
 **[La CNDP fait adopter une résolution internationale sur la protection de la vie privée à Bruxelles](https://fr.al3omk.com/44902.html)** — Al Oamk, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Global Privacy Assembly adopted a resolution on privacy-enhancing technologies put forward by Morocco's CNDP at its 48th annual conference in Brussels on 17 November 2026. Nine other authorities supported it. The CNDP also joined a meeting of the NADPA-RAPDP network, whose secretariat Morocco holds, on its strategic plan and the harmonisation of national data-protection laws.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection deliberation 788 Bis on cameras in fuel trucks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Camions d’hydrocarbures : la CNDP encadre les caméras embarquées](https://telquel.ma/instant-t/2026/12/08/camions-dhydrocarbures-la-cndp-encadre-les-cameras-embarquees_2021905/)** — TelQuel, 8 December 2026
+
+Deliberation 788 Bis, 23 Oct 2026: four-minute event clips, AI only for fatigue, no disciplinary surveillance.
 
 </div>
 
@@ -127,6 +221,22 @@ Morocco's public prosecution authority and France's Justice Ministry signed a de
 **[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Des guichets bancaires et postaux envisagés pour faciliter l’accès aux services publics](https://lematin.ma/nation/services-publics-des-guichets-bancaires-et-postaux-pour-faciliter-lacces/379777)** — Le Matin, 7 December 2026
+
+Bank and post-office counters as service points; data exchange past 500m operations; MAD 24.09bn telecom pledges.
 
 </div>
 
@@ -181,6 +291,28 @@ Morocco's AI and digital minister, Ahmed Rahhou, set out his ministry's 2027 pro
 **[AI & digital strategy: Ahmed Rahhou’s pragmatic blueprint](https://telquel.ma/2026/11/27/ai-digital-strategy-ahmed-rahhous-pragmatic-blueprint_2020171)** — TelQuel, 27 November 2026
 
 Morocco's Minister of Artificial Intelligence and Digital Transformation, Ahmed Rahhou, addressed the House of Representatives on 16 November 2026. He said Morocco will not compete with the firms building AI platforms, and will choose the stages where sovereignty is attainable. The AI Made in Morocco roadmap and Morocco Digital 2030 remain the framework. The January targets set by his predecessor were absent from his remarks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications universal service fund</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[التحول الرقمي وتدبير نظم المعلومات.. المجلس الأعلى للحسابات يوصي باستكمال الإطار الاستراتيجي لقطاع المواصلات](https://www.medi1news.com/ar/article/418851.html)** — Medi1News, 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -242,6 +374,14 @@ Minister Ahmed Rahhou told parliament on 16 November 2026 that national roaming,
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -267,6 +407,36 @@ Summarised under [Connectivity](#connectivity).
 **[Morocco’s mobile subscriptions reach 61.66 million by end of September 2026](https://en.hespress.com/149548-moroccos-mobile-subscriptions-reach-61-66-million-by-end-of-september-2026.html)** — Hespress, 20 November 2026
 
 Morocco had 61.66 million mobile subscriptions and 44.3 million internet subscriptions at the end of September 2026, according to ANRT data reported on 20 November 2026. Mobile penetration stood at 165.5%, against 166% a year earlier. Fibre to the home rose 27.2% in a year to 1.65 million, and ADSL fell to 1.30 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rural coverage programme of the national high-speed plan</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Des guichets bancaires et postaux envisagés pour faciliter l’accès aux services publics](https://lematin.ma/nation/services-publics-des-guichets-bancaires-et-postaux-pour-faciliter-lacces/379777)** — Le Matin, 7 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[التحول الرقمي وتدبير نظم المعلومات.. المجلس الأعلى للحسابات يوصي باستكمال الإطار الاستراتيجي لقطاع المواصلات](https://www.medi1news.com/ar/article/418851.html)** — Medi1News, 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -452,6 +622,14 @@ Morocco's justice minister criticised the banks on 4 November 2026 for not respo
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 ### Other GovTech and e-Gov
@@ -512,6 +690,66 @@ On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dar Al Mouwaten proximity spaces for digital procedures</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Des guichets bancaires et postaux envisagés pour faciliter l’accès aux services publics](https://lematin.ma/nation/services-publics-des-guichets-bancaires-et-postaux-pour-faciliter-lacces/379777)** — Le Matin, 7 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Administration: cinq mesures pour accélérer la transformation numérique et intégrer l’IA](https://fr.le360.ma/economie/administration-cinq-mesures-pour-accelerer-la-transformation-numerique-et-integrer-lia_H3JY6GVSUNC7VKRJQJVR5IZKMI/)** — Le360, 8 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[نموذج لغوي وطني ومنصة سيادية.. الحكومة تكشف خطتها لتقنين الذكاء الاصطناعي وحماية المعطيات](https://al3omk.com/1217587.html)** — Al3omk, 8 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single digital account on Idarati</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Des guichets bancaires et postaux envisagés pour faciliter l’accès aux services publics](https://lematin.ma/nation/services-publics-des-guichets-bancaires-et-postaux-pour-faciliter-lacces/379777)** — Le Matin, 7 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Administration: cinq mesures pour accélérer la transformation numérique et intégrer l’IA](https://fr.le360.ma/economie/administration-cinq-mesures-pour-accelerer-la-transformation-numerique-et-integrer-lia_H3JY6GVSUNC7VKRJQJVR5IZKMI/)** — Le360, 8 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[نموذج لغوي وطني ومنصة سيادية.. الحكومة تكشف خطتها لتقنين الذكاء الاصطناعي وحماية المعطيات](https://al3omk.com/1217587.html)** — Al3omk, 8 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -543,6 +781,34 @@ A Fez-Meknes summit proposed a regional micro data centre, a digital health lab,
 **[الرقمنة تجمد مداخيل الجماعات](https://assabah.ma/965422.html)** — Assabah, 26 November 2026
 
 Faults in the Treasury-General's integrated expenditure and revenue management system held up revenue collection in Moroccan communes, Assabah reported on 26 November 2026. Commune staff blamed the faults on delays in developing the system's software.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Territorial digital transformation governance framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conception du cadre de gouvernance de la transformation digitale territoriale](https://www.ungm.org/Public/Notice/324948)** — United Nations Global Marketplace (UNDP Morocco notice), 7 December 2026
+
+UNDP Morocco RFP UNDP-MAR-00598 for a territorial digital-governance framework; bids close 21 Dec 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Territorial digital transformation platforms</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -597,6 +863,14 @@ Morocco's AI, Digital Transition and Administrative Reform Ministry presented it
 **[بـ”الدارجة” ولجميع المغاربة.. الحكومة توظف الذكاء الاصطناعي لتبسيط 2800 مسطرة إدارية](https://al3omk.com/1208688.html)** — Al3omk, 10 November 2026
 
 Ahmed Rahhou is Morocco's Minister of AI, Digital Transition and Administrative Reform. On 10 November 2026 he presented his ministry's 2027 sub-budget to the House of Representatives' Interior Committee. He said the ministry is using AI to find which of about 2,800 administrative procedures can be simplified. Al3omk reports he also said the 1918–2026 Official Gazette archive will be opened to AI tools to speed legal drafting and research.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+First open-source national LLM due 2027; MAD 1.079bn 2027 investment; 400,000 Official Bulletin pages digitised.
 
 </div>
 
@@ -696,11 +970,165 @@ A study of 588 Moroccan teachers found university staff more willing than second
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Doctoral grants in AI, digital transformation and cybersecurity</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Enrolment in public-university digital streams</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Higher school of engineers in digital transformation and AI, Mohammedia</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital and AI training programme in youth centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">The Global Clinic Africa cybersecurity clinics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Al Akhawayn mobilise le MIT et UC Berkeley pour la cybersécurité en Afrique](https://www.infomediaire.net/the-global-clinic-africa-al-akhawayn-cybersecurite/)** — Infomediaire, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Ifrane Declaration signed by nine; student cyber clinics for African SMEs and health facilities, African-led.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#digital-divides">Digital divides</a>
+</nav>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">People interacting digitally with administrations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[التحول الرقمي وتدبير نظم المعلومات.. المجلس الأعلى للحسابات يوصي باستكمال الإطار الاستراتيجي لقطاع المواصلات](https://www.medi1news.com/ar/article/418851.html)** — Medi1News, 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proximity digital relay centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National access-to-information portal (PNDAI)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National open-data portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 ### Geospatial data
 
