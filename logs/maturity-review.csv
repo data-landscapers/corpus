@@ -2,7 +2,7 @@ study,key,indicator_id,last_reviewed,minutes,tokens,staged,agreement,rulings
 accesstoinformationlaw,law,gov.legislate--access-to-information-legislation,2026-12-07,19,58,128,95,0
 addressregister,address,dpi.registry--address-register,2026-11-22,11,60,122,100,2
 admindata,admin,data.statistics--statistics-from-administrative-data,2026-11-27,31,84,74,50,0
-agrisatellite,agrisat,data.geospatial--agricultural-use-of-satellite-data,2026-11-23,15,69,168,95,6
+agrisatellite,agrisat,data.geospatial--agricultural-use-of-satellite-data,2026-12-08,18,87,163,95,0
 aiabuse,aiharm,tech.ai--control-of-ai-abuse,2026-11-24,18,53.1,101,100,0
 aigovernment,govai,tech.ai--use-of-ai-in-government-administration,2026-11-24,18,53.1,80,100,1
 ailaw,law,gov.legislate--ai-legislation-regulations,2026-11-25,10,32,28,100,3
