@@ -51,6 +51,10 @@ AUTHORS = ROOT / "build" / "whos-who" / "authors.csv"
 AUTHOR_COLS = ["source_url", "name_as_written", "position", "org_as_written", "slug_hint",
                "tense", "year", "year_to", "slug_fixed", "place"]
 AUTHOR_POSITIONS = {"Journalist", "Author"}
+# How the default *Author* reads on the page: bare, beside the publisher, it reads as staff
+# (Yves Akaffou at International IDEA, CORPUS housekeeping 115). Renamed at publish only,
+# since the position is part of a person's anchor (`whos-who-people.py`).
+AUTHOR_SHOWN = {"Author": "Contributing author"}
 
 _spec = importlib.util.spec_from_file_location("entity_variants", ROOT / "scripts" / "entity-variants.py")
 EV = importlib.util.module_from_spec(_spec)

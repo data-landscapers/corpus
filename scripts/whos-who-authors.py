@@ -16,7 +16,7 @@ country; `whos-who-orgs.py` and `whos-who-people.py` read them beside the cache.
   or is written whole (two words or more, not ending on a connector, or an acronym), is the
   author's row, and no default row is made for that author.
 - **Otherwise the default.** *Journalist* at the publication for `newspaper`, `trade` and
-  `agency`; *Author* for every other kind. The publication is `publications.csv`'s name for
+  `agency`; *Author* for every other kind, shown as *Contributing author* (`W.AUTHOR_SHOWN`). The publication is `publications.csv`'s name for
   the source's registrable domain, its slug `slugify(publication)` (so an outlet already
   tagged as an entity is the same body), its place the row's `country`.
 - **Repositories and platforms.** A copy on `doi.org`, PubMed Central or the like is placed

@@ -124,7 +124,7 @@ def main() -> int:
     cache = load("whos_who_cache", ROOT / "scripts" / "whos-who-cache.py")
     # An author row's post is the one its piece states, or *Journalist* or *Author*
     # (`whos-who-authors.py`): held to the test bar the role word, which is officeholders'.
-    authored = {r["position"] for r in W.read_csv(W.AUTHORS, W.AUTHOR_COLS)}
+    authored = {W.AUTHOR_SHOWN.get(p, p) for p in (r["position"] for r in W.read_csv(W.AUTHORS, W.AUTHOR_COLS))}
     bad = sorted({r["position"] for r in rows if r["position"] not in authored
                   and cache.position_fault(re.sub(r" \(former\)$", "", r["position"]))})
     if bad:
