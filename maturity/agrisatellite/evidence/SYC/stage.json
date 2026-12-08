@@ -1,18 +1,18 @@
 {
- "iso3": "SYC",
- "cells": [
-  {
-   "sub_indicator": "agrisat",
-   "stage": "no evidence",
-   "service": "",
-   "published": "",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found says whether satellite data is used in farming.",
-   "note": "No row on satellite data in farming has been found, so no stage is set.",
-   "as_at": "2026-11-23"
-  }
- ]
+  "iso3": "SYC",
+  "cells": [
+    {
+      "sub_indicator": "agrisat",
+      "stage": "no evidence",
+      "service": "",
+      "published": "",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "",
+      "gaps": "Nothing found says whether satellite data is used in farming.",
+      "note": "No row on satellite data in farming has been found, so no stage is set.",
+      "as_at": "2026-12-08"
+    }
+  ]
 }

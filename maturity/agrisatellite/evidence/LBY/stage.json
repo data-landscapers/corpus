@@ -1,18 +1,18 @@
 {
- "iso3": "LBY",
- "cells": [
-  {
-   "sub_indicator": "agrisat",
-   "stage": "2",
-   "service": "underway",
-   "published": "",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBY-001",
-   "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
-   "note": "Libyan research bodies trained on and trialled GMES tools in 2024 and 2025 and plan to adopt them. No service in use is shown, so not 3.",
-   "as_at": "2026-11-23"
-  }
- ]
+  "iso3": "LBY",
+  "cells": [
+    {
+      "sub_indicator": "agrisat",
+      "stage": "2",
+      "service": "underway",
+      "published": "",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBY-001",
+      "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
+      "note": "Libyan research bodies trained on and trialled GMES tools in 2024 and 2025 and plan to adopt them. No service in use is shown, so not 3.",
+      "as_at": "2026-12-08"
+    }
+  ]
 }

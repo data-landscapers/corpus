@@ -1,6 +1,6 @@
 # Agricultural use of satellite data: satellite data in agriculture
 
-*As at 2026-11-24.*
+*As at 2026-12-08.*
 
 ## The norm
 
@@ -11,10 +11,10 @@ The African Space Strategy asks that space-derived products be used for decision
 | Stage | Answers |
 |---|---|
 | 1 Absent | A source from the past three years says no farming service or institution uses satellite or remote-sensing data. |
-| 2 Under way | Yes to 1 |
-| 3 In service | Yes to 2 |
-| 4 Published | Yes to 3 |
-| 5 Reaching farmers | Yes to 4 |
+| 2 Under way | Yes to 1: satellite data is studied, piloted, planned or used by a partner |
+| 3 In service | Yes to 2: a government body runs the service, or receives and uses what a partner built |
+| 4 Published | Yes to 3: that service issues bulletins, maps or forecasts on a schedule |
+| 5 Reaching farmers | Yes to 4: that service's reach is counted |
 
 ## Countries by stage
 

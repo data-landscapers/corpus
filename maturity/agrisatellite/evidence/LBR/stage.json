@@ -1,18 +1,18 @@
 {
- "iso3": "LBR",
- "cells": [
-  {
-   "sub_indicator": "agrisat",
-   "stage": "2",
-   "service": "underway",
-   "published": "",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBR-001",
-   "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
-   "note": "The Environmental Protection Agency sought consultants in April 2026 to build a system using satellite imagery for sectors including agriculture. That is preparation, so not 3.",
-   "as_at": "2026-11-23"
-  }
- ]
+  "iso3": "LBR",
+  "cells": [
+    {
+      "sub_indicator": "agrisat",
+      "stage": "2",
+      "service": "underway",
+      "published": "",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBR-001",
+      "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
+      "note": "The Environmental Protection Agency sought consultants in April 2026 to build a system using satellite imagery for sectors including agriculture. That is preparation, so not 3.",
+      "as_at": "2026-12-08"
+    }
+  ]
 }

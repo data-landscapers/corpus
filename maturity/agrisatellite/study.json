@@ -57,12 +57,12 @@
    "norm_short": "The African Space Strategy asks that space-derived products be used for decision-making; the AU Digital Agriculture Strategy asks for remote sensing in monitoring and forecasting.",
    "criteria": [
     "A source from the past three years says no farming service or institution uses satellite or remote-sensing data.",
-    "A ministry, agency or research institute used satellite or remote-sensing data in a farming study or pilot, or is preparing a service that will.",
-    "A government crop-monitoring, drought or locust early-warning, or land-use service using satellite data is in service, for part of the country or for one purpose.",
-    "Such a service publishes bulletins, maps or forecasts on a schedule.",
-    "A number of farmers, extension workers or districts receiving advice, alerts or insurance based on the service's satellite data is on record."
+    "Satellite or remote-sensing data is used in a farming study or pilot, in a partner's own service, or in a government service still being prepared.",
+    "A crop-monitoring, drought or locust early-warning, or land-use service using satellite data is in service. A government body runs it, or receives and uses what a partner built.",
+    "That service issues bulletins, maps or forecasts on a schedule.",
+    "A source counts the farmers, extension workers or districts receiving advice, alerts or insurance based on that service's satellite data."
    ],
-   "criteria_of": "c1f74e232bc6"
+   "criteria_of": "fa12974c50da"
   }
  ],
  "classes": [
@@ -114,7 +114,8 @@
  ],
  "flags": [],
  "source_dated": ["service", "published"],
- "searched": "2026-11-23",
+ "searched": "2026-12-08",
+ "ladder_rewritten": "2026-12-08",
  "ladder": {
   "counter": "first",
   "sub": "agrisat",

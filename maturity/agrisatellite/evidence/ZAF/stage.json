@@ -1,18 +1,18 @@
 {
- "iso3": "ZAF",
- "cells": [
-  {
-   "sub_indicator": "agrisat",
-   "stage": "4",
-   "service": "inservice",
-   "published": "scheduled",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZAF-001;ZAF-002",
-   "gaps": "No source found since October 2023 counts farmers or districts reached by satellite-based advice or alerts.",
-   "note": "ARC-ISCW's satellite imagery database feeds the monthly Umlindi newsletter and the Crop Estimates Committee. No count of farmers or districts reached is shown, so not 5.",
-   "as_at": "2026-11-23"
-  }
- ]
+  "iso3": "ZAF",
+  "cells": [
+    {
+      "sub_indicator": "agrisat",
+      "stage": "4",
+      "service": "inservice",
+      "published": "scheduled",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZAF-001;ZAF-002",
+      "gaps": "No source found since October 2023 counts farmers or districts reached by satellite-based advice or alerts.",
+      "note": "ARC-ISCW's satellite imagery database feeds the monthly Umlindi newsletter and the Crop Estimates Committee. No count of farmers or districts reached is shown, so not 5.",
+      "as_at": "2026-12-08"
+    }
+  ]
 }
