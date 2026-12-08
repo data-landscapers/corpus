@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-zaf-sita-limpopo-connexion-partnership",
+ "facts": [],
+ "systems": [
+  {
+   "system": "SITA data centre and cloud capabilities",
+   "country_label": "SITA",
+   "class": "other",
+   "platform": "",
+   "owner": "State Information Technology Agency (SITA)",
+   "tiers": ""
+  }
+ ],
+ "note": "No data centre for hire, Tier or hosting of government data in a named data centre is stated; SITA's capabilities are mentioned only generally."
+}

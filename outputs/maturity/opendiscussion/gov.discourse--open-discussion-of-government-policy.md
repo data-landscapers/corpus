@@ -23,9 +23,9 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 0 |
-| 2 Nascent | 28 |
+| 2 Nascent | 29 |
 | 1 Absent | 17 |
-| Unplaced | 7 |
+| Unplaced | 6 |
 | No evidence | 2 |
 
 ## Countries
@@ -118,6 +118,12 @@ A journalist was charged over a WhatsApp message in February 2026; courts struck
 
 - The Consumer Federation of Kenya (COFEK), a civil-society group, challenged in the High Court the award of the Digital Superhighway tenders to Nightigale (EA) Limited over alleged conflict of interest, and on 2026-09-04 won an order quashing the Attorney-General's advisory opinion of 1 October 2024 clearing the procurement; it lost its bid to void the contracts ([source, 2026-09-04](https://www.pulse.co.ke/story/ag-opinion-clearing-sh15bn-digital-superhighway-tender-quashed-2026090416090271184)).
 - CPJ says journalist Peter Mwita was detained seven days from 31 December and charged on 25 February 2026 over a WhatsApp message alleging links between a Mombasa politician and a gang ([source, 2026-02-25](https://cpj.org/2026/02/kenya-court-due-to-rule-on-cybercrimes-law-as-another-journalist-faces-jail/)).
+
+### Lesotho: 2 Nascent
+
+Civil society criticised government policy in 2024; whether anyone was punished for speech in the past year is not known.
+
+- MISA Lesotho on 24 September 2024 criticised the government for reintroducing the Computer Crime and Cybersecurity Bill instead of prioritising the Access to Information Bill ([source, 2024-09-24](https://monitor.civicus.org/explore/csos-denounce-proposed-cyber-law-lack-of-access-to-information-law/)).
 
 ### Liberia: 2 Nascent
 
@@ -353,12 +359,6 @@ Not established: No source dated in the last three years says a newspaper, broad
 Two counts list a 2025 internet shutdown without a month, and nothing found shows policy criticised in public, so no stage is set.
 
 Not established: Access Now and ISS Africa list a shutdown in 2025 with no month, so it is not shown inside the twelve months. Nothing found says government policy is criticised in public inside the country.
-
-### Lesotho: Unplaced
-
-Courts struck down criminal defamation, reported in 2026 without a date, but no recent public criticism of policy is known, so no stage is set.
-
-Not established: No source dated in the last three years says a newspaper, broadcaster, party or group inside the country criticised a government policy in public, and none says the internet was cut in the last twelve months.
 
 ### Mauritania: Unplaced
 

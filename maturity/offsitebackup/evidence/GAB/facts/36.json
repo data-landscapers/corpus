@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-gab-finam-cyberattaque-apdpvp-controle",
+ "facts": [],
+ "systems": [
+  {
+   "system": "FINAM backup site (site de secours)",
+   "country_label": "Gabon",
+   "class": "other",
+   "platform": "",
+   "owner": "FINAM",
+   "tiers": ""
+  }
+ ],
+ "note": "The backup site and restored backups are a private microfinance lender's, not a public body's, and no place is named."
+}

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
-      "use": "used",
+      "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-010;CIV-005;CIV-009",
-      "gaps": "No source found shows the law in regular use in the last two years.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-01"
+      "stage_sources": "CIV-010;CIV-005;CIV-014;CIV-015;CIV-016",
+      "gaps": "",
+      "note": "Stage 4c 2026-12-08: four or more separate cases in two years, all against fraud and sextortion: two prosecutions naming law 2013-451 in 2025 and sentences in June, July and October 2026 (CIV-014 to CIV-016). The false-information arrest is not counted.",
+      "as_at": "2026-12-08"
     }
   ]
 }

@@ -166,6 +166,9 @@ MOZ,FSAU rural connectivity project,MOZ,ruralaccess,,INCM,,2025-04-24-moz-e-m-ma
 MOZ,PROSPERA,Mozambique,other,"agricultural advisory service (Olá Produtor, AI-backed)",Government of Mozambique,,2026-11-11-moz-chapo-launches-prospera-to-strengthen-households-productive-capacity
 MOZ,GovNet,GovNet,other,,Government of Mozambique,,2026-01-01-iati-xi-iati-ec-intpa-2026-act-63473-mozambique-digital-skills-and-govnet-access
 MOZ,Fundo do Serviço de Acesso Universal (FSAU),Mozambique,ruralaccess,,INCM,,2026-11-30-moz-incm-fsdmoc-digital-inclusion-mou
+MOZ,Universal Access Services Fund,Mozambique,ruralaccess,,,,2026-12-07-moz-incm-5g-4g-towers-rural-connectivity-targets
+MOZ,Digital Acceleration and Inclusive Connectivity Project (PADIM),Mozambique,ruralaccess,,,,2026-12-07-moz-incm-5g-4g-towers-rural-connectivity-targets
+MOZ,National Broadband Portal,Mozambique,other,,INCM,,2026-12-07-moz-incm-5g-4g-towers-rural-connectivity-targets
 MRT,Fonds d'accès universel aux services (FAUS),Mauritanie,other,,Government of Mauritania,,2026-07-31-emergence-conseil-ministres-nouveau-decret-gestion-faus-tresor-public
 MRT,Projet de couverture integrale des services de communication electronique dans les zones frontalieres,Mauritania,ruralaccess,fibre optic backbone with solar-powered coverage sites and radio links,Ministry of Digital Transformation and Regulatory Authority,phases 1 to 3,2024-12-28-mrt-ami-couverture-zones-frontalieres-phases-2-3
 MRT,southern border zones communication coverage project,Mauritania,ruralaccess,,Ministry of Digital Transformation,,2023-12-28-mrt-ami-couverture-zones-frontalieres-sud-axe-1
@@ -185,6 +188,7 @@ MWI,Connect-a-School,Malawi,other,,Macra (Universal Service Fund),,2024-09-16-mw
 MWI,Digital Malawi Acceleration Project (DMAP),Malawi,ruralaccess,,MACRA Universal Service Fund,,2026-03-25-mwi-usf-supports-expansion-of-digital-connectivity
 MWI,USF Tower Site Initiative,USF Tower Site Initiative (98 towers),ruralaccess,,PPPC with MACRA and MoICT,,2026-01-14-mwi-usf-tower-site-initiative-set-to-bridge-malawi-s-digital-divide
 MWI,Universal Service Fund,Malawi,other,,MACRA,,2025-10-29-mwi-usf-malawi-completes-mobile-network-tower-development-project-to-boost
+MWI,NEC Africa 4G and 5G fixed wireless access expansion programme,Malawi,other,Mimosa Networks,unnamed Malawian telecom operator,,2026-12-07-mwi-nec-africa-4g-5g-expansion
 NAM,Universal Service Fund,Namibia,ruralaccess,,CRAN,,2026-09-01-nam-usf-annual-report-2025-companion
 NAM,Universal Service Fund,Namibia,ruralaccess,,CRAN,"Phase 1, Phase 2",2026-04-09-telecom-namibia-cran-usf-phase2-agreement
 NAM,Universal Service Fund,Namibia,ruralaccess,,CRAN,,2025-03-19-thebrief-namibia-universal-service-fund-launch-n145-million-seed-funding
@@ -222,6 +226,7 @@ NGA,Project BRIDGE (Building Resilient Digital Infrastructure for Growth),Nigeri
 NGA,Emerging Technology Centre (OGITECH),Nigeria,other,,USPF,,2025-02-20-nga-uspf-emerging-technology-centre-ogitech-handover
 NGA,Project BRIDGE,Nigeria,ruralaccess,fibre network,Bridge Open Access,national,2026-12-01-fg-targets-december-for-90-000km-fibre-rollout
 NGA,Incentive-Based Spectrum Investment Framework (IBSIF),"Proposed NCC framework, in development",ruralaccess,,Nigerian Communications Commission,,2026-12-05-nga-ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path
+NGA,Project BRIDGE,NGA,ruralaccess,open-access terrestrial fibre network,"Bridge Open Access Limited, majority privately owned; FMCIDE oversight",,2026-12-07-nga-project-bridge-imo-groundbreaking
 RWA,Connect Rwanda,Rwanda,ruralaccess,,MINICT,phase 2,2024-03-19-rwa-rwanda-launches-connect-rwanda-program-phase-2-encourages-responsible
 SDN,Universal Service Fund,Sudan,ruralaccess,,TPRA,,2023-04-01-sdn-paradigm-londa-2022-sudan-universal-service
 SEN,FDSUT,SEN,other,,,,2026-09-11-sen-vibractu-starlink-fracture-numerique-sane
@@ -279,6 +284,7 @@ UGA,Access Infrastructure Program,Uganda,other,,UCUSAF,,2024-02-06-uga-ucc-ucusa
 UGA,National Data Transmission Backbone Infrastructure Phase V,Uganda,ruralaccess,fibre,Government of Uganda,,2024-12-05-uga-uganda-expands-data-infrastructure-to-advance-digital-transformation-i
 UGA,UCUSAF,Uganda Communications Universal Service and Access Fund,ruralaccess,,Government of Uganda,,2026-11-11-uga-itu-pp26-policy-statement-uganda
 UGA,Universal Access Fund,Universal Access Fund,ruralaccess,,Uganda Communications Commission,,2026-11-11-uga-uganda-highlights-digital-transformation-agenda-at-itu-confe
+UGA,ICT4Farmers,Uganda,other,toll-free telephone service,,,2026-12-06-ken-agricultural-extension-digital-age-opinion
 ZAF,SA Connect,South Africa,ruralaccess,,government,,2026-10-10-zaf-sundaytimes-usaasa-needy-person-digital-subsidy-consultation
 ZAF,needy person digital subsidy consultation (Electronic Communications Act s. 88),South Africa,other,,Usaasa,,2026-10-10-zaf-sundaytimes-usaasa-needy-person-digital-subsidy-consultation
 ZAF,Universal Service and Access Fund (USAF),South Africa,ruralaccess,,USAASA,,2026-10-05-usaasa-usaf-manual-approved
@@ -290,6 +296,7 @@ ZAF,SA Connect,South Africa,ruralaccess,Wi-Fi hotspots,Department of Communicati
 ZAF,SA Connect,South Africa,ruralaccess,,Broadband Infraco and SITA,,2025-03-15-zaf-the-technically-insolvent-state-owned-broadband-company-that-lost-r459
 ZAF,Eastern Cape Fibre Project,South Africa,ruralaccess,,"SITA, Liquid and Eastern Cape Provincial Government",provincial government sites,2024-12-03-zaf-liquid-spends-r1bn-on-fibre-network-expansion-across-sa
 ZAF,SA Connect,South Africa,ruralaccess,,Government of South Africa,,2026-11-30-sa-revives-plans-for-r12-5bn-undersea-internet-cable-to-asia
+ZAF,Telkom Universal Service and Access Obligations (connectivity to 171 Thusong Service Centres),South Africa,other,,ICASA; Telkom SA SOC Limited,,2026-12-07-zaf-icasa-amends-telkom-universal-service-obligations
 ZMB,UASF,Zambia,ruralaccess,,ZICTA,,2026-06-17-zicta-assesses-uasf-projects-muchinga
 ZMB,Universal Access and Service Fund (UASF),Zambia,ruralaccess,,ZICTA,,2025-09-01-zicta-uasf-copperbelt-northwestern
 ZMB,national broadband mapping system,Zambia,other,geospatial system,ZICTA (system custodian),,2026-02-01-africa-broadband-mapping-zambia-national-event-report
@@ -304,3 +311,4 @@ ZWE,Universal Service Fund,Zimbabwe,other,,POTRAZ,,2025-10-10-zimbabwe-postal-an
 ZWE,Tower Relocation Project,Tower Relocation Project (TRP),ruralaccess,Universal Services Fund,POTRAZ,,2025-09-16-zwe-tower-relocation-project-brings-mobile-connectivity-to-marginalised-co
 ZWE,Presidential Internet Scheme,Zimbabwe,ruralaccess,,"Ministry of ICT, Postal and Courier Services",,2025-07-24-zwe-ict-ministry-donates-250-starlink-kits-to-local-authorities
 ZWE,Starlink Kit Roll-Out,Zimbabwe,ruralaccess,Starlink,"Ministry of ICT, Postal and Courier Services with Potraz",,2026-04-17-zwe-unlocking-the-great-zimbabwe-firewall-maphisa-goes-global-how-uhuru-tu
+ZWE,Universal Service Fund,Zimbabwe,ruralaccess,,POTRAZ,,2026-12-07-zwe-mavetera-broadband-every-household-atu-day

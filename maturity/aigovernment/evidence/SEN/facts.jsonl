@@ -98,3 +98,4 @@
 {"n": 422, "slug": "2026-11-24-sen-lanacim-renforce-lacces-a-linformation-climatique-grace-aux-outils-num", "facts": [], "systems": [{"system": "Sprout (chatbot WhatsApp)", "country_label": "SEN", "class": "other", "platform": "WhatsApp", "owner": "", "tiers": ""}], "note": "The AI chatbot was only presented at a training workshop; no tender, pilot, test or service use is stated."}
 {"n": 423, "slug": "2026-12-03-sen-dakar-accueille-la-3e-conference-edtech-uemoa-2026", "facts": [], "systems": [], "note": "No government use of AI stated."}
 {"n": 424, "slug": "2025-02-04-sen-sante-lancement-au-senegal-dune-ia-pour-la-surveillance-des-zoonoses", "facts": [], "systems": [], "note": "Only a health-sector surveillance AI; no AI in administration."}
+{"n": 426, "slug": "2026-12-04-sen-techreviewafrica-senegal-canada-geomatics-geoai", "facts": [], "systems": [], "note": "No government AI system stated; only exploratory GeoAI cooperation."}

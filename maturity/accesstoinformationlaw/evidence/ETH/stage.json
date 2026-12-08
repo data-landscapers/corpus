@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "3",
+      "stage": "4",
       "standing": "in-force",
-      "reach": "",
+      "reach": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-003;ETH-001",
-      "gaps": "No source found names rules made under the proclamation or says the Ombudsman has taken up its oversight in practice. Nothing found says the Freedom of Information Proclamation passed on 25 June 2026 has been published.",
-      "note": "The 2008 proclamation is in force, and parliament's passing of a replacement on 25 June 2026 does not lower the stage. The Ombudsman is not shown at work on it, so the stage stops at 3.",
-      "as_at": "2026-12-07"
+      "stage_sources": "ETH-011;ETH-003;ETH-001",
+      "gaps": "No source found dates a decision, figures of requests or another application of the proclamation in the last three years.",
+      "note": "Stage 4c 2026-12-08: Ethiopia's official return to UNESCO shows the Ombudsman, the oversight body, publishing a report and keeping figures in 2022, so the law is put to work. The 2022 figures are outside three years, so not 5.",
+      "as_at": "2026-12-08"
     }
   ]
 }

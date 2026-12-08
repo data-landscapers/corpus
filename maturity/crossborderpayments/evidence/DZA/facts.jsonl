@@ -73,3 +73,5 @@
 {"n": 216, "slug": "2025-12-19-dza-madjid-messaoudene-dg-de-la-satim-la-monetique-un-pilier-de-la-souvera", "facts": [], "systems": [], "note": "The document states nothing this study asks for Algeria."}
 {"n": 217, "slug": "2025-10-16-dza-paiement-mobile-plus-de-70-000-utilisateurs-du-systeme-de-paiement-dz", "facts": [], "systems": [], "note": "Document states nothing on cross-border payments."}
 {"n": 218, "slug": "2024-06-04-dza-lancement-de-l-interoperabilite-des-paiements-mobiles", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 220, "slug": "2026-12-07-dza-echorouk-abef-300000-merchants-electronic-payment", "facts": [], "systems": [{"system": "International card issuing and processing project with SATIM", "country_label": "DZA", "class": "other", "platform": "payment cards", "owner": "banks with SATIM", "tiers": ""}], "note": "Only an announced project for international cards and transaction processing, with no named corridor, pilot, licence or drafted rules."}
+{"n": 221, "slug": "2026-12-07-dza-echorouk-cib-card-ceilings-180000-payment-terminals", "facts": [], "systems": [], "note": "Domestic card payments only."}

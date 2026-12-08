@@ -1,6 +1,6 @@
 # Cybersecurity legislation: cybercrime and cybersecurity law
 
-*As at 2026-12-01.*
+*As at 2026-12-08.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The Malabo Convention's third chapter commits each party to legal measures again
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 13 |
-| 4 Operating | 11 |
+| 5 Mature | 14 |
+| 4 Operating | 10 |
 | 3 Established | 25 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
@@ -29,6 +29,16 @@ The Malabo Convention's third chapter commits each party to legal measures again
 | No evidence | 0 |
 
 ## Countries
+
+### Cote d'Ivoire: 5 Mature
+
+The 2013 cybercrime law is in force and in regular use, with several sextortion sentences reported in 2026.
+
+- The PLCC arrested a man for online sexual blackmail and fraud totalling 9,432,000 FCFA and presented him to the prosecutor under law no. 2013-451 ([source, 2025-11-07](https://www.aip.ci/cote-divoire-aip-la-plcc-demantele-un-reseau-de-chantage-sexuel-en-ligne-impliquant-un-faux-profil-feminin/)).
+- AIP reports the PLCC arrested a marabout, who was presented to the prosecutor and prosecuted for threatening to spread sexual images and e-wallet fraud under loi n°2013-451 and the Penal Code ([source, 2025-10-31](https://www.aip.ci/cote-divoire-aip-cybercriminalite-un-marabout-arrete-pour-arnaque-et-chantage-sur-son-ami-a-abidjan/)).
+- The US Department of Justice states that Alpha Ba and Kanaga Lazeni Edmond Coulibaly were each sentenced to 10 years in prison in Côte d'Ivoire in June 2026 for sextortion, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-06](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
+- The US Department of Justice states that Rodrigue Herbert Koffi, Bali Jean Michel Daboue and Diawara Mohamed Dit Douba were sentenced to 10 years in prison in Côte d'Ivoire on 24 July 2026 for sextortion, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-07-24](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
+- The US Department of Justice states that on 22 October Alfred Kassi, Moussa Diaby and Oumar Cisse were each sentenced to 20 years and Oumarou Ouédraogo to 10 years in prison in Côte d'Ivoire over a sextortion network, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-10-22](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
 
 ### Egypt: 5 Mature
 
@@ -138,14 +148,6 @@ A cybercrime law has been in force since 2018; courts used it in two 2025 cases.
 - The CRIET placed opposition activist Julien Kande in pretrial detention on 12 June 2025 for harassment by electronic communication and publishing false news, with trial set for 1 July ([source, 2025-06-12](https://www.rfi.fr/fr/afrique/20250616-b%C3%A9nin-la-d%C3%A9tention-d-un-militant-pour-ses-publications-en-ligne-relance-le-d%C3%A9bat-sur-le-code-du-num%C3%A9rique)).
 - Benin's CRIET convicted two men on 10 June 2025 of fraud by means of a computer system, sentencing them to 36 and 50 months and a 1 million CFA franc fine each ([source, 2025-06-10](https://africaho.bj/article/criet-deux-cybercriminels-lourdement-condamnes/)).
 - Benin's national digital investigations centre (CNIN) said on 29 May 2026 that offences involving AI images are prosecutable under article 576 of the Digital Code ([source, 2026-05-29](https://www.wearetech.africa/fr/fils/actualites/tech/benin-l-usage-non-autorise-de-l-ia-sur-l-image-d-autrui-peut-couter-44-400-d-amende)).
-
-### Cote d'Ivoire: 4 Operating
-
-The 2013 cybercrime law is in force; a man was prosecuted under it in October 2025.
-
-- The PLCC arrested a man for online sexual blackmail and fraud totalling 9,432,000 FCFA and presented him to the prosecutor under law no. 2013-451 ([source, 2025-11-07](https://www.aip.ci/cote-divoire-aip-la-plcc-demantele-un-reseau-de-chantage-sexuel-en-ligne-impliquant-un-faux-profil-feminin/)).
-- AIP reports the PLCC arrested a marabout, who was presented to the prosecutor and prosecuted for threatening to spread sexual images and e-wallet fraud under loi n°2013-451 and the Penal Code ([source, 2025-10-31](https://www.aip.ci/cote-divoire-aip-cybercriminalite-un-marabout-arrete-pour-arnaque-et-chantage-sur-son-ami-a-abidjan/)).
-- AIP reports that the suspect was referred to the prosecutor under law no. 2013-451 of 19 June 2013 on the fight against cybercrime ([source, 2025-11-07](https://www.aip.ci/cote-divoire-aip-la-plcc-demantele-un-reseau-de-chantage-sexuel-en-ligne-impliquant-un-faux-profil-feminin/)).
 
 ### Ethiopia: 4 Operating
 

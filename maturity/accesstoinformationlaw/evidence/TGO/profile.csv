@@ -1,3 +1,3 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-TGO,law,standing,coverage,in-force,2025-12-29,TGO-002;TGO-003;TGO-005,,
-TGO,law,reach,coverage,rules,2024-06-28,TGO-001;TGO-004;TGO-006,,
+TGO,law,standing,coverage,in-force,2025-12-29,TGO-002;TGO-003;TGO-005;TGO-007,,
+TGO,law,reach,coverage,applied,2023-06,TGO-010,TGO-004=rules;TGO-009=rules;TGO-008=rules;TGO-001=rules;TGO-006=rules,

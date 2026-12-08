@@ -46,3 +46,6 @@ GHA,e-zwich,Ghana,other,biometric smart card,GhIPSS,,2024-04-06-gha-implementing
 GHA,GhQR,Ghana,other,universal QR,GhIPSS,,2024-04-06-gha-implementing-instant-payments-in-ghana
 GHA,Mobile money,Ghana,retail,DEMI platforms,Dedicated electronic money issuers,,2026-03-01-gha-fintech-sector-report-2025-full-year
 GHA,GhanaPay,Ghana,retail,USSD *707# and app,GhIPSS,,2024-05-03-gha-moving-funds-from-bank-account-to-ghanapay-mobile-money-is-hassle-free
+GHA,MTN Mobile Money,Ghana,retail,mobile money,MobileMoney Fintech Limited,Medium KYC; Enhanced KYC,2026-12-07-gha-fidelity-yello-save-restored-new-limits
+GHA,Y'ello Save,Ghana,other,MoMo-linked savings,Fidelity Bank Ghana,,2026-12-07-gha-fidelity-yello-save-restored-new-limits
+GHA,GhQR,Ghana,retail,QR payments,,,2026-12-07-gha-fidelity-yello-save-restored-new-limits

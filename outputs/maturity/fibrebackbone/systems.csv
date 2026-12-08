@@ -123,6 +123,7 @@ COG,PCN,Projet de couverture nationale,backbone,,Congo Telecom,,2024-08-30-cog-l
 COG,second national fibre backbone,Congo,backbone,,,,2026-02-16-cog-congo-expands-international-bandwidth-with-2africa-landing
 COG,Projet de Couverture Nationale,Republic of Congo,backbone,,,,2025-07-01-cog-data-center-market-brief-republic-of-congo
 COG,National fibre backbone (backbone Sud),Congo,backbone,DWDM (Nokia),"Government of Congo, PPP with Silicone Connect",,2024-07-16-cog-le-congo-booste-sa-connectivite-modernisation-historique-de-la-fibre-o
+COG,National backbone Matombi - Pointe-Noire - Brazzaville,Nouveau backbone national Matombi - Pointe-Noire - Brazzaville,backbone,,,,2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension
 COM,"Digital connectivity project (inter-island connectivity, ANADEN data centre)",projet de connectivité numérique,other,,ANADEN (government),,2026-08-14-comores-bad-mcdf-connectivite-numerique
 COM,National Fiber Optic Backbone Transmission Network Project,National Fiber Optic Backbone Transmission Network Project,backbone,Huawei,Comores Telecom,,2018-01-01-eximbank-cn-com-001-china-eximbank-provides-rmb-567-million
 COM,"Telecommunications Network Modernization Project (Huri network, FTTH extension to 57 sites)",Nafassi FTTH,other,Huawei,Comores Telecom,,2018-01-01-eximbank-cn-com-001-china-eximbank-provides-rmb-567-million
@@ -187,6 +188,7 @@ GAB,Backbone National Gabonais,Gabon,backbone,fibre,SPIN (operated by Gabon Fibe
 GAB,Gabon Fiber,Gabon,backbone,optical fibre,SPIN and Gabon Telecom with the ministry,,2026-10-24-gab-gabon-digital-interview-notre-ambition-est-de-faire-de-libreville-la-capitale-af
 GAB,Airtel Gabon Libreville-Port-Gentil fibre network,Gabon,backbone,fibre,Airtel Gabon,,2024-09-30-gab-telecommunications-au-gabon-airtel-investit-plus-de-4-milliards-de-fcf
 GAB,Lambarene-Fougamou-Mouila fibre section,Lambarene-Fougamou-Mouila fibre,backbone,,Gabon Fiber,,2026-11-16-gab-gabon-fiber-lambarene-mouila
+GAB,Canal+ Telecom Gabon fibre network (Canalbox),"more than 225,000 homes and businesses in Libreville and 45,000 in Port-Gentil; over 80% of both cities",other,,Canal+ Telecom Gabon,,2026-12-07-gab-canal-telecom-gabon-fibre-bilan-2026
 GHA,CSquared/NEDCo northern fibre project,,other,,CSquared Ghana Ltd; NEDCo power lines,,2026-09-09-ustda-csquared-ghana-fibre-feasibility
 GHA,Dig Once policy (road fibre chambers),Dig Once,other,,"Ministry of Communication, Digital Technology and Innovations",,2026-05-14-dig-once-policy-fibre-cost-cut-myjoy
 GHA,MTN Ghana fibre network,MTN fibre network,other,,MTN Ghana,,2026-04-18-mtn-fibre-cable-sabotage-157-sites-myjoy
@@ -393,6 +395,7 @@ NGA,Project BRIDGE,Nigeria,backbone,open-access fibre network,Bridge Open Access
 NGA,Project BRIDGE,Nigeria,backbone,fibre,Bridge Open Access Limited,,2026-12-02-nga-techcabal-nigeria-begins-1-6bn-fibre-rollout-katsina
 NGA,Project BRIDGE,Nigeria,backbone,fibre,Bridge Open Access,national,2026-12-01-fg-targets-december-for-90-000km-fibre-rollout
 NGA,Project BRIDGE,Nigeria,other,,Government of Nigeria,,2026-12-02-nga-techcabal-nigeria-broadband-penetration-hits-60
+NGA,Project BRIDGE,NGA,backbone,open-access terrestrial fibre network,"Bridge Open Access Limited, majority privately owned; FMCIDE oversight",national,2026-12-07-nga-project-bridge-imo-groundbreaking
 RWA,Project East2West,East2West,other,terrestrial fibre (dark fibre and active capacity),Bayobab (MTN GlobalConnect) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 RWA,National Backbone Optic Fiber,National Backbone Optic Fiber,backbone,,Government of Rwanda; managed and operated by a designated company under an SLA with RDB,central and local government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
 RWA,National Data Center,NDC,other,,"Government of Rwanda, run by a selected managing company",government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
@@ -591,3 +594,4 @@ ZWE,African Fibre Networks national fibre backbone,African Fibre Networks (forme
 ZWE,Dandemutande national fibre backbone,Dandemutande,backbone,,Dandemutande,,2026-04-29-potraz-abridged-sector-performance-report-q4-2025
 ZWE,Africom national fibre backbone,Africom,backbone,,Africom,,2026-04-29-potraz-abridged-sector-performance-report-q4-2025
 ZWE,TelOne fibre-to-the-home project,Zimbabwe,other,GPON,TelOne,,2026-08-24-myzimbabwe-telone-fibre-ppp-expansion
+ZWE,national fibre backbone,Zimbabwe,backbone,fibre,,,2026-12-07-zwe-mavetera-broadband-every-household-atu-day

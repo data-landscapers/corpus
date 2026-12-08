@@ -16,3 +16,4 @@
 {"n": 39, "slug": "2026-05-08-gha-actpol-submits-comments-on-the-draft-cybersecurity-amendment-bill", "facts": [], "systems": [], "note": "Document concerns a cybersecurity bill; nothing on a statistics law."}
 {"n": 48, "slug": "2026-03-12-gha-gss-press-release-mou-25-mdas", "facts": [{"sub_indicator": "law", "aspect": "standing", "value": "in-force", "fact": "The Ghana Statistical Service describes itself as operating as stipulated in Section 3 of the Statistical Service Act, 2019 (Act 1003).", "as_of": "2019", "date_precision": "year", "system": "Statistical Service Act, 2019 (Act 1003)", "class": "law"}], "systems": [], "note": ""}
 {"n": 49, "slug": "2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa", "facts": [], "systems": [], "note": "Document is about South Africa."}
+{"n": 50, "slug": "2026-11-30-gha-ghana-proposes-15-bills-to-reform-digital-ecosystem-laws", "facts": [], "systems": [], "note": "No statistics law named."}

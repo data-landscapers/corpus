@@ -141,6 +141,7 @@ DZA,BaridiMob,Algeria,other,mobile app,Algerie Poste,,2025-05-11-dza-pourquoi-al
 DZA,SATIM Visa/Mastercard local card personalisation,Algeria,other,,SATIM,,2026-10-29-dza-visa-et-mastercard-l-encaissement-international-reste-co-teux-pour-les
 DZA,DZMobPay (GIE Monétique),Algeria,other,,GIE Monétique,,2026-11-06-dpi-map-2026-11-12
 DZA,CPAzonepay,Algeria,other,Visa and Mastercard,Crédit Populaire d'Algérie,,2026-11-13-dza-cpa-cpazonepay-electronic-payment-from-abroad
+DZA,International card issuing and processing project with SATIM,DZA,other,payment cards,banks with SATIM,,2026-12-07-dza-echorouk-abef-300000-merchants-electronic-payment
 EGY,PAPSS,Egypt,crossborder,,Afreximbank,,2026-09-23-enterpriseam-instapay-papss-egypt-integration
 EGY,InstaPay,Egypt,other,,,,2026-09-23-enterpriseam-instapay-papss-egypt-integration
 EGY,PAPSS Card,Egypt,crossborder,,Afreximbank,,2026-09-20-papss-meeza-card-integration-waya
@@ -161,6 +162,9 @@ EGY,Etisalat Cash,Egypt,crossborder,mobile wallet,e& Egypt,inbound only,2025-04-
 EGY,InstaPay/IPIN,Egypt,other,,,,2026-11-06-dpi-map-2026-11-12
 EGY,Balad,Egypt,crossborder,,First Circle Capital portfolio company,,2026-11-18-first-circle-capital-closes-26-million-african-fintech-fund
 EGY,PAPSS,Egypt,crossborder,Pan-African Payment and Settlement System,Afreximbank,,2025-09-09-egy-masrawy-cbe-approves-eight-banks-for-papss
+EGY,Buna,منصة «بُنى» للمدفوعات العربية,crossborder,,,,2026-12-06-egy-almal-senate-committee-buna-papss-local-currency
+EGY,PAPSS,نظام التسوية الإفريقي «PAPSS»,crossborder,,,,2026-12-06-egy-almal-senate-committee-buna-papss-local-currency
+EGY,REPSS,نظام «REPSS» لدول الكوميسا,crossborder,,COMESA,,2026-12-06-egy-almal-senate-committee-buna-papss-local-currency
 ETH,PAPSS,Ethiopia,crossborder,,Afreximbank,,2026-10-04-mobile-money-wallets-set-to-link-with-papss
 ETH,PAPSS,ETH,crossborder,Pan-African Payment and Settlement System,Afreximbank with the African Union,,2026-09-30-eth-fsxbusiness-ethiopia-joins-papss-31st-member
 ETH,National Digital Payment Strategy 2026-2030,Ethiopia,other,,Government of Ethiopia / NBE,,2025-12-09 Ethiopia launches National Digital Payments Strategy 2026-2030
@@ -237,6 +241,7 @@ GNQ,Muni Dinero,Muni Dinero,other,mobile app,MUNI S.A. with BANGE,,2026-11-16-gn
 GNQ,SYSTAC,Equatorial Guinea,crossborder,BEAC,BEAC,,2026-04-08-beac-rapport-services-paiement-cemac-2024
 GNQ,SYSTAC,Equatorial Guinea,crossborder,BEAC,BEAC,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
 GNQ,Muni Dinero,Equatorial Guinea,other,MUNI S.A.,Banco Nacional de Guinea Ecuatorial,,2024-01-01-xca-beac-rapport-services-de-paiement-cemac-2023
+GNQ,Muni Dinero,GNQ,crossborder,e-wallet via USSD *423#,Muni Dinero,,2025-03-14-gnq-guinea-ecuatorial-presenta-una-nueva-aplicacion-para-facilitar-las-tra
 KEN,PAPSS,Kenya,crossborder,,,,2026-09-20-papss-im-bank-kenya-go-live-techreviewafrica
 KEN,PAPSS,Kenya,crossborder,,Afreximbank,,2026-09-17-ken-tech-ish-papss-growth-pesalink-termination-switch
 KEN,Pesalink,Kenya,other,bank-owned switch,banks,,2026-09-17-ken-tech-ish-papss-growth-pesalink-termination-switch
@@ -374,6 +379,7 @@ NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,202
 NGA,PAPSS,Nigeria,crossborder,,,,2026-02-19-nga-digital-cross-border-payments-global-finance-and-economic-transformati
 NGA,National Payment Stack (NPS),Nigeria,other,NIBSS,NIBSS,,2026-12-04-nga-nibss-payment-stack-processes-n13tn-in-258m-transactions
 NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,2026-12-02-nga-cbn-circular-categorisation-fx-authorised-dealers
+NGA,Pesa,Nigeria,crossborder,app and wallet,Pesa,,2026-12-07-pesa-cards-esims-savings-launch
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -479,6 +485,7 @@ TZA,SADC-RTGS,Tanzania,crossborder,,,,2026-06-02-bot-national-payment-system-ann
 TZA,Pan-African Payment and Settlement System (PAPSS),Tanzania,crossborder,,,,2026-06-02-bot-national-payment-system-annual-report-2025
 TZA,Tanzania Instant Payment System (TIPS),Tanzania,crossborder,,Bank of Tanzania,,2026-06-02-bot-national-payment-system-annual-report-2025
 TZA,Mobile money cross-border payments,Tanzania,crossborder,"M-Pesa, Mixx by Yas, Airtel Money, Halopesa",,,2026-06-02-bot-national-payment-system-annual-report-2025
+TZA,eKash - Tanzania Instant Payment System link,Tanzania,crossborder,,,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 UGA,PAPSS,Uganda,crossborder,Pan-African Payment and Settlement System,PAPSS,participating bank: UBA Uganda,2026-08-03-papss-uba-uganda-joins
 UGA,COMESA Digital Retail Payment Platform,Uganda,crossborder,,COMESA,,2025-03-01-comesa-eu-partnership-shaping-a-digital-future
 UGA,EAPS,Uganda,crossborder,,,,2025-10-06 BoU's New Payment System Cuts Delays and Boosts E-Money by 28.6%

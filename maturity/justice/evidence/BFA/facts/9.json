@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-06-bfa-justice-casem-e-permis-anagrasc-platforms",
+ "facts": [],
+ "systems": [
+  {
+   "system": "e-permis de communiquer",
+   "country_label": "Burkina Faso",
+   "class": "other",
+   "platform": "",
+   "owner": "Ministère de la Justice",
+   "tiers": "seven courts and prisons"
+  },
+  {
+   "system": "ANAGRASC-Déclaration immobilière",
+   "country_label": "Burkina Faso",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Neither platform is said to manage court cases, take case filings or publish decisions or case status."
+}

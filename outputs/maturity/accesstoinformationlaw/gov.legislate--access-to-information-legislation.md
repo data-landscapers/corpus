@@ -21,8 +21,8 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 11 |
-| 4 Operating | 11 |
-| 3 Established | 10 |
+| 4 Operating | 12 |
+| 3 Established | 9 |
 | 2 Nascent | 14 |
 | 1 Absent | 6 |
 | Unplaced | 0 |
@@ -58,7 +58,7 @@ Kenya's 2016 Access to Information Act is in force; its oversight commission ord
 
 Liberia's 2010 Freedom of Information Act is in force; in October 2026 its commission ordered a state agency to release records and fined it.
 
-- The Commission ordered the EPA to release the requested records within 15 working days and fined it L$9,000 for withholding them ([source, 2026-10](https://allafrica.com/stories/202610130246.html)).
+- The Commission ordered the EPA to release the requested records within 15 working days and fined it L$9,000 for withholding them ([source, 2026-10](https://thedaylight.org/2026/10/11/the-daylight-wins-transparency-battle-against-epa/)).
 - The article reports the Independent Information Commission, with an Executive Director and outreach and compliance directors, running a compliance campaign under the Freedom of Information Act from 11 August to 2 September 2026; the document gives no date for the Commission's setting up, so this is dated to its publication on 6 September 2026 ([source, 2026-09-06](https://gnnliberia.com/iic-cental-step-up-transparency-anti-corruption-drive/)).
 - The article says the Independent Information Commission is enforcing compliance with the country's Freedom of Information Act of 2010 across public bodies ([source, 2010](https://gnnliberia.com/iic-cental-step-up-transparency-anti-corruption-drive/)).
 
@@ -131,6 +131,14 @@ Burkina Faso's 2015 access law is in force and existing bodies oversaw it in 202
 
 - Burkina Faso's government told UNESCO's 2024 SDG 16.10.2 survey, for the year 2023, that Law No. 051-2015/CNT on the right of access to public information and administrative documents gives the legal guarantee ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/BurkinaFaso_SDG16102_2024.pdf)).
 - The government told UNESCO that the law's oversight is held by the national data protection commission, the national human rights commission, a ministry or agency and the Conseil Supérieur de la Communication, which in 2023 published an annual report, gave guidance and training, raised awareness and kept statistics on requests or appeals ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/BurkinaFaso_SDG16102_2024.pdf)).
+
+### Ethiopia: 4 Operating
+
+Ethiopia's 2008 proclamation is in force and its Ombudsman reported on it in 2022; use in the last three years is not known.
+
+- Ethiopia's survey response states that the Ombudsman, the oversight institution under the access to information guarantee, published an annual report, raised public awareness and kept statistics on requests and appeals in 2022 ([source, 2022](https://www.unesco.org/sites/default/files/medias/fichiers/2024/10/Ethiopia_SDG16102_2023.pdf)).
+- The document lists the Mass Media and Access to Information Proclamation No. 590/2008 among Ethiopia's laws and says the Ethiopian Institution of the Ombudsman was designated the organ responsible for implementing freedom of information, and that studies find it ineffective for lack of resources to evaluate public bodies; no date is given, so the document's published date is used ([source, 2023-06-01](https://www.cardeth.org/sites/default/files/New%20Media%20Legislations%20and%20their%20Implementations%20in%20Ethiopia.pdf)).
+- Proclamation No. 590/2008 on Freedom of the Mass Media and Access to Information, dated 4 December 2008, is proclaimed under Article 55(1) of the Constitution; its preamble affirms individuals' right to access information held by public bodies and a legal obligation on public officials to facilitate it (only the preamble is in the captured text) ([source, 2008-12-04](https://justice.gov.et/en/law/a-proclamation-to-provide-for-freedom-of-the-mass-media-and-access-to-information/)).
 
 ### Gambia: 4 Operating
 
@@ -216,13 +224,6 @@ Botswana's Access to Information Act of 2024 is made and starts on a date set by
 Cabo Verde's 2022 law on access to administrative documents is in force; no source found reports rules made under it and an oversight body.
 
 - This document is the text of Lei n.º 10/X/2022 on access to and reuse of administrative documents, approved 8 April 2022, promulgated 9 May 2022 and published 16 May 2022, which gives everyone a right to consult, copy and be informed of administrative documents held by public bodies and takes effect 180 days after publication ([source, 2022-05-09](https://boe.incv.cv/Bulletins/Download/4230)).
-
-### Ethiopia: 3 Established
-
-Ethiopia's 2008 proclamation is in force; parliament passed a replacement in June 2026, and its publication has not been found.
-
-- The document lists the Mass Media and Access to Information Proclamation No. 590/2008 among Ethiopia's laws and says the Ethiopian Institution of the Ombudsman was designated the organ responsible for implementing freedom of information, and that studies find it ineffective for lack of resources to evaluate public bodies; no date is given, so the document's published date is used ([source, 2023-06-01](https://www.cardeth.org/sites/default/files/New%20Media%20Legislations%20and%20their%20Implementations%20in%20Ethiopia.pdf)).
-- Proclamation No. 590/2008 on Freedom of the Mass Media and Access to Information, dated 4 December 2008, is proclaimed under Article 55(1) of the Constitution; its preamble affirms individuals' right to access information held by public bodies and a legal obligation on public officials to facilitate it (only the preamble is in the captured text) ([source, 2008-12-04](https://justice.gov.et/en/law/a-proclamation-to-provide-for-freedom-of-the-mass-media-and-access-to-information/)).
 
 ### Guinea: 3 Established
 

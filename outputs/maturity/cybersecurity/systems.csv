@@ -91,6 +91,8 @@ CAF,Agence Nationale de la Cybersecurite,Central African Republic,response,,Stat
 CAF,Plateforme de cybersecurite et de certification electronique,Central African Republic,other,,"Backbone project (CAB), AfDB and EU supported",,2023-02-08-afdb-inauguration-dorsale-optique-nationale-rca
 CAF,CCIS,Cellule Centrafricaine de l'Internet et de la Sécurité,response,,Presidency,,2025-01-01-caf-historique
 CAF,ANCy,Agence nationale de la cybersécurité,other,,,,2024-01-26-caf-face-a-l-explosion-des-crimes-la-centrafrique-approuve-une-loi-sur-la
+CAF,Agence nationale de cybersécurité (ANCy),ANCy,response,,,,2026-12-07-caf-cybersecurity-strategy-2027-2031
+CAF,Cellule centrafricaine de l'Internet et de la sécurité (CCIS),CCIS,other,,Presidency of the Republic,,2026-12-07-caf-cybersecurity-strategy-2027-2031
 CIV,ANSSI-CI,Agence nationale de la sécurité des systèmes d'information (ANSSI-CI),response,,Ministry of Digital Transition and Technological Innovation (supervising ministry),,2026-10-13-civ-cybersecurite-la-cote-divoire-organise-sa-premiere-simulatio
 CIV,ANSSI-CI,Agence nationale de la sécurité des systèmes d'information (ANSSI-CI),response,,Ministry of Digital Transition and Technological Innovation (supervising ministry),,2026-08-25-coulibaly-talnan-jean-honor-anssi-la-c-te-d-ivoire-a-un-besoin-de-2000
 CIV,ANSSI-CI,Agence nationale de la sécurité des systèmes d'information (ANSSI-CI),response,,Ministry of Digital Transition and Technological Innovation (supervising ministry),,2026-07-29-cote-divoire-anssi-1200-certified-experts
@@ -147,6 +149,7 @@ CIV,PLCC (Plateforme de lutte contre la cybercriminalite),Cote d'Ivoire,other,,A
 CIV,CI-CERT,Cote d'Ivoire Computer Emergency Response Team,response,,,,2026-02-21-air-cote-d-ivoire-victime-d-une-cyberattaque
 CIV,ANSSI-CI,Agence Nationale de la Securite des Systemes d'Information,response,,,,2026-02-21-air-cote-d-ivoire-victime-d-une-cyberattaque
 CIV,ANSSI,Agence nationale de la sécurité des systèmes d'information,response,,Government of Côte d'Ivoire,,2026-12-04-civ-cote-divoire-lanssi-appelle-les-organisations-publiques-et-privees-a-r
+CIV,Plateforme de lutte contre la cybercriminalité (PLCC),Plateforme de lutte contre la cybercriminalité,other,,,,2026-12-07-civ-cybercriminalite-sextorsion-17-suspects-abobo-fbi
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-21-antic-cirt-cybersecurity-systems-patnuc-techafricanews
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,"2026-01-27 Cameroon deploys cybersecurity system to protect DPI, boost digital trust"
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-01-world-bank-cmr-2026-antic-cirt-cybersecurity-patnuc-bw07
@@ -213,6 +216,7 @@ CPV,national SOC,Cabo Verde,response,,NOSi,,2025-12-31-cpv-2026-ciber-seguranca
 CPV,DGTED,Direcção-Geral das Telecomunicações e Economia Digital,other,,Government of Cabo Verde,,2026-11-13-cpv-microsoft-outage-state-platforms
 CPV,SISP,SISP,other,,,,2026-12-04-cpv-sisp-incidente-seguranca-informatica
 CPV,SOC/CSIRT-RTPE,NOSi SOC/CSIRT-RTPE,other,,NOSi,,2026-12-03-cpv-nosi-campanha-nacional-ciberseguranca
+CPV,vinti4,rede vinti4,other,,Sociedade Interbancária e Sistemas de Pagamentos (SISP),,2026-12-05-cpv-comunicado-do-banco-de-cabo-verde-sobre-incidente-de-segurana-na-rede
 DJI,ANC Djibouti (DJ-CERT),Autorité Nationale de Cybersécurité,response,,,,2026-07-09-anc-dj-cert-igad-cyber-exercise-lanation
 DJI,Autorite Nationale de Cybersecurite (ANC),Autorite Nationale de Cybersecurite (ANC),response,,"Presidency of the Republic, supervised by the Direction Generale de la Securite Nationale",,"2025-12-15 Loi n 195-AN-25 portant creation de l'Autorite Nationale de Cybersecurite (Djibouti, JO)"
 DJI,DJ-CERT,DJ-CERT,response,,ANC,,"2025-12-15 Loi n 195-AN-25 portant creation de l'Autorite Nationale de Cybersecurite (Djibouti, JO)"
@@ -228,6 +232,7 @@ DJI,CERT,DJI,response,,ANSIE,,2025-01-14-dji-travaux-de-la-2ieme-seance-du-mardi
 DJI,ANC,Autorite Nationale de Cybersecurite (ANC),other,,Government of Djibouti,,2026-11-09-djibouti-anc-cybersecurity-campaign-assembly
 DJI,ANC,National Cybersecurity Authority (ANC),response,,Government of Djibouti,,2026-01-01-dji-djibouti-global-hub
 DJI,Agence nationale de cyber securite,Agence nationale de cyber securite,other,,,,2026-10-29-dji-lutte-contre-la-cybercriminalite-quatre-affaires-elucidees-par-la-sect
+DJI,CyberSafe,plateforme CyberSafe (internet-signalement.gouv.dj),other,,,,2026-12-07-dji-lanation-cyberharcelement-protection-mineurs-en-ligne
 DZA,MPT-CERT,"MPT-CERT (Sectoral Center for Vigilance, Detection and Response to Cyber Incidents)",other,,Ministry of Posts and Telecommunications,,2026-06-15-mpt-cert-cyber-incident-response--techafricanews
 DZA,MPT-CERT,"MPT-CERT (sectoral centre for vigilance, alert and response to IT incidents)",other,,Ministry of Posts and Telecommunications,,2026-06-15-mpt-cert-cyber-incident-response-centre-echorouk
 DZA,Information Systems Security Agency,Information Systems Security Agency,response,,Ministry of National Defence,,2026-03-05-national-cybersecurity-strategy-2025-2029--wearetech
@@ -243,6 +248,7 @@ DZA,ASSI,Agence de la sécurité des systèmes d'information,response,,Ministry 
 DZA,CNOSSI,Centre National Opérationnel de Sécurité des Systèmes d'Information,response,,,,2024-07-29-dza-apres-la-panne-informatique-mondiale-les-recommandations-de-care
 DZA,ONPPE cyber-vigilance cell,Algeria,other,,Organe national de protection et de promotion de l'enfance,,2026-11-19-dza-radioalgerie-onppe-cellule-vigilance-cybernetique
 DZA,Agence de securite des systemes d'information,Agency for Information Systems Security,other,,Ministry of National Defence,,2025-06-30-dza-cybersecurity-bill-before-government
+DZA,National information systems security strategy 2025-2029,stratégie nationale de sécurité des systèmes d'information,response,,,,2026-12-07-dza-usa-telecoms-ai-cybersecurity-talks
 EGY,EG-CERT (Egyptian Computer Emergency Readiness Team),Egypt,response,,NTRA,,2024-09-18-tra-egypt-tier1-itu-cybersecurity-index
 EGY,National Cybersecurity Strategy 2023-2027,Egypt,response,,,,2024-09-18-tra-egypt-tier1-itu-cybersecurity-index
 EGY,Supreme Cybersecurity Council,Egypt,response,,Egypt,,2026-09-27-egy-technotime-cybersecurity-digital-sovereignty-arab-security-conference
@@ -262,6 +268,7 @@ EGY,National Cybersecurity Strategy 2023-2027,National Cybersecurity Strategy 20
 EGY,EG-CERT,EG-CERT,response,,NTRA,,2026-11-08-egy-telecom-egypt-e-finance-mou-we-innovate-star-graduation
 EGY,Egyptian Supreme Cybersecurity Council,Egyptian Supreme Cybersecurity Council (ESCC),response,,Cabinet of Ministers,chaired by the Minister of Communications and Information Technology,2018-11-01-egy-escc-national-cybersecurity-strategy-2017-2021
 EGY,Sector CERTs and CSIRTs,Computer Emergency Readiness and Response Teams in critical sectors,other,,,"planned; sector level, building on the ICT sector's experience",2018-11-01-egy-escc-national-cybersecurity-strategy-2017-2021
+EGY,Egyptian Comprehensive Cybersecurity Framework for the Financial and Banking Sector (EG-FinCSF v2.0),الإطار المصري الشامل للأمن السيبراني للقطاع المالي والمصرفي,other,,Central Bank of Egypt,,2026-12-06-egy-youm7-cbe-financial-sector-cybersecurity-framework-v2
 ETH,Information Network Security Administration (INSA),Information Network Security Administration (INSA),response,,Government of Ethiopia,,2026-09-30-ethiopia-establishes-financial-sector-cybersecurity-forum-to-improve-digital-res
 ETH,Information Network Security Administration (INSA),Information Network Security Administration (INSA),response,,Government of Ethiopia,,2026-08-07-ethiopia-critical-infrastructure-cybersecurity-proclamation-insa
 ETH,National Computer Emergency Response Team (CERT),National CERT,response,,Government of Ethiopia,,2026-08-07-ethiopia-cybersecurity-proclamation-1426-insa
@@ -371,6 +378,7 @@ GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-04-gha
 GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-04-gha-ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digit
 GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-04-gha-ghanas-banks-digitised-faster-than-theyre-secured-a-warning
 GHA,CERT-GH,CERT-GH,response,,,,2026-12-04-gha-ghanas-banks-digitised-faster-than-theyre-secured-a-warning
+GHA,Cyber Security Authority,Cyber Security Authority,other,,,,2026-12-07-gha-traffictech-gh-road-safety-data-control-safeguards
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -491,6 +499,7 @@ MAR,DGSSI,Direction générale de la sécurité des systèmes d'information,othe
 MAR,Direction Générale de la Sécurité des Systèmes d'Information (DGSSI),Morocco,response,,state,,2026-11-14-hespress-ar-dgssi-cyber-maturity-banking-transport-energy
 MAR,DGSSI (Direction generale de la securite des systemes d'information),DGSSI,response,,National Defence Administration,,2026-11-16-mar-dgssi-15-security-operations-centres-cybersecurity-law-revision
 MAR,General Directorate of Information Systems Security (DGSSI),DGSSI,other,,Morocco,,2026-12-02-xwa-ecowas-launches-regional-initiative-to-strengthen-women-s-leadership-in-cybersec
+MAR,DGSSI,DGSSI,other,,,,2026-12-07-mar-dgssi-anca-cert-soc-programme-rabat-lematin
 MDG,CIRT (national Computer Incident Response Team),Madagascar,response,,,,2025-12-19-ecofin-madagascar-cybersecurity-strategy-groundwork
 MDG,CIRT (Computer Incident Response Team),Madagascar,response,,,,2025-12-16-madagascar-launches-drafting-national-cybersecurity-strategy
 MDG,CIRT,Madagascar,response,,,,2025-12-15-cybersecurite-strategie-nationale-midi
@@ -837,6 +846,7 @@ UGA,National CERT,Uganda,response,,,,2025-06-27-worldbank-udap-govnet-p171305-re
 UGA,CERT.UG/CC,Uganda National CERT and Coordination Center,response,cert.ug,,,2025-07-24-uga-spoofing-and-remote-code-execution-chain-vulnerability
 UGA,CERT.UG/CC,National CERT.UG/CC,response,,,,2024-07-20-uga-mass-it-outage-crowdstrike-update
 UGA,UG-CERT,Uganda Computer Emergency Response Team (UG-CERT),response,,Government of Uganda,,2026-11-11-uga-itu-pp26-policy-statement-uganda
+UGA,Cyber and Technology Risk Management Guidelines,Cyber and Technology Risk Management Guidelines,other,,Bank of Uganda,,2026-11-26-uga-talking-points-official-opening-of-the-visa-uganda-office-kampala
 ZAF,Cybersecurity Hub (South African National CSIRT),South Africa,response,,Department of Communications and Digital Technologies,national,2026-08-04-cybersecurity-hub-south-africa-national-csirt-incident-management-and-reporting
 ZAF,South Africa national CIRT,South Africa national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
 ZAF,Cybersecurity Hub,South Africa,other,,Department of Communications and Digital Technologies,,2024-10-31-csir-national-cybersecurity-survey-2024-skills-gap
@@ -847,6 +857,7 @@ ZAF,Cybersecurity Hub,Cybersecurity Hub,response,,Department of Telecommunicatio
 ZAF,ECS-CSIRT,RSA Government Electronic Communications Security Computer Security Incident Response Team (ECS-CSIRT),other,,State Security Agency,existing government CSIRT in 2015,2015-12-04-zaf-ssa-national-cybersecurity-policy-framework-gazette-39475
 ZAF,Cybersecurity Response Committee,JCPS Cybersecurity Response Committee,other,,State Security Agency,to be established; policy and coordination body,2015-12-04-zaf-ssa-national-cybersecurity-policy-framework-gazette-39475
 ZAF,Cybersecurity Hub,Cybersecurity Hub,response,,,a CSIRT pooling public and private threat information,2021-04-01-zaf-dcdt-draft-national-policy-on-data-and-cloud
+ZAF,Navis terminal operating system,Navis,other,Navis,Transnet Port Terminals,,2026-12-07-zaf-transnet-begins-restoring-port-operations
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-08-22-zambiamonitor-zcsa-hate-speech-cyberbullying-warning
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-08-20-lusakatimes-zcsa-new-offices-cyber-incident-response
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-07-30-zambia-ai-driven-human-trafficking-cyber-agency

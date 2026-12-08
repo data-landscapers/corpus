@@ -21,8 +21,8 @@ Agenda 2063, Goal 20, asks that Africa take full responsibility for financing it
 | Stage | Countries |
 |---|---|
 | 5 Mature | 6 |
-| 4 Operating | 4 |
-| 3 Established | 20 |
+| 4 Operating | 5 |
+| 3 Established | 19 |
 | 2 Nascent | 22 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -111,6 +111,14 @@ Digital budget lines rose in 2026/27, and since 2024 operators pay a levy into t
 
 - RURA Board Decision N 03/BD/ICT/RURA/2024 sets Universal Access Fund contributions on annual turnover, at 2% for network infrastructure and network services licensees and 0.5% for ISP retailers and postal licensees, under Presidential Order 025/01 of 2023 ([source, 2024-10-11](https://www.rura.rw/index.php?eID=dumpFile&f=121635&t=f&token=0e4a689f78dcd1a4fbdf50fe191d4f8d023be3ef)).
 - Budget tables: the 34 digital line(s) held in both 2025/26 and 2026/27 total 90,624,439,159 RWF for 2026/27, higher than the same lines for 2025/26, +4.1 per cent; 38 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-30](https://www.minecofin.gov.rw/fileadmin/user_upload/Minecofin/Publications/REPORTS/National_Budget/Annual_State_Finance_Laws/2026_to_2027_Original_Annual_Finance_Law/2026-2027_Original_Annual_Finance_Law.pdf)).
+
+### Zimbabwe: 4 Operating
+
+Zimbabwe's ICT budget rises for 2027 and a universal service fund pays for connectivity; what was spent is not known.
+
+- Minister Mavetera said the government is addressing connectivity challenges through the Universal Service Fund administered by POTRAZ, which supports rural base stations, school and clinic connectivity and Community Information Centres ([source, 2026-12-07](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)).
+- The document states that the government allocated ZiG1.029 billion to the ICT Ministry in the 2027 national budget; it gives no date for the budget, so its published date is used ([source, 2026-11-29](https://www.newziana.co.zw/zimbabwes-ai-strategy-building-the-framework-as-the-charter-sets-the-rules/)).
+- The document gives the ICT ministry's Vote 23 budget as ZiG763.5 million for 2026 (Budget Statement para 527) against a ZiG741 million allocation for 2025 (Budget Statement Table 21), so the later year is higher by about 3 percent in nominal ZiG ([source, 2025-11-27](https://www.veritaszim.net/sites/veritas_d/files/Appropriation%20Act%202026%2C%20Act%20No.%206%20of%202025.pdf)).
 
 ### Angola: 3 Established
 
@@ -245,14 +253,6 @@ The digital lines in Zambia's 2026 budget total more than in 2025; no fund or le
 
 - Budget tables: the 44 digital line(s) held in both 2025 and 2026 total 1,792,946,905 ZMW for 2026, higher than the same lines for 2025, +12.4 per cent; 45 lines are held for 2026. Dated by the budget document ([source, 2025-09-26](https://www.mofnp.gov.zm/?wpdmpro=2026-national-budget)).
 - Minister Mutati announced that government approved K255 million to upgrade digital infrastructure and Quality of Service, particularly in rural areas; the report does not say whether this is an appropriation, and gives no budget year (2026 inferred from the in-year announcement) ([source, 2026-05-15](https://techafricanews.com/2026/05/15/zambia-approves-k255-million-to-upgrade-digital-infrastructure-and-network-quality/)).
-
-### Zimbabwe: 3 Established
-
-Zimbabwe's 2027 budget gives the ICT ministry 1.029 billion Zimbabwe Gold, up from 763.5 million in 2026; spending and any fund are not known.
-
-- The document states that the government allocated ZiG1.029 billion to the ICT Ministry in the 2027 national budget; it gives no date for the budget, so its published date is used ([source, 2026-11-29](https://www.newziana.co.zw/zimbabwes-ai-strategy-building-the-framework-as-the-charter-sets-the-rules/)).
-- ICT Minister Tatenda Mavetera said the ICT ministry's proposed 2027 allocation of ZWG1.03 billion is a 34.7 percent increase on its revised 2026 budget, against a bid of ZWG12.72 billion ([source, 2026-10-30](https://www.263chat.com/funding-gaps-could-undermine-digital-transformation-mavetera/)).
-- The document gives the ICT ministry's Vote 23 budget as ZiG763.5 million for 2026 (Budget Statement para 527) against a ZiG741 million allocation for 2025 (Budget Statement Table 21), so the later year is higher by about 3 percent in nominal ZiG ([source, 2025-11-27](https://www.veritaszim.net/sites/veritas_d/files/Appropriation%20Act%202026%2C%20Act%20No.%206%20of%202025.pdf)).
 
 ### Algeria: 2 Nascent
 

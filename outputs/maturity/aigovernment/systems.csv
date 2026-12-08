@@ -153,6 +153,8 @@ MAR,AI business assistant,Morocco,govai,,"Ministry of AI, Digital Transition and
 MAR,ANRF AI assistant platform (tendered),Morocco,govai,,ANRF,,2026-11-11-mar-renseignement-financier-l-anrf-integre-l-ia-pour-ameliorer-son-capital
 MAR,Idarati AI,Morocco,govai,Marketplace souveraine,Ministry of Digital Transition and Administration Reform,,2026-09-09-mar-maroc-ia-2030-jazari-data-centers-ia-souveraine-ou-en-est-concretement
 MAR,Integrated judicial information system with AI,Morocco,other,national database of legal and judicial information,"Supreme Council of the Judiciary, Public Prosecutor's Office, Ministry of Justice",,2026-11-30-mar-judicial-council-ai-guidelines-courts
+MAR,Sovereign AI platform for public administrations,MAR,govai,national infrastructure,,,2026-12-07-mar-ai-bill-announced-for-2027
+MAR,virtual assistants (trials),MAR,govai,,public administration,,2026-12-06-mar-hespress-algorithm-power-digital-sovereignty-opinion
 MDG,Logipenal,Madagascar,other,,Judicial authorities,,2026-06-08-wearetech-madagascar-digital-criminal-records-platform
 MDG,Customs AI for data analysis and risk,Madagascar,govai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
 MDG,chatbot douanier,Madagascar,govai,,Direction générale des douanes,,2025-05-23-mdg-la-douane-malagasy-a-la-foire-internationale-de-madagascar-cap-sur-la
@@ -192,12 +194,14 @@ MUS,Chatbot for Government + Mobile App MAIA,Mauritius,govai,,"Ministry of Infor
 MUS,MAIA+,Mauritius,other,chatbot,"Ministry of Information Technology, Communication and Innovation",,2025-04-15-mus-public-consultation-on-child-online-safety-draft-report
 MUS,AI4AI,Mauritius,other,national learning platform,Ministry of ICT,,2026-11-30-mus-l-ia-desormais-accessible-en-km
 MUS,National AI Learning Platform,Mauritius,other,ai.govmu.org,"AI Unit, Ministry of ICT",,2026-11-30-mus-national-ai-learning-platform-kreol
+MUS,AI virtual tutor,tuteur virtuel utilisant l'IA,other,,Mauritius Telecom,,2026-12-07-mus-mt-ceo-africa-digital-single-market-ai
 MWI,iCHIS,Malawi,other,DHIS2 with chatbot interface for community health workers,Ministry of Health,,2026-01-01-mwi-malawi-dhis2
 MWI,AI for Public Good Challenge,Malawi,govai,,UniPod Malawi with government ministries,,2026-01-01-mwi-applications-now-open-for-the-ai-for-public-good-challenge
 NAM,Pocketbot,Namibia,govai,e-Pocket Guide 2.0,Office of the Prime Minister,,2025-01-31-nam-nust-pocket-bot-chatbot-efficacy-thesis
 NAM,Pocketbot,Namibia,govai,e-Pocket Guide 2.0,Office of the Prime Minister,,2023-11-24-nam-nbc-digital-pocket-guide-ai-chatbot
 NAM,Being a Public Servant Digital Pocket Guide 2.0,Pocket Guide 2.0 with Pocket Bot,govai,open source,Office of the Prime Minister with UNDP,,2023-12-11-nam-undp-being-a-public-servant-digital-pocket-guide-2
 NER,ILLIMI platform,Niger,govai,multisectoral data platform with local AI assistant and analysis tools,Government of Niger / UN system (UNTFHS-funded),national,2026-06-15-illimi-niger-100-professionnels-formes
+NER,Edu Niger,Niger,other,digital library with an AI research assistant,Université Abdou Moumouni (FAST-UAM),,2026-12-07-ner-innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliothe
 NGA,GovGuide Nigeria,Nigeria,govai,Meta Llama,"Federal Ministry of Communications, Innovation and Digital Economy",,"2026-05-22 Nigeria launches GovGuide, an AI chatbot for public service access"
 NGA,Ask INU,Nigeria (Lagos State),govai,WhatsApp,Lagos State Domestic and Sexual Violence Agency (DSVA),subnational,2025-02-25-ai-chatbot-domestic-violence-portal
 NGA,Domestic and Sexual Violence Case Management System (DSVCMS),Nigeria (Lagos State),other,lagosdsvcms.org,Lagos State Domestic and Sexual Violence Agency (DSVA),subnational,2025-02-25-ai-chatbot-domestic-violence-portal
@@ -224,6 +228,7 @@ NGA,Service-Wise GPT,Nigeria,govai,,Office of the Head of the Civil Service of t
 NGA,NIMC AI chatbot,NIMC website chatbot,govai,,NIMC,,2026-11-27-nga-why-nimc-is-linking-nigerians-identities-across-govt-institutions
 NGA,GovGuide Nigeria,GovGuide Nigeria,govai,Meta technology,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-03-nga-pulitzer-big-tech-invisible-hand-nigeria
 NGA,AI in Code of Conduct Bureau investigations,Nigeria,govai,,Code of Conduct Bureau,,2026-12-04-nga-ccb-deploys-ai-to-track-public-officers-wealth-targets-undeclared-asse
+NGA,"5,000 AI-enabled surveillance cameras for Plateau State",Nigeria,govai,,"Federal Government of Nigeria (coordinated by the Minister of Communications, Innovation and Digital Economy)","Federal, with Plateau State Government",2026-12-07-nga-plateau-5000-ai-cameras-delay
 RWA,Mbaza,Mbaza,govai,Proto AI agent,MINALOC with RISA,,2026-02-01-rwa-rwanda-s-government-and-proto-partner-to-deploy-integrated-ai-citizen
 RWA,Intumwa,Intumwa,govai,Proto AI agent,National Bank of Rwanda,,2026-02-01-rwa-rwanda-s-government-and-proto-partner-to-deploy-integrated-ai-citizen
 RWA,Kubaka AI agent,Rwanda,govai,Kubaka.gov.rw,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
@@ -259,6 +264,7 @@ TUN,chatbot of the General Directorate of Taxes,Tunisia,govai,,General Directora
 TUN,Nawarni,Tunisia,govai,,Registre National des Entreprises,,2026-11-05-tun-sijil-al-mu-assasat-yadkhul-asr-al-roboat
 TUN,Nawwarni,Nawwarni,govai,RNE website; mobile apps planned,Registre national des entreprises (RNE),,2026-11-07-tun-pour-accompagner-les-entrepreneurs-dans-leurs-demarches-le-rne-lance-d
 TUN,Sanad,Tunisia,govai,AI platform (Diwan Bot adapted),Tunisia Court of Accounts,,2026-11-28-lby-diwan-bot-ai-audit-platform-libya-tunisia
+TUN,AI risk analysis,Tunisia,other,,Tunisian Customs,,2026-12-06-tun-la-douane-tunisienne-celebre-70-ans-de-tunisification-et-accelere-sa-transition-numerique
 TZA,FAQ chatbot for the Tanzania Ports Authority,Tanzania,govai,,Tanzania Ports Authority,,2026-08-03-tpa-faq-chatbot-tanzania-ports-authority
 TZA,Msaada AI,Tanzania,govai,Tanzania Tourist Board website; e-Mrejesho,e-Government Authority (e-GA),,2026-07-25-tza-e-ga-yaendeleza-ubunifu-wa-mifumo-inayotumia-akili-unde
 TZA,Muhtasari AI,Tanzania,govai,,e-Government Authority (e-GA),,2026-07-25-tza-e-ga-yaendeleza-ubunifu-wa-mifumo-inayotumia-akili-unde
@@ -268,6 +274,7 @@ TZA,NeST,Tanzania,govai,,PPRA,,2026-05-11-tza-from-bureaucracy-to-bytes-digitali
 TZA,Origami,Tanzania (Zanzibar),govai,Origami,Maxbit,,2024-06-01-tza-maxbit-has-signed-a-digital-transformation-contract-with-the-governmen
 TZA,Tanzania Travel Companion,Tanzania,govai,AI chatbot and tourism platform,Ministry of Natural Resources and Tourism,,2026-05-16-tza-tanzania-unveils-ai-tourism-chatbot
 TZA,Twiga Assistant,Tanzania,govai,,TANESCO,,2026-10-07-tza-dkt-homera-azindua-mifumo-itakayowezesha-wananchi-kupata-huduma-za-ume
+TZA,Jamii LLM,Jamii LLM,other,,Government of Tanzania,,2026-12-07-tza-mazana-ict-ai-east-africa-digital-leaders-forum
 UGA,entervo V3,Uganda,govai,Scheidt & Bachmann,Uganda Civil Aviation Authority,,2026-10-09-uga-monitor-ucaa-entebbe-ai-parking-digital-payments
 UGA,UCC AI content filtering system,Uganda,govai,,Uganda Communications Commission,,2026-09-25-uga-ucc-ai-content-moderation-tool
 UGA,UPF chatbot,Uganda,govai,,Uganda Police Force,,2026-09-03-uga-police-ai-chatbot-announced

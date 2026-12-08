@@ -721,6 +721,7 @@ LBY,Medusa submarine cable,Libya,route,submarine cable,,,2026-10-18-lby-opening-
 LBY,Medusa submarine cable,"Medusa, Benghazi landing",route,,Medusa Submarine Cable System,,2026-10-19-lby-techafricanews-o3-group-fact-sheet-medusa-landing
 LBY,Medusa,Libya,other,submarine cable,,,2026-10-20-medusa-submarine-cable-system-completes-shore-end-installation-in-liby
 LBY,Medusa Submarine Cable System,Libya,route,submarine cable,Medusa; LITC for the landing,,2025-05-12-lby-medusa-subsea-cable-inaugurated-in-libya-to-boost-post-war-connectivit
+LBY,Medusa submarine cable,Libya,other,,,,2026-12-07-lby-medusa-cable-landing-misrata
 LSO,WACS,WACS,route,,Vodacom group (part-owner),,2018-02-13-lca-state-of-ict-lesotho-2016
 LSO,EASSy,EASSy,route,,Vodacom group (part-owner); capacity also used by Econet Telecom Lesotho,,2018-02-13-lca-state-of-ict-lesotho-2016
 LSO,SEACOM,SEACOM,route,,,used by Econet Telecom Lesotho,2018-02-13-lca-state-of-ict-lesotho-2016
@@ -813,6 +814,11 @@ MUS,T4,Mauritius,other,submarine cable,Mauritius Telecom,,2024-05-05-mus-interne
 MUS,METISS,Mauritius,route,,,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
 MUS,SAFE,Mauritius,route,,,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
 MUS,Lion/Lion 2,Mauritius,route,,,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
+MUS,METISS,Mauritius,route,,,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
+MUS,LION/LION2,Mauritius,route,,,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
+MUS,T3,Mauritius,route,,,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
+MUS,SAFE,Mauritius,route,,,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
+MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius,other,America-India Connect Initiative,Mauritius Telecom and Emtel,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
 MWI,Umoja,Umoja,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,2Africa,2Africa,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,Airtel Malawi Tanzania protection link,"Additional protection capacity on its fibre link from Tanzania, to be completed by end January 2025",other,,Airtel Malawi,,2025-01-20-mwi-techafrica-airtel-international-fibre-links
@@ -1007,6 +1013,7 @@ NGA,ACE,"ACE cable, Lagos landing station",route,,,,2026-10-13-nga-idcnova-dolph
 NGA,2Africa,Nigeria (landed Lagos),route,submarine cable,2Africa consortium; Bayobab landing party,,2024-02-08-gha-bayobab-2africa-lands-ghana-nigeria
 NGA,Equiano,Equiano landing at OADC Lagos,other,,Google,,2025-03-21-nga-wuzup-oadc-lagos-dedicated-transmission-line
 NGA,Equiano,Equiano,route,,,,2026-07-13-ben-csquared-adds-2africa-west-capacity-to-strengthen-regional-internet-re
+NGA,subsea cable infrastructure,Nigeria,route,,,,2026-12-05-nga-akamai-makes-quiet-entry-into-nigeria-with-lagos-data-centre-deploymen
 RWA,Seacom 2.0,Seacom 2.0,other,,Seacom,,"2026-07-09 Seacom plans 25,000km subsea cable from France to Singapore and South Africa"
 RWA,Umoja,Umoja,other,,Google,,2025-09-22 Google plans to build four subsea cable connectivity hubs for Africa
 RWA,Umoja,Umoja,other,Liquid Intelligent Technologies overland route,Google,,2024-05-28 Google invests in terrestrial-subsea cable linking Kenya to Australia

@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-06-nga-mock-election-inecs-readiness-under-scrutiny-as-csos-others-flag-gaps",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Bimodal Voter Accreditation System (BVAS)",
+   "country_label": "Nigeria",
+   "class": "other",
+   "platform": "",
+   "owner": "INEC",
+   "tiers": "polling units"
+  },
+  {
+   "system": "INEC Result Viewing Portal (IReV)",
+   "country_label": "Nigeria",
+   "class": "other",
+   "platform": "",
+   "owner": "INEC",
+   "tiers": ""
+  }
+ ],
+ "note": "Covers voter accreditation and result upload in the mock election; states nothing on whether the voters' register is digital, open for checking or linked to ID (only a CSO call to release delisting data)."
+}

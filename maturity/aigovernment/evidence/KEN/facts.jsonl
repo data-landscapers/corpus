@@ -172,3 +172,13 @@
 {"n": 809, "slug": "2026-12-03-ken-kictanet-ai-online-abuse-women-panel", "facts": [], "systems": [], "note": "No government use of AI is stated."}
 {"n": 810, "slug": "2026-09-10-ken-in-turkana-doctors-use-ai-to-step-up-tuberculosis-screening", "facts": [], "systems": [{"system": "CAD4TB", "country_label": "AI reading chest X-rays for TB screening in Turkana", "class": "other", "platform": "CAD4TB", "owner": "", "tiers": ""}], "note": "The only AI use named is inside a health sector system, which this study counts as other."}
 {"n": 811, "slug": "2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen", "facts": [], "systems": [], "note": "The only AI described is inside tax, health premium and credit systems, not general public administration."}
+{"n": 814, "slug": "2026-12-04-ken-iafrica-kenyan-senate-committee-shelving-ai-bill", "facts": [], "systems": [], "note": "No government use of AI stated."}
+{"n": 815, "slug": "2026-12-06-ken-the-star-state-lays-40000km-fibre-optic-cable", "facts": [], "systems": [], "note": "Article covers fibre and digital hubs; states nothing the study asks."}
+{"n": 816, "slug": "2026-12-05-ken-moh-kenya-google-deepmind-health-ai-sandbox", "facts": [], "systems": [], "note": "No government AI use in administration is stated."}
+{"n": 817, "slug": "2026-12-04-ken-vellum-kenya-digital-health-push-hinges-on-data-trust", "facts": [], "systems": [], "note": "The document states nothing this study asks for Kenya."}
+{"n": 818, "slug": "2026-12-04-xaf-who-governs-ai-in-africa", "facts": [], "systems": [], "note": "Not stated as AI."}
+{"n": 821, "slug": "2026-12-07-ken-malaica-maternal-ehealth", "facts": [], "systems": [], "note": "No government body's use of AI is mentioned; Malaica is a private startup."}
+{"n": 822, "slug": "2026-12-06-ken-agricultural-extension-digital-age-opinion", "facts": [], "systems": [], "note": "No government body is said to use or test AI."}
+{"n": 823, "slug": "2026-12-07-tza-g42-openai-ai-safety-sovereignty-gitex", "facts": [], "systems": [], "note": "No Kenyan government body is said to use, pilot or tender an AI system."}
+{"n": 824, "slug": "2026-12-07-zwe-mavetera-broadband-every-household-atu-day", "facts": [], "systems": [], "note": "No government AI use named for Kenya."}
+{"n": 825, "slug": "2026-12-05-xaf-mg-illusion-of-african-ai-sovereignty", "facts": [], "systems": [], "note": "No government AI use stated."}

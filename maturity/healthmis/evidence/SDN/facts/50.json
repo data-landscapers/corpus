@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-sdn-gezira-dhis2-maternal-death-surveillance-training",
+ "facts": [],
+ "systems": [
+  {
+   "system": "DHIS2 maternal and perinatal death surveillance and response (MPDSR)",
+   "country_label": "نظام المعلومات الصحية الإلكتروني (DHIS2)",
+   "class": "other",
+   "platform": "DHIS2",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Training on the death surveillance function in DHIS2 only; nothing states a health management information system's rollout, national service, link or reporting rate."
+}

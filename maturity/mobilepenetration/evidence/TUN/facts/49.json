@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-tun-fixed-5g-subscriptions-up-183-percent",
+ "facts": [],
+ "systems": [
+  {
+   "system": "5G fixed wireless access subscriptions",
+   "country_label": "456,224 subscriptions at end-October 2026 (INT)",
+   "class": "other",
+   "platform": "5G",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Counts fixed 5G internet subscriptions only; no share of people owning a mobile phone."
+}

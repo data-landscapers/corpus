@@ -386,6 +386,7 @@ CIV,SADA Côte d'Ivoire,SADA Côte d'Ivoire rollout,thematic,,Smart Africa; Mini
 CIV,Plan National de Développement 2021-2025,Programme National de Développement 2021-2025 (PND),development-plan,,Ministère du Plan et du Développement,national; the strategy's activities are linked to it,2022-01-26-civ-strategie-nationale-de-developpement-du-numerique-en-cote-d-ivoire-a-l
 CIV,Digital Roadmap 2026-2028,Côte d'Ivoire,ministry-plan,,,,2026-11-16-tra-cotedivoire-aisca-ai-cooperation
 CIV,Digital Transition ministry roadmap 2026-2030 (PJGouv contribution),Cote d'Ivoire,ministry-plan,,Ministry of Digital Transition and Technological Innovation,,2026-12-01-civ-pjgouv-2026-2030-numerique-transports-entrepreneuriat
+CIV,Programme d'accélération du digital de la Côte d'Ivoire (PADCI),Côte d'Ivoire,programme,,Ministère de la Transition numérique et de l'Innovation technologique,,2026-11-14-civ-aip-budget-2027-ministere-transition-numerique
 CMR,Digital Master Plan (local and regional councils),digital master plan,ministry-plan,,Ministry of Decentralization and Local Development,local and regional councils,2026-10-08-cm-civil-registration-funding-gap
 CMR,Digital Transformation Acceleration Project (PATNUC),PATNUC,programme,,World Bank-supported,,2026-09-30-cmr-linkedin-ojong-beyond-infrastructure-mel-data-demand
 CMR,Law on Personal Data Protection 2024,Law No. 2024,directive,,,,2026-08-19-cameroon-tribune-data-privacy-law-2024-discourse
@@ -419,6 +420,9 @@ CMR,plan numerique 2020,Cameroun,national,,MINPOSTEL,,2024-03-04-cmr-armp-patnuc
 CMR,Plan directeur national de digitalisation du système d'information des marchés publics,CMR,ministry-plan,,"Ministère des Marchés publics, AfDB-funded",,2026-09-08-cmr-leconomie-plan-directeur-digitalisation-marches-publics
 CMR,draft national strategy for the development of Cameroon's digital economy,Cameroon,national,,Ministry of Posts and Telecommunications,,2026-10-26-cmr-cameroon-eyes-ai-led-growth-with-new-digital-economy-strategy
 CMR,Cameroon Digital Strategic Plan 2020,Cameroon digital strategic plan 2020,national,,MINPOSTEL,national,2025-12-18-worldbank-govtech-dataset-dec2025
+CMR,Plan stratégique de performance (PSP) 2026-2030,Cameroon,ministry-plan,,Agence de régulation des télécommunications (ART),,2026-11-30-cmr-art-plan-strategique-2026-2030-420-milliards
+CMR,Cameroon Digital Transformation Acceleration Project (PATNUC),Cameroon,programme,,,,2026-11-27-cmr-funding-shortfalls-delay-cameroons-cfa21-2-billion-digital-finance-transformatio
+CMR,2026-2030 Performance Strategic Plan,Cameroon,ministry-plan,,Telecommunications Regulatory Board (TRB),,2026-11-27-cmr-strategic-performance-plan-2026-2030-a-new-era-for-digital-regulation
 COD,Stratégie nationale de l'intelligence artificielle (SNIA),Stratégie nationale de l'intelligence artificielle,thematic,,Ministère de l'Économie numérique,national; validated,2026-09-30-cod-agenceecofin-rdc-strategies-identite-numerique-cybersecurite
 COD,RDC-PASS,RDC-PASS,programme,,Ministère de l'Économie numérique,"national; launched June 2026 by the president, first operational phase September 2026",2026-09-30-cod-agenceecofin-rdc-strategies-identite-numerique-cybersecurite
 COD,Plan National du Numérique – Horizon 2025,Plan National du Numérique,national,,"Presidency; Ministry of Post, Telecom and Digital Affairs; ARPTC","national; years covered given as 2019-2025 (horizon), described as ongoing",2026-09-22-pin-digital-inclusion-africa-ecosystem-gap-report
@@ -2624,6 +2628,7 @@ TZA,e-Government Strategy 2022 - 2027,Tanzania e-Government Strategy 2022,govern
 TZA,Government Cybersecurity Strategy 2022,"Government Cyber Security Strategy, 2022",thematic,,,government,2024-02-01-e-government-technology-roadmap
 TZA,Digital Economy Strategy,Tanzania,national,,Government of Tanzania,,2025-06-28-tza-tanzaniainvest-president-samia-performance-speech
 TZA,Tanzania Digital Economy Strategic Framework (2024-2034),Tanzania,national,,,,2025-06-01-tza-wsis-20-country-report-tanzania
+TZA,10-Year National Digital Economy Strategy (2024–2034),10-Year National Digital Economy Strategy,national,,Government of Tanzania,,2026-12-07-tza-mazana-ict-ai-east-africa-digital-leaders-forum
 UGA,UPPC 2023-2028 Strategic Plan,UPPC 2023-2028 Strategic Plan,ministry-plan,,Uganda Printing and Publishing Corporation,the Corporation's own products and systems,2026-10-07-uga-uppc-free-e-gazette-access
 UGA,standalone AI Strategy,AI Strategy,thematic,,,being worked on,2026-10-01-xss-world-bank-africa-economic-update-october-2026-ai-readiness
 UGA,MTN ACE,MTN ACE,programme,,"MTN Uganda Foundation, implemented by Centenary Technology Services",regional university hubs,2026-09-09-uga-busitema-mtn-ict-spark-hub-second-launch

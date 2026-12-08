@@ -39,6 +39,12 @@ CIV,Pki Racine,Pki Racine,other,,ANSSI,national,2025-05-22-cybercriminalite-rapp
 CIV,Centre d'opération de sécurité cyber (Soc),Soc,other,,ANSSI,national,2025-05-22-cybercriminalite-rapport-2024-anssi-fratmat
 CIV,Alertes 100,Alertes 100,other,,ANSSI,national,2025-05-22-cybercriminalite-rapport-2024-anssi-fratmat
 CIV,Law no. 2013-451 on the fight against cybercrime,Cote d'Ivoire,law,,,,2026-04-01-civ-reglementations-lois
+CIV,Centre des opérations de sécurité (SOC) with incident response team,CIV,other,Cisco,Cybastion,,2026-11-05-civ-cybersecurite-abidjan-qg-americain-afrique-de-l-ouest
+CIV,Agence Nationale de la Sécurité des Systèmes d'Information de Côte d'Ivoire (ANSSI-CI),CIV,other,,,,2026-10-30-civ-la-cote-d-ivoire-teste-sa-reponse-a-une-cyberattaque-lors-d-un-premier-exercice-national
+CIV,Agence nationale de la sécurité des systèmes d'information (Anssi),CIV,other,,,,2026-10-29-en-cote-divoire-une-simulation-nationale-pour-apprendre-a-reagir-aux-cybera
+CIV,Référentiel général de sécurité des systèmes d'information (RGSSI),Côte d'Ivoire,other,,,,2026-10-27-civ-cybercriminalite-en-cote-divoire-plus-de-14-700-plaintes-et-23-milliar
+CIV,National public key infrastructure (PKI),Côte d'Ivoire,other,,ANSSI-CI,,2026-07-28-cote-divoire-launches-national-pki
+CIV,Stratégie nationale de cybersécurité (SNCS) 2026-2030,Côte d'Ivoire,other,,ANSSI,,2026-07-23-cote-divoire-anssi-national-cybersecurity-strategy-2026-2030
 COD,Code du numérique,Code du numérique,law,,,,2026-09-21-cod-actualite-dibandi-protection-mineurs-numerique
 COD,Code du numérique,Code du numérique,law,,,,2026-09-12-cod-acp-proposition-loi-violence-numerique
 COD,Digital Code,Code du numérique,law,,,,2026-08-17-acp-drc-judicial-police-digital-offences
@@ -142,6 +148,7 @@ LSO,Computer Crime and Cyber Security Bill (May 2022),Computer Crime and Cyber S
 LSO,National Cybersecurity Advisory Council,National Cybersecurity Advisory Council (NCSC),other,,proposed under the bill,,2023-03-31-lesotho-cmm-review-2022
 LSO,National CSIRT,national CSIRT,other,,proposed under the bill; none existed at the review,,2023-03-31-lesotho-cmm-review-2022
 LSO,Computer Crime and Security Bill 2023 (Draft),Lesotho,law,,,,2026-11-10-global-cyberlaw-tracker-2026-11-10
+LSO,Computer Crime and Cybersecurity Bill,Lesotho,law,,,,2025-07-31-lso-csos-denounce-proposed-cyber-law-lack-of-access-to-information-law
 MAR,Loi n° 05-20 relative à la cybersécurité,Loi n° 05-20,law,,Royaume du Maroc,national,2020-08-06-morocco-loi-05-20-cybersecurite
 MAR,DGSSI,DGSSI,other,,Morocco,,2020-08-06-morocco-loi-05-20-cybersecurite
 MAR,Law No. 07-03,Morocco,law,,Morocco,,2026-11-10-global-cyberlaw-tracker-2026-11-10
@@ -170,6 +177,7 @@ MLI,Pôle national de lutte contre la cybercriminalité,Pôle national de lutte 
 MLI,cybercrime law,Mali,law,,,,2026-06-25-mli-rsf-broadcast-suspension-journalist-arrests
 MLI,Loi n°2019-056 portant répression de la cybercriminalité,Mali,law,,Mali,,2019-12-13-mali-jo-2019-43-loi-2019-056-repression-cybercriminalite
 MLI,"ANSSI (Agence nationale de la sécurité des systèmes d'information), created by Ordinance No. 2026-031/PT-RM of 25 September 2026",Mali,other,,Government of Mali,,2026-11-21-mli-mali-le-cnt-ratifie-a-lunanimite-la-creation-de-lagence-de-cybersecurite
+MLI,Pôle national de lutte contre la cybercriminalité,MLI,other,,,,2026-12-07-mli-maliweb-ajm-cyberviolence-women-girls-debate
 MOZ,Cybersecurity Law,Cybersecurity Law,law,,Presidency / Parliament,,2026-06-13-cybercrime-cybersecurity-nps-laws-signed-clubofmozambique
 MOZ,Cybercrime Law,Cybercrime Law,law,,Presidency / Parliament,,2026-06-13-cybercrime-cybersecurity-nps-laws-signed-clubofmozambique
 MOZ,Cyber Security Law,Cyber Security Law,law,,Government / INCM,,2026-04-17 Mozambique parliament unanimously approves Cyber Security Law
@@ -220,6 +228,9 @@ NGA,Nigeria Data Protection Regulation 2019,Nigeria,other,,NITDA,,2020-11-01-nga
 NGA,Lawful Interception of Communications Regulations 2019,Nigeria,other,,NCC,,2019-01-23-nga-ncc-lawful-interception-of-communications-regulations-2019
 NGA,NITDA Public Key Infrastructure Regulations,Nigeria,other,,NITDA,,2014-09-01-nga-nitda-pki-regulations-final-draft
 NGA,Cybercrimes Act,NGA,law,,,,2026-12-03-nga-ipi-conference-thisday-md-ipi-president-olorunyomi-warn-against-threat
+NGA,"Cybercrimes (Prohibition, Prevention, etc.) Amendment Act, 2024",Nigeria,law,,,,2026-12-07-nga-ebonyi-petitions-police-over-social-media-criticism
+NGA,Cybercrimes Act,Nigeria,law,,,,2026-12-07-nga-un-moves-to-take-up-cases-of-detained-journalists-soyombo-ojukwu
+NGA,Cybercrimes Act,Nigeria,law,,,,2026-12-06-nga-we-are-returning-to-military-era-repression-anger-at-office-of-aide-to
 RWA,Africa Technology Policy Tracker,,other,,Carnegie Endowment for International Peace with the African Telecommunications Union,,2026-07-30-new-africa-tech-policy-insights-on-nigeria-rwanda-and-zambia
 RWA,Law N°24/2016 governing ICT,Rwanda,law,,Rwanda,,2016-06-27-rwa-law-24-2016-governing-ict
 RWA,Law N°02/2017 establishing RISA,Rwanda,other,,RISA,,2017-03-06-rwa-law-02-2017-establishing-risa
@@ -281,6 +292,7 @@ SWZ,Computer Crime and Cybercrime Act,Eswatini,law,,,,2026-04-29-swz-swazi24-maz
 SWZ,Data Protection Act 2022,Eswatini,other,,Eswatini,,2022-03-04 Eswatini Data Protection Act 2022 (Act No. 5 of 2022)
 SWZ,Budapest Convention,Eswatini,other,,,,2026-07-13-swz-government-pushes-ratification-of-three-key-digital-conventions
 SWZ,Computer Crime and Cybercrime Act No. 6 of 2022,Eswatini,law,,,,2026-10-03-swz-facata-teen-jailed-12-years
+SWZ,Computer Crime and Cyber Crime Act of 2022,Eswatini,law,,,,2026-12-06-swz-dpm-reports-child-online-safety-summit
 SYC,"Cybercrimes and other Related Crimes Act, 2021 (Act 59 of 2021)",Cybercrimes and other Related Crimes Act,law,,National Assembly of Seychelles,national,2025-12-22-seychelles-cybercrimes-amendment-act-2025
 SYC,"Cybercrimes and other Related Crimes Act, 2021 (Act 59 of 2021)",Cybercrimes and other Related Crimes Act,law,,National Assembly of Seychelles,national,2021-12-15-seychelles-cybercrimes-and-other-related-crimes-act-2021
 TCD,Cellule de lutte contre la cybercriminalité (ANSICE),Cellule de lutte contre la cybercriminalité,other,,ANSICE (Agence Nationale de Sécurité Informatique et de Certification Électronique),,2026-06-01-alwihda-cellule-lutte-cybercriminalite-ansice

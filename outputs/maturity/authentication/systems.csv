@@ -57,6 +57,7 @@ BEN,national PKI (dual PKI system),Benin,authentication,,ASIN,,2025-06-23 Benin 
 BEN,UXP,Benin,other,Cybernetica UXP,ASIN,,2025-06-23 Benin shares its X-Road-inspired DPI interoperability experience in peer learning webinar
 BEN,SIGIBé,SIGIBé (Système intégré de gestion des impôts du Bénin),other,source code owned by the tax administration,DGI,national,2026-11-19-ben-one-platform-for-all-what-benin-s-e-tax-rollout-to-small-businesses-ca
 BEN,PNIF,Benin,other,online microcredit platform,"Government, with the National Microfinance Fund",,2026-11-24-ben-benin-la-pnif-propose-des-credits-de-50-000-a-50-millions-de-fcfa-en-l
+BEN,Smart Africa Data Exchange,Benin,authentication,,Smart Africa,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 BFA,SIM and cybercafe subscriber identification,Burkina Faso,other,operators' subscriber identification databases,electronic communications providers; regulator ARCEP,,2018-12-31-bfa-decret-2018-1270-identification-abonnes-sim-cnib
 BFA,Office National d'Identification database,Burkina Faso,other,,Office National d'Identification,,2018-12-31-bfa-decret-2018-1270-identification-abonnes-sim-cnib
 BFA,Office national d'identification,Burkina Faso,other,,ONI,,2026-08-03-niger-mission-technique-burkina-identite-numerique
@@ -382,6 +383,7 @@ GHA,National Identity Register (NIR) biometric verification,NIA biometric verifi
 GHA,Ghana Card,Ghana,other,,National Identification Authority,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
 GHA,E-Justice Plus,E-Justice Plus,other,,Judicial Service of Ghana,"Supreme Court, Court of Appeal",2026-11-28-gha-supreme-court-and-court-of-appeal-go-paperless-on-2-january
 GHA,NITA Electronic Document Wallet,Ghana,other,,NITA,,2026-12-01-ghana-digital-bills-15-reforms-head-to-parliament
+GHA,Smart Africa Data Exchange,Ghana,authentication,,Smart Africa,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 GIN,fichier électoral biométrique (DGE),Guinea,other,,DGE,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national des personnes physiques (RNPP),Guinea,other,,ONECI,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national d'identité (RNPP),Guinea,other,,ONECI,,2026-07-25-mediaguinee-oneci-ng-tech-rnpp
@@ -748,6 +750,8 @@ NGA,NIMC General Multipurpose Card,Nigeria,other,,NIMC,,2025-09-24-nga-afrigopay
 NGA,NINAuth,NINAuth mobile application,authentication,mobile app,NIMC,,2026-11-27-nga-why-nimc-is-linking-nigerians-identities-across-govt-institutions
 NGA,NIMC identity verification (with CREDICORP),Nigeria,authentication,,National Identity Management Commission (NIMC),,2026-12-01-fg-links-digital-identity-to-consumer-credit-drive
 NGA,V-Pass,Nigeria,authentication,,Federal Ministry of Aviation and Aerospace Development,,2026-12-01-nga-v-pass-experts-seek-trial-period-fear-rushed-rollout-may-trigger-airpo
+NGA,NIMC Public Key Infrastructure (PKI),Nigeria,authentication,,National Identity Management Commission,,2026-12-07-nga-nimc-pki-january-2027-rollout
+NGA,NINAuth application,Nigeria,authentication,,National Identity Management Commission,,2026-12-07-nga-nimc-pki-january-2027-rollout
 RWA,Single Digital ID (SDID) authentication system,Rwanda,other,Irembo account and digital wallet,NIDA,,2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,SIM card registration (RURA Regulation 18/2024),Rwanda,other,national-ID database,RURA,,2024-08-09 Regulation Governing SIM Card Registration in Rwanda (RURA No.18-2024)
 RWA,Biometric SIM card registration and verification,Rwanda,other,NIDA database,RURA; telecom operators,,"2024-09-17 Rwanda conducts pilot to implement biometric SIM registration, verification"
@@ -766,6 +770,7 @@ RWA,AMBAS,RWA,authentication,,NIDA,,2025-11-24-rwa-rwanda-inside-rwanda-s-move-t
 RWA,PKI infrastructure for financial institutions,Rwanda,authentication,,Ministry of Finance,,2015-10-01-rwa-smart-rwanda-2020-master-plan
 RWA,Digital ID and Social security services,Rwanda,,,NID/RDB,,2015-10-01-rwa-smart-rwanda-2020-master-plan
 RWA,Irembo,Irembo,other,,,,2026-01-01-rwa-rwanda-s-transition-to-a-knowledge-based-economy-pathways-and-policy-p
+RWA,Smart Africa Data Exchange,Rwanda,authentication,,Smart Africa,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,Omdurman National Bank digital channels,Sudan,other,,Omdurman National Bank,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-08-23-sudantribune-bank-of-sudan-sudapass-data-update
@@ -785,6 +790,7 @@ SDN,SUDAPASS,Sudan,authentication,National Digital Identity Platform,Sudanese Cy
 SDN,Sudapass,Sudan,authentication,digital ID login,Ministry of Digital Transformation and Communications,,2026-11-11-sdn-baldna-portal-home-and-login-national-id-sudapass
 SDN,Sudapass,Sudan,authentication,national digital ID,Ministry of Digital Transformation and Telecommunications,,2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government
 SDN,Sudapas,Sudan,authentication,,Ministry of Digital Transformation and Communications,,2026-10-30-sdn-sudan-s-digital-transformation-expanding-services-and-the-challenge-of
+SDN,National number (الرقم الوطني),SDN,other,,,,2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum
 SEN,e-Sénégal,Senegal,other,mobile app and single-window portal (sn.senum.guichetunique),Sénégal Numérique SA (SENUM SA),,2026-06-28-ndarinfo-e-senegal-guichet-unique-authentification-nin
 SEN,GovStack,Senegal,other,"platform for over 800 administrative procedures, presented November 2023",SENUM SA with GIZ,,2026-06-28-ndarinfo-e-senegal-guichet-unique-authentification-nin
 SEN,Maa ngi nii (pdv.ipres.sn),Senegal,other,digital proof-of-life platform,IPRES,,2026-07-01-aps-ipres-maa-ngi-nii-preuve-de-vie-cni-cedeao
@@ -1053,6 +1059,7 @@ ZAF,Live Capture,South Africa,authentication,HANIS/ABIS,Department of Home Affai
 ZAF,EMCS 2.0,South Africa,other,,Border Management Authority,,2026-11-24-zaf-no-budget-for-digital-border-control-at-land-ports-as-sa-faces-busy-festive-
 ZAF,MyMzansi digital ID prototype,South Africa,authentication,MyMzansi app,Government of South Africa,,2026-11-29-africas-digital-id-revolution-mass-surveillance
 ZAF,myhomeaffairsonline online eligibility verification,South Africa,authentication,myhomeaffairsonline.dha.gov.za,Department of Home Affairs,,2026-12-04-zaf-gov-za-home-affairs-smart-id-naturalised-citizens-rollout
+ZAF,Biometric Identity Verification,South Africa,authentication,"SARS eFiling, SARS MobiApp, SARS branch kiosks",South African Revenue Service,,2026-12-07-zaf-sars-facial-biometric-verification-next-phase
 ZMB,FISP e-Voucher,Zambia,other,,Ministry of Agriculture,,2026-01-28-zambia-fisp-e-voucher-pdu
 ZMB,SmartCarePro Electronic Health Record System,Zambia,other,MOSIP integration,SMART Zambia,,2025-01-17 Zambia Advances Digital ID System with MOSIP Training for Healthcare Integration
 ZMB,MOSIP-based eKYC system,Zambia,other,MOSIP,SMART Zambia,,2025-01-17 Zambia Advances Digital ID System with MOSIP Training for Healthcare Integration
@@ -1066,6 +1073,7 @@ ZMB,eKYC platform,Zambia eKYC,authentication,"MOSIP, e-Signet",,,2024-01-01-zmb-
 ZMB,centralised eKYC platform,ZMB,authentication,Home Affairs API with fingerprint check,Ministry of Home Affairs / Bank of Zambia,,2026-05-14-lso-id4africa-panel-outlines-steady-kyc-process-policy-improvement
 ZMB,Integrated National Registration Information System (INRIS),Zambia,,,,,2024-01-01-national-ai-strategy-2024-2026
 ZMB,eKYC platform (drought relief management system),Zambia,authentication,"MOSIP, OpenG2P",SMART Zambia Institute,,2024-07-15-zmb-drought-relief-management-system-being-developed
+ZMB,National Public Key Infrastructure,Zambia,authentication,,,,2026-12-07-xaf-comesa-harmonised-digital-rules
 ZWE,Voters' roll (Zimbabwe Electoral Commission),Zimbabwe,other,,Zimbabwe Electoral Commission,,2026-07-23-zimbabwe-registrar-general-to-take-over-voters-roll
 ZWE,Civil Registry integration for mobile money KYC,Zimbabwe,other,,Reserve Bank of Zimbabwe,,2026-09-14-zwe-herald-rbz-mobile-money-civil-registry-integration
 ZWE,Civil Registry integration for mobile money KYC,Zimbabwe,other,,Reserve Bank of Zimbabwe,,2026-03-10-zwe-rbz-mobile-money-civil-registry-integration

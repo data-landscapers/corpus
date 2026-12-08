@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MRT,retail,service,coverage,inservice,2026,MRT-001;MRT-002;MRT-003;MRT-007;MRT-008;MRT-009;MRT-010;MRT-011;MRT-012,MRT-006=underway,
-MRT,retail,interop,coverage,interop,2025-01-16,MRT-004;MRT-013,,
-MRT,retail,switch,coverage,national,2025-01-16,MRT-005;MRT-014,,
+MRT,retail,service,coverage,inservice,2026,MRT-001;MRT-002;MRT-003;MRT-007;MRT-008;MRT-009;MRT-010;MRT-011;MRT-012;MRT-015,MRT-006=underway,
+MRT,retail,interop,coverage,interop,2025-01-16,MRT-004;MRT-013;MRT-016,,
+MRT,retail,switch,coverage,national,2025-01-16,MRT-005;MRT-014;MRT-017,,

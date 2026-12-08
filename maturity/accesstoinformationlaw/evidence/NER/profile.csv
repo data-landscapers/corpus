@@ -1,3 +1,3 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-NER,law,standing,coverage,in-force,2025-11-10,NER-001;NER-002;NER-003,,
-NER,law,reach,coverage,none,2025-11-10,NER-004,,
+NER,law,standing,coverage,in-force,2025-11-10,NER-001;NER-002;NER-003;NER-005,,
+NER,law,reach,coverage,applied,2022,NER-007,NER-004=none;NER-006=rules,

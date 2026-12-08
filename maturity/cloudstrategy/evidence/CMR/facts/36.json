@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-23-cmr-lamericain-cybastion-inspecte-le-site-de-son-futur-data-center-a-doual",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Cybastion sovereign data centre (planned, Dibamba near Douala)",
+   "country_label": "Cameroon",
+   "class": "other",
+   "platform": "",
+   "owner": "Cybastion",
+   "tiers": ""
+  }
+ ],
+ "note": "A planned data centre with no hosting or cloud policy stated."
+}

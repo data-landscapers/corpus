@@ -1,3 +1,3 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
 CIV,law,standing,coverage,in-force,2025-11-07,CIV-001;CIV-003;CIV-004;CIV-006;CIV-007;CIV-008;CIV-009;CIV-011,,
-CIV,law,use,coverage,used,2025-11-07,CIV-005;CIV-010;CIV-012,CIV-002=unnamed,
+CIV,law,use,coverage,used,2026-12-04,CIV-005;CIV-010;CIV-012;CIV-014;CIV-015;CIV-016;CIV-017,CIV-013=unnamed;CIV-018=unnamed;CIV-002=unnamed,

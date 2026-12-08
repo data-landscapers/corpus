@@ -112,6 +112,8 @@ EGY,Public Prosecution AI data centre,Egypt,localai,,Public Prosecution,,2026-11
 EGY,Sovereign AI data centre (Vodafone Business and Cassava Technologies),Egypt,localai,"Nvidia, GPU-as-a-Service",Vodafone Business and Cassava Technologies,,2026-11-21-egy-national-data-centre-strategy-consultancy
 EGY,National AI Centre,EGY,other,,,,2026-11-24-egy-alwafd-data-exchange-ai
 EGY,Cassava AI and Vodafone Business AI data centre and AI Factory,Egypt,localai,Nvidia,Cassava AI; Vodafone Business,,2026-11-17-egy-youm7-hendy-cassava-vodafone-ai-data-centre-tcs
+EGY,Aurai Box,Egypt,localai,Aurai Box,Link Datacenter,,2026-12-07-egy-cubic-link-datacenter-sovereign-ai-financial-services
+EGY,Karnak,EGY,localai,Arabic large language model,,,2026-12-07-egy-mcit-microsoft-huawei-data-centre-talks-gitex
 ERI,Dahlak LMs,Eritrea,localai,research.geezlab.com,GeezLab (GLaRe),,2026-01-01-eri-geezlab-glare-eritrean-language-ai-research
 ERI,Tigrigna speech to text,Eritrea,localai,speech recognition model,EIT Mai-Nefhi graduates,,2021-11-06-eri-shabait-tigrigna-speech-to-text-ai
 ERI,DESTA-1B,DESTA-1B,localai,Hugging Face,mewaeltsegay,,2026-01-01-eri-desta-1b-dedicated-eritrean-semitic-text-autoregressor
@@ -185,6 +187,8 @@ KEN,Safaricom central data centres,Kenya,localai,GPU-as-a-service,Safaricom,,202
 KEN,machine-learning model to profile corporate income tax returns,KEN,localai,XGBoost,Kenya Revenue Authority,,2026-09-23-ken-kenya-revenue-authority-uses-ai-to-prioritise-corporate-tax-loss-revie
 KEN,CAD4TB,"AI product used for TB screening, no local development stated",other,CAD4TB,,,2026-09-10-ken-in-turkana-doctors-use-ai-to-step-up-tuberculosis-screening
 KEN,Machine learning tax assessment model,KEN,localai,,Government of Kenya,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
+KEN,Malaica AI tools,Kenya,other,Malaica,Malaica,,2026-12-07-ken-malaica-maternal-ehealth
+KEN,local-language AI models,Kenya,localai,,G42 and Microsoft,,2026-12-07-tza-g42-openai-ai-safety-sovereignty-gitex
 LBR,CJ Lewis,Liberia,localai,Liblaw,Liblaw,,2026-08-03-liblaw-cj-lewis-legal-ai-liberia
 LBR,Palava Innovations platform,Liberia,localai,"mobile app, SMS/USSD","Palava Innovations, Inc",,2026-04-27-lbr-ai-powered-digital-health-education-civic-empowerment-platform-for-lib
 LBY,LIBIGPT,Libya,localai,generative AI model,Smart Co for Technology Projects and Artificial Intelligence,,2025-10-28-libigpt-first-generative-ai-launched-libyaherald
@@ -224,6 +228,9 @@ MAR,Mistral AI R&D laboratory,Morocco,localai,,Ministry of Digital Transition wi
 MAR,Toubkal supercomputer (Benguerir),Morocco,other,,,,2026-04-08-mar-data-centers-les-grandes-ambitions-du-maroc-expliquees-par-amal-seghro
 MAR,secure national judicial platform,Morocco,localai,,Supreme Council of the Judicial Power,,2026-12-02-mar-morocco-sets-rules-for-ai-use-in-courts-warns-against-automated-judicial-decisions
 MAR,Sovereign AI Factory,Morocco,other,,Nexus Core Systems Morocco,,2026-10-27-mar-morocco-s-2027-budget-sets-out-digital-sovereignty-plans-from-cloud-in
+MAR,"First national open-source language model, covering Amazigh",MAR,localai,,,,2026-12-07-mar-ai-bill-announced-for-2027
+MAR,Sovereign AI platform for public administrations,MAR,other,national infrastructure,,,2026-12-07-mar-ai-bill-announced-for-2027
+MAR,local language models for Darija and Amazigh,MAR,localai,,Ministry of Digital Transition and Administration Reform,,2026-12-06-mar-hespress-algorithm-power-digital-sovereignty-opinion
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
 MLI,Centre d'intelligence artificielle et de robotique,Mali,other,,,,2026-09-28-mli-ai-robotics-centre-sovereignty-diallo
 MLI,Centre d'Intelligence Artificielle et Robotique du Mali,Mali,other,,,,2026-07-06-mali-discours-dialogue-mondial-gouvernance-ia
@@ -248,6 +255,7 @@ MUS,Mauritius AI Registry,Mauritius,other,airegistry.mu,Mauritius Telecom,,2026-
 MUS,AIRegistry.mu,Mauritius,other,web directory,Mauritius Telecom,,2026-07-12-mauritius-telecom-airegistry-mu-launch-journaldudimanche
 MUS,myt AI Cloud,Mauritius,localai,multi-model AI API with OpenAI-compatible endpoint,Mauritius Telecom,,2026-08-01-mus-myt-ai-cloud-and-the-shape-of-a-sovereign-platform
 MUS,Rose-Belle data centre GPUs,Mauritius,localai,NVIDIA H200 and B300 GPUs,Mauritius Telecom,Tier IV,2026-12-04-mus-lexpress-mauritius-telecom-ceo-bridging-africa-asia-rs20bn
+MUS,AI virtual tutor,tuteur virtuel utilisant l'IA,localai,,Mauritius Telecom,secondary schools (planned),2026-12-07-mus-mt-ceo-africa-digital-single-market-ai
 MWI,UNDP country-hosted AI compute,Malawi,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 MWI,MlimiVoice Malawi,Malawi,localai,,AGRA,,2026-08-14-gates-foundation-xaf-2026-lingua-africa
 MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,localai,forecast-in-a-box at DCCMS,"MET Norway with DCCMS, implemented via WMO",,2025-07-01-mwi-crews-ai-ew4all-pilot-note
@@ -265,6 +273,7 @@ NAM,Okaluli,Namibia,localai,generative AI education tools,Okaluli startup,,2025-
 NAM,National Data Centre,National Data Centre,localai,,government,,2026-11-16-nam-huawei-khaire-digital-scholarship-launch
 NER,Rayuwa,Niger,localai,Android app (Play Store),Agence de Developpement Numerique (ADN),,2025-08-29-ner-adn-rayuwa-ai-platform-training
 NER,Illimi,Niger,localai,toll-free voice (IVR) with a cloud LLM,National Agency for Legal and Judicial Assistance (ANAJJ),,2025-11-01-ner-a-voice-first-ai-service-for-people-centred-justice-in-niger
+NER,Edu Niger,Niger,other,digital library with an AI research assistant,Université Abdou Moumouni (FAST-UAM),,2026-12-07-ner-innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliothe
 NGA,N-ATLAS,Nigeria,localai,Llama-3 8B LLM,"Awarri, NITDA, NCAIR",national,2025-09-22-n-atlas-nigerian-llm-launch
 NGA,AGH Cloud / Africa GPU Hub,Nigeria,localai,GPU cloud,Udu Technologies,,2026-09-11-udutech-baro-ai-gpu-supply-africa
 NGA,N-ATLAS,Nigeria,localai,,Awarri Technologies (technical partner),,2026-08-10-nigeria-tops-africa-girai-responsible-ai-index
@@ -373,6 +382,9 @@ TZA,CAIRI GPU workstation,Tanzania,localai,GPU workstation,Mzumbe University,,20
 TZA,Airtel AI-powered spam alert service,Tanzania,other,,Airtel Africa,,2026-11-19-xaf-ecofin-ai-fraud-checks-block-real-customers
 TZA,Swahili Large Language Model,Tanzania,localai,,ICT Commission (ICTC),,2026-05-03-tza-government-develops-kiswahili-ai-model
 TZA,Kiswahili large language model,Tanzania,localai,,,,2026-12-03-tza-guardian-regional-ai-strategy-digital-roadmap-launch-dar
+TZA,Jamii Large Language Model,TZA,localai,Jamii digital ecosystem,,,2026-12-07-tza-east-africa-digital-systems-cross-border-trade
+TZA,Jamii LLM,Jamii LLM,localai,,Government of Tanzania,,2026-12-07-tza-mazana-ict-ai-east-africa-digital-leaders-forum
+TZA,Jamii LLM,Tanzania,localai,Jamii LLM,,,2026-12-07-xea-respondents-eac-two-digital-strategies
 UGA,openScopes AIDDiA,Uganda,localai,,Mbarara University of Science and Technology,,2026-09-23-zaf-uct-r101m-ai-microscopy-africa
 UGA,Sunflower,Uganda,localai,Alibaba Qwen 3,Ernest Mwebaze,,2026-08-07-asiae-chinese-open-source-ai-africa-developers
 UGA,Makerere AI Health Lab,Uganda,localai,,Makerere University,,2026-09-15-cipit-ai-east-africa-public-sector-regulatory-preparedness

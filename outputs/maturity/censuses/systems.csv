@@ -55,6 +55,7 @@ BFA,RGPH 2019,RGPH 2019,census,,,,2024-02-02-bfa-oni-antenne-centre-ouest-cnib
 BFA,Enquête Démographique et de Santé 2021,EDS 2021,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BFA,Core Welfare Indicator Questionnaire Survey (CWIQ) 2014,CWIQ 2014,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BFA,Population census,Population census 2019,census,,INSD,,2025-05-28-tcd-improving-access-to-quality-data-in-fragility-and-conflict-contexts-th
+BFA,Étude pour une meilleure estimation de la production artisanale d'or,Artisanal gold production study 2026,other,,INSD,,2026-12-07-bfa-artisanal-gold-production-study-data-gap
 BWA,BMTHS 2024/25,BMTHS 2024/25,survey,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
 BWA,BMTHS 2015/16,BMTHS 2015/16,survey,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
 BWA,PHC 2022,PHC 2022,census,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
@@ -155,6 +156,7 @@ COM,RGPH-5,RGPH-5 (in preparation),census,ArcGIS Pro and tablets,INSEED,,2026-10
 COM,EDSMI 2012,EDSMI 2012,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 COM,Integrated household survey 2013,IHS 2013,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 COM,RGPH-5,RGPH-5 2027,census,tablets,,,2026-12-04-com-alwatwan-rgph5-phase-pilote-denombrement-2027
+COM,recensement général de la population et de l'habitat,RGPH 2027,census,,,,2026-12-07-com-codes-postaux-moheli-adressage
 CPV,VI Recenseamento Geral da Agricultura,RGA 2025,other,,Ministry of Agriculture and Environment,,2025-07-25-lancado-vi-recenseamento-geral-agricultura
 CPV,IV IDRF 2022-2023,IDRF 2022-2023,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
 CPV,III IDRF 2015,IDRF 2015,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
@@ -730,3 +732,4 @@ ZWE,National Agricultural Census (NAC),NAC,other,,FAO,,2024-09-30-iati-xm-dac-41
 ZWE,2023 National Census,Census 2023,census,,ZimSTATS,,2026-07-01-zwe-zimbabwe-geoportal
 ZWE,Economic Census 2024-2026,Economic Census 2024-2026,other,,ZIMSTAT,,2024-07-31-zwe-si-137-2024-economic-census-period-notice
 ZWE,2022 Population and Housing Census,Census 2022,census,,ZIMSTAT,,2026-01-01-zwe-human-settlement-and-environmental-health-report-2025
+ZWE,Zimbabwe Demographic and Health Survey,ZDHS 2023–2024,survey,,,,2026-12-06-xsa-chiwenga-child-online-protection-maseru

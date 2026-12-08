@@ -1,0 +1,31 @@
+{
+ "slug": "2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation",
+ "facts": [],
+ "systems": [
+  {
+   "system": "e-GUCE",
+   "country_label": "e-GUCE platform (Single Window for Foreign Trade Operations)",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  },
+  {
+   "system": "CAMCIS",
+   "country_label": "Customs Information System (CAMCIS)",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  },
+  {
+   "system": "CIVIC",
+   "country_label": "Programme for the Control and Identification of Vehicles Imported into Cameroon",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "States only that the CIVIC vehicle-control programme is integrated into e-GUCE and CAMCIS to improve data exchange; no government data exchange platform between public bodies' systems is described."
+}

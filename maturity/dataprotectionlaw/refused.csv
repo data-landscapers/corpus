@@ -13,6 +13,7 @@ GHA,243,2026-10-22-gha-ghanas-hospitals-are-adopting-ai-but-the-machines-were-ne
 GHA,416,2026-11-30-gha-6-members-of-parliament-initiate-private-bill-to-tighten-protection-of,general,standing,in-force,2026-11-30,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-01
 GHA,436,2026-12-01-gha-ai-hub-ghana-launch-test-business-value,general,authority,constituted,2026-12-01,Data Protection Commission,GHA-091,"ruled: a passing line in an AI-hub article that the Commission requires registration, which the cell already holds from GHA's own registration facts (4c 2026-12-02)",2026-12-02
 GHA,436,2026-12-01-gha-ai-hub-ghana-launch-test-business-value,general,standing,in-force,2026-12-01,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-02
+GHA,443,2026-12-07-gha-traffictech-gh-road-safety-data-control-safeguards,general,standing,in-force,2026-12-07,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-08
 KEN,365,2024-05-09-ken-digital-identity-id-roll-out-on-course-ps,general,application,activity,2024-05-09,Office of the Data Protection Commissioner,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as KEN-003",2026-10-23
 KEN,365,2024-05-09-ken-digital-identity-id-roll-out-on-course-ps,general,authority,constituted,2024-05-09,Office of the Data Protection Commissioner,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as KEN-001",2026-10-23
 KEN,534,2026-11-16-kictanet-whatsapp-usernames-privacy-kenya,general,standing,in-force,2026-11-16,"Data Protection Act, 2019",KEN-054,system,2026-11-21
@@ -40,6 +41,7 @@ MAR,275,2026-01-13-mar-intelligence-artificielle-un-prompt-made-in-morocco,gener
 MAR,290,2026-11-30-civ-c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection,general,authority,constituted,2026-11,CNDP,MAR-062,system,2026-12-01
 MAR,295,2026-09-25-mar-kaperx-transfert-donnees-etranger-regles-cndp,general,authority,constituted,2026-09-25,CNDP,MAR-062,system,2026-12-02
 MAR,296,2026-04-03-mar-upsilon-transfert-international-donnees-personnelles,general,authority,constituted,2026-04-03,CNDP,MAR-062,system,2026-12-02
+MAR,306,2026-12-07-xaf-rapdp-nadpa-executive-bureau-assinie,general,authority,constituted,2026-12-07,CNDP,MAR-062,system,2026-12-08
 MLI,101,2025-05-26-mli-intelligence-artificielle-au-mali-ou-en-est-on-aujourd-hui,general,authority,constituted,2025-02,APDP-Mali,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MLI-001",2026-10-23
 MLI,131,2025-08-04-mli-usurpation-des-donnees-nina-sur-les-cartes-sim-le-ministere-des-tics-l,general,authority,constituted,2025-08,APDP,MLI-047,system,2026-11-09
 MLI,132,2025-08-02-mli-identification-des-puces-orange-mali-stupefaction-et-coleres,general,authority,constituted,2025-07-29,APDP,MLI-047,system,2026-11-09
@@ -92,3 +94,5 @@ ZAF,517,2026-12-04-zaf-telegraph-information-regulator-enforcement-notices-shopr
 ZAF,517,2026-12-04-zaf-telegraph-information-regulator-enforcement-notices-shoprite-sassa-parliament,general,authority,constituted,2026-11-30,Information Regulator,,"ruled: restates the Regulator's own statement of 2026-12-04, taken from the same night (cite-through) (4c 2026-12-05)",2026-12-05
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,authority,constituted,2026-12-01,POTRAZ,ZWE-078,system,2026-12-02
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,standing,in-force,2022-03,Cyber and Data Protection Act,ZWE-086,system,2026-12-02
+ZWE,294,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty,general,standing,in-force,2026-12-07,Cyber and Data Protection Act,ZWE-086,system,2026-12-08
+ZWE,295,2026-12-06-xsa-chiwenga-child-online-protection-maseru,general,standing,in-force,2026-12-06,Cyber and Data Protection Act,ZWE-086,system,2026-12-08

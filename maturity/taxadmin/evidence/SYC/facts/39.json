@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-syc-citizens-budget-2027-companion",
+ "facts": [],
+ "systems": [
+  {
+   "system": "electronic invoicing system",
+   "country_label": "SYC",
+   "class": "other",
+   "platform": "",
+   "owner": "Seychelles Revenue Commission",
+   "tiers": ""
+  }
+ ],
+ "note": "Only an electronic invoicing system planned for 2027, which the study excludes; nothing on online filing or payment."
+}

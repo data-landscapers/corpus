@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "financing",
-      "stage": "3",
+      "stage": "4",
       "budget": "rose",
-      "commitment": "",
+      "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-008;ZWE-006;ZWE-003",
-      "gaps": "No source from the last three years has the government both saying digital transformation must be paid for from the country's own resources and acting on it: no fund, levy or assigned tax is shown created, collecting or paying.",
-      "note": "Fact 2026-11-30: the 2027 budget allocates ZiG1.029 billion to the ICT ministry (ZWE-008), above its 2026 budget of ZiG763.5 million (ZWE-003) and 34.7 per cent above the revised 2026 figure (ZWE-006), so the latest budget rose: stage 3. No fund, levy or assigned tax is shown, so not 4.",
-      "as_at": "2026-11-30"
+      "stage_sources": "ZWE-011;ZWE-008;ZWE-003",
+      "gaps": "No figure for what was spent, and no account of what the Universal Service Fund collected or spent, has been found.",
+      "note": "Stage 4c 2026-12-08: the minister shows the POTRAZ Universal Service Fund paying for rural base stations and school and clinic connectivity (ZWE-011), a statutory fund at work. No spending is published, so not 5.",
+      "as_at": "2026-12-08"
     }
   ]
 }

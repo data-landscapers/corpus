@@ -102,6 +102,9 @@ CIV,CERTINUM,CERTINUM,other,,ARTCI,"controllers, protection correspondents, advi
 CIV,Certinum,Côte d'Ivoire,other,certinumapdp.ci,ARTCI,,2026-07-07-civ-cote-d-ivoire-ce-que-certinum-va-changer-pour-les-entreprises-et-les-a
 CIV,Autorite de protection (ARTCI),Cote d'Ivoire,authority,,ARTCI,,2024-01-16-civ-decisions-autorite-de-protection
 CIV,ARTCI,Cote d'Ivoire,authority,,,,2026-01-20-civ-pret-en-ligne-le-visage-des-arnaqueurs
+CIV,ARTCI,Côte d'Ivoire,authority,,,,2026-11-29-civ-cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-cont
+CIV,CERTINUM,Côte d'Ivoire,other,CERTINUM,ARTCI,,2026-11-29-civ-cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-cont
+CIV,ARTCI,Côte d'Ivoire,authority,,,,2026-12-07-xaf-rapdp-nadpa-executive-bureau-assinie
 CMR,Personal Data Protection Authority,Personal Data Protection Authority,authority,,,,2026-09-25-cmr-laws-before-regulators-data-protection-in-central-africa-and-cameroon
 CMR,Autorite de protection des donnees a caractere personnel (APDP),Cameroon,authority,,,,2026-09-15-cmr-gouvernance-des-donnees-en-afrique-centrale-le-cameroun-sans-apdp-oper
 CMR,Autorité de protection des données à caractère personnel,Cameroon,authority,,,,2026-06-30-cmr-du-regime-de-l-autorisation-inoperant-au-regime-de-l-accountability-ir
@@ -228,6 +231,7 @@ GHA,Data Protection Commission,Ghana,authority,,,,2026-03-02-gha-govt-to-introdu
 GHA,Data Protection Commission,Ghana,authority,,,,2026-02-26-gha-moc-keynote-national-data-protection-conference-2026
 GHA,Data Protection Commission,Ghana,authority,,government,,2026-11-05-gha-ghana-must-protect-its-data-sovereignty-commission
 GHA,Data Protection Commission,Ghana,authority,,,,2026-11-29-ghana-plans-300m-national-ai-compute-centre
+GHA,Data Protection Commission,Data Protection Commission,authority,,,,2026-12-07-gha-traffictech-gh-road-safety-data-control-safeguards
 GIN,Autorité de Protection des Données à caractère Personnel (APDP),APDP,authority,,Republic of Guinea (bill before the CNT),,2024-06-21-cnt-autorite-protection-donnees-apdp-en-debat
 GIN,Loi L/2016/037/AN relative à la cybersécurité et la protection des données à caractère personnel,Loi L/2016/037/AN,other,,Assemblée nationale de Guinée,,2016-07-01-loi-l2016-037-an-cybersecurite-protection-donnees
 GIN,Autorité de Protection des données à caractère personnel,Autorité de Protection,authority,,,,2016-07-01-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -300,6 +304,7 @@ MAR,National Commission for the Control of the Protection of Personal Data (CNDP
 MAR,CNDP,Morocco,authority,,Commission Nationale de Controle de la Protection des Donnees a Caractere Personnel,,2025-12-03-mar-ia-protection-des-donnees-a-caractere-personnel
 MAR,CNDP,Maroc,authority,,,,2026-11-14-fnh-maroc-intelligence-artificielle-jusqu-ou
 MAR,CNDP,Commission nationale de contrôle de la protection des données à caractère personnel,authority,,,,2026-01-20-mar-la-cnpd-du-cap-vert-et-la-cndp-maroc-signent-une-convention-dadhesion
+MAR,National Commission for the Control of Personal Data Protection (CNDP),MAR,authority,,,,2026-12-06-mar-hespress-algorithm-power-digital-sovereignty-opinion
 MDG,Loi n° 2014-038 sur la protection des données à caractère personnel,Loi n° 2014-038,other,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2025-08-06-cmil-operationalisation
@@ -665,6 +670,8 @@ ZAF,Information Regulator,South Africa,authority,,,,2026-11-16-zaf-inforeg-must-
 ZAF,Information Regulator,South Africa,authority,,,,2026-12-01-zaf-justice-committee-recommends-three-information-regulator-candidates
 ZAF,Information Regulator (South Africa),South Africa,authority,,Information Regulator,,2026-12-04-zaf-inforeg-media-statement-enforcement-notices-shoprite-sassa-parliament
 ZAF,Information Regulator (South Africa),South Africa,authority,,Information Regulator,,2026-11-30-zaf-inforeg-enforcement-notice-shoprite-checkers
+ZAF,Information Regulator,Information Regulator (InfoReg),authority,,,,2026-12-07-zaf-itweb-inforeg-leadership-tlakula-term-ends
+ZAF,Information Regulator,South Africa,authority,,,,2026-12-07-nam-africas-health-data-africas-rules-cphia
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-compliance-system
 ZMB,Data Protection Act No. 3 of 2021,Data Protection Act No. 3 of 2021,other,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
@@ -717,3 +724,4 @@ ZWE,POTRAZ,Zimbabwe,authority,,,,2025-07-01-zwe-potraz-certifies-700-data-protec
 ZWE,POTRAZ,Postal and Telecommunications Regulatory Authority of Zimbabwe,authority,,POTRAZ,,2025-01-01-zwe-zimbabwe-s-data-protection-regime
 ZWE,POTRAZ,Postal and Telecommunications Regulatory Authority of Zimbabwe,authority,,state regulator,,2026-11-12-zwe-potraz-puts-zimbabwe-on-africas-digital-map
 ZWE,POTRAZ,Zimbabwe,authority,,Government of Zimbabwe,,2026-07-01-zwe-legislative-and-regulatory-reform-in-zimbabwes-digital-sector-a-rights
+ZWE,Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ),Zimbabwe,authority,,,,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty

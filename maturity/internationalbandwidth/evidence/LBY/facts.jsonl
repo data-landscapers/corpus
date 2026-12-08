@@ -9,3 +9,4 @@
 {"n": 40, "slug": "2026-11-10-ict-regulatory-tracker-2026-11-10", "facts": [], "systems": [], "note": "Only a gateway-competition level; states no route or capacity sale.", "claims": {"itu-3223d33a96": "nothing: gateway licensing level, not routes or capacity sold"}}
 {"n": 43, "slug": "2026-11-15-xaf-nineteen-african-countries-race-for-itu-council-seats", "facts": [], "systems": [], "note": "No cable or fibre route stated for the country."}
 {"n": 49, "slug": "2026-12-04-lby-economistemaghrebin-forum-5g-tuniso-libyen", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
+{"n": 50, "slug": "2026-12-07-lby-medusa-cable-landing-misrata", "facts": [], "systems": [{"system": "Medusa submarine cable", "country_label": "Libya", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Cable-landing operations off Misrata are only beginning; no route is stated in service."}

@@ -1,0 +1,15 @@
+{
+ "slug": "2025-04-02-soff-mdg-2025-soff-investment-phase-observing-network",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Weather and climate observing network (Global Basic Observing Network)",
+   "country_label": "Madagascar weather and climate observing network",
+   "class": "other",
+   "platform": "WIS 2.0",
+   "owner": "Direction Générale de la Météorologie",
+   "tiers": ""
+  }
+ ],
+ "note": "A grant for surface and upper-air observing stations and data exchange; nothing on receiving or using satellite data."
+}

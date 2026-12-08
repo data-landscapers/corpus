@@ -104,3 +104,8 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-07,ZAF,gov.legislate--access-to-information-legislation,ladder,5,5,ZAF-003;ZAF-010;ZAF-001,The test for the law applied was reworded and the cell reread against it.
 2026-12-07,ZMB,gov.legislate--access-to-information-legislation,ladder,4,4,ZMB-012;ZMB-006;ZMB-007,The test for the law applied was reworded and the cell reread against it.
 2026-12-07,ZWE,gov.legislate--access-to-information-legislation,ladder,5,4,ZWE-002;ZWE-001,"The test for the law applied was reworded to ask for a dated decision on a named request or the oversight body's own figures; a general statement that the Media Commission issues release orders no longer meets it, 5 to 4."
+2026-12-08,ETH,gov.legislate--access-to-information-legislation,fact,3,4,ETH-011;ETH-003;ETH-001,"Ethiopia's return to UNESCO's 2023 survey shows the Ombudsman, the body that oversees access to information, publishing a report and keeping request figures in 2022, so the law is shown put to work."
+2026-12-08,CMR,gov.legislate--access-to-information-legislation,fact,2,2,CMR-001;CMR-002,The UNESCO survey return names no law; the stage is unchanged.
+2026-12-08,NER,gov.legislate--access-to-information-legislation,fact,3,3,NER-001;NER-002,The UNESCO survey return does not show the implementing rules or a named oversight body; the stage is unchanged.
+2026-12-08,GIN,gov.legislate--access-to-information-legislation,fact,3,3,GIN-001,The UNESCO survey return does not show the commission the law creates at work; the stage is unchanged.
+2026-12-08,SOM,gov.legislate--access-to-information-legislation,fact,2,2,SOM-001;SOM-002,"The UNESCO survey return names the Statistics Law, not a general access law; the stage is unchanged."

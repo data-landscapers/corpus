@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-mus-mt-ceo-africa-digital-single-market-ai",
+ "facts": [],
+ "systems": [
+  {
+   "system": "AI virtual tutor",
+   "country_label": "tuteur virtuel utilisant l'IA",
+   "class": "other",
+   "platform": "",
+   "owner": "Mauritius Telecom",
+   "tiers": "secondary schools (planned)"
+  }
+ ],
+ "note": "A learning tool for pupils developed by an operator, not shown working inside a public body's system."
+}
