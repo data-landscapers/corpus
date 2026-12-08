@@ -6,9 +6,9 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 7
-sources_cited: 218
+sources_cited: 224
 sections_written: 39
-not_established: 4
+not_established: 1
 acquire_lines: 46
 ---
 ## Governance
@@ -35,8 +35,7 @@ On 12 March 2026 [the telecoms regulator reiterated the prohibition on importing
 
 [In 2025 no consolidated digital identity act was in force](https://dpimap.org/mali/). [The NINA number and the biometric card rest on Law No. 06-040 of 11 August 2006, Law No. 06-024 of 2006 on civil status and Decree No. 2022-0639/PT-RM](https://dpimap.org/mali/).
 
-<!-- derived -->
-Each of Mali's 2026 moves on the digital estate — an equipment reminder to importers and users, an instruction to prosecutors, a conviction in the cybercrime court — applies law already in force, and none of them creates a new statute.
+[An ordinance of 25 September 2026 created a national information systems security agency and transferred to it the missions of the ML-CERT incident response centre](https://sgg-mali.ml/JO/2026/mali-jo-2026-24.pdf). [The transitional council ratified it by 119 votes on 19 November 2026](https://beninwebtv.bj/mali-cnt-ratifie-creation-agence-cybersecurite-anssi-119-voix/).
 
 ### Data protection
 <!-- gov.protect -->
@@ -105,7 +104,9 @@ All of the FCFA 20.5 billion of digital lines in the 2025 order is the state's o
 ### MoUs and other agreements
 <!-- finance.mou -->
 
-No memorandum of understanding or comparable digital-sector agreement involving Mali had been concluded as at September 2026.
+On 21 November 2025 [Mali, Burkina Faso and Niger signed a Sahel confederation agreement on border radio frequencies](https://gouvernement.ml/signature-de-laccord-aes-de-coordination-des-frequences-une-etape-decisive-pour-lintegration-numerique-regionale/). [It provides for common procedures, information exchange between regulators and regular meetings on interference](https://gouvernement.ml/signature-de-laccord-aes-de-coordination-des-frequences-une-etape-decisive-pour-lintegration-numerique-regionale/). [In November 2026 Bamako hosted the confederation's second meeting on military frequencies at the borders](https://www.maliweb.net/economie/developpement/aes-frequences-militaires-des-experts-de-la-confederation-en-conclave-3121278.html).
+
+On 23 September 2026 the data protection authority [signed a cooperation agreement with Togo's authority](https://www.togofirst.com/en/itc/2509-20170-togo-mali-data-regulators-agree-to-share-expertise). [In July 2024 the confederation's customs chiefs signed a memorandum at Niamey to link their systems](https://douanes.gouv.ml/node/414).
 
 ### New investments
 <!-- finance.new -->
@@ -118,11 +119,13 @@ In 2025 the International Finance Corporation [disclosed a proposed loan to Oran
 
 [On 28 September 2018 the government signed a loan with the Export-Import Bank of China to finance the Mali Digital 2020 project](https://www.dropbox.com/s/d8n8332ztxgv07i/Objectif_Afrique_N136_30-novembre.pdf?dl=0). [China International Telecommunications Construction Corporation is the commercial contractor](https://www.dropbox.com/s/d8n8332ztxgv07i/Objectif_Afrique_N136_30-novembre.pdf?dl=0). From 2023 [USAID funded a Digital Ecosystem Country Assessment covering infrastructure, regulation and the digital economy](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=US-GOV-1-72068823LA00001).
 
-<!-- derived -->
-In all, 106 external digital commitments naming Mali are on the record, spanning 2015 to 2033 and worth roughly USD 697 million, one of them an innovation fund grant with no published amount (November 2026). About 64% of the value sits in two transactions, a 2024 telecommunications licence renewal and a 2018 China Eximbank loan; the West African regional operations that do not name the country sit outside that figure (November 2026). USAID appears more often than any other financier, 67 times, and 100 of the commitments are grants, together about USD 102 million (November 2026).
+On 5 November 2026 [UNDP handed the justice ministry laptops, tablets, internet modems and copies of the new penal codes worth USD 493,193, under a rule-of-law programme supported by the Netherlands](https://www.maliweb.net/economie/developpement/modernisation-de-la-justice-renforcement-de-letat-de-droit-le-pnud-3121305.html). [The equipment is for putting the ministry's e-Justice platform into operation](https://www.maliweb.net/economie/developpement/modernisation-de-la-justice-renforcement-de-letat-de-droit-le-pnud-3121305.html).
 
 <!-- derived -->
-Connectivity takes 56% of the value, about USD 388 million over four commitments (November 2026). The most frequently financed subsector is national statistics, 76 commitments worth about USD 64 million, 57 of them USAID's (November 2026).
+In all, 107 external digital commitments naming Mali are on the record, spanning 2015 to 2033 and worth roughly USD 699 million, one of them an innovation fund grant with no published amount (December 2026). About 63% of the value sits in two transactions, a 2024 telecommunications licence renewal and a 2018 China Eximbank loan; the West African regional operations that do not name the country sit outside that figure (December 2026). USAID appears more often than any other financier, 67 times, and 101 of the commitments are grants, together about USD 104 million (December 2026).
+
+<!-- derived -->
+Connectivity takes 56% of the value, about USD 388 million over four commitments (December 2026). The most frequently financed subsector is national statistics, 76 commitments worth about USD 65 million, 57 of them USAID's (December 2026).
 
 ## ICT Infrastructure
 
@@ -341,6 +344,8 @@ In 2022 [58% of Malian adults had never used the internet, 42% used it at some f
 
 In 2024 [digital services remained concentrated in Bamako and the major cities](https://www.digitaldevelopment.org/countries/mali/). In 2023 [electricity access was split sharply between urban and rural households](https://countrydatahub.com/countries/mali/indicators).
 
+On 3 December 2026 [the education ministry handed 15,000 tablets carrying a teaching guide to primary-school teachers, worth FCFA 1.64 billion and financed by the World Bank through the MIQRA education project](https://gouvernement.ml/digitalisation-du-systeme-educatif-au-mali-les-enseignants-du-fondamental-dotes-de-15-000-tablettes/).
+
 ## Data
 
 ### National statistics
@@ -396,12 +401,12 @@ The Eximbank loan is one of the two transactions that dominate Mali's digital fi
 ### EU activities
 <!-- geopol.eu -->
 
-The European Union had no digital-sector financing commitment or cooperation programme in Mali as at September 2026.
+In May 2017 [the EU Trust Fund for Africa started a EUR 25 million civil-registration programme](https://trust-fund-for-africa.europa.eu/our-programmes/programme-dappui-au-fonctionnement-de-letat-civil-au-mali-appui-la-mise-en-place-dun-systeme_en). [It was to give Mali a computerised civil register linked to a biometric database](https://trust-fund-for-africa.europa.eu/our-programmes/programme-dappui-au-fonctionnement-de-letat-civil-au-mali-appui-la-mise-en-place-dun-systeme_en). [For 2025-2027 the EU funds Mali from its allocation for the central Sahel](https://international-partnerships.ec.europa.eu/countries/mali_en). [The indicative actions cover basic services, resilience, social cohesion and climate adaptation](https://international-partnerships.ec.europa.eu/countries/mali_en).
 
 ### Gulf/UAE activities
 <!-- geopol.gulf -->
 
-No Gulf state or Gulf-based development financier had a digital-sector financing commitment in Mali as at September 2026.
+In March 2024 [the UAE operator e& pledged USD 6 billion over 2024-2026 to the ITU's Partner2Connect coalition, across 16 markets that include Mali](https://www.thenationalnews.com/future/technology/2024/03/01/uaes-e-commits-6bn-to-advance-technology-infrastructure-in-16-countries/). No Malian share of the pledge has been found.
 
 ### India activities
 <!-- geopol.india -->
