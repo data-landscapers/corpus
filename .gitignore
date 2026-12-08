@@ -177,6 +177,7 @@ corpus-logs/.link-check.lock
 build/whos-who/positions.csv
 build/whos-who/merge-candidates.csv
 build/whos-who/authors.csv
+build/whos-who/contributed.csv
 corpus-logs/claim-audit/
 
 # Maturity working files leave git (R173, documentation/git-weight.md, housekeeping 91): a
