@@ -60,6 +60,13 @@ reads, whole percent of the account's week, when the line is written (an `--at` 
 an unreadable endpoint writes `(n/a)` and never stops the run. Lines before 2026-12-04
 carry none and are not backfilled.
 
+**A run that marks its stages gets one sub-line a stage under its line** *(Bill, 2026-12-08)*:
+`--start` also stamps `scripts/stage-spend.py`'s file, a runbook calls `stage-spend.py --mark
+{job} {stage}` as each stage ends, and the closing call writes `  ↳ stage · took · N.N% · NN% of
+run` beneath the line, the run's usage shared out by what the session spent in each window.
+The time after the last mark is `close`. A run with no marks, and an `--at` line, get none. Sub-lines go with
+their line when it is pruned.
+
 Usage:  python scripts/log-line.py --start build
         python scripts/log-line.py build  "catalogue 9,407, 20 ledgers updated — ok"
         python scripts/log-line.py render "241/241 rendered, catalogue 10,731 — ok"
@@ -121,6 +128,17 @@ STAMP_FMT = "%Y-%m-%d %H:%M"
 # lint-mirror-freshness the newest render line, and a month without a build must still
 # read as *no recent build*, not as *no build ever*.
 KEEP_DAYS = 31
+SUB_PREFIX = "  ↳ "  # stage-spend.py's sub-line
+
+
+def stage_spend():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "stage_spend", os.path.join(os.path.dirname(os.path.abspath(__file__)), "stage-spend.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    mod.LOGS = LOGS  # a test's scratch logs/, never the live marks
+    return mod
 JOB_RE = re.compile(r"^\S+(?: \d{2}:\d{2})?(?: \([^)]*\))?(?: \[[^\]]*\])? · (?:\*\*)?(.+?)(?:\*\*)? · ")
 
 
@@ -184,6 +202,11 @@ def prune(lines: list[str], at: int) -> int:
             newest_of_job[job] = (i, s)
     keep = {i for i, _ in newest_of_job.values()}
     drop = {i for i, s in entries if s[:10] < cutoff and i not in keep}
+    for i in sorted(drop):  # an entry's stage sub-lines go with it
+        j = i + 1
+        while j < len(lines) and lines[j].startswith(SUB_PREFIX):
+            drop.add(j)
+            j += 1
     lines[:] = [l for i, l in enumerate(lines) if i not in drop]
     return len(drop)
 TOOK_RE = re.compile(r"^(?:(\d+)d)?\s*(?:(\d+)h)?\s*(?:(\d+)m)?$")
@@ -367,6 +390,11 @@ def main() -> int:
         os.makedirs(LOGS, exist_ok=True)
         with io.open(stamp_path(args.job), "w", encoding="utf-8", newline="\n") as fh:
             fh.write(began.strftime(STAMP_FMT) + "\n")
+        if not args.at:
+            try:
+                stage_spend().write_mark(args.job, "start", reset=True)
+            except Exception as exc:  # noqa: BLE001 — the breakdown never stops a run
+                print(f"log-line: stage marks not started ({exc})")
         print(f"log-line: {args.job} run started {began:%Y-%m-%d %H:%M} - the closing "
               f"call will report how long it took.")
         return 0
@@ -422,7 +450,11 @@ def main() -> int:
     entry = "{:%Y-%m-%d %H:%M} {} {} · **{}** · {} · {}".format(
         when, week_usage(), session_model(), args.job.upper(), took, args.message.strip())
     where = insert_at(lines, at, when)
-    lines.insert(where, entry)
+    try:
+        subs = [] if args.at else stage_spend().sublines(args.job)
+    except Exception:  # noqa: BLE001 — the breakdown never costs the line
+        subs = []
+    lines[where:where] = [entry] + subs
     if where != at + 1:
         print(f"log-line: this line is older than the {where - at - 1} above it, so it "
               f"goes below them rather than at the top - check the timestamp is right.")
@@ -452,6 +484,8 @@ def main() -> int:
         sys.stdout.reconfigure(errors="replace")
     place = "the top of" if where == at + 1 else "its place in"
     print(f"log-line: wrote to {place} manage/corpus-log.md - {entry}")
+    for sub in subs:
+        print(sub)
     if pruned:
         print(f"log-line: pruned {pruned} line(s) older than {KEEP_DAYS} days before the "
               f"newest; git holds them.")

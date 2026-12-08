@@ -218,6 +218,23 @@ with tempfile.TemporaryDirectory() as td:
         check("the write that pruned says so", "pruned 1 line" in out2, True)
         check("the fixture's own line (2026-08-16 build) is kept", "an earlier run — ok" in msgs, True)
 
+    print("a marked run gets one sub-line a stage, and they leave with their line")
+    with tempfile.TemporaryDirectory() as td4:
+        t4 = Path(td4)
+        run(t4, ["--start", "build"])
+        ss = ll.stage_spend()
+        ss.write_mark("build", "compiles")
+        rc, _, lines = run(t4, ["build", "marked run - ok"])
+        check("the write exits 0", rc, 0)
+        check("the line, then compiles and close beneath it",
+              [l.split(" · ")[0] for l in lines[1:3]], ["  ↳ compiles", "  ↳ close"])
+        check("the marks are consumed", Path(ss.path("build")).exists(), False)
+        lines = [l for l in lines if l]
+        lines[0] = "2026-06-01 10:00" + lines[0][16:]
+        lines.insert(0, "2026-08-16 10:00 · build · 1m · today - ok")
+        ll.prune(lines, -1)
+        check("a pruned line's sub-lines go with it", any("↳" in l for l in lines), False)
+
     print("--start refuses a message; the closing call requires one")
     rc, out, _ = run(tmp, ["--start", "build", "message here"])
     check("--start with a message exits 1", rc, 1)
