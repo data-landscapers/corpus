@@ -2,8 +2,8 @@
 type: design-note
 reader: cc
 title: external-datasets.md — global databases as claims, not scores
-last_reviewed: 2026-11-12
-status: built for aftech, gtmi, unctad, odin, itu, spi, wdi and dpimap; maturity pass run 2026-11-11, dpimap's owed (CORPUS housekeeping 63)
+last_reviewed: 2026-12-08
+status: built for aftech, gtmi, unctad, odin, itu, spi, wdi, dpimap and unegov; maturity pass run 2026-11-11, dpimap's owed (CORPUS housekeeping 63)
 ---
 
 # External datasets
@@ -31,7 +31,7 @@ Both come down to the same thing, a **claim**: one statement about one country, 
 - the points ITU gives each answer;
 - SPI's own composites (only the codes the lookup maps are kept);
 - DPI Map's `count_for_dpi`, its own verdict that a system passes its DPI test;
-- the UN e-government indices. With those gone, the UN E-Government Survey left only portal URLs and a few questionnaires, so it was dropped the same day.
+- the UN e-government indices. The survey itself was dropped the same day, when only portal URLs were in reach. **It came back on 2026-12-08** *(Bill)*: EKAP publishes each government's answers to the 2026 questionnaire (`unegov`, §4).
 
 A figure we want goes through `reference/measures.csv` like any other.
 

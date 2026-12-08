@@ -562,7 +562,41 @@ def adapt_dpimap(d, edition, release) -> list[dict]:
     return out
 
 
-FETCHERS = {"odin": fetch_odin, "itu": fetch_itu, "wdi": fetch_wdi, "dpimap": fetch_datapackage}
+EKAP = "https://ekap.desa.un.org"
+
+
+def fetch_unegov(sid: str) -> list[tuple[str, bytes]]:
+    """The UN E-Government Survey's Member States Questionnaires: one PDF per government that
+    answered. EKAP's `DataCenter/Countries` page embeds the list as `msqDocsJsonData`
+    (ISO3 -> `/DataCenter/SurveyDocument/{n}`, found 2026-12-08: 130 countries, 24 of ours).
+    The PDFs are kept as served, with the list beside them."""
+    import json  # noqa: PLC0415
+    h = {"User-Agent": ss.UA}
+    page = requests.get(f"{EKAP}/DataCenter/Countries", headers=h, timeout=120).text
+    m = re.search(r'id="msqDocsJsonData"[^>]*>(.*?)</script>', page, re.S) or \
+        re.search(r'msqDocsJsonData"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        sys.exit("unegov: msqDocsJsonData not found on the Countries page; the site has changed")
+    docs = json.loads(html.unescape(m[1]).strip())
+    ours = {r["iso-3"] for r in rows(COUNTRIES)}
+    keep = {iso: d for iso, d in sorted(docs.items()) if iso in ours}
+
+    def one(item):
+        iso, d = item
+        r = requests.get(EKAP + d["filePath"], headers=h, timeout=120)
+        r.raise_for_status()
+        if r.content[:5] != b"%PDF-":
+            raise RuntimeError(f"unegov: {iso} is not a PDF")
+        return d["fileName"], r.content
+
+    with ThreadPoolExecutor(4) as pool:
+        got = list(pool.map(one, keep.items()))
+    index = json.dumps(keep, indent=1, sort_keys=True).encode("utf-8")
+    return [("index.json", index)] + got
+
+
+FETCHERS = {"odin": fetch_odin, "itu": fetch_itu, "wdi": fetch_wdi, "dpimap": fetch_datapackage,
+            "unegov": fetch_unegov}
 
 
 # SPI's metadata labels 17 of its 53 codes; these are the unlabelled ones a study reads.
@@ -654,8 +688,276 @@ def adapt_odin(d, edition, release) -> list[dict]:
     return out
 
 
+UNEGOV_QUESTIONS = [
+    "What is the official e-government portal at the national level?",
+    "Please provide links (Links) for portals providing specific services/features",
+    "Please provide the name and link of the government authority/agency/department/ministry at the national level in charge of e-government.",
+    "Does your country have a national Chief Information Officer (CIO) or equivalent to manage its national e-government strategies/programmes?",
+    "Are there sectoral/line-ministry/local CIOs or equivalent positions across Government agencies/departments/ministries/jurisdictions?",
+    "Does your country have a national Chief Artificial Intelligence Officer (CAIO) or equivalent to manage its national Artificial Intelligence strategies/programmes?",
+    "Please provide names and portals (links) of the government authorities/agencies/departments/ministries at the national level in charge of the following:",
+    "Is there a dedicated specific digital strategy for crisis/emergency response and recovery (e.g. through digital transformation and digital inclusion)?",
+    "Is there a specific national portal addressing crisis/emergency?",
+    "Is there a national strategy for sustainable and green ICT infrastructure to reduce carbon emissions and promote energy-efficient digitalization?",
+    "Is there any legislation, law or regulation on access to information, such as a Freedom of Information Act?",
+    "Is there any legislation, law or regulation on data privacy and/or protection?",
+    "Is there any legislation, law or regulation on cybersecurity or similar?",
+    "Is there any legislation, law or regulation on digital identity?",
+    "Is there any legislation, law or regulation on digital signature?",
+    "Is there any legislation, law or regulation on e-procurement?",
+    "Is there any legislation, law or regulation on digitally publishing government expenditure?",
+    "Is there any legislation, law or regulation on national data governance, including data sharing/exchange/interoperability across government agencies?",
+    "Is there any legislation, law or regulation on open government data?",
+    "Is there any legislation, law or regulation on the use of new/emerging technologies?",
+    "Does your country have specific legislations, laws, or regulations aimed at strengthening Science, Technology, and Innovation (STI)?",
+    "Is there any legislation, law or regulation on the ethical/responsible use of AI in public administration?",
+    "Is there any legislation, law or national regulations to protect human rights, privacy, and data security in internet, AI and emerging technologies?",
+    "Is there a national e-government strategy or equivalent?",
+    "How long is the period/cycle of the national e-government strategy or equivalent?",
+    "Is there a dedicated budget for digital government development?",
+    "Is the national e-government strategy guided by or aligned with the national development strategy?",
+    "Is the national e-government strategy guided by or aligned with the Sustainable Development Goals (SDGs)?",
+    "Does the national e-government strategy make specific reference to, or is aligned with sub-national/local/municipalities e-government development strategy?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to a national data governance framework or an equivalent policy for managing data collection, sharing, security, and privacy?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to national digital identity?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to digital-by-design/digital-first principle or similar?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to data-once-only principle, Single-Source-of-Truth (SSoT), or similar?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to a life-cycle approach?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to inclusion-by-default, inclusion-by-design or similar?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to digitalizing a specific percentage of public services?",
+    "Does the national e-government strategy make specific reference to, or implement specific actions related to the use of new/emerging technologies/practices?",
+    "Is there a national AI strategy or equivalent that sets the national agenda for public service delivery and digital transformation?",
+    "Is the national e-government strategy aligned to any regional or global guidelines, recommendations, or goals (e.g. United Nations, African Union, European Union, OECD...)?",
+    "Does the Government use any foresight tools, such as scenario planning, in visioning the future of digital government?",
+    "Does the Government have any measure in policy experimentation and/or regulatory sandboxes in using digital technologies?",
+    "Does the Government have any official tool/mechanism to monitor the progress of the implementation of its e-government strategies?",
+    "Is there a dedicated strategy for improving digital skills and e-government literacy?",
+    "Does the Government implement any specific measure(s) to build digital skills and e-government literacy?",
+    "Does the Government provide any specific measure(s) to build skills in AI and STEM?",
+    "Does the government track progress in digital skills and e-government literacy development?",
+    "Is there a national policy/strategy or similar in ensuring digital inclusion and leaving no one behind?",
+    "Is there a national e-participation policy/strategy or similar?",
+    "Does the Government provide any specific measure(s) to ensure meaningful and affordable broadband connectivity/access to e-government services?",
+    "Does the Government provide any specific e-service(s) for vulnerable groups?",
+    "Does the Government provide any specific e-participation measure(s) for vulnerable groups?",
+    "Does the Government implement a structured participatory budgeting mechanism that allows citizens to directly engage in budget allocation decisions?",
+    "Does the Government provide specific initiatives or mechanisms that actively involve citizens, businesses, academia or civil society organizations in the co-creation of public services?",
+    "Does the Government provide any specific measure(s) for bridging digital divide in rural and/or underserved areas?",
+    "Does the Government use social media platform(s)?",
+    "Does the Government publish information on how people's voices, including those among women and/or vulnerable groups, are included in policy decision-making?",
+    "Does the Government monitor/collect usage statistics of e-government services?",
+    "Does the Government measure usage data with dis-aggregation by gender?",
+    "Does the Government measure user satisfaction of e-government services?",
+    "Does your country participate to initiatives related to Global Digital Compact?",
+    "Please provide information about any other ongoing global/regional partnership and/or digital cooperation, with United Nations bodies, focusing on e-government and digital government.",
+    "Please provide information about any other ongoing global/regional partnership and/or digital cooperation, with other non-UN-bodies.",
+]
+# Characters a form uses for its boxes and marks, and Word's invisible ones.
+UNEGOV_NOISE = re.compile("[​‌‍﻿­-☐-☒⬜■-□✓-✗]")
+UNEGOV_URL = re.compile(r"(?i)\b(?:https?://|www\.)[^\s<>\"'()\[\]]+")
+UNEGOV_EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+# A link is a document when its path says it is a file; anything else is a site, and a claim.
+UNEGOV_DOC = re.compile(r"(?i)\.(pdf|docx?|odt|rtf)(?:$|[?#])|/(sites/default/files|wp-content/uploads|"
+                        r"uploads?|documents?|docs|files|gazettes?|download)/")
+UNEGOV_PROMPT = re.compile(r"(?im)^\s*(if (yes|no)\b|please\b|note\s*:|\(?e\.g\.).*$")
+
+
+def unegov_chars(doc):
+    """The document as one string, and for each character its page and box."""
+    text, where = [], []
+    for pno, page in enumerate(doc):
+        for b in page.get_text("rawdict")["blocks"]:
+            for line in b.get("lines", []):
+                for span in line["spans"]:
+                    for ch in span["chars"]:
+                        if ch["c"] in "​‌‍﻿­":
+                            continue  # Word's invisible characters split "1" from "."
+                        text.append(ch["c"])
+                        where.append((pno, ch["bbox"]))
+                text.append("\n")
+                where.append((pno, line["bbox"]))
+    return "".join(text), where
+
+
+def unegov_starts(text: str) -> dict[int, int]:
+    """Question number -> offset of its number. A number counts only when the question's first
+    words follow it, so a numbered list inside an answer never splits a question."""
+    out, pos = {}, 0
+    for n, q in enumerate(UNEGOV_QUESTIONS, 1):
+        words = re.findall(r"[A-Za-z]+", q)[:4]
+        pat = re.compile(rf"(?<![\d.]){n}\s*\.\s*" + r"[^A-Za-z]*".join(map(re.escape, words)), re.I)
+        m = pat.search(text, pos)
+        if m:
+            out[n] = m.start()
+            pos = m.end()
+    return out
+
+
+def unegov_ink(doc, cache, pno, rect, colour=False) -> int:
+    """Pixels in `rect` that are not paper: any mark, or with `colour` only coloured ones (a
+    highlight), so the black letters of the word itself do not count."""
+    import pymupdf  # noqa: PLC0415
+    if pno not in cache:
+        cache[pno] = doc[pno].get_pixmap(matrix=pymupdf.Matrix(3, 3), colorspace=pymupdf.csRGB, alpha=False)
+    pix = cache[pno]
+    x0, y0, x1, y1 = (max(0, int(v * 3)) for v in rect)
+    x1, y1 = min(x1, pix.width), min(y1, pix.height)
+    s, n, w = pix.samples, 0, pix.width
+    for y in range(y0, y1):
+        row = s[(y * w + x0) * 3:(y * w + x1) * 3]
+        for i in range(0, len(row), 3):
+            r, g, b = row[i], row[i + 1], row[i + 2]
+            if colour:
+                n += max(r, g, b) - min(r, g, b) > 60
+            else:
+                n += min(r, g, b) < 215
+    return n
+
+
+# Written ticks, Symbol-font ones included (Wingdings 2 R and T, Wingdings 0xFC-0xFE).
+UNEGOV_MARK = set("☑☒✓✔✗✘■Xx*")
+UNEGOV_PAIR = re.compile(r"(?<![A-WYZa-wyz])Yes(?![A-Za-z])[^A-WYZa-wyz]{0,40}?(?<![A-WYZa-wyz])No(?![A-Za-z])")
+
+
+def unegov_tick(doc, cache, text, where, a, b) -> str:
+    """Yes or No as ticked. Forms differ (2026-12-08): some mark the box in the text with ☑,
+    ☒, an X or a star, before the word or after it; others draw the tick, fill the box or
+    highlight the word, and a box glyph alone can be either state. A written mark decides,
+    given to whichever word it sits nearer; otherwise the page does, each option scored by the
+    marks in the box left of it plus any colour on the word. Blank when neither reads clearly."""
+    m = UNEGOV_PAIR.search(text, a, b)
+    if not m:
+        return ""
+    iy, i_n = m.start(), m.end() - 2
+    yes_end, no_start = where[iy + 2][1][2], where[i_n][1][0]
+    marks = {"Yes": 0, "No": 0}
+    j = iy - 1
+    while j >= 0 and iy - j <= 4 and text[j] != "\n":
+        if text[j] in UNEGOV_MARK:
+            marks["Yes"] += 1
+        j -= 1
+    for j in range(iy + 3, i_n):
+        if text[j] in UNEGOV_MARK:
+            # A ticked box always precedes its word (Seychelles' "Yes ☑ No"); a written X or
+            # star may follow it (Tunisia's "Yes X  No"), so it goes to the nearer word.
+            x = (where[j][1][0] + where[j][1][2]) / 2
+            box = text[j] not in "Xx*✓✔"
+            marks["No" if box or x - yes_end >= no_start - x else "Yes"] += 1
+    if bool(marks["Yes"]) != bool(marks["No"]):
+        return "Yes" if marks["Yes"] else "No"
+    scores = []
+    for i, k in ((iy, 3), (i_n, 2)):
+        pno, (x0, y0, _, y1) = where[i]
+        x1 = where[i + k - 1][1][2]
+        # The box is up to 26pt left of the word, but never reaches back into the word
+        # before it (Liberia's "Yes ☐ No" sits tight).
+        # Word can split one printed line into several text lines, so look back by position.
+        left = x0 - 26
+        for j in range(max(0, i - 40), i):
+            p2, (a0, b0, a1, b1) = where[j]
+            if p2 == pno and text[j].isalpha() and a1 < x0 and min(b1, y1) - max(b0, y0) > 2:
+                left = max(left, a1 + 1)
+        scores.append(unegov_ink(doc, cache, pno, (left, y0, x0 - 0.5, y1))
+                      + unegov_ink(doc, cache, pno, (x0, y0, x1, y1), colour=True))
+    y, n = scores
+    if y > 1.25 * n + 25:
+        return "Yes"
+    if n > 1.25 * y + 25:
+        return "No"
+    return ""
+
+
+def unegov_answer(n: int, block: str) -> str:
+    q = UNEGOV_QUESTIONS[n - 1]
+    body = UNEGOV_NOISE.sub(" ", block)
+    body = re.sub(rf"^\s*{n}\s*\.\s*", "", body)
+    # The question as printed, however it wrapped: drop up to its last word.
+    last = re.findall(r"[A-Za-z]+", q)[-1]
+    m = re.search(rf"(?i)\b{re.escape(last)}\b[^\n]*", body[:len(q) + 150])
+    body = body[m.end():] if m else body
+    if n in (4, 6):
+        # The contact named for the post: its holder and address are not evidence.
+        body = re.sub(r"(?is)\bName\b.*?(?=\bTitle\b)", "", body)
+        body = re.sub(r"(?im)^\s*(title|organi[sz]ation|email)\s*:?\s*$", "", body)
+        body = re.sub(r"(?i)\b(title|organi[sz]ation|email)\s*:?\s*\n", "", body)
+    body = UNEGOV_EMAIL.sub("", body)
+    body = UNEGOV_PROMPT.sub("", body)
+    body = re.sub(r"(?im)^[\s*xX]*(yes|no)[\s*xX]*$", "", body)
+    body = re.sub(r"(?i)^[\s*xX]*yes\s+[\s*xX]*no\b", "", body.strip())
+    body = re.sub(r"[ \t]+", " ", body)
+    # A URL broken across lines is mended, then the lines run together.
+    body = re.sub(r"(https?://\S+)\s*\n\s*(?=[\w%/.-]+(?:\s|$))(?![A-Z][a-z]+\s)", r"\1", body)
+    body = re.sub(r"\s*\n\s*", " ", body.strip())
+    body = re.sub(r"(?i)^(or )?equivalent\s*:\s*", "", body)  # the prompt's wrapped tail
+    return body[:1200] + ("…" if len(body) > 1200 else "")
+
+
+def unegov_links(doc, where, a, b, text) -> list[str]:
+    """The links on a question's span: the PDF's own link targets first, which survive a URL
+    broken across lines, then any written out without one."""
+    first, last = where[a], where[max(a, b - 1)]
+    out = []
+    for pno in range(first[0], last[0] + 1):
+        for ln in doc[pno].get_links():
+            u = (ln.get("uri") or "").strip()
+            if not u.lower().startswith(("http", "www")):
+                continue
+            y = ln["from"].y0
+            if (pno, y) < (first[0], first[1][1] - 2) or (pno, y) >= (last[0], last[1][3]):
+                continue
+            out.append(u)
+    for m in UNEGOV_URL.finditer(UNEGOV_NOISE.sub("", text[a:b])):
+        out.append(m[0].rstrip(".,;:"))
+    seen, keep = set(), []
+    for u in out:
+        u = u if u.lower().startswith("http") else "https://" + u
+        k = u.rstrip("/").lower()
+        host = up.urlsplit(u).netloc.lower()
+        # A meeting link is a private room, not evidence (Benin linked two Teams chats).
+        if k not in seen and "@" not in host and not host.endswith(("teams.microsoft.com", "zoom.us")):
+            seen.add(k)
+            keep.append(u)
+    # A URL read off the text where a line broke it is a stub of the PDF's own link.
+    return [u for u in keep if not any(o != u and o.lower().startswith(u.lower()) for o in keep)]
+
+
+def adapt_unegov(d, edition, release) -> list[dict]:
+    """One claim per country and question: the tick where the boxes read clearly, the answer's
+    words, its sites (`url`) and its documents. The cover page, contact names and every email
+    address are left out (Bill, 2026-12-08)."""
+    import json  # noqa: PLC0415
+    import pymupdf  # noqa: PLC0415
+    index = json.loads((d / "index.json").read_text(encoding="utf-8"))
+    m, out = mapping("unegov"), []
+    for iso in sorted(index):
+        doc = pymupdf.open(d / index[iso]["fileName"])
+        text, where = unegov_chars(doc)
+        starts = unegov_starts(text)
+        missing = [n for n in range(1, len(UNEGOV_QUESTIONS) + 1) if n not in starts]
+        if missing:
+            print(f"unegov {iso}: questions not found {missing}", file=sys.stderr)
+        order = sorted(starts.items(), key=lambda kv: kv[1])
+        cache = {}
+        for i, (n, a) in enumerate(order):
+            b = order[i + 1][1] if i + 1 < len(order) else len(text)
+            q = UNEGOV_QUESTIONS[n - 1]
+            yn = q.split()[0] in ("Does", "Is", "Are")
+            status = unegov_tick(doc, cache, text, where, a, b) if yn else ""
+            links = unegov_links(doc, where, a, b, text)
+            docs = [u for u in links if UNEGOV_DOC.search(up.urlsplit(u).path + "?")]
+            sites = [u for u in links if u not in docs]
+            st, fit = studies_for(m, [f"Q{n}"])
+            out.append({
+                "source": "unegov", "edition": edition, "survey_year": "2026", "iso3": iso,
+                "item": f"Q{n}", "question": q, "status": status,
+                "name": unegov_answer(n, text[a:b]), "year": "", "url": " ".join(sites),
+                "documents": " ".join(docs), "basis": "self-reported", "studies": st, "fit": fit})
+    return out
+
+
 ADAPTERS = {"aftech": adapt_aftech, "gtmi": adapt_gtmi, "unctad": adapt_unctad, "odin": adapt_odin,
-            "itu": adapt_itu, "spi": adapt_spi, "wdi": adapt_wdi, "dpimap": adapt_dpimap}
+            "itu": adapt_itu, "spi": adapt_spi, "wdi": adapt_wdi, "dpimap": adapt_dpimap,
+            "unegov": adapt_unegov}
 
 
 # --- fetch and claims ------------------------------------------------------------------------

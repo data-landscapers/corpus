@@ -268,3 +268,65 @@ dpimap,exchange.personal_data_protection,,dataprotectionlaw,partial,"An enforced
 dpimap,exchange.independent_audit,,,none,A duty of periodic independent audit of the exchange; no rung of ours.
 dpimap,exchange.number_of_transactions,,dataexchange,partial,Annual transactions from the system's dashboard: our rung 4's published volumes.
 dpimap,exchange.number_of_members,,dataexchange,partial,Members on the exchange: our rung 4 asks for tens.
+unegov,Q1,,egovservices,same,The national portal by name.
+unegov,Q2,,egovservices,partial,"Portals by function: e-services, e-participation, open data, procurement. Links only; the open-data and participation links also bear on opendatause and eparticipation."
+unegov,Q3,,digitalstrategy,partial,The agency in charge of e-government. We have no institutional indicator.
+unegov,Q4,,,none,A national CIO. No indicator of ours; the contact is dropped.
+unegov,Q5,,,none,Sectoral or local CIOs. No indicator of ours.
+unegov,Q6,,aigovernment,partial,"A national Chief AI Officer; theirs is a post, ours AI in government. The contact is dropped."
+unegov,Q7,,,none,The agencies in charge of planning and sector ministries. A directory.
+unegov,Q8,,,none,A digital strategy for crisis response. No indicator of ours.
+unegov,Q9,,,none,A crisis portal. No indicator of ours.
+unegov,Q10,,,none,A green-ICT strategy. No indicator of ours.
+unegov,Q11,,accesstoinformationlaw,same,
+unegov,Q12,,dataprotectionlaw,same,
+unegov,Q13,,cybersecuritylaw,same,
+unegov,Q14,,digitalidlaw,same,
+unegov,Q15,,authentication,partial,Digital-signature law; ours is the means of authentication.
+unegov,Q16,,businesspayments,partial,E-procurement law; ours covers B2G payment only.
+unegov,Q17,,,none,A law on publishing government spending online. No indicator of ours.
+unegov,Q18,,interoperabilitylaw,same,"Data governance including sharing across agencies; also bears on datagovernance."
+unegov,Q19,,opendatapolicy,same,
+unegov,Q20,,ailaw,theirs-broader,"Law on new and emerging technologies, AI among them."
+unegov,Q21,,,none,Science and innovation law. No indicator of ours.
+unegov,Q22,,aiabuse,partial,Rules for the ethical use of AI in public administration.
+unegov,Q23,,aiabuse,theirs-broader,"Rights, privacy and data security online and in AI."
+unegov,Q24,,digitalstrategy,same,
+unegov,Q25,,digitalstrategy,partial,The strategy's period.
+unegov,Q26,,domesticfinancing,partial,A dedicated budget for digital government.
+unegov,Q27,,digitalstrategy,partial,Alignment with the national development plan.
+unegov,Q28,,,none,Alignment with the SDGs.
+unegov,Q29,,localgov,partial,Sub-national e-government in the national strategy.
+unegov,Q30,,datagovernance,same,A data-governance framework in the strategy.
+unegov,Q31,,digitalidlaw,partial,Digital identity in the e-government strategy; bears on idcoverage more than law.
+unegov,Q32,,,none,Digital-first principle. No indicator of ours.
+unegov,Q33,,dataexchange,partial,Once-only principle; ours is the exchange that delivers it.
+unegov,Q34,,,none,Life-cycle approach to services. No indicator of ours.
+unegov,Q35,,disabilityaccess,partial,Inclusion by design; theirs is broader than disability.
+unegov,Q36,,egovservices,partial,A target share of services online.
+unegov,Q37,,aigovernment,theirs-broader,"New technologies in the strategy: AI, blockchain, cloud and others."
+unegov,Q38,,aistrategy,same,
+unegov,Q39,,regionalpolicy,partial,Alignment with regional or global guidelines.
+unegov,Q40,,,none,Foresight tools. No indicator of ours.
+unegov,Q41,,,none,Regulatory sandboxes. No indicator of ours.
+unegov,Q42,,digitalstrategy,partial,Monitoring the strategy's implementation.
+unegov,Q43,,digitalskills,same,
+unegov,Q44,,digitalskills,partial,Measures rather than a strategy.
+unegov,Q45,,stemgraduates,partial,AI and STEM skills measures; ours counts graduates.
+unegov,Q46,,digitalskills,partial,Tracking digital-skills progress.
+unegov,Q47,,digitaldivides,partial,A digital-inclusion policy.
+unegov,Q48,,eparticipation,same,
+unegov,Q49,,broadbandstrategy,partial,Measures for affordable broadband.
+unegov,Q50,,disabilityaccess,partial,E-services for vulnerable groups.
+unegov,Q51,,eparticipation,partial,E-participation for vulnerable groups.
+unegov,Q52,,publicconsultation,partial,Participatory budgeting.
+unegov,Q53,,publicconsultation,partial,Co-creation of services.
+unegov,Q54,,digitaldivides,partial,Rural and underserved areas.
+unegov,Q55,,,none,Government use of social media.
+unegov,Q56,,feedbackportals,partial,Publishing how voices shaped decisions.
+unegov,Q57,,egovservices,partial,Usage statistics of e-services.
+unegov,Q58,,gendergap,partial,Usage data by gender.
+unegov,Q59,,feedbackportals,partial,User satisfaction measured.
+unegov,Q60,,,none,Global Digital Compact initiatives.
+unegov,Q61,,,none,Partnerships with UN bodies.
+unegov,Q62,,,none,Partnerships with other bodies.

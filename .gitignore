@@ -200,3 +200,9 @@ corpus-logs/.usage-handover
 corpus-logs/.usage-prereset
 documentation/archived/osint-notes-resolved.md
 documentation/archived/osint-housekeeping-resolved.md
+
+# The UN e-government questionnaires as served: 46 MB of PDFs that carry officials' names and
+# email addresses, under terms not yet read. claims.csv, index.json and sha256 are tracked; the
+# PDFs stay on this machine and in the mirror, and `external-claims.py fetch unegov` gets them
+# again (2026-12-08).
+reference/external/unegov/*/*.pdf
