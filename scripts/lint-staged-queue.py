@@ -88,7 +88,7 @@ acquisition rather than by any edit a script could have made.
 
 Usage:  python scripts/lint-staged-queue.py [PATH ...] [--checks LIST]
                                             [--common F] [--min-title F] [--quiet]
-        no PATH        every batch under `C:/OSINT/new-queue/`
+        no PATH        every batch under `C:/OSINT/osint-new-queue/`
         PATH           a directory (walked for *.md) or a single file; each
                        directory is scored as its own batch, since the batch is
                        what makes a token common and what a crossing pairs within
@@ -110,7 +110,7 @@ try:
 except ImportError:  # the yaml check is the only thing that needs it
     yaml = None
 
-NEW_QUEUE = os.path.join(HANDOVER, "new-queue")
+NEW_QUEUE = os.path.join(HANDOVER, "osint-new-queue")
 ALL_CHECKS = ("url", "body", "date", "yaml", "title", "flat")
 
 # Tokens that carry no evidence anywhere, whatever the batch's own frequencies

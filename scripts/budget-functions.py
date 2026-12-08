@@ -11,7 +11,7 @@ office was a cost centre of the finance ministry's vote and the file looked comp
 it. These two checks ask a different question — **what should be there** — from two lists
 Corpus already holds.
 
-**B. Functions → `logs/budget-functions.csv`.** Fourteen functions every state has, by
+**B. Functions → `corpus-logs/budget-functions.csv`.** Fourteen functions every state has, by
 country. A cell is `found` (a row is held), `absent` (the document was read for it and it
 is not there, dated, with the document and page) or `not looked`. `found` is derived here,
 from the rows; **`absent` is a reading and is only ever entered by hand**, with
@@ -24,7 +24,7 @@ the system's name where it does not. `scope` says how well: `whole` is the plan'
 a function held only at `partial` or `unclear` is `found` with that scope and still worth a
 look — a statistics unit inside a ministry's administration line is not the statistics office.
 
-**C. Names → `logs/budget-names.csv`.** Two lists of bodies, in the country's own language:
+**C. Names → `corpus-logs/budget-names.csv`.** Two lists of bodies, in the country's own language:
 the institution hosting dataset's state institutions, and the `recipient_organisation` of
 non-state deals from 2024. Each is `line` where a budget row carries its name, its acronym
 or its domain label, and `no line` where none does. Banks, exchanges and payment switches
@@ -53,8 +53,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import budget_source  # noqa: E402
 
 ROOT = budget_source.ROOT
-FUNCTIONS_OUT = os.path.join(ROOT, "logs", "budget-functions.csv")
-NAMES_OUT = os.path.join(ROOT, "logs", "budget-names.csv")
+FUNCTIONS_OUT = os.path.join(ROOT, "corpus-logs", "budget-functions.csv")
+NAMES_OUT = os.path.join(ROOT, "corpus-logs", "budget-names.csv")
 HOSTING = os.path.join(ROOT, "R&D", "Hyperscaler-dependence", "institution-hosting.csv")
 DEALS = os.path.join(ROOT, "outputs", "non-state-finance", "*-nonstate.csv")
 DEALS_FROM = 2024

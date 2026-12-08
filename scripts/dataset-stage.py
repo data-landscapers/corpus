@@ -2,8 +2,8 @@
 """dataset-stage.py — T5: which of a dataset's sources the catalogue holds, and staging the rest.
 
     python scripts/dataset-stage.py --match     # catalogue slugs into url-audit.csv (raw_slugs: dataset-scan --relink)
-    python scripts/dataset-stage.py --stage     # dated documents not held -> new-queue/, no READY
-    python scripts/dataset-stage.py --stage     # new-queue/dataset-data-centres-batch-NN/, 40 a batch
+    python scripts/dataset-stage.py --stage     # dated documents not held -> osint-new-queue/, no READY
+    python scripts/dataset-stage.py --stage     # osint-new-queue/dataset-data-centres-batch-NN/, 40 a batch
     python scripts/dataset-stage.py --ready     # after lint-staged-queue passes: READY in each batch
 
 **Matching** uses the screen `status-stage.py` implements for OSINT (`norm`, `raw-url-index.csv`,
@@ -22,7 +22,7 @@ Each staged file is `status-stage.py`'s format: the body verbatim from the T4 ca
 `URL:` line, `places` for every country whose facilities cite it, `topics: []`, and
 `sweep_batch: dataset-data-centres-batch-NN-{date}`. **Topics are left for ingest** (corpus-notes 50):
 a blanket `infra.store` routed payments, procurement and earnings releases to the data-centre pages,
-and a wrong facet is worse than none. Batches are `new-queue/dataset-data-centres-batch-NN/`,
+and a wrong facet is worse than none. Batches are `osint-new-queue/dataset-data-centres-batch-NN/`,
 40 documents each across countries (Bill, 2026-09-21: OSINT works them in 40s; T5's first round
 went out by country), numbered on so none is reused, written without `READY`: OSINT pulls
 `dataset-` folders itself.
@@ -56,7 +56,7 @@ def clean(t: str) -> str:
     return html.unescape(mojibake.repair(t)[0])
 
 NAME = "data-centres"
-QUEUE = pathlib.Path(status_lib.HANDOVER) / "new-queue"
+QUEUE = pathlib.Path(status_lib.HANDOVER) / "osint-new-queue"
 PREFIX = f"dataset-{NAME}"
 BATCH = 40         # files per batch: OSINT works a dataset batch in one go (Bill, 2026-09-21)
 # Reference pages: listings, registers, profiles and feeds. Cited in place, never staged.

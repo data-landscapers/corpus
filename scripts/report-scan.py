@@ -27,9 +27,9 @@ put it in front of every pass until the hold cleared, and it reappears on its ow
 sources ingested since its last whole read that touch a status sub-section are counted; past
 `REREAD_AFTER`, the sub-sections those sources' `topics:` name are owed a whole re-read in this
 build. Only news counts, and nothing is owed within `REREAD_GAP` days of the last whole read
-(`sections_owed`). The last whole read is the latest of the unit's review (`logs/unit-review.csv`), its last
+(`sections_owed`). The last whole read is the latest of the unit's review (`corpus-logs/unit-review.csv`), its last
 sub-section re-read (`sections-read.txt`), its status initialisation
-(`logs/status-init-progress.csv`) and `CLOCK_FLOOR`, so every whole read resets the clock and a
+(`corpus-logs/status-init-progress.csv`) and `CLOCK_FLOOR`, so every whole read resets the clock and a
 unit never re-reads the same pile twice.
 """
 import argparse
@@ -61,8 +61,8 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 REPORTS = "outputs/reports"
 ROOT = os.path.dirname(os.path.realpath(HERE))   # through the .workroot junction to Corpus
-UNIT_REVIEW = os.path.join(ROOT, "logs", "unit-review.csv")
-STATUS_INIT = os.path.join(ROOT, "logs", "status-init-progress.csv")
+UNIT_REVIEW = os.path.join(ROOT, "corpus-logs", "unit-review.csv")
+STATUS_INIT = os.path.join(ROOT, "corpus-logs", "status-init-progress.csv")
 REREAD_AFTER = 15      # sources since the last whole read past which touched sub-sections are re-read
 REREAD_LAG = 7         # days from publication to ingest within which a source counts: news, not a backfill
 REREAD_GAP = 14        # days a whole read stands before another can be owed

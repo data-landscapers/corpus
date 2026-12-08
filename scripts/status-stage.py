@@ -23,7 +23,7 @@ redirects being the server's, and the snapshot's address for a Wayback one.
 **Frontmatter carries only what the row gives**, `entities` left blank for ingest.
 
 **`READY` is a separate step** so a batch is never delivered before its lint has been read.
-The batch lands in `C:\OSINT\new-queue\status-acquire-{ISO3}\`, the drops in
+The batch lands in `C:\OSINT\osint-new-queue\status-acquire-{ISO3}\`, the drops in
 `C:\OSINT\prepared\status-acquire-{ISO3}-drops.csv` (`url,iso3,class,note`, the URL verbatim).
 """
 import argparse
@@ -230,7 +230,7 @@ def main() -> int:
     ap.add_argument("--ready", action="store_true", help="write READY; nothing else")
     a = ap.parse_args()
     iso = a.iso3.upper()
-    folder = os.path.join(status_lib.HANDOVER, "new-queue", f"status-acquire-{iso}")
+    folder = os.path.join(status_lib.HANDOVER, "osint-new-queue", f"status-acquire-{iso}")
     drops_path = os.path.join(status_lib.HANDOVER, "prepared", f"status-acquire-{iso}-drops.csv")
 
     if a.ready:

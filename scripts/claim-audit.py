@@ -3,13 +3,13 @@ r"""claim-audit.py — the nightly claim audit: a random sample of published cla
 
 Strategic review 2026-11-26, R182. A fresh reader sees one sentence and the held text of the
 source it cites, nothing else, and answers **supported**, **overstated**, **unsupported** or
-**wrong figure**. A line a claim goes to `logs/claim-audit.csv`; after thirty nights the rate by
+**wrong figure**. A line a claim goes to `corpus-logs/claim-audit.csv`; after thirty nights the rate by
 document type goes on the Statistics page.
 
-    python scripts/claim-audit.py sample --n 500 [--seed S] [--batch 50]   # -> logs/claim-audit/
-    python scripts/claim-audit.py record logs/claim-audit/DATE-NN.verdicts.csv ...
+    python scripts/claim-audit.py sample --n 500 [--seed S] [--batch 50]   # -> corpus-logs/claim-audit/
+    python scripts/claim-audit.py record corpus-logs/claim-audit/DATE-NN.verdicts.csv ...
     python scripts/claim-audit.py rate                                       # by type and language
-    python scripts/claim-audit.py brief logs/claim-audit/DATE-NN.md          # one reader's whole brief
+    python scripts/claim-audit.py brief corpus-logs/claim-audit/DATE-NN.md          # one reader's whole brief
 
 **A night** (`CYCLE.md` step 4a): `sample` 100, one fresh sub-agent a worksheet given only
 `brief`'s text, `record`, then repair each failure before the render and fill `repaired`.
@@ -60,8 +60,8 @@ from osint_lib import MIRROR  # noqa: E402
 _spec = importlib.util.spec_from_file_location("cite_reread", os.path.join(HERE, "cite-reread.py"))
 cr = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(cr)
 
-OUT = os.path.join(REPO, "logs", "claim-audit")
-LOG = os.path.join(REPO, "logs", "claim-audit.csv")
+OUT = os.path.join(REPO, "corpus-logs", "claim-audit")
+LOG = os.path.join(REPO, "corpus-logs", "claim-audit.csv")
 ARCHIVE = os.path.join(MIRROR, "budget-archive")
 TYPES = ("status", "maturity", "bulletin", "finance", "whoswho", "budget")
 VERDICTS = ("supported", "overstated", "unsupported", "wrong figure", "not judgeable")

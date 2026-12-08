@@ -19,11 +19,11 @@ So **every check is a work list**. A check that blocked would have to be cleared
 
 ## Stage 0 — the lints, and the sentinel
 
-**The freshness lint does not gate** because the sweep cycle is run by hand: a quiet stretch is OSINT's schedule, and the repair runs on OSINT's machine. Its own header describes the three clocks it reads; the part worth stating here is the fourth test, against the `done` watermark in `logs/.osint-cycle-seen` — **a mirror gone backwards is fresh by every clock and wrong by every record**, which no age test can see.
+**The freshness lint does not gate** because the sweep cycle is run by hand: a quiet stretch is OSINT's schedule, and the repair runs on OSINT's machine. Its own header describes the three clocks it reads; the part worth stating here is the fourth test, against the `done` watermark in `corpus-logs/.osint-cycle-seen` — **a mirror gone backwards is fresh by every clock and wrong by every record**, which no age test can see.
 
 **The interface lint reads Corpus's own source and nothing of OSINT's**, so it costs nothing and can run before the evidence is touched. **The notes lint checks the open queue, not the run**: a note is written *between* builds, and nothing else would look at it before the next one.
 
-**`--start build` stamps the clock** into the gitignored `logs/.run-start-build`; the closing call reads it back and clears it, and a run that skipped it logs `unclocked`.
+**`--start build` stamps the clock** into the gitignored `corpus-logs/.run-start-build`; the closing call reads it back and clears it, and a run that skipped it logs `unclocked`.
 
 **The sentinel is a statement about this machine at this moment, not history** — hence gitignored. Written at stage 0, removed in the ending sequence on a clean finish *and* on a logged error, because both reported themselves. What it survives is the one thing nothing else detects: a session that died without saying so. `documentation/render.md` → *Step 0* has the other half.
 

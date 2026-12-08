@@ -7,7 +7,7 @@ opened: 2026-09-20
 
 # BUDGET-EXTRACT — one country-year, read out of the state's own budget document
 
-*(Bill, 2026-09-20, R54. The spec is `documentation/budget-extract.md`; the archetype table `lookups/budget-archetypes.csv`, its method note `documentation/budget-archetypes.md`; the schema and its checker `scripts/budget_source.py`; the log `logs/budget-extract.csv`.)*
+*(Bill, 2026-09-20, R54. The spec is `documentation/budget-extract.md`; the archetype table `lookups/budget-archetypes.csv`, its method note `documentation/budget-archetypes.md`; the schema and its checker `scripts/budget_source.py`; the log `corpus-logs/budget-extract.csv`.)*
 
 **The one-line brief for a fresh session.** *Take one country-year, read the digital lines out of that state's own budget document, add them to `budgets/budgets-{ISO3}.csv` with a citation on every row, and publish — the build merges the file into the Finance page and a country-year in the file replaces whatever OSINT's records said about that year.*
 
@@ -19,7 +19,7 @@ opened: 2026-09-20
 
 ## Before you start
 
-1. **Pick the country-year and check what is already there.** `logs/budget-followups.md` lists the sittings already owed; take from it first. `logs/budget-extract.csv` is the record of what has been *read*. A row carrying `origin_record` was **migrated** from OSINT's records, not read: a year of migrated rows is a placeholder — **replace it whole**, do not amend it. `python scripts/budget_source.py` prints how many rows are short of the full schema, per country: that is the queue. A year with no migrated rows is finished work and is re-read only to correct it.
+1. **Pick the country-year and check what is already there.** `corpus-logs/budget-followups.md` lists the sittings already owed; take from it first. `corpus-logs/budget-extract.csv` is the record of what has been *read*. A row carrying `origin_record` was **migrated** from OSINT's records, not read: a year of migrated rows is a placeholder — **replace it whole**, do not amend it. `python scripts/budget_source.py` prints how many rows are short of the full schema, per country: that is the queue. A year with no migrated rows is finished work and is re-read only to correct it.
 2. **Find the document OSINT holds for it.** `outputs/catalogue/catalogue-internal.csv` carries the slug, title and URL of every held document — filter on the country and look for the budget volume, the appropriation act, the gazette or the execution report. A budget document is usually a **companion source page** (`…-companion`), which is the page the line-item records cite; it names the instrument, the scope, the currency and the scale in its body.
 3. **Get the bytes.** OSINT's copy lives in the mirror's `budget-archive/`, and **Corpus reads it there**. `lookups/artefact-md5-index.csv` maps each record to its artefact path, md5 and size. Where OSINT does not hold the document, fetch the publisher's copy from the companion's `url:` into `budgets/.documents/` (gitignored) and say so in `notes`. **Where neither exists, stop.** Register a housekeeping job naming the document and take the next one. Do not extract from a summary of a document.
 4. **Read the spec.** `documentation/budget-extract.md` end to end. Then read `documentation/budget-archetypes.md` (the toolchain and how the table works) and find the document's row in `lookups/budget-archetypes.csv`. **A document matching no row earns a row in the CSV**, written in the same sitting; a match is noted in the commit and adds nothing.
@@ -64,11 +64,11 @@ Then, from the repo root:
 1. `python scripts/rebuild.py --all` if more than one country moved, else the single-place build above is enough.
 2. Commit the source file and the rebuilt `outputs/` together — they are one change: `BUDGET-EXTRACT {ISO3} FY{year}: N lines from {document}`.
 3. Run a cycle's *Render* and *Mirror* so the Finance page and its dated CSV carry it.
-4. One line in `manage/corpus-log.md` via `python scripts/log-line.py budget-extract "…"`, and one row in `logs/budget-extract.csv`.
+4. One line in `corpus-manage/corpus-log.md` via `python scripts/log-line.py budget-extract "…"`, and one row in `corpus-logs/budget-extract.csv`.
 
 ## The log
 
-`logs/budget-extract.csv`: `date,iso3,fy,slug,archetype,lines,scope_whole,scope_partial,stages,absences,cost,note`. **`absences`** counts the dated findings this sitting produced and did not write as rows — a body appropriated nothing, a line whose funder is named only as external, a nil return earned by walking the library end to end. **`cost`** is the sitting's share of the week.
+`corpus-logs/budget-extract.csv`: `date,iso3,fy,slug,archetype,lines,scope_whole,scope_partial,stages,absences,cost,note`. **`absences`** counts the dated findings this sitting produced and did not write as rows — a body appropriated nothing, a line whose funder is named only as external, a nil return earned by walking the library end to end. **`cost`** is the sitting's share of the week.
 
 ## What is never written here
 
@@ -78,4 +78,4 @@ An envelope — a ministry total, a thematic total, a body whose mandate is mixe
 
 ## Done
 
-A country-year is done when every step under *Checks, then publish* has run and `logs/budget-extract.csv` carries the row, absences included. A sitting that found nothing to record is done the same way: no file, and a log row saying what was searched and why the nil return is earned.
+A country-year is done when every step under *Checks, then publish* has run and `corpus-logs/budget-extract.csv` carries the row, absences included. A sitting that found nothing to record is done the same way: no file, and a log row saying what was searched and why the nil return is earned.

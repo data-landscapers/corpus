@@ -7,7 +7,7 @@ r"""unit-review.py — which place the cycle reviews tonight, and the record of 
     python scripts/unit-review.py list            the rotation, most overdue first
 
 `UNIT-REVIEW.md` is the procedure. This does the mechanical half: it keeps
-`logs/unit-review.csv` — one row per country and region, with the date each was last
+`corpus-logs/unit-review.csv` — one row per country and region, with the date each was last
 reviewed — and answers two questions the runbook must not answer by judgement.
 
 **Which units.** The one reviewed longest ago *(Bill, 2026-12-01, for usage: one a night, so the
@@ -54,7 +54,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROTATION = os.path.join(ROOT, "logs", "unit-review.csv")
+ROTATION = os.path.join(ROOT, "corpus-logs", "unit-review.csv")
 COUNTRIES = os.path.join(ROOT, "lookups", "countries.csv")
 FIELDS = ["unit", "name", "kind", "last_reviewed", "status_revised", "status_trimmed",
           "progress_revised"]

@@ -39,7 +39,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", os.path.join(ROOT, "manage"))
+SHARE = os.environ.get("CORPUS_OSINT_XFER", os.path.join(ROOT, "corpus-manage"))
 HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")  # holds `prepared/`
 
 HOUSEKEEPING = "corpus-housekeeping.md"

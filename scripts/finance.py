@@ -452,7 +452,7 @@ def budgets_dataset(rows: list[dict], meta: list[dict], csv_path: Path, edition:
         extra_keywords=("Government budgets", "Public finance", "Digital transformation"))
 
 
-FUNCTIONS_LOG = CORPUS / "logs" / "budget-functions.csv"
+FUNCTIONS_LOG = CORPUS / "corpus-logs" / "budget-functions.csv"
 
 
 # The fourteen functions as a reader meets them, in the order `budget-functions.py` looks
@@ -481,7 +481,7 @@ def absences_html(used: list[str], names: dict) -> str:
     """What was looked for in a country's budget documents and not found, with the date.
 
     A table with no line for a country's revenue service reads two ways: nobody looked, or
-    somebody looked and it is not there. `logs/budget-functions.csv` holds which, and this
+    somebody looked and it is not there. `corpus-logs/budget-functions.csv` holds which, and this
     prints the second *(`documentation/budget-data-review.md`, section 5)*. One row a country
     and date, for the countries the table above carries; a function not yet looked for is
     not listed, because nothing is known about it."""

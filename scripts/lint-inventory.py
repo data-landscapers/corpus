@@ -7,7 +7,7 @@
 **Strategic review 9, R168**, over what `inventory.py` (R166) writes. Three checks:
 
 - **No purpose fails.** The fix is at the object: a script's docstring, a markdown file's heading, or a
-  line in `lookups/README.md` or `logs/README.md` for a data file.
+  line in `lookups/README.md` or `corpus-logs/README.md` for a data file.
 - **An orphan is listed, never failed**: an object no script, runbook or document names. A test is
   not an orphan; pytest finds it. Each orphan is deleted, or named by whatever keeps it.
 - **The published process inventory names only what exists** *(R170)*. Every file named in the

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""budget-holes.py — check A of the budget data review: the holes a count can find.
 
-    python scripts/budget-holes.py            # write logs/budget-holes.csv and print the tally
+    python scripts/budget-holes.py            # write corpus-logs/budget-holes.csv and print the tally
     python scripts/budget-holes.py GHA        # one country, printed and not written
 
 The plan is `documentation/budget-data-review.md`. A hole is one of three kinds:
@@ -20,7 +20,7 @@ Six signals, one row per country, fiscal year, signal and subject:
 - `document-uncited` — a catalogued budget document for the country-year that no row cites.
   Only the types that carry a budget stage: a statement or a procurement plan has no lines
   to read (`budget-doc-types.csv`, stages `none` and `as-stated`). `detail` says whether
-  `logs/budget-extract.csv` names the document: one it names was read and gave no row of its
+  `corpus-logs/budget-extract.csv` names the document: one it names was read and gave no row of its
   own, and one it does not name is the held-and-not-read hole.
 
 **These are candidates, not findings.** A thin year is often a year whose only held document
@@ -45,9 +45,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import budget_source  # noqa: E402
 
 ROOT = budget_source.ROOT
-OUT = os.path.join(ROOT, "logs", "budget-holes.csv")
+OUT = os.path.join(ROOT, "corpus-logs", "budget-holes.csv")
 COUNTRIES = os.path.join(ROOT, "lookups", "countries.csv")
-EXTRACT_LOG = os.path.join(ROOT, "logs", "budget-extract.csv")
+EXTRACT_LOG = os.path.join(ROOT, "corpus-logs", "budget-extract.csv")
 FIRST_FY, LAST_FY = 2024, 2026
 THIN_COUNTRY = 30
 COLUMNS = ("iso3", "fiscal_year", "signal", "subject", "detail")

@@ -29,7 +29,7 @@ and its live page offers exactly that file. Deleting it would leave the publishe
 at a 404 — a defect, not a smaller archive. 164 editions are held back by this and the count is
 printed, because a run that silently kept a sixth of what it was pointed at should say so.
 
-**Deletions land in `logs/deleted-editions.csv`**, the same ledger the standing rule writes, so
+**Deletions land in `corpus-logs/deleted-editions.csv`**, the same ledger the standing rule writes, so
 there is one account of what went rather than two. Git keeps every blob regardless; the ledger
 is the part a person can read.
 """

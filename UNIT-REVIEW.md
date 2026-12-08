@@ -25,9 +25,9 @@ python scripts/unit-review.py next --poll    # polled
 python scripts/unit-review.py next           # any other cycle
 ```
 
-**Exit 0 prints tonight's two units, one a line, and each is reviewed in turn — steps 1 to 6 whole for the first, then for the second; exit 1 means none is owed now** — an unpolled cycle outside 21:00–05:00 — and the review is skipped with no log line and no message. Exit 2 is a malformed `logs/unit-review.csv`: write one message block quoting it and go on to the render. Call it once and work the list it printed: `done` re-sorts the rotation, so a second call names a different pair. The script's docstring holds the rotation order, the count and the time rule; do not re-derive them.
+**Exit 0 prints tonight's two units, one a line, and each is reviewed in turn — steps 1 to 6 whole for the first, then for the second; exit 1 means none is owed now** — an unpolled cycle outside 21:00–05:00 — and the review is skipped with no log line and no message. Exit 2 is a malformed `corpus-logs/unit-review.csv`: write one message block quoting it and go on to the render. Call it once and work the list it printed: `done` re-sorts the rotation, so a second call names a different pair. The script's docstring holds the rotation order, the count and the time rule; do not re-derive them.
 
-**Skip it too if the build half did not finish** — `logs/.build-in-progress` present, or the newest `· **BUILD** ·` line `errored`. A review over a half-built unit reviews the wrong thing.
+**Skip it too if the build half did not finish** — `corpus-logs/.build-in-progress` present, or the newest `· **BUILD** ·` line `errored`. A review over a half-built unit reviews the wrong thing.
 
 ## What a unit issues
 
@@ -56,19 +56,19 @@ Commands run from `scripts/.workroot/`, where `raw/` and `wiki/` resolve; the ro
    - **Status** (countries). Does each sub-section state the position the ledger and the newest held sources now establish? Superseded facts, figures whose *as of* has been overtaken, an undated or unlinked opening, facts out of indicator order (R150), a claim its link does not make. Revise under `REPORT-UPDATE.md` → *Maintaining the status baseline*, whose rules apply whole — including its revert rule and *a borderline source changes nothing*. **Then bring every sub-section to the sheet in the same visit** *(R137)*: each one `lint-prose.py --unit {U} -v` lists is rewritten to `prose-style.md`, and each check J lists is trimmed to 350 words, under the same rules: cut what is superseded, duplicated or carried by the ledger, never a sourced fact the ledger does not carry. The rotation clears the backlog; nightly status prose already meets the sheet through BUILD's gate.
    - **Monthly.** Item cards, no prose: check that each story's sources are reports of one development. A source attached to the wrong row is a ledger fix.
    - **Non-state finance.** The table is derived and **never hand-edited**. Read the rows for a deal counted twice, a recipient that is not this place, an amount whose basis or quality the description contradicts, a financier name that did not resolve, a row that is state finance — and read the unit's held sources for **a deal with no row at all**. **Repair where the defect lives.** A fault in how Corpus compiles the rows — `scripts/build-finance-page.py` or `scripts/finance_lib.py` — is fixed here, then `python scripts/build-finance-page.py --all`. The other two cases are OSINT's, and take different routes:
-     - **A deal with no record is minted, not asked for.** Write the draft deal record to `wiki/finance-record-spec.md` — its five-fact test, template, filename and *Verification* list — from the held source, whose `url:` it carries. First search `raw/` for the source's `deal_id` (and as `retired_deal_id`), project ID and financier-plus-recipient, so a deal already held is not drafted twice. Drafts go in `C:\OSINT\new-queue\unit-review-{U}\`, one folder a unit a night; **write `READY` last**, once every draft is in and checked. The cycle pulls the folder and ingest decides — a draft is not admitted by being queued, and one that duplicates a held record is dropped there. No note is written for a draft.
+     - **A deal with no record is minted, not asked for.** Write the draft deal record to `wiki/finance-record-spec.md` — its five-fact test, template, filename and *Verification* list — from the held source, whose `url:` it carries. First search `raw/` for the source's `deal_id` (and as `retired_deal_id`), project ID and financier-plus-recipient, so a deal already held is not drafted twice. Drafts go in `C:\OSINT\osint-new-queue\unit-review-{U}\`, one folder a unit a night; **write `READY` last**, once every draft is in and checked. The cycle pulls the folder and ingest decides — a draft is not admitted by being queued, and one that duplicates a held record is dropped there. No note is written for a draft.
      - **A held record that is wrong** — its instrument, amount, date or recipient — or a fault in the financier-name and deal maps the compile reads through the `lookups` junction, is corrected in `C:\OSINT` by this run (`CLAUDE.md` → *A finding is fixed, not sent*).
 
      Either way `C:\OSINT` is committed and pushed in the same run.
 
-   `REPORT-UPDATE.md` is in force throughout: no fact without a source on its own sentence, the register of `report-layer.md` §10, the prose sheet `C:\CORPUS\documentation\prose-style.md` read last before any block is rewritten, *the repository* never *the base* in published prose, and **no finding noted and left** — a finding is repaired in this run, converted to a finished outcome (*Not held* with a `gaps.csv` line, a claim struck), or, if it needs more than a run, a block in `C:\CORPUS\manage\bill-notes.md`.
+   `REPORT-UPDATE.md` is in force throughout: no fact without a source on its own sentence, the register of `report-layer.md` §10, the prose sheet `C:\CORPUS\documentation\prose-style.md` read last before any block is rewritten, *the repository* never *the base* in published prose, and **no finding noted and left** — a finding is repaired in this run, converted to a finished outcome (*Not held* with a `gaps.csv` line, a claim struck), or, if it needs more than a run, a block in `C:\CORPUS\corpus-manage\bill-notes.md`.
 
 4. **Re-render and re-check**: `python scripts/report-render.py --unit {U} --doc all --render`, then step 2's checks again and `python scripts/lint-prose.py --gate --unit {U}`, failing a block this run revised. They pass, or the failing edit is repaired or reverted.
 5. **Record and commit** — from the Corpus root, one commit for the unit, explicit paths, pushed straight away:
 
    ```bash
    python scripts/unit-review.py done {U} --status <n> --trimmed <n>   # the counts step 6 logs
-   git add outputs/reports/{U} outputs/non-state-finance outputs/budgets scripts logs/unit-review.csv   # only what the run touched
+   git add outputs/reports/{U} outputs/non-state-finance outputs/budgets scripts corpus-logs/unit-review.csv   # only what the run touched
    git commit -F - <<'EOF'
    Review {U}: status <n> revised, <n> trimmed; <other counts>
    EOF
@@ -92,4 +92,4 @@ Commands run from `scripts/.workroot/`, where `raw/` and `wiki/` resolve; the ro
 
 ## Boundary
 
-A wrong record is corrected in `C:\OSINT` and a missing one is a draft in `new-queue\`.
+A wrong record is corrected in `C:\OSINT` and a missing one is a draft in `osint-new-queue\`.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""lint-concordance.py — every number and date in a linked sentence, looked for in the source it cites.
 
-    python scripts/lint-concordance.py                 # all three pools -> logs/concordance.csv
+    python scripts/lint-concordance.py                 # all three pools -> corpus-logs/concordance.csv
     python scripts/lint-concordance.py --type status   # one pool, printed, not written
 
 **Strategic review 9, R183. No model, and it reports, never gates.** It walks the linked sentences
@@ -25,7 +25,7 @@ is listed too, and the reader of the list (R187's weekly checklist) decides.
 A number under ten is not checked (it is usually a count written either way), nor a figure inside
 a link's address. A claim whose source is not held is skipped, as the claim audit skips it.
 
-`logs/concordance.csv`: `doc_type,where,url,src,missing,claim`, one row per claim with a figure
+`corpus-logs/concordance.csv`: `doc_type,where,url,src,missing,claim`, one row per claim with a figure
 not found, rewritten each run. Exit 0 always, 2 when the catalogue cannot be read.
 """
 from __future__ import annotations
@@ -50,7 +50,7 @@ _spec = importlib.util.spec_from_file_location("claim_audit", os.path.join(HERE,
 ca = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(ca)
 
-OUT = os.path.join(REPO, "logs", "concordance.csv")
+OUT = os.path.join(REPO, "corpus-logs", "concordance.csv")
 FIELDS = ["doc_type", "where", "url", "src", "missing", "claim"]
 POOLS = {"status": ca.pool_status, "maturity": ca.pool_maturity, "bulletin": ca.pool_bulletin}
 
@@ -268,7 +268,7 @@ def main() -> int:
     w.writerows(rows)
     with open(OUT, "wb") as fh:
         fh.write(buf.getvalue().encode("utf-8"))
-    print(f"lint-concordance: {len(rows)} listed -> logs/concordance.csv (reports, never gates)")
+    print(f"lint-concordance: {len(rows)} listed -> corpus-logs/concordance.csv (reports, never gates)")
     return 0
 
 

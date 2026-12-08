@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The status-init checklist — which countries are through, and what the rest will cost.
 
-    python scripts/status-progress.py            # rewrite logs/status-init-progress.csv, print a summary
+    python scripts/status-progress.py            # rewrite corpus-logs/status-init-progress.csv, print a summary
     python scripts/status-progress.py --print    # print it without writing
 
 **Done is derived, never ticked.** A country is through when its status report carries
@@ -33,7 +33,7 @@ OSINT = r"C:\OSINT"
 PLACES = os.path.join(OSINT, "wiki", "places")
 INTERSECTIONS = os.path.join(OSINT, "wiki", "intersections")
 VOCAB = os.path.join(S.REPO, "outputs", "vocab", "countries.csv")
-OUT = os.path.join(S.REPO, "logs", "status-init-progress.csv")
+OUT = os.path.join(S.REPO, "corpus-logs", "status-init-progress.csv")
 
 COLUMNS = ["iso3", "country", "region", "done", "compiled", "sections", "sources", "acquire",
            "intersections", "evidence_kb", "hub_kb", "dpi_rows", "finance_rows", "notes"]

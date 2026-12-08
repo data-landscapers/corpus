@@ -49,11 +49,11 @@ def check(name: str, got, want) -> None:
 def run(tmp: Path, argv: list[str]) -> tuple[int, str, list[str]]:
     """Run main() against a fresh log in `tmp`; return (exit code, stdout, log lines)."""
     ll.ROOT = str(tmp)
-    ll.LOGS = str(tmp / "logs")
-    ll.RUN_LOG = str(tmp / "logs" / "log.md")
-    (tmp / "logs").mkdir(exist_ok=True)
-    if not (tmp / "logs" / "log.md").exists():
-        (tmp / "logs" / "log.md").write_text(HEADER, encoding="utf-8", newline="\n")
+    ll.LOGS = str(tmp / "corpus-logs")
+    ll.RUN_LOG = str(tmp / "corpus-logs" / "log.md")
+    (tmp / "corpus-logs").mkdir(exist_ok=True)
+    if not (tmp / "corpus-logs" / "log.md").exists():
+        (tmp / "corpus-logs" / "log.md").write_text(HEADER, encoding="utf-8", newline="\n")
     argv_before = sys.argv
     sys.argv = ["log-line.py", *argv]
     out = io.StringIO()
@@ -62,7 +62,7 @@ def run(tmp: Path, argv: list[str]) -> tuple[int, str, list[str]]:
             rc = ll.main()
     finally:
         sys.argv = argv_before
-    body = (tmp / "logs" / "log.md").read_text(encoding="utf-8").split("\n")
+    body = (tmp / "corpus-logs" / "log.md").read_text(encoding="utf-8").split("\n")
     at = body.index(ll.MARKER)
     return rc, out.getvalue(), body[at + 1:]
 

@@ -5,7 +5,7 @@ r"""usage-log.py — the account's weekly plan usage, read live (Bill, 2026-11-3
 
 The reading is the one Claude Code's `/usage` shows (`api.anthropic.com/api/oauth/usage`, with
 this machine's login). `reading()` is what `usage.py`, `log-line.py` and `poll-loop.py` import.
-It logs nothing: `manage/usage.csv` (`usage.py`) is the record, and the CSV this once kept went
+It logs nothing: `corpus-manage/usage.csv` (`usage.py`) is the record, and the CSV this once kept went
 with housekeeping 118 *(Bill, 2026-12-04)*. An unreadable endpoint returns `None` and never
 stops a run: the endpoint is undocumented.
 

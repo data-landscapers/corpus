@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-r"""log-line.py — write one run line into manage/corpus-log.md, newest first.
+r"""log-line.py — write one run line into corpus-manage/corpus-log.md, newest first.
 
-`manage/corpus-log.md` reads **newest first** (flipped 2026-08-16). A run's line therefore has
+`corpus-manage/corpus-log.md` reads **newest first** (flipped 2026-08-16). A run's line therefore has
 to be *inserted* under the marker, not appended, and this exists so that neither
 runbook has to hand-roll the insert.
 
-**Why not `>> manage/corpus-log.md`.** That was the old recipe and it still works — it just puts
+**Why not `>> corpus-manage/corpus-log.md`.** That was the old recipe and it still works — it just puts
 the newest run at the bottom of a file that now reads top-down, which is the one failure
 mode nobody notices, because the line is present and correct and only its position is
 wrong. The next run appends under it and the log is quietly half-sorted.
@@ -20,7 +20,7 @@ breaking this. If it is missing, this fails rather than guessing where the entri
 
 **Every line carries how long the run took** *(Bill, 2026-08-17)*, as a third field:
 `YYYY-MM-DD HH:MM · **JOB** · 3h02m · what happened`. The duration is **measured, not
-remembered** — a run stamps the clock into `logs/.run-start-{job}` when it begins and the
+remembered** — a run stamps the clock into `corpus-logs/.run-start-{job}` when it begins and the
 closing call reads it back, so the number is not a session's recollection of when it
 started. `--since` and `--took` state it by hand where no stamp was taken.
 
@@ -87,8 +87,8 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RUN_LOG = os.path.join(ROOT, "manage", "corpus-log.md")
-LOGS = os.path.join(ROOT, "logs")
+RUN_LOG = os.path.join(ROOT, "corpus-manage", "corpus-log.md")
+LOGS = os.path.join(ROOT, "corpus-logs")
 MARKER = "<!-- newest first: a new entry goes directly below this line -->"
 UNCLOCKED = "unclocked"
 
@@ -137,7 +137,7 @@ def stage_spend():
         "stage_spend", os.path.join(os.path.dirname(os.path.abspath(__file__)), "stage-spend.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    mod.LOGS = LOGS  # a test's scratch logs/, never the live marks
+    mod.LOGS = LOGS  # a test's scratch corpus-logs/, never the live marks
     return mod
 JOB_RE = re.compile(r"^\S+(?: \d{2}:\d{2})?(?: \([^)]*\))?(?: \[[^\]]*\])? · (?:\*\*)?(.+?)(?:\*\*)? · ")
 
@@ -339,9 +339,9 @@ def insert_at(lines: list[str], marker_at: int, when: dt.datetime) -> int:
 
 
 def commit_log(job: str) -> None:
-    """The log is in `manage/`, its own repository, so no job's commit carries it: this does.
+    """The log is in `corpus-manage/`, its own repository, so no job's commit carries it: this does.
     Warns and carries on. Only for the real log, never a test's."""
-    if os.path.normcase(RUN_LOG) != os.path.normcase(os.path.join(ROOT, "manage", "corpus-log.md")):
+    if os.path.normcase(RUN_LOG) != os.path.normcase(os.path.join(ROOT, "corpus-manage", "corpus-log.md")):
         return
     repo, name = os.path.split(RUN_LOG)
     for step in (["add", "--", name], ["commit", "-q", "-m", f"CORPUS log: {job}", "--", name],
@@ -349,12 +349,12 @@ def commit_log(job: str) -> None:
         p = subprocess.run(["git", "-C", repo, *step], capture_output=True, text=True,
                            errors="replace")
         if p.returncode:
-            print(f"log-line: git {step[0]} failed in manage/: {p.stderr.strip()[:200]}")
+            print(f"log-line: git {step[0]} failed in corpus-manage/: {p.stderr.strip()[:200]}")
             return
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Write one line to manage/corpus-log.md, newest first.")
+    ap = argparse.ArgumentParser(description="Write one line to corpus-manage/corpus-log.md, newest first.")
     ap.add_argument("job", help="the pass name, e.g. build or render")
     ap.add_argument("message", nargs="?", help="what happened, one terse line")
     ap.add_argument("--at", default=None, metavar="'YYYY-MM-DD HH:MM'",
@@ -440,7 +440,7 @@ def main() -> int:
     try:
         at = lines.index(MARKER)
     except ValueError:
-        print("log-line: manage/corpus-log.md carries no newest-first marker, so where the "
+        print("log-line: corpus-manage/corpus-log.md carries no newest-first marker, so where the "
               "entries begin cannot be established. Expected the line:")
         print(f"  {MARKER}")
         return 1
@@ -483,7 +483,7 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
     place = "the top of" if where == at + 1 else "its place in"
-    print(f"log-line: wrote to {place} manage/corpus-log.md - {entry}")
+    print(f"log-line: wrote to {place} corpus-manage/corpus-log.md - {entry}")
     for sub in subs:
         print(sub)
     if pruned:

@@ -42,7 +42,7 @@ stored, so a rule can be corrected and the whole history re-read under it:
 - **own** — Bill's own networks (`OWN_FILE`), checked first, so his views and the site
   checks run from this machine are never readers.
 
-**`logs/site-analytics-access.csv`, `-pages.csv` and `-countries.csv` are people only** (Bill, 2026-10-29):
+**`corpus-logs/site-analytics-access.csv`, `-pages.csv` and `-countries.csv` are people only** (Bill, 2026-10-29):
 *access*, a row a day of users (distinct IPs) and pages viewed; *pages*, a row a page with its
 views a month, a column a month, busiest this month first; *countries*, the same columns
 summed by the `lookups/countries.csv` code in a page's path, pages with none left out. A page is a successful GET of HTML
@@ -73,7 +73,7 @@ import urllib.error
 import urllib.request
 
 DB = os.environ.get("CORPUS_TRAFFIC_DB", r"C:\corpus-traffic\traffic.sqlite")
-LOGS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "logs")
+LOGS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "corpus-logs")
 ACCESS = os.path.join(LOGS, "site-analytics-access.csv")
 PAGES = os.path.join(LOGS, "site-analytics-pages.csv")
 COUNTRIES = os.path.join(LOGS, "site-analytics-countries.csv")

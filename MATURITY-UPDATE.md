@@ -74,7 +74,7 @@ Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival
 
 ## The rebuild — one indicator a night
 
-**One indicator a night is rebuilt whole** *(Bill, 2026-12-01; two from 2026-11-13)*: 54 cells reassessed, then searched. `logs/maturity-review.csv` is the control list: last rebuild, cost, agreement and rulings.
+**One indicator a night is rebuilt whole** *(Bill, 2026-12-01; two from 2026-11-13)*: 54 cells reassessed, then searched. `corpus-logs/maturity-review.csv` is the control list: last rebuild, cost, agreement and rulings.
 **The rebuild is the deep dive** *(Bill, 2026-10-16)*: most indicators were first studied in batches that skip the second drafter and stage hard cells low (`maturity/documentation/first-pass-batch.md`, `study.json` → `"pass": "first"`). For those the rebuild adds method §7.3's second drafter and rereads every cell whose `note` opens *First pass:*.
 
 ```bash
@@ -113,7 +113,7 @@ python scripts/study-update.py next           # any other cycle
     python scripts/log-line.py rebuild "{id} {key}: <n> cells reassessed, <n> moved; <n> searched, <n> staged; <M>M tokens — ok"
     ```
 
-    Commit `maturity/{id}/`, `outputs/maturity/{id}/` and `logs/maturity-review.csv`, explicit paths, and push. Then `python scripts/maturity-archive.py {id}`.
+    Commit `maturity/{id}/`, `outputs/maturity/{id}/` and `corpus-logs/maturity-review.csv`, explicit paths, and push. Then `python scripts/maturity-archive.py {id}`.
 
 **A rebuild that cannot finish** restores its files to `HEAD`, is not stamped, logs `errored` and never holds the render.
 

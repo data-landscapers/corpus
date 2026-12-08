@@ -15,7 +15,7 @@ status: ruled by Bill 2026-10-01; tasks at the foot are ticked as each is done
 | Kind | How it shows | Who plugs it | Through |
 |---|---|---|---|
 | **Document not held** | A year missing, or a year with a handful of lines | OSINT | `osint-notes`, `[ACT]`, naming the document exactly |
-| **Held, not read** | Catalogued document, no rows citing it | CORPUS | a line in `logs/budget-followups.md`, one sitting |
+| **Held, not read** | Catalogued document, no rows citing it | CORPUS | a line in `corpus-logs/budget-followups.md`, one sitting |
 | **Read, line passed over** | Nothing. The rows look complete. | CORPUS | the same, citing the vote and page |
 
 Ghana was the third kind: the Statistical Service is cost centre 01003 inside the Ministry of Finance vote. No count of rows finds that kind. Checks B, C and D below exist for it.
@@ -37,7 +37,7 @@ The median country has 110 lines. Ghana has 18 to 21 a year.
 
 ## 3. Four checks, in this order
 
-**A. Mechanical. CORPUS, a script, no model.** `scripts/budget-holes.py` writes `logs/budget-holes.csv`, one row per country, year and signal:
+**A. Mechanical. CORPUS, a script, no model.** `scripts/budget-holes.py` writes `corpus-logs/budget-holes.csv`, one row per country, year and signal:
 
 - a fiscal year from 2024 to 2026 with no rows;
 - a year with under half the lines of that country's fullest year;
@@ -45,7 +45,7 @@ The median country has 110 lines. Ghana has 18 to 21 a year.
 - an `admin_head` present in one held year and absent from another;
 - a catalogued budget document that no row cites.
 
-**B. Functions. CORPUS.** Every state has these fourteen *(Bill added the last two, 2026-10-01)*. Each cell of 52 countries by fourteen functions is `found` (the row), `absent` (the document and page read, dated) or `not looked`. The test for found is CORPUS's own: a whole-scope line under the function's topic, not a keyword. Output: `logs/budget-functions.csv`.
+**B. Functions. CORPUS.** Every state has these fourteen *(Bill added the last two, 2026-10-01)*. Each cell of 52 countries by fourteen functions is `found` (the row), `absent` (the document and page read, dated) or `not looked`. The test for found is CORPUS's own: a whole-scope line under the function's topic, not a keyword. Output: `corpus-logs/budget-functions.csv`.
 
 | Function | Type in the institution hosting dataset |
 |---|---|
@@ -100,10 +100,10 @@ Ghana, Senegal and Morocco: one known hole, one thin country, one uneven one. Ru
 ## Tasks
 
 - [x] **BILL** — the three rulings above.
-- [x] **CORPUS** — `scripts/budget-holes.py` and its first run (check A). *Done 2026-10-02: `logs/budget-holes.csv`, CORPUS `fa26be2`.*
+- [x] **CORPUS** — `scripts/budget-holes.py` and its first run (check A). *Done 2026-10-02: `corpus-logs/budget-holes.csv`, CORPUS `fa26be2`.*
 - [x] **OSINT** — the country-year by document-type table from `budget-archive/`, and a note or a dated absence for each hole. *Done 2026-10-02: `lookups/budget-archive-holdings.csv`, no hole open; OSINT `c9334b995`, `corpus-notes` 75.*
 - [x] **CORPUS** — the pilot on GHA, SEN and MAR, checks A to D, and the paragraph to Bill. *Done 2026-10-02: section 4, CORPUS `62777f6`.*
 - [x] **CORPUS** — checks B and C over all 52; each candidate to `budget-followups.md` or a note for OSINT. *Done 2026-10-02: one line a country, worst first; `osint-notes` 197.*
-- [ ] **CORPUS** — check D, worst-first, one country a sitting. *In hand 2026-10-02: `budgets/votes-read.csv` holds 83 country-years and 5,211 votes across 33 countries; GHA FY2026 is at 22 of 39 votes read, from 3. Reading for holes found 414 lines in 19 countries the first sittings had passed over, most of them where a document was not catalogued when the year was first read (MUS 132, BEN 72, KEN 49) or a statistics office fell under the older rule (UGA 49, SLE 41). Check B's `not looked` is 75 of 756. The votes of the other 19 countries are not yet recorded, and neither are some years of the 33 (Niger and Madagascar 2026 among them); what each country still owes is in Corpus's `logs/budget-followups.md`.*
+- [ ] **CORPUS** — check D, worst-first, one country a sitting. *In hand 2026-10-02: `budgets/votes-read.csv` holds 83 country-years and 5,211 votes across 33 countries; GHA FY2026 is at 22 of 39 votes read, from 3. Reading for holes found 414 lines in 19 countries the first sittings had passed over, most of them where a document was not catalogued when the year was first read (MUS 132, BEN 72, KEN 49) or a statistics office fell under the older rule (UGA 49, SLE 41). Check B's `not looked` is 75 of 756. The votes of the other 19 countries are not yet recorded, and neither are some years of the 33 (Niger and Madagascar 2026 among them); what each country still owes is in Corpus's `corpus-logs/budget-followups.md`.*
 - [x] **CORPUS** — section 5 written into `BUDGET-EXTRACT.md` and `finance-upkeep.md`; change-log entry when the coverage table first shows absences. *Done 2026-10-03: `/finance/budgets/` lists 300 absences in 49 countries, dated; change-log entry made.*
 - [ ] **BILL** — announce All finance, after all 52.

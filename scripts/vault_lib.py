@@ -49,7 +49,7 @@ DB_PATH = os.path.join(INDEX_DIR, "vault.db")
 # stale by definition rather than silently half-populated.
 INDEX_VERSION = 3   # 3: renamed topic ids read under the new id (2026-11-03); 2: quoted escapes decoded
 
-# Walked in full. `logs/` is deliberately absent: it is append-only prose, not
+# Walked in full. `corpus-logs/` is deliberately absent: it is append-only prose, not
 # artefacts with frontmatter, and log.md alone would double the read.
 #
 # **Corpus indexes only what Corpus reads** *(2026-08-14)*. OSINT's copy of this

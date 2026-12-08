@@ -11,9 +11,9 @@ last_reviewed: 2026-10-03
 
 ## Where the campaign stands
 
-**All 54 countries carry an authored baseline** (`logs/status-init-progress.csv`; a country counts because its report carries `built_by: STATUS-INIT`, which `scripts/status-progress.py` counts in the reports themselves, so the question cannot be talked out of its answer). The last fourteen — BDI, BWA, COM, DJI, ERI, GMB, GNB, GNQ, LSO, MDG, MLI, MRT, NER, STP — ran on 2026-09-04. Two earlier statements of where the campaign stood were wrong, both written away from the checklist: a docs pass on 2026-08-28 claimed completion at 40, and a later paragraph said it had stopped there.
+**All 54 countries carry an authored baseline** (`corpus-logs/status-init-progress.csv`; a country counts because its report carries `built_by: STATUS-INIT`, which `scripts/status-progress.py` counts in the reports themselves, so the question cannot be talked out of its answer). The last fourteen — BDI, BWA, COM, DJI, ERI, GMB, GNB, GNQ, LSO, MDG, MLI, MRT, NER, STP — ran on 2026-09-04. Two earlier statements of where the campaign stood were wrong, both written away from the checklist: a docs pass on 2026-08-28 claimed completion at 40, and a later paragraph said it had stopped there.
 
-**Four of the last fourteen were written while their evidence sat in the hand-carry queue.** NER, MRT, STP and MLI had 581 files uningested in `new-queue\` on the day they ran, and they are the four thinnest units. GNQ's queue, drained the same morning, took its catalogued records from 101 to 222. These four are the first candidates for a re-baseline.
+**Four of the last fourteen were written while their evidence sat in the hand-carry queue.** NER, MRT, STP and MLI had 581 files uningested in `osint-new-queue\` on the day they ran, and they are the four thinnest units. GNQ's queue, drained the same morning, took its catalogued records from 101 to 222. These four are the first candidates for a re-baseline.
 
 The two data inputs stay in `prep/` and are gitignored deliberately: working material for initialisation, so a clean checkout cannot run status-init and does not need to.
 

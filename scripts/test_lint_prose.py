@@ -25,7 +25,7 @@ lp = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(lp)
 
 failures: list[str] = []
-SHEET = Path(os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")) / "documentation"
+SHEET = Path(os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\corpus-manage")) / "documentation"
 
 
 def check(name: str, got, want) -> None:

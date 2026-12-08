@@ -3,7 +3,7 @@
 
 RENDER Step 7, before the push. A table page is one carrying a `dl-datatable` with a
 `data-src`; `site/assets/js/datatable.js` draws it in the browser from that CSV. For each
-one this measures three things, appends them to `logs/page-weight.csv`, and fails at the
+one this measures three things, appends them to `corpus-logs/page-weight.csv`, and fails at the
 thresholds Bill ruled *(strategic review of 2026-10-01, R110)*:
 
 - **Elements at first draw: 3,000.** The table draws 100 rows at a time, so this is the
@@ -45,7 +45,7 @@ from pathlib import Path
 
 CORPUS = Path(__file__).resolve().parent.parent
 SITE = CORPUS / "site"
-LOG = CORPUS / "logs" / "page-weight.csv"
+LOG = CORPUS / "corpus-logs" / "page-weight.csv"
 SITE_BASE = "https://corpus.data-landscapers.io"
 
 PAGE = 100                       # rows datatable.js draws at first — its `PAGE`

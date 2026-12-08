@@ -39,7 +39,7 @@ overwrites nothing a later step decided.
 is due once a day *(Bill, 2026-10-01: there is no publishing season)*, and always if it
 has never been polled; `refind` and `unreached` rows wait for R104. For each page:
 
-1. Every link is read. A link already recorded for the library in `logs/budget-poll/links.csv`
+1. Every link is read. A link already recorded for the library in `corpus-logs/budget-poll/links.csv`
    is skipped — that file is the last poll, and a link is recorded once whatever became of it,
    so a failed fetch is one attempt, never a nightly retry.
 2. A link survives if it points at a document (a file extension, or a download path), its text
@@ -54,7 +54,7 @@ has never been polled; `refind` and `unreached` rows wait for R104. For each pag
 4. It is fetched, and dropped if the body is a web page rather than a file, or if its md5 is in
    `artefact-md5-index.csv` — the same document under another address.
 5. What is left is staged, artefact and companion together, to
-   `C:\OSINT\new-queue\budget-poll-{ISO3}\`, and `READY` is written last. A folder still waiting for
+   `C:\OSINT\osint-new-queue\budget-poll-{ISO3}\`, and `READY` is written last. A folder still waiting for
    the pull is not written into; the run takes `budget-poll-{ISO3}-{YYYYMMDD}` instead.
 
 The companion is a catalogue page on `BUDGET-COLLECT.md` step 2's shape, with `artefact:`
@@ -63,7 +63,7 @@ naming the file beside it, `source_tier: budget-document` and the type the link 
 creation stamp — and only failing that is the server's `Last-Modified` or the upload folder's
 month (`derived`). `fiscal_years_covered` is every year the link states: an MTEF is its range.
 Ingest adjudicates it like anything else pulled. Each library polled appends one line to
-`logs/budget-poll/runs.csv` — links read, candidates, held, fetched, staged, seconds — which
+`corpus-logs/budget-poll/runs.csv` — links read, candidates, held, fetched, staged, seconds — which
 is what R107 reads for the cost of a full poll. `--limit` caps the documents fetched per
 library (default 25), so a library that never lists years cannot flood one night.
 
@@ -119,7 +119,7 @@ ARCHIVE = Path(MIRROR) / "budget-archive"
 LOOKUPS = Path(MIRROR) / "lookups"
 BUDGETS = ROOT / "budgets"
 OUT = ROOT / "lookups" / "budget-watch.csv"
-POLL_LOG = ROOT / "logs" / "budget-poll"
+POLL_LOG = ROOT / "corpus-logs" / "budget-poll"
 LINKS = POLL_LOG / "links.csv"
 RUNS = POLL_LOG / "runs.csv"
 
@@ -721,7 +721,7 @@ def companion(row: dict, url: str, text: str, doc_type: str, artefact: str, body
          f"polled {today}."), "",
         "## Notes", "",
         ("Staged by hand by CORPUS (`budget-watch.py stage`) from the FY2027 discovery list, "
-         "`logs/fy2027-discovery.csv`, and held nowhere by URL or md5. `doc_type` is CORPUS's "
+         "`corpus-logs/fy2027-discovery.csv`, and held nowhere by URL or md5. `doc_type` is CORPUS's "
          "reading of the document." if found else
          "Found by CORPUS's budget poll (`budget-watch.py poll`, strategic review R103): new on "
          "the page since the last poll and held nowhere by URL or md5. `doc_type` is the "
@@ -733,7 +733,7 @@ def companion(row: dict, url: str, text: str, doc_type: str, artefact: str, body
 def stage_folder(iso3: str, today: dt.date) -> Path:
     """`budget-poll-{ISO3}`, unless it is waiting for the pull (it carries `READY`): then the
     dated name. A folder without `READY` is this script's own unfinished run, and is resumed."""
-    base = Path(status_lib.HANDOVER) / "new-queue"
+    base = Path(status_lib.HANDOVER) / "osint-new-queue"
     folder = base / f"budget-poll-{iso3}"
     if (folder / "READY").exists():
         folder = base / f"budget-poll-{iso3}-{today:%Y%m%d}"
@@ -1090,8 +1090,8 @@ def refind(iso: str | None) -> int:
 
 
 RAW = Path(MIRROR) / "raw"
-FOLLOWUPS = ROOT / "logs" / "budget-followups.md"
-EXTRACT_LOG = ROOT / "logs" / "budget-extract.csv"
+FOLLOWUPS = ROOT / "corpus-logs" / "budget-followups.md"
+EXTRACT_LOG = ROOT / "corpus-logs" / "budget-extract.csv"
 FOLLOWUPS_HEAD = "## Queued by the budget poll"
 COVERAGE = ROOT / "outputs" / "budgets" / "coverage.csv"
 GRACE = 1               # months past a type's usual release before it counts as not held
@@ -1137,10 +1137,10 @@ def budget_documents() -> list[dict]:
 def followups(docs: list[dict] | None = None) -> int:
     """R106: a document the poll delivered, now in `raw/`, for a country-year Corpus has
     already extracted — or any held document for a year newer than every year read, which
-    opens that year — queues one line in `logs/budget-followups.md` — one BUDGET-EXTRACT
+    opens that year — queues one line in `corpus-logs/budget-followups.md` — one BUDGET-EXTRACT
     sitting for that country-year, R58's grain. Queued once: a slug already in the file is
     never queued again, and the sitting strikes the line (deletes it) when it settles it.
-    **A struck line stays struck because the sitting's row in `logs/budget-extract.csv` names
+    **A struck line stays struck because the sitting's row in `corpus-logs/budget-extract.csv` names
     the slug**: without that test a deleted line came back at the next run, and 115 did on
     2026-10-02."""
     docs = budget_documents() if docs is None else docs
@@ -1156,7 +1156,7 @@ def followups(docs: list[dict] | None = None) -> int:
         latest = max((int(r["fy_start"][:4]) for r in rows if (r.get("fy_start") or "")[:4].isdigit()),
                      default=None)
         # A year newer than any read is queued however it arrived: next year's bill is staged by
-        # hand from `logs/fy2027-discovery.csv` as often as the poll finds it (Bill, 2026-10-30).
+        # hand from `corpus-logs/fy2027-discovery.csv` as often as the poll finds it (Bill, 2026-10-30).
         first = latest is not None and d["fy"] is not None and d["fy"] > latest
         if not (first or d["batch"].startswith("budget-poll-")):
             continue

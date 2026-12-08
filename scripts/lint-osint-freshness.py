@@ -53,7 +53,7 @@ reads is that Corpus should be loud about a mirror it cannot date, not resourcef
     while the bulletin published an empty window. The newest clock answers "is the mirror
     synced"; only the sweep's own clock answers "is anything being collected".
   - **Regressed** — the mirror's newest close is *older* than the close Corpus has already
-    built, per the `done` watermark in `logs/.osint-cycle-seen`. A mirror that goes backwards
+    built, per the `done` watermark in `corpus-logs/.osint-cycle-seen`. A mirror that goes backwards
     is not a late sync, and it passes the age test whenever the rollback is recent.
   - **Unreadable** (exit 2) — no clock could be read at all. Distinct from stale on purpose:
     every reader in `osint_lib` returns `None` rather than guessing, so an unreadable mirror is
@@ -88,7 +88,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import osint_lib  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WATERMARK = os.path.join(ROOT, "logs", ".osint-cycle-seen")
+WATERMARK = os.path.join(ROOT, "corpus-logs", ".osint-cycle-seen")
 
 DEFAULT_MAX_AGE_HOURS = 72
 DEFAULT_MAX_SWEEP_HOURS = 26
@@ -124,7 +124,7 @@ def head_committed() -> dt.datetime | None:
 
 
 def built_watermark() -> dt.datetime | None:
-    """The close Corpus has already built, from `logs/.osint-cycle-seen`.
+    """The close Corpus has already built, from `corpus-logs/.osint-cycle-seen`.
 
     Absent, unparseable or never yet set all read as `None`: a watermark that cannot be read
     is not evidence that the mirror regressed, and inventing one would turn a first run into

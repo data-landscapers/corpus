@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-r"""usage.py — plan usage, one row a poll and one a day, in `manage/usage.csv` (Bill, 2026-12-02).
+r"""usage.py — plan usage, one row a poll and one a day, in `corpus-manage/usage.csv` (Bill, 2026-12-02).
 
     python scripts/usage.py handover    CYCLE's first act: the sweep is done, CORPUS starts
     python scripts/usage.py end         CYCLE's last act: CORPUS is done
@@ -30,10 +30,10 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MANAGE = os.path.join(ROOT, "manage")
+MANAGE = os.path.join(ROOT, "corpus-manage")
 OUT = os.path.join(MANAGE, "usage.csv")
-PENDING = os.path.join(ROOT, "logs", ".usage-handover")
-PRERESET = os.path.join(ROOT, "logs", ".usage-prereset")
+PENDING = os.path.join(ROOT, "corpus-logs", ".usage-handover")
+PRERESET = os.path.join(ROOT, "corpus-logs", ".usage-prereset")
 MANIFEST = r"C:\OSINT\cycle-manifest.json"
 FIELDS = ["Date", "Type", "Start", "OSINT usage", "OSINT time", "CORPUS usage", "CORPUS time",
           "End", "Budget"]
@@ -102,7 +102,7 @@ def save(table: list[dict], what: str) -> None:
         w = csv.DictWriter(fh, FIELDS, lineterminator="\n", restval="")
         w.writeheader()
         w.writerows(table)
-    if os.path.normcase(OUT) != os.path.normcase(os.path.join(ROOT, "manage", "usage.csv")):
+    if os.path.normcase(OUT) != os.path.normcase(os.path.join(ROOT, "corpus-manage", "usage.csv")):
         return                                 # a test's file is not committed
     for args in (["add", "--", "usage.csv"], ["commit", "-q", "-m", f"CORPUS usage: {what}", "--", "usage.csv"],
                  ["push", "-q"]):

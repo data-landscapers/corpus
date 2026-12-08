@@ -9,9 +9,9 @@ so a confirmed dead link goes to OSINT as one `[ACT]` note per batch (`CYCLE.md`
 **The poll runs a slice every tick** (`--limit`, `--minutes`), so it costs no model turn. Each
 slice takes, in order: suspects due their second check, links never checked, then the
 oldest-checked link past `RECHECK_DAYS`. Hosts run in parallel; requests to one host are
-spaced `HOST_GAP` seconds apart. The state is `logs/link-check.csv`, which is gitignored: it
+spaced `HOST_GAP` seconds apart. The state is `corpus-logs/link-check.csv`, which is gitignored: it
 changes every ten minutes all night, and losing it costs only a re-check. A batch sent to
-OSINT, `logs/link-dead/<date>.csv`, is the record and is committed.
+OSINT, `corpus-logs/link-dead/<date>.csv`, is the record and is committed.
 
 **One 404 is not proof a link is dead.** The case that started this was an outage: every SENS
 page on BusinessDay returned 404 while its listing loaded. So:
@@ -24,7 +24,7 @@ page on BusinessDay returned 404 while its listing loaded. So:
   check". Neither ever becomes dead.
 
 **The note** (`CYCLE.md` step 1b): `[ACT]`, `Affects: site/catalogue/`, naming the batch as
-`Y:\logs\link-dead\<date>.csv`. It asks OSINT to put each row's `archive` URL in the record's
+`Y:\corpus-logs\link-dead\<date>.csv`. It asks OSINT to put each row's `archive` URL in the record's
 `url` and keep the old one in `url_note`; where `archive` is `none`, to record the dead link in
 `url_note` and leave `url` alone. A row OSINT changes drops out of the catalogue's link set, so
 the batch closes itself.
@@ -40,7 +40,7 @@ publication date, so the note can name the replacement.
     python scripts/link-check.py run [--limit 100] [--minutes 4]   # one slice (the poll's call)
     python scripts/link-check.py summary                            # counts by state
     python scripts/link-check.py owed                               # dead links not yet sent; exit 1 if any
-    python scripts/link-check.py batch                              # write logs/link-dead/<today>.csv, mark them sent, publish
+    python scripts/link-check.py batch                              # write corpus-logs/link-dead/<today>.csv, mark them sent, publish
     python scripts/link-check.py publish                            # rewrite outputs/catalogue/dead-links.csv from the batches
 
 Exit 0 normally; `owed` exits 1 when a batch is owed; 2 when the catalogue cannot be read.
@@ -63,9 +63,9 @@ import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOGUE = os.path.join(ROOT, "outputs", "catalogue", "raw-catalogue.json")
-STATE = os.path.join(ROOT, "logs", "link-check.csv")
-BATCHES = os.path.join(ROOT, "logs", "link-dead")
-LOCK = os.path.join(ROOT, "logs", ".link-check.lock")
+STATE = os.path.join(ROOT, "corpus-logs", "link-check.csv")
+BATCHES = os.path.join(ROOT, "corpus-logs", "link-dead")
+LOCK = os.path.join(ROOT, "corpus-logs", ".link-check.lock")
 
 HOST_GAP = 5          # seconds between two requests to one host
 WORKERS = 12          # hosts checked at once

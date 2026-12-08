@@ -16,7 +16,7 @@ same `lookup_tables` the lookups page uses. Each dataset's Metadata button links
 
 **A dataset here is maintained, not compiled** (documentation/datasets.md). The master in
 `outputs/datasets/{name}/` is edited record by record, and every edit is logged in
-`logs/dataset-updates.csv`. This script only publishes: it cuts an edition when the master's bytes
+`corpus-logs/dataset-updates.csv`. This script only publishes: it cuts an edition when the master's bytes
 move, and shows the latest changes from the log under the table.
 
 **Institution Hosting is compiled, not maintained** *(Bill, 2026-09-30)*. It is the hyperscaler

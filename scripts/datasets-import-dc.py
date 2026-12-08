@@ -57,7 +57,7 @@ VALUES = {
 
 # A markdown link or a bare URL, whichever comes next, so the cell's order survives.
 # A URL may hold balanced brackets (Wikipedia's `Unitel_(Angola)`); the first version stopped at
-# the first `)` and cut six URLs short (repaired 2026-09-21; see logs/dataset-updates.csv).
+# the first `)` and cut six URLs short (repaired 2026-09-21; see corpus-logs/dataset-updates.csv).
 _URL = r"https?://(?:[^\s;,()\[\]\"]|\([^()\s]*\))+"
 LINK = re.compile(r"\[[^\]]*\]\((" + _URL + r")\)|(" + _URL + r")")
 

@@ -12,7 +12,7 @@ Each case builds a synthetic mirror in a temp directory holding one file,
 one git would report. The module's constants are repointed at it and the exit code asserted.
 
 **The log fixtures went with the log reads** *(2026-09-06, `corpus-notes` 16)*. Two
-suites here used to build `logs/ingested_log.md` and `logs/sweep-cycle_log.md` and pin the
+suites here used to build `osint-logs/ingested_log.md` and `osint-logs/sweep-cycle_log.md` and pin the
 forensics that parsing them needed — a heading four hours in the reader's future, a
 date-only heading read at midnight, a queue-drain whose `sweep_closed` walked backwards.
 Every one of those was a defence against a format Corpus did not own. What replaces them is
@@ -160,7 +160,7 @@ def manifest_cases() -> tuple[int, int]:
     try:
         osint_lib.MANIFEST = str(tmp / "cycle-manifest.json")
         # The schema-2 case is read like any other, and a read keeps a copy: without this the
-        # suite writes into the repository's own `logs/manifests/` (caught 2026-09-17, one
+        # suite writes into the repository's own `corpus-logs/manifests/` (caught 2026-09-17, one
         # fixture manifest left behind in the working tree).
         osint_lib.ARCHIVE = str(tmp / "manifests")
         path = Path(osint_lib.MANIFEST)

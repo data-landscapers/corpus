@@ -277,7 +277,7 @@ def case_a_manifest_without_collection_says_so_rather_than_blaming_the_mirror(tm
     and the other is the manifest's shape, and a run announcing "mirror unreadable" over a mirror
     it has just read perfectly well sends whoever reads it to the wrong end.
 
-    The case is written because OSINT asked, on 2026-09-07, whether retiring `logs/ingested_log.md`
+    The case is written because OSINT asked, on 2026-09-07, whether retiring `osint-logs/ingested_log.md`
     could take the `collection` stamps with it. It can; this is what Corpus does when it happens,
     and `rotation.newest_close.end` deliberately does not stand in — it is hours later than the
     close it would be published as."""

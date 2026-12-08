@@ -4,7 +4,7 @@ stage-cost.py — what each stage of a sweep-cycle night costs, from the kept ma
 
 **Strategic review 4, register R22.** The mirror's `cycle-manifest.json` is overwritten at
 every close, so `osint_lib` keeps a dated copy of each schema-2 manifest it reads under
-`logs/manifests/`. This reads those copies and prints, as Markdown, the latest night kept for
+`corpus-logs/manifests/`. This reads those copies and prints, as Markdown, the latest night kept for
 each rotation day (`1`, `2`, `B`): points of the weekly limit and of the 5-hour limit spent
 per stage, with the night's screening and ingest counts beside them.
 

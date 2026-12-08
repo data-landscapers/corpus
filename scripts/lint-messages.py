@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """lint-messages.py — the rules on the share's bill-notes.md, counted in code.
 
-The file moved from `logs/` to the share on 2026-10-02 *(Bill)*, beside the notes he
+The file moved from `corpus-logs/` to the share on 2026-10-02 *(Bill)*, beside the notes he
 already reads there. Blocks name their sender, and since 2026-12-02 there is one: OSINT is a folder, not a
 side (CORPUS housekeeping 111). `CORPUS_OSINT_XFER` overrides where the share is.
 
 **There is no cap on the number of blocks** *(Bill, 2026-10-23)*. Five used to be the
 limit, and at five a run took the conservative option and logged it instead; on 2026-10-23
-that sent eight ladder questions to `manage/corpus-log.md`, where nobody reads them. Bill reads this
+that sent eight ladder questions to `corpus-manage/corpus-log.md`, where nobody reads them. Bill reads this
 file, and what is owed him goes in it. What still binds:
 
 - **At most 80 words per block**, heading excluded. Detail belongs in git or in
@@ -61,7 +61,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\corpus-manage")
 MESSAGES = os.path.join(SHARE, "bill-notes.md")
 MARKER = "<!-- newest first: a new block goes directly below this line -->"
 

@@ -66,7 +66,7 @@ The first reading, on 2026-11-10, found three patterns:
 
 **Cite the primary wherever one exists; the database only for what nothing else states, and say whose statement it is** *(Bill, 2026-11-10)*. `lint-study.py` holds every evidence row to a record held in raw/. So:
 
-- **Primaries are acquired.** `stage` sends a claim's document links that are not already held to `new-queue/dataset-external-{source}-NN/`, 40 to a batch, in `status-stage.py`'s file format. Portal and home-page links are not sent: they show a system exists and stay as claims. A link is held when OSINT's URL index or the catalogue (same title, same country) has it. A document is staged only when a date can be read from its path or the source's year. `staging.csv` records each link's outcome, so a rerun fetches only what is new.
+- **Primaries are acquired.** `stage` sends a claim's document links that are not already held to `osint-new-queue/dataset-external-{source}-NN/`, 40 to a batch, in `status-stage.py`'s file format. Portal and home-page links are not sent: they show a system exists and stay as claims. A link is held when OSINT's URL index or the catalogue (same title, same country) has it. A document is staged only when a date can be read from its path or the source's year. `staging.csv` records each link's outcome, so a rerun fetches only what is new.
 - **First run, 2026-11-10.**
   - Carnegie: 238 staged, 41 held, 41 too thin, 247 unfetchable.
   - GTMI: 499 staged, 75 held, 12 undated, 77 thin, 369 unfetchable, plus 23 listings or error pages.
@@ -106,4 +106,4 @@ The first reading, on 2026-11-10, found three patterns:
 
 *Exa Decisions was tested as a register against staged cells and not adopted: `exa-decisions-test.md`.*
 
-**Where a register and a staged cell disagree on a fact, the cell is listed** *(R186)*: `scripts/external-disagree.py` writes `logs/external-disagreements.csv` from the registers and GTMI's answers only, at `same` fit, and its docstring defines the four kinds. A line says where to look first, never that Corpus is wrong; R187's checklist reads it.
+**Where a register and a staged cell disagree on a fact, the cell is listed** *(R186)*: `scripts/external-disagree.py` writes `corpus-logs/external-disagreements.csv` from the registers and GTMI's answers only, at `same` fit, and its docstring defines the four kinds. A line says where to look first, never that Corpus is wrong; R187's checklist reads it.

@@ -13,7 +13,7 @@ under 2 MB against a 5 GB single-`PUT` ceiling), no ACLs, no versioning.
 **Credentials are R2's own, and separate from the KV token.** `CF_R2_ACCESS_KEY_ID` and
 `CF_R2_SECRET_ACCESS_KEY` are an S3 key pair minted under *R2 · Manage API tokens*; the
 `CF_API_TOKEN` the pruner uses for KV is a different credential with a different scope and the
-two are not interchangeable. Environment first, then `logs/.cloudflare-r2.json`, which
+two are not interchangeable. Environment first, then `corpus-logs/.cloudflare-r2.json`, which
 `.gitignore` excludes.
 
 **Every error raises.** There is no partial success here and nothing in this file decides
@@ -37,7 +37,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CREDS = ROOT / "logs" / ".cloudflare-r2.json"
+CREDS = ROOT / "corpus-logs" / ".cloudflare-r2.json"
 
 REGION = "auto"          # R2 is regionless; SigV4 still demands a region and this is the literal
 SERVICE = "s3"
@@ -66,7 +66,7 @@ def credentials() -> dict:
     missing = [k for k, v in got.items() if not v]
     if missing:
         raise LookupError(
-            f"no credential for {', '.join(missing)} — environment or logs/{CREDS.name}")
+            f"no credential for {', '.join(missing)} — environment or corpus-logs/{CREDS.name}")
     return got
 
 

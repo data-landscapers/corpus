@@ -31,7 +31,7 @@ in the background. A lock file stops two runs overlapping. Each upload refreshes
 a lock untouched for an hour is stale.
 
 **Credentials.** The same four keys as `r2_client.py`, for the private bucket only, from
-`logs/.cloudflare-r2-backup.json` (gitignored), or from the environment as `CF_BACKUP_*`. It
+`corpus-logs/.cloudflare-r2-backup.json` (gitignored), or from the environment as `CF_BACKUP_*`. It
 is a separate S3 key pair, scoped to this bucket. The editions key cannot reach it.
 
 Usage:  python scripts/osint-backup.py count            # local counts and floors; no network
@@ -57,9 +57,9 @@ import r2_client  # noqa: E402
 from osint_lib import MIRROR  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-CREDS = ROOT / "logs" / ".cloudflare-r2-backup.json"
-STATE = ROOT / "logs" / "osint-backup.json"
-LOCK = ROOT / "logs" / ".osint-backup.lock"
+CREDS = ROOT / "corpus-logs" / ".cloudflare-r2-backup.json"
+STATE = ROOT / "corpus-logs" / "osint-backup.json"
+LOCK = ROOT / "corpus-logs" / ".osint-backup.lock"
 LOCK_STALE = 3600
 
 FOLDERS = ("raw", "budget-archive")
@@ -77,7 +77,7 @@ def credentials() -> dict:
             got[k] = got[k] or str(held.get(k, ""))
     missing = [k for k, v in got.items() if not v]
     if missing:
-        raise LookupError(f"no credential for {', '.join(missing)} — logs/{CREDS.name}")
+        raise LookupError(f"no credential for {', '.join(missing)} — corpus-logs/{CREDS.name}")
     if got["CF_R2_BUCKET"] == "editions":
         raise LookupError("the backup bucket must not be the public editions bucket")
     return got

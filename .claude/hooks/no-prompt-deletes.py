@@ -28,8 +28,8 @@ import tempfile
 
 VERBS = {"rm", "rmdir", "rd", "del", "erase", "unlink", "remove-item", "ri"}
 TEMP = os.path.join(tempfile.gettempdir(), "claude")
-ROOTS = [r"C:\CORPUS", r"C:\CORPUS\manage",
-         r"C:\OSINT\prepared", r"C:\OSINT\new-queue", TEMP]
+ROOTS = [r"C:\CORPUS", r"C:\CORPUS\corpus-manage",
+         r"C:\OSINT\prepared", r"C:\OSINT\osint-new-queue", TEMP]
 DYNAMIC = re.compile(r"[$%`]")
 
 

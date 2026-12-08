@@ -169,7 +169,7 @@ reports/KEN/KEN-status-2026-08-18.pdf     {"first":"2026-08-18","last":"2026-08-
 
 **Every uncertainty resolves towards keeping the file.** A missing credential, an API error, an unparseable answer, an empty listing or a stale-looking record stops the whole run and deletes nothing. The script exits 0 either way and prints `PRUNE: declined` with the reason, so a refusal never fails a render. A refusal that persists across runs means the rule is silently not in effect and wants acting on.
 
-**Deletions are recorded in `logs/deleted-editions.csv`**, committed with the render. `--ledger` points that elsewhere, for a rehearsal against a scratch tree.
+**Deletions are recorded in `corpus-logs/deleted-editions.csv`**, committed with the render. `--ledger` points that elsewhere, for a rehearsal against a scratch tree.
 
 **Deleting does not shrink the repository** (the blob stays in `.git`); the saving is against Pages' ~1 GB soft ceiling. **Step 6b stops the growth**: an edition uploaded to R2 and removed before the commit never enters git.
 
@@ -177,11 +177,11 @@ reports/KEN/KEN-status-2026-08-18.pdf     {"first":"2026-08-18","last":"2026-08-
 
 **The pruner needs a Cloudflare API token with `Account · Workers KV Storage · Read`, and nothing more** — a token that cannot write cannot corrupt the record.
 
-**Supply it as the environment variables `CF_ACCOUNT_ID`, `CF_KV_NAMESPACE_ID` and `CF_API_TOKEN`, or as those three keys in `logs/.cloudflare-kv.json`**, which `.gitignore` excludes. Environment variables take precedence. The token is a secret and must never be committed.
+**Supply it as the environment variables `CF_ACCOUNT_ID`, `CF_KV_NAMESPACE_ID` and `CF_API_TOKEN`, or as those three keys in `corpus-logs/.cloudflare-kv.json`**, which `.gitignore` excludes. Environment variables take precedence. The token is a secret and must never be committed.
 
 **Both IDs appear in one place.** Open the `downloads` namespace in the dashboard and the address reads `dash.cloudflare.com/<ACCOUNT_ID>/workers/kv/namespaces/<NAMESPACE_ID>`.
 
-**R2 needs a second, separate and much stronger credential.** `scripts/r2-sync.py` writes the editions bucket over the S3-compatible endpoint with an *Object Read & Write* key pair — `CF_R2_ACCESS_KEY_ID` and `CF_R2_SECRET_ACCESS_KEY`, minted under *R2 · Manage API tokens* — in the environment or in `logs/.cloudflare-r2.json`, which `.gitignore` excludes. **It can overwrite and delete published editions**; it is the credential in this repo with the most behind it. `documentation/editions-serving-shape.md` → *Doing it* has the setup.
+**R2 needs a second, separate and much stronger credential.** `scripts/r2-sync.py` writes the editions bucket over the S3-compatible endpoint with an *Object Read & Write* key pair — `CF_R2_ACCESS_KEY_ID` and `CF_R2_SECRET_ACCESS_KEY`, minted under *R2 · Manage API tokens* — in the environment or in `corpus-logs/.cloudflare-r2.json`, which `.gitignore` excludes. **It can overwrite and delete published editions**; it is the credential in this repo with the most behind it. `documentation/editions-serving-shape.md` → *Doing it* has the setup.
 
 ## Confirming it all still works
 

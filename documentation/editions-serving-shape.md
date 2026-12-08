@@ -126,7 +126,7 @@ four are account-side.
 4. **Deploy the Worker**: paste `workers/download-log/worker.js` into the dashboard editor and
    save. The KV binding `DOWNLOADS` stays exactly as it is.
 
-Then, on the render machine, write the credentials to `logs/.cloudflare-r2.json`, which
+Then, on the render machine, write the credentials to `corpus-logs/.cloudflare-r2.json`, which
 `.gitignore` excludes:
 
 ```json

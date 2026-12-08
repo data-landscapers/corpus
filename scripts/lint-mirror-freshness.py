@@ -14,7 +14,7 @@ breath as explaining that `mirror.bat`'s exit code cannot be trusted.
 Run as a bare `mirror.bat` from a shell not sitting in the repo root, or with the
 backslashes eaten by bash, `cmd` consumes no command, opens an interactive shell and
 exits **0** having backed up nothing (`RENDER.md`, 2026-08-14). A green exit is not
-evidence. The dated line in `logs/mirror_log.md` is, because only a run that reached the
+evidence. The dated line in `corpus-logs/mirror_log.md` is, because only a run that reached the
 end writes one.
 
 **Three ways the backup can be stale, and this checks all three.**
@@ -53,8 +53,8 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MIRROR_LOG = os.path.join(ROOT, "logs", "mirror_log.md")
-RUN_LOG = os.path.join(ROOT, "manage", "corpus-log.md")
+MIRROR_LOG = os.path.join(ROOT, "corpus-logs", "mirror_log.md")
+RUN_LOG = os.path.join(ROOT, "corpus-manage", "corpus-log.md")
 
 # `- **2026-08-16 12:54** - ok - osint(robocopy=3 bundle=0) corpus(...) ffs=0`
 MIRROR_RE = re.compile(r"^-\s+\*\*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})\*\*\s*-\s*(\S+)\s*-\s*(.*)$")
@@ -93,7 +93,7 @@ def newest_mirror() -> tuple[dt.datetime, str, str] | None:
 
 
 def newest_run(pass_name: str) -> dt.datetime | None:
-    """The newest `· {pass} ·` line in manage/corpus-log.md."""
+    """The newest `· {pass} ·` line in corpus-manage/corpus-log.md."""
     if not os.path.exists(RUN_LOG):
         return None
     best = None
@@ -137,7 +137,7 @@ def main() -> int:
 
     newest = newest_mirror()
     if newest is None:
-        print("mirror freshness: NO MIRROR RECORDED - logs/mirror_log.md is missing, "
+        print("mirror freshness: NO MIRROR RECORDED - corpus-logs/mirror_log.md is missing, "
               "empty, or in an unexpected shape.")
         print("  Nothing here can say whether either repo is backed up. Run "
               "`& cmd /c \"C:\\CORPUS\\mirror.bat\"` from PowerShell.")
@@ -173,7 +173,7 @@ def main() -> int:
         if exposure:
             print(exposure)
         print("  Fix: `& cmd /c \"C:\\CORPUS\\mirror.bat\"` from PowerShell, then check "
-              "logs/mirror_log.md carries a fresh line - the exit code cannot be trusted.")
+              "corpus-logs/mirror_log.md carries a fresh line - the exit code cannot be trusted.")
         return 1
 
     if not args.quiet:

@@ -43,11 +43,11 @@ from status_lib import EXCHANGE  # noqa: E402
 COLUMNS = ["object", "kind", "purpose", "purpose_from", "read_by", "written_by"]
 
 # Logs that a runbook works down, oldest first, until empty: a queue, not a record.
-QUEUES = {"logs/budget-followups.md", "logs/link-dead/"}
+QUEUES = {"corpus-logs/budget-followups.md", "corpus-logs/link-dead/"}
 
 # Folders whose files cannot state a purpose themselves (a CSV has no docstring) keep one line each
 # in a README; that line is the file's purpose, and the README is not counted as a reader.
-INDEXES = ("lookups/README.md", "logs/README.md")
+INDEXES = ("lookups/README.md", "corpus-logs/README.md")
 TEXT = {".py", ".md", ".yml", ".yaml", ".js", ".mjs", ".toml", ".bat", ".ps1", ".txt", ".json", ".html"}
 WRITE = re.compile(r"\bwrit(?:e|es|ten|ing)\b|\bappend|\badds?\b|\bsav(?:e|es|ed)\b|\brecords?\b|\bdump"
                    r"|open\([^)]*['\"][wa]b?['\"]|mode=['\"][wa]|>>|\.to_csv|csv\.writer|DictWriter|write_text",
@@ -76,7 +76,7 @@ def objects() -> list[tuple[str, str]]:
     for p in sorted((ROOT / "lookups").iterdir()):
         if p.name != "README.md":  # the folder's index of purposes, not an object
             out.append((p.relative_to(ROOT).as_posix(), "lookup"))
-    for p in sorted((ROOT / "logs").iterdir()):
+    for p in sorted((ROOT / "corpus-logs").iterdir()):
         if p.name.startswith(".") or p.name == "README.md":
             continue
         rel = p.relative_to(ROOT).as_posix() + ("/" if p.is_dir() else "")

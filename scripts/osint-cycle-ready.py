@@ -19,7 +19,7 @@ the whole of it into **`cycle-manifest.json`** as `rotation`, and only then mirr
   - **Reading the new close from the mirror is itself the proof the mirror carried it.** An
     `end` visible here cannot have arrived except by a mirroring run that started after the
     manifest carrying it was written. That is why nothing in this file reads FreeFileSync's
-    exit code or its session logs in `logs/mirror-ffs/` — which is just as well, because
+    exit code or its session logs in `corpus-logs/mirror-ffs/` — which is just as well, because
     `SWEEP-CYCLE.md` says plainly that nothing gates on that exit code.
   - **The manifest is not a committed file** *(measured 2026-09-08; `osint-notes` 133)*.
     This docstring used to say the closing sequence commits it, and the bullet above used to
@@ -38,7 +38,7 @@ the whole of it into **`cycle-manifest.json`** as `rotation`, and only then mirr
     on 2026-09-07. That is a smaller thing than a dependency to honour on every pass, but it
     is not nothing, and this bullet used to claim it was.
 
-**It reads the manifest, not `logs/sweep-cycle_log.md`** *(2026-09-06, `corpus-notes`
+**It reads the manifest, not `osint-logs/sweep-cycle_log.md`** *(2026-09-06, `corpus-notes`
 16)*. Until then this parsed OSINT's rotation table directly, header-asserted, because
 nothing else stated a close. The manifest states one, it is written to be read
 and the log is not, and OSINT computes `newest_close` itself — so
@@ -67,7 +67,7 @@ that used to hold is now resolved and the cycle runs:
   claim is taken over and the sentinel left for BUILD stage 0 to restamp, which is the repair
   `CYCLE.md` step 2 names. Younger than that, a cycle is running now, and this exits 1 —
   that is the cycle running, not a stop.
-- **`logs/.hold-cycle` still holds**: it is Bill's own switch, flipped by hand. `scripts/status.py`
+- **`corpus-logs/.hold-cycle` still holds**: it is Bill's own switch, flipped by hand. `scripts/status.py`
   names it as a gate at the end of every job, so it cannot be forgotten silently.
 
 **A hold does not advance the watermark**, so a held close runs when the hold clears.
@@ -114,13 +114,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # `scripts` junction, `__file__` puts ROOT at `.workroot`, so `STATE`, `HOLD` and `SENTINEL` all
 # resolve to files that do not exist there. The state file is the watermark: read as absent, the
 # trigger reports a close it has already built as **ready**, and `--claim` then dies writing to a
-# `logs/` directory the workroot has none of. A trigger that answers differently depending on the
+# `corpus-logs/` directory the workroot has none of. A trigger that answers differently depending on the
 # directory it was invoked from is worse than one that fails, because the wrong answer is the one
 # that starts a duplicate cycle. Same guard, and the same reason, as `rebuild.py`.
 if os.path.basename(ROOT) == ".workroot" or os.sep + ".workroot" + os.sep in ROOT + os.sep:
     raise SystemExit(
         "osint-cycle-ready.py: refusing to run from inside scripts/.workroot/ — the watermark "
-        "lives in the repo's own logs/, and from here it reads as absent, which reports an "
+        "lives in the repo's own corpus-logs/, and from here it reads as absent, which reports an "
         "already-built close as ready. Run it from the repo root.")
 
 # The mirror `SWEEP-CYCLE.md` -> *Mirror* writes to, seen from this machine: OSINT syncs
@@ -135,14 +135,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import osint_lib  # noqa: E402
 from osint_lib import MIRROR  # noqa: E402
 
-# Untracked, like `logs/.build-in-progress` and OSINT's own `mirror_log.md`: it changes on
+# Untracked, like `corpus-logs/.build-in-progress` and OSINT's own `mirror_log.md`: it changes on
 # OSINT's schedule rather than on any commit of Corpus's, and a tracked one would dirty the
 # tree on every trigger — which the dirty-tree hold below would then read as *someone is
 # working*, so the trigger would fire once and hold for ever after.
-STATE = os.path.join(ROOT, "logs", ".osint-cycle-seen")
+STATE = os.path.join(ROOT, "corpus-logs", ".osint-cycle-seen")
 
-HOLD = os.path.join(ROOT, "logs", ".hold-cycle")
-SENTINEL = os.path.join(ROOT, "logs", ".build-in-progress")
+HOLD = os.path.join(ROOT, "corpus-logs", ".hold-cycle")
+SENTINEL = os.path.join(ROOT, "corpus-logs", ".build-in-progress")
 
 TS = "%Y-%m-%d %H:%M"
 
@@ -382,10 +382,10 @@ def decide() -> tuple[int, str, dict]:
         return 1, f"nothing new — newest close {end:%Y-%m-%d %H:%M} (day {day}) {was}{moved}", {}
 
     if os.path.exists(HOLD):
-        return 1, f"held — logs/.hold-cycle is present (day {day} waiting)", {}
+        return 1, f"held — corpus-logs/.hold-cycle is present (day {day} waiting)", {}
     if os.path.exists(SENTINEL):
         if sentinel_age() < LIVE_HOURS and not notes:
-            return 1, f"a build is running (logs/.build-in-progress; day {day} waiting)", {}
+            return 1, f"a build is running (corpus-logs/.build-in-progress; day {day} waiting)", {}
         notes.append("an earlier build died — this run is its repair")
 
     flight = in_flight(rot)

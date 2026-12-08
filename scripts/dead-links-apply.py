@@ -6,7 +6,7 @@ r"""dead-links-apply.py — mend the catalogue's dead source links in `raw/`, be
 `C:\OSINT` is its evidence store, so a confirmed dead link is mended here and now, not sent
 anywhere as a note.
 
-For each row of the batch (`link-check.py batch`, `logs/link-dead/<date>.csv`), in the record
+For each row of the batch (`link-check.py batch`, `corpus-logs/link-dead/<date>.csv`), in the record
 `raw/**/<slug>.md`, and only where its `url:` still equals the row's URL:
 
 - `archive` is a URL: `url` becomes the archive; `url_note` states the dead original.
@@ -54,7 +54,7 @@ import vault_lib  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VAULT = os.environ.get("CORPUS_OSINT_MIRROR", r"C:\OSINT")
-BATCHES = os.path.join(ROOT, "logs", "link-dead")
+BATCHES = os.path.join(ROOT, "corpus-logs", "link-dead")
 PUBLIC = os.path.join("outputs", "catalogue", "dead-links.csv")
 INDEX = os.path.join("lookups", "raw-url-index.csv")
 TRAILER = "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """cite-reread.py — worksheets for the citation re-read of the authored status baselines.
 
-    python scripts/cite-reread.py worksheet AGO      # -> logs/cite-reread/AGO-worksheet.md
+    python scripts/cite-reread.py worksheet AGO      # -> corpus-logs/cite-reread/AGO-worksheet.md
     python scripts/cite-reread.py worksheet all      # every unit still owed in the progress file
     python scripts/cite-reread.py status             # what the progress file says is left
     python scripts/cite-reread.py apply AGO          # patch, gate, render, record, commit one unit
@@ -28,8 +28,8 @@ sys.path.insert(0, HERE)
 import status_lib  # noqa: E402
 
 RAW = os.path.join(HERE, ".workroot", "raw")
-OUT = os.path.join(REPO, "logs", "cite-reread")
-PROGRESS = os.path.join(REPO, "logs", "cite-reread-progress.csv")
+OUT = os.path.join(REPO, "corpus-logs", "cite-reread")
+PROGRESS = os.path.join(REPO, "corpus-logs", "cite-reread-progress.csv")
 LINK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\((?:<(https?://[^>]+)>|(https?://[^)\s]+))\)")
 STOP = set("The This That These Those There Their They With From Under Over Into Onto Which While Where When What Since After Before About Against Between Through During Without Within Among Also Only Most More Some Such Both Each Other Than Then Its And But For Not Nor Yet".split())
 
@@ -259,7 +259,7 @@ def apply(unit):
         w.writeheader(); w.writerows(rows)
     if fails:
         raise SystemExit(f"{unit}: render check or new register/band lines — fix before committing; progress row written, nothing committed")
-    run(["git", "add", f"outputs/reports/{unit}", "logs/cite-reread-progress.csv"])
+    run(["git", "add", f"outputs/reports/{unit}", "corpus-logs/cite-reread-progress.csv"])
     msg = (f"CITE-REREAD {unit}: {repaired} claims repaired over {counts.get('held_checked')} held links\n\n"
            "Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01YGULwKCQKYvGq61x84oUj9\n")

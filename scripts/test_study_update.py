@@ -50,14 +50,14 @@ def fixture(root: Path) -> None:
                          for s in live["sub_indicators"]])
     study_lib.write_csv(str(root / "maturity" / "t" / "evidence" / "arrivals.csv"), study_lib.ARRIVAL_FIELDS,
                         [{"iso3": "KEN", "n": "9", "slug": "a-doc", "listed": "2026-10-09", "outcome": "", "closed": ""}])
-    (root / "logs").mkdir()
+    (root / "corpus-logs").mkdir()
 
 
 def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         fixture(root)
-        rot = str(root / "logs" / "maturity-review.csv")
+        rot = str(root / "corpus-logs" / "maturity-review.csv")
         night = dt.datetime(2026, 10, 10, 23, 0)
         run = lambda *argv, now=night: su.main(list(argv), now=now, root=str(root), path=rot)
 

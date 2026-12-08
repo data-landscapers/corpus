@@ -14,7 +14,7 @@ that writes them archives them here, one `.tar.gz` a study a night, at
 are left where they are: deleting a working file is not this script's call.
 
 **The bucket is its own credential scope.** It uses the editions key pair in
-`logs/.cloudflare-r2.json` with `CF_R2_WORK_BUCKET` (default `corpus-maturity-work`) in place of
+`corpus-logs/.cloudflare-r2.json` with `CF_R2_WORK_BUCKET` (default `corpus-maturity-work`) in place of
 the editions bucket, so the key must be granted that bucket too. **An archive that cannot be sent
 never holds a cycle**: it says so and exits 0, and the files stay on disk for the next run.
 

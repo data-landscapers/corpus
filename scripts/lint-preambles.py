@@ -45,7 +45,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\corpus-manage")
 
 # The cap is on the preamble alone, so a file with a lot to say says it below its boundary.
 # 250 until 2026-09-25; strategic review 5 R65/R91 set a Bill-read file's preamble at 100.

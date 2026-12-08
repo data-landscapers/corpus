@@ -15,8 +15,8 @@
 !.claude/hooks/
 
 # FreeFileSync writes one HTML session log per mirror run. Diagnostics, not
-# history — the dated one-liner in logs/mirror_log.md is the record.
-logs/mirror-ffs/
+# history — the dated one-liner in corpus-logs/mirror_log.md is the record.
+corpus-logs/mirror-ffs/
 
 # And its lock, which sits at the repo root for the minutes a sync holds it. A run
 # that checks the tree mid-mirror otherwise reads it as uncommitted work.
@@ -33,15 +33,15 @@ prep/
 # render, because a half-moved build typesets perfectly and passes every check.
 # Untracked on purpose: it is a fact about this machine right now, not history, and
 # a tracked one would land in every commit a build makes.
-logs/.build-in-progress
+corpus-logs/.build-in-progress
 
 # `log-line.py --start {job}` writes one of these when a run begins and the closing log
-# line consumes it, so the duration in `logs/log.md` is measured rather than remembered.
+# line consumes it, so the duration in `corpus-logs/log.md` is measured rather than remembered.
 # Untracked for the same reason as the sentinel above: it is a fact about a run in flight
 # on this machine, not history, and the duration it produces is what gets kept.
-logs/.run-start-*
+corpus-logs/.run-start-*
 # stage-spend.py: a run's stage marks, consumed by its log line.
-logs/.stages-*
+corpus-logs/.stages-*
 
 # Staging is created outside the repo, but belt and braces.
 .pull-staging/
@@ -74,19 +74,19 @@ index/
 # be committed: it is read scope on KV, but a token in a public repo's history is a token gone.
 # The environment variables CF_ACCOUNT_ID / CF_KV_NAMESPACE_ID / CF_API_TOKEN are the other way
 # of supplying them, and take precedence over this file.
-logs/.cloudflare-kv.json
+corpus-logs/.cloudflare-kv.json
 
 # The R2 S3 key pair `scripts/r2-sync.py` and `scripts/r2_client.py` use to write the editions
 # bucket. A separate credential from the KV token above, with a different and much stronger
 # scope — this one can overwrite and delete published editions — and the same rule applies: it
 # never enters git. CF_ACCOUNT_ID / CF_R2_BUCKET / CF_R2_ACCESS_KEY_ID / CF_R2_SECRET_ACCESS_KEY
 # in the environment are the other way of supplying them, and take precedence over this file.
-logs/.cloudflare-r2.json
+corpus-logs/.cloudflare-r2.json
 # The S3 key pair for the private OSINT backup bucket (scripts/osint-backup.py, R196), scoped to
 # that bucket alone; its state file and lock are rewritten every poll tick.
-logs/.cloudflare-r2-backup.json
-logs/osint-backup.json
-logs/.osint-backup.lock
+corpus-logs/.cloudflare-r2-backup.json
+corpus-logs/osint-backup.json
+corpus-logs/.osint-backup.lock
 
 # OSINT-owned shared drop point — outside Corpus git (CLAUDE.md)
 osint-corpus-exchange/
@@ -95,11 +95,11 @@ osint-corpus-exchange/
 # claim in flight. Untracked for the same reason as the sentinel above — it moves on OSINT's
 # schedule, not on any commit of ours, and a tracked one would dirty the tree on every
 # trigger, which the trigger's own dirty-tree hold would then read as *someone is working*.
-logs/.osint-cycle-seen
+corpus-logs/.osint-cycle-seen
 
 # The switch Bill flips when he sits down: while it exists the trigger holds, without
 # advancing its watermark, so the close it held over runs when the file comes out.
-logs/.hold-cycle
+corpus-logs/.hold-cycle
 
 # The two prefix-shard indexes as built, before they are published: names occurring in
 # source bodies, and the catalogue's own titles and hero lines. `catalogue.py` copies both
@@ -134,19 +134,19 @@ outputs/catalogue/catalogue-internal.csv
 # (PROGRESS-FILLER §7) and are tracked; these are working material for one run and are
 # gone by the next. Untracked because `filler-batch.py` faults a session that leaves the
 # tree dirty, and scratch nobody meant to keep would stop a batch on its own litter.
-logs/progress-filler/.*
+corpus-logs/progress-filler/.*
 
-logs/progress-filler/*-slices/
-logs/progress-filler/tmp*/
+corpus-logs/progress-filler/*-slices/
+corpus-logs/progress-filler/tmp*/
 
 # CITE-REREAD worksheets, agent patches and summaries — working files; the record is git
-logs/cite-reread/
+corpus-logs/cite-reread/
 
 # The bearer token for `POST /api/alerts/run` on the corpus-alerts Worker, which runs the
 # Monday digest on demand (design step D9). Its twin is the Worker secret `RUN_TOKEN`. In
 # `draft` mode a stranger holding it could only build a draft, but they could also move the
 # send window forward and cost readers a week — so it never enters git.
-logs/.alerts-run-token
+corpus-logs/.alerts-run-token
 
 # The working copy of a budget document a BUDGET-EXTRACT sitting fetched from the
 # publisher to read. The extraction is the deliverable and it is committed; the PDF is
@@ -160,24 +160,24 @@ R&D/Hyperscaler-dependence/ranges/
 R&D/Hyperscaler-dependence/cache/
 
 # corpus-status.py's last reading; the script recomputes it, so it is never the record.
-logs/status.md
+corpus-logs/status.md
 
 # lint-prose.py --open records the commit a run opened on, for its closing gate to diff
 # against. A fact about the run in progress, not history.
-logs/.prose-open
+corpus-logs/.prose-open
 
 # link-check.py's working state: rewritten every poll tick all night, and losing it costs only a
-# re-check. The batches it sends OSINT (logs/link-dead/) are the record and are committed.
-logs/link-check.csv
-logs/link-check.csv.tmp
-logs/.link-check.lock
+# re-check. The batches it sends OSINT (corpus-logs/link-dead/) are the record and are committed.
+corpus-logs/link-check.csv
+corpus-logs/link-check.csv.tmp
+corpus-logs/.link-check.lock
 
 # Who's Who: the fact table and the merge report are rebuilt whole from the tracked
 # extraction cache and lookups (documentation/whos-who.md §4); only the cache is history.
 build/whos-who/positions.csv
 build/whos-who/merge-candidates.csv
 build/whos-who/authors.csv
-logs/claim-audit/
+corpus-logs/claim-audit/
 
 # Maturity working files leave git (R173, documentation/git-weight.md, housekeeping 91): a
 # night's arrivals batch and a rebuild's search are read that night only, and history keeps
@@ -195,8 +195,8 @@ documentation/archived/acquire-done.csv
 documentation/archived/status-acquire.md
 
 # The former share, now a private repo of its own inside this public one (Bill, 2026-12-02).
-manage/
-logs/.usage-handover
-logs/.usage-prereset
+corpus-manage/
+corpus-logs/.usage-handover
+corpus-logs/.usage-prereset
 documentation/archived/osint-notes-resolved.md
 documentation/archived/osint-housekeeping-resolved.md

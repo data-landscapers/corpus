@@ -16,7 +16,7 @@ each country's findings in its own markdown table inside its own report folder, 
 shape for what this is: a work queue Bill takes into an OSINT session and works down. Fifty-four
 tables cannot be sorted by publisher, filtered to what is still outstanding, or counted. So the
 lines accumulate in `africa-acquire.csv` in the transfer folder (`status_lib.EXCHANGE`), one row per source with the country in a column, and
-`logs/` is where they belong — it is where every other OSINT-ward artefact of this campaign lives.
+`corpus-logs/` is where they belong — it is where every other OSINT-ward artefact of this campaign lives.
 
 **A run rewrites only its own country's rows.** Every other country's pass through untouched, so
 re-running one country cannot disturb the fifty-three already done.

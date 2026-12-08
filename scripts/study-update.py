@@ -33,7 +33,7 @@ not the stage moved *(Bill)*. `log` is run after the cell's `stage.json` is rewr
 
 **The rebuild is by indicator** *(Bill, 2026-10-09)*: a whole reassessment reads all 54
 countries side by side against the one ladder, which a country at a time cannot do. **Five a
-night** *(Bill, 2026-11-11; three from 2026-10-18, two from 2026-10-17)*. `logs/maturity-review.csv` is
+night** *(Bill, 2026-11-11; three from 2026-10-18, two from 2026-10-17)*. `corpus-logs/maturity-review.csv` is
 the control list: one row per sub-indicator of every issued study, the date of its last
 rebuild, and what that rebuild cost in minutes, tokens (millions) and documents staged for
 OSINT. `next` names the `PER_NIGHT` rebuilt longest ago, never-rebuilt first, on
@@ -59,7 +59,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import study_lib  # noqa: E402
 
-ROTATION = os.path.join(study_lib.CORPUS, "logs", "maturity-review.csv")
+ROTATION = os.path.join(study_lib.CORPUS, "corpus-logs", "maturity-review.csv")
 ROTATION_FIELDS = ["study", "key", "indicator_id", "last_reviewed", "minutes", "tokens", "staged",
                    "agreement", "rulings"]
 COST_FIELDS = ["minutes", "tokens", "staged"]

@@ -62,7 +62,7 @@ leaves the blob in `.git` for ever. The saving is against GitHub Pages' soft cei
 
 Credentials, which are secrets and must not be in git: `CF_ACCOUNT_ID`, `CF_KV_NAMESPACE_ID`
 and `CF_API_TOKEN` in the environment, or the same three keys in the gitignored
-`logs/.cloudflare-kv.json`. The token needs KV **read** scope and nothing more.
+`corpus-logs/.cloudflare-kv.json`. The token needs KV **read** scope and nothing more.
 
 Exit: 0 ran (whether it deleted or declined — a refusal is a normal outcome, not a fault),
       1 a fault while deleting or while writing the ledger.
@@ -82,8 +82,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-LEDGER = ROOT / "logs" / "deleted-editions.csv"
-CREDS = ROOT / "logs" / ".cloudflare-kv.json"
+LEDGER = ROOT / "corpus-logs" / "deleted-editions.csv"
+CREDS = ROOT / "corpus-logs" / ".cloudflare-kv.json"
 
 # The day the download-log Worker was deployed and verified (documentation/cloudflare.md).
 # Nothing published on or before it is ever deleted: the record for that day is partial by
@@ -430,7 +430,7 @@ def main(argv=None) -> int:
     p.add_argument("--today", default=dt.date.today().isoformat(), help="override the run date (testing)")
     p.add_argument("--site", default=str(SITE), help="the published tree to prune")
     p.add_argument("--ledger", default=None,
-                   help="where to record the deletions (default logs/deleted-editions.csv); a rehearsal "
+                   help="where to record the deletions (default corpus-logs/deleted-editions.csv); a rehearsal "
                         "against a scratch tree should point this somewhere else than the site's own account")
     args = p.parse_args(argv)
 

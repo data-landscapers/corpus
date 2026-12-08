@@ -7,7 +7,7 @@ Layout, per dataset:
   outputs/datasets/{name}/{name}.csv   the master, one row per record, columns in metadata order
   outputs/datasets/{name}/metadata.csv the field dictionary (column, v2_name, label, type,
                                        values, derived, definition, guidance)
-  logs/dataset-updates.csv             every change to every dataset, newest row first
+  corpus-logs/dataset-updates.csv             every change to every dataset, newest row first
 
 **The log carries two accounts of each change** *(Bill, 2026-09-21)*. `details` is the working
 record — which field, which pass, how many sources — and `summary` is the sentence a reader sees
@@ -19,7 +19,7 @@ import csv, datetime, io, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATASETS = ROOT / "outputs" / "datasets"
-LOG = ROOT / "logs" / "dataset-updates.csv"
+LOG = ROOT / "corpus-logs" / "dataset-updates.csv"
 LOG_HEADER = ["dataset", "date", "record", "action", "details", "sources", "summary"]
 ACTIONS = {"import", "add", "modify", "retire"}
 
@@ -136,7 +136,7 @@ def next_id(rows, iso3, id_col="facility_id", name="data-centres"):
 
 
 def log(dataset, record, action, details, sources="", date=None, summary=""):
-    """Add a change to logs/dataset-updates.csv, directly under the header (newest first).
+    """Add a change to corpus-logs/dataset-updates.csv, directly under the header (newest first).
 
     `summary` is reader-facing: a sentence in plain English, no field names or pass names."""
     if action not in ACTIONS:

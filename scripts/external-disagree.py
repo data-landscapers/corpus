@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""external-disagree.py — where an external register and Corpus's evidence disagree on a fact.
 
-    python scripts/external-disagree.py          # -> logs/external-disagreements.csv, counts printed
+    python scripts/external-disagree.py          # -> corpus-logs/external-disagreements.csv, counts printed
 
 Strategic review 2026-11-26, R186. **Facts, not scores**: Corpus keeps the evidence behind an
 external score and never the score, so this compares only what a register or a survey answer
@@ -44,7 +44,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CLAIMS = os.path.join(ROOT, "reference", "external", "claims.csv")
 INDICATORS = os.path.join(ROOT, "lookups", "indicators.csv")
-OUT = os.path.join(ROOT, "logs", "external-disagreements.csv")
+OUT = os.path.join(ROOT, "corpus-logs", "external-disagreements.csv")
 SOURCES = ("unctad", "aftech", "gtmi")
 FIELDS = ["kind", "source", "iso3", "indicator_id", "study", "fit", "register", "name",
           "register_year", "corpus_stage", "corpus_years", "url"]

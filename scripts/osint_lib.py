@@ -14,7 +14,7 @@ a plausible-looking substitute is the failure this repo keeps finding in its own
 **One file answers all of it, and it is not a log.** `cycle-manifest.json` is OSINT's own
 machine-readable account of a close, written after the final commit and before the mirror by
 every pass that mirrors (`corpus-notes` 16, strategic review task 14). Until 2026-09-06
-this module also parsed `logs/ingested_log.md` and `logs/sweep-cycle_log.md` as a fallback for
+this module also parsed `osint-logs/ingested_log.md` and `osint-logs/sweep-cycle_log.md` as a fallback for
 a mirror carrying no manifest, and most of its length was the forensics that took: a heading
 format that changed under it, a mistyped stamp four hours in the reader's future, a clustering
 constant that guessed at OSINT's working day. **That fallback is retired** — a manifest has
@@ -63,7 +63,7 @@ MANIFEST_SCHEMAS = (1, 2, 3, 4)
 # dated copy of what it read, which is a Corpus artefact about Corpus's own reading; nothing is
 # written to the mirror and nothing here is a substitute for OSINT's record.
 ARCHIVE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                       "logs", "manifests")
+                       "corpus-logs", "manifests")
 
 TS = "%Y-%m-%d %H:%M"
 

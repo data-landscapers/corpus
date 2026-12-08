@@ -19,7 +19,7 @@ rem  CORPUS's .workroot is transient symlinks into OSINT (/XD keeps it out).
 rem
 rem  robocopy returns a BIT FIELD: 0-7 are all success, only >=8 is a real
 rem  failure - so test `GEQ 8`, not `errorlevel 1`. One dated line goes to
-rem  logs\mirror_log.md with every exit code, NEWEST FIRST - the line is
+rem  corpus-logs\mirror_log.md with every exit code, NEWEST FIRST - the line is
 rem  prepended, not appended, so the top of that file is the last run. ASCII only
 rem  (cmd reads .bat in the OEM codepage, so a UTF-8 em-dash would reach the log
 rem  as mojibake).
@@ -31,7 +31,7 @@ set "OSINT=C:\OSINT"
 set "OSINT_DBX=C:\Users\bill\Dropbox\OSINT-mirror"
 set "CORPUS=C:\CORPUS"
 set "CORPUS_DBX=C:\Users\bill\Dropbox\Corpus-mirror"
-set "LOG=%CORPUS%\logs\mirror_log.md"
+set "LOG=%CORPUS%\corpus-logs\mirror_log.md"
 set "STATUS=ok"
 
 for /f "delims=" %%t in ('powershell -NoProfile -Command "(Get-Date).ToString('yyyy-MM-dd HH:mm')"') do set "TS=%%t"
@@ -68,7 +68,7 @@ rem  the old log poured in under it. `>>` would still produce a correct line, in
 rem  the wrong place - and a log that is right about every run and wrong about
 rem  which one is current is worse than no log. Same directory, so the move is a
 rem  rename; if it fails the old log survives untouched and a .new is left behind.
-if not exist "%CORPUS%\logs" mkdir "%CORPUS%\logs"
+if not exist "%CORPUS%\corpus-logs" mkdir "%CORPUS%\corpus-logs"
 >"%LOG%.new" echo - **!TS!** - !STATUS! - osint(robocopy=!ORC! bundle=!OGB!) corpus(robocopy=!CRC! bundle=!CGB!) ffs=!FF!
 if exist "%LOG%" type "%LOG%" >>"%LOG%.new"
 move /y "%LOG%.new" "%LOG%" >nul

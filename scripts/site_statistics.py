@@ -30,11 +30,11 @@ from status_lib import EXCHANGE
 
 CORPUS = Path(__file__).resolve().parent.parent
 CATALOGUE = CORPUS / "outputs" / "catalogue" / "raw-catalogue.json"
-ACCESS = CORPUS / "logs" / "site-analytics-access.csv"
-SITE_COUNTRIES = CORPUS / "logs" / "site-analytics-countries.csv"
-REFERRERS = CORPUS / "logs" / "site-analytics-referrers.csv"
-SUBSCRIBERS = CORPUS / "logs" / "site-analytics-subscribers.csv"
-LINKEDIN = CORPUS / "logs" / "site-analytics-linkedin.csv"
+ACCESS = CORPUS / "corpus-logs" / "site-analytics-access.csv"
+SITE_COUNTRIES = CORPUS / "corpus-logs" / "site-analytics-countries.csv"
+REFERRERS = CORPUS / "corpus-logs" / "site-analytics-referrers.csv"
+SUBSCRIBERS = CORPUS / "corpus-logs" / "site-analytics-subscribers.csv"
+LINKEDIN = CORPUS / "corpus-logs" / "site-analytics-linkedin.csv"
 COUNTRIES = CORPUS / "lookups" / "countries.csv"
 TAXONOMY = CORPUS / "lookups" / "taxonomy.csv"
 CITATIONS = Path(EXCHANGE) / "citations.csv"

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""lint-verbatim.py — published sentences that copy a long run of words from the source they cite.
 
-    python scripts/lint-verbatim.py                 # all three pools -> logs/verbatim.csv
+    python scripts/lint-verbatim.py                 # all three pools -> corpus-logs/verbatim.csv
     python scripts/lint-verbatim.py --type bulletin # one pool, printed, not written
     python scripts/lint-verbatim.py --run 15        # a different threshold, printed, not written
 
@@ -19,7 +19,7 @@ link) and finds the longest run of consecutive words each shares with the held t
 - **A quotation is allowed, up to `QUOTE` words.** A run lying wholly inside quotation marks is a
   quotation and is listed only when it is longer than that.
 
-`logs/verbatim.csv`: `doc_type,where,url,src,words,quoted,run,claim`, one row per sentence listed,
+`corpus-logs/verbatim.csv`: `doc_type,where,url,src,words,quoted,run,claim`, one row per sentence listed,
 rewritten each run. A listed sentence is rewritten in our own words (`CYCLE.md` step 4a). Exit 0
 always, 2 when the catalogue cannot be read.
 """
@@ -42,7 +42,7 @@ _spec = importlib.util.spec_from_file_location("claim_audit", os.path.join(HERE,
 ca = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(ca)
 
-OUT = os.path.join(REPO, "logs", "verbatim.csv")
+OUT = os.path.join(REPO, "corpus-logs", "verbatim.csv")
 FIELDS = ["doc_type", "where", "url", "src", "words", "quoted", "run", "claim"]
 POOLS = {"status": ca.pool_status, "maturity": ca.pool_maturity, "bulletin": ca.pool_bulletin}
 RUN, QUOTE = 20, 40
@@ -145,7 +145,7 @@ def main() -> int:
     w.writerows(sorted(rows, key=lambda r: (r["doc_type"], r["where"])))
     with open(OUT, "wb") as fh:
         fh.write(buf.getvalue().encode("utf-8"))
-    print(f"lint-verbatim: {len(rows)} listed -> logs/verbatim.csv (reports, never gates)")
+    print(f"lint-verbatim: {len(rows)} listed -> corpus-logs/verbatim.csv (reports, never gates)")
     return 0
 
 

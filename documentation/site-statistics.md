@@ -21,35 +21,35 @@ A table of the top 15 tropics' acquisitions over past six months.
 Selection = top 15 topics by six-month total. 
 Rows = topics. Columns = Months
 
-## Site users (logs\site-analytics-access.csv)
+## Site users (corpus-logs\site-analytics-access.csv)
 
 A bar chart showing weekly totals of users visiting the site over past six months (starting Oct 2026)
 x-axis weeks (display month only in axis labels) y-axis total users
 
-## Site pages (logs\site-analytics-pages.csv)
+## Site pages (corpus-logs\site-analytics-pages.csv)
 
 A bar chart showing weekly totals of pages visited over past six months (starting Oct 2026)
 x-axis weeks (display month only in axis labels) y-axis total pages
 
-## Site countries (logs\site-analytics-countries.csv)
+## Site countries (corpus-logs\site-analytics-countries.csv)
 
 A table of the top 15 countries whose pages were visited over the past six months (starting Oct 2026)
 Selection - top 15 by six-month total
 Rows = countries. Columns = months
 
-## Where readers come from (logs\site-analytics-referrers.csv)
+## Where readers come from (corpus-logs\site-analytics-referrers.csv)
 
 A table of each referring source's share of a month's page loads, months as columns, from Oct 2026 (R194). Shares, not counts: the source is a Cloudflare sample that keeps some automated visits, so its totals run above the page views. LinkedIn, search engines, AI assistants, other social media and mail apps are each one row; other hosts stand alone.
 
-## From LinkedIn posts (logs\site-analytics-linkedin.csv)
+## From LinkedIn posts (corpus-logs\site-analytics-linkedin.csv)
 
 Visitors arriving on a link tagged `?ref=li` (or `ref=linkedin`, `utm_source=linkedin`) and their page views that day, months as columns, people only (Bill, 2026-11-26).
 
-## Alert subscribers (logs\site-analytics-subscribers.csv)
+## Alert subscribers (corpus-logs\site-analytics-subscribers.csv)
 
 Confirmed subscribers at the last reading of each month (R194). Search impressions join this section once a Search Console account exists (R176).
 
-## Citations (manage\citations.csv)
+## Citations (corpus-manage\citations.csv)
 
 Most recent 10 citations.
 Format as per csv

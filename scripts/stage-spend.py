@@ -5,8 +5,8 @@ r"""stage-spend.py — what each stage of a run cost of the week, for the log's 
     python scripts/stage-spend.py --mark build compiles    a stage has just ended
     python scripts/stage-spend.py --show build             print the sub-lines so far, consume nothing
 
-Bill asked for the BUILD line in `manage/corpus-log.md` and the INGEST line in
-`manage/osint-log.md` to be subdivided, because each takes about 5% of the week and he wants
+Bill asked for the BUILD line in `corpus-manage/corpus-log.md` and the INGEST line in
+`corpus-manage/osint-log.md` to be subdivided, because each takes about 5% of the week and he wants
 to see where over several nights. `log-line.py` and OSINT's `log-append.py` call `sublines()`
 when they write the run's line and put what it returns directly under it, one `  ↳` line a
 stage; with no stamp file for the job they write the line alone, as before.
@@ -23,7 +23,7 @@ missing, each line carries its share of the run alone.
 **A window counts everything the session spent in it.** Work run beside a stage in the same
 session (a REVIEW agent alongside the build) is charged to that stage; other sessions are not.
 
-The stamp file is `logs/.stages-{job}.jsonl` in this repository, for OSINT's passes too. A
+The stamp file is `corpus-logs/.stages-{job}.jsonl` in this repository, for OSINT's passes too. A
 `--start` overwrites it, a written line consumes it, and one older than 18 hours is ignored
 as a dead run's. Exit 0 always: a log line is never lost to this.
 """
@@ -37,7 +37,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LOGS = os.path.join(ROOT, "logs")
+LOGS = os.path.join(ROOT, "corpus-logs")
 PROJECTS = os.path.join(os.path.expanduser("~"), ".claude", "projects")
 STALE = dt.timedelta(hours=18)
 

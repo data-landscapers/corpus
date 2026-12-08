@@ -13,31 +13,31 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
                    can get. Bill clears.
 - **corpus-housekeeping** open jobs in `corpus-housekeeping.md`. A `/poll` cycle works one a night.
 - **prepared**     folders in `C:/OSINT/prepared/`, handovers awaiting OSINT's pull.
-- **new-queue**    items in `C:/OSINT/new-queue/`, awaiting OSINT's ingest.
-- **budget**       follow-ups in `logs/budget-followups.md`; most wait on a document or a ruling.
+- **osint-new-queue**    items in `C:/OSINT/osint-new-queue/`, awaiting OSINT's ingest.
+- **budget**       follow-ups in `corpus-logs/budget-followups.md`; most wait on a document or a ruling.
 - **held-facts**   `held:` lines across `maturity/*/refused.csv`, facts that would move a stage.
 - **dead-links** catalogue links `link-check.py` has confirmed dead and not yet sent to OSINT.
                    The cycle's step 1b sends them.
 - **commits**      uncommitted paths, Corpus, share and `C:/OSINT`. A job commits what it changed. The share's
-                   `new-queue/` is left out: Bill's ad-hoc items sit there uncommitted until OSINT
-                   moves them at the night's start, and `new-queue` already counts them.
+                   `osint-new-queue/` is left out: Bill's ad-hoc items sit there uncommitted until OSINT
+                   moves them at the night's start, and `osint-new-queue` already counts them.
 - **unpushed**     commits not on origin, Corpus, share and `C:/OSINT`. A job pushes what it commits.
 
 **Gates are the half-finished states** — reported apart from the tally, in prose, because each
 one is a reason the next cycle may not run or the site may be stale: a close owed and not yet
-claimed, a cycle the trigger cannot judge, `logs/.hold-cycle` up, a build sentinel left
+claimed, a cycle the trigger cannot judge, `corpus-logs/.hold-cycle` up, a build sentinel left
 behind, the newest BUILD or RENDER line `errored`, a deploy stuck, the OSINT mirror stale, the
 Corpus backup stale, the laptop up more than 36 hours *(Bill reboots daily, 2026-12-05: the
 kernel pools grow until the low-memory reaper kills the render; housekeeping 240)*. **No gate
 open is the normal reading.**
 
-It prints the reading and writes no file: `logs/status.md` went on 2026-12-04 (Bill).
+It prints the reading and writes no file: `corpus-logs/status.md` went on 2026-12-04 (Bill).
 
     python scripts/corpus-status.py            # the tally line, then the gates
     python scripts/corpus-status.py --gates    # gates only; prints nothing and exits 0 when none
 
 **It commits the manifest copies its own reading writes** *(Bill, 2026-10-30)*. The cycle gate
-reads OSINT's manifest, and `osint_lib` keeps a dated copy in `logs/manifests/` for every one
+reads OSINT's manifest, and `osint_lib` keeps a dated copy in `corpus-logs/manifests/` for every one
 it meets (`scripts/stage-cost.py` reads them for each stage's cost). A daytime OSINT pass therefore leaves a copy no job changed and no job's explicit
 staging picks up, so this commits and pushes new copies itself, those paths and nothing else.
 A refused commit (another session holding the index) is left for the next reading.
@@ -60,7 +60,7 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
-SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\manage")
+SHARE = os.environ.get("CORPUS_OSINT_XFER", r"C:\CORPUS\corpus-manage")
 HANDOVER = os.environ.get("CORPUS_HANDOVER", r"C:\OSINT")
 
 JOB = re.compile(r"^## \d+ · ", re.M)
@@ -117,7 +117,7 @@ def git_count(repo: str, *args: str) -> int:
 
 
 def newest(job: str) -> str:
-    for line in read(os.path.join(ROOT, "manage", "corpus-log.md")).splitlines():
+    for line in read(os.path.join(ROOT, "corpus-manage", "corpus-log.md")).splitlines():
         if f"· **{job}** ·" in line:
             return line
     return ""
@@ -152,8 +152,8 @@ def gates() -> list[str]:
         out.append(f"cycle trigger cannot judge — {line}")
     elif line.startswith("held"):
         out.append(f"cycle {line}")
-    if os.path.exists(os.path.join(ROOT, "logs", ".build-in-progress")) and "running" not in line:
-        out.append("logs/.build-in-progress is present and no cycle claims it — a build died")
+    if os.path.exists(os.path.join(ROOT, "corpus-logs", ".build-in-progress")) and "running" not in line:
+        out.append("corpus-logs/.build-in-progress is present and no cycle claims it — a build died")
     for job in ("BUILD", "RENDER"):
         last = newest(job)
         if "errored" in last:
@@ -175,7 +175,7 @@ def gates() -> list[str]:
 def keep_manifests() -> None:
     """Commit and push the manifest copies the gates' reading left untracked, alone."""
     code, out = run("git", "-C", ROOT, "status", "--porcelain", "--untracked-files=all",
-                    "--", "logs/manifests")
+                    "--", "corpus-logs/manifests")
     paths = [l[3:].strip() for l in out.splitlines()
              if code == 0 and l.startswith("?? ") and re.search(r"/cycle-manifest-[^/]+\.json$", l)]
     if not paths:
@@ -206,12 +206,12 @@ def tally() -> str:
         ("fetch", len(NUMBERED.findall(read(os.path.join(SHARE, "fetch-list.md"))))),
         ("corpus-housekeeping", len(JOB.findall(read(os.path.join(SHARE, "corpus-housekeeping.md"))))),
         ("prepared", entries("prepared")),
-        ("new-queue", entries("new-queue")),
-        ("budget", len(FOLLOWUP.findall(read(os.path.join(ROOT, "logs", "budget-followups.md"))))),
+        ("osint-new-queue", entries("osint-new-queue")),
+        ("budget", len(FOLLOWUP.findall(read(os.path.join(ROOT, "corpus-logs", "budget-followups.md"))))),
         ("held-facts", held_facts()),
         ("dead-links", dead_links()),
         ("commits", git_count(ROOT, "status", "--porcelain") + git_count(SHARE, "status", "--porcelain")
-                    + git_count(HANDOVER, "status", "--porcelain", "--", ".", ":!new-queue")),
+                    + git_count(HANDOVER, "status", "--porcelain", "--", ".", ":!osint-new-queue")),
         ("unpushed", git_count(ROOT, "log", "--oneline", "@{u}..") + git_count(SHARE, "log", "--oneline", "@{u}..")
                      + git_count(HANDOVER, "log", "--oneline", "@{u}..")),
     ]

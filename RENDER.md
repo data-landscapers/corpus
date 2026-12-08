@@ -16,7 +16,7 @@ last_reviewed: 2026-09-20
 
 ## Running unattended — a run never stops to ask
 
-**RENDER puts no question mid-stream.** A run finishes or fails; a failure is an error it cannot get past, never a decision it would rather Bill made. Where it wants his attention it finishes the job and writes a block in `C:\CORPUS\manage\bill-notes.md`. **RENDER judges nothing about its input** — fitness to publish is BUILD's — and its one hard stop is Step 0.
+**RENDER puts no question mid-stream.** A run finishes or fails; a failure is an error it cannot get past, never a decision it would rather Bill made. Where it wants his attention it finishes the job and writes a block in `C:\CORPUS\corpus-manage\bill-notes.md`. **RENDER judges nothing about its input** — fitness to publish is BUILD's — and its one hard stop is Step 0.
 
 **From Step 3 on, each step is its own foreground call, never one background script** *(housekeeping 240)*: Claude Code stops an idle session's background commands when memory runs low, which killed four renders. Step 2 may run in the background if it would pass ten minutes.
 
@@ -32,12 +32,12 @@ python scripts/log-line.py --start render
 
 ```bash
 # 1. a build that started and never reported itself leaves its sentinel behind
-if [ -e logs/.build-in-progress ]; then
-  echo "RENDER STOP: $(cat logs/.build-in-progress) — that build never finished"; exit 1
+if [ -e corpus-logs/.build-in-progress ]; then
+  echo "RENDER STOP: $(cat corpus-logs/.build-in-progress) — that build never finished"; exit 1
 fi
 # 2. the newest build line must exist and must not be an error line
-build_line=$(grep -m1 -i -E ' · (\*\*)?build(\*\*)? · ' manage/corpus-log.md)
-[ -n "$build_line" ] || { echo "RENDER STOP: no build line in manage/corpus-log.md"; exit 1; }
+build_line=$(grep -m1 -i -E ' · (\*\*)?build(\*\*)? · ' corpus-manage/corpus-log.md)
+[ -n "$build_line" ] || { echo "RENDER STOP: no build line in corpus-manage/corpus-log.md"; exit 1; }
 case "$build_line" in *errored*) echo "RENDER STOP: last build errored — $build_line"; exit 1 ;; esac
 # 3. outputs/ must be committed — a finished build leaves nothing outstanding
 if [ -n "$(git status --porcelain outputs)" ]; then
@@ -229,7 +229,7 @@ python scripts/lint-csv-bom.py           # 1 a site CSV without a BOM (Excel); f
 
 ```bash
 git add site
-[ -e logs/deleted-editions.csv ] && git add logs/deleted-editions.csv
+[ -e corpus-logs/deleted-editions.csv ] && git add corpus-logs/deleted-editions.csv
 git commit -m "Render site from Corpus-owned outputs: reports, home, country pages"
 git push
 ```
@@ -282,7 +282,7 @@ Then run the backup, **by absolute path, from PowerShell**:
 & cmd /c "C:\CORPUS\mirror.bat"
 ```
 
-**Check the log line rather than the exit code**: the top line of `logs\mirror_log.md` must be dated within the last few minutes. A bare `mirror.bat` exits 0 having backed up nothing, so the absence of a fresh line is the real failure signal.
+**Check the log line rather than the exit code**: the top line of `corpus-logs\mirror_log.md` must be dated within the last few minutes. A bare `mirror.bat` exits 0 having backed up nothing, so the absence of a fresh line is the real failure signal.
 
 ```bash
 python scripts/lint-mirror-freshness.py     # 0 clean · 1 stale or failed · 2 nothing recorded
@@ -292,7 +292,7 @@ Run it before the mirror to see whether one is owed, and after to confirm the li
 
 ## If something fails
 
-- A single report failing to render does not stop the loop or the run — note it, continue, deploy the rest, list it in `C:\CORPUS\manage\bill-notes.md`.
+- A single report failing to render does not stop the loop or the run — note it, continue, deploy the rest, list it in `C:\CORPUS\corpus-manage\bill-notes.md`.
 - A WeasyPrint/system-library error is environmental, not a repo bug — surface it. If it takes down every document, that is the whole run failing: log it and stop.
 - **Nothing here is a question for Bill.** The one hard stop is Step 0, a mechanical test with a stated repair.
 - Do not write anything to OSINT (`C:\OSINT`) under any circumstance; nothing in this runbook needs to.

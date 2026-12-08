@@ -3,7 +3,7 @@ r"""external-claims.py — global databases taken apart into claims, and their d
 
     python scripts/external-claims.py fetch SOURCE     download today's edition, unless unchanged
     python scripts/external-claims.py claims SOURCE    the latest edition -> claims.csv
-    python scripts/external-claims.py stage SOURCE     documents not held -> new-queue/, no READY
+    python scripts/external-claims.py stage SOURCE     documents not held -> osint-new-queue/, no READY
     python scripts/external-claims.py ready SOURCE     after lint-staged-queue passes: READY
 
 `documentation/external-datasets.md` is the design. Sources are rows of
@@ -22,7 +22,7 @@ are the case for changing an indicator (Bill, 2026-11-10).
 **Staging takes documents only.** A link to a law, strategy or framework is staged; a portal,
 home page or login is evidence that a system exists, and stays a claim. A document is staged when
 neither its URL (`status-stage.norm` against OSINT's indexes) nor its title and country (against
-the catalogue) is held. It goes to `new-queue/dataset-external-{source}-NN/`, 40 to a batch, in
+the catalogue) is held. It goes to `osint-new-queue/dataset-external-{source}-NN/`, 40 to a batch, in
 `status-stage.py`'s file format. The database itself is staged once per edition as one record,
 which is what a claim cites when it has no primary (Bill, 2026-11-10: cite the primary wherever
 one exists). `staging.csv` beside the claims records every link's outcome, so a rerun only
@@ -63,7 +63,7 @@ ITEMS = ROOT / "lookups" / "external-items.csv"
 COUNTRIES = ROOT / "lookups" / "countries.csv"
 CATALOGUE = ROOT / "outputs" / "catalogue" / "catalogue-internal.csv"
 BASE = ROOT / "reference" / "external"
-QUEUE = pathlib.Path(status_lib.HANDOVER) / "new-queue"
+QUEUE = pathlib.Path(status_lib.HANDOVER) / "osint-new-queue"
 BATCH = 40
 
 COLUMNS = ["source", "edition", "survey_year", "iso3", "item", "question", "status", "name",

@@ -48,11 +48,11 @@ every writer passes its page through `maturity_words.rewrite()`, and what is lef
 is drafted prose that the nightly 4c pass rewrites when it revisits the cell.
 
 **The gate is on blocks written or revised this run**: `--open` at a run's start records the
-commit it opened on in `logs/.prose-open`; `--gate` compares each block, by key, against that
+commit it opened on in `corpus-logs/.prose-open`; `--gate` compares each block, by key, against that
 commit and fails on a changed or new block that breaks a check. A block moved unchanged is not
 revised. With no `--open` taken, the base is `HEAD`.
 
-**`logs/prose.csv` is the estate's measure**, one line a unit a night (`--log` rewrites the
+**`corpus-logs/prose.csv` is the estate's measure**, one line a unit a night (`--log` rewrites the
 day's lines): `date,unit,blocks,failing,words,sentences,mean,longest,contrast,first,word_hits,
 mood_hits`. Units are a place code, `bulletin`, and `wiki`. **The estate count is the failing
 blocks across every unit but `wiki`** (off the status line since 2026-12-04).
@@ -88,8 +88,8 @@ REPORTS = os.path.join(ROOT, "outputs", "reports")
 MATURITY = os.path.join(ROOT, "outputs", "maturity")
 SUMMARIES = os.path.join(ROOT, "outputs", "bulletins", "summaries.json")
 WIKI = os.path.join(ROOT, "scripts", ".workroot", "wiki", "intersections")
-LOG = os.path.join(ROOT, "logs", "prose.csv")
-OPEN = os.path.join(ROOT, "logs", ".prose-open")
+LOG = os.path.join(ROOT, "corpus-logs", "prose.csv")
+OPEN = os.path.join(ROOT, "corpus-logs", ".prose-open")
 FIELDS = ["date", "unit", "blocks", "failing", "words", "sentences", "mean", "longest",
           "contrast", "first", "word_hits", "mood_hits"]
 
