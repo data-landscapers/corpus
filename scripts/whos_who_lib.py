@@ -101,7 +101,7 @@ FOREIGN = {"CHN": "China", "FRA": "France", "IND": "India", "JPN": "Japan", "KOR
            "GBR": "United Kingdom", "USA": "United States", "DEU": "Germany", "SWE": "Sweden",
            "NLD": "Netherlands", "BEL": "Belgium", "NOR": "Norway", "LUX": "Luxembourg",
            "RUS": "Russia", "LBN": "Lebanon", "AUT": "Austria", "CHE": "Switzerland",
-           "CAN": "Canada", "IRL": "Ireland",
+           "CAN": "Canada", "IRL": "Ireland", "CUB": "Cuba",
            # Homes the sources name, never shown by code (Bill, 2026-11-21)
            "AUS": "Australia", "AZE": "Azerbaijan", "BMU": "Bermuda", "CHL": "Chile",
            "CZE": "Czechia", "DNK": "Denmark", "ESP": "Spain", "HKG": "Hong Kong",
