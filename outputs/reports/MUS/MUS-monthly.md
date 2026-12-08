@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-08
 period: 2026-11-01 to 2026-12-08
 place: MUS
-ledger_rows: 33
+ledger_rows: 34
 not_held: 7
-record: 8bb3cb005b6c
+record: 17967484f2f5
 ---
 
 # News, Nov – Dec 2026
@@ -65,6 +65,14 @@ Mauritius's ICT ministry and regulator ICTA launched a three-month campaign on s
 **[Campagne nationale : Pas de censure des réseaux sociaux, jure l’État, qui revoit la loi](https://lexpress.mu/node/564465)** — L'Express (Maurice), 7 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S.-Africa Business Summit 2026 : Mauritius advances digital cooperation and AI Sovereignty](https://gis.govmu.org/gis/?page_id=4042&id=3259)** — Government Information Service (Mauritius), 8 December 2026
+
+Google MoU signed for 5,000 certificates; Meta teen-safety deal; six-area non-binding data and AI sovereignty statement.
 
 </div>
 
@@ -179,6 +187,22 @@ Mauritius Telecom announced on 25 November 2026 that it had raised speeds on its
 **[Mauritius unveils the Mauritius Africa-Asia Cable connecting to the America-India Connect Initiative](https://platformafrica.com/2026/12/07/mauritius-unveils-the-mauritius-africa-asia-cable-connecting-to-the-america-india-connect-initiative/)** — Platform Africa, 7 December 2026
 
 Mauritius unveiled the landing station of the Mauritius Africa-Asia Cable on 7 December 2026. Mauritius Telecom and Emtel invested equally in the subsea link, which connects to Google's America-India Connect network.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Câble MAAC : Le pays se branche sur l’Afrique et l’Asie](https://lexpress.mu/s/le-pays-se-branche-sur-lafrique-et-lasie-565543)** — L’Express (Mauritius), 8 December 2026
+
+Cost, length and route undisclosed; marine survey from Q1 2027; two to three years to build.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[US-Africa Business Summit: MAAC cable agreement marks new phase in Mauritius’s digital connectivity](https://gis.govmu.org/gis/?page_id=4042&id=3251)** — Government Information Service (Mauritius), 8 December 2026
+
+Government says MAAC commercial agreement signed 7 Dec 2026; project enters implementation.
 
 </div>
 
@@ -404,6 +428,20 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Emtel GPT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S.-Africa Business Summit : Emtel veut contribuer à faire de Maurice un hub numérique régional](https://defimedia.info/us-africa-business-summit-emtel-veut-contribuer-faire-de-maurice-un-hub-numerique-regional)** — Le Défi Media, 8 December 2026
+
+Emtel CEO launches Emtel GPT, locally built sovereign AI at ai.emtel.com; MAAC as regional hub play.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -524,6 +562,14 @@ The Mauritius Cabinet agreed on 4 December 2026 to endorse a non-binding Joint S
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[U.S.-Africa Business Summit 2026 : Mauritius advances digital cooperation and AI Sovereignty](https://gis.govmu.org/gis/?page_id=4042&id=3259)** — Government Information Service (Mauritius), 8 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 ## Inclusion
@@ -641,6 +687,14 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Highlights of Cabinet Meeting – Friday 04 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2004%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 4 December 2026
 
 Summarised under [Training and skills](#training-and-skills).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[U.S.-Africa Business Summit 2026 : Mauritius advances digital cooperation and AI Sovereignty](https://gis.govmu.org/gis/?page_id=4042&id=3259)** — Government Information Service (Mauritius), 8 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
