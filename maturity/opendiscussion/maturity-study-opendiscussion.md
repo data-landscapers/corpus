@@ -64,6 +64,7 @@ Asked in order. Each is answered with a date and a link.
 - **A ruling by a regional court against the country is a yes to question 3 or 4 only where the source says the government acted on it.**
 - **An arrest for fraud, a threat of violence or an image of abuse is not punishment for speech.** Where the source does not say what the person said, it is noted and is not a no.
 - **Criticism published only from abroad is not a yes to question 1.**
+- **Rwanda stays at stage 1 on the evidence taken together** *(Bill, 2026-12-08, message 211)*: blocked news sites, punished critics and suppressed information show little open discussion, so the stage does not rest on the November 2025 block alone and does not rise when that report ages past twelve months. Hold the cell in `lint-study.py`'s `LADDER_HELD` when the ladder first counts 2.
 
 `study.json` holds this as three aspects: `debate` (`criticised`, `silenced`) for question 1 and the second half of stage 1; `connection` (`cut`, `barred`) for the first half of stage 1 and question 4; `penalty` (`punished`, `unpunished`, `repealed`) for questions 2 and 3.
 

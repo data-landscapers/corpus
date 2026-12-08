@@ -54,6 +54,7 @@ Asked in order. Each is answered with a date and a link.
 
 - **A fully functional regional switch is the country's switch** *(Bill, 2026-12-01, message 201)*: the BCEAO's PI-SPI, joining banks and wallets across the WAEMU and mandatory for interoperable transfers since 2 November 2026, answers question 4 for Senegal, Togo, Côte d'Ivoire, Benin, Burkina Faso, Mali, Niger and Guinea-Bissau, as GIMACPAY does for the CEMAC states.
 - **Stage 5 needs a switch that serves every service** *(Bill, 2026-11-09, message 110)*: two switches can answer it only if each covers wallets and banks across all of P2P, P2G and P2B. No source shows both Kenswitch and Pesalink covering all of them, and Kenya stays at 4.
+- **A switch that admits banks only is not one joining wallets and banks** *(Bill, 2026-12-08, message 213)*: a wallet that reaches it through a partner bank does not change that. South Africa's PayShap does not answer question 4's switch, and South Africa stays at 4.
 
 ## 4. The norm
 

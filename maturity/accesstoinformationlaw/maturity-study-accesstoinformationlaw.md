@@ -60,6 +60,7 @@ Asked in order. Each is answered with a date and a link.
 - **An oversight body reported as existing is a yes to question 3 only**, and so is a rule made under the law: question 4 asks for the law operating *(Bill, 2026-11-16, message 130)*.
 - **Training, an awareness week, a call for applications, or information officers named is not a yes to question 4.** The question asks for a decision, a penalty or published figures.
 - **A request reported as refused or ignored, with no decision on it, is noted and is not a yes to question 4.**
+- **A UNESCO survey return that names no law answers neither question 2 nor 3, nor does one naming an oversight body other than the law's own** *(Bill, 2026-12-08, message 214)*: Cameroon stays at 2, Niger 3, Guinea 3, Somalia 2.
 - **What the law covers is taken from what a source says of it**, never from reading its text for the purpose.
 - **How good the law is is not judged.** A reported criticism is noted.
 - **Changes from the row as it stands.** Its stages 4 and 5 ask for several things together and for the model law met, which no one story can state.
