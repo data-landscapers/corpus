@@ -27,3 +27,4 @@ One line per country, worst first, written on 2026-10-02 from checks A to C of t
 ## Queued by the budget poll
 
 One BUDGET-EXTRACT sitting a line (R106). `budget-watch.py followups` writes them; delete a line in the commit that settles it.
+- **SYC FY2027** — statement as-stated already held — read it for a revision: [[2026-12-07-syc-citizens-budget-2027-companion]] (queued 2026-12-07).
