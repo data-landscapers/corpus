@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-08
 period: 2026-11-01 to 2026-12-08
 place: ZAF
-ledger_rows: 97
+ledger_rows: 105
 not_held: 14
-record: 98c8300e6ca7
+record: 21fd8fabf55a
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,28 @@ record: 98c8300e6ca7
 **[ICASA takes aim at dormant telecoms licences](https://www.itweb.co.za/article/icasa-takes-aim-at-dormant-telecoms-licences/j5alrvQAdwJvpYQk)** — ITWeb South Africa, 3 November 2026
 
 South Africa's regulator ICASA published a Discussion Document on 30 October 2026 in its inquiry into individual network service licences. It found most of its 470 such licences dormant and proposes that new operators apply to it directly instead of buying existing ones. It is weighing a use-it-or-lose-it rule; comments are due within 45 working days.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator inquiry into the impact of over-the-top services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discussion Document on the impact of Over-the-Top (OTT) Services on licensees and the regulatory framework in South Africa (ICASA General Notice 4306 of 2026, Government Gazette 55868)](https://www.gazettefinder.co.za/gazettes/government-gazette/2026/55868/government-gazette-55868-2026-12-07.pdf)** — Independent Communications Authority of South Africa (Government Gazette), 7 December 2026
+
+Section 4B inquiry into OTT effects on telecoms, broadcasting and postal licensees; questions on regulatory parity.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA publishes discussion document on over-the-top services for public comment](https://www.icasa.org.za/news/2026/icasa-publishes-discussion-document-on-over-the-top-services-for-public-comment)** — ICASA, 8 December 2026
+
+OTT inquiry discussion document; release says 45 working days to comment, the gazetted notice says sixty.
 
 </div>
 
@@ -137,6 +159,20 @@ South Africa's Information Regulator issued a formal notice to the Social Securi
 **[Media Statement: Information Regulator issues three enforcement notices following assessments of Shoprite Checkers, SASSA and Parliament](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)** — Information Regulator (South Africa), 4 December 2026
 
 South Africa's Information Regulator announced on 4 December 2026 that it had issued enforcement notices on 30 November. They went to Shoprite Checkers, the Social Security Agency and Parliament, under the personal information law. At Shoprite the notice concerns an unimplemented password policy. At the agency it concerns weaknesses in the grant system. At Parliament it concerns a gap between policy and practice.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competition prosecution of Meta over GovChat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Araxi will take Meta on to the bitter end](https://www.itweb.co.za/article/araxi-will-take-meta-on-to-the-bitter-end/DZQ58MV8WROvzXy2)** — ITWeb South Africa, 8 December 2026
+
+Tribunal hearing set for May 2027; possible High Court damages claim; GovChat ceased operations after business rescue.
 
 </div>
 
@@ -834,6 +870,14 @@ South Africa's state logistics company Transnet declared force majeure on 6 Dece
 
 <div class="bulletin-item" markdown="1">
 
+**[Minister Barbara Creecy speaks on Transnet Port Terminals force majeure declaration](https://www.gov.za/news/media-statements/minister-barbara-creecy-speaks-transnet-port-terminals-force-majeure)** — South African Government, 7 December 2026
+
+Transport minister confirms NAVIS recovery complete; phased restoration; government says no data compromised.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Supply chain backlogs amid Transnet security incident](https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8)** — ITWeb South Africa, 7 December 2026
 
 ITWeb reports that malicious software disrupted South Africa's state-run container terminals. Transnet gave no timeline for full restoration of the affected systems. Transport minister Barbara Creecy said recovery work on the Navis system was complete and phased restoration was under way. A Stellenbosch University researcher warned of knock-on effects for fuel, medicine and retail imports and for farm exports.
@@ -845,6 +889,28 @@ ITWeb reports that malicious software disrupted South Africa's state-run contain
 **[Transnet begins restoring port operations after cyberattack disruption](https://www.timeslive.co.za/news/south-africa/2026-12-07-transnet-begins-restoring-port-operations-after-cyberattack-disruption/)** — TimesLIVE (Sunday Times), 7 December 2026
 
 Transnet Port Terminals declared force majeure across its five container terminals after malware detected on 4 December 2026 led it to isolate its Navis terminal operating system. Phased restoration began on 7 December, starting with Pier 1 of the Durban Container Terminal. Transnet said preliminary assessments had found no evidence of compromised company data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transnet Port Terminals resumes container operations](https://www.sanews.gov.za/index.php/south-africa/transnet-port-terminals-resumes-container-operations)** — SAnews, 8 December 2026
+
+All container terminals loading vessels again at about 70% capacity; Navis malware neutralised; no data compromise.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">HostAfrica server-credential compromise</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa: Threat level High](https://mybroadband.co.za/news/security/682213-south-africa-threat-level-high.html)** — MyBroadband, 7 December 2026
+
+HostAfrica server credentials read by attacker; 146 firms hit by ransomware in 2026; regulator monitoring.
 
 </div>
 
@@ -1035,6 +1101,42 @@ South Africa's public service minister told Parliament on 10 November 2026 that 
 **[Joint media statement between South African Revenue Service and National Consumer Commission on Track and Trace System](https://www.sars.gov.za/media-release/joint-media-statement-between-south-african-revenue-service-and-national-consumer-commission-on-track-and-trace-system/)** — South African Revenue Service, 12 November 2026
 
 South Africa's revenue service (SARS) and the National Consumer Commission agreed on 12 November 2026 a coordinated approach to legislating for and procuring a Track and Trace system against illicit trade. SARS's request for proposals for a cigarette track-and-trace capability is described as imminent. The two bodies are aligning technical standards and information-sharing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Magistrates' courts case-tracking tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chief Justice Mandisa Maya flags incomplete magistrates' court data in 10th Annual Judicial Report](https://www.ewn.co.za/2026/12/07/chief-justice-mandisa-maya-flags-incomplete-magistrates-court-data-in-10th-annual-judicial-report)** — Eyewitness News, 7 December 2026
+
+Justice department systems cannot record case durations; web-based tracking tool due January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Keynote Address by the Chief Justice of the Republic of South Africa: Justice MML Maya - Judiciary Day, Presentation of the Annual Judiciary Report 2025/26](https://www.judiciary.org.za/images/Chief_Justice_Speeches/Judiciary%20Day%20Keynote%20Address%20by%20Chief%20Justice%20Maya%20-%207%20December%202026.pdf)** — Judiciary of the Republic of South Africa, 7 December 2026
+
+Tenth report covers FY 2025/26; District Courts finalised 94% of 2.98m criminal cases; no duration data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NHLS National Order Entry and Specimen Tracking (NOEST)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NHLS takes pilot modernised electronic lab testing to Gauteng](https://www.sanews.gov.za/south-africa/nhls-takes-pilot-modernised-electronic-lab-testing-gauteng)** — SAnews, 8 December 2026
+
+NOEST live 17 Nov 2026 at two Gauteng sites; all 22 Kibler Park specimens processed electronically; pilot only.
 
 </div>
 
@@ -1476,6 +1578,20 @@ Le Shift Lab, an incubator set up by the French embassy with Wits University's T
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Visa Africa Fintech Accelerator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Six cohorts in, Visa Accelerator start-ups have combined portfolio value of $1.5bn](https://www.itweb.co.za/article/six-cohorts-in-visa-accelerator-start-ups-have-combined-portfolio-value-of-15bn/j5alrMQAXDGMpYQk)** — ITWeb South Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+125 fintechs over six cohorts raised $150m+; cohort six of 21 start-ups from nine countries, Cape Town demo day.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1662,6 +1778,20 @@ Young innovators from UniPods in South Africa, Rwanda, Malawi, Zambia and Togo a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN SA Foundation Digital Skills for Digital Jobs programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From learning to earning: MTN SA Foundation celebrates 743 digital skills graduates](https://www.itweb.co.za/article/from-learning-to-earning-mtn-sa-foundation-celebrates-743-digital-skills-graduates/O2rQGMAE1LWMd1ea)** — ITWeb South Africa, 8 December 2026
+
+743 graduates from 6,800 applicants; nearly two-thirds women; 2,500+ youth reached since 2023 launch.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -1735,8 +1865,26 @@ South Africa's communications regulator ICASA and the Internet Service Providers
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Official statistics from mobile phone data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
+
+</div>
+
+</div>
 
 ### Open data
 
