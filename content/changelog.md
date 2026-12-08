@@ -1,3 +1,7 @@
+## 8 December 2026
+
+- Southern African reports no longer say that governments adopted or signed the Maseru Declaration on child online protection. No government signature is confirmed, and UNICEF presents the text as children's recommendations.
+
 ## 3 December 2026
 
 - Cyber incidents is a new dataset, and Datasets is back in the main navigation. Incidents in 2026 that harmed the public, governments or businesses can be searched and downloaded.
