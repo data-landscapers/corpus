@@ -1,6 +1,7 @@
 ## 8 December 2026
 
 - Southern African reports no longer say that governments adopted or signed the Maseru Declaration on child online protection. No government signature is confirmed, and UNICEF presents the text as children's recommendations.
+- Statements drawn from the World Bank's 2025 GovTech Maturity Index in 35 country reports now cite its dataset rather than its landing page. Each link now opens the survey answers the statement rests on.
 
 ## 3 December 2026
 
