@@ -35,6 +35,7 @@ Incidents from 1 January 2026, dated by when they happened or first came to ligh
 
 - One row per incident per country. Later news updates the row.
 - A supplier breach is one row for the supplier, naming affected clients in the effect. A client gets its own row only if it reports a distinct effect.
+- Several organisations in one country hit at once in one attack are one row naming them all *(Bill, 2026-12-08)*. One platform breached and felt in several countries is still a row per country.
 - A second attack on the same victim is a new row only if a source shows it is separate.
 
 ## Sources and corrections
