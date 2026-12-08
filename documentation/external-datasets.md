@@ -95,6 +95,8 @@ The first reading, on 2026-11-10, found three patterns:
 
 **The first pass closed on 2026-11-11.** All 58 studies were read, 32,316 claim-study pairs in all: 25,308 superseded, 6,483 nothing, 396 facts, 78 already read and 51 continental. About 50 cells moved, nearly all on GovTech's named systems and on primaries Carnegie and UNCTAD pointed to.
 
+**`scripts/external-tally.py {source}` counts a pass** for a briefing: claims extracted, those on a study, each ledger outcome, and what each fact did to its cell (agreed, up, down). The first pass logged its moves under the job's name, so about half of them trace to no claim; from `unegov` on, a reassessment's note names its claim ids *(Bill, 2026-12-08)*.
+
 **Four rules the pass settled**, each now in the drafter prompt or `screen`:
 - **A database's "no" is never a fact.** Rung 1 needs a dated absence of the thing and of work towards it.
 - **A primary outranks a database.** A round's year stands for its last day, so a survey's answer would otherwise outrank an earlier dated launch.

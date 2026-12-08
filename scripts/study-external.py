@@ -27,6 +27,10 @@ and a round's year outranks an earlier dated launch. So `screen` drops from the 
 fact citing a database record whose value is `none` or the aspect's deferred value, before
 `study-profile.py --merge` takes them, and answers its claim `nothing`.
 
+**A cell a `fact` reassesses is logged** with `study-update.py log --kind fact`, held or moved,
+its note starting `External claims ({source} {claim id};...):`, so `external-tally.py` can count
+what each claim did to the cell (2026-12-08).
+
 `plan` adds one reading-list row a document, `pass` = `external`, so `--merge` takes the
 facts files the usual way, and writes one drafter prompt a call of `--per-call` countries.
 `close` reads the `claims` maps back. Neither touches `C:\OSINT`.
