@@ -33,3 +33,4 @@ One line a file or folder, read by `scripts/inventory.py` as its purpose (R168).
 - `site-analytics-subscribers.csv`: the alert list's confirmed subscribers, a reading a day (R194).
 - `status-init-progress.csv`: per country, the status initialisation's state and sizes.
 - `unit-review.csv`: one row per country and region, with the date each was last reviewed.
+- `verbatim.csv`: published sentences that repeat twenty or more words of their cited source outside a quotation, rewritten each cycle.

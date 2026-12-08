@@ -2,6 +2,12 @@
 
 Corpus is written by AI models (Claude), working to fixed rules. A model can state something no source supports, and the web carries fabricated and recycled stories. This page sets out how we keep both off the site: every claim must rest on a published source, the sources themselves are screened, the work is checked before and after it is published, and the hard calls go to a person.
 
+## What Corpus cannot do
+
+- **Corpus reports what sources say. It does not check facts on the ground.** Nobody attends events or interviews people. A claim is only as good as the source it cites, and a source's mistake can carry into our summary.
+- **What is not published online is not held.** Paywalled, private and unpublished documents are left out, and some countries and topics are read more closely than others. A gap on a page is a gap in what we hold, not proof that nothing happened.
+- **Models make mistakes.** The checks below exist for that reason, and the [Statistics](../statistics/) page will show how many get through.
+
 ## Every claim has a published source
 
 - **Each statement links to the source it rests on.** A sentence in a report, a maturity stage, a bulletin summary, a finance row or a Who's Who entry cites a document in the [Catalogue](../../catalogue/). Where we cannot find a source for something, the report says *Not held* rather than filling the gap.
@@ -33,6 +39,7 @@ Every night a random sample of published claims is checked by a fresh model that
 - **The sample covers everything we publish**: Status reports, maturity paragraphs, bulletin summaries, finance rows, Who's Who entries and budget lines, in equal shares. Sources in French, Portuguese and Arabic are drawn more often than their share, so errors in those languages can be measured too.
 - **Every failure is corrected the same night**, before the site is rebuilt, and its cause is recorded: the source says less, a wrong date, a miscopied figure, an inference stated as fact, and so on.
 - **A second check uses no model.** It looks for every figure and date in every linked sentence in the source that sentence cites, and lists any it cannot find for a person to review.
+- **A third check catches copying.** It lists any published sentence that repeats twenty or more words in a row from the source it cites, outside a quotation, and that sentence is rewritten in our own words.
 
 The first audit, in November 2026, read 500 claims and corrected 22 sentences and six Who's Who rows. Error rates by type of document will go on the [Statistics](../statistics/) page after thirty nights.
 

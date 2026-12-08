@@ -5,6 +5,8 @@ The bulletin contains a list of news stories published yesterday that have been 
 
 News is discovered using Exa Search and classified by Claude Code.
 
+Each item summarises one source. Treat it as unconfirmed until a second source or an official document agrees, open the source before relying on a figure, and expect a developing story to change.
+
 You can also access all news published since the beginning of last month by country or by topic.
 
 
