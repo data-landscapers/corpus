@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: KEN
-ledger_rows: 126
+ledger_rows: 135
 not_held: 5
-record: 5a94ed091b64
+record: 48090a9ca803
 ---
 
 # News, Nov – Dec 2026
@@ -192,6 +192,14 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Shaping an inclusive, secure and future-ready digital economy in Kenya](https://ipris.digital/shaping-an-inclusive-secure-and-future-ready-digital-economy-in-kenya/)** — iPRIS, 8 December 2026
+
+CA iPRIS 10th-cohort project: transparency, redress, deepfake and scam safeguards, algorithmic fairness; still in draft.
+
+</div>
+
 </div>
 
 ### Data protection
@@ -370,13 +378,35 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">US-Kenya Health Cooperation Framework</p>
+<p class="monthly-story__name">Audit access under the health memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
 **[High Court nullifies Kenya US health data agreement](https://khusoko.com/2026/12/08/kenya-us-health-data-agreement-nullified/)** — Khusoko, 8 December 2026
 
 Kenya's High Court voided the health cooperation framework with the United States and its data-sharing agreement on 8 December 2026. It found no public participation or demonstrated Cabinet decision, and no data protection impact assessment for the data agreement. The Ministry of Health said it will appeal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US-Kenya Health Cooperation Framework</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[High Court nullifies Kenya US health data agreement](https://khusoko.com/2026/12/08/kenya-us-health-data-agreement-nullified/)** — Khusoko, 8 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -748,6 +778,48 @@ The Communications Authority of Kenya met Garissa County security officials, con
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ALINET solar-powered community network, Sipili</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Internet Governance Forum in Kenya: Key learnings from those defending digital rights in the host country](https://www.apc.org/en/news/internet-governance-forum-kenya-key-learnings-those-defending-digital-rights-host-country)** — Association for Progressive Communications (APC), 9 December 2026
+
+Tanda and ALINET community networks, online attacks on environmental defenders, TFGBV work ahead of Nairobi IGF.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Community network licensing and shared spectrum framework</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Internet Governance Forum in Kenya: Key learnings from those defending digital rights in the host country](https://www.apc.org/en/news/internet-governance-forum-kenya-key-learnings-those-defending-digital-rights-host-country)** — Association for Progressive Communications (APC), 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanda Community Network, Kibera</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Internet Governance Forum in Kenya: Key learnings from those defending digital rights in the host country](https://www.apc.org/en/news/internet-governance-forum-kenya-key-learnings-those-defending-digital-rights-host-country)** — Association for Progressive Communications (APC), 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -773,6 +845,20 @@ Kenya Engineer reported on 6 November 2026 that AMACO Energy and ARISE IIP Kenya
 **[Vodafone to triple Safaricom's data center footprint to 35MW](https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/)** — Data Center Dynamics, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-centre capacity from 9.1MW, across six facilities in Kenya and Ethiopia, to 35MW in two central data centres. The capacity is to offer sovereign AI and GPU-as-a-service. Vodafone gave no project details and no split between the two countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya-owned data embassies in East African Community states</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya in talks to share East Africa digital Infrastructure](https://www.semafor.com/article/12/09/2026/kenya-in-talks-to-share-east-africa-digital-infrastructure)** — Semafor, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Kenya-owned data centres in neighbouring states from 2027; shared cables, harmonised tariffs; six green-power firms.
 
 </div>
 
@@ -1988,6 +2074,20 @@ Nairobi digital health start-up Zuri Health is using its profits to buy back ear
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Konza Technopolis</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Scaling smart cities and economic opportunity](https://nation.africa/kenya/blogs-opinion/blogs/scaling-smart-cities-and-economic-opportunity--11244812)** — Daily Nation, 9 December 2026
+
+Technopolis Act 2026 widens mandate nationwide; 80+ Konza investors; Jitume 465 hubs and 145,733 trainees.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -2058,6 +2158,34 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI and Digital Transformation in Government course, Kenya School of Government</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Let us not only embrace AI, but also be ready for its risks](https://nation.africa/kenya/blogs-opinion/blogs/let-us-not-only-embrace-ai-but-also-be-ready-for-its-risks-11242350)** — Daily Nation, 7 December 2026
+
+Defence PS urges national AI literacy and institutional AI-use and cybersecurity policies; cites KSG training drive.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jitume training throughput</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Scaling smart cities and economic opportunity](https://nation.africa/kenya/blogs-opinion/blogs/scaling-smart-cities-and-economic-opportunity--11244812)** — Daily Nation, 9 December 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -2105,6 +2233,20 @@ The Grassroots Disability Agenda launched a survey report in Nairobi on digital 
 **[Safaricom makes more from M-PESA overdrafts as borrower numbers surge](https://techcabal.com/2026/11/05/safaricom-fuliza-m-pesa-revenue-rise/)** — TechCabal, 5 November 2026
 
 Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in the six months to September 2026, up 86%. Borrowers reached 17.2 million, while the average advance fell 24.6% to KES 192. Fuliza supplied about 71% of revenue from Safaricom's six lending products.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Momentous Pilot Fund for assistive-technology startups</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+KSh 64 million fund for up to five startups; 90% of assistive products imported, fulfilment 10-25%.
 
 </div>
 
