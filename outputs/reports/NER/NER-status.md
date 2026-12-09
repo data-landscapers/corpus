@@ -1,12 +1,12 @@
 ---
 title: Niger: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: NER
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 9
-sources_cited: 239
+sources_cited: 242
 sections_written: 39
 not_established: 1
 acquire_lines: 33
@@ -261,6 +261,8 @@ That single licence is the joint-smallest payment-institution sector in the unio
 
 [In 2024 the SIMA and SIMB market information systems and RECA's e-Extension service ran separately, with no unified farmer database](https://digitalgreen.org/wp-content/uploads/2024/07/DLEC_Analysis-of-Digital-EAS-in-Niger-1.pdf). [RECA's service had digitally profiled 24,000 farmers](https://digitalgreen.org/wp-content/uploads/2024/07/DLEC_Analysis-of-Digital-EAS-in-Niger-1.pdf). [None was linked to a government data exchange](https://digitalgreen.org/wp-content/uploads/2024/07/DLEC_Analysis-of-Digital-EAS-in-Niger-1.pdf). [A national e-Agriculture strategy with a costed 2023-2027 action plan of 22 projects names interoperability between such platforms as an aim](https://dig.watch/resource/the-e-agriculture-strategy-for-niger).
 
+[Since 2015 the GARBAL call centre, run in Niger by Airtel, has given herders and farmers satellite pasture, water and rainfall information by phone in nine languages](https://ceos.org/document_management/Publications/EO_Handbook/EOHB2026_GARBAL.pdf). [It often fields more than a million calls a year across Niger, Mali and Burkina Faso](https://ceos.org/document_management/Publications/EO_Handbook/EOHB2026_GARBAL.pdf).
+
 [In 2023 electronic civil registration databases operated in urban towns only](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/Digitalization%20of%20Civil%20Registration%20and%20Vital%20Statistics%20in%20Africa.pdf). [In 2025 the annual school census was completed on printed questionnaires and keyed at regional and central level](https://www.stat-niger.org/wp-content/uploads/publication_sectorielle/annuaire/MEN/Annuaire_MENAFPPLN_2024_2025_vf.pdf). [The 2023 health monitoring guide has monthly activity reports keyed into DHIS2, with health posts sending theirs to a health centre](https://p4h.world/app/uploads/2024/02/Guide-de-suivi-evaluation-du-PDSS_2022-2026_MoH_2023.x69485.pdf). [By July 2026 mobilisers, mobile teams, mobile court hearings and a few computerised communes had lifted timely birth declaration in Diffa well above the national rate](https://anp.ne/mise-en-oeuvre-du-programme-de-la-refondation-a-diffa-plus-de-173-000-actes-de-naissance-delivres-entre-juillet-2023-et-juillet-2026/).
 
 [Electricity access was sharply urban in 2023](https://trackingsdg7.esmap.org/country/niger). [Rural Economy is Niger's second best-scoring Ibrahim Index sub-category, at 65.4 out of 100 in 2023, 21st of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ne.pdf). [Rural Economy Support rose 24.0 points to 72.0](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ne.pdf). [Rural Market Access fell 12.6 points over the decade to 72.4, and Rural Land & Water Access stands at 46.7](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ne.pdf).
@@ -380,9 +382,11 @@ Across the twenty-three categories assessed in 2024 the scores average 5.8 out o
 ### Geospatial data
 <!-- data.geospatial -->
 
-Niamey's municipal tax platform Naneye Yarda is [worked by 50 field agents who geolocate taxpayers as they collect](https://www.lesahel.org/lancement-du-projet-naneye-yarda-renforcer-la-modernisation-et-lefficacite-des-services-publics-municipaux/) (January 2025). This gives the capital a located record of its municipal tax base. The record is built from the ground, not from imagery.
+Niamey's municipal tax platform Naneye Yarda is [worked by 50 field agents who geolocate taxpayers as they collect](https://www.lesahel.org/lancement-du-projet-naneye-yarda-renforcer-la-modernisation-et-lefficacite-des-services-publics-municipaux/) (January 2025). This gives the capital a located record of its municipal tax base.
 
 Imagery has steered a public payment once: [a satellite water-requirement index triggered drought cash transfers to 15,400 households in November 2021](https://blogs.worldbank.org/en/climatechange/responding-faster-droughts-satellites-and-adaptive-social-protection-niger). A [2024 World Bank test of three satellite drought indexes as transfer triggers found none best everywhere](https://documents1.worldbank.org/curated/en/099943305072619092/pdf/IDU-63c24804-35f9-40e0-b867-a958698a0cd7.pdf). [Under the first phase of the CREWS early-warning initiative, from 2017, the hydrology agency issued ten-day flood bulletins](https://crews-initiative.org/project/niger-strengthening-early-warning-services/). [The meteorological service issued daily weather bulletins](https://crews-initiative.org/project/niger-strengthening-early-warning-services/). [A second phase prepared in 2024 adds flood forecasting and agrometeorological services in selected areas](https://crews-initiative.org/project/niger-2-0/). Niger hosts [one of four African regional stations receiving meteorological satellite data directly, built with EUR 20m from the African Development Bank](https://www.afdb.org/en/news-and-events/african-development-bank-supports-development-satellite-observations-african-early-warning-systems-44824) (2021).
+
+[In its 71st bulletin, for August-September 2026, Action contre la Faim combined weekly reports from 37 pastoral sentinel sites with MODIS and Copernicus pasture imagery](https://sigsahel.info/wp-content/uploads/2026/10/ACF_Bulletin_surveillance_pastorale_Niger_aout-septembre_2026.pdf), [working with the livestock ministry](https://sigsahel.info/wp-content/uploads/2026/10/ACF_Bulletin_surveillance_pastorale_Niger_aout-septembre_2026.pdf). [A drought anticipatory-action framework revised in August 2026 releases up to USD 8 million of pre-arranged UN emergency funds if June-July rainfall falls in the driest 15%](https://reliefweb.int/attachments/88c9201c-b7bd-4b13-bf7f-0d17f2c7a489/Niger%20AA%20Drought%20Framework%20revised%20FINAL%20AS%20APPROVED.pdf), [measured on station records merged with satellite rainfall](https://reliefweb.int/attachments/88c9201c-b7bd-4b13-bf7f-0d17f2c7a489/Niger%20AA%20Drought%20Framework%20revised%20FINAL%20AS%20APPROVED.pdf).
 
 [A January 2025 peer review found one of the meteorology directorate's 129 stations, an ASECNA station, compliant with the global observing standard](https://www.un-soff.org/wp-content/uploads/2025/03/CHD-Report_Niger-Republic_DMN.pdf). [Its June 2026 contribution plan sets 17 new and 14 upgraded surface stations and four new upper-air sites](https://www.un-soff.org/wp-content/uploads/2026/06/GBON-National-Contribution-Plan-Niger.pdf).
 
