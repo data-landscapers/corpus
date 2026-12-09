@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 9
-sources_cited: 250
+sources_cited: 251
 sections_written: 39
 not_established: 0
 acquire_lines: 62
@@ -372,7 +372,7 @@ The statistics institute has gone the other way for its own data: [its open data
 
 [Disclosure of Public Records rose 23.0 points over the decade to 41.9 out of 100, 16th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bf.pdf) (2023). [It is the third most improved indicator in the country's profile](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bf.pdf). [Accessibility of Public Records stands at 48.8, 10th of 54](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bf.pdf). A [government open data portal carrying a comprehensive data catalogue, updated weekly or daily, was in place in 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
 
-[By a letter of 3 December 2026 the government withdrew from the Extractive Industries Transparency Initiative, under which it had published mining production, export, contract and revenue data since 2009](https://eiti.org/news/burkina-faso-withdraws-eiti).
+[By a letter of 3 December 2026 the government withdrew from the Extractive Industries Transparency Initiative, under which it had published mining production, export, contract and revenue data since 2009](https://eiti.org/news/burkina-faso-withdraws-eiti). [The same day the Council of Ministers created a permanent secretariat for transparency in the extractive sector, to investigate mining companies and publish annual analytical reports](https://lefaso.net/spip.php?article151345).
 
 ### Geospatial data
 <!-- data.geospatial -->
