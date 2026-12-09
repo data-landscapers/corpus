@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: XNA
-ledger_rows: 5
+ledger_rows: 6
 not_held: 0
-record: 18e0e1449df7
+record: 4e3deecf5768
 ---
 
 # News, Nov – Dec 2026
@@ -18,6 +18,8 @@ record: 18e0e1449df7
 <a href="#instruments-and-harmonisation">Instruments and harmonisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#shared-systems-and-infrastructure">Shared systems and infrastructure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#coordination-and-collaboration">Coordination and collaboration</a>
 </nav>
 
 ## Institutions and mandates
@@ -109,6 +111,28 @@ The UN Economic and Social Commission for Western Asia held the sixth session of
 **[Digital Public Infrastructure for Inclusive Growth: A Regional Assessment for the Middle East, North Africa, Afghanistan, and Pakistan](https://documents1.worldbank.org/curated/en/099110926084536993/pdf/P507284-0c4a825c-0c5d-40d5-8e72-cc9a23fa2f46.pdf)** — World Bank, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 The World Bank assessed digital public infrastructure in 21 countries of the Middle East, North Africa, Afghanistan and Pakistan. Morocco and Tunisia run live digital ID, and Egypt's Haweya is under design. Algeria, Djibouti and Libya hold foundational ID only. Twelve of the 21 countries operate a fast payment system.
+
+</div>
+
+</div>
+
+## Coordination and collaboration
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Coordination and collaboration">
+<a href="#ict-industry">ICT Industry</a>
+</nav>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Trade and E-commerce in the MENA Region project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UE - MENA: Appui total au commerce électronique](https://www.mosaiquefm.net/fr/national-tunisie/1539579/commerce-electronique-11-8-millions-deuros-pour-huit-pays)** — Mosaïque FM, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
+
+EUR 11.8m regional project, eight MENA states; 110 SMEs supported; EU ambassador Perrone on e-commerce pillars.
 
 </div>
 
