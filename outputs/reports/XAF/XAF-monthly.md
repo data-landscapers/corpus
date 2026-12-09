@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: XAF
-ledger_rows: 109
+ledger_rows: 117
 not_held: 3
-record: 73523ea4f356
+record: c0f31a926dde
 ---
 
 # News, Nov – Dec 2026
@@ -1318,6 +1318,20 @@ Summarised under [National statistics](#national-statistics).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Group acquisition of the remainder of IHS Towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026: The year Africa’s two telecoms giants went shopping](https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026)** — TechCabal, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+IHS Towers buyout, Safaricom control, Maziv fibre, MoMo carve-out: infrastructure and fintech consolidation.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -1337,6 +1351,20 @@ The African Telecommunications Union spoke at Africa's Telecommunications and IC
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
 
 Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for affordable broadband in every African household. She said 4G reached 96% of Zimbabwe's urban population and 63.5% of its rural population. She also proposed that African states consider a laboratory to test imported AI models before use.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Visa Africa Fintech Accelerator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Six cohorts in, Visa Accelerator start-ups have combined portfolio value of $1.5bn](https://www.itweb.co.za/article/six-cohorts-in-visa-accelerator-start-ups-have-combined-portfolio-value-of-15bn/j5alrMQAXDGMpYQk)** — ITWeb South Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+125 fintechs over six cohorts raised $150m+; cohort six of 21 start-ups from nine countries, Cape Town demo day.
 
 </div>
 
@@ -1494,6 +1522,34 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIM3-based training programme for national CERTs and SOCs (DGSSI, ANCA and GIZ)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc : une formation à Rabat pour le renforcement des Centres nationaux africains de riposte aux incidents cyber](https://mafrique.ma/2026/12/07/maroc-rabat-abrite-dune-formation-pour-le-renforcement-des-centres-nationaux-africains-de-riposte-aux-incidents-cyber/)** — Mafrique, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Full opening account, 7 Dec 2026: EU and German envoys speak; 2027 continental training programme announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">The Global Clinic Africa (student cybersecurity clinics)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Al Akhawayn mobilise le MIT et UC Berkeley pour la cybersécurité en Afrique](https://www.infomediaire.net/the-global-clinic-africa-al-akhawayn-cybersecurite/)** — Infomediaire, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Ifrane Declaration signed by nine; student cyber clinics for African SMEs and health facilities, African-led.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -1535,6 +1591,20 @@ Summarised under [Research institutions](#research-institutions).
 **[Vodacom Group, Safaricom Ethiopia and African Union Commission to discuss digital accessibility ahead of International Day of Persons with Disabilities](https://www.vodacom.com/news-article.php?articleID=17174)** — Vodacom Group, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 Vodacom Group, Safaricom Ethiopia and the African Union Commission held a webinar on 2 December 2026 on digital access for people with disabilities. Vodacom's release calls for accessibility to be built into products from the start.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AU Commission policy brief on technology-facilitated violence against women and girls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Union, UN Women and Spotlight Initiative launch policy brief on technology-facilitated violence against women and girls](https://au.int/en/pressreleases/20261208/african-union-un-women-and-spotlight-initiative-launch-landmark-policy-brief)** — African Union, 8 December 2026
+
+Brief attached; 28% of women in five countries report online violence; calls for AI-abuse laws, platform duties.
 
 </div>
 
@@ -1609,10 +1679,28 @@ An opinion article of December 2026 argues that fraud and weak redress drive wom
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Share of the African Union's budget financed by its own members</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Permanent Representatives’ Committee Opens 53rd Ordinary Session Ahead of the 2027 Summit](https://au.int/en/pressreleases/20261204/african-union-permanent-representatives-committee-opens-53rd-ordinary)** — African Union, 4 December 2026
+
+40th AU Assembly set for 30-31 Jan 2027, Executive Council from 27 Jan; 81% of programme budget partner-funded.
+
+</div>
+
+</div>
 
 ### MoUs and other agreements
 
@@ -1653,6 +1741,34 @@ The Korean firm Elice Group said on 16 November 2026 that it has joined the Afri
 **[Luno and Circle Sign MoU to Explore Stablecoin and Onchain Finance Opportunities in Africa](https://techafricanews.com/2026/12/01/luno-and-circle-sign-mou-to-explore-stablecoin-and-onchain-finance-opportunities-in-africa/)** — Tech Africa News, 1 December 2026
 
 Luno and Circle signed a non-binding memorandum of understanding on 1 December 2026 to explore USDC and onchain financial infrastructure in South Africa, Nigeria and Kenya. It commits neither company to a product launch.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DFC-AfDB institutional partnership framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DFC and African Development Bank sign partnership framework at U.S.–Africa Business Summit in Mauritius](https://platformafrica.com/2026/12/07/dfc-and-african-development-bank-sign-partnership-framework-at-u-s-africa-business-summit-in-mauritius/)** — Platform Africa, 7 December 2026
+
+Letter of intent signed 7 Dec 2026 in Mauritius; no figure, digital infrastructure named among sectors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OECD-AfCFTA Secretariat memorandum of understanding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[OECD and AfCFTA Secretariat sign Memorandum of Understanding to strengthen co-operation](https://www.oecd.org/en/about/news/announcements/2026/12/oecd-and-african-continental-free-trade-area-secretariat-sign-memorandum-of-understanding-to-strengthen-co-operation.html)** — OECD, 8 December 2026
+
+Signed in Paris by Cormann and Mene; digital trade protocol, competition, investment and statistics cooperation.
 
 </div>
 
