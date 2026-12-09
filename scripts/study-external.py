@@ -327,7 +327,9 @@ def prompt(sid: str, chunk: list) -> str:
            "bare score (`1`, `0.67`, an element score) states nothing on its own: it is a fact only "
            "where the line names what it scores (a census and its years, a named system). `as_of` is "
            "the year the stated thing was true (a census's own year, a law's year); where the line "
-           "gives none, the survey round's year, and say so in the fact.",
+           "gives none, the year the answer was given, and say so in the fact. That is the survey "
+           "round's year, except the UN E-Government Survey 2026 (`unegov`), whose questionnaires "
+           "were answered in 2025: use 2025.",
            "- **Skip what is held**: a claim `evidence.csv` already states, from any source, is "
            "`nothing: held as {row_id}`. A claim on something the study does not assess is "
            "`nothing: {why}` in a few words.",

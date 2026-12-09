@@ -58,7 +58,7 @@ Use of the national government services portal was published in 2026.
 
 A Fayda-based one-stop platform carries more than 130 services, and the government says its portal publishes usage counts.
 
-- The government told the UN E-Government Survey 2026 questionnaire that www.eservices.gov.et publishes the number of e-service providers, government services, customer applications and registered customers; as_of is the survey round's year, no earlier date being given ([source, 2026](https://ekap.desa.un.org/DataCenter/Countries)).
+- The government told the UN E-Government Survey 2026 questionnaire that www.eservices.gov.et publishes the number of e-service providers, government services, customer applications and registered customers. The answer is undated; the questionnaire was answered in 2025 ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
 - National ID Ethiopia's deck describes Mesob as a Fayda-based digital one-stop shop for e-government services, listed with agriculture and health services ([source, 2026-05](https://id4africa.com/2026/files/T1-2-1-Ethiopia-FINAL.pdf)).
 - The US Commerce guide says the government has digitised more than 130 services across 25 service providers through portals including e-service ([source, 2024](https://www.trade.gov/country-commercial-guides/ethiopia-digital-economy)).
 
