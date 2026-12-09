@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: ZAF
-ledger_rows: 105
+ledger_rows: 108
 not_held: 14
-record: 15b7ff523a5d
+record: e75bbe49b8b8
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 15b7ff523a5d
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -159,6 +161,28 @@ South Africa's Information Regulator issued a formal notice to the Social Securi
 **[Media Statement: Information Regulator issues three enforcement notices following assessments of Shoprite Checkers, SASSA and Parliament](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)** — Information Regulator (South Africa), 4 December 2026
 
 South Africa's Information Regulator announced on 4 December 2026 that it had issued enforcement notices on 30 November. They went to Shoprite Checkers, the Social Security Agency and Parliament, under the personal information law. At Shoprite the notice concerns an unimplemented password policy. At the agency it concerns weaknesses in the grant system. At Parliament it concerns a gap between policy and practice.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic crypto-asset reporting regulations (domestic CARF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Draft Regulations for the reporting by crypto-asset service providers of information relating to domestic reportable crypto-asset users (Domestic CARF)](https://www.sars.gov.za/wp-content/uploads/Legal/Drafts/Legal-LPrep-Draft-2026-57-TAA_Draft-Domestic-CARF-Regs_For-Comments-4-December-2026.pdf)** — South African Revenue Service, 4 December 2026
+
+Draft domestic CARF regulations; SA residents' crypto transactions reportable to SARS from 1 March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sars wants to know when you buy a coffee with bitcoin](https://www.citizen.co.za/business/sars-wants-to-know-when-you-buy-a-coffee-with-bitcoin/)** — The Citizen, 9 December 2026
+
+Every crypto payment reportable, R35 coffee included; industry asks who reports; comments to 29 Jan 2027.
 
 </div>
 
@@ -1327,6 +1351,42 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Home Affairs and BMA launch central command centre to monitor these five ports](https://www.citizen.co.za/news/home-affairs-and-bma-launch-central-command-centre-to-monitor-these-five-ports/)** — The Citizen, 7 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">City of Cape Town digital forensic laboratory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[City gets future-fit to tackle rapidly growing AI and digital tech aiding corruption and fraud](https://www.capetown.gov.za/media-and-news/city-gets-future-fit-to-tackle-rapidly-growing-ai-and-digital-tech-aiding-corruption-and-fraud/)** — City of Cape Town, 9 December 2026
+
+Digital forensic lab established; data-science analytics for fraud detection, path to machine learning and AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gauteng smart traffic-light camera system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WATCH: Taxi driver left baffled as smart traffic cameras track him](https://www.citizen.co.za/news/watch-taxi-driver-left-baffled-as-mec-tracks-him-using-smart-traffic-cameras/)** — The Citizen, 9 December 2026
+
+PTZ cameras, microphones and speakers at intersections; AI facial-recognition link to Home Affairs under development.
 
 </div>
 
