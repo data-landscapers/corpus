@@ -9,3 +9,4 @@
 {"n": 9, "slug": "2026-07-23-ictworks-african-national-digital-health-strategies-2026", "facts": [], "systems": [], "note": "Togo entry concerns the health strategy PNDS 2023-2027, class other; no national data policy stated."}
 {"n": 21, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "GovTech record line only; no fact an aspect can hold.", "claims": {"gtmi-30e3f67b16": "nothing: link is the statistics office home page"}}
 {"n": 30, "slug": "2026-12-04-xaf-who-governs-ai-in-africa", "facts": [], "systems": [], "note": "Not named."}
+{"n": 31, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Survey line cites a digital transformation programme on data valorization via a call for expressions of interest; no adopted data policy stated.", "claims": {"unegov-2ae2ca0a2b": "nothing: link is a tender notice for a digital strategy, no data policy named"}}

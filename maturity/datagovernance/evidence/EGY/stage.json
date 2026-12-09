@@ -1,16 +1,17 @@
 {
- "iso3": "EGY",
- "cells": [
-  {
-   "sub_indicator": "policy",
-   "stage": "no evidence",
-   "standing": "",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a national data policy, or says there is none.",
-   "note": "Counted from the four questions by study-ladder-datagovernance.py."
-  }
- ]
+  "iso3": "EGY",
+  "cells": [
+    {
+      "sub_indicator": "policy",
+      "stage": "2",
+      "standing": "draft",
+      "use": "body",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "EGY-001",
+      "gaps": "No source found says the government has adopted a national data policy or the data law.",
+      "note": "Egypt told the UN E-Government Survey 2026 that the final draft of a law on classifying and exchanging data, creating a Data Authority, is being revised before Cabinet approval (EGY-001): a policy being written. A 2022 data governance committee (EGY-002) cannot carry a stage 4 while nothing is adopted.",
+      "as_at": "2026-12-09"
+    }
+  ]
 }

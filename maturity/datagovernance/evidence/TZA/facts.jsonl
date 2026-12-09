@@ -5,3 +5,4 @@
 {"n": 27, "slug": "2024-06-01-tza-repoa-data-protection-platform-workers", "facts": [], "systems": [], "note": "The document states no national data policy."}
 {"n": 34, "slug": "2026-11-06-why-africa-should-build-trust-in-ai-differently-newsroom", "facts": [], "systems": [], "note": "Nothing on a national data policy."}
 {"n": 36, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "GovTech record line only; no fact an aspect can hold.", "claims": {"gtmi-07d5184000": "nothing: a database's no"}}
+{"n": 56, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Survey line only links the 2022 e-strategy; no usable statement.", "claims": {"unegov-62223e6fc5": "nothing: link is an e-government strategy, no data policy named"}}

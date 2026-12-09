@@ -23,10 +23,10 @@ The African Union's Data Policy Framework, endorsed by the Executive Council in 
 | 5 Mature | 1 |
 | 4 Operating | 4 |
 | 3 Established | 8 |
-| 2 Nascent | 19 |
+| 2 Nascent | 20 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 21 |
+| No evidence | 20 |
 
 ## Countries
 
@@ -164,6 +164,12 @@ DR Congo's national data governance strategy was validated and handed to the gov
 
 - The UN Economic Commission for Africa reports that the DRC's National Data Governance Strategy (six pillars) was nationally validated at a ceremony in Kinshasa on 13 November 2025 and symbolically handed over to the government, with the workshop still discussing adopting it and integrating amendments ([source, 2025-11-13](https://www.uneca.org/stories/eca-officially-hands-over-the-national-data-governance-strategy-to-the-government-of-the-drc)).
 
+### Egypt: 2 Nascent
+
+A data law creating a Data Authority is in final draft, awaiting Cabinet; no national data policy is adopted.
+
+- Egypt told the UN E-Government Survey 2026 that the final draft of a law on the classification, exchange and availing of data, creating a Data Authority, is being revised with the Ministry of Justice before Cabinet approval; as_of is the year the answer was given ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+
 ### Eswatini: 2 Nascent
 
 Eswatini's national data governance policy for 2027 to 2031 was validated in July 2026; the minister expects it finished by the end of 2026.
@@ -275,12 +281,6 @@ Not established: Nothing found names a national data policy, or says there is no
 ### Djibouti: No evidence
 
 Nothing found says Djibouti has a national data policy, or says it has none, so no stage is set.
-
-Not established: Nothing found names a national data policy, or says there is none.
-
-### Egypt: No evidence
-
-Nothing found says Egypt has a national data policy, or says it has none, so no stage is set.
 
 Not established: Nothing found names a national data policy, or says there is none.
 
