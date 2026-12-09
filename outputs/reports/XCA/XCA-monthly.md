@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: XCA
-ledger_rows: 6
+ledger_rows: 8
 not_held: 0
-record: c494bbce9e94
+record: 07011d3fd37a
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,8 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ai">AI</a>
 </nav>
 
@@ -61,6 +63,22 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 **[Gabon crypto day 2026 : banques et régulateurs à la table de la blockchain](https://www.echosdeleco.com/articles/gabon-crypto-day-2026-banques-et-regulateurs-a-la-table-de-la-blockchain)** — Les Échos de l’Éco, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
 Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gabon and UBA Gabon attended a crypto-asset event in Libreville on 5 December 2026. The regional Banking Commission has barred credit and payment institutions from holding crypto-assets since May 2022. The report records no new decision.
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC statistical harmonisation on SDMX and the Open Data Platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : ouverture de l’atelier de renforcement des capacités de l’Equipe Noyau Technique ODP 2.0/SDMX](https://icasees.org/actualites/446-icasees-ouverture-atelier-equipe-noyau-odp2-sdmx)** — ICASEES, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+World Bank HISWACA funding, AfDB support; CAR up 34.9 ODIN points 2022-2024 per AfDB; CEMAC-Data link planned.
 
 </div>
 
@@ -125,6 +143,8 @@ Six Central African states adopted a declaration on AI in higher education in De
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#national-statistics">National statistics</a>
 </nav>
 
@@ -147,6 +167,22 @@ The Bank of Central African States (BEAC) issued a pre-selection notice on 12 No
 **[Réserves de change : la BEAC veut reprendre la main sur ses outils de gestion](https://www.echosdeleco.com/articles/reserves-de-change-la-beac-veut-reprendre-la-main-sur-ses-outils-de-gestion)** — Échos de l'Éco, 13 November 2026
 
 The Bank of Central African States (BEAC) issued a pre-selection notice on 12 November 2026. It is for an international procurement of a new foreign-exchange reserves management system. It is financed from the bank's own funds. Applications are due by 17 December 2026.
+
+</div>
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COBAC information-system master plan (SDSI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d’appel à manifestation d’intérêt N° 02/COBAC/DSI/2026 : sélection d’un cabinet pour l’élaboration du Schéma Directeur du Système d’Information de la Commission Bancaire de l’Afrique Centrale](https://www.beac.int/wp-content/uploads/2026/04/AMI_SDI_COBAC2026.pdf)** — BEAC / COBAC, 8 December 2026
+
+Banking supervisor seeks consultants for IS master plan incl. data governance, cloud; 4-month job, bids by 31 Dec 2026.
 
 </div>
 
