@@ -1,12 +1,12 @@
 ---
 title: Malawi: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: MWI
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 278
+sources_cited: 280
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -209,7 +209,7 @@ Malawian mobile money moved [K37.9 trillion in 2025, a 94 per cent rise on K19.5
 
 In 2025 [rural clinics recorded on paper, with Health Passports as the primary medical record](https://link.springer.com/article/10.1186/s12913-025-12844-0). [Electronic health records had been feasible mainly in urban, private or larger government facilities](https://link.springer.com/article/10.1186/s12913-025-12844-0). In October 2026 the education ministry [presented a five-pillar governance framework for its management information system, including a national data warehouse and offline-capable tools for rural schools](https://unlockingdata.africa/2026/10/29/how-can-education-systems-build-education-data-systems-that-enable-better-decisions/). [Collection still relies on paper returns and manual aggregation](https://unlockingdata.africa/2026/10/29/how-can-education-systems-build-education-data-systems-that-enable-better-decisions/). [In July 2026 a DHIS2-based system with an offline app for rural schools was in pilot in Dedza and Machinga](https://www.linkedin.com/posts/unlocking-data-initiative-udi_transforming-education-data-systems-in-malawi-activity-7488488777280151552-3Td2).
 
-In 2025 [the financial management system was in use on commercial software, covering treasury and budget preparation, at central government level only](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There was a debt management system but no public investment management system](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [The system reached every ministry, department and agency in July 2021, and most were still transacting outside it in real time](https://documents1.worldbank.org/curated/en/099050624155539128/pdf/BOSIB185002b6a025182841b566248dd77c.pdf) (2024).
+In 2025 [the financial management system was in use on commercial software, covering treasury and budget preparation, at central government level only](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [There was a debt management system but no public investment management system](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [The system reached every ministry, department and agency in July 2021, and most were still transacting outside it in real time](https://documents1.worldbank.org/curated/en/099050624155539128/pdf/BOSIB185002b6a025182841b566248dd77c.pdf) (2024). In November 2026 the government [moved civil-service payroll onto a new Human Capital Management system, after a pilot in eight ministries, departments and agencies](https://malawi24.com/2026/12/08/govt-leaves-35-of-civil-servants-waiting-for-salaries/). [On 7 December more than a third of civil servants were still waiting for November salaries](https://malawi24.com/2026/12/08/govt-leaves-35-of-civil-servants-waiting-for-salaries/), and [the Accountant General's office said the technical faults were fixed and December pay would be on time](https://malawi24.com/2026/12/07/govt-promises-december-pay-as-november-salaries-remain-unpaid/).
 
 In 2025 [the social insurance system did not use the national identity number and did not exchange data with other government systems](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Neither the judiciary's electronic case management system, in place since 2015, nor its 2024 e-court pilot is documented as linked to the national data exchange](https://www.judiciary.mw/sites/default/files/2024-04/E-COURT%20LAUNCH.pdf). In May 2026 [government retook full control of the traffic information system from its foreign vendor to enable integration with tax, law enforcement and the national ID](https://times.mw/government-on-rescue-operation/). [On 20 May 2026 the agriculture ministry launched a sanitary and phytosanitary information system issuing certificates and permits for plant and animal products](https://satcp.mw/2026/05/22/malawi-unveils-digital-spsis-to-transform-agricultural-trade/). [In June 2026 the gender ministry launched an upgraded child protection case system on DHIS2](https://www.projecthope.org/news-stories/press-release/malawi-launches-upgraded-national-child-protection-system/).
 
