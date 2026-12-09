@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: MDG
-ledger_rows: 24
+ledger_rows: 27
 not_held: 5
-record: 5435c4991c10
+record: 4dfb0506f5b3
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: 5435c4991c10
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -143,6 +145,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[E-COMMERCE – Un projet de loi attendu d’ici un an pour encadrer les ventes en ligne, selon le ministère du Commerce et de la consommation](https://www.2424.mg/e-commerce-un-projet-de-loi-attendu-dici-un-an-pour-encadrer-les-ventes-en-ligne-selon-le-ministere-du-commerce-et-de-la-consommation)** — 2424.mg, 26 November 2026
 
 Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on an e-commerce law. The MCI / XPR Digital consortium drafted it under the World Bank-backed PIC3 project. A bill is targeted within a year.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Nations Convention against Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la cybercriminalité : les députés adoptent la Convention de Hanoï](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-les-deputes-adoptent-la-convention-de-hanoi/)** — Assemblée nationale de Madagascar, 8 December 2026
+
+National Assembly passes bill 043/2026 authorising ratification of UN Convention against Cybercrime, 8 Dec 2026.
 
 </div>
 
@@ -392,6 +410,20 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World AI Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Madagascar et l’OMCIA : un engagement renforcé dans le développement de l’intelligence artificielle](https://www.assemblee-nationale.mg/fr/article/madagascar-et-lomcia-un-engagement-renforce-dans-le-developpement-de-lintelligence-artificielle/)** — Assemblée nationale de Madagascar, 8 December 2026
+
+Bill 044/2026 authorises ratifying China-initiated WAICO founding agreement; 29 signatories at Shanghai, July 2026.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -445,6 +477,20 @@ Yas Madagascar certified the first 150 women entrepreneurs from its free digital
 **[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
 
 Madagascar's statistics institute INSTAT held a five-day workshop in Antananarivo from 16 to 20 November 2026, with UNECA technical support and UNFPA funding. It trained census teams on digital tools for the fourth population and housing census, including quality-control dashboards, tablet-based collection and data security. INSTAT says this will be the country's first census run entirely with digital tools.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile phone data for official statistics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
 
 </div>
 
