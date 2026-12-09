@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: SLE
-ledger_rows: 30
+ledger_rows: 35
 not_held: 4
-record: c3ad6b6311f3
+record: b75279f368a2
 ---
 
 # News, Nov – Dec 2026
@@ -177,6 +177,20 @@ Sierra Leone announced a National Cable Consortium to land a second submarine ca
 **[WAIIS 2026: Summit concludes with nine agreements and four announcements - Liberty Online TV](https://libertyonlinetv.com/2026/11/18/16844/)** — Liberty Online TV, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The West Africa Integration and Investment Summit closed in Sierra Leone on 18 November 2026. Liberty Online TV reported nine agreements signed and four announcements, including a second submarine cable estimated at US$40 million. The World Bank has allocated US$15 million, and the cable consortium is seeking a further US$25 million from private investors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile operators' tariff adjustment proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Operators Seek NatCA’s Intervention Amid Rising Operational Costs](https://truthmedia.sl/telecom-operators-seek-natcas-intervention-amid-rising-operational-costs/)** — Truth Media, 8 December 2026
+
+Proposal pending over four months; diesel up from NLe25 to NLe45 a litre since February 2026.
 
 </div>
 
@@ -362,6 +376,48 @@ The EU is giving EUR 2 million over two years through WFP for Sierra Leone's sch
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Allied Health Professions Council digital regulatory platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AHPC Launches Digital Platform to Strengthen Healthcare Regulation](https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/)** — A-Z Multimedia Corporation, 8 December 2026
+
+Online registration, licensing and accreditation, use mandatory; nurses' council platform holds 11,000+ of ~18,000.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nurses and Midwives Council digital regulatory platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AHPC Launches Digital Platform to Strengthen Healthcare Regulation](https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/)** — A-Z Multimedia Corporation, 8 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">QuestDAT pregnancy and service data application</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AHPC Launches Digital Platform to Strengthen Healthcare Regulation](https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/)** — A-Z Multimedia Corporation, 8 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -401,6 +457,20 @@ Sierra Leone's Directorate of Science, Technology and Innovation and the Sierra 
 **[500 Firms Join Sierra Leone’s E-Procurement Drive](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/)** — Awoko Newspaper SL, 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital National Investment Board One-Stop Shop</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt. Moves to Cut Business Red Tape](https://awokonewspapersl.com/govt-moves-to-cut-business-red-tape/)** — Awoko Newspaper, 7 December 2026
+
+OBRS to link NRA and civil registration; Business Registration and Incorporation Bill; digital NIB one-stop shop.
 
 </div>
 
