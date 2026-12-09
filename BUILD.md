@@ -44,7 +44,7 @@ python scripts/lint-prose.py --open       # the prose gate's base
 - **The freshness lint reports and never stops the run.** A `STALE` or `UNREADABLE` line goes in the run's message to Bill and the build continues.
 - **The prepared lint says what `C:\OSINT\prepared\` is holding that is already spent**: a maturity delivery the sweep has pulled, or a job's input once the job is resolved. Delete what it names and commit and push in `C:\OSINT`.
 - **A resumed run re-stamps the clock**, so its duration is that sitting: say in the log line that it resumed, and use `--since` where the whole-job figure is the one worth having.
-- **Mark each stage as it ends** *(Bill, 2026-12-08)*: `python scripts/stage-spend.py --mark build {stage}` — `compiles`, `scope`, `reports`, `datasets`, `maturity`, `whos-who`, `monthlies`, `rerender`, `topics`, `bulletin`; none for a skipped stage. The log line gets a sub-line a stage. **A mark charges everything since the last mark to its stage**, so mark a background stage when it is collected, before the next starts: on 2026-12-08 4c's fan-out and the monthlies were marked `rerender`, which cost 2.3% when `rebuild.py` took a minute.
+- **Mark each stage as it ends** *(Bill, 2026-12-08)*: `python scripts/stage-spend.py --mark build {stage}` — `compiles`, `scope`, `reports`, `datasets`, `maturity`, `whos-who`, `monthlies`, `rerender`, `topics`, `bulletin`; none for a skipped stage. The log line gets a sub-line a stage. A mark charges everything since the last to its stage: mark a background stage when collected.
 - **The sentinel exists for exactly as long as a run is unaccounted for.** `RENDER.md` Step 0 refuses to render while it is present. Never hand-remove it.
 
 ## Stages 1–3 — the compiles (scripted)
