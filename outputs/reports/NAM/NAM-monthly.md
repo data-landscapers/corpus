@@ -3,9 +3,9 @@ title: Namibia — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: NAM
-ledger_rows: 42
+ledger_rows: 44
 not_held: 8
-record: 43aaaa750eb4
+record: 698a94149f2a
 ---
 
 # News, Nov – Dec 2026
@@ -313,6 +313,34 @@ Namibia's operator MTC says it has begun work on the second phase of its data ce
 **[MTC in talks with NamPower over possible fibre network collaboration](https://observer24.com.na/mtc-in-talks-with-nampower-over-possible-fibre-network-collaboration/)** — Windhoek Observer, 8 December 2026
 
 MTC is discussing possible fibre collaboration with the power utility NamPower. The operator said their long-running dispute over dark fibre, which dates from a 2012 agreement, had been resolved by 30 September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Low earth orbit satellite broadband service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTC Enhances Namibia’s Mobile Network with Twoobii-OneWeb LEO Satellite Backhaul](https://spacewatchafrica.com/mtc-enhances-namibias-mobile-network-with-twoobii-oneweb-leo-satellite-backhaul/)** — Space Watch Africa, 9 December 2026
+
+Remote cell sites moved to OneWeb LEO backhaul via Q-KON and Oblixx; 100 Mbps per site, sub-50 ms latency.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Oryx Fibre open-access coast-to-Windhoek fibre route</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oryx Fibre opens coast link](https://www.we.com.na/mw-main/oryx-fibre-opens-coast-link-NMH023204-3015-28596)** — Windhoek Express, 9 December 2026
+
+Open-access WACS-to-Windhoek route along rail reserve, launched 8 Dec 2026; wholesale 50 Mbps to 100 Gbps.
 
 </div>
 
