@@ -1150,7 +1150,11 @@ def write_staged(folder, url, fetched, body, title, published, how, places, batc
     fetched = re.sub(r"(?<=[a-z]):(80|443)/", "/", fetched)
     path = folder / f"{date}-{ss.slugify(title) or 'document'}.md"
     n = 2
-    while path.exists():
+    # The pull flattens every batch into OSINT's `new/`, where a name already there is refused
+    # and left in the queue (2026-12-08: 7 unegov files): unique across batches, not the folder.
+    def taken(p):
+        return p.exists() or any(QUEUE.glob(f"*/{p.name}")) or (QUEUE.parent / "new" / p.name).exists()
+    while taken(path):
         path = folder / f"{date}-{ss.slugify(title) or 'document'}-{n}.md"
         n += 1
     fm = ["---", "type: source", f"title: {yq(title)}", f"url: {url}",
