@@ -643,7 +643,7 @@ Summarised under [Standards](#standards).
 
 **[حصاد الاتصالات 2026.. 13.7 مليون مستخدم لـ مصر الرقمية.. جذب استثمارات مراكز البيانات.. تأهيل كوادر لتطوير تطبيقات الذكاء الاصطناعي.. كابل بحري يعزز الربط الدولي.. وصادرات مصر الرقمية تحقق مليارات الدولارات](https://www.youm7.com/story/2026/12/9/%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-2026-13-7-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%84%D9%80-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7649063)** — Youm7, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-A Youm7 review of 2026 puts users of the Digital Egypt services platform at 13.7 million, up from about 10.4 million in 2025. It reports 261 services and 36 million transactions. Much of the review restates figures announced earlier. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov), [AI](#ai) and [ICT Industry](#ict-industry).*</span>
+A Youm7 review of 2026 puts users of the Digital Egypt services platform at 13.7 million, up from about 10.4 million in 2025. It reports 261 services and 36 million transactions. <span class="bulletin-item__also">*Also under [Other GovTech and e-Gov](#other-govtech-and-e-gov), [AI](#ai) and [ICT Industry](#ict-industry).*</span>
 
 </div>
 
