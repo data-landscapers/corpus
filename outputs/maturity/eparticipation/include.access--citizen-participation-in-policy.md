@@ -23,9 +23,9 @@ The African Charter on Democracy, Elections and Governance asks for citizen part
 | 5 Mature | 0 |
 | 4 Operating | 1 |
 | 3 Established | 10 |
-| 2 Nascent | 22 |
+| 2 Nascent | 23 |
 | 1 Absent | 0 |
-| Unplaced | 7 |
+| Unplaced | 6 |
 | No evidence | 14 |
 
 ## Countries
@@ -162,6 +162,12 @@ Guinea-Bissau's regulator posted a draft electronic transactions law online for 
 
 - The ARN-TIC Board of Directors opened a public consultation on the draft Electronic Transactions Law, with the document available on the ARN website, responses accepted by email within 30 days and closing on 28 May 2026 ([source, 2026-05-08](https://www.odemocratagb.com/?p=57171)).
 
+### Liberia: 2 Nascent
+
+The gender ministry took online feedback on the Child Protection Law; no portal open for comment on more than one draft is known.
+
+- The government told the UN E-Government Survey 2026 that the Ministry of Gender, Children and Social Protection, with a CSO and a technology provider, created hotlines, SMS and online forms for women's and youth groups to submit feedback on the Child Protection Law; no date given, so 2025, the year the questionnaire was answered ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+
 ### Malawi: 2 Nascent
 
 Malawi held a hybrid meeting, open online, on three draft cyber regulations in 2024; a portal taking comments online is not known.
@@ -246,12 +252,6 @@ Not established: The Ministry of Justice launched an e-consultation portal for d
 Nothing found since 2023 names online participation in making policy, so no stage is set.
 
 Not established: Nothing found since October 2023 says whether the government has asked the public for views online.
-
-### Liberia: Unplaced
-
-Liberia's telecoms regulator published comments on its draft rules in 2024; a draft put online since 2023 is not known, so no stage is set.
-
-Not established: No source found since October 2023 says a ministry, parliament or regulator posted a named draft online for public comment.
 
 ### Libya: Unplaced
 
