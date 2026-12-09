@@ -1,12 +1,12 @@
 ---
 title: Congo: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: COG
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 214
+sources_cited: 216
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -356,6 +356,8 @@ Across the 23 categories recorded, mean openness comes to 2.9 out of 10 (2024).
 In September 2026 the head of state led a delegation to an international space summit in Paris, where [the country presented space technologies as a strategic lever for development](https://www.adiac-congo.com/content/technologies-spatiales-le-congo-mise-sur-linnovation-pour-accelerer-son-developpement-171569). [The presentation named forest observation, agriculture, telecommunications and scientific training](https://www.adiac-congo.com/content/technologies-spatiales-le-congo-mise-sur-linnovation-pour-accelerer-son-developpement-171569). In September 2026 [Kazakhstan's deputy prime minister said the two countries are working to build and launch Congo's first Earth-observation satellite, to monitor forests, farming, mining and flood-exposed areas](https://www.adiac-congo.com/content/technologies-spatiales-le-congo-se-prepare-lancer-son-premier-satellite-dobservation-171586). The satellite builds on a bilateral agreement on a high-resolution remote-sensing system. No national space agency or geospatial data policy has been found. Neither the presentation nor the satellite project has been found with a budget, an operator or a launch date.
 
 In June 2026 [a national land-cover and land-use map was published](https://doi.org/10.5281/zenodo.20796943). On 11 August 2026 the [national mapping institute signed a framework partnership with a local non-governmental organisation](https://www.adiac-congo.com/content/transformation-numerique-lign-et-long-pratic-unissent-leurs-expertises-171185). [The partnership is to digitise, secure and disseminate its geospatial and cartographic holdings on a shared platform for public, institutional and research access](https://www.adiac-congo.com/content/transformation-numerique-lign-et-long-pratic-unissent-leurs-expertises-171185).
+
+In August 2026 [an assessment of the national forest monitoring system found satellite land monitoring operational and a national forest inventory carried out](https://sinrexsolutions.com/wp-content/uploads/2026/08/RoC_NFMS_REDDCompass-FR.pdf). [The system is hosted by the national forest inventory centre, CNIAF](https://sinrexsolutions.com/wp-content/uploads/2026/08/RoC_NFMS_REDDCompass-FR.pdf). [Quality control, data integration, the registry and standard operating procedures were still being developed, and many functions ran inside externally financed projects](https://sinrexsolutions.com/wp-content/uploads/2026/08/RoC_NFMS_REDDCompass-FR.pdf). [A US$26.4m land-use programme financed by CAFI and AFD, running from November 2022 to late 2027, is to prepare a national land allocation plan and make the planning ministry's mapping unit operational](https://cafi.org/app/uploads/2025/09/27-09-22_PUDT_PRODOC_VF_Redacted-1.pdf).
 
 In September 2025 [ARPCE met Eutelsat, OneWeb's technology partner](https://www.adiac-congo.com/content/communications-electroniques-larpce-renforce-son-expertise-sur-les-satellites-de) to build its expertise on telecommunications satellites. In February 2026 [China's BeiDou navigation system was proposed to modernise the Congo-Ocean Railway](https://techafricanews.com/2026/03/04/congo-modernizes-cfco-with-satellite-technology-in-partnership-with-china/).
 
