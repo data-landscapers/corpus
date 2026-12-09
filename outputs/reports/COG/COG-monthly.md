@@ -3,9 +3,9 @@ title: Congo — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: COG
-ledger_rows: 21
+ledger_rows: 22
 not_held: 6
-record: f81a668ee47f
+record: ceb671f640f3
 ---
 
 # News, Nov – Dec 2026
@@ -318,6 +318,14 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Anatole Collinet Makosso exhorte les administrations à intégrer la cybersécurité dès la conception de leurs projets numériques](https://www.vox.cg/anatole-collinet-makosso-exhorte-les-administrations-a-integrer-la-cybersecurite-des-la-conception-de-leurs-projets-numeriques/)** — Vox Congo, 9 December 2026
+
+Minister Nzé: e-gov portal, e-visa and eTA from 1 Jan 2027; about 100 online public services by end-2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -329,6 +337,28 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Compte rendu du Conseil des ministres du mercredi 25 novembre 2026](https://sgg.cg/ccm/compte-rendu-cm-25-novembre-2026.pdf)** — Secrétariat général du Gouvernement (République du Congo), 25 November 2026
 
 Congo's Council of Ministers met on 25 November 2026. It heard that about 100 public services are listed for digitalisation. E-Visa is a priority. The meeting also covered the rebasing of national accounts to SNA 2008. Congo is a founding state of WAICO.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation de l’administration : le e-visa annoncé pour début 2027](https://www.adiac-congo.com/node/172733)** — Les Dépêches de Brazzaville, 9 December 2026
+
+Second steering meeting 8 Dec; e-Gov services from 1 Jan 2027: e-visa, ITA, criminal records; ~50 more in phase 2.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-gouv government services platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digitalisation de l’administration : le e-visa annoncé pour début 2027](https://www.adiac-congo.com/node/172733)** — Les Dépêches de Brazzaville, 9 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
