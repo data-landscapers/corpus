@@ -3,9 +3,9 @@ title: Angola — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: AGO
-ledger_rows: 19
+ledger_rows: 20
 not_held: 6
-record: 7b7a6464e4a8
+record: 37906b03b819
 ---
 
 # News, Nov – Dec 2026
@@ -72,6 +72,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
 </nav>
 
 ### Connectivity
@@ -99,6 +101,22 @@ Africell is preparing a satellite services company with Angola's government and 
 **[Angola: Le MINTTICS explique les raisons de la réduction du budget alloué à l'expansion du haut débit](https://fr.allafrica.com/stories/202611190280.html)** — Angola Press Agency via allAfrica, 19 November 2026
 
 Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent. Telecoms minister Mário Oliveira told National Assembly committees on 18 November 2026 that the cut reflects progress. He cited more than 3,000 km of fibre installed and nearly 1,000 km rehabilitated. The last-mile phase is under way.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commercial data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Raxio’s Angola data centre achieves Uptime Institute Tier III constructed facility certification](https://datacentresafrica.com/raxios-angola-data-centre-achieves-uptime-institute-tier-iii-constructed-facility-certification/)** — Data Centres Africa, 8 December 2026
+
+First phase of USD 30m Luanda AO1 verified on site; Raxio group committed capital above USD 380m.
 
 </div>
 
