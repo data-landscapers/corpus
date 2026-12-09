@@ -17,6 +17,7 @@ CIV,MaPoste,MaPoste,other,mobile application,ONECI and La Poste de Côte d'Ivoir
 CIV,RNPP,Registre National des Personnes Physiques,other,biometric population register,ONECI,national,2026-01-17-cote-divoire-oneci-la-poste-application-maposte-nni-rnpp
 CIV,Plateforme d'interopérabilité des e-services,plateforme d'interopérabilité des e-services,other,,the State,all administrative authorities (bound to connect),2017-08-02-civ-ordonnance-2017-500-echanges-electroniques-autorites-administratives
 CIV,Référentiel général d'interopérabilité,référentiel général d'interopérabilité,other,,the State,all administrative authorities,2017-08-02-civ-ordonnance-2017-500-echanges-electroniques-autorites-administratives
+CIV,loi n°2013-867 du 23 décembre 2013 (access to information),CIV,other,,,,2025-04-24-civ-acces-a-l-information-publique-l-anp-forme-les-journalistes-a-mieux-ex
 CMR,Plateforme nationale unifiée (single access point for digital public services),plateforme nationale unifiée,other,,GovTech Cameroun,,2025-11-20-services-publics-et-transparence-les-evolutions-cles-de-la-loi-e-gov
 COD,Registre National des SIH Homologués,Registre National des SIH Homologués,other,,ANICNS,,2026-06-16-rdc-homologation-sih-anicns-congoquotidien
 COD,Architecture d'Entreprise en santé numérique,Architecture d'Entreprise en santé numérique,other,,ANICNS,health facilities,2026-06-16-rdc-homologation-sih-anicns-congoquotidien
@@ -100,6 +101,10 @@ LSO,Government of Lesotho Enterprise Architecture and Interoperability Framework
 MAR,idarati.ma,Portail national Idarati,other,,MTNRA (ministry in charge of digital transition and administrative reform),"public administrations that transcribed more than 2,500 procedures onto it",2024-05-01-mtnra-guide-methodologique-simplification-digitalisation-parcours-usagers
 MAR,e-government Interoperability Platform,Morocco,,,,,2026-11-06-dpi-map-2026-11-12
 MAR,GISRE,Morocco,other,,,,2026-11-16-hespress-ar-ai-ministry-sovereign-platform
+MAR,Draft law 12.24 on digital services,مشروع القانون رقم 12.24 المتعلق بالخدمات الرقمية,law,,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
+MAR,Law 55.19 on simplification of administrative procedures and formalities,القانون رقم 55.19,other,,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
+MAR,Texte 12-24 sur le service numérique,Maroc,law,,,,2026-12-08-mar-le360-five-measures-digital-administration
+MAR,PortNet,MAR,other,National Single Window for Foreign Trade,,,2026-07-13-mar-portnet-processes-more-nearly-200-000-customs-declarations-in-june
 MDG,Plateforme nationale X-Road,plateforme nationale X-Road,other,X-Road,Unite de Gouvernance Digitale (UGD),,2025-09-13-signature-electronique-interoperabilite-cadre-juridique-newsmada
 MDG,Rahaka,Madagascar,,,,,2026-11-06-dpi-map-2026-11-12
 MLI,Customs systems interconnection Mali-Cote d'Ivoire (transit goods),interconnexion des systèmes informatiques douaniers,other,,Direction générale des Douanes,national customs administrations,2026-08-13-mali-customs-interconnection-cote-divoire-pilot
@@ -110,6 +115,7 @@ MOZ,Decree 67/2017,Mozambique,law,,,,2025-05-27-moz-ict-legal-and-regulatory-fra
 MOZ,Regulamento de Interoperabilidade de Sistemas de Governo Electrónico,Mozambique,other,,,,2026-11-27-moz-mocambique-integra-grupo-de-trabalho-regional-da-sadc-sobre-proteccao
 MOZ,e-government interoperability framework regulations,Mozambique,other,,Council of Ministers,,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy
 MOZ,Regulamento do Quadro de Interoperabilidade,Mozambique,law,,Council of Ministers,,2026-12-02-moz-intic-interoperability-framework-regulation-approved
+MOZ,AML CONNECT (Resolution No. 95/2026),National Statistics System for Money Laundering and Terrorist Financing,other,,,,2026-12-07-moz-com-aml-connect-central-data-system
 MUS,Mauritius Mobile ID,Mauritius Mobile ID (mID),other,,,,2024-01-01 National Identity Card (Mobile ID) Regulations 2024 (Mauritius)
 MUS,InfoHighway,InfoHighway,other,,"Ministry of Information Technology, Communication and Innovation","national: Bank of Mauritius, Registrar of Civil Status, Mauritius Police Force",2022-04-15-mus-bom-central-kyc-mous-infohighway
 MUS,Central KYC,Central KYC,other,,Bank of Mauritius,national,2022-04-15-mus-bom-central-kyc-mous-infohighway
