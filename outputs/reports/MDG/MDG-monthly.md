@@ -3,9 +3,9 @@ title: Madagascar — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: MDG
-ledger_rows: 27
-not_held: 5
-record: 79af02ee1873
+ledger_rows: 29
+not_held: 4
+record: 33947165c9ff
 ---
 
 # News, Nov – Dec 2026
@@ -34,6 +34,8 @@ record: 79af02ee1873
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
@@ -150,6 +152,22 @@ Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on 
 
 </div>
 
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United States bilateral health agreement and its data-sharing agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -170,6 +188,8 @@ Madagascar's National Assembly passed a bill on 8 December 2026 authorising rati
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -211,6 +231,22 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 **[Ausbau der Stromversorgung und Förderung der Digitalisierung - Zusätzliche Finanzierung](https://www.gtai.de/de/trade/madagaskar/entwicklungsprojekte/ausbau-der-stromversorgung-und-foerderung-der-digitalisierung-zusaetzliche-finanzierung-2047830)** — Germany Trade & Invest (GTAI), 3 December 2026
 
 Madagascar has asked the World Bank for an additional USD 100 million IBRD credit for the Digital and Energy Connectivity for Inclusion project (DECIM). German trade agency GTAI logged the request on 3 December 2026. No approval has been reported.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry suspension of staff internet access</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministeran’ny toe-karena : Natsahatra vonjimaika ny fidirana internet](https://midi-madagasikara.mg/ministeranny-toe-karena-natsahatra-vonjimaika-ny-fidirana-internet/)** — Midi Madagasikara, 9 December 2026
+
+Finance ministry cuts staff web access from 7 Dec 2026 over cyberattacks; email and intranet kept, no end date.
 
 </div>
 
