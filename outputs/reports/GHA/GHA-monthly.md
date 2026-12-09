@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: GHA
-ledger_rows: 82
+ledger_rows: 86
 not_held: 9
-record: 3c03daff9778
+record: 575bb6dfc778
 ---
 
 # News, Nov – Dec 2026
@@ -396,6 +396,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cell-site build for 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Ghana builds 500 new network sites to improve service quality](https://www.ghanabusinessnews.com/2026/12/08/mtn-ghana-builds-500-new-network-sites-to-improve-service-quality/)** — Ghana Business News, 8 December 2026
+
+500 sites this year against 50 last; 5G licence held, awaiting ministry and regulator go-ahead.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -661,6 +675,20 @@ The University of Ghana's IT Directorate reported an automated attack on its iEn
 **[Turn GH¢4.99trn MoMo data into credit for informal sector – BoG](https://gna.org.gh/2026/11/turn-gh%c2%a24-99trn-momo-data-into-credit-for-informal-sector-bog-2/)** — Ghana News Agency, 25 November 2026
 
 Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion in October 2026. The Bank of Ghana asked credit data providers to design products for informal traders. Credit bureau coverage rose from 33.2% in 2019 to 60% in December 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money interoperability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interbank transfers, mobile money interoperability face prolonged disruptions](https://businesspostonline.com/2026/12/08/interbank-transfers-mobile-money-interoperability-face-prolonged-disruptions/)** — Business Post (Ghana), 8 December 2026
+
+BoG fintech head: interoperability curbs may last a week; MoMo, Telecel Cash, AT Money and GhIPSS links affected.
 
 </div>
 
@@ -1050,6 +1078,20 @@ Ghana's Chief Justice said at the internal launch of the E-Justice Plus software
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local Government Service Operational Tools (LGSOT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[OHLGS pilots digital system to improve staff management across Local Government Service](https://www.adomonline.com/ohlgs-pilots-digital-system-to-improve-staff-management-across-local-government-service/)** — Adomonline, 8 December 2026
+
+LGSOT pilot 23 Nov-3 Dec 2026 in all RCCs and selected assemblies; nationwide rollout and integration next.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1257,6 +1299,20 @@ Generation Ghana said on 18 November 2026 that it aims to place 50,000 young peo
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
 Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Girls in ICT programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Urges Girls-In-ICT Beneficiaries to Build and Commercialise Digital Solutions](https://techafricanews.com/2026/12/08/ghana-urges-girls-in-ict-beneficiaries-to-build-and-commercialise-digital-solutions/)** — Tech Africa News, 8 December 2026
+
+1,000 girls in Oti edition; laptops for top 100, 100 teachers trained; MTN, GIFEC, GI-KACE partners.
 
 </div>
 
