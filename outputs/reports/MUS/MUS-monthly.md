@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: MUS
-ledger_rows: 34
+ledger_rows: 35
 not_held: 7
-record: e4769e305c45
+record: 3f2544a9cb6a
 ---
 
 # News, Nov – Dec 2026
@@ -92,6 +92,20 @@ Mauritius's information technology ministry launched the AI4AI national learning
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensing framework for digital taxi-booking platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PQs l Transport : Rs 150 millions pour moderniser les autobus, les taxis en ligne encadrés](https://lexpress.mu/s/transport-rs-150-millions-pour-moderniser-les-autobus-les-taxis-en-ligne-encadres-565623)** — L'Express (Maurice), 9 December 2026
+
+Ride-hailing platforms to need NLTA licence; ministerial committee to report soon; bus scheme raised to Rs 150m.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -111,6 +125,14 @@ Cloud Innovation rejected AFRINIC's demand, made through the receiver's notice o
 **[AFRINIC issues deepen as Cloud Innovation sues directors, seeks $5m damages over appointments](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html)** — ITREALMS, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed on 27 November 2026, challenging the appointment of AFRINIC directors. It claims US$5 million from eight defendants. The claim has not been decided.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cloud Innovation loses its appeal over AFRINIC’s board election in Mauritius](https://www.afrodig.org/mauritius-cloud-innovation-appeal-afrinic-election-en/)** — AfroDIG, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Appeal dismissed with costs 8 Dec 2026; receiver discharge and winding-up cases pending; 2025 election and legal costs.
 
 </div>
 
