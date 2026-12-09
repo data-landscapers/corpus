@@ -70,3 +70,11 @@
 {"n": 306, "slug": "2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google", "facts": [], "systems": [], "note": "No government body's use of AI is stated, only a national ambition."}
 {"n": 307, "slug": "2026-12-07-mus-mt-ceo-africa-digital-single-market-ai", "facts": [], "systems": [{"system": "AI virtual tutor", "country_label": "tuteur virtuel utilisant l'IA", "class": "other", "platform": "", "owner": "Mauritius Telecom", "tiers": ""}], "note": "No government body is said to use or trial AI for its own work or services."}
 {"n": 308, "slug": "2026-12-06-mus-craig-halbmaier-us-africa-business-summit-investissements-americains", "facts": [], "systems": [], "note": "AI is named only as an area for partnership; no government body's use of AI is stated."}
+{"n": 310, "slug": "2026-12-08-mus-emtel-gpt-maac-hub", "facts": [], "systems": [], "note": "Emtel GPT is a company's public AI service; no government body's use of AI is stated."}
+{"n": 313, "slug": "2026-12-08-mus-ecofin-maac-new-link", "facts": [], "systems": [], "note": "No government use of AI is stated."}
+{"n": 314, "slug": "2026-12-08-mus-gis-data-ai-sovereignty-google-meta", "facts": [], "systems": [{"system": "National AI Learning Portal", "country_label": "Mauritius", "class": "other", "platform": "ai.govmu.org", "owner": "", "tiers": ""}], "note": "AI training for public officers only; no AI system in use or being built for government work."}
+{"n": 315, "slug": "2026-12-08-mus-gis-maac-commercial-agreement", "facts": [], "systems": [], "note": "No government body is stated to use, pilot or tender an AI system."}
+{"n": 316, "slug": "2026-12-08-mus-lexpress-maac-cable-details", "facts": [], "systems": [], "note": "A national AI strategy is mentioned in passing; no government body's use of AI is stated."}
+{"n": 317, "slug": "2025-04-11-mus-cabinet-highlights-11-april-2025", "facts": [], "systems": [], "note": "A planned workshop on AI in the Public Service is not an AI system under way or in service."}
+{"n": 318, "slug": "2025-04-04-mus-cabinet-highlights-04-april-2025", "facts": [], "systems": [], "note": "No AI system tendered, piloted or used by a government body, and no rules or register for government AI."}
+{"n": 319, "slug": "2025-03-28-mus-cabinet-highlights-28-march-2025", "facts": [], "systems": [], "note": "No government use of AI is mentioned."}
