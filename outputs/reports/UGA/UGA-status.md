@@ -1,12 +1,12 @@
 ---
 title: Uganda: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: UGA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 13
-sources_cited: 318
+sources_cited: 319
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -408,7 +408,7 @@ In May 2026 Starlink [signed an agreement with the Uganda Communications Commiss
 
 In 2025 the Personal Data Protection Office [held that the country's data-protection law reaches any entity monetising Ugandan users](https://www.newvision.co.ug/category/news/google-declared-in-breach-of-ugandas-data-pro-NV_214858_032026). [It rejected Google's argument that the law binds only Uganda-domiciled controllers](https://www.newvision.co.ug/category/news/google-declared-in-breach-of-ugandas-data-pro-NV_214858_032026). [It applied the law again on 20 February 2026 against WhatsApp LLC and Meta Platforms](https://adlegalug.com/wp-content/uploads/2026/02/PDPO-Decision-in-Ad-legal-International-Ltd-v-WhatsApp-LLC-Meta-Platforms-Inc.pdf). By [July 2026 WhatsApp had issued a Uganda-specific privacy notice and reworked its consent and disclosure terms](https://businesstimesug.com/whatsapp-updates-privacy-policies-after-uganda-data-protection-enforcement/).
 
-[Liquid Intelligent Technologies launched an Azure Stack in August 2024 to offer local Azure services under Ugandan data rules](https://www.datacenterdynamics.com/en/news/liquid-intelligent-technologies-launches-azure-stack-in-uganda). A [five-year United States funding line for health data systems, under an America First Global Health Strategy memorandum, falls year on year to 2030](https://www.citizen.org/wp-content/uploads/2026-0012QN-Uganda-Health-12.10.2025.pdf). [Its terms put ownership of data from US-funded programmes with the Government of Uganda](https://www.citizen.org/wp-content/uploads/2026-0012QN-Uganda-Health-12.10.2025.pdf). [Uganda is to approve its national health information architecture before anything is financed](https://www.citizen.org/wp-content/uploads/2026-0012QN-Uganda-Health-12.10.2025.pdf). MIGA's guarantee [covers the TPG Rise Fund's equity in Airtel's Ugandan mobile money business](https://www.miga.org/project/airtel-mobile-commerce) (2022).
+[Liquid Intelligent Technologies launched an Azure Stack in August 2024 to offer local Azure services under Ugandan data rules](https://www.datacenterdynamics.com/en/news/liquid-intelligent-technologies-launches-azure-stack-in-uganda). A [five-year United States funding line for health data systems, under an America First Global Health Strategy memorandum, falls year on year to 2030](https://www.citizen.org/wp-content/uploads/2026-0012QN-Uganda-Health-12.10.2025.pdf). [The data sharing agreement signed under it gives the US Government read-only viewer access to listed national health data systems](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/) (December 2026). [It keeps the data owned by the Government of Uganda and bars personal data unless the subject consents and a public health emergency of international concern leaves no other route](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [Uganda is to approve its national health information architecture before anything is financed](https://www.citizen.org/wp-content/uploads/2026-0012QN-Uganda-Health-12.10.2025.pdf). MIGA's guarantee [covers the TPG Rise Fund's equity in Airtel's Ugandan mobile money business](https://www.miga.org/project/airtel-mobile-commerce) (2022).
 
 <!-- derived -->
 Across every external digital commitment on Uganda's record, the U.S. Department of State ranks third as a financier, behind the World Bank and China Eximbank.
