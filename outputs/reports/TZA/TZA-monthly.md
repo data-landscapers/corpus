@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: TZA
-ledger_rows: 52
+ledger_rows: 55
 not_held: 4
-record: 0c8b797b3c5a
+record: 76593dcd4626
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,20 @@ record: 0c8b797b3c5a
 **[Tanzania Post targets AI, drone deliveries in five-year strategy](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-post-targets-ai-drone-deliveries-in-five-year-strategy-11239286)** — The Citizen, 4 December 2026
 
 Tanzania Posts Corporation plans to use AI and deliver parcels by drone under its 2026 to 2030 strategy. The Postmaster General said on 4 December 2026 that digital services would also reach wards and villages.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Government Strategy 2022</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
 
 </div>
 
@@ -160,6 +174,14 @@ The East African Community presented its AI and digital transformation strategie
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[East Africa moves to deliver an integrated digital future (EAC Digital Transformation and AI Strategies)](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships)** — East African Community, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+EAC's own release: AI infrastructure assessment, pilot AI Observatory, DPI Acceleration Mechanism, Invest.EastAfrica.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -206,6 +228,14 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa moves to deliver an integrated digital future (EAC Digital Transformation and AI Strategies)](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships)** — East African Community, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -215,6 +245,14 @@ Summarised under [Regional collaboration](#regional-collaboration).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[East Africa moves to deliver an integrated digital future (EAC Digital Transformation and AI Strategies)](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships)** — East African Community, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
 
@@ -230,6 +268,14 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 <div class="bulletin-item" markdown="1">
 
+**[Tito Elia Magoti and Kumbusho Dawson Kagine v Minister of Communications and Information Technology, TCRA and Attorney General (High Court of Tanzania, judgment of 24 November 2026)](https://emaktaba.judiciary.go.tz/uploads/judgment-ecms-114374.pdf)** — Judiciary of Tanzania, 24 November 2026
+
+No law lets TCRA block a whole platform; court orders the block and throttling of X lifted at once.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Relief as Tanzania court orders state to lift X blockade](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)** — The EastAfrican, 29 November 2026
 
 Tanzania's High Court ruled on 24 November 2026 that the nationwide block on X is unconstitutional. A three-judge panel ordered the government to lift all blocking and throttling. The block began on 20 May 2025. The court held that the online content regulations allow action against specific content, not against a whole platform. It also found that users were not heard before the restrictions were imposed. Tito Magoti and Kumbusho Dawson brought the petition.
@@ -241,6 +287,14 @@ Tanzania's High Court ruled on 24 November 2026 that the nationwide block on X i
 **[Tanzania High Court strikes down X ban: freedom of expression cannot be switched off](https://www.southernafricalitigationcentre.org/tanzania-high-court-strikes-down-x-ban-freedom-of-expression-cannot-be-switched-off/)** — Southern Africa Litigation Centre, 30 November 2026
 
 The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania's High Court ruling on X. In Magoti v Minister for Communications and Information Technology, three judges held the government had no lawful power to block a whole platform. The block exceeded the regulator's powers and breached four articles of the Constitution. The centre called for compliance. It urged governments in the region to end platform blocking.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Tanzania won't lift the ban on X just yet](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)** — The EastAfrican, 8 December 2026
+
+Notice of appeal against 24 Nov 2026 High Court ruling; ministry, TCRA and Attorney-General challenge it in full.
 
 </div>
 
@@ -298,6 +352,14 @@ The Citizen reported that Germany committed EUR 116 million to Tanzania at gover
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Foreign investment backs digital economy ambitions](https://www.thecitizen.co.tz/tanzania/news/national/foreign-investment-backs-digital-economy-ambitions-11242878)** — The Citizen, 8 December 2026
+
+EUR 5.5m German digital pledge; EUR 14m EIB fibre loan for 136,462 Tanzanian homes; TCRA 64.7m internet subscriptions.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -309,6 +371,22 @@ The Citizen reported that Germany committed EUR 116 million to Tanzania at gover
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+EIB loans by country: ZAF EUR 121m, EGY 100.8m, ETH 94.6m, MOZ 19.6m, TZA 14m; signed 9 Oct 2026.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Foreign investment backs digital economy ambitions](https://www.thecitizen.co.tz/tanzania/news/national/foreign-investment-backs-digital-economy-ambitions-11242878)** — The Citizen, 8 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
@@ -636,6 +714,20 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Kamilisha Wakala agent float financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Tanzania Launches Financing Scheme for Airtel Money Agents](https://techafricanews.com/2026/12/08/airtel-tanzania-launches-financing-scheme-airtel-money-agents/)** — Tech Africa News, 8 December 2026
+
+Collateral-free loans up to TZS 5m for mobile-money agents' float; run with Mwanga Hakika and Yabx.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -899,6 +991,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[WAZIRI MAZANA: TEHAMA NA AKILI UNDE KUWA CHACHU YA MAENDELEO NA UCHUMI WA AFRIKA MASHARIKI](https://www.mawasiliano.go.tz/news/minister-mazana-ict-and-artificial-intelligence-to-drive-east-africa-s-development-and-economic-growth)** — Ministry of Communication and Information Technology (Tanzania), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Dodoma National Artificial Intelligence Node</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania appoints University of Dodoma as national artificial intelligence coordination centre](https://ideatv.live/2026/12/06/tanzania-appoints-university-of-dodoma-as-national-artificial-intelligence-coordination-centre/)** — IDEA Television, 6 December 2026
+
+UDOM to coordinate AI training and EAC collaboration; first BSc AI Engineering intake of 103 students.
 
 </div>
 
