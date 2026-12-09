@@ -1,5 +1,6 @@
 iso3,source_slug,read,merged_on
 AGO,2024-05-23-ago-memorandum-of-understanding-to-develop-a-digital-governance-academy-in,,2026-10-26
+AGO,2024-07-31-decreto-presidencial-178-24-agenda-de-transicao-digital-governo-ao-27,,2026-12-09
 AGO,2025-07-11-ago-angola-da-passos-firmes-rumo-a-uma-administracao-publica-mais-intelige,,2026-11-11
 AGO,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 AGO,2026-02-11-ima-tdr-formacao-e-treinamento-da-plataforma-de-interoperabilidade,,2026-10-19
@@ -52,6 +53,7 @@ BEN,2026-11-03-ben-internet-au-b-nin-des-acteurs-du-num-rique-changent-autour-de
 BEN,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 BEN,2026-11-26-xwa-linfodrome-nff-cotonou-pi-spi-fintechs-uemoa-portefeuille-electronique,,2026-11-28
 BEN,2026-11-28-xwa-fintech-linteroperabilite-a-lepreuve-des-usages,,2026-12-02
+BEN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 BFA,2019-10-15-bfa-burkina24-referentiel-interoperabilite-administration,,2026-10-19
 BFA,2023-12-22-worldbank-pad-digital-acceleration-project-p177022,,2026-10-19
 BFA,2024-01-23-wb-bfa-001-burkina-faso-digital-acceleration-project,,2026-10-19
@@ -213,6 +215,7 @@ DZA,2026-10-22-dza-aadl-3-electronic-payment-338-billion,,2026-10-24
 DZA,2026-11-05-dza-echorouk-digital-platform-consumer-prices-monitoring,,2026-11-07
 DZA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 DZA,2026-11-27-dza-numerisation-systemes-d-information-energie-carburants,,2026-11-30
+DZA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 EGY,2024-02-12-egy-youm7-mcit-data-availability-exchange-bill-sent-to-justice-ministry,,2026-11-11
 EGY,2025-07-17-egy-ahram-real-estate-registry-complex-alamein,,2026-10-19
 EGY,2025-11-24-egy-efinance-salesforce-collaborate-to-build-egypt-s-agentic-ai-powered-ap,,2026-10-29
@@ -235,6 +238,7 @@ EGY,2026-11-19-lby-libya-egypt-labour-ministries-electronic-link,,2026-11-22
 EGY,2026-11-23-egy-aboheshima-senate-ai-economy-study-data-governance,,2026-11-25
 EGY,2026-11-24-egy-alwafd-data-exchange-ai,,2026-11-28
 EGY,2026-11-27-egy-egypts-comprehensive-national-data-system-how-will-it-integrate-govern,,2026-11-29
+EGY,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ERI,2014-09-08-eritrea-aml-cft-proclamation-175-2014-id-kyc,,2026-10-19
 ERI,2022-01-01-eritrea-global-digital-identity-index-govtech,,2026-10-19
 ERI,2023-04-01-un-eritrea-annual-results-report-2022,,2026-10-19
@@ -250,6 +254,7 @@ ETH,2026-02-01-eth-scope-of-work-february-2026,,2026-11-07
 ETH,2026-06-16 The financing gap for data exchange is well documented so why does it persist,,2026-10-19
 ETH,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill,,2026-10-19
 ETH,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+ETH,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GAB,2024-12-19-world-bank-digital-gabon-isr-seq7,,2026-10-19
 GAB,2025-10-07-gabon-egov-legal-framework,,2026-10-19
 GAB,2025-10-25-gab-sante-connectee-le-gabon-adopte-l-identifiant-unique-et-le-dossier-med,,2026-11-08
@@ -282,6 +287,7 @@ GHA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 GHA,2026-11-29-ghana-plans-300m-national-ai-compute-centre,,2026-12-02
 GHA,2026-12-01-gha-moc-ghana-must-capture-value-from-its-data,,2026-12-02
 GHA,2026-12-01-sam-george-calls-for-stronger-african-control-over-data-and-digital-in,,2026-12-02
+GHA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GIN,2025-02-09-gin-guinee-la-digitalisation-de-la-justice-franchit-une-nouvelle-etape-a-n,,2026-11-13
 GIN,2025-11-17-gin-guinea-at-the-heart-of-africa-s-digital-transformation-smart-africa-an,,2026-11-15
 GIN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -300,7 +306,9 @@ GIN,2026-10-19-xaf-biometricupdate-sadx-ben-gha-rwa-id-interop-live-testing,,202
 GIN,2026-10-27-gin-donnees-passagers-et-frontieres-la-guinee-mise-sur-l-expertise-america,,2026-11-01
 GIN,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 GIN,2026-11-06-gin-a-bakou-le-gabon-et-la-guinee-se-rapprochent-pour-moderniser,,2026-11-07
+GIN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GMB,2019-01-01-worldbank-building-the-gambias-social-registry-framework-roadmap,,2026-10-19
+GMB,2024-01-01 Gambia National Digital Economy Master Plan 2024-2034,,2026-12-09
 GMB,2025-05-05-gmb-from-data-to-impact-the-digital-transformation-of-the-gambia-s-social,,2026-11-15
 GMB,2025-11-29-worldbank-gambia-rise-project-isr05520,,2026-10-19
 GMB,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -312,6 +320,7 @@ GNB,2024-07-31-gnb-wardip-egif-gw-interoperability-framework-v2,,2026-10-19
 GNB,2025-10-31-gnb-decreto-27-2025-regulamento-nacional-interoperabilidade,,2026-10-19
 GNB,2025-11-15-wardip-gnb-publication-page-devemerge-interoperability-deliverable,,2026-10-19
 GNB,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+GNB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GNQ,2024-06-25 Equatorial Guinea Digital Economy Country Diagnostic - Bridging the Gaps,,2026-10-19
 GNQ,2024-07-15 World Bank identifies priority actions for DPI in Equatorial Guinea,,2026-10-19
 GNQ,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -339,6 +348,7 @@ LBR,2026-02-13-liberia-great-project-procurement-plan,,2026-10-19
 LBR,2026-03-08-tgo-waho-initie-la-mise-en-uvre-du-partage-automatise-des-donnees-de-sante,,2026-11-08
 LBR,2026-10-20-lbr-liberia-to-digitalize-16-key-government-services-with-world-bank-s,,2026-10-22
 LBR,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+LBR,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 LBY,2024-02-26-lby-local-government-secure-government-network-project,,2026-11-12
 LBY,2025-03-04-lby-gia-national-number-query-link-productive-families-authority,,2026-11-08
 LBY,2025-04-17-lby-the-national-center-for-health-system-development-discusses-with-the-g,,2026-11-21
@@ -389,6 +399,7 @@ MAR,2026-11-26-mar-protection-sociale-la-cmr-et-trois-mutuelles-sallient-pour-si
 MAR,2026-12-06-mar-telquel-national-open-source-llm-2027,,2026-12-09
 MAR,2026-12-07-mar-lematin-proximity-digital-service-points,,2026-12-09
 MAR,2026-12-08-mar-le360-five-measures-digital-administration,,2026-12-09
+MAR,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 MDG,2022-11-14-ugd-cadre-interoperabilite,,2026-10-19
 MDG,2023-10-10-worldbank-legal-identity-madagascar-namibia,,2026-10-19
 MDG,2023-12-21-mdg-implementation-status-and-results-report-digital-governance-and-identi,,2026-11-12
@@ -449,6 +460,7 @@ MRT,2026-10-27-mrt-how-many-systems-is-your-national-health-program-really-conne
 MRT,2026-10-30-ben-e-gouvernance-le-benin-et-la-mauritanie-a-l-ecole-estonienne-et-vice-v,,2026-11-01
 MRT,2026-12-03-mrt-private-sector-consultation-digital-charter-ai-priorities,,2026-12-09
 MUS,2016-08-01-infohighway-data-sharing-platform,,2026-10-19
+MUS,2018-12-19-mus-cib-digital-government-transformation-strategy-2018-2022,,2026-12-09
 MUS,2026-07-27-lexpress-finance-bill-etat-pilote-par-les-donnees,,2026-10-19
 MUS,2026-11-01-mus-essaimer-plutot-que-centraliser,,2026-11-02
 MUS,2026-11-06-dpi-map-2026-11-12,,2026-11-13
@@ -483,6 +495,7 @@ NAM,2025-09-03 Season 3 - Namibia's Digital Identity Journey - From Vision to Re
 NAM,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 NAM,2026-07-20-nam-tfad-namibia-article-10-4-single-window,,2026-10-27
 NAM,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+NAM,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 NER,2019-04-30-mcnti-loi-2019-03-transactions-electroniques,,2026-10-19
 NER,2024-01-01-lesahel-wuri-niger-presentation-projet,,2026-10-19
 NER,2025-02-21-bioenable-mosip-national-digital-id-pilot-biometricupdate,,2026-10-19
@@ -493,6 +506,7 @@ NER,2026-01-01-mot-du-coordonnateur-wuri-niger,,2026-10-19
 NER,2026-07-27-lesahel-wuri-niger-restructure-identification-universelle,,2026-10-19
 NER,2026-08-13-datafi-linkedin-niger-dhis2-interoperabilite,,2026-10-19
 NER,2026-09-30-ner-connecting-niger-s-health-information-systems,,2026-11-07
+NGA,2023-06-12-nigeria-data-protection-act-2023-official-gazette-text,,2026-12-09
 NGA,2024-11-22-crs-1601-2024012593-01-2024-safeguarding-mobile-money-services-in-nigeria,,2026-11-07
 NGA,2024-11-22-iati-dac-1601-inv-077479-safeguarding-mobile-money-services-in-nigeria,,2026-11-07
 NGA,2025-03-17-nitda-dpi-technical-standards-draft-v1-3,,2026-10-19
@@ -532,6 +546,7 @@ RWA,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-mi
 RWA,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-21
 RWA,2026-10-19-xaf-biometricupdate-sadx-ben-gha-rwa-id-interop-live-testing,,2026-10-19
 RWA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+RWA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 SDN,2025-09-11-sdn-suna-3x3-digital-transformation-plan-launch,,2026-10-29
 SDN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SDN,2025-12-27-sdn-baladna-first-electronic-export-contract-single-window,,2026-10-29
@@ -578,6 +593,7 @@ SEN,2026-11-28-xwa-fintech-linteroperabilite-a-lepreuve-des-usages,,2026-12-02
 SEN,2026-12-04-sen-senegal-adopts-national-framework-to-link-digital-health-systems,,2026-12-09
 SEN,2026-12-07-sen-connect-amo-interoperability-platform,,2026-12-09
 SEN,2026-12-07-sen-cosec-douanes-electronic-data-cooperation,,2026-12-09
+SEN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 SLE,2024-05-15-ncra-mocti-digital-governance-mou,,2026-10-19
 SLE,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank),,2026-10-19
 SLE,2025-07-01-sle-ministry-of-finance-ends-two-day-stakeholder-engagement-on-public-fina,,2026-11-11
@@ -633,6 +649,7 @@ SYC,2026-09-15-syc-statehouse-hydrographic-office-data-coordination,,2026-10-19
 SYC,2026-10-07-syc-worldbank-pid-inclusive-digital-economy,,2026-10-19
 SYC,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 SYC,2026-11-11-syc-blue-economy-department-signs-mous-with-src-registration-div,,2026-11-13
+SYC,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TCD,2024-01-01-tcd-projet-d-appui-au-renforcement-des-institutions-de-la-chaine-penale-20,,2026-11-12
 TCD,2025-10-23-tribuneechos-e-justice-tchad-plateforme-echange-numerique,,2026-10-19
 TCD,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -643,7 +660,9 @@ TCD,2026-08-04-tchad-budget-2027-numerique-finances-publiques,,2026-10-19
 TCD,2026-10-15-digitalbusiness-igf-2026-afrique-centrale-cooperation-numerique,,2026-10-19
 TCD,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 TCD,2026-11-25-tcd-tchad-atelier-de-consultation-integration-numerique-afrique-centrale,,2026-11-29
+TCD,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TGO,2024-03-22-tgo-au-togo-le-mobile-money-face-au-defi-de-l-interoperabilite-et-de-la-st,,2026-11-15
+TGO,2024-04-01-tgo-atd-principes-architecture-transformation-digitale,,2026-12-09
 TGO,2024-06-20-kazakhstan-nitec-togo-atd-egov-licensing,,2026-10-19
 TGO,2025-04-07-tgo-id4africa-rsia-inter-administration-data-exchange,,2026-10-19
 TGO,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -676,6 +695,7 @@ TUN,2026-11-16-tun-commerce-exterieur-le-ministere-mise-sur-la-simplification-de
 TUN,2026-11-18-tun-parliament-begins-examining-2027-communication-technologies-budget,,2026-11-21
 TUN,2026-11-19-tun-tunisie-pr-s-de-70-des-proc-dures-de-copie-conforme-et-de-l-galisation,,2026-11-21
 TUN,2026-12-01-tunisia-egypt-electronic-link-conformity-certificates-exchange,,2026-12-02
+TUN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TZA,2023-12-22-tza-mifumo-ya-tehama-ya-taasisi-za-umma-kubadilishana-taarifa-kidijitali,,2026-10-29
 TZA,2024-02-01-e-government-technology-roadmap,,2026-10-19
 TZA,2024-08-27-mfumo-jamii-x-change-kuunganisha-mifumo-tehama,,2026-10-19
@@ -689,6 +709,7 @@ TZA,2026-09-02-tza-nida-yazindua-kampeni-ya-kipo-chukua-kamilisha-safari-yako,,2
 TZA,2026-09-22-bdi-l-interfacage-des-systemes-de-suivi-electronique-des-cargos-pour-la-se,,2026-10-27
 TZA,2026-10-28-tza-tanzanias-push-toward-paperless-public-services-hits-heights-in-six-do,,2026-10-30
 TZA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+TZA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 UGA,2024-04-11-uga-trusted-data-exchange-is-key-to-driving-africa-s-digital-future-uganda,,2026-10-29
 UGA,2024-06-12-uga-uganda-article-10-4-single-window-progress-reported-g-tfa-n-uga-4,,2026-10-27
 UGA,2024-06-28 Integrated National Data Exchange Systems - Uganda Case Study,,2026-10-19
@@ -703,6 +724,8 @@ UGA,2026-06-22-nita-u-five-year-digital-strategy,,2026-10-19
 UGA,2026-07-02-uga-familiarisation-visit-highlights-nita-u-s-digital-progress,,2026-10-26
 UGA,2026-10-01-uga-news-nira-to-register-learners-correct-identity-errors-in,,2026-10-19
 UGA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+UGA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+ZAF,2017-11-10-zaf-national-e-government-strategy-and-roadmap-notice-886,,2026-12-09
 ZAF,2025-09-27-mzansixchange-pilot-programme,,2026-10-19
 ZAF,2025-10-03-national-treasury-launches-mzansixchange-pilot-advisory,,2026-10-19
 ZAF,2025-10-10-mzansixchange-launch,,2026-10-19
@@ -741,6 +764,7 @@ ZMB,2026-10-01-xea-comesa-idea-half-year-progress-report-jan-jun-2026,,2026-10-1
 ZMB,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 ZMB,2026-11-06-xgl-contribution-by-undp-to-the-cstd-2026-2027-priority-theme-on-data-gov,,2026-11-09
 ZMB,2026-11-10-zmb-zambia-world-bank-ict-survey-digital-investment,,2026-11-11
+ZMB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ZWE,2025-05-01-zimbabwe-government-ict-specifications-standards-version-2,,2026-10-19
 ZWE,2025-05-26-govt-reviews-ict-standards,,2026-10-19
 ZWE,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
