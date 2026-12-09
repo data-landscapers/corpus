@@ -18,3 +18,6 @@
 {"n": 82, "slug": "2026-11-20-paradigm-initiative-child-online-protection-policies-africa", "facts": [], "systems": [], "note": "No usage figure."}
 {"n": 88, "slug": "2026-11-23-mwi-africas-digital-independence-the-new-infrastructure-race-has-begun", "facts": [], "systems": [], "note": "Gabon appears only as a meeting venue."}
 {"n": 91, "slug": "2024-06-28-gab-gabon-5-ans-d-emprisonnement-en-cas-d-utilisation-de-l-identite-numeri", "facts": [], "systems": [], "note": "document gives no internet usage figure"}
+{"n": 95, "slug": "2026-12-07-gab-canal-telecom-gabon-fibre-bilan-2026", "facts": [], "systems": [], "note": "No share of the population using the internet; only premises reached by one provider."}
+{"n": 96, "slug": "2026-12-05-gab-otsetse-ondo-ndong-incarceration-reseaux-sociaux", "facts": [], "systems": [], "note": "Gives no share of the population using the internet."}
+{"n": 97, "slug": "2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance", "facts": [], "systems": [{"system": "ARCEP Gabon Observatoire des marchés", "country_label": "2,416,952 internet subscriptions, Q2 2026", "class": "other", "platform": "", "owner": "ARCEP Gabon", "tiers": ""}], "note": "Only subscription counts are given, not a share of people using the internet."}

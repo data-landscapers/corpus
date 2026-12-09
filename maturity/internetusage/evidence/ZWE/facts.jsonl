@@ -19,3 +19,8 @@
 {"n": 118, "slug": "2026-12-01-zwe-q2-2026-telecom-sector-report-cabinet-voice-data-traffic", "facts": [], "systems": [], "note": "Gives traffic volumes and revenue only, no share of people using the internet."}
 {"n": 119, "slug": "2026-12-01-zwe-cabinet-establishes-committee-to-tackle-high-data-prices", "facts": [], "systems": [], "note": "No share of people using the internet stated."}
 {"n": 121, "slug": "2026-07-15-zwe-zimbabwe-unveils-ict-access-report-at-household-individual-level", "facts": [], "systems": [], "note": "The 75.5 percent is household internet access, not a share of people, so it is noted and not used."}
+{"n": 123, "slug": "2026-12-03-zwe-herald-cabinet-approves-national-ai-charter", "facts": [], "systems": [], "note": "Only data traffic and 5G base station figures; no share of people using the internet."}
+{"n": 124, "slug": "2026-12-07-zwe-mavetera-broadband-every-household-atu-day", "facts": [], "systems": [], "note": "Usage shares given are for Africa; Zimbabwe's figures are coverage, traffic and subscriptions."}
+{"n": 125, "slug": "2026-12-07-zwe-starlink-point-of-presence-data-sovereignty", "facts": [], "systems": [], "note": "Only Starlink subscriber numbers; no share of the population using the internet."}
+{"n": 126, "slug": "2026-12-07-xaf-atu-secretary-general-message-ict-day-2026", "facts": [], "systems": [], "note": "Only an Africa-wide internet use figure; none for Zimbabwe."}
+{"n": 127, "slug": "2026-12-08-zwe-government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data", "facts": [], "systems": [], "note": "Gives only subscription counts and data traffic, no share of people using the internet."}
