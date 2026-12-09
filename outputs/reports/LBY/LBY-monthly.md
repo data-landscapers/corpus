@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: LBY
-ledger_rows: 21
+ledger_rows: 23
 not_held: 3
-record: 8a323b0bbb3c
+record: b96ded84f348
 ---
 
 # News, Nov – Dec 2026
@@ -300,6 +300,20 @@ Egypt's finance minister, Ahmed Kouchouk, offered to help Libya's Government of 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competition and Anti-Monopoly Council online complaints form</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Competition watchdog launches online complaints service](https://libyaobserver.ly/inbrief/competition-watchdog-launches-online-complaints-service)** — The Libya Observer, 8 December 2026
+
+Electronic submission via the council's website for suspected anti-competitive practices.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -345,6 +359,20 @@ Libya's General Authority for Media Content Monitoring is drafting a guide on AI
 **[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
 Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNESCO AI readiness assessment (RAM 2.0)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة الوطنية الليبية للتربية والثقافة تبحث مع وزارة الدولة للاقتصاد الرقمي والذكاء الاصطناعي آليات تقييم الجاهزية الوطنية للذكاء الاصطناعي](https://lana.gov.ly/post.php?id=371628&lang=ar)** — وكالة الأنباء الليبية (LANA), 7 December 2026
+
+UNESCO national commission and digital-economy ministry plan RAM 2.0 assessment; introductory workshop agreed.
 
 </div>
 
