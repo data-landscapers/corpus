@@ -1,12 +1,12 @@
 ---
 title: Eritrea: status report
-compiled: 2026-12-03
+compiled: 2026-12-09
 place: ERI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 24
-sources_cited: 130
+sources_cited: 131
 sections_written: 39
 not_established: 3
 acquire_lines: 19
@@ -96,6 +96,8 @@ Greenfield solar power plants at Tesseney, Berantu and Kerkebet were [under disc
 The African Development Bank [appraised Eritrea's Energy Integrated Project in February 2026 on two grants](https://www.afdb.org/sites/default/files/documents/projects-and-operations/eritrea_-_energy_integrated_project_teseney_kerekebet_and_barentu_0.pdf). [They are UA 27 million from the African Development Fund and UA 15 million from the Transition Support Facility (February 2026)](https://www.afdb.org/sites/default/files/documents/projects-and-operations/eritrea_-_energy_integrated_project_teseney_kerekebet_and_barentu_0.pdf). The Bank [approved UAC 9,000,000 on 4 July 2016](https://www.afdb.org/sites/default/files/documents/projects-and-operations/erythree_-_projet_de_renforcement_des_capacites_en_gestion_des_finances_publiques_et_statistiques_-_eer_mars_2026.pdf) for a public financial management and statistics technical assistance project, in force from 10 October 2016. [The project stood at 81.65 per cent disbursed at the Bank's supervision mission of 30 November to 30 December 2025](https://www.afdb.org/sites/default/files/documents/projects-and-operations/erythree_-_projet_de_renforcement_des_capacites_en_gestion_des_finances_publiques_et_statistiques_-_eer_mars_2026.pdf). Its [Fragile States Facility approved UAC 2,000,000 on 19 June 2019 for the finance ministry's tax administration project](https://www.afdb.org/sites/default/files/documents/projects-and-operations/p-er-k00-002.doc.pdf). The [United Nations Development Programme has financed national accounts and other macroeconomic statistics work with the National Statistics Office since 2019](https://open.undp.org/projects/00099544).
 
 Since April 2024 the [Global Partnership for Education's US$11.82m System Transformation Grant and US$2.2m System Capacity Grant](https://www.globalpartnership.org/node/document/download?file=document%2Ffile%2F2024-04-eritrea-gpe-grant-program-document.pdf) have funded a foundational-learning reform. [UNICEF is the grant agent](https://www.globalpartnership.org/node/document/download?file=document%2Ffile%2F2024-04-eritrea-gpe-grant-program-document.pdf). One strand is [strengthening data collection, processing, storage and use in the education management information system](https://www.globalpartnership.org/node/document/download?file=document%2Ffile%2F2024-04-eritrea-gpe-grant-program-document.pdf).
+
+In June 2022 [FAO submitted a project document for US$15.7m of GEF resources, from 2023 to 2030, for natural resources management in the south-eastern escarpments and coast](https://openknowledge.fao.org/server/api/core/bitstreams/9e2de8a4-8837-400a-b45e-3e4c23f29b7b/content). [One component provides GIS capacity, remote sensing and a food-security early warning system](https://openknowledge.fao.org/server/api/core/bitstreams/9e2de8a4-8837-400a-b45e-3e4c23f29b7b/content) (June 2022).
 
 <!-- derived -->
 Eritrea's external development finance for digital and data systems is thin (December 2026): ten commitments in all, spanning 2015 to 2026, from six financiers. The eight that carry an amount come to about US$3.6 million (December 2026). The largest is the United Nations Development Programme's US$1.7 million economic and social data programme; UNICEF's US$1.9 million child protection and civil registration grant counts at half, its digital share being partial (December 2026). Seven are grants and one is technical assistance; no instrument is recorded for the other two, an African Development Bank tax administration project and the United Nations Population Fund's share of the 2025 population and health survey, and none is recorded as a loan, guarantee, equity or private-sector finance. Five are active, one completed, one in the pipeline and three carry no recorded status. The subsectors reached are official statistics, civil registration, and public financial management and tax administration systems; nothing has been committed for connectivity, digital payments, data centres or digital skills. Eritrea is also named in none of the 63 regional East African digital commitments on the same record.
