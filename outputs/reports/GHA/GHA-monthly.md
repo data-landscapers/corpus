@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: GHA
 ledger_rows: 86
 not_held: 9
-record: 575bb6dfc778
+record: a7ec2566c188
 ---
 
 # News, Nov – Dec 2026
@@ -404,7 +404,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[MTN Ghana builds 500 new network sites to improve service quality](https://www.ghanabusinessnews.com/2026/12/08/mtn-ghana-builds-500-new-network-sites-to-improve-service-quality/)** — Ghana Business News, 8 December 2026
 
-500 sites this year against 50 last; 5G licence held, awaiting ministry and regulator go-ahead.
+MTN Ghana's chief technology officer says the company is building 500 network sites in 2026, up from 50 the year before. He also said MTN holds a 5G licence. It is awaiting announcements and regulatory arrangements from the ministry and the regulator before deployment.
 
 </div>
 
@@ -688,7 +688,7 @@ Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion i
 
 **[Interbank transfers, mobile money interoperability face prolonged disruptions](https://businesspostonline.com/2026/12/08/interbank-transfers-mobile-money-interoperability-face-prolonged-disruptions/)** — Business Post (Ghana), 8 December 2026
 
-BoG fintech head: interoperability curbs may last a week; MoMo, Telecel Cash, AT Money and GhIPSS links affected.
+A Bank of Ghana official said restrictions on interbank and mobile money interoperability could last up to a week. They followed cyber attacks on parts of the financial system in late November 2026. The timing depends on security assessments and on affected institutions showing their systems are safe.
 
 </div>
 
@@ -1086,7 +1086,7 @@ Ghana's Chief Justice said at the internal launch of the E-Justice Plus software
 
 **[OHLGS pilots digital system to improve staff management across Local Government Service](https://www.adomonline.com/ohlgs-pilots-digital-system-to-improve-staff-management-across-local-government-service/)** — Adomonline, 8 December 2026
 
-LGSOT pilot 23 Nov-3 Dec 2026 in all RCCs and selected assemblies; nationwide rollout and integration next.
+Ghana's Local Government Service scheduled a pilot of a digital staff management system from 23 November to 3 December 2026. It covered all Regional Coordinating Councils and selected district-level assemblies. A national rollout and links to other government systems are to follow.
 
 </div>
 
@@ -1312,7 +1312,7 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 
 **[Ghana Urges Girls-In-ICT Beneficiaries to Build and Commercialise Digital Solutions](https://techafricanews.com/2026/12/08/ghana-urges-girls-in-ict-beneficiaries-to-build-and-commercialise-digital-solutions/)** — Tech Africa News, 8 December 2026
 
-1,000 girls in Oti edition; laptops for top 100, 100 teachers trained; MTN, GIFEC, GI-KACE partners.
+Ghana's communications minister closed the 2026 Girls-in-ICT programme in the Oti Region on 7 December and urged participants to build and sell digital products. Of 1,000 girls who took part, the 100 best performers received laptops. A further 100 teachers were trained.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: EGY
 ledger_rows: 81
 not_held: 29
-record: dfb0f458a5ce
+record: e8a3a750e988
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -454,7 +454,7 @@ Telecom Egypt and e-finance signed a memorandum at Cairo ICT 2026, held from 7 t
 
 **[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-EIB loans by country: ZAF EUR 121m, EGY 100.8m, ETH 94.6m, MOZ 19.6m, TZA 14m; signed 9 Oct 2026.
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
 
 </div>
 
@@ -468,7 +468,7 @@ EIB loans by country: ZAF EUR 121m, EGY 100.8m, ETH 94.6m, MOZ 19.6m, TZA 14m; s
 
 **[«المصرية لنقل الكهرباء» و«حسن علام» تدرسان تغذية مركز بيانات بقدرة 100 ميجاوات](https://alborsaanews.com/2026/12/07/2011779)** — Al Borsa News, 7 December 2026
 
-MoU of 7 Dec 2026 to study grid supply, connection points and reinforcement for a data centre of up to 100 MW.
+The Egyptian Electricity Transmission Company has signed a memorandum with a Hassan Allam data centre company. They will study grid supply for a facility of up to 100 MW. The study covers expected loads, connection points and any reinforcement needed.
 
 </div>
 
@@ -636,7 +636,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Central Bank of Egypt Launches the Second Version of the Egyptian Financial Cybersecurity Framework (EG-FinCSF v2.0)](https://www.cbe.org.eg/en/news-publications/news/2026/12/06/15/31/eg-fincsf-v2,-d-,0)** — Central Bank of Egypt, 6 December 2026
 
-CBE's own release: 388 controls from 38+ standards; three-stage risk-based assessment; grace period.
+The Central Bank of Egypt launched version 2.0 of its Egyptian Financial Cybersecurity Framework in December 2026. It has 388 security controls drawn from more than 38 international standards. It also introduces a three-stage, risk-based assessment.
 
 </div>
 
@@ -802,7 +802,7 @@ The Central Bank of Egypt announced on 23 November 2026 that payment card tokeni
 
 **[Mastercard Enables Android Issuer Wallets for Cardholders in Egypt](https://techafricanews.com/2026/12/08/mastercard-enables-android-issuer-wallets-egypt/)** — Tech Africa News, 8 December 2026
 
-NFC tap-to-pay via MDES tokenisation, per CBE directions; Click to Pay and payment passkeys for e-commerce.
+Mastercard has enabled Android issuer wallets for its cardholders in Egypt, in line with central bank directions. Participating banks can offer contactless payment by phone, with card numbers replaced by digital tokens.
 
 </div>
 
@@ -1464,7 +1464,7 @@ Egypt's Ministry of Youth and Sports signed an agreement with Etisalat Misr and 
 
 **[تدير 4 أقمار صناعية وتراقب المحاصيل والمدن الجديدة بدقة 70 سم.. كيف توظف وكالة الفضاء المصرية التكنولوجيا لدعم التنمية؟](https://www.elbalad.news/7202181)** — صدى البلد, 2 December 2026
 
-Four satellites run from Egypt; 70 cm imagery offered to African states; joint African agri satellite in development.
+An Egyptian Space Agency official said the agency runs four satellites and uses their imagery to monitor farmland, crop condition and new cities. He said it offers African states imagery at resolutions down to 70 centimetres. It is also developing a satellite with several of them for farm and climate monitoring.
 
 </div>
 

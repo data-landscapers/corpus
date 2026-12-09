@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MLI
 ledger_rows: 29
 not_held: 1
-record: b719ce087659
+record: 8fd3a1f20318
 ---
 
 # News, Nov – Dec 2026
@@ -430,7 +430,7 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 
 **[Commune V de Bamako : la digitalisation de la mairie bien partie](https://malijet.com/actualite_economique_du_mali/313184-commune-v-de-bamako-la-digitalisation-de-la-mairie-bien-pa.html)** — Malijet, 8 December 2026
 
-Bamako Commune V town-hall digitalisation with SAMA Money: field operations from 1 Dec 2026, steering review 7 Dec.
+The steering committee for digitising the town hall of Bamako's Commune V met on 7 December 2026 with the company SAMA Money. Field operations had begun on 1 December. The committee said early results show the company's tools work.
 
 </div>
 
@@ -452,7 +452,7 @@ Bamako Commune V town-hall digitalisation with SAMA Money: field operations from
 
 **[IA et santé des jeunes : la Malienne Sira Sojourner Touré remporte 15 000 dollars](https://malijet.com/la_sante_au_mali/313165-ia-et-sante-des-jeunes-la-malienne-sira-sojourner-toure-re.html)** — Malijet, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-DSSR-Bot IA, WhatsApp sexual-health chatbot, shares first prize; Ouagadougou Partnership meeting, Conakry, 7 Dec 2026.
+Sira Sojourner Touré of Mali shared first prize in a competition for young African health innovators, receiving USD 15,000. Her chatbot answers young people's questions on sexual health and family planning through WhatsApp or Messenger.
 
 </div>
 

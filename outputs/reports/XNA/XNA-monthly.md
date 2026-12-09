@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: XNA
 ledger_rows: 6
 not_held: 0
-record: 4e3deecf5768
+record: 53384c416e1b
 ---
 
 # News, Nov – Dec 2026
@@ -132,7 +132,7 @@ The World Bank assessed digital public infrastructure in 21 countries of the Mid
 
 **[UE - MENA: Appui total au commerce électronique](https://www.mosaiquefm.net/fr/national-tunisie/1539579/commerce-electronique-11-8-millions-deuros-pour-huit-pays)** — Mosaïque FM, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
 
-EUR 11.8m regional project, eight MENA states; 110 SMEs supported; EU ambassador Perrone on e-commerce pillars.
+The EU's ambassador to Tunisia stressed the value of e-commerce for small firms. Sixteen Tunisian experts were certified to support 110 of them. The work is part of a EUR 11.8 million digital trade project. It spans eight countries in the Middle East and North Africa.
 
 </div>
 

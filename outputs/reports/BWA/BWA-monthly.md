@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: BWA
 ledger_rows: 31
 not_held: 4
-record: 78cee0ac9888
+record: b1716622d805
 ---
 
 # News, Nov – Dec 2026
@@ -412,7 +412,7 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 
 **[보도자료: K-주소를 활용한 보츠와나 주소체계 현대화 양해각서(MOU) 체결](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131542)** — Ministry of the Interior and Safety (Republic of Korea), 7 December 2026
 
-Korean K-address model for Botswana; four cooperation tracks; follows Tanzania and Ethiopia MOUs.
+Botswana's lands and agriculture minister and South Korea's interior minister signed a memorandum on 7 December 2026 to modernise Botswana's address system. It draws on Korea's address model. Cooperation covers capacity building, links between agencies, policy and technical advice, and experience of building address databases.
 
 </div>
 
@@ -594,7 +594,7 @@ Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone,
 
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
+Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
 
 </div>
 

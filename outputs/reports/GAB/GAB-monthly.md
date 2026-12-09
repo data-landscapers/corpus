@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: GAB
 ledger_rows: 31
 not_held: 11
-record: dcad8a70e95f
+record: 15c864fc717b
 ---
 
 # News, Nov – Dec 2026
@@ -172,7 +172,7 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 
 **[Contribution de l’ARCEP Gabon au magazine CTO InfoSphere : Version française](https://www.arcep.ga/pages/detail_actu/139)** — ARCEP Gabon, 8 December 2026
 
-Q2 2026: 3.23m mobile lines, 2.42m internet subscriptions; 5G since 26 Oct 2026; CTO AI working group proposed.
+Gabon's regulator ARCEP reported about 3.23 million mobile lines and 2.42 million internet subscriptions in the second quarter of 2026. It said 5G launched on 26 October 2026. Its president had proposed a Commonwealth Telecommunications Organisation working group on AI and telecom regulation.
 
 </div>
 

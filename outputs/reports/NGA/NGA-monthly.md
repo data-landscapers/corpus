@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: NGA
 ledger_rows: 136
 not_held: 8
-record: 5a0ff06c8659
+record: b372d33a69fd
 ---
 
 # News, Nov – Dec 2026
@@ -544,7 +544,7 @@ ThisDay reports that the Nigerian Communications Commission has published busine
 
 **[FG Launches Nigerian Design System to Make Government Digital Services Simpler and More Consistent](https://fmcide.gov.ng/fg-launches-nigerian-design-system-to-make-government-digital-services-simpler-and-more-consistent/)** — Federal Ministry of Communications, Innovation and Digital Economy, 7 December 2026
 
-Abuja launch 7 Dec 2026; Government Web Quality Index, AI site directory, WordPress and React starter kits.
+Nigeria launched a design system for government websites and digital services in Abuja on 7 December 2026. It gives public bodies shared standards, reusable components and starter kits. The launch also covered an index scoring government websites and an AI-powered directory of official sites.
 
 </div>
 
@@ -610,7 +610,7 @@ Ebonyi State's government asked police to arrest and prosecute eight named peopl
 
 **[SERAP gives Ebonyi governor 48 hours to withdraw petition against eight citizens over social media posts](https://serap-nigeria.org/serap-gives-ebonyi-governor-48-hours-to-withdraw-petition-against-eight-citizens-over-social-media-posts/)** — Socio-Economic Rights and Accountability Project (SERAP), 7 December 2026
 
-Open letter text: cybercrime, defamation and fake-news allegations; sharers and reposters also targeted.
+In an open letter dated 7 December 2026, SERAP asked Ebonyi State's governor to withdraw a reported police petition against eight citizens over critical posts and statements. The petition reportedly alleges cyberbullying, defamation, fake news and incitement. SERAP set a 48-hour period and said it would otherwise take legal action.
 
 </div>
 
@@ -618,7 +618,7 @@ Open letter text: cybercrime, defamation and fake-news allegations; sharers and 
 
 **[SERAP gives Nwifuru 48 hours to withdraw petition against social media critics](https://www.premiumtimesng.com/news/top-news/930927-serap-gives-nwifuru-48-hours-to-withdraw-petition-against-social-media-critics.html)** — Premium Times, 8 December 2026
 
-Open letter of 7 Dec 2026 on petition against eight critics; AGF and IGP copied; legal action threatened.
+The rights group SERAP gave Ebonyi State's governor 48 hours to withdraw a police petition against eight social media critics. Its open letter of 7 December 2026 threatened legal action.
 
 </div>
 
@@ -852,7 +852,7 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 **[After Katsina trenches open, Project BRIDGE moves South to Owerri](https://businessday.ng/technology/article/after-katsina-trenches-open-project-bridge-moves-south-to-owerri/)** — BusinessDay, 6 December 2026
 
-Naze ceremony; Imo graduate skills scheme; AfDB $200m, EBRD $100m, EU about €22m; $1.2bn private capital sought.
+Nigeria's federal government held a groundbreaking ceremony near Owerri, Imo State, for Project BRIDGE, a planned 90,000 km open-access fibre network. Construction activities had already begun in Katsina. The government is still seeking about US$1.2 billion in private investment to complete the financing.
 
 </div>
 
@@ -860,7 +860,7 @@ Naze ceremony; Imo graduate skills scheme; AfDB $200m, EBRD $100m, EU about €2
 
 **[Project BRIDGE: Abuja joins nationwide rollout of Nigeria's 90,000km fibre network](https://fmcide.gov.ng/project-bridge-abuja-joins-nationwide-rollout-of-nigerias-90000km-fibre-network/)** — Federal Ministry of Communications, Innovation and Digital Economy (Nigeria), 7 December 2026
 
-Dutse-Bwari ceremony 7 Dec 2026; Bauchi next; $1.6bn requirement; 30,000 km fibre held vs 120,000 km needed.
+Nigeria held a groundbreaking in Abuja on 7 December 2026 for Project BRIDGE, its national fibre rollout. The communications ministry put the funding requirement at USD 1.6 billion. It said about 30,000 km of terrestrial fibre exists, against an estimated need of 120,000 km.
 
 </div>
 
@@ -868,7 +868,7 @@ Dutse-Bwari ceremony 7 Dec 2026; Bauchi next; $1.6bn requirement; 30,000 km fibr
 
 **[EOI - Knowledge Exchange Coordinator (D-VIBE) - PITD](https://www.afdb.org/en/consultants/eoi-knowledge-exchange-coordinator-vibe-pitd-99246)** — African Development Bank, 8 December 2026
 
-MCDF backs BRIDGE PIU capacity building; backbone 35,000 km to 125,000 km; EOI closes 15 Dec 2026.
+The African Development Bank is recruiting a junior consultant in Abidjan to coordinate knowledge exchange for Nigeria's D-VIBE fibre project, also known as Project BRIDGE. The role links the project's implementation unit with peers and partners. Applications close on 15 December 2026.
 
 </div>
 
@@ -946,7 +946,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[2026: The year Africa’s two telecoms giants went shopping](https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026)** — TechCabal, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-IHS Towers buyout, Safaricom control, Maziv fibre, MoMo carve-out: infrastructure and fintech consolidation.
+A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed to buy the rest of IHS Towers, a deal still awaiting completion. Vodacom took control of Safaricom, although a court challenge to the Kenyan government's share sale continues on appeal.
 
 </div>
 
@@ -1728,7 +1728,7 @@ NIMASA said it will introduce the Maritime Electronic Management System. Its con
 
 **[NITDA launches automated portal to secure government websites](https://von.gov.ng/nitda-launches-automated-portal-to-secure-government-websites/)** — Voice of Nigeria, 7 December 2026
 
-Stakeholder workshop in Abuja; digitised registration and verification against impersonation sites.
+Nigeria's National Information Technology Development Agency has introduced an automated portal for registering .gov.ng domain names. It aims to simplify registration and improve checks on the institutions applying. The agency says this should help citizens tell official government websites from impostors.
 
 </div>
 
@@ -2000,7 +2000,7 @@ Google.org committed US$600,000 to the TechSocietal Development Foundation for N
 
 **[From Skills to Opportunity: Aligning Digital Skills Development with Nigeria's Future Workforce](https://www.worldbank.org/en/news/feature/2026/12/08/aligning-digital-skills-nigeria-future-workforce-mastercard-fdn)** — World Bank, 8 December 2026
 
-Edo GenAI tutoring pilot gains; Edo Innovation Hub skills baseline; teacher digital competency framework.
+A World Bank–Mastercard Foundation partnership is supporting digital skills work in Nigeria. The account cites a six-week AI tutoring pilot in Edo State, where participants gained in English, AI knowledge and digital skills. A teacher digital competency framework is now part of the National EdTech Strategy launched in November 2026.
 
 </div>
 
@@ -2378,7 +2378,7 @@ Nigeria's communications regulator lists subscribers for each internet service p
 
 **[NIGERIA CROPWATCH | JULY–SEPTEMBER 2026](https://www.linkedin.com/posts/esther-shupel-ibrahim-phd-05152b40_nigeria-cropwatch-julyseptember-2026-activity-7527671690990907392-MmWG)** — Esther Shupel Ibrahim (LinkedIn), 15 November 2026
 
-44% rainfall deficit, 1.5°C above 15-year mean; Sahel Savannah rainfall down 73%; humid south 18–27% above average.
+A post on NASRDA's CropWatch satellite monitoring covers July to September 2026. It reports a 44% rainfall deficit in Nigeria. Temperatures ran 1.5°C above the 15-year average. Rainfall fell 73% in the Sahel Savannah. The humid south recorded 18–27% above average.
 
 </div>
 

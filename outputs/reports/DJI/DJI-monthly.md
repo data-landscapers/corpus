@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: DJI
 ledger_rows: 24
 not_held: 10
-record: 07ff67b61ea9
+record: fc6c8c6f98d7
 ---
 
 # News, Nov – Dec 2026
@@ -60,7 +60,7 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 **[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Four instruments at EARDIP close: spectrum, licensing, Malabo-aligned cyber laws, regional ISAC; 2027-2029 roadmap.
+IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
 
 </div>
 
@@ -402,7 +402,7 @@ Summarised under [Training and skills](#training-and-skills).
 
 **[Transformation numérique : E-Skills entre dans sa phase opérationnelle](https://www.lanation.dj/transformation-numerique-e-skills-entre-dans-sa-phase-operationnelle/)** — La Nation, 8 December 2026
 
-First steering committee 6 Dec; free 42-model coding centre fitted out in 2027; employer needs survey with CCD.
+The steering committee of Djibouti's E-Skills project met for the first time on 6 December 2026 as it moves into implementation. The European Union is funding it with €7 million over 2025-2029. Plans include a free coding centre based on the 42 model, to be fitted out in 2027.
 
 </div>
 
@@ -424,7 +424,7 @@ First steering committee 6 Dec; free 42-model coding centre fitted out in 2027; 
 
 **[Le chef de l’Etat préside les travaux de la 17e séance du Conseil des ministres](https://www.adi.dj/article/139179)** — Agence Djiboutienne d’Information, 8 December 2026
 
-About 30 countries expected at FAJO 16-17 Dec; ANPH budgets FDJ 15m for 2027 biometric enrolment of disabled people.
+Djibouti's cabinet heard that the second African Official Gazettes Forum will meet there on 16 and 17 December 2026. Its themes include digitisation, artificial intelligence and the security of official publications. The disability agency also plans biometric enrolment of persons with disabilities in 2027.
 
 </div>
 

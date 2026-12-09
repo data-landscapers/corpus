@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: NAM
 ledger_rows: 42
 not_held: 8
-record: e835fb1a8ba2
+record: 43aaaa750eb4
 ---
 
 # News, Nov – Dec 2026
@@ -62,7 +62,7 @@ Namibia's Cabinet announced on 3 November 2026 that it had approved a revised Na
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -220,7 +220,7 @@ PowerCom's chief executive told a GIPF investment symposium in Windhoek on 12 No
 
 **[MTC Integrated Annual Report 2026](https://www.mtc.com.na/uploads/downloads/annual_reports/MTCIntegratedAnnualReport2026.pdf)** — Mobile Telecommunications Limited (MTC), 3 December 2026
 
-Year to 30 Sep 2026: strategy to 2028, data centre, fibre, enterprise ICT, capital spend and governance.
+Namibia's MTC has published its annual report for the year to 30 September 2026, the first under a strategy running to 2028. The operator aims to become a digital technology company and plans a Tier III data centre. It reports 5,222 km of fibre and 2.4 million customers.
 
 </div>
 
@@ -290,7 +290,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Beyond mobile connectivity: Inside MTC’s shift towards enterprise technology](https://technews.com.na/2026/12/07/beyond-mobile-connectivity-inside-mtcs-shift-towards-enterprise-technology/)** — TechNews Namibia, 7 December 2026
 
-FY2026: enterprise revenue up 95.2% to N$318.2m; 5,222 km fibre; 4G broadband reaches 89% of population.
+MTC's enterprise revenue rose 95.2% to N$318.2 million in the year to September 2026, about 7.8% of total revenue. The Namibian operator increased capital spending to N$747.9 million and extended its fibre to 5,222 km. It is considering borrowing to fund further investment.
 
 </div>
 
@@ -298,7 +298,7 @@ FY2026: enterprise revenue up 95.2% to N$318.2m; 5,222 km fibre; 4G broadband re
 
 **[MTC prepares data centre for oil and gas industry](https://theextractormagazine.com/2026/12/07/mtc-prepares-data-centre-for-oil-and-gas-industry/)** — The Extractor Magazine, 7 December 2026
 
-Data centre phase 2 and Tier III feasibility study; sovereign-cloud RFI closed 18 Sep 2026; cost and site undisclosed.
+Namibia's operator MTC says it has begun work on the second phase of its data centre project, partly to serve the emerging oil and gas industry. It is also studying a possible Tier III facility. The proposed investment still has to pass phased approvals on demand and returns.
 
 </div>
 
@@ -312,7 +312,7 @@ Data centre phase 2 and Tier III feasibility study; sovereign-cloud RFI closed 1
 
 **[MTC in talks with NamPower over possible fibre network collaboration](https://observer24.com.na/mtc-in-talks-with-nampower-over-possible-fibre-network-collaboration/)** — Windhoek Observer, 8 December 2026
 
-Dark-fibre dispute dating to the 2012 tripartite deal resolved after CRAN ruling; new fibre terms under negotiation.
+MTC is discussing possible fibre collaboration with the power utility NamPower. The operator said their long-running dispute over dark fibre, which dates from a 2012 agreement, had been resolved by 30 September 2026.
 
 </div>
 
@@ -738,7 +738,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[SASSCAL Hosts AgriWatch Prototype Verification Workshop in Windhoek](https://www.linkedin.com/posts/southern-african-science-service-centre-for-climate-change-and-adaptive-land-management-sasscal_sasscal-agriwatch-climateservices-activity-7531335654312595456-Ak-G)** — SASSCAL, 25 November 2026
 
-About 60 users review satellite crop and rangeland monitoring service; session on SASSCAL Data Portal access.
+SASSCAL held a workshop in Windhoek on 25 November 2026 for about 60 participants to test its AgriWatch prototype. The online service uses satellite data on rainfall, vegetation and temperature to monitor crops and rangeland, down to individual farms.
 
 </div>
 

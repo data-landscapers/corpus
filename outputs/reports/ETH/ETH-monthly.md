@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: ETH
 ledger_rows: 38
 not_held: 5
-record: b9aeb47724e6
+record: 724fecd9aa78
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ record: b9aeb47724e6
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -226,7 +226,7 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 
 **[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-EIB loans by country: ZAF EUR 121m, EGY 100.8m, ETH 94.6m, MOZ 19.6m, TZA 14m; signed 9 Oct 2026.
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
 
 </div>
 
@@ -390,7 +390,7 @@ Experts at a UN Economic Commission for Africa webinar on 30 November 2026 revie
 
 **[Ethiopia’s banks turn to Fayda digital ID for customer verification](https://www.biometricupdate.com/202612/ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification)** — Biometric Update, 7 December 2026
 
-All 30 banks integrated; 55.5m registrations, 218m authentications; 36-digit sector tokens replace stored ID numbers.
+All 30 Ethiopian banks have integrated the Fayda digital ID, a Faydaverse representative told a webinar reported in December 2026. He cited more than 55.5 million registrations and 218 million authentications. Sector-specific tokens are being introduced so banks can verify customers without storing full Fayda numbers.
 
 </div>
 
@@ -548,7 +548,7 @@ Ethiopia's MESOB chief executive said preparations have begun to open a one-stop
 
 **[Alto índice de satisfacción ciudadana centros de servicios en Etiopía](https://www.prensa-latina.cu/2026/12/07/alto-indice-de-satisfaccion-ciudadana-centros-de-servicios-en-etiopia/)** — Prensa Latina, 7 December 2026
 
-129 centres; 95% satisfaction vs 40-50% for conventional channels; 3,596 services identified, 287 federal.
+Ethiopia's civil service commissioner reported 129 Mesob one-stop service centres in operation. He put citizen satisfaction with them at 95%, against 40-50% for conventional channels. About 3,596 public services have been identified for integration into the system.
 
 </div>
 

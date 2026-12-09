@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: LBY
 ledger_rows: 23
 not_held: 3
-record: b96ded84f348
+record: 3666a8b72bbb
 ---
 
 # News, Nov – Dec 2026
@@ -308,7 +308,7 @@ Egypt's finance minister, Ahmed Kouchouk, offered to help Libya's Government of 
 
 **[Competition watchdog launches online complaints service](https://libyaobserver.ly/inbrief/competition-watchdog-launches-online-complaints-service)** — The Libya Observer, 8 December 2026
 
-Electronic submission via the council's website for suspected anti-competitive practices.
+Libya's Competition and Anti-Monopoly Council has launched a form on its website for reporting suspected competition violations online.
 
 </div>
 
@@ -372,7 +372,7 @@ Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis o
 
 **[اللجنة الوطنية الليبية للتربية والثقافة تبحث مع وزارة الدولة للاقتصاد الرقمي والذكاء الاصطناعي آليات تقييم الجاهزية الوطنية للذكاء الاصطناعي](https://lana.gov.ly/post.php?id=371628&lang=ar)** — وكالة الأنباء الليبية (LANA), 7 December 2026
 
-UNESCO national commission and digital-economy ministry plan RAM 2.0 assessment; introductory workshop agreed.
+Libya's national commission for education, culture and science met the digital economy and AI ministry on 6 December 2026. They discussed applying RAM 2.0, UNESCO's AI readiness assessment method. They agreed to hold an introductory workshop on it.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: TUN
 ledger_rows: 57
 not_held: 4
-record: bc5e75500ebe
+record: c9ba39fe54bf
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ The trade ministry's e-commerce director said the consultancy work on Tunisia's 
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -128,7 +128,7 @@ Tunisia's communication technologies minister, Sofiene Hemissi, told parliament 
 
 **[Avis d'appel d'offres n°08/2026 - cartographie des risques, registre des traitements de données personnelles et solution DLP](https://www.intt.tn/fr/index.php?actu=1093&typeactu=92)** — Instance Nationale des Télécommunications (Tunisia), 4 December 2026
 
-Two lots: personal-data processing register and risk map; data-loss-prevention tool; bids due 4 Jan 2027.
+Tunisia's National Telecommunications Authority issued a two-lot tender in December 2026. One lot covers a risk map and a register of its personal data processing. The other covers a tool to prevent data leaks, and firms may bid for either or both.
 
 </div>
 
@@ -644,7 +644,7 @@ Tunisia's insurance regulator, the Comité général des assurances, has moved i
 
 **[Douane tunisienne : Sinda 2, bodycams et services en ligne, le grand chantier de la modernisation](https://businessnews.com.tn/2026/12/07/douane-tunisienne-sinda-2-bodycams-et-services-en-ligne-le-grand-chantier-de-la-modernisation/1432563/)** — Business News, 7 December 2026
 
-Bodycams for all customs units from January 2027; online vehicle permits for Tunisians abroad trialled Q1 2027.
+Tunisian Customs said on 7 December 2026 that it will begin equipping its units with body cameras from January 2027. First applications of its new Sinda 2 system are due for testing in early 2027. Online services for Tunisians abroad are also to be trialled in that quarter.
 
 </div>
 
@@ -812,7 +812,7 @@ A Tunisian customs officer said on 1 December 2026 that AI would be added the fo
 
 **[BTK Bank annonce le lancement de Kridi’Bclic, sa nouvelle plateforme digitale de crédit](https://www.businessnews.com.tn/2026/12/08/btk-bank-annonce-le-lancement-de-kridibclic-sa-nouvelle-plateforme-digitale-de-credit/1432899/)** — Business News, 8 December 2026
 
-Loan applications at retailers' tills and e-commerce sites, appliance sellers first; NEXT by BTK app integration planned.
+Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 December 2026. Customers can simulate, apply for and track a loan in partner shops and on their e-commerce sites.
 
 </div>
 
@@ -864,7 +864,7 @@ The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-bas
 
 **[UE - MENA: Appui total au commerce électronique](https://www.mosaiquefm.net/fr/national-tunisie/1539579/commerce-electronique-11-8-millions-deuros-pour-huit-pays)** — Mosaïque FM, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
 
-EUR 11.8m regional project, eight MENA states; 110 SMEs supported; EU ambassador Perrone on e-commerce pillars.
+The EU's ambassador to Tunisia stressed the value of e-commerce for small firms. Sixteen Tunisian experts were certified to support 110 of them. The work is part of a EUR 11.8 million digital trade project. It spans eight countries in the Middle East and North Africa.
 
 </div>
 

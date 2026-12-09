@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: NER
 ledger_rows: 18
 not_held: 1
-record: 37d271e96750
+record: e4410741a411
 ---
 
 # News, Nov – Dec 2026
@@ -170,7 +170,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Souveraineté numérique et modernisation des télécoms : Le Ministre Hamani Kargné en visite d’inspection au siège et dans les installations techniques de Niger Télécoms](https://mcnti.gouv.ne/souverainete-numerique-et-modernisation-des-telecoms-le-ministre-hamani-kargne-en-visite-dinspection-au-siege-et-dans-les-installations-techniques-de-niger-telecoms/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
 
-Ministry visit, 3 December 2026; five priorities for the state operator, from core-network upgrade to data sovereignty.
+Niger's communications minister, Hamani Kargné, inspected the headquarters and technical sites of Niger Télécoms on 3 December 2026. The account sets five aims for the state operator: modern infrastructure, better and affordable service, wider coverage, competitiveness and digital sovereignty.
 
 </div>
 
@@ -178,7 +178,7 @@ Ministry visit, 3 December 2026; five priorities for the state operator, from co
 
 **[Niger Weighs Revival of State Telecom Operator That Has Lost Over a Quarter of Mobile Customers](https://www.ecofinagency.com/news-digital/0712-61550-niger-weighs-revival-of-state-telecom-operator-that-has-lost-over-a-quarter-of-mobile-customers)** — Ecofin Agency, 7 December 2026
 
-State operator down to 5% of mobile, 3% of mobile internet (2025); turnaround plan ordered; Zamani merger stalled.
+Niger's government has asked the state operator Niger Telecoms for detailed project proposals and a recovery roadmap. The company held 5% of the mobile market and 3% of mobile internet at the end of 2025. Funding is uncertain, and no progress has been publicly reported on a merger with Zamani Telecom announced in 2023.
 
 </div>
 
@@ -192,7 +192,7 @@ State operator down to 5% of mobile, 3% of mobile internet (2025); turnaround pl
 
 **[Fibre optique au Tchad : Face aux limites de qualité de service chez Camtel, N’Djamena se tourne vers le Niger](https://leconomie.info/article/fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-ndjamena-se-tourne-vers-le-niger)** — L’Economie, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-559 km DTS leg as a route around Cameroon transit; works ran from May 2023; six provinces still unconnected.
+Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, opening the prospect of an internet route through Niger. It would reduce reliance on transit through Cameroon. L'Economie notes that service is not yet assured and six provinces remained unconnected in September.
 
 </div>
 

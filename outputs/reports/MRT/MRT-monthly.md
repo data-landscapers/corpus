@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MRT
 ledger_rows: 24
 not_held: 3
-record: b1be814c3d30
+record: 703f1fc01b73
 ---
 
 # News, Nov – Dec 2026
@@ -366,7 +366,7 @@ Mauritania's mining ministry has put into service a platform that tracks mining 
 
 **[Avis d'attribution définitive de marché d'entente directe - Fourniture de licences Microsoft](https://marchespublics.gov.mr/api/files/d8a09721-0462-491a-88b4-be167f9b7f19_Avis_d'attribution_definitive_Marche_ED-Microsoft.pdf)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration (Mauritania), 4 December 2026
 
-Market 2126/F/016: US$6,190,389 excl. tax, 36 months, direct award to Microsoft Ireland, dated 27 Aug 2026.
+Mauritania's digital transformation ministry published a final award notice on 4 December 2026 for Microsoft licences. The contract went by direct award to Microsoft's Irish operating company for US$6,190,389 excluding tax, over 36 months.
 
 </div>
 
@@ -374,7 +374,7 @@ Market 2126/F/016: US$6,190,389 excl. tax, 36 months, direct award to Microsoft 
 
 **[La Mauritanie renouvelle son contrat Microsoft : 6,19 millions de dollars](https://techrek.info/fr/contrat-mauritanie-microsoft-2026/)** — Tech Rek, 6 December 2026
 
-US$6.19m excl. tax, three years, direct award to Microsoft Ireland, notice of 4 Dec 2026; mail licences 20–30% used.
+Mauritania renewed its Microsoft licence contract by direct award for three years at US$6.19 million excluding tax. The final award notice of 4 December 2026 does not state the number or types of licences. The country's first partnership agreement with Microsoft dates from 2003.
 
 </div>
 

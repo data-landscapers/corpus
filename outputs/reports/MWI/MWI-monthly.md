@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MWI
 ledger_rows: 42
 not_held: 28
-record: ab3f0ca8e22c
+record: d475afd73fc1
 ---
 
 # News, Nov – Dec 2026
@@ -500,7 +500,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Govt promises December pay as November salaries remain unpaid](https://malawi24.com/2026/12/07/govt-promises-december-pay-as-november-salaries-remain-unpaid/)** — Malawi24, 7 December 2026
 
-New HCM payroll system held up November civil-service pay; Accountant General promises December on time.
+Malawi's Accountant General's office said it had fixed the faults in the new payroll system that disrupted November civil service salaries. It said December pay would be on time. Two teachers said on 7 December 2026 that they were still waiting for November's salary.
 
 </div>
 
@@ -508,7 +508,7 @@ New HCM payroll system held up November civil-service pay; Accountant General pr
 
 **[Govt leaves 35% of civil servants waiting for salaries](https://malawi24.com/2026/12/08/govt-leaves-35-of-civil-servants-waiting-for-salaries/)** — Malawi24, 8 December 2026
 
-New HCM payroll system blamed; 65% paid by 7 Dec 2026; strikes at Salima and Queen Elizabeth hospitals.
+Over a third of Malawi's civil servants were still without November salaries on 7 December 2026, after the switch to a new payroll system, Malawi24 reports. The ICT ministry blamed institutions' difficulty in adapting to it. Health workers at two hospitals went on strike.
 
 </div>
 
@@ -750,7 +750,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
+Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: UGA
 ledger_rows: 61
 not_held: 10
-record: a232d8a447c8
+record: 1d217145c023
 ---
 
 # News, Nov – Dec 2026
@@ -54,7 +54,7 @@ record: a232d8a447c8
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -92,7 +92,7 @@ Over 4,500 public Wi-Fi operators have sought community internet licences or age
 
 **[1,500 Wi-Fi hotspot operators agree to pay extra taxes](https://www.independent.co.ug/1500-wi-fi-hotspot-operators-agree-to-pay-extra-taxes/)** — The Independent, 6 December 2026
 
-ICT committee report; tiered licensing urged, Shs148bn lost-tax claim unverified, amnesty to 12 Dec 2026.
+A Ugandan parliamentary committee reported that about 1,500 of an estimated 4,000 public Wi-Fi hotspot operators had registered with the communications regulator. It recommended tiered licensing for small resellers and an independent check of a claimed Shs148 billion in lost tax. The ICT minister extended the amnesty to 12 December 2026.
 
 </div>
 
@@ -228,7 +228,7 @@ Uganda's business registry, URSB, has received ISO/IEC 27001:2022 certification 
 
 **[Uganda’s ITC Becomes First Training College in Africa to Attain ISO/IEC 27001:2022 Certification](https://nilepost.co.ug/news/393509/ugandas-itc-becomes-first-training-college-in-africa-to-attain-iso-iec-270012022-certification)** — Nilepost, 8 December 2026
 
-Insurance Training College certified via NITA-U programme covering 10 organisations; handed over 8 Dec 2026.
+Uganda's Insurance Training College has received ISO/IEC 27001:2022 certification for information security management, reported as a first for an African training college. The National Information Technology Authority supported the process. The college was one of 10 organisations the authority selected.
 
 </div>
 
@@ -592,7 +592,7 @@ Pesapal joined the Interswitch switching network in Uganda, announced on 24 Nove
 
 **[MTN MoMo Launches Cross-Border Merchant Payments AcrossEA](https://www.galaxyfm.co.ug/2026/12/08/mtn-momo-launches-cross-border-merchant-payments-across-east-africa-and-china/)** — Galaxy FM, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Corridors to Kenya, Tanzania, Rwanda via M-Pesa, MTN Rwanda and TerraPay; China via Alipay.
+MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 2026. Its customers can pay participating merchants in Kenya, Tanzania, Rwanda and China from their wallets. TerraPay connects the East African payments, and Alipay is the partner for China.
 
 </div>
 
@@ -688,7 +688,7 @@ Uganda's Foreign Affairs Ministry says it will launch E-Balozi, a system to auto
 
 **[HON. ADONIA AYEBARE LAUNCHES THE INTEGRATED FOREIGN AFFAIRS SYSTEM (IFAS) TO ADVANCE DIGITAL TRANSFORMATION OF UGANDA’S DIPLOMATIC SERVICE](https://www.mofa.go.ug/article/hon-adonia-ayebare-launches-integrated-foreign-affairs-system-ifas-advance-digital)** — Ministry of Foreign Affairs, Uganda, 7 December 2026
 
-Launched 7 Dec 2026 in Kampala; built with GovNet Services, links headquarters and missions abroad.
+Uganda's Ministry of Foreign Affairs launched the Integrated Foreign Affairs System on 7 December 2026. Built with GovNet Services, it is designed to automate departmental processes and records and to link headquarters with missions abroad.
 
 </div>
 
@@ -974,7 +974,7 @@ The Uganda Communications Commission launched a postal and courier campaign, Saf
 
 **[Paratus Uganda now connects essential services](https://www.itweb.co.za/article/paratus-uganda-now-connects-essential-services/wbrpO7g2dQmvDLZn)** — ITWeb South Africa, 8 December 2026
 
-Starlink service at preferential pricing for health, education, agriculture and NGOs in rural Uganda.
+Paratus Uganda said it offers a Starlink-based satellite service at preferential prices to qualifying organisations where land networks are limited or absent. Health and education are the main focus, followed by agriculture and non-governmental organisations.
 
 </div>
 

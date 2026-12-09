@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: COG
 ledger_rows: 21
 not_held: 6
-record: a68cbe41a60e
+record: f81a668ee47f
 ---
 
 # News, Nov – Dec 2026
@@ -50,7 +50,7 @@ record: a68cbe41a60e
 
 **[Congo PATN: appel à manifestations d'intérêt N°09/MPTEN/PATN-UCP/SC/SFQC/2026, cabinet d'assistance technique pour la Delivery Unit](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485458)** — Ministère des Postes, des Télécommunications et de l'Économie numérique (Congo); World Bank procurement notice, 3 December 2026
 
-REOI closes 15 Dec 2026: 12-month PPP, finance and legal advice, incl. AI, interoperability, data-hosting texts.
+Congo's digital economy ministry is seeking expressions of interest from firms to advise the Delivery Unit of its World Bank-financed digital transformation project. The work covers project financing, public-private partnerships and legal advice across digital reforms. Submissions close on 15 December 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MOZ
 ledger_rows: 48
 not_held: 15
-record: da259d975c8d
+record: e25b9f2e8bc6
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 
 **[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-EIB loans by country: ZAF EUR 121m, EGY 100.8m, ETH 94.6m, MOZ 19.6m, TZA 14m; signed 9 Oct 2026.
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
 
 </div>
 
@@ -380,7 +380,7 @@ Mozambique's communications regulator announced a US$35 million telecoms infrast
 
 **[Debate sobre espaço cívico digital projecta serviços mais acessíveis, protecção de dados e maior participação cidadã](https://intic.gov.mz/debate-sobre-espaco-civico-digital-projecta-servicos-mais-acessiveis-proteccao-de-dados-e-maior-participacao-cidada/)** — INTIC (Mozambique), 7 December 2026
 
-INTIC account of IMD civic-space conference, 3 Dec 2026; INCM: about 35% of population online in 2025.
+A conference in Maputo on 3 December 2026 discussed digital public infrastructure, interoperability of state systems, data protection and online participation. About 80 people attended. The account cites regulator figures showing that about 35% of Mozambicans used the internet in 2025.
 
 </div>
 
@@ -670,7 +670,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[Agência de Transformação Digital e a Central de Aquisições unem-se para digitalizar as contratações públicas](https://mznews.co.mz/agencia-de-transformacao-digital-e-a-central-de-aquisicoes-unem-se-para-digitalizar-as-contratacoes-publicas/)** — MZNews, 8 December 2026
 
-ATDI–CAE MoU signed 7 Dec 2026 on e-procurement platform e-CP; interoperability, data quality; three years, renewable.
+Mozambique's digital transformation agency and State Procurement Centre signed a memorandum on 7 December 2026 to digitise public procurement. The agency is to support the electronic procurement platform, system interoperability and data quality. The agreement runs for three years and is renewable.
 
 </div>
 
@@ -796,7 +796,7 @@ Mozambique's communications ministry asked consultants on 20 November 2026 to ex
 
 **[INTIC reforça capacidades nacionais de Segurança Cibernética e a implementação do modelo SIM3](https://intic.gov.mz/intic-reforca-capacidades-nacionais-de-seguranca-cibernetica-e-consolida-o-posicionamento-de-mocambique-em-africa-na-implementacao-do-modelo-sim3/)** — INTIC (Mozambique), 8 December 2026
 
-16 SIM3-certified staff, second in Africa after Kenya (20); cyber strategy revision to 2026–2030; OCF training MoU.
+Mozambique's ICT institute, INTIC, is attending a workshop in Rabat on maturity standards for cyber incident response teams. By its figures, 16 Mozambicans are certified in the SIM3 model, second in Africa to Kenya. It is also preparing a cybersecurity strategy for 2026-2030.
 
 </div>
 

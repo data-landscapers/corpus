@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: XAF
 ledger_rows: 117
 not_held: 3
-record: c0f31a926dde
+record: 8a8d1ab0916e
 ---
 
 # News, Nov – Dec 2026
@@ -1326,7 +1326,7 @@ Summarised under [National statistics](#national-statistics).
 
 **[2026: The year Africa’s two telecoms giants went shopping](https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026)** — TechCabal, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-IHS Towers buyout, Safaricom control, Maziv fibre, MoMo carve-out: infrastructure and fintech consolidation.
+A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed to buy the rest of IHS Towers, a deal still awaiting completion. Vodacom took control of Safaricom, although a court challenge to the Kenyan government's share sale continues on appeal.
 
 </div>
 
@@ -1364,7 +1364,7 @@ Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for
 
 **[Six cohorts in, Visa Accelerator start-ups have combined portfolio value of $1.5bn](https://www.itweb.co.za/article/six-cohorts-in-visa-accelerator-start-ups-have-combined-portfolio-value-of-15bn/j5alrMQAXDGMpYQk)** — ITWeb South Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-125 fintechs over six cohorts raised $150m+; cohort six of 21 start-ups from nine countries, Cape Town demo day.
+The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine countries, closed with a demo day in Cape Town in late November. The 125 firms across six cohorts have raised more than $150 million since taking part. Their combined portfolio value is put at over $1.5 billion.
 
 </div>
 
@@ -1530,7 +1530,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Maroc : une formation à Rabat pour le renforcement des Centres nationaux africains de riposte aux incidents cyber](https://mafrique.ma/2026/12/07/maroc-rabat-abrite-dune-formation-pour-le-renforcement-des-centres-nationaux-africains-de-riposte-aux-incidents-cyber/)** — Mafrique, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-Full opening account, 7 Dec 2026: EU and German envoys speak; 2027 continental training programme announced.
+Morocco's information systems security directorate opened a training programme in Rabat on 7 December 2026 for representatives of more than 20 African countries. It aims to strengthen national incident response and security operations centres. Partners are the African Network of Cybersecurity Authorities and the German agency GIZ.
 
 </div>
 
@@ -1544,7 +1544,7 @@ Full opening account, 7 Dec 2026: EU and German envoys speak; 2027 continental t
 
 **[Al Akhawayn mobilise le MIT et UC Berkeley pour la cybersécurité en Afrique](https://www.infomediaire.net/the-global-clinic-africa-al-akhawayn-cybersecurite/)** — Infomediaire, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-Ifrane Declaration signed by nine; student cyber clinics for African SMEs and health facilities, African-led.
+Al Akhawayn University launched a cybersecurity clinic initiative for Africa with a consortium co-led by MIT and UC Berkeley. Teams of Moroccan, sub-Saharan and American students are to help African organisations that have limited means to protect themselves.
 
 </div>
 
@@ -1604,7 +1604,7 @@ Vodacom Group, Safaricom Ethiopia and the African Union Commission held a webina
 
 **[African Union, UN Women and Spotlight Initiative launch policy brief on technology-facilitated violence against women and girls](https://au.int/en/pressreleases/20261208/african-union-un-women-and-spotlight-initiative-launch-landmark-policy-brief)** — African Union, 8 December 2026
 
-Brief attached; 28% of women in five countries report online violence; calls for AI-abuse laws, platform duties.
+The African Union Commission, UN Women and the Spotlight Initiative published a policy brief on technology-facilitated violence against women and girls. It cites a finding that 28% of women surveyed in five African countries had experienced online violence.
 
 </div>
 
@@ -1696,7 +1696,7 @@ An opinion article of December 2026 argues that fraud and weak redress drive wom
 
 **[African Permanent Representatives’ Committee Opens 53rd Ordinary Session Ahead of the 2027 Summit](https://au.int/en/pressreleases/20261204/african-union-permanent-representatives-committee-opens-53rd-ordinary)** — African Union, 4 December 2026
 
-40th AU Assembly set for 30-31 Jan 2027, Executive Council from 27 Jan; 81% of programme budget partner-funded.
+The African Union's Permanent Representatives' Committee opened its 53rd session in Addis Ababa, preparing for the January 2027 summit. The Commission chairperson said international partners still finance about 81% of the Union's programme budget.
 
 </div>
 
@@ -1754,7 +1754,7 @@ Luno and Circle signed a non-binding memorandum of understanding on 1 December 2
 
 **[DFC and African Development Bank sign partnership framework at U.S.–Africa Business Summit in Mauritius](https://platformafrica.com/2026/12/07/dfc-and-african-development-bank-sign-partnership-framework-at-u-s-africa-business-summit-in-mauritius/)** — Platform Africa, 7 December 2026
 
-Letter of intent signed 7 Dec 2026 in Mauritius; no figure, digital infrastructure named among sectors.
+The US International Development Finance Corporation and the African Development Bank signed a letter of intent for a partnership framework in Mauritius on 7 December 2026. No sum was stated. The US director at the Bank named digital infrastructure among the sectors of interest.
 
 </div>
 
@@ -1768,7 +1768,7 @@ Letter of intent signed 7 Dec 2026 in Mauritius; no figure, digital infrastructu
 
 **[OECD and AfCFTA Secretariat sign Memorandum of Understanding to strengthen co-operation](https://www.oecd.org/en/about/news/announcements/2026/12/oecd-and-african-continental-free-trade-area-secretariat-sign-memorandum-of-understanding-to-strengthen-co-operation.html)** — OECD, 8 December 2026
 
-Signed in Paris by Cormann and Mene; digital trade protocol, competition, investment and statistics cooperation.
+The OECD and the AfCFTA Secretariat signed a memorandum of understanding in Paris in December 2026. Cooperation includes implementing the trade area's protocols on investment, competition and digital trade. It also covers investment policy reform, data collection, statistics and research.
 
 </div>
 

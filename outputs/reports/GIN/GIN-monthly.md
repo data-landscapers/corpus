@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: GIN
 ledger_rows: 19
 not_held: 2
-record: 306e4a1bff3b
+record: 12c5d44237cb
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Couverture internet en Guinée: plus de 200 quartiers et districts encore hors réseau, l’intérieur du pays en retrait](https://www.africaguinee.com/couverture-internet-en-guinee-plus-de-200-quartiers-et-districts-encore-hors-reseau-linterieur-du-pays-en-retrait/)** — Africaguinee, 6 December 2026
 
-ARPT Q2 2026: 95% of 3,785 localities covered; 51 white and 150 grey zones; Faranah lowest at 89.69%.
+Guinea's regulator ARPT recorded 205 of 3,785 neighbourhoods and districts without mobile coverage in the second quarter of 2026. All were outside Conakry. Faranah had the lowest coverage, at 89.69%.
 
 </div>
 
@@ -218,7 +218,7 @@ Guineenne de Monetique shareholders met on 25 November 2026. They heard that Nim
 
 **[Gbessia : la délivrance des extraits de naissance numériques suspendue depuis deux mois faute de papier sécurisé](https://agpguinee.com/gbessia-la-delivrance-des-extraits-de-naissance-numeriques-suspendue-depuis-deux-mois-faute-de-papier-securise/)** — Agence Guinéenne de Presse, 7 December 2026
 
-No secure paper since 6 October; some Conakry communes four months without; officer warns against paid fixers.
+Conakry's Gbessia commune has not issued digital birth extracts since 6 October 2026 because secure paper has run out. Its civil registration officer said other communes were affected too, some for up to four months.
 
 </div>
 
@@ -292,7 +292,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Guinée/Sécurité routière : la police nationale engage la digitalisation du paiement des contraventions](https://agpguinee.com/guinee-securite-routiere-la-police-nationale-engage-la-digitalisation-du-paiement-des-contraventions/)** — Agence Guinéenne de Presse, 8 December 2026
 
-157 road-police officers trained 30 Nov-7 Dec 2026; Treasury backs e-payment of fines for revenue traceability.
+Guinea's national police have started to digitise fixed traffic fines and introduce electronic payment. A session from 30 November to 7 December 2026 trained 157 road police officers.
 
 </div>
 
@@ -306,7 +306,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MDG
 ledger_rows: 27
 not_held: 5
-record: 4dfb0506f5b3
+record: 79af02ee1873
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on 
 
 **[Lutte contre la cybercriminalité : les députés adoptent la Convention de Hanoï](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-les-deputes-adoptent-la-convention-de-hanoi/)** — Assemblée nationale de Madagascar, 8 December 2026
 
-National Assembly passes bill 043/2026 authorising ratification of UN Convention against Cybercrime, 8 Dec 2026.
+Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the UN Convention against Cybercrime. The convention was signed in Hanoi in October 2025.
 
 </div>
 
@@ -418,7 +418,7 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 
 **[Madagascar et l’OMCIA : un engagement renforcé dans le développement de l’intelligence artificielle](https://www.assemblee-nationale.mg/fr/article/madagascar-et-lomcia-un-engagement-renforce-dans-le-developpement-de-lintelligence-artificielle/)** — Assemblée nationale de Madagascar, 8 December 2026
 
-Bill 044/2026 authorises ratifying China-initiated WAICO founding agreement; 29 signatories at Shanghai, July 2026.
+Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the agreement founding the World AI Cooperation Organization. China initiated the body, and 29 countries signed the agreement in Shanghai on 16 July 2026.
 
 </div>
 
@@ -490,7 +490,7 @@ Madagascar's statistics institute INSTAT held a five-day workshop in Antananariv
 
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
+Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: ZAF
 ledger_rows: 105
 not_held: 14
-record: 21fd8fabf55a
+record: 15b7ff523a5d
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ South Africa's regulator ICASA published a Discussion Document on 30 October 202
 
 **[Discussion Document on the impact of Over-the-Top (OTT) Services on licensees and the regulatory framework in South Africa (ICASA General Notice 4306 of 2026, Government Gazette 55868)](https://www.gazettefinder.co.za/gazettes/government-gazette/2026/55868/government-gazette-55868-2026-12-07.pdf)** — Independent Communications Authority of South Africa (Government Gazette), 7 December 2026
 
-Section 4B inquiry into OTT effects on telecoms, broadcasting and postal licensees; questions on regulatory parity.
+South Africa's regulator ICASA has gazetted a discussion document on how over-the-top services affect telecommunications, broadcasting and postal licensees. It asks whether new rules or other intervention are needed. The notice allows 60 working days for written representations.
 
 </div>
 
@@ -76,7 +76,7 @@ Section 4B inquiry into OTT effects on telecoms, broadcasting and postal license
 
 **[ICASA publishes discussion document on over-the-top services for public comment](https://www.icasa.org.za/news/2026/icasa-publishes-discussion-document-on-over-the-top-services-for-public-comment)** — ICASA, 8 December 2026
 
-OTT inquiry discussion document; release says 45 working days to comment, the gazetted notice says sixty.
+ICASA has invited comment on how over-the-top services affect South Africa's communications, broadcasting and postal licensees. Its media release gives 45 working days, but the gazetted notice gives 60.
 
 </div>
 
@@ -172,7 +172,7 @@ South Africa's Information Regulator announced on 4 December 2026 that it had is
 
 **[Araxi will take Meta on to the bitter end](https://www.itweb.co.za/article/araxi-will-take-meta-on-to-the-bitter-end/DZQ58MV8WROvzXy2)** — ITWeb South Africa, 8 December 2026
 
-Tribunal hearing set for May 2027; possible High Court damages claim; GovChat ceased operations after business rescue.
+Araxi said the Competition Tribunal is set to hear the case against Meta in May 2027. The Competition Commission is prosecuting Meta for trying to remove the GovChat citizen-government service from the WhatsApp Business API. GovChat has ceased operations, and Araxi said it may also claim damages in the High Court.
 
 </div>
 
@@ -872,7 +872,7 @@ South Africa's state logistics company Transnet declared force majeure on 6 Dece
 
 **[Minister Barbara Creecy speaks on Transnet Port Terminals force majeure declaration](https://www.gov.za/news/media-statements/minister-barbara-creecy-speaks-transnet-port-terminals-force-majeure)** — South African Government, 7 December 2026
 
-Transport minister confirms NAVIS recovery complete; phased restoration; government says no data compromised.
+South Africa's transport minister said Transnet Port Terminals had completed recovery of its NAVIS terminal operating system after a cybersecurity incident. Services were being restored in phases following the company's declaration of force majeure. The government said containment of the threat had prevented any compromise of data.
 
 </div>
 
@@ -896,7 +896,7 @@ Transnet Port Terminals declared force majeure across its five container termina
 
 **[Transnet Port Terminals resumes container operations](https://www.sanews.gov.za/index.php/south-africa/transnet-port-terminals-resumes-container-operations)** — SAnews, 8 December 2026
 
-All container terminals loading vessels again at about 70% capacity; Navis malware neutralised; no data compromise.
+Transnet Port Terminals said on 8 December 2026 that all its container terminals had resumed loading and offloading after a cyber incident. Container operations were at about 70% capacity. It said no data compromise had been detected, and force majeure remains in place.
 
 </div>
 
@@ -910,7 +910,7 @@ All container terminals loading vessels again at about 70% capacity; Navis malwa
 
 **[South Africa: Threat level High](https://mybroadband.co.za/news/security/682213-south-africa-threat-level-high.html)** — MyBroadband, 7 December 2026
 
-HostAfrica server credentials read by attacker; 146 firms hit by ransomware in 2026; regulator monitoring.
+The web host HostAfrica said an attacker had read certain server credentials, disrupting its domains until services were restored on 3 December 2026. A security analyst counted at least 146 South African companies hit by ransomware in 2026. The Information Regulator said it was monitoring the rise in reported compromises.
 
 </div>
 
@@ -1114,7 +1114,7 @@ South Africa's revenue service (SARS) and the National Consumer Commission agree
 
 **[Chief Justice Mandisa Maya flags incomplete magistrates' court data in 10th Annual Judicial Report](https://www.ewn.co.za/2026/12/07/chief-justice-mandisa-maya-flags-incomplete-magistrates-court-data-in-10th-annual-judicial-report)** — Eyewitness News, 7 December 2026
 
-Justice department systems cannot record case durations; web-based tracking tool due January 2027.
+South Africa's 10th Annual Judicial Report again lacks data on how long magistrates' court cases take, because the justice department's information systems cannot record it. Chief Justice Mandisa Maya presented the report. A web-based tracking tool is due to roll out in January 2027.
 
 </div>
 
@@ -1122,7 +1122,7 @@ Justice department systems cannot record case durations; web-based tracking tool
 
 **[Keynote Address by the Chief Justice of the Republic of South Africa: Justice MML Maya - Judiciary Day, Presentation of the Annual Judiciary Report 2025/26](https://www.judiciary.org.za/images/Chief_Justice_Speeches/Judiciary%20Day%20Keynote%20Address%20by%20Chief%20Justice%20Maya%20-%207%20December%202026.pdf)** — Judiciary of the Republic of South Africa, 7 December 2026
 
-Tenth report covers FY 2025/26; District Courts finalised 94% of 2.98m criminal cases; no duration data.
+South Africa's Chief Justice presented the 2025/26 Annual Judiciary Report on 7 December 2026. District courts finalised 94% of their criminal caseload. She said the justice department's information systems cannot yet supply the data the standards require, so the figures do not show how long cases took.
 
 </div>
 
@@ -1136,7 +1136,7 @@ Tenth report covers FY 2025/26; District Courts finalised 94% of 2.98m criminal 
 
 **[NHLS takes pilot modernised electronic lab testing to Gauteng](https://www.sanews.gov.za/south-africa/nhls-takes-pilot-modernised-electronic-lab-testing-gauteng)** — SAnews, 8 December 2026
 
-NOEST live 17 Nov 2026 at two Gauteng sites; all 22 Kibler Park specimens processed electronically; pilot only.
+South Africa's National Health Laboratory Service put an electronic test-ordering and specimen-tracking system live at two Gauteng sites on 17 November 2026. Facilities can request tests, track specimens and receive results through it. The service describes it as a pilot, not the start of a national rollout.
 
 </div>
 
@@ -1586,7 +1586,7 @@ Le Shift Lab, an incubator set up by the French embassy with Wits University's T
 
 **[Six cohorts in, Visa Accelerator start-ups have combined portfolio value of $1.5bn](https://www.itweb.co.za/article/six-cohorts-in-visa-accelerator-start-ups-have-combined-portfolio-value-of-15bn/j5alrMQAXDGMpYQk)** — ITWeb South Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-125 fintechs over six cohorts raised $150m+; cohort six of 21 start-ups from nine countries, Cape Town demo day.
+The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine countries, closed with a demo day in Cape Town in late November. The 125 firms across six cohorts have raised more than $150 million since taking part. Their combined portfolio value is put at over $1.5 billion.
 
 </div>
 
@@ -1786,7 +1786,7 @@ Young innovators from UniPods in South Africa, Rwanda, Malawi, Zambia and Togo a
 
 **[From learning to earning: MTN SA Foundation celebrates 743 digital skills graduates](https://www.itweb.co.za/article/from-learning-to-earning-mtn-sa-foundation-celebrates-743-digital-skills-graduates/O2rQGMAE1LWMd1ea)** — ITWeb South Africa, 8 December 2026
 
-743 graduates from 6,800 applicants; nearly two-thirds women; 2,500+ youth reached since 2023 launch.
+The MTN SA Foundation reported that 743 unemployed young people graduated from its six-month digital skills programme in 2026. Training covered AI, cybersecurity, data analytics and systems development. The programme has reached more than 2,500 young people since 2023.
 
 </div>
 
@@ -1880,7 +1880,7 @@ South Africa's communications regulator ICASA and the Internet Service Providers
 
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
+Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
 
 </div>
 

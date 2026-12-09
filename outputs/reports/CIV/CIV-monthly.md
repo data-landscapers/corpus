@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: CIV
 ledger_rows: 49
 not_held: 9
-record: 930132b5afdf
+record: a9dbdde321c3
 ---
 
 # News, Nov – Dec 2026
@@ -174,7 +174,7 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 
 **[12ᵉ CIRCAF : Pascal Brou AKA passe le flambeau du RIARC à Halimé Assadya Ali](https://news.abidjan.net/articles/750316/12-circaf-pascal-brou-aka-passe-le-flambeau-du-riarc-a-halime-assadya-ali)** — Abidjan.net, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Adopted recommendations: African-language moderation, minors' protection, platform transparency, AI framing.
+African communication regulators ended their 12th conference in N'Djamena, where Chad took over the network's presidency from Côte d'Ivoire. Participants backed a permanent contact committee with digital platforms. They also made recommendations on moderation in African languages, protection of minors and the use of artificial intelligence.
 
 </div>
 
@@ -804,7 +804,7 @@ Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap 
 
 **[Cour des comptes : 56 magistrats formés à l’intelligence artificielle pour moderniser le contrôle des finances publiques](https://www.akwabanews.ci/economie/cour-des-comptes-56-magistrats-formes-a-lintelligence-artificielle-pour-moderniser-le-controle-des-finances-publiques/)** — AkwabaNews, 7 December 2026
 
-56 magistrates, 7-11 December 2026, Yamoussoukro; specialised audit sessions from 2027; internal AI-use rules urged.
+Côte d'Ivoire's Court of Accounts began a five-day course in Yamoussoukro on 7 December 2026 to train 56 magistrates to use AI in auditing public finances. Specialised sessions are to follow from 2027. The court's president called for internal usage rules and protection of confidential data.
 
 </div>
 

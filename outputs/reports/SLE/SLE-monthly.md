@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SLE
 ledger_rows: 35
 not_held: 4
-record: b75279f368a2
+record: c65809f662c9
 ---
 
 # News, Nov – Dec 2026
@@ -190,7 +190,7 @@ The West Africa Integration and Investment Summit closed in Sierra Leone on 18 N
 
 **[Telecom Operators Seek NatCA’s Intervention Amid Rising Operational Costs](https://truthmedia.sl/telecom-operators-seek-natcas-intervention-amid-rising-operational-costs/)** — Truth Media, 8 December 2026
 
-Proposal pending over four months; diesel up from NLe25 to NLe45 a litre since February 2026.
+Sierra Leone's telecom operators reportedly asked the regulator, NatCA, for a tariff adjustment more than four months ago and await a position. Rising costs include diesel, up from NLe25 a litre in February 2026 to NLe45.
 
 </div>
 
@@ -384,7 +384,7 @@ The EU is giving EUR 2 million over two years through WFP for Sierra Leone's sch
 
 **[AHPC Launches Digital Platform to Strengthen Healthcare Regulation](https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/)** — A-Z Multimedia Corporation, 8 December 2026
 
-Online registration, licensing and accreditation, use mandatory; nurses' council platform holds 11,000+ of ~18,000.
+Sierra Leone's Allied Health Professions Council launched a digital regulatory platform in Freetown on 7 December 2026. It handles registration, licensing, accreditation and verification of practitioners and training institutions. Employers and the public can check a practitioner's professional standing.
 
 </div>
 
@@ -470,7 +470,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Govt. Moves to Cut Business Red Tape](https://awokonewspapersl.com/govt-moves-to-cut-business-red-tape/)** — Awoko Newspaper, 7 December 2026
 
-OBRS to link NRA and civil registration; Business Registration and Incorporation Bill; digital NIB one-stop shop.
+Sierra Leone's 2027 budget commits to full operation of the Online Business Registration System. The system is to link to the revenue and civil registration authorities. The budget also provides for a business registration bill. The National Investment Board is to get a fully digital one-stop shop.
 
 </div>
 

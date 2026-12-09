@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: ZWE
 ledger_rows: 47
 not_held: 5
-record: 1a3645c9db7b
+record: 85d02b75a592
 ---
 
 # News, Nov – Dec 2026
@@ -110,7 +110,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
 
-Five licence classes, Travel Rule, 24-hour cyber incident notice; existing operators have six months to apply.
+Zimbabwe gazetted rules for virtual asset service providers on 20 November 2026. A business needs a securities commission licence in one of five classes, or approval as an issuer. The rules require notice of major cyber incidents within 24 hours, and give existing operators six months to apply.
 
 </div>
 
@@ -188,7 +188,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[Zimbabwe's Information Ministry is hiring someone to red-flag social media users](https://www.techzim.co.zw/2026/12/zimbabwes-information-ministry-is-hiring-someone-to-red-flag-social-media-users/)** — Techzim, 7 December 2026
 
-Deputy Director for Cyber Communication to red-flag platform abusers, set national online agenda; no process stated.
+Zimbabwe's information ministry has advertised for a Deputy Director for Cyber Communication, Techzim reported in December 2026. Duties include red-flagging people and organisations that abuse online platforms and setting the daily national online agenda. Techzim notes that the advert does not say what happens after someone is flagged.
 
 </div>
 
@@ -480,7 +480,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Wiremit is now Zimbabwe's first registered crypto company. What does that actually mean for you?](https://www.techzim.co.zw/2026/12/wiremit-is-now-zimbabwes-first-registered-crypto-company-what-does-that-actually-mean-for-you/)** — Techzim, 8 December 2026
 
-FIU registration VASPC/2026/0001 on 15 Oct; SECZim sandbox; S.I. 190 of 2026 gives existing firms six months to license.
+Zimbabwe's Financial Intelligence Unit registered Wiremit as the country's first virtual asset service provider on 15 October 2026. The registration is not an operating licence. Under rules issued in November, the licence comes from the securities commission.
 
 </div>
 
@@ -730,7 +730,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[‘Digitalised economy by 2030’](https://www.heraldonline.co.zw/digitalised-economy-by-2030/)** — The Herald (Zimbabwe), 7 December 2026
 
-ICT minister restates fully digitalised economy goal under NDS2; skills audits for AI, cloud and cyber roles.
+Zimbabwe's ICT minister said the government is aiming for a fully digitalised economy by 2030. She cited the recently launched national AI strategy and a shift from imported software and hardware to domestic solutions. The government is also expanding skills training, innovation support and digital infrastructure.
 
 </div>
 
@@ -790,7 +790,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Government says data is just too expensive. Zimbabweans are using more data than ever, but fewer of us are online](https://www.techzim.co.zw/2026/12/government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data-than-ever-but-fewer-of-us-are-online/)** — Techzim, 8 December 2026
 
-Zimbabwe data $1-1.63/GB vs 28-66 cents in Nigeria, Zambia, SA; cheapest 30-day bundle 3.5-4.5% of monthly income.
+Zimbabwe's ICT minister said mobile data use reached a record in the second quarter of 2026 while active internet subscriptions fell. She blamed the cost of data and smartphones. Techzim's own comparison finds data dearer than in Nigeria, Zambia and South Africa.
 
 </div>
 

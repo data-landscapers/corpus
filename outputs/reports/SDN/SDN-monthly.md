@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SDN
 ledger_rows: 30
 not_held: 5
-record: 2db678d08454
+record: 3143f8f98501
 ---
 
 # News, Nov – Dec 2026
@@ -214,7 +214,7 @@ Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet 
 
 **[وزير الدولة بالمالية يوجه بتوسيع المظلة الضريبية والاستفادة من التحول الرقمي استعداداً لموازنة 2027](https://omdertimes.com/?p=177111)** — Omder Times, 8 December 2026
 
-Baladna platform and e-invoicing to widen tax base for 2027; dedicated tax-and-customs data centre awaited.
+Sudan's state finance minister told the tax authority to widen the tax base ahead of the 2027 budget. The tools named are the Baladna platform and electronic invoicing. He also said a tax and customs data centre is expected to be handed over.
 
 </div>
 

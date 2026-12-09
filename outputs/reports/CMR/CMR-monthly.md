@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: CMR
 ledger_rows: 45
 not_held: 4
-record: 0524819c8072
+record: 549f1d15f4ad
 ---
 
 # News, Nov – Dec 2026
@@ -200,7 +200,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Priorities Will Focus On Reducing Social Inequalities, Accelerating Major Projects (Government's Economic, Financial, Social and Cultural Programme for 2027)](https://www.cameroon-tribune.cm/article.html/83289/en.html/priorities-will-focus-on-reducing-social-inequalities-accelerating-major-projects)** — Cameroon Tribune, 7 December 2026
 
-Cameroon PM's 2026 review: social registry in 181 councils, e-procurement order; 2027 plans paywalled.
+Cameroon's Prime Minister presented the government's 2027 programme to the National Assembly on 3 December 2026. Reviewing 2026, he said the Unified Social Registry had reached 181 councils. He also cited an August 2026 order on the electronic management of public contracts.
 
 </div>
 
@@ -284,7 +284,7 @@ Cameroon's telecoms regulator ART and MTN Cameroon held a follow-up session in Y
 
 **[Sécurisation des passeports: Le Cameroun tient son rang](https://www.cameroon-tribune.cm/article.html/83311/fr.html/securisation-passeports-le-cameroun-tient-rang)** — Cameroon Tribune, 8 December 2026
 
-Re-elected to ICAO PKD Board 22 October 2026, term to 2029; one of seven seats contested by eight states.
+Cameroon won a new three-year term in October 2026 on the board of ICAO's Public Key Directory, running to 2029. The directory lets states exchange the digital certificates used to check electronic passports. The ICAO Council approved the result in November.
 
 </div>
 
@@ -406,7 +406,7 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender und
 
 **[Fiscalité : le Cameroun veut sécuriser la collecte des impôts grâce aux liaisons satellitaires](https://www.investiraucameroun.com/fiscalite/0812-24243-fiscalite-le-cameroun-veut-securiser-la-collecte-des-impots-grace-aux-liaisons-satellitaires)** — Investir au Cameroun, 8 December 2026
 
-Restricted retender after November failure; MTN Cameroon, Bloosat, Distecable shortlisted; bids due 7 January 2027.
+Cameroon's finance ministry has retendered backup satellite links and local network upgrades for the tax directorate, after an unsuccessful procedure in November 2026. A loan from the German development bank KfW funds the work. Bids from shortlisted firms are due on 7 January 2027.
 
 </div>
 
@@ -596,7 +596,7 @@ Cameroon's Prime Minister told the National Assembly on 3 December 2026 that aut
 
 **[Cameroon to Connect Three Public Procurement Platforms in 2027](https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027)** — Business in Cameroon, 8 December 2026
 
-COLEPS, PROMIS Web and Pridesoft to be linked; 25.9% of COLEPS contracts awarded by mid-2026; no cost stated.
+Cameroon's government plans to connect three public procurement platforms, COLEPS, PROMIS Web and Pridesoft, in 2027. The plan was presented to the National Assembly on 3 December 2026 and states no cost or date for data exchange to begin.
 
 </div>
 
@@ -766,7 +766,7 @@ Cameroon's Ministry of Defence launched a computerised human-resources system fo
 
 **[Cameroun : AMI pour un cabinet d'études chargé de mettre en place des plateformes numériques intégrées de suivi-évaluation de la SND30 (INS, projet HISWACA, Banque mondiale)](https://consult.africa/offre/cameroun-ami-pour-un-cabinet-detudes-charge-de-mettre-en-place-des-plateformes-numeriques-integrees-de-suivi-evaluation-de-la-snd30-ins-projet-hiswaca-banque-mondiale/)** — consult.africa, 7 December 2026
 
-IDA-funded HISWACA call for a firm; 75-day mission; three sector platforms plus a data-governance framework.
+Cameroon's statistics institute invited consulting firms to express interest in building digital monitoring platforms for the 2020-2030 national development strategy. The 75-day assignment covers the industry and services, infrastructure and rural sectors. It is financed by World Bank credit under a statistics project.
 
 </div>
 

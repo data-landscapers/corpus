@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: ZMB
 ledger_rows: 40
 not_held: 27
-record: 2554bd30d85b
+record: 3d439a7d32a8
 ---
 
 # News, Nov – Dec 2026
@@ -724,7 +724,7 @@ Expertise France opened recruitment on 30 November 2026 for a transport data ana
 
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
+Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
 
 </div>
 
@@ -748,7 +748,7 @@ Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agree
 
 **[THE USAID FILES — PART XVI: Following the Money Inside USAID’s Multimillion-Dollar Information Resilience Funding Requests](https://usnn.news/the-usaid-files-part-xvi-following-the-money-inside-usaids-multimillion-dollar-information-resilience-funding-requests/)** — USNN World News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-2023 USAID memos: USD 6m Counter PRC Influence Fund for Zambia telecoms; USD 1m OTI ask for coastal West Africa.
+USNN World News analysed released USAID correspondence on funding sought for information resilience work, including a US$10.04 million proposal. One memorandum reports US$6 million obtained for Zambia from a fund countering Chinese influence. It was intended to attract up to US$100 million in private telecommunications investment.
 
 </div>
 

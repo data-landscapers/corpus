@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: RWA
 ledger_rows: 29
 not_held: 7
-record: ab794ed1a8b4
+record: 13fcc209e0fd
 ---
 
 # News, Nov – Dec 2026
@@ -54,7 +54,7 @@ record: ab794ed1a8b4
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -386,7 +386,7 @@ National Bank of Rwanda Governor Soraya Hakuziyaremye spoke on 3 December 2026. 
 
 **[Central bank orders MTN subsidiary to stop extra charges on eKash](https://en.igihe.com/business/article/central-bank-orders-mtn-subsidiary-to-stop-extra-charges-on-ekash)** — IGIHE, 6 December 2026
 
-Rwf20 SMS-notification fee ruled against consumer-protection rules, 6 Dec 2026; refunds not addressed.
+The National Bank of Rwanda said on 6 December 2026 that it had told Mobile Money Rwanda to stop charging eKash users extra fees. A user had complained about a Rwf20 charge for SMS confirmations. The bank did not say whether past charges would be refunded.
 
 </div>
 
@@ -560,7 +560,7 @@ The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board 
 
 **[New digital platform targets better livelihoods for Rwanda’s small cross-border traders](https://www.newtimes.co.rw/article/41052/news/featured/new-digital-platform-targets-better-livelihoods-for-rwandas-small-cross-border-traders)** — The New Times, 8 December 2026
 
-USSD *801*35# and WhatsApp; prices, exchange rates, border procedures; launched Kigali 3 Dec 2026.
+The International Organization for Migration launched Umupaka Trade in Kigali on 3 December 2026 for small cross-border traders in Rwanda. It offers market prices, exchange rates, weather and border procedures. It is available by USSD code and WhatsApp, and reaches basic phones without internet access.
 
 </div>
 
@@ -582,7 +582,7 @@ USSD *801*35# and WhatsApp; prices, exchange rates, border procedures; launched 
 
 **[Rwanda Space Agency Unveils Smart Irrigation Application to Guide Irrigation Planning With Satellite Data](https://spaceinafrica.com/2026/12/08/rwanda-space-agency-unveils-smart-irrigation-application-to-guide-irrigation-planning-with-satellite-data/)** — Space in Africa, 8 December 2026
 
-Satellite and Earth Observation irrigation-planning tool under AFD-backed GeoHub; final validation due early 2027.
+The Rwanda Space Agency has presented an early version of an application that uses satellite data to guide irrigation planning. It belongs to the French-supported GeoHub project. Final validation and operation are scheduled for early 2027.
 
 </div>
 

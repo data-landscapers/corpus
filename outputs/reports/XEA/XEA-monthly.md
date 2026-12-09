@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: XEA
 ledger_rows: 28
 not_held: 0
-record: d70f1941eaed
+record: 771f4ba89dcf
 ---
 
 # News, Nov – Dec 2026
@@ -96,7 +96,7 @@ A COMESA workshop to validate a draft model policy and regulatory framework for 
 
 **[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026
 
-Adopted Djibouti 8 Dec 2026: spectrum, investment climate, regional ISAC, cyber-law harmonisation; AI, data-centre asks.
+IGAD telecommunications and ICT ministers met in Djibouti in December 2026 to consider the first regional deliverables of a World Bank-financed digital integration project. They asked the secretariat to propose regional cooperation on responsible AI, including shared computing. They also encouraged joint pilots and regional data centres.
 
 </div>
 
@@ -104,7 +104,7 @@ Adopted Djibouti 8 Dec 2026: spectrum, investment climate, regional ISAC, cyber-
 
 **[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
 
-Four instruments at EARDIP close: spectrum, licensing, Malabo-aligned cyber laws, regional ISAC; 2027-2029 roadmap.
+IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
 
 </div>
 
@@ -112,7 +112,7 @@ Four instruments at EARDIP close: spectrum, licensing, Malabo-aligned cyber laws
 
 **[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Ministers endorse first four EARDIP deliverables: spectrum strategy, PPP review, regional ISAC, cyber law harmonisation.
+Kenya's ICT ministry reported in December 2026 that IGAD ministers meeting in Djibouti endorsed four regional digital deliverables. They cover spectrum management, public-private partnerships, a cyber threat information centre and harmonised cybersecurity law. The ministry says Kenya's proposals on AI and data centres are reflected in the communiqué.
 
 </div>
 
@@ -296,7 +296,7 @@ An InAfrika analysis examines the proposed Kiswahili Trust Mark for assessing la
 
 **[East Africa moves to deliver an integrated digital future (EAC Digital Transformation and AI Strategies)](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships)** — East African Community, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-EAC's own release: AI infrastructure assessment, pilot AI Observatory, DPI Acceleration Mechanism, Invest.EastAfrica.
+The East African Community launched its regional digital transformation and AI strategies at a forum in Dar es Salaam on 7 and 8 December 2026. Tanzania announced Jamii LLM, Jamii App and Jamii Pay. Eligible digital projects can seek support through an EAC acceleration mechanism to become ready for investment.
 
 </div>
 
@@ -424,7 +424,7 @@ The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 Decembe
 
 **[MTN MoMo Launches Cross-Border Merchant Payments AcrossEA](https://www.galaxyfm.co.ug/2026/12/08/mtn-momo-launches-cross-border-merchant-payments-across-east-africa-and-china/)** — Galaxy FM, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Corridors to Kenya, Tanzania, Rwanda via M-Pesa, MTN Rwanda and TerraPay; China via Alipay.
+MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 2026. Its customers can pay participating merchants in Kenya, Tanzania, Rwanda and China from their wallets. TerraPay connects the East African payments, and Alipay is the partner for China.
 
 </div>
 
@@ -462,7 +462,7 @@ The EAC Secretariat and Estonia's ESTDEV signed a cooperation agreement under th
 
 **[East African Community Launches Digital Transformation and AI Strategies to Advance Regional Integration](https://www.ecofinagency.com/news-digital/0812-61624-east-african-community-launches-digital-transformation-and-ai-strategies-to-advance-regional-integration)** — Ecofin Agency, 8 December 2026
 
-EUR 28m Team Europe DEEP programme; EAC AI Alliance via GIZ; EACO counts 210.35m mobile-money subscriptions (2025).
+The East African Community launched regional strategies on digital transformation and artificial intelligence on 7 December 2026. A €28 million European-backed programme supports part of the work. The aim is digital systems that work together across the eight member states and ease cross-border trade.
 
 </div>
 

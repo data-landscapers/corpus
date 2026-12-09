@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: COD
 ledger_rows: 43
 not_held: 6
-record: ddf223be757b
+record: 9bf376737f8f
 ---
 
 # News, Nov – Dec 2026
@@ -638,7 +638,7 @@ On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi rider
 
 **[Kinshasa : le gouvernement provincial instaure le paiement électronique des impôts et taxes](https://7sur7.cd/2026/12/08/kinshasa-le-gouvernement-provincial-instaure-le-paiement-electronique-des-impots-et)** — 7sur7.cd, 8 December 2026
 
-Mobile money and cards at counters in 24 communes; e-receipt equal to paper under provincial edict 005.
+Kinshasa's provincial government is introducing electronic payment of city taxes and fees by mobile money and bank card. Payment counters are planned at collection sites across the 24 communes. Official electronic receipts carry the same legal value as paper ones.
 
 </div>
 
@@ -814,7 +814,7 @@ The Democratic Republic of the Congo's environment ministry runs an open data pa
 
 **[Agriculture : lancement d’un atelier consacré aux outils numériques développés par une entreprise nipponne](https://acp.cd/economie/agriculture-lancement-dun-atelier-consacre-aux-outils-numeriques-developpes-par-une-entreprise-nipponne/)** — ACP, 1 December 2026
 
-FAO and Japan launch NEC CropScope satellite monitoring and E-Voucher training; 200 households in Kwamouth.
+A workshop opened in Kinshasa on 1 December 2026 on two tools from Japan's NEC. One is the CropScope satellite crop-monitoring platform. The other is an e-voucher system for farm inputs. They serve a Japan-backed FAO project that supports 200 farming households in Kwamouth.
 
 </div>
 

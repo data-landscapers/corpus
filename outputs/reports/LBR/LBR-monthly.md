@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: LBR
 ledger_rows: 34
 not_held: 6
-record: b1f7038f8752
+record: 2939960bc424
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ Liberia's Independent Information Commission announced plans for a freedom of in
 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-24 African governments' own 2026 answers: e-gov portals, lead agencies, CIOs, laws, strategies, AI posts.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -218,7 +218,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Liberia Moves Towards Automatic Exchange of Financial Account Information](https://frontpageafricaonline.com/liberia-moves-towards-automatic-exchange-of-financial-account-information/)** — FrontPageAfrica, 8 December 2026
 
-Six-agency committee to steer CRS rollout for 2028 first exchange; OECD Global Forum mission in Monrovia.
+Liberia's Revenue Authority has set up a six-agency committee to introduce automatic exchange of financial account information under the OECD standard. The country has committed to its first exchange in 2028.
 
 </div>
 
@@ -626,7 +626,7 @@ The Green Climate Fund approved project SAP018 on 13 November 2020, with the Afr
 
 **[Liberia: El Niño and Liberia’s dry season: EPA Urges Families and Farmers to Prepare](https://frontpageafricaonline.com/liberia-el-nino-and-liberias-dry-season-epa-urges-families-and-farmers-to-prepare/)** — FrontPageAfrica, 25 November 2026
 
-EPA satellite readings, 23 Oct–1 Nov 2026: dryness on a quarter or more of cropland in seven counties; Sinoe about 70%.
+Liberia's Environmental Protection Agency has urged households and farmers to prepare for a hotter dry season under a strong El Niño. It read satellite data from 23 October to 1 November 2026. Seven counties showed signs of dryness on at least a quarter of cropland. Sinoe's share was about 70%. Field visits are needed to confirm crop damage.
 
 </div>
 
@@ -634,7 +634,7 @@ EPA satellite readings, 23 Oct–1 Nov 2026: dryness on a quarter or more of cro
 
 **[Liberia: Agriculture Minister, EPA Boss Warn of Food Production Decline Under Potential El Niño](https://frontpageafricaonline.com/liberia-agriculture-minister-epa-boss-warn-of-food-production-decline-under-potential-el-nino/)** — FrontPageAfrica, 27 November 2026
 
-House hearing: EPA tracks dryness with US-provided satellite tools; Sinoe 71%; weekly early-warning task force proposed.
+Liberia's agriculture minister and environment agency head told the House of Representatives that a potential El Niño threatens food production. The agency said it began tracking conditions early in 2026 with satellite technology provided by the United States. It found severe dryness in 14 counties, with Sinoe highest at 71 per cent.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: BFA
 ledger_rows: 37
 not_held: 6
-record: 28ca74ba4672
+record: 1a09f1f141c2
 ---
 
 # News, Nov – Dec 2026
@@ -166,7 +166,7 @@ Members of Burkina Faso's new communication and data protection regulator, ARCOD
 
 **[Disclosable Restructuring Paper - Burkina Faso Digital Acceleration Project (P177022)](https://documents1.worldbank.org/curated/en/099110226121071399/pdf/P177022-b6978c25-fc5b-4285-867e-1f5ecad3c2a0.pdf)** — World Bank, 2 November 2026
 
-EUR 20.2m moved to rural connectivity subsidies; target doubled to 1,000 localities; 12.5% disbursed.
+A World Bank restructuring paper proposes moving EUR 20.2 million within Burkina Faso's digital credit to rural connectivity subsidies. The target would double from 500 to 1,000 underserved localities, with the credit total and the 2028 closing date unchanged. The paper puts disbursement at 12.5% and cites delays in procurement and other work.
 
 </div>
 
@@ -174,7 +174,7 @@ EUR 20.2m moved to rural connectivity subsidies; target doubled to 1,000 localit
 
 **[Burkina Faso, World Bank Move to Accelerate Stalled $150M Digital Project](https://www.ecofinagency.com/news-digital/0812-61618-burkina-faso-world-bank-move-to-accelerate-stalled-150m-digital-project)** — Ecofin Agency, 8 December 2026
 
-12.5% disbursed by Jul 2026; USD 23.6m reallocated to reach 1,000 communities and 4.5m people; closes Nov 2028.
+The World Bank and Burkina Faso are trying to speed up a US$150 million digital project slowed by procurement delays. About 12.5% had been disbursed by mid-2026. A November 2026 restructuring doubled the rural connectivity target to 1,000 communities and moved about US$23.6 million within the project.
 
 </div>
 
@@ -316,7 +316,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[Bobo-Dioulasso/Lutte contre la cybercriminalité : le ministre de la sécurité inaugure l’antenne régionale du Guiriko](https://ouaganews.net/bobo-dioulasso-lutte-contre-la-cybercriminalite-le-ministre-de-la-securite-inaugure-lantenne-regionale-du-guiriko/)** — OuagaNews, 7 December 2026
 
-Opened 7 Dec 2026 by the security minister; regional outpost of the central cybercrime brigade BCLCC.
+Burkina Faso's security minister opened a regional anti-cybercrime unit in Bobo-Dioulasso on 7 December 2026. It brings the work of the central cybercrime brigade closer to victims in the Guiriko region.
 
 </div>
 
@@ -578,7 +578,7 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 
 **[Burkina Faso : avec son app, Kolita propose des services de livraison de colis](https://www.wearetech.africa/fr/fils/solutions/burkina-faso-avec-son-app-kolita-propose-des-services-de-livraison-de-colis)** — wearetech.africa, 8 December 2026
 
-Launched 30 May 2026 in Ouagadougou; GPS tracking, bid pricing, Mobile Money payouts; 1,000+ users (Aug 2026).
+Kolita, a Burkinabè start-up launched in Ouagadougou in May 2026, runs an app connecting senders with parcel couriers. Users can accept a calculated price or compare couriers' bids. The app tracks deliveries by GPS and confirms handover with a PIN.
 
 </div>
 
@@ -604,7 +604,7 @@ Launched 30 May 2026 in Ouagadougou; GPS tracking, bid pricing, Mobile Money pay
 
 **[Médias : Le Burkina Faso mise sur l’éducation aux médias face aux infox](https://burkina24.com/2026/12/07/medias-le-burkina-faso-mise-sur-leducation-aux-medias-face-aux-infox/)** — Burkina24, 7 December 2026
 
-ARCOD, EducommuniK and EU convene some 30 actors 7-9 Dec 2026 toward a common media-literacy strategy.
+Burkina Faso's communications regulator and the association EducommuniK opened a workshop in Ouagadougou on 7 December 2026. The European Union supports the three-day event. About 30 participants are to work towards a common media and information literacy strategy. It targets false news and hate speech.
 
 </div>
 

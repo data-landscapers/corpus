@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: GMB
 ledger_rows: 20
 not_held: 2
-record: 59b1594d6620
+record: 42029a427cb0
 ---
 
 # News, Nov – Dec 2026
@@ -256,7 +256,7 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 
 **[Le Groupe Sonatel entre au capital de Comium Gambia à hauteur de 35 %](https://sonatel.sn/actualites/groupe-sonatel-entre-au-capital-de-comium-gambia-35-pourcent)** — Groupe Sonatel, 7 December 2026
 
-First step to full ownership, approvals pending; 300 Gbit/s international capacity and Orange Digital Center pledged.
+Sonatel announced on 7 December 2026 that it is taking a 35% stake in the Gambian operator Comium, as a first step towards full ownership. Regulatory approval is still required. The group pledges more than 300 Gbit/s of international capacity and an Orange Digital Center in Banjul.
 
 </div>
 
@@ -264,7 +264,7 @@ First step to full ownership, approvals pending; 300 Gbit/s international capaci
 
 **[Clarification on reports regarding proposed share transfer in Comium Gambia](https://mocde.gov.gm/wp-content/uploads/2026/12/clarification-of-the-proposed-transfer-of-shares-in-Comium-Gambia-to-Sonatel-SA.pdf)** — Ministry of Communications and Digital Economy, The Gambia, 8 December 2026
 
-No approval given, 35% transfer to Sonatel has no legal effect; PURA due diligence under way.
+The Gambia's communications ministry says it has not approved a proposed transfer of 35% of Comium to Sonatel, so none has legal effect. The ministry and the utilities regulator, PURA, are still reviewing the matter.
 
 </div>
 
@@ -272,7 +272,7 @@ No approval given, 35% transfer to Sonatel has no legal effect; PURA due diligen
 
 **[Sonatel Group to acquire 35% of Comium Gambia](https://www.connectingafrica.com/investment/sonatel-group-to-acquire-35-of-comium-gambia)** — Connecting Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Omdia shares end-Sept 2026: Africell 59%, QuantumNet 23%, Comium 17%; 300 Gbit/s offered for Gambia.
+Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undisclosed sum. Full ownership is expected later, and approvals are still required. Omdia put Comium third in the mobile market. Its share was 17% at the end of September 2026.
 
 </div>
 
@@ -280,7 +280,7 @@ Omdia shares end-Sept 2026: Africell 59%, QuantumNet 23%, Comium 17%; 300 Gbit/s
 
 **[Sonatel-Comium Deal – Ministry Oversteps Boundaries in Useless Rebuke of the Media](https://gambiaj.com/i-t/telecoms/sonatel-comium-deal-ministry-oversteps-boundaries-in-useless-rebuke-of-the-media/)** — The Gambia Journal, 8 December 2026
 
-Ministry says 35% Comium transfer unapproved, no legal effect; PURA review with Attorney General's Chambers.
+The Gambia's communications ministry said Sonatel's acquisition of a 35 per cent stake in Comium Gambia has not been approved and has no legal effect. The transfer remains under regulatory review. The Gambia Journal criticises the ministry for rebuking media that reported the companies' own announcement.
 
 </div>
 

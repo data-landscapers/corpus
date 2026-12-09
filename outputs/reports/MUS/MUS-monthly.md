@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: MUS
 ledger_rows: 34
 not_held: 7
-record: 17967484f2f5
+record: e4769e305c45
 ---
 
 # News, Nov – Dec 2026
@@ -72,7 +72,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[U.S.-Africa Business Summit 2026 : Mauritius advances digital cooperation and AI Sovereignty](https://gis.govmu.org/gis/?page_id=4042&id=3259)** — Government Information Service (Mauritius), 8 December 2026
 
-Google MoU signed for 5,000 certificates; Meta teen-safety deal; six-area non-binding data and AI sovereignty statement.
+Mauritius signed an agreement with Google on 8 December 2026 covering 5,000 free career certificates and AI training for public officers. The government also announced online safety work with Meta. It presented a non-binding joint statement on data and AI sovereignty.
 
 </div>
 
@@ -194,7 +194,7 @@ Mauritius unveiled the landing station of the Mauritius Africa-Asia Cable on 7 D
 
 **[Câble MAAC : Le pays se branche sur l’Afrique et l’Asie](https://lexpress.mu/s/le-pays-se-branche-sur-lafrique-et-lasie-565543)** — L’Express (Mauritius), 8 December 2026
 
-Cost, length and route undisclosed; marine survey from Q1 2027; two to three years to build.
+Backers of the planned Mauritius Africa-Asia submarine cable have not disclosed its cost, length or route. Google leads the project, with Mauritius Telecom and Emtel investing equally. A marine survey is expected in early 2027, and L'Express reports a likely build of two to three years.
 
 </div>
 
@@ -202,7 +202,7 @@ Cost, length and route undisclosed; marine survey from Q1 2027; two to three yea
 
 **[US-Africa Business Summit: MAAC cable agreement marks new phase in Mauritius’s digital connectivity](https://gis.govmu.org/gis/?page_id=4042&id=3251)** — Government Information Service (Mauritius), 8 December 2026
 
-Government says MAAC commercial agreement signed 7 Dec 2026; project enters implementation.
+Mauritius announced that a commercial agreement for the Mauritius Africa-Asia Cable was signed on 7 December 2026. Mauritius Telecom and Emtel are to invest as equal partners. The subsea cable will connect the island to Google's America-India Connect network.
 
 </div>
 
@@ -436,7 +436,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[U.S.-Africa Business Summit : Emtel veut contribuer à faire de Maurice un hub numérique régional](https://defimedia.info/us-africa-business-summit-emtel-veut-contribuer-faire-de-maurice-un-hub-numerique-regional)** — Le Défi Media, 8 December 2026
 
-Emtel CEO launches Emtel GPT, locally built sovereign AI at ai.emtel.com; MAAC as regional hub play.
+Emtel's chief executive announced Emtel GPT on 8 December 2026 at the U.S.-Africa Business Summit. The company presents it as a sovereign AI service developed in Mauritius and open to the public.
 
 </div>
 

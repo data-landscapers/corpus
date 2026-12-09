@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SSD
 ledger_rows: 13
 not_held: 9
-record: 3fda5224b8f0
+record: 54b6807bb67d
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ South Sudan has cut regional voice call rates under the EAC One Network Area to 
 
 **[South Sudan downgraded in global ratings report on civic freedoms](https://monitor.civicus.org/press_release/2026/south-sudan/)** — CIVICUS Monitor, 8 December 2026
 
-Rated 'Closed', score 21 to 17; cybercrime act, outlet suspension and elections postponed to February 2027 cited.
+The CIVICUS Monitor downgraded South Sudan's civic space rating from Repressed to Closed on 8 December 2026. It cited a new cybercrime law, postponed elections, renewed conflict and pressure on journalists. It says the law expands state control over online activity.
 
 </div>
 
@@ -96,7 +96,7 @@ Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibr
 
 **[MTN South Sudan Reaches 5 Million Customers](https://techafricanews.com/2026/12/08/mtn-south-sudan-reaches-5-million-customers/)** — Tech Africa News, 8 December 2026
 
-Operator milestone reported December 2026; no market-share or network figures given.
+MTN South Sudan says it has reached five million customers. The operator said it would keep improving services and expanding connectivity.
 
 </div>
 
@@ -178,7 +178,7 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 
 **[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
 
-President briefed on planned ICT Authority and MoU talks to build South Sudan's digital capacity.
+South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
 
 </div>
 
