@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SSD
 ledger_rows: 13
 not_held: 9
-record: 621bedd0c8c1
+record: 3fda5224b8f0
 ---
 
 # News, Nov – Dec 2026
@@ -173,6 +173,14 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">General Electoral Register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
+
+President briefed on planned ICT Authority and MoU talks to build South Sudan's digital capacity.
+
+</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
