@@ -3,9 +3,9 @@ title: Malawi — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: MWI
-ledger_rows: 42
+ledger_rows: 45
 not_held: 28
-record: d475afd73fc1
+record: 50eaadb69e7e
 ---
 
 # News, Nov – Dec 2026
@@ -89,6 +89,20 @@ Malawi's regulator MACRA has begun work on a framework against online audiovisua
 **[DPA Reviews Proposed Data Protection Registration Fees](https://www.dpa.mw/dpa-reviews-proposed-data-protection-registration-fees/)** — Data Protection Authority (MACRA), Malawi, 11 November 2026
 
 Malawi's Data Protection Authority, MACRA, reviewed proposed registration fees for major data controllers and processors at a workshop in Blantyre, reported on 11 November 2026. The proposal weighs annual revenue and the number of data subjects, replacing a revenue-only model. Fees of K50,000 to K7 million are expected to take effect on 4 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United States bilateral health agreement and its data-sharing agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
 
 </div>
 
@@ -591,8 +605,48 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TNM GPU installation in its data centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI now decides who gets mobile loans](https://malawi24.com/2026/12/09/ai-now-decides-who-gets-mobile-loans/)** — Malawi24, 9 December 2026
+
+TNM's NDK loans scored by AI on 1,000+ data points per customer; 2.5 million monthly borrowers; privacy questions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Forex, power shortages threaten Malawi’s AI ambitions](https://malawi24.com/2026/12/09/forex-power-shortages-threaten-malawis-ai-ambitions/)** — Malawi24, 9 December 2026
+
+ICT minister at TNM AI Summit; forex, power and skills gaps; TNM to add GPUs to its data centres by July 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TNM NDK mobile-loan AI credit scoring</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AI now decides who gets mobile loans](https://malawi24.com/2026/12/09/ai-now-decides-who-gets-mobile-loans/)** — Malawi24, 9 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
 
 ### Innovation ecosystem
 
