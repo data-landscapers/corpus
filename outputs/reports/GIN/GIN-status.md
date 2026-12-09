@@ -1,12 +1,12 @@
 ---
 title: Guinea: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: GIN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 256
+sources_cited: 258
 sections_written: 39
 not_established: 0
 acquire_lines: 45
@@ -191,7 +191,7 @@ Guinea [scored 56.55 of 100 on the ITU Global Cybersecurity Index, up from 20.53
 ### Registries
 <!-- dpi.registry -->
 
-[In August 2026 a national stockout of secure paper left almost every commune unable to issue digital birth extracts for about a month](https://www.guinee360.com/07/08/2026/sans-papiers-securises-il-ne-peut-pas-y-avoir-dextraits-amadou-konia-camara-explique-lorigine-de-la-penurie/). [The certificate can be printed only on that paper, so a supply failure halts issuance nationwide](https://www.guinee360.com/07/08/2026/sans-papiers-securises-il-ne-peut-pas-y-avoir-dextraits-amadou-konia-camara-explique-lorigine-de-la-penurie/).
+[On 7 December 2026 the civil-registry officer of Conakry's Gbessia commune said it had issued no digital birth extract since 6 October, lacking secure paper, and that some Conakry communes had gone up to four months without it](https://agpguinee.com/gbessia-la-delivrance-des-extraits-de-naissance-numeriques-suspendue-depuis-deux-mois-faute-de-papier-securise/). [The certificate can be printed only on that paper, so a supply failure halts issuance nationwide](https://www.guinee360.com/07/08/2026/sans-papiers-securises-il-ne-peut-pas-y-avoir-dextraits-amadou-konia-camara-explique-lorigine-de-la-penurie/).
 
 [Birth registration completeness rose from 28 per cent in 2018 to 64 per cent in 2023](https://data2.gffportal.org/country/guinea). [In 2023 the Ibrahim Index scored civil registration 50.0 of 100, 31st of 54, down 12.5 points since 2014](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf). [In June 2026 an EU-funded civil-registry application in pilot communes was not yet interoperable with national identification](https://open.enabel.be/en/evaluation/39/download/161). [In February 2025 only 22 per cent of 59 mapped registry centres had internet](https://open.enabel.be/en/evaluation/39/download/161). [By decree, the population register is fed from the national civil status register](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/118842/GIN-118842.pdf). [On 28 October 2026 the territorial administration ministry launched, through the identity office, the project to build that register, RENEC](https://guistat.com/guinee-le-matd-lance-via-loneci-le-projet-renec-pour-moderniser-et-securiser-letat-civil/). [It is funded from the national development budget and built with the firm Digitech, to run to 2028](https://guistat.com/guinee-le-matd-lance-via-loneci-le-projet-renec-pour-moderniser-et-securiser-letat-civil/). [First centres open in 2026, and each citizen is to get a unique identifier from birth](https://guistat.com/guinee-le-matd-lance-via-loneci-le-projet-renec-pour-moderniser-et-securiser-letat-civil/). [An extension of the persons register opened in September 2026, with a first identity-verification platform due by the end of 2026](https://www.guinee114.com/2026/09/18/matd-dge-djenabou-toure-lance-latelier-sur-lextension-du-registre-national-des-personnes-physiques/).
 
@@ -318,7 +318,7 @@ Guinea [ranked 133rd of 139 economies in the 2025 Global Innovation Index](https
 
 [In 2025 the universal service agency ANSUTEN ran inclusion initiatives such as "200 Femmes dans les TIC"](https://smartafrica.org/get-to-know-the-republic-of-guinea-home-of-transform-africa-summit-2025/). [In November 2025 the agency's first women's hackathon trained more than 130 young women in Conakry, Labé and Mamou](https://smartafrica.org/fr/le-transform-africa-summit-2025-confirme-la-dynamique-continentale-pour-une-afrique-digitale-unie-et-souveraine-depuis-la-guinee/).
 
-[In 2021 grid electricity reached about 89 per cent of urban areas and about 21 per cent of rural areas](https://documents1.worldbank.org/curated/en/099050925174542646/pdf/P511453-12d6c125-5ec9-4fd2-874e-9a1685585cee.pdf). [By 2025 the fibre backbone reached every administrative region, with unserved white zones still on the list for 2026](https://www.wearetech.africa/en/fils-uk/news/tech/guinea-reviews-2025-digital-sector-gains-targets-faster-rollout-in-2026). [At the end of 2026, 33.3 per cent of Guineans used the internet](https://datareportal.com/reports/digital-2027-guinea). [In 2023 internet and computers was among Guinea's ten weakest Ibrahim indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf).
+[In 2021 grid electricity reached about 89 per cent of urban areas and about 21 per cent of rural areas](https://documents1.worldbank.org/curated/en/099050925174542646/pdf/P511453-12d6c125-5ec9-4fd2-874e-9a1685585cee.pdf). [By 2025 the fibre backbone reached every administrative region](https://www.wearetech.africa/en/fils-uk/news/tech/guinea-reviews-2025-digital-sector-gains-targets-faster-rollout-in-2026). [In the second quarter of 2026, 205 of 3,785 neighbourhoods and districts had no mobile coverage, all outside Conakry, with Faranah lowest at 89.69 per cent covered](https://www.africaguinee.com/couverture-internet-en-guinee-plus-de-200-quartiers-et-districts-encore-hors-reseau-linterieur-du-pays-en-retrait/). [At the end of 2026, 33.3 per cent of Guineans used the internet](https://datareportal.com/reports/digital-2027-guinea). [In 2023 internet and computers was among Guinea's ten weakest Ibrahim indicators](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-gn.pdf).
 
 ## Data
 
