@@ -87,6 +87,7 @@ COD,Moptax,Moptax,upper-tier,Baloosoft,Kasaï Central provincial government / DG
 COD,USAID GGA digital tools for ETDs,outils numériques de gestion des finances publiques des ETD,revenue,,USAID GGA with COREF,20 decentralised entities in four provinces,2024-07-23-cod-united-states-supports-efforts-to-improve-public-financial-management
 COD,e-dgrk,Kinshasa property and rental tax declaration application,upper-tier,www.e-dgrk.com,Direction generale des recettes de Kinshasa,,2025-12-16-cod-kinshasa-le-paiement-de-l-impot-foncier-exercice-2026-fixe-au-2-fevrie
 COD,irms-dgrk platform,IRMS-DGRK Kinshasa,upper-tier,,Kinshasa provincial revenue authority (DGRK),city-province,2026-10-01-cod-retour-sur-la-matinee-fiscale-d-information-et-de-presentation-de-deux
+COD,dispositif officiel de perception des recettes de la Ville de Kinshasa,COD,upper-tier,"payment terminals, mobile money and cards, electronic receipts",Kinshasa provincial government,province (city of Kinshasa),2026-12-08-cod-kinshasa-paiement-electronique-impots
 COG,PDRCL,Plateforme de Dématérialisation des Recettes des Collectivités Locales,revenue,,"ACSI (Agence congolaise des systèmes d'information), under the finance ministry","Local governments (back office), market collectors, and a public web and mobile module for taxpayers",2026-02-12-cog-atelier-pdrcl-acsi-mfbpp
 COG,PDRCL,Plateforme de dématérialisation des recettes des collectivités locales,revenue,,ACSI,local collectivities; no rollout stated,2026-08-11-systemes-information-etat-plateformes-presentees-deputes
 COG,CURS,Caisse unique des recettes de service,central,,ACSI,state service revenue,2026-08-11-systemes-information-etat-plateformes-presentees-deputes
@@ -456,6 +457,7 @@ TGO,Kadodo,Kadodo,civil,collaborative application,UNDP with commune civil-status
 TGO,SIG Recettes,Système Informatique géographique (SIG) recette,survey,,Commune of Bassar 1 with GIZ and KfW (ProDeG IV),commune of Bassar 1,2025-03-23-tgo-les-resultats-d-un-recensement-des-contribuables-valides-a-bassar-1
 TGO,SIG Recettes,application SIG Recettes,survey,,Communes of Doufelgou 1 and Sotouboua 2 with GIZ ProDeG IV,communes of Doufelgou 1 and Sotouboua 2,2025-03-17-tgo-decentralisation-doufelgou-1-et-sotouboua-2-valident-leur-fichier-des
 TGO,GIS taxpayer geolocation (Commune des Lacs 1),Lacs 1 GIS,survey,GIS,Commune des Lacs 1,commune,2023-12-29-tgo-contribution-des-systemes-d-information-geographique-sig-dans-la-mobil
+TGO,SIG-Recette,SIG-Recette,revenue,,,commune,2025-02-01-tgo-giz-prodeg-bonne-gouvernance-decentralisation-fiche-projet
 TUN,Services de paiement électronique des taxes municipales,paiement électronique des taxes municipales,web,,Government of Tunisia,municipal; in development,2026-08-15-tunisia-114-digital-transformation-projects-cabinet-review
 TUN,Tuneps e-Payment,Tuneps e-Payment,,,,,2026-08-15-tunisia-114-digital-transformation-projects-cabinet-review
 TUN,Services de paiement électronique des taxes municipales,paiement électronique des taxes municipales,web,,Government of Tunisia,municipal; in development,2026-08-15-tunisia-conseil-ministeriel-restreint-interoperabilite-tunisienumerique

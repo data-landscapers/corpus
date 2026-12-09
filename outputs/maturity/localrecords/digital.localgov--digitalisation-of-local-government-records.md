@@ -411,11 +411,12 @@ One locality began electronic collection as a model site in May 2026; no source 
 
 ### Togo: 2 Nascent
 
-One commune, Lacs 1, started a project to digitalise municipal tax registration in 2021; no source found says whether it went into use.
+Ten pilot communes used a digital revenue system, SIG-Recette, in 2025; no source found says it has gone beyond the pilot.
 
 *Register survey.*
 
-- After a visit on 27 May 2021 UNDP and the commune of Lacs 1 (Aného) were said to have initiated projects to digitalise the registration of civil-status acts and of municipal taxes; no go-live or other commune is stated for the tax project ([source, 2021-05-27](https://www.undp.org/fr/togo/actualites/chaque-nom-compte-la-digitalisation-des-actes-detat-civil-une-experience-du-pnud-dans-les-communes)).
+- GIZ's February 2025 ProDeG factsheet states that 10 pilot communes use a digital solution, SIG-Recette, to improve the transparency and efficiency of revenue collection, without saying whether it holds a register of payers ([source, 2025-02](https://www.giz.de/en/downloads/giz2025-fr-togo-programme-decentralisation-et-gouvernance.pdf)).
+- GIZ states that SIG-Recette is used by 10 pilot communes ([source, 2025-02](https://www.giz.de/en/downloads/giz2025-fr-togo-programme-decentralisation-et-gouvernance.pdf)).
 
 ### Zambia: 2 Nascent
 
