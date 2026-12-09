@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: TZA
-ledger_rows: 55
+ledger_rows: 57
 not_held: 4
-record: 34a057a00a91
+record: 6b8b938b925e
 ---
 
 # News, Nov – Dec 2026
@@ -910,6 +910,20 @@ Tanzania's communications minister, Beng'i Mazana Issa, opened the East Africa D
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jamii Wallet citizen wallet (JamiiPocket)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[New digital wallet puts key personal documents on your phone](https://www.thecitizen.co.tz/tanzania/news/national/new-digital-wallet-puts-key-personal-documents-on-your-phone-11243560)** — The Citizen, 8 December 2026
+
+Birth, academic, driving and ID documents on phone; Co-Develop and IDEA funded; DigiLocker support; NIDA integration.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1005,6 +1019,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Tanzania appoints University of Dodoma as national artificial intelligence coordination centre](https://ideatv.live/2026/12/06/tanzania-appoints-university-of-dodoma-as-national-artificial-intelligence-coordination-centre/)** — IDEA Television, 6 December 2026
 
 Tanzania has designated the University of Dodoma as its national artificial intelligence node, to coordinate AI training and work with institutions across the East African Community. The university's new AI engineering degree enrolled 103 students in its first year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Workforce exposure to generative AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI readiness important to Tanzania’s $1 trillion ambition](https://www.thecitizen.co.tz/tanzania/news/national/ai-readiness-important-to-tanzania-s-1-trillion-ambition-11244244)** — The Citizen, 9 December 2026
+
+World Bank's Dabalen at UDSM: 98% of Tanzania's workforce low-exposed to generative AI; local AI start-up shut for funds.
 
 </div>
 
