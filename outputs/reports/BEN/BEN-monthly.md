@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: BEN
-ledger_rows: 55
+ledger_rows: 58
 not_held: 5
-record: c879323b18dd
+record: daab0503fb26
 ---
 
 # News, Nov – Dec 2026
@@ -165,6 +165,20 @@ The Beninese digital agency ASIN held the second edition of this legal and techn
 **[Compte rendu du Conseil des Ministres du 02 déc. 2026](https://sgg.gouv.bj/cm/2026-12-02)** — Secrétariat Général du Gouvernement du Bénin, 2 December 2026
 
 Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An administration may no longer ask a user for a document or datum it already holds. Authorised private bodies may consult strictly necessary data with the client's prior consent. Administrations have 12 to 36 months to comply.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GSM levy (redevance GSM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
+
+Social-benefits platform; VAT and customs relief for local e-commerce up to 300,000 FCFA; GSM levy widened.
 
 </div>
 
@@ -532,6 +546,20 @@ Researchers at the International Centre for Tax and Development reported on 19 N
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National social-benefits platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -835,6 +863,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">VAT and customs exemption for approved local e-commerce</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
