@@ -6,6 +6,7 @@ AGO,SIGFE,SIGFE,other,,,,2026-02-11-inteligencia-artificial-coloca-incumpridores
 AGO,CAPI/CATI census platform,CAPI/CATI census platform,other,computer-assisted interviewing,INE,,2025-11-20-ine-angola-censo-2024-relatorio-sintese-resultados-definitivos
 AGO,SIGD,Sistema Integrado de Gestao Documental (SIGD),staff,,"SETIC-FP, Ministry of Finance",,2026-03-27-ago-setic-fp-lanca-i-lab-para-acelerar-transformacao-digital-das-financas
 AGO,Sistema de Cadastro Mineiro Digital (CMA),CMA,other,,"Ministry of Mineral Resources, Petroleum and Gas",,2025-07-17-ago-cma-simplifica-e-garante-maior-integracao-ao-processo-de-concessao-de
+AGO,Cadastro Mineiro Digital Angolano,"Cadastro Mineiro Digital Angolano; programming complete, not yet available",other,,,,2026-12-07-ago-cadastro-mineiro-digital
 BDI,Système Intégré de Gestion des Finances Publiques (SIGFP),SIGFP,other,,"Ministère des Finances, du Budget et de l'Économie Numérique",,2026-04-08-mfben-burundi-prepare-mise-en-place-sigfp
 BDI,SETIC,Secrétariat Exécutif des Technologies de l'Information et de la Communication,staff,,Government of Burundi,,2026-10-16-bdi-setic-services-institutions-publiques
 BDI,Portail e-Gouv,Burundi,other,web portal,"Ministry of Finance, Budget and Digital Economy (SETIC)",,2026-10-20-bdi-wb-op00476457-pafen-portail-e-gouv-rfp
@@ -400,6 +401,8 @@ NGA,WorkflowPro,WorkflowPro,staff,,National Identity Management Commission,,2026
 NGA,Edo Cloud,Edo Cloud,staff,,Edo State Government,,2026-01-27-nga-edo-state-prepares-for-edo-cloud-deployment
 NGA,Zamfara State House of Assembly automated chambers,Zamfara Assembly automated chambers,other,,Galaxy Backbone,state,2026-12-06-nga-gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance
 NGA,Federal Executive Council automated chambers,FEC automated chambers,other,,Galaxy Backbone,federal,2026-12-06-nga-gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance
+NGA,Nigerian Design System,Nigerian Design System (NDS),other,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-07-nga-nigerian-design-system-launch
+NGA,Automated .gov.ng Domain Name Registration Portal,NGA,other,,NITDA,,2026-12-07-nga-nitda-gov-ng-registration-portal
 RWA,Irembo,Irembo,other,,,,2026-10-09-cybersecurity-rwandans-urged-to-protect-private-data
 RWA,Data Sharing Platform,Data Sharing Platform,other,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
 RWA,Shared Government Data Hub,Shared Government Data Hub,other,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -473,12 +476,14 @@ SEN,TAGGATU,TAGGATU,other,,Ministere de l'Education nationale,,2026-08-15-sen-se
 SEN,Senegal Numerique SA,Senegal,staff,,State,,2026-11-25-sen-budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-mil
 SEN,Senegal Numerique datacentre,datacenter national de Diamniadio,other,"inaugurated 2021, Smart Senegal programme",Senegal Numerique,,2026-09-06-sen-ia-au-senegal-le-pari-de-la-souverainete
 SEN,REMONTER,"REMONTER (waste collection app, pilot)",staff,,SONAGED,,2025-04-24-sen-remonter-la-sonaged-mise-sur-le-numerique-pour-revolutionner-la-gestio
+SEN,système d'information de l'État,système d'information de l'État,other,,État du Sénégal,,2025-03-05-sen-jo-7812-decret-2025-383-gouvnum
 SLE,e-Cabinet,Sierra Leone,other,,MoCTI Directorate of Technology,,2024-04-17-sierra-leone-mocti-directorate-of-technology
 SLE,e-Parliament,Sierra Leone,other,,MoCTI Directorate of Technology,,2024-04-17-sierra-leone-mocti-directorate-of-technology
 SLE,IFMIS,IFMIS,other,,Ministry of Finance DFMST,,2026-10-16-sle-mof-dfmst-tier-iii-data-centre-co-location
 SLE,gov.sl,gov.sl government websites,staff,shared hosting,"Ministry of Communication, Technology and Innovation",,2026-11-09-sierra-leone-begins-training-government-ict-officers-on-website-manage
 SLE,National Energy Dashboard,National Energy Dashboard,other,,Ministry of Energy; built by DSTI,,2025-07-10-sle-dsti-and-ministry-of-energy-launch-development-of-core-energy-sector-s
 SLE,WASH Information Management System (WIMS),WIMS,other,,Ministry of Water Resources,,2026-07-21-sle-ministry-of-water-resources-engages-dsti-to-strengthen-national-wash-i
+SLE,Sierra Leone Nurses and Midwives Council regulatory platform,Sierra Leone Nurses and Midwives Council regulatory platform,staff,,Sierra Leone Nurses and Midwives Council,,2026-12-08-sle-ahpc-digital-regulatory-platform
 SSD,e-Government system,South Sudan,staff,,"Ministry of Information, Communication Technology and Postal Services",,2023-09-06-empowering-digital-transformation-e-government-south-sudan
 SSD,Crime management system,Crime management system,other,,South Sudan National Police Service ICT Directorate,,2025-12-06-ssd-canh-sat-viet-nam-thiet-ke-thanh-cong-he-thong-quan-ly-toi-pham-tai-na
 STP,Sistema de Registo de Embarcações de Pesca,STP,other,Android application feeding a central database,Direção das Pescas e Aquicultura,,2026-05-08-sao-tome-telanon-fao-sistema-registo-embarcacoes-formacao
@@ -589,6 +594,8 @@ UGA,NWSC electronic payment system,NWSC e-payment,staff,,National Water and Sewe
 UGA,"NITA-U central data centre, Statistics House",Statistics House data centre,staff,,NITA-U,,2024-11-04-uga-police-probe-nita-over-shs700b-internet-project
 UGA,eDocs+ (EDRMS),eDocs+,other,,Ministry of ICT and National Guidance,,2025-06-01-uga-driving-digital-transformation-through-edrms-trainer-program
 UGA,E-Balozi (Integrated Foreign Affairs System),E-Balozi,other,Integrated Foreign Affairs System,Ministry of Foreign Affairs,,2026-12-05-uga-foreign-affairs-e-balozi
+UGA,"Insurance Training College digital systems (student registration, payments, training and certification)",digital systems,other,,Insurance Training College,,2026-12-08-uga-ugandas-itc-becomes-first-training-college-in-africa-to-attain-iso-iec-2700
+UGA,Integrated Foreign Affairs System (IFAS),Integrated Foreign Affairs System (IFAS),other,,Ministry of Foreign Affairs,,2026-12-07-uga-hon-adonia-ayebare-launches-the-integrated-foreign-affairs-system-ifas-to-a
 ZAF,Microsoft Sentinel TDR solution,Road Accident Fund,staff,Microsoft Sentinel,Road Accident Fund,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,SAPS incident management solution,SAPS,staff,,SAPS,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,Votaquotes e-procurement,Electoral Commission,other,,Electoral Commission,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
