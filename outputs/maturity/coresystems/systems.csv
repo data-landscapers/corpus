@@ -15,6 +15,7 @@ AGO,SINGERH,Sistema Integrado de Gestao de Recursos Humanos da Funcao Publica (S
 AGO,SIGFE,SIGFE,core,,Ministerio das Financas,,2026-10-30-ago-proposta-de-oge-2027-resumo-da-dotacao-orcamental-por-orgao-companion
 AGO,ASY5 (Sistema Automatizado de Processamento de Dados Aduaneiros),ASY5,other,UNCTAD,AGT,,2026-06-29-ago-angop-agt-asy5-porto-luanda-ia
 AGO,tax management system,Angola,core,,AGT,,2026-07-06-ago-tax-authorities-identified-15-000-companies-with-irregular-tax-returns
+AGO,facturação electrónica,facturação electrónica,other,,Administração Geral Tributária (AGT),,2026-12-06-ago-facturacao-electronica-desafios-empresas
 BDI,SIGFP_BI,Burundi,other,"custom-built open-source modules, Microsoft Server 2019 or later","Ministere des Finances, du Budget et de l'Economie Numerique (via PAFEN)","central and deconcentrated administration; tendered, not in use",2026-03-25-pafen-aao-sigfp-systeme-integre-gestion-finances-publiques
 BDI,SIGFP_BI,Burundi,other,Microsoft Server 2019 or later,"Ministere des Finances, du Budget et de l'Economie Numerique","all ministries and constitutional institutions; contract awarded, not in use",2026-04-20-digital-business-africa-burundi-sigfp-bi-gre-a-gre
 BDI,SIGFP,Burundi,other,,"Ministere des Finances, du Budget et de l'Economie Numerique","public administrations; deployment being prepared, not in use",2026-04-08-mfben-burundi-prepare-mise-en-place-sigfp
@@ -77,6 +78,7 @@ CMR,SIGIT (Integrated Tax and Duty Management System),Cameroon,other,"contract a
 CMR,PROBMIS-Web,Cameroon,core,,Direction Générale du Budget,central and deconcentrated,2025-06-26-cmr-renforcer-l-appropriation-de-probmis-web
 CMR,AIGLES,AIGLES,other,,MINFOPRA,,2026-12-04-cmr-administration-publique-aigles-smart-campus-et-biometrie-au-cur-des-pr
 CMR,CARTO,CARTO,other,,,,2026-12-04-cmr-administration-publique-aigles-smart-campus-et-biometrie-au-cur-des-pr
+CMR,SIRH (Computerized Human Resources System),SIRH,other,,Ministry of Defense,,2026-12-03-cmr-cameroon-defense-forces-inaugurate-digital-personnel-system
 COD,FRAP (fichier de référence de l'administration publique),FRAP,other,,COREF (Ministry of Finance public finance reform committee),,2026-08-19-laprosperite-coref-frap-marche-brondy
 COG,E-TAX,"E-TAX (Tax Management System), Directorate General of Taxes and Domains",core,,"Ministry of Finance and Budget (DGID, DSI)",,2020-06-22-congo-tax-management-system-e-tax
 COG,SYSTAF,SYSTAF automated tax processing system,other,,Ministry of Finance and Budget,,2020-06-22-congo-tax-management-system-e-tax
@@ -185,6 +187,7 @@ ETH,e-tax system,Ethiopia,core,,Ministry of Revenues,,2024-01-16-eth-ministry-em
 ETH,SIGTAS,Standard Integrated Government Tax Administration System,core,Java,Ministry of Revenues,,2026-07-20-eth-audit-finds-ministry-used-just-16-of-q1-budget-as-audit-exposes-tax-co
 ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2026-01-14-eth-gambella-university-launches-ifmis
 ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2025-11-19-eth-ethiopia-and-development-partners-relaunch-public-financial-management
+ETH,digital excise tax stamp system,digital excise tax stamp system,other,,Ministry of Revenues,,2026-12-06-eth-mor-set-to-launch-digital-excise-stamp-system-this-month
 GAB,Système Intégré de Gestion des Ressources Humaines (SIGRH),SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des Capacités,central,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,Solde,Solde (payroll),other,,,,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,SIGRH,"Système intégré de gestion des ressources humaines et de la paie (SIGRH), being advanced, not stated as in use",other,,,,2026-08-31-wearetech-gabon-rwanda-digital-transformation
@@ -446,6 +449,8 @@ MWI,ASYCUDA World,ASYCUDA World,other,UNCTAD,Malawi Revenue Authority,,2026-08-1
 MWI,ASYCUDA World,ASYCUDA World 4.4.0,other,UNCTAD,Malawi Revenue Authority,,2025-05-23-mwi-ict-projects-running-at-satcp
 MWI,IFMIS,Malawi,other,,,,2026-08-01-mwi-expression-of-interest-eoi-development-of-property-management-informat
 MWI,SPSIS,Malawi,other,,Ministry of Agriculture,,2026-05-22-mwi-malawi-unveils-digital-spsis-to-transform-agricultural-trade
+MWI,Human Capital Management (HCM) payroll system,HCM,core,,Government of Malawi (Department of Human Resource Management and Development; Accountant General's Department),,2026-12-08-mwi-35pc-civil-servants-unpaid-hcm
+MWI,Human Capital Management (HCM) payroll system,HCM,core,,Government of Malawi,,2026-12-07-mwi-hcm-payroll-delay-december-promise
 NAM,Integrated Tax Administration System (ITAS),Namibia,core,,Namibia Revenue Agency,,2025-01-01-integrated-tax-administration-system-e-portal
 NAM,integrated Tax Administration System (ITAS),Namibia,core,,,,2026-01-01-consolidation-of-social-grants-and-the-food-bank
 NAM,integrated Financial Management System (IFMS),Namibia,core,,,,2026-01-01-consolidation-of-social-grants-and-the-food-bank
@@ -522,6 +527,8 @@ SEN,e-Justice,e-Justice,other,,Ministere de la Justice,,2026-11-06-sen-senegal-6
 SEN,Gaindé,Senegal,other,,Direction générale des Douanes,,2023-12-26-sen-douanes-senegalaises-lancement-le-1er-janvier-2024-de-la-dematerialisa
 SEN,DGCPT information systems (unnamed),DGCPT (Direction générale de la Comptabilité publique et du Trésor),other,,DGCPT,,2026-05-18-le-tresor-public-annonce-la-reprise-progressive-de-ses-services-a-la-suite-de-li
 SEN,DGCPT information systems (unnamed),DGCPT (Direction générale de la Comptabilité publique et du Trésor),other,,DGCPT,,2026-05-11-sen-tresor-public-victime-piratage-informatique
+SEN,système d'information de l'État,système d'information de l'État,other,,État du Sénégal,,2025-03-05-sen-jo-7812-decret-2025-383-gouvnum
+SEN,architecture d'entreprise gouvernementale (AEG),AEG,other,,État du Sénégal,,2025-03-05-sen-jo-7812-decret-2025-383-gouvnum
 SLE,Integrated Tax Administration System (ITAS),ITAS,core,,National Revenue Authority,,2025-12-01-nra-moves-to-digital-tax-and-mobile-payments-to-modernise-collection
 SLE,IFMIS,Integrated Financial Management Information System,core,,Ministry of Finance,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,ITAS,Integrated Tax Administration System,core,,National Revenue Authority,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)

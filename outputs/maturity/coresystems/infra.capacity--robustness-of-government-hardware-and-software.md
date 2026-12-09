@@ -235,7 +235,7 @@ The government budgets and pays through a computer system by 2026; no source fou
 
 ### Malawi: 2 Nascent
 
-The government budgets, pays and runs its payroll through computer systems by 2024; no source found says whether tax does too.
+The government runs its accounts on computer systems and moved to a new payroll system in 2026; no source found says tax is computerised too.
 
 - Accountant General Henry Mphasa said the SAP-based Ifmis, rolled out to all ministries, departments and agencies a year earlier, is fully operational and producing user reports including annual financial statements, though contract management and revenue modules do not yet cover all agencies ([source, 2024-05-29](https://mwnation.com/ifmis-has-fully-stabilisedsays-accountant-general/)).
 

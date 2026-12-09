@@ -7,14 +7,14 @@
       "finance": "inuse",
       "revenue": "",
       "payroll": "inuse",
-      "renewed": "",
+      "renewed": "live",
       "architecture": "",
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-004",
       "gaps": "No source found from 2023 or later says both the tax system and the payroll are in use.",
-      "note": "The Accountant General's 2024 statements confirm IFMIS in use across MDAs and the payroll on the HRMIS. Nothing found from 2023 or later on the tax system, so not 3.",
-      "as_at": "2026-12-03"
+      "note": "The 2024 statements confirm IFMIS in use across MDAs, and a new payroll system went live across government in November 2026. Nothing found from 2023 or later on the tax system, so not 3, and the renewal cannot raise the stage without it.",
+      "as_at": "2026-12-09"
     }
   ]
 }
