@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: LBY
-ledger_rows: 23
+ledger_rows: 25
 not_held: 3
-record: 3666a8b72bbb
+record: 6e86ee861145
 ---
 
 # News, Nov – Dec 2026
@@ -314,6 +314,20 @@ Libya's Competition and Anti-Monopoly Council has launched a form on its website
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic ankle-tag monitoring as an alternative to pretrial detention</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libyan Ministry of Justice workshop discusses use of electronic tags for pretrial detainees](https://libyaherald.com/2026/12/libyan-ministry-of-justice-workshop-discusses-use-of-electronic-tags-for-pretrial-detainees/)** — Libya Herald, 8 December 2026
+
+Tripoli workshop, 6 Dec 2026, weighs ankle-tag monitoring instead of pretrial detention; no timeline or supplier.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -406,6 +420,8 @@ A seminar in Benghazi on 28 November 2026 discussed digital access for people wi
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -443,6 +459,22 @@ The terms of Libya's open data platform, run by the General Information Authorit
 **[الهيئة العامة للمعلومات تستعرض دور التحول الرقمي في تعزيز تنافسية الاقتصاد الليبي](https://lana.gov.ly/post.php?id=370037&lang=ar)** — Libyan News Agency (LANA), 14 November 2026
 
 Libya's General Information Authority took part in the second Libyan Permanent Economic Forum in Tripoli on 11 and 12 November 2026. It spoke on data governance, legislation and digital public infrastructure. It cited an open data platform holding 166 datasets.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological use of satellite data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«العالمية للأرصاد الجوية» تعلن تركيب 5 محطات لتعزيز خدمات الطقس والإنذار المبكر في ليبيا](https://alwasat.ly/news/487680)** — Alwasat (Bawabat Al-Wasat), 7 December 2026
+
+Five weather stations, 60 rain gauges, national database and servers; US$1.9m from CIDCA for 2027-2028.
 
 </div>
 
