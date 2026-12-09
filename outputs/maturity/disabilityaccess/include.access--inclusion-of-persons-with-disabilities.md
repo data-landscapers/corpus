@@ -21,9 +21,9 @@ The AU Disability Protocol asks for public information in accessible formats and
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 10 |
+| 4 Operating | 11 |
 | 3 Established | 5 |
-| 2 Nascent | 17 |
+| 2 Nascent | 16 |
 | 1 Absent | 4 |
 | Unplaced | 5 |
 | No evidence | 11 |
@@ -67,6 +67,14 @@ Accessible digital services or assistive technology were delivered to persons wi
 Accessible digital services or assistive technology were delivered to persons with disabilities in 2024; no audit is published.
 
 - Ghana says the National Communication Authority, in its move to digital terrestrial television, has taken measures to make GTV news broadcasts accessible to the deaf ([source, 2024-06-18](https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=u%2F7HeWsLeAGf4bOeOKu3awum%2BSewPd75x9YtJIsnfd7wWVeIkx7T8atLYZizIHJzk1touKDXHXm66ALasS%2BmMw%3D%3D)).
+
+### Kenya: 4 Operating
+
+A 2025 law requires accessible public information, and a county delivered an online disability service in 2026; audit results are not known.
+
+- The Persons with Disabilities Act, 2025, commenced on 27 May 2025, requires public and private institutions to provide information intended for the general public, including through the internet, in accessible formats and technologies (section 26(3)) ([source, 2025-05-27](https://ncpwd.go.ke/download/personswithdisabilitiesact-pdf/)).
+- Nakuru County Government put into operation a digital platform whose disability module lets residents apply online or by mobile phone for assistive devices, empowerment programmes and tax relief, with 216 applications submitted so far ([source, 2026-09-22](https://www.nakuru.go.ke/new-digital-platform-launched-in-nakuru-county-to-improve-support-for-survivors-of-gender-based-violence-and-persons-with-disabilities/)).
+- The USF portfolio listed by the Communications Authority includes an Education Cloud and Assistive Tech project providing content and devices for learners with print disabilities ([source, 2025-08](https://www.kictanet.or.ke/major-usf-transparency-update-kenyas-communications-authority-responds-to-public-inquiry/)).
 
 ### Mauritius: 4 Operating
 
@@ -190,14 +198,6 @@ Work to make information and digital services accessible to persons with disabil
 Work to make information and digital services accessible to persons with disabilities was under way in 2026; a rule in force is not on record.
 
 - The ECOWAS Commission, with Guinean authorities and disability organisations, met in Conakry in June 2026 on implementing the third phase of its assistive-devices programme for children with disabilities, which covers specialised tablets among other devices and has USD 300,000 committed ([source, 2026-06](https://www.guinee7.com/2026/06/25/inclusion-la-cedeao-renforce-son-engagement-en-faveur-des-enfants-en-situation-de-handicap-en-guinee/)).
-
-### Kenya: 2 Nascent
-
-Kenya was rolling out an accessibility standard for digital products in 2025; a rule in force requiring accessible public services is not known.
-
-- KBC reports ICT Cabinet Secretary William Kabogo saying the ministry is rolling out the Accessibility Standard for Digital Products, which he says is already influencing how services are designed and delivered ([source, 2025-06-03](https://www.kbc.co.ke/govt-pledges-full-digital-access-for-persons-with-disabilities/)).
-- At a forum on 30 October 2026 validating a Digital and ICT Accessibility Maturity roadmap, Kenyan officials said public institutions are to audit their websites and online platforms and draw up plans to remove barriers for persons with disabilities, and the disability office is drafting inclusive communication guidelines on sign language, captioning and accessible documents, per The Star ([source, 2026-10-30](https://www.the-star.co.ke/news/2026-10-31-state-plans-digital-accessibility-audits-to-improve-services-for-pwds)).
-- The National Assembly passed the Public Participation Bill, 2025 on 12 August 2026, awaiting presidential assent, requiring authorities to state how they will make participation accessible to persons with disabilities and provide translation and sign language services ([source, 2026-08-12](https://nation.africa/kenya/news/mps-pass-public-participation-law-here-is-what-it-means-for-you-5558002)).
 
 ### Lesotho: 2 Nascent
 

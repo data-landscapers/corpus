@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "accessibility",
-      "stage": "2",
+      "stage": "4",
       "rule": "inforce",
       "delivered": "delivered",
       "audit": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-005;KEN-002;KEN-007",
-      "gaps": "No source found since October 2023 says a law, regulation, policy or standard in force requires public information, websites or digital services to be accessible to persons with disabilities.",
-      "note": "Restaged 2026-11-09 on Bill's ruling (message 114), each step met on its own evidence: no source says a rule in force requires accessible public services; the accessibility standard is being rolled out, and KEN-006, after the as-at, names no such rule.",
-      "as_at": "2026-11-09"
+      "stage_sources": "KEN-009;KEN-001;KEN-003",
+      "gaps": "No source found since October 2023 gives the results of an audit or survey of how accessible public websites or digital services are to persons with disabilities.",
+      "note": "The Persons with Disabilities Act, 2025 (s. 26(3), in force 27 May 2025) requires public information, including online, in accessible formats, which meets the rule step that held the cell at 2; Nakuru County's online disability module and the Universal Service Fund assistive technology project meet delivery. No audit in the window is held, so not 5.",
+      "as_at": "2026-12-09"
     }
   ]
 }
