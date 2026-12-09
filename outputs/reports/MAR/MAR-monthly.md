@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MAR
 ledger_rows: 62
 not_held: 13
-record: 114130e89a2b
+record: 0386794a1d90
 ---
 
 # News, Nov – Dec 2026
@@ -350,7 +350,7 @@ The EBRD is due to consider EUR 80 million for the digital transformation of Mor
 
 **[Procurement Plan: Support to the Strengthening of Social Safety Nets for Human Development in Morocco Project (P507373), National Agency for Social Support](https://documents1.worldbank.org/curated/en/099112526082010201/pdf/P507373-9d05559a-da8c-4343-961f-bf2c47052308.pdf)** — World Bank, 25 November 2026
 
-ANSS contract list under IBRD loan 98370: SOC, AI chatbot, data-loss protection, media-space buys.
+The World Bank published a procurement plan for Morocco's National Social Support Agency. Its tables were revised on 25 November 2026. Purchases include IT equipment, Oracle database infrastructure, security and data-loss tools, and works on local offices.
 
 </div>
 
@@ -358,7 +358,7 @@ ANSS contract list under IBRD loan 98370: SOC, AI chatbot, data-loss protection,
 
 **[صفقات “غري أغري” بوكالة الدعم الاجتماعي](https://assabah.ma/968531.html)** — Assabah, 7 December 2026
 
-MAD 40.1m plan of 27 Oct 2025: MAD 20.3m call centre by direct award; SOC, data-loss prevention, cloud hosting.
+Assabah reported on 7 December 2026 that Morocco's National Social Support Agency had programmed MAD 40.1 million in purchases under a World Bank-published plan. A call centre awarded by direct contracting accounts for MAD 20.3 million. The plan also covers security monitoring, data-loss prevention, a security operations centre and cloud hosting.
 
 </div>
 
@@ -592,7 +592,7 @@ UnionPay International and Morocco's Centre Monétique Interbancaire announced o
 
 **[ضيق هوامش الربح ومخاوف التضريب يكبحان رقمنة معاملات "مول الحانوت"](https://www.hespress.com/%d8%b6%d9%8a%d9%82-%d9%87%d9%88%d8%a7%d9%85%d8%b4-%d8%a7%d9%84%d8%b1%d8%a8%d8%ad-%d9%88%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d8%a7%d9%84%d8%aa%d8%b6%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%a8%d8%ad%d8%a7%d9%86-1852146.html)** — Hespress, 8 December 2026
 
-Cash in circulation MAD 549.59bn end-Sept 2026; 1% card fee eats 25-33% of corner-shop margins.
+Moroccan neighbourhood grocers are resisting electronic payment, Hespress reports. They cite thin margins, service costs and fear of tax scrutiny. Cash outside banks reached MAD 549.59 billion in September 2026, up 17.5% in a year.
 
 </div>
 
@@ -676,7 +676,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[مهنيو الصيد بالصويرة يرفضون الرقمنة](https://assabah.ma/968815.html)** — Assabah, 8 December 2026
 
-UMT boat owners' union blames ONP's new fish-auction IT system for slower sales at Essaouira wholesale market.
+A union of artisanal fishing boat owners in Essaouira has protested against a new National Fisheries Office information system for wholesale fish auctions. The union says it has slowed sales. It blames a lack of equipment, technical infrastructure and trained staff.
 
 </div>
 

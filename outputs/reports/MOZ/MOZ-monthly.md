@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MOZ
 ledger_rows: 49
 not_held: 15
-record: 7c4aaa376e56
+record: 1b89b9f35c4b
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ Mozambique's Assembleia da República approved a revision of the law on the orga
 
 **[Serviços públicos moçambicanos obrigados a digitalização e a melhorar atendimento](https://www.rtp.pt/noticias/economia/servicos-publicos-mocambicanos-obrigados-a-digitalizacao-e-a-melhorar-atendimento_n1784203)** — RTP (Lusa), 9 December 2026
 
-In force 1 Dec 2026; dematerialised procedures, digitised archives, online publication duties; replaces 2012 law.
+A new Mozambican law on public administration has been in force since 1 December 2026. It requires public bodies to put procedures online, digitise physical archives and publish legislation, forms and activity reports electronically.
 
 </div>
 
@@ -812,7 +812,7 @@ Summarised under [Data protection](#data-protection).
 
 **[UNODC launches initiative to strengthen cyber resilience  among youth in Mozambique](https://clubofmozambique.com/news/unodc-launches-initiative-to-strengthen-cyber-resilience-among-youth-in-mozambique/)** — Club of Mozambique, 9 December 2026
 
-Tether-sponsored; 300 Maputo youth trained on cyber fraud and stablecoins; Youth Innovation Lab; Phase I was Senegal.
+The UN Office on Drugs and Crime has launched the second phase of SaferCyber in Mozambique, sponsored by Tether. It is to train 300 young people around Maputo on cyber fraud and digital finance. The project runs from December 2026 to July 2027.
 
 </div>
 

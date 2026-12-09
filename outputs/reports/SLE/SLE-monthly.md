@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SLE
 ledger_rows: 38
 not_held: 4
-record: d67bb9702487
+record: 0eae5fa414aa
 ---
 
 # News, Nov – Dec 2026
@@ -132,7 +132,7 @@ Sierra Leone's Parliament referred the Data Protection and Right to Access Infor
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -498,7 +498,7 @@ Sierra Leone's 2027 budget commits to full operation of the Online Business Regi
 
 **[Securiport sets out final audit findings on Sierra Leone’s immigration contract](https://www.thesierraleonetelegraph.com/securiport-sets-out-final-audit-findings-on-sierra-leones-immigration-contract/)** — Sierra Leone Telegraph, 9 December 2026
 
-Company account of 7 Oct 2026 audit letter: eVisa receipts reconciled, US$12m debt settled, 80% of visas off-platform.
+Securiport has set out what it says are final audit findings on its immigration control contract in Sierra Leone. By its account, US$1,848,580 in eVisa revenue collected up to December 2025 was split equally. About 80% of visas were still issued outside the eVisa platform.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: BFA
 ledger_rows: 38
 not_held: 6
-record: 07219ac50816
+record: 28c7a9beca2d
 ---
 
 # News, Nov – Dec 2026
@@ -766,7 +766,7 @@ Burkina Faso's government gave notice of withdrawal from the Extractive Industri
 
 **[Retrait du Burkina de l'ITIE : Un nouveau cap pour la transparence dans le secteur extractif, selon Jonas Hien](https://lefaso.net/spip.php?article151345)** — leFaso.net, 8 December 2026
 
-ORCADE programme director backs national secretariat over EITI; recalls 2023 validation score of 75.5/100.
+Jonas Hien of the NGO ORCADE backs Burkina Faso's withdrawal from the Extractive Industries Transparency Initiative, notified on 3 December 2026. In an opinion article, he argues that the new national secretariat for extractive transparency can investigate and analyse more widely. He traces the dispute to the country's 2023 validation, scored at 75.5 out of 100.
 
 </div>
 

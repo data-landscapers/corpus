@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: AGO
 ledger_rows: 20
 not_held: 6
-record: 37906b03b819
+record: 5253e43da4fe
 ---
 
 # News, Nov – Dec 2026
@@ -116,7 +116,7 @@ Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent.
 
 **[Raxio’s Angola data centre achieves Uptime Institute Tier III constructed facility certification](https://datacentresafrica.com/raxios-angola-data-centre-achieves-uptime-institute-tier-iii-constructed-facility-certification/)** — Data Centres Africa, 8 December 2026
 
-First phase of USD 30m Luanda AO1 verified on site; Raxio group committed capital above USD 380m.
+Raxio's Luanda data centre now holds Uptime Institute Tier III certification for its first phase as built. The company announced this on 8 December 2026. The USD 30 million site opened in October 2025, already certified for design.
 
 </div>
 

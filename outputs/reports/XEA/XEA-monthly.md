@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: XEA
 ledger_rows: 30
 not_held: 0
-record: 6b73f28aae17
+record: 992ebec52319
 ---
 
 # News, Nov – Dec 2026
@@ -364,7 +364,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Kenya in talks to share East Africa digital Infrastructure](https://www.semafor.com/article/12/09/2026/kenya-in-talks-to-share-east-africa-digital-infrastructure)** — Semafor, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Kenya-owned data centres in neighbouring states from 2027; shared cables, harmonised tariffs; six green-power firms.
+Kenya's ICT minister told Semafor the country is in advanced talks with East African Community partners on sharing digital infrastructure. Kenya wants its own "data embassies" in neighbouring states as early as 2027. Six private firms are also in talks on data centres with their own green power.
 
 </div>
 
@@ -584,7 +584,7 @@ Fifteen COMESA member states validated a Regional Digital Inclusion Strategy and
 
 **[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Doha Programme report (Mar 2026): 13.2% internet use, 45.3% mobile coverage, 5 GB costs 22.8% of income.
+The East African Community's new digital and AI strategies raise questions about South Sudan's readiness. A March 2026 national report estimated internet use at 13.2% and mobile coverage at 45.3%. It put a 5 GB monthly data package at 22.8% of average income.
 
 </div>
 

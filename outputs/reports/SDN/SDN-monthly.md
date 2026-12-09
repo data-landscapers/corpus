@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SDN
 ledger_rows: 33
 not_held: 5
-record: dca26dc9559a
+record: 07ef5f321bd5
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ UNDP published a private sector engagement strategy for Sudan covering 2026 to 2
 
 **[برئاسة وزيري الصحة والتحول الرقمي اللجنة العليا للتحول الرقمي الصحي تعقد اجتماعها الأول](https://www.suna.sd/posts/bryas-ozyry-alsh-oalthol-alrkmyallgn-alaalya-llthol-alrkmy-alshy-taakd-agtmaaaha-alaol)** — Sudan News Agency (SUNA), 9 December 2026
 
-Health and digital ministers chair permanent committee; digital health strategy 2026-2030, telemedicine platform.
+Sudan's high committee for digital transformation in health held its first meeting on 9 December 2026, chaired by the health minister. It reviewed the draft National Digital Health Strategy 2026-2030 and the national telemedicine platform.
 
 </div>
 

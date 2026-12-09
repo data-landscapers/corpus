@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: KEN
 ledger_rows: 135
 not_held: 5
-record: 48090a9ca803
+record: 65cc713e67c0
 ---
 
 # News, Nov – Dec 2026
@@ -196,7 +196,7 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 
 **[Shaping an inclusive, secure and future-ready digital economy in Kenya](https://ipris.digital/shaping-an-inclusive-secure-and-future-ready-digital-economy-in-kenya/)** — iPRIS, 8 December 2026
 
-CA iPRIS 10th-cohort project: transparency, redress, deepfake and scam safeguards, algorithmic fairness; still in draft.
+The Communications Authority of Kenya is developing a regulatory framework for AI, digital platforms and emerging technologies. It covers consumer redress, deepfakes and scams, algorithmic fairness and personal data. The framework is not yet final.
 
 </div>
 
@@ -384,7 +384,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -786,7 +786,7 @@ The Communications Authority of Kenya met Garissa County security officials, con
 
 **[Internet Governance Forum in Kenya: Key learnings from those defending digital rights in the host country](https://www.apc.org/en/news/internet-governance-forum-kenya-key-learnings-those-defending-digital-rights-host-country)** — Association for Progressive Communications (APC), 9 December 2026
 
-Tanda and ALINET community networks, online attacks on environmental defenders, TFGBV work ahead of Nairobi IGF.
+Ahead of the Internet Governance Forum in Nairobi on 14 to 18 December 2026, the Association for Progressive Communications reviews digital rights work in Kenya. It covers community networks, online attacks on environmental defenders and technology-facilitated violence against women.
 
 </div>
 
@@ -858,7 +858,7 @@ Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-c
 
 **[Kenya in talks to share East Africa digital Infrastructure](https://www.semafor.com/article/12/09/2026/kenya-in-talks-to-share-east-africa-digital-infrastructure)** — Semafor, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Kenya-owned data centres in neighbouring states from 2027; shared cables, harmonised tariffs; six green-power firms.
+Kenya's ICT minister told Semafor the country is in advanced talks with East African Community partners on sharing digital infrastructure. Kenya wants its own "data embassies" in neighbouring states as early as 2027. Six private firms are also in talks on data centres with their own green power.
 
 </div>
 
@@ -2082,7 +2082,7 @@ Nairobi digital health start-up Zuri Health is using its profits to buy back ear
 
 **[Scaling smart cities and economic opportunity](https://nation.africa/kenya/blogs-opinion/blogs/scaling-smart-cities-and-economic-opportunity--11244812)** — Daily Nation, 9 December 2026
 
-Technopolis Act 2026 widens mandate nationwide; 80+ Konza investors; Jitume 465 hubs and 145,733 trainees.
+The chief executive of Konza Technopolis writes that the Kenyan smart city's first-phase infrastructure is complete and open to investors. He cites its Tier III national data centre and more than 80 approved investors.
 
 </div>
 
@@ -2166,7 +2166,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Let us not only embrace AI, but also be ready for its risks](https://nation.africa/kenya/blogs-opinion/blogs/let-us-not-only-embrace-ai-but-also-be-ready-for-its-risks-11242350)** — Daily Nation, 7 December 2026
 
-Defence PS urges national AI literacy and institutional AI-use and cybersecurity policies; cites KSG training drive.
+Kenya's Defence Principal Secretary, Patrick Mariru, argues in an opinion article that the country should adopt AI while preparing for its risks. He calls for wide AI literacy, personal care over digital safety and clear institutional rules with human oversight. He notes an ambition to give 20,000 public officials digital and AI skills by 2027.
 
 </div>
 
@@ -2246,7 +2246,7 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 
 **[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-KSh 64 million fund for up to five startups; 90% of assistive products imported, fulfilment 10-25%.
+The Assistive Technologies for Disability Trust and the Judith Neilson Foundation have launched a US$500,000 pilot fund. It will invest in up to five early-stage African startups building digital solutions for disabled people, with technical assistance alongside the money.
 
 </div>
 

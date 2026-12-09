@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: GHA
 ledger_rows: 92
 not_held: 9
-record: 8c273a80cd53
+record: 0fc20cff2772
 ---
 
 # News, Nov – Dec 2026
@@ -760,7 +760,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[NIA requires gazette notice for Ghana Card name change](https://www.myjoyonline.com/nia-requires-gazette-notice-for-ghana-card-name-change/)** — MyJoyOnline, 9 December 2026
 
-Gazette notice unless NIA officer erred; date-of-birth changes on hold; fees GH¢200, GH¢410, GH¢655 by centre.
+Ghana's National Identification Authority requires a gazette notice before it changes names on a Ghana Card, unless its own officer made the error. Changes to dates of birth are on hold pending a new directive.
 
 </div>
 
@@ -1026,7 +1026,7 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 
 **[Address mobile money payment surcharges – CUTS to BoG](https://www.myjoyonline.com/address-mobile-money-payment-surcharges-cuts-to-bog/)** — MyJoyOnline, 8 December 2026
 
-Merchants adding 1–2% MoMo surcharges; BoG e-payment guidelines bar surcharging; CUTS asks for guidance, enforcement.
+CUTS International Accra wants the Bank of Ghana to investigate merchants who surcharge mobile money payments by 1% to 2%. It says the Bank's electronic payment guidelines bar surcharges. It asks for clarity on how they apply to mobile money.
 
 </div>
 
@@ -1142,7 +1142,7 @@ Ghana's Local Government Service scheduled a pilot of a digital staff management
 
 **[WAEC rolls out Student Assessment Portal - Will track students academic records from SHS 1](https://www.graphic.com.gh/news/education/ghana-news-waec-rolls-out-student-assessment-portal-will-track-students-academic-records-from-shs-1.html)** — Graphic Online, 9 December 2026
 
-Continuous-assessment scores captured yearly from SHS 1 after pilot; oversight by NaCCA, GES, T-TEL and WAEC.
+The West African Examinations Council has extended its Student Assessment Portal to all Ghanaian senior high schools after a pilot. Continuous assessment scores, which make up 30% of results, will now be submitted yearly from the first year.
 
 </div>
 
@@ -1254,7 +1254,7 @@ Ghana's interior minister said the TraffiTech-GH system recorded 13,699 offences
 
 **[Road crashes fell 29.6% in November after TraffiTech-GH rollout – Muntaka](https://www.myjoyonline.com/road-crashes-fell-29-6-in-november-after-traffitech-gh-rollout-muntaka/)** — MyJoyOnline, 9 December 2026
 
-Crashes 1,385 to 975, deaths 244 to 190; 100,000+ infractions, 26% of fines paid; cloned plates flagged.
+Ghana's interior minister told Parliament that road crashes fell 29.6% in November 2026 against November 2025. This was the first month of the TraffiTech-GH automated enforcement system. It logged over 100,000 offences, but only about 26% of fines had been paid.
 
 </div>
 
@@ -1296,7 +1296,7 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 
 **[Google's Accra AI Hub reaches more than 11,000 people in first year as ten African AI startups pitch investors in Ghana](https://techreviewafrica.com/news/8739/googles-accra-ai-hub-reaches-more-than-11000-people-in-first-year-as-ten-african-ai-startups-pitch-investors-in-ghana)** — Tech Review Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Inaugural Applied AI Lab Demo Day: ten startups, four VC mentors; 200+ events and 130 partners since July 2025.
+Google said its AI Community Centre in Accra received more than 11,000 visitors in its first year. The centre also hosted the first demonstration day of Google's African applied AI lab, with ten start-ups.
 
 </div>
 
@@ -1336,7 +1336,7 @@ The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US
 
 **[Government inaugurates smart classroom block at NAVASCO](https://www.graphic.com.gh/news/general-news/ghana-news-government-inaugurates-smart-classroom-block-at-navasco.html)** — Graphic Online, 8 December 2026
 
-Third smart block nationally, first in Upper East; KATON 360 LMS for all pre-tertiary students; AI labs planned.
+Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School. It is the country's third such block. It was built with KATON, whose country manager said all pre-tertiary students are on its learning system.
 
 </div>
 

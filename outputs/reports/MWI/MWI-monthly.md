@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MWI
 ledger_rows: 45
 not_held: 28
-record: 50eaadb69e7e
+record: 7721a3a22c5b
 ---
 
 # News, Nov – Dec 2026
@@ -102,7 +102,7 @@ Malawi's Data Protection Authority, MACRA, reviewed proposed registration fees f
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -620,7 +620,7 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 
 **[AI now decides who gets mobile loans](https://malawi24.com/2026/12/09/ai-now-decides-who-gets-mobile-loans/)** — Malawi24, 9 December 2026
 
-TNM's NDK loans scored by AI on 1,000+ data points per customer; 2.5 million monthly borrowers; privacy questions.
+The Malawian operator TNM said its NDK mobile loan service uses AI to decide credit for about 2.5 million monthly borrowers. It draws on more than 1,000 data points per customer, including call patterns and airtime top-ups. TNM plans to install graphics processors in its data centres by July 2027.
 
 </div>
 
@@ -628,7 +628,7 @@ TNM's NDK loans scored by AI on 1,000+ data points per customer; 2.5 million mon
 
 **[Forex, power shortages threaten Malawi’s AI ambitions](https://malawi24.com/2026/12/09/forex-power-shortages-threaten-malawis-ai-ambitions/)** — Malawi24, 9 December 2026
 
-ICT minister at TNM AI Summit; forex, power and skills gaps; TNM to add GPUs to its data centres by July 2027.
+Malawi's ICT minister said AI ambitions are threatened. The causes named were foreign exchange shortages, unreliable power and weak digital infrastructure. At the same Lilongwe summit, TNM said it plans graphics processors for its data centres by July 2027.
 
 </div>
 

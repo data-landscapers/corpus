@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MLI
 ledger_rows: 30
 not_held: 1
-record: 6ca925d62bad
+record: 053ec620ccdc
 ---
 
 # News, Nov – Dec 2026
@@ -444,7 +444,7 @@ The steering committee for digitising the town hall of Bamako's Commune V met on
 
 **[État civil : La plateforme TRESORPAY pour mieux sécuriser les recettes](https://lessor.ml/posts/etat-civil-la-plateforme-tresorpay-pour-mieux-securiser-les-recettes-6b1916d58b68b)** — L'Essor, 9 December 2026
 
-FCFA 275m collected for Bamako communes since July 2024; tablets to improve collection and traceability.
+L'Essor reports on the TresorPay platform for collecting civil registry revenue in Mali. Digitisation has raised 275 million CFA francs for town halls in the Bamako District since July 2024. Tablets are intended to improve collection and tracing of the money.
 
 </div>
 

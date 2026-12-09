@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: XCA
 ledger_rows: 8
 not_held: 0
-record: 07011d3fd37a
+record: be2dc3e42402
 ---
 
 # News, Nov – Dec 2026
@@ -78,7 +78,7 @@ Central Africa's financial market regulator, COSUMAF, and the banks BGFIBank Gab
 
 **[ICASEES : ouverture de l’atelier de renforcement des capacités de l’Equipe Noyau Technique ODP 2.0/SDMX](https://icasees.org/actualites/446-icasees-ouverture-atelier-equipe-noyau-odp2-sdmx)** — ICASEES, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
 
-World Bank HISWACA funding, AfDB support; CAR up 34.9 ODIN points 2022-2024 per AfDB; CEMAC-Data link planned.
+The Central African Republic is moving its open data portal to a newer version using SDMX. Its statistics institute opened team training on 8 December 2026. The World Bank funds the work and the African Development Bank gives technical support.
 
 </div>
 
@@ -182,7 +182,7 @@ The Bank of Central African States (BEAC) issued a pre-selection notice on 12 No
 
 **[Avis d’appel à manifestation d’intérêt N° 02/COBAC/DSI/2026 : sélection d’un cabinet pour l’élaboration du Schéma Directeur du Système d’Information de la Commission Bancaire de l’Afrique Centrale](https://www.beac.int/wp-content/uploads/2026/04/AMI_SDI_COBAC2026.pdf)** — BEAC / COBAC, 8 December 2026
 
-Banking supervisor seeks consultants for IS master plan incl. data governance, cloud; 4-month job, bids by 31 Dec 2026.
+Central Africa's Banking Commission, COBAC, is seeking consultancies to draft a five-year master plan for its information systems. The four-month assignment covers data governance, cloud and cybersecurity. Expressions of interest are due by 31 December 2026.
 
 </div>
 

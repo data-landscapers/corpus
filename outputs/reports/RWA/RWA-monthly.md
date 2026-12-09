@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: RWA
 ledger_rows: 32
 not_held: 7
-record: c2ae224ccb7a
+record: ecc91de13ca8
 ---
 
 # News, Nov – Dec 2026
@@ -72,7 +72,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -570,7 +570,7 @@ The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board 
 
 **[Rwanda Targets 500,000 Young People for Advanced ICT Skills](https://www.ktpress.rw/2026/12/rwanda-targets-500000-young-people-for-advanced-ict-skills/)** — KT Press, 8 December 2026
 
-NST2 target; Innovate4DigiJobs (ILO, ICT Chamber, Luxembourg) trained 1,446, 72 interns, 17 direct jobs.
+Rwanda's Innovate4DigiJobs programme, backed by the ILO and Luxembourg, has trained 1,446 young people through nine institutions. Of these, 72 moved into internships and 17 into direct jobs. The national strategy targets 500,000 young people with advanced ICT skills.
 
 </div>
 
@@ -584,7 +584,7 @@ NST2 target; Innovate4DigiJobs (ILO, ICT Chamber, Luxembourg) trained 1,446, 72 
 
 **[AI training equips 200 TVET teachers for modern classrooms](https://www.newtimes.co.rw/article/41078/news/featured/ai-training-equips-200-tvet-teachers-for-modern-classrooms)** — The New Times, 9 December 2026
 
-Rwanda TVET Board, LuxDev, Swiss-funded; 26 schools; 99% of 102 surveyed use AI; connectivity and cost barriers.
+The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assisted teaching on 8 December 2026. Most of 102 surveyed had since used an AI tool, though many cited unstable internet and subscription costs as barriers.
 
 </div>
 

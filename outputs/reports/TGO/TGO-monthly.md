@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: TGO
 ledger_rows: 36
 not_held: 14
-record: c73a227543c1
+record: 5f7074db17d0
 ---
 
 # News, Nov – Dec 2026
@@ -198,7 +198,7 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 **[Observatoire du marché des communications électroniques, tableau de bord au 3eme trimestre 2026](https://arcep.tg/wp-content/uploads/2026/12/Obs-marches_T3-2026.pdf)** — ARCEP Togo, 7 December 2026
 
-Regulator's Q3 2026 dashboard: 10.8m mobile lines (121.9%), 5.89m mobile broadband, mobile revenue FCFA 53.3bn.
+Togo's regulator ARCEP counted 10,795,920 active mobile numbers in the third quarter of 2026, a penetration rate of 121.9%. Mobile broadband subscriptions rose 3% on the previous quarter to 5,889,355. Fibre-to-the-home subscriptions fell 1% over the quarter but were 14% higher than a year earlier.
 
 </div>
 
@@ -206,7 +206,7 @@ Regulator's Q3 2026 dashboard: 10.8m mobile lines (121.9%), 5.89m mobile broadba
 
 **[Yas Narrows Gap With Canalbox in Fiber Broadband Market](https://www.togofirst.com/en/telecom/0812-20892-yas-narrows-gap-with-canalbox-in-fiber-broadband-market)** — Togo First, 8 December 2026
 
-ARCEP Q3 2026: Canalbox 86,052 vs Yas 65,545 (57/43); +14.2% year on year; 7.86% household penetration.
+Togo's home fibre subscriptions fell 1.2% in the third quarter of 2026 to 151,597, according to regulator data reported by Togo First. Canalbox lost 2,388 lines and Yas Togo gained 486. It was the second quarterly fall of the year.
 
 </div>
 

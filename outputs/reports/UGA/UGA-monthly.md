@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: UGA
 ledger_rows: 65
 not_held: 10
-record: 7e3e69a56adb
+record: ee72744af1ac
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ A 2026 study by the Women of Uganda Network found 30% of surveyed female univers
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -464,7 +464,7 @@ Uganda's National Information Technology Authority completed the key-generation 
 
 **[NIRA Gives Refugees Six Months to Surrender Illegally Obtained National IDs](https://nilepost.co.ug/news/393549/nira-gives-refugees-six-months-to-surrender-illegally-obtained-national-ids)** — Nile Post, 8 December 2026
 
-Surrender window 1 Jan-30 Jun 2027, free of charge; notice dated 27 Nov 2026; cancellation notice follows.
+Uganda's identification authority will let refugees surrender illegally obtained national ID cards free of charge from 1 January to 30 June 2027. Each card handed in gets a cancellation notice, and the holder's registration status is reviewed.
 
 </div>
 
@@ -620,7 +620,7 @@ Pesapal joined the Interswitch switching network in Uganda, announced on 24 Nove
 
 **[We Promise to Behave! Ugandans Plead Online as Airtel’s Quick Loan Goes Silent](https://nilepost.co.ug/business/393406/we-promise-to-behave-ugandans-plead-online-as-airtels-quick-loan-goes-silent)** — Nile Post, 8 December 2026
 
-Repaid borrowers refused new loans; no cause or restoration date given; MTN and Airtel 2025 lending figures.
+Airtel Uganda's Quick Loan mobile credit service had been disrupted for several days by 8 December 2026. Borrowers who had repaid could not get new loans. Airtel acknowledged a technical problem but gave no cause or restoration date.
 
 </div>
 
@@ -920,7 +920,7 @@ Bank of Uganda Deputy Governor Augustus Nuwagaba spoke at the Annual Financial I
 
 **[UNATU Plans To Distribute 10,000 Laptops To Teachers In Digital Education Drive](https://nilepost.co.ug/news/393729/unatu-plans-to-distribute-10000-laptops-to-teachers-in-digital-education-drive)** — Nile Post, 9 December 2026
 
-Initial 10,000 laptops on Kibanja Mpola instalments; tax exemption sought from finance ministry; smartphones mooted.
+Uganda's national teachers' union plans to buy an initial 10,000 laptops for members to pay for in subsidised instalments. It has asked the finance ministry to exempt them from tax.
 
 </div>
 

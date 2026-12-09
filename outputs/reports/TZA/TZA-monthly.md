@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: TZA
 ledger_rows: 57
 not_held: 4
-record: 6b8b938b925e
+record: 489e6c503b39
 ---
 
 # News, Nov – Dec 2026
@@ -918,7 +918,7 @@ Tanzania's communications minister, Beng'i Mazana Issa, opened the East Africa D
 
 **[New digital wallet puts key personal documents on your phone](https://www.thecitizen.co.tz/tanzania/news/national/new-digital-wallet-puts-key-personal-documents-on-your-phone-11243560)** — The Citizen, 8 December 2026
 
-Birth, academic, driving and ID documents on phone; Co-Develop and IDEA funded; DigiLocker support; NIDA integration.
+Tanzania has launched JamiiPocket, a phone wallet for documents such as birth certificates, driving licences and national ID cards. It is linked to the national identification authority, NIDA. The launch took place at the East African Community's digital forum in Dar es Salaam.
 
 </div>
 
@@ -1032,7 +1032,7 @@ Tanzania has designated the University of Dodoma as its national artificial inte
 
 **[AI readiness important to Tanzania’s $1 trillion ambition](https://www.thecitizen.co.tz/tanzania/news/national/ai-readiness-important-to-tanzania-s-1-trillion-ambition-11244244)** — The Citizen, 9 December 2026
 
-World Bank's Dabalen at UDSM: 98% of Tanzania's workforce low-exposed to generative AI; local AI start-up shut for funds.
+The World Bank's Africa chief economist, Andrew Dabalen, discussed AI readiness at a Dar es Salaam lecture on 8 December 2026. The Bank estimates that 98% of Tanzania's workforce is in jobs with low exposure to generative AI. He cautioned that low exposure does not mean safety from disruption.
 
 </div>
 

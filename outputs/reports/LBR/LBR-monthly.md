@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: LBR
 ledger_rows: 38
 not_held: 6
-record: 951dccd730ed
+record: 4603ccf9adaf
 ---
 
 # News, Nov – Dec 2026
@@ -96,7 +96,7 @@ Liberia's Independent Information Commission, the designated data protection aut
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -426,7 +426,7 @@ The Liberia Revenue Authority told the House of Representatives on 23 November 2
 
 **[LRA Commissioner General Reveals Liberia Loses US$1.3B to Tax Exemptions, Announces Lifestyle Audits for Staff in Key Positions](https://frontpageafricaonline.com/lra-commissioner-general-reveals-liberia-loses-us1-3b-to-tax-exemptions-announces-lifestyle-audits-for-staff-in-key-positions/)** — FrontPageAfrica, 8 December 2026
 
-Senate hearing 7 Dec 2026: US$1.3bn exemptions since 2023; single window, e-invoicing, mobile-money revenue checks.
+Liberia's revenue chief told senators on 7 December 2026 that tax exemptions reached about US$1.3 billion between 2023 and October 2026. The authority's reform plan includes electronic invoicing, a National Single Window and extending its tax system to all 15 counties. It is also checking mobile money and telecoms operators' declarations against transaction volumes.
 
 </div>
 
@@ -610,7 +610,7 @@ The Central Bank of Liberia and the Mojaloop Foundation launched the Mojaloop In
 
 **[Saamoi Seeks Local Expertise to Drive Liberia’s Digital Payment System](https://www.liberianobserver.com/news/saamoi-seeks-local-expertise-to-drive-liberia-s-digital-payment-system/article_61727852-3271-4469-8ded-68a223837345.html)** — Liberian Observer, 9 December 2026
 
-PayLiberia prototype for one government-payments platform goes to the President; local builds on Pay Na-Na.
+Liberia's central bank governor, Henry Saamoi, called on local developers to build and maintain the country's digital payment systems. He spoke at the close of a Mojaloop hackathon held from 1 to 8 December 2026. One team's prototype for government service payments is to be shown to the President.
 
 </div>
 

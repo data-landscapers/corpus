@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: ZAF
 ledger_rows: 108
 not_held: 14
-record: e75bbe49b8b8
+record: 159ecd0425be
 ---
 
 # News, Nov – Dec 2026
@@ -174,7 +174,7 @@ South Africa's Information Regulator announced on 4 December 2026 that it had is
 
 **[Draft Regulations for the reporting by crypto-asset service providers of information relating to domestic reportable crypto-asset users (Domestic CARF)](https://www.sars.gov.za/wp-content/uploads/Legal/Drafts/Legal-LPrep-Draft-2026-57-TAA_Draft-Domestic-CARF-Regs_For-Comments-4-December-2026.pdf)** — South African Revenue Service, 4 December 2026
 
-Draft domestic CARF regulations; SA residents' crypto transactions reportable to SARS from 1 March 2027.
+On 4 December 2026, SARS published draft rules for crypto-asset service providers to report South African tax residents' transactions, including retail purchases. They would apply to reporting periods from 1 March 2027. Comments close on 29 January 2027.
 
 </div>
 
@@ -182,7 +182,7 @@ Draft domestic CARF regulations; SA residents' crypto transactions reportable to
 
 **[Sars wants to know when you buy a coffee with bitcoin](https://www.citizen.co.za/business/sars-wants-to-know-when-you-buy-a-coffee-with-bitcoin/)** — The Citizen, 9 December 2026
 
-Every crypto payment reportable, R35 coffee included; industry asks who reports; comments to 29 Jan 2027.
+Draft SARS rules would require crypto providers to report each transaction by South African tax residents, however small. Industry commentators say it is unclear which intermediary must report a given payment. Comments close on 29 January 2027.
 
 </div>
 
@@ -1372,7 +1372,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[City gets future-fit to tackle rapidly growing AI and digital tech aiding corruption and fraud](https://www.capetown.gov.za/media-and-news/city-gets-future-fit-to-tackle-rapidly-growing-ai-and-digital-tech-aiding-corruption-and-fraud/)** — City of Cape Town, 9 December 2026
 
-Digital forensic lab established; data-science analytics for fraud detection, path to machine learning and AI.
+The City of Cape Town said on 9 December 2026 that it has set up a digital forensic laboratory. It is also building data analytics to detect fraud early, with machine learning and AI as later steps.
 
 </div>
 
@@ -1386,7 +1386,7 @@ Digital forensic lab established; data-science analytics for fraud detection, pa
 
 **[WATCH: Taxi driver left baffled as smart traffic cameras track him](https://www.citizen.co.za/news/watch-taxi-driver-left-baffled-as-mec-tracks-him-using-smart-traffic-cameras/)** — The Citizen, 9 December 2026
 
-PTZ cameras, microphones and speakers at intersections; AI facial-recognition link to Home Affairs under development.
+Gauteng's roads department is piloting traffic lights with steerable cameras, microphones and speakers that track vehicles and capture registrations. In a demonstration on 7 December 2026, a parked taxi's owner was traced in about eight minutes. An AI facial recognition feature is under development, and the department says privacy law would need to be addressed.
 
 </div>
 

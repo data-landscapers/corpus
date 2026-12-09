@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SEN
 ledger_rows: 62
 not_held: 2
-record: f0bd1e260ee1
+record: f15dab6ca0bc
 ---
 
 # News, Nov – Dec 2026
@@ -580,7 +580,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Ruée vers l’acte d’extrait de naissance et la copie littérale](https://lesoleil.sn/societe/ruee-vers-lacte-dextrait-de-naissance-et-la-copie-litterale/)** — Le Soleil, 9 December 2026
 
-DAF renewal notice of 27 Nov 2026 floods Grand Dakar registry centre; calls to computerise civil status.
+Senegal's renewal of expiring biometric identity cards has led to queues for birth extracts at Dakar's main civil registry. Le Soleil reports repeated visits and renewed calls to computerise civil registration.
 
 </div>
 
@@ -714,7 +714,7 @@ Senegal's President signed a decree, reported in December 2026, creating a direc
 
 **[Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal](https://www.seneweb.com/fr/news/Economie/titres-fonciers-hypotheques-et-guichet-unique-les-enjeux-economiques-de-la-nouvelle-administration-des-terres-au-senegal_n_999005894.html)** — Seneweb, 8 December 2026
 
-Decree 2026-2668 of 4 Dec 2026; DGCAF-tax coordination committee, investor one-stop shop, performance plan.
+A Senegalese decree of 4 December 2026 creates a Directorate General of State Lands, Cadastre and Land Affairs, separating land services from the tax administration. The new body will have units for land disputes, information systems and investment support.
 
 </div>
 
@@ -738,7 +738,7 @@ Le Soleil reported on 1 December 2026 that digitised health services in Senegal 
 
 **[Santé : l’hôpital Matlaboul Fawzeyni de Touba adopte le dossier patient informatisé (DPI)](https://lesoleil.sn/regions/actualites-regionales-quotidiennes/sante-lhopital-matlaboul-fawzeyni-de-touba-adopte-le-dossier-patient-informatise-dpi/)** — Le Soleil, 8 December 2026
 
-First level-3 hospital on the national electronic patient record; phased rollout, two services first.
+Matlaboul Fawzeyni hospital in Touba has become Senegal's first level-3 hospital to adopt the national electronic patient record. The health ministry's digital health unit presented it on 7 December 2026. Use starts with occupational medicine and outpatient consultations.
 
 </div>
 
@@ -992,7 +992,7 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 
 **[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Launched 8 Dec 2026 in Dakar; Germany, Netherlands, EU fund; narrative mapping, fact-checking, women-led incubator.
+The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
 
 </div>
 
@@ -1070,7 +1070,7 @@ Senegal's Prime Minister, Ahmadou Alhaminou Mohamed Lo, opened an international 
 
 **[Anacarde au Sénégal : plus de dix ans sans statistiques actualisées sur la production](https://lesoleil.sn/regions/actualites-regionales-quotidiennes/anacarde-au-senegal-plus-de-dix-ans-sans-statistiques-actualisees-sur-la-production/)** — Le Soleil, 9 December 2026
 
-PACAS survey fills gap since 2013; production by region, households, jobs; DAPSA, ANSD, ISRA contributed.
+Senegal's first cashew production survey in more than a decade has reached a provisional report. It gives output by region, producer households and direct jobs. Estimates had been used in place of survey figures since 2013.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: TUN
 ledger_rows: 59
 not_held: 4
-record: dc2c72661e93
+record: c0c884dc81fc
 ---
 
 # News, Nov – Dec 2026
@@ -826,7 +826,7 @@ Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 Decemb
 
 **[اتصالات تونس تستعيد صدارة سوق الاتصالات في 2026](https://www.alchourouk.com/article/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-2026)** — Al Chourouk, 9 December 2026
 
-334.1m dinars sector revenue Oct 2026, up 6.3%; Tunisie Telecom back on top; 315m dinars investment 2026-27.
+Tunisia's telecom operators and internet providers earned 334.1 million dinars in October 2026, up 6.3% on a year earlier, according to regulator data. Tunisie Telecom regained first place by revenue during 2026.
 
 </div>
 
@@ -1006,7 +1006,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[استعدادًا للمواعيد الانتخابية.. نحو اعتماد منظومة معلومات جغرافية](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1127472-%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af%d9%8b%d8%a7-%d9%84%d9%84%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a%d8%a9-%d9%86%d8%ad%d9%88-%d8%a7%d8%b9/)** — Assabah News, 9 December 2026
 
-Layered interactive maps of electoral districts for logistics and monitoring; data accuracy and security stressed.
+Tunisia's electoral authority reviewed progress on 9 December 2026 towards a digital geographic information system. It would link geographic and electoral data in interactive maps of electoral districts, for logistics, monitoring and voter information.
 
 </div>
 

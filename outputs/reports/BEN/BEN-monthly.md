@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: BEN
 ledger_rows: 58
 not_held: 5
-record: daab0503fb26
+record: 423fa9183c93
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An a
 
 **[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
 
-Social-benefits platform; VAT and customs relief for local e-commerce up to 300,000 FCFA; GSM levy widened.
+Benin's National Assembly unanimously adopted the 2027 finance law on 8 December 2026, balanced at 4,757.029 billion CFA francs. It provides for a national social benefits platform and extends the GSM levy to all electronic communications. Approved local e-commerce orders up to 300,000 CFA francs are exempt from VAT and customs duty.
 
 </div>
 

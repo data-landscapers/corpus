@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MUS
 ledger_rows: 35
 not_held: 7
-record: 3f2544a9cb6a
+record: 39cc9ab83b99
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Mauritius's information technology ministry launched the AI4AI national learning
 
 **[PQs l Transport : Rs 150 millions pour moderniser les autobus, les taxis en ligne encadrés](https://lexpress.mu/s/transport-rs-150-millions-pour-moderniser-les-autobus-les-taxis-en-ligne-encadres-565623)** — L'Express (Maurice), 9 December 2026
 
-Ride-hailing platforms to need NLTA licence; ministerial committee to report soon; bus scheme raised to Rs 150m.
+Mauritius's land transport minister told the National Assembly that a ministerial committee will soon recommend rules for taxi-booking platforms. The platforms would need a licence from the National Land Transport Authority. Fares, insurance, passenger safety, tax and drivers' conditions are under review.
 
 </div>
 
@@ -132,7 +132,7 @@ Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed 
 
 **[Cloud Innovation loses its appeal over AFRINIC’s board election in Mauritius](https://www.afrodig.org/mauritius-cloud-innovation-appeal-afrinic-election-en/)** — AfroDIG, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Appeal dismissed with costs 8 Dec 2026; receiver discharge and winding-up cases pending; 2025 election and legal costs.
+The Supreme Court of Mauritius on 8 December 2026 dismissed, with costs, Cloud Innovation's appeal over AFRINIC's board election. The appeal challenged a September 2025 order letting the Electoral Commissioner supervise the vote. The receiver's application for discharge and a winding-up petition are still undecided.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: ZWE
 ledger_rows: 48
 not_held: 5
-record: aea2f027f838
+record: 026f48f77710
 ---
 
 # News, Nov – Dec 2026
@@ -328,7 +328,7 @@ Zimbabwe's ICT minister, Tatenda Mavetera, said the government has asked Starlin
 
 **[Econet says it needs $500 million to migrate 5mln customers to 4G, 5G](https://newsday.co.zw/article/econet-says-it-needs-500-million-to-migrate-5mln-customers-to-4g-5g)** — NewsDay, 9 December 2026
 
-US$500m over three years; five million customers on 2G/3G; 60% on 4G/5G against Kenya's near 90%.
+Econet Wireless Zimbabwe says it needs US$500 million over three years to move about five million customers from 2G and 3G to 4G and 5G. Its group chief executive said 60% of customers are now on 4G or 5G.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: MRT
 ledger_rows: 28
 not_held: 3
-record: a9e885ec616a
+record: e7b8e14505d6
 ---
 
 # News, Nov – Dec 2026
@@ -470,7 +470,7 @@ The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 
 
 **[Organisation de la quatrième édition du colloque scientifique sur l’économie mauritanienne](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/208982-Organisation-de-la-quatri%C3%A8me-%C3%A9dition-du-colloque-scientifique-sur-l%E2%80%99%C3%A9conomie-mau)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
 
-University of Nouakchott colloquium; plan to put AI into every licence and master programme.
+The University of Nouakchott opened a three-day colloquium on the digital economy and artificial intelligence on 8 December 2026. A faculty dean said the university's strategic plan would bring AI into its licence and master's programmes.
 
 </div>
 
@@ -484,7 +484,7 @@ University of Nouakchott colloquium; plan to put AI into every licence and maste
 
 **[Organisation d’un atelier de renforcement des capacités des journalistes en matière de « pré-bunking » contre la désinformation](https://ami.mr/category/M%C3%A9dias-et-journalisme/article/208919-Organisation-d%E2%80%99un-atelier-de-renforcement-des-capacit%C3%A9s-des-journalistes-en-mati)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
 
-CENI, UNDP and AECID train journalists on AI-assisted election prebunking, Nouakchott, 8 Dec 2026.
+Mauritania's electoral commission held a workshop in Nouakchott to train journalists to pre-empt disinformation with the help of AI. The UN Development Programme and Spain's development agency were partners.
 
 </div>
 
@@ -522,7 +522,7 @@ The University of Nouakchott and the operator Moov Mauritel signed a framework p
 
 **[Kiffa: le secrétaire général du ministère de la Transformation numérique supervise l'inauguration de l'espace numérique](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/208984-Kiffa:-le-secr%C3%A9taire-g%C3%A9n%C3%A9ral-du-minist%C3%A8re-de-la-Transformation-num%C3%A9rique-supervi)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
 
-GIZ-backed citizen digital space in Kiffa, Assaba; government-platform access and basic digital training.
+Mauritania's digital transformation ministry opened a GIZ-supported digital space in Kiffa, in Assaba, on 8 December 2026. Residents can use government platforms there, get help with administrative documents and receive basic digital training.
 
 </div>
 
@@ -544,7 +544,7 @@ GIZ-backed citizen digital space in Kiffa, Assaba; government-platform access an
 
 **[Atelier de présentation des résultats de l’Enquête par grappes à indicateurs multiples (MICS) 2026](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209034-Atelier-de-pr%C3%A9sentation-des-r%C3%A9sultats-de-l%E2%80%99Enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-mul)** — Agence Mauritanienne d'Information (AMI), 9 December 2026
 
-MICS7 2026 results; 13,702 households, 99.7% response; World Bank-funded via ISWAKA, UNICEF support.
+Mauritania's statistics agency released results of its seventh Multiple Indicator Cluster Survey on 9 December 2026. The 2026 fieldwork covered about 13,702 households, with World Bank finance and UNICEF technical support.
 
 </div>
 

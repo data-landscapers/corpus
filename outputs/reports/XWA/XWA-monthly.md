@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: XWA
 ledger_rows: 40
 not_held: 1
-record: dd6a327245c2
+record: 4d4bb39976e2
 ---
 
 # News, Nov – Dec 2026
@@ -132,7 +132,7 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 
 **[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Launched 8 Dec 2026 in Dakar; Germany, Netherlands, EU fund; narrative mapping, fact-checking, women-led incubator.
+The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
 
 </div>
 
@@ -620,7 +620,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[La réforme prudentielle de l’UMOA](https://magazinedelafrique.com/african-banker/la-reforme-prudentielle-de-lumoa/)** — New African - Le Magazine de l’Afrique, 8 December 2026
 
-Twelve circulars of 1 Dec 2026; e-money firms brought in; directors need cyber-risk skills; 50% UMOA nationals.
+A practitioner's commentary examines the 12 circulars that the West African monetary union's Banking Commission adopted on 1 December 2026. They take effect progressively from 1 January 2027 and include a dedicated cybersecurity framework. The governance rules now expressly cover payment and electronic money institutions.
 
 </div>
 

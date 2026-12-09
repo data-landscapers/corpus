@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: LBY
 ledger_rows: 25
 not_held: 3
-record: 6e86ee861145
+record: f484c91b717b
 ---
 
 # News, Nov – Dec 2026
@@ -322,7 +322,7 @@ Libya's Competition and Anti-Monopoly Council has launched a form on its website
 
 **[Libyan Ministry of Justice workshop discusses use of electronic tags for pretrial detainees](https://libyaherald.com/2026/12/libyan-ministry-of-justice-workshop-discusses-use-of-electronic-tags-for-pretrial-detainees/)** — Libya Herald, 8 December 2026
 
-Tripoli workshop, 6 Dec 2026, weighs ankle-tag monitoring instead of pretrial detention; no timeline or supplier.
+Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on electronic ankle tags as an alternative to pretrial detention. Participants discussed whether tagging would reduce time in custody and ease prison overcrowding.
 
 </div>
 
@@ -474,7 +474,7 @@ Libya's General Information Authority took part in the second Libyan Permanent E
 
 **[«العالمية للأرصاد الجوية» تعلن تركيب 5 محطات لتعزيز خدمات الطقس والإنذار المبكر في ليبيا](https://alwasat.ly/news/487680)** — Alwasat (Bawabat Al-Wasat), 7 December 2026
 
-Five weather stations, 60 rain gauges, national database and servers; US$1.9m from CIDCA for 2027-2028.
+The World Meteorological Organization announced a US$1.9 million project in Libya, funded by China's development cooperation agency. In 2027 and 2028 it is to install five automatic weather stations and 60 rain gauges. It will also build a national meteorological database and prepare an early-warning roadmap.
 
 </div>
 

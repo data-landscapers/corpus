@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: EGY
 ledger_rows: 86
 not_held: 29
-record: 3b269eaa3979
+record: 73df6d22b5a4
 ---
 
 # News, Nov – Dec 2026
@@ -264,7 +264,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[5 مسارات لتنظيم العمل عبر المنصات الرقمية.. وتوفير 200 ألف فرصة حتى 2030](https://www.youm7.com/story/2026/12/8/5-%D9%85%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%AA%D9%88%D9%81%D9%8A%D8%B1-200-%D8%A3%D9%84%D9%81/7647691)** — Youm7, 8 December 2026
 
-Five tracks: platform-work rules, e-contracts, unified worker register, social insurance, skills; 200,000 jobs by 2030.
+Egypt's labour minister told the Senate on 8 December 2026 that his ministry is drafting rules for platform and remote work. They include electronic contract templates and a single digital register of platform workers linked to app companies. Delivery and freelance workers would get social insurance cover.
 
 </div>
 
@@ -272,7 +272,7 @@ Five tracks: platform-work rules, e-contracts, unified worker register, social i
 
 **[الشيوخ يحيل 3 طلبات بشأن الذكاء الاصطناعي والتدريب للجان المختصة](https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%8A%D8%AD%D9%8A%D9%84-3-%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%84%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9/7647719)** — Youm7, 8 December 2026
 
-Platform-work and training debates sent to manpower committee; AI-and-jobs request to joint committee with ICT.
+Egypt's Senate referred three debate requests to committees on 8 December 2026. They cover vocational training, irregular and digital platform work, and the effect of artificial intelligence on jobs. The labour minister said training programmes are being directed towards AI-related skills.
 
 </div>
 
@@ -286,7 +286,7 @@ Platform-work and training debates sent to manpower committee; AI-and-jobs reque
 
 **[ننشر مشروع قانون أمام البرلمان لملاحقة التهرب الضريبي عبر الحدود](https://www.youm7.com/story/2026/12/9/%D9%86%D9%86%D8%B4%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D9%84%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D8%A8-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF/7648723)** — Youm7, 9 December 2026
 
-MoF unit to request and send data abroad; 21-day supply duty on banks and payment firms; 90-day reply; jail for leaks.
+A draft law before Egypt's parliament would create a finance ministry unit to exchange tax information with other states. Banks, payment providers and credit bureaux would have to supply data within 21 days. Disclosure for non-tax purposes would carry at least a year in prison.
 
 </div>
 
@@ -1110,7 +1110,7 @@ Egypt's National Center for Social and Criminological Research published a surve
 
 **[وزير المالية: 4 ملايين وحدة عقارية تم تسجيلها طواعية إلكترونيًا حتى الآن](https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-4-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%88%D8%AD%D8%AF%D8%A9-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D9%85-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%D9%87%D8%A7-%D8%B7%D9%88%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7648591)** — Youm7, 9 December 2026
 
-4 million units registered via app and site; 31 December deadline; 25% residential discount from 2027 for filers.
+Egypt's finance ministry said 4 million property units had been registered online for real estate tax by 9 December 2026. The declaration deadline is 31 December 2026. The tax app has added English, scanning of ID cards and passports, and an AI assistant.
 
 </div>
 
@@ -1506,7 +1506,7 @@ Egypt's Ministry of Youth and Sports signed an agreement with Etisalat Misr and 
 
 **[وزارة الاتصالات وصندوق مكتبات مصر العامة يوقعان مذكرة تفاهم لتعزيز التنمية الرقمية](https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%85%D9%83%D8%AA%D8%A8%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2/7648641)** — Youm7, 9 December 2026
 
-Three-year renewable MoU, five tracks; 10 library branches Cisco academies, 6,500+ trained; 11,000 reached 2025–26.
+Egypt's ICT ministry and the Egypt Public Libraries Fund signed a three-year renewable agreement on 2 December 2026. Library branches will host digital skills, e-learning and digital citizenship programmes.
 
 </div>
 
@@ -1520,7 +1520,7 @@ Three-year renewable MoU, five tracks; 10 library branches Cisco academies, 6,50
 
 **[الاتصالات: تدريب الكوادر المعنية على مواجهة العنف الإلكتروني ضد النساء والفتيات](https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1/7649374)** — Youm7, 9 December 2026
 
-UNFPA guides on tech-facilitated violence against women localised; 3 December workshop with NCW, health ministry.
+Egypt's communications ministry joined a UN Population Fund workshop on 3 December 2026. It adopted adapted training guides on technology-facilitated violence against women and girls. They are meant for service providers, including women's support units and clinics.
 
 </div>
 

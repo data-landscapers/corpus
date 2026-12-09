@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: XAF
 ledger_rows: 126
 not_held: 3
-record: 174dcd2be6a5
+record: 3348558758ad
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed 
 
 **[Cloud Innovation loses its appeal over AFRINIC’s board election in Mauritius](https://www.afrodig.org/mauritius-cloud-innovation-appeal-afrinic-election-en/)** — AfroDIG, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a>
 
-Appeal dismissed with costs 8 Dec 2026; receiver discharge and winding-up cases pending; 2025 election and legal costs.
+The Supreme Court of Mauritius on 8 December 2026 dismissed, with costs, Cloud Innovation's appeal over AFRINIC's board election. The appeal challenged a September 2025 order letting the Electoral Commissioner supervise the vote. The receiver's application for discharge and a winding-up petition are still undecided.
 
 </div>
 
@@ -244,7 +244,7 @@ Project by Projects published a year-end review of AI governance in Africa on 4 
 
 **[Windhoek Declaration: Delivering social justice through inclusive labour market transformations in Africa (AFRM.15/D.1)](https://www.ilo.org/sites/default/files/2026-12/AFRM-15-D1-Declaration-EN.pdf)** — International Labour Organization, 4 December 2026
 
-Full text, AFRM.15/D.1; AI safeguards, worker data protection, labour market information systems.
+Governments, employers and workers adopted the Windhoek Declaration at the ILO's African Regional Meeting, held on 2-4 December 2026. It commits them to human-centred use of digital technology and AI, with safeguards for privacy and human oversight. It also calls for stronger labour market information systems and data protection measures at work.
 
 </div>
 
@@ -252,7 +252,7 @@ Full text, AFRM.15/D.1; AI safeguards, worker data protection, labour market inf
 
 **[Africa adopts Windhoek Declaration to shape its future of work in the age of AI](https://www.ilo.org/resource/news/africa-adopts-windhoek-declaration-shape-its-future-work-age-ai)** — International Labour Organization, 9 December 2026
 
-18 commitments from 35 countries' delegates; AI with privacy safeguards; implementation plan due March 2027.
+African governments, employers and workers at an International Labour Organization meeting adopted the Windhoek Declaration on 4 December 2026. Its 18 commitments include using AI with safeguards for privacy and human oversight. They also promote ratifying the Platform Economy Convention.
 
 </div>
 
@@ -478,7 +478,7 @@ Google named the ten start-ups in the first cohort of its Africa Applied AI Lab 
 
 **[Google's Accra AI Hub reaches more than 11,000 people in first year as ten African AI startups pitch investors in Ghana](https://techreviewafrica.com/news/8739/googles-accra-ai-hub-reaches-more-than-11000-people-in-first-year-as-ten-african-ai-startups-pitch-investors-in-ghana)** — Tech Review Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Inaugural Applied AI Lab Demo Day: ten startups, four VC mentors; 200+ events and 130 partners since July 2025.
+Google said its AI Community Centre in Accra received more than 11,000 visitors in its first year. The centre also hosted the first demonstration day of Google's African applied AI lab, with ten start-ups.
 
 </div>
 
@@ -788,7 +788,7 @@ Azerbaijan's space agency, Azercosmos, announced in December 2026 an upgraded on
 
 **[African ministers call for faster delivery of PIDA digital infrastructure projects](https://techtrendske.co.ke/2026/12/07/african-ministers-call-for-faster-delivery-of-pida-digital-infrastructure-projects/)** — TechTrends Kenya, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a>
 
-ECA's Robert Lisinge asks AUC, AUDA-NEPAD and ECA to back regional PIDA data centres; align energy and digital policy.
+African ICT ministers met in Libreville in October 2026. They asked states to speed up digital projects in the continental infrastructure plan. A UN Economic Commission for Africa director urged partners to help build regional data centres. The director also wants energy and digital policy aligned.
 
 </div>
 
@@ -802,7 +802,7 @@ ECA's Robert Lisinge asks AUC, AUDA-NEPAD and ECA to back regional PIDA data cen
 
 **[Cisco, Airtel Africa unite in pan-African IoT push](https://www.itweb.africa/article/cisco-airtel-africa-unite-in-pan-african-iot-push/j5alrvQAXrGvpYQk)** — ITWeb Africa, 9 December 2026
 
-Cisco IoT Control Center on Airtel's network; five markets first, then 14; vehicles, fleets, appliances.
+Airtel Africa and Cisco have announced a partnership to offer businesses connectivity for the internet of things. It starts in five markets and is to extend across Airtel's 14 countries.
 
 </div>
 
@@ -1192,7 +1192,7 @@ Bank, fintech and payment-system chiefs formed the Africa DPI Private Sector Coa
 
 **[Central bank digital currency handbook for Africa](https://uneca.org/publication/central-bank-digital-currency-handbook-africa-0)** — United Nations Economic Commission for Africa, 7 December 2026
 
-ECA's full CBDC handbook: archetypes, five-step method, readiness, design and cross-border options.
+The Economic Commission for Africa has published a handbook on central bank digital currencies, dated August 2026. It sets out a five-step method for central banks to judge feasibility, readiness, design and implementation. Guidance varies by type of economy.
 
 </div>
 
@@ -1362,7 +1362,7 @@ The African Union Institute for Statistics held a consultative meeting in Nairob
 
 **[Africa Health Atlas launched in Ethiopia](https://www.healthdata.org/news-events/newsroom/announcements/africa-health-atlas-launched-ethiopia)** — Institute for Health Metrics and Evaluation, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
-GBD estimates for 54 countries and five regions on one map platform; launched 24 Nov 2026 at CPHIA with EPHI.
+The Institute for Health Metrics and Evaluation and Africa CDC launched the Africa Health Atlas in Addis Ababa on 24 November 2026. The map-based platform presents disease burden estimates for the continent, its five regions and 54 countries.
 
 </div>
 
@@ -1458,7 +1458,7 @@ Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for
 
 **[Digital solutions to boost intra-African trade – Pitch and partner with AfCFTA and ITC](https://finnpartnership.fi/en/event/digital-solutions-to-boost-intra-african-trade-pitch-and-partner-with-afcfta-and-itc/)** — Finnpartnership, 8 December 2026
 
-Seven challenge areas incl. digital ID for cross-border traders and gender-disaggregated trade data; Finnish firms pitch.
+The AfCFTA Secretariat and International Trade Centre invited Finnish firms to pitch digital tools. The webinar was set for 8 December 2026. Seven problem areas include identifying cross-border traders and breaking trade data down by gender and age.
 
 </div>
 
@@ -1502,7 +1502,7 @@ The US Government's American SI Exports Program page, accessed on 19 November 20
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -2054,7 +2054,7 @@ PARIS21 posted its Partner Report on Support to Statistics 2026 on 2 December 20
 
 **[Startups africaines : Le secteur de la fintech rafle 71 % des financements en novembre 2026](https://www.linfodrome.com/economie/128572-startups-africaines-le-secteur-de-la-fintech-rafle-71-des-financements-en-novembre-2026)** — Linfodrome, 9 December 2026
 
-USD 281m to 46 start-ups in Nov 2026, fintech 71%; Jan-Nov USD 2.6bn, down 7% year on year.
+African startups raised US$281 million in November 2026, according to Africa: The Big Deal, with fintech taking 71%. The total was 53% higher than in October, and debt made up 49% of it.
 
 </div>
 
@@ -2068,7 +2068,7 @@ USD 281m to 46 start-ups in Nov 2026, fintech 71%; Jan-Nov USD 2.6bn, down 7% ye
 
 **[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-KSh 64 million fund for up to five startups; 90% of assistive products imported, fulfilment 10-25%.
+The Assistive Technologies for Disability Trust and the Judith Neilson Foundation have launched a US$500,000 pilot fund. It will invest in up to five early-stage African startups building digital solutions for disabled people, with technical assistance alongside the money.
 
 </div>
 

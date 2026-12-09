@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: COG
 ledger_rows: 22
 not_held: 6
-record: ceb671f640f3
+record: 922a1c7dc5a7
 ---
 
 # News, Nov – Dec 2026
@@ -322,7 +322,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Anatole Collinet Makosso exhorte les administrations à intégrer la cybersécurité dès la conception de leurs projets numériques](https://www.vox.cg/anatole-collinet-makosso-exhorte-les-administrations-a-integrer-la-cybersecurite-des-la-conception-de-leurs-projets-numeriques/)** — Vox Congo, 9 December 2026
 
-Minister Nzé: e-gov portal, e-visa and eTA from 1 Jan 2027; about 100 online public services by end-2027.
+Opening Congo Cybersecurity Week on 8 December 2026, the Prime Minister asked all public bodies to build security into digital projects from the design stage. The digital economy minister said an e-government portal and electronic visas are planned from January 2027. The aim is about a hundred public services online by the end of that year.
 
 </div>
 
@@ -344,7 +344,7 @@ Congo's Council of Ministers met on 25 November 2026. It heard that about 100 pu
 
 **[Digitalisation de l’administration : le e-visa annoncé pour début 2027](https://www.adiac-congo.com/node/172733)** — Les Dépêches de Brazzaville, 9 December 2026
 
-Second steering meeting 8 Dec; e-Gov services from 1 Jan 2027: e-visa, ITA, criminal records; ~50 more in phase 2.
+A task force steering committee in Congo met on 8 December 2026 to prepare the first online government services for 1 January 2027. They include a services portal, an e-visa, criminal records and nationality certificates. About 50 more services are due in a second phase during 2027.
 
 </div>
 

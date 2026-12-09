@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: GNQ
 ledger_rows: 20
 not_held: 6
-record: 9e705797b430
+record: 988c5210de6c
 ---
 
 # News, Nov – Dec 2026
@@ -372,7 +372,7 @@ Russia's Grupo Shimco proposed a central road-traffic control system, with camer
 
 **[CEIBA Intercontinental moderniza su sistema de venta de billetes y gestión operativa mediante una alianza estratégica con Hitit](https://ahoraeg.com/economia/empresa/2026/12/09/ceiba-intercontinental-moderniza-su-sistema-de-venta-de-billetes-y-gestion-operativa-mediante-una-alianza-estrategica-con-hitit/)** — AHORAEG, 9 December 2026
 
-Five-year Crane passenger-service and accounting deployment; Hitit's first airline partner in Equatorial Guinea.
+Equatorial Guinea's national airline, CEIBA Intercontinental, has moved reservations, ticketing and accounting onto Hitit's Crane platform. The agreement runs for five years.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: ETH
 ledger_rows: 40
 not_held: 5
-record: c8fe3edd65bb
+record: c054b7920e6a
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ Hackers reached thousands of the 5.38 million accounts in Ethiopian Airlines' Sh
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -290,7 +290,7 @@ Ethio telecom extended 4G LTE Advanced coverage to 17 more towns in southern and
 
 **[Ethio Telecom Extends 4G LTE-Advanced Coverage to 33 More Ethiopian Towns](https://techafricanews.com/2026/12/09/ethio-telecom-extends-4g-lte-advanced-coverage-33-ethiopian-towns/)** — Tech Africa News, 9 December 2026
 
-Dilla, Yirgacheffe, Bule Hora, Bonga, Bedelle among additions; southern coffee-producing belt.
+Ethio telecom has extended 4G LTE-Advanced service to 33 more towns in southern and south-western Ethiopia. They include Dilla, Yirgacheffe and Bule Hora in the coffee-growing belt.
 
 </div>
 
@@ -806,7 +806,7 @@ Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, aga
 
 **[Ethiopia Advances Assembly of Third Earth-Observation Satellite in China](https://techafricanews.com/2026/12/09/ethiopia-advances-third-earth-observation-satellite-assembly-china/)** — Tech Africa News, 9 December 2026
 
-15 Ethiopian specialists in China from 19 November; launch this Ethiopian year; e-signature, e-payment services planned.
+Ethiopia's third Earth observation satellite, ET-RSS2, is being assembled and tested in China with 15 Ethiopian specialists taking part. Their 60-day engagement began on 19 November 2026, and launch is expected in the current Ethiopian year.
 
 </div>
 

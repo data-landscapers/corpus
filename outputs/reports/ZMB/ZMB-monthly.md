@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: ZMB
 ledger_rows: 42
 not_held: 27
-record: d37d33ae1284
+record: b79a59514114
 ---
 
 # News, Nov – Dec 2026
@@ -112,7 +112,7 @@ Zambia's government plans to bring nine Bills for first reading between 7 and 18
 
 **[Government introduces five bills in Parliament](https://www.lusakatimes.com/2026/12/08/government-introduces-five-bills-in-parliament/)** — Lusaka Times, 8 December 2026
 
-VAT e-invoicing penalties, cross-border e-services, levy on P2P transfers and remittances; first reading.
+Zambia's government introduced five amendment bills in Parliament on 8 December 2026. One adds penalties for suppliers who fail to use electronic invoicing for VAT. Another revises the mobile money levy on transfers between individuals and adds a levy on remittances.
 
 </div>
 
@@ -478,7 +478,7 @@ Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's E
 
 **[Zambia Receives 44 Starlink Kits to Improve Connectivity in Child Care Facilities](https://techafricanews.com/2026/12/09/zambia-receives-44-starlink-kits-child-care-facilities/)** — Tech Africa News, 9 December 2026
 
-Kits from Both Ends Believing for the Children First Software; 51 child care facilities on the system.
+Zambia's social services ministry received 44 Starlink kits from Both Ends Believing for child care facilities in three provinces. They will support software for children's records, which the ministry says is in use at 51 facilities.
 
 </div>
 

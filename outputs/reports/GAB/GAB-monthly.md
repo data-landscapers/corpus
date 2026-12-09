@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: GAB
 ledger_rows: 33
 not_held: 11
-record: 0f95a387f0b6
+record: 5639c19d6dea
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Gabon's Interior Minister, Edgard Moukoumbi, met INTERPOL's president in Hong Ko
 
 **[Immigration clandestine : Edgard Moukoumbi face au défi des 900 000 étrangers en situation irrégulière](https://www.gabonreview.com/immigration-clandestine-edgard-moukoumbi-face-au-defi-des-900-000-etrangers-en-situation-irreguliere/)** — GabonReview, 9 December 2026
 
-Biometric register, enrolment under World Bank loan; 1.2m foreigners, 300,000 on DGDI files; 900,000 irregular.
+Gabon's interior minister said a World Bank loan will fund a biometric register that enrols both citizens and foreigners. Immigration files cover about 300,000 of some 1.2 million foreigners in the country.
 
 </div>
 
@@ -494,7 +494,7 @@ The mayor of Libreville launched a pilot digital enrolment of traders at the Mon
 
 **[Données personnelles : Zipline veut se conformer aux exigences de l’APDPVP avant son implantation au Gabon](https://www.gabonreview.com/donnees-personnelles-zipline-veut-se-conformer-aux-exigences-de-lapdpvp-avant-son-implantation-au-gabon/)** — GabonReview, 9 December 2026
 
-Audition 8 December; anonymised QR-code tracking, no patient data held, says Zipline; 110 km service radius.
+Gabon's data protection authority heard the drone delivery firm Zipline on 8 December 2026 about safeguards for patient data. Zipline says it tracks deliveries with anonymised QR codes and holds no patient data. No decision on deployment has been taken.
 
 </div>
 
@@ -502,7 +502,7 @@ Audition 8 December; anonymised QR-code tracking, no patient data held, says Zip
 
 **[Santé : Bientôt des médicaments livrés par drones au Gabon ?](https://www.gabonreview.com/sante-bientot-des-medicaments-livres-par-drones-au-gabon/)** — GabonReview, 9 December 2026
 
-Met digital economy minister Doumba 8 December; no deployment decision; 160 km range; aimed at 10% rural population.
+Zipline, a US company, has proposed drone delivery of blood, vaccines and medicines in Gabon. It met the digital economy minister on 8 December 2026. The government sees a health benefit but wants costs examined, as about 90% live in towns.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: NGA
 ledger_rows: 141
 not_held: 8
-record: 01072623d454
+record: 1e0c33451523
 ---
 
 # News, Nov – Dec 2026
@@ -260,7 +260,7 @@ ThisDay reports that journalist Daniel Ojukwu collapsed at his arraignment in Ab
 
 **[Court Admits Investigative Journalists, Ojukwu, Soyombo to N10m Bail Each](https://www.thisdaylive.com/2026/12/09/court-admits-investigative-journalists-ojukwu-soyombo-to-n10m-bail-each/)** — ThisDay, 9 December 2026
 
-N10m bail each with a gag on press briefings and posts; AGF seeks talks; trial resumes 23 Feb 2027.
+On 8 December 2026 the Federal High Court in Abuja granted journalists Daniel Ojukwu and Fisayo Soyombo bail of N10 million each. It barred them, their lawyers and allies from briefings or publications on the case until it ends. Their cyberstalking trial under the Cybercrimes Act resumes on 23 February 2027.
 
 </div>
 
@@ -268,7 +268,7 @@ N10m bail each with a gag on press briefings and posts; AGF seeks talks; trial r
 
 **[Erisco Foods: Court adjourns cybercrime case against critic for judgment](https://www.vanguardngr.com/2026/12/erisco-foods-court-adjourns-cybercrime-case-against-critic-for-judgment/)** — Vanguard, 9 December 2026
 
-Judgment set for 22 Jan 2027; charged May 2024 over a Facebook review of tomato paste; no-case plea dismissed.
+A Federal High Court in Abuja will give judgment on 22 January 2027 in the Cybercrime Act prosecution of Chioma Okoli. She was charged in May 2024 over a September 2023 Facebook review of an Erisco Foods tomato paste.
 
 </div>
 
@@ -392,7 +392,7 @@ The French Embassy and the Nigeria Data Protection Commission held a workshop in
 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
+A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
 
 </div>
 
@@ -518,7 +518,7 @@ Nigeria's NCC Device Checker has flagged about 1.75 million fake or cloned phone
 
 **[Why NCC’s Device Checker could make life difficult for phone thieves, fake phone dealers](https://www.vanguardngr.com/2026/12/why-nccs-device-checker-could-make-life-difficult-for-phone-thieves-fake-phone-dealers/)** — Vanguard, 9 December 2026
 
-3.5m device-SIM connections restricted 1-24 Nov 2026; 149 of 874 onboarded importers licensed; 'not surveillance'.
+Nigeria's communications regulator said it restricted more than 3.5 million device and SIM connections tied to fake, invalid or cloned handset identity numbers between 1 and 24 November 2026. Its screening of importers' uploads also detected 10,721 fake numbers.
 
 </div>
 
@@ -914,7 +914,7 @@ The African Development Bank is recruiting a junior consultant in Abidjan to coo
 
 **[FG begins South-West rollout of 90,000km fibre optic project](https://punchng.com/fg-begins-south-west-rollout-of-90000km-fibre-optic-project/)** — Punch, 9 December 2026
 
-Southwest-zone groundbreaking at Odeda, Ogun State; route towards Dugbe, Ibadan, linking Abeokuta and Lagos.
+Nigeria broke ground on 9 December 2026 on the South-West section of Project Bridge, at Odeda in Ogun State. The project is a planned 90,000 km open-access fibre network.
 
 </div>
 
@@ -1148,7 +1148,7 @@ Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking 
 
 **[Lagos deploys AI, digital health records to track disease and workplace hazards](https://www.vanguardngr.com/2026/12/lagos-deploys-ai-digital-health-records-to-track-disease-and-workplace-hazards/)** — Vanguard, 8 December 2026
 
-Smart Health Information Platform near fifth year, almost half of public facilities digitised; AI for workplace health.
+Lagos State's health commissioner said its Smart Health Information Platform has digitised almost half of public health facilities. The state intends to use the pooled records for AI-based surveillance of diseases and workplace hazards.
 
 </div>
 
@@ -1186,7 +1186,7 @@ Nigeria's aviation ministry unveiled the V-Pass facial-verification system, link
 
 **[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
 
-NITDA DG Inuwa: FAAN never sought mandatory IT clearance; letter to follow before NIN boarding rule of 1 Jan 2027.
+Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
 
 </div>
 
@@ -1696,7 +1696,7 @@ Nigeria's agriculture minister inaugurated a joint technical committee on digita
 
 **[Solar-Powered Digital Health System Transforms Patient Record Management in 50 Health Centre in Ondo](https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/)** — ThisDay, 9 December 2026
 
-Hy-DHIS tablets in Akure North, Akoko North-East, Owo; 1,930 patients, 2,763 records; SEforALL-funded, MoH-endorsed.
+A solar-powered electronic records system has replaced paper registers in 50 primary health centres in Ondo State, Nigeria, all live by June 2026. SAO Energy supplied it, and 200 health workers have been trained.
 
 </div>
 
@@ -1710,7 +1710,7 @@ Hy-DHIS tablets in Akure North, Akoko North-East, Owo; 1,930 patients, 2,763 rec
 
 **[Beyond the Gift of Blood: How NBSA Is Building a Digitally Connected and Sustainable Blood Transfusion System in Nigeria](https://www.thisdaylive.com/2026/12/09/beyond-the-gift-of-blood-how-nbsa-is-building-a-digitally-connected-and-sustainable-blood-transfusion-system-in-nigeria/)** — ThisDay, 9 December 2026
 
-National Blood Management System live since June 2026 with Galaxy Backbone; 371,827 units collected in 2024.
+A signed article describes reforms at Nigeria's National Blood Service Agency, including a National Blood Management System inaugurated in June 2026. The platform covers licensing of blood establishments, screening, quality assurance, safety reporting and logistics.
 
 </div>
 
@@ -1852,7 +1852,7 @@ Communications minister Bosun Tijani said on 6 December 2026 that procurement of
 
 **[CBN rolls out digital service platform for 57 govt agencies](https://punchng.com/cbn-rolls-out-digital-service-platform-for-57-govt-agencies/)** — The Punch, 9 December 2026
 
-57 high-volume MDAs onboarded 8 Dec 2026; 29,482 bank requests handled since March; MDA 360 mandate platform to follow.
+The Central Bank of Nigeria began adding 57 federal ministries and agencies to its online service portal on 8 December 2026. The portal takes service requests and documents and lets users track them. Deposit money banks moved onto it in March 2026.
 
 </div>
 

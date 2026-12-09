@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: SSD
 ledger_rows: 17
 not_held: 9
-record: d84a52f63ed5
+record: d7baf6c5d261
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ MTN South Sudan says it has reached five million customers. The operator said it
 
 **[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Doha Programme report (Mar 2026): 13.2% internet use, 45.3% mobile coverage, 5 GB costs 22.8% of income.
+The East African Community's new digital and AI strategies raise questions about South Sudan's readiness. A March 2026 national report estimated internet use at 13.2% and mobile coverage at 45.3%. It put a 5 GB monthly data package at 22.8% of average income.
 
 </div>
 
@@ -288,7 +288,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Rumbek University Unveils Plans to Introduce AI, Cybersecurity Programmes](https://thedawn.com.ss/?p=1562)** — The Dawn, 8 December 2026
 
-23-space hub donated by presidential envoy, due in eight months; short AI courses for public; school land row settled.
+Rumbek University of Science and Technology in South Sudan plans programmes in AI, cybersecurity and computer engineering. They will centre on a 23-space technology hub donated by a presidential envoy and due within eight months.
 
 </div>
 

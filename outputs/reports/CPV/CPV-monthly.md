@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-09
 place: CPV
 ledger_rows: 23
 not_held: 21
-record: 5c5d4380e883
+record: 3f4474eaee7f
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ Cabo Verde's interim President promulgated the third amendment to the decree-law
 
 **[ARME coloca em Consulta Pública proposta de regulamento de identificação e sinalização de estações fixas de radiocomunicações](https://www.arme.cv/index.php/noticia-geral/1442-arme-coloca-em-consulta-publica-proposta-de-regulamento-de-identificacao-e-sinalizacao-de-estacoes-fixas-de-radiocomunicacoes)** — ARME (Cabo Verde), 9 December 2026
 
-Consultation 9 Dec 2026 to 9 Jan 2027 on site identification, safety signage and access control; draft regulation held.
+Cabo Verde's regulator, ARME, has opened a consultation on identifying and signposting fixed radio stations. The draft sets rules on site identification, safety signs and access control. Comments run from 9 December 2026 to 9 January 2027.
 
 </div>
 
@@ -248,7 +248,7 @@ Banco Cabo-verdiano de Negócios launched account opening over WhatsApp on 7 Dec
 
 **[BVC lança nova plataforma de investimento em títulos da dívida pública](https://expressodasilhas.cv/economia/2026/12/09/bvc-lanca-nova-plataforma-de-investimento-em-titulos-da-divida-publica/105886)** — Expresso das Ilhas, 9 December 2026
 
-Modernised 2005 system live Jan 2027; retail non-competitive bids by phone; 452 auctions since 2013.
+Cabo Verde's stock exchange presented a new auction platform for government debt on 9 December 2026. It is due to start in January 2027 and will let individual savers bid from mobile devices.
 
 </div>
 
