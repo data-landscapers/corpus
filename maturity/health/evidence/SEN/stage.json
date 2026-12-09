@@ -26,9 +26,9 @@
       "cap": "",
       "flags": "advancing",
       "stage_sources": "SEN-010;SEN-011;SEN-017;SEN-018;SEN-030;SEN-031;SEN-045;SEN-046;SEN-073",
-      "gaps": "The 1% is of the 102 district health centres only, with health posts outside the denominator; hospital use is established at one named regional hospital, and the one health post is a pilot site reported in April 2025. Retrieval of the record at another facility is not stated, so `shared` is not held. Inside the twelve months SEN-012 (advancing, 31 October 2025) and SEN-034 (the 51-centre pilot not started at December 2025) disagree, and SEN-073 (30 November 2026, patients registered rising from 127,000 in April 2025 to 834,810) is newest and says advancing, so the flag is set. It gives no count of facilities, and no fact says whether the 51-centre pilot began in 2026.",
-      "note": "Reassessed 2026-12-02: the ministry reports 834,810 patients on the national record at 30 November 2026, so the flag is advancing; no facility count comes with it. The record runs at pilot facilities: one regional hospital, about one health centre in 102 and one health post, and stage 3 needs most hospitals or clinics across some districts.",
-      "as_at": "2026-12-03"
+      "gaps": "The 1% is of the 102 district health centres only, with health posts outside the denominator; hospital use is established at one named regional hospital, with a phased rollout beginning at a Touba hospital in December 2026 (SEN-074), and the one health post is a pilot site reported in April 2025. Retrieval of the record at another facility is not stated, so `shared` is not held. Inside the twelve months SEN-012 (advancing, 31 October 2025) and SEN-034 (the 51-centre pilot not started at December 2025) disagree, and SEN-073 (30 November 2026, patients registered rising from 127,000 in April 2025 to 834,810) is newest and says advancing, so the flag is set. It gives no count of facilities, and no fact says whether the 51-centre pilot began in 2026.",
+      "note": "Reassessed 2026-12-09: the record was presented to the Matlaboul Fawzeyni hospital in Touba on 7 December 2026 for a phased rollout starting in two services, one more hospital and no clinic. The record is shown at few sites, about one health centre in 102, and stage 3 needs most hospitals or clinics across some districts.",
+      "as_at": "2026-12-09"
     }
   ]
 }

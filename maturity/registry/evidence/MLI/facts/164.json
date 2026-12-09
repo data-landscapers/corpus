@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-mli-lessor-tresorpay-civil-registry-revenue",
+ "facts": [],
+ "systems": [
+  {
+   "system": "TRESORPAY",
+   "country_label": "Mali",
+   "class": "certificate",
+   "platform": "",
+   "owner": "",
+   "tiers": "District of Bamako communes"
+  }
+ ],
+ "note": "Fee collection only; no digital entry of births or deaths stated."
+}

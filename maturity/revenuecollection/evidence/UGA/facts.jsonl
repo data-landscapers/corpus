@@ -106,3 +106,6 @@
 {"n": 687, "slug": "2026-12-08-uga-mtn-momo-launches-cross-border-merchant-payments-acrossea", "facts": [], "systems": [], "note": "No electronic payment of taxes or fees stated."}
 {"n": 688, "slug": "2026-12-08-xea-eac-digital-ai-strategies-release", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes, duties or fees."}
 {"n": 689, "slug": "2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch", "facts": [], "systems": [], "note": "No electronic payment of taxes or fees stated for Uganda."}
+{"n": 697, "slug": "2026-12-08-uga-airtel-quick-loan-disruption", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}
+{"n": 698, "slug": "2026-12-08-uga-efris-rental-income-opinion", "facts": [], "systems": [{"system": "EFRIS (Electronic Fiscal Receipting and Invoicing System)", "country_label": "Uganda", "class": "other", "platform": "EFRIS", "owner": "Uganda Revenue Authority", "tiers": ""}], "note": "EFRIS records invoices and receipts; no electronic payment of taxes or fees stated."}
+{"n": 699, "slug": "2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness", "facts": [], "systems": [], "note": "No electronic tax payment stated."}

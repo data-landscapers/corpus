@@ -154,3 +154,9 @@
 {"n": 576, "slug": "2026-12-08-ghana-girls-in-ict-oti-2026-closing", "facts": [], "systems": [], "note": "No government use of AI is stated."}
 {"n": 577, "slug": "2026-12-07-gha-csa-who-undp-digital-health-literacy-western-region", "facts": [], "systems": [], "note": "No government body's use, pilot or tender of an AI system is stated."}
 {"n": 578, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "States no AI system in service, under way or rules; only an AI officer or strategy mention.", "claims": {"unegov-cbf2a05923": "nothing: national AI officer is not an aspect the study assesses", "unegov-97b1cc28ee": "nothing: a strategy's mention of emerging technology is not AI in service, under way or rules"}}
+{"n": 584, "slug": "2026-12-09-gha-traffitech-road-crashes-november-muntaka", "facts": [], "systems": [{"system": "TraffiTech-GH", "country_label": "Ghana", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The document does not say TraffiTech-GH uses AI."}
+{"n": 585, "slug": "2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach", "facts": [], "systems": [], "note": "No government use of AI stated."}
+{"n": 586, "slug": "2026-12-09-gha-we-taught-the-machine-to-think", "facts": [], "systems": [], "note": "No government use of AI is mentioned."}
+{"n": 587, "slug": "2026-12-09-google-accra-ai-community-centre-first-year", "facts": [], "systems": [], "note": "No government use of AI is stated."}
+{"n": 588, "slug": "2026-12-08-gha-smart-classroom-block-navasco", "facts": [], "systems": [], "note": "No AI in public administration."}
+{"n": 589, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No government AI use stated."}

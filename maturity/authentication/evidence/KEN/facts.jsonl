@@ -102,3 +102,6 @@
 {"n": 736, "slug": "2026-12-08-ken-court-halts-digital-pharma-tracking-rules", "facts": [], "systems": [{"system": "National Authentication and Traceability System", "country_label": "Kenya", "class": "other", "platform": "", "owner": "Pharmacy and Poisons Board / Digital Health Agency", "tiers": ""}], "note": "The system authenticates and tracks medicines, not the identity of people."}
 {"n": 737, "slug": "2026-12-07-xgl-ndjop-digital-power-asymmetries-ai", "facts": [], "systems": [], "note": "Abstract only; names the Huduma Namba programme but no authentication service."}
 {"n": 738, "slug": "2026-11-19-uk-fcdo-ken-2026-kenya-catalytic-jobs-fund-next-phase", "facts": [], "systems": [], "note": "Nothing on identity authentication."}
+{"n": 741, "slug": "2026-12-07-ken-defence-ps-mariru-ai-risks-opinion", "facts": [], "systems": [], "note": "Only advice to use multi-factor authentication."}
+{"n": 742, "slug": "2026-12-07-xaf-opinion-afcfta-digital-trade-failed-payment-redress", "facts": [], "systems": [], "note": "Opinion on cross-border payment redress; nothing on authentication in Kenya."}
+{"n": 743, "slug": "2026-12-07-xaf-pida-digital-infrastructure-ministers-eca-data-centres", "facts": [], "systems": [], "note": "Kenya is not named."}

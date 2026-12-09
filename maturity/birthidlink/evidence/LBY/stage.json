@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "link",
-      "stage": "unplaced",
-      "link": "",
+      "stage": "3",
+      "link": "inservice",
       "events": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says records pass between the civil register and the ID system, or that a link is under way; the one figure held comes from an audit, which is not their exchange.",
-      "note": "The Attorney General's 2025 comparison of the ID system with the civil register is an audit, not the systems' own exchange, so it does not answer rung 4 (Bill, 2026-10-23). Nothing found answers the rungs below it.",
-      "as_at": "2026-10-23"
+      "stage_sources": "LBY-003",
+      "gaps": "No source found says births and deaths both pass between the civil register and the National Number, or gives a figure for the systems' own exchange; the one figure held comes from an audit.",
+      "note": "The Attorney General's Office reported in December 2026 that National Numbers were obtained from a forged civil registry family record (LBY-003), so records pass from the civil register to the number: one link in service. Nothing shows deaths retiring numbers, so not 4.",
+      "as_at": "2026-12-09"
     }
   ]
 }

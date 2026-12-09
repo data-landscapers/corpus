@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-nga-project-bridge-southwest-rollout-ogun",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Project Bridge",
+   "country_label": "Project Bridge Open Access Fibre Optic Network",
+   "class": "other",
+   "platform": "fibre",
+   "owner": "Federal Government",
+   "tiers": "national"
+  }
+ ],
+ "note": "A single fibre project; no national broadband plan with targets stated."
+}

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CPV,eparticipation,online,coverage,standing,2025,CPV-003,CPV-001=asked;CPV-004=asked;CPV-002=asked,
+CPV,eparticipation,online,coverage,standing,2025,CPV-003,CPV-005=asked;CPV-001=asked;CPV-004=asked;CPV-002=asked,
 CPV,eparticipation,published,coverage,,,,,nothing found
 CPV,eparticipation,required,coverage,,,,,nothing found

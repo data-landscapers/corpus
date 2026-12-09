@@ -102,3 +102,4 @@
 {"n": 377, "slug": "2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 378, "slug": "2025-08-25-cmr-africanenda-gimac-building-an-inclusive-payment-ecosystem-in-central-a", "facts": [], "systems": [{"system": "GIMACPAY", "country_label": "Cameroon", "class": "other", "platform": "", "owner": "GIMAC", "tiers": ""}], "note": "No central bank role stated; GIMAC is not a central bank."}
 {"n": 380, "slug": "2026-12-05-xca-beac-cemac-fintech-forum-douala-annonce", "facts": [], "systems": [], "note": "Forum notice; no BEAC licensing, switch oversight or PAPSS statement."}
+{"n": 383, "slug": "2026-12-08-cmr-transport-aerien-ethiopian-airlines-connecte-flygate-aux-can", "facts": [], "systems": [], "note": "BEAC exchange-control limits on external card payments only; no licensing, switch or PAPSS statement."}

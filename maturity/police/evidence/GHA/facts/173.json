@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-08-gha-police-warn-fake-traffitech-tickets",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Traffitech-GH",
+   "country_label": "automated traffic enforcement system, operational since 1 November 2026",
+   "class": "single-function",
+   "platform": "",
+   "owner": "Ghana Police Service",
+   "tiers": ""
+  }
+ ],
+ "note": "Traffic enforcement only, a single-function system; nothing on station records of reports or cases."
+}

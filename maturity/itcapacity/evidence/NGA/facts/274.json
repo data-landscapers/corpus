@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-nga-nbsa-national-blood-management-system",
+ "facts": [],
+ "systems": [
+  {
+   "system": "National Blood Management System (NBMS)",
+   "country_label": "NGA",
+   "class": "other",
+   "platform": "",
+   "owner": "National Blood Service Agency",
+   "tiers": ""
+  }
+ ],
+ "note": "Does not say who built or runs the NBMS; Galaxy Backbone partners on connectivity and data management but is not described as a state body."
+}

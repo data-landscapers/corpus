@@ -43,6 +43,7 @@ CIV,Registre national des personnes physiques (RNPP),Cote d'Ivoire,population,,O
 COD,registre de la population de Kinshasa,RD Congo (Kinshasa province),population,compilation server,"Ville-province de Kinshasa, provincial Interior Ministry",provincial,2025-11-04-radiookapi-debut-digitalisation-registre-population-kinshasa
 COD,Fichier general de la population (FGP),RDC,other,,ONIP,,2024-08-11-cod-acp-etat-civil-communication-onip-fgp
 COD,"Digital population register, commune of Kintambo (pilot)",DR Congo,population,,Commune de Kintambo,commune; Ville-Province de Kinshasa,2024-01-01-crs-2-2024009283-2024-projet-pilote-de-digitalisation-du-registre-de-la
+COD,national population register,COD,population,,ONIP,,2026-12-08-cod-margins-id-group-15-year-identity-contract
 COM,Système d'Information Foncier,"Comoros land information system, in preparation",other,,Cellule de Cartographie,,2026-04-14-com-un-moment-historique-pour-les-comores-au-rcmrd-nairobi
 CPV,SNIAC,Sistema Nacional de Identificação e Autenticação Civil,population,central civil identification database with PKI,Conselho de Gestão (coordinated by the registry and identification ministry),,2013-09-17-cpv-bo-lei-43-viii-2013-sniac
 DJI,Registre national des personnes physiques,Djibouti,population,,Direction générale de la Population et de la Famille,,2026-07-23-lanation-carte-nationale-identite-biometrique
@@ -115,6 +116,7 @@ NER,Registre National de la Population (RNP),Niger,population,,ANEI,,2026-07-27-
 NER,RNP,Registre National de la Population,population,,ANEI,,2026-09-03-niger-diffa-tour-etat-civil-anei-rnp
 NER,Registre National de la Population (RNP),Niger,population,,Ministry of the Interior; Agence nationale de l'enregistrement et d'identification des personnes physiques,,2026-08-28-anp-agadez-atelier-reformes-etat-civil-identification
 RWA,National Population Registry,Rwanda,population,,,,2026-06-03-rwanda-integrated-civil-registration-system-launch
+SEN,Registre national de l'État civil,Senegal,other,,Agence nationale de l'état civil,national,2026-12-07-sen-modernisation-de-letat-civil-generalisation-du-processus
 SLE,national population registry,Sierra Leone,population,,NCRA,,2024-01-11-sle-sierra-leone-urges-citizens-to-obtain-biometric-id-cards-for-security
 SOM,Biometric Registration and Verification (BRaVe),Somalia,other,,government with IOM and WFP,,2025-06-13-som-371-000-households-in-somalia-find-respite-from-drought
 SWZ,National Population Registry,Eswatini,population,,Ministry of Home Affairs,,2025-11-01-swz-2-home-affairs-employees-fired-over-id-fraud

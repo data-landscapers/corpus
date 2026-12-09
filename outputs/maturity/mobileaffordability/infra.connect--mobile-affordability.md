@@ -339,9 +339,9 @@ In 2025, 5 GB of mobile data for a month cost 13.86 per cent of average monthly 
 
 ### South Sudan: 1 Absent
 
-In 2025, 5 GB of mobile data for a month cost 24.23 per cent of average monthly income, on international price figures.
+In 2026 a national report put 5 GB of mobile data for a month at about 22.8 per cent of average income.
 
-- The cheapest 30-day mobile data plan of at least 5 GB from the largest operator in South Sudan cost 24.23 per cent of average monthly income in 2025, on the International Telecommunication Union's price figures ([source, 2025](https://www.itu.int/en/ITU-D/Statistics/Pages/ICTprices/default.aspx)).
+- A national report on the Doha Programme of Action, published March 2026, estimates that a 5 GB monthly mobile data package costs about 22.8% of average income in South Sudan, as reported by Informer East Africa ([source, 2026-03](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)).
 
 ### Equatorial Guinea: Unplaced
 

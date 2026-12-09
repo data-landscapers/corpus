@@ -185,3 +185,4 @@
 {"n": 629, "slug": "2026-12-04-xaf-who-governs-ai-in-africa", "facts": [], "systems": [], "note": "Not named."}
 {"n": 631, "slug": "2026-12-05-nga-akamai-makes-quiet-entry-into-nigeria-with-lagos-data-centre-deploymen", "facts": [], "systems": [{"system": "Digital Realty's data centre in Lagos", "country_label": "Nigeria", "class": "datacentre", "platform": "", "owner": "Digital Realty", "tiers": ""}], "note": "The only data centre named is Digital Realty's; the document does not say it is nationally owned."}
 {"n": 633, "slug": "2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026", "facts": [], "systems": [], "note": "No data centre in the country is stated."}
+{"n": 638, "slug": "2026-12-09-nga-cbn-data-localisation-deadline-offshore-vendors", "facts": [], "systems": [], "note": "No nationally owned data centre named."}

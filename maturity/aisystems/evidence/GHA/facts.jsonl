@@ -156,3 +156,9 @@
 {"n": 586, "slug": "2026-12-08-gha-mtn-500-new-network-sites", "facts": [], "systems": [], "note": "Only MTN's recognition for network capacity to support AI applications; no AI model, dataset or AI computing is named."}
 {"n": 587, "slug": "2026-12-08-ghana-girls-in-ict-oti-2026-closing", "facts": [], "systems": [], "note": "No AI model, dataset or AI computing is stated."}
 {"n": 588, "slug": "2026-12-07-gha-csa-who-undp-digital-health-literacy-western-region", "facts": [], "systems": [], "note": "No AI model, AI dataset or AI computing built or hosted in Ghana is stated."}
+{"n": 595, "slug": "2026-12-09-gha-traffitech-road-crashes-november-muntaka", "facts": [], "systems": [], "note": "No AI model, dataset or computing mentioned."}
+{"n": 596, "slug": "2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach", "facts": [], "systems": [], "note": "No AI model, dataset or computing built or hosted in the country."}
+{"n": 597, "slug": "2026-12-09-gha-we-taught-the-machine-to-think", "facts": [], "systems": [], "note": "The Accra data centre remark is hypothetical; no AI model, dataset or computing is stated."}
+{"n": 598, "slug": "2026-12-09-google-accra-ai-community-centre-first-year", "facts": [], "systems": [{"system": "Google AI Research Centre", "country_label": "Ghana", "class": "other", "platform": "", "owner": "Google", "tiers": ""}], "note": "A research centre and community centre are named, but no AI model, dataset or computing built or hosted in Ghana."}
+{"n": 599, "slug": "2026-12-08-gha-smart-classroom-block-navasco", "facts": [], "systems": [], "note": "School AI laboratories are planned, with no model, dataset or AI computing named."}
+{"n": 600, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}

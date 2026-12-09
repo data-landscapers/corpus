@@ -1,15 +1,16 @@
 {
- "iso3": "SSD",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "unplaced",
-   "users": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "No figure for 2024 or later has been found for the share of the population who use the internet.",
-   "note": "Counted from the four questions by study-ladder-internetusage.py."
-  }
- ]
+  "iso3": "SSD",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "1",
+      "users": "estimate:13.2",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SSD-002",
+      "gaps": "No survey figure for 2024 or later has been found, and the report does not state the year the estimate describes.",
+      "note": "A national report published in March 2026 estimated that 13.2 per cent of the population used the internet. That is below a quarter, so stage 1.",
+      "as_at": "2026-12-09"
+    }
+  ]
 }

@@ -155,3 +155,9 @@
 {"n": 580, "slug": "2026-12-08-gha-mtn-500-new-network-sites", "facts": [], "systems": [], "note": "No AI tool in a public sector system is mentioned."}
 {"n": 581, "slug": "2026-12-08-ghana-girls-in-ict-oti-2026-closing", "facts": [], "systems": [], "note": "The minister only encourages girls to develop AI solutions for sectors; no public sector AI tool is stated."}
 {"n": 582, "slug": "2026-12-07-gha-csa-who-undp-digital-health-literacy-western-region", "facts": [], "systems": [], "note": "A donor-funded project on AI in health is named, but no AI tool being piloted, built or in service in a public body is stated."}
+{"n": 589, "slug": "2026-12-09-gha-traffitech-road-crashes-november-muntaka", "facts": [], "systems": [{"system": "TraffiTech-GH", "country_label": "Ghana", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The document does not say TraffiTech-GH uses AI."}
+{"n": 590, "slug": "2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach", "facts": [], "systems": [], "note": "Fraud-monitoring systems are required to be automated, with no AI tool in a public body's work stated."}
+{"n": 591, "slug": "2026-12-09-gha-we-taught-the-machine-to-think", "facts": [], "systems": [], "note": "No AI tool in a public sector system is mentioned."}
+{"n": 592, "slug": "2026-12-09-google-accra-ai-community-centre-first-year", "facts": [], "systems": [], "note": "No public body using an AI tool is stated."}
+{"n": 593, "slug": "2026-12-08-gha-smart-classroom-block-navasco", "facts": [], "systems": [], "note": "Planned AI laboratories in senior high schools are for learning; no AI tool in a public body's sector work."}
+{"n": 594, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}

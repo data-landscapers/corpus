@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-mar-assabah-anss-it-data-security-procurement-plan",
+ "facts": [],
+ "systems": [
+  {
+   "system": "National Social Support Agency cloud platform and internal information systems",
+   "country_label": "MAR",
+   "class": "other",
+   "platform": "cloud",
+   "owner": "National Social Support Agency",
+   "tiers": ""
+  }
+ ],
+ "note": "A 2025 procurement plan for hosting, internal system updates, security and a call centre; it does not state that beneficiaries are enrolled or managed in a named system, or how they are paid."
+}

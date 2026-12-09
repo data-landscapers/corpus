@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-nga-ondo-solar-digital-health-system-50-phcs",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Hybrid Digital Health Information System (Hy-DHIS)",
+   "country_label": "NGA",
+   "class": "other",
+   "platform": "Healthdocx",
+   "owner": "SAO Energy Services Africa",
+   "tiers": "T3"
+  }
+ ],
+ "note": "A patient record system in 50 facilities of one state, not the national reporting system."
+}

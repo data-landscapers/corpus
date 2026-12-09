@@ -870,6 +870,7 @@ NAM,Equiano,NAM,route,subsea cable,,,2026-04-24-nam-namibia-angola-sign-connecti
 NAM,Equiano,NAM,route,subsea cable,Google,,2026-04-23-ago-telecom-namibia-and-angola-telecom-sign-strategic-mou-and-commercial-t
 NAM,Equiano,Equiano,route,,Google,,2025-07-14-bwa-three-years-on-paratus-has-used-equiano-to-shape-sadc-connectivity-lan
 NAM,West Africa Cable System (WACS),Namibia,route,submarine cable,,,2025-06-30-nam-telecom-namibia-works-on-network-optimisation
+NAM,West Africa Cable System (WACS),Swakopmund landing station,route,,,,2026-12-09-nam-oryx-fibre-coast-windhoek-open-access
 NER,ACE,Africa Coast to Europe,other,,,,2026-04-01-watra-submarine-cable-resilience-recommendations
 NER,SAT-3/WASC,,other,,,,2026-04-01-watra-submarine-cable-resilience-recommendations
 NER,WACS,,other,,,,2026-04-01-watra-submarine-cable-resilience-recommendations
@@ -1421,6 +1422,9 @@ ZAF,Equiano,South Africa,route,,,,2026-12-05-zaf-geordin-hill-lewis-holds-the-ke
 ZAF,2Africa,South Africa,route,,,,2026-12-05-zaf-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future
 ZAF,WACS,South Africa,route,,,,2026-12-05-zaf-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future
 ZAF,submarine cables landing on the East and West Coast,South Africa,route,,,,2026-12-05-zaf-sa-pitches-power-surplus-to-data-centre-investors
+ZAF,WACS,ZAF,route,submarine cable,,,2026-12-08-isoc-pulse-calypso-submarine-cable-dependencies
+ZAF,SAT-3/WASC,ZAF,route,submarine cable,,,2026-12-08-isoc-pulse-calypso-submarine-cable-dependencies
+ZAF,ACE,ZAF,route,submarine cable,,,2026-12-08-isoc-pulse-calypso-submarine-cable-dependencies
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2025-09-22 Google plans to build four subsea cable connectivity hubs for Africa
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2024-05-28 Google invests in terrestrial-subsea cable linking Kenya to Australia
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2026-06-03 Submarine cables serving Africa

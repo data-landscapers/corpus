@@ -266,7 +266,7 @@ Broadband was reported extended to 266 communes in 2026; the total of communes a
 
 ### Nigeria: 3 Established
 
-510 local government administration offices were counted on broadband in December 2025; nothing found says how many offices there are, and what they do online,.
+510 local government administration offices were counted on broadband in December 2025; nothing found says how many offices there are, or their use.
 
 *Advancing.*
 

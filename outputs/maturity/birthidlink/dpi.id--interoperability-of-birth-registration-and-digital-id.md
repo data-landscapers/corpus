@@ -22,10 +22,10 @@ The African Union's interoperability framework and the African ministers respons
 |---|---|
 | 5 Mature | 2 |
 | 4 Operating | 3 |
-| 3 Established | 26 |
+| 3 Established | 27 |
 | 2 Nascent | 17 |
 | 1 Absent | 0 |
-| Unplaced | 1 |
+| Unplaced | 0 |
 | No evidence | 5 |
 
 ## Countries
@@ -149,6 +149,12 @@ The civil register and the ID system were linked one way or for one event in 202
 The civil register and the ID system were linked one way or for one event in 2026.
 
 - Lesotho's NICR, in the Ministry of Home Affairs, says CRVS, identification and passport data are 'brought together under one roof' as an integrated system with a unique personal identification number issued upon birth registration ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-lesotho.pdf)).
+
+### Libya: 3 Established
+
+National Numbers were issued from civil registry family records in 2026; whether deaths retire them is not known.
+
+- Alwasat reports the Attorney General's Office as saying that a family record forged with a clerk at the Hay al-Andalus civil registry office let a foreigner obtain 13 National Numbers for himself and relatives ([source, 2026-12-08](https://alwasat.ly/news/487877)).
 
 ### Mali: 3 Established
 
@@ -345,12 +351,6 @@ A link between the civil register and the ID system was under way in 2025.
 A link between the civil register and the ID system was under way in 2026.
 
 - Togo First says civil registration is becoming more closely integrated with the identification system through the rollout of the unique identification number ([source, 2026-08](https://www.togofirst.com/en/justice/2408-19853-togo-reviews-civil-registration-law-to-support-digital-transformation)).
-
-### Libya: Unplaced
-
-Nothing found shows records passing between the civil register and the ID system; a 2025 audit comparing the two deleted 17,000 false ID numbers.
-
-Not established: Nothing found says records pass between the civil register and the ID system, or that a link is under way; the one figure held comes from an audit, which is not their exchange.
 
 ### Burkina Faso: No evidence
 

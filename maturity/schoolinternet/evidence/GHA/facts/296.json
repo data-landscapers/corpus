@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-gha-waec-student-assessment-portal",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Student Assessment Portal",
+   "country_label": "GHA",
+   "class": "other",
+   "platform": "assessment score portal",
+   "owner": "WAEC",
+   "tiers": "senior high schools"
+  }
+ ],
+ "note": "An assessment portal for all senior high schools; no share of schools with internet and no compulsory computing subject."
+}

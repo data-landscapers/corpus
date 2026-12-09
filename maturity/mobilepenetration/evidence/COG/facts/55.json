@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-cog-nze-soc-and-national-cert-plan",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Mobile subscriptions",
+   "country_label": "95 subscriptions per 100 people (estimate)",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Subscriptions per 100, not phone ownership."
+}

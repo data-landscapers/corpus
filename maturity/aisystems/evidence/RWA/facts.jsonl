@@ -94,3 +94,6 @@
 {"n": 433, "slug": "2026-12-05-xaf-mg-illusion-of-african-ai-sovereignty", "facts": [], "systems": [], "note": "Foreign vendors' share of cloud says nothing of AI capacity built in the country."}
 {"n": 435, "slug": "2025-12-19-rwa-ai-powered-portal-to-monitor-farms-detect-climate", "facts": [], "systems": [{"system": "Geospatial Hub (Geo-Hub)", "country_label": "Rwanda", "class": "other", "platform": "", "owner": "Rwanda Space Agency", "tiers": ""}], "note": "The platform uses AI, but the document does not say its models, data for AI or AI computing were built or hosted in the country."}
 {"n": 436, "slug": "2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch", "facts": [], "systems": [], "note": "EAC AI Alliance is a regional programme; no AI model, dataset or computing stated for Rwanda."}
+{"n": 444, "slug": "2026-12-09-rwa-ai-training-200-tvet-teachers", "facts": [], "systems": [], "note": "No maker or place of build stated for the tools; a training programme."}
+{"n": 445, "slug": "2026-12-08-rwa-ai-health-assistant-afu-draws-interest", "facts": [], "systems": [], "note": "Foreign model; nothing built or hosted in Rwanda."}
+{"n": 446, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}

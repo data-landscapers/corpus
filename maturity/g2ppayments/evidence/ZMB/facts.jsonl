@@ -83,3 +83,15 @@
 {"n": 409, "slug": "2026-12-01-gates-foundation-chikava-siips-keynote-inclusive-digital-payments", "facts": [], "systems": [], "note": "Only a hypothetical example."}
 {"n": 410, "slug": "2026-12-01-zmb-government-trains-social-welfare-officers", "facts": [{"sub_indicator": "g2p", "aspect": "payment", "value": "inservice", "fact": "Lusaka Province Acting Permanent Secretary Gideon Mwanza said 99.9 percent of Social Cash Transfer beneficiaries have migrated to digital modes of payment, received through mobile money via payment service providers.", "as_of": "2026-12-01", "date_precision": "day", "system": "Social Cash Transfer digital payment", "class": "g2p"}], "systems": [{"system": "Social Cash Transfer", "country_label": "Zambia", "class": "g2p", "platform": "mobile money via payment service providers", "owner": "Ministry of Community Development and Social Services", "tiers": ""}], "note": ""}
 {"n": 412, "slug": "2026-11-30-ken-payaza-begins-kenyan-operations-following-ksh-8-5-billion-investor-rep", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
+{"n": 418, "slug": "2026-12-03-xaf-undp-sdg-blockchain-accelerator-third-cohort", "facts": [], "systems": [], "note": "Not stated."}
+{"n": 419, "slug": "2026-12-05-zmb-mobile-money-levy-bill-parliament", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 420, "slug": "2026-12-04-zmb-baz-cashless-payments", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 421, "slug": "2026-12-04-zmb-mobile-money-levy-cashless-agenda", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 423, "slug": "2026-12-06-zmb-what-the-80-ngwee-mobile-money-levy-means-for-zambia", "facts": [], "systems": [], "note": "Social Cash Transfer budget figure only; no digital payment stated."}
+{"n": 424, "slug": "2025-11-26-zmb-fnb-zambia-breaks-barriers-with-new-ewallet-plus-uniting-all-mobile-ne", "facts": [], "systems": [], "note": "No government payments stated."}
+{"n": 425, "slug": "2026-12-07-xaf-comesa-harmonised-digital-rules", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 426, "slug": "2026-12-06-gha-standard-chartered-restores-digital-banking", "facts": [], "systems": [], "note": "No government payments to people mentioned."}
+{"n": 427, "slug": "2026-12-07-zwe-mavetera-broadband-every-household-atu-day", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 429, "slug": "2026-12-07-zmb-bankers-finger-cybersecurity-as-biggest-threat-to-zambias-banking-sector", "facts": [], "systems": [], "note": "Government payments to people are not mentioned."}
+{"n": 430, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "No government payments to people mentioned."}
+{"n": 433, "slug": "2026-12-08-zmb-five-bills-vat-einvoicing-mobile-money-levy", "facts": [], "systems": [], "note": "No government payments to people."}

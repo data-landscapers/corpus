@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-gha-traffitech-road-crashes-november-muntaka",
+ "facts": [],
+ "systems": [
+  {
+   "system": "TraffiTech-GH",
+   "country_label": "Ghana",
+   "class": "single-function",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Traffic enforcement only; nothing on station records of reports or cases."
+}

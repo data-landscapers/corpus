@@ -144,6 +144,8 @@ LBY,Civil Registry (Intilaqa project),Libya,other,,Civil Registry Authority,,202
 LBY,National Number (Rakam Watani) system,Libya,other,unified electronic system,Civil Registry Authority,,2026-09-27-lby-alwasat-national-number-fraud-civil-registry
 LBY,electronic civil registry database,LBY,other,,Civil Registry Authority,,2026-03-01-lana-alnaib-alaam-qaidat-bayanat-alsijil-almadani-aliliktruniyya
 LBY,Civil Status Authority link for wife-and-children grant,Libya,other,,Ministry of Social Affairs,,2025-02-10-lby-lana-social-affairs-civil-registry-data-link
+LBY,National Number,الرقم الوطني,crvslink,civil registry data,Civil Status Authority,,2026-12-09-lby-civil-registry-forgery-eight-national-numbers
+LBY,National Number,الرقم الوطني,crvslink,civil registry family record,Civil Registry Authority,,2026-12-08-lby-civil-registry-forgery-13-national-numbers
 LSO,NICR integrated system,Lesotho,other,,Department of National Identity and Civil Registry,,2026-07-18-lesotho-egmrg-crvs-social-protection-interoperability
 LSO,Digital/service identification system,Lesotho,other,,MICSTI,,2026-03-25-lesotho-digital-service-id-pilot-govls
 LSO,MOSIP-based national digital identity ecosystem,LSO,other,MOSIP,MICSTI,,2026-02-26-lesotho-micsti-unicef-digital-id-work-plan
@@ -227,6 +229,7 @@ SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,
 SDN,SudaPass,Sudan,other,,Ministry of Telecommunications and Digital Transformation,,2026-01-29 How to build trust alongside Sudan's digital identity system
 SDN,National number (General Administration of Civil Registry),Sudan,other,,General Administration of Civil Registry,,2024-12-02-cbos-national-number-bank-account-circular
 SDN,"Civil registry system (national number, birth and death certificates)",Sudan,other,"NADRA registration software, German hardware",Sudan Police,,2024-08-26-sdn-awalalnahar-police-spokesman-civil-registry-fingerprint-systems-recovered
+SDN,National number (الرقم الوطني),SDN,other,,,,2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum
 SEN,Sama Etat Civil / LGEC,Senegal,other,,ANEC,,2026-08-05-senegal-civil-registration-digitalization-anec
 SLE,National Identification Number (NIN),Sierra Leone,other,,NCRA,,2026-08-12-sierra-leone-ncra-crvs-decade-investment-call
 SLE,National Biometric Identity Management System / NIN,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure

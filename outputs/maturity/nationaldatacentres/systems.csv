@@ -23,6 +23,7 @@ AGO,national data center and government cloud,national data center and governmen
 AGO,Government's Data Center and Cloud,Angola,datacentre,,Government,national,2026-04-28-ago-new-government-data-center-reinforces-the-country-s-digital-sovereignt
 AGO,Clouds2Africa Luanda-02 node,"Clouds2Africa, Luanda-02",other,Clouds2Africa,Angola Cables,,2025-11-30-ago-angola-cables-anuncia-kubernetes-e-prepara-gpus-para-inteligencia-arti
 AGO,Data centre for the Cadastro Mineiro Digital Angolano,stated ready; serves the mining cadastre,other,,,,2026-12-07-ago-cadastro-mineiro-digital
+AGO,AO1,"Raxio Angola data centre, Luanda",other,,Raxio Group,Tier III,2026-12-08-ago-raxio-ao1-uptime-tier-iii-constructed-facility
 BDI,BBS national data center,national data center,datacentre,,Burundi Backbone System (BBS),level-3 (not stated as Uptime or TIA-942),2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,Burundi IXP,Burundi Internet Exchange Point,other,,BBS,,2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,OBR data center,,other,,Burundi Revenue Authority (OBR),,2020-01-01-world-bank-burundi-digital-economy-assessment
@@ -519,6 +520,7 @@ KEN,National Data Centre at Konza Technopolis,National Data Centre,datacentre,"c
 KEN,Konza Data Center,Kenya,datacentre,,Konza Technopolis Development Authority,,2025-07-08-ken-konza-cloud-partners
 KEN,iXAfrica NBOX1 Nairobi Campus,Kenya,datacentre,,iXAfrica,,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw
 KEN,Kenya Power colocation facilities in substations,colocation facilities,other,,Kenya Power,,2026-12-07-ken-kenya-power-seeks-isps-lease-fibre
+KEN,Konza National Data Centre,KEN,datacentre,,Konza Technopolis,III,2026-12-09-ken-konza-technopolis-ceo-smart-cities-opinion
 LBR,LIBTELCO data centre,LIBTELCO data centre,datacentre,,LIBTELCO,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,CBL data centre (Virginia),,other,,Central Bank of Liberia,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,NASSCorp data centre,,other,,NASSCorp,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
@@ -661,6 +663,8 @@ MWI,Mandala Data Centre (Blantyre),"Disaster recovery site, Mandala, Blantyre",o
 MWI,National Data Centre (Lilongwe),Malawi,datacentre,Nutanix NX-3460-G7 HCI,Government of Malawi (Department of e-Government),"Tier-III (stated, not certified; expected fully operational March 2025)",2025-02-12-malawi-dmap-tor-national-data-centre-managed-services
 MWI,"Disaster recovery data centre (Mandala, Blantyre)",Malawi,other,,Government of Malawi (Department of e-Government),Tier-III (stated),2025-02-12-malawi-dmap-tor-national-data-centre-managed-services
 MWI,National Data Centre Lilongwe,Malawi,datacentre,,Government of Malawi,,2025-10-08-mwi-ministry-pppc-take-stock-of-digital-malawi-project
+MWI,TNM data centres,existing data centres,other,,TNM,,2026-12-09-mwi-namalomba-forex-power-constraints-ai
+MWI,TNM data centres,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 NAM,Armada,Armada datacentre,datacentre,,Paratus,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,Virtual Space Data Centre,Virtual Space Data Centre,datacentre,,Airbus and Namibia University of Science & Technology,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,National Data Centre (planned),national datacentre,other,,Government of Namibia,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
@@ -1004,6 +1008,7 @@ TZA,Government Data Centre,Tanzania,other,,Government of Tanzania,,2024-03-01-tz
 TZA,National Internet Data Centre (NIDC),Tanzania,datacentre,,TTCL,,2026-08-03-tza-ttcl-uhifadhi-wa-taarifa-ndani-ya-nchi-uimarisha-usalama-kidigitali
 TZA,National Data Centre (NIDC),Tanzania,datacentre,,TTCL Corporation,211 institutions served,2025-03-19-tza-kamati-ya-kudumu-ya-bunge-ya-miundombinu-yatoa-wito-kwa-taasisi-na-mas
 TZA,"National Data Centre, Kijitonyama",Tanzania,datacentre,,Government of Tanzania,,2026-04-30-tza-government-moves-to-strengthen-cybersecurity-and-expand-ict-infrastruc
+TZA,National Internet Data Centre,Tanzania,other,,Government of Tanzania,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
 UGA,Raxio Data Centre (Namanve),Raxio Data Centre,datacentre,,Raxio,,2026-03-02 ABQ Cloud launches Ugandan sovereign cloud ecosystem
 UGA,ABQ Cloud,ABQ Cloud,other,,ABQ Cloud,,2026-03-02 ABQ Cloud launches Ugandan sovereign cloud ecosystem
 UGA,Raxio Uganda data centre,Raxio,datacentre,,Raxio Group,,2026-07-15 Raxio data-centre capital tops $380m on investor boost

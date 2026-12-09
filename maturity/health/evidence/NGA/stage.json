@@ -25,9 +25,10 @@
       "clinics": "count:100",
       "cap": "",
       "flags": "advancing",
-      "stage_sources": "NGA-013;NGA-018;NGA-019;NGA-020",
-      "gaps": "The primary-clinic evidence is Lagos State alone, 100 of 326 PHCs where the platform is deployed, with one PHC described as fully digital; no national share or count exists, and the over 200 hospitals of NGA-013 have no denominator or tier, so most T1 and T2 hospitals is not shown. The December 2025 architecture (NGA-011) calls records largely paper based, against point of care in Lagos (NGA-020); NGA-017 (2025-09) says no national EHR policy, against the plans of December 2025 (NGA-005, NGA-012); no shared record on a unique identifier is evidenced, and the domestic commitment in NGA-007 is not broken down to the EHR.",
-      "note": "Stage 3 rests on primary clinics in part of one state using an EMR at the point of care, a minority, with hospital systems the minister calls fragmented and unconnected. Stage 4 needs the primary tier on a shared record in more than half of primary clinics; the 20% to 100% rollout of 2026-2030 is a commitment, not a position."
+      "stage_sources": "NGA-013;NGA-018;NGA-019;NGA-020;NGA-035;NGA-036;NGA-037",
+      "gaps": "The primary-clinic evidence covers parts of two states, 100 of Lagos State's 326 primary health centres where the platform is deployed and 50 in three local government areas of Ondo State; no national share or count exists, and the over 200 hospitals of NGA-013 have no denominator or tier, so most T1 and T2 hospitals is not shown. The December 2025 architecture (NGA-011) calls records largely paper based, against point of care in the two states (NGA-020, NGA-037); NGA-017 (2025-09) says no national EHR policy, against the plans of December 2025 (NGA-005, NGA-012); no shared record on a unique identifier is evidenced, and the domestic commitment in NGA-007 is not broken down to the EHR.",
+      "note": "Stage 3 rests on primary clinics in parts of Lagos and Ondo states using electronic records at the point of care, a minority, with hospital systems the minister calls fragmented and unconnected. Stage 4 needs the primary tier on a shared record in more than half of primary clinics; the 20% to 100% rollout of 2026-2030 is a commitment, not a position.",
+      "as_at": "2026-12-09"
     }
   ]
 }

@@ -6,13 +6,13 @@
       "stage": "3",
       "hubs": "inservice",
       "cities": "",
-      "park": "",
+      "park": "tenants",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-007",
       "gaps": "No source found since October 2023 says hubs with programmes are in service in two or more cities.",
-      "note": "Stage 4c 2026-11-15: iHUB's Spark Accelerator took a second cohort of ten startups in October 2025 (KEN-007), so a hub runs a programme: 2 to 3. Nothing places a second hub with a programme in another city, so not 4.",
-      "as_at": "2026-11-15"
+      "note": "Stage 4c 2026-12-09: Konza's authority reports enterprises and registered leases there (KEN-010), so a park with tenants is on record. iHUB runs a programme (KEN-007) and no source names a second city with one (Mt Kenya Hub's count names none), so 3 holds.",
+      "as_at": "2026-12-09"
     }
   ]
 }

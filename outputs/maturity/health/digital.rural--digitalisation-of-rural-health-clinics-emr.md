@@ -101,7 +101,7 @@ A hospital record system is reported in all public hospitals (2024), and one pro
 
 ### Nigeria: 3 Established
 
-100 of Lagos State's 326 primary clinics record care electronically as it happens (May 2025); there is no national figure.
+Some primary clinics in Lagos (100 of 326, 2025) and Ondo (50, 2026) states keep electronic records; there is no national figure.
 
 *Advancing.*
 
@@ -109,6 +109,9 @@ A hospital record system is reported in all public hospitals (2024), and one pro
 - The Lagos State Ministry of Health reports the EMR platform deployed in 100 of the state's 326 primary health care facilities (Lagos State only, not a national figure), per the Lagos State Primary Health Care Board at a review workshop on 22 May 2025 ([source, 2025-05-22](https://lagosministryofhealth.org/lagos-drives-digital-revolution-in-primary-healthcare/)).
 - The EMR is in use in primary health care centres in Lagos State (100 of 326 PHCs), with Coker Aguda PHC described as fully digitalised end to end; the document does not state that hospitals use it ([source, 2025-05-22](https://lagosministryofhealth.org/lagos-drives-digital-revolution-in-primary-healthcare/)).
 - The Permanent Secretary of the Lagos State Primary Health Care Board says the EMR in 100 PHCs is giving improved coordination and data integrity 'at the point of care', and Coker Aguda PHC reports patients served from reception to treatment on the digital system ([source, 2025-05-22](https://lagosministryofhealth.org/lagos-drives-digital-revolution-in-primary-healthcare/)).
+- ThisDay reports SAO Energy's Hy-DHIS tablets running the Healthdocx electronic medical records platform are replacing paper records in 50 primary health centres in Ondo State, all live by 19 June 2026 ([source, 2026-06-19](https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/)).
+- SAO Energy's project supervisor says all 50 primary health facilities in three Ondo State local government areas were up and running by 19 June 2026, with over 1,930 patients registered and 2,763 clinical records uploaded ([source, 2026-06-19](https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/)).
+- SAO Energy says health workers record and retrieve patient information on a tablet at each facility, online or offline, with records syncing when a signal is available ([source, 2026-12-09](https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/)).
 
 ### Rwanda: 3 Established
 
@@ -455,7 +458,7 @@ A patient record was piloted at the central hospital and in one health area in 2
 
 ### Senegal: 2 Nascent
 
-The patient record runs only at pilot sites, in 1% of the 102 health centres (October 2025); health posts are not counted.
+The patient record is at few sites, including 1% of the 102 health centres (October 2025); health posts are not counted.
 
 *Advancing.*
 

@@ -20,8 +20,8 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 12 |
-| 4 Operating | 13 |
+| 5 Mature | 13 |
+| 4 Operating | 12 |
 | 3 Established | 18 |
 | 2 Nascent | 8 |
 | 1 Absent | 1 |
@@ -52,6 +52,14 @@ Kenya's 2019 census data were on its open data portal in 2025, and its 2022 hous
 - Pollicy says Kenya's open data portal gives free access in machine-readable formats to government data such as the 2019 census; the report is undated, so its year stands ([source, 2025](https://pollicy.org/wp-content/uploads/2025/04/Policy-brief-13-Mar.pdf)).
 - Pollicy says the Kenya Open Data Initiative portal provides data such as the 2019 census ([source, 2019](https://pollicy.org/wp-content/uploads/2025/04/Policy-brief-13-Mar.pdf)).
 - The Communications Authority and KNBS released an analytical report on ICT uptake based on the 2022 Kenya Demographic and Health Survey, covering 42,022 households in 1,692 clusters ([source, 2024-12-17](http://www.ca.go.ke/households-electricity-have-higher-internet-usage-and-ict-device-ownership-survey-shows)).
+
+### Mauritania: 5 Mature
+
+Final results of the 2023 census were published in 2026, and results of a 2026 household survey that December.
+
+- A regional workshop opened in Nouadhibou on 18 February 2026 to disseminate the definitive results of the fifth RGPH 2023, attended by ANSADE's deputy director general ([source, 2026-02-18](https://ami.mr/fr/archives/289781)).
+- ANSADE held a workshop in Atar on 3 August 2026 presenting the final results of the fifth general population and housing census for Adrar wilaya ([source, 2026-08-03](https://www.ami.mr/archives/265803)).
+- AMI reports that the statistics agency ANSADE presented on 9 December 2026 the results of the seventh Multiple Indicator Cluster Survey, fielded in 2026 across about 13,702 households with a 99.7% response rate ([source, 2026-12-09](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209034-Atelier-de-pr%C3%A9sentation-des-r%C3%A9sultats-de-l%E2%80%99Enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-mul)).
 
 ### Morocco: 5 Mature
 
@@ -170,13 +178,6 @@ The RGPH-4 was counted and its preliminary results published in July 2026; no re
 Final results of the 2022 Liberia Population and Housing Census were published in 2023; no household survey published since 2023 is known.
 
 - LISGIS published the final results of the 2022 Liberia Population and Housing Census (preliminary results had been released in February 2023); the document gives June 2023 for its map and is published 2023-06-01 ([source, 2023-06](https://lisgis.gov.lr/admin_area/uploads/census/CENSUS_PUBLICATION_20260826152056_039d1199.pdf)).
-
-### Mauritania: 4 Operating
-
-Final results of the RGPH 2023 were published in 2026; no household survey published since 2023 is known.
-
-- A regional workshop opened in Nouadhibou on 18 February 2026 to disseminate the definitive results of the fifth RGPH 2023, attended by ANSADE's deputy director general ([source, 2026-02-18](https://ami.mr/fr/archives/289781)).
-- ANSADE held a workshop in Atar on 3 August 2026 presenting the final results of the fifth general population and housing census for Adrar wilaya ([source, 2026-08-03](https://www.ami.mr/archives/265803)).
 
 ### Namibia: 4 Operating
 

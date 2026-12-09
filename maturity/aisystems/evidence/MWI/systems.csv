@@ -5,3 +5,5 @@ MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,localai,forecast
 MWI,CTN Micro Data Centre (MDC),Malawi,localai,"NVIDIA A100 GPUs, GPU-as-a-Service; link to Africa GPU Hub",Converged Technology Networks (CTN),,2026-02-18-mwi-malawi-plans-to-launch-micro-data-centre
 MWI,Malawi Voice Data Commons,Malawi Voice Data Commons (MVDC),localai,Whisper fine-tuned on Chichewa; local servers; NYU Greene HPC for off-peak analysis,"NYU and Mozilla, moving to Malawian universities by 2027",,2026-01-22-mwi-introducing-the-malawi-voice-data-commons
 MWI,Chichewa language data trust,Malawi,localai,"World Bank infrastructure, to move to MAREN open-source stack","World Bank, then MAREN",,2026-01-01-mwi-operationalizing-the-world-s-first-national-language-data-trust
+MWI,GPUs in TNM data centres,"TNM's existing data centres, GPUs planned",localai,,TNM,,2026-12-09-mwi-namalomba-forex-power-constraints-ai
+MWI,NDK AI loan scoring,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans

@@ -63,6 +63,7 @@ AGO,Data Center e Cloud Nacional do Governo de Angola,Angola,datacentre,"208 rac
 AGO,Unified Government Cloud,Angola National Cloud,other,government data centres,Government of Angola,,2026-11-10-ago-itu-pp26-policy-statement
 AGO,Data Center e Cloud do Governo de Angola,Angola,other,,Government of Angola,,2026-11-25-ago-angola-quer-desenvolver-industria-nacional-de-software-e-equipamentos
 AGO,Data centre for the Cadastro Mineiro Digital Angolano,stated ready; serves the mining cadastre,other,,,,2026-12-07-ago-cadastro-mineiro-digital
+AGO,AO1,"Raxio Angola carrier-neutral data centre, Luanda",datacentre,,Raxio,Tier III,2026-12-08-ago-raxio-ao1-uptime-tier-iii-constructed-facility
 BDI,ADB data center (server room),data center de l'ADB,other,,Agence de Développement du Burundi,,2026-02-18-adb-appel-offres-racks-data-center-stabilisateurs-projecteurs
 BDI,BBS national data center,national data center,datacentre,,Burundi Backbone System (BBS),level-3 (not stated as Uptime or TIA-942),2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,Burundi IXP,Burundi Internet Exchange Point,other,,BBS,,2020-01-01-world-bank-burundi-digital-economy-assessment
@@ -1418,6 +1419,8 @@ MWI,Airtel Malawi Data Centre (Blantyre),Airtel Malawi data centre,other,,Airtel
 MWI,"National Data Centre, Lilongwe",National Data Centre Lilongwe,other,,government,,2026-01-14-mwi-usf-tower-site-initiative-set-to-bridge-malawi-s-digital-divide
 MWI,National Data Centre Lilongwe,Malawi,datacentre,,Government of Malawi,,2025-10-08-mwi-ministry-pppc-take-stock-of-digital-malawi-project
 MWI,National Data Centre,"National Data Centre, Lilongwe",datacentre,,Government of Malawi,,2026-11-23-mwi-africas-digital-independence-the-new-infrastructure-race-has-begun
+MWI,TNM data centres,existing data centres,other,,TNM,,2026-12-09-mwi-namalomba-forex-power-constraints-ai
+MWI,TNM data centres,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 NAM,Armada,Armada datacentre,datacentre,,Paratus,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,Virtual Space Data Centre,Virtual Space Data Centre,datacentre,,Airbus and Namibia University of Science & Technology,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,National Data Centre (planned),national datacentre,other,,Government of Namibia,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
@@ -2039,6 +2042,8 @@ TZA,National Internet Data Centre (NIDC),Tanzania,datacentre,,TTCL,,2026-08-03-t
 TZA,National Data Centre (NIDC),Tanzania,datacentre,,TTCL Corporation,211 institutions served,2025-03-19-tza-kamati-ya-kudumu-ya-bunge-ya-miundombinu-yatoa-wito-kwa-taasisi-na-mas
 TZA,National Internet Data Centre (NIDC),Tanzania,other,,Ministry of Communication and Information Technology,,2026-11-17-tza-serikali-yaimarisha-uwezo-wa-kituo-cha-taifa-cha-kuhifadhi-data
 TZA,National Internet Data Centre (NIDC),NIDC,datacentre,,,,2026-11-20-tza-citizen-digital-systems-global-outages
+TZA,Wingu Africa Dar es Salaam data centre,Tanzania,datacentre,,Wingu Africa,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
+TZA,National Internet Data Centre,Tanzania,other,,Government of Tanzania,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
 UGA,"Centenary Group Data Centre, Masaka",Centenary Group Data Centre,other,,Centenary Group / Centenary Technology Services,,2026-03-13-monitor-centenary-masaka-tier-iii-data-centre
 UGA,"Centenary Group Data Centre, Masaka",Centenary Group Data Centre,other,,Centenary Group / Centenary Technology Services,,2026-03-11-pctechmag-centenary-masaka-data-centre-cleared-for-launch
 UGA,Raxio Data Center Namanve,"Raxio Data Center, Namanve Industrial Park, Kampala",datacentre,,Raxio Group,,2026-03-10-equity-bank-uganda-migrates-data-center-operations-to-raxio-data-center-in-naman

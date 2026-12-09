@@ -106,3 +106,4 @@
 {"n": 397, "slug": "2025-08-25-cmr-africanenda-gimac-building-an-inclusive-payment-ecosystem-in-central-a", "facts": [], "systems": [], "note": "Document does not mention tax or fee payment."}
 {"n": 399, "slug": "2026-12-05-xca-beac-cemac-fintech-forum-douala-annonce", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
 {"n": 401, "slug": "2026-12-08-cmr-dgi-liaisons-satellitaires-kfw", "facts": [], "systems": [{"system": "Système intégré de gestion des impôts et taxes (SIGIT)", "country_label": "Cameroon", "class": "other", "platform": "", "owner": "Ministère des Finances", "tiers": ""}], "note": "Mentions tax declaration and payment operations and a contracted tax management system, but states no electronic payment of taxes or fees."}
+{"n": 404, "slug": "2026-12-08-cmr-transport-aerien-ethiopian-airlines-connecte-flygate-aux-can", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}

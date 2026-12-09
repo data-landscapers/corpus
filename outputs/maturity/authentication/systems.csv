@@ -756,6 +756,7 @@ NGA,NIMC identity verification (with CREDICORP),Nigeria,authentication,,National
 NGA,V-Pass,Nigeria,authentication,,Federal Ministry of Aviation and Aerospace Development,,2026-12-01-nga-v-pass-experts-seek-trial-period-fear-rushed-rollout-may-trigger-airpo
 NGA,NIMC Public Key Infrastructure (PKI),Nigeria,authentication,,National Identity Management Commission,,2026-12-07-nga-nimc-pki-january-2027-rollout
 NGA,NINAuth application,Nigeria,authentication,,National Identity Management Commission,,2026-12-07-nga-nimc-pki-january-2027-rollout
+NGA,v-Pass,NGA,authentication,VERXID Technologies,FAAN,,2026-12-09-nga-nitda-faan-vpass-biometric-clearance
 RWA,Single Digital ID (SDID) authentication system,Rwanda,other,Irembo account and digital wallet,NIDA,,2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,SIM card registration (RURA Regulation 18/2024),Rwanda,other,national-ID database,RURA,,2024-08-09 Regulation Governing SIM Card Registration in Rwanda (RURA No.18-2024)
 RWA,Biometric SIM card registration and verification,Rwanda,other,NIDA database,RURA; telecom operators,,"2024-09-17 Rwanda conducts pilot to implement biometric SIM registration, verification"
@@ -988,6 +989,7 @@ TZA,NIDA Wallet,Tanzania,authentication,,NIDA,,2026-11-19-tza-tanzania-unveils-n
 TZA,NIDA Wallet,Tanzania,other,phone wallet,NIDA,,2026-11-22-zmb-tanzania-s-smart-id-puts-zambia-s-ageing-nrc-under-the-spotlight
 TZA,NGAO,Tanzania,authentication,NGAO Authenticator (OTP app),e-Government Authority (e-GA),,2024-11-07-tza-mfumo-wa-ngao-kuimarisha-zaidi-usalama-wa-mifumo-ya-tehama-serikali
 TZA,NIDA Wallet,Tanzania,authentication,EMPTECH Digital Trusted Identity Platform (IDaaS),National Identification Authority (NIDA),,2026-11-30-tanzania-unveils-next-generation-national-eid-and-nida-wallet
+TZA,JamiiPocket,JamiiPocket,authentication,DigiLocker technical support,Ministry of Communication and Information Technology,,2026-12-08-tza-jamiipocket-digital-wallet-launch
 UGA,SIM registration,Uganda,other,,telecom providers,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,Bank customer verification,Uganda,other,,banks,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,National ID QR-code verification,Uganda,other,QR code on new national ID card,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle

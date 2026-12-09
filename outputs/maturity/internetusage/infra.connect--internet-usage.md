@@ -24,8 +24,8 @@ The African Union's second ten-year plan for Agenda 2063 asks that 80 per cent o
 | 4 Operating | 3 |
 | 3 Established | 17 |
 | 2 Nascent | 20 |
-| 1 Absent | 11 |
-| Unplaced | 3 |
+| 1 Absent | 12 |
+| Unplaced | 2 |
 | No evidence | 0 |
 
 ## Countries
@@ -324,6 +324,12 @@ In 2024, 15.6 per cent of the population used the internet, by an international 
 
 - 15.6 per cent of the population of Niger used the internet in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
 
+### South Sudan: 1 Absent
+
+A national report of March 2026 estimated that 13.2 per cent of the population used the internet.
+
+- A national report on the Doha Programme of Action, published March 2026, estimates that 13.2% of South Sudan's population used the internet, as reported by Informer East Africa ([source, 2026-03](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)).
+
 ### Uganda: 1 Absent
 
 In 2024, 8.9 per cent of the population used the internet, by a national survey.
@@ -337,12 +343,6 @@ In 2024, 17.1 per cent of the population used the internet, by an international 
 - 17.1 per cent of the population of Zambia used the internet in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
 
 ### Eritrea: Unplaced
-
-No figure for the share of the population who use the internet has been found for 2024 or later, so no stage is set.
-
-Not established: No figure for 2024 or later has been found for the share of the population who use the internet.
-
-### South Sudan: Unplaced
 
 No figure for the share of the population who use the internet has been found for 2024 or later, so no stage is set.
 

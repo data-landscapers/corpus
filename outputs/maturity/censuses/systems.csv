@@ -88,6 +88,7 @@ CAF,Multiple Indicator Cluster Survey 2018-2019,MICS 2018-19,survey,,,,2026-10-0
 CAF,Priority survey (PS) 2008,PS 2008,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 CAF,Population census 2003,Census 2003,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 CAF,RGPH-4,RGPH-4,census,tablets,ICASEES,,2025-09-01-caf-education-annuaire-statistique-2023-2024
+CAF,RGPH-4,RGPH-4,census,,ICASEES,,2026-12-09-xca-icasees-atelier-odp2-sdmx-cemac
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-cote-divoire-mics-2026-phase-nationale-collecte-anstat-unicef
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-unicef-civ-2026-mics-2026-equipment
 CIV,RGEE-CI,RGEE-CI 2025,other,,ANStat,,2025-06-07-recensement-general-entreprises-etablissements-rgee-ci
@@ -436,6 +437,7 @@ MRT,2013 population census,Mauritania,census,,,,2026-10-08-world-development-ind
 MRT,Enquete Demographique et de Sante de la Mauritanie 2019-2021,Mauritania,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 MRT,Integrated household survey 2014,Mauritania,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 MRT,2013 population census,Mauritania,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+MRT,Enquête par grappes à indicateurs multiples (MICS),MICS 2026,survey,,ANSADE,national,2026-12-09-mrt-ami-ansade-mics-2026-results
 MUS,Continuous Multi-Purpose Household Survey (CMPHS),CMPHS 2024,survey,,Statistics Mauritius,,2026-07-10-ict-statistics-2025-internet-usage
 MUS,Survey of Employment and Earnings in large establishments,Survey of Employment and Earnings 2025,other,,Statistics Mauritius,,2026-07-10-ict-statistics-2025-internet-usage
 MUS,Annual Survey in Schools,Annual Survey in Schools 2025,other,,Ministry of Education,,2026-07-10-ict-statistics-2025-internet-usage

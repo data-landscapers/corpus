@@ -116,6 +116,7 @@ GHA,Rural Telephony and Digital Inclusion Project,Rural Telephony and Digital In
 GHA,Rural Telephony Project,GHA,ruralaccess,,Ghana Investment Fund for Electronic Communications (GIFEC),,2026-12-05-gha-over-gh-1bn-needed-to-upgrade-2016-rural-telephony-sites-to-
 GHA,Rural Telephony and Digital Inclusion Project,Ghana,ruralaccess,,GIFEC,,2026-12-06-gha-gh45m-budget-allocation-inadequate-for-gifec-rural-4g-upgrade-plan
 GHA,rural connectivity projects,Ghana,ruralaccess,,Government of Ghana,,2026-12-08-ghana-girls-in-ict-oti-2026-closing
+GHA,Smart classroom block at Navrongo Senior High School,NAVASCO smart block,other,,Government,,2026-12-08-gha-smart-classroom-block-navasco
 GIN,Universal Service Fund (ANSUTEN),Guinea,ruralaccess,,ANSUTEN,,2025-07-22-mediaguinee-ansuten-rural-coverage-2030
 GIN,National GIS of white zones,Guinea,other,SFM Technologies GIS with dashboards,ANSUTEN,,2025-07-22-mediaguinee-ansuten-rural-coverage-2030
 GIN,R-CUN (digital skills training programme),Guinea,other,,ANSUTEN,,2026-10-07-gin-renforcement-des-capacites-a-l-usage-du-numerique-l-ansuten-lance-la-q
@@ -133,6 +134,8 @@ KEN,Last Mile County Connectivity Project,Kenya,ruralaccess,,ICT Authority,,2025
 KEN,Last Mile County Connectivity Project,Kenya,ruralaccess,National Optic Fibre Backbone Infrastructure (NOFBI),State Department for ICT and the Digital Economy,,2023-11-11-ken-gov-t-launches-phase-4-5-of-the-last-mile-county-connectivity-project
 KEN,Giga Kenya school connectivity,Kenya,other,,UNICEF and Ericsson (Giga),,2024-11-14-ken-how-ericsson-and-unicef-are-connecting-over-500-kenyan-schools-to-the
 KEN,Universal Service Fund,Kenya,ruralaccess,,Communications Authority of Kenya,,2026-12-04-ken-ca-resume-stalled-mobile-network-projects-garissa
+KEN,Tanda Community Network,"community network in Kibera, Nairobi",other,,not-for-profit community initiative,,2026-12-09-apc-igf-kenya-learnings-digital-rights-host-country
+KEN,ALINET Community Network,solar-powered community network in Sipili,other,,Arid Lands Information Network,,2026-12-09-apc-igf-kenya-learnings-digital-rights-host-country
 LBR,Universal Access Fund,Liberia,ruralaccess,Starlink satellite,"Universal Access Fund, Liberia Telecommunications Authority",,2025-10-20-liberia-uaf-starlink-installed-vahun-district-lofa
 LBR,Universal Access Fund,Liberia,ruralaccess,,Liberia Telecommunications Authority,,2026-10-28-t-l-coms-le-liberia-identifie-les-zones-mal-desservies-pour-tendre-son
 LBR,Rural Telephony Program,Liberia,ruralaccess,,Liberia Telecommunications Authority (Universal Access Fund),,2026-09-23-lbr-boosting-connectivity-in-rural-liberia
@@ -179,6 +182,8 @@ MRT,southern border zones communication coverage project,Mauritania,ruralaccess,
 MRT,WARCIP,Mauritanie,other,fibre-optic backbone,Government of Mauritania with World Bank (IDA),,2022-12-16-mrt-banquemondiale-warcip-resultats-haut-debit
 MRT,digital service centers,Mauritania,ruralaccess,,Ministry of Digital Transformation,,2026-02-24-mrt-mauritania-opens-digital-service-centers-to-expand-access-to-online-pu
 MRT,Border-area coverage project,Mauritania,ruralaccess,,Ministry of Digital Transformation,,2024-07-23-mrt-porte-parole-du-gouvernement-la-decision-de-couper-l-internet-est-soum
+MRT,espace numérique de Kiffa,public digital space in Kiffa,other,,"Ministry of Digital Transformation and Modernisation of Administration, with GIZ support",,2026-12-08-mrt-ami-kiffa-digital-space-inaugurated
+MRT,espace numérique de la ville de Ouadane,MRT,ruralaccess,,Ministère de la Transformation numérique et de la Modernisation de l'administration,,2025-12-21-ami-ouverture-espace-numerique-ouadane-adrar-giz
 MUS,Universal Service Fund,Mauritius,ruralaccess,,ICT Authority,,2022-06-01-mus-icta-wsis-statement-bridging-digital-divides
 MWI,Digital Malawi Acceleration Project (DMAP),Malawi,ruralaccess,,MACRA,,2026-03-26-dmap-90-telecom-towers-rural-connectivity-techafricanews
 MWI,Universal Service Fund,Malawi,ruralaccess,,MACRA,,2026-03-26-dmap-90-telecom-towers-rural-connectivity-techafricanews
@@ -233,6 +238,7 @@ NGA,Incentive-Based Spectrum Investment Framework (IBSIF),"Proposed NCC framewor
 NGA,Project BRIDGE,NGA,ruralaccess,open-access terrestrial fibre network,"Bridge Open Access Limited, majority privately owned; FMCIDE oversight",,2026-12-07-nga-project-bridge-imo-groundbreaking
 NGA,Digital Value Chain Infrastructure for Boosting Employment (D-VIBE) / Project BRIDGE,Nigeria,ruralaccess,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-08-nga-afdb-eoi-dvibe-knowledge-coordinator
 NGA,Building Resilient Digital Infrastructure for Growth (Project BRIDGE),Nigeria,ruralaccess,,Federal Government; Bridge Open Access Limited,,2026-12-06-nga-businessday-project-bridge-owerri
+NGA,Project Bridge,Project Bridge Open Access Fibre Optic Network,ruralaccess,fibre,Federal Government,national,2026-12-09-nga-project-bridge-southwest-rollout-ogun
 RWA,Connect Rwanda,Rwanda,ruralaccess,,MINICT,phase 2,2024-03-19-rwa-rwanda-launches-connect-rwanda-program-phase-2-encourages-responsible
 SDN,Universal Service Fund,Sudan,ruralaccess,,TPRA,,2023-04-01-sdn-paradigm-londa-2022-sudan-universal-service
 SEN,FDSUT,SEN,other,,,,2026-09-11-sen-vibractu-starlink-fracture-numerique-sane

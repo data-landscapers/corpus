@@ -325,7 +325,7 @@ Customs declarations were processed electronically in 2026; a single window is n
 
 ### Liberia: 3 Established
 
-Liberia's customs takes declarations electronically at six offices, the main airport included, since 2025; no source found says a trade single window is in service.
+Liberia's customs took declarations electronically at 11 of 17 customs offices in 2026; no source found says a trade single window is in service.
 
 - The Liberia Revenue Authority says ASYCUDA World is live at six customs offices including Roberts International Airport, Buchanan Port and Bo Waterside, with Toe Town and Harper to follow ([source, 2025-07](https://revenue.lra.gov.lr/lra-digitizes-rural-customs-offices-rolls-out-online-duty-free-platform/)).
 - The Liberia Revenue Authority says on 3 November 2025 that importers and agents in Liberia can now submit declarations electronically through the SIGMAT portal, and that its ASYCUDA team supervises the national customs system ([source, 2025-10](https://revenue.lra.gov.lr/liberia-joins-regional-digital-trade-drive-as-ecowas-launches-sigmat-corridor/)).

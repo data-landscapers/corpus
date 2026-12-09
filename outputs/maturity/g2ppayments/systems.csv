@@ -81,6 +81,7 @@ ETH,EthSwitch,Ethiopia,other,,,,2026-11-06-dpi-map-2026-11-12
 ETH,OpenG2P Disbursement Bridge,Ethiopia,g2p,OpenG2P,Ministry of Women and Social Affairs,,2025-01-01-eth-digital-public-goods-in-use-applications-of-openg2p-in-ethiopia
 ETH,Productive Safety Net Programme Phase 5 (PSNP5),Ethiopia,other,,Ministry of Agriculture,,2024-11-01-eth-joint-review-and-implementation-support-jris-mission-newsletter-novemb
 GAB,CNSS single-entitlement benefit payments,Gabon,g2p,"bank transfer, Mobile Money",CNSS,,2025-12-19-cnss-paiement-3010-droits-uniques-mobile-money
+GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
 GHA,LEAP,Ghana,g2p,cash transfer,"Ministry of Gender, Children and Social Protection",,2026-04-01-ghana-leap-reassessment-400000-new-households
 GHA,Ghana National Household Registry,Ghana,other,social registry,,,2026-04-01-ghana-leap-reassessment-400000-new-households
 GHA,GhIPSS,Ghana,other,payment switch,,,2026-04-01-ghana-leap-reassessment-400000-new-households
@@ -122,6 +123,7 @@ LBR,Inclusive Instant Payment System (IPS),Liberia,g2p,,Central Bank of Liberia,
 LBR,Pay Na-Na,Pay Na-Na,g2p,national payment platform,Central Bank of Liberia,,2026-11-20-lbr-cbl-four-priorities-digital-payment-system
 LBR,Liberia G2P payment capability,Liberia,g2p,,Central Bank of Liberia with AfricaNenda,,2026-11-25-lbr-africanenda-ceo-hails-liberias-digital-payment-progress
 LBR,Pay Na-Na,Liberia,g2p,,Central Bank of Liberia,,2026-11-19-lbr-cbl-outlines-priorities-for-advancing-liberia-s-digital-payments-ecosy
+LBR,PayLiberia,proposed platform for payments for government services,other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
 LBY,Your Salary Instantly (Ratibak Lahzi),Libya,g2p,commercial banks,Central Bank of Libya with Ministry of Finance,,2026-09-28-lby-cbl-your-salary-instantly-september
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-lby-cbl-governor-banks-moamalat-liquidity-epayment
@@ -147,6 +149,9 @@ MAR,aides sociales directes,Maroc,g2p,payment and bank accounts,government,"paym
 MAR,Direct social assistance payment accounts,Morocco,g2p,payment accounts,National Social Support Agency,,2026-10-02-mar-digital-payment-the-failed-revolution-against-the-reign-of-cash
 MAR,DAAM account payments,Morocco,g2p,,Government,,2024-03-15-caf-cash-vs-digital-how-do-digital-government-to-person-payments-ease-the
 MAR,Switch Al Maghrib,Morocco,other,,,,2026-11-06-dpi-map-2026-11-12
+MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
+MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
+MAR,direct social assistance,Morocco,g2p,payment accounts,,,2026-12-08-mar-hespress-grocers-resist-digital-payment
 MDG,e-poketra,Madagascar,g2p,Visa,Paositra Malagasy,,2026-04-10-e-poketra-decret-abroge-lexpress
 MDG,PGP platform,Madagascar,g2p,PGP,Fonds d'Intervention pour le Développement (FID),,2025-07-30-mdg-fid-paiement-transferts-fsp-qr-code-pgp
 MDG,Plateforme de gestion de paiement (PGP),Madagascar,g2p,QR codes and mobile money,Fonds d'Intervention pour le Developpement (FID),,2022-09-01-mdg-fid-fiche-technique-fiavota
@@ -287,6 +292,7 @@ TUN,Tunisia Post accounts,Tunisia,g2p,,Tunisia Post,,2026-11-19-tun-minister-hem
 TZA,Mixx by Yas,Tanzania (Zanzibar),other,mobile money,Yas,,2026-08-27-thecitizen-tz-zanzibar-digital-payments
 TZA,TASAF,Tanzania,g2p,,TASAF,,2026-04-01-tza-tasaf-disburses-tzs-43-5-billion-to-poor-households
 TZA,TIPS (Tanzania Instant Payment System),Tanzania,other,,,,2026-11-06-dpi-map-2026-11-12
+TZA,Jamii Pay,Jamii Pay,other,,Government of Tanzania,,2026-12-07-tza-mazana-ict-ai-east-africa-digital-leaders-forum
 UGA,Wendi,Uganda,other,mobile phone disbursement,Pearl Bank,,2026-09-18-uga-kampalareport-parish-development-model-3-5-million-beneficiaries
 UGA,PDM Information System,Uganda,other,,Government of Uganda,,2026-09-18-uga-kampalareport-parish-development-model-3-5-million-beneficiaries
 UGA,Integrated Financial Management Information System,Uganda,other,,Government of Uganda,,2026-09-18-uga-kampalareport-parish-development-model-3-5-million-beneficiaries

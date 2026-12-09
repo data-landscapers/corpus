@@ -12,3 +12,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-12,SDN,infra.connect--mobile-affordability,fact,2,2,SDN-007,"MTN 5 GB bundle raised to SDG 16,500 (Nov 2026): newest figure 7.89 per cent; stage 2 holds"
 2026-11-21,UGA,infra.connect--mobile-affordability,fact,3,3,UGA-007;UGA-008,"UCC tax study puts data at about UGX 5,000/GB, year only; UCC's October 2026 UGX 2,000 stays newest, so 3"
 2026-12-09,ZWE,infra.connect--mobile-affordability,fact,2,3,ZWE-006,"A December 2026 comparison puts the cheapest 30-day bundle of around 5 GB at 3.5 per cent of average monthly income, within the 5 per cent line."
+2026-12-09,SSD,infra.connect--mobile-affordability,fact,1,1,SSD-005,"A March 2026 national report puts 5 GB of mobile data for a month at about 22.8 per cent of average income, newer than the 2025 figure of 24.23 per cent. It is still above 10 per cent."

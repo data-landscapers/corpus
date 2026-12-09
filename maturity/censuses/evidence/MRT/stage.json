@@ -1,17 +1,18 @@
 {
- "iso3": "MRT",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "4",
-   "census": "taken",
-   "results": "final",
-   "survey": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MRT-004;MRT-002",
-   "gaps": "No source found reports results of a national household survey published since October 2023.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "MRT",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "5",
+      "census": "taken",
+      "results": "final",
+      "survey": "published",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MRT-004;MRT-002;MRT-011",
+      "gaps": "Nothing on the four questions.",
+      "note": "The statistics agency ANSADE presented the results of its 2026 Multiple Indicator Cluster Survey on 9 December 2026. With the final results of the 2023 census published, all four questions are met.",
+      "as_at": "2026-12-09"
+    }
+  ]
 }

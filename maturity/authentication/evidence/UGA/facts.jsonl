@@ -99,3 +99,4 @@
 {"n": 575, "slug": "2025-08-15-uga-uganda-and-icdl-empower-1-230-refugees-and-strengthen-government-digit", "facts": [], "systems": [], "note": "The document states nothing this study asks about Uganda."}
 {"n": 578, "slug": "2026-04-29-eight-remanded-over-ugx-6-billion-finance-trust-bank-cyber-fraud", "facts": [], "systems": [], "note": "No national authentication service stated."}
 {"n": 581, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "A law or regulation on digital signature states no authentication service authorised, piloted or in use.", "claims": {"unegov-c93ecf0d67": "nothing: laws listed, not a service the study assesses"}}
+{"n": 588, "slug": "2026-12-08-uga-nira-refugees-surrender-national-ids", "facts": [], "systems": [], "note": "No electronic identity check is stated."}

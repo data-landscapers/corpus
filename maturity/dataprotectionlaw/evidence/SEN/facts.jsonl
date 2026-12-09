@@ -58,3 +58,6 @@
 {"n": 347, "slug": "2026-12-04-sen-sur-requete-de-la-police-tiktok-commence-a-supprimer-des-videos", "facts": [], "systems": [], "note": "Mentions a RESTIC complaint against TikTok on data protection and child safety, with no law, authority or decision stated."}
 {"n": 349, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No law stated for the country by name."}
 {"n": 351, "slug": "2008-08-20-sen-loi-2008-41-cryptologie", "facts": [], "systems": [], "claims": {"unegov-ad10a7dc7b": "nothing: held as SEN-016"}, "note": "The cryptology law's extracted passages state nothing on personal data protection; the claim's law is already held."}
+{"n": 357, "slug": "2026-12-08-sen-saltis-2026-ministre-numerique-ia-protection-des-donnees", "facts": [], "systems": [], "note": "Data protection is raised in general terms; nothing about the law or its application."}
+{"n": 358, "slug": "2026-12-07-xwa-pi-spi-securite-fraude-critique", "facts": [], "systems": [], "note": "Only a general remark on West African authorities' resources."}
+{"n": 359, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No national data protection law mentioned."}

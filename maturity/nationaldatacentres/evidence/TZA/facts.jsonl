@@ -48,3 +48,4 @@
 {"n": 271, "slug": "2026-12-04-tza-citizen-east-africa-ai-leadership-regional-strategy", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 272, "slug": "2026-12-04-tza-guardian-tanzania-banks-on-ai-1-trillion-economy", "facts": [], "systems": [], "note": "Document states no fact answering this study for TZA: forum preview, planned launches and general pillars only."}
 {"n": 275, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No data centre or its ownership stated."}
+{"n": 282, "slug": "2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget", "facts": [], "systems": [{"system": "National Internet Data Centre", "country_label": "Tanzania", "class": "other", "platform": "", "owner": "Government of Tanzania", "tiers": ""}], "note": "No statement that the National Internet Data Centre rents to others, and Wingu Africa's ownership is not given."}

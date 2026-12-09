@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-008;TZA-002",
-      "gaps": "No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service.",
-      "note": "Rebuild: 147 public and private institutions are connected to NIDA (TZA-008). Nothing found names a mobile ID or wallet.",
-      "as_at": "2026-10-22"
+      "gaps": "No source found says people yet prove their identity online with a mobile ID, ID wallet or signed credential: JamiiPocket (TZA-031) is described as a wallet for keeping documents, and the NIDA Wallet (TZA-027) as soon to be usable.",
+      "note": "147 public and private institutions are connected to NIDA (TZA-008). JamiiPocket, launched in December 2026, holds documents including national identity cards, but nothing found says it is used to prove identity online, so not 5.",
+      "as_at": "2026-12-09"
     }
   ]
 }

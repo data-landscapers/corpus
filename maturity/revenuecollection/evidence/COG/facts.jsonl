@@ -68,3 +68,5 @@
 {"n": 259, "slug": "2026-07-31-cmr-paiement-marchand-interoperable-bgfibank-cameroun-capte-71-des-montant", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 260, "slug": "2026-12-05-xca-beac-cemac-fintech-forum-douala-annonce", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
 {"n": 262, "slug": "2026-12-07-cog-cybersecurity-week-anssi-cadre-juridique", "facts": [], "systems": [{"system": "Système de facturation électronique certifiée", "country_label": "Système de facturation électronique certifiée", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Certified e-invoicing decree 2026-101 is mentioned for its security requirements; nothing on electronic payment of taxes, duties or fees."}
+{"n": 264, "slug": "2026-12-09-cog-anssi-regulateur-plateformes-paiement-numerique", "facts": [], "systems": [], "note": "Nothing on tax or fee payment."}
+{"n": 265, "slug": "2026-12-09-cog-nze-soc-and-national-cert-plan", "facts": [], "systems": [], "note": "Better revenue mobilisation is an aim only; no electronic payment stated."}

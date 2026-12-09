@@ -3,9 +3,9 @@ NGA,hmis,governance,qualifier,owner:ministry;plan:current;finance:donor,2025-12-
 NGA,hmis,tiers,coverage,T1;T2;T3;T4,2025-06,NGA-027,,
 NGA,hmis,digitised,coverage,facility,2025-06,NGA-028,NGA-030=district;NGA-032=district;NGA-033=district;NGA-024=district,
 NGA,hmis,last12,qualifier,,,,,nothing found
-NGA,hmis,clinics,coverage,none,2017,NGA-025,,nothing dated since 2023-11-28
-NGA,emr,governance,qualifier,owner:ministry;plan:current;finance:donor,2025-12,NGA-006;NGA-012;NGA-021,NGA-005=plan:current;NGA-007=finance:domestic;NGA-016=finance:donor;NGA-017=plan:none;NGA-022=finance:donor,
-NGA,emr,tiers,coverage,T1;T2;T3,2026-04-23,NGA-002;NGA-013;NGA-014;NGA-019,,
-NGA,emr,digitised,coverage,point-of-care,2025-05-22,NGA-020,NGA-011=paper;NGA-026=paper,
-NGA,emr,last12,qualifier,advancing,2026-09-16,NGA-001,,
-NGA,emr,clinics,coverage,count:100,2025-05-22,NGA-018,NGA-015=not-published;NGA-023=pilot,
+NGA,hmis,clinics,coverage,none,2017,NGA-025,,nothing dated since 2023-12-09
+NGA,emr,governance,qualifier,owner:vendor;plan:current;finance:donor,2026,NGA-012;NGA-038;NGA-039,NGA-005=plan:current;NGA-006=finance:donor;NGA-007=finance:domestic;NGA-016=finance:donor;NGA-017=plan:none;NGA-021=owner:ministry;NGA-022=finance:donor,
+NGA,emr,tiers,coverage,T1;T2;T3,2026-06-19,NGA-002;NGA-013;NGA-014;NGA-019;NGA-035,,
+NGA,emr,digitised,coverage,point-of-care,2026-12-09,NGA-020;NGA-037,NGA-011=paper;NGA-026=paper,
+NGA,emr,last12,qualifier,advancing,2026-09-16,NGA-001;NGA-040,,
+NGA,emr,clinics,coverage,count:50,2026-06-19,NGA-036,NGA-015=not-published;NGA-018=count:100;NGA-023=pilot,

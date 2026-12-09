@@ -194,3 +194,8 @@
 {"n": 941, "slug": "2026-12-08-proparco-digital-africa-seed-funding-before-market-believes", "facts": [], "systems": [], "note": "No AI in a public sector system mentioned."}
 {"n": 942, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "Only companies' AI products; no public body using AI is named."}
 {"n": 944, "slug": "2026-12-08-xaf-microsoft-cautions-data-localisation", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated for the country."}
+{"n": 950, "slug": "2026-12-09-nga-agn-mtn-nollywood-ai-actors-digital-rights", "facts": [], "systems": [], "note": "No public sectoral AI tool."}
+{"n": 951, "slug": "2026-12-09-nga-kwankwasiyya-inec-voter-records-ai-photos", "facts": [], "systems": [], "note": "No AI tool in any public sector system is stated."}
+{"n": 952, "slug": "2026-12-09-nga-naptip-ai-digital-investigations-training", "facts": [], "systems": [], "note": "A training course only; no AI tool named."}
+{"n": 953, "slug": "2026-12-08-nga-lagos-ai-digital-health-records-ship", "facts": [], "systems": [{"system": "Lagos State Smart Health Information Platform (SHIP)", "country_label": "Nigeria", "class": "other", "platform": "SHIP", "owner": "Lagos State government", "tiers": "state"}], "note": "SHIP is digitising health records that AI would later analyse; no AI tool is named as piloted, built or in use, despite the headline."}
+{"n": 956, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}

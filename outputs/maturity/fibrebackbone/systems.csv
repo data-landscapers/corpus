@@ -316,6 +316,7 @@ NAM,Telecom Namibia countrywide fibre rollout,rollout of fiber countrywide,other
 NAM,Radio Access Network sites (Universal Service Fund),RAN sites,other,,CRAN / Universal Service Fund,,2025-05-07-mict-vote29-budget-motivation-fibre-internet-penetration
 NAM,NamPower dark fibre,Namibia,backbone,fibre,NamPower,,2025-03-18-nam-nampower-telecom-mtc-given-30-days-to-revisit-unfair-agreement
 NAM,NamPower dark fibre infrastructure,Namibia,other,dark fibre,NamPower,,2026-12-08-nam-mtc-nampower-fibre-talks
+NAM,Oryx Fibre Infrastructure network,coast to Windhoek long-haul route,backbone,,Oryx Fibre Infrastructure,,2026-12-09-nam-oryx-fibre-coast-windhoek-open-access
 NER,National Backbone Fiber Optic Cable Network and Communication Service Project,National Backbone Fiber Optic Cable Network,backbone,,Government of Niger; SONITEL repays the loan,,2026-08-10-niger-china-eximbank-national-backbone-loan-aiddata
 NER,National Backbone Fiber Optic Cable Network and Communication Service Project,National Backbone Fiber Optic Cable Network,backbone,,Government of Niger; SONITEL repays the loan,,2014-01-02-eximbank-cn-ner-001-national-backbone-fiber-optic-cable-network
 NER,Maroc Telecom transafrican terrestrial cable,Transafrican terrestrial fibre cable,other,,Maroc Telecom,Moov Africa Niger,2022-01-01-eand-reg-transafrican-cable-2022-maroc-telecom-transafrican-terrestrial-fibre-cable
@@ -400,6 +401,7 @@ NGA,Project BRIDGE,NGA,backbone,open-access terrestrial fibre network,"Bridge Op
 NGA,Digital Value Chain Infrastructure for Boosting Employment (D-VIBE) / Project BRIDGE,Nigeria,backbone,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-08-nga-afdb-eoi-dvibe-knowledge-coordinator
 NGA,Project BRIDGE,Project BRIDGE,backbone,,Bridge Open Access Limited,,2026-12-07-nga-project-bridge-abuja-rollout
 NGA,Building Resilient Digital Infrastructure for Growth (Project BRIDGE),Nigeria,backbone,,Bridge Open Access Limited (public-private; private majority expected),national,2026-12-06-nga-businessday-project-bridge-owerri
+NGA,Project Bridge,Project Bridge Open Access Fibre Optic Network,backbone,fibre,Federal Government,national,2026-12-09-nga-project-bridge-southwest-rollout-ogun
 RWA,Project East2West,East2West,other,terrestrial fibre (dark fibre and active capacity),Bayobab (MTN GlobalConnect) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 RWA,National Backbone Optic Fiber,National Backbone Optic Fiber,backbone,,Government of Rwanda; managed and operated by a designated company under an SLA with RDB,central and local government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
 RWA,National Data Center,NDC,other,,"Government of Rwanda, run by a selected managing company",government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012

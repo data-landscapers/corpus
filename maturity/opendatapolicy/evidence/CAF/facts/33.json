@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-xca-icasees-atelier-odp2-sdmx-cemac",
+ "facts": [],
+ "systems": [
+  {
+   "system": "car.opendataforafrica.org",
+   "country_label": "CAF",
+   "class": "other",
+   "platform": "AfDB Open Data Platform 1.0",
+   "owner": "ICASEES",
+   "tiers": ""
+  }
+ ],
+ "note": "A statistics institute's portal with no open data policy mentioned."
+}

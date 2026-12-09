@@ -159,3 +159,10 @@
 {"n": 591, "slug": "2026-12-08-ghana-girls-in-ict-oti-2026-closing", "facts": [], "systems": [], "note": "No rule, authority or enforcement on AI harms is stated."}
 {"n": 592, "slug": "2026-12-07-gha-csa-who-undp-digital-health-literacy-western-region", "facts": [], "systems": [], "note": "Awareness sessions on responsible AI use only; no rule, draft, authority or enforcement on AI harms is stated."}
 {"n": 593, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The answers name only a national AI strategy and the Data Protection Act; neither is stated as a rule on a harm from AI.", "claims": {"unegov-21c784004a": "nothing: a strategy, not a rule", "unegov-f999cb661c": "nothing: general data-protection law, AI not stated"}}
+{"n": 599, "slug": "2026-12-09-gha-traffitech-road-crashes-november-muntaka", "facts": [], "systems": [], "note": "No AI named; automated traffic enforcement only."}
+{"n": 600, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "Named as host of an internet governance school; no AI harm rule stated."}
+{"n": 601, "slug": "2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach", "facts": [], "systems": [], "note": "An AI-linked cyberattack is reported, but no AI rule, draft, authority or AI-specific enforcement."}
+{"n": 602, "slug": "2026-12-09-gha-cyber-resilience-age-of-ai-awudu", "facts": [], "systems": [], "note": "Opinion piece says AI use in the attacks is unproven; no AI rule, authority or enforcement is stated."}
+{"n": 603, "slug": "2026-12-09-gha-we-taught-the-machine-to-think", "facts": [], "systems": [], "note": "Opinion piece; only an AI strategy is mentioned, no rule or authority on AI harms."}
+{"n": 604, "slug": "2026-12-09-google-accra-ai-community-centre-first-year", "facts": [], "systems": [], "note": "No AI harm rule or authority is mentioned."}
+{"n": 605, "slug": "2026-12-08-gha-smart-classroom-block-navasco", "facts": [], "systems": [], "note": "No AI harm rule or authority."}

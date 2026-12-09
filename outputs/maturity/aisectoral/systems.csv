@@ -132,6 +132,7 @@ GHA,NHIA AI claims analysis,NHIA AI,sectorai,,National Health Insurance Authorit
 GHA,Malaria Detection App,Malaria Detection App,sectorai,smartphone with microscope,CSIR-INSTI,,2026-04-10-gha-artificial-intelligence-tools-rolled-out-to-support-agricultural-healt
 GHA,Qure.ai AI-powered X-ray screening system,Ghana,sectorai,Qure.ai,Ministry of Health,"37 Military Hospital, Accra",2025-07-11-gha-ghs-embraces-ai-technology-with-qure-ai-s-x-ray-innovation-to-tackle-t
 GHA,Publican Trade Solution,Ghana,sectorai,,Ghana Revenue Authority,,2026-03-30-gha-customs-ai-rakes-in-millions-a-day-revenue-projected-to-increase-with
+GHA,TraffiTech-GH,Ghana,other,,,,2026-12-09-gha-traffitech-road-crashes-november-muntaka
 GIN,Plateforme numerique de suivi des alertes du COU-SP,Guinee,other,,ANSS / Ministere de la Sante et de l'Hygiene publique,,2026-09-15-gin-guineejet-anss-oim-ia-urgences-sanitaires
 GMB,National Misinformation and Disinformation Response Centre (NMDRC),The Gambia,other,AI-powered platform built by Dundal Systems,Ministry of Information,,2026-04-27-grts-gambia-national-misinformation-disinformation-response-centre
 GMB,Rental Tax Compliance System (rTCS),Rental Tax Compliance System,sectorai,RippleNami ML model,Ministry of Finance and Economic Affairs / Gambia Revenue Authority,,2026-05-01-gmb-dial-rental-tax-compliance-ml-case-study
@@ -246,6 +247,7 @@ MWI,AI-enabled agrometeorological advisory system,ARCS advisory system,sectorai,
 MWI,Bris Model and forecast-in-a-box,Malawi,sectorai,AI-based weather prediction,Department of Climate Change and Meteorological Services,,2026-01-01-mwi-climate-risk-and-early-warning-systems-crews-artificial-intelligence-a
 MWI,CAD4TB,MWI,sectorai,Delft OneStopTB X-ray Clinics,"National Tuberculosis, Leprosy and Elimination Programme",,2026-05-18-mwi-what-malawi-s-delft-onestoptb-x-ray-clinics-teach-us-about-practical-t
 MWI,Malawi Digital Health Plant Services (MaDiPHS),MaDiPHS,sectorai,PlantVillage,Government of Malawi,,2024-12-02-mwi-daes-empowered-with-pest-diseases-observatory-system
+MWI,NDK AI loan scoring,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 NAM,Remote Sensing Agricultural Services Agreement crop monitoring system,Namibia,sectorai,AI and satellite imagery,Ministry of Agriculture (contractor 6th Grain Corporation),,2026-08-20-namibian-cabinet-blocks-us-ai-crop-monitoring-tender
 NAM,AI agricultural monitoring programme,Namibia,sectorai,6th Grain Corporation,"Ministry of Agriculture, Fisheries, Water and Land Reform",,2026-08-17-namibia-agriculture-ai-deal-6th-grain-transparency
 NAM,CAD4TB,Namibia,sectorai,,Delft Imaging,,2026-02-15-nam-namibia-occurrence-of-asymptomatic-tb-in-active-case-finding-campaign
@@ -271,6 +273,7 @@ NGA,B'Odogwu,B'Odogwu,sectorai,,Nigeria Customs Service,,2026-10-21-nga-design-a
 NGA,MEMS Compass,Nigeria,other,MEMS,NIMASA,,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue
 NGA,"5,000 AI-enabled surveillance cameras for Plateau State",Nigeria,other,,Federal Government of Nigeria,"Federal, with Plateau State Government",2026-12-07-nga-plateau-5000-ai-cameras-delay
 NGA,Edo State GenAI after-school tutoring pilot,six-week teacher-supported AI tutoring pilot for pupils,other,generative AI,,,2026-12-08-nga-world-bank-mastercard-fdn-digital-skills-future-workforce
+NGA,Lagos State Smart Health Information Platform (SHIP),Nigeria,other,SHIP,Lagos State government,state,2026-12-08-nga-lagos-ai-digital-health-records-ship
 RWA,Horizon1000,Rwanda,sectorai,,Gates Foundation and OpenAI,primary healthcare clinics,2026-01-22 Gates Foundation and OpenAI Commit $50m to AI-Powered Health Systems in Africa
 RWA,Kubaka.gov.rw,Rwanda,other,national building permits platform,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
 RWA,Chidi,Rwanda,sectorai,Anthropic Claude model,ALX,pilot with educators and higher learning institutions,2025-11-18-rwa-alx-anthropic-and-the-government-of-rwanda-launch-landmark-ai-learning
@@ -279,6 +282,9 @@ RWA,eBuzima,Rwanda,sectorai,digital health platform,Ministry of Health,primary h
 RWA,community Electronic Medical Record (cEMR),cEMR,other,,Rwanda Biomedical Centre,,2025-05-29-rwa-press-release-rwanda-biomedical-centre-ai-platform-for-community-healt
 RWA,Chidi,Chidi,other,"ALX Savanna, runs on Anthropic's Claude",ALX,,2026-11-27-rwanda-tests-ai-education-tool
 RWA,Geospatial Hub (Geo-Hub),Rwanda,sectorai,,Rwanda Space Agency,,2025-12-19-rwa-ai-powered-portal-to-monitor-farms-detect-climate
+RWA,Vidante AI,Rwanda,sectorai,,Rwanda TVET Board initiative,,2026-12-09-rwa-ai-training-200-tvet-teachers
+RWA,Lesson Plan AI,Rwanda,other,,,,2026-12-09-rwa-ai-training-200-tvet-teachers
+RWA,Afu,Rwanda,other,,Ant Group,,2026-12-08-rwa-ai-health-assistant-afu-draws-interest
 SDN,Project Connect,Sudan,other,Giga real-time school connectivity map,Giga (UNICEF and ITU),,2026-08-10-omdena-giga-unicef-sudan-ai-school-detection
 SDN,mobile-first AI tool for detecting manipulated narratives and bot-amplified disinformation,Sudan,other,Valent,CDAC Network with Valent,,2025-11-04-cdac-network-sudan-ai-information-environment
 SEN,local AI application for judicial archives,Senegal,other,NVIDIA DGX Spark,"Direction de la Dematerialisation et de l'Automatisation, Ministry of Justice",TGI Pikine-Guediawaye pilot,2026-10-06-sen-rts-tgi-pikine-ia-archives-judiciaires
@@ -294,6 +300,7 @@ SEN,Sprout (chatbot WhatsApp),SEN,other,WhatsApp,,,2026-11-24-sen-lanacim-renfor
 SEN,AI for community-based surveillance of zoonotic diseases,SEN,sectorai,,"LASAP, Université Cheikh Anta Diop",,2025-02-04-sen-sante-lancement-au-senegal-dune-ia-pour-la-surveillance-des-zoonoses
 SEN,CSE machine-learning land cover mapping,Senegal,sectorai,,Centre de Suivi Ecologique,,2025-10-03-sen-luisa-cse-monitoring-environmental-change
 SEN,SAED AI models for recession-crop area estimation,Senegal,sectorai,,SAED,,2025-08-24-sen-aps-saed-decrue-matam-ia-teledetection
+SEN,Tolbi,Senegal,other,,Tolbi (company),,2026-12-09-google-accra-ai-community-centre-first-year
 SLE,Medicine allocation decision-support system,Sierra Leone medicine allocation tool,sectorai,,Government of Sierra Leone,,2026-06-22-sle-penn-today-healthcare-logistics-ai
 SLE,BabyChecker,Sierra Leone,sectorai,smartphone AI ultrasound,Delft Imaging,,2026-02-16-sle-how-ai-ultrasound-babychecker-is-strengthening-pregnancy-monitoring-in
 SOM,SAADAAL,Somalia,sectorai,AI-powered early warning system,"Shaqodoon Organization, deployed with the Ministry of Humanitarian Affairs and Disaster Management of Southwest State",sub-national,2026-04-29-somalia-shaqodoon-saadaal-ai-early-warning
@@ -370,6 +377,7 @@ UGA,IntelliFarmAI,UGA,other,,Agric-Care Uganda,,2026-09-21-uga-ai-70-how-uganda-
 UGA,HealthPulse AI Interpreter,Uganda,sectorai,eCHIS,,,2026-08-26-uga-uganda-tests-ai-powered-tool-to-strengthen-community-level-disease-sur
 UGA,"Portable digital X-ray with computer-aided detection (MinXray, Qure.ai)",Uganda,sectorai,Qure.ai,Ministry of Health,,2025-12-15-uga-remarks-by-ambassador-popp-for-the-commissioning-of-14-ultra-portable
 UGA,ICT4Farmers,Uganda,other,toll-free telephone service,,,2026-12-06-ken-agricultural-extension-digital-age-opinion
+UGA,Crane AI Labs offline AI tools,Uganda,other,phones,Crane AI Labs (company),,2026-12-09-google-accra-ai-community-centre-first-year
 ZAF,AI fraud-risk detection and verification,South Africa,sectorai,,South African Revenue Service,,2025-09-29-zaf-sars-strategic-plan-end-term-report-2020-2025
 ZAF,Lwazi AI Assistant,South Africa,other,SARS website and SARS MobiApp,South African Revenue Service,,2025-10-07-zaf-ask-lwazi-sars-ai-assistant-our-upgraded-artificial-intelligence-assis
 ZAF,MomConnect,South Africa,sectorai,SMS and WhatsApp,,,2025-09-03-zaf-update-to-our-catalogue-of-ai-public-sector-use-cases
@@ -383,6 +391,7 @@ ZAF,SARS propensity models,South Africa,sectorai,,SARS,,2026-11-29-sars-backs-ra
 ZAF,Nexus AI,Nexus AI,sectorai,AI chest X-ray screening and triage tool,Pretoria-based health technology company,,2026-07-17-zaf-pretoria-developed-ai-is-helping-find-hidden-tb-cases-before-it-s-too
 ZAF,computer-aided diagnostics (CAD) for TB,CAD screening for TB,sectorai,,National Department of Health,,2025-11-01-zaf-south-africa-digital-health-case-study
 ZAF,Electronic Medical Record (EMR) system,Electronic Medical Record (EMR) system,sectorai,,Department of Health,Primary Health Care facilities,2026-05-01-zaf-question-no-3043-to-the-minister-of-health-nw3162e
+ZAF,AI tracking feature for smart traffic lights,South Africa,sectorai,,Gauteng Department of Roads and Transport,province,2026-12-09-zaf-gauteng-smart-traffic-light-surveillance-pilot
 ZMB,Obrizum AI education pilot,Zambia,sectorai,Obrizum,Ministry of Technology and Science,,2026-03-09-mutati-launches-ai-pilot-in-education
 ZMB,NRW Decision Intelligence Platform,Zambia,sectorai,"timbuktoo EDGE node, University of Zambia AI UniPod",Lusaka Water Supply and Sanitation Company,,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot
 ZMB,ZRA AI fraud detection,Zambia,sectorai,,Zambia Revenue Authority,,2024-06-18-zmb-mots-ai-increases-zra-revenue-collection

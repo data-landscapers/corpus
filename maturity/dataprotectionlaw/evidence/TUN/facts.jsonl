@@ -52,3 +52,4 @@
 {"n": 254, "slug": "2026-12-04-tun-int-appel-offres-08-2026-cartographie-risques-dlp", "facts": [], "systems": [], "note": "A telecoms regulator's tender for its own processing register, risk map and data-loss tool; no law, authority or decision is stated."}
 {"n": 255, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No law stated for the country by name."}
 {"n": 256, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "claims": {"unegov-be32b23cac": "nothing: held as TUN-018"}, "note": "UN E-Government Survey record only restates a law already held in evidence.csv; no new fact."}
+{"n": 259, "slug": "2026-12-09-tun-isie-digital-geographic-information-system-elections", "facts": [], "systems": [], "note": "Only the ISIE president's call to secure the system and protect data; no law, authority or application stated."}

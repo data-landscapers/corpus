@@ -1403,6 +1403,7 @@ NGA,National Health Management Information System (NHMIS),"NHMIS; NHMIS Monthly 
 NGA,Programme monthly forms on the national DHIS2 instance,ART Monthly Summary; HCT Monthly Summary; Health Facility Immunization; Health Facility Vaccines Utilisation Summary; IDSR 003; Routine Immunisation Supplementary Dataset,single-function,DHIS2,Federal Ministry of Health,monthly reporting forms; tiers not stated,2023-09-01-nga-national-health-management-information-systems-nhmis-annual-report-dat
 NGA,Community Monthly Summary Form,Community Monthly Summary Form,community,DHIS2,Federal Ministry of Health,community level; a monthly reporting form on the national DHIS2 instance,2023-09-01-nga-national-health-management-information-systems-nhmis-annual-report-dat
 NGA,NHMIS (DHIS-2),National Health Management Information System,hmis,DHIS2,Federal Ministry of Health,,2024-06-01-nga-nhmis-bulletin-june-2024-edition
+NGA,Hybrid Digital Health Information System (Hy-DHIS),NGA,emr,Healthdocx,SAO Energy Services Africa,T3,2026-12-09-nga-ondo-solar-digital-health-system-50-phcs
 RWA,electronic medical record,electronic medical record,emr,,Ministry of Health,"clinical settings, tiers not stated",2026-10-01-researchers-explain-why-africa-struggles-to-share-health-data
 RWA,community health worker electronic medical record,electronic medical record used by community health workers,community,,Ministry of Health,community health workers; records all households; integrated with the National Health Intelligence Centre,2026-10-01-researchers-explain-why-africa-struggles-to-share-health-data
 RWA,health information exchange (HIE) systems,Rwanda's HIE systems,exchange,,,sharing patient information between public healthcare sectors; tiers not stated,2026-08-14-ssa-health-data-governance-literature-review
@@ -1500,6 +1501,7 @@ SDN,DHIS2,Sudan,hmis,DHIS2,Federal Ministry of Health,,2026-02-16-sdn-sudan-has-
 SDN,Hospital Management System (HMS),Sudan HMS,emr,,Ministry of Health; Ministry of Digital Transformation and Communications,,2026-05-11-sdn-ministries-of-health-and-digital-transformation-launch-the-first-phase
 SDN,Facility Information System,Sudan,emr,,Ministry of Health with Ministry of Communications and Digital Transformation,,2026-07-29-sdn-almajd-230-e-health-services-digital-health-strategy
 SDN,DHIS2,SDN,hmis,DHIS2,Ministry of Health,,2026-12-04-sdn-health-ministry-dhis2-electronic-reporting-north-darfur
+SDN,DHIS2 maternal and perinatal death surveillance and response (MPDSR),نظام المعلومات الصحية الإلكتروني (DHIS2),single-function,DHIS2,,,2026-12-07-sdn-gezira-dhis2-maternal-death-surveillance-training
 SEN,dossier patient informatisé,dossier patient informatisé,emr,,,,2026-09-08-sen-leral-abdoulaye-ba-ia-outil-concret-dpg
 SEN,ANACoD3,outil d'analyse de la mortalité et des causes de décès (ANACoD3),single-function,ANACoD3 (WHO),"Ministère de la Santé et de l'Hygiène publique, Direction de la planification, de la recherche et des statistiques (DPRS)",,2026-07-24-lesoleil-anacod3-donnees-mortalite
 SEN,EHR (as named in the Stratégie Nationale de Santé Numérique),,emr,,CSSDOS named as lead unit for the strategy,,2026-07-23-ictworks-african-national-digital-health-strategies-2026
@@ -1573,6 +1575,8 @@ SEN,dossier patient numérique,dossier patient informatisé,emr,,Ministère de l
 SEN,Dossier patient informatise,DPI,emr,,Ministry of Health and Social Action,T3;T4,2025-04-28-sen-le-senegal-valide-le-cadre-politique-de-sa-strategie-de-sante-digitale
 SEN,Dossier patient unique partage,Senegal,emr,,Ministry of Health,,2025-01-14-sen-dr-khaliloullah-dia-du-ministere-de-la-sante-sur-la-digitalisation-du
 SEN,Dossier Patient Informatisé (DPI),Dossier Patient Informatisé,emr,,Ministry of Health and Public Hygiene,,2026-12-01-sen-digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilit
+SEN,dossier patient software developed by Senegalese developers,Sénégal,emr,,,,2026-12-06-sen-cisis-health-interoperability-framework
+SEN,dossier patient informatisé (DPI),hôpital de niveau 3,emr,,,,2026-12-08-sen-hopital-matlaboul-fawzeyni-touba-dossier-patient-informatise
 SLE,"Integrated National Digital Mortality Surveillance, Registration and Certification System","Integrated National Digital Mortality Surveillance, Registration and Certification System",single-function,,National Public Health Agency (NPHA),"not stated; planned, suppliers engaged and a prototype dashboard shown (August 2026)",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,National Health Information Hub,National Health Information Hub,exchange,,,"not stated; launched January 2026, integrates data streams",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,electronic Integrated Disease Surveillance and Response (eIDSR),eIDSR,single-function,,National Public Health Agency (NPHA),health facilities nationwide,2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system

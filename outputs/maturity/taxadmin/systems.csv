@@ -3,6 +3,8 @@ AGO,SIGT/SIIAT,Projecto de Transformacao Digital Sigt/Siiat,taxsystem,,AGT,,2025
 AGO,SIGT,Integrated Tax Management System,taxsystem,,AGT,,2026-09-08-ago-modernisation-of-general-tax-administration-over-the-last-10-years-a-t
 AGO,Portal AGT,Angola,taxsystem,,AGT,,2025-12-18-worldbank-govtech-dataset-dec2025
 AGO,Portal do Contribuinte,Angola,other,web portal,AGT,,2026-07-07-ago-fim-do-papel-agt-exige-via-digital-para-pagamento-de-impostos-e-reclam
+AGO,facturação electrónica,facturação electrónica,other,,AGT,,2026-12-06-ago-facturacao-electronica-desafios-empresas
+AGO,Portal do Contribuinte,Portal do Contribuinte,other,,AGT,,2026-12-06-ago-facturacao-electronica-desafios-empresas
 BDI,E-KORI,Burundi,taxsystem,,Burundian Revenue Office (OBR),,2026-01-20-burundi-revenue-authority-e-kori-digital-tax-platform
 BDI,SIGTAS - Standard Integrated Government Tax System,Burundi,taxsystem,,OBR,,2025-12-18-worldbank-govtech-dataset-dec2025
 BEN,e-services Bénin (e-services.impots.bj),Bénin,taxsystem,DGI tax portal,Direction générale des impôts,"Pro, Particuliers, Expert-Comptable",2024-05-25-ben-digitalbusinessafrica-dgi-e-services-launch
@@ -82,6 +84,7 @@ EGY,Unified wage tax platform,Wage and salary tax unification platform,taxsystem
 EGY,Unified payroll tax system,Egypt,taxsystem,ETA website,Egyptian Tax Authority (ETax),,2025-07-23-egy-payrollorg-unified-payroll-tax-system
 EGY,Egyptian Tax Authority e-filing system,Egypt,taxsystem,,Egyptian Tax Authority,,2020-08-01-egy-enterprise-eta-e-filing-second-phase-1q2021
 EGY,ITMAS,Egypt,taxsystem,,ETA,,2025-12-18-worldbank-govtech-dataset-dec2025
+EGY,Real-estate tax mobile app and website,EGY,taxsystem,mobile app and website,Real Estate Tax Authority,,2026-12-09-egy-youm7-mof-4-million-property-units-registered-online
 ERI,ERITAS,Eritrea,other,,Inland Revenue Department,,2019-05-01-eri-afdb-estap-tax-administration-appraisal
 ERI,EriTAS,Eritrea,taxsystem,COTS,Ministry of Finance,,2025-05-19-eri-implementation-progress-and-results-report-strengthening-tax-administr
 ETH,Integrated Tax Administration System (ITAS),ETH,taxsystem,,Ministry of Revenue,,2026-10-08-eth-getchereta-mor-itas-chief-architect-reoi
@@ -91,6 +94,7 @@ ETH,e-filing system,ETH,taxsystem,,,,2024-01-01-ictd-etax-adoption-tax-complianc
 ETH,Electronic Invoice Management System,Ethiopia,other,,INSA for the Ministry of Revenues,,2024-10-08-eth-insa-e-invoice-system
 ETH,e-tax system,Ethiopia,taxsystem,,Ministry of Revenues,,2024-01-16-eth-ministry-embarks-on-e-tax-services
 ETH,SIGTAS - Standard Integrated Government Tax System,Ethiopia,taxsystem,,Ministry of Revenue,,2025-12-18-worldbank-govtech-dataset-dec2025
+ETH,digital excise tax stamp system,digital excise tax stamp system,other,,Ministry of Revenues,,2026-12-06-eth-mor-set-to-launch-digital-excise-stamp-system-this-month
 GAB,e-tax,Gabon,taxsystem,,Direction Générale des Impôts (DGI),,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Digitax Gabon,Gabon,other,,,,2025-08-18-gabon-etax-dgi-portal-launch
 GAB,Gabon Connect,Gabon,other,gabon-connect.gouv.ga,Direction Générale des Impôts,,2026-10-01-gab-gabon-connect-rencontre-du-gouvernement-avec-la-feg
@@ -254,6 +258,7 @@ SWZ,Oracle Revenue Management and Billing System,Eswatini,taxsystem,Oracle,ERS,,
 SYC,e-service / e-gov platform,Seychelles,taxsystem,,SRC,,2024-03-04-syc-src-dedicated-return-forms-payment-slip
 SYC,Tax Management System,Seychelles Tax Management System,other,,Government of Seychelles,,2026-10-19-syc-seychelles-targets-2027-start-for-digital-system-to-modernise-public-service
 SYC,Tax Management System (TMS),Seychelles,taxsystem,,SRC,,2025-12-18-worldbank-govtech-dataset-dec2025
+SYC,electronic invoicing system,SYC,other,,Seychelles Revenue Commission,,2026-12-07-syc-citizens-budget-2027-companion
 TCD,e-Tax,Chad,taxsystem,,Direction Generale des Impots,,2026-02-01-chad-direct-and-indirect-tax-changes-in-finance-law-2026
 TCD,E-TAX,Chad,taxsystem,,Ministry of Finance / DGI,,2026-05-05-mandoul-autorites-formees-au-sigfip-outils-numeriques-fiscaux
 TCD,SIGFIP,Chad,other,,Ministry of Finance,,2026-05-05-mandoul-autorites-formees-au-sigfip-outils-numeriques-fiscaux

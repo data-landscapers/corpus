@@ -158,6 +158,7 @@ GHA,ghana-speech,Ghana,localai,Hugging Face,Ghana NLP,,2026-08-19-gha-introducin
 GHA,National AI compute centre,Ghana,localai,,Government of Ghana,,2026-11-29-ghana-plans-300m-national-ai-compute-centre
 GHA,national AI computer centre,"$250 million investment announced to establish it; no builder, funder or site named",localai,,,,2026-12-03-gha-is-ghana-ready-for-an-artificial-intelligence-driven-healthc
 GHA,Proposed computing centre (USD 250 million),Ghana,other,,,,2026-12-08-gha-ghana-ai-ambition-ready-to-govern-it
+GHA,Google AI Research Centre,Ghana,other,,Google,,2026-12-09-google-accra-ai-community-centre-first-year
 GIN,projet de supercalculateur,Guinea,localai,,Cite des sciences et de l'innovation de Guinee,,2025-05-01-gin-lelynx-dounia-supercalculateur-ia
 GIN,Nma Xui,Guinée,localai,,,,2024-03-16-gin-le360-nma-xui-ia-langues-locales
 GIN,224 N'Lambé API,Guinea,localai,translation API,224 N'Lambé,,2026-09-10-gin-224-n-lambe-api-l-infrastructure-linguistique-pour-les-technologies-gu
@@ -195,6 +196,7 @@ KEN,local-language AI models,Kenya,localai,,G42 and Microsoft,,2026-12-07-tza-g4
 KEN,national AI data centres outside Nairobi,Kenya,localai,,,,2026-12-08-ken-mt-kenya-ai-infrastructure-hub-opinion
 KEN,AI innovation centre (KSh140M),Kenya,other,,Meru University,,2026-12-08-ken-mt-kenya-ai-infrastructure-hub-opinion
 KEN,COPERNICUS4GEOGLAM AI crop type model,Kenya,other,,COPERNICUS4GEOGLAM team,,2024-01-01-ken-ksa-and-geoglam-group-on-earth-observations-global-agricultural-monito
+KEN,Satlyt software,Kenya,other,satellites,Satlyt (company),,2026-12-09-google-accra-ai-community-centre-first-year
 LBR,CJ Lewis,Liberia,localai,Liblaw,Liblaw,,2026-08-03-liblaw-cj-lewis-legal-ai-liberia
 LBR,Palava Innovations platform,Liberia,localai,"mobile app, SMS/USSD","Palava Innovations, Inc",,2026-04-27-lbr-ai-powered-digital-health-education-civic-empowerment-platform-for-lib
 LBY,LIBIGPT,Libya,localai,generative AI model,Smart Co for Technology Projects and Artificial Intelligence,,2025-10-28-libigpt-first-generative-ai-launched-libyaherald
@@ -275,6 +277,8 @@ MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,localai,forecast
 MWI,CTN Micro Data Centre (MDC),Malawi,localai,"NVIDIA A100 GPUs, GPU-as-a-Service; link to Africa GPU Hub",Converged Technology Networks (CTN),,2026-02-18-mwi-malawi-plans-to-launch-micro-data-centre
 MWI,Malawi Voice Data Commons,Malawi Voice Data Commons (MVDC),localai,Whisper fine-tuned on Chichewa; local servers; NYU Greene HPC for off-peak analysis,"NYU and Mozilla, moving to Malawian universities by 2027",,2026-01-22-mwi-introducing-the-malawi-voice-data-commons
 MWI,Chichewa language data trust,Malawi,localai,"World Bank infrastructure, to move to MAREN open-source stack","World Bank, then MAREN",,2026-01-01-mwi-operationalizing-the-world-s-first-national-language-data-trust
+MWI,GPUs in TNM data centres,"TNM's existing data centres, GPUs planned",localai,,TNM,,2026-12-09-mwi-namalomba-forex-power-constraints-ai
+MWI,NDK AI loan scoring,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 NAM,National Artificial Intelligence Institute,Namibia,localai,,NCRST,,2026-09-27-nam-namibian-national-ai-institute-launched
 NAM,ATLAS Umoja AI,Namibia,localai,,GSMA and five governments,,2026-07-31-gsma-atlas-umoja-ai-launch
 NAM,National Artificial Intelligence Institute,Namibia,localai,,NCRST,national,2026-09-25-nam-neweralive-ncrst-ai-institute-opens
@@ -345,6 +349,7 @@ SEN,Cite du savoir supercomputer,supercalculateur,other,"about 320 teraflops, 21
 SEN,Senegal AI Factory,Senegal AI Factory,other,"presented August 2026; no budget, power or timetable public",government,,2026-09-06-sen-ia-au-senegal-le-pari-de-la-souverainete
 SEN,AI for community-based surveillance of zoonotic diseases,SEN,localai,,"LASAP, Université Cheikh Anta Diop",,2025-02-04-sen-sante-lancement-au-senegal-dune-ia-pour-la-surveillance-des-zoonoses
 SEN,SAED AI models for recession-crop area estimation,Senegal,localai,,SAED,,2025-08-24-sen-aps-saed-decrue-matam-ia-teledetection
+SEN,Tolbi,Senegal,other,,Tolbi (company),,2026-12-09-google-accra-ai-community-centre-first-year
 SLE,"Krio language model, Darli AI and Krio AI Agronomist",Sierra Leone,other,IVR and WhatsApp,Farmerline Group,,2024-07-01-sle-farmerline-mocti-mou-krio-language-model
 SLE,AI-EVA,Sierra Leone,localai,voice assistant,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
 SLE,AfroGPT,Sierra Leone,localai,offline language model,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
@@ -405,6 +410,8 @@ TZA,Jamii LLM,Tanzania,localai,Jamii LLM,,,2026-12-07-xea-respondents-eac-two-di
 TZA,National Artificial Intelligence Node,TZA,other,,University of Dodoma,,2026-12-06-tza-tanzania-appoints-university-of-dodoma-as-national-artificial-intelligence
 TZA,Jamii Large Language Model,Tanzania,localai,,,,2026-12-08-tza-foreign-investment-backs-digital-economy-ambitions
 TZA,Jamii LLM,Tanzania,localai,Jamii Stack,,,2026-12-08-xea-eac-digital-ai-strategies-release
+TZA,AI-powered SMS education platform (shut down),Tanzania,other,SMS,Kinara Technologies,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
+TZA,Jamii LLM,Jamii LLM,localai,Jamii Stack,Government of Tanzania,,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness
 UGA,openScopes AIDDiA,Uganda,localai,,Mbarara University of Science and Technology,,2026-09-23-zaf-uct-r101m-ai-microscopy-africa
 UGA,Sunflower,Uganda,localai,Alibaba Qwen 3,Ernest Mwebaze,,2026-08-07-asiae-chinese-open-source-ai-africa-developers
 UGA,Makerere AI Health Lab,Uganda,localai,,Makerere University,,2026-09-15-cipit-ai-east-africa-public-sector-regulatory-preparedness
@@ -413,6 +420,7 @@ UGA,Makerere University Artificial Intelligence for Development Research Lab,Uga
 UGA,UCC Testbed Hackathon,40 innovators selected to build AI child-safety solutions,other,,UCC,,2026-11-06-uganda-considers-tracking-childrens-sim-cards
 UGA,Airtel AI-powered spam alert service,Uganda,other,,Airtel Africa,,2026-11-19-xaf-ecofin-ai-fraud-checks-block-real-customers
 UGA,Mak Ocular,Mak Ocular,localai,AI-powered mobile microscopy,Makerere University,,2025-11-08-uga-government-pushes-for-indigenous-ai-solutions-in-health-at-2nd-ai-in-h
+UGA,Crane AI Labs offline AI tools,Uganda,other,phones,Crane AI Labs (company),,2026-12-09-google-accra-ai-community-centre-first-year
 ZAF,UNDP country-hosted AI compute,South Africa,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZAF,MzansiLM / MzansiText,South Africa,localai,,University of Cape Town,,2026-05-04-zaf-uct-researchers-develop-ai-model-for-11-south-african-languages
 ZAF,African Compute Initiative (ACI),South Africa,localai,"GPU servers, multi-petabyte storage, OpenStack and Ceph",University of Cape Town,,2026-03-26-zaf-uct-to-lead-africa-s-first-higher-education-dedicated-ai-compute-initi

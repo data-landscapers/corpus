@@ -152,6 +152,7 @@ GHA,TraffiTech-GH,Ghana,other,TraffiTech-GH,Ghana Police Service (MTTD),,2026-11
 GHA,Lands Commission online services portal,GHA,other,onlineservices.lc.gov.gh,Lands Commission,,2026-10-14-gha-lands-commission-outlines-four-steps-for-conducting-online-land-search
 GHA,e-Justice,Ghana,revenue,,Judicial Service of Ghana,,2025-02-19-gha-e-justice-ghana-s-judiciary-leverages-dpi-to-enhance-justice-delivery
 GHA,Unified Common Property Rate Platform,Ghana,revenue,,Ghana Revenue Authority,MMDAs,2026-02-10-gha-ghana-s-cashless-property-tax-lifts-revenue-exposes-weak-enforcement
+GHA,Traffitech-GH,electronic traffic violation notices with digital fine payment,revenue,,Ghana Police Service,,2026-12-08-gha-police-warn-fake-traffitech-tickets
 GIN,Tresor Pay,Guinea,revenue,"mobile phone, e-money services",Ministry of Economy and Finance,,2025-12-23 Guinea rolls out Tresor Pay as digital gateway for public payments
 GIN,eTax,Guinea,revenue,online tax platform,government,,2026-05-18-gin-la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administra
 GIN,JUDICALEX platform of the Tribunal de commerce de Conakry,Guinea,revenue,,Tribunal de commerce de Conakry; built by JUDICALEX,,2026-03-05-gin-modernisation-et-performances-le-tribunal-de-commerce-de-conakry-sous
@@ -190,6 +191,7 @@ LBR,Liberia Integrated Tax Administration System (LITAS),Liberia,other,,Liberia 
 LBR,LITAS,Liberia,other,,Liberia Revenue Authority,,2026-04-15-lbr-lra-hosts-first-digital-symposium-to-showcase-technology-driving-tax-c
 LBR,LRA online payment system,LRA online payment system,revenue,,Liberia Revenue Authority,,2026-11-16-lbr-mme-trains-certifies-geologists-mining-consultancy-firms-on-licensing
 LBR,National Switch,Liberia,revenue,,,,2026-12-07-lbr-freeport-congestion-customs-digital-payments
+LBR,PayLiberia,proposed platform for payments for government services,other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-lby-cbl-governor-banks-moamalat-liquidity-epayment
 LBY,e-payment,Libya,other,,Central Bank of Libya,,2026-01-20-cbl-epayment-2025-up-186pc-389bn-libyaherald
@@ -243,6 +245,7 @@ MLI,Tresor Pay,Mali,revenue,mobile money operators,CAISFF and National Treasury 
 MLI,TresorPay,Mali,revenue,,Ministry of Economy and Finance,,2026-11-16-mli-tresorpay-545-tablets
 MLI,ANASER Ticketing Management System,ANASER fees,revenue,,ANASER,,2025-09-17-mli-mali-administration-publique-six-solutions-digitales-pour-un-mali-mode
 MLI,Digital payment in public services (decree 2024-0429/PT-RM),Commune IV civil-status centres,revenue,Mobile money and Treasury payment terminal,Tresor public,,2026-11-26-mli-paiements-numeriques-en-commune-iv-des-avancees-des-centres-encore-a-la-pei
+MLI,TRESORPAY,Mali,revenue,,,District of Bamako communes,2026-12-09-mli-lessor-tresorpay-civil-registry-revenue
 MOZ,M-Pesa,MOZ,other,,Vodacom Mozambique,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,Adianta-La,MOZ,other,M-Pesa,Maximo Microbanco,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,e-Tributacao,Mozambique,revenue,,Autoridade Tributaria,,2016-05-01-moz-imf-fad-iva-administracao-tributaria
@@ -410,6 +413,7 @@ UGA,URA tax payment on MTN MoMo,Uganda,revenue,USSD *165*18#,URA,,2025-12-23 URA
 UGA,MTN MoMo URA menu *165*18#,Uganda,revenue,MTN MoMo USSD,MTN Mobile Money (U) Limited with URA,,2025-12-23-mtn-momo-ura-enhance-digital-tax-services
 UGA,national central data hub for credit reference bureaus,Uganda,other,,,,2024-07-09-crs-1601-2024011309-01-2024-uganda-central-data-hub
 UGA,Integrated Revenue Administration System (IRAS),UGA,other,web and mobile,Ministry of Finance / Local Government Finance Commission,local governments,2026-10-22-uga-the-grizzly-wall-behind-government-s-heavy-burden-in-funding-local-gov
+UGA,EFRIS (Electronic Fiscal Receipting and Invoicing System),Uganda,other,EFRIS,Uganda Revenue Authority,,2026-12-08-uga-efris-rental-income-opinion
 ZAF,MTN MoMo,ZAF,other,,,,2026-09-04-techcabal-mtn-fintech-serigne-dioum-momo-vision
 ZAF,PayShap,South Africa,other,,,,2026-07-13-sarb-qr-plus-checkout
 ZAF,QR+,South Africa,other,,SARB,,2026-07-13-sarb-qr-plus-checkout
@@ -425,6 +429,7 @@ ZMB,CIPS,Cross-Border Interbank Payment System,other,,China,,2026-09-23-zmb-rmb-
 ZMB,Integrated Payment System,Zambia,revenue,"TaxOnApp, TaxOnPhone, Customs Portal, TaxOnline Portal, WhatsApp Payment",Zambia Revenue Authority,,2024-02-07-zmb-zra-adopts-advanced-technology-system-in-income-collection
 ZMB,Zampay,Zampay,revenue,national payments portal,Government of Zambia,,2025-10-09-zmb-zambia-visa-sign-mou-to-accelerate-digital-payments-push
 ZMB,SZI talks with MTN MoMo,Zambia,other,,Smart Zambia Institute,,2026-11-16-zmb-ecofin-smart-zambia-mtn-momo-government-payments
+ZMB,electronic invoicing system,Zambia,other,VAT e-invoicing,,,2026-12-08-zmb-five-bills-vat-einvoicing-mobile-money-levy
 ZWE,TaRMS,Zimbabwe,revenue,,ZIMRA,,2023-10-01-zwe-zimra-tarms-single-account-payments
 ZWE,TaRMS,Zimbabwe Revenue Authority Tax and Revenue Management System,revenue,,Zimbabwe Revenue Authority,,2024-03-01-zwe-zimra-tarms-release-2-live
 ZWE,ZINARA multi-currency e-wallet platform,Zimbabwe,revenue,"iOS, Android, web, USSD",ZINARA,,2026-10-24-zwe-zinara-rolls-out-multi-currency-e-wallet-platform

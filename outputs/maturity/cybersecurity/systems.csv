@@ -202,6 +202,10 @@ COG,national cybersecurity agency,national cybersecurity agency,response,,govern
 COG,ANSSI (Agence Nationale de Securite des Systemes d'Information),Agence Nationale de Securite des Systemes d'Information,response,,State,,2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension
 COG,Agence nationale de sécurité des systèmes d'information,ANSSI,response,,,,2026-12-07-cog-cybersecurity-week-anssi-cadre-juridique
 COG,Agence nationale de sécurité des systèmes d'information (Anssi),Anssi,response,,,,2026-12-08-cog-cybersecurity-week-2026
+COG,Agence nationale de sécurité des systèmes d'information,ANSSI,response,,state,,2026-12-09-cog-anssi-regulateur-plateformes-paiement-numerique
+COG,Security operations centre (SOC),"centre opérationnel de sécurité (SOC), planned",other,,Government,,2026-12-09-cog-nze-soc-and-national-cert-plan
+COG,National CERT,"centre national de réponse aux incidents de cybersécurité (Cert), planned",other,,Government,,2026-12-09-cog-nze-soc-and-national-cert-plan
+COG,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,response,,,,2026-12-09-cog-makosso-cybersecurity-by-design-egov
 COM,Direction Nationale de la Cybersecurite (ANADEN),Comoros,response,,ANADEN,national,2021-11-04-ancs-about-direction-nationale-cybersecurite
 COM,Portail National de Cybersécurité,ANADEN,other,web portal,ANADEN,,2024-05-15-com-presentation-officielle-du-portail-national-de-la-cybersecurite
 CPV,CSIRT RTPE,Cabo Verde,response,,"NOSi, E.P.E.",,2025-10-31 Cabo Verde launches national SOC and CSIRT
@@ -384,6 +388,9 @@ GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-04-gha
 GHA,CERT-GH,CERT-GH,response,,,,2026-12-04-gha-ghanas-banks-digitised-faster-than-theyre-secured-a-warning
 GHA,Cyber Security Authority,Cyber Security Authority,other,,,,2026-12-07-gha-traffictech-gh-road-safety-data-control-safeguards
 GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-08-gha-gcb-fidelity-restore-digital-banking-services
+GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,,,2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach
+GHA,Bank of Ghana emergency response team,round-the-clock emergency response team,other,,Bank of Ghana,,2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach
+GHA,Cyber Security Authority,GHA,response,,,,2026-12-09-gha-we-taught-the-machine-to-think
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -507,6 +514,7 @@ MAR,General Directorate of Information Systems Security (DGSSI),DGSSI,other,,Mor
 MAR,DGSSI,DGSSI,other,,,,2026-12-07-mar-dgssi-anca-cert-soc-programme-rabat-lematin
 MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),DGSSI,other,,,,2026-12-08-mar-add-sensitive-systems-homologation-tender
 MAR,Direction Générale de la Sécurité des Systèmes d'Information (DGSSI),DGSSI,other,,,,2026-12-07-xaf-rabat-african-csirt-training-opening
+MAR,General Directorate of Information Systems Security (DGSSI),DGSSI,other,,,,2026-12-07-xwa-ecowas-women-in-cybersecurity-initiative-rabat
 MDG,CIRT (national Computer Incident Response Team),Madagascar,response,,,,2025-12-19-ecofin-madagascar-cybersecurity-strategy-groundwork
 MDG,CIRT (Computer Incident Response Team),Madagascar,response,,,,2025-12-16-madagascar-launches-drafting-national-cybersecurity-strategy
 MDG,CIRT,Madagascar,response,,,,2025-12-15-cybersecurite-strategie-nationale-midi
@@ -547,6 +555,7 @@ MOZ,CSIRT Nacional,CSIRT Nacional,response,,INTIC,,2024-06-27-moz-proteccao-de-d
 MOZ,CERT do Governo,Centro de Emergência de Resposta a Incidentes Computacionais (CERT) do Governo,other,,,"planned in the 2018 policy; serves public administration, with sector CERTs to be coordinated",2018-06-21-moz-resolucao-17-2018-politica-sociedade-informacao
 MOZ,Equipa Nacional de Resposta a Incidentes de Segurança Cibernética,National Cybersecurity Incident Response Team (proposed),other,,,,2026-04-23-moz-cibercidadaos-posicionamento-leis-seguranca-e-crimes-ciberneticos
 MOZ,CSIRT Nacional (nCSIRT.mz),"INTIC, IP (Autoridade Nacional de Segurança Cibernética)",response,,"INTIC, IP",,2026-12-08-moz-intic-sim3-csirt-capacity
+MOZ,nCSIRT.MZ,CSIRT national,response,,INTIC,,2026-12-09-moz-intic-csirt-gap-assessment-mission
 MRT,CSIRT national and SOC RIAD (tendered),MRT,response,,"WARDIP-Mauritanie project unit, Ministry of Digital Transformation",,2026-10-09-mrt-wardip-csirt-soc-riad-tender
 MRT,CSIRT national and SOC RIAD (tendered),MRT,response,,"WARDIP-Mauritanie project unit, Ministry of Digital Transformation",,2025-09-01-wardip-appel-offres-csirt-national-soc-riad-additif-2
 MRT,Planned national CERT/CSIRT,MRT,response,,,,2026-06-30-national-cloud-launch-ecofin
