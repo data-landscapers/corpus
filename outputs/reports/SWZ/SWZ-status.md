@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 252
+sources_cited: 253
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -47,6 +47,8 @@ acquire_lines: 57
 [In 2024 the Association for Progressive Communications read section 36 as giving the authority grounds to take no action on complaints](https://www.apc.org/en/news/eswatini-strives-digital-sovereignty-amid-technological-advancements). [The Act applies to payment service providers as a general law, with nothing specific to payment transaction data](https://dataprotection.africa/eswatini-data-protection-act-introduced/). [Eswatini's Digital Freedom score fell 15.5 points over 2014-2023 to 39.9 out of 100, 38th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sz.pdf).
 
 [In August 2026 draft sector guidelines under the Act were validated at a week-long workshop](https://times.co.sz/41235/news/financial-sector-tops-customer-information-leaks/). [The regulator named the financial sector as the leading source of personal-data breaches](https://times.co.sz/41235/news/financial-sector-tops-customer-information-leaks/). [The ICT ministry said in August 2026 that enforcement and oversight of compliance fall outside its mandate](https://times.co.sz/40740/news/new-regulations-to-crack-whip-on-online-media/).
+
+[A data-sharing agreement under Eswatini's health memorandum with the United States gives the United States viewer access to covered health systems, including the National Health Data Warehouse](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/), on Public Citizen's review of December 2026. [Quarterly reports from the warehouse run down to de-identified patient-level data](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [Personally identifiable data may be shared where there is no other timely and accurate way to provide it](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [The agreement cites US law and no Eswatini law](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/).
 
 ### Regional collaboration
 <!-- gov.regional -->
