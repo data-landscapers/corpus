@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: GHA
-ledger_rows: 86
+ledger_rows: 92
 not_held: 9
-record: a7ec2566c188
+record: 8c273a80cd53
 ---
 
 # News, Nov – Dec 2026
@@ -752,6 +752,34 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Card fee schedule</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIA requires gazette notice for Ghana Card name change](https://www.myjoyonline.com/nia-requires-gazette-notice-for-ghana-card-name-change/)** — MyJoyOnline, 9 December 2026
+
+Gazette notice unless NIA officer erred; date-of-birth changes on hold; fees GH¢200, GH¢410, GH¢655 by centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Card name changes</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[NIA requires gazette notice for Ghana Card name change](https://www.myjoyonline.com/nia-requires-gazette-notice-for-ghana-card-name-change/)** — MyJoyOnline, 9 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -990,6 +1018,20 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines on Operations of Electronic Payment Channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Address mobile money payment surcharges – CUTS to BoG](https://www.myjoyonline.com/address-mobile-money-payment-surcharges-cuts-to-bog/)** — MyJoyOnline, 8 December 2026
+
+Merchants adding 1–2% MoMo surcharges; BoG e-payment guidelines bar surcharging; CUTS asks for guidance, enforcement.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1087,6 +1129,20 @@ Ghana's Chief Justice said at the internal launch of the E-Justice Plus software
 **[OHLGS pilots digital system to improve staff management across Local Government Service](https://www.adomonline.com/ohlgs-pilots-digital-system-to-improve-staff-management-across-local-government-service/)** — Adomonline, 8 December 2026
 
 Ghana's Local Government Service scheduled a pilot of a digital staff management system from 23 November to 3 December 2026. It covered all Regional Coordinating Councils and selected district-level assemblies. A national rollout and links to other government systems are to follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WAEC Student Assessment Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAEC rolls out Student Assessment Portal - Will track students academic records from SHS 1](https://www.graphic.com.gh/news/education/ghana-news-waec-rolls-out-student-assessment-portal-will-track-students-academic-records-from-shs-1.html)** — Graphic Online, 9 December 2026
+
+Continuous-assessment scores captured yearly from SHS 1 after pilot; oversight by NaCCA, GES, T-TEL and WAEC.
 
 </div>
 
@@ -1194,6 +1250,14 @@ Ghana's interior minister said the TraffiTech-GH system recorded 13,699 offences
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Road crashes fell 29.6% in November after TraffiTech-GH rollout – Muntaka](https://www.myjoyonline.com/road-crashes-fell-29-6-in-november-after-traffitech-gh-rollout-muntaka/)** — MyJoyOnline, 9 December 2026
+
+Crashes 1,385 to 975, deaths 244 to 190; 100,000+ infractions, 26% of fines paid; cloned plates flagged.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1224,6 +1288,20 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Africa applied AI lab</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google's Accra AI Hub reaches more than 11,000 people in first year as ten African AI startups pitch investors in Ghana](https://techreviewafrica.com/news/8739/googles-accra-ai-hub-reaches-more-than-11000-people-in-first-year-as-ten-african-ai-startups-pitch-investors-in-ghana)** — Tech Review Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Inaugural Applied AI Lab Demo Day: ten startups, four VC mentors; 200+ events and 130 partners since July 2025.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -1243,8 +1321,26 @@ The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Senior high school smart classroom blocks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government inaugurates smart classroom block at NAVASCO](https://www.graphic.com.gh/news/general-news/ghana-news-government-inaugurates-smart-classroom-block-at-navasco.html)** — Graphic Online, 8 December 2026
+
+Third smart block nationally, first in Upper East; KATON 360 LMS for all pre-tertiary students; AI labs planned.
+
+</div>
+
+</div>
 
 ### Training and skills
 
