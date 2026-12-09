@@ -315,6 +315,7 @@ NAM,Telecom Namibia long-distance fibre routes,fibre backbone networks,backbone,
 NAM,Telecom Namibia countrywide fibre rollout,rollout of fiber countrywide,other,,Telecom Namibia,,2026-05-20-telecom-namibia-network-modernisation-fibre-redundancy
 NAM,Radio Access Network sites (Universal Service Fund),RAN sites,other,,CRAN / Universal Service Fund,,2025-05-07-mict-vote29-budget-motivation-fibre-internet-penetration
 NAM,NamPower dark fibre,Namibia,backbone,fibre,NamPower,,2025-03-18-nam-nampower-telecom-mtc-given-30-days-to-revisit-unfair-agreement
+NAM,NamPower dark fibre infrastructure,Namibia,other,dark fibre,NamPower,,2026-12-08-nam-mtc-nampower-fibre-talks
 NER,National Backbone Fiber Optic Cable Network and Communication Service Project,National Backbone Fiber Optic Cable Network,backbone,,Government of Niger; SONITEL repays the loan,,2026-08-10-niger-china-eximbank-national-backbone-loan-aiddata
 NER,National Backbone Fiber Optic Cable Network and Communication Service Project,National Backbone Fiber Optic Cable Network,backbone,,Government of Niger; SONITEL repays the loan,,2014-01-02-eximbank-cn-ner-001-national-backbone-fiber-optic-cable-network
 NER,Maroc Telecom transafrican terrestrial cable,Transafrican terrestrial fibre cable,other,,Maroc Telecom,Moov Africa Niger,2022-01-01-eand-reg-transafrican-cable-2022-maroc-telecom-transafrican-terrestrial-fibre-cable
@@ -396,6 +397,9 @@ NGA,Project BRIDGE,Nigeria,backbone,fibre,Bridge Open Access Limited,,2026-12-02
 NGA,Project BRIDGE,Nigeria,backbone,fibre,Bridge Open Access,national,2026-12-01-fg-targets-december-for-90-000km-fibre-rollout
 NGA,Project BRIDGE,Nigeria,other,,Government of Nigeria,,2026-12-02-nga-techcabal-nigeria-broadband-penetration-hits-60
 NGA,Project BRIDGE,NGA,backbone,open-access terrestrial fibre network,"Bridge Open Access Limited, majority privately owned; FMCIDE oversight",national,2026-12-07-nga-project-bridge-imo-groundbreaking
+NGA,Digital Value Chain Infrastructure for Boosting Employment (D-VIBE) / Project BRIDGE,Nigeria,backbone,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-08-nga-afdb-eoi-dvibe-knowledge-coordinator
+NGA,Project BRIDGE,Project BRIDGE,backbone,,Bridge Open Access Limited,,2026-12-07-nga-project-bridge-abuja-rollout
+NGA,Building Resilient Digital Infrastructure for Growth (Project BRIDGE),Nigeria,backbone,,Bridge Open Access Limited (public-private; private majority expected),national,2026-12-06-nga-businessday-project-bridge-owerri
 RWA,Project East2West,East2West,other,terrestrial fibre (dark fibre and active capacity),Bayobab (MTN GlobalConnect) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 RWA,National Backbone Optic Fiber,National Backbone Optic Fiber,backbone,,Government of Rwanda; managed and operated by a designated company under an SLA with RDB,central and local government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
 RWA,National Data Center,NDC,other,,"Government of Rwanda, run by a selected managing company",government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
