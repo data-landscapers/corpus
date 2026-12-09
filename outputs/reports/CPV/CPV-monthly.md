@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: CPV
 ledger_rows: 21
-not_held: 22
-record: 812909d91216
+not_held: 21
+record: fde7811700c3
 ---
 
 # News, Nov – Dec 2026
