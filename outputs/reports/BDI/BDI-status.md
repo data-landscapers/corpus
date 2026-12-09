@@ -1,12 +1,12 @@
 ---
 title: Burundi: status report
-compiled: 2026-12-05
+compiled: 2026-12-09
 place: BDI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 28
-sources_cited: 285
+sources_cited: 286
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -414,6 +414,8 @@ Across the 23 data categories assessed for Burundi in the 2024 Open Data Invento
 [In May 2026 IGEBU and the WMO held a launch workshop on impact-based forecasting under the WISER Action First project](https://www.igebu.bi/evenements/atelier-de-lancement-sur-les-previsions-basees-sur-les-impacts-au-burundi/). [IGEBU publishes Meteosat Second Generation products over the Indian Ocean disc, updated automatically](https://www.igebu.bi/data-tools/). [It keeps a public archive of graded regional rain alerts from March 2026](https://www.igebu.bi/alerte/). [They include a precipitation rate combining geostationary infrared with low-earth-orbit microwave, High Rate SEVIRI 3.9µm imagery, a convection RGB product, natural-colour RGB and a cloud mask](https://www.igebu.bi/data-tools/).
 
 [Since 2009 a partnership with the Japan International Cooperation Agency has been updating the mapping of Bujumbura and Gitega](https://www.igebu.bi/Services/cartographie/). [IGEBU states that Burundian cartography now uses remote sensing, GPS, geographic information systems and drones](https://www.igebu.bi/Services/cartographie/). [One of its four stated purposes is identifying and managing agricultural, urban and protected zones](https://www.igebu.bi/Services/cartographie/). [In February 2026 the Bureau Central du Recensement and IGEBU were cleaning and updating the census cartography database across 3,044 collines and quartiers](https://acoburundi.bi/cartographie-censitaire-apurement-de-la-base-de-donnees-du-rgphae/). [The work included geoprocessing vector data and interpreting satellite imagery](https://acoburundi.bi/cartographie-censitaire-apurement-de-la-base-de-donnees-du-rgphae/).
+
+[In December 2024 a consortium delivered land-cover maps of Burundi for 1990, 2000, 2010 and 2022 to the environmental protection office OBPE, classified from Landsat imagery for the greenhouse-gas inventory](https://bi.chm-cbd.net/sites/bi/files/2025-12/rapport%20final%20livrables%20a-b-c-afat%20par%20le%20projet%20cbit.inventaire%20atmost%202025.pdf). [They show forest land falling from about a third of the country in 1990 to just under 12% in 2022](https://bi.chm-cbd.net/sites/bi/files/2025-12/rapport%20final%20livrables%20a-b-c-afat%20par%20le%20projet%20cbit.inventaire%20atmost%202025.pdf). [Cropland grew from half the country to three quarters over the same period](https://bi.chm-cbd.net/sites/bi/files/2025-12/rapport%20final%20livrables%20a-b-c-afat%20par%20le%20projet%20cbit.inventaire%20atmost%202025.pdf).
 
 [In September 2025 Starlink had been licensed and operating in Burundi since 2024, but its equipment cost more than US$500, out of reach for many](https://www.connectingafrica.com/connectivity/unreliable-connectivity-impacts-burundi-s-citizens).
 
