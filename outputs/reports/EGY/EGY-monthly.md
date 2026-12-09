@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: EGY
-ledger_rows: 81
+ledger_rows: 86
 not_held: 29
-record: e8a3a750e988
+record: 3b269eaa3979
 ---
 
 # News, Nov – Dec 2026
@@ -251,6 +251,42 @@ Egyptian MP Ahmed Sarhan has tabled a bill to amend the 2003 telecommunications 
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulations for digital-platform and remote work</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[5 مسارات لتنظيم العمل عبر المنصات الرقمية.. وتوفير 200 ألف فرصة حتى 2030](https://www.youm7.com/story/2026/12/8/5-%D9%85%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%AA%D9%88%D9%81%D9%8A%D8%B1-200-%D8%A3%D9%84%D9%81/7647691)** — Youm7, 8 December 2026
+
+Five tracks: platform-work rules, e-contracts, unified worker register, social insurance, skills; 200,000 jobs by 2030.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الشيوخ يحيل 3 طلبات بشأن الذكاء الاصطناعي والتدريب للجان المختصة](https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%8A%D8%AD%D9%8A%D9%84-3-%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%84%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9/7647719)** — Youm7, 8 December 2026
+
+Platform-work and training debates sent to manpower committee; AI-and-jobs request to joint committee with ICT.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft law on the mechanism for exchanging information for tax purposes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ننشر مشروع قانون أمام البرلمان لملاحقة التهرب الضريبي عبر الحدود](https://www.youm7.com/story/2026/12/9/%D9%86%D9%86%D8%B4%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D9%84%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D8%A8-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF/7648723)** — Youm7, 9 December 2026
+
+MoF unit to request and send data abroad; 21-day supply duty on banks and payment firms; 90-day reply; jail for leaks.
 
 </div>
 
@@ -1066,6 +1102,20 @@ Egypt's National Center for Social and Criminological Research published a surve
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real Estate Tax Authority property-tax registration app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير المالية: 4 ملايين وحدة عقارية تم تسجيلها طواعية إلكترونيًا حتى الآن](https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-4-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%88%D8%AD%D8%AF%D8%A9-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D9%85-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%D9%87%D8%A7-%D8%B7%D9%88%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7648591)** — Youm7, 9 December 2026
+
+4 million units registered via app and site; 31 December deadline; 25% residential discount from 2027 for filers.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1443,6 +1493,34 @@ Egypt's Personal Data Protection Centre, part of the communications ministry, ra
 **[وزير الشباب والرياضة يطلق مبادرة «عبور» لتمكين 30 ألف شاب وشابة باستثمارات 90 مليون جنيه](https://www.newsroom.info/492532)** — Newsroom.info, 6 December 2026
 
 Egypt's Ministry of Youth and Sports signed an agreement with Etisalat Misr and Almentor. It launches the Obour initiative to train 30,000 young people in practical and digital skills. Total investment is EGP 90 million. Participants receive a free three-month data bundle.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications ministry and Egypt Public Libraries Fund digital development memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الاتصالات وصندوق مكتبات مصر العامة يوقعان مذكرة تفاهم لتعزيز التنمية الرقمية](https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%85%D9%83%D8%AA%D8%A8%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2/7648641)** — Youm7, 9 December 2026
+
+Three-year renewable MoU, five tracks; 10 library branches Cisco academies, 6,500+ trained; 11,000 reached 2025–26.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Localised training guides on technology-facilitated violence against women and girls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الاتصالات: تدريب الكوادر المعنية على مواجهة العنف الإلكتروني ضد النساء والفتيات](https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1/7649374)** — Youm7, 9 December 2026
+
+UNFPA guides on tech-facilitated violence against women localised; 3 December workshop with NCW, health ministry.
 
 </div>
 
