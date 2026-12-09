@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: GMB
-ledger_rows: 19
+ledger_rows: 20
 not_held: 2
-record: c7c8694af4af
+record: 59b1594d6620
 ---
 
 # News, Nov – Dec 2026
@@ -243,6 +243,44 @@ The Gambia's Independent Electoral Commission announced on 2 December 2026 that 
 **[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sonatel acquisition of Comium Gambia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Groupe Sonatel entre au capital de Comium Gambia à hauteur de 35 %](https://sonatel.sn/actualites/groupe-sonatel-entre-au-capital-de-comium-gambia-35-pourcent)** — Groupe Sonatel, 7 December 2026
+
+First step to full ownership, approvals pending; 300 Gbit/s international capacity and Orange Digital Center pledged.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clarification on reports regarding proposed share transfer in Comium Gambia](https://mocde.gov.gm/wp-content/uploads/2026/12/clarification-of-the-proposed-transfer-of-shares-in-Comium-Gambia-to-Sonatel-SA.pdf)** — Ministry of Communications and Digital Economy, The Gambia, 8 December 2026
+
+No approval given, 35% transfer to Sonatel has no legal effect; PURA due diligence under way.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sonatel Group to acquire 35% of Comium Gambia](https://www.connectingafrica.com/investment/sonatel-group-to-acquire-35-of-comium-gambia)** — Connecting Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Omdia shares end-Sept 2026: Africell 59%, QuantumNet 23%, Comium 17%; 300 Gbit/s offered for Gambia.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sonatel-Comium Deal – Ministry Oversteps Boundaries in Useless Rebuke of the Media](https://gambiaj.com/i-t/telecoms/sonatel-comium-deal-ministry-oversteps-boundaries-in-useless-rebuke-of-the-media/)** — The Gambia Journal, 8 December 2026
+
+Ministry says 35% Comium transfer unapproved, no legal effect; PURA review with Attorney General's Chambers.
 
 </div>
 
