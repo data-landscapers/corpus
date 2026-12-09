@@ -3,9 +3,9 @@ title: Gabon — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: GAB
-ledger_rows: 31
+ledger_rows: 33
 not_held: 11
-record: 15c864fc717b
+record: 0f95a387f0b6
 ---
 
 # News, Nov – Dec 2026
@@ -277,6 +277,8 @@ Summarised under [Regional collaboration](#regional-collaboration).
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -295,6 +297,22 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[COOPÉRATION SÉCURITAIRE : Edgard MOUKOUMBI reçu en audience par le Président d'INTERPOL](https://interieur.gouv.ga/cooperation-securitaire-edgard-moukoumbi-recu-en-audience-par-le-president-dinterpol/)** — Ministère de l'Intérieur, de la Sécurité et de la Décentralisation (Gabon), 2 December 2026
 
 Gabon's Interior Minister, Edgard Moukoumbi, met INTERPOL's president in Hong Kong on 2 December 2026. They discussed border security and staff training. They also discussed a move next year to INTERPOL's new NEXUS information-sharing platform. A third topic was the use of a Silver Notice to trace assets tied to financial crime.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign residents on the immigration directorate's files</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration clandestine : Edgard Moukoumbi face au défi des 900 000 étrangers en situation irrégulière](https://www.gabonreview.com/immigration-clandestine-edgard-moukoumbi-face-au-defi-des-900-000-etrangers-en-situation-irreguliere/)** — GabonReview, 9 December 2026
+
+Biometric register, enrolment under World Bank loan; 1.2m foreigners, 300,000 on DGDI files; 900,000 irregular.
 
 </div>
 
@@ -432,6 +450,8 @@ The Gabonese Electronic Monitoring Centre presented a national electronic taggin
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -459,6 +479,30 @@ Libreville's town hall reviewed its E-Tax market tax platform on 30 October 2026
 **[Gabon/Recensement numérique : la mairie de Libreville part à la rencontre des commerçants](https://agpgabon.ga/gabon-recensement-numerique-la-mairie-de-libreville-part-a-la-rencontre-des-commercants/)** — AGP - Agence Gabonaise de Presse, 25 November 2026
 
 The mayor of Libreville launched a pilot digital enrolment of traders at the Mont-Bouet, Nkembo and Nzeng-Ayong markets on 24 November 2026. The city's information systems directorate built and runs the application.
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zipline drone delivery of medical supplies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données personnelles : Zipline veut se conformer aux exigences de l’APDPVP avant son implantation au Gabon](https://www.gabonreview.com/donnees-personnelles-zipline-veut-se-conformer-aux-exigences-de-lapdpvp-avant-son-implantation-au-gabon/)** — GabonReview, 9 December 2026
+
+Audition 8 December; anonymised QR-code tracking, no patient data held, says Zipline; 110 km service radius.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé : Bientôt des médicaments livrés par drones au Gabon ?](https://www.gabonreview.com/sante-bientot-des-medicaments-livres-par-drones-au-gabon/)** — GabonReview, 9 December 2026
+
+Met digital economy minister Doumba 8 December; no deployment decision; 160 km range; aimed at 10% rural population.
 
 </div>
 
