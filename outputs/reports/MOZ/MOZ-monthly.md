@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: MOZ
-ledger_rows: 48
+ledger_rows: 49
 not_held: 15
-record: e25b9f2e8bc6
+record: 7c4aaa376e56
 ---
 
 # News, Nov – Dec 2026
@@ -107,6 +107,14 @@ Mozambique's Council of Ministers approved the terms of a public-private partner
 **[Parlamento aprova revisão da lei que regula organização e funcionamento da Administração Pública](https://mznews.co.mz/parlamento-aprova-revisao-da-lei-que-regula-organizacao-e-funcionamento-da-administracao-publica/)** — MZNews, 13 November 2026
 
 Mozambique's Assembleia da República approved a revision of the law on the organisation and functioning of the Public Administration, reported on 13 November 2026. The text has about 142 articles in 12 chapters and adds provisions on digital transition, citizen oversight of services and transparency. It replaces a law in force for 14 years.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Serviços públicos moçambicanos obrigados a digitalização e a melhorar atendimento](https://www.rtp.pt/noticias/economia/servicos-publicos-mocambicanos-obrigados-a-digitalizacao-e-a-melhorar-atendimento_n1784203)** — RTP (Lusa), 9 December 2026
+
+In force 1 Dec 2026; dematerialised procedures, digitised archives, online publication duties; replaces 2012 law.
 
 </div>
 
@@ -787,6 +795,28 @@ Mozambique's communications ministry asked consultants on 20 November 2026 to ex
 </div>
 
 ### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SaferCyber Phase II youth cyber-resilience programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Governo insta jovens a adoptarem cultura de segurança digital](https://aimnews.org/2026/12/07/governo-insta-jovens-a-adoptarem-cultura-de-seguranca-digital/)** — AIM (Agência de Informação de Moçambique), 7 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNODC launches initiative to strengthen cyber resilience  among youth in Mozambique](https://clubofmozambique.com/news/unodc-launches-initiative-to-strengthen-cyber-resilience-among-youth-in-mozambique/)** — Club of Mozambique, 9 December 2026
+
+Tether-sponsored; 300 Maputo youth trained on cyber fraud and stablecoins; Youth Innovation Lab; Phase I was Senegal.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
