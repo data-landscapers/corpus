@@ -64,3 +64,4 @@
 {"n": 277, "slug": "2026-06-29-ner-listes-des-etablissements-agrees-de-l-umoa-niger", "facts": [], "systems": [], "note": "The register lists money transfer institutions but names no corridor or regional payment system in service."}
 {"n": 278, "slug": "2026-02-06-ner-bank-to-wallet-avec-amana-le-lancement", "facts": [], "systems": [], "note": "Document describes a domestic transfer only; no cross-border corridor."}
 {"n": 279, "slug": "2023-12-23-ner-ccp-mobile-une-plateforme-de-transactions-financieres-mise-au-point-pa", "facts": [], "systems": [], "note": "Diaspora top-ups by Visa or Mastercard name no corridor."}
+{"n": 281, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "A start-up offering remittances is described with no named corridor in service."}

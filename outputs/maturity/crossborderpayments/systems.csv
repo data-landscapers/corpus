@@ -393,6 +393,7 @@ RWA,East African Payment System (EAPS),Rwanda,crossborder,RTGS link,EAC central 
 RWA,eKash,Rwanda,other,,,,2026-11-06-dpi-map-2026-11-12
 RWA,eKash-Bakong link,Rwanda,crossborder,eKash (RSwitch) and Bakong,National Bank of Rwanda and National Bank of Cambodia,,2026-11-15-rwa-ekash-bakong-cambodia-remittance-trial
 RWA,Airtel Money,Rwanda,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
+RWA,MTN MoMo cross-border merchant payments,Rwanda,crossborder,TerraPay,MTN Mobile Money Uganda with MTN Rwanda,,2026-12-08-uga-mtn-momo-launches-cross-border-merchant-payments-acrossea
 SDN,Bankak,Sudan,other,mobile banking app,Bank of Khartoum,,2026-10-09-sdn-alarabiya-bankak-app-outage-no-access-to-funds
 SDN,electronic payment framework linked to Saudi mobile banking apps,Sudan,crossborder,,"Ministry of Finance, with Ministry of Digital Transformation and Telecommunications",,2026-08-30-sdn-businessinsider-saudi-remittance-payment-framework
 SDN,Elevate,"Sudan (Sudanese-founded fintech, operations moved abroad)",other,,Elevate,,2024-06-06-sdn-sudanese-fintech-startup-elevate-escapes-unrest-lands-5m-for-global-pl
@@ -486,6 +487,7 @@ TZA,Pan-African Payment and Settlement System (PAPSS),Tanzania,crossborder,,,,20
 TZA,Tanzania Instant Payment System (TIPS),Tanzania,crossborder,,Bank of Tanzania,,2026-06-02-bot-national-payment-system-annual-report-2025
 TZA,Mobile money cross-border payments,Tanzania,crossborder,"M-Pesa, Mixx by Yas, Airtel Money, Halopesa",,,2026-06-02-bot-national-payment-system-annual-report-2025
 TZA,eKash - Tanzania Instant Payment System link,Tanzania,crossborder,,,,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade
+TZA,MTN MoMo cross-border merchant payments,Tanzania,crossborder,TerraPay,MTN Mobile Money Uganda with M-Pesa Tanzania,,2026-12-08-uga-mtn-momo-launches-cross-border-merchant-payments-acrossea
 UGA,PAPSS,Uganda,crossborder,Pan-African Payment and Settlement System,PAPSS,participating bank: UBA Uganda,2026-08-03-papss-uba-uganda-joins
 UGA,COMESA Digital Retail Payment Platform,Uganda,crossborder,,COMESA,,2025-03-01-comesa-eu-partnership-shaping-a-digital-future
 UGA,EAPS,Uganda,crossborder,,,,2025-10-06 BoU's New Payment System Cuts Delays and Boosts E-Money by 28.6%
@@ -497,6 +499,7 @@ UGA,East African Payment System (EAPS),Uganda,crossborder,RTGS link,EAC central 
 UGA,national central data hub for credit reference bureaus,Uganda,other,,,,2024-07-09-crs-1601-2024011309-01-2024-uganda-central-data-hub
 UGA,Airtel Money,Uganda,crossborder,pawaPay,Airtel,,2026-11-18-businessday-africa-cross-border-payment-rail-5bn-reality-check
 UGA,EAPS,Uganda,crossborder,RTGS,East African Community central banks,bank-to-bank,2026-11-04-uga-regional-payments-rail-carries-fewer-larger-ugandan-transfers
+UGA,MTN MoMo cross-border merchant payments,Uganda,crossborder,TerraPay; Alipay,MTN Mobile Money Uganda,,2026-12-08-uga-mtn-momo-launches-cross-border-merchant-payments-acrossea
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-21-itweb-standard-bank-cips-live-sarb
 ZAF,CIPS,South Africa,crossborder,,CIPS,,2025-11-20-cips-goes-live-standard-bank-sarb-inauguration
 ZAF,CIPS,South Africa,crossborder,,China,,2025-06-19-standard-bank-first-african-bank-cips-access
@@ -555,3 +558,4 @@ ZWE,SADC-RTGS,Zimbabwe,crossborder,,South African Reserve Bank for SADC central 
 ZWE,SADC RTGS,Zimbabwe,crossborder,regional RTGS,,,2025-05-15-zwe-zb-bank-unveils-revolutionary-digital-payment-solutions-smile-cash-and
 ZWE,EcoCash,Zimbabwe,other,,Econet Wireless Zimbabwe,,2024-11-18-zwe-mtn-momo-and-ecocash-team-up-to-offer-effortless-direct-cash-transfers
 ZWE,MTN MoMo-EcoCash South Africa to Zimbabwe transfer link,Zimbabwe,crossborder,MTN MoMo SA app,MTN South Africa and EcoCash,,2024-11-18-zwe-mtn-momo-and-ecocash-team-up-to-offer-effortless-direct-cash-transfers
+ZWE,Wiremit stablecoin remittance platform,Zimbabwe,crossborder,stablecoins,Wiremit,,2026-12-08-zwe-wiremit-is-now-zimbabwe-s-first-registered-crypto-company-what-does-that-ac
