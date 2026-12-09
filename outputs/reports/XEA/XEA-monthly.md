@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: XEA
-ledger_rows: 21
+ledger_rows: 28
 not_held: 0
-record: 1428d08f85af
+record: d70f1941eaed
 ---
 
 # News, Nov – Dec 2026
@@ -83,6 +83,66 @@ IGAD's steering committee for the Horn of Africa digital market project met in M
 **[COMESA advances regional digital inclusion framework at Kigali validation workshop](https://rwandainspirer.com/comesa-advances-regional-digital-inclusion-framework-at-kigali-validation-workshop/)** — Rwanda Inspirer, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 A COMESA workshop to validate a draft model policy and regulatory framework for digital inclusion opened in Kigali on 7 December 2026. The draft covers affordable broadband, regulatory alignment, cybersecurity and data governance, among other subjects. A Rwandan ICT ministry official cited a national target of 85% digital inclusion by 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Harmonisation of cybersecurity legal frameworks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026
+
+Adopted Djibouti 8 Dec 2026: spectrum, investment climate, regional ISAC, cyber-law harmonisation; AI, data-centre asks.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+Four instruments at EARDIP close: spectrum, licensing, Malabo-aligned cyber laws, regional ISAC; 2027-2029 roadmap.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Ministers endorse first four EARDIP deliverables: spectrum strategy, PPP review, regional ISAC, cyber law harmonisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD framework to remove barriers to private investment in digital infrastructure</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -228,10 +288,30 @@ An InAfrika analysis examines the proposed Kiswahili Trust Mark for assessing la
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC AI Observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[East Africa moves to deliver an integrated digital future (EAC Digital Transformation and AI Strategies)](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships)** — East African Community, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+EAC's own release: AI infrastructure assessment, pilot AI Observatory, DPI Acceleration Mechanism, Invest.EastAfrica.
+
+</div>
+
+</div>
+
 ## Shared systems and infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
+<a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -239,6 +319,70 @@ An InAfrika analysis examines the proposed Kiswahili Trust Mark for assessing la
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD Regional Spectrum Management Strategy and Implementation Action Plan</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD Regional Information Sharing and Analysis Center (ISAC)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -270,6 +414,22 @@ The 13th East Africa Internet Governance Forum met in Kampala on 2 and 3 Decembe
 
 </div>
 
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN MoMo Uganda cross-border merchant payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN MoMo Launches Cross-Border Merchant Payments AcrossEA](https://www.galaxyfm.co.ug/2026/12/08/mtn-momo-launches-cross-border-merchant-payments-across-east-africa-and-china/)** — Galaxy FM, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Corridors to Kenya, Tanzania, Rwanda via M-Pesa, MTN Rwanda and TerraPay; China via Alipay.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -295,6 +455,14 @@ GovStack published an account on 9 November 2026 of HUSIKA, a platform that pass
 **[EAC and ESTDEV sign cooperation agreement to advance the development of regional cross-border public e-services](https://www.estdev.ee/en/articles/eac-and-estdev-sign-cooperation-agreement-advance-development-regional-cross-border-public)** — Estonian Centre for International Development (ESTDEV), 18 November 2026
 
 The EAC Secretariat and Estonia's ESTDEV signed a cooperation agreement under the EU-EAC DEEP Programme, announced by ESTDEV on 18 November 2026 without a signing date. ESTDEV is to develop use cases for cross-border data exchange and digital identity, and regulatory frameworks for cross-border public e-services. DEEP is co-funded by the EU, Germany, France and Estonia.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[East African Community Launches Digital Transformation and AI Strategies to Advance Regional Integration](https://www.ecofinagency.com/news-digital/0812-61624-east-african-community-launches-digital-transformation-and-ai-strategies-to-advance-regional-integration)** — Ecofin Agency, 8 December 2026
+
+EUR 28m Team Europe DEEP programme; EAC AI Alliance via GIZ; EACO counts 210.35m mobile-money subscriptions (2025).
 
 </div>
 
@@ -421,6 +589,36 @@ The European Union committed EUR 20 million in 2026 to a four-year Horn of Afric
 **[East Africa bets on digital systems to unlock cross-border trade](https://www.thecitizen.co.tz/tanzania/news/national/east-africa-bets-on-digital-systems-to-unlock-cross-border-trade-11242296)** — The Citizen, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Eastern Africa Regional Digital Integration Project (EARDIP, World Bank)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
