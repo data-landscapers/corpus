@@ -27,6 +27,7 @@ BFA,FASU,Burkina Faso,other,,,,2026-02-19-zero-zone-blanche-66-localites-tannoun
 BFA,Universal Access and Service Fund (FASU),FASU,ruralaccess,,government,,2026-08-19-dcd-burkina-faso-800-telecom-towers
 BFA,FASU (Fonds pour l'acces et le service universels),Burkina Faso,ruralaccess,,Government of Burkina Faso,,2024-08-30-bfa-le-burkina-faso-veut-couvrir-1-000-zones-blanches-en-trois-ans
 BFA,PACTDigital,Burkina Faso,ruralaccess,,Government of Burkina Faso,,2026-07-14-bfa-burkina-faso-to-extend-telecom-access-to-1-52-million-people
+BFA,Burkina Faso Digital Acceleration Project (PACTDIGITAL),Burkina Faso,ruralaccess,,Ministry of Digital Transition,,2026-12-08-bfa-world-bank-pactdigital-stalled
 BWA,Village Connectivity Project,Botswana,ruralaccess,,Ministry of Communications and Innovation,,2026-05-08-botswana-huawei-ict-congress-2026-itweb
 BWA,Universal Access and Service Fund (UASF),Botswana,ruralaccess,,BOCRA (Secretariat),,2025-03-01-uasf-annual-report-2024-25
 BWA,BoFiNet,Botswana,ruralaccess,national broadband provider,Government of Botswana,,2025-05-22-bwa-giga-school-connectivity-botswana
@@ -113,6 +114,7 @@ GHA,Rural Telephony Project,Ghana,other,,GIFEC,,2025-08-05-gha-fact-check-rashid
 GHA,Rural Telephony and Digital Inclusion Project,Rural Telephony and Digital Inclusion Project,ruralaccess,,Government of Ghana,,2025-12-11-gha-2026-budget-through-lens-of-communication-digital-transformation
 GHA,Rural Telephony Project,GHA,ruralaccess,,Ghana Investment Fund for Electronic Communications (GIFEC),,2026-12-05-gha-over-gh-1bn-needed-to-upgrade-2016-rural-telephony-sites-to-
 GHA,Rural Telephony and Digital Inclusion Project,Ghana,ruralaccess,,GIFEC,,2026-12-06-gha-gh45m-budget-allocation-inadequate-for-gifec-rural-4g-upgrade-plan
+GHA,rural connectivity projects,Ghana,ruralaccess,,Government of Ghana,,2026-12-08-ghana-girls-in-ict-oti-2026-closing
 GIN,Universal Service Fund (ANSUTEN),Guinea,ruralaccess,,ANSUTEN,,2025-07-22-mediaguinee-ansuten-rural-coverage-2030
 GIN,National GIS of white zones,Guinea,other,SFM Technologies GIS with dashboards,ANSUTEN,,2025-07-22-mediaguinee-ansuten-rural-coverage-2030
 GIN,R-CUN (digital skills training programme),Guinea,other,,ANSUTEN,,2026-10-07-gin-renforcement-des-capacites-a-l-usage-du-numerique-l-ansuten-lance-la-q
@@ -141,6 +143,7 @@ LSO,Community Digital Inclusion Model,Community Digital Learning Centres,ruralac
 LSO,Universal Service Fund,Lesotho,other,,,,2024-05-24-lso-new-tower-for-ha-tsepe
 MAR,Plan national pour le développement du haut et très haut débit (PNHD),Morocco,ruralaccess,,Ministry of Digital Transition and Administration Reform,,2026-04-21-mar-telquel-pnhd-phase1-10690-zones-vsat
 MAR,PNHD (National High and Very High Speed Plan),Morocco,ruralaccess,,Ministry of Digital Transition,second phase funded by the Universal Telecommunications Service Fund,2025-06-05-mar-morocco-partners-with-elon-musk-s-starlink-to-expand-rural-internet-ac
+MAR,Plan national de développement du haut débit,MAR,ruralaccess,,,,2026-12-07-mar-lematin-proximity-digital-service-points
 MDG,Digital and Energy Connectivity for Inclusion in Madagascar Project (DECIM),Madagascar,ruralaccess,,"Ministry of Digital Development, Digital Transformation, Posts and Telecommunications; ARTEC",national,2024-05-10-decim-restructuring-paper-rural-schools-connectivity
 MDG,national telecom expansion programme,Madagascar,ruralaccess,,"Ministry of Digital Development, Posts and Telecommunications","district, commune, fokontany",2026-07-07-madagascar-parliament-network-rollout-underserved-areas
 MDG,Intelsat and AMN rural sites,Madagascar,other,,Africa Mobile Networks,,2024-02-27-mdg-intelsat-amn-expand-rural-connectivity-in-madagascar
@@ -227,6 +230,8 @@ NGA,Emerging Technology Centre (OGITECH),Nigeria,other,,USPF,,2025-02-20-nga-usp
 NGA,Project BRIDGE,Nigeria,ruralaccess,fibre network,Bridge Open Access,national,2026-12-01-fg-targets-december-for-90-000km-fibre-rollout
 NGA,Incentive-Based Spectrum Investment Framework (IBSIF),"Proposed NCC framework, in development",ruralaccess,,Nigerian Communications Commission,,2026-12-05-nga-ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path
 NGA,Project BRIDGE,NGA,ruralaccess,open-access terrestrial fibre network,"Bridge Open Access Limited, majority privately owned; FMCIDE oversight",,2026-12-07-nga-project-bridge-imo-groundbreaking
+NGA,Digital Value Chain Infrastructure for Boosting Employment (D-VIBE) / Project BRIDGE,Nigeria,ruralaccess,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-08-nga-afdb-eoi-dvibe-knowledge-coordinator
+NGA,Building Resilient Digital Infrastructure for Growth (Project BRIDGE),Nigeria,ruralaccess,,Federal Government; Bridge Open Access Limited,,2026-12-06-nga-businessday-project-bridge-owerri
 RWA,Connect Rwanda,Rwanda,ruralaccess,,MINICT,phase 2,2024-03-19-rwa-rwanda-launches-connect-rwanda-program-phase-2-encourages-responsible
 SDN,Universal Service Fund,Sudan,ruralaccess,,TPRA,,2023-04-01-sdn-paradigm-londa-2022-sudan-universal-service
 SEN,FDSUT,SEN,other,,,,2026-09-11-sen-vibractu-starlink-fracture-numerique-sane
@@ -285,6 +290,7 @@ UGA,National Data Transmission Backbone Infrastructure Phase V,Uganda,ruralacces
 UGA,UCUSAF,Uganda Communications Universal Service and Access Fund,ruralaccess,,Government of Uganda,,2026-11-11-uga-itu-pp26-policy-statement-uganda
 UGA,Universal Access Fund,Universal Access Fund,ruralaccess,,Uganda Communications Commission,,2026-11-11-uga-uganda-highlights-digital-transformation-agenda-at-itu-confe
 UGA,ICT4Farmers,Uganda,other,toll-free telephone service,,,2026-12-06-ken-agricultural-extension-digital-age-opinion
+UGA,Paratus Essential Access,Starlink service at preferential pricing for organisations in rural and underserved communities,other,Starlink,Paratus Uganda,,2026-12-08-paratus-uganda-essential-access-starlink
 ZAF,SA Connect,South Africa,ruralaccess,,government,,2026-10-10-zaf-sundaytimes-usaasa-needy-person-digital-subsidy-consultation
 ZAF,needy person digital subsidy consultation (Electronic Communications Act s. 88),South Africa,other,,Usaasa,,2026-10-10-zaf-sundaytimes-usaasa-needy-person-digital-subsidy-consultation
 ZAF,Universal Service and Access Fund (USAF),South Africa,ruralaccess,,USAASA,,2026-10-05-usaasa-usaf-manual-approved
