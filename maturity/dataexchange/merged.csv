@@ -63,6 +63,7 @@ BFA,2026-07-13-pactdigital-1000-white-zones-2026,,2026-10-19
 BFA,2026-09-02-ghana-burkina-faso-flood-data-sharing-av-stec,,2026-10-19
 BFA,2026-10-16-bic-uemoa-8e-rencontre-annuelle-donnees-credit,,2026-10-19
 BFA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+BFA,2026-12-08-bfa-world-bank-pactdigital-stalled,,2026-12-09
 BWA,2025-10-17-bwa-digital-services-act-2025,,2026-10-19
 BWA,2025-12-02-bwa-case-study-botswana-1gov-platform-assessment,,2026-11-12
 BWA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -72,6 +73,7 @@ BWA,2026-09-11-bwa-businesstechafrica-national-ekyc,,2026-12-02
 BWA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 BWA,2026-11-26-bwa-botswana-moves-to-establish-national-data-exchange-hub,,2026-11-28
 BWA,2026-11-28-botswana-plans-national-data-exchange-hub-as-it-readies-data-policy-for-ai-era,,2026-12-02
+BWA,2026-12-07-bwa-korea-address-system-mou,,2026-12-09
 CAF,2025-09-02-worldbank-pgnsp-procurement-plan-interoperabilite,,2026-10-19
 CAF,2025-11-20-caf-developmentaid-pgnsp-interoperabilite-tender,,2026-10-19
 CAF,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -119,6 +121,7 @@ CMR,2026-09-17-cmr-cameroonpress-fichier-solde-5971-agents-non-residents,,2026-1
 CMR,2026-10-02-ccima-certificat-origine-electronique-chine-exportateurs-camerounais,,2026-11-07
 CMR,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-21
 CMR,2026-11-03-cmr-sant-num-rique-le-cameroun-acc-l-re-l-interconnexion-de-ses-syst-mes-d,,2026-11-05
+CMR,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation,,2026-12-09
 COD,2024-05-04-cod-le-pnud-et-la-revolution-numerique-dans-le-secteur-de-la-justice-en-rd,,2026-11-12
 COD,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 COD,2026-05-01-cod-onip-id4africa-ecosysteme-identite-legale-rdc,,2026-10-19
@@ -137,6 +140,8 @@ COD,2026-10-31-iati-xm-dac-41301-766203-rwanda-fruit-tree-digital-monitoring,,20
 COD,2026-11-06-cod-justice-en-rdc-digitalisation-des-recettes-judiciaires-pnud-union-europeenne,,2026-11-07
 COD,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 COD,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa,,2026-11-30
+COD,2026-12-04-cod-economie-numerique-l-ance-fait-de-rdc-pass-une-autorite-d-enregistrement-princip,,2026-12-09
+COD,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale,,2026-12-09
 COG,2025-12-05-cog-module-fiscalite-sivl-mfbpp,,2026-10-19
 COG,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 COG,2025-12-19-smart-africa-ascend-sadx-pilot,,2026-10-19
@@ -256,8 +261,10 @@ GAB,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wi
 GAB,2026-10-17-gab-identite-numerique-quand-pourra-t-on-faire-une-demarche-sans-redonner-ses-papier,,2026-10-19
 GAB,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 GAB,2026-11-06-gin-a-bakou-le-gabon-et-la-guinee-se-rapprochent-pour-moderniser,,2026-11-07
+GAB,2026-12-02-gab-moukoumbi-interpol-audience-nexus-platform,,2026-12-09
 GHA,2024-01-01 Ghana national data exchange case study (Digital Impact Alliance),,2026-10-19
 GHA,2024-03-14-gha-bawumia-launches-ghana-card-number-at-birth,,2026-10-23
+GHA,2024-04-06-gha-implementing-instant-payments-in-ghana,,2026-12-09
 GHA,2025-05-27-gha-dial-adli-data-exchange-exemplars,,2026-10-19
 GHA,2025-10-23-gha-nita-data-harmonisation-bill-consultation,,2026-10-19
 GHA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -324,6 +331,7 @@ KEN,2026-09-23-ken-techweez-manual-backend-interoperability,,2026-10-19
 KEN,2026-10-08-ken-nation-iebc-id-data-voter-targets,,2026-11-02
 KEN,2026-10-22-ken-kenya-ict-authority-signs-ai-data-cooperation-agreement-with,,2026-10-23
 KEN,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+KEN,2026-12-03-ken-theafricandaily-estonia-digital-ties,,2026-12-09
 LBR,2025-11-03-lbr-liberia-joins-regional-digital-trade-drive-as-ecowas-launches-sigmat-c,,2026-10-27
 LBR,2025-11-06-liberia-great-project-implementation-status-results-report-seq3,,2026-10-19
 LBR,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -357,6 +365,7 @@ LSO,2026-07-05-lso-au-hails-iec-over-election-reforms,,2026-11-05
 LSO,2026-08-25-swazi24-lesotho-national-single-window-launch,,2026-12-02
 LSO,2026-10-21-lso-the-government-of-lesotho-remains-committed-to-strengthening-secure-da,,2026-10-24
 LSO,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+LSO,2026-12-03-lso-newsday-national-single-window-mou,,2026-12-09
 MAR,2018-07-01-oecd-revue-gouvernement-numerique-maroc,,2026-11-11
 MAR,2022-09-07-morocco-e-government-interoperability-platform,,2026-10-19
 MAR,2024-01-16-mar-administration-numerique-170-000-operations-rsu-sont-enregistrees-quot,,2026-10-29
@@ -377,6 +386,9 @@ MAR,2026-11-10-mar-ahmed-rahhou-annonce-une-ia-en-darija-en-commission-parlemen,
 MAR,2026-11-16-mar-mmsp-rahhou-oral-questions-ai-data-exchange,,2026-11-21
 MAR,2026-11-24-mar-pr-sentation-du-projet-de-budget-sectoriel-2027-du-minist-re-de-l-inte,,2026-11-28
 MAR,2026-11-26-mar-protection-sociale-la-cmr-et-trois-mutuelles-sallient-pour-simplifier-les-d,,2026-11-28
+MAR,2026-12-06-mar-telquel-national-open-source-llm-2027,,2026-12-09
+MAR,2026-12-07-mar-lematin-proximity-digital-service-points,,2026-12-09
+MAR,2026-12-08-mar-le360-five-measures-digital-administration,,2026-12-09
 MDG,2022-11-14-ugd-cadre-interoperabilite,,2026-10-19
 MDG,2023-10-10-worldbank-legal-identity-madagascar-namibia,,2026-10-19
 MDG,2023-12-21-mdg-implementation-status-and-results-report-digital-governance-and-identi,,2026-11-12
@@ -421,6 +433,7 @@ MOZ,2026-12-01-moz-cabinet-tax-system-ppp-data-governance-policy,,2026-12-02
 MOZ,2026-12-02-moz-intic-interoperability-framework-regulation-approved,,2026-12-02
 MRT,2024-01-01-mrt-avis-general-de-passation-des-marches-du-projet-regional-d-integration,,2026-11-11
 MRT,2025-01-01-mrt-tfad-trade-facilitation-agreement-database-mauritania-article-10-4-sin,,2026-10-27
+MRT,2025-01-16-mrt-moov-money-mauritel-gimtel-interconnexion-applications-bancaires,,2026-12-09
 MRT,2025-08-05-mrt-de-grands-projets-porteurs-de-modernisation-de-l-administration,,2026-10-26
 MRT,2025-11-19-mrt-009-2025,,2026-10-30
 MRT,2025-12-18-ami-dgsn-wapis-62-mahatta-farliya-shurta-darak-jamarik,,2026-11-13
@@ -434,6 +447,7 @@ MRT,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wi
 MRT,2026-10-13-mrt-bluesquare-health-system-interoperability-lessons,,2026-11-07
 MRT,2026-10-27-mrt-how-many-systems-is-your-national-health-program-really-connecting,,2026-11-07
 MRT,2026-10-30-ben-e-gouvernance-le-benin-et-la-mauritanie-a-l-ecole-estonienne-et-vice-v,,2026-11-01
+MRT,2026-12-03-mrt-private-sector-consultation-digital-charter-ai-priorities,,2026-12-09
 MUS,2016-08-01-infohighway-data-sharing-platform,,2026-10-19
 MUS,2026-07-27-lexpress-finance-bill-etat-pilote-par-les-donnees,,2026-10-19
 MUS,2026-11-01-mus-essaimer-plutot-que-centraliser,,2026-11-02
@@ -532,6 +546,7 @@ SDN,2026-10-14-sdn-digital-transformation-authority-first-federal-state-council-
 SDN,2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government,,2026-11-28
 SDN,2026-11-10-sdn-banking-reform-customer-data-protection,,2026-11-13
 SDN,2026-11-11-sdn-baldna-portal-home-and-login-national-id-sudapass,,2026-11-12
+SDN,2026-12-05-sdn-sudan-and-the-transition-toward-a-digital-future,,2026-12-09
 SEN,2024-02-02-sen-osiris-dossier-patient-unique-partage,,2026-10-19
 SEN,2024-06-05-sen-20-ans-de-orbus-l-heure-de-chanter-les-merites-de-la-dematerialisation,,2026-10-27
 SEN,2024-07-25-crs-301-20240104720001-2024-data-innovation-centre-for-artificial-intelligence,,2026-11-07
@@ -560,6 +575,9 @@ SEN,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation
 SEN,2026-11-26-xwa-linfodrome-nff-cotonou-pi-spi-fintechs-uemoa-portefeuille-electronique,,2026-11-28
 SEN,2026-11-27-sen-new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investi,,2026-11-30
 SEN,2026-11-28-xwa-fintech-linteroperabilite-a-lepreuve-des-usages,,2026-12-02
+SEN,2026-12-04-sen-senegal-adopts-national-framework-to-link-digital-health-systems,,2026-12-09
+SEN,2026-12-07-sen-connect-amo-interoperability-platform,,2026-12-09
+SEN,2026-12-07-sen-cosec-douanes-electronic-data-cooperation,,2026-12-09
 SLE,2024-05-15-ncra-mocti-digital-governance-mou,,2026-10-19
 SLE,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank),,2026-10-19
 SLE,2025-07-01-sle-ministry-of-finance-ends-two-day-stakeholder-engagement-on-public-fina,,2026-11-11
@@ -572,6 +590,7 @@ SLE,2026-10-02-sle-slpha-debunks-midnight-clearance-allegation-announces-single-
 SLE,2026-10-05-sle-jendema-border-prepares-for-asycuda-world-go-live,,2026-12-02
 SLE,2026-10-20-sle-deputy-finance-minister-opens-aml-cft-database-talks,,2026-10-26
 SLE,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+SLE,2026-12-03-sle-rfp-firm-for-agriculture-digital-public-infrastructure-dpi,,2026-12-09
 SOM,2024-09-29-som-govstack-digital-leaders-spotlight-somalia,,2026-10-19
 SOM,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SOM,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability,,2026-10-19
@@ -734,3 +753,5 @@ ZWE,2026-11-12-zwe-transforming-public-services-through-one-digital-ecosystem,,2
 ZWE,2026-11-13-zwe-undp-hie-architecture-core-platform-rfp,,2026-11-15
 ZWE,2026-11-13-zwe-undp-shared-health-record-registries-hie-rfp,,2026-11-15
 ZWE,2026-11-19-zwe-ict-ministry-gets-zig1-billion-in-2027-budget,,2026-11-21
+ZWE,2026-11-25-zwe-government-launches-system-to-improve-labour-market-planning,,2026-12-09
+ZWE,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics,,2026-12-09

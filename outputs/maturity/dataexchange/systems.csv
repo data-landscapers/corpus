@@ -85,6 +85,9 @@ CMR,national interoperability infrastructure,Cameroon,exchange,,,,2026-08-21-bio
 CMR,CNEF IT platform,Cameroon,other,,CNEF,,2023-06-07-cnef-essential-actor-for-financial-inclusion-in-cameroun
 CMR,"plateforme nationale d'interoperabilite (OpenHIM, OpenFn)",Cameroon,other,"OpenHIM, OpenFn on a server at CAMTEL",Ministry of Public Health,,2026-11-03-cmr-sant-num-rique-le-cameroun-acc-l-re-l-interconnexion-de-ses-syst-mes-d
 CMR,RESUC,CMR,other,,,,2025-10-27-across-21-countries-shared-journey-inclusive-digital-social-protection
+CMR,e-GUCE,e-GUCE platform (Single Window for Foreign Trade Operations),other,,,,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation
+CMR,CAMCIS,Customs Information System (CAMCIS),other,,,,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation
+CMR,CIVIC,Programme for the Control and Identification of Vehicles Imported into Cameroon,other,,,,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation
 COD,RDC-PASS,DRC,other,,Ministry of Digital Economy,,2026-09-30-cod-agenceecofin-rdc-strategies-identite-numerique-cybersecurite
 COD,Guichet numérique,DRC,other,,,,2026-09-30-cod-agenceecofin-rdc-strategies-identite-numerique-cybersecurite
 COD,"Data-sharing platform (planned, Digital Transformation Project)",DR Congo,exchange,,"Ministry of Post, Telecommunications and Digital Affairs (MPTN) unit",,2026-05-06-drc-seeks-consultant-digital-transformation-dpi-biometricupdate
@@ -182,6 +185,7 @@ GAB,government messaging system,Gabon,other,,,,2026-09-09-techafricanews-gabon-f
 GAB,government interoperability platform,Gabon,exchange,,CN-TIPPEE (Digital Gabon project implementing agency),,2024-12-19-world-bank-digital-gabon-isr-seq7
 GAB,plateforme d'interopérabilité de l'État,plateforme d'interopérabilité de l'État,other,,Gabon Digital programme,,2026-10-17-gab-identite-numerique-quand-pourra-t-on-faire-une-demarche-sans-redonner-ses-papier
 GAB,Interoperability Platform (IoP),Gabon,exchange,,Gabonese Republic,,2026-07-16-gab-p175987-amendment-letter-loan-agreement-digital-gabon
+GAB,NEXUS,Gabon,other,INTERPOL,INTERPOL,,2026-12-02-gab-moukoumbi-interpol-audience-nexus-platform
 GHA,eGIF national data-exchange hub,Ghana,exchange,,Ministry of Communications and Digitalisation,,2024-01-01 Ghana national data exchange case study (Digital Impact Alliance)
 GHA,Ghana.gov,Ghana,other,,,,2024-01-01 Ghana national data exchange case study (Digital Impact Alliance)
 GHA,Smart Africa Data Exchange (SADX),Ghana,other,,Smart Africa,,2025-12-19-smart-africa-ascend-sadx-pilot
@@ -263,6 +267,7 @@ MAR,plateforme nationale d'interopérabilité,plateforme nationale d'interopéra
 MAR,GISRE,Morocco,exchange,GISRE,ADD,,2025-04-13-mar-add-silence-on-digitalise
 MAR,plateforme numérique commune d'interconnexion,Morocco,exchange,,Ministry of Digital Transition,,2024-01-16-mar-administration-numerique-170-000-operations-rsu-sont-enregistrees-quot
 MAR,CMR-mutuelles secure data exchange platform,Morocco,exchange,secure digital platform,"CMR with MGEN, MGPAP and OMFAM",,2026-11-26-mar-protection-sociale-la-cmr-et-trois-mutuelles-sallient-pour-simplifier-les-d
+MAR,plateforme nationale d'échange de données entre administrations,MAR,exchange,,,,2026-12-07-mar-lematin-proximity-digital-service-points
 MDG,Rahaka,Madagascar,exchange,X-Road,UGD (Unite de gouvernance digitale),,2026-04-29-newsmada-rahaka-interoperability-platform-launch
 MDG,national interoperability platform,Madagascar,exchange,X-Road (or equivalent) required of bidders,"Digital Governance Unit (UGD), PRODIGY project",,2025-08-28 Madagascar seeks firm to expand digital interoperability platform
 MDG,Orinasa interoperable ecosystem,Madagascar,exchange,,Digital Governance Unit (UGD),,2022-11-14-ugd-cadre-interoperabilite
@@ -421,6 +426,10 @@ SEN,APPEL,Senegal,other,e-procurement platform,ARCOP,,2026-11-24-sen-articulatio
 SEN,SYSBUDGED,Senegal,other,budget information system,Direction generale du Budget,,2026-11-24-sen-articulation-entre-planification-des-marches-et-programmation-budgetai
 SEN,X-Road,Senegal,other,X-Road,Ministry of Telecommunications and Digital,,2026-11-27-sen-new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investi
 SEN,Guichet Unique (ORBUS INFINITY),Senegal,other,ORBUS INFINITY,GAINDE 2000 / Port Autonome de Dakar / Customs,,2025-06-03-sen-modernisation-et-digitalisation-des-procedures-la-douane-et-le-port-au
+SEN,National Interoperability Framework for Health Information Systems (CISIS),Senegal,other,,Ministry of Health and Public Hygiene (CSSDOS),,2026-12-04-sen-senegal-adopts-national-framework-to-link-digital-health-systems
+SEN,Connect-AMO,Plateforme d'interopérabilité de l'Assurance maladie obligatoire,other,,ICAMO,,2026-12-07-sen-connect-amo-interoperability-platform
+SEN,GAINDE,manifeste GAINDE,other,,,,2026-12-07-sen-cosec-douanes-electronic-data-cooperation
+SEN,BESC,Bordereau électronique de suivi des cargaisons,other,,,,2026-12-07-sen-cosec-douanes-electronic-data-cooperation
 SLE,national Data Exchange Layer (X-Road based),Sierra Leone,exchange,X-Road,Ministry of Finance,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,Government Service Bus prototype,Sierra Leone,exchange,X-Road or another open-source platform,Ministry of Finance,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,Government Service Bus,Sierra Leone,exchange,,,,2026-05-20-sierra-leone-mof-reoi-municipal-property-tax-system-bo-koidu
@@ -431,6 +440,7 @@ SLE,Government Service Bus,Sierra Leone,exchange,,Ministry of Finance,PFM system
 SLE,Government Service Bus (GSB) based on X-Road,Sierra Leone,exchange,X-Road,,,2025-12-18-worldbank-govtech-dataset-dec2025
 SLE,ASYCUDA World,Sierra Leone,other,ASYCUDA World,National Revenue Authority,,2026-10-05-sle-jendema-border-prepares-for-asycuda-world-go-live
 SLE,Sierra Leone National Single Window (SLNSW),Sierra Leone,other,BOT single window,Government / Blueribbon Solutions SL,,2026-06-15-sle-parliament-ratifies-passes-merchant-shipping-act-2026
+SLE,farmer registry,Sierra Leone,other,,,,2026-12-03-sle-rfp-firm-for-agriculture-digital-public-infrastructure-dpi
 SOM,Central data exchange platform (PFM),Somalia,exchange,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Federal Government of Somalia,,2026-08-10-somalia-auditor-general-fmis-systems-fragmentation
@@ -586,3 +596,4 @@ ZWE,Ndarama Enterprise Resource Planning system,Zimbabwe,other,,"Ministry of ICT
 ZWE,Government Service Bus,Government Service Bus,other,,"Ministry of ICT, Postal and Courier Services",,2026-05-11-zwe-government-orders-ministries-to-integrate-ict-systems
 ZWE,OpenHIM,OpenHIM Zimbabwe,exchange,OpenHIM,Ministry of Health and Child Care,,2026-06-30-zwe-improving-reporting-of-morbidity-and-cause-of-death-in-zimbabwe-with-d
 ZWE,Zimbabwe Government Data Exchange,Zimbabwe,exchange,,"Ministry of ICT, Postal and Courier Services",,2026-11-19-zwe-ict-ministry-gets-zig1-billion-in-2027-budget
+ZWE,National Health Data Warehouse (NHDWH),Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics
