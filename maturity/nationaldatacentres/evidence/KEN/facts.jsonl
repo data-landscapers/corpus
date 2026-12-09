@@ -120,3 +120,11 @@
 {"n": 565, "slug": "2026-12-01-paratus-expands-cloud-services-for-kenyan-businesses", "facts": [], "systems": [], "note": "Ownership of the Paratus Cloud facility is not stated."}
 {"n": 566, "slug": "2026-12-02-civ-caf-2026-souverainete-numerique-proteger-les-donnees-critiques-sans-fr", "facts": [], "systems": [], "note": "Document names no nationally owned data centre for hire."}
 {"n": 571, "slug": "2026-12-05-zaf-ai-data-centre-incentives-roundtable", "facts": [], "systems": [], "note": "No data centre's ownership is stated."}
+{"n": 573, "slug": "2026-12-05-ken-kenya-tenders-world-bank-funded-government-cyber-defence-hub", "facts": [], "systems": [], "note": "No nationally owned data centre for hire stated."}
+{"n": 574, "slug": "2026-12-04-ken-iafrica-kenyan-senate-committee-shelving-ai-bill", "facts": [], "systems": [], "note": "No data centre stated."}
+{"n": 575, "slug": "2026-11-17-ken-ict-authority-rfp-government-security-operations-center", "facts": [], "systems": [], "note": "No data centre for hire or its owner is stated."}
+{"n": 576, "slug": "2026-12-04-xaf-who-governs-ai-in-africa", "facts": [], "systems": [], "note": "Not named."}
+{"n": 578, "slug": "2026-12-07-ken-kenya-power-seeks-isps-lease-fibre", "facts": [], "systems": [{"system": "Kenya Power colocation facilities in substations", "country_label": "colocation facilities", "class": "other", "platform": "", "owner": "Kenya Power", "tiers": ""}], "note": "Colocation facilities are only being set up; no nationally owned data centre for hire in service is stated."}
+{"n": 581, "slug": "2026-12-08-ken-igad-advances-regional-digital-integration", "facts": [], "systems": [], "note": "No nationally owned data centre in service or state hosting stated."}
+{"n": 582, "slug": "2026-12-08-ken-mt-kenya-ai-infrastructure-hub-opinion", "facts": [], "systems": [], "note": "No data centre is stated to be nationally owned and for hire."}
+{"n": 583, "slug": "2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026", "facts": [], "systems": [], "note": "No data centre in the country is stated."}

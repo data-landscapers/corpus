@@ -60,3 +60,6 @@
 {"n": 190, "slug": "2026-10-01-cmr-intelligence-artificielle-au-cameroun", "facts": [], "systems": [], "note": "No national data centre is stated."}
 {"n": 192, "slug": "2026-11-23-cmr-lamericain-cybastion-inspecte-le-site-de-son-futur-data-center-a-doual", "facts": [], "systems": [], "note": "Planned US-owned data centre, not in service and not nationally owned."}
 {"n": 196, "slug": "2026-11-30-cmr-coupures-internet-camtel-propose-une-solution-de-secours-aux-banques-c", "facts": [], "systems": [], "note": "stage 4c: not a fact about the country: held already, plan or event after the as-at, or no date"}
+{"n": 200, "slug": "2026-12-04-cmr-connectivite-bancaire-camtel-et-l-apeccam-coalisent", "facts": [], "systems": [], "note": "Zamengoe is called national but the document states no ownership."}
+{"n": 201, "slug": "2026-12-08-cmr-dgi-liaisons-satellitaires-kfw", "facts": [], "systems": [{"system": "DGI data centres (two)", "country_label": "Cameroon", "class": "other", "platform": "", "owner": "Direction générale des impôts", "tiers": ""}], "note": "The tax directorate's two data centres are not said to be for hire."}
+{"n": 202, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No data centre or its ownership stated."}

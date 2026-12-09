@@ -22,6 +22,7 @@ AGO,Centro Informatico Seguro #2 (CIS II),Angola,other,,EMIS,Tier III Constructe
 AGO,national data center and government cloud,national data center and government cloud,other,,"Ministry of Telecommunications, Information Technologies and Social Communication",,2026-04-29-ago-angola-launches-national-data-center-to-support-digital-strategy
 AGO,Government's Data Center and Cloud,Angola,datacentre,,Government,national,2026-04-28-ago-new-government-data-center-reinforces-the-country-s-digital-sovereignt
 AGO,Clouds2Africa Luanda-02 node,"Clouds2Africa, Luanda-02",other,Clouds2Africa,Angola Cables,,2025-11-30-ago-angola-cables-anuncia-kubernetes-e-prepara-gpus-para-inteligencia-arti
+AGO,Data centre for the Cadastro Mineiro Digital Angolano,stated ready; serves the mining cadastre,other,,,,2026-12-07-ago-cadastro-mineiro-digital
 BDI,BBS national data center,national data center,datacentre,,Burundi Backbone System (BBS),level-3 (not stated as Uptime or TIA-942),2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,Burundi IXP,Burundi Internet Exchange Point,other,,BBS,,2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,OBR data center,,other,,Burundi Revenue Authority (OBR),,2020-01-01-world-bank-burundi-digital-economy-assessment
@@ -156,6 +157,7 @@ CMR,Sovereign Government Cloud for Cameroon,CMR,other,,,,2025-12-05-ethio-teleco
 CMR,ST Digital Douala datacentre,Cameroon,datacentre,"sovereign cloud, AI equipment",ST Digital (described as a local firm),Tier 3,2025-07-16 Cameroon taps ST Digital to lead National AI Strategy (SNIA)
 CMR,Zamengoue data center,Zamengoue Tier III data center,other,,CAMTEL,Tier III,2026-09-12-cmr-suivi-des-recommandations-du-forum-national-sur-la-cybersecurite-et-la
 CMR,Zamengoue Data Center,Cameroon,datacentre,,Camtel,,2026-06-01-cmr-digital-sovereignty-public-applauds-strides-of-camtel-s-zamengoue-data
+CMR,DGI data centres (two),Cameroon,other,,Direction générale des impôts,,2026-12-08-cmr-dgi-liaisons-satellitaires-kfw
 COD,Raxio DRC1,"Raxio DRC1, Limete, Kinshasa",datacentre,,Raxio Group,Tier III,2026-07-14 Raxio raises data centre funding
 COD,Raxio DRC1,"Raxio DRC1, Limete, Kinshasa",datacentre,,Raxio Group,Tier III,2026-06-27-decrypteco-lubumbashi-data-center-lofoy-unh
 COD,"OADC Silikin Village, Kinshasa",OADC Kinshasa,datacentre,,Open Access Data Centres,,2026-06-27-decrypteco-lubumbashi-data-center-lofoy-unh
@@ -202,6 +204,7 @@ COG,"Congo national data centre (Brazzaville, Bacongo)",Congo,datacentre,,State 
 COG,National data centre of Brazzaville,Brazzaville national data centre,datacentre,,state,Tier III,2026-08-04-cog-congo-numerique-le-pays-determine-a-renforcer-sa-souverainete-informat
 COG,ARPCE Pointe-Noire Tier 3+ data centre,Congo,datacentre,,"ARPCE, for the State",Tier 3+,2024-02-29-cog-economie-numerique-denis-sassou-n-guesso-connecte-le-congo-au-cable-2a
 COG,"Ministry of Finance data centres (Brazzaville, Pointe-Noire)",Congo,datacentre,,Ministry of Finance,,2025-12-06-cog-le-sivl-est-un-instrument-de-transformation-et-un-pilier-de-la-perform
+COG,Data Center national,COG,other,,,,2026-12-03-cog-wb-patn-ami-delivery-unit-advisory-firm
 COM,Comores Câbles data centre,Centre de données,datacentre,,Comores Câbles,,2026-01-01-comores-cables-technologies
 COM,Neutral data centre (under construction),data center neutre,other,,Comores Câbles,,2026-01-01-comores-cables-technologies
 COM,Data Center of the Public Administration,Data Center of the Public Administration,datacentre,,ANADEN and Comores Câbles (co-managed),"described as Tier 3, unattributed",2024-01-01-digwatch-comoros-country-profile
@@ -314,6 +317,9 @@ EGY,State main data centre (G-Cloud and B-Cloud),Egypt,datacentre,government clo
 EGY,state's main data centre at the Strategic Command,Egypt,datacentre,G-cloud and P-cloud,Egyptian state,,2026-04-01-egy-egypt-s-premier-inspects-new-capital-command-centre-managing-middle-ea
 EGY,Raya Data Center,Raya Data Center,datacentre,,"Raya IT 60%, Africa50 40%",,2026-11-29-egy-raya-qabida-targets-20-percent-of-egypt-data-centre-market
 EGY,GPX Egypt,Egypt,datacentre,,GPX Egypt (being acquired by Raya Data Center),,2026-11-29-raya-holding-egy-2026-gpx-egypt-acquisition
+EGY,Link Datacenter,Egypt,datacentre,,,,2026-12-07-egy-cubic-link-datacenter-sovereign-ai-financial-services
+EGY,Data Center Project (up to 100 MW),MoU of 7 December 2026 to study its grid supply,other,,,,2026-12-07-egy-eetc-hassan-allam-data-centre-power-mou
+EGY,Africa Data Centers Egypt,Egypt,other,,"Vodafone Business, Elsewedy Electric and Cassava Technologies partnership",,2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026
 ERI,Eritel Datacenters,Eritel's Datacenters,datacentre,,Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ERI,Eritel Nextcloud,Eritel Private Cloud Services,other,Nextcloud,Eritel Telecom Corporation,Platinum; Gold; Silver,2026-08-31-eritel-private-cloud-services
 ETH,RFETH-MDC01,RFETH-MDC01,datacentre,,Redfox Solutions,,2022-09-20-dcd-safaricom-ethiopia-ict-park-data-center-redfox-live
@@ -512,6 +518,7 @@ KEN,Nxtra data centre (Airtel Kenya),Kenya,other,,Airtel Kenya,,2026-11-02-airte
 KEN,National Data Centre at Konza Technopolis,National Data Centre,datacentre,"cloud-based, tier 3",Government of Kenya,3,2024-06-01-ken-kippra-leveraging-digitalization-public-service-delivery
 KEN,Konza Data Center,Kenya,datacentre,,Konza Technopolis Development Authority,,2025-07-08-ken-konza-cloud-partners
 KEN,iXAfrica NBOX1 Nairobi Campus,Kenya,datacentre,,iXAfrica,,2026-11-27-ken-vodafone-to-triple-safaricoms-data-center-footprint-to-35mw
+KEN,Kenya Power colocation facilities in substations,colocation facilities,other,,Kenya Power,,2026-12-07-ken-kenya-power-seeks-isps-lease-fibre
 LBR,LIBTELCO data centre,LIBTELCO data centre,datacentre,,LIBTELCO,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,CBL data centre (Virginia),,other,,Central Bank of Liberia,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,NASSCorp data centre,,other,,NASSCorp,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
@@ -597,6 +604,7 @@ MOZ,Raxio Mozambique data centre,Raxio Mozambique data centre,datacentre,,Raxio 
 MOZ,Raxio MZ1,Raxio Mozambique,datacentre,,Raxio Group,,2026-07-23-raxio-afr-ix-data-centres-angola-mozambique
 MOZ,Centro de Dados e Cloud Soberana,MOZ,other,,ATDI (planned priority of the 2026-2029 operational plan),,2026-09-15-moz-mznews-atdi-plano-operacional-transformacao-digital-2026-2029
 MOZ,Centro de Dados do Governo,MOZ,other,,Government of Mozambique,,2025-05-08-intic-inteligencia-artificial-desafios-e-oportunidades-para-mocambique
+MOZ,MoRENet data centre,MoRENet's data centre,other,,MoRENet,,2026-12-08-gnb-wacren-rnep-gw-learns-from-morenet
 MRT,Nouakchott National Data Centre,Nouakchott National Data Centre,datacentre,,Government of Mauritania,Tier III,2025-05-08-ami-inauguration-data-center-nouakchott-1372m2-100-baies
 MRT,Nouakchott Data Centre,Centre de Données de Nouakchott,datacentre,,,Tier III,2025-05-08-ami-inauguration-data-center-nouakchott-1372m2-100-baies
 MRT,Nouakchott national data centre,,datacentre,,Government of Mauritania,,2026-02-10-digital-economy-country-commercial-guide-tradegov
@@ -670,6 +678,8 @@ NAM,National Data Centre,NAM,other,,Government of Namibia (MICT),,2026-09-25-nam
 NAM,National Data Centre,NAM,other,,Government of Namibia (MICT),,2026-07-08 China funds Namibia digital infrastructure
 NAM,National Data Centre,NAM,other,,Government of Namibia (MICT),,2026-07-08-nandi-ndaitwah-pushes-ai-jobs-huawei-talks-namibian
 NAM,National Data Centre,NAM,other,,"Government of Namibia (MICT, OPM)",,2025-09-20-namibia-cabinet-ict-directives-national-data-centre
+NAM,MTC data centre,Namibia,datacentre,,MTC,,2026-12-07-nam-mtc-data-centre-oil-gas
+NAM,MTC data centre,Existing data centre upgraded in FY2026; second phase begun,other,,Mobile Telecommunications Limited (MTC),,2026-12-07-nam-mtc-shift-to-enterprise-technology
 NER,"National Datacenter, PK5, Niamey II",NER,other,,Ministere de la Poste et des Nouvelles Technologies de l'Information (project promoter; DTS project),,2022-08-01-bnee-eies-datacenter-pk5-niamey
 NER,national data centre for public data,Niger,other,,government,,2026-03-16-ner-numerique-le-niger-veut-devenir-un-hub-sous-regional
 NGA,Galaxy Cloud Platform (GxCP),GxCP,datacentre,,Galaxy Backbone Limited,"Tier III and Tier IV (Uptime-certified, per article)",2026-05-05-gbb-ondi-subsidised-sovereign-cloud-startups
@@ -844,6 +854,7 @@ NGA,"Galaxy Backbone data centre, Abuja",Galaxy Backbone data centre,datacentre,
 NGA,"AFRIDATA Nigeria data centres (Lagos, Delta)",Nigeria,other,,AFRIDATA,Lagos designed to Tier IV,2026-10-28-nga-afridata-agency-sign-1-87m-grant-for-nigerian-data-centre-study
 NGA,Galaxy Backbone,Galaxy Backbone Limited,datacentre,,Government of Nigeria (state-owned company),,2025-08-19-nga-fg-orders-mdas-to-migrate-foreign-hosting-to-galaxy-backbone-in-digita
 NGA,"Galaxy platform (Nigerian government cloud, data centres in Abuja and Kano)",Nigeria,other,,Galaxy Backbone Ltd,,2024-10-02-nga-nigerian-government-ensures-data-sovereignty-with-local-cloud-hosting
+NGA,Digital Realty's data centre in Lagos,Nigeria,datacentre,,Digital Realty,,2026-12-05-nga-akamai-makes-quiet-entry-into-nigeria-with-lagos-data-centre-deploymen
 RWA,Africa Data Centres,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,PAIX,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,Horus Labs GPU cluster,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
@@ -864,6 +875,7 @@ SDN,Sudatel data center,Sudatel data center,datacentre,,Sudatel,,2025-04-05-suda
 SDN,Tax Authority Tower data center,Tax Authority data center,other,,Sudan Taxation Chamber,,2025-04-05-sudan-tax-chamber-core-system-projects
 SDN,Red Sea University data centre,Sudan,other,,Red Sea University,,2024-08-23-sdn-sudren-university-network-restored-from-red-sea-university
 SDN,State data centre,State data centre (Khartoum),other,,Ministry of Digital Transformation and Communications,,2025-10-13-sdn-cabinet-approves-cybercrime-amendment-state-data-centre-restored
+SDN,Tax and customs data centre,مركز بيانات خاص بالضرائب والجمارك,other,,state,,2026-12-08-sdn-tax-chamber-baladna-einvoicing-2027-budget
 SEN,STELLARIX Senegal data centre,STELLARIX Senegal,datacentre,,STELLARIX (AXIAN Group),,2026-10-02-sen-techafricanews-stellarix-data-centre-expansion
 SEN,"STELLARIX Senegal data centre, Diamniadio",datacenter tiers 3 Stellarix,datacentre,,Stellarix Senegal (Axian),,2025-10-27-aps-stellarix-senegal-datacenter-diamniadio
 SEN,Senegal Numerique and Senegal Connect government facilities,,other,,Senegal Numerique (ex-ADIE); Senegal Connect,,2025-07-01-xalam-d4d-data-centre-market-brief-senegal-2025
@@ -1231,6 +1243,8 @@ ZAF,Teraco data centres,South Africa,datacentre,,Teraco,,2026-02-01-zaf-teraco-c
 ZAF,Teraco data centres,South Africa,datacentre,,Teraco,,2025-03-12-zaf-water-scarcity-in-africa
 ZAF,Teraco data centres,Teraco,datacentre,colocation,Digital Realty,,2025-11-11-zaf-napafrica-and-teraco-acx-growing-africas-digital-community-as-napafric
 ZAF,Teraco Isando campus,South Africa,datacentre,,Teraco (Digital Realty),,2026-11-09-cloud-ai-chips-outside-africa
+ZAF,SITA data centre and cloud capabilities,SITA,other,,State Information Technology Agency (SITA),,2026-12-07-zaf-sita-limpopo-connexion-partnership
+ZAF,Teraco data centres (Isando and Bredell campuses),South Africa,other,,Teraco,,2026-12-06-zaf-joburg-chartwell-data-centre-opposition
 ZMB,"Infratel production data centre, Lusaka",SMART Zambia data centres,datacentre,,Government of Zambia via Infratel,,2023-01-01-zambia-ict-infrastructure-vis-a-vis-fintech-growth-national-assembly
 ZMB,Netone data centre,Netone,datacentre,,Netone,,2023-01-01-zambia-ict-infrastructure-vis-a-vis-fintech-growth-national-assembly
 ZMB,Paratus data centre,Paratus,datacentre,,Paratus,,2023-01-01-zambia-ict-infrastructure-vis-a-vis-fintech-growth-national-assembly
