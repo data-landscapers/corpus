@@ -41,3 +41,5 @@
 {"n": 201, "slug": "2026-07-18-mrt-la-banque-centrale-de-mauritanie-bcm-a-presente-un-premier-bilan-de-la", "facts": [], "systems": [], "note": "States no payments mandate, licensing, switch or PAPSS role for the central bank."}
 {"n": 204, "slug": "2026-02-10-mrt-mauritania-customs-regulations", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 209, "slug": "2025-01-16-mrt-moov-money-mauritel-gimtel-interconnexion-applications-bancaires", "facts": [], "systems": [{"system": "GIMTEL interoperability platform", "country_label": "Mauritania", "class": "other", "platform": "", "owner": "GIMTEL", "tiers": ""}], "note": "No central bank role stated."}
+{"n": 211, "slug": "2026-12-08-mrt-international-ai-conference-opens", "facts": [], "systems": [], "note": "A central bank programme coordinator states support for AI in financial inclusion; nothing on payments mandate, licensing, switch or PAPSS."}
+{"n": 212, "slug": "2026-12-07-mrt-tcd-telecom-quality-monitoring-visit", "facts": [], "systems": [], "note": "No central bank or payment system role mentioned."}

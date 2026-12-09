@@ -100,3 +100,6 @@
 {"n": 651, "slug": "2026-12-03-african-women-are-walking-away-from-digital-finance", "facts": [], "systems": [], "note": "Nothing on the central bank's payments role."}
 {"n": 653, "slug": "2026-11-26-uga-talking-points-official-opening-of-the-visa-uganda-office-kampala", "facts": [], "systems": [], "note": "The document states nothing this study asks for Uganda."}
 {"n": 654, "slug": "2026-01-30-uga-why-withdrawal-bank-to-wallet-electronic-cash-movement-are-expensive", "facts": [], "systems": [{"system": "National Payments Switch", "country_label": "Uganda", "class": "other", "platform": "", "owner": "Bank of Uganda", "tiers": ""}], "note": "Switch is expected late 2026, not in service; BoU regulator role stated without licensing."}
+{"n": 657, "slug": "2026-12-08-uga-mtn-momo-launches-cross-border-merchant-payments-acrossea", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 658, "slug": "2026-12-08-xea-eac-digital-ai-strategies-release", "facts": [], "systems": [], "note": "Nothing on the central bank's payments role."}
+{"n": 659, "slug": "2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch", "facts": [], "systems": [], "note": "No central bank role stated for Uganda."}

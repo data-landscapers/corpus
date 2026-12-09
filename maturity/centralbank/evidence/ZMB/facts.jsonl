@@ -87,3 +87,5 @@
 {"n": 405, "slug": "2026-12-07-xaf-comesa-harmonised-digital-rules", "facts": [], "systems": [], "note": "Nothing on the central bank or payment oversight in Zambia."}
 {"n": 406, "slug": "2026-12-06-gha-standard-chartered-restores-digital-banking", "facts": [], "systems": [], "note": "A commercial bank's own service; nothing on the central bank."}
 {"n": 407, "slug": "2026-12-07-zwe-mavetera-broadband-every-household-atu-day", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 409, "slug": "2026-12-07-zmb-bankers-finger-cybersecurity-as-biggest-threat-to-zambias-banking-sector", "facts": [], "systems": [{"system": "National Financial Switch", "country_label": "Zambia", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Bank of Zambia is named only for its inflation target; no licensing or oversight role over payments or the switch is stated."}
+{"n": 410, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "No central bank role mentioned."}

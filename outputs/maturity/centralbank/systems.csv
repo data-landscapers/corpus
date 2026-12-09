@@ -251,6 +251,8 @@ GHA,GhIPSS Instant Pay,Ghana,other,instant payment,GhIPSS,,2026-12-02-gha-cybera
 GHA,GhIPSS instant payment settlement,Ghana,other,,GhIPSS,,2026-12-01-gha-operation-unified-shield-banking-cyber-response
 GHA,Gh-Link,Ghana,other,domestic card brand and switching,,,2026-03-01-gha-fintech-sector-report-2025-full-year
 GHA,GhIPSS,Ghana,other,,Bank of Ghana subsidiary,,2024-05-03-gha-moving-funds-from-bank-account-to-ghanapay-mobile-money-is-hassle-free
+GHA,Ghana Interbank Payment and Settlement Systems (GhIPSS),Ghana,oversight,,,,2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption
+GHA,Ghana Interbank Payment and Settlement Systems (GhIPSS),GhIPSS,other,,,,2026-12-08-gha-gcb-fidelity-restore-digital-banking-services
 GIN,WARDIP,Guinea,other,legal reform project,BCRG / World Bank,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,RTGS,Guinea,other,gross settlement,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,PAPSS,Guinea,other,Afreximbank,Afreximbank,no transactions yet,2026-07-31-guinee-bcrg-projets-reformes-dsmp
@@ -452,6 +454,7 @@ MUS,MauCAS,Mauritius,oversight,national payment switch,Bank of Mauritius,,2024-0
 MUS,MauCAS,Mauritius,oversight,,Bank of Mauritius,instant payment system,2026-11-19-mus-maucas-la-banque-de-maurice-veut-developper-les-paiements-transfrontal
 MUS,MauCAS,Mauritius,oversight,national payment switch,Bank of Mauritius,,2026-01-30-mus-speech-by-dr-priscilla-muthoora-thakoor-governor-of-the-bank-of-maurit
 MUS,MauCAS,Mauritius,oversight,,Bank of Mauritius,,2026-12-01-africa-instant-payment-systems-71-4bn-transactions-siips-2026
+MUS,MauCAS,MUS,other,Instant Payment System,,,2024-07-01-mus-nlta-online-mvl-payment-process-ips
 MWI,National Switch,Malawi,other,,Reserve Bank of Malawi,,2026-04-16-rbm-national-payments-strategy-2026-2030-itweb
 MWI,Malawi Interbank Transfer and Settlement System,Malawi,other,,Reserve Bank of Malawi,,2026-04-16-rbm-national-payments-strategy-2026-2030-itweb
 MWI,Malswitch,Malawi,other,,,,2025-06-17-paychangu-centenary-instant-bank-transfer-malswitch-malawi24
@@ -524,6 +527,7 @@ RWA,PAPSS,Rwanda,oversight,pan-African payment and settlement system,PAPSS,,2026
 RWA,eKash,Rwanda,oversight,national instant payment system,National Bank of Rwanda,,2026-12-04-rwa-rwanda-s-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-a
 RWA,Central bank digital currency (CBDC),Rwanda,other,,National Bank of Rwanda,,2026-12-03-rwa-bnr-cautious-as-it-continues-with-digital-currency-trials
 RWA,eKash,national digital payment system,oversight,,National Bank of Rwanda,,2026-12-06-rwa-govt-plans-ekash-upgrade-for-merchant-bill-payments
+RWA,eKash,Rwanda's National Digital Payment System,other,,,,2026-12-06-rwa-bnr-orders-mmrl-stop-ekash-charges
 SDN,"Financial switch operators (Bright Technologies, Al-Asjad, Nahda, SudaPost)",SDN,oversight,,licensed by Central Bank of Sudan,,2026-07-04-cbos-revokes-al-asjad-payment-switch-licence
 SDN,PAPSS,Sudan,other,,,,2025-12-31-sudan-cbos-five-year-strategic-plan-2026-2030
 SDN,COMESA REPSS,Sudan,other,,,,2025-12-31-sudan-cbos-five-year-strategic-plan-2026-2030
@@ -726,6 +730,7 @@ ZMB,National Financial Switch,Zambia,oversight,,bank association and central ban
 ZMB,PAPSS,Zambia,oversight,pan-African payment and settlement system,PAPSS,,2026-06-01-papss-payments-network-coverage-june-2026
 ZMB,National Financial Switch (NFS),Zambia,oversight,,Bank of Zambia (oversight),,2026-05-14-zmb-mobile-money-in-zambia
 ZMB,Payaza,Zambia,other,payment system operator,Payaza Africa Limited,,2026-11-30-ken-payaza-begins-kenyan-operations-following-ksh-8-5-billion-investor-rep
+ZMB,National Financial Switch,Zambia,other,,,,2026-12-07-zmb-bankers-finger-cybersecurity-as-biggest-threat-to-zambias-banking-sector
 ZWE,RTGS,ZWE,other,,Reserve Bank of Zimbabwe,,2026-02-27-rbz-cuts-bank-charges-expands-zipit-limits
 ZWE,ZIPIT,ZWE,other,,,,2026-02-27-rbz-cuts-bank-charges-expands-zipit-limits
 ZWE,ZETSS (RTGS),Zimbabwe,other,RTGS,Reserve Bank of Zimbabwe,,2026-01-01-rbz-national-payment-systems-report-fourth-quarter-2025
