@@ -69,6 +69,7 @@ ETH,e-GP,Ethiopia,procurement,,Public Procurement and Property Authority,federal
 ETH,electronic-government procurement (e-GP),Ethiopia,procurement,built by Perago Information Systems,Public Procurement & Property Authority,,2022-09-03-eth-addisfortune-automated-public-procurement
 ETH,e-GP,electronic government procurement platform,procurement,e-GP,Public Procurement and Property Administration Authority,,2026-07-31-eth-birrmetrics-e-gp-597bn-birr-fy2025-26
 ETH,e-procurement portal,e-procurement portal,other,,Government of Ethiopia,,2024-09-18-eth-ethiopia-digital-economy
+ETH,Electronic Government Procurement and Sale of Disposable Property system,Ethiopia,procurement,,Public Procurement and Property Administration Agency,federal,2021-08-27-eth-mof-directive-814-2021-federal-electronic-government-procurement
 GAB,Journal des marchés publics,Gabon,procurement,www.lejmp.ga,Direction générale des marchés publics,,2021-12-28-gab-gabonreview-etat-dematerialise-marches-publics
 GAB,SIGFiP,Gabon,procurement,,Ministry of Economy and Finance,,2026-02-01-gab-dgmp-journal-marches-publics-n9-sigfip
 GAB,SIGFiP (Système Intégré de Gestion des Finances Publiques),Gabon,procurement,,Ministry of Economy and Finance,,2025-11-10-gab-copil-sigfip-deuxieme-reunion-module-1
@@ -159,6 +160,7 @@ MUS,e-Procurement System,Mauritius,procurement,,Procurement Policy Office,,2020-
 MUS,e-PS,Mauritius,procurement,"commercial off-the-shelf system customised locally, hosted on the Government Cloud run by the Government Open Center",Procurement Policy Office,,2024-06-01-mus-afdb-maps-e-procurement-assessment
 MUS,e-Procurement System (e-PS),Mauritius,procurement,"eproc.publicprocurement.govmu.org, hosted in the Government Data Centre",Procurement Policy Office,205 public bodies; 116 on it in 2023/24,2024-12-20-mus-ppo-annual-report-2023-2024
 MUS,Public Procurement Portal,Mauritius,procurement,publicprocurement.govmu.org,Government of Mauritius,,2025-09-05-mus-request-for-information-rfi-from-qualified-suppliers-for-the-implement
+MUS,electronic procurement system,Mauritius,procurement,,Procurement Policy Office,national,2022-11-01-mus-public-procurement-act-2006-consolidated
 MWI,MANePS,Malawi,procurement,Malawi National Electronic Procurement System,PPDA,,2026-10-07-mwi-ppda-maneps-world-bank
 MWI,MANePS,Malawi,procurement,Malawi National Electronic Procurement System,PPDA,,2026-03-06-govt-issues-circular-on-mandatory-use-of-maneps
 MWI,MANePS,Malawi,procurement,Malawi National Electronic Procurement System,PPDA,,2026-02-28-mwi-maneps-mandatory-procurement
@@ -194,6 +196,7 @@ RWA,Umucyo,Rwanda,procurement,,RPPA,,2021-11-01-rwa-rppa-umucyo-user-satisfactio
 RWA,E-Procurement System,Rwanda,procurement,,,,2026-01-01-rwa-minict-innovation-emerging-technologies-directorate-general
 RWA,e-public procurement system (4th PoC),e-public procurement system,procurement,,MINECOFIN,,2025-06-26-rwa-newsletter-vol-3-released-technical-cooperation-project-digital-innova
 RWA,UMUCYO e-Procurement platform,Rwanda,procurement,,Rwanda Public Procurement Authority,,2025-01-01-rwa-call-for-proposals-ai-powered-commodity-classification-system-for-rwan
+RWA,Umucyo,Rwanda,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 SDN,Bankak,Sudan,other,mobile banking app,Bank of Khartoum,,2026-10-09-sdn-alarabiya-bankak-app-outage-no-access-to-funds
 SDN,National electronic procurement system,Sudan,procurement,,Ministry of Finance,,2026-03-17-sdn-sudanhorizon-e-procurement-design-complete
 SDN,NMSF electronic procurement system,National Medical Supplies Fund,procurement,,National Medical Supplies Fund,,2025-11-20-sdn-first-electronic-tender-for-medical-supplies-since-the-war-draws-67-co
@@ -241,6 +244,7 @@ TCD,GIMACPAY,TCD,other,,GIMAC,CEMAC,2026-09-04-tchadinfos-monnaie-electronique-f
 TCD,Konoom,Tchad,other,"e-wallet app, web, USSD, WhatsApp",Konoom (private fintech),,2026-06-19-wearetech-konoom-paiements-numeriques-multicanal
 TCD,Système de virement électronique normalisé,Chad,procurement,,Government of Chad,,2026-08-04-tchad-budget-2027-numerique-finances-publiques
 TCD,FEN (Facturation Electronique Normalisee),FEN,other,,Ministry of Finance,,2026-01-23-tcd-tchad-l-etat-opte-pour-une-gestion-publique-100-numerique-des-2026
+TCD,e-procurement project,Chad,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 TGO,PI-SPI,Togo,other,instant payment system,BCEAO,,2025-11-18 BCEAO Launches Developer Sandbox for Instant Payments
 TGO,e-GP,Togo,procurement,,ARCOP,,2025-10-14-tgo-arcop-passation-electronique-e-gp-atelier
 TGO,e-GP,Togo,procurement,,ARCOP,,2026-10-26-tgo-togo-4-consultants-recherches-pour-preparer-la-passation-electronique
@@ -252,6 +256,7 @@ TUN,TUNEPS,Tunisia,procurement,,,,2021-06-11-tun-wmc-dematerialisation-decrets-t
 TUN,TUNEPS,TUNEPS,procurement,,HAICOP,,2025-02-01-tun-la-professionnalisation-de-la-commande-publique-en-tunisie
 TUN,online public procurement system (TUNEPS),Tunisia,procurement,,Presidency of the Government,,2023-11-03-tun-arp-commission-administration-audition-e-administration
 TUN,Electronic invoicing platform,Tunisia,other,,Ministry of Finance,,2026-11-04-tun-ministry-of-finance-1-8-million-invoices-received-through-the-electron
+TUN,TUNEPS,Tunisia,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 TZA,National e-Procurement System of Tanzania (NeST),Tanzania,procurement,,PPRA,,2025-05-13-tza-citizen-nest-e-procurement-savings
 TZA,NeST,Tanzania,procurement,,Public Procurement Regulatory Authority,,2024-06-12-tza-ppra-procurement-act-effect-nest-mandate
 TZA,NeST,Tanzania,procurement,,PPRA,,2023-10-16-tza-ppra-jail-fine-procure-outside-nest
@@ -263,6 +268,7 @@ TZA,NeST,Tanzania,procurement,National e-Procurement System of Tanzania,Public P
 TZA,TANePS,Tanzania,procurement,,Government of Tanzania,,2024-03-01-tza-mawasiliano-completed-projects-nictbb-rcip
 TZA,NeST,Tanzania,procurement,,PPRA,,2026-05-11-tza-from-bureaucracy-to-bytes-digitalization-reshaping-tanzania-s-procurem
 TZA,NeST,Tanzania,procurement,National Electronic Public Procurement System,government,,2026-02-16-tza-govt-accelerates-digital-revolution-in-100-days
+TZA,NeST,Tanzania,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 UGA,e-GP,Electronic Government Procurement (e-GP),procurement,egpuganda.go.ug,PPDA with Ministry of Finance and NITA-U,central,2026-04-01-uga-ppda-press-statement-e-gp-rollout-july-2026
 UGA,eGP 2.0,Uganda,procurement,,"Ministry of Finance, Planning and Economic Development and PPDA",,2026-08-05-uga-monitor-firms-lose-out-egp-online
 UGA,Electronic Government Procurement (EGP),Uganda,procurement,,PPDA,,2026-04-18-uga-monitor-govt-fully-automate-procurement

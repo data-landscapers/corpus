@@ -156,3 +156,4 @@
 {"n": 771, "slug": "2026-12-06-gha-standard-chartered-restores-digital-banking", "facts": [], "systems": [], "note": "Only a commercial bank's mobile banking restored after an outage; no e-procurement."}
 {"n": 772, "slug": "2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
 {"n": 775, "slug": "2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption", "facts": [], "systems": [], "note": "Nothing on government e-procurement; the supplier payments mentioned are businesses' own."}
+{"n": 776, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Names a procurement act only; no system or its state is stated.", "claims": {"unegov-31c0699581": "nothing: a procurement law with no system named"}}

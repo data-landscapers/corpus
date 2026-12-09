@@ -108,3 +108,4 @@
 {"n": 616, "slug": "2026-12-08-tza-foreign-investment-backs-digital-economy-ambitions", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
 {"n": 617, "slug": "2026-12-08-xea-eac-digital-ai-strategies-release", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
 {"n": 618, "slug": "2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch", "facts": [], "systems": [], "note": "No e-procurement stated for Tanzania."}
+{"n": 619, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [{"system": "NeST", "country_label": "Tanzania", "class": "procurement", "platform": "", "owner": "", "tiers": ""}], "note": "Database record states no fact the study's aspects can hold.", "claims": {"unegov-dff06fd298": "nothing: held as TZA-001"}}

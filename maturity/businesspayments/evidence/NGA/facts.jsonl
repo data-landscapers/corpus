@@ -188,3 +188,4 @@
 {"n": 1157, "slug": "2026-12-07-nga-data-localisation-bank-operational-risks", "facts": [], "systems": [], "note": "Commentary on payment-data localisation; nothing on government e-procurement."}
 {"n": 1159, "slug": "2026-12-08-proparco-digital-africa-seed-funding-before-market-believes", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
 {"n": 1160, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "No government e-procurement mentioned."}
+{"n": 1162, "slug": "2007-06-19-nga-public-procurement-act-2007", "facts": [], "systems": [], "note": "The 2007 Act's passages carry no e-procurement provision; it is a 2007 procurement law.", "claims": {"unegov-b388f94b52": "nothing: the link is the 2007 Act, which states no e-procurement system"}}

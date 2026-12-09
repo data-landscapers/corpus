@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "unplaced",
-      "system": "",
+      "stage": "2",
+      "system": "underway",
       "endtoend": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says an e-procurement or supplier-payment system is procured, being built, piloted or in service.",
-      "note": "Rebuild, lowered from 2: the only row (TCD-001) is a budget orientation that an electronic payment system will launch in 2027; a stated plan is not a system procured, built or piloted.",
-      "as_at": "2026-10-23"
+      "stage_sources": "TCD-002",
+      "gaps": "No source found since October 2023 says government tenders are published or bid online through a system in service.",
+      "note": "The government told the UN E-Government Survey 2026 that an EU-supported e-procurement project exists (TCD-002), a system being built. Nothing shows tenders run online, so not 3.",
+      "as_at": "2026-12-09"
     }
   ]
 }

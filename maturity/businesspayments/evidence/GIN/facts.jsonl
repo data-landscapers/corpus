@@ -58,3 +58,4 @@
 {"n": 234, "slug": "2026-11-30-nimbapay-guinea-instant-payment-mojaloop", "facts": [], "systems": [], "note": "no e-procurement stated"}
 {"n": 240, "slug": "2026-12-02-gin-conakryweb-actes-naissance-numerises-indisponibles", "facts": [], "systems": [], "note": "Commentary that digitised birth certificates are unavailable and a free-issue decree exists; no stated fact answers this study's questions."}
 {"n": 243, "slug": "2026-12-08-gin-police-digitalisation-paiement-contraventions", "facts": [], "systems": [], "note": "Concerns payment of traffic fines; nothing on public procurement."}
+{"n": 244, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Names a procurement code only; no system or its state is stated.", "claims": {"unegov-294a3dac0b": "nothing: a procurement law with no system named"}}

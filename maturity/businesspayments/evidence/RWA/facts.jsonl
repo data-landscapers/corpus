@@ -117,3 +117,4 @@
 {"n": 604, "slug": "2026-12-08-xaf-africanenda-dpi-private-sector-coalition-release", "facts": [], "systems": [], "note": "No e-procurement system is mentioned."}
 {"n": 605, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "No government e-procurement mentioned."}
 {"n": 606, "slug": "2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch", "facts": [], "systems": [], "note": "No e-procurement stated for Rwanda."}
+{"n": 607, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [{"system": "Umucyo", "country_label": "Rwanda", "class": "procurement", "platform": "", "owner": "", "tiers": ""}], "note": "Database record states no fact the study's aspects can hold.", "claims": {"unegov-ce1c038428": "nothing: held as RWA-002"}}

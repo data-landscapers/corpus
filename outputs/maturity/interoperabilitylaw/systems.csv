@@ -8,6 +8,7 @@ AGO,Base de dados do registo civil,base de dados do registo civil,other,,Ministr
 AGO,Law on Civil and Criminal Identification,Angola,other,,National Assembly,,2026-11-27-ago-la-nouvelle-loi-sur-l-identification-civile-et-criminelle-consacre-la
 BEN,XRoad BJ,Plateforme d'Interopérabilité XRoad BJ,other,X-Road (UXP),Presidency of the Republic (ASIN),,2020-03-18-benin-decret-2020-209-plateforme-interoperabilite-xroad-bj
 BEN,X-Road BJ,Benin,,X-Road,,,2026-11-06-dpi-map-2026-11-12
+BEN,National Interoperability Platform (PNI),Benin,other,,National Interoperability Committee (CNI),,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 BWA,Information Gateway,information gateway,other,,Digital Services Authority,public bodies,2025-10-17-bwa-digital-services-act-2025
 BWA,Centralised digital platform for accessing public body services,centralised digital platform,other,,Digital Services Authority,public bodies,2025-10-17-bwa-digital-services-act-2025
 BWA,"Digital Services Act, 2025",Botswana,other,,Digital Services Authority,,2026-09-07-bwa-open-data-innovation-challenge-2
@@ -39,6 +40,7 @@ DZA,Dispositif national de gouvernance des données,dispositif national de gouve
 DZA,Numero d'Identification National (NIN) system,DZA,other,,Ministry of Interior,,2025-12-08-dza-algerie360-nin-rnaec-administrations
 DZA,Registre National Automatise de l'Etat Civil (RNAEC),DZA,other,,Ministry of Interior,,2025-12-08-dza-algerie360-nin-rnaec-administrations
 DZA,national data governance system (decree 25-320),Algeria,law,,High Commission for Digitalisation,,2026-02-10-dza-numerisation-un-cadre-juridique-avance-et-une-gouvernance-des-donnees
+DZA,référentiel national d'interopérabilité des systèmes d'information,Algeria,law,,"Ministry of Post, Telecommunications and Digital",,2019-10-09-dza-jo-decret-19-271-referentiel-interoperabilite
 EGY,National Property Identification System (National Property ID),National Property ID,other,,"Egyptian government entities, under Law 88 of 2025 per other documents","government entities, utilities, municipalities, taxation authorities",2026-07-05-egypt-property-registration-rate-below-10pct
 EGY,Real Estate Wealth Management System (REWMS),REWMS,other,,,,2026-07-05-egypt-property-registration-rate-below-10pct
 EGY,Property Egypt platform,Property Egypt,other,,Ministry of Communications and Information Technology,national,2025-12-18-property-egypt-platform-launch
@@ -105,6 +107,7 @@ MAR,Draft law 12.24 on digital services,مشروع القانون رقم 12.24 �
 MAR,Law 55.19 on simplification of administrative procedures and formalities,القانون رقم 55.19,other,,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
 MAR,Texte 12-24 sur le service numérique,Maroc,law,,,,2026-12-08-mar-le360-five-measures-digital-administration
 MAR,PortNet,MAR,other,National Single Window for Foreign Trade,,,2026-07-13-mar-portnet-processes-more-nearly-200-000-customs-declarations-in-june
+MAR,National portal of administrative procedures,Morocco,other,,,,2020-03-19-mar-bo-6866-loi-55-19-simplification-procedures-texte-arabe
 MDG,Plateforme nationale X-Road,plateforme nationale X-Road,other,X-Road,Unite de Gouvernance Digitale (UGD),,2025-09-13-signature-electronique-interoperabilite-cadre-juridique-newsmada
 MDG,Rahaka,Madagascar,,,,,2026-11-06-dpi-map-2026-11-12
 MLI,Customs systems interconnection Mali-Cote d'Ivoire (transit goods),interconnexion des systèmes informatiques douaniers,other,,Direction générale des Douanes,national customs administrations,2026-08-13-mali-customs-interconnection-cote-divoire-pilot
@@ -120,6 +123,7 @@ MUS,Mauritius Mobile ID,Mauritius Mobile ID (mID),other,,,,2024-01-01 National I
 MUS,InfoHighway,InfoHighway,other,,"Ministry of Information Technology, Communication and Innovation","national: Bank of Mauritius, Registrar of Civil Status, Mauritius Police Force",2022-04-15-mus-bom-central-kyc-mous-infohighway
 MUS,Central KYC,Central KYC,other,,Bank of Mauritius,national,2022-04-15-mus-bom-central-kyc-mous-infohighway
 MUS,Infohighway,Mauritius,,,,,2026-11-06-dpi-map-2026-11-12
+MUS,e-Government Interoperability Framework v1.0,Mauritius,other,,Government of Mauritius,,2002-11-01 Mauritius e-Government Interoperability Framework v1.0
 MWI,Boma Lathu,National Data Exchange Platform,other,,Ministry of ICT,,2026-06-11-government-data-sharing-regulation-boma-lathu-itweb
 MWI,National Data Centre,National Data Centre,other,,Ministry of ICT,,2026-06-11-government-data-sharing-regulation-boma-lathu-itweb
 MWI,Data Protection Act (2024),Data Protection Act,other,,,,2026-06-11-government-data-sharing-regulation-boma-lathu-itweb
@@ -148,6 +152,7 @@ NGA,National Public Key Infrastructure (NIMC Root Certification Authority),Natio
 NGA,NIMC identity database (NIN),National Identification Number database,other,,NIMC,"government agencies, banks, businesses via secure APIs",2026-08-13-nigeria-s-identity-law-raises-questions-over-who-regulates-digital-signatures
 NGA,National Identity Management System (NIMS),NIMS,other,,National Identity Management Commission (NIMC),federal identity databases of stakeholder agencies,2010-01-01-nga-nimc-harmonization-integration-policy
 NGA,NGEA (Nigeria Government Enterprise Architecture),Nigeria,,,,,2026-11-06-dpi-map-2026-11-12
+NGA,Nigeria e-Government Interoperability Framework (Ne-GIF),Nigeria,other,,NITDA,,2019-08-01-nga-nitda-ne-gif-interoperability-framework
 RWA,RGEA,Rwanda,,,,,2026-11-06-dpi-map-2026-11-12
 SDN,Data and Artificial Intelligence Regulation Act 2026 (draft law),قانون تنظيم البيانات والذكاء الاصطناعي لسنة 2026,other,,Ministry of Justice with Ministry of Digital Transformation and Communications,,2026-08-11-sudan-justice-ministry-ai-digital-laws
 SDN,Digital Transformation Regulation Act 2026 (draft law),قانون تنظيم التحول الرقمي لسنة 2026,other,,Ministry of Justice with Ministry of Digital Transformation and Communications,,2026-08-11-sudan-justice-ministry-ai-digital-laws
@@ -157,6 +162,7 @@ SEN,Plateforme d'Interopérabilité Nationale du Sénégal (PINS),PINS,other,X-R
 SEN,Plateforme d'Interopérabilité du Sénégal (e-Jokkoo),e-Jokkoo / PINS,other,X-Road,,administrations,2026-09-03-pins-plateforme-interoperabilite-senegal-jokkoo
 SEN,Plateforme nationale d'interopérabilité,plateforme nationale d'interopérabilité,other,,Ministère des Télécommunications et du Numérique,"SEN-CSU, DGPSN, DGID, DGD",2026-03-26-mctn-interoperabilite-mvp-1-0-copil-validation
 SEN,"PINS (Plateforme d'Interopérabilité Nationale du Sénégal, Jokkoo)",PINS,other,X-Road,MTN / SENUM,administrations and public bodies,2026-09-22-sen-paens-tdr-pins-infrastructure-study
+SEN,GouvNum (Comité de Gouvernance du Numérique),Senegal,other,,Prime Minister's office / Ministry of Digital,,2025-03-05-sen-jo-7812-decret-2025-383-gouvnum
 SLE,Subscribers Regulations 2025,Subscribers Regulations 2025,other,,NaTCA,telecom operators; NCRA National Identification Number linkage,2026-07-30-natca-phase-out-unregistered-sims-link-national-id
 SLE,"Data Protection and Right to Access Information Bill, 2025","Data Protection and Right to Access Information Bill, 2025",other,,Ministry of Information and Civic Education,,2025-11-10-sierra-leone-moice-final-validation-data-protection-rati-bill-2025
 SLE,National Civil Registration Act 2016 (NCRA national ID card),National Civil Registration Act,other,,NCRA,"banks, NGOs, security sector",2025-01-01 Sierra Leone announces mandatory national ID cards - what you need to know
@@ -183,6 +189,7 @@ ZAF,MzansiXchange,MzansiXchange,other,,National Treasury,"national departments: 
 ZAF,MzansiXchange,MzansiXchange,other,,National Treasury,,2026-06-23-parliament-atc-109-2026
 ZAF,MzansiXchange,MzansiXchange,other,,National Treasury; pilot infrastructure at the CSIR,"national departments: SASSA, NSFAS, DPSA, Home Affairs (pilot testing)",2026-01-01-operation-vulindlela-phase-ii-progress-report-q3-2025-26
 ZAF,SITA,South Africa,,,,,2026-11-06-dpi-map-2026-11-12
+ZAF,"National Policy on Data and Cloud, 2024",South Africa,other,,Department of Communications and Digital Technologies,,2024-05-31-national-policy-on-data-and-cloud
 ZMB,Electronic Government (Amendment) Bill,Electronic Government (Amendment) Bill,law,,SMART Zambia Institute,,2026-01-23 Zambia begins amending Electronic Government Act
 ZMB,Electronic Government Act No. 41 of 2021,Electronic Government Act No. 41 of 2021,other,,,,2026-01-23 Zambia begins amending Electronic Government Act
 ZMB,National Spatial Data Infrastructure (NSDI) Policy and NSDI Portal,NSDI Portal,other,open-source software,Cabinet Office / Government Chief Technology Officer (Smart Zambia),government institutions,2026-06-17 Zambia's govt leans towards open-source

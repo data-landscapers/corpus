@@ -23,9 +23,9 @@ The AfCFTA Digital Trade Protocol asks states to enable electronic transactions,
 | 5 Mature | 16 |
 | 4 Operating | 3 |
 | 3 Established | 8 |
-| 2 Nascent | 17 |
+| 2 Nascent | 18 |
 | 1 Absent | 0 |
-| Unplaced | 6 |
+| Unplaced | 5 |
 | No evidence | 4 |
 
 ## Countries
@@ -221,6 +221,12 @@ Government e-procurement was under way in 2026; none in service is on record.
 - PAFEN issued on 23 September 2026 a World Bank-financed request for proposals to design, build and deploy an end-to-end electronic public procurement (e-GP) system for Burundi, proposals due 13 November 2026 ([source, 2026-09-23](https://armp.gov.bi/archives/12100)).
 - The public procurement regulator's director general says at least seven of fourteen planned activities for the e-GP system are done and first tests are expected early 2027 ([source, 2026-02-20](https://ejoheza.bi/fr/at193/Burundi_:_Vers_la_digitalisation_des_march%C3%A9s_publics)).
 
+### Chad: 2 Nascent
+
+An EU-supported e-procurement project is under way; no source says tenders are run online yet.
+
+- Chad told the UN E-Government Survey 2026 that an e-procurement project supported by the European Union exists; the year is the 2025 answer year, no other date being given ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+
 ### Comoros: 2 Nascent
 
 Government e-procurement was under way in 2025; none in service is on record.
@@ -307,12 +313,6 @@ Government e-procurement was under way in 2025; none in service is on record.
 Government e-procurement was under way in 2026; none in service is on record.
 
 - Minister of State at Finance Mohamed Nour Abdel-Daim announced on 17 March 2026 that design of the national electronic procurement system, including a government tender platform, is complete and preparations are underway to launch it ([source, 2026-03-17](https://sudanhorizon.com/government-announces-imminent-launching-of-national-electronic-procurement-system/)).
-
-### Chad: Unplaced
-
-Electronic payment of suppliers is planned for 2027, but no system is known to be built, so no stage is set.
-
-Not established: Nothing found since October 2023 says an e-procurement or supplier-payment system is procured, being built, piloted or in service.
 
 ### Mali: Unplaced
 
