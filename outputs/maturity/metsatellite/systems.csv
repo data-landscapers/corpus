@@ -1,5 +1,6 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 AGO,EUMETCast reception system (PMI Project),Angola,metsat,EUMETCast,INAMET,,2019-01-01-ago-mfi-inamet-pmi-modernization-project
+AGO,NASA Harvest model,Angola,other,remote-sensing based crop yield estimates,NASA Harvest,,2025-01-01-fao-angola-el-nino-impact-assessment-highlights
 BDI,Images satellitaires,IGEBU Images satellitaires,metsat,Meteosat Second Generation,Institut Geographique du Burundi,,2026-08-28-igebu-images-satellitaires-calques-dynamiques
 BEN,PUMA station,Benin,metsat,Meteosat Third Generation,,,2024-09-17-ben-gouvbj-meteo-benin-systeme-satellitaire-eumetsat
 BFA,PUMA 2025,Burkina Faso,metsat,MTG satellite reception station,ANAM,national,2025-08-30-meteoburkina-anam-modernisation-infrastructures-puma-climsa
@@ -14,6 +15,7 @@ CMR,NWCSAF via ADAguc,Cameroon,metsat,ADAguc,EUMETSAT (provider); DMN (access pa
 CMR,PUMA-2025 satellite data reception station,Cameroon,metsat,EUMETSAT PUMA-2025 (Meteosat Third Generation),National Meteorological Directorate,,2025-07-24-cmr-cameroon-takes-major-leap-in-weather-forecasting-with-puma-2025-statio
 COD,SOFF RDC,RDC,other,,METTELSAT,,2026-06-04-meteordcongo-lancement-soff-rdc
 COD,PUMA,METTELSAT,metsat,EUMETCast,METTELSAT,,2024-07-01-cod-meteoswiss-mettelsat-country-hydromet-diagnostics
+COD,index-based agricultural insurance scheme (PNDA),DR Congo,other,satellite-derived rainfall data triggering payouts,Ministry of Agriculture,,2026-10-22-cod-dr-congo-compensates-17-180-farmers-under-climate-insurance-scheme
 COG,PUMA receiving station (MTAP/PUMA),Republic of Congo,metsat,Meteosat Second Generation via EUMETCast,"National Meteorological Services, Republic of Congo",,2004-01-01-cog-eumetsat-6th-user-forum-africa-brazzaville-puma
 COM,WIS2Box,COM,other,,ANACM,,2026-02-23-meteocomores-atelier-transformation-digitale-wigos-wis2
 COM,ClimWeb,COM,other,,ANACM,,2026-02-23-meteocomores-atelier-transformation-digitale-wigos-wis2
@@ -37,11 +39,13 @@ GHA,NWCSAF,Ghana,metsat,"EUMETSAT MSG via Atlantic Bird 2, Tellicast",GMet and K
 GHA,GEOMAIZE,GEOMAIZE,other,,GSSTI with VITO,,2026-03-17-gha-geoglam-geomaize-yield
 GHA,PUMA-2025 and ClimSA stations,PUMA-2025 / ClimSA stations,metsat,Meteosat Third Generation data,Ghana Meteorological Agency,,2025-11-21-gha-ghana-meteorological-agency-enhances-forecasting-capabilities-with-new
 GHA,PUMA satellite receiving stations,Ghana,metsat,PUMA,Ghana Meteorological Agency,,2026-11-26-gha-gmet-commissions-modern-operational-block-to-improve-weather-forecasti
+GHA,TAMSAT satellite rainfall estimates,Ghana,metsat,TAMSAT,,,2025-10-01-gha-climate-bulletin-october-2025-dekad-2-11-20
 GIN,WIS2box website with CAP composer,Guinea,other,WIS2box,ANM,,2026-02-05-crews-project-improves-meteorological-service-guinea
 GMB,MTG PUMA station,The Gambia,metsat,Meteosat Third Generation,"Department of Water Resources, meteorology unit",national,2024-08-30-dwr-gambia-receives-meteosat-third-generation-puma-climsa-stations
 GMB,ClimSA station,The Gambia,metsat,ClimSA,"Department of Water Resources, meteorology unit",national,2024-08-30-dwr-gambia-receives-meteosat-third-generation-puma-climsa-stations
 GNB,Common Alerting Protocol (CAP),Guiné-Bissau,other,CAP / Google Public Alerts,INM-GB,,2026-05-07-inm-gb-operacionalizacao-do-cap-sistemas-de-alerta
 GNB,CLIMSA/PUMA2025,Guinea-Bissau,metsat,Meteosat Third Generation,INM-GB,,2026-09-08-gnb-inm-nova-estacao-climsa-puma2025
+GNB,RFE satellite rainfall estimates,Guinea-Bissau,metsat,satellite rainfall estimates,,,2026-09-01-gnb-boletim-climatologico-mes-de-agosto-de-2026
 KEN,Regional ATOVS Retransmission Services (RARS),Kenya,metsat,polar-orbiting satellite data reception ground station,EUMETSAT,,2025-10-24-sewa-strengthening-early-warning-africa
 KEN,PUMA 2025 and ClimSA stations,Kenya,metsat,satellite data reception,Kenya Meteorological Department with the AUC and EUMETSAT,,2024-11-04-ken-puma-and-climsa-stations-tot-workshop
 KEN,PUMA-2025,Kenya,metsat,MTG receiving station,EUMETSAT with the African Union Commission,,2024-08-28-ken-eumetsat-installs-receiving-stations-for-kenya-s-meteosat-third-genera
@@ -59,8 +63,10 @@ MAR,MTG FCI,Morocco,metsat,MTG,Direction générale de la météorologie,,2026-1
 MAR,Meteosat Third Generation (MTG),Maroc,metsat,,Direction Générale de la Météorologie,,2026-03-19-mar-23-mars-2026-journee-meteorologique-mondiale-observer-aujourd-hui-prot
 MDG,PUMA 2015 station,Madagascar,metsat,MSG-3 IODC imagery,Direction Generale de la Meteorologie,,2019-01-01-mdg-wmo-tc-monitoring-forecasting-wfo-madagascar
 MDG,MTG via EUMETCast,Madagascar,metsat,EUMETCast,DGM,,2026-05-12-mdg-meteosat-3eme-generation-mtg-applications-operationnelles
+MDG,Weather and climate observing network (Global Basic Observing Network),Madagascar weather and climate observing network,other,WIS 2.0,Direction Générale de la Météorologie,,2025-04-02-soff-mdg-2025-soff-investment-phase-observing-network
 MLI,PUMA 2025 / ClimSA station,Mali,metsat,Meteosat Third Generation,Mali-Meteo,,2026-03-11-mli-apanews-mali-meteo-systeme-satellitaire-puma2025
 MLI,RIICE,Mali,other,Sentinel-1/2,AfricaRice/Ministry of Agriculture,,2026-05-14-aiccra-institutionnalisation-outil-riice-mali
+MLI,Maproom,Maproom,other,web,,,2025-01-01-mli-digital-platforms-for-inclusive-scaling-of-climate-information-service
 MOZ,Sistema de alerta antecipado,Moçambique,metsat,"satellite imagery, radar and observation network",INAM (with INGD and ICS),warning by INAM; dissemination by ICS radios and brigades; coordination by INGD,2023-09-11-moz-worldbank-sistema-alerta-antecipado-salva-vidas
 MOZ,Mozambique early warning system,Mozambique,metsat,,,,2025-03-17-moz-wmo-life-saving-early-warning-systems
 MOZ,ActionFirst,Mozambique,other,impact-based early warning platform,INAM with UK Met Office,,2026-05-14-moz-lancamento-da-inciativa-actionfirst

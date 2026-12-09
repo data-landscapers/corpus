@@ -1,3 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 MDG,PUMA 2015 station,Madagascar,metsat,MSG-3 IODC imagery,Direction Generale de la Meteorologie,,2019-01-01-mdg-wmo-tc-monitoring-forecasting-wfo-madagascar
 MDG,MTG via EUMETCast,Madagascar,metsat,EUMETCast,DGM,,2026-05-12-mdg-meteosat-3eme-generation-mtg-applications-operationnelles
+MDG,Weather and climate observing network (Global Basic Observing Network),Madagascar weather and climate observing network,other,WIS 2.0,Direction Générale de la Météorologie,,2025-04-02-soff-mdg-2025-soff-investment-phase-observing-network

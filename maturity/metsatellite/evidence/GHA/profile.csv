@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-GHA,metsat,stream,coverage,inservice,2025-03-26,GHA-001;GHA-006;GHA-007,GHA-005=underway;GHA-003=underway,
-GHA,metsat,warnings,coverage,issued,2022-07-06,GHA-002,,nothing dated since 2023-12-05
+GHA,metsat,stream,coverage,inservice,2025-10,GHA-001;GHA-006;GHA-007;GHA-008,GHA-005=underway;GHA-003=underway,
+GHA,metsat,warnings,coverage,issued,2022-07-06,GHA-002,,nothing dated since 2023-12-09
 GHA,metsat,certified,coverage,certified,2025-03-20,GHA-004,,

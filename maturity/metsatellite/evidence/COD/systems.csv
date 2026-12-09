@@ -1,3 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 COD,SOFF RDC,RDC,other,,METTELSAT,,2026-06-04-meteordcongo-lancement-soff-rdc
 COD,PUMA,METTELSAT,metsat,EUMETCast,METTELSAT,,2024-07-01-cod-meteoswiss-mettelsat-country-hydromet-diagnostics
+COD,index-based agricultural insurance scheme (PNDA),DR Congo,other,satellite-derived rainfall data triggering payouts,Ministry of Agriculture,,2026-10-22-cod-dr-congo-compensates-17-180-farmers-under-climate-insurance-scheme
