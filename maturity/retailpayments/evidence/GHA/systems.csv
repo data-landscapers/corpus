@@ -49,3 +49,8 @@ GHA,GhanaPay,Ghana,retail,USSD *707# and app,GhIPSS,,2024-05-03-gha-moving-funds
 GHA,MTN Mobile Money,Ghana,retail,mobile money,MobileMoney Fintech Limited,Medium KYC; Enhanced KYC,2026-12-07-gha-fidelity-yello-save-restored-new-limits
 GHA,Y'ello Save,Ghana,other,MoMo-linked savings,Fidelity Bank Ghana,,2026-12-07-gha-fidelity-yello-save-restored-new-limits
 GHA,GhQR,Ghana,retail,QR payments,,,2026-12-07-gha-fidelity-yello-save-restored-new-limits
+GHA,MTN MoMo,Ghana,retail,,,,2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption
+GHA,Telecel Cash,Ghana,retail,,,,2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption
+GHA,AT Money,Ghana,retail,,,,2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption
+GHA,Ghana Interbank Payment and Settlement Systems (GhIPSS),Ghana,retail,,,,2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption
+GHA,GhQR,Ghana,retail,,,,2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption

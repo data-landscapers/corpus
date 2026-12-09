@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks for interoperable e-mon
 | Stage | Countries |
 |---|---|
 | 5 Mature | 36 |
-| 4 Operating | 9 |
-| 3 Established | 9 |
+| 4 Operating | 10 |
+| 3 Established | 8 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -323,6 +323,14 @@ Payments between mobile money providers or with banks were in service in 2026; n
 - Gasy Money users can transfer money to another Gasy Money account, a bank account or Airtel Money, per Newsmada ([source, 2026-09-21](https://newsmada.com/2026/09/21/gasy-money-bgfibank-madagascar-reinvente-le-mobile-banking/)).
 - BGFIBank Madagasikara's Gasy Money app, presented on a Friday before 22 September 2026, currently allows national money transfers in partnership with the country's mobile phone operators, for bank clients, other banks' clients and people without an account ([source, 2026-09-18](https://midi-madagasikara.mg/mobile-banking-gasy-money-entre-dans-la-course-de-la-finance-digitale/)).
 
+### Mauritius: 4 Operating
+
+Bank and telecom payment apps could pay through Mauritius's instant payment system in 2024; whether it joins wallets and banks is not known.
+
+- MCB reported QR payments via the Juice app, including the central bank's MAUCAS QR, grew 67% in 2025 (L'Express) ([source, 2025](https://lexpress.mu/node/553532)).
+- The National Land Transport Authority's user guide lists banks together with the telecom operators Emtel and MT as participants through which payers can pay it by Instant Payment System (MauCAS) QR scan or account transfer ([source, 2024-07](https://nlta.govmu.org/Documents/userguide/Online_MVL.pdf)).
+- A National Land Transport Authority guide lists banks together with Emtel and MT as participants through which users can pay the authority by the Instant Payment System, by QR scan or account transfer ([source, 2024-07](https://nlta.govmu.org/Documents/userguide/Payment%20Process.pdf)).
+
 ### South Africa: 4 Operating
 
 Mobile money wallets could be funded in real time from bank accounts in 2024; whether a national switch joins wallets and banks is not known.
@@ -378,13 +386,6 @@ Mobile money or e-money was in service in 2026; no source found reports payments
 
 - Governor Issa said digital-wallet transactions rose from 109 million dinars in October 2024 to 703 million dinars in August 2026 ([source, 2026-08](https://libyaherald.com/2026/09/cbl-governor-issa-launches-several-initiatives-and-reviews-achievements-at-tripoli-arab-savings-and-financial-literacy-conference)).
 - Circular 9/2026 of the Central Bank of Libya lets licensed e-payment companies issue e-wallets, including to legally resident foreigners, with daily transfer caps of 100,000 dinars person to person, 500,000 person to company and 2 million company to company for citizens ([source, 2026-03-11](https://bankawy.net/banks/mssrf-lebea-almrkze-edta-dtwabtd-jdedtt-llm/bankawy/)).
-
-### Mauritius: 3 Established
-
-Mauritius's banks took QR and instant payments in 2025 and 2026; no source found reports payments between wallets or with banks.
-
-- MCB reported QR payments via the Juice app, including the central bank's MAUCAS QR, grew 67% in 2025 (L'Express) ([source, 2025](https://lexpress.mu/node/553532)).
-- AfricaNenda's SIIPS 2024 case study profiles MauCAS as Mauritius's national instant-payment switch for interoperable, real-time retail payments ([source, 2024](https://www.africanenda.org/uploads/files/siips_2024_MauCas_CaseStudy_en.pdf)).
 
 ### Namibia: 3 Established
 

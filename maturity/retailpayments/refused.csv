@@ -2,4 +2,6 @@ iso3,n,source_slug,sub_indicator,aspect,value,as_of,system,removed,rule,refused_
 DJI,179,2023-12-12-dji-actualite-de-decembre-a-boa-mer-rouge,retail,interop,interop,2023-12-10,D-Money,DJI-007,system,2026-12-08
 MUS,259,2026-12-01-africa-instant-payment-systems-71-4bn-transactions-siips-2026,retail,interop,interop,2026-11-20,MauCAS,MUS-007,unrecovered,2026-12-02
 MUS,259,2026-12-01-africa-instant-payment-systems-71-4bn-transactions-siips-2026,retail,switch,national,2026-11-20,MauCAS,MUS-008,unrecovered,2026-12-02
+MUS,277,2024-07-01-mus-nlta-online-mvl-declaration-user-guide,retail,switch,national,2024-07,Instant Payment System (MauCAS),MUS-008,"ruled: guide never calls the Emtel and MT apps wallets, undated; two-rung move held to the lower reading",2026-12-09
+MUS,278,2024-07-01-mus-nlta-online-mvl-payment-process-ips,retail,switch,national,2024-07,Instant Payment System (MauCAS),MUS-008,"ruled: guide never calls the Emtel and MT apps wallets, undated; two-rung move held to the lower reading",2026-12-09
 MWI,,,,,,,,MWI-041,4c,2026-12-02

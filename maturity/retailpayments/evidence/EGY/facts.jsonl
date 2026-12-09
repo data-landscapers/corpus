@@ -117,3 +117,7 @@
 {"n": 439, "slug": "2026-12-04-egy-mof-gov-eg-ar-media-ministry-news-news-87", "facts": [], "systems": [], "note": "No mobile money or retail payment service stated; only cooperation on e-payment."}
 {"n": 441, "slug": "2026-12-06-egy-almal-senate-committee-buna-papss-local-currency", "facts": [], "systems": [], "note": "Nothing on mobile money, e-money, interoperability or a wallet and bank switch."}
 {"n": 442, "slug": "2026-12-07-sdn-sudan-egypt-financial-inclusion-strategy-2027", "facts": [], "systems": [], "note": "No mobile money service, interoperability or switch stated."}
+{"n": 446, "slug": "2026-12-08-mastercard-android-issuer-wallets-egypt", "facts": [], "systems": [{"system": "Android Issuer Wallets", "country_label": "Egypt", "class": "other", "platform": "Android NFC, Mastercard Digital Enablement Service", "owner": "Participating banks; Mastercard", "tiers": ""}], "note": "Card tokenisation for contactless payment; no mobile money or e-money service, interoperability or switch stated."}
+{"n": 447, "slug": "2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026", "facts": [], "systems": [], "note": "Nothing on retail digital payments."}
+{"n": 448, "slug": "2026-12-08-proparco-digital-africa-seed-funding-before-market-believes", "facts": [], "systems": [], "note": "Nothing on mobile money or retail payment services."}
+{"n": 449, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "No mobile money service, interoperability or switch stated for the country."}

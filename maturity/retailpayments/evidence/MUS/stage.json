@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "3",
+      "stage": "4",
       "service": "inservice",
-      "interop": "",
+      "interop": "interop",
       "switch": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-001;MUS-002",
-      "gaps": "No source found since October 2023 says payments between providers, or between wallets and banks, are in service.",
-      "note": "Rebuild: MCB's Juice app takes QR payments, including the central bank's MAUCAS QR (MUS-001), so 3. MauCAS is described as an instant-payment switch and fintechs move funds between bank accounts, but no source names a wallet or a second provider, so not 4.",
-      "as_at": "2026-12-06"
+      "stage_sources": "MUS-001;MUS-012;MUS-013",
+      "gaps": "No source found says one switch moves money between mobile money or e-money wallets and bank accounts. The Land Transport Authority guide is undated, shows only payments to the authority and does not call the Emtel and MT apps wallets.",
+      "note": "Banks, Emtel and MT take part in the Instant Payment System and their apps can pay a government authority (MUS-010), so payments across providers are in service: 4. No source says the switch joins wallets with bank accounts in those words, so not 5.",
+      "as_at": "2026-12-09"
     }
   ]
 }
