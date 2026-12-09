@@ -3,3 +3,5 @@
 {"n": 58, "slug": "2026-11-09-ipris-tenth-cohort", "facts": [], "systems": [], "note": "States nothing on accessibility for this country."}
 {"n": 63, "slug": "2026-11-10-ago-angola-seeks-stronger-technology-investment-ties-with-qatar", "facts": [], "systems": [], "note": "Nothing on accessibility for persons with disabilities."}
 {"n": 85, "slug": "2026-11-25-ago-governo-preve-aumentar-para-391-os-pontos-de-acesso-gratuito-a-interne", "facts": [], "systems": [], "note": "Nothing on persons with disabilities."}
+{"n": 90, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The vulnerable-groups line leaves the people-with-disabilities field blank.", "claims": {"unegov-e72eb1f198": "nothing: disability field blank"}}
+{"n": 92, "slug": "2024-07-31-decreto-presidencial-178-24-agenda-de-transicao-digital-governo-ao-27", "facts": [], "systems": [], "note": "The decree and agenda state general digital inclusion but never mention persons with disabilities or accessibility.", "claims": {"unegov-446b47b15d": "nothing: decree says nothing on disabilities"}}

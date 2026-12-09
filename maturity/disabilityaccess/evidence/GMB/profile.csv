@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-GMB,accessibility,rule,coverage,underway,2026-04-02,GMB-001,,
+GMB,accessibility,rule,coverage,inforce,2021,GMB-002,GMB-001=underway,
 GMB,accessibility,delivered,coverage,,,,,nothing found
 GMB,accessibility,audit,coverage,,,,,nothing found

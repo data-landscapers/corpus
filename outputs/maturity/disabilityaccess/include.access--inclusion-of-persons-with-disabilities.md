@@ -23,9 +23,9 @@ The AU Disability Protocol asks for public information in accessible formats and
 | 5 Mature | 2 |
 | 4 Operating | 11 |
 | 3 Established | 5 |
-| 2 Nascent | 16 |
+| 2 Nascent | 17 |
 | 1 Absent | 4 |
-| Unplaced | 5 |
+| Unplaced | 4 |
 | No evidence | 11 |
 
 ## Countries
@@ -187,6 +187,12 @@ Eswatini's regulator gave assistive devices for visually impaired learners in 20
 - ESCCOM, through the Universal Access Fund, handed over 13 specialised assistive technology devices, including Prodigi Connect and BrailleNote Reader, to the Ministry of Education and Training for learners with visual impairments ([source, 2026-06-23](https://www.linkedin.com/posts/eswatini-communications-commission_leavenoonebehind-universalaccess-inclusiveeducation-activity-7475086873799983105-VzlC)).
 - The ICT Ministry reports it provided devices and assistive technologies to vulnerable groups and learners with disabilities in the first quarter of 2026/27 ([source, 2026-07](https://swazidailynews.com/9096/business/economy/ict-ministry-records-strong-start-as-digital-rollout-gains-momentum/)).
 
+### Ethiopia: 2 Nascent
+
+The e-government strategy plans digital services designed for persons with disabilities; no rule in force requires accessible services.
+
+- The government told the UN E-Government Survey 2026 that its national e-government strategy (section 4.5) builds digital services with inclusion-by-design for people with disabilities, considering their needs; no adoption date is given, so as_of is the 2025 answer year ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+
 ### Gambia: 2 Nascent
 
 Work to make information and digital services accessible to persons with disabilities was under way in 2026; a rule in force is not on record.
@@ -284,12 +290,6 @@ Not established: Nothing found since October 2023 says whether information or di
 Nothing found since 2023 names digital accessibility for persons with disabilities, so no stage is set.
 
 Not established: Nothing found since October 2023 says whether information or digital services are being made accessible to persons with disabilities.
-
-### Ethiopia: Unplaced
-
-Early warnings reached persons with disabilities in accessible formats in 2025; no accessibility law or policy since 2023 is known, so no stage is set.
-
-Not established: No source found since October 2023 says a government body drafted or adopted a law, policy or programme on accessible information or digital services.
 
 ### Sudan: Unplaced
 
