@@ -23,9 +23,9 @@ The Digital Transformation Strategy asks for 300 million Africans a year trained
 | 5 Mature | 1 |
 | 4 Operating | 3 |
 | 3 Established | 21 |
-| 2 Nascent | 22 |
+| 2 Nascent | 23 |
 | 1 Absent | 0 |
-| Unplaced | 4 |
+| Unplaced | 3 |
 | No evidence | 3 |
 
 ## Countries
@@ -351,6 +351,13 @@ Two ministries launched a digital-skills learning platform in 2026; a count of p
 - The Junub Academy National E-Learning Platform, launched by MTN South Sudan with two ministries, carries digital skills training and digital literacy resources for students, teachers and young people, zero-rated on MTN ([source, 2026-06-28](https://radioyei.org/news/technology/data-free-junub-academy-brings-ai-supported-education-to-south-sudan/)).
 - The Ministry of ICT and Postal Services lists its Girls in ICT initiative, which gives girls and young women opportunities to gain ICT knowledge and skills, as part of its youth digital programme ([source, 2026-08-29](https://mictps.gov.ss/projects/)).
 
+### Tunisia: 2 Nascent
+
+Adult-education centres and a youth programme teach digital skills; no source says how many they have trained.
+
+- The government told the UN E-Government Survey (2026) that the National Center for Adult Education (CNEA) works with organisations to modernise adult education centres whose training integrates digital tools to improve adults' digital skills, and that a 'Digital Works Program' trains youth; no number trained is given. The answer is undated; the questionnaire was answered in 2025 ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+- The Minister of Social Affairs announced a national lifelong-learning strategy being prepared that would extend adult literacy programmes to digital skills ([source, 2025-09-08](https://www.touwensa.com/national-affairs/41083-mn-alabjdyt-aly-alrqmyt-astratyjyt-wtnyt-jdydt-lmhw-alamyt-waladmaj-alajtma-y.html)).
+
 ### Central African Republic: Unplaced
 
 A UNESCO digital-skills project allocates funds to the country; no government programme has been found, so no stage is set.
@@ -368,12 +375,6 @@ Not established: The one row held is the Libyan Innovation Digital Lab's assessm
 Nothing found shows a programme teaching the public digital skills, so no stage is set.
 
 Not established: The one row held is a one-off camp for girls in one locality, which is no programme to teach the public digital skills.
-
-### Tunisia: Unplaced
-
-Nothing found names a national digital-skills programme or says there is none, so no stage is set.
-
-Not established: The one row held is a literacy strategy still being prepared, which shows no programme to teach the public digital skills.
 
 ### Comoros: No evidence
 
