@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: DJI
-ledger_rows: 21
+ledger_rows: 24
 not_held: 10
-record: 3b0df08e68fd
+record: 07ff67b61ea9
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 3b0df08e68fd
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -45,6 +47,20 @@ record: 3b0df08e68fd
 **[Djibouti veut doter l'Afrique d'un réseau permanent des journaux officiels](https://www.adi.dj/article/139127)** — Agence djiboutienne d'information (ADI), 21 November 2026
 
 Djibouti will host the second African Forum of Official Gazettes on 16 and 17 December 2026, the national news agency reported on 21 November. Organisers plan a cooperation charter, a Djibouti Declaration and a permanent secretariat. The forum is to discuss common publication standards and interoperability between national gazette platforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD regional digital-integration instruments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Four instruments at EARDIP close: spectrum, licensing, Malabo-aligned cyber laws, regional ISAC; 2027-2029 roadmap.
 
 </div>
 
@@ -373,6 +389,42 @@ In an interview published on 3 December 2026, Fathia Hassan Farah of Djibouti's 
 **[Interview : « Le numérique doit devenir une chance pour chaque jeune Djiboutien »](https://www.lanation.dj/interview-le-numerique-doit-devenir-une-chance-pour-chaque-jeune-djiboutien/)** — La Nation, 3 December 2026
 
 Summarised under [Training and skills](#training-and-skills).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ecole 42 coding school</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transformation numérique : E-Skills entre dans sa phase opérationnelle](https://www.lanation.dj/transformation-numerique-e-skills-entre-dans-sa-phase-operationnelle/)** — La Nation, 8 December 2026
+
+First steering committee 6 Dec; free 42-model coding centre fitted out in 2027; employer needs survey with CCD.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disability agency information systems (SIGAN PH and SIGPH)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 17e séance du Conseil des ministres](https://www.adi.dj/article/139179)** — Agence Djiboutienne d’Information, 8 December 2026
+
+About 30 countries expected at FAJO 16-17 Dec; ANPH budgets FDJ 15m for 2027 biometric enrolment of disabled people.
 
 </div>
 
