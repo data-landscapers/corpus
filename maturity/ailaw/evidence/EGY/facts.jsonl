@@ -32,3 +32,4 @@
 {"n": 73, "slug": "2026-06-10-egypt-ai-national-security-strategy-karnak-ahram", "facts": [], "systems": [], "note": "Minister says legal and ethical frameworks are being prepared, with no draft text named."}
 {"n": 77, "slug": "2026-11-30-xaf-13-african-nations-secure-seats-at-global-tech-table-as-itu-sets-new-ai-rules", "facts": [], "systems": [], "note": "Document states only an ITU Council election; nothing on AI law."}
 {"n": 78, "slug": "2026-11-29-egy-senate-ai-economy-study-data-ministries", "facts": [], "systems": [], "note": "A Senate study and members only propose or call for an AI law; no draft text is named."}
+{"n": 82, "slug": "2024-01-01-egypt-cloud-first-policy-2024-mcit", "facts": [], "systems": [], "note": "Cloud first policy; it mentions AI only as a workload to host and sets no rule on AI.", "claims": {"unegov-12aeda88f9": "nothing: AI council decree and a proposed framework only; linked cloud policy sets no AI rule"}}
