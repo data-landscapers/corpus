@@ -2,7 +2,8 @@
  "id": "aisystems",
  "study_file": "maturity-study-aisystems.md",
  "pass": "first",
- "searched": "2026-11-26",
+ "searched": "2026-12-09",
+ "ladder_rewritten": "2026-12-09",
  "window_from": "2023-10-01",
  "story_cap": 20,
  "subjects": [
@@ -54,9 +55,9 @@
    "criteria": [
     "A source from the past three years says no AI model, dataset or AI computing is developed or hosted in the country.",
     "A national AI model, dataset or AI computing facility is being built, piloted, or planned with a named builder, funder or site.",
-    "An AI model built in the country is released, a dataset made for AI is published, or AI computing is in service.",
+    "An AI model or dataset that a source shows was built in the country is released or in use, or AI computing is in service there.",
     "A facility with GPUs or other AI accelerators is in service in the country.",
-    "National AI computing, models or datasets are open to researchers, startups or other countries, with users named or counted."
+    "National AI computing, models or datasets are open to researchers, startups or other countries, with outside users named or counted; government use and downloads do not count."
    ],
    "criteria_of": "4484c63efb17"
   }
@@ -115,8 +116,8 @@
   "gaps": {
    "4": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
    "3": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
-   "2": "No source found since October 2023 says: is one in service.",
-   "1": "No source found since October 2023 says: is a national ai model, dataset or ai computing facility under way.",
+   "2": "No source found since October 2023 shows an AI model or dataset built in the country, or AI computing there, in service.",
+   "1": "No source found since October 2023 says a national AI model, dataset or computing facility is under way.",
    "5": ""
   },
   "empty": "Nothing found says whether AI is built or hosted in the country.",

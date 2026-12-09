@@ -29,9 +29,9 @@ Asked in order. Each is answered with a date and a link.
 | # | Question | A yes is |
 |---|---|---|
 | 1 | Is a national AI model, dataset or AI computing facility under way? | A source from the last three years says one is being built, piloted, or planned with a named builder, funder or site |
-| 2 | Is one in service? | A source from the last three years says an AI model built in the country is released, a dataset made for AI is published, or AI computing is in service |
+| 2 | Is one built or hosted in the country in service? | A source from the last three years shows an AI model built in the country released or in use, a dataset built in the country for AI published, or AI computing in service in the country |
 | 3 | Is AI computing in service in the country? | A source from the last three years says a facility with GPUs or other AI accelerators is in service in the country |
-| 4 | Is it shared with users? | A source from the last three years says national AI computing, models or datasets are open to researchers, startups or other countries, with users named or counted |
+| 4 | Is it shared with users? | A source from the last three years says national AI computing, models or datasets are open to researchers, startups or other countries, with users from outside the body that runs them named or counted |
 
 ## 3. The ladders
 
@@ -49,9 +49,11 @@ Asked in order. Each is answered with a date and a link.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `build` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `compute` (`compute`) for 3 and `shared` (`shared`) for 4.
 
-- **Use by government bodies is not sharing** *(Bill, 2026-11-09, message 80)*: question 4 needs the system open to researchers, startups or other countries. Togo's UNDP GPU server, used by two government bodies and the lab that runs it, stays at 4.
+- **Use by government bodies or by the builder is not sharing** *(Bill, 2026-11-09, message 80)*: question 4 needs the system open to researchers, startups or other countries. Togo's UNDP GPU server, used by two government bodies and the lab that runs it, stays at 4.
 
-- **Built in the country** *(Bill, message 175)*: a dataset or model answers question 2 only when a source shows it was built in the country, as already read for Mali and Algeria.
+- **Built in the country** *(Bill, message 175; question 2 rewritten under R185, 2026-12-09)*: a source shows it by naming a maker based there (a body, company, university, startup or team that the source places there or calls the country's own) or by saying the work was done there. A foreign partner does not disqualify where such a maker is named. An organisation of the country counts though its founder studies abroad. A model of a national language, a launch or use in the country, an individual placed abroad, or a record naming no maker or place shows nothing.
+- **Computing is in the country only where a source places the hardware there.** A service sold in the country on hardware whose site is not stated is under way, not in service.
+- **In service means released or in use.** A pilot or an unreleased prototype is under way.
 
 ## 4. The norm
 

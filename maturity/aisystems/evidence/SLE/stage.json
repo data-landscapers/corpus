@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "3",
-      "build": "inservice",
+      "stage": "2",
+      "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-006;SLE-002",
-      "gaps": "No source found says a facility with GPUs or AI accelerators is in service in Sierra Leone. DSTI's Kuma models are prototypes below production quality, and no source says Africell's AI-EVA was built in the country.",
-      "note": "Fact 2026-11-26: DSTI's Kuma project has built initial Krio and Mende text-to-speech prototypes, an initial Sierra Leonean language model and a working speech-to-text pipeline, shown in a public playground (SLE-006, May 2025): a model built in the country and released. No AI computing in the country is found, so 3.",
-      "as_at": "2026-11-27"
+      "stage_sources": "SLE-006;SLE-002;SLE-001",
+      "gaps": "No source found says DSTI's Kuma models, EDITH or another AI model built in Sierra Leone is released or in use, that AI computing is in service there, or where Africell's AI-EVA was built.",
+      "note": "DSTI's Kuma prototypes (SLE-006) are below production quality, with open release and pilot use stated as plans, and EDITH is not yet released (SLE-002): under way. No release or use is stated, so not 3.",
+      "as_at": "2026-12-09"
     }
   ]
 }

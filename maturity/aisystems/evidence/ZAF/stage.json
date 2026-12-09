@@ -12,7 +12,7 @@
       "stage_sources": "ZAF-012;ZAF-013",
       "gaps": "The CHPC user count is from its 2024 service catalogue and covers the whole cluster, not its GPU nodes alone.",
       "note": "The national CHPC lists an HPC and GPU cluster with 30 Nvidia V100 nodes, free to academic users, used by over 2,000 users. That meets the sharing rung.",
-      "as_at": "2026-10-23"
+      "as_at": "2026-12-09"
     }
   ]
 }

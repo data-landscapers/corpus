@@ -12,7 +12,7 @@
       "stage_sources": "SEN-008;SEN-007;SEN-009",
       "gaps": "The Taouey supercomputer's GPU cell is often idled by power instability, and its named users worked on CPU resources.",
       "note": "Taouey, with a GPU cell, is in service and has been free and open to all, with more than a hundred users and named university users. Its GPU cell runs part-time.",
-      "as_at": "2026-10-23"
+      "as_at": "2026-12-09"
     }
   ]
 }

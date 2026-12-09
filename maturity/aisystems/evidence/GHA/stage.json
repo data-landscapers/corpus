@@ -12,7 +12,7 @@
       "stage_sources": "GHA-020;GHA-021",
       "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
       "note": "Stage 4c 2026-11-21: Accra-based MinoHealth AI Labs built the Moremi Bio model and sells its AI system (GHA-020), and Ghana Statistical Service built and uses its own machine-learning coding model (GHA-021): AI models built in the country in service. The national AI compute centre is approved, not in service, so not 4.",
-      "as_at": "2026-11-21"
+      "as_at": "2026-12-09"
     }
   ]
 }

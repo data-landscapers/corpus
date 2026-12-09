@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "3",
-      "build": "inservice",
+      "stage": "2",
+      "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-004;AGO-001",
-      "gaps": "No source found says a facility with GPUs or AI accelerators is in service in Angola: GO4AI runs on Angola Cables' global infrastructure and its GPUs are not placed in the country.",
-      "note": "Fact 2026-11-26: Angola Cables launched GO4AI on 12 June 2026, on-demand GPUs for AI training and inference billed in kwanzas (AGO-004), so AI computing is in service. The source places the GPUs on the company's global infrastructure, not in Angola, so not 4.",
-      "as_at": "2026-11-26"
+      "stage_sources": "AGO-002;AGO-001",
+      "gaps": "No source found says an AI model or dataset built in Angola, or AI computing in the country, is in service: GO4AI's source does not say where its hardware is.",
+      "note": "Angola Telecom's AI factory and AGT's own AI system are under way (AGO-002, AGO-001). Angola Cables' GO4AI service (AGO-004) runs on the company's global infrastructure and the source places no hardware in Angola, so not 3.",
+      "as_at": "2026-12-09"
     }
   ]
 }

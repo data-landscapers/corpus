@@ -1,6 +1,6 @@
 # Development of national / regional AI systems: AI built at home
 
-*As at 2026-11-10.*
+*As at 2026-12-09.*
 
 ## The norm
 
@@ -22,8 +22,8 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 |---|---|
 | 5 Mature | 5 |
 | 4 Operating | 10 |
-| 3 Established | 23 |
-| 2 Nascent | 13 |
+| 3 Established | 21 |
+| 2 Nascent | 15 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 3 |
@@ -131,13 +131,6 @@ AI computing was in service in the country in 2026; no source found reports its 
 
 - The Herald reports the National Information Access Centre at Zimbabwe Open University, Hatcliffe, opened with an Nvidia GPU-powered AI server that Minister Shava says enables practical AI training and advanced analytics ([source, 2026-03-20](https://www.heraldonline.co.zw/minister-shava-launches-ai-hub-at-zimbabwe-open-university/)).
 
-### Angola: 3 Established
-
-Angola Cables launched an on-demand GPU service for AI in June 2026; whether any GPUs are placed in the country is not known.
-
-- Angola Cables launched GO4AI on 12 June 2026 at ANGOTIC 2026 in Luanda, a self-service marketplace offering on-demand GPUs (NVIDIA L40S, A100, B200) and NPUs for AI training and inference, billed in local currency, per Forbes Africa Lusofona ([source, 2026-06-12](https://forbesafricalusofona.com/angola-cables-lanca-plataforma-de-ia-e-aposta-na-soberania-digital-do-pais/)).
-- AGT says it is building its own in-house AI system trained on internally supplied data, with machine-learning tests since 2024 ([source, 2026-02-11](https://correiokianda.info/inteligencia-artificial-coloca-incumpridores-sob-analise-reforcada-da-agt/)).
-
 ### Benin: 3 Established
 
 A government chatbot built in the country has been in service since 2023; no source found reports AI computing in service.
@@ -177,9 +170,10 @@ An AI model or dataset built in the country was in service in 2024; AI computing
 
 ### Comoros: 3 Established
 
-An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
+Komor-IA, a Comorian startup, released a Shikomori dataset and a beta voice model in 2026; AI computing was not found.
 
-- Al-Watwan reports that Komori TTS, the first Shikomori text-to-speech application, was launched on 28 July 2026 by a Comorian graduate now studying in Morocco, with no such model existing before ([source, 2026-07-28](https://alwatwan.net/societe/intelligence-artificielle-i-«komori-tts-»,-la-première-synthèse-vocale-dédiée-au-shikomori.html)).
+- Komor-IA, a Comorian AI initiative, released version 1.0 of the French-shiKomori Parallel Dataset on Hugging Face, with 1,424 French-Shingazidja sentence pairs contributed by Comorian volunteers, under gated access ([source, 2026](https://huggingface.co/datasets/Komor-IA/French-ShiKomori-Parallel-Dataset)).
+- Komor-IA published KomoriTTS, a beta text-to-speech model for Shikomori (Shingazidja dialect) trained on its community voice corpus, and Al-watwan wrote about it on 4 August 2026, per Komor-IA's LinkedIn post ([source, 2026-08-04](https://fr.linkedin.com/posts/komor-ia_shikomori-comores-komoria-activity-7509546344064335872-xQkk)).
 
 ### Congo: 3 Established
 
@@ -252,13 +246,6 @@ An AI model or dataset built in the country was in service in 2025; AI computing
 
 - ADN describes itself as a key actor in developing and operationalising Rayuwa, an AI platform available free on the Play Store, targeting 600,000 Nigerien producers within 2.3 million beneficiaries in West Africa ([source, 2025-08-29](https://adn.ne/formation-rayuwa-ladn-renforce-les-capacites-des-institutions-techniques-pour-une-agriculture-plus-resiliente/)).
 
-### Sierra Leone: 3 Established
-
-A Sierra Leonean language model and speech prototypes were built in 2025; no AI computing facility is known in service.
-
-- DSTI's Kuma page says it built initial Krio and Mende text-to-speech prototypes with audio samples in a playground, an initial Sierra Leonean language model, and a functional Whisper-based speech-to-text pipeline, all below production quality ([source, 2025-05](https://kuma.dsti.gov.sl/research)).
-- EDITH was developed by Sierra Leonean AI specialist Mohamed Alpha for the education ministry with a GBP 50,000 EdTech Hub support package, and is being prepared for handover, not yet released ([source, 2026-03](https://thecalabashnewspaper.com/mbsse-develops-revolutionary-ai-platform-to-transform-education-management/)).
-
 ### Somalia: 3 Established
 
 An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
@@ -283,6 +270,13 @@ A national AI model, dataset or computing facility was under way in 2026; none i
 
 - An updated draft decree creating a National Research Center for Artificial Intelligence and Data was approved for further legal procedures, and the Data and Infrastructure Committee set 17 infrastructure and 14 data operations for 2026 to localize AI applications (DZWatch) ([source, 2026-09-22](https://dzwatch.dz/?p=79285)).
 - The ministry's coordination meeting decided to create a national research centre for AI and data and a multisectoral Algerian system for AI tools, with a commission on large language models ([source, 2026-09-08](https://www.mesrs.dz/fr/2026/09/le-ministre-de-lenseignement-superieur-et-de-la-recherche-scientifique-preside-la-premiere-reunion-de-coordination-consacree-a-la-mise-en-oeuvre-de-la-strategie-nationale-de-lintelli/)).
+
+### Angola: 2 Nascent
+
+An AI factory and a tax agency AI system were under way by 2026; no source places AI computing in service in Angola.
+
+- Angola Telecom and the Digital Africa Development Agency announced an investment programme, backed in its first phase by the Agence Francaise de Developpement, for an AI factory to be hosted in Angola Telecom data centres, with a proof of concept of Mistral AI models launched at ANGOTIC 2025 in Luanda on 12-14 June 2025 ([source, 2025-06-14](https://www.digitalafrica.ai/news/angotic2025-launch-of-ai)).
+- AGT says it is building its own in-house AI system trained on internally supplied data, with machine-learning tests since 2024 ([source, 2026-02-11](https://correiokianda.info/inteligencia-artificial-coloca-incumpridores-sob-analise-reforcada-da-agt/)).
 
 ### Central African Republic: 2 Nascent
 
@@ -354,6 +348,14 @@ A national AI model, dataset or computing facility was under way in 2026; none i
 A government cloud to host AI computing was planned in 2026 with World Bank support; nothing in service has been found.
 
 - The government cloud project approved under the strategy will provide AI computing infrastructure located in Seychelles for government use, with implementation expected mid-2027 to mid-2028 and World Bank support, says Principal Secretary Choppy ([source, 2026-10-30](https://www.seychellesnewsagency.com/articles/22623/ai-to-support-permits-healthcare-and-fraud-detection-under-seychelles-50-million-digital-plan)).
+
+### Sierra Leone: 2 Nascent
+
+A language model and speech prototypes were under way in 2025; no release or use of them was found.
+
+- DSTI's Kuma page says it built initial Krio and Mende text-to-speech prototypes with audio samples in a playground, an initial Sierra Leonean language model, and a functional Whisper-based speech-to-text pipeline, all below production quality ([source, 2025-05](https://kuma.dsti.gov.sl/research)).
+- EDITH was developed by Sierra Leonean AI specialist Mohamed Alpha for the education ministry with a GBP 50,000 EdTech Hub support package, and is being prepared for handover, not yet released ([source, 2026-03](https://thecalabashnewspaper.com/mbsse-develops-revolutionary-ai-platform-to-transform-education-management/)).
+- Farmerline says its five-year MoU of 12 June 2024 with the Ministry of Communication, Technology and Innovation commits it to develop language and speech models (speech recognition, text-to-speech) for Sierra Leone's agricultural sector, and it claims a first-of-its-kind Krio language model ([source, 2024-06-12](https://farmerline.co/revolutionizing-sierra-leones-agriculture-farmerline-group-and-moctis-groundbreaking-tech-partnership/)).
 
 ### South Sudan: 2 Nascent
 
