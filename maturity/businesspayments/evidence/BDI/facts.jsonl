@@ -43,3 +43,8 @@
 {"n": 213, "slug": "2026-11-23-xea-eac-advances-regional-framework-for-trusted-cross-border-data-flows-and-data-pro", "facts": [], "systems": [], "note": "Document states nothing on e-procurement."}
 {"n": 214, "slug": "2026-11-24-bdi-burundi-faces-data-protection-test-as-eac-advances-regional-rules", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
 {"n": 216, "slug": "2026-11-27-bdi-la-brb-tranquillise-les-commercants-sur-la-securite-des-transactions-via-burundi", "facts": [], "systems": [], "note": "Document says nothing on e-procurement."}
+{"n": 224, "slug": "2026-12-04-bdi-connectingafrica-burundi-connects-payment-institutions-via-burundipay", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
+{"n": 225, "slug": "2026-12-02-bdi-hauge-cash-hose-rejoint-dautres-operateurs-dans-le-paiement-electroniq", "facts": [], "systems": [], "note": "Document states nothing on e-procurement."}
+{"n": 228, "slug": "2026-07-15-bdi-burundipay-a-solution-to-boost-financial-inclusion-in-burundi", "facts": [], "systems": [{"system": "BurundiPay", "country_label": "Burundi", "class": "other", "platform": "instant payment system", "owner": "Bank of the Republic of Burundi", "tiers": ""}], "note": "B2B payments through BurundiPay are not e-procurement."}
+{"n": 229, "slug": "2026-05-08-bdi-burundipay-pour-moderniser-le-systeme-de-paiement-au-burundi", "facts": [], "systems": [], "note": "BurundiPay is a payment system; the document states nothing on e-procurement."}
+{"n": 233, "slug": "2026-12-08-xea-ecofin-eac-digital-ai-strategies-launch", "facts": [], "systems": [], "note": "No e-procurement stated for Burundi."}

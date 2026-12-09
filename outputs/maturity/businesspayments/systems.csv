@@ -5,6 +5,7 @@ AGO,SNCPE,Angola,procurement,Plataforma Electrónica,Ministry of Finance,,2017-0
 AGO,Wazzam,AGO,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 BDI,e-GP,e-GP,procurement,custom open-source,"Ministry of Finance, Budget and Digital Economy / ARMP",,2026-09-23-bdi-pafen-ddp-e-gp-deploiement
 BDI,e-GP,e-GP,procurement,,"Ministry of Finance, Budget and Digital Economy",,2026-08-27-bdi-indundi-plateforme-e-gp-2027
+BDI,BurundiPay,Burundi,other,instant payment system,Bank of the Republic of Burundi,,2026-07-15-bdi-burundipay-a-solution-to-boost-financial-inclusion-in-burundi
 BEN,PI-SPI,UEMOA (Benin),other,instant payment platform,BCEAO,"banks, microfinance, e-money issuers, payment institutions",2026-05-29-pi-spi-banques-mobile-money-interconnectes
 BEN,MTN Mobile Money,Benin,other,,MTN,,2025-01-06-mobile-money-contourner-taxe-especes
 BEN,Moov Money,Benin,other,,Moov,,2025-01-06-mobile-money-contourner-taxe-especes
@@ -34,6 +35,9 @@ CMR,COLEPS,Cameroon Online E-Procurement System,procurement,,Ministry of Public 
 CMR,Cameroon Online e-Procurement System (Coleps),Coleps,procurement,,Ministry of Public Contracts,,2025-04-10-cmr-passation-en-ligne-des-marches-publics-les-maitres-d-ouvrages-appeles
 CMR,Matricule Unique,Cameroon,other,school card platform (carte scolaire),Ministry of Secondary Education (MINESEC),,2024-08-01-cmr-matricule-unique-nouvelle-etape-de-la-digitalisation-de-l-enseignement
 CMR,Pridesoft,Cameroon,procurement,,ARMP,,2026-11-18-cmr-cameroon-tribune-armp-pridesoft-formation-littoral
+CMR,COLEPS,COLEPS,procurement,,,,2026-12-08-cmr-connect-three-procurement-platforms
+CMR,PROMIS Web,PROMIS Web,other,,,,2026-12-08-cmr-connect-three-procurement-platforms
+CMR,Pridesoft,Pridesoft,other,,Public Contracts Regulatory Agency (ARMP),,2026-12-08-cmr-connect-three-procurement-platforms
 COD,FlashApp,DRC,other,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,SIGMAP (Système Intégré de Gestion des Marchés Publics),DR Congo,procurement,,ARMP,,2026-04-29-cod-armp-operationnalisation-sigmap-vpm-budget
 COD,SIGMAP,DR Congo,procurement,,ARMP / DGCMP,,2026-03-19-cod-armp-dgcmp-concertation-sigmap
@@ -69,6 +73,7 @@ GAB,Journal des marchés publics,Gabon,procurement,www.lejmp.ga,Direction géné
 GAB,SIGFiP,Gabon,procurement,,Ministry of Economy and Finance,,2026-02-01-gab-dgmp-journal-marches-publics-n9-sigfip
 GAB,SIGFiP (Système Intégré de Gestion des Finances Publiques),Gabon,procurement,,Ministry of Economy and Finance,,2025-11-10-gab-copil-sigfip-deuxieme-reunion-module-1
 GAB,Guichet numérique de l'investissement (GNI),GNI,other,,,,2024-01-25-gab-le-gabon-entend-accelerer-la-digitalisation-de-son-economie
+GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
 GHA,GHANEPS,Ghana Electronic Procurement System,procurement,,Public Procurement Authority,,2024-04-26-gha-ppa-clarification-ghaneps-contracts
 GHA,GHANEPS,Ghana Electronic Procurement System,procurement,,Public Procurement Authority,,2023-11-23-gha-ppa-mandatory-use-ghaneps
 GHA,GHANEPS,Ghana,procurement,,Public Procurement Authority,,2025-10-23-gha-icn-finance-ministry-ghaneps-mandatory-from-2026
@@ -123,6 +128,8 @@ MAR,PAPSS,Morocco,other,Pan-African Payment and Settlement System,PAPSS,Live soo
 MAR,public procurement portal,Morocco,procurement,,Trésorerie Générale du Royaume,,2023-05-15-mar-worldbank-blog-dematerialisation-marches-publics
 MAR,portail des marches publics,Maroc,procurement,,,,2023-08-30-mar-lematin-arrete-dematerialisation-marches-publics
 MAR,Public procurement portal of the Treasury (TGR),Morocco,procurement,web portal,Tresorerie Generale du Royaume,,2026-11-02-mar-al3omk-digital-vulnerabilities-bug-to-economic-social-security-challenge
+MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
+MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MDG,e-GP,Madagascar,procurement,e-procurement,PREA,,2026-02-17-mdg-prea-e-gp-impulsion-banque-mondiale
 MDG,e-GP,Madagascar,procurement,,ARMP,,2022-10-12-mdg-armp-e-gp-operationnel-exercice-2023
 MDG,SIGMP,Madagascar,procurement,,,,2022-10-12-mdg-armp-e-gp-operationnel-exercice-2023
@@ -143,6 +150,7 @@ MOZ,e-CP,Mozambique,procurement,,Ministry of Finance,,2026-09-24-moz-estado-cent
 MOZ,ePPS,national e-GP system (ePPS),procurement,ePPS,government,,2026-02-10-moz-the-government-of-mozambique-selects-epps-for-its-national-eprocuremen
 MOZ,campaign worker databases for digital payment,Mozambique,other,,Dimagi Inc. (implementer),,2024-12-19-crs-1601-2024012782-09-2024-campaign-worker-databases-to-facilitate-rapid-digi
 MOZ,Portal de Contratação Pública,Portal de Contratação Pública,other,,CEDSIF,,2026-09-01-moz-cedsif-modulos-e-sistafe
+MOZ,plataforma electrónica de Contratação Pública (e-CP),e-CP,procurement,,"CAE, IP",,2026-12-08-moz-atdi-cae-eprocurement-mou
 MRT,SIGMAP,Mauritania,procurement,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-07-22-mrt-trustmag-sigmap-digitalisation-marches
 MRT,SIGMAP,Mauritania,procurement,,Ministry of Digital Transformation,,2025-11-24-mrt-mtnima-sigmap-comite-pilotage
 MRT,Portail des marchés publics,Mauritanie,procurement,,ARMP,,2024-12-05-mrt-emergence-portail-marches-publics
