@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: MRT
-ledger_rows: 23
+ledger_rows: 24
 not_held: 3
-record: 71cc0c321ddf
+record: b1be814c3d30
 ---
 
 # News, Nov – Dec 2026
@@ -353,6 +353,28 @@ Two Mauritanian ministers launched a public service and labour portal in Nouakch
 **[Mines : six permis retirés grâce à une nouvelle plateforme de suivi des engagements des sociétés](https://lequotidien.mr/mines-six-permis-retires-grace-a-une-nouvelle-plateforme-de-suivi-des-engagements-des-societes/)** — Le Quotidien de Nouakchott, 3 December 2026
 
 Mauritania's mining ministry has put into service a platform that tracks mining companies' commitments, according to a December 2026 report. The minister said its activation had already led to six permits being withdrawn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Microsoft licence contract</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d'attribution définitive de marché d'entente directe - Fourniture de licences Microsoft](https://marchespublics.gov.mr/api/files/d8a09721-0462-491a-88b4-be167f9b7f19_Avis_d'attribution_definitive_Marche_ED-Microsoft.pdf)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration (Mauritania), 4 December 2026
+
+Market 2126/F/016: US$6,190,389 excl. tax, 36 months, direct award to Microsoft Ireland, dated 27 Aug 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Mauritanie renouvelle son contrat Microsoft : 6,19 millions de dollars](https://techrek.info/fr/contrat-mauritanie-microsoft-2026/)** — Tech Rek, 6 December 2026
+
+US$6.19m excl. tax, three years, direct award to Microsoft Ireland, notice of 4 Dec 2026; mail licences 20–30% used.
 
 </div>
 
