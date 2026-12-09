@@ -1,12 +1,12 @@
 ---
 title: Libya: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: LBY
 region: XNA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 241
+sources_cited: 242
 sections_written: 39
 not_established: 0
 acquire_lines: 50
@@ -348,7 +348,7 @@ The Libyan state publishes no results, spending or performance information on an
 ### Geospatial data
 <!-- data.geospatial -->
 
-In March 2024 [FAO and AICS launched the MerWat-Libya geospatial platform](https://data.apps.fao.org/merwat-libya/?lang=en). [It lets the agriculture and water ministries and the Libyan Centre for Remote Sensing share land and water data](https://data.apps.fao.org/merwat-libya/?lang=en). In September 2025 [the grain authority's partnership with the Sahara and Sahel Observatory moved to training on satellite monitoring of cereal campaigns](https://www.oss-online.org/en/GMES%26%20Libye). [In 2024 UN-Habitat found the cadastre resting on incomplete aerial photogrammetry, with no spatial database](https://unhabitat.org/sites/default/files/2024/02/land_admininistration_and_land_rights_for_peace_and_development_in_libya.pdf).
+In March 2024 [FAO and AICS launched the MerWat-Libya geospatial platform](https://data.apps.fao.org/merwat-libya/?lang=en). [It lets the agriculture and water ministries and the Libyan Centre for Remote Sensing share land and water data](https://data.apps.fao.org/merwat-libya/?lang=en). In September 2025 [the grain authority's partnership with the Sahara and Sahel Observatory moved to training on satellite monitoring of cereal campaigns](https://www.oss-online.org/en/GMES%26%20Libye). In December 2026 [the World Meteorological Organization announced a US$1.9m project, funded by China's development cooperation agency, to install five automatic weather stations and 60 rain gauges in 2027-2028](https://alwasat.ly/news/487680). [It will also build the National Meteorological Centre's national database, servers and data-display tools](https://alwasat.ly/news/487680). [In 2024 UN-Habitat found the cadastre resting on incomplete aerial photogrammetry, with no spatial database](https://unhabitat.org/sites/default/files/2024/02/land_admininistration_and_land_rights_for_peace_and_development_in_libya.pdf).
 
 ## Geopolitics
 
