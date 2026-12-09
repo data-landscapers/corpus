@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "ruralaccess",
-      "stage": "unplaced",
-      "programme": "",
+      "stage": "2",
+      "programme": "underway",
       "measured": "",
       "narrow": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether a programme to connect rural areas is under way.",
-      "note": "The rows held date from 2020 and 2021, before the three-year window, so they set no rung.",
-      "as_at": "2026-10-30"
+      "stage_sources": "BEN-003",
+      "gaps": "No source found since October 2023 says a rural connectivity programme has connected a stated number of sites, localities or people.",
+      "note": "The government told the UN E-Government Survey 2026 that its Broadband Deployment Project is extending internet access to rural and remote areas (BEN-003), a programme under way. Its count of villages connected dates from 2020 (BEN-002), outside three years, so not 3.",
+      "as_at": "2026-12-09"
     }
   ]
 }

@@ -23,9 +23,9 @@ The Digital Transformation Strategy asks for universal, equitable and affordable
 | 5 Mature | 0 |
 | 4 Operating | 2 |
 | 3 Established | 27 |
-| 2 Nascent | 17 |
+| 2 Nascent | 19 |
 | 1 Absent | 0 |
-| Unplaced | 5 |
+| Unplaced | 3 |
 | No evidence | 3 |
 
 ## Countries
@@ -221,6 +221,12 @@ A rural connectivity programme had connected a stated number of sites or people 
 
 - ICT Minister Mavetera said at Digital UNGA that more than 10,000 remote sites have been connected under Zimbabwe's digital inclusion initiatives ([source, 2026-09-22](https://techreviewafrica.com/news/7395/unga81-zimbabwe-highlights-digital-inclusion-drive-at-unga81-outlines-ai-roadmap)).
 
+### Benin: 2 Nascent
+
+A broadband deployment project is extending internet to rural areas; no count of sites or people connected in the last three years.
+
+- The government told the UN E-Government Survey 2026 that it has initiatives, including its Broadband Deployment Project, improving internet connectivity for rural populations by expanding digital infrastructure in remote areas; the answer gives no date, so 2025, the year it was given, is used ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+
 ### Burundi: 2 Nascent
 
 A programme to bring internet to rural areas was under way in 2026; sites connected are not counted.
@@ -325,17 +331,17 @@ A programme to bring internet to rural areas was under way in 2026; sites connec
 
 - TPRA states the Universal Service Fund exists to provide telecom services in remote areas, bridge the digital divide and spread communications and postal services in rural areas, with power to set plans and programmes ([source, 2026-10-17](https://newsite.tpra.gov.sd/%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84%D8%A9/)).
 
+### Togo: 2 Nascent
+
+Funding is connecting schools, clinics and underserved areas to the internet; no count of sites connected in the last three years.
+
+- The Government of Togo told the UN E-Government Survey 2026 (answered 2025; as_of is the answer year) that US$100 million in funding announced for digital transformation connects health facilities and schools to the internet and targets underserved areas, that the regulator ARCEP cut dark-fibre rental rates to encourage rollout in less profitable areas, and that operators are being urged to extend coverage ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+
 ### Tunisia: 2 Nascent
 
 A programme to bring internet to rural areas was under way in 2025; sites connected are not counted.
 
 - Webdo reports that the Ministry of Communication Technologies launched national tender 02/2025 to extend telecom and broadband coverage to 103 white zones in 15 governorates ([source, 2025-06-27](https://www.webdo.tn/fr/actualite/national/internet-pour-tous-letat-relance-la-couverture-des-zones-blanches/378539/)).
-
-### Benin: Unplaced
-
-Nothing found since 2023 names a programme to connect rural areas, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether a programme to connect rural areas is under way.
 
 ### Cape Verde: Unplaced
 
@@ -350,12 +356,6 @@ Nothing found since 2023 names a programme to connect rural areas, so no stage i
 Not established: Nothing found since October 2023 says whether a programme to connect rural areas is under way.
 
 ### Mauritius: Unplaced
-
-Nothing found since 2023 names a programme to connect rural areas, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether a programme to connect rural areas is under way.
-
-### Togo: Unplaced
 
 Nothing found since 2023 names a programme to connect rural areas, so no stage is set.
 
