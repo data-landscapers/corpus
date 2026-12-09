@@ -70,3 +70,4 @@
 {"n": 273, "slug": "2026-12-04-lbr-house-holds-contec-global-in-contempt", "facts": [], "systems": [], "note": "Covers a contempt ruling and a biometric Alien Resident Permit system for foreign nationals; no authentication service is stated."}
 {"n": 274, "slug": "2026-12-04-lbr-oesd-id-concession-faces-senate-scrutiny", "facts": [], "systems": [], "note": "Concerns a proposed ID concession; no authentication or e-signature service is stated."}
 {"n": 277, "slug": "2026-12-06-lbr-critique-woods-un-address-cyber-capacity", "facts": [], "systems": [], "note": "Opinion piece states nothing about an authentication, e-signature or digital wallet service."}
+{"n": 278, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The answer cites the 2002 Electronic Transactions Law only; no service named.", "claims": {"unegov-32bc8f1c11": "nothing: a law on e-signatures, no service"}}

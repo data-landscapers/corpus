@@ -77,3 +77,4 @@
 {"n": 459, "slug": "2026-12-04-tza-serikali-na-umoja-wa-ulaya-zajadili-utekelezaji-wa-mradi-wa-bridge-tz", "facts": [], "systems": [], "note": "Meeting report names no authentication service."}
 {"n": 461, "slug": "2026-12-07-tza-east-africa-digital-systems-cross-border-trade", "facts": [], "systems": [], "note": "Digital identity is only a topic of the EAC strategies; no authentication service is stated."}
 {"n": 462, "slug": "2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade", "facts": [], "systems": [], "note": "Nothing on authentication in Tanzania."}
+{"n": 463, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "A law or regulation on digital signature states no authentication service authorised, piloted or in use.", "claims": {"unegov-472ab1614e": "nothing: laws listed, not a service the study assesses"}}

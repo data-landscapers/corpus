@@ -44,3 +44,4 @@
 {"n": 240, "slug": "2026-12-01-gates-foundation-chikava-siips-keynote-inclusive-digital-payments", "facts": [], "systems": [], "note": "Named only as the venue."}
 {"n": 246, "slug": "2026-12-04-nam-sekotech-four-sadc-countries-egdi-2026-top-six", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
 {"n": 249, "slug": "2026-12-07-africanenda-five-years-of-siips", "facts": [], "systems": [], "note": "Named only as host of the fifth SIIPS edition; nothing on authentication."}
+{"n": 253, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The answer names the MauSign platform and the Electronic Transactions Act; MauSign as a working certification authority is already held.", "claims": {"unegov-d96feb8bf0": "nothing: held as MUS-008"}}

@@ -8,6 +8,7 @@
 {"n": 10, "slug": "2026-04-23-togo-6-millions-niu-fin-2025", "facts": [], "systems": [], "note": "The QR code is mentioned only as a card feature; no authentication service is stated."}
 {"n": 12, "slug": "2026-03-21-republique-togolaise-se-faire-enregistrer-anid-plateaux-atakpame", "facts": [], "systems": [], "note": "No authentication service stated."}
 {"n": 14, "slug": "2025-11-19 Togo Advances Digital ID Program With New Enrollment Phase in Maritime Region", "facts": [], "systems": [{"system": "e-ID Togo", "country_label": "Togo", "class": "other", "platform": "", "owner": "ANID", "tiers": ""}], "note": "No authentication service stated."}
+{"n": 103, "slug": "2023-07-19-tgo-jo-loi-2023-012-transactions-electroniques", "facts": [], "systems": [], "note": "A law or regulation on digital signature states no authentication service authorised, piloted or in use.", "claims": {"unegov-96b9db6c3d": "nothing: a law, not a service in use"}}
 {"n": 132, "slug": "2026-01-01-tgo-ldc-infrastructure", "facts": [], "systems": [], "note": "Page describes a data centre; no authentication service stated."}
 {"n": 133, "slug": "2025-04-07-tgo-id4africa-rsia-inter-administration-data-exchange", "facts": [], "systems": [], "note": "Document states nothing the study asks for Togo."}
 {"n": 136, "slug": "2026-10-16-tgo-atop-anid-kozah-comites-gestion-plaintes-wuri", "facts": [], "systems": [], "note": "No authentication service stated."}
