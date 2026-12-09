@@ -153,3 +153,4 @@
 {"n": 575, "slug": "2026-12-08-gha-mtn-500-new-network-sites", "facts": [], "systems": [], "note": "No government body's use of AI is mentioned."}
 {"n": 576, "slug": "2026-12-08-ghana-girls-in-ict-oti-2026-closing", "facts": [], "systems": [], "note": "No government use of AI is stated."}
 {"n": 577, "slug": "2026-12-07-gha-csa-who-undp-digital-health-literacy-western-region", "facts": [], "systems": [], "note": "No government body's use, pilot or tender of an AI system is stated."}
+{"n": 578, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "States no AI system in service, under way or rules; only an AI officer or strategy mention.", "claims": {"unegov-cbf2a05923": "nothing: national AI officer is not an aspect the study assesses", "unegov-97b1cc28ee": "nothing: a strategy's mention of emerging technology is not AI in service, under way or rules"}}

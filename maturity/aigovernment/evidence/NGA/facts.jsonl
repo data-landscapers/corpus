@@ -99,6 +99,7 @@
 {"n": 698, "slug": "2026-11-10-nigeria-biometric-election-cleanup", "facts": [], "systems": [], "note": "INEC's ABIS is biometric matching, not stated as an AI system in use; the chairman's support for AI is a statement of intent."}
 {"n": 699, "slug": "2026-01-01-nga-nitda-capacity-building", "facts": [], "systems": [], "note": "Nothing on government AI use."}
 {"n": 701, "slug": "2026-11-10-google-skilling-africa-offline-platform", "facts": [], "systems": [], "note": "No government AI use stated."}
+{"n": 710, "slug": "2023-05-01-nga-national-blockchain-policy", "facts": [], "systems": [], "note": "Blockchain policy; its only AI mentions are the name of NCAIR, no AI system, rules or register.", "claims": {"unegov-98aaaa6499": "nothing: the link is a blockchain policy, not AI in administration"}}
 {"n": 716, "slug": "2026-11-09-nga-inec-battles-to-clean-voters-register", "facts": [], "systems": [], "note": "No government AI system use stated."}
 {"n": 720, "slug": "2026-10-17-nga-naigf-inaugurates-multistakeholder-advisory-council-to-support-nigeria", "facts": [], "systems": [], "note": "The document states nothing on this for Nigeria."}
 {"n": 721, "slug": "2024-04-01-nga-partnerships-will-ensure-inclusivity-for-nigeria-s-ai-strategy", "facts": [], "systems": [], "note": "Nothing stated on AI in use in government."}
@@ -190,3 +191,4 @@
 {"n": 909, "slug": "2026-11-25-xaf-restofworld-ai-companion-apps-youth-africa", "facts": [], "systems": [], "note": "No government body's use of AI is mentioned."}
 {"n": 911, "slug": "2026-12-08-proparco-digital-africa-seed-funding-before-market-believes", "facts": [], "systems": [], "note": "No government use of AI mentioned."}
 {"n": 913, "slug": "2026-12-08-xaf-microsoft-cautions-data-localisation", "facts": [], "systems": [], "note": "No government use of AI, or rules or register for it, is stated for the country."}
+{"n": 914, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Survey line states a CAIO responsibility sits with NITDA; no system, rules or register.", "claims": {"unegov-1279ea8133": "nothing: a database's no on a CAIO post, not an aspect assessed"}}
