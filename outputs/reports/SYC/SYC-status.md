@@ -1,12 +1,12 @@
 ---
 title: Seychelles: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: SYC
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-01
 intersections_read: 6
-sources_cited: 204
+sources_cited: 206
 sections_written: 39
 not_established: 0
 acquire_lines: 50
@@ -301,7 +301,7 @@ Cabinet approved a [National AI in Education Framework 2026-2030 on 22 July 2026
 
 [The 2023-2025 Open Government Partnership action plan committed to raising IT literacy among the elderly](https://www.opengovpartnership.org/wp-content/uploads/2024/02/Seychelles_Action-Plan_2023-2025_December.pdf). [In July 2026 its independent results report recorded that digital-transformation commitment as dropped from the plan](https://www.opengovpartnership.org/wp-content/uploads/2026/07/Seychelles_Results-Report_2023%E2%80%932025_EN.pdf).
 
-[In 2023 Seychelles had Africa's highest GDP per capita, at USD 17,879](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sc.pdf). [It had the continent's smallest population, around 0.1 million (2023)](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sc.pdf). [Its internet access and computer use rose faster over the decade to 2023 than any other part of its infrastructure](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sc.pdf).
+[In 2023 Seychelles had Africa's highest GDP per capita, at USD 17,879](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sc.pdf). [It had the continent's smallest population, around 0.1 million (2023)](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sc.pdf). [Its internet access and computer use rose faster over the decade to 2023 than any other part of its infrastructure](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sc.pdf). [In 2026 the government told UN DESA it contributes SR 3,000 towards a laptop for designated student groups](https://ekap.desa.un.org/DataCenter/Countries). [It reported no measure for the digital divide in rural or underserved areas](https://ekap.desa.un.org/DataCenter/Countries).
 
 ## Data
 
@@ -332,7 +332,7 @@ The Bureau of Statistics takes restricted feeds from line agencies, among them t
 
 [Starlink service began under a soft launch announced at State House on 21 July 2026, with the Communications Regulatory Authority presenting the regulatory framework alongside Vice-President Sebastien Pillay](https://statehouse.gov.sc/news/7148/starlink-begins-operations-in-seychelles-expanding-internet-choices-for-consumers). Satellite reached Seychelles in 2026 as bandwidth, not imagery. The same announcement left [a formal launch ceremony involving Starlink representatives still to be held](https://statehouse.gov.sc/news/7148/starlink-begins-operations-in-seychelles-expanding-internet-choices-for-consumers). [Cabinet had approved the operator's internet service provider licence on 18 February 2026, subject to conditions](https://www.nation.sc/articles/29683/starlink-cleared-for-takeoff-in-seychelles). The company had [incorporated as a local Seychelles entity and entered the final stage of licensing by May 2026](https://www.nation.sc/articles/30901/in-the-national-assembly).
 
-[The Meteorological Authority's forecasters use EUMETSAT satellite products for nowcasting](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf) (2025). Weather forecasting is the routine operational use of Earth observation on record. The authority also [runs a WIS2.0 node for World Meteorological Organization data](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf). It [has no weather radar and no formal data-sharing policy](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf). [In 2023 one of the six surface stations the global basic observing network requires of Seychelles was reporting](https://www.un-soff.org/wp-content/uploads/2023/09/Seychelles_SOFF-Readiness-Funding-Request.pdf). [A US$3.31 million request through the World Bank to rehabilitate the airport surface and upper-air stations and six outer-island stations over 2027 to 2031 was in the pipeline in October 2026](https://www.un-soff.org/wp-content/uploads/2026/10/Seychelles-IFR-FINAL.pdf). Geospatial data reaches the public through one service, the lands ministry's [WebGIS platform, which gives public search access to land parcels, survey beacons and planning layers](https://www.webgis.gov.sc/map_default.phtml?config=default). It is compiled periodically rather than live. The Lands Department holds the authoritative survey records separately.
+[The Meteorological Authority's forecasters use EUMETSAT satellite products for nowcasting](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf) (2025). The authority also [runs a WIS2.0 node for World Meteorological Organization data](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf). It [has no weather radar and no formal data-sharing policy](https://alliancehydromet.org/wp-content/uploads/2025/06/CHD-Report-Seychelles-final-draft_12June2025.pdf). [In 2023 one of the six surface stations the global basic observing network requires of Seychelles was reporting](https://www.un-soff.org/wp-content/uploads/2023/09/Seychelles_SOFF-Readiness-Funding-Request.pdf). [A US$3.31 million request through the World Bank to rehabilitate the airport surface and upper-air stations and six outer-island stations over 2027 to 2031 was in the pipeline in October 2026](https://www.un-soff.org/wp-content/uploads/2026/10/Seychelles-IFR-FINAL.pdf). [For its December 2023 climate communication the climate ministry had land-cover change maps for 2000 and 2018 produced from Landsat imagery](https://unfccc.int/sites/default/files/resource/TNC%20FEB%202024%20-FINAL.pdf). [A recruited remote-sensing expert made them, and the ministry said its own expert still needed training to map further years](https://unfccc.int/sites/default/files/resource/TNC%20FEB%202024%20-FINAL.pdf). Geospatial data reaches the public through one service, the lands ministry's [WebGIS platform, which gives public search access to land parcels, survey beacons and planning layers](https://www.webgis.gov.sc/map_default.phtml?config=default). It is compiled periodically rather than live. The Lands Department holds the authoritative survey records separately.
 
 ## Geopolitics
 
