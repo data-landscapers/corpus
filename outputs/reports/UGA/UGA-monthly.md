@@ -3,9 +3,9 @@ title: Uganda — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: UGA
-ledger_rows: 61
+ledger_rows: 65
 not_held: 10
-record: 1d217145c023
+record: 7e3e69a56adb
 ---
 
 # News, Nov – Dec 2026
@@ -131,6 +131,20 @@ Uganda's Personal Data Protection Office audited 15 public bodies between Novemb
 **[Activists demand tougher laws as online violence targets female students, leaders](https://www.monitor.co.ug/uganda/news/national/activists-demand-tougher-laws-as-online-violence-targets-female-students-leaders-11239046)** — Daily Monitor, 4 December 2026
 
 A 2026 study by the Women of Uganda Network found 30% of surveyed female university students had faced online violence. Sharing intimate images without consent was the commonest abuse. The network is calling for legal reform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Sharing Agreement under the health memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
 
 </div>
 
@@ -442,6 +456,20 @@ Uganda's National Information Technology Authority completed the key-generation 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Voluntary surrender of national ID cards held by refugees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIRA Gives Refugees Six Months to Surrender Illegally Obtained National IDs](https://nilepost.co.ug/news/393549/nira-gives-refugees-six-months-to-surrender-illegally-obtained-national-ids)** — Nile Post, 8 December 2026
+
+Surrender window 1 Jan-30 Jun 2027, free of charge; notice dated 27 Nov 2026; cancellation notice follows.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -579,6 +607,20 @@ Bank of Uganda data reported on 20 November 2026 show 62.12 million registered m
 **[Interswitch and Pesapal Expand Payment Interoperability and Verve Card Acceptance in Uganda](https://www.pesapal.com/blog/interswitch-and-pesapal-expand-payment-interoperability-and-verve-card-acceptance-in-uganda)** — Pesapal, 24 November 2026
 
 Pesapal joined the Interswitch switching network in Uganda, announced on 24 November 2026. Its card transactions now route locally to more than 19 banks and non-banks on Interswitch. Over 4,900 merchant locations can accept Verve cards, including those issued in Nigeria, Kenya and the Gambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Quick Loan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We Promise to Behave! Ugandans Plead Online as Airtel’s Quick Loan Goes Silent](https://nilepost.co.ug/business/393406/we-promise-to-behave-ugandans-plead-online-as-airtels-quick-loan-goes-silent)** — Nile Post, 8 December 2026
+
+Repaid borrowers refused new loans; no cause or restoration date given; MTN and Airtel 2025 lending figures.
 
 </div>
 
@@ -865,6 +907,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Financial services must go beyond deposits and withdrawals, says BoU](https://www.monitor.co.ug/uganda/news/national/financial-services-must-go-beyond-deposits-and-withdrawals-says-bou-5668828)** — Daily Monitor (Uganda), 12 November 2026
 
 Bank of Uganda Deputy Governor Augustus Nuwagaba spoke at the Annual Financial Inclusion and Financial Literacy Forum in Kampala on 12 November 2026. He cited an overall inclusion rate of 81% from the FinScope 2023 survey. He named three priorities. They were financial literacy and consumer protection, digital innovation and inclusive infrastructure, and financing for productive growth.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNATU laptop scheme for teachers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNATU Plans To Distribute 10,000 Laptops To Teachers In Digital Education Drive](https://nilepost.co.ug/news/393729/unatu-plans-to-distribute-10000-laptops-to-teachers-in-digital-education-drive)** — Nile Post, 9 December 2026
+
+Initial 10,000 laptops on Kibanja Mpola instalments; tax exemption sought from finance ministry; smartphones mooted.
 
 </div>
 
