@@ -3,9 +3,9 @@ title: Equatorial Guinea — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: GNQ
-ledger_rows: 19
+ledger_rows: 20
 not_held: 6
-record: 475a51004a9a
+record: 9e705797b430
 ---
 
 # News, Nov – Dec 2026
@@ -18,6 +18,8 @@ record: 475a51004a9a
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -349,6 +351,28 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[El Primer Ministro recibe al Grupo Shimco, interesado en impulsar proyectos de inversión sanitaria](https://www.guineaecuatorialpress.com/noticias/el_primer_ministro_recibe_al_grupo_shimco_interesado_en_impulsar_proyectos_de_inversion_sanitaria)** — Oficina de Información y Prensa de Guinea Ecuatorial, 8 December 2026
 
 Russia's Grupo Shimco proposed a central road-traffic control system, with cameras and traffic lights on one platform, to Equatorial Guinea's prime minister. It offered to finance the first phase itself and also proposed digitised regulation of the entertainment industry for tax compliance. No agreement has been reported.
+
+</div>
+
+</div>
+
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ict-industry">ICT Industry</a>
+</nav>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEIBA Intercontinental passenger-service system (Hitit Crane)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEIBA Intercontinental moderniza su sistema de venta de billetes y gestión operativa mediante una alianza estratégica con Hitit](https://ahoraeg.com/economia/empresa/2026/12/09/ceiba-intercontinental-moderniza-su-sistema-de-venta-de-billetes-y-gestion-operativa-mediante-una-alianza-estrategica-con-hitit/)** — AHORAEG, 9 December 2026
+
+Five-year Crane passenger-service and accounting deployment; Hitit's first airline partner in Equatorial Guinea.
 
 </div>
 
