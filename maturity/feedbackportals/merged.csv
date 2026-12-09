@@ -1,6 +1,7 @@
 iso3,source_slug,read,merged_on
 AGO,2024-06-30-iati-44000-p502532-inclusive-digitalization-in-eastern-and-southern-africa-idea,,2026-11-11
 AGO,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+AGO,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 BDI,2024-01-01-arct-burundi-sensibilisation-doleances-151,,2026-10-19
 BDI,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 BDI,2026-01-22-bdi-burundi-le-projet-d-appui-aux-filets-sociaux-adopte-des-technologies-i,,2026-11-28
@@ -25,6 +26,8 @@ BEN,2026-10-06-integral-grievance-redress-mechanisms-dpi-five-country-report,,20
 BEN,2026-11-03-ben-modernisation-des-services-d-identification-au-b-nin-l-anip-acc-l-re-s,,2026-11-05
 BEN,2026-11-18-ben-lanation-budget-2027-budget-fonction-publique-numerique,,2026-11-21
 BEN,2026-11-28-xwa-fintech-linteroperabilite-a-lepreuve-des-usages,,2026-12-02
+BEN,2026-12-07-ben-pgo-tables-rondes-plan-action,,2026-12-09
+BEN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 BFA,2019-01-01-bfa-ogp-bf0005-complaints-mechanism,,2026-10-19
 BFA,2019-03-05-bfa-sidwaya-plateforme-plaintes-usagers,,2026-10-19
 BFA,2024-02-23-bfa-technologies-de-l-information-la-cil-remet-son-rapport-d-activites-202,,2026-11-04
@@ -107,6 +110,7 @@ DZA,2026-07-29-elhiwar-hcn-green-number-3017-dzair-digital-services,,2026-11-05
 DZA,2026-10-12-dza-capdz-oran-1-5-million-official-geolocated-addresses,,2026-11-05
 DZA,2026-10-26-dza-plateforme-tawassol-comment-signaler-un-commercant-qui-naffiche-pas-se,,2026-11-05
 DZA,2026-12-02-dza-horizons-setram-tramway-six-services-dzair-digital-services,,2026-12-05
+DZA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 EGY,2024-01-18-egy-cabinet-unified-complaints-system-2023-harvest,,2026-11-05
 EGY,2025-10-08-unified-government-complaints-system-september-2025-report,,2026-10-19
 EGY,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -115,11 +119,13 @@ EGY,2026-06-30-egy-egypt-moves-citizen-complaints-beyond-hotlines-with-whatsapp-
 EGY,2026-08-31-egy-implementation-status-results-report-takaful-and-karama-cash-transfer,,2026-11-15
 EGY,2026-10-04-egypt-electricity-ministry-online-platform-citizen-complaints,,2026-10-19
 EGY,2026-10-13-egy-cairo-governorate-citizen-services-programme,,2026-10-19
+EGY,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ERI,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 ETH,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 ETH,2026-01-01-eth-birrmetrics-eih-adera-complaints-platform,,2026-10-19
 ETH,2026-10-06-integral-grievance-redress-mechanisms-dpi-five-country-report,,2026-10-19
 ETH,2026-10-17-eth-ombudsman-portal-landing,,2026-10-19
+ETH,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GAB,2023-11-13-gab-techies-dgdi-portail-reclamations,,2026-10-19
 GAB,2025-06-15-gab-gabonreview-tech241-10-propositions,,2026-10-19
 GAB,2025-11-26-hiswaca-woleu-ntem-gestion-des-plaintes,,2026-10-19
@@ -137,16 +143,20 @@ GHA,2026-03-16-minister-for-transport-launches-passenger-complaints-portal,,2026
 GHA,2026-08-29-ghana-gispis-tor-integrated-social-protection-information-system,,2026-10-19
 GHA,2026-10-15-xaf-ifc-sii-51853-cauris-third-wave-dfs-fund,,2026-10-22
 GHA,2026-11-01-gha-wb-contract-award-ghana-gov-egovernment-platform,,2026-11-05
+GHA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GIN,2025-01-01-gin-termes-de-reference-pour-l-analyse-du-profil-socio-demographique-et-so,,2026-11-15
 GIN,2025-02-28-gin-mise-en-place-du-systeme-de-paiement-instantane-des-dirigeants-de-banq,,2026-11-15
 GIN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 GIN,2026-01-01-gin-guineegouv-guinee-connect-portail,,2026-10-19
 GIN,2026-12-02-gin-conakryweb-actes-naissance-numerises-indisponibles,,2026-12-05
+GIN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GMB,2015-02-03-gmb-ioi-ombudsman-online-complaints,,2026-10-19
 GMB,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 GMB,2026-04-30-gmb-mansabanko-nawec-app-complaints,,2026-10-19
 GMB,2026-08-19-gmb-sie-fund-opens-startup-grant-window-for-75-gambian-youth-entrepreneurs,,2026-11-15
+GMB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GNB,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+GNB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GNQ,2022-09-27-gnq-realeg-defensor-pueblo-web-quejas,,2026-10-19
 GNQ,2024-10-24-gnq-oficinainfo-portal-anticorrupcion,,2026-10-19
 GNQ,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -168,6 +178,7 @@ LBR,2023-05-11-lbr-fpa-citizens-feedback-mechanism-rollout,,2026-10-19
 LBR,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 LBR,2026-04-20-lbr-geezliberia-citizens-feedback-2424,,2026-10-19
 LBR,2026-04-22-lbr-libinvestigator-pmis-citizen-sms-feedback,,2026-10-19
+LBR,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 LBY,2021-10-12-lby-libyaherald-citizen-service-centre,,2026-10-19
 LBY,2021-12-06-lby-csc-citizen-service-centre-home,,2026-10-19
 LBY,2023-12-04-lby-national-electronic-inquiry-service-launched,,2026-11-13
@@ -182,9 +193,11 @@ LBY,2026-08-05-central-bank-of-libya-to-increase-cash-liquidity-at-branches,,202
 LBY,2026-08-31-lby-health-ministry-online-complaints-link,,2026-11-05
 LBY,2026-11-10-lby-launch-of-national-trade-facilitation-enquiry-platform,,2026-11-12
 LBY,2026-11-28-lby-digital-accessibility-seminar-benghazi,,2026-11-30
+LBY,2026-12-08-lby-competition-council-online-complaints-form,,2026-12-09
 LSO,2024-08-30-lso-govls-national-contact-centre-pro-workshop,,2026-10-19
 LSO,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 LSO,2026-10-14-ifc-53707-wiocc-vii-debt-summary-of-investment,,2026-10-19
+MAR,2019-04-01-mar-oecd-voix-citoyenne-communication-medias-gouvernement-ouvert,,2026-12-09
 MAR,2024-01-01-mar-ogp-mo0028-digitalization-administrative-acts-procedures,,2026-11-11
 MAR,2024-12-04 World Bank approves $70M for Morocco's social protection delivery (RNP and Unified Social Registry),,2026-10-19
 MAR,2025-01-09-mar-moroccans-filed-over-177-000-complaints-through-national-portal-in-202,,2026-11-05
@@ -196,6 +209,7 @@ MAR,2026-07-25-morocco-abolishes-22-certificates-law-55-19-idarati,,2026-10-19
 MAR,2026-09-03-morocco-disability-survey-digital-access,,2026-10-19
 MAR,2026-10-30-mar-plf-2027-l-etat-branche-sur-l-ia,,2026-11-26
 MAR,2026-11-23-mar-ebrd-psd-55857-onda-digital-transformation,,2026-11-28
+MAR,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 MDG,2024-02-27-mdg-2424mg-justice-site-doleances,,2026-10-19
 MDG,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 MDG,2026-04-09-soff-madagascar-soff-investment-phase-annual-narrative-report-2025,,2026-11-11
@@ -212,6 +226,7 @@ MRT,2024-10-30-mrt-le-conseil-des-ministres-fixe-les-modalites-de-gestion-et-pro
 MRT,2025-05-21-mrt-ami-ain-96pct-plaintes-traitees,,2026-10-19
 MRT,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 MRT,2026-07-18-mrt-la-banque-centrale-de-mauritanie-bcm-a-presente-un-premier-bilan-de-la,,2026-12-02
+MUS,2018-12-19-mus-cib-digital-government-transformation-strategy-2018-2022,,2026-12-09
 MUS,2020-09-09-mus-mazavaroo-csu-835pct-plaintes-traitees,,2026-10-19
 MUS,2024-05-01-mus-cisd-customer-charter,,2026-10-19
 MUS,2024-11-07-mus-icta-public-consultations,,2026-10-19
@@ -220,6 +235,7 @@ MUS,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 MUS,2026-05-14-mus-application-korek-462-310-enregistrements-depuis-janvier-2026,,2026-11-04
 MUS,2026-08-25-mus-gouvernance-et-transformation-numerique-500-fonctionnaires-mauriciens,,2026-10-26
 MUS,2026-10-14-ifc-53707-wiocc-vii-debt-summary-of-investment,,2026-10-19
+MUS,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 MWI,2024-06-30-iati-44000-p502532-inclusive-digitalization-in-eastern-and-southern-africa-idea,,2026-11-11
 MWI,2024-07-01-scaling-digital-delivery-malawi-sctp-epayment,,2026-10-19
 MWI,2025-06-04-mwi-undp-icc-online-complaints-platform,,2026-10-19
@@ -230,6 +246,7 @@ MWI,2026-05-22-mwi-malawi-unveils-digital-spsis-to-transform-agricultural-trade,
 NAM,2024-07-11-nam-city-of-windhoek-launches-mobile-app-for-clients-to-manage-accounts,,2026-11-05
 NAM,2025-11-18-nam-futuremedia-walvis-bay-ovakalimo,,2026-10-19
 NAM,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+NAM,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 NER,2021-09-17-ner-aniamey-mediateur-plateforme-reclamations,,2026-10-19
 NER,2024-09-20-ner-lutte-contre-la-cybercriminalite-la-police-judiciaire-face-aux-nouvell,,2026-11-04
 NER,2025-07-28-ner-banquemondiale-ppsas-niger,,2026-10-19
@@ -248,6 +265,7 @@ NGA,2026-03-05-servicom-nigeria-egm-electronic-grievance-management,,2026-10-19
 NGA,2026-05-25-nga-nbc-received-highest-number-of-foi-requests-in-2025-according-to-agf-s,,2026-11-23
 NGA,2026-10-14-ifc-53707-wiocc-vii-debt-summary-of-investment,,2026-10-19
 NGA,2026-10-19-xgl-govinsider-jargon-problem-public-participation-dpi,,2026-10-22
+NGA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 RWA,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto,,2026-11-13
 RWA,2025-03-18-rwa-leveraging-interoperability-for-social-impact-in-rwanda,,2026-11-15
 RWA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -258,10 +276,13 @@ RWA,2026-10-15-xaf-ifc-sii-51853-cauris-third-wave-dfs-fund,,2026-10-22
 RWA,2026-10-23-rwa-rwandans-report-lower-satisfaction-with-public-services-new-scorecard,,2026-10-26
 RWA,2026-10-27-rwa-why-rwanda-is-unhappy-with-only-11-of-government-services-fully-digiti,,2026-11-04
 RWA,2026-11-08-rwa-raia-agentic-ai-poc,,2026-11-11
+RWA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 SDN,2025-05-01-ascent-sudan-project-appraisal-worldbank,,2026-11-15
 SDN,2025-08-08-sdn-sudanplatform-khartoum-whatsapp-complaints,,2026-10-19
 SDN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SDN,2026-11-10-sdn-banking-reform-customer-data-protection,,2026-11-13
+SEN,2008-01-25-sen-loi-2008-10-orientation-societe-information-losi,,2026-12-09
+SEN,2010-01-01-sen-ansd-entics-2009-rapport-synthese,,2026-12-09
 SEN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SEN,2025-12-22-worldbank-senegal-energy-access-scale-up-isr,,2026-10-19
 SEN,2026-02-14-mediateur-republique-requetes-t4-2025,,2026-10-19
@@ -283,6 +304,7 @@ SSD,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 STP,2024-01-01-stp-em-powered-by-openimis-the-island-nation-sao-tome-and-principe-is-effe,,2026-11-11
 STP,2024-08-21-sao-tome-afap-canais-informacao-sugestoes-reclamacoes,,2026-10-19
 STP,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+STP,2026-12-07-stp-mais-igual-gender-violence-data-platform,,2026-12-09
 SWZ,2020-06-01-swz-unicef-health-client-feedback-mechanism,,2026-10-19
 SWZ,2025-08-05-digital-eswatini-stakeholder-engagement-plan,,2026-10-19
 SWZ,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -291,6 +313,7 @@ SYC,2022-01-01-syc-ogp-e-engagement-portal-syc0004,,2026-10-19
 SYC,2023-04-21-syc-sna-finance-ministry-online-feedback,,2026-10-19
 SYC,2025-02-18-syc-src-complaints-email-hotline-whatsapp-feedback,,2026-11-05
 SYC,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+SYC,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TCD,2024-01-01-tcd-projet-d-appui-au-renforcement-des-institutions-de-la-chaine-penale-20,,2026-11-12
 TCD,2024-06-06-tcd-ndjampost-justice-online-complaints-platform,,2026-10-19
 TCD,2025-01-29-tcd-le-transfert-monetaire-aux-menages-vulnerables,,2026-11-11
@@ -298,7 +321,9 @@ TCD,2025-04-23-soff-chad-soff-investment-phase-annual-report-2024,,2026-11-11
 TCD,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 TCD,2026-04-09-soff-chad-soff-investment-phase-annual-narrative-report-2025,,2026-11-11
 TCD,2026-07-12-tcd-moundou-le-gouvernement-lance-une-campagne-de-sensibilisation-sur-l-in,,2026-12-05
+TCD,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TGO,2025-01-09-tgo-rtg-plateforme-denonciation-forces-ordre,,2026-10-19
+TGO,2025-02-01-tgo-giz-prodeg-bonne-gouvernance-decentralisation-fiche-projet,,2026-12-09
 TGO,2025-08-09-cnar-togo-mission-delivrance-cartes-identite-refugie-savanes,,2026-11-13
 TGO,2025-08-25-tgo-e-id-togo-et-protection-des-donnees-personnelles-le-togo-a-fait-le-cho,,2026-11-11
 TGO,2025-11-19 Togo Advances Digital ID Program With New Enrollment Phase in Maritime Region,,2026-11-13
@@ -309,11 +334,13 @@ TGO,2026-03-27-tgo-auxnouvelles-inam-plateforme-plaintes,,2026-10-19
 TGO,2026-05-01-tgo-a-gateway-to-social-and-economic-inclusion-and-public-sector-moderniza,,2026-10-26
 TGO,2026-08-04-bad-togo-don-urgence-humanitaire-savanes-enregistrement-documentation,,2026-11-13
 TGO,2026-10-16-tgo-atop-anid-kozah-comites-gestion-plaintes-wuri,,2026-10-19
+TGO,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TUN,2019-01-01-tun-ogp-e-people-complaints-platform-tn0030,,2026-10-19
 TUN,2022-02-02-tun-mediateur-statistiques-petitions,,2026-10-19
 TUN,2025-07-24-tun-letemps-e-mouaten-plateforme-citoyenne,,2026-10-19
 TUN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 TUN,2026-11-24-tun-tunisie-l-exp-rience-indienne-au-service-de-la-modernisation-de-l-admi,,2026-11-26
+TUN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TZA,2022-12-15-tza-ega-e-mrejesho-suluhisho-kero,,2026-10-19
 TZA,2024-07-05-tza-ega-e-mrejesho-un-public-service-award,,2026-10-19
 TZA,2025-04-23-soff-united-republic-of-tanzania-soff-investment-phase-annual-report-2024,,2026-11-11
@@ -321,6 +348,7 @@ TZA,2025-11-20-tza-bank-of-tanzania-drafts-regulations-to-oversee-digital-financ
 TZA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 TZA,2026-07-08-tza-bot-complaint-system-cuts-financial-disputes,,2026-10-26
 TZA,2026-10-15-xaf-ifc-sii-51853-cauris-third-wave-dfs-fund,,2026-10-22
+TZA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 UGA,2024-04-11-uga-trusted-data-exchange-is-key-to-driving-africa-s-digital-future-uganda,,2026-11-04
 UGA,2025-07-01-uga-giz-gcsp-iii-factsheet,,2026-11-05
 UGA,2025-08-21-uga-e-justice-strategy,,2026-11-13
@@ -329,6 +357,7 @@ UGA,2026-04-09-soff-uganda-soff-investment-phase-annual-narrative-report-2025,,2
 UGA,2026-08-31-uga-jinja-land-office-backlog-exposes-staffing-infrastructure-gaps-despite,,2026-11-12
 UGA,2026-10-14-ifc-53707-wiocc-vii-debt-summary-of-investment,,2026-10-19
 UGA,2026-10-15-xaf-ifc-sii-51853-cauris-third-wave-dfs-fund,,2026-10-22
+UGA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ZAF,2024-12-19-zaf-dpme-reply-cw727-presidential-hotline-khawuleza,,2026-10-19
 ZAF,2025-04-29-zaf-mpumalanga-government-launches-a-groundbreaking-new-citizen-engagement,,2026-11-05
 ZAF,2025-07-11-zaf-mobile-app-to-bring-service-delivery-closer-to-residents,,2026-11-05
@@ -341,8 +370,10 @@ ZAF,2026-09-04-zaf-electoral-code-countering-disinformation-gn4138,,2026-10-21
 ZAF,2026-10-06-integral-grievance-redress-mechanisms-dpi-five-country-report,,2026-10-19
 ZAF,2026-11-19-zaf-itweb-inforeg-cyber-defences-ai-governance,,2026-11-21
 ZAF,2026-12-01-zaf-public-gets-direct-online-route-to-parliament,,2026-12-02
+ZAF,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ZMB,2024-07-08-zmb-szi-citizens-support-portal-developed,,2026-10-19
 ZMB,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+ZMB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ZWE,2025-07-04-zwe-anchor-mohcc-digital-complaint-system,,2026-10-19
 ZWE,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 ZWE,2026-04-01-zwe-zim-tests-grievance-system-model-abroad,,2026-11-05
