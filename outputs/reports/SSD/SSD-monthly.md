@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: SSD
-ledger_rows: 10
+ledger_rows: 13
 not_held: 9
-record: 30eaf2bbea1d
+record: 621bedd0c8c1
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: 30eaf2bbea1d
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Regional collaboration
@@ -41,6 +43,22 @@ record: 30eaf2bbea1d
 **[South Sudanese lawmakers call for harmonized EAC mobile voice and data tariffs](https://eyeradio.org/south-sudanese-lawmakers-call-for-harmonized-eac-mobile-voice-and-data-tariffs/)** — Eye Radio, 5 December 2026
 
 South Sudan has cut regional voice call rates under the EAC One Network Area to 10 US cents a minute. It has also removed charges on incoming roaming calls. South Sudanese members of the East African Legislative Assembly called for harmonised voice and data tariffs.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media Authority suspension of the Hot in Juba online outlet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan downgraded in global ratings report on civic freedoms](https://monitor.civicus.org/press_release/2026/south-sudan/)** — CIVICUS Monitor, 8 December 2026
+
+Rated 'Closed', score 21 to 17; cybercrime act, outlet suspension and elections postponed to February 2027 cited.
 
 </div>
 
@@ -65,6 +83,20 @@ South Sudan has cut regional voice call rates under the EAC One Network Area to 
 **[Bayobab East to West Connectivity Project: fibre laid](https://tech.africa/bayobab-east-west-fibre-south-sudan/)** — TechAfrica, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibre deployment are complete on the Kenya and South Sudan segments of Northern Route 1 of its East-to-West Connectivity Project. The segments carry 2,038km of fibre, and service activation is the next step. The company gave no activation date, customers or cost.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN South Sudan customer base</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN South Sudan Reaches 5 Million Customers](https://techafricanews.com/2026/12/08/mtn-south-sudan-reaches-5-million-customers/)** — Tech Africa News, 8 December 2026
+
+Operator milestone reported December 2026; no market-share or network figures given.
 
 </div>
 
@@ -105,6 +137,8 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -129,6 +163,22 @@ On 24 November 2026, South Sudan's central bank and finance ministry launched th
 **[Opinion| South Sudan leaps away from the cheque book](https://www.radiotamazuj.org/en/news/article/opinion-south-sudan-leaps-away-from-the-cheque-book)** — Radio Tamazuj, 24 November 2026
 
 A University of Juba economist assessed South Sudan's SSIPSS payment system, launched on 24 November 2026. He argues the rails digitise arrears but do not create cash. He urges a rule of no commitment without cash and quarterly IFMIS reports.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">General Electoral Register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[South Sudan downgraded in global ratings report on civic freedoms](https://monitor.civicus.org/press_release/2026/south-sudan/)** — CIVICUS Monitor, 8 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
 
 </div>
 
