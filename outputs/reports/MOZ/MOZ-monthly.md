@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: MOZ
-ledger_rows: 43
-not_held: 16
-record: 13aeadf181ef
+ledger_rows: 48
+not_held: 15
+record: da259d975c8d
 ---
 
 # News, Nov – Dec 2026
@@ -308,6 +308,14 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+EIB loans by country: ZAF EUR 121m, EGY 100.8m, ETH 94.6m, MOZ 19.6m, TZA 14m; signed 9 Oct 2026.
+
+</div>
+
 </div>
 
 ## ICT Infrastructure
@@ -359,6 +367,20 @@ Mozambique's communications regulator, INCM, has launched a system that lets it 
 **[Mozambique: INCM announces US$35 million telecoms investment, 5G expansion and data-monitoring system](https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/)** — Club of Mozambique, 4 December 2026
 
 Mozambique's communications regulator announced a US$35 million telecoms infrastructure plan, reported in December 2026. It aims to widen 2G to 4G coverage by 2030 and bring 5G to provincial capitals. A system to check operators' data billing is now live.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Published national internet penetration figure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Debate sobre espaço cívico digital projecta serviços mais acessíveis, protecção de dados e maior participação cidadã](https://intic.gov.mz/debate-sobre-espaco-civico-digital-projecta-servicos-mais-acessiveis-proteccao-de-dados-e-maior-participacao-cidada/)** — INTIC (Mozambique), 7 December 2026
+
+INTIC account of IMD civic-space conference, 3 Dec 2026; INCM: about 35% of population online in 2025.
 
 </div>
 
@@ -640,6 +662,34 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central purchasing body (CAE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Agência de Transformação Digital e a Central de Aquisições unem-se para digitalizar as contratações públicas](https://mznews.co.mz/agencia-de-transformacao-digital-e-a-central-de-aquisicoes-unem-se-para-digitalizar-as-contratacoes-publicas/)** — MZNews, 8 December 2026
+
+ATDI–CAE MoU signed 7 Dec 2026 on e-procurement platform e-CP; interoperability, data quality; three years, renewable.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital transformation agency and State Procurement Centre e-procurement memorandum</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Agência de Transformação Digital e a Central de Aquisições unem-se para digitalizar as contratações públicas](https://mznews.co.mz/agencia-de-transformacao-digital-e-a-central-de-aquisicoes-unem-se-para-digitalizar-as-contratacoes-publicas/)** — MZNews, 8 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -716,6 +766,8 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#training-and-skills">Training and skills</a>
 </nav>
 
 ### Literacy
@@ -729,6 +781,36 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 **[Technical assistance services for the Digital Ambassadors Program (DAP) and implementation of large-scale training in digital skills at the CMCs](https://freetender.net/tender/technical-assistance-services-for-the-digital-ambassadors-program-dap-and-implementation-o-op00482393)** — Ministry of Communications and Digital Transformation (Mozambique Digital Acceleration Project), via FreeTender, 20 November 2026
 
 Mozambique's communications ministry asked consultants on 20 November 2026 to express interest in running its Digital Ambassadors Programme. It plans 966 ambassadors across 152 districts and training for 58,880 people at community centres in 2027-28. Expressions of interest close on 4 December 2026.
+
+</div>
+
+</div>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity training under the digital acceleration project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INTIC reforça capacidades nacionais de Segurança Cibernética e a implementação do modelo SIM3](https://intic.gov.mz/intic-reforca-capacidades-nacionais-de-seguranca-cibernetica-e-consolida-o-posicionamento-de-mocambique-em-africa-na-implementacao-do-modelo-sim3/)** — INTIC (Mozambique), 8 December 2026
+
+16 SIM3-certified staff, second in Africa after Kenya (20); cyber strategy revision to 2026–2030; OCF training MoU.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT institute and Open CSIRT Foundation SIM3 auditor training memorandum</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[INTIC reforça capacidades nacionais de Segurança Cibernética e a implementação do modelo SIM3](https://intic.gov.mz/intic-reforca-capacidades-nacionais-de-seguranca-cibernetica-e-consolida-o-posicionamento-de-mocambique-em-africa-na-implementacao-do-modelo-sim3/)** — INTIC (Mozambique), 8 December 2026
+
+Summarised under [Training and skills](#training-and-skills).
 
 </div>
 
