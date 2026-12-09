@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 238
+sources_cited: 239
 sections_written: 39
 not_established: 2
 acquire_lines: 51
@@ -270,7 +270,7 @@ In August 2026 Germany's development ministry [funded an East African Community 
 
 In 2025 South Sudan's [citizen-facing government services carried no artificial intelligence or chatbot](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). In December 2023 a UNDP programme [installed two portable AI-assisted X-ray units for tuberculosis at Torit and Rumbek](https://www.undp.org/south-sudan/blog/technology-accelerates-tb-detection-south-sudan). In September 2026 WHO reported [an AI decision-support tool for primary care, the Digital Care Companion](https://afro.who.int/sites/default/files/2026-09/Knowledge%20Management%20Series%20for%20Health%20-%20DCC%20low%20cost%20technology%20solutions%20for%20expanding%20quality%20services%20into%20hard%20to%20reach%20areas.pdf). It [had logged 3,168 visits at 12 facilities in 10 states and areas](https://afro.who.int/sites/default/files/2026-09/Knowledge%20Management%20Series%20for%20Health%20-%20DCC%20low%20cost%20technology%20solutions%20for%20expanding%20quality%20services%20into%20hard%20to%20reach%20areas.pdf). In Kigali in April 2025, the ICT undersecretary [named infrastructure, a data centre and skilled people as AI's prerequisites](https://www.onecitizendaily.com/index.php/2025/04/05/south-sudan-identifies-key-pillars-for-ai-development/). The government [presented the fibre-optic build as the first of them](https://www.onecitizendaily.com/index.php/2025/04/07/govt-targets-fibre-optics-to-boost-ai-development/). In June 2025 [the Go Girl ICT Initiative was building YoGage AI, a Juba Arabic dataset for detecting hate speech](https://www.eyeradio.org/ai-blind-spot-local-languages-fuel-hate-speech-in-south-sudan/). By July 2025 [Google Translate carried Nuer, Dinka and Acholi from volunteer-built data](https://www.sceniushub.com/post/indabax-south-sudan-2025-igniting-the-future-of-ai-in-south-sudan). [Ten to 20 more of the country's languages were planned](https://www.sceniushub.com/post/indabax-south-sudan-2025-igniting-the-future-of-ai-in-south-sudan).
 
-In March 2026 a regional science and technology conference [explored an artificial-intelligence policy roadmap for the eight partner states](https://itweb.africa/article/eac-moves-to-create-unified-ai-sovereignty-bloc/). As at July 2026 member states had not taken up [the EAC central bank governors' call to harmonise regulation of artificial intelligence and digital finance](https://observer.ug/business/east-african-central-bankers-push-single-currency-launch-to-2031/).
+In December 2026 [the East African Community launched regional Digital Transformation and Artificial Intelligence Strategies for its eight partner states](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships), [South Sudan among them](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy). As at July 2026 member states had not taken up [the EAC central bank governors' call to harmonise regulation of artificial intelligence and digital finance](https://observer.ug/business/east-african-central-bankers-push-single-currency-launch-to-2031/).
 
 ### ICT Industry
 <!-- tech.industry -->
