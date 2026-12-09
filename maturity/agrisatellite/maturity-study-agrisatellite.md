@@ -60,6 +60,7 @@ These answer question 1 only:
 - a statement of what a body's mapping is for, or of what it pioneered, with no service named as running now;
 - a bulletin whose satellite content is a partner's maps reprinted;
 - a bulletin that quotes a vegetation index such as NDVI, where nothing on file shows the body works with satellite data. Burkina Faso's ANAM bulletin counts, because other rows show that work; Liberia's does not.
+- a met office bulletin whose only satellite content is rainfall estimates (Bill's ruling 216, 2026-12-09).
 
 **Question 3**: monitoring often, or being able to access maps, is not issuing them on a schedule. Outputs sent to the bodies that use them count as well as public ones.
 
@@ -89,6 +90,7 @@ The African Space Strategy asks that space-derived products be used for decision
 - [x] **D3. Written, rendered and linted**; on the soft-launch map. Reported to Bill.
 - [x] **D4. Bill's ruling 162 applied**, 2026-11-27: §2 and §3. A partner-built tool a ministry receives and uses is a service in use. Six cells restaged `--kind ruling`: Côte d'Ivoire, Gambia, Namibia and Zimbabwe 2 to 3; Malawi and Madagascar 2 to 4, their monthly forecasts and bulletins restored. Eswatini and Togo, whose bulletins reproduce FAO imagery without saying it is satellite data, and Burkina Faso's GARBAL, a partner's own service, are unmoved.
 - [x] **D5. Ladder rewritten**, 2026-12-08 (R185): §2 and §3 now carry what the rulings and `corrections.csv` settled. All 54 cells restaged `--kind ladder`.
+- [x] **D6. Bill's ruling 216**, 2026-12-09: a met office bulletin whose only satellite content is rainfall estimates is not a service. It confirms the cells as staged (Zambia, Ghana, Guinea-Bissau), so nothing is restaged.
 
 **Decided in the run**: Removed at the top-stage check: COM-002, FAO's GIEWS maps, not a government service; GNB-003, WFP's bulletin, not a government service; MWI-002, GEOCIF forecasts from an international project, not a government service; SOM-003, FSNAU is managed by FAO, not a government service; SSD-002, a World Bank-led monitor, not a government service; SSD-004, a World Bank-led monitor, not a government service.
 
