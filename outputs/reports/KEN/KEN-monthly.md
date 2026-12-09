@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: KEN
-ledger_rows: 118
+ledger_rows: 126
 not_held: 5
-record: 50be1fa328fa
+record: c0cf2c58a115
 ---
 
 # News, Nov – Dec 2026
@@ -175,6 +175,20 @@ More than 100 stakeholders validated the Kenya Information and Communications (A
 **[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
 
 Kenya's ICT ministry and the ICT Sector Board of the Kenya Private Sector Alliance agreed a set of actions, reported on 30 November 2026. They include a working group on the taxation of imported mobile phones and a roadmap for EU data adequacy. They also agreed a roadmap for a Digital One-Stop Centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications Authority framework for AI-enabled services and digital platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CA moves to regulate AI, digital platforms amid rising online risks](https://www.standardmedia.co.ke/business/article/2001563881/ca-moves-to-regulate-ai-digital-platforms-amid-rising-online-risks)** — The Standard (Kenya), 8 December 2026
+
+Communications Authority drafting platform obligations on AI transparency, bias and redress under iPRIS 10th cohort.
 
 </div>
 
@@ -354,6 +368,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US-Kenya Health Cooperation Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[High Court nullifies Kenya US health data agreement](https://khusoko.com/2026/12/08/kenya-us-health-data-agreement-nullified/)** — Khusoko, 8 December 2026
+
+Justice Nyaundi voids framework and data-sharing deal for no public participation or DPIA; government to appeal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Okoiti v Ministry of Foreign Affairs and International Trade: judgment in consolidated Petitions E816 of 2025, E809 of 2025 and E025 of 2026](https://katibainstitute.org/wp-content/uploads/2026/12/US-Kenya-healthdata-sharing-Judgment.pdf)** — High Court of Kenya at Nairobi (Milimani); copy posted by Katiba Institute, 8 December 2026
+
+Health Cooperation Framework and Data Sharing Agreement nullified at once; no public participation, no DPIA.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -365,6 +401,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Eastern Africa Regional Digital Integration Project (EARDIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Ministers endorse first four EARDIP deliverables: spectrum strategy, PPP review, regional ISAC, cyber law harmonisation.
 
 </div>
 
@@ -972,6 +1022,14 @@ The chief executive of PesaLink's operator said on 18 November 2026 that person-
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Telkom Kenya and Pesalink Enable Bank-to-Wallet Transfers for T-Kash Users](https://techafricanews.com/2026/12/08/telkom-kenya-pesalink-bank-to-wallet-transfers-t-kash/)** — Tech Africa News, 8 December 2026
+
+Bank-to-T-Kash top-ups by app, web or USSD, piloted with 12 banks; adds reverse leg to 2021 wallet-to-bank link.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1137,6 +1195,20 @@ GSMA set out lessons in December 2026 from research in ten low and middle-income
 **[Kenya engages Circle on proposed Nairobi operations to drive digital finance and stablecoin infrastructure](https://techreviewafrica.com/news/8701/kenya-engages-circle-on-proposed-nairobi-operations-to-drive-digital-finance-and-stablecoin-infrastructure)** — Tech Review Africa, 7 December 2026
 
 Treasury Cabinet Secretary John Mbadi supported stablecoin company Circle's proposed presence in Kenya at talks with its chief executive, according to Special Envoy on Technology Philip Thigo. Discussions, reported on 7 December 2026, covered possible financing for the National Infrastructure Fund. Further technical talks are to address outstanding regulatory matters.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-PESA matatu fare collection with GoPay</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and GoPay take another swing at Matatu fares 13 years later](https://techcabal.com/2026/12/08/safaricom-and-gopay-matatu-fares/)** — TechCabal, 8 December 2026
+
+M-PESA merchant wallet per minibus splits fares among Sacco, owner, crew; 900+ matatus, 150,000 daily riders.
 
 </div>
 
@@ -1345,6 +1417,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[Duale, World Bank push for faster implementation of Kenya’s UHC reforms](https://www.kenyanews.go.ke/duale-world-bank-push-for-faster-implementation-of-kenyas-uhc-reforms/)** — Kenya News Agency, 1 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Track and trace system for the health-products supply chain</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court halts new digital pharma tracking rules over Sh500,000 fee row](https://www.businessdailyafrica.com/bd/corporate/health/court-halts-new-digital-pharma-tracking-rules-over-fee-row-11243866)** — Business Daily, 8 December 2026
+
+Conservatory order stops PPB and Digital Health Agency enforcing KES 500,000 onboarding fee; mention 27 Jan 2027.
 
 </div>
 
@@ -1850,6 +1936,14 @@ The UK Foreign, Commonwealth and Development Office and its partners opened a ca
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[UK invests £3m in Kenyan innovation to drive job creation](https://www.tv47.digital/uk-invests-3m-in-kenyan-innovation-to-drive-job-creation-171413/)** — TV47 Digital, 8 December 2026
+
+GBP 3m for fund's next phase, launched 19 Nov 2026; 30+ ventures in tech, AI, biosciences, women in tech.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1866,13 +1960,59 @@ WeAreTech Africa profiles Malaica, a Nairobi company founded in 2022 that combin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Calculate Fuel</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Calculate Fuel wants Kenyan drivers to stop guessing at the pump](https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/)** — TechCabal, 8 December 2026
+
+Nairobi trip-cost app for ride-hailing drivers; seeking USD 500,000 first institutional round, no revenue disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zuri Health</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zuri Health buys back early investors’ stakes in rare healthtech exit](https://techcabal.com/2026/12/08/zuri-health-exit/)** — TechCabal, 8 December 2026
+
+Self-funded buyback of DOB Equity, Villgro Africa, Launch Africa stakes; USD 20m valuation, profitable three years.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenyans trained in digital skills against the 2027 target</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Information and Communications Technology (ICT) Ministry Showcases Kenya’s Digital Transformation Achievements During Jamhuri Day Thematic Week](https://www.africa-newsroom.com/press/information-and-communications-technology-ict-ministry-showcases-kenyas-digital-transformation-achievements-during-jamhuri-day-thematic-week?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026
+
+Konza reports 520 digital hubs operating and 2.3 million Kenyans trained, against 20 million target by 2027.
+
+</div>
+
+</div>
 
 ### Training and skills
 
