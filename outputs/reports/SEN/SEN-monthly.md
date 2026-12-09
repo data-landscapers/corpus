@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: SEN
-ledger_rows: 60
+ledger_rows: 62
 not_held: 2
-record: 8e820eabb673
+record: f0bd1e260ee1
 ---
 
 # News, Nov – Dec 2026
@@ -572,6 +572,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity card production</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ruée vers l’acte d’extrait de naissance et la copie littérale](https://lesoleil.sn/societe/ruee-vers-lacte-dextrait-de-naissance-et-la-copie-litterale/)** — Le Soleil, 9 December 2026
+
+DAF renewal notice of 27 Nov 2026 floods Grand Dakar registry centre; calls to computerise civil status.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -696,6 +710,14 @@ Senegal's President signed a decree, reported in December 2026, creating a direc
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal](https://www.seneweb.com/fr/news/Economie/titres-fonciers-hypotheques-et-guichet-unique-les-enjeux-economiques-de-la-nouvelle-administration-des-terres-au-senegal_n_999005894.html)** — Seneweb, 8 December 2026
+
+Decree 2026-2668 of 4 Dec 2026; DGCAF-tax coordination committee, investor one-stop shop, performance plan.
+
+</div>
+
 </div>
 
 ### Sectoral management information systems
@@ -709,6 +731,14 @@ Senegal's President signed a decree, reported in December 2026, creating a direc
 **[Digitalisation des services de santé : une amélioration de la traçabilité des soins notée au Sénégal - Le Soleil](https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/)** — Le Soleil, 1 December 2026
 
 Le Soleil reported on 1 December 2026 that digitised health services in Senegal have improved the traceability of care. The national patient record held 834,810 patients at 30 November 2026. It showed 2.83 million billed services and 27,877 digital appointments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé : l’hôpital Matlaboul Fawzeyni de Touba adopte le dossier patient informatisé (DPI)](https://lesoleil.sn/regions/actualites-regionales-quotidiennes/sante-lhopital-matlaboul-fawzeyni-de-touba-adopte-le-dossier-patient-informatise-dpi/)** — Le Soleil, 8 December 2026
+
+First level-3 hospital on the national electronic patient record; phased rollout, two services first.
 
 </div>
 
@@ -958,6 +988,14 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Launched 8 Dec 2026 in Dakar; Germany, Netherlands, EU fund; narrative mapping, fact-checking, women-led incubator.
+
+</div>
+
 </div>
 
 ### Training and skills
@@ -1019,6 +1057,20 @@ GSMA set out lessons in December 2026 from research in ten low and middle-income
 **[Allocution du Premier Ministre Ahmadou Alhaminou Mohamed LO à l'occasion de l’ouverture des travaux du Forum international sur les données](https://primature.sn/publications/actualites/allocution-du-premier-ministre-ahmadou-alhaminou-mohamed-lo-loccasion-de)** — Primature du Senegal, 23 November 2026
 
 Senegal's Prime Minister, Ahmadou Alhaminou Mohamed Lo, opened an international data forum on 23 November 2026. His speech called for African guidelines on official statisticians' access to private big data. It also proposed a trust pact with technology firms on protecting personal data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cashew production survey (PACAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Anacarde au Sénégal : plus de dix ans sans statistiques actualisées sur la production](https://lesoleil.sn/regions/actualites-regionales-quotidiennes/anacarde-au-senegal-plus-de-dix-ans-sans-statistiques-actualisees-sur-la-production/)** — Le Soleil, 9 December 2026
+
+PACAS survey fills gap since 2013; production by region, households, jobs; DAPSA, ANSD, ISRA contributed.
 
 </div>
 
