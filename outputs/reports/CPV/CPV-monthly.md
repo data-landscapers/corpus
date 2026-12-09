@@ -3,9 +3,9 @@ title: Cape Verde — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: CPV
-ledger_rows: 21
+ledger_rows: 23
 not_held: 21
-record: fde7811700c3
+record: 5c5d4380e883
 ---
 
 # News, Nov – Dec 2026
@@ -45,6 +45,20 @@ record: fde7811700c3
 **[Cabo Verde altera regime de entrada e permanência de estrangeiros e prevê pedidos de vistos por via digital - Forbes África Lusofona](https://forbesafricalusofona.com/cabo-verde-altera-regime-de-entrada-e-permanencia-de-estrangeiros-e-preve-pedidos-de-vistos-por-via-digital/)** — Forbes Africa Lusófona, 2 November 2026
 
 Cabo Verde's interim President promulgated the third amendment to the decree-law on the entry, stay, exit and expulsion of foreigners. Nationals of countries that need a prior visa may now apply through a digital platform. The amendment also changes the Airport Security Tax and its exemptions for the diaspora.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ARME regulation on identification and signage of fixed radiocommunication stations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ARME coloca em Consulta Pública proposta de regulamento de identificação e sinalização de estações fixas de radiocomunicações](https://www.arme.cv/index.php/noticia-geral/1442-arme-coloca-em-consulta-publica-proposta-de-regulamento-de-identificacao-e-sinalizacao-de-estacoes-fixas-de-radiocomunicacoes)** — ARME (Cabo Verde), 9 December 2026
+
+Consultation 9 Dec 2026 to 9 Jan 2027 on site identification, safety signage and access control; draft regulation held.
 
 </div>
 
@@ -221,6 +235,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Clientes do BCN já podem abrir contas sem se deslocar a um balcão](https://www.anacao.cv/noticia/2026/12/07/clientes-do-bcn-ja-podem-abrir-contas-sem-se-deslocar-a-um-balcao/)** — A Nacao, 7 December 2026
 
 Banco Cabo-verdiano de Negócios launched account opening over WhatsApp on 7 December 2026. Customers no longer need to visit a branch to open an account.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BVC government debt auction platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BVC lança nova plataforma de investimento em títulos da dívida pública](https://expressodasilhas.cv/economia/2026/12/09/bvc-lanca-nova-plataforma-de-investimento-em-titulos-da-divida-publica/105886)** — Expresso das Ilhas, 9 December 2026
+
+Modernised 2005 system live Jan 2027; retail non-competitive bids by phone; 452 auctions since 2013.
 
 </div>
 
