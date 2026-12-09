@@ -67,6 +67,7 @@ BWA,2026-09-11-bwa-businesstechafrica-national-ekyc,,2026-10-19
 BWA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 BWA,2026-11-26-bwa-botswana-moves-to-establish-national-data-exchange-hub,,2026-12-02
 BWA,2026-11-28-botswana-plans-national-data-exchange-hub-as-it-readies-data-policy-for-ai-era,,2026-12-02
+BWA,2026-12-07-bwa-korea-address-system-mou,,2026-12-09
 CAF,2023-12-12-worldbank-isr-car-digital-governance-cloud-strategy-status,,2026-10-19
 CAF,2025-04-18-diagnostic-identite-digitale-etat-civil-oubanguimedias,,2026-10-19
 CAF,2025-05-21-worldbank-project-paper-af-car-public-sector-digital-governance,,2026-10-19
@@ -115,6 +116,7 @@ CMR,2026-10-08-cmr-lefinancier-egova-interoperabilite,,2026-10-19
 CMR,2026-10-19-xaf-murke-digital-health-africa-market-consolidation,,2026-10-29
 CMR,2026-10-20-xca-eccas-validates-regional-data-governance-framework-to-advance-digital,,2026-10-22
 CMR,2026-11-03-cmr-sant-num-rique-le-cameroun-acc-l-re-l-interconnexion-de-ses-syst-mes-d,,2026-11-05
+CMR,2026-12-04-cmr-vehicle-customs-clearance-civic-at-forefront-of-customs-modernisation,,2026-12-09
 COD,2022-02-04-cod-medd-atelier-referentiels-numeriques-interoperabilite,,2026-10-19
 COD,2022-04-16-cod-kt-adoption-normes-standards-numerique-secteur-public,,2026-10-19
 COD,2025-07-21-dr-congo-public-service-waste-biometric-id-registry-biometricupdate,,2026-10-19
@@ -376,6 +378,7 @@ LSO,2026-10-15-lso-2027-2028-budget-strategy-paper-companion,,2026-10-19
 LSO,2026-10-21-lso-the-government-of-lesotho-remains-committed-to-strengthening-secure-da,,2026-10-27
 LSO,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 LSO,2026-11-12-lesotho-itu-pp26-affordable-connectivity-landlocked,,2026-11-13
+LSO,2026-12-03-lso-newsday-national-single-window-mou,,2026-12-09
 MAR,2022-09-07-morocco-e-government-interoperability-platform,,2026-10-19
 MAR,2024-02-09-mar-lavieeco-plateforme-jisr-55-millions-operations,,2026-10-19
 MAR,2024-07-24-justice-ministry-dgsn-electronic-data-exchange,,2026-10-19
@@ -398,6 +401,9 @@ MAR,2026-10-22-mar-bill-52-26-digitizing-healthcare-but-why,,2026-10-27
 MAR,2026-10-28-la-mauritanie-explore-l-exp-rience-marocaine-pour-interconnecter-ses-a,,2026-10-29
 MAR,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 MAR,2026-11-24-mar-pr-sentation-du-projet-de-budget-sectoriel-2027-du-minist-re-de-l-inte,,2026-11-28
+MAR,2026-12-02-mar-transformation-numerique-lausim-soumet-neuf-priorites-strategiques-ah,,2026-12-09
+MAR,2026-12-07-mar-lematin-proximity-digital-service-points,,2026-12-09
+MAR,2026-12-08-mar-le360-five-measures-digital-administration,,2026-12-09
 MDG,2022-11-01-ugd-cadre-interoperabilite-v1.0.2,,2026-10-19
 MDG,2022-11-14-ugd-cadre-interoperabilite,,2026-10-19
 MDG,2023-12-21-mdg-implementation-status-and-results-report-digital-governance-and-identi,,2026-11-13
@@ -476,6 +482,7 @@ MRT,2026-10-28-la-mauritanie-explore-l-exp-rience-marocaine-pour-interconnecter-
 MRT,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 MRT,2026-11-09-mrt-build-once-use-across-government-mauritania-s-govstack-journey,,2026-11-10
 MRT,2026-11-12-mrt-unctad-launch-national-e-commerce-strategy-2026-2030,,2026-11-13
+MRT,2026-12-03-mrt-private-sector-consultation-digital-charter-ai-priorities,,2026-12-09
 MUS,2002-11-01 Mauritius e-Government Interoperability Framework v1.0,,2026-10-19
 MUS,2016-08-01-infohighway-data-sharing-platform,,2026-10-19
 MUS,2024-01-01-infohighway-leaflet-v12,,2026-10-19
@@ -556,6 +563,7 @@ SDN,2026-08-29-baldna-platform-gov-plt-product-page,,2026-10-19
 SDN,2026-08-29-ssmo-national-standards-catalogue,,2026-10-19
 SEN,2024-06-05-sen-20-ans-de-orbus-l-heure-de-chanter-les-merites-de-la-dematerialisation,,2026-10-27
 SEN,2024-07-23-sen-interoperability-in-digital-health-in-west-africa,,2026-11-07
+SEN,2025-03-05-sen-jo-7812-decret-2025-383-gouvnum,,2026-12-09
 SEN,2025-04-22-lesoleil-interoperability-platform,,2026-10-19
 SEN,2025-06-03-sen-modernisation-et-digitalisation-des-procedures-la-douane-et-le-port-au,,2026-12-02
 SEN,2025-09-19-techafricanews-interoperability-update,,2026-10-19
@@ -580,10 +588,16 @@ SEN,2026-09-17-sen-pressafrik-cdp-daf-interoperabilite-etat-civil-identification
 SEN,2026-09-22-sen-paens-tdr-pins-infrastructure-study,,2026-10-19
 SEN,2026-09-24-sen-guindima-pins-interoperability-tender,,2026-10-19
 SEN,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-28
+SEN,2026-10-20-sen-note-publique-identite-numerique-e-gouvernement,,2026-12-09
 SEN,2026-10-20-sen-sngal-une-nouvelle-instance-pour-harmoniser-les-projets-numriques-de-ltat,,2026-10-22
 SEN,2026-10-20-xwa-benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital,,2026-10-22
 SEN,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 SEN,2026-11-27-sen-new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investi,,2026-11-30
+SEN,2026-12-04-sen-new-deal-technologique-le-senegal-doit-encore-trouver-664-milliards-de,,2026-12-09
+SEN,2026-12-04-sen-senegal-adopts-national-framework-to-link-digital-health-systems,,2026-12-09
+SEN,2026-12-06-sen-cisis-health-interoperability-framework,,2026-12-09
+SEN,2026-12-07-sen-connect-amo-interoperability-platform,,2026-12-09
+SEN,2026-12-07-sen-cosec-douanes-electronic-data-cooperation,,2026-12-09
 SLE,2021-01-01-sierra-leone-national-digital-development-policy-2021,,2026-11-11
 SLE,2024-04-17-sierra-leone-mocti-standards-and-compliance,,2026-10-19
 SLE,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank),,2026-10-19
@@ -603,6 +617,7 @@ SLE,2026-10-05-sle-jendema-border-prepares-for-asycuda-world-go-live,,2026-12-02
 SLE,2026-10-06-sle-sierraloaded-nra-asycuda-world-jendema-consultations,,2026-10-19
 SLE,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 SLE,2026-11-13-moped-seeks-stronger-coordination-to-improve-sierra-leone-s-national-d,,2026-11-29
+SLE,2026-12-03-sle-rfp-firm-for-agriculture-digital-public-infrastructure-dpi,,2026-12-09
 SOM,2024-09-29-som-govstack-digital-leaders-spotlight-somalia,,2026-10-19
 SOM,2025-08-01-somalia-egovernment-strategy-implementation-roadmap-2025-2029,,2026-10-19
 SOM,2025-10-13 Somalia moves to finalize Digital Transformation Strategy 2025-2030 with ITU support,,2026-10-19
@@ -700,6 +715,7 @@ TGO,2026-10-20-xwa-benin-ghana-and-rwanda-take-major-step-towards-africas-single
 TGO,2026-10-21-mli-sahel-confederation-togo-set-january-2027-deadlines-for-customs-data-c,,2026-11-13
 TGO,2026-10-28-tgo-arrete-011-pcs-guce-guford-port-lome,,2026-11-28
 TGO,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+TGO,2026-12-05-tgo-togo-sante-et-etat-civil-vers-une-meilleure-coordination-pour-lenregistrement-de,,2026-12-09
 TUN,2020-06-10-tunisie-decret-loi-2020-31-interoperabilite-echange-electronique,,2026-10-19
 TUN,2020-10-05-tunisie-decret-gouvernemental-2020-777-interoperabilite,,2026-10-19
 TUN,2022-10-18-tun-lancement-du-projet-architecture-d-entreprise-gouvernementale-aeg,,2026-11-11
@@ -712,6 +728,7 @@ TUN,2026-05-14-cybernetica-national-interoperability-platform-phase2,,2026-10-19
 TUN,2026-05-22-tunisie-lequotidien-interoperabilite-phase-2-192-projets,,2026-10-19
 TUN,2026-09-03-syc-africacdc-hie-interoperability-framework-consultants,,2026-10-19
 TUN,2026-10-20-xwa-benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital,,2026-10-22
+TUN,2026-12-06-tun-digitalisation-en-tunisie-le-defi-nest-plus-seulement-technique-il-est-deso,,2026-12-09
 TZA,2016-02-01-e-government-interoperability-framework,,2026-10-19
 TZA,2017-11-01-tza-ega-architecture-vision-standards,,2026-11-11
 TZA,2025-01-01-tza-jamii-x-change,,2026-10-30
@@ -781,3 +798,5 @@ ZWE,2026-11-12-zwe-transforming-public-services-through-one-digital-ecosystem,,2
 ZWE,2026-11-13-zwe-undp-hie-architecture-core-platform-rfp,,2026-11-28
 ZWE,2026-11-13-zwe-undp-shared-health-record-registries-hie-rfp,,2026-11-28
 ZWE,2026-11-19-zwe-ict-ministry-gets-zig1-billion-in-2027-budget,,2026-11-28
+ZWE,2026-11-25-zwe-government-launches-system-to-improve-labour-market-planning,,2026-12-09
+ZWE,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics,,2026-12-09
