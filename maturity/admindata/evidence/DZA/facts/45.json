@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-21-dza-aides-agricoles-les-satellites-verifient-desormais-ce-que-declarent-le",
+ "facts": [],
+ "systems": [
+  {
+   "system": "NAIS",
+   "country_label": "plateforme NAIS",
+   "class": "other",
+   "platform": "NAIS",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Describes a crop-monitoring platform; no published statistics or work to draw official statistics from administrative records is stated."
+}

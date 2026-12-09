@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-nam-mtc-shift-to-enterprise-technology",
+ "facts": [],
+ "systems": [
+  {
+   "system": "MTC mobile network",
+   "country_label": "Broadband coverage 89% of population, voice coverage 98.5% (FY to 30 September 2026)",
+   "class": "other",
+   "platform": "",
+   "owner": "Mobile Telecommunications Limited (MTC)",
+   "tiers": ""
+  }
+ ],
+ "note": "Gives network coverage only, no share of people who own a mobile phone."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-08-zaf-transnet-port-terminals-resumes-container-operations",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Navis terminal operating system",
+   "country_label": "ZAF",
+   "class": "other",
+   "platform": "",
+   "owner": "Transnet Port Terminals",
+   "tiers": ""
+  }
+ ],
+ "note": "A state-owned company's restoration after a cyber incident; no backup or disaster-recovery site of a public body is stated."
+}

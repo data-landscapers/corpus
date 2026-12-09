@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-06-sen-cisis-health-interoperability-framework",
+ "facts": [],
+ "systems": [
+  {
+   "system": "dossier patient software developed by Senegalese developers",
+   "country_label": "Sénégal",
+   "class": "emr",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Mentions only that by May 2024 locally developed software had begun a move to patient records in some hospitals; hospital tier, point of entry and current state are not stated."
+}

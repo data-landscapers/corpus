@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-08-lbr-automatic-exchange-financial-account-information",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Common Reporting Standard (CRS)",
+   "country_label": "OECD Common Reporting Standard",
+   "class": "other",
+   "platform": "",
+   "owner": "Liberia Revenue Authority",
+   "tiers": ""
+  }
+ ],
+ "note": "The OECD tax reporting standard is not an ISO, IEC or ITU standard on information technology or data, and no standards body is mentioned."
+}

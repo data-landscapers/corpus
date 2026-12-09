@@ -1,0 +1,23 @@
+{
+ "slug": "2026-12-08-ken-high-court-nullifies-us-health-data-deal",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Guidance Note on the Processing of Health Data",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "Office of the Data Protection Commissioner",
+   "tiers": ""
+  },
+  {
+   "system": "Kenya-US Data Sharing Agreement",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Only a transfer condition on sensitive health data, from a guidance note (consent and a written agreement), and a nullified government data-sharing agreement; neither is a rule on personal data in general."
+}

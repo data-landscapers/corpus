@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance",
+ "facts": [],
+ "systems": [
+  {
+   "system": "ARCEP Gabon Observatoire des marchés",
+   "country_label": "3,227,209 mobile lines, 179.02% penetration, Q2 2026",
+   "class": "other",
+   "platform": "",
+   "owner": "ARCEP Gabon",
+   "tiers": ""
+  }
+ ],
+ "note": "Only line counts and subscription penetration are given, not a share of people owning a phone."
+}

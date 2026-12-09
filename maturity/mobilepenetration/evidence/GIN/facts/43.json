@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-06-gin-couverture-internet-205-quartiers-hors-reseau",
+ "facts": [],
+ "systems": [
+  {
+   "system": "ARPT Observatoire des marchés, Q2 2026 mobile coverage",
+   "country_label": "95% of 3,785 neighbourhoods and districts covered by mobile telephony; 205 not covered",
+   "class": "other",
+   "platform": "",
+   "owner": "ARPT",
+   "tiers": ""
+  }
+ ],
+ "note": "Gives network coverage only; no share of people owning a mobile phone."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-08-lby-competition-council-online-complaints-form",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Competition and Anti-Monopoly Council online complaints form",
+   "country_label": "LBY",
+   "class": "other",
+   "platform": "web form on the council's official website",
+   "owner": "Competition and Anti-Monopoly Council",
+   "tiers": ""
+  }
+ ],
+ "note": "The form takes reports of suspected competition-rule violations, not complaints or feedback on public services."
+}

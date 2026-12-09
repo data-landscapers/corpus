@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-08-cmr-dgi-liaisons-satellitaires-kfw",
+ "facts": [],
+ "systems": [
+  {
+   "system": "DGI backup data centre",
+   "country_label": "Cameroon",
+   "class": "other",
+   "platform": "",
+   "owner": "Direction générale des impôts",
+   "tiers": ""
+  }
+ ],
+ "note": "One of the tax directorate's two data centres serves as backup, but no place is named for either; the satellite links are connection redundancy."
+}

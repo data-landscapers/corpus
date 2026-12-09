@@ -40,7 +40,7 @@ SECTOR = {
     "COD-008": "health", "COD-011": "health", "CPV-001": "health",
     "DJI-001": "climate", "DJI-002": "transport", "DJI-003": "transport",
     "DZA-005": "trade", "DZA-007": "education", "DZA-009": "customs",
-    "EGY-001": "justice", "EGY-003": "agriculture", "EGY-006": "customs", "EGY-007": "health",
+    "EGY-001": "justice", "EGY-028": "agriculture", "MAR-026": "agriculture", "EGY-003": "agriculture", "EGY-006": "customs", "EGY-007": "health",
     "EGY-009": "social protection", "EGY-010": "agriculture", "EGY-011": "justice",
     "EGY-016": "agriculture", "EGY-018": "agriculture", "EGY-019": "health;land", "EGY-020": "tax",
     "EGY-021": "tax", "ERI-002": "health",

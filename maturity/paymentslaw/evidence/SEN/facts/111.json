@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-30-sen-senegals-postefinances-selects-paysky-to-build-digital-banking-platform",
+ "facts": [],
+ "systems": [
+  {
+   "system": "PosteFinances digital banking platform",
+   "country_label": "Senegal",
+   "class": "other",
+   "platform": "PaySky Digital Banking Suite",
+   "owner": "PosteFinances",
+   "tiers": ""
+  }
+ ],
+ "note": "A vendor selection for a banking app; no payments law or e-money rules are mentioned."
+}

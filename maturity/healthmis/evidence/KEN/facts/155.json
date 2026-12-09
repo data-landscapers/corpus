@@ -1,0 +1,31 @@
+{
+ "slug": "2026-12-08-ken-court-halts-digital-pharma-tracking-rules",
+ "facts": [],
+ "systems": [
+  {
+   "system": "National Authentication and Traceability System",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "Pharmacy and Poisons Board / Digital Health Agency",
+   "tiers": ""
+  },
+  {
+   "system": "Practice 360",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  },
+  {
+   "system": "Facility 360",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Medicine traceability and professional and premises registration systems; nothing on routine health reporting to the ministry."
+}
