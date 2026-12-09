@@ -38,3 +38,4 @@
 {"n": 150, "slug": "2026-12-01-sdn-kassala-over-70-percent-lack-identity-documents", "facts": [], "systems": [], "note": "Nothing on who operates or owns the ID system."}
 {"n": 151, "slug": "2026-10-30-sdn-sudan-s-digital-transformation-expanding-services-and-the-challenge-of", "facts": [], "systems": [], "note": "No ID system maintenance stated."}
 {"n": 152, "slug": "2026-12-05-sdn-sudan-and-the-transition-toward-a-digital-future", "facts": [], "systems": [], "note": "Nothing on who operates or owns the ID system."}
+{"n": 154, "slug": "2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum", "facts": [], "systems": [{"system": "National number (الرقم الوطني)", "country_label": "SDN", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "Nothing on who operates, maintains or owns the ID system."}
