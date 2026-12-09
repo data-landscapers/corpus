@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: MWI
-ledger_rows: 40
+ledger_rows: 42
 not_held: 28
-record: 99d22be68e98
+record: ab3f0ca8e22c
 ---
 
 # News, Nov – Dec 2026
@@ -492,6 +492,28 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Human Capital Management (HCM) payroll system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt promises December pay as November salaries remain unpaid](https://malawi24.com/2026/12/07/govt-promises-december-pay-as-november-salaries-remain-unpaid/)** — Malawi24, 7 December 2026
+
+New HCM payroll system held up November civil-service pay; Accountant General promises December on time.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt leaves 35% of civil servants waiting for salaries](https://malawi24.com/2026/12/08/govt-leaves-35-of-civil-servants-waiting-for-salaries/)** — Malawi24, 8 December 2026
+
+New HCM payroll system blamed; 65% paid by 7 Dec 2026; strikes at Salima and Queen Elizabeth hospitals.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -715,6 +737,20 @@ Malawi relaunched the Power of Data initiative and its National Strategy for the
 **[Malawi Just Relaunched Its Power of Data. Here's Why the World Should Pay Attention](https://www.linkedin.com/pulse/malawi-just-relaunched-its-power-data-heres-why-world-ohuruogu-phd-igsjc/)** — LinkedIn (Victor Ohuruogu), 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile phone data for official statistics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
 
 </div>
 
