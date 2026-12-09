@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TUN; UGA
-record: 8a8da8fe49bb
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
+record: dde8ab30ff70
 ---
 
 # News, Nov – Dec 2026
@@ -61,6 +61,8 @@ record: 8a8da8fe49bb
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -335,6 +337,14 @@ Ethiopia's national ID programme has renamed itself FaydaVerse and joined Ethiop
 **[Experts call for shared standards to connect Africa’s digital public infrastructure](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure)** — Biometric Update, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Experts at a UN Economic Commission for Africa webinar on 30 November 2026 reviewed a draft report on Africa's digital public infrastructure. They called for shared standards linking identity, payment and data exchange systems across countries. Panellists proposed mapping existing projects and a technical working group. One said the core problem is systems that do not work together.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia’s banks turn to Fayda digital ID for customer verification](https://www.biometricupdate.com/202612/ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification)** — Biometric Update, 7 December 2026
+
+All 30 Ethiopian banks have integrated the Fayda digital ID, a Faydaverse representative told a webinar reported in December 2026. He cited more than 55.5 million registrations and 218 million authentications. Sector-specific tokens are being introduced so banks can verify customers without storing full Fayda numbers.
 
 </div>
 
@@ -956,6 +966,22 @@ Tanzania's National Identification Authority unveiled a next-generation national
 **[SERIKALI NA UMOJA WA ULAYA ZAJADILI UTEKELEZAJI WA MRADI WA BRIDGE - TZ](https://www.mawasiliano.go.tz/news/serikali-na-umoja-wa-ulaya-zajadili-utekelezaji-wa-mradi-wa-bridge-tz)** — Ministry of Communication and Information Technology (Tanzania), 4 December 2026
 
 Tanzania's communications ministry met the European Union and UNICEF in Dar es Salaam on the BRIDGE Tanzania project, reported on 4 December 2026. The deputy permanent secretary said the government is building one digital system for data exchange between institutions. It is also meant to help people obtain legal identity. RITA, NIDA and NECTA are among the partners.
+
+</div>
+
+</div>
+
+## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National citizen account or single sign-on</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 

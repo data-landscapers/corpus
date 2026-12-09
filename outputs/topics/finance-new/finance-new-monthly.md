@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: finance.new
-places: DZA; BEN; COG; CIV; DJI; COD; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; ZAF; SDN; TZA
-record: 9e68057b4c25
+places: DZA; BEN; BFA; COG; CIV; DJI; COD; EGY; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; ZAF; SDN; TZA
+record: 4f1e9c1a7573
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 9e68057b4c25
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
@@ -21,6 +23,8 @@ record: 9e68057b4c25
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -74,6 +78,30 @@ Algeria is in advanced talks with the World Bank on a start-up financing initiat
 **[TERRA BÉNIN et PPMEC II pour accélérer la sécurisation foncière](https://fraternite.bj/terra-benin-et-ppmec-ii-pour-accelerer-la-securisation-fonciere/)** — Fraternite, 7 November 2026
 
 Benin's land agency ANDF launched the TERRA BÉNIN and PPMEC II programmes in Cotonou on 6 November 2026, Fraternité reported. They extend the national cadastre, which holds 643,993 registered parcels in 12 communes. TERRA BÉNIN's first phase (2025-2030) has USD 100 million from the World Bank and targets 1.5 million parcels in 14 communes. PPMEC II (2026-2031) has EUR 20 million from the Netherlands. It covers six more communes and the e-Foncier Bénin platform.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital acceleration project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Disclosable Restructuring Paper - Burkina Faso Digital Acceleration Project (P177022)](https://documents1.worldbank.org/curated/en/099110226121071399/pdf/P177022-b6978c25-fc5b-4285-867e-1f5ecad3c2a0.pdf)** — World Bank, 2 November 2026
+
+A World Bank restructuring paper proposes moving EUR 20.2 million within Burkina Faso's digital credit to rural connectivity subsidies. The target would double from 500 to 1,000 underserved localities, with the credit total and the 2028 closing date unchanged. The paper puts disbursement at 12.5% and cites delays in procurement and other work.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso, World Bank Move to Accelerate Stalled $150M Digital Project](https://www.ecofinagency.com/news-digital/0812-61618-burkina-faso-world-bank-move-to-accelerate-stalled-150m-digital-project)** — Ecofin Agency, 8 December 2026
+
+The World Bank and Burkina Faso are trying to speed up a US$150 million digital project slowed by procurement delays. About 12.5% had been disbursed by mid-2026. A November 2026 restructuring doubled the rural connectivity target to 1,000 communities and moved about US$23.6 million within the project.
 
 </div>
 
@@ -173,6 +201,36 @@ The Democratic Republic of the Congo's Council of Ministers adopted a bill ratif
 
 </div>
 
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EIB loan to Vodafone Egypt for mobile network expansion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hassan Allam Digital Infrastructure data-centre licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«المصرية لنقل الكهرباء» و«حسن علام» تدرسان تغذية مركز بيانات بقدرة 100 ميجاوات](https://alborsaanews.com/2026/12/07/2011779)** — Al Borsa News, 7 December 2026
+
+The Egyptian Electricity Transmission Company has signed a memorandum with a Hassan Allam data centre company. They will study grid supply for a facility of up to 100 MW. The study covers expected loads, connection points and any reinforcement needed.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -234,6 +292,14 @@ Ethiopia and the World Bank agreed a joint review of the Eastern Africa Regional
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
 
 </div>
 
@@ -362,6 +428,14 @@ The EBRD is due to consider EUR 80 million for the digital transformation of Mor
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
 
 </div>
 
@@ -519,6 +593,7 @@ The Citizen reported that Germany committed EUR 116 million to Tanzania at gover
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -532,5 +607,14 @@ The Citizen reported that Germany committed EUR 116 million to Tanzania at gover
 The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
+
+</div>
+
 
 </div>

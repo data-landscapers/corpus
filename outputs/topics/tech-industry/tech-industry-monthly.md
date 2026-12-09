@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: tech.industry
-places: BEN; BWA; CPV; EGY; GMB; GIN; KEN; MAR; SLE; ZAF; TGO; ZMB
-record: 73589a2b3b3a
+places: BEN; BWA; CPV; EGY; GMB; GIN; KEN; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB
+record: 6f6f03f553bb
 ---
 
 # News, Nov – Dec 2026
@@ -26,11 +26,15 @@ record: 73589a2b3b3a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 </nav>
@@ -179,6 +183,44 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sonatel acquisition of Comium Gambia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Groupe Sonatel entre au capital de Comium Gambia à hauteur de 35 %](https://sonatel.sn/actualites/groupe-sonatel-entre-au-capital-de-comium-gambia-35-pourcent)** — Groupe Sonatel, 7 December 2026
+
+Sonatel announced on 7 December 2026 that it is taking a 35% stake in the Gambian operator Comium, as a first step towards full ownership. Regulatory approval is still required. The group pledges more than 300 Gbit/s of international capacity and an Orange Digital Center in Banjul.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clarification on reports regarding proposed share transfer in Comium Gambia](https://mocde.gov.gm/wp-content/uploads/2026/12/clarification-of-the-proposed-transfer-of-shares-in-Comium-Gambia-to-Sonatel-SA.pdf)** — Ministry of Communications and Digital Economy, The Gambia, 8 December 2026
+
+The Gambia's communications ministry says it has not approved a proposed transfer of 35% of Comium to Sonatel, so none has legal effect. The ministry and the utilities regulator, PURA, are still reviewing the matter.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sonatel Group to acquire 35% of Comium Gambia](https://www.connectingafrica.com/investment/sonatel-group-to-acquire-35-of-comium-gambia)** — Connecting Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undisclosed sum. Full ownership is expected later, and approvals are still required. Omdia put Comium third in the mobile market. Its share was 17% at the end of September 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sonatel-Comium Deal – Ministry Oversteps Boundaries in Useless Rebuke of the Media](https://gambiaj.com/i-t/telecoms/sonatel-comium-deal-ministry-oversteps-boundaries-in-useless-rebuke-of-the-media/)** — The Gambia Journal, 8 December 2026
+
+The Gambia's communications ministry said Sonatel's acquisition of a 35 per cent stake in Comium Gambia has not been approved and has no legal effect. The transfer remains under regulatory review. The Gambia Journal criticises the ministry for rebuking media that reported the companies' own announcement.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -230,6 +272,30 @@ Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 202
 **[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
 
 On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
+
+</div>
+
+</div>
+
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sonatel stake in Comium Gambia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Groupe Sonatel entre au capital de Comium Gambia à hauteur de 35 %](https://sonatel.sn/actualites/groupe-sonatel-entre-au-capital-de-comium-gambia-35-pourcent)** — Groupe Sonatel, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Sonatel announced on 7 December 2026 that it is taking a 35% stake in the Gambian operator Comium, as a first step towards full ownership. Regulatory approval is still required. The group pledges more than 300 Gbit/s of international capacity and an Orange Digital Center in Banjul.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sonatel Group to acquire 35% of Comium Gambia](https://www.connectingafrica.com/investment/sonatel-group-to-acquire-35-of-comium-gambia)** — Connecting Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undisclosed sum. Full ownership is expected later, and approvals are still required. Omdia put Comium third in the mobile market. Its share was 17% at the end of September 2026.
 
 </div>
 
@@ -311,6 +377,22 @@ Telkom SA issued a cautionary announcement on 16 November 2026 telling sharehold
 **[BoD-TPME : les start-up togolaises peuvent déposer leur logiciel](https://actulome.com/bod-tpme-appel-startups-solutions-numeriques/)** — ActuLome, 21 November 2026
 
 Togo has invited start-ups and developers to list locally built software on BoD-TPME, its public digital toolbox for small businesses, ActuLome reported on 21 November 2026. The call opened in the week of 20 November. No selection criteria or closing date have been published, and the catalogue had mainly listed international open-source tools.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BTK Bank Kridi'Bclic digital credit platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BTK Bank annonce le lancement de Kridi’Bclic, sa nouvelle plateforme digitale de crédit](https://www.businessnews.com.tn/2026/12/08/btk-bank-annonce-le-lancement-de-kridibclic-sa-nouvelle-plateforme-digitale-de-credit/1432899/)** — Business News, 8 December 2026
+
+Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 December 2026. Customers can simulate, apply for and track a loan in partner shops and on their e-commerce sites.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: ecf553a25de0
+record: 7f6116b61bf7
 ---
 
 # News, Nov – Dec 2026
@@ -772,6 +772,14 @@ The Central Bank of Egypt announced on 23 November 2026 that payment card tokeni
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Mastercard Enables Android Issuer Wallets for Cardholders in Egypt](https://techafricanews.com/2026/12/08/mastercard-enables-android-issuer-wallets-egypt/)** — Tech Africa News, 8 December 2026
+
+Mastercard has enabled Android issuer wallets for its cardholders in Egypt, in line with central bank directions. Participating banks can offer contactless payment by phone, with card numbers replaced by digital tokens.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1231,6 +1239,14 @@ The chief executive of PesaLink's operator said on 18 November 2026 that person-
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Telkom Kenya and Pesalink Enable Bank-to-Wallet Transfers for T-Kash Users](https://techafricanews.com/2026/12/08/telkom-kenya-pesalink-bank-to-wallet-transfers-t-kash/)** — Tech Africa News, 8 December 2026
+
+Telkom Kenya and Pesalink have enabled transfers from bank accounts into T-Kash mobile wallets, piloted with 12 banks. It complements the wallet-to-bank link set up in 2021.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1396,6 +1412,20 @@ GSMA set out lessons in December 2026 from research in ten low and middle-income
 **[Kenya engages Circle on proposed Nairobi operations to drive digital finance and stablecoin infrastructure](https://techreviewafrica.com/news/8701/kenya-engages-circle-on-proposed-nairobi-operations-to-drive-digital-finance-and-stablecoin-infrastructure)** — Tech Review Africa, 7 December 2026
 
 Treasury Cabinet Secretary John Mbadi supported stablecoin company Circle's proposed presence in Kenya at talks with its chief executive, according to Special Envoy on Technology Philip Thigo. Discussions, reported on 7 December 2026, covered possible financing for the National Infrastructure Fund. Further technical talks are to address outstanding regulatory matters.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-PESA matatu fare collection with GoPay</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom and GoPay take another swing at Matatu fares 13 years later](https://techcabal.com/2026/12/08/safaricom-and-gopay-matatu-fares/)** — TechCabal, 8 December 2026
+
+Safaricom and the Kenyan start-up GoPay have launched an M-PESA fare collection and fleet management platform for matatu cooperatives. A wallet for each vehicle splits fares between the cooperative, owner and crew. It is live on more than 900 minibuses.
 
 </div>
 
@@ -1803,6 +1833,7 @@ Namibia's Ministry of Finance told the Namibia Fraud & Cybersecurity Summit on 2
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Cash acceptance limit at Natis offices</p>
@@ -2113,6 +2144,20 @@ The National Bank of Rwanda has completed the proof of concept for a central ban
 **[Rwanda's digital payments reach 341% of GDP as 84% of users face fraud attempts](https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/)** — Taarifa Rwanda, 4 December 2026
 
 National Bank of Rwanda Governor Soraya Hakuziyaremye spoke on 3 December 2026. She said electronic payments reached 341% of GDP in the first half of 2026. Six years earlier the figure was 78.2%. Active eKash accounts rose from 2 million in October 2025 to 8.3 million in October 2026. She also said that only 14% of adults have access to formal credit. She warned of greater fraud exposure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eKash instant transfer service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central bank orders MTN subsidiary to stop extra charges on eKash](https://en.igihe.com/business/article/central-bank-orders-mtn-subsidiary-to-stop-extra-charges-on-ekash)** — IGIHE, 6 December 2026
+
+The National Bank of Rwanda said on 6 December 2026 that it had told Mobile Money Rwanda to stop charging eKash users extra fees. A user had complained about a Rwf20 charge for SMS confirmations. The bank did not say whether past charges would be refunded.
 
 </div>
 
@@ -2452,6 +2497,20 @@ Eight Tanzanian clearing and forwarding firms have gone to the High Court over a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Kamilisha Wakala agent float financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Tanzania Launches Financing Scheme for Airtel Money Agents](https://techafricanews.com/2026/12/08/airtel-tanzania-launches-financing-scheme-airtel-money-agents/)** — Tech Africa News, 8 December 2026
+
+Airtel Tanzania has launched financing for Airtel Money agents who run short of float. One facility lends up to TZS 5 million without paperwork or collateral. Mwanga Hakika and Yabx are partners.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -2616,6 +2675,20 @@ Pesapal joined the Interswitch switching network in Uganda, announced on 24 Nove
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN MoMo cross-border merchant payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN MoMo Launches Cross-Border Merchant Payments AcrossEA](https://www.galaxyfm.co.ug/2026/12/08/mtn-momo-launches-cross-border-merchant-payments-across-east-africa-and-china/)** — Galaxy FM, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 2026. Its customers can pay participating merchants in Kenya, Tanzania, Rwanda and China from their wallets. TerraPay connects the East African payments, and Alipay is the partner for China.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -2727,6 +2800,21 @@ The Bankers Association of Zambia urged businesses and traders in December 2026 
 **[2027 Budget: Mthuli Ncube raises tax-free threshold to US$150, cuts phone and electric vehicles duty](https://www.newzimbabwe.com/2027-budget-mthuli-ncube-raises-tax-free-threshold-to-us150-cuts-phone-and-electric-vehicles-duty/)** — NewZimbabwe, 20 November 2026
 
 Zimbabwe's Finance Minister Mthuli Ncube proposed on 19 November 2026 cutting the Intermediated Money Transfer Tax from 1.5% to 1.25% on local-currency transactions and from 2% to 1.75% on foreign-currency ones. The 2027 budget also proposes scrapping the 25% duty on cellphones and raising the tax-free threshold to US$150. These are budget proposals, not yet enacted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual asset service provider registration with the Financial Intelligence Unit</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Wiremit is now Zimbabwe's first registered crypto company. What does that actually mean for you?](https://www.techzim.co.zw/2026/12/wiremit-is-now-zimbabwes-first-registered-crypto-company-what-does-that-actually-mean-for-you/)** — Techzim, 8 December 2026
+
+Zimbabwe's Financial Intelligence Unit registered Wiremit as the country's first virtual asset service provider on 15 October 2026. The registration is not an operating licence. Under rules issued in November, the licence comes from the securities commission.
 
 </div>
 

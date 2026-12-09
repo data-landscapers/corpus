@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: data.geospatial
-places: DZA; BDI; KEN; LBR; MLI; MUS; MAR; NGA; SEN; SYC; SSD
-record: 6052cd9a8ee6
+places: DZA; BDI; COD; EGY; KEN; LBR; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SSD
+record: fdaf6655d80d
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,10 @@ record: 6052cd9a8ee6
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -24,7 +28,11 @@ record: 6052cd9a8ee6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#namibia">Namibia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -65,6 +73,38 @@ Burundi's meteorological institute, IGEBU, issued a moderate-severity heavy rain
 
 </div>
 
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CropScope satellite crop monitoring and E-Voucher input distribution (FAO, Kwamouth)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Agriculture : lancement d’un atelier consacré aux outils numériques développés par une entreprise nipponne](https://acp.cd/economie/agriculture-lancement-dun-atelier-consacre-aux-outils-numeriques-developpes-par-une-entreprise-nipponne/)** — ACP, 1 December 2026
+
+A workshop opened in Kinshasa on 1 December 2026 on two tools from Japan's NEC. One is the CropScope satellite crop-monitoring platform. The other is an e-voucher system for farm inputs. They serve a Japan-backed FAO project that supports 200 farming households in Kwamouth.
+
+</div>
+
+</div>
+
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt's own earth-observation and satellite programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تدير 4 أقمار صناعية وتراقب المحاصيل والمدن الجديدة بدقة 70 سم.. كيف توظف وكالة الفضاء المصرية التكنولوجيا لدعم التنمية؟](https://www.elbalad.news/7202181)** — صدى البلد, 2 December 2026
+
+An Egyptian Space Agency official said the agency runs four satellites and uses their imagery to monitor farmland, crop condition and new cities. He said it offers African states imagery at resolutions down to 70 centimetres. It is also developing a satellite with several of them for farm and climate monitoring.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -92,6 +132,28 @@ Expertise France's project page describes its part in the Data Governance in Afr
 **[SAP018: Enhancing Climate Information Systems for Resilient Development in Liberia (Liberia CIS)](https://www.greenclimate.fund/project/sap018)** — Green Climate Fund, 5 November 2026
 
 The Green Climate Fund approved project SAP018 on 13 November 2020, with the African Development Bank as accredited entity. It funds climate information and early-warning services in Liberia, aiming to reach 7.7 million people. The grant is USD 10 million of a USD 11.4 million total, and completion is set for October 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Environmental Protection Agency satellite dryness monitoring and early-warning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: El Niño and Liberia’s dry season: EPA Urges Families and Farmers to Prepare](https://frontpageafricaonline.com/liberia-el-nino-and-liberias-dry-season-epa-urges-families-and-farmers-to-prepare/)** — FrontPageAfrica, 25 November 2026
+
+Liberia's Environmental Protection Agency has urged households and farmers to prepare for a hotter dry season under a strong El Niño. It read satellite data from 23 October to 1 November 2026. Seven counties showed signs of dryness on at least a quarter of cropland. Sinoe's share was about 70%. Field visits are needed to confirm crop damage.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: Agriculture Minister, EPA Boss Warn of Food Production Decline Under Potential El Niño](https://frontpageafricaonline.com/liberia-agriculture-minister-epa-boss-warn-of-food-production-decline-under-potential-el-nino/)** — FrontPageAfrica, 27 November 2026
+
+Liberia's agriculture minister and environment agency head told the House of Representatives that a potential El Niño threatens food production. The agency said it began tracking conditions early in 2026 with satellite technology provided by the United States. It found severe dryness in 14 counties, with Sinoe highest at 71 per cent.
 
 </div>
 
@@ -145,6 +207,22 @@ Morocco's national meteorology directorate has put out an open tender. The tende
 
 </div>
 
+## Namibia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AgriWatch regional monitoring dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SASSCAL Hosts AgriWatch Prototype Verification Workshop in Windhoek](https://www.linkedin.com/posts/southern-african-science-service-centre-for-climate-change-and-adaptive-land-management-sasscal_sasscal-agriwatch-climateservices-activity-7531335654312595456-Ak-G)** — SASSCAL, 25 November 2026
+
+SASSCAL held a workshop in Windhoek on 25 November 2026 for about 60 participants to test its AgriWatch prototype. The online service uses satellite data on rainfall, vegetation and temperature to monitor crops and rangeland, down to individual farms.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -164,6 +242,20 @@ Nigeria's communications regulator lists the licensed ground segment operators f
 **[Internet Service Provider Data](https://www.ncc.gov.ng/market-data-reports/internet-service-provider-data)** — Nigerian Communications Commission, 13 November 2026
 
 Nigeria's communications regulator lists subscribers for each internet service provider. For the second quarter of 2026, Spectranet shows 111,384 and Starlink 98,642. The page also carries third quarter 2026 fibre figures, led by MTN with 242,916.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CropWatch satellite crop monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIGERIA CROPWATCH | JULY–SEPTEMBER 2026](https://www.linkedin.com/posts/esther-shupel-ibrahim-phd-05152b40_nigeria-cropwatch-julyseptember-2026-activity-7527671690990907392-MmWG)** — Esther Shupel Ibrahim (LinkedIn), 15 November 2026
+
+A post on NASRDA's CropWatch satellite monitoring covers July to September 2026. It reports a 44% rainfall deficit in Nigeria. Temperatures ran 1.5°C above the 15-year average. Rainfall fell 73% in the Sahel Savannah. The humid south recorded 18–27% above average.
 
 </div>
 
@@ -200,6 +292,22 @@ ECOWAS convened a technical meeting in Abuja from 18 to 20 November 2026 to vali
 **[NASRDA backs ECOWAS plans for West Africa’s first regional Earth observation satellite](https://www.techreviewafrica.com/news/8400/nasrda-backs-ecowas-plans-for-west-africas-first-regional-earth-observation-satellite)** — Tech Review Africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS Earth observation satellite, after an ECOWAS technical experts' meeting, reported on 19 November 2026. Its director-general linked the project to data sovereignty, disaster response, agriculture and environmental monitoring. No decision or figure was reported, and the meeting date is not stated.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GeoHub national geospatial platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda Space Agency Unveils Smart Irrigation Application to Guide Irrigation Planning With Satellite Data](https://spaceinafrica.com/2026/12/08/rwanda-space-agency-unveils-smart-irrigation-application-to-guide-irrigation-planning-with-satellite-data/)** — Space in Africa, 8 December 2026
+
+The Rwanda Space Agency has presented an early version of an application that uses satellite data to guide irrigation planning. It belongs to the French-supported GeoHub project. Final validation and operation are scheduled for early 2027.
 
 </div>
 

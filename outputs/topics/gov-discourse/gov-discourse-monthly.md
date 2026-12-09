@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: gov.discourse
-places: BWA; BFA; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; MAR; NGA; RWA; SEN; TZA; ZMB
-record: 1825d2d60b08
+places: BWA; BFA; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
+record: 2d817239b69a
 ---
 
 # News, Nov – Dec 2026
@@ -38,9 +38,13 @@ record: 1825d2d60b08
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Botswana
@@ -285,6 +289,36 @@ At the opening of the Nigeria Internet Governance Forum 2026 in Abuja, the NITDA
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ebonyi State police petition against eight social-media critics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ebonyi Govt Petitions Police To Arrest Eight Citizens Over Criticism, Social Media Posts Against Governor Nwifuru](https://saharareporters.com/2026/12/07/ebonyi-govt-petitions-police-arrest-eight-citizens-over-criticism-social-media-posts)** — Sahara Reporters, 7 December 2026
+
+Ebonyi State's government asked police to arrest and prosecute eight named people, among others, over criticism of the governor and other officials, largely on Facebook. The petition, dated 10 September 2026 and reported on 7 December, cites the amended Cybercrimes Act and the Criminal Code. Former human rights commission chairman Chidi Odinkalu criticised it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SERAP gives Ebonyi governor 48 hours to withdraw petition against eight citizens over social media posts](https://serap-nigeria.org/serap-gives-ebonyi-governor-48-hours-to-withdraw-petition-against-eight-citizens-over-social-media-posts/)** — Socio-Economic Rights and Accountability Project (SERAP), 7 December 2026
+
+In an open letter dated 7 December 2026, SERAP asked Ebonyi State's governor to withdraw a reported police petition against eight citizens over critical posts and statements. The petition reportedly alleges cyberbullying, defamation, fake news and incitement. SERAP set a 48-hour period and said it would otherwise take legal action.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SERAP gives Nwifuru 48 hours to withdraw petition against social media critics](https://www.premiumtimesng.com/news/top-news/930927-serap-gives-nwifuru-48-hours-to-withdraw-petition-against-social-media-critics.html)** — Premium Times, 8 December 2026
+
+The rights group SERAP gave Ebonyi State's governor 48 hours to withdraw a police petition against eight social media critics. Its open letter of 7 December 2026 threatened legal action.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -326,11 +360,35 @@ Senegal's police asked TikTok on 30 November 2026 to remove videos promoting sea
 
 </div>
 
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media Authority suspension of the Hot in Juba online outlet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan downgraded in global ratings report on civic freedoms](https://monitor.civicus.org/press_release/2026/south-sudan/)** — CIVICUS Monitor, 8 December 2026
+
+The CIVICUS Monitor downgraded South Sudan's civic space rating from Repressed to Closed on 8 December 2026. It cited a new cybercrime law, postponed elections, renewed conflict and pressure on journalists. It says the law expands state control over online activity.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Nationwide block on X</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tito Elia Magoti and Kumbusho Dawson Kagine v Minister of Communications and Information Technology, TCRA and Attorney General (High Court of Tanzania, judgment of 24 November 2026)](https://emaktaba.judiciary.go.tz/uploads/judgment-ecms-114374.pdf)** — Judiciary of Tanzania, 24 November 2026
+
+Tanzania's High Court ruled on 24 November 2026 that restricting access to X from May 2025 was unlawful and unconstitutional. It found no law allowing a whole platform to be blocked, and ordered all blocks and throttling lifted at once. The regulator may still act lawfully against specific prohibited content.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -345,6 +403,14 @@ Tanzania's High Court ruled on 24 November 2026 that the nationwide block on X i
 **[Tanzania High Court strikes down X ban: freedom of expression cannot be switched off](https://www.southernafricalitigationcentre.org/tanzania-high-court-strikes-down-x-ban-freedom-of-expression-cannot-be-switched-off/)** — Southern Africa Litigation Centre, 30 November 2026
 
 The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania's High Court ruling on X. In Magoti v Minister for Communications and Information Technology, three judges held the government had no lawful power to block a whole platform. The block exceeded the regulator's powers and breached four articles of the Constitution. The centre called for compliance. It urged governments in the region to end platform blocking.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Tanzania won't lift the ban on X just yet](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)** — The EastAfrican, 8 December 2026
+
+Tanzania's government has filed notice of appeal against the High Court ruling of 24 November 2026 that the national block on X is unconstitutional. X remained blocked on 8 December.
 
 </div>
 
@@ -383,6 +449,22 @@ A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two wee
 **[Police nab Kasonde Mwenda over 'seditious' Facebook posts](https://diggers.news/local/2026/12/04/police-nab-kasonde-mwenda-over-seditious-facebook-posts/)** — News Diggers, 4 December 2026
 
 Zambia's police said on 3 December 2026 that they had charged opposition party leader Kasonde Mwenda with seditious practices over Facebook posts from 24 October to 3 November. He has been released on police bond.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information ministry cyber communication post</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe's Information Ministry is hiring someone to red-flag social media users](https://www.techzim.co.zw/2026/12/zimbabwes-information-ministry-is-hiring-someone-to-red-flag-social-media-users/)** — Techzim, 7 December 2026
+
+Zimbabwe's information ministry has advertised for a Deputy Director for Cyber Communication, Techzim reported in December 2026. Duties include red-flagging people and organisations that abuse online platforms and setting the daily national online agenda. Techzim notes that the advert does not say what happens after someone is flagged.
 
 </div>
 

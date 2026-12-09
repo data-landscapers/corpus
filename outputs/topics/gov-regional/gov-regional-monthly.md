@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: gov.regional
-places: BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 68c71372bb56
+places: BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: 3a602ad6f323
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,8 @@ record: 68c71372bb56
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -319,6 +321,20 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidency of the African media regulators' network (RIARC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[12ᵉ CIRCAF : Pascal Brou AKA passe le flambeau du RIARC à Halimé Assadya Ali](https://news.abidjan.net/articles/750316/12-circaf-pascal-brou-aka-passe-le-flambeau-du-riarc-a-halime-assadya-ali)** — Abidjan.net, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+African communication regulators ended their 12th conference in N'Djamena, where Chad took over the network's presidency from Côte d'Ivoire. Participants backed a permanent contact committee with digital platforms. They also made recommendations on moderation in African languages, protection of minors and the use of artificial intelligence.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -330,6 +346,20 @@ Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed in
 **[Djibouti veut doter l'Afrique d'un réseau permanent des journaux officiels](https://www.adi.dj/article/139127)** — Agence djiboutienne d'information (ADI), 21 November 2026
 
 Djibouti will host the second African Forum of Official Gazettes on 16 and 17 December 2026, the national news agency reported on 21 November. Organisers plan a cooperation charter, a Djibouti Declaration and a permanent secretariat. The forum is to discuss common publication standards and interoperability between national gazette platforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IGAD regional digital-integration instruments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
 
 </div>
 
@@ -450,6 +480,20 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed Commonwealth Telecommunications Organisation working group on AI and telecom regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contribution de l’ARCEP Gabon au magazine CTO InfoSphere : Version française](https://www.arcep.ga/pages/detail_actu/139)** — ARCEP Gabon, 8 December 2026
+
+Gabon's regulator ARCEP reported about 3.23 million mobile lines and 2.42 million internet subscriptions in the second quarter of 2026. It said 5G launched on 26 October 2026. Its president had proposed a Commonwealth Telecommunications Organisation working group on AI and telecom regulation.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -562,6 +606,20 @@ Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Eastern Africa Regional Digital Integration Project (EARDIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Kenya's ICT ministry reported in December 2026 that IGAD ministers meeting in Djibouti endorsed four regional digital deliverables. They cover spectrum management, public-private partnerships, a cyber threat information centre and harmonised cybersecurity law. The ministry says Kenya's proposals on AI and data centres are reflected in the communiqué.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -665,6 +723,22 @@ Libya's communications authority joined senior officials' talks in Tunis before 
 **[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Nations Convention against Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la cybercriminalité : les députés adoptent la Convention de Hanoï](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-les-deputes-adoptent-la-convention-de-hanoi/)** — Assemblée nationale de Madagascar, 8 December 2026
+
+Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the UN Convention against Cybercrime. The convention was signed in Hanoi in October 2025.
 
 </div>
 
@@ -1295,6 +1369,7 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 Dr Nkundwe Mwasaga of Tanzania's ICT Commission spoke at a press conference in Dar es Salaam on 3 December 2026. He set out five pillars for AI. They are skills, cybersecurity and public trust, digital infrastructure, the AI economy, and research and innovation. The pillars will feature at the National AI Forum from 7 to 9 December. The forum expects at least 1,500 participants.
 
 </div>
+
 
 
 

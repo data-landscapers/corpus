@@ -1,16 +1,18 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: include.access
-places: AGO; BFA; CPV; TCD; CIV; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: a8862fd5e395
+places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: e795911c3564
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -19,6 +21,8 @@ record: a8862fd5e395
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -37,6 +41,8 @@ record: a8862fd5e395
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -66,6 +72,22 @@ record: a8862fd5e395
 **[Governo prevê aumentar para 391 os pontos de acesso gratuito à Internet até 2027](https://pti.ao/governo-preve-aumentar-para-391-os-pontos-de-acesso-gratuito-a-internet-ate-2027/)** — Portal de T.I., 25 November 2026
 
 Angola's 2027 budget proposal would raise its Angola Online free internet points from 182 to 391, Portal de T.I. reported on 25 November 2026. The points sit under a Kz 45.7 billion line for the National Broadband Network project.
+
+</div>
+
+</div>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASK Government citizen-question portal (ask.gouv.bj)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -166,6 +188,22 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
 
 The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
+
+</div>
+
+</div>
+
+## Djibouti
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Disability agency information systems (SIGAN PH and SIGPH)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 17e séance du Conseil des ministres](https://www.adi.dj/article/139179)** — Agence Djiboutienne d’Information, 8 December 2026
+
+Djibouti's cabinet heard that the second African Official Gazettes Forum will meet there on 16 and 17 December 2026. Its themes include digitisation, artificial intelligence and the security of official publications. The disability agency also plans biometric enrolment of persons with disabilities in 2027.
 
 </div>
 
@@ -429,6 +467,22 @@ Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Sto
 
 </div>
 
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Umupaka Trade cross-border trader information platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[New digital platform targets better livelihoods for Rwanda’s small cross-border traders](https://www.newtimes.co.rw/article/41052/news/featured/new-digital-platform-targets-better-livelihoods-for-rwandas-small-cross-border-traders)** — The New Times, 8 December 2026
+
+The International Organization for Migration launched Umupaka Trade in Kigali on 3 December 2026 for small cross-border traders in Rwanda. It offers market prices, exchange rates, weather and border procedures. It is available by USSD code and WhatsApp, and reaches basic phones without internet access.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -576,6 +630,20 @@ The Uganda Communications Commission launched a postal and courier campaign, Saf
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paratus Essential Access satellite service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paratus Uganda now connects essential services](https://www.itweb.co.za/article/paratus-uganda-now-connects-essential-services/wbrpO7g2dQmvDLZn)** — ITWeb South Africa, 8 December 2026
+
+Paratus Uganda said it offers a Starlink-based satellite service at preferential prices to qualifying organisations where land networks are limited or absent. Health and education are the main focus, followed by agriculture and non-governmental organisations.
+
+</div>
+
+</div>
+
 ## Zambia
 
 <div class="monthly-story" markdown="1">
@@ -606,5 +674,20 @@ Zimbabwe's Cabinet approved the Q2 2026 postal and telecommunications sector rep
 
 </div>
 
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet affordability against income</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government says data is just too expensive. Zimbabweans are using more data than ever, but fewer of us are online](https://www.techzim.co.zw/2026/12/government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data-than-ever-but-fewer-of-us-are-online/)** — Techzim, 8 December 2026
+
+Zimbabwe's ICT minister said mobile data use reached a record in the second quarter of 2026 while active internet subscriptions fell. She blamed the cost of data and smartphones. Techzim's own comparison finds data dearer than in Nigeria, Zambia and South Africa.
+
+</div>
 
 </div>

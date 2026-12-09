@@ -1,16 +1,18 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: tech.innovate
-places: BEN; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
-record: b8fac83db0de
+places: BEN; BFA; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
+record: ca404b63ee20
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -66,6 +68,22 @@ record: b8fac83db0de
 **[Benin Plans Digital Fabrication Hubs to Boost Local Innovation](https://www.ecofinagency.com/news-digital/0511-60528-benin-plans-digital-fabrication-hubs-to-boost-local-innovation)** — Ecofin Agency, 5 November 2026
 
 Benin's Council of Ministers approved on 4 November 2026 a pilot to build two digital fabrication hubs, called Innobox, in Parakou and Porto-Novo. The hubs will offer equipment for prototyping, robotics and artificial intelligence work. The government plans to extend them to other municipalities after assessing the pilot.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kolita parcel-delivery app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : avec son app, Kolita propose des services de livraison de colis](https://www.wearetech.africa/fr/fils/solutions/burkina-faso-avec-son-app-kolita-propose-des-services-de-livraison-de-colis)** — wearetech.africa, 8 December 2026
+
+Kolita, a Burkinabè start-up launched in Ouagadougou in May 2026, runs an app connecting senders with parcel couriers. Users can accept a calculated price or compare couriers' bids. The app tracks deliveries by GPS and confirms handover with a PIN.
 
 </div>
 
@@ -411,6 +429,14 @@ The UK Foreign, Commonwealth and Development Office and its partners opened a ca
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[UK invests £3m in Kenyan innovation to drive job creation](https://www.tv47.digital/uk-invests-3m-in-kenyan-innovation-to-drive-job-creation-171413/)** — TV47 Digital, 8 December 2026
+
+The United Kingdom has committed £3 million to the next phase of the Kenya Catalytic Jobs Fund, launched in Nairobi in November 2026. It will support more than 30 ventures in technology, AI, biosciences and women-led technology enterprises. The phase aims to mobilise £50 million for over 500 start-ups by March 2029.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -422,6 +448,34 @@ The UK Foreign, Commonwealth and Development Office and its partners opened a ca
 **[Kenya: Malaica supports women from pregnancy to the first months of motherhood](https://www.wearetech.africa/fr/fils/solutions/kenya-malaica-accompagne-les-femmes-de-la-grossesse-aux-premiers-mois-de-maternite)** — wearetech.africa, 7 December 2026
 
 WeAreTech Africa profiles Malaica, a Nairobi company founded in 2022 that combines remote support from midwives with clinical care before, during and after pregnancy. It announced US$1 million in pre-seed funding in July 2024. An investor, Madiro, said more than 1,800 women were enrolled in April 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Calculate Fuel</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Calculate Fuel wants Kenyan drivers to stop guessing at the pump](https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/)** — TechCabal, 8 December 2026
+
+Calculate Fuel, a Nairobi startup launched in 2026, estimates a trip's fuel cost for ride-hailing drivers and other users. TechCabal reports that it is seeking USD 500,000 in its first institutional round and has disclosed no revenue.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zuri Health</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zuri Health buys back early investors’ stakes in rare healthtech exit](https://techcabal.com/2026/12/08/zuri-health-exit/)** — TechCabal, 8 December 2026
+
+Nairobi digital health start-up Zuri Health is using its profits to buy back early investors' stakes, TechCabal reported in December 2026. It bought out DOB Equity in 2025 and has since repurchased most of two other investors' holdings. Its chief executive puts annual revenue above US$3 million.
 
 </div>
 
@@ -618,6 +672,20 @@ Sierra Leone's communications ministry presented two investment proposals at WAI
 **[Le Shift Lab welcomes 14 start-ups to its incubation cohort](https://frenchinstitute.org.za/science-and-innovation/innovation/le-shift-lab-welcomes-14-start-ups-to-its-incubation-cohort/)** — French Institute of South Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
 Le Shift Lab, an incubator set up by the French embassy with Wits University's Tshimologong precinct, selected 14 entrepreneurs from South Africa and Malawi for its first cohort. The startups work in green technology and digital innovation, including renewable energy, farming, water and electric transport. Participants receive mentoring, workshops and links to South African and French networks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Visa Africa Fintech Accelerator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Six cohorts in, Visa Accelerator start-ups have combined portfolio value of $1.5bn](https://www.itweb.co.za/article/six-cohorts-in-visa-accelerator-start-ups-have-combined-portfolio-value-of-15bn/j5alrMQAXDGMpYQk)** — ITWeb South Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine countries, closed with a demo day in Cape Town in late November. The 125 firms across six cohorts have raised more than $150 million since taking part. Their combined portfolio value is put at over $1.5 billion.
 
 </div>
 

@@ -1,20 +1,24 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: capacity.literacy
-places: CIV; COD; GMB; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
-record: cd371134b4a9
+places: BFA; CIV; COD; GMB; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
+record: 41b20820ee6f
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
+<a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -36,6 +40,22 @@ record: cd371134b4a9
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Common media and information literacy strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Médias : Le Burkina Faso mise sur l’éducation aux médias face aux infox](https://burkina24.com/2026/12/07/medias-le-burkina-faso-mise-sur-leducation-aux-medias-face-aux-infox/)** — Burkina24, 7 December 2026
+
+Burkina Faso's communications regulator and the association EducommuniK opened a workshop in Ouagadougou on 7 December 2026. The European Union supports the three-day event. About 30 participants are to work towards a common media and information literacy strategy. It targets false news and hate speech.
+
+</div>
+
+</div>
 
 ## Cote d'Ivoire
 
@@ -134,6 +154,22 @@ GICTA opened a two-week training programme in AI and software engineering for go
 
 </div>
 
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenyans trained in digital skills against the 2027 target</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Information and Communications Technology (ICT) Ministry Showcases Kenya’s Digital Transformation Achievements During Jamhuri Day Thematic Week](https://www.africa-newsroom.com/press/information-and-communications-technology-ict-ministry-showcases-kenyas-digital-transformation-achievements-during-jamhuri-day-thematic-week?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026
+
+Kenya's ICT ministry presented its digital programmes at an event during the 2026 Jamhuri Day thematic week. A Konza Technopolis official reported 520 digital hubs in operation and about 2.3 million people given digital skills training. The government's target is 20 million by 2027.
+
+</div>
 
 </div>
 
@@ -243,6 +279,20 @@ Mozambique's communications ministry asked consultants on 20 November 2026 to ex
 **[Google commits $600,000 to map online risks facing Nigerian teenagers - Businessday NG](https://businessday.ng/technology/article/google-commits-600000-to-map-online-risks-facing-nigerian-teenagers/)** — BusinessDay NG, 11 November 2026
 
 Google.org committed US$600,000 to the TechSocietal Development Foundation for Nigeria's first nationwide study of teenagers' online risks, Businessday reported on 11 November 2026. The sum is US$550,000 in funding and US$50,000 in Ad Grants. The study will survey 2,000 adolescents and train 5,000 teachers, alongside a child online-safety pilot in four states.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PDS-FAST digital skills assessment pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Skills to Opportunity: Aligning Digital Skills Development with Nigeria's Future Workforce](https://www.worldbank.org/en/news/feature/2026/12/08/aligning-digital-skills-nigeria-future-workforce-mastercard-fdn)** — World Bank, 8 December 2026
+
+A World Bank–Mastercard Foundation partnership is supporting digital skills work in Nigeria. The account cites a six-week AI tutoring pilot in Edo State, where participants gained in English, AI knowledge and digital skills. A teacher digital competency framework is now part of the National EdTech Strategy launched in November 2026.
 
 </div>
 

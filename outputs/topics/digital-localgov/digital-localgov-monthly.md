@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: digital.localgov
 places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SOM; SDN; UGA
-record: 6e1d38cbb894
+record: 0e456e73ed93
 ---
 
 # News, Nov – Dec 2026
@@ -179,6 +179,20 @@ On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi rider
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kinshasa electronic payment counters for city taxes and fees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kinshasa : le gouvernement provincial instaure le paiement électronique des impôts et taxes](https://7sur7.cd/2026/12/08/kinshasa-le-gouvernement-provincial-instaure-le-paiement-electronique-des-impots-et)** — 7sur7.cd, 8 December 2026
+
+Kinshasa's provincial government is introducing electronic payment of city taxes and fees by mobile money and bank card. Payment counters are planned at collection sites across the 24 communes. Official electronic receipts carry the same legal value as paper ones.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -190,6 +204,14 @@ On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi rider
 **[Mekelle City Set to Join Ethiopia’s MESOB One-Stop Service Network as Preparations Advance](https://www.fanamc.com/english/mekelle-city-set-to-join-ethiopias-mesob-one-stop-service-network-as-preparations-advance/)** — Fana Media Corporation, 2 November 2026
 
 Ethiopia's MESOB chief executive said preparations have begun to open a one-stop service centre in Mekelle. There are 114 such centres nationally, which have served more than 2.7 million citizens. A head for the Mekelle centre has been appointed from 27 October 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alto índice de satisfacción ciudadana centros de servicios en Etiopía](https://www.prensa-latina.cu/2026/12/07/alto-indice-de-satisfaccion-ciudadana-centros-de-servicios-en-etiopia/)** — Prensa Latina, 7 December 2026
+
+Ethiopia's civil service commissioner reported 129 Mesob one-stop service centres in operation. He put citizen satisfaction with them at 95%, against 40-50% for conventional channels. About 3,596 public services have been identified for integration into the system.
 
 </div>
 
@@ -301,6 +323,23 @@ Bamako's Commune IV received UNDP-backed equipment for digitising civil registra
 
 </div>
 
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commune V digital collection of municipal taxes and fees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Commune V de Bamako : la digitalisation de la mairie bien partie](https://malijet.com/actualite_economique_du_mali/313184-commune-v-de-bamako-la-digitalisation-de-la-mairie-bien-pa.html)** — Malijet, 8 December 2026
+
+The steering committee for digitising the town hall of Bamako's Commune V met on 7 December 2026 with the company SAMA Money. Field operations had begun on 1 December. The committee said early results show the company's tools work.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -326,6 +365,20 @@ A Fez-Meknes summit proposed a regional micro data centre, a digital health lab,
 **[الرقمنة تجمد مداخيل الجماعات](https://assabah.ma/965422.html)** — Assabah, 26 November 2026
 
 Faults in the Treasury-General's integrated expenditure and revenue management system held up revenue collection in Moroccan communes, Assabah reported on 26 November 2026. Commune staff blamed the faults on delays in developing the system's software.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Territorial digital transformation governance framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conception du cadre de gouvernance de la transformation digitale territoriale](https://www.ungm.org/Public/Notice/324948)** — United Nations Global Marketplace (UNDP Morocco notice), 7 December 2026
+
+UNDP Morocco is seeking proposals to design a governance framework for digital transformation at territorial level. The notice was published on 7 December 2026, and bids close on 21 December.
 
 </div>
 

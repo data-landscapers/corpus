@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
-record: 5692ceded2b4
+places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
+record: 9276540f99b7
 ---
 
 # News, Nov – Dec 2026
@@ -25,6 +25,8 @@ record: 5692ceded2b4
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -233,6 +235,36 @@ Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI training for Court of Audit magistrates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cour des comptes : 56 magistrats formés à l’intelligence artificielle pour moderniser le contrôle des finances publiques](https://www.akwabanews.ci/economie/cour-des-comptes-56-magistrats-formes-a-lintelligence-artificielle-pour-moderniser-le-controle-des-finances-publiques/)** — AkwabaNews, 7 December 2026
+
+Côte d'Ivoire's Court of Accounts began a five-day course in Yamoussoukro on 7 December 2026 to train 56 magistrates to use AI in auditing public finances. Specialised sessions are to follow from 2027. The court's president called for internal usage rules and protection of confidential data.
+
+</div>
+
+</div>
+
+## Djibouti
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ecole 42 coding school</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transformation numérique : E-Skills entre dans sa phase opérationnelle](https://www.lanation.dj/transformation-numerique-e-skills-entre-dans-sa-phase-operationnelle/)** — La Nation, 8 December 2026
+
+The steering committee of Djibouti's E-Skills project met for the first time on 6 December 2026 as it moves into implementation. The European Union is funding it with €7 million over 2025-2029. Plans include a free coding centre based on the 42 model, to be fitted out in 2027.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -399,6 +431,20 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Girls in ICT programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Urges Girls-In-ICT Beneficiaries to Build and Commercialise Digital Solutions](https://techafricanews.com/2026/12/08/ghana-urges-girls-in-ict-beneficiaries-to-build-and-commercialise-digital-solutions/)** — Tech Africa News, 8 December 2026
+
+Ghana's communications minister closed the 2026 Girls-in-ICT programme in the Oti Region on 7 December and urged participants to build and sell digital products. Of 1,000 girls who took part, the 100 best performers received laptops. A further 100 teachers were trained.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -533,6 +579,7 @@ The Mauritius Cabinet agreed on 4 December 2026 to endorse a non-binding Joint S
 
 </div>
 
+
 </div>
 
 ## Morocco
@@ -560,6 +607,24 @@ The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 mi
 **[دراسة ترصد فجوة بين أساتذة الجامعات والثانويات بشأن الذكاء الاصطناعي](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%81%d8%ac%d9%88%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a3%d8%b3%d8%a7%d8%aa%d8%b0%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-%d9%88%d8%a7-1850789.html)** — Hespress, 5 December 2026
 
 A study of 588 Moroccan teachers found university staff more willing than secondary teachers to use AI for assessing students' work. It was published in Discover Education and did not test how accurately the tool marks. The sample was not representative of all teachers.
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">The Global Clinic Africa cybersecurity clinics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Al Akhawayn mobilise le MIT et UC Berkeley pour la cybersécurité en Afrique](https://www.infomediaire.net/the-global-clinic-africa-al-akhawayn-cybersecurite/)** — Infomediaire, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Al Akhawayn University launched a cybersecurity clinic initiative for Africa with a consortium co-led by MIT and UC Berkeley. Teams of Moroccan, sub-Saharan and American students are to help African organisations that have limited means to protect themselves.
 
 </div>
 
@@ -1034,6 +1099,20 @@ Young innovators from UniPods in South Africa, Rwanda, Malawi, Zambia and Togo a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN SA Foundation Digital Skills for Digital Jobs programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From learning to earning: MTN SA Foundation celebrates 743 digital skills graduates](https://www.itweb.co.za/article/from-learning-to-earning-mtn-sa-foundation-celebrates-743-digital-skills-graduates/O2rQGMAE1LWMd1ea)** — ITWeb South Africa, 8 December 2026
+
+The MTN SA Foundation reported that 743 unemployed young people graduated from its six-month digital skills programme in 2026. Training covered AI, cybersecurity, data analytics and systems development. The programme has reached more than 2,500 young people since 2023.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -1071,6 +1150,14 @@ Togo's education ministry reported that 1,000 young people have been trained in 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">E-commerce for services expert certification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UE - MENA: Appui total au commerce électronique](https://www.mosaiquefm.net/fr/national-tunisie/1539579/commerce-electronique-11-8-millions-deuros-pour-huit-pays)** — Mosaïque FM, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
+
+The EU's ambassador to Tunisia stressed the value of e-commerce for small firms. Sixteen Tunisian experts were certified to support 110 of them. The work is part of a EUR 11.8 million digital trade project. It spans eight countries in the Middle East and North Africa.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1123,6 +1210,21 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[DHL, Zimbabwe train digital youth](https://itweb.africa/article/dhl-zimbabwe-train-digital-youth/mYZRXM9gKGAvOgA8)** — ITWeb Africa, 13 November 2026
 
 Zimbabwe's ICT ministry and DHL's Ubuntu Academy launched a three-month Digital Logistics Youth Training Programme for young people. Training covers logistics, AI and robotics, and is delivered through Zimpost digital centres with laptops from the regulator POTRAZ.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National skills audit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘Digitalised economy by 2030’](https://www.heraldonline.co.zw/digitalised-economy-by-2030/)** — The Herald (Zimbabwe), 7 December 2026
+
+Zimbabwe's ICT minister said the government is aiming for a fully digitalised economy by 2030. She cited the recently launched national AI strategy and a shift from imported software and hardware to domestic solutions. The government is also expanding skills training, innovation support and digital infrastructure.
 
 </div>
 

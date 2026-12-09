@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 67f80d622288
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 7c5832eed0ac
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,8 @@ record: 67f80d622288
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -191,6 +193,20 @@ Algeria's treasury held a regional meeting in Tlemcen on digitising and securing
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated information system of the national equipment fund (CNED)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CNED obtient un financement de la BAD pour moderniser son système d’information](https://www.tsa-algerie.com/la-cned-obtient-un-financement-de-la-bad-pour-moderniser-son-systeme-dinformation/)** — TSA Algérie, 7 December 2026
+
+Algeria's public equipment fund, CNED, has issued an international tender for an integrated information system. The notice appeared on the African Development Bank's website on 1 December 2026, and Bank financing will contribute to payment.
+
+</div>
+
+</div>
+
 ## Angola
 
 <div class="monthly-story" markdown="1">
@@ -202,6 +218,14 @@ Algeria's treasury held a regional meeting in Tlemcen on digitising and securing
 **[AGT pretende integrar dois milhões de contribuintes no sistema de facturação electrónica em 2027](https://rna.ao/rna.ao/2026/11/04/agt-pretende-integrar-dois-milhoes-de-contribuintes-no-sistema-de-facturacao-electronica-em-2027/)** — RNA, 4 November 2026
 
 Angola's tax administration AGT aims to bring two million taxpayers onto electronic invoicing in 2027. More than 80,000 already issue e-invoices. On 4 November 2026 AGT met taxpayers and specialists in Luanda to assess the system before its second phase.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Empresas podem enfrentar desafios com o novo modelo de facturação](https://topangola.com/economia/empresas-podem-enfrentar-desafios-com-o-novo-modelo-de-facturacao)** — Top Angola, 6 December 2026
+
+Electronic invoicing becomes mandatory in Angola from 1 January for taxpayers in the general and simplified VAT regimes. The tax administration's figures show more than 85,000 taxpayers already on the system. Businesses face penalties if they do not adapt their systems.
 
 </div>
 
@@ -252,6 +276,20 @@ Angola's President authorised a simplified procurement to renew the licence for 
 **[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://topangola.com/politica/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado)** — Top Angola, 4 December 2026
 
 President João Lourenço authorised a simplified procurement on 1 December 2026, by Presidential Order 437/26. It covers licensing an integrated platform for government domains, email and portals. The order delegates the procedure to the director-general of the Institute of Administrative Modernisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital mining cadastre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola acelera digitalização do Sector: Brevemente Direitos Mineiros serão outorgados por via digital](https://angolanminingmag.ao/angola-acelera-digitalizacao-do-sector-brevemente-direitos-mineiros-serao-outorgados-por-via-digital/)** — Angolan Mining Magazine, 7 December 2026
+
+Angola's national director of mineral resources said the software and data centre for a digital mining cadastre are ready. The National Mineral Resources Agency is still loading data. The platform is then to become the only route for granting mining rights, and the report gives no launch date.
 
 </div>
 
@@ -844,6 +882,21 @@ Equatorial Guinea's Treasury presented the SIGEF civil-servant management system
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centralised road-traffic control system proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[El Primer Ministro recibe al Grupo Shimco, interesado en impulsar proyectos de inversión sanitaria](https://www.guineaecuatorialpress.com/noticias/el_primer_ministro_recibe_al_grupo_shimco_interesado_en_impulsar_proyectos_de_inversion_sanitaria)** — Oficina de Información y Prensa de Guinea Ecuatorial, 8 December 2026
+
+Russia's Grupo Shimco proposed a central road-traffic control system, with cameras and traffic lights on one platform, to Equatorial Guinea's prime minister. It offered to finance the first phase itself and also proposed digitised regulation of the entertainment industry for tax compliance. No agreement has been reported.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -1124,6 +1177,51 @@ Guinea's procurement control directorate, the DGCMP, set 1 January 2027 as a dea
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic payment of traffic fines (national police)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée/Sécurité routière : la police nationale engage la digitalisation du paiement des contraventions](https://agpguinee.com/guinee-securite-routiere-la-police-nationale-engage-la-digitalisation-du-paiement-des-contraventions/)** — Agence Guinéenne de Presse, 8 December 2026
+
+Guinea's national police have started to digitise fixed traffic fines and introduce electronic payment. A session from 30 November to 7 December 2026 trained 157 road police officers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National e-government portal (service-public.gov.gn)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
+## Guinea-Bissau
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National e-government portal (Portal do Cidadão)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -1382,6 +1480,20 @@ Egypt's finance minister, Ahmed Kouchouk, offered to help Libya's Government of 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competition and Anti-Monopoly Council online complaints form</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Competition watchdog launches online complaints service](https://libyaobserver.ly/inbrief/competition-watchdog-launches-online-complaints-service)** — The Libya Observer, 8 December 2026
+
+Libya's Competition and Anti-Monopoly Council has launched a form on its website for reporting suspected competition violations online.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1563,6 +1675,28 @@ Two Mauritanian ministers launched a public service and labour portal in Nouakch
 **[Mines : six permis retirés grâce à une nouvelle plateforme de suivi des engagements des sociétés](https://lequotidien.mr/mines-six-permis-retires-grace-a-une-nouvelle-plateforme-de-suivi-des-engagements-des-societes/)** — Le Quotidien de Nouakchott, 3 December 2026
 
 Mauritania's mining ministry has put into service a platform that tracks mining companies' commitments, according to a December 2026 report. The minister said its activation had already led to six permits being withdrawn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Microsoft licence contract</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d'attribution définitive de marché d'entente directe - Fourniture de licences Microsoft](https://marchespublics.gov.mr/api/files/d8a09721-0462-491a-88b4-be167f9b7f19_Avis_d'attribution_definitive_Marche_ED-Microsoft.pdf)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration (Mauritania), 4 December 2026
+
+Mauritania's digital transformation ministry published a final award notice on 4 December 2026 for Microsoft licences. The contract went by direct award to Microsoft's Irish operating company for US$6,190,389 excluding tax, over 36 months.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Mauritanie renouvelle son contrat Microsoft : 6,19 millions de dollars](https://techrek.info/fr/contrat-mauritanie-microsoft-2026/)** — Tech Rek, 6 December 2026
+
+Mauritania renewed its Microsoft licence contract by direct award for three years at US$6.19 million excluding tax. The final award notice of 4 December 2026 does not state the number or types of licences. The country's first partnership agreement with Microsoft dates from 2003.
 
 </div>
 
@@ -1764,6 +1898,20 @@ NIMASA said it will introduce the Maritime Electronic Management System. Its con
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Automated .gov.ng domain registration portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA launches automated portal to secure government websites](https://von.gov.ng/nitda-launches-automated-portal-to-secure-government-websites/)** — Voice of Nigeria, 7 December 2026
+
+Nigeria's National Information Technology Development Agency has introduced an automated portal for registering .gov.ng domain names. It aims to simplify registration and improve checks on the institutions applying. The agency says this should help citizens tell official government websites from impostors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Plateau State AI surveillance cameras (5,000)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1845,6 +1993,20 @@ The president of Sao Tome and Principe's Court of Auditors announced an electron
 **[São Tomé and Príncipe: Ministério dos Negócios Estrangeiros, Cooperação e Comunidades (MNECC) Lança Plataformas Digitais para Modernizar a Gestão Documental e a Emissão de Passaportes Oficiais](https://www.africa-newsroom.com/press/sao-tome-and-principe-ministerio-dos-negocios-estrangeiros-cooperacao-e-comunidades-mnecc-lanca-plataformas-digitais-para-modernizar-a-gestao-documental-e-a-emissao-de-passaportes-oficiais?lang=pt)** — MNECC São Tomé e Príncipe (via APO Group), 6 November 2026
 
 São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic document-management system built by the Agência de Gestão e Administração. It also launched SYDOC-PASS for diplomatic and service passport requests (ministry release, 6 November 2026). The minister said a digital-signature legal framework, digital identity and a Citizen Portal are still to come.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA digital equipment for the foreign ministry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888137&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=01)** — Korea International Cooperation Agency (KOICA), 8 December 2026
+
+South Korea's development agency KOICA has tendered for network equipment for the foreign ministry of São Tomé and Príncipe. The budget is about KRW295 million. The notice is a domestic Korean competition, with bids closing on 16 December 2026.
 
 </div>
 
@@ -1949,6 +2111,21 @@ Sierra Leone's Ministry of Communication, Technology and Innovation began traini
 **[DSTI, Sierra Leone Fire Force Sign MoU to Advance Digital Transformation](https://sierraloaded.sl/local/dsti-fire-force-sigmou-digital-transformation/)** — SierraLoaded, 12 November 2026
 
 Sierra Leone's Directorate of Science, Technology and Innovation and the Sierra Leone Fire Force signed a memorandum of understanding on 15 September 2026. Initial talks had been held on 24 August 2026. The two bodies are to develop digital tools for personnel management, asset and fleet tracking, incident reporting, inspections and emergency coordination.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital National Investment Board One-Stop Shop</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt. Moves to Cut Business Red Tape](https://awokonewspapersl.com/govt-moves-to-cut-business-red-tape/)** — Awoko Newspaper, 7 December 2026
+
+Sierra Leone's 2027 budget commits to full operation of the Online Business Registration System. The system is to link to the revenue and civil registration authorities. The budget also provides for a business registration bill. The National Investment Board is to get a fully digital one-stop shop.
 
 </div>
 
@@ -2449,6 +2626,20 @@ Tunisia's insurance regulator, the Comité général des assurances, has moved i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs online services for Tunisians abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Douane tunisienne : Sinda 2, bodycams et services en ligne, le grand chantier de la modernisation](https://businessnews.com.tn/2026/12/07/douane-tunisienne-sinda-2-bodycams-et-services-en-ligne-le-grand-chantier-de-la-modernisation/1432563/)** — Business News, 7 December 2026
+
+Tunisian Customs said on 7 December 2026 that it will begin equipping its units with body cameras from January 2027. First applications of its new Sinda 2 system are due for testing in early 2027. Online services for Tunisians abroad are also to be trialled in that quarter.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -2489,6 +2680,14 @@ Ugandan customs agents resolved in December 2026 to seek a court injunction agai
 **[Foreign Affairs Ministry to Launch E-Balozi Digital System](https://nilepost.co.ug/news/392933/foreign-affairs-ministry-to-launch-e-balozi-digital-system)** — Nile Post, 5 December 2026
 
 Uganda's Foreign Affairs Ministry says it will launch E-Balozi, a system to automate its work and link headquarters with missions abroad. It was developed with GovNet Services, a Ugandan company. The ministry announced the launch in a statement dated 4 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[HON. ADONIA AYEBARE LAUNCHES THE INTEGRATED FOREIGN AFFAIRS SYSTEM (IFAS) TO ADVANCE DIGITAL TRANSFORMATION OF UGANDA’S DIPLOMATIC SERVICE](https://www.mofa.go.ug/article/hon-adonia-ayebare-launches-integrated-foreign-affairs-system-ifas-advance-digital)** — Ministry of Foreign Affairs, Uganda, 7 December 2026
+
+Uganda's Ministry of Foreign Affairs launched the Integrated Foreign Affairs System on 7 December 2026. Built with GovNet Services, it is designed to automate departmental processes and records and to link headquarters with missions abroad.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: dpi.registry
-places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; UGA; ZWE
-record: 6d552a1c877f
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
+record: cef4c0d178e9
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 6d552a1c877f
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -33,6 +35,8 @@ record: 6d552a1c877f
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -57,6 +61,8 @@ record: 6d552a1c877f
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -94,6 +100,22 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 **[Modernisation des services d’identification au Bénin : l’ANIP accélère sa révolution numérique](https://lematinal.bj/modernisation-des-services-didentification-au-benin-lanip-accelere-sa-revolution-numerique/)** — Le Matinal, 3 November 2026
 
 Benin's national identification agency says 98% of the population is enrolled. It delivered 10.5 million services in 2025, 75% of them remotely. A pilot for late birth registration starts on 2 November 2026, and 165 more tablets are going to local districts.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National address register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[보도자료: K-주소를 활용한 보츠와나 주소체계 현대화 양해각서(MOU) 체결](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131542)** — Ministry of the Interior and Safety (Republic of Korea), 7 December 2026
+
+Botswana's lands and agriculture minister and South Korea's interior minister signed a memorandum on 7 December 2026 to modernise Botswana's address system. It draws on Korea's address model. Cooperation covers capacity building, links between agencies, policy and technical advice, and experience of building address databases.
 
 </div>
 
@@ -442,6 +464,22 @@ About 61% of Ghanaian children hold a birth certificate, UNICEF's representative
 **[Beyond Flood Prevention: How Decentralisation & Spatial Planning Strengthen Local Governance in Ghana](https://www.giz.de/en/regions/africa/ghana/news/beyond-flood-prevention-how-decentralisation-spatial-planning-strengthen-local-governance-ghana)** — GIZ, 19 November 2026
 
 GIZ reported on 19 November 2026 on its PAIReD local-governance programme, which works with 60 district assemblies in Ghana. The planning authority has revised the national zoning guidelines and planning standards, with 1,589 participants in working sessions. The land-use information system LUPMIS is being rebuilt as a web platform; a prototype was shown in November 2025.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Secured paper supply for digital birth certificates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gbessia : la délivrance des extraits de naissance numériques suspendue depuis deux mois faute de papier sécurisé](https://agpguinee.com/gbessia-la-delivrance-des-extraits-de-naissance-numeriques-suspendue-depuis-deux-mois-faute-de-papier-securise/)** — Agence Guinéenne de Presse, 7 December 2026
+
+Conakry's Gbessia commune has not issued digital birth extracts since 6 October 2026 because secure paper has run out. Its civil registration officer said other communes were affected too, some for up to four months.
 
 </div>
 
@@ -877,6 +915,23 @@ President Julius Maada Bio launched Sierra Leone's Online Business Registration 
 Sierra Leone's online business registration system, launched on 10 November 2026, puts 66 National Investment Board services on one platform, Ecofin Agency reported. The NIB's director set an eight-working-hour target for complete applications. At an October 2026 roundtable, a Finance Ministry official cited World Bank 2025 estimates that about 75% of enterprises are unregistered.
 
 </div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">General Electoral Register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
+
+South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
+
+</div>
+
 
 </div>
 

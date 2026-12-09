@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: infra.connect
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 502c8dbe2c85
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 14119d74a8c1
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: 502c8dbe2c85
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea-bissau">Guinea-Bissau</a>
@@ -69,6 +71,8 @@ record: 502c8dbe2c85
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -112,6 +116,20 @@ record: 502c8dbe2c85
 **[Télécoms, superintelligence, cybersécurité : les États-Unis discutent avec l’Algérie](https://www.wearetech.africa/fr/fils/actualites/tech/telecoms-superintelligence-cybersecurite-les-etats-unis-discutent-avec-l-algerie)** — wearetech.africa, 7 December 2026
 
 The US chargé d'affaires met Algeria's posts and telecommunications minister on 3 December 2026. According to the US embassy, they discussed superintelligence, non-geostationary satellite networks and the protection of critical infrastructure. No agreement or investment was announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPv6 generalisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algérie : mise en service officielle du protocole Internet de nouvelle génération IPv6](https://algerie-eco.com/2026/12/08/algerie-mise-en-service-officielle-du-protocole-internet-de-nouvelle-generation-ipv6/)** — Algerie Eco, 8 December 2026
+
+Algeria's post and telecommunications ministry has announced that IPv6 is officially in service. It will run alongside IPv4 during a gradual transition, and most users will not need to do anything.
 
 </div>
 
@@ -308,6 +326,14 @@ Camtel announced on 16 November 2026 the launch of BB4, the three-year fourth ph
 **[Netzwerkinfrastruktur und Backupverbindung | Ausschreibungsmeldung | Kamerun | Telekommunikations-, Navigationstechnik](https://www.gtai.de/de/trade/kamerun/ausschreibungen-projekte/netzwerkinfrastruktur-und-backupverbindung-1951644)** — Germany Trade & Invest (GTAI), 17 November 2026
 
 Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender under Cameroon's tax-administration information-system programme was cancelled. The tender covered LAN and SD-WAN equipment and satellite links for the tax directorate's data centres and branches. No bid met the minimum requirements for either lot.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fiscalité : le Cameroun veut sécuriser la collecte des impôts grâce aux liaisons satellitaires](https://www.investiraucameroun.com/fiscalite/0812-24243-fiscalite-le-cameroun-veut-securiser-la-collecte-des-impots-grace-aux-liaisons-satellitaires)** — Investir au Cameroun, 8 December 2026
+
+Cameroon's finance ministry has retendered backup satellite links and local network upgrades for the tax directorate, after an unsuccessful procedure in November 2026. A loan from the German development bank KfW funds the work. Bids from shortlisted firms are due on 7 January 2027.
 
 </div>
 
@@ -712,6 +738,22 @@ Canal+ Telecom Gabon said on 4 December 2026 that its fibre network reaches over
 
 </div>
 
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cell-site build for 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Ghana builds 500 new network sites to improve service quality](https://www.ghanabusinessnews.com/2026/12/08/mtn-ghana-builds-500-new-network-sites-to-improve-service-quality/)** — Ghana Business News, 8 December 2026
+
+MTN Ghana's chief technology officer says the company is building 500 network sites in 2026, up from 50 the year before. He also said MTN holds a 5G licence. It is awaiting announcements and regulatory arrangements from the ministry and the regulator before deployment.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -737,6 +779,22 @@ Internet Society Pulse lists one active internet exchange point in Guinea in Nov
 **[Connectivité en Afrique : La 24e réunion du Fratel explore les grands défis de l'investissement public et de la régulation](https://www.sikafinance.com/marches/connectivite-en-afrique-la-24e-reunion-du-fratel-explore-les-grands-defis-de-l-investissement-public-et-de-la-regulation_65417)** — SikaFinance, 2 November 2026
 
 The 24th FRATEL annual meeting met in Conakry from 28 to 30 October 2026 on the connectivity gap between cities and rural areas. A Guinean telecoms official gave the national target: fibre from 4,350 km to 10,000 km by 2030. The plan names 857 priority rural localities and a one-stop shop for infrastructure sharing. An ITU speaker said 2.2 billion people remained offline in 2025.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet and mobile usage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Couverture internet en Guinée: plus de 200 quartiers et districts encore hors réseau, l’intérieur du pays en retrait](https://www.africaguinee.com/couverture-internet-en-guinee-plus-de-200-quartiers-et-districts-encore-hors-reseau-linterieur-du-pays-en-retrait/)** — Africaguinee, 6 December 2026
+
+Guinea's regulator ARPT recorded 205 of 3,785 neighbourhoods and districts without mobile coverage in the second quarter of 2026. All were outside Conakry. Faranah had the lowest coverage, at 89.69%.
 
 </div>
 
@@ -1269,6 +1327,22 @@ Mauritius unveiled the landing station of the Mauritius Africa-Asia Cable on 7 D
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Câble MAAC : Le pays se branche sur l’Afrique et l’Asie](https://lexpress.mu/s/le-pays-se-branche-sur-lafrique-et-lasie-565543)** — L’Express (Mauritius), 8 December 2026
+
+Backers of the planned Mauritius Africa-Asia submarine cable have not disclosed its cost, length or route. Google leads the project, with Mauritius Telecom and Emtel investing equally. A marine survey is expected in early 2027, and L'Express reports a likely build of two to three years.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[US-Africa Business Summit: MAAC cable agreement marks new phase in Mauritius’s digital connectivity](https://gis.govmu.org/gis/?page_id=4042&id=3251)** — Government Information Service (Mauritius), 8 December 2026
+
+Mauritius announced that a commercial agreement for the Mauritius Africa-Asia Cable was signed on 7 December 2026. Mauritius Telecom and Emtel are to invest as equal partners. The subsea cable will connect the island to Google's America-India Connect network.
+
+</div>
+
 </div>
 
 ## Morocco
@@ -1284,6 +1358,7 @@ Mauritius unveiled the landing station of the Mauritius Africa-Asia Cable on 7 D
 Morocco's digital transition minister Ahmed Rahhou spoke to the House of Representatives on 16 November 2026. Phase two of the national broadband plan will cover 2,000 under-served rural zones. He cited a MAD 2.5 billion start-up financing target under the AI Made in Morocco roadmap. He also named national roaming across 7,000 zones and faster data exchange between administrations.
 
 </div>
+
 
 
 </div>
@@ -1347,6 +1422,20 @@ Mozambique's communications regulator announced a US$35 million telecoms infrast
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Published national internet penetration figure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Debate sobre espaço cívico digital projecta serviços mais acessíveis, protecção de dados e maior participação cidadã](https://intic.gov.mz/debate-sobre-espaco-civico-digital-projecta-servicos-mais-acessiveis-proteccao-de-dados-e-maior-participacao-cidada/)** — INTIC (Mozambique), 7 December 2026
+
+A conference in Maputo on 3 December 2026 discussed digital public infrastructure, interoperability of state systems, data protection and online participation. About 80 people attended. The account cites regulator figures showing that about 35% of Mozambicans used the internet in 2025.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -1372,6 +1461,85 @@ Namibia's ICT ministry plans two telecommunications towers, at Noordoewer and Ha
 **[PowerCom seeks N$375m to roll out fibre network to 75,000 homes](https://thebrief.com.na/2026/11/powercom-seeks-n375m-to-roll-out-fibre-network-to-75000-homes/)** — The Brief, 17 November 2026
 
 PowerCom's chief executive told a GIPF investment symposium in Windhoek on 12 November 2026 that the company seeks N$375 million over three years. The open-access fibre network would pass 75,000 homes. It targets about 28,300 connections by year three, starting with a N$3.08 million pilot of 654 homes.
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile operator network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond mobile connectivity: Inside MTC’s shift towards enterprise technology](https://technews.com.na/2026/12/07/beyond-mobile-connectivity-inside-mtcs-shift-towards-enterprise-technology/)** — TechNews Namibia, 7 December 2026
+
+MTC's enterprise revenue rose 95.2% to N$318.2 million in the year to September 2026, about 7.8% of total revenue. The Namibian operator increased capital spending to N$747.9 million and extended its fibre to 5,222 km. It is considering borrowing to fund further investment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTC prepares data centre for oil and gas industry](https://theextractormagazine.com/2026/12/07/mtc-prepares-data-centre-for-oil-and-gas-industry/)** — The Extractor Magazine, 7 December 2026
+
+Namibia's operator MTC says it has begun work on the second phase of its data centre project, partly to serve the emerging oil and gas industry. It is also studying a possible Tier III facility. The proposed investment still has to pass phased approvals on demand and returns.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NamPower grid fibre network (GridOnline)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTC in talks with NamPower over possible fibre network collaboration](https://observer24.com.na/mtc-in-talks-with-nampower-over-possible-fibre-network-collaboration/)** — Windhoek Observer, 8 December 2026
+
+MTC is discussing possible fibre collaboration with the power utility NamPower. The operator said their long-running dispute over dark fibre, which dates from a 2012 agreement, had been resolved by 30 September 2026.
+
+</div>
+
+</div>
+
+## Niger
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Niger Telecoms turnaround plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté numérique et modernisation des télécoms : Le Ministre Hamani Kargné en visite d’inspection au siège et dans les installations techniques de Niger Télécoms](https://mcnti.gouv.ne/souverainete-numerique-et-modernisation-des-telecoms-le-ministre-hamani-kargne-en-visite-dinspection-au-siege-et-dans-les-installations-techniques-de-niger-telecoms/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
+
+Niger's communications minister, Hamani Kargné, inspected the headquarters and technical sites of Niger Télécoms on 3 December 2026. The account sets five aims for the state operator: modern infrastructure, better and affordable service, wider coverage, competitiveness and digital sovereignty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger Weighs Revival of State Telecom Operator That Has Lost Over a Quarter of Mobile Customers](https://www.ecofinagency.com/news-digital/0712-61550-niger-weighs-revival-of-state-telecom-operator-that-has-lost-over-a-quarter-of-mobile-customers)** — Ecofin Agency, 7 December 2026
+
+Niger's government has asked the state operator Niger Telecoms for detailed project proposals and a recovery roadmap. The company held 5% of the mobile market and 3% of mobile internet at the end of 2025. Funding is uncertain, and no progress has been publicly reported on a merger with Zamani Telecom announced in 2023.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Sahara fibre link with Chad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optique au Tchad : Face aux limites de qualité de service chez Camtel, N’Djamena se tourne vers le Niger](https://leconomie.info/article/fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-ndjamena-se-tourne-vers-le-niger)** — L’Economie, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, opening the prospect of an internet route through Niger. It would reduce reliance on transit through Cameroon. L'Economie notes that service is not yet assured and six provinces remained unconnected in September.
 
 </div>
 
@@ -1569,6 +1737,30 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[After Katsina trenches open, Project BRIDGE moves South to Owerri](https://businessday.ng/technology/article/after-katsina-trenches-open-project-bridge-moves-south-to-owerri/)** — BusinessDay, 6 December 2026
+
+Nigeria's federal government held a groundbreaking ceremony near Owerri, Imo State, for Project BRIDGE, a planned 90,000 km open-access fibre network. Construction activities had already begun in Katsina. The government is still seeking about US$1.2 billion in private investment to complete the financing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Project BRIDGE: Abuja joins nationwide rollout of Nigeria's 90,000km fibre network](https://fmcide.gov.ng/project-bridge-abuja-joins-nationwide-rollout-of-nigerias-90000km-fibre-network/)** — Federal Ministry of Communications, Innovation and Digital Economy (Nigeria), 7 December 2026
+
+Nigeria held a groundbreaking in Abuja on 7 December 2026 for Project BRIDGE, its national fibre rollout. The communications ministry put the funding requirement at USD 1.6 billion. It said about 30,000 km of terrestrial fibre exists, against an estimated need of 120,000 km.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EOI - Knowledge Exchange Coordinator (D-VIBE) - PITD](https://www.afdb.org/en/consultants/eoi-knowledge-exchange-coordinator-vibe-pitd-99246)** — African Development Bank, 8 December 2026
+
+The African Development Bank is recruiting a junior consultant in Abidjan to coordinate knowledge exchange for Nigeria's D-VIBE fibre project, also known as Project BRIDGE. The role links the project's implementation unit with peers and partners. Applications close on 15 December 2026.
+
+</div>
+
 </div>
 
 
@@ -1582,6 +1774,21 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 **[Lagos targets to double tech sector's GDP contribution by 2030](https://www.vanguardngr.com/2026/12/lagos-targets-to-double-tech-sectors-gdp-contribution-by-2030/)** — Vanguard, 4 December 2026
 
 Lagos State set a target on 3 December 2026 to double the technology sector's contribution to its economy by 2030. Governor Sanwo-Olu's deputy announced it at Art of Technology Lagos 8.0. The event reported the Lagos Metro Fibre Project at 60% of its 6,000 km target and more than 300 public services on the state portal.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN acquisition of IHS Towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026: The year Africa’s two telecoms giants went shopping](https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026)** — TechCabal, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed to buy the rest of IHS Towers, a deal still awaiting completion. Vodacom took control of Safaricom, although a court challenge to the Kenyan government's share sale continues on appeal.
 
 </div>
 
@@ -1705,6 +1912,20 @@ Sierra Leone announced a National Cable Consortium to land a second submarine ca
 **[WAIIS 2026: Summit concludes with nine agreements and four announcements - Liberty Online TV](https://libertyonlinetv.com/2026/11/18/16844/)** — Liberty Online TV, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The West Africa Integration and Investment Summit closed in Sierra Leone on 18 November 2026. Liberty Online TV reported nine agreements signed and four announcements, including a second submarine cable estimated at US$40 million. The World Bank has allocated US$15 million, and the cable consortium is seeking a further US$25 million from private investors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile operators' tariff adjustment proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Operators Seek NatCA’s Intervention Amid Rising Operational Costs](https://truthmedia.sl/telecom-operators-seek-natcas-intervention-amid-rising-operational-costs/)** — Truth Media, 8 December 2026
+
+Sierra Leone's telecom operators reportedly asked the regulator, NatCA, for a tariff adjustment more than four months ago and await a position. Rising costs include diesel, up from NLe25 a litre in February 2026 to NLe45.
 
 </div>
 
@@ -1976,6 +2197,20 @@ South Africa's communications regulator ICASA announced new universal service ob
 **[Bayobab East to West Connectivity Project: fibre laid](https://tech.africa/bayobab-east-west-fibre-south-sudan/)** — TechAfrica, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibre deployment are complete on the Kenya and South Sudan segments of Northern Route 1 of its East-to-West Connectivity Project. The segments carry 2,038km of fibre, and service activation is the next step. The company gave no activation date, customers or cost.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN South Sudan customer base</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN South Sudan Reaches 5 Million Customers](https://techafricanews.com/2026/12/08/mtn-south-sudan-reaches-5-million-customers/)** — Tech Africa News, 8 December 2026
+
+MTN South Sudan says it has reached five million customers. The operator said it would keep improving services and expanding connectivity.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: infra.cybersec
 places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZWE
-record: d1d020033c24
+record: da7d649d0052
 ---
 
 # News, Nov – Dec 2026
@@ -190,6 +190,20 @@ Orange Burkina Faso told journalists on 1 December 2026 that fraud against its s
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guiriko regional anti-cybercrime unit (ARLCC-Guiriko)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bobo-Dioulasso/Lutte contre la cybercriminalité : le ministre de la sécurité inaugure l’antenne régionale du Guiriko](https://ouaganews.net/bobo-dioulasso-lutte-contre-la-cybercriminalite-le-ministre-de-la-securite-inaugure-lantenne-regionale-du-guiriko/)** — OuagaNews, 7 December 2026
+
+Burkina Faso's security minister opened a regional anti-cybercrime unit in Bobo-Dioulasso on 7 December 2026. It brings the work of the central cybercrime brigade closer to victims in the Guiriko region.
 
 </div>
 
@@ -434,6 +448,14 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Egyptian Financial Cybersecurity Framework (EG-FinCSF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Central Bank of Egypt Launches the Second Version of the Egyptian Financial Cybersecurity Framework (EG-FinCSF v2.0)](https://www.cbe.org.eg/en/news-publications/news/2026/12/06/15/31/eg-fincsf-v2,-d-,0)** — Central Bank of Egypt, 6 December 2026
+
+The Central Bank of Egypt launched version 2.0 of its Egyptian Financial Cybersecurity Framework in December 2026. It has 388 security controls drawn from more than 38 international standards. It also introduces a three-stage, risk-based assessment.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1049,6 +1071,14 @@ South Africa's state logistics company Transnet declared force majeure on 6 Dece
 
 <div class="bulletin-item" markdown="1">
 
+**[Minister Barbara Creecy speaks on Transnet Port Terminals force majeure declaration](https://www.gov.za/news/media-statements/minister-barbara-creecy-speaks-transnet-port-terminals-force-majeure)** — South African Government, 7 December 2026
+
+South Africa's transport minister said Transnet Port Terminals had completed recovery of its NAVIS terminal operating system after a cybersecurity incident. Services were being restored in phases following the company's declaration of force majeure. The government said containment of the threat had prevented any compromise of data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Supply chain backlogs amid Transnet security incident](https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8)** — ITWeb South Africa, 7 December 2026
 
 ITWeb reports that malicious software disrupted South Africa's state-run container terminals. Transnet gave no timeline for full restoration of the affected systems. Transport minister Barbara Creecy said recovery work on the Navis system was complete and phased restoration was under way. A Stellenbosch University researcher warned of knock-on effects for fuel, medicine and retail imports and for farm exports.
@@ -1060,6 +1090,28 @@ ITWeb reports that malicious software disrupted South Africa's state-run contain
 **[Transnet begins restoring port operations after cyberattack disruption](https://www.timeslive.co.za/news/south-africa/2026-12-07-transnet-begins-restoring-port-operations-after-cyberattack-disruption/)** — TimesLIVE (Sunday Times), 7 December 2026
 
 Transnet Port Terminals declared force majeure across its five container terminals after malware detected on 4 December 2026 led it to isolate its Navis terminal operating system. Phased restoration began on 7 December, starting with Pier 1 of the Durban Container Terminal. Transnet said preliminary assessments had found no evidence of compromised company data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transnet Port Terminals resumes container operations](https://www.sanews.gov.za/index.php/south-africa/transnet-port-terminals-resumes-container-operations)** — SAnews, 8 December 2026
+
+Transnet Port Terminals said on 8 December 2026 that all its container terminals had resumed loading and offloading after a cyber incident. Container operations were at about 70% capacity. It said no data compromise had been detected, and force majeure remains in place.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">HostAfrica server-credential compromise</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa: Threat level High](https://mybroadband.co.za/news/security/682213-south-africa-threat-level-high.html)** — MyBroadband, 7 December 2026
+
+The web host HostAfrica said an attacker had read certain server credentials, disrupting its domains until services were restored on 3 December 2026. A security analyst counted at least 146 South African companies hit by ransomware in 2026. The Information Regulator said it was monitoring the rise in reported compromises.
 
 </div>
 

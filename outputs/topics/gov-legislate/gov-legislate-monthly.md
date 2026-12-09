@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: gov.legislate
-places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB
-record: 2eb1beed6cf3
+places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: 8b57ea5e6aea
 ---
 
 # News, Nov – Dec 2026
@@ -56,6 +56,8 @@ record: 2eb1beed6cf3
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
@@ -75,6 +77,8 @@ record: 2eb1beed6cf3
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Algeria
@@ -183,6 +187,20 @@ L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It 
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Order on the electronic management of public contracts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Priorities Will Focus On Reducing Social Inequalities, Accelerating Major Projects (Government's Economic, Financial, Social and Cultural Programme for 2027)](https://www.cameroon-tribune.cm/article.html/83289/en.html/priorities-will-focus-on-reducing-social-inequalities-accelerating-major-projects)** — Cameroon Tribune, 7 December 2026
+
+Cameroon's Prime Minister presented the government's 2027 programme to the National Assembly on 3 December 2026. Reviewing 2026, he said the Unified Social Registry had reached 181 councils. He also cited an August 2026 order on the electronic management of public contracts.
+
+</div>
 
 </div>
 
@@ -729,6 +747,20 @@ Kenya's ICT ministry and the ICT Sector Board of the Kenya Private Sector Allian
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications Authority framework for AI-enabled services and digital platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CA moves to regulate AI, digital platforms amid rising online risks](https://www.standardmedia.co.ke/business/article/2001563881/ca-moves-to-regulate-ai-digital-platforms-amid-rising-online-risks)** — The Standard (Kenya), 8 December 2026
+
+The Communications Authority of Kenya is developing a regulatory framework for AI-enabled services and digital platforms. It covers consumer transparency, redress, algorithmic bias and personal data. The work was still in stakeholder consultation when reported on 8 December 2026.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -803,6 +835,21 @@ Malawi's regulator MACRA has begun work on a framework against online audiovisua
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Framework agreement with Meta on online safety</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S.-Africa Business Summit 2026 : Mauritius advances digital cooperation and AI Sovereignty](https://gis.govmu.org/gis/?page_id=4042&id=3259)** — Government Information Service (Mauritius), 8 December 2026
+
+Mauritius signed an agreement with Google on 8 December 2026 covering 5,000 free career certificates and AI training for public officers. The government also announced online safety work with Meta. It presented a non-binding joint statement on data and AI sovereignty.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AI Act</p>
 
 <div class="bulletin-item" markdown="1">
@@ -854,6 +901,28 @@ Morocco's government council adopted draft law 52-26 on the integrated national 
 **[Intelligence artificielle : le Maroc peaufine un projet de loi pour 2027](https://ledesk.ma/2026/12/07/intelligence-artificielle-le-maroc-peaufine-un-projet-de-loi-pour-2027/)** — Le Desk, 7 December 2026
 
 Morocco's AI minister, Ahmed Rahhou, told the Chamber of Representatives on 7 December 2026 that an AI bill would come next year. Drawing on the EU AI Act, it would sort uses into prohibited, closely regulated and encouraged. He also set out plans for an open-source national language model covering Amazigh. The plans also include a sovereign AI platform for government. He gave no timetable or budget for these plans.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital administration bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Administration: cinq mesures pour accélérer la transformation numérique et intégrer l’IA](https://fr.le360.ma/economie/administration-cinq-mesures-pour-accelerer-la-transformation-numerique-et-integrer-lia_H3JY6GVSUNC7VKRJQJVR5IZKMI/)** — Le360, 8 December 2026
+
+On 7 December 2026 Morocco's digital transition minister set out five priorities for public administration to the House of Representatives. They cover law, procedures, access to services, local assistance and AI. Measures include completing a digital services law and creating a single digital account for users.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[نموذج لغوي وطني ومنصة سيادية.. الحكومة تكشف خطتها لتقنين الذكاء الاصطناعي وحماية المعطيات](https://al3omk.com/1217587.html)** — Al3omk, 8 December 2026
+
+Morocco's AI minister told parliament in December 2026 that the government is working on a framework for governing artificial intelligence. Plans include a national open-source language model and a sovereign AI platform for public bodies. He also said adoption of draft law 12.24 on digital services still has to be completed.
 
 </div>
 
@@ -1128,6 +1197,22 @@ On 7 December 2026 the head of the Nigeria Customs Service asked the National As
 
 </div>
 
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic messages, signatures and transactions law (Law 18/2010)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1368,6 +1453,20 @@ South Africa's Information Regulator announced on 4 December 2026 that it had is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competition prosecution of Meta over GovChat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Araxi will take Meta on to the bitter end](https://www.itweb.co.za/article/araxi-will-take-meta-on-to-the-bitter-end/DZQ58MV8WROvzXy2)** — ITWeb South Africa, 8 December 2026
+
+Araxi said the Competition Tribunal is set to hear the case against Meta in May 2027. The Competition Commission is prosecuting Meta for trying to remove the GovChat citizen-government service from the WhatsApp Business API. GovChat has ceased operations, and Araxi said it may also claim damages in the High Court.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1458,6 +1557,14 @@ Over 4,500 public Wi-Fi operators have sought community internet licences or age
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[1,500 Wi-Fi hotspot operators agree to pay extra taxes](https://www.independent.co.ug/1500-wi-fi-hotspot-operators-agree-to-pay-extra-taxes/)** — The Independent, 6 December 2026
+
+A Ugandan parliamentary committee reported that about 1,500 of an estimated 4,000 public Wi-Fi hotspot operators had registered with the communications regulator. It recommended tiered licensing for small resellers and an independent check of a claimed Shs148 billion in lost tax. The ICT minister extended the amnesty to 12 December 2026.
+
+</div>
+
 </div>
 
 ## Zambia
@@ -1501,6 +1608,22 @@ Zambia's government plans to bring nine Bills for first reading between 7 and 18
 **[Mutati Hails Absa Innovation Hub for Empowering Young Entrepreneurs in Livingstone](https://efficacynews.africa/2026/11/19/mutati-hails-absa-innovation-hub-for-empowering-young-entrepreneurs-in-livingstone/)** — Efficacy News, 19 November 2026
 
 Zambia's Minister of Technology and Science, Felix Mutati, visited the Absa Innovation Hub in Livingstone, reported on 19 November 2026. He said government is developing an AI policy and law and reviewing data protection towards a Data Management Act. He also described plans with the private sector for an AI-enabled data centre.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual asset service provider rules (S.I. 190 of 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
+
+Zimbabwe gazetted rules for virtual asset service providers on 20 November 2026. A business needs a securities commission licence in one of five classes, or approval as an issuer. The rules require notice of major cyber incidents within 24 hours, and give existing operators six months to apply.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MWI; MAR; MOZ; NER; NGA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 973c89e5f223
+record: cc3ebcf0884c
 ---
 
 # News, Nov – Dec 2026
@@ -520,6 +520,29 @@ Kenya's Office of the Data Protection Commissioner issued its Guidance Notes on 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US-Kenya Health Cooperation Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[High Court nullifies Kenya US health data agreement](https://khusoko.com/2026/12/08/kenya-us-health-data-agreement-nullified/)** — Khusoko, 8 December 2026
+
+Kenya's High Court voided the health cooperation framework with the United States and its data-sharing agreement on 8 December 2026. It found no public participation or demonstrated Cabinet decision, and no data protection impact assessment for the data agreement. The Ministry of Health said it will appeal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Okoiti v Ministry of Foreign Affairs and International Trade: judgment in consolidated Petitions E816 of 2025, E809 of 2025 and E025 of 2026](https://katibainstitute.org/wp-content/uploads/2026/12/US-Kenya-healthdata-sharing-Judgment.pdf)** — High Court of Kenya at Nairobi (Milimani); copy posted by Katiba Institute, 8 December 2026
+
+Kenya's High Court nullified the health cooperation framework and the data sharing agreement signed with the United States in December 2025. It found that public participation had been lacking. It also held that the data agreement failed to provide for a required data protection impact assessment.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -579,6 +602,20 @@ Malawi's Data Protection Authority, MACRA, reviewed proposed registration fees f
 **[La CNDP fait adopter une résolution internationale sur la protection de la vie privée à Bruxelles](https://fr.al3omk.com/44902.html)** — Al Oamk, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Global Privacy Assembly adopted a resolution on privacy-enhancing technologies put forward by Morocco's CNDP at its 48th annual conference in Brussels on 17 November 2026. Nine other authorities supported it. The CNDP also joined a meeting of the NADPA-RAPDP network, whose secretariat Morocco holds, on its strategic plan and the harmonisation of national data-protection laws.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection deliberation 788 Bis on cameras in fuel trucks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Camions d’hydrocarbures : la CNDP encadre les caméras embarquées](https://telquel.ma/instant-t/2026/12/08/camions-dhydrocarbures-la-cndp-encadre-les-cameras-embarquees_2021905/)** — TelQuel, 8 December 2026
+
+Morocco's data protection commission, CNDP, has set conditions for cameras in fuel trucks. They exclude sound and live viewing, and limit artificial intelligence to detecting fatigue. Operators need prior authorisation.
 
 </div>
 
@@ -874,6 +911,20 @@ Nessma and the TAP news agency reported on 5 November 2026 that Tunisia's family
 **[Tunisie : les outils de contrôle parental sur Internet seront gratuits](https://www.lapresse.tn/2026/11/19/tunisie-les-outils-de-controle-parental-sur-internet-seront-gratuits/)** — La Presse de Tunisie, 19 November 2026
 
 Tunisia's communication technologies minister, Sofiene Hemissi, told parliament on 19 November 2026 that parental-control tools will be free. A June 2026 decision of the national telecommunications authority requires operators and internet providers to offer them. He said the national AI strategy has been validated and its implementation has begun.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications regulator's personal-data register and data-loss-prevention procurement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d'appel d'offres n°08/2026 - cartographie des risques, registre des traitements de données personnelles et solution DLP](https://www.intt.tn/fr/index.php?actu=1093&typeactu=92)** — Instance Nationale des Télécommunications (Tunisia), 4 December 2026
+
+Tunisia's National Telecommunications Authority issued a two-lot tender in December 2026. One lot covers a risk map and a register of its personal data processing. The other covers a tool to prevent data leaks, and firms may bid for either or both.
 
 </div>
 

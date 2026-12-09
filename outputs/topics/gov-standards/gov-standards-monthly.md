@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: gov.standards
-places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: 8a4a88325317
+places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
+record: 3dfba069b4a5
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: 8a4a88325317
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -142,6 +144,20 @@ Cameroon's regulator ART reported on 10 November 2026 on its quality-of-service 
 **[FOLLOW-UP ON THE IMPLEMENTATION OF MTN CAMEROON’S ROADMAP : ART ASSESSES PROGRESS AND REAFFIRMS ITS QUALITY OF SERVICE REQUIREMENTS](https://www.art.cm/en/article/follow-implementation-mtn-cameroon%E2%80%99s-roadmap-art-assesses-progress-and-reaffirms-its-quality)** — Agence de régulation des télécommunications (ART) Cameroun, 12 November 2026
 
 Cameroon's telecoms regulator ART and MTN Cameroon held a follow-up session in Yaoundé on 12 November 2026 on the quality-of-service roadmap agreed in Kribi. About 85% of the agreed actions were reported implemented. MTN said its 2026 investment plan was 78.6% executed, about CFAF 12.7 billion. It acknowledged that service remains below the desired level.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seat on the ICAO Public Key Directory Board</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sécurisation des passeports: Le Cameroun tient son rang](https://www.cameroon-tribune.cm/article.html/83311/fr.html/securisation-passeports-le-cameroun-tient-rang)** — Cameroon Tribune, 8 December 2026
+
+Cameroon won a new three-year term in October 2026 on the board of ICAO's Public Key Directory, running to 2029. The directory lets states exchange the digital certificates used to check electronic passports. The ICAO Council approved the result in November.
 
 </div>
 
@@ -327,6 +343,22 @@ GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, 
 
 </div>
 
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Des guichets bancaires et postaux envisagés pour faciliter l’accès aux services publics](https://lematin.ma/nation/services-publics-des-guichets-bancaires-et-postaux-pour-faciliter-lacces/379777)** — Le Matin, 7 December 2026
+
+Morocco's government is considering digital service points using the networks of banks, Barid Al-Maghrib and payment firms. The minister for digital transition also set out plans for a single account on the Idarati portal. His presentation gave no list of procedures or timetable for the service points.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -410,6 +442,20 @@ The Nigerian Communications Commission issued business rules in December 2026 se
 **[NCC Sets New Business Rules for Telecoms Operators to Boost Service Quality](https://www.thisdaylive.com/2026/12/07/ncc-sets-new-business-rules-for-telecoms-operators-to-boost-service-quality/)** — ThisDay, 7 December 2026
 
 ThisDay reports that the Nigerian Communications Commission has published business rules on service quality at points where operators' networks interconnect. They set a call answer ratio of at least 35% for mobile operators and 40% for fixed lines. Call congestion is capped at 0.5%, and route availability must be at least 99.99%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigerian Design System (national web design standards)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG Launches Nigerian Design System to Make Government Digital Services Simpler and More Consistent](https://fmcide.gov.ng/fg-launches-nigerian-design-system-to-make-government-digital-services-simpler-and-more-consistent/)** — Federal Ministry of Communications, Innovation and Digital Economy, 7 December 2026
+
+Nigeria launched a design system for government websites and digital services in Abuja on 7 December 2026. It gives public bodies shared standards, reusable components and starter kits. The launch also covered an index scoring government websites and an AI-powered directory of official sites.
 
 </div>
 
@@ -542,6 +588,14 @@ Tunisia's national standards body INNORPI said on 1 December 2026 that its elect
 **[Uganda’s URSB Receives ISO 27001 Certification to Strengthen Information Security](https://techafricanews.com/2026/11/24/ugandas-ursb-receives-iso-27001-certification-information-security/)** — Tech Africa News, 24 November 2026
 
 Uganda's business registry, URSB, has received ISO/IEC 27001:2022 certification for information security management, reported on 24 November 2026. NITA-U handed it over under an ISMS project of the World Bank-funded Uganda Digital Acceleration Project – Government Network.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda’s ITC Becomes First Training College in Africa to Attain ISO/IEC 27001:2022 Certification](https://nilepost.co.ug/news/393509/ugandas-itc-becomes-first-training-college-in-africa-to-attain-iso-iec-270012022-certification)** — Nilepost, 8 December 2026
+
+Uganda's Insurance Training College has received ISO/IEC 27001:2022 certification for information security management, reported as a first for an African training college. The National Information Technology Authority supported the process. The college was one of 10 organisations the authority selected.
 
 </div>
 

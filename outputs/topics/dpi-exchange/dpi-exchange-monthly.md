@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: dpi.exchange
-places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: 89d70fa820a5
+places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
+record: 146091659912
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: 89d70fa820a5
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -166,6 +168,20 @@ Cameroon's customs directorate held a seminar in Douala on 27 October 2026 on th
 **[ADMINISTRATION PUBLIQUE : AIGLES, SMART CAMPUS ET BIOMÉTRIE AU CŒUR DES PRIORITÉS DE 2027...](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2409-oe-2)** — Ministry of Public Service and Administrative Reform (MINFOPRA, Cameroon), 4 December 2026
 
 Cameroon's Prime Minister told the National Assembly on 3 December 2026 that automation in the AIGLES system had shortened processing of 9,947 civil-service career acts this year. His 2027 priorities are linking the CARTO and AIGLES applications. They also include opening four Smart Campus sites. A third is extending biometric attendance control to all ministries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interconnection of the COLEPS, PROMIS Web and Pridesoft procurement platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon to Connect Three Public Procurement Platforms in 2027](https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027)** — Business in Cameroon, 8 December 2026
+
+Cameroon's government plans to connect three public procurement platforms, COLEPS, PROMIS Web and Pridesoft, in 2027. The plan was presented to the National Assembly on 3 December 2026 and states no cost or date for data exchange to begin.
 
 </div>
 
@@ -379,6 +395,20 @@ Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money interoperability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interbank transfers, mobile money interoperability face prolonged disruptions](https://businesspostonline.com/2026/12/08/interbank-transfers-mobile-money-interoperability-face-prolonged-disruptions/)** — Business Post (Ghana), 8 December 2026
+
+A Bank of Ghana official said restrictions on interbank and mobile money interoperability could last up to a week. They followed cyber attacks on parts of the financial system in late November 2026. The timing depends on security assessments and on affected institutions showing their systems are safe.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -390,6 +420,22 @@ Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion i
 **[Agencies commit to single portal to streamline cross-border trade](https://newsdayonline.co.ls/agencies-commit-to-single-portal-to-streamline-cross-border-trade/)** — Newsday, 3 December 2026
 
 Twelve Lesotho government agencies signed a memorandum of understanding on the Lesotho National Single Window on 1 December 2026. It binds them on sharing information and documents and on data integrity. The platform has registered at least 7,000 traders and agents and handled over 25,000 certificate, licence and permit processes since full rollout in January 2026.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Automatic exchange of financial account information (OECD Common Reporting Standard)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia Moves Towards Automatic Exchange of Financial Account Information](https://frontpageafricaonline.com/liberia-moves-towards-automatic-exchange-of-financial-account-information/)** — FrontPageAfrica, 8 December 2026
+
+Liberia's Revenue Authority has set up a six-agency committee to introduce automatic exchange of financial account information under the OECD standard. The country has committed to its first exchange in 2028.
 
 </div>
 
@@ -582,6 +628,34 @@ On 17 November 2026, Senegal's procurement regulator ARCOP met budget officials 
 **[Senegal adopts national framework to link digital health systems](https://apanews.net/senegal-adopts-national-framework-to-link-digital-health-systems/)** — APAnews, 4 December 2026
 
 Senegal's health ministry presented the first report of its National Interoperability Framework for Health Information Systems (CISIS) on 3 December 2026. The framework is meant to make public and private health facilities' systems compatible and to allow secure data sharing. Discussion at the meeting also covered an operational roadmap for 2027, as reported by APAnews.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connect-AMO compulsory health-insurance interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assurance maladie obligatoire : une nouvelle plateforme lancée pour une meilleure prise en charge des travailleurs](https://www.aps.sn/assurance-maladie-obligatoire-une-nouvelle-plateforme-lancee-pour-une-meilleure-prise-en-charge-des-travailleurs/)** — APS, 7 December 2026
+
+Senegal launched Connect-AMO on 7 December 2026, a platform linking health insurance institutions, care providers and regulators under compulsory health insurance. The coordinating body ICAMO developed it with support from the European Union and Expertise France. The government says it will digitise procedures and improve the tracing of transactions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shippers' council and customs foreign-trade data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DIGITALISATION DES PROCÉDURES : LE COSEC ET LES DOUANES ACCÉLÈRENT LEUR COOPÉRATION](https://www.rts.sn/actualite/detail/a-la-une/digitalisation-des-procedures-le-cosec-et-les-douanes-accelerent-leur-cooperation)** — RTS, 7 December 2026
+
+Senegal's shippers' council, COSEC, and the customs service are setting up a joint committee. It covers electronic exchange of foreign trade data. The committee is to carry out their agreement of 12 August 2026. That agreement covers cargo manifests, declarations and tracking notes.
 
 </div>
 

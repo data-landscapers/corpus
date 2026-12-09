@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: dpi.mis
-places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: cbc235796748
+places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NGA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 378ab4cca9da
 ---
 
 # News, Nov – Dec 2026
@@ -50,6 +50,8 @@ record: cbc235796748
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
@@ -57,6 +59,8 @@ record: cbc235796748
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -92,6 +96,20 @@ record: cbc235796748
 **[المديرية العامة للجمارك تتدعم بمركز عمليات مخصص للمتابعة الآنية للأنشطة الجمركية](https://news.radioalgerie.dz/ar/node/99005)** — Radio Algérienne, 14 November 2026
 
 Algeria's customs directorate opened an operations centre in Algiers on 14 November 2026 to monitor customs activity in real time. It collects data round the clock from regional operations centres and issues intelligence bulletins to senior officials. An application for tracking customs operational teams was also presented.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National agricultural information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aides agricoles : les satellites vérifient désormais ce que déclarent les agriculteurs d'El Oued](https://maghrebemergent.news/fr/aides-agricoles-les-satellites-verifient-desormais-ce-que-declarent-les-agriculteurs-del-oued/)** — Maghreb Emergent, 21 November 2026
+
+Maghreb Emergent reported in November 2026 that Algeria's NAIS farm monitoring platform had entered operational use, notably in El Oued. It combines satellite imagery, drones and field surveys to identify crops and estimate production. The data is also meant to strengthen checks on public farm support.
 
 </div>
 
@@ -164,6 +182,20 @@ Bloomberg Tax reports a public notice from the Botswana Unified Revenue Service 
 **[Cameroon Defense forces inaugurate Digital personnel system](https://en.journalducameroun.com/cameroon-defense-forces-inaugurate-digital-personnel-system/)** — Journal du Cameroun, 3 December 2026
 
 Cameroon's Ministry of Defence launched a computerised human-resources system for military personnel, called SIRH, in Yaoundé on 2 December 2026. It centralises personnel records and automates workflows that were previously kept on paper.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SND30 integrated monitoring-and-evaluation platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun : AMI pour un cabinet d'études chargé de mettre en place des plateformes numériques intégrées de suivi-évaluation de la SND30 (INS, projet HISWACA, Banque mondiale)](https://consult.africa/offre/cameroun-ami-pour-un-cabinet-detudes-charge-de-mettre-en-place-des-plateformes-numeriques-integrees-de-suivi-evaluation-de-la-snd30-ins-projet-hiswaca-banque-mondiale/)** — consult.africa, 7 December 2026
+
+Cameroon's statistics institute invited consulting firms to express interest in building digital monitoring platforms for the 2020-2030 national development strategy. The 75-day assignment covers the industry and services, infrastructure and rural sectors. It is financed by World Bank credit under a statistics project.
 
 </div>
 
@@ -460,6 +492,20 @@ Ghana's Chief Justice said at the internal launch of the E-Justice Plus software
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local Government Service Operational Tools (LGSOT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[OHLGS pilots digital system to improve staff management across Local Government Service](https://www.adomonline.com/ohlgs-pilots-digital-system-to-improve-staff-management-across-local-government-service/)** — Adomonline, 8 December 2026
+
+Ghana's Local Government Service scheduled a pilot of a digital staff management system from 23 November to 3 December 2026. It covered all Regional Coordinating Councils and selected district-level assemblies. A national rollout and links to other government systems are to follow.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -564,6 +610,23 @@ Kenya's State Department for Correctional Services is fast-tracking an Integrate
 
 </div>
 
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Track and trace system for the health-products supply chain</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court halts new digital pharma tracking rules over Sh500,000 fee row](https://www.businessdailyafrica.com/bd/corporate/health/court-halts-new-digital-pharma-tracking-rules-over-fee-row-11243866)** — Business Daily, 8 December 2026
+
+Kenya's High Court has suspended enforcement of notices tied to a state digital system for tracking medicines, pending a hearing. A trade association supports tracking but challenges the deadlines, registration arrangements and charges. These include an alleged KSh500,000 onboarding fee.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -621,6 +684,30 @@ Khalifa Ashour coordinates the Libyan Public Prosecution's digital transformatio
 **[Madagascar: Secteur EAH - Les données pour mieux piloter les investissements](https://fr.allafrica.com/stories/202611190323.html)** — Midi Madagasikara via allAfrica, 19 November 2026
 
 Madagascar's Ministry of Water, Sanitation and Hygiene launched a monitoring and evaluation system for the sector in Antananarivo on 18 November 2026. The World Bank finances it through a drinking-water access project. It is to hold dashboards, infrastructure maps and financing data, collected and validated from village level up to national level.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Human Capital Management (HCM) payroll system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt promises December pay as November salaries remain unpaid](https://malawi24.com/2026/12/07/govt-promises-december-pay-as-november-salaries-remain-unpaid/)** — Malawi24, 7 December 2026
+
+Malawi's Accountant General's office said it had fixed the faults in the new payroll system that disrupted November civil service salaries. It said December pay would be on time. Two teachers said on 7 December 2026 that they were still waiting for November's salary.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt leaves 35% of civil servants waiting for salaries](https://malawi24.com/2026/12/08/govt-leaves-35-of-civil-servants-waiting-for-salaries/)** — Malawi24, 8 December 2026
+
+Over a third of Malawi's civil servants were still without November salaries on 7 December 2026, after the switch to a new payroll system, Malawi24 reports. The ICT ministry blamed institutions' difficulty in adapting to it. Health workers at two hospitals went on strike.
 
 </div>
 
@@ -685,6 +772,7 @@ Morocco's justice minister told a House of Representatives committee on 4 Novemb
 Morocco's justice minister criticised the banks on 4 November 2026 for not responding to a ministry proposal to pay court dues electronically. He said court cashiers leave with sums of up to millions of dirhams in cash. Payment would instead go through the Caisse de Dépôt et de Gestion. Most banks have not responded; one or two raised no objection.
 
 </div>
+
 
 </div>
 
@@ -804,6 +892,22 @@ Nigeria's agriculture minister inaugurated a joint technical committee on digita
 
 </div>
 
+## Sao Tome and Principe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gender-based-violence case-referral platform (Mais Igual)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projeto + Igual promove consulta para criação de plataforma de combate à violência baseada no género em São Tomé e Príncipe](https://www.glebatv.st/todas-noticias/projeto-igual-promove-consulta-para-criacao-de-plataforma-de-combate-a-violencia-baseada-no-genero-em-sao-tome-e-principe)** — Gleba TV, 7 December 2026
+
+The EU-funded Mais Igual project consulted institutions in São Tomé and Príncipe on a platform for gender-based violence cases. It is meant to improve information flows and the referral and follow-up of cases. Government bodies are to maintain it, with the platform hosted in the country.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -891,6 +995,42 @@ South Africa's public service minister told Parliament on 10 November 2026 that 
 **[Joint media statement between South African Revenue Service and National Consumer Commission on Track and Trace System](https://www.sars.gov.za/media-release/joint-media-statement-between-south-african-revenue-service-and-national-consumer-commission-on-track-and-trace-system/)** — South African Revenue Service, 12 November 2026
 
 South Africa's revenue service (SARS) and the National Consumer Commission agreed on 12 November 2026 a coordinated approach to legislating for and procuring a Track and Trace system against illicit trade. SARS's request for proposals for a cigarette track-and-trace capability is described as imminent. The two bodies are aligning technical standards and information-sharing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Magistrates' courts case-tracking tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chief Justice Mandisa Maya flags incomplete magistrates' court data in 10th Annual Judicial Report](https://www.ewn.co.za/2026/12/07/chief-justice-mandisa-maya-flags-incomplete-magistrates-court-data-in-10th-annual-judicial-report)** — Eyewitness News, 7 December 2026
+
+South Africa's 10th Annual Judicial Report again lacks data on how long magistrates' court cases take, because the justice department's information systems cannot record it. Chief Justice Mandisa Maya presented the report. A web-based tracking tool is due to roll out in January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Keynote Address by the Chief Justice of the Republic of South Africa: Justice MML Maya - Judiciary Day, Presentation of the Annual Judiciary Report 2025/26](https://www.judiciary.org.za/images/Chief_Justice_Speeches/Judiciary%20Day%20Keynote%20Address%20by%20Chief%20Justice%20Maya%20-%207%20December%202026.pdf)** — Judiciary of the Republic of South Africa, 7 December 2026
+
+South Africa's Chief Justice presented the 2025/26 Annual Judiciary Report on 7 December 2026. District courts finalised 94% of their criminal caseload. She said the justice department's information systems cannot yet supply the data the standards require, so the figures do not show how long cases took.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NHLS National Order Entry and Specimen Tracking (NOEST)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NHLS takes pilot modernised electronic lab testing to Gauteng](https://www.sanews.gov.za/south-africa/nhls-takes-pilot-modernised-electronic-lab-testing-gauteng)** — SAnews, 8 December 2026
+
+South Africa's National Health Laboratory Service put an electronic test-ordering and specimen-tracking system live at two Gauteng sites on 17 November 2026. Facilities can request tests, track specimens and receive results through it. The service describes it as a pilot, not the start of a national rollout.
 
 </div>
 

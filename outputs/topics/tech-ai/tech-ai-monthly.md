@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: tech.ai
-places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TGO; TUN; UGA; ZMB; ZWE
-record: f227b501fb1e
+places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: cdfbdc7a60fe
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: f227b501fb1e
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
@@ -63,6 +65,8 @@ record: f227b501fb1e
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -796,6 +800,20 @@ Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNESCO AI readiness assessment (RAM 2.0)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة الوطنية الليبية للتربية والثقافة تبحث مع وزارة الدولة للاقتصاد الرقمي والذكاء الاصطناعي آليات تقييم الجاهزية الوطنية للذكاء الاصطناعي](https://lana.gov.ly/post.php?id=371628&lang=ar)** — وكالة الأنباء الليبية (LANA), 7 December 2026
+
+Libya's national commission for education, culture and science met the digital economy and AI ministry on 6 December 2026. They discussed applying RAM 2.0, UNESCO's AI readiness assessment method. They agreed to hold an introductory workshop on it.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -807,6 +825,36 @@ Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis o
 **[Madagascar et l'intelligence artificielle : ou en est le pays](https://enda-madagascar.org/madagascar-intelligence-artificielle-2026/)** — ENDA Madagascar, 16 November 2026
 
 Madagascar's customs service runs an e-Tariff platform and a round-the-clock chatbot, presented in May 2025. The World Bank-funded Asan'ai programme aims to train 1,300 young people in AI and data by May 2027. The Mihary project offers USD 15,000 in support to young entrepreneurs and start-ups (16 November 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World AI Cooperation Organization membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Madagascar et l’OMCIA : un engagement renforcé dans le développement de l’intelligence artificielle](https://www.assemblee-nationale.mg/fr/article/madagascar-et-lomcia-un-engagement-renforce-dans-le-developpement-de-lintelligence-artificielle/)** — Assemblée nationale de Madagascar, 8 December 2026
+
+Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the agreement founding the World AI Cooperation Organization. China initiated the body, and 29 countries signed the agreement in Shanghai on 16 July 2026.
+
+</div>
+
+</div>
+
+## Mali
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DSSR-Bot IA sexual-health chatbot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA et santé des jeunes : la Malienne Sira Sojourner Touré remporte 15 000 dollars](https://malijet.com/la_sante_au_mali/313165-ia-et-sante-des-jeunes-la-malienne-sira-sojourner-toure-re.html)** — Malijet, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sira Sojourner Touré of Mali shared first prize in a competition for young African health innovators, receiving USD 15,000. Her chatbot answers young people's questions on sexual health and family planning through WhatsApp or Messenger.
 
 </div>
 
@@ -839,6 +887,21 @@ Mauritania's employment agency Techghil launched three AI-based job-matching pla
 **[Expression of Interest (EOI) for the project "AI-Powered Personalised Learning Platform for the Education Sector"](https://education.govmu.org/Communique/2026/Press%20Communique%20EOI%20AI.pdf)** — Ministry of Education and Human Resource, 6 November 2026
 
 Mauritius's education ministry invited expressions of interest on 6 November 2026 for an AI-powered personalised learning platform. Technology firms and foreign providers with authorised local representatives could respond by 20 November 2026.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Emtel GPT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S.-Africa Business Summit : Emtel veut contribuer à faire de Maurice un hub numérique régional](https://defimedia.info/us-africa-business-summit-emtel-veut-contribuer-faire-de-maurice-un-hub-numerique-regional)** — Le Défi Media, 8 December 2026
+
+Emtel's chief executive announced Emtel GPT on 8 December 2026 at the U.S.-Africa Business Summit. The company presents it as a sovereign AI service developed in Mauritius and open to the public.
 
 </div>
 
@@ -885,6 +948,14 @@ Morocco's AI, Digital Transition and Administrative Reform Ministry presented it
 **[بـ”الدارجة” ولجميع المغاربة.. الحكومة توظف الذكاء الاصطناعي لتبسيط 2800 مسطرة إدارية](https://al3omk.com/1208688.html)** — Al3omk, 10 November 2026
 
 Ahmed Rahhou is Morocco's Minister of AI, Digital Transition and Administrative Reform. On 10 November 2026 he presented his ministry's 2027 sub-budget to the House of Representatives' Interior Committee. He said the ministry is using AI to find which of about 2,800 administrative procedures can be simplified. Al3omk reports he also said the 1918–2026 Official Gazette archive will be opened to AI tools to speed legal drafting and research.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+Morocco's digital transition ministry plans to release the country's first national open-source language model in 2027, according to its draft budget presented to a parliamentary committee. The plan also includes a voice version of the Idarati administrative portal. Investment appropriations for 2027 are about MAD 1.079 billion.
 
 </div>
 
@@ -1311,6 +1382,22 @@ Netcare said in December 2026 that more than 1,000 of its clinicians use AI to t
 **[بنية تحتية لتعزيز تطوير قدرات الذكاء الاصطناعي السودانية](https://www.suna.sd/posts/bny-thty-ltaazyz-lttoyr-kdrat-althkaaa-alastnaaay-alsodany)** — Sudan News Agency (SUNA), 19 November 2026
 
 Sudan's Data and Artificial Intelligence Authority is building a shared AI laboratory for students and researchers, SUNA reported on 19 November 2026. It will run offline on infrastructure hosted in Sudan and serve about 100 users at once. Operation is expected in about three months.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Dodoma National Artificial Intelligence Node</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania appoints University of Dodoma as national artificial intelligence coordination centre](https://ideatv.live/2026/12/06/tanzania-appoints-university-of-dodoma-as-national-artificial-intelligence-coordination-centre/)** — IDEA Television, 6 December 2026
+
+Tanzania has designated the University of Dodoma as its national artificial intelligence node, to coordinate AI training and work with institutions across the East African Community. The university's new AI engineering degree enrolled 103 students in its first year.
 
 </div>
 

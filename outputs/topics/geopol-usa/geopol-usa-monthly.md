@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 subject: geopol.usa
-places: GHA; MDG
-record: 9da180c3c7c3
+places: GHA; MDG; ZMB
+record: a71bf4763378
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 9da180c3c7c3
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zambia">Zambia</a>
 </nav>
 
 ## Ghana
@@ -42,6 +44,22 @@ The US is backing rivals to Huawei and ZTE in African telecoms, Inside Towers re
 **[CYBERCRIMINALITÉ - Les États-Unis renforcent la coopération judiciaire](https://www.lexpress.mg/2026/11/cybercriminalite-les-etats-unis.html)** — L'Express de Madagascar, 9 November 2026
 
 Madagascar and the United States signed a judicial cooperation agreement against cybercrime on 6 November 2026 in Washington. Madagascar's justice minister signed with Jeanine Pirro, US prosecutor for the District of Columbia. Pirro heads the Scam Center Strike Force. A US Justice Department report credited FBI cooperation with dismantling 13 scam centres in Madagascar.
+
+</div>
+
+</div>
+
+## Zambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US Counter PRC Influence Fund telecommunications support</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[THE USAID FILES — PART XVI: Following the Money Inside USAID’s Multimillion-Dollar Information Resilience Funding Requests](https://usnn.news/the-usaid-files-part-xvi-following-the-money-inside-usaids-multimillion-dollar-information-resilience-funding-requests/)** — USNN World News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+USNN World News analysed released USAID correspondence on funding sought for information resilience work, including a US$10.04 million proposal. One memorandum reports US$6 million obtained for Zambia from a fund countering Chinese influence. It was intended to attract up to US$100 million in private telecommunications investment.
 
 </div>
 
