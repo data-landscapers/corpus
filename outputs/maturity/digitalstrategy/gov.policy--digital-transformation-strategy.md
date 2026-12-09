@@ -502,9 +502,9 @@ Sudan's digital transformation ministry announced a strategy in 2025, but no sou
 
 ### Togo: 2 Nascent
 
-Togo's president said in 2022 the Togo Digital 2025 strategy was adopted, but no source reports its text and its 2025 to 2030 successor's progress.
+Togo Digital 2025 was adopted in 2022 and its text is public, but its period ended in 2025 and its successor is in preparation.
 
-*Lapsed; Text unpublished.*
+*Lapsed.*
 
 - In his independence address the President says Togo 'a adopté' a strategy called Stratégie Togo Digital 2025, resting on three axes and aiming at lasting digital transformation, including progressive digitisation of administrative procedures; no act or adoption date is given, so the address date is used ([source, 2022-04-27](https://www.republiquetogolaise.tg/politique/2804-6835-62-ans-d-independance-adresse-du-chef-de-l-etat-a-la-nation)).
 - Togo Officiel says the current strategy, the country's first digital transformation strategy of about five years ago, ends at the end of 2025; the date used is the article's publication date, 2025-05-27 ([source, 2025-05-27](https://www.republiquetogolaise.tg/gestion-publique/2705-10711-le-togo-prepare-une-nouvelle-strategie-digitale)).
