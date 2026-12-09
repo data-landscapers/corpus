@@ -96,6 +96,7 @@ CIV,IEEA cashew producer and plantation identification,IEEA cashew producer cens
 CIV,INS household and enterprise ICT survey (Datafid),ICT survey 2023,census,,INS,,2024-05-17-civ-institut-national-de-la-statistique-une-enquete-demontre-une-forte-ame
 CIV,Enquête Démographique et de Santé 2021,EDS 2021,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 CIV,Integrated household survey (IHS) 2015,IHS 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+CIV,Recensement National de l'Agriculture (RGA),"RGA, planned",other,,"Ministère de l'Agriculture, du Développement Rural et des Productions Vivrières",national,2026-07-08-civ-fiche-projet-modernisation-et-renforcement-du-systeme-national-de-stat
 CMR,RGPH-4,RGPH-4 2026,census,,,,2026-09-15-cmr-journalducameroun-4e-rgph-couverture-75-pourcent
 CMR,RGAE,RGAE 2026,other,,,,2026-09-15-cmr-journalducameroun-4e-rgph-couverture-75-pourcent
 CMR,RGPH-4,RGPH-4 2026,census,,,,2026-08-03-cameroon-population-census-extended-by-45-days
@@ -225,6 +226,7 @@ GAB,Population census 2013,RGPH 2013,census,,,,2025-12-09-statistical-performanc
 GAB,Recensement General de la Population et des Logements,RGPL 2013,census,,Direction Generale de la Statistique,,2025-02-07-gab-espace-des-donnees-a-telecharger
 GAB,ENEC 2024,ENEC 2024,census,,Institut national de la statistique,,2026-12-01-gab-gabon-le-numerique-sinvite-dans-la-formalisation-du-secteur-de-lartisanat
 GAB,Recensement général des entreprises 2021-2022,Gabon,other,,Institut national de la statistique,,2026-12-01-gab-gabon-le-numerique-sinvite-dans-la-formalisation-du-secteur-de-lartisanat
+GAB,Recensement général de la population,"2013 general census, used as ARCEP's reference population",other,,,,2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance
 GHA,National school census,National school census (Ghana),other,,Ministry of Education,,2025-12-20-education-ministry-updates-emis-indicators-to-strengthen-ict-integration-in-schools
 GHA,DPI Inclusivity Survey,DPI Inclusivity Survey 2026,other,,Global Development Network,,2026-09-07-gdn-dpi-inclusivity-survey-deployment-linkedin
 GHA,Governance Series (Wave 3 panel survey),Governance Series Wave 3 2025,other,,Ghana Statistical Service,,2026-08-06-governance-reforms-yielding-results-but-remain-fragile-government-statistician
@@ -321,6 +323,7 @@ LBR,Liberia Malaria Indicator Survey 2022,LMIS 2022,other,,,,2023-06-01-liberia-
 LBR,Demographic and Health Survey 2019-2020,Liberia,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 LBR,Expenditure survey/budget survey 2014,Liberia,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 LBR,2022 population census,Liberia,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+LBR,2022 national census,National census 2022,census,,,,2026-11-27-lbr-liberia-agriculture-minister-epa-boss-warn-of-food-production-decline
 LBY,General Population Census and accompanying censuses project,General Population Census (planned),census,national data distributor; national database,Ministry of Planning; Statistics and Census Department; General Authority for Information,national,2026-07-02-gia-confirms-technical-readiness-general-population-census-project
 LBY,Seventh national population census,Libya census 2024 (in preparation),census,,Statistics and Census Authority,,2024-08-31-lby-libyaobserver-gnu-prepares-population-census
 LBY,2006 population census,Libya,census,,,,2026-10-08-world-development-indicators-selection-2026-11-10
