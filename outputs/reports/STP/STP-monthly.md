@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-01
-period: 2026-11-01 to 2026-12-01
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: STP
-ledger_rows: 3
+ledger_rows: 6
 not_held: 5
-record: d675eb7fe5a8
+record: 9bcc4b9267c9
 ---
 
 # News, Nov – Dec 2026
@@ -14,12 +14,16 @@ record: d675eb7fe5a8
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -35,6 +39,22 @@ record: d675eb7fe5a8
 **[Serviços de Identificação Civil vão ser emitidos em cinco embaixadas de STP na diáspora](https://www.glebatv.st/todas-noticias/servicos-de-identificacao-civil-vao-ser-emitidos-em-cinco-embaixadas-de-stp-na-diaspora)** — Gleba TV, 13 November 2026
 
 The registry directorate handed over biometric enrolment kits for missions in Gabon, Cabo Verde, Equatorial Guinea, Morocco and China. Diaspora citizens will get ID cards and passports abroad. Installation starts in December 2026 under the World Bank-financed STP Digital project.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gender-based-violence case-referral platform (Mais Igual)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projeto + Igual promove consulta para criação de plataforma de combate à violência baseada no género em São Tomé e Príncipe](https://www.glebatv.st/todas-noticias/projeto-igual-promove-consulta-para-criacao-de-plataforma-de-combate-a-violencia-baseada-no-genero-em-sao-tome-e-principe)** — Gleba TV, 7 December 2026
+
+EU-funded, Portuguese-managed case-referral platform; to be hosted in-country and run by national bodies.
 
 </div>
 
@@ -65,6 +85,42 @@ The president of Sao Tome and Principe's Court of Auditors announced an electron
 **[São Tomé and Príncipe: Ministério dos Negócios Estrangeiros, Cooperação e Comunidades (MNECC) Lança Plataformas Digitais para Modernizar a Gestão Documental e a Emissão de Passaportes Oficiais](https://www.africa-newsroom.com/press/sao-tome-and-principe-ministerio-dos-negocios-estrangeiros-cooperacao-e-comunidades-mnecc-lanca-plataformas-digitais-para-modernizar-a-gestao-documental-e-a-emissao-de-passaportes-oficiais?lang=pt)** — MNECC São Tomé e Príncipe (via APO Group), 6 November 2026
 
 São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic document-management system built by the Agência de Gestão e Administração. It also launched SYDOC-PASS for diplomatic and service passport requests (ministry release, 6 November 2026). The minister said a digital-signature legal framework, digital identity and a Citizen Portal are still to come.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA digital equipment for the foreign ministry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[상투메프린시페 외교부 디지털장비 지원 기자재 공급](https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888137&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=01)** — Korea International Cooperation Agency (KOICA), 8 December 2026
+
+KOICA tender R26BK01888137: network switches for the foreign ministry, KRW 295,030,431; bids close 16 Dec 2026.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Official statistics from mobile phone data (SADC seed-grant team)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Six SADC countries, Gaborone workshop Oct 2026; draft operator data-access agreements; 12-month plans to use real data.
 
 </div>
 
