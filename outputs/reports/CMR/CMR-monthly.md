@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: CMR
-ledger_rows: 39
+ledger_rows: 45
 not_held: 4
-record: f6139e4b3532
+record: 0524819c8072
 ---
 
 # News, Nov – Dec 2026
@@ -192,6 +192,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Order on the electronic management of public contracts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Priorities Will Focus On Reducing Social Inequalities, Accelerating Major Projects (Government's Economic, Financial, Social and Cultural Programme for 2027)](https://www.cameroon-tribune.cm/article.html/83289/en.html/priorities-will-focus-on-reducing-social-inequalities-accelerating-major-projects)** — Cameroon Tribune, 7 December 2026
+
+Cameroon PM's 2026 review: social registry in 181 councils, e-procurement order; 2027 plans paywalled.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -257,6 +271,20 @@ Cameroon's regulator ART reported on 10 November 2026 on its quality-of-service 
 **[FOLLOW-UP ON THE IMPLEMENTATION OF MTN CAMEROON’S ROADMAP : ART ASSESSES PROGRESS AND REAFFIRMS ITS QUALITY OF SERVICE REQUIREMENTS](https://www.art.cm/en/article/follow-implementation-mtn-cameroon%E2%80%99s-roadmap-art-assesses-progress-and-reaffirms-its-quality)** — Agence de régulation des télécommunications (ART) Cameroun, 12 November 2026
 
 Cameroon's telecoms regulator ART and MTN Cameroon held a follow-up session in Yaoundé on 12 November 2026 on the quality-of-service roadmap agreed in Kribi. About 85% of the agreed actions were reported implemented. MTN said its 2026 investment plan was 78.6% executed, about CFAF 12.7 billion. It acknowledged that service remains below the desired level.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seat on the ICAO Public Key Directory Board</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sécurisation des passeports: Le Cameroun tient son rang](https://www.cameroon-tribune.cm/article.html/83311/fr.html/securisation-passeports-le-cameroun-tient-rang)** — Cameroon Tribune, 8 December 2026
+
+Re-elected to ICAO PKD Board 22 October 2026, term to 2029; one of seven seats contested by eight states.
 
 </div>
 
@@ -374,6 +402,14 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender und
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Fiscalité : le Cameroun veut sécuriser la collecte des impôts grâce aux liaisons satellitaires](https://www.investiraucameroun.com/fiscalite/0812-24243-fiscalite-le-cameroun-veut-securiser-la-collecte-des-impots-grace-aux-liaisons-satellitaires)** — Investir au Cameroun, 8 December 2026
+
+Restricted retender after November failure; MTN Cameroon, Bloosat, Distecable shortlisted; bids due 7 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -451,6 +487,14 @@ A delegation of the US firm Cybastion visited its planned data-centre site near 
 **[Ausrüstung für Rechenzentren | Ausschreibungsmeldung | Kamerun | IKT](https://www.gtai.de/de/trade/kamerun/ausschreibungen-projekte/ausruestung-fuer-rechenzentren-1951646)** — Germany Trade & Invest (GTAI), 17 November 2026
 
 Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender for data-centre equipment for Cameroon's tax directorate was cancelled. The scope included network and security equipment, servers, storage and backup infrastructure. No bid met the minimum requirements. It belongs to the same programme as the cancelled network and backup-link tender.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Fiscalité : le Cameroun veut sécuriser la collecte des impôts grâce aux liaisons satellitaires](https://www.investiraucameroun.com/fiscalite/0812-24243-fiscalite-le-cameroun-veut-securiser-la-collecte-des-impots-grace-aux-liaisons-satellitaires)** — Investir au Cameroun, 8 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -539,6 +583,20 @@ Cameroon's customs directorate held a seminar in Douala on 27 October 2026 on th
 **[ADMINISTRATION PUBLIQUE : AIGLES, SMART CAMPUS ET BIOMÉTRIE AU CŒUR DES PRIORITÉS DE 2027...](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2409-oe-2)** — Ministry of Public Service and Administrative Reform (MINFOPRA, Cameroon), 4 December 2026
 
 Cameroon's Prime Minister told the National Assembly on 3 December 2026 that automation in the AIGLES system had shortened processing of 9,947 civil-service career acts this year. His 2027 priorities are linking the CARTO and AIGLES applications. They also include opening four Smart Campus sites. A third is extending biometric attendance control to all ministries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interconnection of the COLEPS, PROMIS Web and Pridesoft procurement platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroon to Connect Three Public Procurement Platforms in 2027](https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027)** — Business in Cameroon, 8 December 2026
+
+COLEPS, PROMIS Web and Pridesoft to be linked; 25.9% of COLEPS contracts awarded by mid-2026; no cost stated.
 
 </div>
 
@@ -670,6 +728,20 @@ Summarised under [Data protection](#data-protection).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified social registry</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Priorities Will Focus On Reducing Social Inequalities, Accelerating Major Projects (Government's Economic, Financial, Social and Cultural Programme for 2027)](https://www.cameroon-tribune.cm/article.html/83289/en.html/priorities-will-focus-on-reducing-social-inequalities-accelerating-major-projects)** — Cameroon Tribune, 7 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -681,6 +753,20 @@ Summarised under [Data protection](#data-protection).
 **[Cameroon Defense forces inaugurate Digital personnel system](https://en.journalducameroun.com/cameroon-defense-forces-inaugurate-digital-personnel-system/)** — Journal du Cameroun, 3 December 2026
 
 Cameroon's Ministry of Defence launched a computerised human-resources system for military personnel, called SIRH, in Yaoundé on 2 December 2026. It centralises personnel records and automates workflows that were previously kept on paper.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SND30 integrated monitoring-and-evaluation platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun : AMI pour un cabinet d'études chargé de mettre en place des plateformes numériques intégrées de suivi-évaluation de la SND30 (INS, projet HISWACA, Banque mondiale)](https://consult.africa/offre/cameroun-ami-pour-un-cabinet-detudes-charge-de-mettre-en-place-des-plateformes-numeriques-integrees-de-suivi-evaluation-de-la-snd30-ins-projet-hiswaca-banque-mondiale/)** — consult.africa, 7 December 2026
+
+IDA-funded HISWACA call for a firm; 75-day mission; three sector platforms plus a data-governance framework.
 
 </div>
 
@@ -711,6 +797,20 @@ Cameroon's civil service ministry held a validation meeting on 10 November 2026 
 **[Marchés publics : 20 acteurs du Littoral mis au numérique](https://www.cameroon-tribune.cm/article.html/82737/fr.html/marches-publics-20-acteurs-du-littoral-mis-au-numerique)** — Cameroon Tribune, 18 November 2026
 
 The Littoral regional centre of Cameroon's public procurement regulator began training 20 procurement actors in Douala on 16 November 2026. The course covers the Pridesoft e-procurement system, with the aim of better tracking of procedures and stronger transparency.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic public-procurement platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cameroon to Connect Three Public Procurement Platforms in 2027](https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027)** — Business in Cameroon, 8 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
