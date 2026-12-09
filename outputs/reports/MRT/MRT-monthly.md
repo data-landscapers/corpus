@@ -3,9 +3,9 @@ title: Mauritania — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: MRT
-ledger_rows: 24
+ledger_rows: 28
 not_held: 3
-record: 703f1fc01b73
+record: a9e885ec616a
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,10 @@ record: 703f1fc01b73
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -451,8 +455,40 @@ The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial intelligence in University of Nouakchott degree programmes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Organisation de la quatrième édition du colloque scientifique sur l’économie mauritanienne](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/208982-Organisation-de-la-quatri%C3%A8me-%C3%A9dition-du-colloque-scientifique-sur-l%E2%80%99%C3%A9conomie-mau)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
+
+University of Nouakchott colloquium; plan to put AI into every licence and master programme.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral commission prebunking training for journalists</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Organisation d’un atelier de renforcement des capacités des journalistes en matière de « pré-bunking » contre la désinformation](https://ami.mr/category/M%C3%A9dias-et-journalisme/article/208919-Organisation-d%E2%80%99un-atelier-de-renforcement-des-capacit%C3%A9s-des-journalistes-en-mati)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
+
+CENI, UNDP and AECID train journalists on AI-assisted election prebunking, Nouakchott, 8 Dec 2026.
+
+</div>
+
+</div>
 
 ### Research institutions
 
@@ -465,6 +501,50 @@ The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 
 **[Mauritanie : l’enseignement supérieur accélère sa transformation numérique](https://www.agenceecofin.com/actualites-numerique/1611-143447-mauritanie-l-enseignement-superieur-accelere-sa-transformation-numerique)** — Agence Ecofin, 16 November 2026
 
 The University of Nouakchott and the operator Moov Mauritel signed a framework partnership agreement on 12 November 2026. It covers very-high-speed internet and fibre on campus, 5G, a smart campus with IoT services, and support for doctoral research and internships. No cost or timeline was reported.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital public service centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kiffa: le secrétaire général du ministère de la Transformation numérique supervise l'inauguration de l'espace numérique](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/208984-Kiffa:-le-secr%C3%A9taire-g%C3%A9n%C3%A9ral-du-minist%C3%A8re-de-la-Transformation-num%C3%A9rique-supervi)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
+
+GIZ-backed citizen digital space in Kiffa, Assaba; government-platform access and basic digital training.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multiple Indicator Cluster Survey, seventh round (MICS 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Atelier de présentation des résultats de l’Enquête par grappes à indicateurs multiples (MICS) 2026](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209034-Atelier-de-pr%C3%A9sentation-des-r%C3%A9sultats-de-l%E2%80%99Enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-mul)** — Agence Mauritanienne d'Information (AMI), 9 December 2026
+
+MICS7 2026 results; 13,702 households, 99.7% response; World Bank-funded via ISWAKA, UNICEF support.
 
 </div>
 
