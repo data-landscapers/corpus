@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: BFA
-ledger_rows: 33
+ledger_rows: 37
 not_held: 6
-record: a84dc8f26bc1
+record: 28ca74ba4672
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: a84dc8f26bc1
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -148,6 +150,36 @@ Members of Burkina Faso's new communication and data protection regulator, ARCOD
 
 </div>
 
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital acceleration project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Disclosable Restructuring Paper - Burkina Faso Digital Acceleration Project (P177022)](https://documents1.worldbank.org/curated/en/099110226121071399/pdf/P177022-b6978c25-fc5b-4285-867e-1f5ecad3c2a0.pdf)** — World Bank, 2 November 2026
+
+EUR 20.2m moved to rural connectivity subsidies; target doubled to 1,000 localities; 12.5% disbursed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso, World Bank Move to Accelerate Stalled $150M Digital Project](https://www.ecofinagency.com/news-digital/0812-61618-burkina-faso-world-bank-move-to-accelerate-stalled-150m-digital-project)** — Ecofin Agency, 8 December 2026
+
+12.5% disbursed by Jul 2026; USD 23.6m reallocated to reach 1,000 communities and 4.5m people; closes Nov 2028.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -271,6 +303,20 @@ Orange Burkina Faso told journalists on 1 December 2026 that fraud against its s
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guiriko regional anti-cybercrime unit (ARLCC-Guiriko)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bobo-Dioulasso/Lutte contre la cybercriminalité : le ministre de la sécurité inaugure l’antenne régionale du Guiriko](https://ouaganews.net/bobo-dioulasso-lutte-contre-la-cybercriminalite-le-ministre-de-la-securite-inaugure-lantenne-regionale-du-guiriko/)** — OuagaNews, 7 December 2026
+
+Opened 7 Dec 2026 by the security minister; regional outpost of the central cybercrime brigade BCLCC.
 
 </div>
 
@@ -502,6 +548,8 @@ Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -520,13 +568,47 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 
 </div>
 
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kolita parcel-delivery app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : avec son app, Kolita propose des services de livraison de colis](https://www.wearetech.africa/fr/fils/solutions/burkina-faso-avec-son-app-kolita-propose-des-services-de-livraison-de-colis)** — wearetech.africa, 8 December 2026
+
+Launched 30 May 2026 in Ouagadougou; GPS tracking, bid pricing, Mobile Money payouts; 1,000+ users (Aug 2026).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Common media and information literacy strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Médias : Le Burkina Faso mise sur l’éducation aux médias face aux infox](https://burkina24.com/2026/12/07/medias-le-burkina-faso-mise-sur-leducation-aux-medias-face-aux-infox/)** — Burkina24, 7 December 2026
+
+ARCOD, EducommuniK and EU convene some 30 actors 7-9 Dec 2026 toward a common media-literacy strategy.
+
+</div>
+
+</div>
 
 ### Training and skills
 
