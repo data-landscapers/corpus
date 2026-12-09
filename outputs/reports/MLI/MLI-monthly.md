@@ -3,9 +3,9 @@ title: Mali — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: MLI
-ledger_rows: 29
+ledger_rows: 30
 not_held: 1
-record: 8fd3a1f20318
+record: 6ca925d62bad
 ---
 
 # News, Nov – Dec 2026
@@ -431,6 +431,20 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 **[Commune V de Bamako : la digitalisation de la mairie bien partie](https://malijet.com/actualite_economique_du_mali/313184-commune-v-de-bamako-la-digitalisation-de-la-mairie-bien-pa.html)** — Malijet, 8 December 2026
 
 The steering committee for digitising the town hall of Bamako's Commune V met on 7 December 2026 with the company SAMA Money. Field operations had begun on 1 December. The committee said early results show the company's tools work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital payment at civil registry centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[État civil : La plateforme TRESORPAY pour mieux sécuriser les recettes](https://lessor.ml/posts/etat-civil-la-plateforme-tresorpay-pour-mieux-securiser-les-recettes-6b1916d58b68b)** — L'Essor, 9 December 2026
+
+FCFA 275m collected for Bamako communes since July 2024; tablets to improve collection and traceability.
 
 </div>
 
