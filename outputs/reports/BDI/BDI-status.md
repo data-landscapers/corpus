@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 28
-sources_cited: 286
+sources_cited: 287
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -426,7 +426,7 @@ Across the 23 data categories assessed for Burundi in the 2024 Open Data Invento
 
 [On 6 February 2026 the United States signed a five-year health-sector memorandum with Burundi committing US$156m, health-data management included](https://www.burunditimes.com/united-states-commits-156-million-to-burundi-health-sector-under-new-five-year-agreement/). [Its data-systems section names SIDAinfo as the electronic medical record, to reach 460 facilities by 2026 and 572 by 2028](https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf). [It names DHIS2 as the national health data warehouse](https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf). [United States funding for data systems is planned at US$1,885,264 in 2026, falling to US$475,264 in 2030](https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf). [The government commits to pay the software licensing, cloud computing and hardware costs the United States does not](https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf).
 
-[Under the 2026 memorandum the two governments intend to negotiate a data-sharing arrangement, expected to run for seven years, for accountability to the United States Congress](https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf). No such arrangement had been published as at October 2026. No hyperscaler activity in Burundi had been found as at October 2026.
+[Under the 2026 memorandum the two governments intend to negotiate a data-sharing arrangement, expected to run for seven years, for accountability to the United States Congress](https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf). [In December 2026 Public Citizen published a review of the signed agreement, whose text it obtained through freedom-of-information requests and lawsuits](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [It gives the United States access to covered health data systems by credentials or other secure means, but lists no covered systems](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [Burundi is not to provide individual-level or personal data unless there is no other way to give timely and accurate access](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [The agreement names no Burundian law or standard](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). No hyperscaler activity in Burundi had been found as at October 2026.
 
 ### China activities
 <!-- geopol.china -->
