@@ -7,3 +7,4 @@
 {"n": 39, "slug": "2025-02-01-gnb-data-center-orange-bissau", "facts": [], "systems": [], "note": "Tier 3 design facility built for Orange; document does not say it is in service or rents to others."}
 {"n": 40, "slug": "2026-03-14-gnb-pnud-inicia-construcao-do-centro-nacional-de-dados-da-guine-bissau", "facts": [], "systems": [{"system": "Centro Nacional de Dados", "country_label": "Centro Nacional de Dados da Guiné-Bissau", "class": "other", "platform": "", "owner": "Government of Guinea-Bissau", "tiers": ""}], "note": "The centre is under construction, due to finish in July; none in service."}
 {"n": 57, "slug": "2026-11-01-gnb-guinea-bissau-pp-26-policy-statement", "facts": [], "systems": [], "note": "A data centre is only planned; none in service stated."}
+{"n": 60, "slug": "2026-12-08-gnb-wacren-rnep-gw-learns-from-morenet", "facts": [], "systems": [], "note": "No data centre or cloud region in Guinea-Bissau is mentioned."}
