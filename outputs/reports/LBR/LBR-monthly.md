@@ -3,9 +3,9 @@ title: Liberia — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: LBR
-ledger_rows: 34
+ledger_rows: 38
 not_held: 6
-record: 2939960bc424
+record: 951dccd730ed
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 2939960bc424
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -81,6 +83,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[Liberia Unveils Landmark Data Protection Act](https://gnnliberia.com/liberia-unveils-landmark-data-protection-act/)** — Global News Network Liberia, 29 November 2026
 
 Liberia's Independent Information Commission, the designated data protection authority, formally unveiled the Personal Data Protection and Privacy Act at a ceremony on 25 November 2026, reported on 29 November. The World Bank supported the event through WARDIP-SOP-II. The Commissioner called for government funding, institutional capacity and public awareness to enforce the Act.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data sharing agreement under the health memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
 
 </div>
 
@@ -402,6 +418,20 @@ The Liberia Revenue Authority told the House of Representatives on 23 November 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASYCUDA World customs management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LRA Commissioner General Reveals Liberia Loses US$1.3B to Tax Exemptions, Announces Lifestyle Audits for Staff in Key Positions](https://frontpageafricaonline.com/lra-commissioner-general-reveals-liberia-loses-us1-3b-to-tax-exemptions-announces-lifestyle-audits-for-staff-in-key-positions/)** — FrontPageAfrica, 8 December 2026
+
+Senate hearing 7 Dec 2026: US$1.3bn exemptions since 2023; single window, e-invoicing, mobile-money revenue checks.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -502,6 +532,42 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue assurance monitoring of gaming, telecommunications and mobile-money operators</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LRA Commissioner General Reveals Liberia Loses US$1.3B to Tax Exemptions, Announces Lifestyle Audits for Staff in Key Positions](https://frontpageafricaonline.com/lra-commissioner-general-reveals-liberia-loses-us1-3b-to-tax-exemptions-announces-lifestyle-audits-for-staff-in-key-positions/)** — FrontPageAfrica, 8 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+</nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority AI-powered contact centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LRA Commissioner General Reveals Liberia Loses US$1.3B to Tax Exemptions, Announces Lifestyle Audits for Staff in Key Positions](https://frontpageafricaonline.com/lra-commissioner-general-reveals-liberia-loses-us1-3b-to-tax-exemptions-announces-lifestyle-audits-for-staff-in-key-positions/)** — FrontPageAfrica, 8 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -537,6 +603,14 @@ Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na
 **[CBL, Mojaloop Foundation Launch Hackathon to Build Liberian Fintech Talent](https://liberianinvestigator.com/cbl-mojaloop-accelerator-hackathon-liberian-youth-digital-payments/)** — The Liberian Investigator, 2 December 2026
 
 The Central Bank of Liberia and the Mojaloop Foundation launched the Mojaloop In-Country Accelerator and Hackathon Program, reported on 2 December 2026. Developers, students and entrepreneurs will receive technical training and mentorship on open-source payment technology. The Executive Governor said modernising the financial sector requires a skilled domestic workforce.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Saamoi Seeks Local Expertise to Drive Liberia’s Digital Payment System](https://www.liberianobserver.com/news/saamoi-seeks-local-expertise-to-drive-liberia-s-digital-payment-system/article_61727852-3271-4469-8ded-68a223837345.html)** — Liberian Observer, 9 December 2026
+
+PayLiberia prototype for one government-payments platform goes to the President; local builds on Pay Na-Na.
 
 </div>
 
