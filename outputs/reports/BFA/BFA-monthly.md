@@ -3,9 +3,9 @@ title: Burkina Faso — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: BFA
-ledger_rows: 37
+ledger_rows: 38
 not_held: 6
-record: 1a09f1f141c2
+record: 07219ac50816
 ---
 
 # News, Nov – Dec 2026
@@ -753,6 +753,20 @@ Burkina Faso withdrew from the Extractive Industries Transparency Initiative by 
 **[Burkina Faso : Pourquoi Ouagadougou quitte l'ITIE après 17 ans de coopération transparente ?](https://www.linfodrome.com/economie/128454-burkina-faso-pourquoi-ouagadougou-quitte-l-itie-apres-17-ans-de-cooperation-transparente)** — Linfodrome, 7 December 2026
 
 Burkina Faso's government gave notice of withdrawal from the Extractive Industries Transparency Initiative in a letter dated 3 December 2026. It cited an institutional reorganisation to strengthen national control of mining revenue. The initiative's board chair said she regretted the decision, Linfodrome reports.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Permanent secretariat for extractive-sector transparency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Retrait du Burkina de l'ITIE : Un nouveau cap pour la transparence dans le secteur extractif, selon Jonas Hien](https://lefaso.net/spip.php?article151345)** — leFaso.net, 8 December 2026
+
+ORCADE programme director backs national secretariat over EITI; recalls 2023 validation score of 75.5/100.
 
 </div>
 
