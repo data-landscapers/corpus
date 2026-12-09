@@ -146,3 +146,4 @@
 {"n": 684, "slug": "2026-12-06-nga-police-fida-train-officers-lawyers-on-digital-gbv", "facts": [], "systems": [], "note": "A workshop on technology-facilitated gender-based violence; nothing is stated about a data protection law or its application."}
 {"n": 691, "slug": "2026-11-25-xaf-restofworld-ai-companion-apps-youth-africa", "facts": [], "systems": [], "note": "Mentions that some unnamed African nations have data protection frameworks; nothing about Nigeria's law by name."}
 {"n": 693, "slug": "2026-12-08-xaf-microsoft-cautions-data-localisation", "facts": [], "systems": [], "note": "No data protection law, authority or application is stated for the country."}
+{"n": 695, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "claims": {"unegov-97d4e84de6": "nothing: held as NGA-006"}, "note": "UN E-Government Survey record only restates a law already held in evidence.csv; no new fact."}

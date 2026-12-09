@@ -71,3 +71,4 @@
 {"n": 390, "slug": "2026-11-26-uga-talking-points-official-opening-of-the-visa-uganda-office-kampala", "facts": [], "systems": [], "note": "The document states nothing this study asks for Uganda."}
 {"n": 391, "slug": "2026-12-08-uga-ugandas-itc-becomes-first-training-college-in-africa-to-attain-iso-iec-2700", "facts": [], "systems": [], "note": "Mentions data protection only in general terms; no data protection law, authority, regulation or decision is stated."}
 {"n": 392, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No law stated for the country by name."}
+{"n": 393, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "claims": {"unegov-b6a0f37568": "nothing: held as UGA-027"}, "note": "UN E-Government Survey record only restates a law already held in evidence.csv; no new fact."}
