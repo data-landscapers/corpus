@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: SEN
-ledger_rows: 57
+ledger_rows: 60
 not_held: 2
-record: 5b55a843a271
+record: 7babc04a430c
 ---
 
 # News, Nov – Dec 2026
@@ -498,6 +498,34 @@ Senegal's health ministry presented the first report of its National Interoperab
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connect-AMO compulsory health-insurance interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assurance maladie obligatoire : une nouvelle plateforme lancée pour une meilleure prise en charge des travailleurs](https://www.aps.sn/assurance-maladie-obligatoire-une-nouvelle-plateforme-lancee-pour-une-meilleure-prise-en-charge-des-travailleurs/)** — APS, 7 December 2026
+
+ICAMO platform linking IPM health insurers, care providers and regulators; EU and Expertise France support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shippers' council and customs foreign-trade data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DIGITALISATION DES PROCÉDURES : LE COSEC ET LES DOUANES ACCÉLÈRENT LEUR COOPÉRATION](https://www.rts.sn/actualite/detail/a-la-une/digitalisation-des-procedures-le-cosec-et-les-douanes-accelerent-leur-cooperation)** — RTS, 7 December 2026
+
+Joint committee to operationalise 12 Aug 2026 MoU on GAINDE manifest, declarations, trade statistics and BESC data.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -735,6 +763,8 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -819,6 +849,30 @@ Orange released five open-weight large language models for Wolof on Hugging Face
 **[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
 
 Senegal's meteorological agency held a workshop on 24 November 2026, under a Mercy Corps project, on two digital tools. One is a data platform for agriculture and climate information. The other is an AI chatbot on WhatsApp for farmers and herders.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sonatel stake in Comium Gambia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Groupe Sonatel entre au capital de Comium Gambia à hauteur de 35 %](https://sonatel.sn/actualites/groupe-sonatel-entre-au-capital-de-comium-gambia-35-pourcent)** — Groupe Sonatel, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+First step to full ownership, approvals pending; 300 Gbit/s international capacity and Orange Digital Center pledged.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sonatel Group to acquire 35% of Comium Gambia](https://www.connectingafrica.com/investment/sonatel-group-to-acquire-35-of-comium-gambia)** — Connecting Africa, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
+
+Omdia shares end-Sept 2026: Africell 59%, QuantumNet 23%, Comium 17%; 300 Gbit/s offered for Gambia.
 
 </div>
 
