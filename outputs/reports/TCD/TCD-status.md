@@ -1,12 +1,12 @@
 ---
 title: Chad: status report
-compiled: 2026-12-06
+compiled: 2026-12-09
 place: TCD
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 10
-sources_cited: 237
+sources_cited: 240
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -356,6 +356,8 @@ In 2024, [829,000 pupils were attending school with no paper attesting their leg
 
 ### Geospatial data
 <!-- data.geospatial -->
+
+[In August 2026 the agriculture ministry's early-warning system, SISAAP, mapped rainfall from CHIRPS satellite estimates against the 1991-2020 normal](https://fscluster.org/sites/default/files/2026-10/Bulletin%20SISAAP%20Ao%C3%BBt%202026.pdf). [Its monthly bulletin also read vegetation anomalies from NDVI against the 2012-2021 median, beside the meteorology agency's station data](https://fscluster.org/sites/default/files/2026-10/Bulletin%20SISAAP%20Ao%C3%BBt%202026.pdf). [In June 2025 the working group led by the meteorology agency carried the same satellite rainfall and NDVI maps in its ten-day agro-hydro-meteorological bulletin](https://fscluster.org/sites/default/files/2025-07/BAD_GTP2025_Dec2-Jun%202025.pdf). [Action contre la Faim's satellite analysis of 2023 biomass production forecast an early and harsh pastoral lean season in 2024](https://reliefweb.int/attachments/055c4621-6244-4dd0-a3f9-8d025548fe60/ACF_Rapport_Biomasse_Tchad_2023.pdf).
 
 [In 2025 the national meteorology agency issued 248 alert bulletins, tracking convective storms by satellite nowcasting with European partners](https://wmo.int/media/news/strengthening-early-warning-services-chad). [It has shared 24 stations' data internationally every hour since October 2024](https://wmo.int/media/news/strengthening-early-warning-services-chad). [A SOFF grant of US$6.98 million, effective 19 November 2024 and run by the World Food Programme, is to bring the agency's observing network to the global basic standard](https://www.un-soff.org/wp-content/uploads/2026/04/Chad-SOFF-Investment-Phase-Annual-Report-2025.pdf). [By June 2026 four of six sites for new automatic weather stations had been chosen](https://www.un-soff.org/wp-content/uploads/2026/09/31-JUL-26-SOFF-Investment-Phase-Progress-Update_PAM_CHAD.pdf). [In June 2026 the agency's director-general said Chad had no weather radar and an uneven station network, and relied on European satellite data](https://tchadinfos.com/2026/06/08/lamelioration-du-reseau-dobservation-reste-une-priorite-pour-affiner-les-previsions-locales-bianpambe-patallet-directeur-de-lanam/). [He put the agreement of the 2025 seasonal forecast with observed conditions at about 66%](https://tchadinfos.com/2026/06/08/lamelioration-du-reseau-dobservation-reste-une-priorite-pour-affiner-les-previsions-locales-bianpambe-patallet-directeur-de-lanam/). [In January 2026 ARCEP signed a space cooperation memorandum with Azerbaijan's Azercosmos, covering remote sensing for areas fibre does not reach](https://web.archive.org/web/20260216084912/https://tchad24.tv/numerique-le-tchad-et-azercosmos-signent-un-accord-spatial-historique/).
 
