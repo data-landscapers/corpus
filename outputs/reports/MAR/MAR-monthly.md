@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: MAR
-ledger_rows: 59
+ledger_rows: 62
 not_held: 13
-record: b3f60eb124e0
+record: 114130e89a2b
 ---
 
 # News, Nov – Dec 2026
@@ -342,6 +342,28 @@ The EBRD is due to consider EUR 80 million for the digital transformation of Mor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Direct Social Benefit project, social safety nets (World Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Procurement Plan: Support to the Strengthening of Social Safety Nets for Human Development in Morocco Project (P507373), National Agency for Social Support](https://documents1.worldbank.org/curated/en/099112526082010201/pdf/P507373-9d05559a-da8c-4343-961f-bf2c47052308.pdf)** — World Bank, 25 November 2026
+
+ANSS contract list under IBRD loan 98370: SOC, AI chatbot, data-loss protection, media-space buys.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[صفقات “غري أغري” بوكالة الدعم الاجتماعي](https://assabah.ma/968531.html)** — Assabah, 7 December 2026
+
+MAD 40.1m plan of 27 Oct 2025: MAD 20.3m call centre by direct award; SOC, data-loss prevention, cloud hosting.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -562,6 +584,20 @@ UnionPay International and Morocco's Centre Monétique Interbancaire announced o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cash in circulation and card use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ضيق هوامش الربح ومخاوف التضريب يكبحان رقمنة معاملات "مول الحانوت"](https://www.hespress.com/%d8%b6%d9%8a%d9%82-%d9%87%d9%88%d8%a7%d9%85%d8%b4-%d8%a7%d9%84%d8%b1%d8%a8%d8%ad-%d9%88%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d8%a7%d9%84%d8%aa%d8%b6%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%a8%d8%ad%d8%a7%d9%86-1852146.html)** — Hespress, 8 December 2026
+
+Cash in circulation MAD 549.59bn end-Sept 2026; 1% card fee eats 25-33% of corner-shop margins.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -627,6 +663,20 @@ Morocco's justice minister criticised the banks on 4 November 2026 for not respo
 **[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Fisheries Office information system for wholesale fish auctions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مهنيو الصيد بالصويرة يرفضون الرقمنة](https://assabah.ma/968815.html)** — Assabah, 8 December 2026
+
+UMT boat owners' union blames ONP's new fish-auction IT system for slower sales at Essaouira wholesale market.
 
 </div>
 
