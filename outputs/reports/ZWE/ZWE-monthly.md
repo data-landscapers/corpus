@@ -3,9 +3,9 @@ title: Zimbabwe — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: ZWE
-ledger_rows: 47
+ledger_rows: 48
 not_held: 5
-record: 85d02b75a592
+record: aea2f027f838
 ---
 
 # News, Nov – Dec 2026
@@ -315,6 +315,20 @@ Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for
 **[Zimbabwe makes major demand as Starlink prepares 2027 expansion](https://www.thesouthafrican.com/technology/zimbabwe-makes-major-demand-as-starlink-prepares-2027-expansion/)** — The South African, 7 December 2026
 
 Zimbabwe's ICT minister, Tatenda Mavetera, said the government has asked Starlink to set up a local point of presence. Data would be stored locally and open to checks. Starlink is preparing a ground station in the country for the first quarter of 2027. Ministry figures put its subscribers above 104,000 in the second quarter of 2026, about 20% up on the first.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Largest operator's customers with 4G or 5G access</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Econet says it needs $500 million to migrate 5mln customers to 4G, 5G](https://newsday.co.zw/article/econet-says-it-needs-500-million-to-migrate-5mln-customers-to-4g-5g)** — NewsDay, 9 December 2026
+
+US$500m over three years; five million customers on 2G/3G; 60% on 4G/5G against Kenya's near 90%.
 
 </div>
 
