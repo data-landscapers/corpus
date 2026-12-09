@@ -1,12 +1,12 @@
 ---
 title: Mauritius: status report
-compiled: 2026-12-08
+compiled: 2026-12-09
 place: MUS
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 7
-sources_cited: 227
+sources_cited: 228
 sections_written: 39
 not_established: 1
 acquire_lines: 29
@@ -49,7 +49,7 @@ The [Data Protection Act 2017](https://dataprotection.govmu.org/Documents/DPA_20
 
 [METISS, a 3,200 km cable linking Madagascar, Mauritius and Réunion to South Africa, was operational by March 2021](https://www.commissionoceanindien.org/cable-metiss-operationnel/). [Six operators built it under a construction agreement signed in December 2017 under the Indian Ocean Commission's auspices](https://www.commissionoceanindien.org/cable-metiss-operationnel/).
 
-[AFRINIC, the continental internet registry incorporated in Mauritius, is run by a court-appointed receiver, who served a legal notice on the Registrar of Companies on 29 October 2026](https://afrinic.net/afrinic-official-statement-on-the-inclusion-of-cloud-innovation-limited-in-the-register-of-members.html). [The notice demands the removal of Cloud Innovation, the registry's litigant, from its register of members](https://afrinic.net/afrinic-official-statement-on-the-inclusion-of-cloud-innovation-limited-in-the-register-of-members.html). [Cloud Innovation rejected the demand on 1 November 2026, citing a June 2025 court order to include it as a member](https://cloudinnovation.org/newsroom/afrinic-must-respect-members-rights/). [A further Cloud Innovation suit, listed on 27 November 2026, challenges the appointment of the registry's directors and claims US$5 million in damages](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html). [It is undecided, as is the receivership case awaiting judgment](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html).
+[AFRINIC, the continental internet registry incorporated in Mauritius, is run by a court-appointed receiver, who served a legal notice on the Registrar of Companies on 29 October 2026](https://afrinic.net/afrinic-official-statement-on-the-inclusion-of-cloud-innovation-limited-in-the-register-of-members.html). [The notice demands the removal of Cloud Innovation, the registry's litigant, from its register of members](https://afrinic.net/afrinic-official-statement-on-the-inclusion-of-cloud-innovation-limited-in-the-register-of-members.html). [Cloud Innovation rejected the demand on 1 November 2026, citing a June 2025 court order to include it as a member](https://cloudinnovation.org/newsroom/afrinic-must-respect-members-rights/). [A further Cloud Innovation suit, listed on 27 November 2026, challenges the appointment of the registry's directors and claims US$5 million in damages](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html). [It is undecided, as is the receivership case awaiting judgment](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html). [On 8 December 2026 the Supreme Court dismissed with costs Cloud Innovation's appeal against a September 2025 order letting the Electoral Commissioner supervise the registry's board election, finding the vote held in an appropriate manner](https://www.afrodig.org/mauritius-cloud-innovation-appeal-afrinic-election-en/).
 
 ### Standards
 <!-- gov.standards -->
