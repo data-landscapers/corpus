@@ -20,3 +20,5 @@ NER,"Trans-Saharan Fibre Backbone (DTS/FO), Niger component",Dorsale Transsahari
 NER,"Trans-Saharan Fibre Backbone (DTS/FO), Niger component",Dorsale Transsaharienne à Fibre Optique,other,,"Niger government, AfDB-financed",,2025-11-14-anp-niger-reception-provisoire-troncons-dorsale-transsaharienne
 NER,"Trans-Saharan Fibre Backbone (DTS/FO), Niger component",Dorsale Transsaharienne à Fibre Optique,other,,"Niger government, AfDB-financed",,2025-11-14-mcnti-niger-receptionne-troncons-dts
 NER,National Backbone Fiber Optic Cable Network,,other,,SONITEL,,2014-01-02-eximbank-cn-ner-001-national-backbone-fiber-optic-cable-network
+NER,Algeria-Niger fibre link at Assamaka (Dorsale transsaharienne),Niger,route,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
+NER,Niger's national fiber-optic network,Niger,route,,Niger Telecoms (helps run it),,2026-12-07-ner-niger-telecoms-turnaround

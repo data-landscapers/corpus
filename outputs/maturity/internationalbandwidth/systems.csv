@@ -819,6 +819,15 @@ MUS,LION/LION2,Mauritius,route,,,,2026-12-07-mus-maac-cable-unveiled-mauritius-t
 MUS,T3,Mauritius,route,,,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
 MUS,SAFE,Mauritius,route,,,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
 MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius,other,America-India Connect Initiative,Mauritius Telecom and Emtel,,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google
+MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius,other,subsea cable system connecting to Google's America-India Connect Initiative,Mauritius Telecom and Emtel as equal investment partners,,2026-12-08-mus-gis-maac-commercial-agreement
+MUS,Mauritius Africa-Asia Cable (MAAC),Maurice,other,"submarine cable (announced, not in service)","Google, Mauritius Telecom, Emtel",,2026-12-08-mus-lexpress-maac-cable-details
+MUS,SAFE,SAFE,route,,,,2026-12-08-mus-ecofin-maac-new-link
+MUS,LION,LION,route,,,,2026-12-08-mus-ecofin-maac-new-link
+MUS,LION2,LION2,route,,,,2026-12-08-mus-ecofin-maac-new-link
+MUS,METISS,METISS,route,,,,2026-12-08-mus-ecofin-maac-new-link
+MUS,T3,T3,route,,,,2026-12-08-mus-ecofin-maac-new-link
+MUS,Mauritius Africa-Asia Cable (MAAC),MAAC,other,America-India Connect,Mauritius Telecom and Emtel (equal shares of financing and build),,2026-12-08-mus-ecofin-maac-new-link
+MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius Africa-Asia Cable (MAAC),other,,Mauritius Telecom and Emtel,,2026-12-08-mus-emtel-gpt-maac-hub
 MWI,Umoja,Umoja,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,2Africa,2Africa,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,Airtel Malawi Tanzania protection link,"Additional protection capacity on its fibre link from Tanzania, to be completed by end January 2025",other,,Airtel Malawi,,2025-01-20-mwi-techafrica-airtel-international-fibre-links
@@ -882,6 +891,8 @@ NER,"Trans-Saharan Fibre Backbone (DTS/FO), Niger component",Dorsale Transsahari
 NER,"Trans-Saharan Fibre Backbone (DTS/FO), Niger component",Dorsale Transsaharienne à Fibre Optique,other,,"Niger government, AfDB-financed",,2025-11-14-anp-niger-reception-provisoire-troncons-dorsale-transsaharienne
 NER,"Trans-Saharan Fibre Backbone (DTS/FO), Niger component",Dorsale Transsaharienne à Fibre Optique,other,,"Niger government, AfDB-financed",,2025-11-14-mcnti-niger-receptionne-troncons-dts
 NER,National Backbone Fiber Optic Cable Network,,other,,SONITEL,,2014-01-02-eximbank-cn-ner-001-national-backbone-fiber-optic-cable-network
+NER,Algeria-Niger fibre link at Assamaka (Dorsale transsaharienne),Niger,route,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
+NER,Niger's national fiber-optic network,Niger,route,,Niger Telecoms (helps run it),,2026-12-07-ner-niger-telecoms-turnaround
 NGA,2Africa,2Africa,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
 NGA,Equiano,Equiano,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
 NGA,WACS,WACS,other,,,,2026-08-18-wiocc-ring-protected-ip-transit
@@ -1090,6 +1101,7 @@ SEN,2Africa,"2Africa landing, Dakar",other,,,,2026-06-11 Can Africa supply it's 
 SEN,SENUM and Sonatel submarine cables,,other,,SENUM SA; Sonatel,,2025-03-26-senum-sonatel-partnership
 SEN,2Africa,Senegal,route,,Sonatel (landing station),,2026-02-20-sen-sonatel-annonce-la-mise-en-service-du-cable-sous-marin-2africa-le-plus
 SEN,2Africa,2Africa landing station at Almadies,other,submarine cable,,,2026-09-06-sen-ia-au-senegal-le-pari-de-la-souverainete
+SEN,Djoliba,Senegal,other,regional fiber-optic network,,,2026-12-08-sonatel-group-to-acquire-35-of-comium-gambia
 SLE,2Africa West,2Africa West,other,,,,2026-07-15 CSquared boosts internet by integrating with 2Africa West cable
 SLE,Equiano,Equiano,other,,,,2026-07-15 CSquared boosts internet by integrating with 2Africa West cable
 SLE,WARDIP second submarine cable,,other,,ECOWAS/WARDIP,,2026-07-06-ecowas-wardip-submarine-cable-capacity-evaluation-committee
@@ -1150,6 +1162,8 @@ TCD,Chad-Sudan link via Adré,Chad,other,fibre,Government of Chad,,2026-03-19-tc
 TCD,Chad-Cameroon international fibre link,Chad,route,terrestrial fibre,,,2026-11-23-tcd-a-doha-le-tchad-renforce-ses-ambitions-de-desenclavement-numerique
 TCD,CAMTEL fibre interconnection with SOTEL-Tchad,Chad,route,fibre,"CAMTEL, SOTEL-Tchad",,2025-05-23-tcd-telecommunications-le-cameroun-et-le-tchad-signent-pour-le-roaming-gra
 TCD,DTS-Tchad Trans-Saharan fibre backbone,DTS-Tchad,other,,Government of Chad,,2026-12-02-tcd-ndjamenaactu-tcd-fibre-transsaharienne
+TCD,Camtel transit network,Tchad,route,,Camtel,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
+TCD,Dorsale transsaharienne (DTS),Tchad,other,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
 TGO,Equiano,Equiano,route,,Google,,2026-07-15 CSquared boosts internet by integrating with 2Africa West cable
 TGO,2Africa West,2Africa,other,,Meta-led consortium,,2026-07-15 CSquared boosts internet by integrating with 2Africa West cable
 TGO,Equiano,Equiano,route,,Google,,2022-03-01 Liquid Intelligent acquires Google's fiber pair to improve offers
