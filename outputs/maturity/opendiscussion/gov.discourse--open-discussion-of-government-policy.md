@@ -211,9 +211,10 @@ Police shut Risaala Media and arrested five journalists in March 2025; Amnesty r
 
 ### South Sudan: 2 Nascent
 
-A media body criticised the January 2025 social media block publicly; no source says whether anyone was punished for speech in the last twelve months.
+Rights groups criticise policy publicly; an online outlet suspended in October 2025 for what it published was ordered restored only in November 2026.
 
 - AMDISS, a South Sudanese media body, publicly criticised the Facebook and TikTok blockage as restraining press freedom and public discourse ([source, 2025-01-28](https://www.africafex.org/digital-rights/amdiss-welcomes-lifting-of-the-ban-on-facebook-and-tiktok-and-calls-on-the-authorities-to-keep-the-platforms-accessible)).
+- CIVICUS Monitor says the Media Authority suspended the online outlet Hot in Juba on 6 October for "reckless" and "defamatory" content and barred staff from their offices, a suspension the caretaker Information Minister ordered lifted in November 2026 ([source, 2025-10-06](https://monitor.civicus.org/press_release/2026/south-sudan/)).
 
 ### Zambia: 2 Nascent
 
@@ -324,10 +325,11 @@ In August 2026 a court in El Obeid jailed a pharmacist for six years over a priv
 
 ### Tanzania: 1 Absent
 
-Tanzania blocked X from May 2025 until the High Court ruled the block unconstitutional in November 2026; the internet was also slowed that month.
+Tanzania has blocked X since May 2025; in December 2026 the government was appealing a High Court ruling that the block was unconstitutional.
 
 - The EastAfrican says Tanzania's internet and communication slowdowns around major political and judicial events, such as the 6 November 2026 sentencing of Chadema leader Tundu Lissu, are part of a recurring pattern of state-managed bandwidth throttling ([source, 2026-11-06](https://www.theeastafrican.co.ke/tea/news/east-africa/digital-freedom-declining-in-east-africa-mo-ibrahim-report-5679002)).
 - The EastAfrican reports Tanzania's government blocked X nationwide from 20 May 2025, after hackers took over the police force's X account ([source, 2025-05-20](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)).
+- The EastAfrican reports that the nationwide restrictions on X imposed on 20 May 2025 have prevented Tanzanians from directly accessing the platform for about 18 months, and that the government is appealing the ruling ordering access restored ([source, 2026-12-08](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)).
 
 ### Tunisia: 1 Absent
 

@@ -6,13 +6,13 @@
       "stage": "2",
       "debate": "criticised",
       "connection": "",
-      "penalty": "",
+      "penalty": "punished",
       "cap": "",
       "flags": "",
-      "stage_sources": "SSD-002",
-      "gaps": "No source says the country went the last twelve months with no one punished for what they said or published.",
-      "note": "Counted from the four questions by study-ladder-opendiscussion.py.",
-      "as_at": "2026-10-17"
+      "stage_sources": "SSD-002;SSD-011",
+      "gaps": "A news outlet was suspended for what it published and stayed suspended into the last twelve months; no cut inside them is dated.",
+      "note": "Policy is criticised in public, so stage 2. The Media Authority's suspension of Hot in Juba, imposed in October 2025 and ordered lifted only in November 2026, is a punishment inside the twelve months, so stage 3 is not met.",
+      "as_at": "2026-12-09"
     }
   ]
 }
