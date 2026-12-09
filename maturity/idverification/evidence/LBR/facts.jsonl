@@ -27,3 +27,6 @@
 {"n": 96, "slug": "2026-04-21-lbr-executive-order-no-163-establishing-the-national-digitalization-and-mo", "facts": [], "systems": [], "note": "Only a mention of identity verification integration as a possible shared platform; no use stated."}
 {"n": 99, "slug": "2026-12-01-lbr-nir-documents-burkinabe-migrants", "facts": [], "systems": [], "note": "Document is about NIR enrolment itself, not another system checking against the ID."}
 {"n": 100, "slug": "2024-02-23-lbr-data-protection-laws-of-the-world-liberia", "facts": [], "systems": [], "note": "KYC rules name documents to check, not use of a national ID verification service."}
+{"n": 102, "slug": "2026-12-04-lbr-lina-house-sanctions-contec-global", "facts": [], "systems": [], "note": "Document reports House contempt sanctions on Contec Global; it states nothing on this study's question for Liberia."}
+{"n": 103, "slug": "2026-12-04-lbr-house-holds-contec-global-in-contempt", "facts": [], "systems": [], "note": "No service is said to check people against the national ID."}
+{"n": 104, "slug": "2026-12-04-lbr-oesd-id-concession-faces-senate-scrutiny", "facts": [], "systems": [], "note": "Officials stress the ID's importance for banking, telecom registration and services, but no checking against it is stated as in use or being built."}

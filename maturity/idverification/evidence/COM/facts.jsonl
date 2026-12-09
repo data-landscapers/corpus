@@ -12,3 +12,4 @@
 {"n": 24, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-0ce2192734": "nothing: contradicted by COM-001"}}
 {"n": 25, "slug": "2025-03-22-com-le-ministere-de-la-justice-des-affaires-islamiques-et-de-la-fonction-p", "facts": [], "systems": [], "note": "The document describes a legal-texts website and states nothing on checks against the national ID."}
 {"n": 26, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; both claims are a no.", "claims": {"dpimap-cd7db75a89": "nothing: a database's no", "dpimap-d95d9ead88": "nothing: a database's no"}}
+{"n": 38, "slug": "2026-12-03-xaf-undp-sdg-blockchain-accelerator-third-cohort", "facts": [], "systems": [], "note": "Not stated."}

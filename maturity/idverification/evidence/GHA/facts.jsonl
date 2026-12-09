@@ -61,3 +61,7 @@
 {"n": 203, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Research topic only; no system verifying against the ID stated."}
 {"n": 205, "slug": "2026-12-02-gha-isd-task-force-cyber-financial-threats", "facts": [], "systems": [], "note": "KYC is urged on institutions, with no check against the national ID stated."}
 {"n": 206, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
+{"n": 208, "slug": "2026-12-04-gha-ghana-must-strengthen-cyber-defences-not-retreat-from-digita", "facts": [], "systems": [], "note": "Identity verification appears only as an analyst's recommendation; no check against the national ID is stated."}
+{"n": 209, "slug": "2026-03-01-gha-fintech-sector-report-2025-full-year", "facts": [], "systems": [], "note": "e-KYC is listed as a product offering; no check against the national ID is stated."}
+{"n": 210, "slug": "2026-12-07-gha-fidelity-yello-save-restored-new-limits", "facts": [], "systems": [], "note": "Names Medium and Enhanced KYC wallet tiers but no check against the national ID."}
+{"n": 211, "slug": "2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade", "facts": [], "systems": [], "note": "The synthetic-data exchange pilot names no other system checking people against the national ID."}
