@@ -1,5 +1,6 @@
 iso3,source_slug,read,merged_on
 AGO,2002-08-16-lei-11-02-lei-de-acesso-aos-documentos-administrativos,,2026-10-19
+AGO,2017-08-07-ago-lei-14-17-lei-geral-dos-arquivos,,2026-12-09
 AGO,2025-02-21-nj-minttics-ainda-nao-corrigiu-pac-2025-zeros-a-mais,,2026-10-19
 AGO,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 AGO,2026-04-01-decreto-presidencial-52-26-regulamento-da-actividade-inspectiva-da-administracao-do-estado,,2026-10-19
@@ -20,6 +21,8 @@ BEN,2022-12-23-worldbank-odra-benin,completed,2026-10-19
 BEN,2024-10-01-ben-benin-sdg-16-10-2-survey-response,,2026-10-23
 BEN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 BEN,"2026-05-16 World Bank, African DPAs outline formula for trusted digital identity, DPI",,2026-10-19
+BEN,2026-12-07-ben-pgo-tables-rondes-plan-action,,2026-12-09
+BEN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 BFA,2024-11-01-bfa-section-i-adoption-of-access-to-information-laws-burkina-faso,,2026-10-19
 BFA,2025-02-11-bfa-cnpnz-droits-numeriques-2024-cil-aucun-rapport,,2026-10-19
 BFA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -102,6 +105,7 @@ DJI,2024-09-01-dji-djibouti-national-assembly-openness-and-transparency,,2026-11
 DJI,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 DJI,2026-04-01-djibouti-statemediamonitor-country-panel,,2026-10-19
 DJI,2026-10-09-au-stc-cict-6th-ordinary-session-libreville,,2026-10-19
+DZA,2020-12-30-dza-jo-2020-082-constitution-2020,,2026-12-09
 DZA,2023-08-29-joradp-jo56-loi-organique-23-14-information,,2026-10-19
 DZA,2025-01-01-dza-right-to-access-information-souk-ahras-thesis,,2026-11-23
 DZA,2025-09-29-dza-mena-setbacks-and-persistent-challenges-to-the-right-to-information,,2026-11-23
@@ -120,6 +124,7 @@ EGY,2026-11-03-egy-almasryalyoum-data-classification-sharing-bill-within-weeks,,
 EGY,2026-11-07-egy-cairo-ict-2026-fra-chairman-highlights-digital-transformation-in-non-b,,2026-11-11
 EGY,2026-11-20-egy-almasryalyoum-nchr-memo-right-to-information-guarantees,,2026-11-23
 EGY,2026-11-29-egy-pm-reviews-draft-law-data-regulation-information-access,,2026-11-30
+EGY,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ERI,2023-03-01-govtech-maturity-index-2022-regional-brief-afe,,2026-10-19
 ERI,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 ERI,2026-01-01-unesco-upr46-eritrea-freedom-of-information,,2026-10-19
@@ -135,6 +140,7 @@ ETH,2026-06-25-eth-insider-parliament-passes-freedom-of-information-proclamation
 ETH,2026-06-30-eth-unesco-ai-ram-country-profile,,2026-10-19
 ETH,2026-08-08-dbe-client-credit-info-classified,,2026-10-19
 ETH,2026-10-09-au-stc-cict-6th-ordinary-session-libreville,,2026-10-19
+ETH,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GAB,2024-12-19-loi-referendaire-002-r-2024-constitution,,2026-10-19
 GAB,2025-05-05-gab-liberte-de-la-presse-l-acces-aux-sources-publiques-d-informations-un-v,,2026-11-12
 GAB,2025-12-01-unesco-upr42-gabon-contribution,,2026-10-19
@@ -172,6 +178,7 @@ GHA,2026-11-17-gha-bog-notice-45-unlicensed-digital-credit-providers,,2026-11-29
 GHA,2026-11-20-gha-data-forum-statistics-bill-national-statistics-fund,,2026-11-29
 GHA,2026-11-20-gha-right-to-information-commission-at-six,,2026-11-23
 GHA,2026-11-30-gha-ghana-proposes-15-bills-to-reform-digital-ecosystem-laws,,2026-12-02
+GHA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GIN,2017-01-01-itie-guinee-politique-gmp-donnees-ouvertes,,2026-10-19
 GIN,2020-12-19-loi-2020-0027-an-acces-information-publique,,2026-10-19
 GIN,2023-12-07-gin-new-civil-society-report-on-guinea-poor-access-to-information-and-weak,,2026-12-08
@@ -180,6 +187,7 @@ GIN,2025-04-14-gin-decret-fixant-les-conditions-de-securite-d-integrite-de-secur
 GIN,2025-04-14-gin-decret-fixant-les-modalites-d-inscription-et-de-tenue-du-registre-nati,,2026-10-23
 GIN,2025-06-27-mediaguinee-journal-officiel-numerique,,2026-10-19
 GIN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+GIN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GMB,2024-09-09-gmb-vp-jallow-presides-over-swearing-in-of-ati-commissioners,,2026-11-23
 GMB,2024-12-13-gmb-information-commission-reviewing-cases-against-6-institutions,,2026-11-23
 GMB,2025-01-01-gmb-national-records-commission-launches-online-information-access-portal,,2026-11-05
@@ -202,9 +210,11 @@ GMB,2026-08-27-foroyaa-gambia-open-budget-survey-2025-transparency,,2026-11-05
 GMB,2026-09-25-gmb-information-commission-cso-training-data-protection,,2026-10-19
 GMB,2026-10-13-gmb-gambiana-gid-denies-losing-id-card-data,,2026-10-19
 GMB,2026-11-25-giz-data-policy-builds-trust-interview,,2026-11-26
+GMB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GNB,2024-10-01-unesco-guine-bissau-validation-projet-loi-acces-information,,2026-10-19
 GNB,2025-11-27-mfwa-guinea-bissau-military-takeover-media-suspension,,2026-10-19
 GNB,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+GNB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GNQ,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 GNQ,2026-02-05-guinea-ecuatorial-codigo-transparencia-acceso-informacion-admitido-a-tramite,,2026-10-19
 GNQ,2026-05-08-guinea-ecuatorial-senado-aprueba-proyecto-ley-transparencia-acceso-informacion,,2026-10-19
@@ -246,6 +256,7 @@ LBR,2026-10-27-lbr-iic-proposes-regional-hub-grand-gedeh-survey-backs-decentrali
 LBR,2026-11-18-lbr-iic-moves-to-strengthen-public-access-to-information,,2026-12-08
 LBR,2026-11-24-lbr-trapped-on-a-single-fiber-optic-wire-why-the-ltas-cyber-marathon-leave,,2026-11-26
 LBR,2026-11-29-lbr-liberia-unveils-landmark-data-protection-act,,2026-11-30
+LBR,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 LBY,2022-10-08-libya-draft-law-national-information-system,,2026-10-19
 LBY,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 LBY,2025-12-31-libyan-audit-bureau-annual-report-2024-published,,2026-10-19
@@ -300,6 +311,7 @@ MRT,2026-01-01-unesco-contribution-universal-periodic-review-mauritania-51st-ses
 MRT,2026-06-23-rsf-mauritanie-projet-loi-acces-utilisation-information-publique,,2026-10-19
 MUS,2016-08-01-infohighway-data-sharing-platform,,2026-10-19
 MUS,2024-01-01-register-of-electors-mauritius,,2026-10-19
+MUS,2025-01-24-government-programme-2025-2029,,2026-12-09
 MUS,2025-11-05-mus-lexpress-freedom-of-information-bill-en-preparation,,2026-11-23
 MUS,2025-12-01-mus-mauritius-global-ai-ethics-and-governance-observatory,,2026-10-21
 MUS,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -362,18 +374,21 @@ NGA,2026-02-23-nga-gpa-joint-statement-ai-generated-imagery-privacy,,2026-11-26
 NGA,2026-03-21-foi-act-overrides-other-laws-shippers-council,,2026-10-19
 NGA,2026-05-25-nga-nbc-received-highest-number-of-foi-requests-in-2025-according-to-agf-s,,2026-11-23
 NGA,2026-10-01-nga-gdb-accountability-gap-nigeria-colombia-brazil,,2026-10-27
+NGA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 RWA,2013-03-11-rwanda-law-04-2013-access-to-information,,2026-10-19
 RWA,2024-01-01-rwanda-governance-scorecard-11th-edition,,2026-11-11
 RWA,2025-11-27-rwa-upr-pre-session-on-rwanda-statement,,2026-11-23
 RWA,2026-03-10-rwanda-upr-pre-session-statement-2026,,2026-10-19
 RWA,2026-12-03-rwa-media-freedom-how-rwanda-plans-to-implement-upr-recommendations,,2026-12-05
 RWA,2026-12-05-rwa-annual-scorecard-proposed-to-track-access-to-information-compliance,,2026-12-05
+RWA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 SDN,2015-01-27-sudan-right-to-access-information-law-2015,,2026-10-19
 SDN,2016-05-02-sudan-nic-wsis-forum-2016-egov-presentation,,2026-10-19
 SDN,2025-11-27-sdn-sudafax-right-to-information-act-absent-commission,,2026-11-23
 SDN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 SDN,2026-01-01-sudan-sudapass-privacy-policy,,2026-11-11
 SDN,2026-04-02-sdn-data-statistics-and-tariff-system,,2026-11-13
+SEN,2008-01-25-sen-loi-2008-10-orientation-societe-information-losi,,2026-12-09
 SEN,2023-12-15-sen-produire-de-la-valeur-en-termes-de-bonne-gouvernance-et-renforcer-la-c,,2026-11-12
 SEN,2025-08-26-loi-2025-15-relative-acces-a-l-information,,2026-10-19
 SEN,2025-09-25-jo-senegal-7851-loi-2025-15-acces-a-linformation,,2026-10-19
@@ -503,6 +518,7 @@ SYC,2026-10-30-syc-appropriation-bill-2027-companion,,2026-11-07
 SYC,2026-11-13-syc-2027-budget-book-part-1-estimates-companion,,2026-11-29
 SYC,2026-11-26-syc-open-government-reform-seychelles-advances-plans-to-strengthen-food-se,,2026-11-29
 SYC,2026-11-30-syc-bill-no-25-national-addressing-system-bill-2026,,2026-12-02
+SYC,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TCD,2023-01-01-unesco-upr45-tchad-contribution,,2026-10-19
 TCD,2024-02-01-tcd-otac-uncac-rapport-parallele,,2026-10-19
 TCD,2024-09-28-tcd-tachad-ujt-proposition-loi-securite-journalistes-acces-information,,2026-11-23
@@ -524,12 +540,14 @@ TCD,2026-10-29-tcd-conseil-des-ministres-fonction-publique-justice-et-transports
 TCD,2026-11-01-tcd-declaration-du-ministre-des-telecommunications-du-tchad-conference-de,,2026-11-29
 TCD,2026-11-11-tcd-chad-pp-26-policy-statement,,2026-11-13
 TCD,2026-11-29-tcd-donnees-ouvertes-plateforme-de-l-observatoire-tchadien-des-finances-pu,,2026-11-30
+TCD,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TGO,2016-03-30-togo-loi-2016-006-liberte-acces-information-documentation-publiques,,2026-10-19
 TGO,2017-08-10-togo-decret-2017-104-application-loi-acces-information,,2026-10-19
 TGO,2024-06-30-tgo-togoreveil-conapp-atelier-loi-acces-information,,2026-11-23
 TGO,2024-11-01-tgo-unesco-sdg-16-10-2-survey-response-2024,,2026-12-08
 TGO,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 TGO,2025-12-29-tgo-linterview-cpj2dh-debat-loi-2016-006-acces-information,,2026-11-23
+TGO,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TUN,2016-03-24-tunisie-loi-organique-2016-22-acces-information,,2026-10-19
 TUN,2024-09-20-tun-inai-clinical-death-council-cannot-convene,,2026-12-08
 TUN,2024-11-01-tun-unesco-sdg-16-10-2-survey-response-2024,,2026-10-19
@@ -543,6 +561,7 @@ TUN,2026-04-22-assabah-tunisia-digital-summit-10,,2026-10-19
 TUN,2026-04-27-africanmanager-national-business-register-digital,,2026-10-19
 TUN,2026-10-03-tun-assabah-ordre-medecins-facturation-electronique-reserve,,2026-10-19
 TUN,2026-10-08-tun-alchourouk-remote-work-bill-platform-economy-labour-law,,2026-10-19
+TUN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TZA,2016-09-30-access-to-information-act-2016,,2026-10-19
 TZA,2024-11-01-tza-unesco-sdg-16-10-2-survey-response-2024,,2026-12-08
 TZA,2025-06-04-tza-tanzania-s-access-to-information-and-ngos-laws-need-urgent-reforms,,2026-11-23
@@ -550,6 +569,7 @@ TZA,2025-09-06-tcra-suspends-jamiiforums-licence,,2026-10-19
 TZA,2025-12-08-eacj-reference-56-2025-internet-shutdown,,2026-10-19
 TZA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 TZA,2026-09-17-tza-citizen-content-creators-media-rules-jab-tcra,,2026-10-19
+TZA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 UGA,2005-07-07-access-to-information-act,,2026-10-19
 UGA,2024-04-29-uga-bou-details-redress-procedure-for-aggrieved-bank-customers,,2026-10-26
 UGA,2024-05-17-uga-afic-access-to-information-prospects-and-hurdles,,2026-11-11
@@ -582,6 +602,7 @@ ZAF,2026-11-25-zaf-inforeg-calls-out-dpsa-in-cellphone-allowance-dispute,,2026-1
 ZAF,2026-11-30-zaf-inforeg-enforcement-notice-shoprite-checkers,,2026-12-05
 ZAF,2026-12-04-zaf-inforeg-media-statement-enforcement-notices-shoprite-sassa-parliament,,2026-12-05
 ZAF,2026-12-07-zaf-itweb-inforeg-leadership-tlakula-term-ends,,2026-12-08
+ZAF,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ZMB,2023-12-26-zambia-access-to-information-act-2023,,2026-10-19
 ZMB,2024-01-09-zmb-zambia-enacts-new-access-to-information-law,,2026-11-23
 ZMB,2024-06-01-zmb-new-access-to-information-act-now-in-effect-in-zambia,,2026-11-23
@@ -596,6 +617,7 @@ ZMB,2026-07-23-zmb-makanday-access-denied-two-years-after-ati-law,,2026-11-23
 ZMB,2026-07-25-ati-act-final-stage-operationalising,,2026-10-19
 ZMB,2026-08-10-zmb-zambia-stalled-reforms-risk-reversing-human-rights-gains,,2026-12-02
 ZMB,2026-09-17-zmb-efficacynews-finance-ministry-zamstats-unicef-national-research-repository,,2026-10-19
+ZMB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 ZWE,2020-07-01-freedom-of-information-act-2020,,2026-10-19
 ZWE,2024-10-03-zwe-reforms-in-media-law-policies-begin,,2026-11-23
 ZWE,2025-04-26-zwe-misa-zimbabwe-annual-report-2024,,2026-10-19
