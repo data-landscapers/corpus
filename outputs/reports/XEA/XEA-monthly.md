@@ -3,9 +3,9 @@ title: East Africa — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: XEA
-ledger_rows: 28
+ledger_rows: 30
 not_held: 0
-record: 771f4ba89dcf
+record: 6b73f28aae17
 ---
 
 # News, Nov – Dec 2026
@@ -307,6 +307,8 @@ The East African Community launched its regional digital transformation and AI s
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
@@ -347,6 +349,22 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Kenya: Intergovernmental Authority on Development (IGAD) Advances Regional Digital Integration](https://www.africa-newsroom.com/press/kenya-intergovernmental-authority-on-development-igad-advances-regional-digital-integration?lang=en)** — Ministry of Information, Communications and the Digital Economy, Kenya (APO Group), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya-owned data embassies in EAC partner states</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya in talks to share East Africa digital Infrastructure](https://www.semafor.com/article/12/09/2026/kenya-in-talks-to-share-east-africa-digital-infrastructure)** — Semafor, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Kenya-owned data centres in neighbouring states from 2027; shared cables, harmonised tariffs; six green-power firms.
 
 </div>
 
@@ -553,6 +571,20 @@ UNEP and the EU-BMZ Data Economy initiative built EA-READY, a prototype flood ea
 **[Regional Digital Inclusion Strategy and Action Plan Validated](https://www.comesa.int/regional-digital-inclusion-strategy-and-action-plan-validated/)** — COMESA, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Fifteen COMESA member states validated a Regional Digital Inclusion Strategy and Action Plan, with a Situational Analysis Report, at a workshop in Lusaka on 3–5 November 2026. Zambia hosted the workshop, with World Bank support under the IDEA programme. COMESA said on 10 November 2026 that the outcomes will guide the documents' finalisation, adoption and implementation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional digital access gap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Doha Programme report (Mar 2026): 13.2% internet use, 45.3% mobile coverage, 5 GB costs 22.8% of income.
 
 </div>
 
