@@ -4,3 +4,4 @@
 {"n": 27, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Gross tertiary enrolment is not STEM graduates share or a research and education network.", "claims": {"wdi-fef7eb1f49": "nothing: gross tertiary enrolment, not assessed"}}
 {"n": 35, "slug": "2026-11-16-ben-wearetech-ia-chine-snaeia-competences-jeunesse", "facts": [], "systems": [], "note": "No STEM graduate share stated."}
 {"n": 36, "slug": "2026-11-13-ben-gouv-wuhan-snaeia-mou-unesco-ai-pilot", "facts": [], "systems": [], "note": "No STEM graduate share and no research and education network stated."}
+{"n": 42, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The survey answer is on AI and STEM skills measures, which neither aspect holds.", "claims": {"unegov-805cbd050e": "nothing: AI and STEM skills measures not assessed"}}
