@@ -11,3 +11,7 @@
 {"n": 26, "slug": "2026-06-08-lbr-lisgis-open-data-license-grant", "facts": [], "systems": [], "note": "An open data licence is not an open data policy."}
 {"n": 28, "slug": "2025-11-27-lbr-improving-development-outcomes-in-liberia-the-liberia-development-dash", "facts": [], "systems": [{"system": "Liberia Development Dashboard", "country_label": "Liberia", "class": "other", "platform": "web dashboard", "owner": "Ministry of Finance and Development Planning", "tiers": ""}], "note": "Aid information dashboard with no open data policy tied to it in the text; no policy stated."}
 {"n": 29, "slug": "2025-08-01-lbr-liberia-public-procurement-and-concessions-commission-ppcc", "facts": [], "systems": [], "note": "A procurement open contracting portal is stated, but no open data policy."}
+{"n": 35, "slug": "2026-11-18-lbr-iic-moves-to-strengthen-public-access-to-information", "facts": [], "systems": [], "note": "No open data policy or drafting of one is mentioned."}
+{"n": 36, "slug": "2026-10-11-lbr-the-daylight-wins-transparency-battle-against-epa", "facts": [], "systems": [], "note": "No open data policy is mentioned."}
+{"n": 37, "slug": "2025-09-17-lbr-foi-commission-alarms-over-low-compliance", "facts": [], "systems": [], "note": "The document says nothing of an open data policy or portal."}
+{"n": 38, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "A no answer only.", "claims": {"unegov-fb313f5bdd": "nothing: a database's no"}}
