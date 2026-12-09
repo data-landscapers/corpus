@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: dpi.mis
 places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NGA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 378ab4cca9da
+record: 4dfb727bb2c8
 ---
 
 # News, Nov – Dec 2026
@@ -506,6 +506,20 @@ Ghana's Local Government Service scheduled a pilot of a digital staff management
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WAEC Student Assessment Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WAEC rolls out Student Assessment Portal - Will track students academic records from SHS 1](https://www.graphic.com.gh/news/education/ghana-news-waec-rolls-out-student-assessment-portal-will-track-students-academic-records-from-shs-1.html)** — Graphic Online, 9 December 2026
+
+The West African Examinations Council has extended its Student Assessment Portal to all Ghanaian senior high schools after a pilot. Continuous assessment scores, which make up 30% of results, will now be submitted yearly from the first year.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -657,6 +671,20 @@ The Liberia Revenue Authority told the House of Representatives on 23 November 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASYCUDA World customs management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[LRA Commissioner General Reveals Liberia Loses US$1.3B to Tax Exemptions, Announces Lifestyle Audits for Staff in Key Positions](https://frontpageafricaonline.com/lra-commissioner-general-reveals-liberia-loses-us1-3b-to-tax-exemptions-announces-lifestyle-audits-for-staff-in-key-positions/)** — FrontPageAfrica, 8 December 2026
+
+Liberia's revenue chief told senators on 7 December 2026 that tax exemptions reached about US$1.3 billion between 2023 and October 2026. The authority's reform plan includes electronic invoicing, a National Single Window and extending its tax system to all 15 counties. It is also checking mobile money and telecoms operators' declarations against transaction volumes.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -776,6 +804,20 @@ Morocco's justice minister criticised the banks on 4 November 2026 for not respo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Fisheries Office information system for wholesale fish auctions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مهنيو الصيد بالصويرة يرفضون الرقمنة](https://assabah.ma/968815.html)** — Assabah, 8 December 2026
+
+A union of artisanal fishing boat owners in Essaouira has protested against a new National Fisheries Office information system for wholesale fish auctions. The union says it has slowed sales. It blames a lack of equipment, technical infrastructure and trained staff.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -892,6 +934,34 @@ Nigeria's agriculture minister inaugurated a joint technical committee on digita
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hybrid Digital Health Information System in Ondo primary health centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Solar-Powered Digital Health System Transforms Patient Record Management in 50 Health Centre in Ondo](https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/)** — ThisDay, 9 December 2026
+
+A solar-powered electronic records system has replaced paper registers in 50 primary health centres in Ondo State, Nigeria, all live by June 2026. SAO Energy supplied it, and 200 health workers have been trained.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Blood Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond the Gift of Blood: How NBSA Is Building a Digitally Connected and Sustainable Blood Transfusion System in Nigeria](https://www.thisdaylive.com/2026/12/09/beyond-the-gift-of-blood-how-nbsa-is-building-a-digitally-connected-and-sustainable-blood-transfusion-system-in-nigeria/)** — ThisDay, 9 December 2026
+
+A signed article describes reforms at Nigeria's National Blood Service Agency, including a National Blood Management System inaugurated in June 2026. The platform covers licensing of blood establishments, screening, quality assurance, safety reporting and logistics.
+
+</div>
+
+</div>
+
 ## Sao Tome and Principe
 
 <div class="monthly-story" markdown="1">
@@ -919,6 +989,14 @@ The EU-funded Mais Igual project consulted institutions in São Tomé and Prínc
 **[Digitalisation des services de santé : une amélioration de la traçabilité des soins notée au Sénégal - Le Soleil](https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/)** — Le Soleil, 1 December 2026
 
 Le Soleil reported on 1 December 2026 that digitised health services in Senegal have improved the traceability of care. The national patient record held 834,810 patients at 30 November 2026. It showed 2.83 million billed services and 27,877 digital appointments.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé : l’hôpital Matlaboul Fawzeyni de Touba adopte le dossier patient informatisé (DPI)](https://lesoleil.sn/regions/actualites-regionales-quotidiennes/sante-lhopital-matlaboul-fawzeyni-de-touba-adopte-le-dossier-patient-informatise-dpi/)** — Le Soleil, 8 December 2026
+
+Matlaboul Fawzeyni hospital in Touba has become Senegal's first level-3 hospital to adopt the national electronic patient record. The health ministry's digital health unit presented it on 7 December 2026. Use starts with occupational medicine and outpatient consultations.
 
 </div>
 
@@ -1225,6 +1303,20 @@ Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA
 **[CHIEF JUSTICE OPENS TRAINING AHEAD OF DIGITAL COURT SYSTEM ROLLOUT](https://diamondtvzambia.com/chief-justice-opens-training-ahead-of-digital-court-system-rollout/)** — Diamond Media, 2 November 2026
 
 Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's Electronic Case Management System, Diamond Media reported on 2 November 2026. Malila said the system should allow electronic filing, real-time case tracking and remote access for lawyers. Malila added that some litigants had travelled long distances only to learn their files could not be found.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Children First Software (child care records)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Receives 44 Starlink Kits to Improve Connectivity in Child Care Facilities](https://techafricanews.com/2026/12/09/zambia-receives-44-starlink-kits-child-care-facilities/)** — Tech Africa News, 9 December 2026
+
+Zambia's social services ministry received 44 Starlink kits from Both Ends Believing for child care facilities in three provinces. They will support software for children's records, which the ministry says is in use at 51 facilities.
 
 </div>
 

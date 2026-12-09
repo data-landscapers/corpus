@@ -3,8 +3,8 @@ title: Geospatial data — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: data.geospatial
-places: DZA; BDI; COD; EGY; KEN; LBR; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SSD
-record: fdaf6655d80d
+places: DZA; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SSD; TUN
+record: ae6cfaf37651
 ---
 
 # News, Nov – Dec 2026
@@ -18,9 +18,13 @@ record: fdaf6655d80d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -39,6 +43,8 @@ record: fdaf6655d80d
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tunisia">Tunisia</a>
 </nav>
 
 ## Algeria
@@ -105,6 +111,22 @@ An Egyptian Space Agency official said the agency runs four satellites and uses 
 
 </div>
 
+## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ET-RSS2 Earth-observation satellite</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Advances Assembly of Third Earth-Observation Satellite in China](https://techafricanews.com/2026/12/09/ethiopia-advances-third-earth-observation-satellite-assembly-china/)** — Tech Africa News, 9 December 2026
+
+Ethiopia's third Earth observation satellite, ET-RSS2, is being assembled and tested in China with 15 Ethiopian specialists taking part. Their 60-day engagement began on 19 November 2026, and launch is expected in the current Ethiopian year.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -154,6 +176,22 @@ Liberia's Environmental Protection Agency has urged households and farmers to pr
 **[Liberia: Agriculture Minister, EPA Boss Warn of Food Production Decline Under Potential El Niño](https://frontpageafricaonline.com/liberia-agriculture-minister-epa-boss-warn-of-food-production-decline-under-potential-el-nino/)** — FrontPageAfrica, 27 November 2026
 
 Liberia's agriculture minister and environment agency head told the House of Representatives that a potential El Niño threatens food production. The agency said it began tracking conditions early in 2026 with satellite technology provided by the United States. It found severe dryness in 14 counties, with Sinoe highest at 71 per cent.
+
+</div>
+
+</div>
+
+## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological use of satellite data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«العالمية للأرصاد الجوية» تعلن تركيب 5 محطات لتعزيز خدمات الطقس والإنذار المبكر في ليبيا](https://alwasat.ly/news/487680)** — Alwasat (Bawabat Al-Wasat), 7 December 2026
+
+The World Meteorological Organization announced a US$1.9 million project in Libya, funded by China's development cooperation agency. In 2027 and 2028 it is to install five automatic weather stations and 60 rain gauges. It will also build a national meteorological database and prepare an early-warning roadmap.
 
 </div>
 
@@ -356,6 +394,22 @@ The Seychelles Meteorological Authority said on 4 November 2026 that it passed a
 **[Weekly Weather Outlook, Monitoring and Forecast, 04 - 11 November 2026](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)** — South Sudan Meteorological Service, 1 November 2026
 
 The South Sudan Meteorological Service published a weekly outlook covering 4 to 11 November 2026. It reports rainfall observed between 24 and 31 October, gives county forecasts, and warns of heat stress on 4 and 5 November.
+
+</div>
+
+</div>
+
+## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral authority geographic information system (ISIE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[استعدادًا للمواعيد الانتخابية.. نحو اعتماد منظومة معلومات جغرافية](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1127472-%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af%d9%8b%d8%a7-%d9%84%d9%84%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a%d8%a9-%d9%86%d8%ad%d9%88-%d8%a7%d8%b9/)** — Assabah News, 9 December 2026
+
+Tunisia's electoral authority reviewed progress on 9 December 2026 towards a digital geographic information system. It would link geographic and electoral data in interactive maps of electoral districts, for logistics, monitoring and voter information.
 
 </div>
 

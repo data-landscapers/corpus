@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: 3dfba069b4a5
+record: 315f04cc22af
 ---
 
 # News, Nov – Dec 2026
@@ -190,6 +190,20 @@ Chad's regulator ARCEP opened its 16th national quality-of-service audit of Airt
 **[Côte d'Ivoire : un cadre en préparation pour encadrer les réseaux de fibre optique](https://www.wearetech.africa/fr/fils/actualites/tech/cote-divoire-un-cadre-en-preparation-pour-encadrer-les-reseaux-de-fibre-optique)** — wearetech.africa, 10 November 2026
 
 Côte d'Ivoire's regulator ARTCI drafted fibre-optic deployment standards and a quality-of-service measurement protocol for fixed networks at a seminar in Assinie on 4–6 November 2026. A third draft sets conditions for activating VoLTE and VoWiFi. The three drafts go to the ARTCI regulatory council for adoption, WeAreTech reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pre-deployment 5G electromagnetic-exposure measurements</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[5G en Côte d’Ivoire : L’AIGF précise les conditions du déploiement à grande échelle](https://www.linfodrome.com/economie/128557-5g-en-cote-d-ivoire-l-aigf-precise-les-conditions-du-deploiement-a-grande-echelle)** — Linfodrome, 9 December 2026
+
+Côte d'Ivoire's frequency agency, AIGF, said on 8 December 2026 that 5G will go first to localities of at least 25,000 inhabitants. It reported that 77.7% of 215 planned electromagnetic exposure measurement operations had been completed.
 
 </div>
 
@@ -392,6 +406,14 @@ Nigeria's Communications Commission urged buyers to check a phone on its Device 
 **[Nigeria’s new phone checker flags 1.75 million fake devices](https://techcabal.com/2026/11/30/phone-checker-flags-1-75m-fake-devices/)** — TechCabal, 30 November 2026
 
 Nigeria's NCC Device Checker has flagged about 1.75 million fake or cloned phones since going live on 7 October 2026, the regulator said on 27 November 2026. It is a national IMEI database checked against GSMA records. It targets counterfeit, illegally imported and stolen handsets.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why NCC’s Device Checker could make life difficult for phone thieves, fake phone dealers](https://www.vanguardngr.com/2026/12/why-nccs-device-checker-could-make-life-difficult-for-phone-thieves-fake-phone-dealers/)** — Vanguard, 9 December 2026
+
+Nigeria's communications regulator said it restricted more than 3.5 million device and SIM connections tied to fake, invalid or cloned handset identity numbers between 1 and 24 November 2026. Its screening of importers' uploads also detected 10,721 fake numbers.
 
 </div>
 

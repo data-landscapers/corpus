@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: gov.legislate
 places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 8b57ea5e6aea
+record: b25cc268c146
 ---
 
 # News, Nov – Dec 2026
@@ -141,6 +141,20 @@ Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GSM levy (redevance GSM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
+
+Benin's National Assembly unanimously adopted the 2027 finance law on 8 December 2026, balanced at 4,757.029 billion CFA francs. It provides for a national social benefits platform and extends the GSM levy to all electronic communications. Approved local e-commerce orders up to 300,000 CFA francs are exempt from VAT and customs duty.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -215,6 +229,20 @@ Cameroon's Prime Minister presented the government's 2027 programme to the Natio
 **[Cabo Verde altera regime de entrada e permanência de estrangeiros e prevê pedidos de vistos por via digital - Forbes África Lusofona](https://forbesafricalusofona.com/cabo-verde-altera-regime-de-entrada-e-permanencia-de-estrangeiros-e-preve-pedidos-de-vistos-por-via-digital/)** — Forbes Africa Lusófona, 2 November 2026
 
 Cabo Verde's interim President promulgated the third amendment to the decree-law on the entry, stay, exit and expulsion of foreigners. Nationals of countries that need a prior visa may now apply through a digital platform. The amendment also changes the Airport Security Tax and its exemptions for the diaspora.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ARME regulation on identification and signage of fixed radiocommunication stations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ARME coloca em Consulta Pública proposta de regulamento de identificação e sinalização de estações fixas de radiocomunicações](https://www.arme.cv/index.php/noticia-geral/1442-arme-coloca-em-consulta-publica-proposta-de-regulamento-de-identificacao-e-sinalizacao-de-estacoes-fixas-de-radiocomunicacoes)** — ARME (Cabo Verde), 9 December 2026
+
+Cabo Verde's regulator, ARME, has opened a consultation on identifying and signposting fixed radio stations. The draft sets rules on site identification, safety signs and access control. Comments run from 9 December 2026 to 9 January 2027.
 
 </div>
 
@@ -314,6 +342,20 @@ The DRC digital economy ministry and the telecoms regulator ARPTC opened a works
 **[L’ARPTC laisse place à l’ARPTIC: Félix Tshisekedi nomme Sandra Tshibonge Mbiya et Damien Kayindo Wa Katsuva, PCA et DG](https://actualite.cd/2026/12/05/larptc-laisse-place-larptic-felix-tshisekedi-nomme-sandra-tshibonge-mbiya-et-damien)** — ACTUALITE.CD, 5 December 2026
 
 A presidential ordinance read on 4 December 2026 named the board of ARPTIC, which replaces DR Congo's telecoms regulator ARPTC. Sandra Tshibonge Mbiya is chair and Damien Kayindo Wa Katsuva is director general. The new authority sits under the minister for posts and telecommunications.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's lists of social-media accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Christian Bosembe : « Que ce soit des faits ou pas des faits, quand il s'agit de l'armée, la ligne est rouge »](https://actualite.cd/2026/12/07/christian-bosembe-que-ce-soit-des-faits-ou-pas-des-faits-quand-il-sagit-de-larmee-la)** — ACTUALITE.CD, 7 December 2026
+
+DR Congo's media regulator president defended a list of about 120 X accounts accused of apology for terrorism. He announced a second list and said about 2,000 accounts had gone to platforms. He treated criticism of the army as off limits. He conceded the 2011 law mainly targets broadcast and print.
 
 </div>
 
@@ -450,6 +492,43 @@ Egypt's Financial Regulatory Authority announced on 29 November 2026 that it gra
 **[النائب أحمد سرحان يتقدم بمشروع قانون بتعديل قانون تنظيم الاتصالات](https://www.youm7.com/story/2026/12/5/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B3%D8%B1%D8%AD%D8%A7%D9%86-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA/7643922)** — Youm7, 5 December 2026
 
 Egyptian MP Ahmed Sarhan has tabled a bill to amend the 2003 telecommunications law. Operators would share liability for identity-check errors and need documented consent before activating a line. E-wallets would be barred on unverified numbers, and the telecom regulator could fine per line.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulations for digital-platform and remote work</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[5 مسارات لتنظيم العمل عبر المنصات الرقمية.. وتوفير 200 ألف فرصة حتى 2030](https://www.youm7.com/story/2026/12/8/5-%D9%85%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%AA%D9%88%D9%81%D9%8A%D8%B1-200-%D8%A3%D9%84%D9%81/7647691)** — Youm7, 8 December 2026
+
+Egypt's labour minister told the Senate on 8 December 2026 that his ministry is drafting rules for platform and remote work. They include electronic contract templates and a single digital register of platform workers linked to app companies. Delivery and freelance workers would get social insurance cover.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الشيوخ يحيل 3 طلبات بشأن الذكاء الاصطناعي والتدريب للجان المختصة](https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%8A%D8%AD%D9%8A%D9%84-3-%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%84%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9/7647719)** — Youm7, 8 December 2026
+
+Egypt's Senate referred three debate requests to committees on 8 December 2026. They cover vocational training, irregular and digital platform work, and the effect of artificial intelligence on jobs. The labour minister said training programmes are being directed towards AI-related skills.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft law on the mechanism for exchanging information for tax purposes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ننشر مشروع قانون أمام البرلمان لملاحقة التهرب الضريبي عبر الحدود](https://www.youm7.com/story/2026/12/9/%D9%86%D9%86%D8%B4%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D9%84%D9%85%D9%84%D8%A7%D8%AD%D9%82%D8%A9-%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D8%A8-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF/7648723)** — Youm7, 9 December 2026
+
+A draft law before Egypt's parliament would create a finance ministry unit to exchange tax information with other states. Banks, payment providers and credit bureaux would have to supply data within 21 days. Disclosure for non-tax purposes would carry at least a year in prison.
 
 </div>
 
@@ -759,6 +838,14 @@ The Communications Authority of Kenya is developing a regulatory framework for A
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Shaping an inclusive, secure and future-ready digital economy in Kenya](https://ipris.digital/shaping-an-inclusive-secure-and-future-ready-digital-economy-in-kenya/)** — iPRIS, 8 December 2026
+
+The Communications Authority of Kenya is developing a regulatory framework for AI, digital platforms and emerging technologies. It covers consumer redress, deepfakes and scams, algorithmic fairness and personal data. The framework is not yet final.
+
+</div>
+
 </div>
 
 ## Madagascar
@@ -862,6 +949,20 @@ Mauritius's information technology ministry launched the AI4AI national learning
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensing framework for digital taxi-booking platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PQs l Transport : Rs 150 millions pour moderniser les autobus, les taxis en ligne encadrés](https://lexpress.mu/s/transport-rs-150-millions-pour-moderniser-les-autobus-les-taxis-en-ligne-encadres-565623)** — L'Express (Maurice), 9 December 2026
+
+Mauritius's land transport minister told the National Assembly that a ministerial committee will soon recommend rules for taxi-booking platforms. The platforms would need a licence from the National Land Transport Authority. Fares, insurance, passenger safety, tax and drivers' conditions are under review.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -939,6 +1040,14 @@ Morocco's AI minister told parliament in December 2026 that the government is wo
 **[Parlamento aprova revisão da lei que regula organização e funcionamento da Administração Pública](https://mznews.co.mz/parlamento-aprova-revisao-da-lei-que-regula-organizacao-e-funcionamento-da-administracao-publica/)** — MZNews, 13 November 2026
 
 Mozambique's Assembleia da República approved a revision of the law on the organisation and functioning of the Public Administration, reported on 13 November 2026. The text has about 142 articles in 12 chapters and adds provisions on digital transition, citizen oversight of services and transparency. It replaces a law in force for 14 years.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Serviços públicos moçambicanos obrigados a digitalização e a melhorar atendimento](https://www.rtp.pt/noticias/economia/servicos-publicos-mocambicanos-obrigados-a-digitalizacao-e-a-melhorar-atendimento_n1784203)** — RTP (Lusa), 9 December 2026
+
+A new Mozambican law on public administration has been in force since 1 December 2026. It requires public bodies to put procedures online, digitise physical archives and publish legislation, forms and activity reports electronically.
 
 </div>
 
@@ -1178,6 +1287,22 @@ Nineteen civil society organisations asked Nigeria's Attorney-General on 7 Decem
 **[Orelope-Adefulire, Ojukwu and Soyombo: Where Does Investigative Journalism End and Cyberbullying Begin](https://www.thisdaylive.com/2026/12/07/orelope-adefulire-ojukwu-and-soyombo-where-does-investigative-journalism-end-and-cyberbullying-begin/)** — ThisDay, 7 December 2026
 
 ThisDay reports that journalist Daniel Ojukwu collapsed at his arraignment in Abuja on 1 December 2026. Fisayo Soyombo, founder of the Foundation for Investigative Journalism, was remanded in custody. The charges concern reports published in 2023 and 2024 on spending by the presidential office on the Sustainable Development Goals. The feature questions the use of cybercrime law against such reporting.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court Admits Investigative Journalists, Ojukwu, Soyombo to N10m Bail Each](https://www.thisdaylive.com/2026/12/09/court-admits-investigative-journalists-ojukwu-soyombo-to-n10m-bail-each/)** — ThisDay, 9 December 2026
+
+On 8 December 2026 the Federal High Court in Abuja granted journalists Daniel Ojukwu and Fisayo Soyombo bail of N10 million each. It barred them, their lawyers and allies from briefings or publications on the case until it ends. Their cyberstalking trial under the Cybercrimes Act resumes on 23 February 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Erisco Foods: Court adjourns cybercrime case against critic for judgment](https://www.vanguardngr.com/2026/12/erisco-foods-court-adjourns-cybercrime-case-against-critic-for-judgment/)** — Vanguard, 9 December 2026
+
+A Federal High Court in Abuja will give judgment on 22 January 2027 in the Cybercrime Act prosecution of Chioma Okoli. She was charged in May 2024 over a September 2023 Facebook review of an Erisco Foods tomato paste.
 
 </div>
 
@@ -1455,6 +1580,28 @@ South Africa's Information Regulator announced on 4 December 2026 that it had is
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Domestic crypto-asset reporting regulations (domestic CARF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Draft Regulations for the reporting by crypto-asset service providers of information relating to domestic reportable crypto-asset users (Domestic CARF)](https://www.sars.gov.za/wp-content/uploads/Legal/Drafts/Legal-LPrep-Draft-2026-57-TAA_Draft-Domestic-CARF-Regs_For-Comments-4-December-2026.pdf)** — South African Revenue Service, 4 December 2026
+
+On 4 December 2026, SARS published draft rules for crypto-asset service providers to report South African tax residents' transactions, including retail purchases. They would apply to reporting periods from 1 March 2027. Comments close on 29 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sars wants to know when you buy a coffee with bitcoin](https://www.citizen.co.za/business/sars-wants-to-know-when-you-buy-a-coffee-with-bitcoin/)** — The Citizen, 9 December 2026
+
+Draft SARS rules would require crypto providers to report each transaction by South African tax residents, however small. Industry commentators say it is unclear which intermediary must report a given payment. Comments close on 29 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Competition prosecution of Meta over GovChat</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1596,6 +1743,7 @@ Zambia's Mobile Money Business Association warned in December 2026 that a propos
 Zambia's government plans to bring nine Bills for first reading between 7 and 18 December 2026. They include an amendment to the mobile money transaction levy.
 
 </div>
+
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 7c5832eed0ac
+record: 42980bd4850c
 ---
 
 # News, Nov – Dec 2026
@@ -581,6 +581,21 @@ The steering committee of the Comoros E-administration project met on 26 Novembe
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital roadmap priority services</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Anatole Collinet Makosso exhorte les administrations à intégrer la cybersécurité dès la conception de leurs projets numériques](https://www.vox.cg/anatole-collinet-makosso-exhorte-les-administrations-a-integrer-la-cybersecurite-des-la-conception-de-leurs-projets-numeriques/)** — Vox Congo, 9 December 2026
+
+Opening Congo Cybersecurity Week on 8 December 2026, the Prime Minister asked all public bodies to build security into digital projects from the design stage. The digital economy minister said an e-government portal and electronic visas are planned from January 2027. The aim is about a hundred public services online by the end of that year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Public-administration digitalisation task force</p>
 
 <div class="bulletin-item" markdown="1">
@@ -590,6 +605,7 @@ The steering committee of the Comoros E-administration project met on 26 Novembe
 Congo's Council of Ministers met on 25 November 2026. It heard that about 100 public services are listed for digitalisation. E-Visa is a priority. The meeting also covered the rebasing of national accounts to SNA 2008. Congo is a founding state of WAICO.
 
 </div>
+
 
 </div>
 
@@ -847,6 +863,20 @@ Egypt's Tax Authority said in December 2026 that it plans to use AI in tax audit
 **[«القومي للبحوث الجنائية»: 56.1% من المصريين لا يستخدمون الخدمات الحكومية الرقمية (تفاصيل)](https://www.almasryalyoum.com/news/details/4428052)** — Al-Masry Al-Youm, 3 December 2026
 
 Egypt's National Center for Social and Criminological Research published a survey report in December 2026. Of 2,000 citizens surveyed, 43.9% use digital government services and 56.1% do not. Use was highest among 18 to 35 year olds and rose with education level, with no difference between men and women.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real Estate Tax Authority property-tax registration app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير المالية: 4 ملايين وحدة عقارية تم تسجيلها طواعية إلكترونيًا حتى الآن](https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-4-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%88%D8%AD%D8%AF%D8%A9-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D9%85-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%D9%87%D8%A7-%D8%B7%D9%88%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7648591)** — Youm7, 9 December 2026
+
+Egypt's finance ministry said 4 million property units had been registered online for real estate tax by 9 December 2026. The declaration deadline is 31 December 2026. The tax app has added English, scanning of ID cards and passports, and an AI assistant.
 
 </div>
 
@@ -1494,6 +1524,20 @@ Libya's Competition and Anti-Monopoly Council has launched a form on its website
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic ankle-tag monitoring as an alternative to pretrial detention</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Libyan Ministry of Justice workshop discusses use of electronic tags for pretrial detainees](https://libyaherald.com/2026/12/libyan-ministry-of-justice-workshop-discusses-use-of-electronic-tags-for-pretrial-detainees/)** — Libya Herald, 8 December 2026
+
+Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on electronic ankle tags as an alternative to pretrial detention. Participants discussed whether tagging would reduce time in custody and ease prison overcrowding.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -1919,6 +1963,20 @@ Nigeria's National Information Technology Development Agency has introduced an a
 **[Plateau killings expose eight-month delay in Tinubu’s 5,000 AI camera promise](https://businessday.ng/technology/article/plateau-killings-expose-eight-month-delay-in-tinubus-5000-ai-camera-promise/)** — BusinessDay (Nigeria), 7 December 2026
 
 Communications minister Bosun Tijani said on 6 December 2026 that procurement of AI-enabled surveillance cameras for Plateau State was at its final stage, with funding available. The President ordered more than 5,000 cameras on 2 April. Tijani said implementation was planned to start before the end of 2026, but disclosed no cost or contractors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CBN Service Suite</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN rolls out digital service platform for 57 govt agencies](https://punchng.com/cbn-rolls-out-digital-service-platform-for-57-govt-agencies/)** — The Punch, 9 December 2026
+
+The Central Bank of Nigeria began adding 57 federal ministries and agencies to its online service portal on 8 December 2026. The portal takes service requests and documents and lets users track them. Deposit money banks moved onto it in March 2026.
 
 </div>
 
@@ -2474,6 +2532,20 @@ Zanzibar's investment promotion authority says all work and residence permit app
 **[WAZIRI MAZANA: TEHAMA NA AKILI UNDE KUWA CHACHU YA MAENDELEO NA UCHUMI WA AFRIKA MASHARIKI](https://www.mawasiliano.go.tz/news/minister-mazana-ict-and-artificial-intelligence-to-drive-east-africa-s-development-and-economic-growth)** — Ministry of Communication and Information Technology (Tanzania), 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Tanzania's communications minister, Beng'i Mazana Issa, opened the East Africa Digital Leaders Forum in Dar es Salaam, the ministry reported on 7 December 2026. The minister said the government is developing the Jamii App and Jamii Pay platforms. It is also developing Jamii LLM, an AI system using Kiswahili. The speech also called on East African Community states to cooperate on connected digital systems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jamii Wallet citizen wallet (JamiiPocket)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[New digital wallet puts key personal documents on your phone](https://www.thecitizen.co.tz/tanzania/news/national/new-digital-wallet-puts-key-personal-documents-on-your-phone-11243560)** — The Citizen, 8 December 2026
+
+Tanzania has launched JamiiPocket, a phone wallet for documents such as birth certificates, driving licences and national ID cards. It is linked to the national identification authority, NIDA. The launch took place at the East African Community's digital forum in Dar es Salaam.
 
 </div>
 

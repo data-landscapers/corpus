@@ -3,8 +3,8 @@ title: ICT Industry — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: tech.industry
-places: BEN; BWA; CPV; EGY; GMB; GIN; KEN; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB
-record: 6f6f03f553bb
+places: BEN; BWA; CPV; EGY; GNQ; GMB; GIN; KEN; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB
+record: cb40ca77c7da
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 6f6f03f553bb
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -162,6 +164,22 @@ IT services provider Noventiq has opened a Cairo office, according to a report o
 **[Cubic and Link Datacenter Launch Egypt’s First Sovereign AI Ecosystem for Financial Services](https://techafricanews.com/2026/12/07/cubic-link-datacenter-egypt-sovereign-ai-financial-services/)** — Tech Africa News, 7 December 2026
 
 Cubic Information Systems and Link Datacenter have launched an AI offering for banks and insurers in Egypt. Their announcement calls it the country's first sovereign system of its kind. Institutions can run it in their own data centres or on Link's infrastructure in Egypt.
+
+</div>
+
+</div>
+
+## Equatorial Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEIBA Intercontinental passenger-service system (Hitit Crane)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEIBA Intercontinental moderniza su sistema de venta de billetes y gestión operativa mediante una alianza estratégica con Hitit](https://ahoraeg.com/economia/empresa/2026/12/09/ceiba-intercontinental-moderniza-su-sistema-de-venta-de-billetes-y-gestion-operativa-mediante-una-alianza-estrategica-con-hitit/)** — AHORAEG, 9 December 2026
+
+Equatorial Guinea's national airline, CEIBA Intercontinental, has moved reservations, ticketing and accounting onto Hitit's Crane platform. The agreement runs for five years.
 
 </div>
 
@@ -393,6 +411,20 @@ Togo has invited start-ups and developers to list locally built software on BoD-
 **[BTK Bank annonce le lancement de Kridi’Bclic, sa nouvelle plateforme digitale de crédit](https://www.businessnews.com.tn/2026/12/08/btk-bank-annonce-le-lancement-de-kridibclic-sa-nouvelle-plateforme-digitale-de-credit/1432899/)** — Business News, 8 December 2026
 
 Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 December 2026. Customers can simulate, apply for and track a loan in partner shops and on their e-commerce sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecommunications sector monthly revenue</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اتصالات تونس تستعيد صدارة سوق الاتصالات في 2026](https://www.alchourouk.com/article/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-2026)** — Al Chourouk, 9 December 2026
+
+Tunisia's telecom operators and internet providers earned 334.1 million dinars in October 2026, up 6.3% on a year earlier, according to regulator data. Tunisie Telecom regained first place by revenue during 2026.
 
 </div>
 

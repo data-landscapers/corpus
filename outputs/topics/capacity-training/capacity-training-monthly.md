@@ -3,8 +3,8 @@ title: Training and skills — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MUS; MAR; NER; NGA; RWA; SEN; SLE; SOM; ZAF; TZA; TGO; TUN; ZMB; ZWE
-record: 9276540f99b7
+places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; ZMB; ZWE
+record: 38ef1e52226b
 ---
 
 # News, Nov – Dec 2026
@@ -48,9 +48,13 @@ record: 9276540f99b7
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -65,6 +69,8 @@ record: 9276540f99b7
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -325,6 +331,34 @@ Egypt's Ministry of Youth and Sports signed an agreement with Etisalat Misr and 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications ministry and Egypt Public Libraries Fund digital development memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الاتصالات وصندوق مكتبات مصر العامة يوقعان مذكرة تفاهم لتعزيز التنمية الرقمية](https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%85%D9%83%D8%AA%D8%A8%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2/7648641)** — Youm7, 9 December 2026
+
+Egypt's ICT ministry and the Egypt Public Libraries Fund signed a three-year renewable agreement on 2 December 2026. Library branches will host digital skills, e-learning and digital citizenship programmes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Localised training guides on technology-facilitated violence against women and girls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الاتصالات: تدريب الكوادر المعنية على مواجهة العنف الإلكتروني ضد النساء والفتيات](https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1/7649374)** — Youm7, 9 December 2026
+
+Egypt's communications ministry joined a UN Population Fund workshop on 3 December 2026. It adopted adapted training guides on technology-facilitated violence against women and girls. They are meant for service providers, including women's support units and clinics.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -475,6 +509,21 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI and Digital Transformation in Government course, Kenya School of Government</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Let us not only embrace AI, but also be ready for its risks](https://nation.africa/kenya/blogs-opinion/blogs/let-us-not-only-embrace-ai-but-also-be-ready-for-its-risks-11242350)** — Daily Nation, 7 December 2026
+
+Kenya's Defence Principal Secretary, Patrick Mariru, argues in an opinion article that the country should adopt AI while preparing for its risks. He calls for wide AI literacy, personal care over digital safety and clear institutional rules with human oversight. He notes an ambition to give 20,000 public officials digital and AI skills by 2027.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -486,6 +535,14 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[CBL, Mojaloop Foundation Launch Hackathon to Build Liberian Fintech Talent](https://liberianinvestigator.com/cbl-mojaloop-accelerator-hackathon-liberian-youth-digital-payments/)** — The Liberian Investigator, 2 December 2026
 
 The Central Bank of Liberia and the Mojaloop Foundation launched the Mojaloop In-Country Accelerator and Hackathon Program, reported on 2 December 2026. Developers, students and entrepreneurs will receive technical training and mentorship on open-source payment technology. The Executive Governor said modernising the financial sector requires a skilled domestic workforce.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Saamoi Seeks Local Expertise to Drive Liberia’s Digital Payment System](https://www.liberianobserver.com/news/saamoi-seeks-local-expertise-to-drive-liberia-s-digital-payment-system/article_61727852-3271-4469-8ded-68a223837345.html)** — Liberian Observer, 9 December 2026
+
+Liberia's central bank governor, Henry Saamoi, called on local developers to build and maintain the country's digital payment systems. He spoke at the close of a Mojaloop hackathon held from 1 to 8 December 2026. One team's prototype for government service payments is to be shown to the President.
 
 </div>
 
@@ -532,6 +589,36 @@ Yas Madagascar certified the first 150 women entrepreneurs from its free digital
 **[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
 
 MHUB graduated 40 youth leaders from the third cohort of its Going Beyond programme, reported on 28 November 2026. Graduates train other young people in digital business skills, with support from Digital Opportunity Trust and the Mastercard Foundation. MHUB says the three cohorts have reached more than 7,500 young people. Competitive seed grants of up to USD 500 are available.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial intelligence in University of Nouakchott degree programmes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Organisation de la quatrième édition du colloque scientifique sur l’économie mauritanienne](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/208982-Organisation-de-la-quatri%C3%A8me-%C3%A9dition-du-colloque-scientifique-sur-l%E2%80%99%C3%A9conomie-mau)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
+
+The University of Nouakchott opened a three-day colloquium on the digital economy and artificial intelligence on 8 December 2026. A faculty dean said the university's strategic plan would bring AI into its licence and master's programmes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral commission prebunking training for journalists</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Organisation d’un atelier de renforcement des capacités des journalistes en matière de « pré-bunking » contre la désinformation](https://ami.mr/category/M%C3%A9dias-et-journalisme/article/208919-Organisation-d%E2%80%99un-atelier-de-renforcement-des-capacit%C3%A9s-des-journalistes-en-mati)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
+
+Mauritania's electoral commission held a workshop in Nouakchott to train journalists to pre-empt disinformation with the help of AI. The UN Development Programme and Spain's development agency were partners.
 
 </div>
 
@@ -625,6 +712,23 @@ A study of 588 Moroccan teachers found university staff more willing than second
 **[Al Akhawayn mobilise le MIT et UC Berkeley pour la cybersécurité en Afrique](https://www.infomediaire.net/the-global-clinic-africa-al-akhawayn-cybersecurite/)** — Infomediaire, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Al Akhawayn University launched a cybersecurity clinic initiative for Africa with a consortium co-led by MIT and UC Berkeley. Teams of Moroccan, sub-Saharan and American students are to help African organisations that have limited means to protect themselves.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SaferCyber Phase II youth cyber-resilience programme</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[UNODC launches initiative to strengthen cyber resilience  among youth in Mozambique](https://clubofmozambique.com/news/unodc-launches-initiative-to-strengthen-cyber-resilience-among-youth-in-mozambique/)** — Club of Mozambique, 9 December 2026
+
+The UN Office on Drugs and Crime has launched the second phase of SaferCyber in Mozambique, sponsored by Tether. It is to train 300 young people around Maputo on cyber fraud and digital finance. The project runs from December 2026 to July 2027.
 
 </div>
 
@@ -900,6 +1004,34 @@ The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovate4DigiJobs youth digital skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda Targets 500,000 Young People for Advanced ICT Skills](https://www.ktpress.rw/2026/12/rwanda-targets-500000-young-people-for-advanced-ict-skills/)** — KT Press, 8 December 2026
+
+Rwanda's Innovate4DigiJobs programme, backed by the ILO and Luxembourg, has trained 1,446 young people through nine institutions. Of these, 72 moved into internships and 17 into direct jobs. The national strategy targets 500,000 young people with advanced ICT skills.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI in TVET teacher initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI training equips 200 TVET teachers for modern classrooms](https://www.newtimes.co.rw/article/41078/news/featured/ai-training-equips-200-tvet-teachers-for-modern-classrooms)** — The New Times, 9 December 2026
+
+The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assisted teaching on 8 December 2026. Most of 102 surveyed had since used an AI tool, though many cited unstable internet and subscription costs as barriers.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1108,6 +1240,22 @@ Young innovators from UniPods in South Africa, Rwanda, Malawi, Zambia and Togo a
 **[From learning to earning: MTN SA Foundation celebrates 743 digital skills graduates](https://www.itweb.co.za/article/from-learning-to-earning-mtn-sa-foundation-celebrates-743-digital-skills-graduates/O2rQGMAE1LWMd1ea)** — ITWeb South Africa, 8 December 2026
 
 The MTN SA Foundation reported that 743 unemployed young people graduated from its six-month digital skills programme in 2026. Training covered AI, cybersecurity, data analytics and systems development. The programme has reached more than 2,500 young people since 2023.
+
+</div>
+
+</div>
+
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rumbek University of Science and Technology technology hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rumbek University Unveils Plans to Introduce AI, Cybersecurity Programmes](https://thedawn.com.ss/?p=1562)** — The Dawn, 8 December 2026
+
+Rumbek University of Science and Technology in South Sudan plans programmes in AI, cybersecurity and computer engineering. They will centre on a 23-space technology hub donated by a presidential envoy and due within eight months.
 
 </div>
 

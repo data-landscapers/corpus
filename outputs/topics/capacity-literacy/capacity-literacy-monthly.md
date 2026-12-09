@@ -3,8 +3,8 @@ title: Literacy — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: capacity.literacy
-places: BFA; CIV; COD; GMB; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
-record: 41b20820ee6f
+places: BFA; CIV; COD; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
+record: a9c89b14c658
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 41b20820ee6f
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -154,6 +156,22 @@ GICTA opened a two-week training programme in AI and software engineering for go
 
 </div>
 
+
+</div>
+
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Senior high school smart classroom blocks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government inaugurates smart classroom block at NAVASCO](https://www.graphic.com.gh/news/general-news/ghana-news-government-inaugurates-smart-classroom-block-at-navasco.html)** — Graphic Online, 8 December 2026
+
+Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School. It is the country's third such block. It was built with KATON, whose country manager said all pre-tertiary students are on its learning system.
+
+</div>
 
 </div>
 
@@ -312,6 +330,14 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
+
+</div>
+
 </div>
 
 ## Sierra Leone
@@ -373,6 +399,20 @@ The government's Agence Togo Digital announced on 18 November 2026 a pilot progr
 **[Financial services must go beyond deposits and withdrawals, says BoU](https://www.monitor.co.ug/uganda/news/national/financial-services-must-go-beyond-deposits-and-withdrawals-says-bou-5668828)** — Daily Monitor (Uganda), 12 November 2026
 
 Bank of Uganda Deputy Governor Augustus Nuwagaba spoke at the Annual Financial Inclusion and Financial Literacy Forum in Kampala on 12 November 2026. He cited an overall inclusion rate of 81% from the FinScope 2023 survey. He named three priorities. They were financial literacy and consumer protection, digital innovation and inclusive infrastructure, and financing for productive growth.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNATU laptop scheme for teachers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNATU Plans To Distribute 10,000 Laptops To Teachers In Digital Education Drive](https://nilepost.co.ug/news/393729/unatu-plans-to-distribute-10000-laptops-to-teachers-in-digital-education-drive)** — Nile Post, 9 December 2026
+
+Uganda's national teachers' union plans to buy an initial 10,000 laptops for members to pay for in subsidised instalments. It has asked the finance ministry to exempt them from tax.
 
 </div>
 

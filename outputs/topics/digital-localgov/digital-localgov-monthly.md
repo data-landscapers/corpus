@@ -3,8 +3,8 @@ title: Digitalisation of sub-national government — News, November – December
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SOM; SDN; UGA
-record: 0e456e73ed93
+places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SOM; ZAF; SDN; UGA
+record: d13c689a2461
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: 0e456e73ed93
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -340,6 +342,20 @@ The steering committee for digitising the town hall of Bamako's Commune V met on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital payment at civil registry centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[État civil : La plateforme TRESORPAY pour mieux sécuriser les recettes](https://lessor.ml/posts/etat-civil-la-plateforme-tresorpay-pour-mieux-securiser-les-recettes-6b1916d58b68b)** — L'Essor, 9 December 2026
+
+L'Essor reports on the TresorPay platform for collecting civil registry revenue in Mali. Digitisation has raised 275 million CFA francs for town halls in the Bamako District since July 2024. Tablets are intended to improve collection and tracing of the money.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -495,6 +511,36 @@ Galaxy Backbone delivered automated legislative chambers for the Zamfara State H
 **[Galmudug Launches eBusiness System to Streamline Business Registration and Licensing](https://sonna.so/en/article/Galmudug-Launches-eBusiness-System-to-Streamline-Business-Registration-and-Licensing)** — SONNA, 5 December 2026
 
 The leader of Somalia's Galmudug State launched an electronic business registration and licensing system in Dhusamareb, reported by SONNA on 5 December 2026. It creates an official database of businesses operating in the state. The federal commerce minister attended, and the state is also implementing an investment law.
+
+</div>
+
+</div>
+
+## South Africa
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">City of Cape Town digital forensic laboratory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[City gets future-fit to tackle rapidly growing AI and digital tech aiding corruption and fraud](https://www.capetown.gov.za/media-and-news/city-gets-future-fit-to-tackle-rapidly-growing-ai-and-digital-tech-aiding-corruption-and-fraud/)** — City of Cape Town, 9 December 2026
+
+The City of Cape Town said on 9 December 2026 that it has set up a digital forensic laboratory. It is also building data analytics to detect fraud early, with machine learning and AI as later steps.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gauteng smart traffic-light camera system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WATCH: Taxi driver left baffled as smart traffic cameras track him](https://www.citizen.co.za/news/watch-taxi-driver-left-baffled-as-mec-tracks-him-using-smart-traffic-cameras/)** — The Citizen, 9 December 2026
+
+Gauteng's roads department is piloting traffic lights with steerable cameras, microphones and speakers that track vehicles and capture registrations. In a demonstration on 7 December 2026, a parked taxi's owner was traced in about eight minutes. An AI facial recognition feature is under development, and the department says privacy law would need to be addressed.
 
 </div>
 

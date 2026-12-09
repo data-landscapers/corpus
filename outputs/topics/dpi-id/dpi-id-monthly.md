@@ -3,8 +3,8 @@ title: Digital Identity and CRVS — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: dde8ab30ff70
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
+record: 5a5074e970bf
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: dde8ab30ff70
 <a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -378,6 +380,22 @@ Every returnee passing through the IOM transit centre in Addis Ababa now leaves 
 
 </div>
 
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign residents on the immigration directorate's files</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration clandestine : Edgard Moukoumbi face au défi des 900 000 étrangers en situation irrégulière](https://www.gabonreview.com/immigration-clandestine-edgard-moukoumbi-face-au-defi-des-900-000-etrangers-en-situation-irreguliere/)** — GabonReview, 9 December 2026
+
+Gabon's interior minister said a World Bank loan will fund a biometric register that enrols both citizens and foreigners. Immigration files cover about 300,000 of some 1.2 million foreigners in the country.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -618,6 +636,14 @@ Nigeria's aviation ministry unveiled the V-Pass facial-verification system, link
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
+
+Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -773,6 +799,21 @@ The head of Senegal's civil registration agency, ANEC, said on 5 December 2026 t
 
 </div>
 
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity card production</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ruée vers l’acte d’extrait de naissance et la copie littérale](https://lesoleil.sn/societe/ruee-vers-lacte-dextrait-de-naissance-et-la-copie-litterale/)** — Le Soleil, 9 December 2026
+
+Senegal's renewal of expiring biometric identity cards has led to queues for birth extracts at Dakar's main civil registry. Le Soleil reports repeated visits and renewed calls to computerise civil registration.
+
+</div>
 
 </div>
 
@@ -1056,6 +1097,20 @@ Internal Affairs Minister Ephraim Kamuntu told Parliament on 18 November 2026 th
 **[Uganda Establishes National Root Certification Authority for Secure Digital Services](https://techafricanews.com/2026/11/19/uganda-establishes-national-root-certification-authority/)** — Tech Africa News, 19 November 2026
 
 Uganda's National Information Technology Authority completed the key-generation and signing ceremony for its national public key infrastructure, reported on 19 November 2026. The ceremony created a National Root Certification Authority and an issuing authority under the UDAP-GovNet project. It is the basis for verifiable electronic signatures. The ceremony date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Voluntary surrender of national ID cards held by refugees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIRA Gives Refugees Six Months to Surrender Illegally Obtained National IDs](https://nilepost.co.ug/news/393549/nira-gives-refugees-six-months-to-surrender-illegally-obtained-national-ids)** — Nile Post, 8 December 2026
+
+Uganda's identification authority will let refugees surrender illegally obtained national ID cards free of charge from 1 January to 30 June 2027. Each card handed in gets a cancellation notice, and the holder's registration status is reviewed.
 
 </div>
 

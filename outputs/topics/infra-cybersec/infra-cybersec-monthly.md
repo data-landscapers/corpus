@@ -3,8 +3,8 @@ title: Cybersecurity — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: infra.cybersec
-places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZWE
-record: da7d649d0052
+places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZWE
+record: 11ab1f3d387a
 ---
 
 # News, Nov – Dec 2026
@@ -41,6 +41,8 @@ record: da7d649d0052
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -717,6 +719,22 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 **[Tripoli Government Delegation Holds Economic and Security Talks in DC](https://libyaherald.com/2026/11/high-level-tripoli-government-delegation-to-washington-dc-holds-several-key-meetings)** — Libya Herald, 27 November 2026
 
 A delegation of the Tripoli government held talks in Washington. They discussed a cybersecurity cooperation framework between Libya's National Cybersecurity Authority and the US State Department. It covers threat monitoring, incident response and training. With the IMF, they discussed unifying Libya's two banking clearing and payment systems.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry suspension of staff internet access</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministeran’ny toe-karena : Natsahatra vonjimaika ny fidirana internet](https://midi-madagasikara.mg/ministeranny-toe-karena-natsahatra-vonjimaika-ny-fidirana-internet/)** — Midi Madagasikara, 9 December 2026
+
+Madagascar's economy and finance ministry suspended general internet access on headquarters computers from 7 December 2026, citing rising cyberattacks. Email, intranet and business applications remain available, and no end date has been set.
 
 </div>
 

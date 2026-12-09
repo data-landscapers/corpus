@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: tech.innovate
 places: BEN; BFA; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
-record: ca404b63ee20
+record: 03ddc5a5164e
 ---
 
 # News, Nov – Dec 2026
@@ -476,6 +476,20 @@ Calculate Fuel, a Nairobi startup launched in 2026, estimates a trip's fuel cost
 **[Zuri Health buys back early investors’ stakes in rare healthtech exit](https://techcabal.com/2026/12/08/zuri-health-exit/)** — TechCabal, 8 December 2026
 
 Nairobi digital health start-up Zuri Health is using its profits to buy back early investors' stakes, TechCabal reported in December 2026. It bought out DOB Equity in 2025 and has since repurchased most of two other investors' holdings. Its chief executive puts annual revenue above US$3 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Konza Technopolis</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Scaling smart cities and economic opportunity](https://nation.africa/kenya/blogs-opinion/blogs/scaling-smart-cities-and-economic-opportunity--11244812)** — Daily Nation, 9 December 2026
+
+The chief executive of Konza Technopolis writes that the Kenyan smart city's first-phase infrastructure is complete and open to investors. He cites its Tier III national data centre and more than 80 approved investors.
 
 </div>
 

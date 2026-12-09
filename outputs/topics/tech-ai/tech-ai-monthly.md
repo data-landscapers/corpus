@@ -3,8 +3,8 @@ title: AI — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: tech.ai
-places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: cdfbdc7a60fe
+places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: e81e44f84feb
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: cdfbdc7a60fe
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
@@ -63,6 +65,8 @@ record: cdfbdc7a60fe
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -577,6 +581,14 @@ Ghana's interior minister said the TraffiTech-GH system recorded 13,699 offences
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Road crashes fell 29.6% in November after TraffiTech-GH rollout – Muntaka](https://www.myjoyonline.com/road-crashes-fell-29-6-in-november-after-traffitech-gh-rollout-muntaka/)** — MyJoyOnline, 9 December 2026
+
+Ghana's interior minister told Parliament that road crashes fell 29.6% in November 2026 against November 2025. This was the first month of the TraffiTech-GH automated enforcement system. It logged over 100,000 offences, but only about 26% of fines had been paid.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -602,6 +614,20 @@ AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI de
 **[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
 
 The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Security Authority, with WHO and UNDP support, has held community discussions in the Western Region in 2026. The topics were digital health literacy, digital rights and responsible AI use. The sessions are part of a project on using AI to improve health outcomes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Africa applied AI lab</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google's Accra AI Hub reaches more than 11,000 people in first year as ten African AI startups pitch investors in Ghana](https://techreviewafrica.com/news/8739/googles-accra-ai-hub-reaches-more-than-11000-people-in-first-year-as-ten-african-ai-startups-pitch-investors-in-ghana)** — Tech Review Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Google said its AI Community Centre in Accra received more than 11,000 visitors in its first year. The centre also hosted the first demonstration day of Google's African applied AI lab, with ten start-ups.
 
 </div>
 
@@ -839,6 +865,23 @@ Madagascar's customs service runs an e-Tariff platform and a round-the-clock cha
 **[Madagascar et l’OMCIA : un engagement renforcé dans le développement de l’intelligence artificielle](https://www.assemblee-nationale.mg/fr/article/madagascar-et-lomcia-un-engagement-renforce-dans-le-developpement-de-lintelligence-artificielle/)** — Assemblée nationale de Madagascar, 8 December 2026
 
 Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the agreement founding the World AI Cooperation Organization. China initiated the body, and 29 countries signed the agreement in Shanghai on 16 July 2026.
+
+</div>
+
+</div>
+
+## Malawi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TNM GPU installation in its data centres</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Forex, power shortages threaten Malawi’s AI ambitions](https://malawi24.com/2026/12/09/forex-power-shortages-threaten-malawis-ai-ambitions/)** — Malawi24, 9 December 2026
+
+Malawi's ICT minister said AI ambitions are threatened. The causes named were foreign exchange shortages, unreliable power and weak digital infrastructure. At the same Lilongwe summit, TNM said it plans graphics processors for its data centres by July 2027.
 
 </div>
 
@@ -1371,6 +1414,23 @@ Netcare said in December 2026 that more than 1,000 of its clinicians use AI to t
 
 </div>
 
+## South Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial-intelligence strategy or programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[East Africa moves to deliver an integrated digital future (EAC Digital Transformation and AI Strategies)](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships)** — East African Community, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+The East African Community launched its regional digital transformation and AI strategies at a forum in Dar es Salaam on 7 and 8 December 2026. Tanzania announced Jamii LLM, Jamii App and Jamii Pay. Eligible digital projects can seek support through an EAC acceleration mechanism to become ready for investment.
+
+</div>
+
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1398,6 +1458,20 @@ Sudan's Data and Artificial Intelligence Authority is building a shared AI labor
 **[Tanzania appoints University of Dodoma as national artificial intelligence coordination centre](https://ideatv.live/2026/12/06/tanzania-appoints-university-of-dodoma-as-national-artificial-intelligence-coordination-centre/)** — IDEA Television, 6 December 2026
 
 Tanzania has designated the University of Dodoma as its national artificial intelligence node, to coordinate AI training and work with institutions across the East African Community. The university's new AI engineering degree enrolled 103 students in its first year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Workforce exposure to generative AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI readiness important to Tanzania’s $1 trillion ambition](https://www.thecitizen.co.tz/tanzania/news/national/ai-readiness-important-to-tanzania-s-1-trillion-ambition-11244244)** — The Citizen, 9 December 2026
+
+The World Bank's Africa chief economist, Andrew Dabalen, discussed AI readiness at a Dar es Salaam lecture on 8 December 2026. The Bank estimates that 98% of Tanzania's workforce is in jobs with low exposure to generative AI. He cautioned that low exposure does not mean safety from disruption.
 
 </div>
 

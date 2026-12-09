@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: gov.regional
 places: BEN; BWA; BFA; BDI; CMR; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 3a602ad6f323
+record: 1df04ac86f70
 ---
 
 # News, Nov – Dec 2026
@@ -847,6 +847,14 @@ Cloud Innovation rejected AFRINIC's demand, made through the receiver's notice o
 **[AFRINIC issues deepen as Cloud Innovation sues directors, seeks $5m damages over appointments](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html)** — ITREALMS, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed on 27 November 2026, challenging the appointment of AFRINIC directors. It claims US$5 million from eight defendants. The claim has not been decided.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cloud Innovation loses its appeal over AFRINIC’s board election in Mauritius](https://www.afrodig.org/mauritius-cloud-innovation-appeal-afrinic-election-en/)** — AfroDIG, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Supreme Court of Mauritius on 8 December 2026 dismissed, with costs, Cloud Innovation's appeal over AFRINIC's board election. The appeal challenged a September 2025 order letting the Electoral Commissioner supervise the vote. The receiver's application for discharge and a winding-up petition are still undecided.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 14119d74a8c1
+record: 455b9bc065eb
 ---
 
 # News, Nov – Dec 2026
@@ -689,6 +689,14 @@ Ethio telecom has extended 5G to 10 more cities, bringing coverage to 43 Ethiopi
 **[Ethio Telecom Extends 4G LTE Advanced Coverage to 17 Towns](https://techafricanews.com/2026/12/01/ethio-telecom-extends-4g-lte-advanced-coverage-to-17-towns/)** — Tech Africa News, 1 December 2026
 
 Ethio telecom extended 4G LTE Advanced coverage to 17 more towns in southern and central Ethiopia, reported on 1 December 2026. Its 2026/27 plan raises 4G sites from 6,924 to 11,014. It also raises population coverage from 82.23 percent to 95 percent.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio Telecom Extends 4G LTE-Advanced Coverage to 33 More Ethiopian Towns](https://techafricanews.com/2026/12/09/ethio-telecom-extends-4g-lte-advanced-coverage-33-ethiopian-towns/)** — Tech Africa News, 9 December 2026
+
+Ethio telecom has extended 4G LTE-Advanced service to 33 more towns in southern and south-western Ethiopia. They include Dilla, Yirgacheffe and Bule Hora in the coffee-growing belt.
 
 </div>
 
@@ -1507,6 +1515,34 @@ MTC is discussing possible fibre collaboration with the power utility NamPower. 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Low earth orbit satellite broadband service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTC Enhances Namibia’s Mobile Network with Twoobii-OneWeb LEO Satellite Backhaul](https://spacewatchafrica.com/mtc-enhances-namibias-mobile-network-with-twoobii-oneweb-leo-satellite-backhaul/)** — Space Watch Africa, 9 December 2026
+
+Namibia's MTC has moved remote mobile sites from older satellite links to a low-Earth-orbit service using OneWeb. The supplier, Q-KON, reports speeds of 100 Mbps per site and latency below 50 milliseconds.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Oryx Fibre open-access coast-to-Windhoek fibre route</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oryx Fibre opens coast link](https://www.we.com.na/mw-main/oryx-fibre-opens-coast-link-NMH023204-3015-28596)** — Windhoek Express, 9 December 2026
+
+Oryx Fibre Infrastructure launched a wholesale, open-access fibre route in Namibia on 8 December 2026. It runs along the railway reserve from the submarine cable landing station at Swakopmund to data centres in Windhoek.
+
+</div>
+
+</div>
+
 ## Niger
 
 <div class="monthly-story" markdown="1">
@@ -1758,6 +1794,14 @@ Nigeria held a groundbreaking in Abuja on 7 December 2026 for Project BRIDGE, it
 **[EOI - Knowledge Exchange Coordinator (D-VIBE) - PITD](https://www.afdb.org/en/consultants/eoi-knowledge-exchange-coordinator-vibe-pitd-99246)** — African Development Bank, 8 December 2026
 
 The African Development Bank is recruiting a junior consultant in Abidjan to coordinate knowledge exchange for Nigeria's D-VIBE fibre project, also known as Project BRIDGE. The role links the project's implementation unit with peers and partners. Applications close on 15 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG begins South-West rollout of 90,000km fibre optic project](https://punchng.com/fg-begins-south-west-rollout-of-90000km-fibre-optic-project/)** — Punch, 9 December 2026
+
+Nigeria broke ground on 9 December 2026 on the South-West section of Project Bridge, at Odeda in Ogun State. The project is a planned 90,000 km open-access fibre network.
 
 </div>
 
@@ -2216,6 +2260,20 @@ MTN South Sudan says it has reached five million customers. The operator said it
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile network coverage, all technologies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+The East African Community's new digital and AI strategies raise questions about South Sudan's readiness. A March 2026 national report estimated internet use at 13.2% and mobile coverage at 45.3%. It put a 5 GB monthly data package at 22.8% of average income.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2365,6 +2423,28 @@ Tanzania's communications regulator and the International Telecommunication Unio
 **[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and broadband subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatoire du marché des communications électroniques, tableau de bord au 3eme trimestre 2026](https://arcep.tg/wp-content/uploads/2026/12/Obs-marches_T3-2026.pdf)** — ARCEP Togo, 7 December 2026
+
+Togo's regulator ARCEP counted 10,795,920 active mobile numbers in the third quarter of 2026, a penetration rate of 121.9%. Mobile broadband subscriptions rose 3% on the previous quarter to 5,889,355. Fibre-to-the-home subscriptions fell 1% over the quarter but were 14% higher than a year earlier.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Narrows Gap With Canalbox in Fiber Broadband Market](https://www.togofirst.com/en/telecom/0812-20892-yas-narrows-gap-with-canalbox-in-fiber-broadband-market)** — Togo First, 8 December 2026
+
+Togo's home fibre subscriptions fell 1.2% in the third quarter of 2026 to 151,597, according to regulator data reported by Togo First. Canalbox lost 2,388 lines and Yas Togo gained 486. It was the second quarterly fall of the year.
 
 </div>
 
@@ -2571,6 +2651,20 @@ Zimbabwe's ICT minister Tatenda Mavetera called on 7 December 2026 in Harare for
 **[Zimbabwe makes major demand as Starlink prepares 2027 expansion](https://www.thesouthafrican.com/technology/zimbabwe-makes-major-demand-as-starlink-prepares-2027-expansion/)** — The South African, 7 December 2026
 
 Zimbabwe's ICT minister, Tatenda Mavetera, said the government has asked Starlink to set up a local point of presence. Data would be stored locally and open to checks. Starlink is preparing a ground station in the country for the first quarter of 2027. Ministry figures put its subscribers above 104,000 in the second quarter of 2026, about 20% up on the first.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Largest operator's customers with 4G or 5G access</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Econet says it needs $500 million to migrate 5mln customers to 4G, 5G](https://newsday.co.zw/article/econet-says-it-needs-500-million-to-migrate-5mln-customers-to-4g-5g)** — NewsDay, 9 December 2026
+
+Econet Wireless Zimbabwe says it needs US$500 million over three years to move about five million customers from 2G and 3G to 4G and 5G. Its group chief executive said 60% of customers are now on 4G or 5G.
 
 </div>
 

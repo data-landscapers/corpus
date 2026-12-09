@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 7f6116b61bf7
+record: 811d794eea98
 ---
 
 # News, Nov – Dec 2026
@@ -431,6 +431,23 @@ UBA Cameroun told customers it now applies a special charge of FCFA 4 per transa
 
 </div>
 
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ethiopian Airlines FlyGate ticket payment through Ecobank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transport aérien : Ethiopian Airlines connecte FlyGate aux canaux de paiement d’Ecobank](https://leconomie.info/article/transport-aerien-ethiopian-airlines-connecte-flygate-aux-canaux-de-paiement-decobank)** — Le quotidien L'Economie, 8 December 2026
+
+Ethiopian Airlines has linked its FlyGate booking platform to Ecobank's payment channels in Cameroon. From 7 December 2026 customers can pay for tickets in CFA francs by mobile, online or at a branch. Fees and integration costs were not disclosed.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -442,6 +459,20 @@ UBA Cameroun told customers it now applies a special charge of FCFA 4 per transa
 **[Clientes do BCN já podem abrir contas sem se deslocar a um balcão](https://www.anacao.cv/noticia/2026/12/07/clientes-do-bcn-ja-podem-abrir-contas-sem-se-deslocar-a-um-balcao/)** — A Nacao, 7 December 2026
 
 Banco Cabo-verdiano de Negócios launched account opening over WhatsApp on 7 December 2026. Customers no longer need to visit a branch to open an account.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BVC government debt auction platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BVC lança nova plataforma de investimento em títulos da dívida pública](https://expressodasilhas.cv/economia/2026/12/09/bvc-lanca-nova-plataforma-de-investimento-em-titulos-da-divida-publica/105886)** — Expresso das Ilhas, 9 December 2026
+
+Cabo Verde's stock exchange presented a new auction platform for government debt on 9 December 2026. It is due to start in January 2027 and will let individual savers bid from mobile devices.
 
 </div>
 
@@ -1141,6 +1172,20 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines on Operations of Electronic Payment Channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Address mobile money payment surcharges – CUTS to BoG](https://www.myjoyonline.com/address-mobile-money-payment-surcharges-cuts-to-bog/)** — MyJoyOnline, 8 December 2026
+
+CUTS International Accra wants the Bank of Ghana to investigate merchants who surcharge mobile money payments by 1% to 2%. It says the Bank's electronic payment guidelines bar surcharges. It asks for clarity on how they apply to mobile money.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1746,6 +1791,20 @@ Samsung Pay launched in Morocco on 5 November 2026 using Mastercard's tokenisati
 **[UnionPay Expands Contactless Payment Acceptance to 80,000 POS Terminals in Morocco](https://techafricanews.com/2026/12/02/unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco/)** — Tech Africa News, 2 December 2026
 
 UnionPay International and Morocco's Centre Monétique Interbancaire announced on 2 December 2026 that UnionPay cardholders can pay contactless at more than 80,000 point-of-sale terminals in the country. Payment is by tapping a physical card or using UnionPay Mobile Pay. Hotels, restaurants, retail outlets and airport duty-free shops are covered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cash in circulation and card use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ضيق هوامش الربح ومخاوف التضريب يكبحان رقمنة معاملات "مول الحانوت"](https://www.hespress.com/%d8%b6%d9%8a%d9%82-%d9%87%d9%88%d8%a7%d9%85%d8%b4-%d8%a7%d9%84%d8%b1%d8%a8%d8%ad-%d9%88%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d8%a7%d9%84%d8%aa%d8%b6%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%a8%d8%ad%d8%a7%d9%86-1852146.html)** — Hespress, 8 December 2026
+
+Moroccan neighbourhood grocers are resisting electronic payment, Hespress reports. They cite thin margins, service costs and fear of tax scrutiny. Cash outside banks reached MAD 549.59 billion in September 2026, up 17.5% in a year.
 
 </div>
 
@@ -2670,6 +2729,20 @@ Bank of Uganda data reported on 20 November 2026 show 62.12 million registered m
 **[Interswitch and Pesapal Expand Payment Interoperability and Verve Card Acceptance in Uganda](https://www.pesapal.com/blog/interswitch-and-pesapal-expand-payment-interoperability-and-verve-card-acceptance-in-uganda)** — Pesapal, 24 November 2026
 
 Pesapal joined the Interswitch switching network in Uganda, announced on 24 November 2026. Its card transactions now route locally to more than 19 banks and non-banks on Interswitch. Over 4,900 merchant locations can accept Verve cards, including those issued in Nigeria, Kenya and the Gambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Quick Loan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We Promise to Behave! Ugandans Plead Online as Airtel’s Quick Loan Goes Silent](https://nilepost.co.ug/business/393406/we-promise-to-behave-ugandans-plead-online-as-airtels-quick-loan-goes-silent)** — Nile Post, 8 December 2026
+
+Airtel Uganda's Quick Loan mobile credit service had been disrupted for several days by 8 December 2026. Borrowers who had repaid could not get new loans. Airtel acknowledged a technical problem but gave no cause or restoration date.
 
 </div>
 

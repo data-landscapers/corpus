@@ -3,8 +3,8 @@ title: Rural digital data capture — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: digital.rural
-places: BDI; ETH; MOZ; NGA; TZA; UGA; ZMB; ZWE
-record: 83d1ef281973
+places: BDI; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
+record: 70a6cbfb76c3
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 83d1ef281973
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -54,6 +56,30 @@ SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in 
 **[Ethiopia targets four million farmers for digital registration by 2028](https://capitalethiopia.com/2026/11/08/ethiopia-targets-four-million-farmers-for-digital-registration-by-2028/)** — Capital Newspaper (Ethiopia), 8 November 2026
 
 Ethiopia's Agricultural Transformation Institute has enrolled nearly one million farmers in its Fayda-linked profile register, Capital reported on 8 November 2026. It targets four million by 2028, out of about 20 million farmers. Data is shared with lenders only with the farmer's consent.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zipline drone delivery of medical supplies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données personnelles : Zipline veut se conformer aux exigences de l’APDPVP avant son implantation au Gabon](https://www.gabonreview.com/donnees-personnelles-zipline-veut-se-conformer-aux-exigences-de-lapdpvp-avant-son-implantation-au-gabon/)** — GabonReview, 9 December 2026
+
+Gabon's data protection authority heard the drone delivery firm Zipline on 8 December 2026 about safeguards for patient data. Zipline says it tracks deliveries with anonymised QR codes and holds no patient data. No decision on deployment has been taken.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé : Bientôt des médicaments livrés par drones au Gabon ?](https://www.gabonreview.com/sante-bientot-des-medicaments-livres-par-drones-au-gabon/)** — GabonReview, 9 December 2026
+
+Zipline, a US company, has proposed drone delivery of blood, vaccines and medicines in Gabon. It met the digital economy minister on 8 December 2026. The government sees a health benefit but wants costs examined, as about 90% live in towns.
 
 </div>
 

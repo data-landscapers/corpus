@@ -3,8 +3,8 @@ title: Access to services — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: include.access
-places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: e795911c3564
+places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 4602e82803d9
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: e795911c3564
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -329,6 +331,20 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Momentous Pilot Fund for assistive-technology startups</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Assistive Technologies for Disability Trust and the Judith Neilson Foundation have launched a US$500,000 pilot fund. It will invest in up to five early-stage African startups building digital solutions for disabled people, with technical assistance alongside the money.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -400,6 +416,22 @@ The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget 
 **[Amélioration de la Participation des Jeunes aux processus de Gouvernance et de prise de décision politique : La Ministre Oumou SALL SECK lance un projet dédié](https://gouvernement.ml/amelioration-de-la-participation-des-jeunes-aux-processus-de-gouvernance-et-de-prise-de-decision-politique-la-ministre-oumou-sall-seck-lance-un-projet-dedie/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
 
 Mali's Ministry of National Entrepreneurship, Employment and Vocational Training launched a youth governance project in Bamako on 2 December 2026, with the Alliance for a Green Revolution in Africa. It covers training for youth organisations on national policies. Two digital platforms and market information systems are among the planned components.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital public service centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kiffa: le secrétaire général du ministère de la Transformation numérique supervise l'inauguration de l'espace numérique](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/208984-Kiffa:-le-secr%C3%A9taire-g%C3%A9n%C3%A9ral-du-minist%C3%A8re-de-la-Transformation-num%C3%A9rique-supervi)** — Agence Mauritanienne d'Information (AMI), 8 December 2026
+
+Mauritania's digital transformation ministry opened a GIZ-supported digital space in Kiffa, in Assaba, on 8 December 2026. Residents can use government platforms there, get help with administrative documents and receive basic digital training.
 
 </div>
 

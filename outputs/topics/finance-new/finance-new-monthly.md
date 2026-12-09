@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: finance.new
 places: DZA; BEN; BFA; COG; CIV; DJI; COD; EGY; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; ZAF; SDN; TZA
-record: 4f1e9c1a7573
+record: 9d12224403f9
 ---
 
 # News, Nov – Dec 2026
@@ -412,6 +412,28 @@ The EBRD project summary describes a EUR 100 million programme for the Moroccan 
 **[Aéroports : La BERD envisage un financement de 80 millions d’euros pour la digitalisation de l’ONDA](https://fnh.ma/articles/aeroports-la-berd-envisage-un-financement-de-80-millions-d-euros-pour-la-digitalisation-de-l-onda)** — Finances News Hebdo, 25 November 2026
 
 The EBRD is due to consider EUR 80 million for the digital transformation of Morocco's airports operator ONDA on 2 December 2026. The EUR 100 million programme covers 24 airports, with e-gates, cybersecurity and personal-data protection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Direct Social Benefit project, social safety nets (World Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Procurement Plan: Support to the Strengthening of Social Safety Nets for Human Development in Morocco Project (P507373), National Agency for Social Support](https://documents1.worldbank.org/curated/en/099112526082010201/pdf/P507373-9d05559a-da8c-4343-961f-bf2c47052308.pdf)** — World Bank, 25 November 2026
+
+The World Bank published a procurement plan for Morocco's National Social Support Agency. Its tables were revised on 25 November 2026. Purchases include IT equipment, Oracle database infrastructure, security and data-loss tools, and works on local offices.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[صفقات “غري أغري” بوكالة الدعم الاجتماعي](https://assabah.ma/968531.html)** — Assabah, 7 December 2026
+
+Assabah reported on 7 December 2026 that Morocco's National Social Support Agency had programmed MAD 40.1 million in purchases under a World Bank-published plan. A call centre awarded by direct contracting accounts for MAD 20.3 million. The plan also covers security monitoring, data-loss prevention, a security operations centre and cloud hosting.
 
 </div>
 

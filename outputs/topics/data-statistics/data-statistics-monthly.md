@@ -3,8 +3,8 @@ title: National statistics — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: data.statistics
-places: DZA; AGO; BWA; BFA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MWI; MLI; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TUN; UGA; ZMB; ZWE
-record: 3b81b2860394
+places: DZA; AGO; BWA; BFA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TUN; UGA; ZMB; ZWE
+record: 89286581bd31
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 3b81b2860394
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -399,6 +401,22 @@ FAO reported on 3 November 2026 that Mali published results of its 2023–24 agr
 
 </div>
 
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multiple Indicator Cluster Survey, seventh round (MICS 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Atelier de présentation des résultats de l’Enquête par grappes à indicateurs multiples (MICS) 2026](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209034-Atelier-de-pr%C3%A9sentation-des-r%C3%A9sultats-de-l%E2%80%99Enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-mul)** — Agence Mauritanienne d'Information (AMI), 9 December 2026
+
+Mauritania's statistics agency released results of its seventh Multiple Indicator Cluster Survey on 9 December 2026. The 2026 fieldwork covered about 13,702 households, with World Bank finance and UNICEF technical support.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -548,6 +566,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[Allocution du Premier Ministre Ahmadou Alhaminou Mohamed LO à l'occasion de l’ouverture des travaux du Forum international sur les données](https://primature.sn/publications/actualites/allocution-du-premier-ministre-ahmadou-alhaminou-mohamed-lo-loccasion-de)** — Primature du Senegal, 23 November 2026
 
 Senegal's Prime Minister, Ahmadou Alhaminou Mohamed Lo, opened an international data forum on 23 November 2026. His speech called for African guidelines on official statisticians' access to private big data. It also proposed a trust pact with technology firms on protecting personal data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cashew production survey (PACAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Anacarde au Sénégal : plus de dix ans sans statistiques actualisées sur la production](https://lesoleil.sn/regions/actualites-regionales-quotidiennes/anacarde-au-senegal-plus-de-dix-ans-sans-statistiques-actualisees-sur-la-production/)** — Le Soleil, 9 December 2026
+
+Senegal's first cashew production survey in more than a decade has reached a provisional report. It gives output by region, producer households and direct jobs. Estimates had been used in place of survey figures since 2013.
 
 </div>
 

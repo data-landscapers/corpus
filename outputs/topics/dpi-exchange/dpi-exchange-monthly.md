@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: 146091659912
+record: c55470a76f1a
 ---
 
 # News, Nov – Dec 2026
@@ -582,6 +582,20 @@ Nigeria's government inaugurated a technical working group on a national labour 
 **[FG Deploys Digital Security Net, Links Interior Agencies in Historic Intelligence Overhaul](https://www.thisdaylive.com/2026/12/01/fg-deploys-digital-security-net-links-interior-agencies-in-historic-intelligence-overhaul/)** — ThisDay, 1 December 2026
 
 Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking the Immigration Service, Correctional Service and Federal Fire Service on its CIMAS platform. The centre shares records in real time. Its Border Management Information System holds close to 20 million movement records covering ten years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos Smart Health Information Platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos deploys AI, digital health records to track disease and workplace hazards](https://www.vanguardngr.com/2026/12/lagos-deploys-ai-digital-health-records-to-track-disease-and-workplace-hazards/)** — Vanguard, 8 December 2026
+
+Lagos State's health commissioner said its Smart Health Information Platform has digitised almost half of public health facilities. The state intends to use the pooled records for AI-based surveillance of diseases and workplace hazards.
 
 </div>
 

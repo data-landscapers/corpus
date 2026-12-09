@@ -4,7 +4,7 @@ compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: dpi.registry
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
-record: cef4c0d178e9
+record: d2862dfdd8d3
 ---
 
 # News, Nov – Dec 2026
@@ -865,6 +865,14 @@ Senegal launched a physical and biometric audit of local-government staff on 10 
 **[Administration foncière : les Domaines et le Cadastre détachés de la DGID](https://lesoleil.sn/actualites/economie/administration-fonciere-les-domaines-et-le-cadastre-detaches-de-la-dgid/)** — Le Soleil, 5 December 2026
 
 Senegal's President signed a decree, reported in December 2026, creating a directorate for state land and the cadastre, separate from the tax directorate. Land databases and applications move to the new body under the finance ministry. It must run a digital system for tracking complaints.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal](https://www.seneweb.com/fr/news/Economie/titres-fonciers-hypotheques-et-guichet-unique-les-enjeux-economiques-de-la-nouvelle-administration-des-terres-au-senegal_n_999005894.html)** — Seneweb, 8 December 2026
+
+A Senegalese decree of 4 December 2026 creates a Directorate General of State Lands, Cadastre and Land Affairs, separating land services from the tax administration. The new body will have units for land disputes, information systems and investment support.
 
 </div>
 

@@ -3,14 +3,16 @@ title: Data Storage — News, November – December 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 subject: infra.store
-places: DZA; BWA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 51818ce794a6
+places: DZA; AGO; BWA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
+record: fa75c5c9b444
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -88,6 +90,22 @@ DZ Watch reported on 19 November 2026 that a consortium led by China Railway Con
 **[Décrets présidentiels n° 26-359, 26-362 et 26-363 : autorité nationale de certification électronique, agence nationale de développement des centres de données, agence nationale de développement des systèmes d'information et des solutions numériques](https://www.joradp.dz/FTP/jo-francais/2026/F2026081.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 22 November 2026
 
 Algeria published three presidential decrees in Journal officiel no. 81. They create agencies for data centres and for information systems and digital solutions under the digitalisation commission, and reorganise the national electronic certification authority.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commercial data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Raxio’s Angola data centre achieves Uptime Institute Tier III constructed facility certification](https://datacentresafrica.com/raxios-angola-data-centre-achieves-uptime-institute-tier-iii-constructed-facility-certification/)** — Data Centres Africa, 8 December 2026
+
+Raxio's Luanda data centre now holds Uptime Institute Tier III certification for its first phase as built. The company announced this on 8 December 2026. The USD 30 million site opened in October 2025, already certified for design.
 
 </div>
 
@@ -307,6 +325,20 @@ Kenya Engineer reported on 6 November 2026 that AMACO Energy and ARISE IIP Kenya
 **[Vodafone to triple Safaricom's data center footprint to 35MW](https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/)** — Data Center Dynamics, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-centre capacity from 9.1MW, across six facilities in Kenya and Ethiopia, to 35MW in two central data centres. The capacity is to offer sovereign AI and GPU-as-a-service. Vodafone gave no project details and no split between the two countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya-owned data embassies in East African Community states</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya in talks to share East Africa digital Infrastructure](https://www.semafor.com/article/12/09/2026/kenya-in-talks-to-share-east-africa-digital-infrastructure)** — Semafor, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Kenya's ICT minister told Semafor the country is in advanced talks with East African Community partners on sharing digital infrastructure. Kenya wants its own "data embassies" in neighbouring states as early as 2027. Six private firms are also in talks on data centres with their own green power.
 
 </div>
 
