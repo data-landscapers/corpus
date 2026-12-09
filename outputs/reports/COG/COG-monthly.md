@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: COG
-ledger_rows: 20
+ledger_rows: 21
 not_held: 6
-record: e52e1c54002f
+record: a68cbe41a60e
 ---
 
 # News, Nov – Dec 2026
@@ -33,10 +33,28 @@ record: e52e1c54002f
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital transformation Delivery Unit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo PATN: appel à manifestations d'intérêt N°09/MPTEN/PATN-UCP/SC/SFQC/2026, cabinet d'assistance technique pour la Delivery Unit](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485458)** — Ministère des Postes, des Télécommunications et de l'Économie numérique (Congo); World Bank procurement notice, 3 December 2026
+
+REOI closes 15 Dec 2026: 12-month PPP, finance and legal advice, incl. AI, interoperability, data-hosting texts.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
