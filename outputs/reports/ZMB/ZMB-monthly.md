@@ -3,9 +3,9 @@ title: Zambia — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: ZMB
-ledger_rows: 40
+ledger_rows: 42
 not_held: 27
-record: 3d439a7d32a8
+record: d37d33ae1284
 ---
 
 # News, Nov – Dec 2026
@@ -108,6 +108,14 @@ Zambia's government plans to bring nine Bills for first reading between 7 and 18
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Government introduces five bills in Parliament](https://www.lusakatimes.com/2026/12/08/government-introduces-five-bills-in-parliament/)** — Lusaka Times, 8 December 2026
+
+VAT e-invoicing penalties, cross-border e-services, levy on P2P transfers and remittances; first reading.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -119,6 +127,20 @@ Zambia's government plans to bring nine Bills for first reading between 7 and 18
 **[Mutati Hails Absa Innovation Hub for Empowering Young Entrepreneurs in Livingstone](https://efficacynews.africa/2026/11/19/mutati-hails-absa-innovation-hub-for-empowering-young-entrepreneurs-in-livingstone/)** — Efficacy News, 19 November 2026
 
 Zambia's Minister of Technology and Science, Felix Mutati, visited the Absa Innovation Hub in Livingstone, reported on 19 November 2026. He said government is developing an AI policy and law and reviewing data protection towards a Data Management Act. He also described plans with the private sector for an AI-enabled data centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Value Added Tax (Amendment) Bill, 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government introduces five bills in Parliament](https://www.lusakatimes.com/2026/12/08/government-introduces-five-bills-in-parliament/)** — Lusaka Times, 8 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -443,6 +465,20 @@ The Bankers Association of Zambia urged businesses and traders in December 2026 
 **[CHIEF JUSTICE OPENS TRAINING AHEAD OF DIGITAL COURT SYSTEM ROLLOUT](https://diamondtvzambia.com/chief-justice-opens-training-ahead-of-digital-court-system-rollout/)** — Diamond Media, 2 November 2026
 
 Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's Electronic Case Management System, Diamond Media reported on 2 November 2026. Malila said the system should allow electronic filing, real-time case tracking and remote access for lawyers. Malila added that some litigants had travelled long distances only to learn their files could not be found.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Children First Software (child care records)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Receives 44 Starlink Kits to Improve Connectivity in Child Care Facilities](https://techafricanews.com/2026/12/09/zambia-receives-44-starlink-kits-child-care-facilities/)** — Tech Africa News, 9 December 2026
+
+Kits from Both Ends Believing for the Children First Software; 51 child care facilities on the system.
 
 </div>
 
