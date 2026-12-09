@@ -6,7 +6,7 @@ region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 280
+sources_cited: 281
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -371,7 +371,7 @@ In August 2025 the climate change and meteorological services department [instal
 
 [USAID's Support for Scaling up Mobile Money in Malawi ran from 2012 to 2018](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=US-GOV-1-AID-612-LA-12-00001). In 2022 [the US Trade and Development Agency funded a feasibility study on expanding fixed wireless and fibre broadband access networks](https://www.ustda.gov/ustda-supports-digital-connectivity-in-malawi/). No US hyperscaler held a data-centre region, a cable landing or a government hosting contract in Malawi as at August 2026.
 
-On 11 February 2026 Malawi [signed a specimen-sharing agreement within a five-year US$936 million bilateral health cooperation package](https://mwnation.com/us-insists-specimen-data-wont-be-shared/). [The United States embassy says specimens will be shared only during public health emergencies and outbreaks](https://mwnation.com/us-insists-specimen-data-wont-be-shared/). [It says the agreements give no access to personally identifiable information](https://mwnation.com/us-insists-specimen-data-wont-be-shared/).
+On 11 February 2026 Malawi [signed a specimen-sharing agreement within a five-year US$936 million bilateral health cooperation package](https://mwnation.com/us-insists-specimen-data-wont-be-shared/). [The United States embassy says specimens will be shared only during public health emergencies and outbreaks](https://mwnation.com/us-insists-specimen-data-wont-be-shared/). [The data-sharing agreement signed with it, reviewed by Public Citizen in December 2026, lets the United States access data from each covered health data system](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [It gives viewer access to DHIS2 without personal data, and reports down to de-identified line lists from the national data repository and MaHIS](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [Malawi is not to provide personally identifiable data unless no other route gives timely and accurate access](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/). [Sharing is to follow the Data Protection Act 2024](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/).
 
 ### China activities
 <!-- geopol.china -->
