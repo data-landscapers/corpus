@@ -101,6 +101,8 @@ EGY,Remote criminal litigation system speech-to-text,Egypt,sectorai,remote crimi
 EGY,Customs valuation and classification AI,Egypt,sectorai,,Egyptian Customs Authority,,2026-11-16-egy-egypt-china-customs-shipment-data-exchange-proposal
 EGY,central electronic valuation system,Egyptian Customs Authority AI valuation,sectorai,,Egyptian Customs Authority,,2025-07-19-egy-customs-authority-targets-two-day-release-time
 EGY,AI applications in tax audit,EGY,sectorai,,Egyptian Tax Authority,,2026-12-02-egy-alborsa-eta-ai-tax-audit-2027-vat-autofill
+EGY,WORX AI 720 powered by Aurai Box,Egypt,other,Aurai Box,Cubic Information Systems and Link Datacenter,,2026-12-07-egy-cubic-link-datacenter-sovereign-ai-financial-services
+EGY,Locust early-warning system,Egypt,sectorai,,Ministry of Agriculture and Land Reclamation,,2026-01-14-egy-sfegypt-agriculture-minister-fao-locust-early-warning
 ERI,CAD4TB,CAD4TB,sectorai,offline software,Thirona and Delft Imaging,,2020-03-06-eri-delft-cad4tb-moh-tb-screening
 ERI,CAD4TB,Eritrea,sectorai,Delft Light,Ministry of Health,,2026-01-01-eri-delft-imaging-impact-eritrea-cad4tb
 ETH,national monitoring and evaluation platform,Ethiopia,sectorai,"unified digital platform ('One Plan, One Report')",Ministry of Planning and Development,national,2026-05-18-ethiopia-data-sovereignty-ai-monitoring-platform
@@ -158,6 +160,8 @@ KEN,Hustler Fund credit scoring system,KEN,sectorai,,Hustler Fund,,2025-11-08-ke
 KEN,Kenya Health AI Sandbox,Kenya,other,,Ministry of Health,,2026-12-05-ken-moh-kenya-google-deepmind-health-ai-sandbox
 KEN,AI-assisted health screening and outbreak prediction tools,Kenya,sectorai,,public health teams,,2026-12-04-ken-vellum-kenya-digital-health-push-hinges-on-data-trust
 KEN,Social Health Authority algorithmic means-testing,SHA means-testing mechanism,other,,Social Health Authority,,2026-12-04-xaf-who-governs-ai-in-africa
+KEN,Malaica AI tools,Kenya,other,Malaica,Malaica,,2026-12-07-ken-malaica-maternal-ehealth
+KEN,Kenya Integrated Agriculture Management Information System,Kenya,other,,,,2026-12-06-ken-agricultural-extension-digital-age-opinion
 LBR,Automated Decision Management System (ADMS),Liberia,sectorai,cloud-based,Environmental Protection Agency,"national, 15 counties",2026-04-06-liberia-epa-reoi-automated-decision-management-system-climate-services
 LBR,qXR v3.2,Liberia,sectorai,AI chest X-ray interpretation,"James Jenkins Dossen Hospital, Maryland County; NLTCP; Partners In Health Liberia",one hospital,2025-10-25-lbr-honored-to-share-our-findings-at-the-4th-international-conference-on-p
 LBR,AI X-ray machines for TB screening,Liberia,sectorai,AI-enabled X-ray,Ministry of Health,"TB Annex, JFK Medical Center, Redemption Hospital, C. H. Rennie Hospital",2024-08-26-lbr-first-lady-dedicates-four-ai-x-ray-machines-for-tb-diagnosis
@@ -188,6 +192,8 @@ MAR,OASIA,OASIA,sectorai,conversational agent,"Pole Digital, Ministry of Agricul
 MAR,Integrated judicial information system with AI,Morocco,sectorai,national database of legal and judicial information,"Supreme Council of the Judiciary, Public Prosecutor's Office, Ministry of Justice",,2026-11-30-mar-judicial-council-ai-guidelines-courts
 MAR,échographie prénatale assistée par intelligence artificielle,MAR,sectorai,,Ministère de la Santé et de la Protection Sociale,,2026-10-09-mar-echographie-prenatale-assistee-par-ia-le-maroc-etend-son-programme-pil
 MAR,BlinkLab Dx1,MAR,sectorai,BlinkLab,Fondation Mohammed V pour la Solidarité,,2026-10-22-mar-depistage-de-l-autisme-blinklab-entame-le-deploiement-de-sa-technologi
+MAR,CGMS-Maroc,MAR,sectorai,machine-learning yield forecasting modules,Ministry of Agriculture,,2026-06-18-mar-cerealiculture-le-maroc-veut-developper-un-indice-composite-de-sechere
+MAR,Pôle Digital crop-mapping platform,Maroc,sectorai,,"Pôle Digital de l'Agriculture, de la Forêt et Observatoire de la Sécheresse",,2026-02-09-mar-atelier-de-formation
 MDG,Enhanced Risk Assessment (ERA),Madagascar,sectorai,,Malagasy customs,,2025-06-07-douanes-madagascar-modele-ia-cedia-midi
 MDG,EC-MADA programme civil registration digitisation,Madagascar,other,Studia Inc OCR and AI-driven indexing,,,2026-05-08-studia-ai-digitisation-civil-records-intelligentcio
 MDG,Customs AI for data analysis and risk,Madagascar,sectorai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
@@ -203,6 +209,7 @@ MDG,Analyse automatique d'image (RESNET),MDG,sectorai,RESNET,Direction général
 MDG,Smart Scanning,MDG,sectorai,,Direction générale des douanes,,2025-03-06-mdg-douane-malagasy-pionniere-de-lintelligence-artificielle-dans-le-secteu
 MLI,Map Action,Mali,sectorai,Environmental reporting app and authority dashboard with AI,Map Action,,2025-01-08-mli-community-generated-data-in-mali-boosts-climate-action-and-accountabil
 MLI,Flood Forecasting and Early Warning Platform (AFCIA Mali),Mali,sectorai,,,,2025-12-16-mli-afcia-mali-official-launch-of-the-flood-forecasting-and-early-warning
+MLI,DSSR-Bot IA,Mali,other,"WhatsApp, Messenger",Sira Sojourner Touré,,2026-12-08-mli-malijet-ia-sante-des-jeunes-sira-sojourner-toure
 MOZ,Malaria early-warning dashboard pilot,early-warning dashboard,sectorai,DHIS2,Ministry of Health with Saudigitus and CHAI,,2025-06-30-moz-dhis2-chap-malaria-forecast-pilots
 MOZ,Chap Modelling Platform,Mozambique,sectorai,DHIS2,,,2026-08-03-moz-mocambique-dhis2-clima-e-saude
 MOZ,Telegram chatbot for AdRMM,Mozambique,other,Telegram,LTPlabs and MAAT for AdRMM,,2024-04-09-moz-mozambique-portugal-based-firms-develop-ai-solution-for-maputo-water-c
@@ -228,6 +235,7 @@ MUS,myt Learn,myt Learn,sectorai,myt Learn,Mauritius Telecom,,2026-11-18-cassava
 MUS,myt Learn,myt Learn,sectorai,myt Learn,Mauritius Telecom,,2026-11-18-mus-cassava-mauritius-telecom-mou-ai-services
 MUS,AI-Powered Personalised Learning Platform for the Education Sector,Mauritius,other,,Ministry of Education and Human Resource,,2026-11-06-mus-expression-of-interest-eoi-for-the-project-ai-powered-personalised-lea
 MUS,myt Learn,Mauritius,other,AI tutor on the Mauritian school curriculum,Mauritius Telecom,,2026-12-04-mus-lexpress-mauritius-telecom-ceo-bridging-africa-asia-rs20bn
+MUS,AI virtual tutor,tuteur virtuel utilisant l'IA,other,,Mauritius Telecom,secondary schools (planned),2026-12-07-mus-mt-ceo-africa-digital-single-market-ai
 MWI,Smart City Surveillance Initiative,Malawi,other,"AI-powered surveillance cameras, number plate recognition, central command centre",MACRA,city,2026-09-28-mwi-itwebafrica-macra-ai-crime-cameras-blantyre
 MWI,Smart City Surveillance Initiative,Malawi,other,AI-powered smart cameras,MACRA,city,2026-09-28-mwi-macra-blantyre-smart-city-surveillance
 MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,sectorai,forecast-in-a-box at DCCMS,"MET Norway with DCCMS, implemented via WMO",,2025-07-01-mwi-crews-ai-ew4all-pilot-note
@@ -246,6 +254,7 @@ NAM,AI tutoring labs (Project Aristotle),Namibia,other,YYeni AI,"YYeni AI, funde
 NER,ILLIMI Niger,Niger,sectorai,digital data platform with AI tools,"UN Resident Coordinator's Office with HACP, MISPAT, DGPPD, CASEFSE, INS, ANSI",,2025-11-05-illimi-niger-lancement
 NER,Rayuwa,Niger,sectorai,Android app (Play Store),Agence de Developpement Numerique (ADN),,2025-08-29-ner-adn-rayuwa-ai-platform-training
 NER,Illimi,Niger,sectorai,toll-free voice companion (IVR) with retrieval-based LLM,"ANAJJ, Ministry of Justice",,2025-11-01-ner-a-voice-first-ai-service-for-people-centred-justice-in-niger
+NER,Edu Niger,Niger,other,digital library with an AI research assistant,Université Abdou Moumouni (FAST-UAM),,2026-12-07-ner-innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliothe
 NGA,NICIS Smart Fraud Detection,Smart Fraud Detection,sectorai,NICIS,Nigeria Customs Service,,2022-03-31-nga-wto-ncs-advanced-technologies-ai
 NGA,VIN Valuation system,VIN Valuation system,sectorai,,Nigeria Customs Service,,2022-03-31-nga-wto-ncs-advanced-technologies-ai
 NGA,Digital Agricultural Extension Systems (DAES),Nigeria,sectorai,AI-enabled advisory platform with voice and USSD channels,"consortium led by AFAAS, Sasakawa Africa Association and Sahel Consulting, funded by the Gates Foundation",,2025-12-22-nga-nigeria-pilots-ai-enabled-digital-extension-system-to-bridge-farm-advi
@@ -260,6 +269,8 @@ NGA,NORA,"Anambra State, Nigeria",other,smart.anambrastate.gov.ng,Anambra State 
 NGA,DAWN AI Study,Nigeria,other,Meta Llama,,,2026-11-25-xaf-meta-launches-us-700-000-ai-grant-to-support-innovation-across-africa
 NGA,B'Odogwu,B'Odogwu,sectorai,,Nigeria Customs Service,,2026-10-21-nga-design-and-implementation-of-customs-risk-management-systems
 NGA,MEMS Compass,Nigeria,other,MEMS,NIMASA,,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue
+NGA,"5,000 AI-enabled surveillance cameras for Plateau State",Nigeria,other,,Federal Government of Nigeria,"Federal, with Plateau State Government",2026-12-07-nga-plateau-5000-ai-cameras-delay
+NGA,Edo State GenAI after-school tutoring pilot,six-week teacher-supported AI tutoring pilot for pupils,other,generative AI,,,2026-12-08-nga-world-bank-mastercard-fdn-digital-skills-future-workforce
 RWA,Horizon1000,Rwanda,sectorai,,Gates Foundation and OpenAI,primary healthcare clinics,2026-01-22 Gates Foundation and OpenAI Commit $50m to AI-Powered Health Systems in Africa
 RWA,Kubaka.gov.rw,Rwanda,other,national building permits platform,MININFRA and Rwanda Housing Authority,,2025-11-05-rwa-yesterday-our-team-at-the-rwanda-ministry-of-infrastructure-mininfra-a
 RWA,Chidi,Rwanda,sectorai,Anthropic Claude model,ALX,pilot with educators and higher learning institutions,2025-11-18-rwa-alx-anthropic-and-the-government-of-rwanda-launch-landmark-ai-learning
@@ -267,6 +278,7 @@ RWA,Tunga,Rwanda,sectorai,voice assistant in the MINAGRI call centre,Ministry of
 RWA,eBuzima,Rwanda,sectorai,digital health platform,Ministry of Health,primary health facilities,2026-11-04-rwa-rwanda-advances-horizon-1000-initiative-to-integrate-ai-into-primary-healthcare
 RWA,community Electronic Medical Record (cEMR),cEMR,other,,Rwanda Biomedical Centre,,2025-05-29-rwa-press-release-rwanda-biomedical-centre-ai-platform-for-community-healt
 RWA,Chidi,Chidi,other,"ALX Savanna, runs on Anthropic's Claude",ALX,,2026-11-27-rwanda-tests-ai-education-tool
+RWA,Geospatial Hub (Geo-Hub),Rwanda,sectorai,,Rwanda Space Agency,,2025-12-19-rwa-ai-powered-portal-to-monitor-farms-detect-climate
 SDN,Project Connect,Sudan,other,Giga real-time school connectivity map,Giga (UNICEF and ITU),,2026-08-10-omdena-giga-unicef-sudan-ai-school-detection
 SDN,mobile-first AI tool for detecting manipulated narratives and bot-amplified disinformation,Sudan,other,Valent,CDAC Network with Valent,,2025-11-04-cdac-network-sudan-ai-information-environment
 SEN,local AI application for judicial archives,Senegal,other,NVIDIA DGX Spark,"Direction de la Dematerialisation et de l'Automatisation, Ministry of Justice",TGI Pikine-Guediawaye pilot,2026-10-06-sen-rts-tgi-pikine-ia-archives-judiciaires
@@ -280,6 +292,8 @@ SEN,Kera Health platform,Senegal,other,AI health data platform,Kera Health (priv
 SEN,Tax authority marketplace cross-referencing APIs (Direction Générale des Impôts et des Domaines),Senegal,other,,Direction Générale des Impôts et des Domaines,,2026-11-17-xaf-expertise-france-data-governance-in-africa-initiative
 SEN,Sprout (chatbot WhatsApp),SEN,other,WhatsApp,,,2026-11-24-sen-lanacim-renforce-lacces-a-linformation-climatique-grace-aux-outils-num
 SEN,AI for community-based surveillance of zoonotic diseases,SEN,sectorai,,"LASAP, Université Cheikh Anta Diop",,2025-02-04-sen-sante-lancement-au-senegal-dune-ia-pour-la-surveillance-des-zoonoses
+SEN,CSE machine-learning land cover mapping,Senegal,sectorai,,Centre de Suivi Ecologique,,2025-10-03-sen-luisa-cse-monitoring-environmental-change
+SEN,SAED AI models for recession-crop area estimation,Senegal,sectorai,,SAED,,2025-08-24-sen-aps-saed-decrue-matam-ia-teledetection
 SLE,Medicine allocation decision-support system,Sierra Leone medicine allocation tool,sectorai,,Government of Sierra Leone,,2026-06-22-sle-penn-today-healthcare-logistics-ai
 SLE,BabyChecker,Sierra Leone,sectorai,smartphone AI ultrasound,Delft Imaging,,2026-02-16-sle-how-ai-ultrasound-babychecker-is-strengthening-pregnancy-monitoring-in
 SOM,SAADAAL,Somalia,sectorai,AI-powered early warning system,"Shaqodoon Organization, deployed with the Ministry of Humanitarian Affairs and Disaster Management of Southwest State",sub-national,2026-04-29-somalia-shaqodoon-saadaal-ai-early-warning
@@ -309,6 +323,7 @@ TGO,Novissi,Novissi,sectorai,,Government of Togo with CEGA,,2026-10-22-xaf-afric
 TGO,Digital Market Intelligence (DMI),DMI,sectorai,SICPA SA,Ministry of Economy,,2026-03-12-tgo-atop-digital-market-intelligence-platform-launched
 TGO,UNDP-Japan Savanes satellite and AI pilot,Savanes pilot,sectorai,,UNDP and Japan,,2026-10-02-tgo-agriculture-lome-sappuiera-sur-le-satellite-du-kirghizistan-pour-mieux
 TGO,Digital Market Intelligence (DMI),Togo,sectorai,Digital Market Intelligence,,,2026-03-13-tgo-produits-alimentaires-le-togo-se-dote-d-une-plateforme-de-controle-du
+TGO,Tɔ'nam,Togo,other,Service Public,,,2026-12-08-tgo-demarches-administratives-tnam-un-assistant-intelligent-au-service-des-usag
 TUN,SINDA 2,Tunisia,other,customs IT system,Tunisian Customs,,2026-10-12-tun-businessnews-customs-ai-fraud-detection
 TUN,GAINAfrica crop-disease app,Tunisia,sectorai,,GAINAfrica project,,2026-08-25-aimnews-gainafrica-generative-ai-pilot
 TUN,système national de sélectivité douanière,Tunisia,sectorai,,Direction Générale des Douanes,,2026-05-16-la-douane-integre-lia-au-sein-de-son-systeme
@@ -334,6 +349,7 @@ TZA,AI TB chest X-ray screening,Tanzania,sectorai,,Ministry of Health,,2026-08-3
 TZA,AI diabetic retinopathy screening trial,Tanzania,sectorai,,,,2026-11-06-why-africa-should-build-trust-in-ai-differently-newsroom
 TZA,NeST,Tanzania,sectorai,,PPRA,,2026-05-11-tza-from-bureaucracy-to-bytes-digitalization-reshaping-tanzania-s-procurem
 TZA,AI at Muhimbili Orthopaedic Institute,TZA,sectorai,,Muhimbili Orthopaedic Institute,,2026-02-02-tza-moi-yaanzisha-huduma-ya-upasuaji-kwa-kutumia-akili-unde
+TZA,Jamii LLM,Jamii LLM,other,,Government of Tanzania,,2026-12-07-tza-mazana-ict-ai-east-africa-digital-leaders-forum
 UGA,GAINAfrica crop-disease app,Uganda,sectorai,,GAINAfrica project,,2026-08-25-aimnews-gainafrica-generative-ai-pilot
 UGA,CAD4TB,Uganda,sectorai,"AI-assisted digital chest X-ray, computer-aided diagnosis",TB screening programme,,2025-11-24-uga-cad4tb-s-precision-play-threshold-45-optimizes-tb-screening-in-westnil
 UGA,VectorCam,Uganda,sectorai,smartphone app; posts data to DHIS2,"Makerere University, Johns Hopkins University, Ministry of Health",,2025-09-09-uga-vectorcam-project-makerere-johns-hopkins-and-moh-to-scale-up-ai-powere
@@ -353,6 +369,7 @@ UGA,Mak Ocular System,UGA,other,smartphone on optical microscope,Makerere Univer
 UGA,IntelliFarmAI,UGA,other,,Agric-Care Uganda,,2026-09-21-uga-ai-70-how-uganda-is-embracing-the-technology
 UGA,HealthPulse AI Interpreter,Uganda,sectorai,eCHIS,,,2026-08-26-uga-uganda-tests-ai-powered-tool-to-strengthen-community-level-disease-sur
 UGA,"Portable digital X-ray with computer-aided detection (MinXray, Qure.ai)",Uganda,sectorai,Qure.ai,Ministry of Health,,2025-12-15-uga-remarks-by-ambassador-popp-for-the-commissioning-of-14-ultra-portable
+UGA,ICT4Farmers,Uganda,other,toll-free telephone service,,,2026-12-06-ken-agricultural-extension-digital-age-opinion
 ZAF,AI fraud-risk detection and verification,South Africa,sectorai,,South African Revenue Service,,2025-09-29-zaf-sars-strategic-plan-end-term-report-2020-2025
 ZAF,Lwazi AI Assistant,South Africa,other,SARS website and SARS MobiApp,South African Revenue Service,,2025-10-07-zaf-ask-lwazi-sars-ai-assistant-our-upgraded-artificial-intelligence-assis
 ZAF,MomConnect,South Africa,sectorai,SMS and WhatsApp,,,2025-09-03-zaf-update-to-our-catalogue-of-ai-public-sector-use-cases

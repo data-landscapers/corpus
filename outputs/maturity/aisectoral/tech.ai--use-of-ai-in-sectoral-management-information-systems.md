@@ -281,7 +281,7 @@ Niger's Rayuwa platform has given AI crop-disease diagnoses since 2025; AI in se
 
 ### Rwanda: 3 Established
 
-The public health system uses AI to read chest X-rays for TB in 2026; no source found reports AI elsewhere or measured results.
+The public health system uses AI to read chest X-rays for TB in 2026; AI in full service elsewhere and measured results are not known.
 
 - The Global Fund case study says Rwanda uses AI in its public health system, with mobile vans screening for TB using AI software, computer-aided diagnostics reading digital chest X-rays to detect TB, and AI-assisted triage for TB case finding ([source, 2026-01](https://www.theglobalfund.org/media/spalexqj/publication_rwanda-digital-health_casestudy_en.pdf)).
 - The Conversation's authors say Ethiopia and Rwanda used AI in TB and cervical cancer screening, in a regulatory vacuum ([source, 2026-06-10](https://theconversation.com/ai-regulation-in-africa-why-copying-the-european-model-wont-work-283524)).

@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "RWA-006;RWA-007",
-      "gaps": "No source found since October 2023 says AI is in service in the public systems of two or more sectors.",
-      "note": "A Global Fund case study says Rwanda's public health system uses AI to read chest X-rays for TB in 2026. Agriculture's AI tools are still in testing, and no measured results have been found.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found since October 2023 plainly shows AI outputs in use in the public systems of a second sector, or measured results.",
+      "note": "Health uses AI to read chest X-rays for TB. The space agency's Geo-Hub was reported deployed in December 2025 with its first estimates still scheduled, and a January 2026 account has AI crop mapping still being tested, so agriculture is not counted as a second sector in service.",
+      "as_at": "2026-12-09"
     }
   ]
 }
