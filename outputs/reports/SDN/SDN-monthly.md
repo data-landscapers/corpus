@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: SDN
-ledger_rows: 30
+ledger_rows: 33
 not_held: 5
-record: 3143f8f98501
+record: dca26dc9559a
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,34 @@ record: 3143f8f98501
 **[Private Sector Engagement Strategy Sudan](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_private_sector_report.pdf)** — UNDP, 1 November 2026
 
 UNDP published a private sector engagement strategy for Sudan covering 2026 to 2028. It treats small businesses, farmers, traders and diaspora-linked firms as central to recovery from the conflict that began in April 2023. Its entry points are access to finance, renewable energy for productive use, skills training, joint public and private action, and diaspora investment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">High Committee for Digital Transformation in the Health Sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[برئاسة وزيري الصحة والتحول الرقمي اللجنة العليا للتحول الرقمي الصحي تعقد اجتماعها الأول](https://www.suna.sd/posts/bryas-ozyry-alsh-oalthol-alrkmyallgn-alaalya-llthol-alrkmy-alshy-taakd-agtmaaaha-alaol)** — Sudan News Agency (SUNA), 9 December 2026
+
+Health and digital ministers chair permanent committee; digital health strategy 2026-2030, telemedicine platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Health Strategy 2026-2030</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[برئاسة وزيري الصحة والتحول الرقمي اللجنة العليا للتحول الرقمي الصحي تعقد اجتماعها الأول](https://www.suna.sd/posts/bryas-ozyry-alsh-oalthol-alrkmyallgn-alaalya-llthol-alrkmy-alshy-taakd-agtmaaaha-alaol)** — Sudan News Agency (SUNA), 9 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -415,6 +443,20 @@ Sudan's ministers of livestock and of digital transformation agreed on 3 Decembe
 **[ديوان الضرائب يعلن انتهاء التعامل بالفاتورة الورقية وبداية التعامل بالفاتورة الإلكترونية](https://www.suna.sd/posts/dyoan-aldrayb-yaaln-anthaaa-altaaaml-balfator-alorky-obday-altaaaml-balfator-alalktrony)** — Sudan News Agency (SUNA), 15 November 2026
 
 Sudan's Taxation Chamber ended paper invoices on 15 November 2026, after a three-month grace period, and made the electronic invoice mandatory in private-sector dealings with government at federal and state level. Registration runs through the Baladna platform. An offline mode covers areas without network coverage.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National telemedicine platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[برئاسة وزيري الصحة والتحول الرقمي اللجنة العليا للتحول الرقمي الصحي تعقد اجتماعها الأول](https://www.suna.sd/posts/bryas-ozyry-alsh-oalthol-alrkmyallgn-alaalya-llthol-alrkmy-alshy-taakd-agtmaaaha-alaol)** — Sudan News Agency (SUNA), 9 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
