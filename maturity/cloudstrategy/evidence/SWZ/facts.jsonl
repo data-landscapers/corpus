@@ -27,3 +27,4 @@
 {"n": 36, "slug": "2026-09-08-swz-l-eswatini-adopte-sa-premiere-politique-de-gouvernance-des-donnees", "facts": [], "systems": [], "note": "A data governance policy is stated; no hosting or cloud rule."}
 {"n": 37, "slug": "2026-11-14-govt-to-set-up-24-7-cybersecurity-centre-after-attacks", "facts": [], "systems": [], "note": "States no hosting or cloud policy."}
 {"n": 40, "slug": "2026-11-19-swz-another-govt-online-services-blackout", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
+{"n": 42, "slug": "2026-12-01-no-data-compromised-in-rstp-cyberattack-savannah", "facts": [], "systems": [{"system": "Royal Science and Technology Park data centre", "country_label": "Eswatini", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Reports a cyberattack on the RSTP data centre and a replacement system being procured; states no hosting or cloud policy."}

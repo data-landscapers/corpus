@@ -39,6 +39,7 @@ BFA,Cloud gouvernemental,Cloud gouvernemental (deux datacenters modulaires),othe
 BFA,G-Cloud (Government Cloud),G-Cloud,other,,"ANPTIC (Agence Nationale de Promotion des TIC), under the Ministry of Digital Economy",public administrations; growth poles Bagré and Samandéni to have cloud nodes,2024-01-31-bfa-anptic-g-cloud-projet
 BFA,Two modular government datacentres (Cloud gouvernemental),Burkina Faso,other,government cloud,"State, Ministry of Digital Transition",,2026-02-20-bfa-burkina-faso-zoom-sur-les-12-chantiers-strategiques-du-ministere-de-la
 BFA,G-Cloud Burkina Faso,Burkina Faso,other,,ANPTIC,,2026-08-05-burkina-g-cloud-portal
+BFA,Government modular data centres,Burkina Faso,other,,Government of Burkina Faso,,2026-11-28-bfa-burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la
 BWA,Digital Delta Data Centre (DDDC),Digital Delta Data Centre,other,,Botswana Fibre Networks (BoFiNet),central government services,2026-05-06-digital-delta-data-centre-improve-public-service-delivery
 BWA,Delta Digital Data Centre,Delta Digital Data Centre,other,,BoFiNet,"core government ICT systems, then applications from various ministries",2026-03-09-bwa-ict-roadmap-2030-digital-services-act-in-force
 BWA,Digital Delta Data Centre (DDDC),Digital Delta Data Centre,other,,"Botswana Fibre Networks (BoFiNet), 100% government-owned",,2025-11-26-digital-delta-data-centre-launch-connectingafrica
@@ -70,6 +71,7 @@ CMR,"Datacenter National Public (planned, main and backup sites)",Datacenter Nat
 CMR,CSIRT/SOC/PKI platform (planned),plateforme CSIRT/SOC/PKI,other,,MINMIDT,national,2024-05-13-cmr-armp-ami-etude-datacenter-national
 CMR,CENADI study 'Datacenter au Cameroun : Compétitivité et viabilité',étude Datacenter au Cameroun,other,,CENADI,national,2025-07-09-cmr-dgb-cenadi-etude-datacenters
 CMR,Dibamba port zone AI-ready data centre,Cameroon,other,modular data centre,Port Autonome de Douala,,2026-11-07-cmr-missole-les-etats-unis-sengagent-aux-cotes-du-port-autonome-de-douala
+CMR,"Cybastion sovereign data centre (planned, Dibamba near Douala)",Cameroon,other,,Cybastion,,2026-11-23-cmr-lamericain-cybastion-inspecte-le-site-de-son-futur-data-center-a-doual
 COD,Cloud souverain,Cloud souverain,other,,Ministere de l'Economie numerique,,2026-07-29-drc-kibassa-launches-strategic-framework-digital-transformation
 COD,"National datacenter, Kinshasa",premier datacenter national,other,"Huawei-built; 54 servers, 1,278 TB",Government (Primature),,2023-11-08-cod-ciomag-premier-datacenter-national
 COD,Wiocc data centre,centre de données Wiocc,other,open-access model,Private (Wiocc),private market,2026-03-01-cod-ptn-tdr-hebergement-donnees-publiques
@@ -153,6 +155,7 @@ KEN,Kenya Cloud Policy,Kenya Cloud Policy,policy,,MICDE,,2025-05-19-ken-kenya-ai
 KEN,Kenya Cloud Policy,Kenya,policy,,"Ministry of Information, Communications and the Digital Economy",,2024-01-01-ken-kenya-cloud-policy-2024
 KEN,Ruaraka Government Data Centre,Kenya,other,,Government of Kenya,,2024-01-01-ken-kenya-cloud-policy-2024
 KEN,Konza National Data Center,Kenya,other,,Government of Kenya,,2024-01-01-ken-kenya-cloud-policy-2024
+KEN,Kenya Cloud Policy 2025,Kenya Cloud Policy 2025,other,,Government of Kenya,,2026-12-02-ken-kenya-eu-launch-phase-ii-digital-transformation-center
 LBY,National Cloud Computing Policy,National Cloud Computing Policy (proposed),policy,,"General Information Authority (Libya), with ESCWA as consulting partner",,2026-01-01-gia-national-cloud-computing-policy-escwa
 LBY,national cloud computing policy,Libya,policy,,General Information Authority,,2026-01-15-lby-advancing-the-national-cloud-computing-policy-in-libya
 LSO,Data Centre Blueprint,Data Centre Blueprint,other,,MICSTI,,2026-08-18-lesotho-national-ai-strategy-data-centre
@@ -165,6 +168,7 @@ MAR,Cloud excellence centre,Cloud excellence centre,other,,Ministry of Digital T
 MAR,National cloud observatory,National cloud observatory,other,,,planned for 2027,2025-01-01 Morocco adopts Cloud First Policy under Digital Morocco 2030
 MAR,Cloud First Policy,Morocco,policy,,Ministry of Digital Transition,,2025-12-02-mar-seghrouchni-la-feuille-de-route-cloud-2025-2030-renforce-la-souveraine
 MAR,Cloud First Policy,Morocco,policy,,Ministry of Digital Transition,,2025-11-25-mar-strategie-cloud-2025-2030-le-maroc-trace-la-voie-pour-ses-administrati
+MAR,Cloud First policy,Morocco,policy,,"Ministry of AI, Digital Transition and Administration Reform",,2026-12-06-mar-telquel-national-open-source-llm-2027
 MDG,Tsimbazaza data centre (principal),Tsimbazaza data centre (principal),other,,UGD / PRODIGY,,2026-06-24-madagascar-worldbank-review-543m-prodigy-decim-ecofin
 MDG,Iavoloha data centre (secondary),Iavoloha data centre (secondary),other,,UGD / PRODIGY,,2026-06-24-madagascar-worldbank-review-543m-prodigy-decim-ecofin
 MDG,Tsimbazaza data centre (principal),Tsimbazaza data centre (principal),other,,UGD / PRODIGY,,2026-04-21-publication-documents-gres-prodigy-datacenters
@@ -225,6 +229,7 @@ NAM,Determination on Cloud Computing (BID-19),"Bank of Namibia Determination und
 NAM,AI-ready national data centre,national data centre,other,Huawei (collaboration),Ministry of Information and Communication Technology,,2026-07-08 China funds Namibia digital infrastructure
 NAM,National data centre (planned),national data centre,other,,Ministry of Information and Communication Technology with the Office of the Prime Minister,,2025-09-22 Namibia to build national data centre under 2025-2029 digital strategy
 NAM,Determination on Cloud Computing (BID-19),"Bank of Namibia Determination on Cloud Computing, General Notice No. 765 of 2024",other,,Bank of Namibia,banking institutions and microfinance banking institutions,2024-11-26-bon-bid-19-cloud-computing-determination-gazette-8513
+NAM,MTC sovereign cloud environment (request for information),Namibia,other,,MTC,,2026-12-07-nam-mtc-data-centre-oil-gas
 NER,Data Center national,Data Center national,other,,Government of Niger (Ministry of Communication),,2026-06-18-anp-niger-hub-regional-telecommunications
 NER,national data center (planned),data center national,other,,Government of Niger,government applications and public services; businesses,2026-06-08-sofrecom-etude-faisabilite-data-center-national
 NER,centre de donnees national Tier III,data center national de niveau Tier III,other,,"Government of Niger (DTS project, AfDB-financed)",main administrative sites to be connected by 88 km urban loop,2025-11-20-afdb-niger-1000-km-fibre-optique-reception
@@ -305,6 +310,7 @@ SWZ,Integrated Financial Management Information System,Integrated Financial Mana
 SWZ,Data centre disaster recovery facility (ESCCOM consultancy tender),data centre disaster recovery,other,,Eswatini Communications Commission (ESCCOM),,2025-10-21-esppra-announces-nine-tenders
 SWZ,Government in Your Hand,Government in Your Hand,other,,Ministry of ICT / Digital Eswatini Project,,2025-01-01 ToR - Government in Your Hand Digital Government Implementation Roadmap (Digital Eswatini)
 SWZ,National Data Centre disaster recovery site,Disaster Recovery Site for the national data centre (RSTP Phase 2),other,,Government of Eswatini / Royal Science and Technology Park,government IT systems,2021-01-01-indiaexim-swz-drs-data-centre-2021-construction-of-disaster-recovery-site-for
+SWZ,Royal Science and Technology Park data centre,Eswatini,other,,,,2026-12-01-no-data-compromised-in-rstp-cyberattack-savannah
 SYC,Tier IV certified data centre (Cable & Wireless Seychelles),country's first Tier IV certified data centre,other,,Cable & Wireless Seychelles,"government services, financial institutions, local businesses",2026-03-20-cable-wireless-seychelles-linkedin-tier-iv-data-centre
 SYC,Data Center 1 - Bon Espoir,Data Center 1 - Bon Espoir,other,,Cable & Wireless (Seychelles) Limited,,2025-09-04-uptime-institute-bon-espoir-certification
 SYC,Bon Espoir Data Centre,Bon Espoir Data Centre,other,,Cable & Wireless Seychelles,,2024-11-22-cable-wireless-inaugurates-state-of-the-art-data-centre
