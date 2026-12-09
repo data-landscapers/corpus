@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "3",
+      "stage": "4",
       "standing": "in-force",
-      "cover": "",
+      "cover": "digital",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-003;ZAF-004",
-      "gaps": "No source found says the law in force provides for a biometric register, an identity number unique to each person, or an identity that can be checked electronically.",
-      "note": "Rebuild 2026-10-31: The 1997 Act is in force, with regulations made under it in June 2025 (ZAF-001); no source says it provides for a digital identity, and the May 2026 regulations were drafts. Stage 3 holds.",
-      "as_at": "2026-10-31"
+      "stage_sources": "ZAF-015;ZAF-014;ZAF-001",
+      "gaps": "The June 2025 amendment to the regulations under the Act (ZAF-001) is not shown to apply the law beyond its housekeeping, and no rule that others must check identity against the register is held.",
+      "note": "The Identification Act, 1997, in force with regulations amended in June 2025 (ZAF-001), provides for a population register with an identity number for each person and fingerprints from age 16 (ZAF-015), a digital identity. No rule applying it in the last three years is shown, so not 5.",
+      "as_at": "2026-12-09"
     }
   ]
 }

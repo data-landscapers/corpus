@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy sets a target of digital leg
 | Stage | Countries |
 |---|---|
 | 5 Mature | 6 |
-| 4 Operating | 26 |
-| 3 Established | 7 |
+| 4 Operating | 27 |
+| 3 Established | 6 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -248,6 +248,14 @@ Senegal's 2016 law institutes a biometric identity card; a bill to extend card v
 - The article names the law in force as the 2016 law instituting the ECOWAS biometric identity card ([source, 2016](https://senegaldirect.com/cartes-didentite-mouhamadou-moukhtar-cisse-explique-la-prorogation-exceptionnelle/)).
 - The National Assembly was examining bill n°21/2026, which amends the existing law instituting the ECOWAS biometric identity card, in plenary on 2026-09-29 after committee adoption; no year is given for the law itself and the date is the story's ([source, 2026-09-29](https://www.vipeoples.net/Passeports-et-cartes-d-identite-Vers-la-fin-du-contrat-avec-l-operateur-malaisien-et-le-recours-a-l-expertise-nationale_a184204.html)).
 
+### South Africa: 4 Operating
+
+The Identification Act, 1997 sets up a population register with identity numbers and fingerprints; no rule applying it lately is shown.
+
+- The Identification Act, 1997 provides for a population register holding an identity number for every citizen and permanent resident, plus a photograph and fingerprints from age 16, with the identity card carrying the fingerprint ([source, 1997-11-26](https://www.gov.za/sites/default/files/gcis_document/201409/a68-97.pdf)).
+- The Identification Act, 1997 (Act No. 68 of 1997), assented to 26 November 1997 and gazetted 3 December 1997, requires the Director-General of Home Affairs to compile a population register, assign identity numbers and issue identity cards; commencement is by presidential proclamation, and the text as published is the original enactment ([source, 1997-11-26](https://www.gov.za/sites/default/files/gcis_document/201409/a68-97.pdf)).
+- The Minister of Home Affairs made the Fourteenth Amendment of the Regulations under section 22 of the Identification Act, 1997 (Act No. 68 of 1997), an Act of Parliament, on 23 June 2025, in operation from 1 July 2025, so the Act is in force ([source, 2025-06-23](https://www.dha.gov.za/images/gazettes/gazette-52893-230625-dha.pdf)).
+
 ### Sudan: 4 Operating
 
 Sudan's 2011 Civil Registry Act gives each citizen a unique national number in an electronic register. No rules made under it since 2023 are known.
@@ -288,13 +296,6 @@ Mozambique's 2022 civil identification and identity card law is in force; whethe
 Seychelles' identity cards law, amended in 2023, is in force. No source found says whether it provides for a digital identity.
 
 - The Miscellaneous Amendments Act 2023 (Act 22 of 2023, assented 8 November 2023) amends the National Identity Cards Act, Cap. 294, a statute in force, adding a card for non-resident citizens (new section 4A) and new rules on disclosing card information ([source, 2023-11-08](https://www.gazette.sc/sites/default/files/2023-11/Act%2022%20-%202023%20-%20Miscellaneous%20Amendments%20Act%202023.pdf)).
-
-### South Africa: 3 Established
-
-South Africa's 1997 Identification Act is in force, with a replacement bill due in 2027 or 2028. No source found says it covers digital identity.
-
-- The Department of Transport states that the Identification Act, 1997 (Act No. 68 of 1997) designates Home Affairs as the sole authority maintaining the National Population Register and issuing identification documents, and treats it as current law (document published 2026-10-11, no other date given) ([source, 2026-10-11](https://www.sanews.gov.za/south-africa/government-amend-regulations-prevent-traffic-documents-being-used-identification)).
-- The Citizen reports the Department of Transport saying the Identification Act, 1997 (Act No. 68 of 1997) makes Home Affairs the sole authority to maintain the National Population Register and issue identification documents, and treats it as current law (document published 2026-10-10, no other date given) ([source, 2026-10-10](https://www.citizen.co.za/news/proposed-drivers-licence-rule-changes-to-affect-south-africans-and-foreigners/)).
 
 ### Tanzania: 3 Established
 

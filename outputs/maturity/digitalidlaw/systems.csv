@@ -154,6 +154,7 @@ KEN,National Integrated Identity Management System (NIIMS),Huduma Namba,other,,,
 KEN,"Registration of Persons Act, Cap. 107",Kenya,law,,Government of Kenya,,2026-05-01-ken-the-kenya-digital-identity-playbook-identity-as-foundation-of-digital
 LBR,National Biometric Identification System (NBIS),NBIS,other,,National Identification Registry (NIR),"citizens and residents; banking, social benefits and traffic transactions",2011-08-08-liberia-national-identification-registry-act-2011
 LBR,National Identification Registry (NIR),National Identification Registry,other,,"NIR, autonomous institution in the Executive Branch",,2026-11-18-lbr-house-rejects-us52m-national-id-deal
+LBR,e-Identification,Liberia,,,,,2014-01-01-lbr-e-government-strategy-2014-2018-draft
 LBY,National Number / national database,الرقم الوطني / قاعدة البيانات الوطنية,other,,Civil Registry Authority with the National ID Project,all state institutions,2014-03-24-qanun-8-lisanat-2014-bishan-alraqm-alwatani
 LSO,National Identity Register,National Identity Register,other,,"Director responsible for national identity cards, under the Minister responsible for the Register and identity cards",,2011-03-21-lesotho-national-identity-cards-act-2011
 LSO,National identity system (Modernization Framework project),National Identity and Civil Registry (NICR),other,,Ministry of Home Affairs,"civil registration, immigration, passport and identity management services",2026-06-29-lesotho-home-affairs-digital-id-modernization
@@ -161,6 +162,7 @@ LSO,SIM card registration,Communications (Subscriber Identity Module Registratio
 LSO,National Identity Card,Lesotho,other,,,,2024-10-16-lso-publiceye-iec-re-registration-national-id
 LSO,National Identity Card Act 2011,Lesotho,law,,,,2024-10-31-lso-bid-to-make-ids-valid-for-life
 MAR,Registre national de la population,Registre national de la population,other,,Agence nationale des registres,,2021-01-07-maroc-loi-72-18-ciblage-appui-social-agence-nationale-registres
+MAR,Carte Nationale d'Identité Electronique (CNIE),Morocco,other,,Direction Générale de la Sûreté Nationale,,2022-04-07-mar-loi-04-20-cnie-texte-francais-bo-7080
 MDG,PRODIGY,PRODIGY,other,,Ministry of Interior with World Bank financing,national,2026-07-06-last-mile-civil-registration-biometricupdate
 MDG,PRODIGY,PRODIGY,other,,Ministry of Interior with World Bank financing,national,2026-07-01-no-longer-invisible-legal-identity-worldbank
 MLI,Carte nationale d'Identité biométrique sécurisée,Carte nationale d'Identité biométrique sécurisée,other,,Ministre chargé de la Sécurité (Ministère de la Sécurité et de la Protection civile),"Police commissioners, gendarmerie brigade commanders, sub-prefects; diplomatic and consular missions abroad",2022-11-11-mali-jo-2022-35-decret-2022-0639-carte-identite-biometrique
@@ -191,6 +193,7 @@ MUS,MauPass,MauPass,other,,,citizens opting for an account at card application,2
 MUS,MauSign Certification Authority System,MauSign,other,licensed Certification Authority issuing digital certificates,,card holders,2024-02-16-national-identity-card-regulations-2024
 MUS,MNIS Certification Authority System,MNIS Certification Authority System,other,Certification Authority signing the Document Security Object,,,2024-02-16-national-identity-card-regulations-2024
 MUS,Civil identity register,civil identity register,other,,National Identity Card Unit,,2024-02-16-national-identity-card-regulations-2024
+MUS,MauPass,Mauritius,other,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 MWI,National ID (National Registration Bureau),National ID,other,,National Registration Bureau,"mobile money, SIM card, bank account and utility services use e-KYC verification",2026-08-17-malawi-nrb-registration-fees-e-kyc
 MWI,Digital national ID cards (mobile-accessible),digital national identity cards,other,,National Registration Bureau,,2026-07-13 Malawi outlines plans to transition to digital IDs - CAJ News Africa
 NAM,Electronic identity (E-ID) card and national identity management system,E-ID,other,,"Ministry of Home Affairs, Immigration, Safety and Security",national,2026-07-25-namibia-electronic-id-rollout-september-2026
@@ -262,6 +265,7 @@ NGA,NIMC Act 2026,National Identity Management Commission Act 2026,law,,National
 RWA,e-Indangamuntu (digital national ID),Digital ID,other,,National Identification Agency (NIDA),,2026-03-16 Digital IDs How registration is progressing so far
 RWA,Single Digital ID (SDID),Single Digital ID,other,Irembo account and digital wallet,National Identification Agency (NIDA),"banks, hospitals, telecom companies, government institutions",2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,Single Digital Identification System (SDIS),SDIS,other,Automated Biometric Identification System (ABIS),National Identification Agency (NIDA),public- and private-sector services,2025-08-08 Rwanda National Identification Agency begins digital ID enrollment
+RWA,National ID Card and Unique Personal Identification Number (UPIN),Rwanda,other,,National Identification Agency (NIDA),,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 SDN,SudaPass (Sudanese Digital Identity),Sudanese Digital Identity,other,,"National Electronic Authentication Authority, Ministry of Digital Transformation and Communications",citizens and legal entities; government and commercial services,2026-05-21-sudan-sudapass-terms-and-conditions
 SDN,Civil Registry Information System / National Number,Civil Registry; National Number,other,,"General Administration of the Civil Registry, Ministry of Interior (Police Forces)",state civil registry administrations; locality and administrative-unit centres,2011-01-01-sudan-civil-registry-act-2011
 SDN,National identity card and civil fingerprint system,Sudan,other,,Passports and Civil Registry Authority,,2026-02-16-sdn-national-id-card-resumes-in-safe-states
@@ -297,6 +301,7 @@ SWZ,national identity card,national identity card,other,,Ministry of Home Affair
 SWZ,national ID card and passport processing,national ID card,other,,Ministry of Home Affairs,,2026-09-16-swz-network-blackout-home-affairs-eptc
 SWZ,Data Protection Act 2022,Data Protection Act 2022,other,,ESCCOM,,2026-08-04-eswatini-online-media-publishing-guidelines-2026
 SWZ,national identity card,Identity Cards,other,,Ministry of Home Affairs,government service centres,2026-02-22-home-affairs-resumes-id-card-production
+SYC,SeyID (National Digital Identification Platform),Seychelles,,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 TCD,Système intégré de gestion des populations et des titres sécurisés (SIGPTS),SIGPTS,other,,ANATS (Agence Nationale des Titres Sécurisés),,2026-05-07-anats-oim-mou-identite-securisee
 TCD,National biometric registry,national biometric registry,other,,ANATS (National Agency for Secure Documents),national government ministries and agencies; private sector,2026-03-16 Chad uses national biometric registry to boost govt systems interoperability
 TCD,Integrated Population and Secure Documents Management System (SIGPTS),SIGPTS,other,Idemia,ANATS,national,2025-05-09-biometricupdate-refugees-biometric-ids-idemia-unhcr
@@ -318,10 +323,12 @@ TGO,Registre social des personnes et des ménages,RSPM,other,,,administrations,2
 TGO,Services Publics platform,Services Publics,other,,,national; municipal (five pilot municipalities),2026-08-24-togo-civil-registration-law-review-togofirst
 TGO,Central National Biometric Identification Database,Central National Biometric Identification Database,other,,ANID,national,2025-01-01-anid-togo-presentation-missions
 TGO,Social Register of Individuals and Households (RSPM),Registre social des personnes et des ménages,other,,ANID,national,2025-01-01-anid-togo-presentation-missions
+TGO,ANID national biometric identity register (NIU),Togo,law,,Agence nationale d'identification (ANID),,2020-09-10-togo-loi-2020-009-identification-biometrique
 TUN,Biometric national identity card,Biometric Identity Card,other,,Ministry of Interior,,2024-04-23 Tunisia - Biometric ID card and passport usage to begin in H1 2025
 TUN,Biometric national identity card,Biometric ID card,other,,Ministry of Interior,,2024-04-23 Tunisia to Get Biometric IDs in H1 of 2025
 TUN,National identity card with electronic chip,Carte nationale d'identité,other,,Ministry of Interior (specialised services); Directorate General of National Security,"police, national guard, customs",2024-03-11-loi-organique-2024-22-carte-identite-nationale
 TUN,Biometric national identity card,Biometric ID,other,,Ministry of Interior,,2024-03-07 Eight years in the making - Tunisia's Biometric ID and Passport Bills risk rights
+TUN,Mobile ID,Tunisia,,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 TZA,NIDA,National Identification Authority,other,,Ministry of Home Affairs,,2026-01-07-nida-mulls-child-registration
 TZA,NIDA,National Identification Authority,other,,,,2026-01-06-tanzania-legislative-framework-infant-id-registration
 TZA,eRITA,eRITA,other,,"Registration, Insolvency and Trusteeship Agency (RITA)",,2026-01-06-tanzania-legislative-framework-infant-id-registration
@@ -349,6 +356,7 @@ ZAF,National Population Register,National Population Register,other,,Department 
 ZAF,Digital Identity,Digital Identity system,other,,Department of Home Affairs,,2026-05-09-smart-ids-go-digital-draft-rules
 ZAF,Smart ID,Smart ID,other,,Home Affairs,citizens,2026-05-06-digital-id-draft-regulation-gazetted
 ZAF,Digital ID and digital wallet (planned),digital ID,other,MyMzansi app,Home Affairs,citizens,2026-05-06-digital-id-draft-regulation-gazetted
+ZAF,Population register (Home Affairs),South Africa,law,,Department of Home Affairs,,1997-12-03-zaf-identification-act-68-of-1997
 ZMB,National Registration Act (Cap. 126),"National Registration Act (Laws, Volume 9, Cap. 126)",law,,Chief Registrar,,2019-01-01-zambia-national-registration-regulations-2019
 ZMB,National Registration Card (NRC),"Green Registration Card for citizens, NRC Number",other,,Chief Registrar,,2019-01-01-zambia-national-registration-regulations-2019
 ZMB,"Digitalisation of DNRPC services (computerised issuance of national registration cards, passports and citizenship documents)",DNRPC digitalisation,other,,"Department of National Registration, Passport and Citizenship, Ministry of Home Affairs and Internal Security, with Smart Zambia",national; online applications planned for citizens at home and abroad,2025-08-29-zambia-monitor-digitalisation-identity-services
