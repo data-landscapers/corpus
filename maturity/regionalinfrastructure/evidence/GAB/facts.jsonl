@@ -31,3 +31,5 @@
 {"n": 73, "slug": "2026-02-23-cmr-artac-conference-in-kinshasa-drc", "facts": [], "systems": [], "note": "No shared infrastructure stated."}
 {"n": 76, "slug": "2025-02-17-cog-partage-d-experience-sur-l-itinerance-mobile-internationale-et-regiona", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 85, "slug": "2026-06-22-gab-afcfta-gabon-implementation-partnership-kye-ossi", "facts": [], "systems": [{"system": "Kye-Ossi one-stop border post", "country_label": "Gabon", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A proposed border post with digital tools, for which the Secretary-General sought endorsement; the only agreement named is between chambers of commerce, so no government arrangement is stated."}
+{"n": 89, "slug": "2026-12-07-gab-fin-surtaxes-itinerance-actu241", "facts": [], "systems": [], "note": "Roaming only, which is not shared infrastructure."}
+{"n": 90, "slug": "2026-12-07-gab-finam-cyberattaque-apdpvp-controle", "facts": [], "systems": [], "note": "The document covers a cyberattack on a lender and says nothing of infrastructure shared with another country."}

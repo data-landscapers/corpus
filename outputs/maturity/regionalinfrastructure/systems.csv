@@ -123,6 +123,8 @@ DZA,Liaison dorsale transsaharienne a fibre optique Algerie-Niger,Liaison dorsal
 DZA,Dorsale transsaharienne a fibre optique,dorsale transsaharienne a fibre optique,shared,,,Algeria-Niger,2026-08-28-actuniger-niamey-alger-projets-integration-africaine
 DZA,Liaison de fibre optique transsaharienne,liaison strategique de fibre optique transsaharienne,shared,,,Algeria-Niger,2026-08-27-algatedz-algerie-niger-projets-transsahariens
 DZA,Trans-Saharan fibre backbone,Algeria,shared,,Algerie Telecom,,2024-07-08-mrt-l-algerie-abrite-la-5eme-session-du-comite-de-liason-de-la-dorsale-tra
+DZA,Algeria-Niger fibre-optic link,Algeria,shared,,,,2026-12-08-ner-dza-fibre-posts-telecom-cooperation
+DZA,Dorsale transsaharienne à fibre optique (CLDT liaison committee),Algeria,shared,,,,2026-12-08-ner-dza-fibre-posts-telecom-cooperation
 EGY,Heka Data hyperscale data centre and AI zone (proposed),integrated zone for hyperscale data centers and artificial intelligence,other,,Heka Data with a US alliance of data centre developers,,2026-09-03-egypt-sis-heka-data-hyperscale-hub
 EGY,Regional Data Center Hub (RDH),Regional Data Center Hub,other,,"Telecom Egypt, to be a wholly-owned subsidiary",,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
 EGY,2Africa,2Africa,shared,submarine cable with two trans-Egypt terrestrial routes,2Africa consortium; Telecom Egypt a member,,2025-11-19-telecom-egypt-completion-of-2africa
@@ -166,6 +168,7 @@ GIN,redundant terrestrial fibre route,Guinea,other,terrestrial fibre,,,2024-09-0
 GIN,TRANSCO CLSG fibre capacity,Guinea,other,,TRANSCO CLSG,,2026-06-16-transco-clsg-fibre-expansion-techafricanews
 GMB,Cross Gambia (CG2) backup link with Free Senegal,Cross Gambia (CG2),shared,terrestrial link,Gamtel; Free (Senegal),,2026-09-21-gamtel-company-profile-ace-25-gbps
 GMB,Gambia Research and Education Network (GAMREN),Gambia,other,,MoHERST,,2026-05-01-gmb-gambia-moves-to-fast-track-research-network-as-moherst-backs-key-commi
+GMB,Djoliba,GMB,other,regional fibre network,,,2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia
 GNB,Amilcar Cabral submarine cable,Amilcar Cabral submarine cable,shared,submarine cable,ECOWAS project,,2024-06-14-gnb-ang-amilcar-cabral-cabo-submarino
 GNQ,Equatorial Guinea Internet Exchange Point (IXP),Equatorial Guinea Intenet EXchange Point (IXP),other,,"Regulador de las Telecomunicaciones (lead national agency), under AU PIDA programme 51 with ECCAS as regional coordinator",,2017-01-01-pida-pap-equatorial-guinea-internet-exchange-point
 GNQ,Backbone National Gabonais (BNG) interconnected with the Equatoguinean national fibre network,Interconnexion Gabon - Guinée équatoriale,shared,fibre-optic backbone,SPIN (Gabon side); Equatoguinean national network (GNQ side),national backbone operators of both countries,2025-11-14-spin-gabon-guinee-equatoriale-interconnexion-dorsales
@@ -192,6 +195,7 @@ KEN,Dar-es-Salaam to Mombasa Terrestrial Fibre Link,Kenya,shared,,ICT Authority 
 KEN,Juba-Nairobi Fiber Optic Link,Kenya,shared,fibre link,Governments of Kenya and South Sudan,,2025-08-01-ssd-juba-nairobi-fiber-optic-link
 KEN,EARTTDFP Eldoret-Nadapal fibre,Kenya,shared,fibre,Government of Kenya with World Bank,,2025-05-16-ken-kenya-world-bank-deepen-cross-border-connectivity
 KEN,Horn of Africa Gateway Development Project,Kenya,shared,fibre,Government of Kenya with World Bank,,2025-05-16-ken-kenya-world-bank-deepen-cross-border-connectivity
+KEN,Eldoret-Nadapal-Nakodok fibre corridor,Kenya,other,fibre corridor towards South Sudan,,,2026-12-08-ken-igad-advances-regional-digital-integration
 LBR,TRANSCO CLSG fibre optic network,TRANSCO CLSG,shared,fibre on the TRANSCO CLSG transmission line,TRANSCO CLSG,"national telecom operators and ICT ministries of Liberia, Sierra Leone, Guinea, Cote d'Ivoire",2026-06-16-transco-clsg-fibre-expansion-techafricanews
 LBR,Africa Coast to Europe (ACE) submarine cable,ACE,other,"submarine cable, single landing in Monrovia",,,2026-06-16-transco-clsg-fibre-expansion-techafricanews
 LBR,redundant terrestrial fibre route,Liberia,other,terrestrial fibre,,,2024-09-05-lbr-sierraloaded-natca-terrestrial-fibre-mou
@@ -199,6 +203,7 @@ LBR,Liberia IXP,Liberia,other,,Cable Consortium of Liberia,,2025-02-06-lbr-ccl-a
 LBY,Medusa submarine cable,Medusa,other,"submarine cable, 8,700 km, landing at Misrata",Libyan Post Telecommunications & Information Technology Company (LPTIC); LUIC signed the connection contract,national,2025-05-12-medusa-submarine-cable-inaugurated-misrata-libyaherald
 LBY,Libya-Chad fibre-optic link,Libya-Chad,other,fibre,,,2026-10-20-tcd-tlcommunications-la-libye-prvoit-dachever-le-raccordement-de-la-fibre
 LBY,Tripoli IXP,Libya,other,,,,2024-04-25-peeringdb-tripoli-ixp-record
+LBY,Medusa submarine cable,Libya,other,,,,2026-12-07-lby-medusa-cable-landing-misrata
 LSO,SADC-RTGS,SADC Real-Time Gross Settlement,other,,SADC,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,TCIB,Transactions Cleared on Immediate Basis,other,,SADC,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,Federated eKYC ecosystem (Lesotho-South Africa pilot),,other,,FinMark Trust; Co-Develop; SADC CCBG,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
@@ -273,6 +278,9 @@ NER,"Dorsale Transsaharienne à Fibre Optique, composante Niger",DTS-FO,shared,t
 NER,Dorsale Transsaharienne à Fibre Optique (DTS),DTS,shared,fibre-optic cable,"Niger government, Niger component supported by the African Development Bank","national and regional interconnection with Algeria, Chad, Nigeria and Benin",2025-11-14-mcnti-niger-receptionne-troncons-dts
 NER,dorsale transsaharienne à fibre optique,Niger,shared,,,,2026-08-28-actuniger-niamey-alger-projets-integration-africaine
 NER,liaison de fibre optique transsaharienne,Niger,shared,,,,2026-08-27-algatedz-algerie-niger-projets-transsahariens
+NER,Algeria-Niger fibre-optic link,Niger,shared,,,,2026-12-08-ner-dza-fibre-posts-telecom-cooperation
+NER,Dorsale transsaharienne à fibre optique (CLDT liaison committee),Niger,shared,,,,2026-12-08-ner-dza-fibre-posts-telecom-cooperation
+NER,Dorsale transsaharienne (DTS),Niger,shared,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
 NGA,WIOCC,WIOCC,other,,WIOCC (pan-African operator),,2026-05-19-ecofin-wiocc-european-dfis-chosen-vehicle-data-centre-race
 NGA,2Africa,2Africa,other,,,,2026-05-19-ecofin-wiocc-european-dfis-chosen-vehicle-data-centre-race
 NGA,2Africa,2Africa,other,,consortium including Meta and Vodafone,,2026-02-09-equinix-opens-south-south-data-centre-to-reroute-nigerias-internet
@@ -287,6 +295,7 @@ NGA,Lagos-to-Accra terrestrial fibre route,"Lagos-Accra via Ghana, Togo, Benin",
 NGA,IXPN,Internet Exchange Point of Nigeria,other,,IXPN,,2026-11-04-nga-nigeria-targets-90-local-internet-traffic-regional-hub-power
 NGA,Nigeria-Togo Twinned Data Park,Nigeria-Togo Twinned Data Park,shared,,"Governments of Nigeria and Togo, proposed joint SPV",,2026-11-27-nga-nigeria-and-togo-sign-mou-twinned-data-park
 NGA,Nigeria-Togo interconnected data parks,Egbin data park (Lagos State),shared,,"Joint SPV of the two governments, proposed",,2026-11-27-nga-nigeria-togo-target-50m-data-parks-to-retain-west-africa-s-digital-eco
+NGA,Project BRIDGE,Project BRIDGE,other,,Bridge Open Access Limited,,2026-12-07-nga-project-bridge-abuja-rollout
 RWA,Northern Corridor regional communications satellite (NCIP),Rwanda,shared,"satellite (proposed, jointly government-owned)","Uganda, Kenya, Rwanda, South Sudan governments",national governments,2026-08-24-chimpreports-ncip-partner-state-communications-satellite-study
 RWA,Northern Corridor Regional Communication and Broadcasting Satellite Initiative (NCRCBSI),Rwanda,shared,"satellite (proposed, jointly owned)","Kenya, South Sudan, Uganda, Rwanda governments",national governments,2026-05-04-east-africa-regional-satellite-ncrcbsi
 RWA,Project East2West,Rwanda,other,terrestrial fibre optic network,"Bayobab (MTN Group), with Africa50 as co-developer",,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
@@ -321,6 +330,7 @@ SEN,interconnexion des backbones du Senegal et du Mali (Kidira-Diboli),Interconn
 SEN,Cross Gambia (CG2) backup link with Free Senegal,Cross Gambia (CG2),shared,terrestrial link,Free (Senegal); Gamtel (Gambia),Gamtel holds 28 Gbps,2026-09-21-gamtel-company-profile-ace-25-gbps
 SEN,SENIX,SENIX,other,,,,2026-06-30-isoc-senegal-snpif-2026-peering-interconnection-forum
 SEN,ROA-BN,Senegal,other,network of national backbone operators,nine West African countries,,2026-04-10-sen-roa-bn-atelier-strategique-2026-2030-dakar
+SEN,Djoliba,Senegal,other,regional fiber-optic network,,,2026-12-08-sonatel-group-to-acquire-35-of-comium-gambia
 SLE,TRANSCO CLSG fibre network,TRANSCO CLSG transmission network fibre,shared,,TRANSCO CLSG,,2026-06-16-transco-clsg-fibre-expansion-techafricanews
 SLE,Sierra Leone-Guinea national backbone interconnection,Sierra Leone-Guinea backbone interconnection,shared,,,,2025-11-17-natca-guinea-free-roaming
 SLE,SOGEB-Leoncom fibre interconnection at Pamelap,Guinea-Sierra Leone fibre interconnection,shared,"fibre optic, IP/MPLS",SOGEB (Guinea); Leoncom (Sierra Leone),,2025-06-23-sogeb-leonecom-fibre-interconnection
@@ -340,6 +350,7 @@ SSD,Eastern Africa Regional Digital Integration Project,EARDIP,shared,,MICT&PS,,
 SSD,East2West Connectivity Project,South Sudan,other,terrestrial fibre,Africa50 and Bayobab,,2026-02-23-ssd-major-milestone-for-africa-s-digital-connectivity
 SSD,Juba-Nairobi Fiber Optic Link,South Sudan,shared,fibre link,Governments of Kenya and South Sudan,,2025-08-01-ssd-juba-nairobi-fiber-optic-link
 SSD,RECTS,South Sudan,other,,SSRA with URA,,2025-04-01-ssd-south-sudan-joins-regional-cargo-tracking-system
+SSD,Eldoret-Nadapal-Nakodok fibre corridor,South Sudan,other,Kenyan fibre corridor towards South Sudan,,,2026-12-08-ken-igad-advances-regional-digital-integration
 STP,Africa Coast to Europe (ACE) optical fibre submarine cable,ACE,other,submarine fibre cable,ACE consortium; STP holds a stake via STP-Cabo SARL (government and CST),,2011-01-20-wb-stp-002-central-african-backbone-ace-cable
 STP,submarine cable to Príncipe,cabo submarino para Príncipe,other,,,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
 STP,government data centre,data centre do Governo,other,,INIC,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
@@ -369,6 +380,7 @@ TCD,N'Djamena-Cameroon link,Chad,shared,fibre,Government of Chad,,2026-03-19-tcd
 TCD,"Trans-Saharan Backbone Project, Chad-Niger link",Chad,shared,fibre,Government of Chad,,2026-03-19-tcd-project-to-modernize-ict-electronic-communication-infrastructure-to-ac
 TCD,Sudat Chad,Chad,other,sole international transit network,,,2024-08-22-tcd-another-outage-shows-challenges-facing-chad-s-internet-infrastructure
 TCD,Trans-Saharan fibre backbone,Chad,shared,fibre backbone,six member states,,2025-12-09-tcd-tchad-n-djamena-accueille-la-7e-session-du-comite-de-liaison-de-la-dor
+TCD,Dorsale transsaharienne (DTS),Tchad,shared,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
 TGO,Lagos-to-Accra terrestrial fibre route,"Lagos-Accra via Ghana, Togo, Benin",shared,terrestrial fibre,"CSquared, Phase3, SBIN",,2025-05-06-gha-csquared-lagos-accra-terrestrial-fibre
 TGO,TGIX,Togo,other,,,,2026-07-01-isoc-pulse-ixp-tracker-tgix-togo
 TGO,Lome Data Centre,Togo,other,,SIN (state-owned),Tier 3,2026-05-28-st-digital-sin-partenariat-lome-data-centre-cloud-prive

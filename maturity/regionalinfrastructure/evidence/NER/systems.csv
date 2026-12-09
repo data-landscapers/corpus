@@ -14,3 +14,6 @@ NER,"Dorsale Transsaharienne à Fibre Optique, composante Niger",DTS-FO,shared,t
 NER,Dorsale Transsaharienne à Fibre Optique (DTS),DTS,shared,fibre-optic cable,"Niger government, Niger component supported by the African Development Bank","national and regional interconnection with Algeria, Chad, Nigeria and Benin",2025-11-14-mcnti-niger-receptionne-troncons-dts
 NER,dorsale transsaharienne à fibre optique,Niger,shared,,,,2026-08-28-actuniger-niamey-alger-projets-integration-africaine
 NER,liaison de fibre optique transsaharienne,Niger,shared,,,,2026-08-27-algatedz-algerie-niger-projets-transsahariens
+NER,Algeria-Niger fibre-optic link,Niger,shared,,,,2026-12-08-ner-dza-fibre-posts-telecom-cooperation
+NER,Dorsale transsaharienne à fibre optique (CLDT liaison committee),Niger,shared,,,,2026-12-08-ner-dza-fibre-posts-telecom-cooperation
+NER,Dorsale transsaharienne (DTS),Niger,shared,,,,2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n
