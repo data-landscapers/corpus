@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: MLI
-ledger_rows: 27
+ledger_rows: 29
 not_held: 1
-record: f89658427315
+record: b719ce087659
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: f89658427315
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -415,6 +417,42 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 **[Digitalisation des communes au Mali : des outils numériques, mais pour quels résultats ?](https://benbere.org/au-grin/digitalisation-communes-mali-outils-numeriques-mais-quels-resultats/)** — Benbere, 30 November 2026
 
 Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commune V digital collection of municipal taxes and fees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Commune V de Bamako : la digitalisation de la mairie bien partie](https://malijet.com/actualite_economique_du_mali/313184-commune-v-de-bamako-la-digitalisation-de-la-mairie-bien-pa.html)** — Malijet, 8 December 2026
+
+Bamako Commune V town-hall digitalisation with SAMA Money: field operations from 1 Dec 2026, steering review 7 Dec.
+
+</div>
+
+</div>
+
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+</nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DSSR-Bot IA sexual-health chatbot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA et santé des jeunes : la Malienne Sira Sojourner Touré remporte 15 000 dollars](https://malijet.com/la_sante_au_mali/313165-ia-et-sante-des-jeunes-la-malienne-sira-sojourner-toure-re.html)** — Malijet, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+DSSR-Bot IA, WhatsApp sexual-health chatbot, shares first prize; Ouagadougou Partnership meeting, Conakry, 7 Dec 2026.
 
 </div>
 
