@@ -20,8 +20,8 @@ The Digital Transformation Strategy asks for a single digital gateway carrying g
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 5 |
+| 5 Mature | 8 |
+| 4 Operating | 4 |
 | 3 Established | 9 |
 | 2 Nascent | 31 |
 | 1 Absent | 0 |
@@ -53,6 +53,14 @@ Use of the national government services portal was published in 2026.
 - Badawi says the Digital Egypt platform has about 13.5 million users, growing about 30% a year, with about 90% of use on mobile ([source, 2026-10-20](https://www.elwatannews.com/news/details/8381060)).
 - Enterprise reports that one Digital Egypt account, opened with the 14-digit national ID and linked mobile number, works across civil status, traffic, real estate, court and commercial registry services ([source, 2026-08-02](https://enterpriseam.com/egypt/2026/08/02/your-guide-to-navigating-egypts-online-government-services/)).
 - Communications minister Raafat Hindy says the Digital Egypt platform currently provides more than 240 digital government services in 29 service bundles, with a target of 400 services in 2030 ([source, 2026-09-20](https://www.alnaharegypt.com/1196568)).
+
+### Ethiopia: 5 Mature
+
+A Fayda-based one-stop platform carries more than 130 services, and the government says its portal publishes usage counts.
+
+- The government told the UN E-Government Survey 2026 questionnaire that www.eservices.gov.et publishes the number of e-service providers, government services, customer applications and registered customers; as_of is the survey round's year, no earlier date being given ([source, 2026](https://ekap.desa.un.org/DataCenter/Countries)).
+- National ID Ethiopia's deck describes Mesob as a Fayda-based digital one-stop shop for e-government services, listed with agriculture and health services ([source, 2026-05](https://id4africa.com/2026/files/T1-2-1-Ethiopia-FINAL.pdf)).
+- The US Commerce guide says the government has digitised more than 130 services across 25 service providers through portals including e-service ([source, 2024](https://www.trade.gov/country-commercial-guides/ethiopia-digital-economy)).
 
 ### Kenya: 5 Mature
 
@@ -94,13 +102,6 @@ A single government gateway with shared sign-in was in service in 2025; its use 
 - The Government-In-Your-Hand app carries services of several bodies (ID and passport status, business registration, education loans, utility payments), with sign-up by national ID and an SMS one-time code, per Eswatini Positive News ([source, 2025-06-11](https://eswatinipositivenews.online/over-2k-downloads-government-in-your-hand-app/)).
 - Eswatini's ICT ministry said on 23 October 2026 that 13 government online services, including the Government in Your Hand platform and e-Visa, had been restored after disruptions ([source, 2026-10-23](https://eswatinipositivenews.online/govt-restores-13-online-services-website-still-down/)).
 - The Digital Landscape Assessment Report, as reported, found only 31 of 419 government services currently available online, the rest remaining paper-based and manual ([source, 2026-05-21](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/)).
-
-### Ethiopia: 4 Operating
-
-A one-stop digital platform for government services with national ID sign-in ran in 2026; no source found says how many use it.
-
-- National ID Ethiopia's deck describes Mesob as a Fayda-based digital one-stop shop for e-government services, listed with agriculture and health services ([source, 2026-05](https://id4africa.com/2026/files/T1-2-1-Ethiopia-FINAL.pdf)).
-- The US Commerce guide says the government has digitised more than 130 services across 25 service providers through portals including e-service ([source, 2024](https://www.trade.gov/country-commercial-guides/ethiopia-digital-economy)).
 
 ### South Sudan: 4 Operating
 

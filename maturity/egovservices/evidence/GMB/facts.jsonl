@@ -16,3 +16,4 @@
 {"n": 112, "slug": "2026-06-23-gmb-gra-hosts-workshop-on-itas", "facts": [], "systems": [], "note": "ITAS is a tax agency's own system, not a government services portal."}
 {"n": 127, "slug": "2026-11-25-giz-data-policy-builds-trust-interview", "facts": [], "systems": [], "note": "The document says nothing on online government services."}
 {"n": 132, "slug": "2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia", "facts": [], "systems": [], "note": "Nothing on government services online."}
+{"n": 133, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Links only, and a no on usage statistics; nothing the aspects can hold.", "claims": {"unegov-87d4ccb115": "nothing: portal links only, the e-services link a development site", "unegov-64b6c7df32": "nothing: strategy links only, no figure", "unegov-78056e5753": "nothing: a database's no"}}
