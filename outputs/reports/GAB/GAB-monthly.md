@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: GAB
-ledger_rows: 28
+ledger_rows: 31
 not_held: 11
-record: 982a23cf391b
+record: dcad8a70e95f
 ---
 
 # News, Nov – Dec 2026
@@ -164,6 +164,20 @@ Subscribers of the four main mobile operators in Gabon and Cameroon have paid lo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed Commonwealth Telecommunications Organisation working group on AI and telecom regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contribution de l’ARCEP Gabon au magazine CTO InfoSphere : Version française](https://www.arcep.ga/pages/detail_actu/139)** — ARCEP Gabon, 8 December 2026
+
+Q2 2026: 3.23m mobile lines, 2.42m internet subscriptions; 5G since 26 Oct 2026; CTO AI working group proposed.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -225,6 +239,34 @@ Gabon Fiber took over operation, maintenance and sales of the Lambaréné–Foug
 **[Canal+ Telecom Gabon : 80 % de fibre optique déployés en 10 ans et un bilan 2026 satisfaisant](https://union.sonapresse.com/fr/canal-telecom-gabon-80-de-fibre-optique-deployes-en-10-ans-et-un-bilan-2026-satisfaisant)** — L'Union - Sonapresse, 7 December 2026
 
 Canal+ Telecom Gabon said on 4 December 2026 that its fibre network reaches over 225,000 homes and businesses in Libreville and 45,000 in Port-Gentil. It says this covers more than 80% of both cities. The company also said the suspension of social networks in 2026 reduced its revenue.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Contribution de l’ARCEP Gabon au magazine CTO InfoSphere : Version française](https://www.arcep.ga/pages/detail_actu/139)** — ARCEP Gabon, 8 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile telephone lines</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Contribution de l’ARCEP Gabon au magazine CTO InfoSphere : Version française](https://www.arcep.ga/pages/detail_actu/139)** — ARCEP Gabon, 8 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
