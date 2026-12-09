@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "aiharm",
-      "stage": "3",
+      "stage": "4",
       "rule": "inforce",
-      "authority": "",
+      "authority": "designated",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-001;MUS-002",
-      "gaps": "No source found says a body is designated with a mandate over AI; the agency in the draft amendments would be new.",
-      "note": "The Data Protection Act 2017 is said to apply to AI processing and the Cybercrime Act 2021 punishes harmful deepfakes, rules in force that meet question 2. Amendments providing for a cybercrime agency are drafted, not in force.",
-      "as_at": "2026-11-24"
+      "stage_sources": "MUS-004;MUS-005;MUS-001",
+      "gaps": "No source found since October 2023 gives an enforcement or redress decision about a harm from AI.",
+      "note": "The Financial Services Commission's Rules of 12 June 2021 license AI-enabled advisory services and make the Commission their supervisor, receiving algorithm evaluation reports (MUS-004, MUS-005), a body designated with a mandate over AI systems. No enforcement decision is held, so not 5.",
+      "as_at": "2026-12-09"
     }
   ]
 }

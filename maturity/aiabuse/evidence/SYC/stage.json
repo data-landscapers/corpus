@@ -5,14 +5,14 @@
       "sub_indicator": "aiharm",
       "stage": "2",
       "rule": "draft",
-      "authority": "",
+      "authority": "designated",
       "enforced": "",
       "cap": "",
       "flags": "",
       "stage_sources": "SYC-002",
-      "gaps": "No source found says a rule on AI harms is in force or a body is designated by law or decree; the 2026 AI in Education Framework is a Cabinet-approved policy.",
-      "note": "Rebuild 2026-10-20: the AI in Education Framework is a policy approved by Cabinet, so its steering committee is not designated by law or decree and it is not a binding rule. The 2024 private member's bill on digital forgeries answers question 1.",
-      "as_at": "2026-10-20"
+      "gaps": "No source found says a rule on AI harms is in force. The Data Protection Act 2023 gives the Information Commission a duty over automated decision making (SYC-003), but leaves safeguards on automated decisions to regulations not yet made.",
+      "note": "The 2024 private member's bill on digital forgeries answers question 1. The Data Protection Act 2023 names a body for automated decisions but makes no binding rule on them, so question 2 is unmet and the stage stays 2.",
+      "as_at": "2026-12-09"
     }
   ]
 }

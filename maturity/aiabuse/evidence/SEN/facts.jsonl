@@ -105,3 +105,5 @@
 {"n": 440, "slug": "2026-04-21-sen-reunion-de-travail-a-l-occasion-du-lancement-du-projet-estella-senegal", "facts": [], "systems": [], "note": "No rule, authority or enforcement on AI harms is mentioned."}
 {"n": 441, "slug": "2025-10-03-sen-luisa-cse-monitoring-environmental-change", "facts": [], "systems": [], "note": "Nothing on rules or authorities for AI harms."}
 {"n": 442, "slug": "2025-08-24-sen-aps-saed-decrue-matam-ia-teledetection", "facts": [], "systems": [], "note": "No rule, authority or enforcement on AI harms is mentioned."}
+{"n": 443, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The answer states there is no AI-specific law, which is held.", "claims": {"unegov-9cbeb944a1": "nothing: held as SEN-006"}}
+{"n": 449, "slug": "2018-11-28-sen-loi-2018-28-code-communications-electroniques", "facts": [], "systems": [], "note": "The passages state no AI provision.", "claims": {"unegov-480739cabf": "nothing: held as SEN-003"}}

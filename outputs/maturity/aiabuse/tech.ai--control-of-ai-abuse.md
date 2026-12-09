@@ -21,8 +21,8 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 5 |
-| 3 Established | 16 |
+| 4 Operating | 6 |
+| 3 Established | 15 |
 | 2 Nascent | 13 |
 | 1 Absent | 9 |
 | Unplaced | 1 |
@@ -49,6 +49,14 @@ Egypt's data protection rules bar harmful AI training, and a 2026 decree set up 
 A body was designated with a mandate over AI in 2026; enforcement is not on record.
 
 - Village de la Justice says ordinance n°0013/PR/2026 gives the Haute Autorité de la Communication (HAC) express competence to regulate digital platforms, and that the HAC is given the task of auditing AI systems ([source, 2026-04](https://www.village-justice.com/articles/gabon-dote-droit-des-reseaux-sociaux-analyse-des-ordonnances-fevrier-2026,57009.html)).
+
+### Mauritius: 4 Operating
+
+Financial rules in force since 2021 make the Financial Services Commission supervisor of AI advisory services; no enforcement decision is on record.
+
+- The Financial Services Commission made the Financial Services (Robotic and Artificial Intelligence Enabled Advisory Services) Rules 2021 on 12 June 2021, in operation that day, requiring a licence for AI-enabled advisory services, board-level controls on algorithm performance and independent algorithm evaluation reports at least every two years ([source, 2021-06-12](https://www.fscmauritius.org/media/101852/annex-1-128_the-financial-services-robotic-and-artificial-intelligence-enabled-advisory-services-rules-2021.pdf)).
+- The Rules make the Financial Services Commission the licensing and supervisory body for AI-enabled advisory services, receiving algorithm evaluation reports and approving the evaluators ([source, 2021-06-12](https://www.fscmauritius.org/media/101852/annex-1-128_the-financial-services-robotic-and-artificial-intelligence-enabled-advisory-services-rules-2021.pdf)).
+- The blog by Vishal Askurn says the Data Protection Act 2017 is particularly relevant where AI systems process personal information, covering profiling and automated processing ([source, 2026-09-28](https://defimedia.info/blog-artificial-intelligence-mauritius-progress-regulation-and-road-ahead)).
 
 ### Morocco: 4 Operating
 
@@ -118,13 +126,6 @@ A 2019 data protection act is reported to regulate automated decisions; an AI Co
 In September 2026 police said they would charge a suspect over AI-generated content under Liberia's 2025 Cybercrime Act; an AI authority is not known.
 
 - Liberia National Police said they would charge a suspect over allegedly AI-generated images and videos of the Vice President under four sections of the Cybercrime Act of 2025, which the source describes as newly enacted and facing a first test over AI-generated content ([source, 2026-09-23](https://verityonlinenews.com/police-reject-vp-koungs-request-proceed-with-charges-against-cybercrime-suspect-wrato/)).
-
-### Mauritius: 3 Established
-
-A rule addressing a harm from AI was in force in 2026; a designated authority is not on record.
-
-- The blog by Vishal Askurn says the Data Protection Act 2017 is particularly relevant where AI systems process personal information, covering profiling and automated processing ([source, 2026-09-28](https://defimedia.info/blog-artificial-intelligence-mauritius-progress-regulation-and-road-ahead)).
-- The Director of Public Prosecutions' April 2024 newsletter, by Senior State Counsel Nisha Pem, says the Cybersecurity and Cybercrime Act 2021 makes creating and sharing obscene deepfakes with intent to harm punishable by criminal penalties ([source, 2024-04](https://lexpress.mu/node/534256)).
 
 ### Niger: 3 Established
 

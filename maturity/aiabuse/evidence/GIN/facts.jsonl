@@ -57,3 +57,4 @@
 {"n": 165, "slug": "2026-11-30-gin-validation-strategie-nationale-gouvernance-donnees-agp", "facts": [], "systems": [], "note": "AI is mentioned only as a reason for the data strategy; no AI rule or authority is stated."}
 {"n": 169, "slug": "2026-12-01-gin-mceni-strategie-nationale-gouvernance-donnees", "facts": [], "systems": [], "note": "The document states no rule or authority on AI harms."}
 {"n": 171, "slug": "2026-02-12-gin-improving-tb-detection-in-guinea-how-chrs-macenta-uses-ai-to-strengthe", "facts": [], "systems": [], "note": "Vendor webinar on AI-assisted TB radiography; no rule, authority or enforcement on AI harms."}
+{"n": 173, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Both lines are a database's no; no fact.", "claims": {"unegov-9a0fbaf884": "nothing: a database's no", "unegov-92a8bfcdb7": "nothing: a database's no"}}
