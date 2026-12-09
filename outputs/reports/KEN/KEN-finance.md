@@ -1,6 +1,6 @@
 ---
 title: Kenya: finance
-compiled: 2026-11-29
+compiled: 2026-12-09
 place: KEN
 ---
 
@@ -23,7 +23,7 @@ place: KEN
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">23</td><td class="num">21</td><td class="num zero"></td><td class="num total">45</td></tr>
 <tr><th scope="row">Data protection</th><td class="num">&lt;1</td><td class="num">31</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">7</td><td class="num total">38</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">10</td><td class="num">24</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num total">36</td></tr>
-<tr><th scope="row">Cybersecurity</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">6</td><td class="num">1</td><td class="num">8</td><td class="num total">15</td></tr>
+<tr><th scope="row">Cybersecurity</th><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">6</td><td class="num">1</td><td class="num">8</td><td class="num total">17</td></tr>
 <tr><th scope="row">AI</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">3</td><td class="num zero"></td><td class="num">2</td><td class="num total">7</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num">4</td><td class="num total">6</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num total">6</td></tr>
@@ -36,10 +36,10 @@ place: KEN
 <tr><th scope="row">Research institutions</th><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">340</td><td class="num">3,012</td><td class="num">481</td><td class="num total">5,537</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">340</td><td class="num">3,012</td><td class="num">481</td><td class="num total">5,538</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/all-finance.html">Full table &mdash; 512 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/all-finance.html">Full table &mdash; 518 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/KEN/KEN-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -89,7 +89,7 @@ place: KEN
 <tr><th scope="row">Digital Payments and Fintech</th><td class="num">40</td><td class="num">5</td><td class="num">28</td><td class="num">4</td><td class="num zero"></td><td class="num zero"></td><td class="num total">77</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">10</td><td class="num">24</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num total">36</td></tr>
 <tr><th scope="row">Data protection</th><td class="num">&lt;1</td><td class="num">31</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">31</td></tr>
-<tr><th scope="row">Cybersecurity</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">5</td><td class="num zero"></td><td class="num">4</td><td class="num total">10</td></tr>
+<tr><th scope="row">Cybersecurity</th><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">5</td><td class="num zero"></td><td class="num">4</td><td class="num total">11</td></tr>
 <tr><th scope="row">AI</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">3</td><td class="num zero"></td><td class="num">2</td><td class="num total">7</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">5</td><td class="num zero"></td><td class="num zero"></td><td class="num total">6</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">1</td><td class="num">3</td><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">5</td></tr>
@@ -105,10 +105,10 @@ place: KEN
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">74</td><td class="num">2,680</td><td class="num">163</td><td class="num total">4,621</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">74</td><td class="num">2,680</td><td class="num">163</td><td class="num total">4,622</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/finance.html">Full table &mdash; 354 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/finance.html">Full table &mdash; 360 commitments, all 27 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/KEN/KEN-nonstate.csv" download>&darr; Download CSV</a>
 </div>
