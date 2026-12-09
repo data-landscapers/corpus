@@ -1,12 +1,12 @@
 ---
 title: Mauritania: status report
-compiled: 2026-12-05
+compiled: 2026-12-09
 place: MRT
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 7
-sources_cited: 228
+sources_cited: 233
 sections_written: 39
 not_established: 1
 acquire_lines: 39
@@ -365,12 +365,14 @@ By July 2026 [Mauritania's telecoms regulator ARE had selected three companies t
 
 In June 2025 [the national employment agency's TechghilAgro project gave more than 100 rice farmers at Rosso and R'kiz a mobile app built on Sentinel-2 data](https://sentinels.copernicus.eu/web/success-stories/-/empowering-agriculture-in-mauritania-with-sentinel-2-the-techghilagro-success-story). [The app follows crop growth and irrigation needs](https://sentinels.copernicus.eu/web/success-stories/-/empowering-agriculture-in-mauritania-with-sentinel-2-the-techghilagro-success-story). [A predictive drought model built on satellite rainfall, vegetation and biomass indices targets Elmaouna lean-season cash transfers through the social register](https://climahealth.info/resource-library/food-security-and-shock-response-systems-support-social-protection-in-mauritania-and-the-sahel/) (2023).
 
+In March 2022 [the African Risk Capacity paid Mauritania USD 1,715,131 under its satellite-triggered drought insurance](https://www.arc.int/sites/default/files/2024-06/2022%20evaluation_process%20paiement%20ARC_Mauritanie_Fr.pdf). [A failure in the ARC2 rainfall data had delayed the trigger from December to May](https://www.arc.int/sites/default/files/2024-06/2022%20evaluation_process%20paiement%20ARC_Mauritanie_Fr.pdf). [A 2024 evaluation found that Mauritanian stakeholders placed little trust in the model for early warning](https://www.opml.co.uk/sites/default/files/2025-08/arc-ia1-evaluation-report-french-language.pdf). [Action contre la Faim's pastoral bulletin for August-September 2026 drew on 39 sentinel sites reporting weekly by SMS](https://sigsahel.info/wp-content/uploads/2026/10/ACF_Bulletin_surveillance_pastorale_Mauritanie_aout-septembre_2026.pdf). [It read them against MODIS and Copernicus vegetation data](https://sigsahel.info/wp-content/uploads/2026/10/ACF_Bulletin_surveillance_pastorale_Mauritanie_aout-septembre_2026.pdf).
+
 ## Geopolitics
 
 ### US / hyperscaler activities
 <!-- geopol.usa -->
 
-In January 2026 [the digital minister held talks with the United States chargé d'affaires and the firm Cybastion on a national cyber response capability](https://www.ecofinagency.com/news-digital/1301-51879-u-s-mauritania-discuss-cybersecurity-partnerships-and-capacity-building), and no agreement was signed. [Amazon Web Services operates no region in Mauritania](https://aws.amazon.com/about-aws/global-infrastructure/). No United States government programme or global cloud provider had an established presence in Mauritania's digital sector as at September 2026.
+In January 2026 [the digital minister held talks with the United States chargé d'affaires and the firm Cybastion on a national cyber response capability](https://www.ecofinagency.com/news-digital/1301-51879-u-s-mauritania-discuss-cybersecurity-partnerships-and-capacity-building), and no agreement was signed. [Amazon Web Services operates no region in Mauritania](https://aws.amazon.com/about-aws/global-infrastructure/). No United States government programme had an established presence in Mauritania's digital sector as at September 2026. On 4 December 2026 [the digital ministry published a 36-month direct award to Microsoft Ireland for licences, at US$6,190,389 excluding tax](https://marchespublics.gov.mr/api/files/d8a09721-0462-491a-88b4-be167f9b7f19_Avis_d'attribution_definitive_Marche_ED-Microsoft.pdf). [The ministry has contracted Microsoft directly since 2022, and government mail runs on its services](https://techrek.info/fr/contrat-mauritanie-microsoft-2026/).
 
 ### China activities
 <!-- geopol.china -->
