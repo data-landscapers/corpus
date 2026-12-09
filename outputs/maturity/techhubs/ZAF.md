@@ -8,6 +8,6 @@
 
 **Technology park.** No source found since October 2023 says a science or technology park is in service with tenants. The nearest fact dates from 4 June 2025. [Ground was broken for a R83.1 million building at The Innovation Hub in Pretoria](<https://www.theinnovationhub.com/index.php/2025/06/02/gauteng-to-break-ground-on-r83-1-million-innovation-hub-expansion-via-public-private-partnership/>). Its anchor tenant is the Water Research Commission.
 
-***Also on file***. [SEDA National Incubation Network](<http://www.dsbd.gov.za/article/incubation-and-digital-hubs>); [Centres for Entrepreneurship and Rapid Incubation (CFERIs)](<http://www.dsbd.gov.za/article/incubation-and-digital-hubs>).
+***Also on file***. [SEDA National Incubation Network](<https://web.archive.org/web/20260717075711/https://www.dsbd.gov.za/article/incubation-and-digital-hubs>); [Centres for Entrepreneurship and Rapid Incubation (CFERIs)](<https://web.archive.org/web/20260717075711/https://www.dsbd.gov.za/article/incubation-and-digital-hubs>).
 
 ***Not found***. No source found since October 2023 says a science or technology park is in service with tenants.
