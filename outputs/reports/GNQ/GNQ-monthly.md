@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: GNQ
-ledger_rows: 18
+ledger_rows: 19
 not_held: 6
-record: a922f1746690
+record: 168eaf604015
 ---
 
 # News, Nov – Dec 2026
@@ -335,6 +335,20 @@ Equatorial Guinea's Treasury presented the SIGEF civil-servant management system
 **[El Ministerio de Sanidad e Infraestructuras Sanitarias refuerza su gestión digital con las plataformas TRANSDOC y DHIS2](https://www.undp.org/es/equatorial-guinea/noticias/el-ministerio-de-sanidad-e-infraestructuras-sanitarias-refuerza-su-gestion-digital-con-las-plataformas-transdoc-y-dhis2)** — UNDP Equatorial Guinea, 16 November 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centralised road-traffic control system proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[El Primer Ministro recibe al Grupo Shimco, interesado en impulsar proyectos de inversión sanitaria](https://www.guineaecuatorialpress.com/noticias/el_primer_ministro_recibe_al_grupo_shimco_interesado_en_impulsar_proyectos_de_inversion_sanitaria)** — Oficina de Información y Prensa de Guinea Ecuatorial, 8 December 2026
+
+Russian group pitches road cameras and unified traffic-light platform; first phase self-financed; 7 Dec 2026.
 
 </div>
 
