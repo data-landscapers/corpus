@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "agrisat",
-      "stage": "no evidence",
-      "service": "",
+      "stage": "2",
+      "service": "underway",
       "published": "",
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether satellite data is used in farming.",
-      "note": "No row on satellite data in farming has been found, so no stage is set.",
-      "as_at": "2026-12-08"
+      "stage_sources": "CAF-001",
+      "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
+      "note": "AKADEMIYA2063 forecast the 2025 rice harvest from remote-sensing data, a partner's own work. No government service is shown, so not 3.",
+      "as_at": "2026-12-09"
     }
   ]
 }

@@ -1,3 +1,5 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 LBR,Automated Decision Management System (ADMS),Liberia,agrisat,centralized platform,Environmental Protection Agency (Liberia CIS Project),,2026-04-06-liberia-epa-reoi-automated-decision-management-system-climate-services
 LBR,Agrometeorological Dekadal Bulletin,Agrometeorological Dekadal Bulletin,agrisat,meteoliberia.com,Liberia Meteorological Service,,2026-05-01-lbr-agrometeorological-dekadal-bulletin-1st-dekad-may-2026
+LBR,EPA early warning system,early warning system,agrisat,satellite technology provided by the United States; dedicated website,Environmental Protection Agency,,2026-11-27-lbr-liberia-agriculture-minister-epa-boss-warn-of-food-production-decline
+LBR,EPA public early-warning platform,Liberia,agrisat,satellite observations,Environmental Protection Agency,all 15 counties,2026-11-25-lbr-liberia-el-nino-and-liberias-dry-season-epa-urges-families-and-farmers

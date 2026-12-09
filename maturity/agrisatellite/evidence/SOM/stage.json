@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "SOM-001;SOM-002",
       "gaps": "No source found since October 2023 says a government satellite-based farming service is in use. FSNAU and SWALIM are managed by FAO and the Takaful payouts come from a World Bank-financed programme.",
-      "note": "SWALIM and FSNAU are FAO-managed and the September 2026 Takaful payouts come from a World Bank-financed programme, so no government service in use is shown (ruling 114 needs question 2 first), so not 3.",
-      "as_at": "2026-12-08"
+      "note": "SWALIM and FSNAU are FAO-managed, and the disaster agency's December 2024 report does not say the data it cites come from satellites. No government service in use is shown, so not 3.",
+      "as_at": "2026-12-09"
     }
   ]
 }

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CIV,agrisat,service,coverage,underway,2026-08-10,CIV-001;CIV-002;CIV-003,,
+CIV,agrisat,service,coverage,inservice,2026-05,CIV-002,CIV-004=underway;CIV-001=underway;CIV-005=underway;CIV-003=underway,
 CIV,agrisat,published,coverage,,,,,nothing found
 CIV,agrisat,reach,coverage,,,,,nothing found

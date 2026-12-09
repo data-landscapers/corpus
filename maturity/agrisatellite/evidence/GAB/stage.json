@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "agrisat",
-      "stage": "unplaced",
-      "service": "",
+      "stage": "3",
+      "service": "inservice",
       "published": "",
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether satellite data is used in farming.",
-      "note": "The rows, of 2017 and 2022, are older than three years and set no rung. Nothing found since October 2023 says whether satellite data is used in farming.",
-      "as_at": "2026-12-08"
+      "stage_sources": "GAB-003",
+      "gaps": "No source found since October 2023 says a satellite-based farming service publishes on a schedule.",
+      "note": "The space observation agency AGEOS runs an operational satellite land observation portal whose functions include monitoring farming. No publication schedule is shown, so not 4.",
+      "as_at": "2026-12-09"
     }
   ]
 }

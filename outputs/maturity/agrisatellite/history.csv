@@ -143,3 +143,15 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-08,ZAF,data.geospatial--agricultural-use-of-satellite-data,ladder,4,4,ZAF-001;ZAF-002,The ladder's wording was rewritten on 8 December 2026 and the cell was restaged on it. The stage is unchanged.
 2026-12-08,ZMB,data.geospatial--agricultural-use-of-satellite-data,ladder,3,3,ZMB-002;ZMB-004,The ladder's wording was rewritten on 8 December 2026 and the cell was restaged on it. The stage is unchanged.
 2026-12-08,ZWE,data.geospatial--agricultural-use-of-satellite-data,ladder,3,3,ZWE-005;ZWE-004,The ladder's wording was rewritten on 8 December 2026 and the cell was restaged on it. The stage is unchanged.
+2026-12-09,CAF,data.geospatial--agricultural-use-of-satellite-data,fact,no evidence,2,CAF-001,A research body's satellite-based rice forecast for 2025 shows satellite data being used on the country's farming.
+2026-12-09,CPV,data.geospatial--agricultural-use-of-satellite-data,fact,no evidence,2,CPV-001,A 2026 partner study uses Sentinel-2 satellite data to examine crops under a rural programme.
+2026-12-09,GAB,data.geospatial--agricultural-use-of-satellite-data,fact,unplaced,3,GAB-003,"The space observation agency presented its satellite portal, which monitors farming activity, as operational in October 2025."
+2026-12-09,LBR,data.geospatial--agricultural-use-of-satellite-data,fact,2,3,LBR-004;LBR-005,The Environmental Protection Agency reads cropland dryness from satellite data and uses it to direct agriculture officers' farm visits.
+2026-12-09,MOZ,data.geospatial--agricultural-use-of-satellite-data,fact,2,4,MOZ-005;MOZ-006,The meteorology institute's monthly drought bulletin combines station data with satellite rainfall and vegetation data.
+2026-12-09,RWA,data.geospatial--agricultural-use-of-satellite-data,fact,2,3,RWA-010,The Rwanda Space Agency was reported in December 2025 to have deployed a platform that monitors farmland by satellite.
+2026-12-09,SDN,data.geospatial--agricultural-use-of-satellite-data,fact,2,3,SDN-005,The Gezira Scheme's management said in December 2025 that it monitors irrigation water and canals by satellite.
+2026-12-09,TCD,data.geospatial--agricultural-use-of-satellite-data,fact,2,4,TCD-002;TCD-003,The agriculture ministry's early-warning system issues a monthly bulletin analysing satellite rainfall and vegetation data.
+2026-12-09,TUN,data.geospatial--agricultural-use-of-satellite-data,fact,2,3,TUN-008,A 2026 report says official crop production estimates draw on satellite imagery from the remote sensing centre.
+2026-12-09,ZMB,data.geospatial--agricultural-use-of-satellite-data,fact,3,3,ZMB-002;ZMB-004,A met office bulletin using satellite rainfall observations was read; it does not show a farming service publishing on a schedule.
+2026-12-09,SOM,data.geospatial--agricultural-use-of-satellite-data,fact,2,2,SOM-001;SOM-002,A December 2024 disaster agency drought report was read; it does not say its data come from satellites.
+2026-12-09,UGA,data.geospatial--agricultural-use-of-satellite-data,fact,2,2,UGA-002,The insurance consortium says it monitors farms with satellite data; no government service is shown.

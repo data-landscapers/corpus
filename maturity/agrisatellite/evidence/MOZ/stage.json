@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "agrisat",
-      "stage": "2",
-      "service": "underway",
-      "published": "",
+      "stage": "4",
+      "service": "inservice",
+      "published": "scheduled",
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MOZ-001",
-      "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
-      "note": "The Statistics from Space project tested crop-type mapping in three provinces for 2024/25. No government service is shown, so not 3.",
-      "as_at": "2026-12-08"
+      "stage_sources": "MOZ-005;MOZ-006",
+      "gaps": "No source found since October 2023 counts farmers or districts reached by satellite-based advice or alerts.",
+      "note": "The meteorology institute produces a monthly drought monitoring bulletin that combines its station data with satellite rainfall and vegetation data. No count of farmers reached, so not 5.",
+      "as_at": "2026-12-09"
     }
   ]
 }

@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "UGA-002",
       "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
-      "note": "NASA Harvest researchers map cropland and estimate yields in Uganda, as reported in March 2026. No government service is shown, so not 3.",
-      "as_at": "2026-12-08"
+      "note": "NASA Harvest maps cropland, and the insurers' consortium says it monitors insured farms with satellite data. No government service is shown, so not 3.",
+      "as_at": "2026-12-09"
     }
   ]
 }

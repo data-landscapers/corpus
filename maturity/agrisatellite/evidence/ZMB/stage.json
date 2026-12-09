@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "ZMB-002;ZMB-004",
       "gaps": "No source found says the National Crop Monitor publishes on a schedule, or counts farmers or districts reached.",
-      "note": "Stage 3: the National Crop Monitor, a satellite-based GEOGLAM tool, launched in August 2024, and the ministry's FISP index insurance uses a satellite weather index. No schedule of publication is on record, so not 4.",
-      "as_at": "2026-12-08"
+      "note": "The National Crop Monitor and the FISP index insurance are in service. The met office's ten-day bulletin uses satellite rainfall only as one weather observation, so the lower reading stands and not 4.",
+      "as_at": "2026-12-09"
     }
   ]
 }

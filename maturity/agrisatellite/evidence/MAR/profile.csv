@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MAR,agrisat,service,coverage,inservice,2026,MAR-002;MAR-003,MAR-001=underway,
+MAR,agrisat,service,coverage,inservice,2026,MAR-002;MAR-003;MAR-004;MAR-006,MAR-005=underway;MAR-001=underway,
 MAR,agrisat,published,coverage,,,,,nothing found
 MAR,agrisat,reach,coverage,,,,,nothing found

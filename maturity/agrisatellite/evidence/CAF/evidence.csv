@@ -1,0 +1,2 @@
+row_id,iso3,sub_indicator,aspect,value,fact,as_of,date_precision,system,class,source_slug,url
+CAF-001,CAF,agrisat,service,underway,"AKADEMIYA2063 used its Africa Crop Production tool, an AI model applied to remote-sensing data, to forecast the Central African Republic's 2025 rice output at 25,724 tonnes, 7% above 2024.",2025-07,month,Africa Crop Production (AfCP),agrisat,2025-07-01-caf-serie-aagwa-sur-la-prevision-agricole-le-riz-en-republique-centrafrica,https://doi.org/10.54067/acpf.282/fr

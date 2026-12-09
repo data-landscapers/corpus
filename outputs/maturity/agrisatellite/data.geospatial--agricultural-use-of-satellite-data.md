@@ -21,12 +21,12 @@ The African Space Strategy asks that space-derived products be used for decision
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 9 |
-| 3 Established | 12 |
-| 2 Nascent | 24 |
+| 4 Operating | 11 |
+| 3 Established | 17 |
+| 2 Nascent | 20 |
 | 1 Absent | 0 |
-| Unplaced | 4 |
-| No evidence | 5 |
+| Unplaced | 3 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -36,6 +36,13 @@ The meteorological agency publishes a ten-day satellite crop bulletin (2026); no
 
 - ANAM describes its ten-day agro-meteorological bulletin for Burkina Faso as a current product carrying NDVI and NDVI anomalies with rainfall, temperature and humidity anomalies ([source, 2026-10](https://meteoburkina.bf/produits/bulletin-agrometeologique-decadaire/)).
 - ANAM publishes the bulletin every ten days, the newest listed update covering 13-19 October 2026 ([source, 2026-10](https://meteoburkina.bf/produits/bulletin-agrometeologique-decadaire/)).
+
+### Chad: 4 Operating
+
+In 2026 the agriculture ministry's early-warning system issued a monthly bulletin using satellite data; farmers reached are not known.
+
+- The August 2026 bulletin of SISAAP, the food security early-warning system of the Ministry of Agricultural Production and Industrialisation, reports satellite rainfall estimates, a CHIRPS rainfall anomaly analysis and NDVI vegetation maps to 31 August 2026 alongside crop and pasture conditions ([source, 2026-08](https://fscluster.org/sites/default/files/2026-10/Bulletin%20SISAAP%20Ao%C3%BBt%202026.pdf)).
+- SISAAP, under the Ministry of Agricultural Production and Industrialisation, issued its monthly bulletin for August 2026, which includes satellite rainfall estimates and NDVI maps ([source, 2026-08](https://fscluster.org/sites/default/files/2026-10/Bulletin%20SISAAP%20Ao%C3%BBt%202026.pdf)).
 
 ### Ethiopia: 4 Operating
 
@@ -71,6 +78,13 @@ In 2025 the meteorological office issued ten-day bulletins reading satellite veg
 
 - The Office National de la Meteorologie's rainy-season bulletin No. 007 of 31 August 2025 reads vegetation condition from satellite NDVI data and gives advice to farmers and herders ([source, 2025-08-31](https://meteomauritanie.mr/documents/11/Bulletin_007.pdf)).
 - The Office National de la Meteorologie issues the rainy-season monitoring bulletin every ten days, No. 007 dated 31 August 2025 ([source, 2025-08-31](https://meteomauritanie.mr/documents/11/Bulletin_007.pdf)).
+
+### Mozambique: 4 Operating
+
+In 2026 the meteorology institute issued a monthly drought bulletin using satellite data; farmers reached are not known.
+
+- INAM's drought monitoring bulletin no. 71 combines national station rainfall with CHIRP satellite data and uses MODIS data on vegetation cover and land surface temperature, reporting that vegetation, crops and pasture were healthy in most of the country ([source, 2026-02](https://inam.gov.mz/documents/147/71MOZBoletim202602_4sZzvKw.pdf)).
+- INAM states that the drought monitoring bulletin is produced monthly, with WFP support, and that 10-day updates are produced as the season develops; this issue is no. 71 ([source, 2026-02](https://inam.gov.mz/documents/147/71MOZBoletim202602_4sZzvKw.pdf)).
 
 ### Nigeria: 4 Operating
 
@@ -129,12 +143,25 @@ A government satellite crop map was produced for the 2023-24 winter season; no s
 - The National Authority for Remote Sensing and Space Sciences, with the agriculture ministry, estimated the areas of nine strategic crops from satellite imagery and AI models to forecast production and import or export needs, its chairman said ([source, 2025-10-31](https://www.elwatannews.com/news/details/8164622)).
 - Daily News Egypt reports NARSS and the Ministry of Agriculture and Land Reclamation presented a crop map for the 2023-24 winter season, with each governorate using remote sensing data to inventory and classify wheat, clover and sugar beet ([source, 2024-11-05](https://www.dailynewsegypt.com/2024/11/05/narss-agriculture-ministry-launch-map-of-winter-crops/)).
 
+### Gabon: 3 Established
+
+In 2025 the space observation agency ran a satellite land portal that monitors farming; no regular publication is known.
+
+- Officials of the Gabonese space observation agency AGEOS presented the SNORNF portal, which combines satellite observation with field data, as fully developed and operational, letting sector administrations, NGOs and partners generate alerts and reports, with functions that include monitoring agricultural activities and support to the national land-use plan, according to Agence Gabonaise de Presse ([source, 2025-10-16](https://agpgabon.ga/gabon-gouvernance-fonciere-le-snornf-comme-outil-strategique-pour-la-gestion-durable-des-ressources-naturelles/)).
+
 ### Gambia: 3 Established
 
 A national platform built under a government project turned satellite data into farming indicators in 2025; publication on a schedule is not known.
 
 - FAO says the Gambia GeoLab, a national geospatial platform on Google Earth Engine developed under the ROOTS project, translates satellite data into indicators for monitoring land cover, rice production, mangroves and forests ([source, 2025-09](https://www.fao.org/geospatial/news/news-detail/fao-presents-the-gambia-geolab-at-geo-for-good-summit-in-singapore/en)).
 - FAO's 2024 publication says the Gambian government's IFAD-supported ROOTS project developed a geospatial monitoring platform covering rice production, vegetable gardening, mangroves, forestry, agroforestry and infrastructure, with FAO generating project indicators starting from an updated land cover map under a new National Land Cover Reference System ([source, 2024](https://openknowledge.fao.org/items/f3175f42-56ff-4b85-892b-528dd124b73a)).
+
+### Liberia: 3 Established
+
+In 2026 the environment agency tracked cropland dryness by satellite; outputs issued on a schedule are not known.
+
+- The EPA Executive Director told the House of Representatives that the agency began tracking El Niño developments early in 2026 using US-provided satellite technology and has an early warning system, and that its November monitoring found severe dryness in 14 counties (Sinoe highest at 71 percent), with a risk to crop production ([source, 2026-11](https://frontpageafricaonline.com/liberia-agriculture-minister-epa-boss-warn-of-food-production-decline-under-potential-el-nino/)).
+- FrontPageAfrica reports that Liberia's Environmental Protection Agency found from satellite readings for 23 October to 1 November 2026 dryness on at least a quarter of cropland in seven counties, and that these readings tell agriculture officers where to visit farms first ([source, 2026-11-01](https://frontpageafricaonline.com/liberia-el-nino-and-liberias-dry-season-epa-urges-families-and-farmers-to-prepare/)).
 
 ### Morocco: 3 Established
 
@@ -149,6 +176,18 @@ Satellite crop-monitoring tools given to the agriculture ministry were in use fr
 
 - NASA Harvest says satellite-based tools and high-resolution cropland masks built for Namibia, provided to the Ministry of Agriculture, Water and Land Reform under a USAID-funded FAO pilot, were used operationally in 2023 and continue to support regular crop monitoring ([source, 2023](https://www.nasaharvest.org/news/nasa-harvest-partners-fao-improve-agricultural-monitoring-across-malawi-namibia-and-kazakhstan)).
 
+### Rwanda: 3 Established
+
+In 2025 the space agency deployed a platform monitoring farmland by satellite; regular publication is not known.
+
+- The New Times reports that the Rwanda Space Agency has deployed the Geo-Hub, which uses satellite imagery and AI to monitor farmland, map crop types, predict yields and flag drought, flood and pest risks to officials ([source, 2025-12-19](https://www.newtimes.co.rw/article/32060/news/environment/ai-powered-portal-to-monitor-farms-detect-climate)).
+
+### Sudan: 3 Established
+
+In 2025 the Gezira Scheme said it monitored irrigation by satellite; regular publication is not known.
+
+- The Gezira Scheme management said it follows irrigation conditions using remote sensing and satellites, monitoring water flow and the state of canals to support early decisions on bottlenecks ([source, 2025-12-25](https://masarmedia.net/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%aa%d9%84%d8%ac%d8%a3-%d9%84%d9%84%d8%a3%d9%82%d9%85%d8%a7%d8%b1-%d8%a7%d9%84%d8%b5%d9%86/)).
+
 ### Tanzania: 3 Established
 
 A farming service using satellite data was in use in 2026; regular published outputs are not on record.
@@ -160,6 +199,12 @@ A farming service using satellite data was in use in 2026; regular published out
 A farming service using satellite data was in use in 2025; regular published outputs are not on record.
 
 - The agriculture ministry states that, with FSRP support, ANAMET has been equipped with a satellite-image reception antenna and now accesses satellite data used for the agro-hydro-climatic forecasts it prepares each year for farmers and planners ([source, 2025-10-23](https://agriculture.gouv.tg/au-coeur-de-linnovation-climatique-une-nouvelle-meteo-pour-une-agriculture-plus-resiliente/)).
+
+### Tunisia: 3 Established
+
+In 2026 official crop estimates drew on satellite imagery; regular publication of satellite outputs is not known.
+
+- USDA FAS states that Tunisia's Ministry of Agriculture generally makes its production estimates through an annual survey and in collaboration with the National Remote Sensing Center and the Field Crop Institute, with estimates based on satellite imagery ([source, 2026-04-02](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Tunis_Tunisia_TS2026-0004.pdf)).
 
 ### Zambia: 3 Established
 
@@ -194,11 +239,17 @@ Satellite data was being put to use in farming in 2026; a service in use is not 
 
 - IGEBU, the national mapping institute, says its cartography serves to identify and manage agricultural zones and that its map work uses remote sensing (télédétection) alongside GPS, GIS and drones ([source, 2026-08-28](https://www.igebu.bi/Services/cartographie/)).
 
-### Chad: 2 Nascent
+### Cape Verde: 2 Nascent
 
-Satellite data was being put to use in farming in 2026; a service in use is not on record.
+A partner study was using satellite data on crops in 2026; no government service is on record.
 
-- The FAO GIEWS country brief on Chad says it was prepared using FAO/GIEWS Earth Observation for Crop Monitoring, alongside the cereal balance sheet, price tool and Cadre Harmonisé, and forecasts 2025 cereal output at about 3 million tonnes ([source, 2026-01-27](https://www.fao.org/giews/countrybrief/country.jsp?code=TCD)).
+- AidData reports that it is running a geospatial impact evaluation with IFAD in Cape Verde, using 10-metre Sentinel-2 data and seasonal vegetation patterns to examine trends in crop diversity under the POSER rural programme ([source, 2026-10-05](https://www.aiddata.org/blog/aiddata-partners-with-un-agency-ifad-to-evaluate-irrigation-programs-in-three-countries)).
+
+### Central African Republic: 2 Nascent
+
+A research body forecast the 2025 rice harvest from satellite data; no government service is on record.
+
+- AKADEMIYA2063 used its Africa Crop Production tool, an AI model applied to remote-sensing data, to forecast the Central African Republic's 2025 rice output at 25,724 tonnes, 7% above 2024 ([source, 2025-07](https://doi.org/10.54067/acpf.282/fr)).
 
 ### Comoros: 2 Nascent
 
@@ -249,12 +300,6 @@ Satellite data was being put to use in farming in 2026; a service in use is not 
 - FAO's GIEWS country brief for Guinea-Bissau says satellite-based data showed some dry spells affected crops in localized areas in 2025, and lists GIEWS Earth Observation for Crop Monitoring among the tools used to prepare it ([source, 2026-02-06](https://www.fao.org/giews/countrybrief/country/GNB/pdf/GNB.pdf)).
 - WFP Guinea-Bissau says it carries out monthly monitoring of rainy-season conditions, using CHIRPS rainfall, MODIS NDVI and land surface temperature processed in Google Earth Engine, to report vegetation state and flood risk for agriculture ([source, 2025-08](https://docs.wfp.org/api/documents/WFP-0000168803/download/)).
 
-### Liberia: 2 Nascent
-
-Satellite data was being put to use in farming in 2026; a service in use is not on record.
-
-- Liberia's Environmental Protection Agency seeks consultants to develop an Automated Decision Management System that will integrate satellite imagery with meteorological and hydrological data to generate localized climate information for sectors including agriculture ([source, 2026-04-06](https://emansion.gov.lr/sites/default/files/documents/5a_REOI_INTERNATIONAL%20CONSULTANTS%20TO%20DEVELOP%20AND%20OPERATIONALIZE%20AN%20AUTOMATED%20DECISION%20MANAGEMENT%20SYSTEM.pdf)).
-
 ### Libya: 2 Nascent
 
 Satellite data was being put to use in farming in 2026; a service in use is not on record.
@@ -274,24 +319,11 @@ Satellite data was being put to use in farming in 2025; a service in use is not 
 - A conference paper by University of Mauritius and Government of Mauritius authors trained a CNN on Satellogic high-resolution satellite images to classify agricultural farmland, urban, forest and barren land in the Black River district, at up to 99% reported precision ([source, 2025-10-23](https://doi.org/10.1109/icares67579.2025.11371462)).
 - UNCTAD says the Food and Agricultural Research and Extension Institute (FAREI) has been involved in CropWatch-ICP activities since 2021 and held a CropWatch training workshop on 18-19 September 2025 to build staff capacity in satellite-based crop monitoring and early warning ([source, 2025-09-18](https://unctad.org/meeting/national-training-workshop-satellite-based-crop-monitoring-using-cropwatch-system)).
 
-### Mozambique: 2 Nascent
-
-Satellite data was being put to use in farming in 2025; a service in use is not on record.
-
-- The Statistics from Space project, with Universidade Eduardo Mondlane, IFPRI and the University of Twente among the authors' affiliations, tested an Earth-observation crop-type mapping workflow in Mozambique and generated openly accessible crop type maps and statistics for Gaza, Manica and Zambezia for the 2024/25 season ([source, 2025](https://cgspace.cgiar.org/items/d99da2a4-6d50-4402-9a4a-83be3fe4260e)).
-
 ### Niger: 2 Nascent
 
 Satellite data was being put to use in farming in 2023; a service in use is not on record.
 
 - The World Bank paper says that from 2021 to 2025 the Government of Niger ran a rapid drought response pilot under the Wadata Talaka safety net that used satellite data (the WRSI index) to trigger emergency payments, and that it was activated in October 2021 and again in 2023 ([source, 2023](https://documents1.worldbank.org/curated/en/099943305072619092/pdf/IDU-63c24804-35f9-40e0-b867-a958698a0cd7.pdf)).
-
-### Rwanda: 2 Nascent
-
-Satellite data was being put to use in farming in 2026; a service in use is not on record.
-
-- A national program managed by the Rwanda Space Agency will use Planet's near-daily satellite data to monitor agriculture and food security, as announced by Planet and the Government of Rwanda ([source, 2026-08-10](https://itweb.africa/article/planet-and-the-government-of-rwanda-launch-first-of-its-kind-national-satellite-data-program-in-africa/nWJadMbNDxlMbjO1)).
-- The Rwanda Space Agency's GeoHub, supported by an AFD-backed project, uses satellite images to support sectors including agriculture, and geospatial data is already used to build climate projections informing agriculture and food security policy, per the interweave newsletter ([source, 2024-09-30](https://interweavegov.substack.com/p/rwandas-digital-transformation-an)).
 
 ### Sierra Leone: 2 Nascent
 
@@ -314,18 +346,6 @@ Satellite data was being put to use in farming in 2026; a service in use is not 
 - The World Bank-led Joint Monitoring Report team's Joint Food Security Monitor for South Sudan raises monthly Typical, Heightened or Critical alerts for 78 admin-2 areas using a Drought - NDVI and a Drought - rainfall indicator group ([source, 2026-07-06](https://microdata.worldbank.org/index.php/catalog/8024)).
 - The World Bank-led Joint Monitoring Report team's Joint Food Security Monitor for South Sudan raises monthly Typical, Heightened or Critical alerts for 78 admin-2 areas using a Drought - NDVI and a Drought - rainfall indicator group ([source, 2026-07-06](https://microdata.worldbank.org/catalog/8024)).
 
-### Sudan: 2 Nascent
-
-Satellite data was being put to use in farming in 2024; a service in use is not on record.
-
-- FAO published a technical report using remote sensing, with biomass productivity, agricultural indices, rainfall data and high-resolution imagery, to assess Sudan's cultivated cropland for the June-October 2024 summer season, finding 19,148,190 hectares, 6.4 percent above the 2018-2022 baseline ([source, 2024](https://openknowledge.fao.org/items/05d795aa-0d58-4f1a-a799-3664e2fadb31)).
-
-### Tunisia: 2 Nascent
-
-Satellite data was being put to use in farming in 2025; a service in use is not on record.
-
-- FAO's WaPOR page lists Tunisia's agriculture ministry, Institut de l'Olivier, Institut National des Grandes Cultures and the national meteorology institute as project partners, and says the national technical team ran two crop-type data collection campaigns in Jendouba and Kairouan for WaPOR 2 high-resolution (20 m) remote-sensing data ([source, 2024-11](https://www.fao.org/in-action/remote-sensing-for-water-productivity/country-activities/tunisia/2/fr)).
-
 ### Uganda: 2 Nascent
 
 Satellite data was being put to use in farming in 2026; a service in use is not on record.
@@ -338,12 +358,6 @@ A 2026 regional notice names no farming use of satellite data in Djibouti, so no
 
 Not established: Nothing found since October 2023 names satellite data put to use in farming in Djibouti.
 
-### Gabon: Unplaced
-
-Nothing found since 2023 names satellite data put to use in farming, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether satellite data is used in farming.
-
 ### Guinea: Unplaced
 
 Nothing found since 2023 names satellite data put to use in farming, so no stage is set.
@@ -355,18 +369,6 @@ Not established: Nothing found since October 2023 says whether satellite data is
 Nothing found since 2023 names satellite data put to use in farming, so no stage is set.
 
 Not established: Nothing found since October 2023 says whether satellite data is used in farming.
-
-### Cape Verde: No evidence
-
-Nothing found names satellite data put to use in farming or says there is none, so no stage is set.
-
-Not established: Nothing found says whether satellite data is used in farming.
-
-### Central African Republic: No evidence
-
-Nothing found names satellite data put to use in farming or says there is none, so no stage is set.
-
-Not established: Nothing found says whether satellite data is used in farming.
 
 ### Equatorial Guinea: No evidence
 

@@ -66,3 +66,9 @@ MDG,002,service,underway,revalued: service:inservice,"Bill's ruling 162, 2026-11
 MDG,004,service,underway,revalued: service:inservice,"Bill's ruling 162, 2026-11-27: a partner-built tool that a ministry receives and uses is a service in use: run by UNICEF and ANDEA with the Ministry of Water"
 MDG,003,published,scheduled,revalued: published:scheduled,"Bill's ruling 162, 2026-11-27: a partner-built tool that a ministry receives and uses is a service in use: the system's monthly bulletin; supersedes the 2026-11-24 removal"
 MDG,005,published,scheduled,revalued: published:scheduled,"Bill's ruling 162, 2026-11-27: a partner-built tool that a ministry receives and uses is a service in use: the system's monthly bulletin; supersedes the 2026-11-24 removal"
+SOM,007,service,inservice,revalued: service:underway,"one drought report citing CHIRPS and a biomass anomaly without saying either is satellite data (as TGO-008); staged on the lower reading, 4c 2026-12-09"
+UGA,003,service,inservice,revalued: service:underway,the insurers' consortium says it monitors farms with satellite data; no government use of it or satellite-settled payout is stated; 4c 2026-12-09
+ZMB,008,service,inservice,revalued: service:underway,"a met office agro-meteorological bulletin whose satellite content is rainfall observations, not shown to be a crop-monitoring or drought service of its own; staged on the lower reading, 4c 2026-12-09"
+ZMB,009,published,scheduled,removed,"the schedule is of the met office bulletin (as ZMB-008); staged on the lower reading, 4c 2026-12-09"
+LBR,006,published,scheduled,removed,"a platform updated daily is access to maps, not outputs issued on a schedule; 4c 2026-12-09"
+STP,001,service,underway,removed,"satellite checking of carbon stored by agroforestry, not a farming use the questions ask about; 4c 2026-12-09"

@@ -6,3 +6,5 @@ NER,WRSI drought trigger (Programme Pilote de Reponse a la Secheresse),Niger,agr
 NER,Rayuwa,Rayuwa,other,mobile app (Play Store),Agence de Developpement Numerique (ADN),,2025-08-29-ner-adn-rayuwa-ai-platform-training
 NER,Assurance Agricole Indicielle (CNAAI),Niger,agrisat,satellite rainfall and NDVI indices,Ministry of Humanitarian Action and Disaster Management,,2025-04-17-ner-assurance-agricole-indicielle-au-niger-un-outil-strategique-et-innovan
 NER,Analyse des imageries satellitaires 2023,WFP cropland satellite analysis,agrisat,,World Food Programme,,2024-04-09-ner-niger-analyse-des-imageries-satellitaires-2023-analyse-de-l-evolution
+NER,Pastoral Early Warning System,NER,agrisat,Copernicus Land Monitoring Service data,Action Against Hunger,regional,2026-01-01-mrt-reading-the-pasture-from-space-how-action-against-hunger-uses-copernic
+NER,GARBAL,Niger,agrisat,data platform run by Hoefsloot Spatial Solutions; call centre managed by Airtel,consortium coordinated by SNV,,2026-01-01-ner-ceos-garbal-eo-call-centre-farmers-herders-sahel
