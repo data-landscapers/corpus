@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: XWA
-ledger_rows: 38
+ledger_rows: 40
 not_held: 1
-record: 3bee867678df
+record: dd6a327245c2
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: 3bee867678df
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Institutions and mandates">
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Regional collaboration
@@ -107,6 +109,30 @@ At its 2026 second ordinary session in Abuja, the ECOWAS Parliament discussed ne
 **[ECOWAS urges member states to regulate digital service providers to curb consumer exploitation](https://ahotoronline.com/ecowas-urges-member-states-to-regulate-digital-service-providers-to-curb-consumer-exploitation/)** — Ahotor 92.3 FM, 6 December 2026
 
 The ECOWAS commissioner responsible for digitalisation, Amin Amidu Sulemani, addressed the ECOWAS Parliament. He urged member states on 4 December 2026 to strengthen regulation of digital service providers. He said states would have three to four years to write the regional digital instruments into national law once published.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ programme)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Launched 8 Dec 2026 in Dakar; Germany, Netherlands, EU fund; narrative mapping, fact-checking, women-led incubator.
 
 </div>
 
@@ -581,6 +607,20 @@ At the Next Fintech Forum on 26 November 2026, the BCEAO said PI-SPI had grown f
 **[Communiqué du 4 décembre 2026 sur l’évolution de l’activité de PI-SPI suite à l’entrée en vigueur de l’Avis de la BCEAO relatif aux transactions de monnaie électronique](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)** — BCEAO, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Banking Commission circular on handling customer complaints (002-2020/CB/C)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La réforme prudentielle de l’UMOA](https://magazinedelafrique.com/african-banker/la-reforme-prudentielle-de-lumoa/)** — New African - Le Magazine de l’Afrique, 8 December 2026
+
+Twelve circulars of 1 Dec 2026; e-money firms brought in; directors need cyber-risk skills; 50% UMOA nationals.
 
 </div>
 
