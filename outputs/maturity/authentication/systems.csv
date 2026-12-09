@@ -257,6 +257,7 @@ EGY,National real-estate number,Egypt,other,,Ministry of Communications and Info
 EGY,Digify Egypt,Egypt,other,electronic customer identification,Digify Egypt (private),,2026-11-29-egy-fra-approves-two-companies-financial-technology
 EGY,Nafeza,Egypt,other,national electronic trade single window,Egyptian Customs Authority / Ministry of Finance,,2025-11-14-egy-finance-minister-the-advance-cargo-information-aci-system-for-air-ship
 EGY,منظومة الهوية الرقمية (digital identity system),EGY,other,,Ministry of Communications and Information Technology,,2026-12-05-egy-mp-bill-amend-telecom-law-sim-identity
+EGY,Mastercard Payment Passkeys,Egypt,other,Android,Mastercard,,2026-12-08-mastercard-android-issuer-wallets-egypt
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda (eSignet),Faydaverse,,2026-10-09-eth-biometricupdate-fayda-developer-sandbox
 ETH,Fayda eKYC,Ethiopia,other,Fayda,Ethiopia National ID Program (now Faydaverse),,2026-08-24-fayda-digital-id-49-1m-enrolments-ethiopia-biometricupdate
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda,FaydaVerse,,2026-10-03-banks-baulk-at-a-bill-from-public-id-that-turns-commercial
@@ -314,6 +315,7 @@ ETH,FaydaPass,Ethiopia,authentication,Fayda digital ID,Faydaverse,,2026-11-22-et
 ETH,Fayda digital ID,Ethiopia,other,,,,2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns
 ETH,Fayda,Ethiopia,authentication,,,,2026-12-05-eth-abay-bank-launches-collateral-free-digital-loans-diaspora-remittance-a
 ETH,Interoperable Merchant Port,Ethiopia,other,,EthSwitch,,2026-12-05-eth-abay-bank-launches-collateral-free-digital-loans-diaspora-remittance-a
+ETH,Fayda,Ethiopia,authentication,,,,2026-12-07-ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification
 GAB,Declaration unique des salaires (DUS),Gabon,other,Gabon Connect (built with Ika Technology),"DGI, CNSS, CNAMGS",,2026-04-29-gabon-dus-tournant-numerique-transparence-salariale
 GAB,Registre biometrique des personnes physiques (RBPP),Gabon,other,,Government of Gabon (Ministry of Interior),,2025-06-23-gabon-legal-digital-id-three-projects
 GAB,Systeme national d'identite digitale (SNID),Gabon,other,,ANINF / Government of Gabon,,2025-06-23-gabon-legal-digital-id-three-projects
@@ -432,6 +434,7 @@ KEN,eCitizen,Kenya,other,government services platform with OAuth and SSO,State D
 KEN,eCitizen,eCitizen,authentication,,State Department for Immigration and Citizen Services,,2026-11-28-ken-ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web
 KEN,eCitizen,eCitizen,other,,State Department for Immigration and Citizen Services,,2026-11-24-state-investigates-claims-of-ecitizen-hack-targeting-government-identity-databas
 KEN,iTax,Kenya,other,,Kenya Revenue Authority,,2025-06-01-ken-itax-enhancements-and-resolution-of-defects-for-may-june-2025
+KEN,National Authentication and Traceability System,Kenya,other,,Pharmacy and Poisons Board / Digital Health Agency,,2026-12-08-ken-court-halts-digital-pharma-tracking-rules
 LBR,SIM registration (LTA regulations),Liberia,other,NIR platform,Liberia Telecommunications Authority,,2025-04-30-no-national-id-no-transaction-eo147-observer
 LBR,National Biometric Identification System (NBIS),Liberia,other,,National Identification Registry (NIR),,2025-04-30-no-national-id-no-transaction-eo147-observer
 LBR,Civil Service payroll verification,Liberia,other,,Civil Service Agency,,"2025-03-12 Liberia says national ID system drives digital economy, facilitates service delivery"
@@ -503,6 +506,7 @@ MAR,Mon identité numérique,Morocco,authentication,NFC chip on CNIE,DGSN,,2025-
 MAR,Nationality certificate online service,Morocco,authentication,,Ministry of Justice,,2024-07-15-mar-morocco-s-justice-ministry-to-integrate-artificial-intelligence-in-cou
 MAR,Mon Identite Numerique,Morocco,authentication,online identity verification service,Government,,2026-11-24-mar-pr-sentation-rabat-de-e-rokhsati-une-plateforme-de-d-mat-rialisation-d
 MAR,E-ROKHSATI,Morocco,other,licence renewal platform,NARSA,,2026-11-24-mar-pr-sentation-rabat-de-e-rokhsati-une-plateforme-de-d-mat-rialisation-d
+MAR,Unified digital user account,حساب رقمي موحد للمرتفق,other,,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
 MDG,IDMS,MDG,other,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,digital identity card,Madagascar digital identity,other,,Ministry of Digital Development,,2025-08-21-mdg-interview-with-hon-stephanie-delmotte-minister-of-digital-development
 MDG,PKI (ejbca.pki.gov.mg),Madagascar,authentication,EJBCA,,,2025-12-18-worldbank-govtech-dataset-dec2025
