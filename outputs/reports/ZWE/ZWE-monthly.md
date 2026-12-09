@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: ZWE
-ledger_rows: 42
+ledger_rows: 47
 not_held: 5
-record: 9687c6eea598
+record: 1a3645c9db7b
 ---
 
 # News, Nov – Dec 2026
@@ -39,9 +39,13 @@ record: 9687c6eea598
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -91,6 +95,22 @@ Zimbabwe's Ministry of ICT, Postal and Courier Services and UNESCO held a master
 **[Zimbabwe moves to regulate AI as Cabinet approves National AI Charter](https://www.heraldonline.co.zw/zimbabwe-moves-to-regulate-ai-as-cabinet-approves-national-ai-charter/)** — The Herald (Zimbabwe), 3 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual asset service provider rules (S.I. 190 of 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
+
+Five licence classes, Travel Rule, 24-hour cyber incident notice; existing operators have six months to apply.
 
 </div>
 
@@ -153,6 +173,22 @@ Zimbabwe's Vice-President Constantino Chiwenga told a regional World Children's 
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information ministry cyber communication post</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe's Information Ministry is hiring someone to red-flag social media users](https://www.techzim.co.zw/2026/12/zimbabwes-information-ministry-is-hiring-someone-to-red-flag-social-media-users/)** — Techzim, 7 December 2026
+
+Deputy Director for Cyber Communication to red-flag platform abusers, set national online agenda; no process stated.
 
 </div>
 
@@ -428,6 +464,28 @@ Zimbabwe's Finance Minister Mthuli Ncube proposed on 19 November 2026 cutting th
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual asset service provider registration with the Financial Intelligence Unit</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Wiremit is now Zimbabwe's first registered crypto company. What does that actually mean for you?](https://www.techzim.co.zw/2026/12/wiremit-is-now-zimbabwes-first-registered-crypto-company-what-does-that-actually-mean-for-you/)** — Techzim, 8 December 2026
+
+FIU registration VASPC/2026/0001 on 15 Oct; SECZim sandbox; S.I. 190 of 2026 gives existing firms six months to license.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -664,6 +722,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National skills audit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘Digitalised economy by 2030’](https://www.heraldonline.co.zw/digitalised-economy-by-2030/)** — The Herald (Zimbabwe), 7 December 2026
+
+ICT minister restates fully digitalised economy goal under NDS2; skills audits for AI, cloud and cyber roles.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -705,6 +777,20 @@ Summarised under [Connectivity](#connectivity).
 **[Min Mavetera Calls for Affordable Broadband in Every African Household](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)** — Zimba News, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet affordability against income</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government says data is just too expensive. Zimbabweans are using more data than ever, but fewer of us are online](https://www.techzim.co.zw/2026/12/government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data-than-ever-but-fewer-of-us-are-online/)** — Techzim, 8 December 2026
+
+Zimbabwe data $1-1.63/GB vs 28-66 cents in Nigeria, Zambia, SA; cheapest 30-day bundle 3.5-4.5% of monthly income.
 
 </div>
 
