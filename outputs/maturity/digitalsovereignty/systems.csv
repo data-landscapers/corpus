@@ -86,6 +86,8 @@ DZA,National Digital Services Centre (Mohammadia),DZA,other,,State (Algerian gov
 DZA,Centre national des services numériques,Algérie,other,"sovereign cloud, Algiers (Mohammadia) mirrored with Blida",state,Tier III Design,2026-07-07-dza-jeune-independant-centre-national-services-numeriques
 DZA,Centre national algérien des services numériques,Algeria,other,,State,Tier III,2026-07-11-dza-transformation-numerique-des-services-publics-le-portail-national-pass
 DZA,national data governance system (decree 25-320),Algeria,sovereignty,,High Commission for Digitalisation,,2026-02-10-dza-numerisation-un-cadre-juridique-avance-et-une-gouvernance-des-donnees
+DZA,Iries,réseau souverain sécurisé «Iries»,other,,,,2026-12-06-dza-algeria-ai-governance-conference-2027
+DZA,système national de gouvernance des données,système national de gouvernance des données,other,,,,2026-12-06-dza-algeria-ai-governance-conference-2027
 EGY,Cloud First Policy,Cloud First Policy (2024),other,,Supreme Council of Digital Society; MCIT,central government,2024-01-01-egypt-cloud-first-policy-data-localisation-dpa
 EGY,Karnak Chat / Karnak LLM,Egypt,sovereignty,Egyptian data centres,"Applied Innovation Center, MCIT",,2026-08-24-ahram-gate-egypt-karnak-chat-llm-digital-sovereignty
 EGY,Digital Egypt,Egypt,other,,,,2026-10-12-egy-technotime-ehab-said-digital-transformation-beyond-services
@@ -149,6 +151,8 @@ MAR,Projet de loi de finances 2027,Morocco,sovereignty,,,,2026-11-01-mar-souvera
 MAR,Décret n° 2-24-921,Morocco,other,,,,2026-11-01-mar-souverainet-num-rique-au-maroc-qui-en-paie-le-prix
 MAR,Jazari-Root,Maroc,other,"sovereign data centre, 50 MW, planned 2027-2029",State,,2026-11-24-mar-souverainete-numerique-ahmed-rahhou-mise-sur-la-commande-publique
 MAR,Sovereign AI platform for public administrations,MAR,sovereignty,national infrastructure,,,2026-12-07-mar-ai-bill-announced-for-2027
+MAR,Sovereign AI platform for public administrations,منصة سيادية للذكاء الاصطناعي,sovereignty,national infrastructure,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
+MAR,Plateforme souveraine d'intelligence artificielle,Maroc,sovereignty,,,,2026-12-08-mar-le360-five-measures-digital-administration
 MDG,Projet de loi n° 052/2026 sur les communications électroniques et les infrastructures,Madagascar,other,,,,2026-12-07-mdg-midi-electronic-communications-bill-andrianantoanina
 MLI,"National Data Centre (Tier III, Bamako)",National Data Centre,other,,"Ministry of Communication, Digital Economy and Administrative Modernization","state strategic data, e-administration, public digital services",2026-02-02 Mali unveils modern Tier III data centre
 MLI,National Data Centre (Bamako),Centre de données national / National Data Centre,other,,"Government of Mali (Ministry of Communication, Digital Economy and Administrative Modernization)",,2026-02-02 Mali unveils modern Tier III data centre
@@ -180,6 +184,7 @@ MUS,National Sovereign Cloud,Mauritius,sovereignty,VMware Cloud Foundation,gover
 MUS,Sovereign Cloud for the Government of Mauritius,Mauritius,sovereignty,,MITCI,,2025-09-05-mus-request-for-information-rfi-from-qualified-suppliers-for-the-implement
 MUS,Government Data Centre,Government Data Centre,other,,government,,2026-11-15-mus-defimedia-microsoft-365-outage-digital-dependence
 MUS,Data Hub,Mauritius,other,,Ministry of ICT,,2025-05-29-mus-blueprint-transformation-digitale-2025-29-un-pari-audacieux-pour-trans
+MUS,Joint Statement on Data and AI Sovereignty (proposed),Mauritius,other,,,,2026-12-08-mus-gis-data-ai-sovereignty-google-meta
 MWI,National Data Centre (Lilongwe),MWI,other,"government data centre, Lilongwe, with redundancy link to Blantyre data centre",Government of Malawi (Department of E-Government),,2026-10-01-xea-comesa-idea-half-year-progress-report-jan-jun-2026
 MWI,Blantyre Data Centre (disaster recovery site),MWI,other,government DR site,Government of Malawi,,2026-10-01-xea-comesa-idea-half-year-progress-report-jan-jun-2026
 MWI,Bomalathu Digital Services Platform,MWI,other,government digital services portal,Government of Malawi,,2026-10-01-xea-comesa-idea-half-year-progress-report-jan-jun-2026
@@ -188,6 +193,7 @@ MWI,National Data Centre,National Data Centre,other,Huawei,Government of Malawi;
 MWI,Lilongwe data centre,another facility being constructed in Lilongwe,other,,,,2024-02-10-data-centre-gets-overwhelming-response-from-mdas-private-sector
 MWI,National Data Centre (Lilongwe),MWI,other,"private cloud, hyper-converged, Paul Kagame Road, Lilongwe",Government of Malawi (Department of e-Government),Tier III (stated),2026-06-11-pppc-expansion-of-national-data-centre-rfb
 NAM,National Data Centre,Namibia,sovereignty,,government,,2026-11-18-nam-who-owns-namibias-digital-economy
+NAM,"MTC sovereign cloud environment (request for information, closed 18 September 2026)",Namibia,other,,MTC,,2026-12-07-nam-mtc-data-centre-oil-gas
 NER,carte nationale d identite biometrique AES,Niger,other,,Ministere de l Interieur,,2026-05-07-cnib-aes-mass-enrolment-launch-lesahel
 NER,AES-aligned biometric national ID card,Niger,other,,"Ministry of Interior, Security and Territorial Administration",,2026-03-30 Focus on Sahel digital sovereignty gets clearer with Niger's new biometric ID card
 NER,Datacenter National,Datacenter National,sovereignty,,ANSI Niger,,2026-10-29-ner-visite-technique-du-chantier-du-datacenter-national
