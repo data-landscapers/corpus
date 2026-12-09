@@ -1,0 +1,1079 @@
+claim,iso3,item,study,fit,outcome,effect,cells,row_ids,note
+unegov-a16f2b32ec,AGO,Q11,accesstoinformationlaw,same,nothing,,,,held as AGO-001
+unegov-eacaa087b5,AGO,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-b97cfd6434,AGO,Q23,aiabuse,theirs-broader,nothing,,,,held as AGO-003
+unegov-05934c310b,AGO,Q37,aigovernment,theirs-broader,nothing,,,,"a strategy's mention of emerging technology is not AI in service, under way or rules"
+unegov-71c0512b48,AGO,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-434157de01,AGO,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-b2c09831b7,AGO,Q38,aistrategy,same,nothing,,,,"answer names Agenda 27 (public-service reform), not an AI strategy"
+unegov-53919999eb,AGO,Q15,authentication,partial,nothing,,,,"a law on e-signatures, no service"
+unegov-7c791fa650,AGO,Q49,broadbandstrategy,partial,nothing,,,,"answer lists digital skills training, not a broadband plan"
+unegov-8b10385255,AGO,Q16,businesspayments,partial,read-before,,,,"reading list 148, already read for this indicator"
+unegov-e33d3ab071,AGO,Q13,cybersecuritylaw,same,nothing,,,,held as AGO-005
+unegov-ee183dc530,AGO,Q33,dataexchange,partial,nothing,,,,held as AGO-001
+unegov-fc121aff38,AGO,Q30,datagovernance,same,nothing,,,,"a security and privacy axis of the e-government strategy, no data policy stated"
+unegov-ab0adc2a97,AGO,Q12,dataprotectionlaw,same,read-before,,,,"reading list 14, already read for this indicator"
+unegov-f55247930c,AGO,Q47,digitaldivides,partial,nothing,,,,held as AGO-005
+unegov-8d53bd088e,AGO,Q54,digitaldivides,partial,nothing,,,,held as AGO-005
+unegov-55b661627a,AGO,Q14,digitalidlaw,same,nothing,,,,a database's no
+unegov-eac45d7b4c,AGO,Q31,digitalidlaw,partial,nothing,,,,"the decree approves an agenda with a Digital Identity project, no identity law or bill"
+unegov-da9908c5d7,AGO,Q43,digitalskills,same,nothing,,,,"civil servants only, the general-population field is blank"
+unegov-6820684bca,AGO,Q44,digitalskills,partial,nothing,,,,"civil servants only, the general-population field is blank"
+unegov-b44c170178,AGO,Q46,digitalskills,partial,nothing,,,,a database's no
+unegov-15adc5c2c2,AGO,Q24,digitalstrategy,same,read-before,,,,"reading list 45, already read for this indicator"
+unegov-a89badf3e4,AGO,Q25,digitalstrategy,partial,nothing,,,,no answer given
+unegov-a6418a66f8,AGO,Q27,digitalstrategy,partial,nothing,,,,"alignment with the development plan, not an aspect"
+unegov-cc98020df3,AGO,Q3,digitalstrategy,partial,nothing,,,,"names an agency, states no strategy aspect"
+unegov-772b361671,AGO,Q42,digitalstrategy,partial,nothing,,,,"state-reform monitoring commission, not a digital strategy's reporting"
+unegov-446b47b15d,AGO,Q35,disabilityaccess,partial,nothing,,,,decree says nothing on disabilities
+unegov-e72eb1f198,AGO,Q50,disabilityaccess,partial,nothing,,,,disability field blank
+unegov-d1d94b59e7,AGO,Q26,domesticfinancing,partial,nothing,,,,held as AGO-011
+unegov-909639f546,AGO,Q1,egovservices,same,fact,held,dpi.govtech--e-government-services 2>2,AGO-006,
+unegov-bd1cc5b0d2,AGO,Q2,egovservices,partial,nothing,,,,"portal links only, SEPE held as AGO-001"
+unegov-3c85c1584a,AGO,Q36,egovservices,partial,nothing,,,,a percentage target is not assessed; the decree's single window is recorded as a gateway fact
+unegov-7a81dac182,AGO,Q57,egovservices,partial,nothing,,,,a database's no
+unegov-dde883480f,AGO,Q48,eparticipation,same,fact,agrees,,AGO-009,
+unegov-01126043a4,AGO,Q51,eparticipation,partial,nothing,,,,a database's no
+unegov-d7c9bcb78f,AGO,Q56,feedbackportals,partial,nothing,,,,a database's no
+unegov-a0a66ed040,AGO,Q59,feedbackportals,partial,nothing,,,,a database's no
+unegov-66bcd79c75,AGO,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-51e8980a24,AGO,Q18,interoperabilitylaw,same,read-before,,,,"reading list 7, already read for this indicator"
+unegov-bf8c27783b,AGO,Q29,localgov,partial,nothing,,,,"Integrated Municipal Administration System is an application, not a connection"
+unegov-79c429ae1b,AGO,Q19,opendatapolicy,same,nothing,,,,a database's no
+unegov-0f0c6a8e2d,AGO,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-a12e8ab7f8,AGO,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-b88785eda8,AGO,Q39,regionalpolicy,partial,nothing,,,,"strategy alignment to AU/World Bank DE4A model, not a part taken in an African body"
+unegov-e9317689bb,AGO,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed (a database's no)
+unegov-972ab6330e,BEN,Q11,accesstoinformationlaw,same,nothing,,,,held as BEN-004
+unegov-d4ff00626e,BEN,Q22,aiabuse,partial,nothing,,,,"the link is a national AI strategy, not a rule"
+unegov-91f78633f5,BEN,Q23,aiabuse,theirs-broader,nothing,,,,held as BEN-006
+unegov-d106bad3c2,BEN,Q37,aigovernment,theirs-broader,nothing,,,,"a strategy's mention of emerging technology is not AI in service, under way or rules"
+unegov-cd31e42d3e,BEN,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-0f4d746ca1,BEN,Q20,ailaw,theirs-broader,nothing,,,,"the claim's AI item is a national strategy, not a binding rule, and the linked decision (satellite regime) does not concern AI"
+unegov-e55031928b,BEN,Q38,aistrategy,same,nothing,,,,held as BEN-005
+unegov-80bca00499,BEN,Q15,authentication,partial,nothing,,,,"a law on e-signatures, no service"
+unegov-0216f8012c,BEN,Q49,broadbandstrategy,partial,nothing,,,,"a broadband deployment project named, no plan, adoption or funding stated"
+unegov-6b495465ea,BEN,Q16,businesspayments,partial,nothing,,,,held as BEN-006
+unegov-905dcbcc70,BEN,Q13,cybersecuritylaw,same,nothing,,,,held as BEN-001
+unegov-7585832837,BEN,Q33,dataexchange,partial,nothing,,,,held as BEN-001
+unegov-8f0f3d4760,BEN,Q30,datagovernance,same,nothing,,,,"describes an interoperability framework on X-Road, no dated data policy or rule stated"
+unegov-9991f7b23d,BEN,Q12,dataprotectionlaw,same,nothing,,,,held as BEN-002
+unegov-9d1dddec10,BEN,Q47,digitaldivides,partial,nothing,,,,not assessed by the study (digital inclusion principles in a code)
+unegov-370a3495c0,BEN,Q54,digitaldivides,partial,fact,up,include.divides--bridging-of-digital-divides unplaced>2,BEN-003,
+unegov-57108dcd37,BEN,Q14,digitalidlaw,same,nothing,,,,held as BEN-003
+unegov-53a48cec8b,BEN,Q31,digitalidlaw,partial,nothing,,,,"a strategy's objectives, not a law, bill or rules"
+unegov-ae12338990,BEN,Q43,digitalskills,same,nothing,,,,"civil servants, teachers and school rooms only"
+unegov-f2b45d536f,BEN,Q44,digitalskills,partial,nothing,,,,civil servants and schools; the general-population field is blank
+unegov-e71b1904ba,BEN,Q46,digitalskills,partial,nothing,,,,"monitoring of programmes, no measured share of people with skills"
+unegov-7119eb5072,BEN,Q24,digitalstrategy,same,nothing,,,,"an e-government strategy is class government, not assessed; the link is a project page"
+unegov-9bceb7ac54,BEN,Q25,digitalstrategy,partial,nothing,,,,no answer given
+unegov-c022294245,BEN,Q27,digitalstrategy,partial,nothing,,,,"alignment with the development plan, not an aspect"
+unegov-193bc0c26f,BEN,Q3,digitalstrategy,partial,nothing,,,,"names a ministry and an agency, states no strategy aspect"
+unegov-6295038357,BEN,Q42,digitalstrategy,partial,nothing,,,,the decree is a directive with no strategy behind it; steering committees are not strategy reporting
+unegov-9f112454eb,BEN,Q35,disabilityaccess,partial,nothing,,,,"generic inclusion answer, not about disabilities"
+unegov-a9188cdeb3,BEN,Q50,disabilityaccess,partial,nothing,,,,"social services for people with disabilities, no accessibility stated"
+unegov-77c425fd25,BEN,Q26,domesticfinancing,partial,nothing,,,,held as BEN-001
+unegov-7d88f768c4,BEN,Q1,egovservices,same,nothing,,,,held as BEN-023
+unegov-4716a32063,BEN,Q2,egovservices,partial,nothing,,,,"portal links only, held as BEN-003"
+unegov-0111d22011,BEN,Q36,egovservices,partial,nothing,,,,"an EGDI score target, not assessed"
+unegov-0d528831f9,BEN,Q57,egovservices,partial,nothing,,,,held as BEN-018
+unegov-69c71db719,BEN,Q48,eparticipation,same,nothing,,,,"portals for inquiries, requests and reports, no drafts or consultation stated"
+unegov-3ad8c99d02,BEN,Q51,eparticipation,partial,nothing,,,,"same ASK portal, no consultation stated; vulnerable-group measure not assessed"
+unegov-f563847677,BEN,Q56,feedbackportals,partial,fact,agrees,,BEN-007,
+unegov-d81a85dde6,BEN,Q59,feedbackportals,partial,nothing,,,,user satisfaction is not an aspect of this study
+unegov-f3da0e71b5,BEN,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-71fcdbf4a7,BEN,Q18,interoperabilitylaw,same,nothing,,,,held as BEN-001
+unegov-d808a6f047,BEN,Q29,localgov,partial,nothing,,,,held as BEN-029
+unegov-cde2709968,BEN,Q19,opendatapolicy,same,nothing,,,,"the letter states OGP accession, not an open data law or policy"
+unegov-73c9bae754,BEN,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-31d19261b8,BEN,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-bbb37b9e91,BEN,Q39,regionalpolicy,partial,nothing,,,,held as BEN-001
+unegov-805cbd050e,BEN,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-f932ae3185,DZA,Q11,accesstoinformationlaw,same,nothing,,,,"a constitutional right and a media law, not an access to information law"
+unegov-8626f29a47,DZA,Q22,aiabuse,partial,nothing,,,,"a bare yes naming no law, link is '/'"
+unegov-4e513b2abe,DZA,Q23,aiabuse,theirs-broader,nothing,,,,"general data-protection law, no AI text in the passages"
+unegov-21a73f4a71,DZA,Q37,aigovernment,theirs-broader,nothing,,,,"a strategy's mention of emerging technology is not AI in service, under way or rules"
+unegov-aa42569eb5,DZA,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-98ab89589a,DZA,Q20,ailaw,theirs-broader,nothing,,,,"decree creates an AI school, sets no rule on AI"
+unegov-c0ad122aa4,DZA,Q38,aistrategy,same,nothing,,,,"link is a 2023 ministry page on a scientific AI council, no statement"
+unegov-488fb85082,DZA,Q15,authentication,partial,nothing,,,,"laws on e-signatures, no service"
+unegov-37befd010d,DZA,Q49,broadbandstrategy,partial,nothing,,,,"fibre and universal service measures, no broadband plan stated"
+unegov-fe287bfa2f,DZA,Q16,businesspayments,partial,nothing,,,,held as DZA-001
+unegov-f443112e78,DZA,Q13,cybersecuritylaw,same,read-before,,,,"reading list 2, already read for this indicator"
+unegov-aad099df24,DZA,Q33,dataexchange,partial,nothing,,,,held as DZA-003
+unegov-25fed4bf10,DZA,Q30,datagovernance,same,nothing,,,,held as DZA-003
+unegov-8ca9a2f006,DZA,Q12,dataprotectionlaw,same,nothing,,,,held as DZA-001
+unegov-fe7b6d7633,DZA,Q47,digitaldivides,partial,nothing,,,,not assessed by the study
+unegov-ff7233ac63,DZA,Q54,digitaldivides,partial,nothing,,,,held as DZA-002
+unegov-301778e06b,DZA,Q14,digitalidlaw,same,nothing,,,,held as DZA-004
+unegov-dfd8222a8f,DZA,Q31,digitalidlaw,partial,nothing,,,,"a strategy's description, no law, bill or rules stated"
+unegov-752327b71d,DZA,Q43,digitalskills,same,nothing,,,,"strategy objectives on access and digital content, training named for public officials only"
+unegov-6856acc869,DZA,Q44,digitalskills,partial,fact,agrees,,DZA-008,
+unegov-cce050cab7,DZA,Q46,digitalskills,partial,nothing,,,,"targets, not a measured share"
+unegov-ed4734439f,DZA,Q24,digitalstrategy,same,nothing,,,,held as DZA-005 and DZA-004
+unegov-f473e4308d,DZA,Q25,digitalstrategy,partial,nothing,,,,held as DZA-004
+unegov-ea0fe4bb6c,DZA,Q27,digitalstrategy,partial,nothing,,,,"alignment with the development strategy, not an aspect"
+unegov-5628ec52e1,DZA,Q3,digitalstrategy,partial,nothing,,,,"question text only, no answer"
+unegov-7556b4385c,DZA,Q42,digitalstrategy,partial,nothing,,,,"a roadmap to monitor ministries, not published reporting"
+unegov-e77d533190,DZA,Q35,disabilityaccess,partial,nothing,,,,"generic inclusion answer, not about disabilities"
+unegov-b44d71f360,DZA,Q50,disabilityaccess,partial,nothing,,,,no disability accessibility in the passage
+unegov-dc4d553552,DZA,Q26,domesticfinancing,partial,fact,agrees,,DZA-004,
+unegov-54e9947976,DZA,Q1,egovservices,same,fact,agrees,,DZA-041,
+unegov-4ddc0f9678,DZA,Q2,egovservices,partial,nothing,,,,portal links only
+unegov-6c55e84f0c,DZA,Q36,egovservices,partial,nothing,,,,"a share of digital projects, not a percentage of services online; not assessed"
+unegov-808a2487bf,DZA,Q57,egovservices,partial,nothing,,,,a bare yes naming no system or figure; usage held as DZA-002
+unegov-1860c74ccd,DZA,Q48,eparticipation,same,nothing,,,,"undated draft bill outline, not adopted, no online consultation or system stated"
+unegov-dd62c12f96,DZA,Q51,eparticipation,partial,nothing,,,,"bare yes with a blank answer, vulnerable-group measure not assessed"
+unegov-86bc560330,DZA,Q56,feedbackportals,partial,nothing,,,,"the answer is a bare slash, stating nothing"
+unegov-60a2f11516,DZA,Q59,feedbackportals,partial,nothing,,,,user satisfaction is not an aspect of this study
+unegov-fc37481a1d,DZA,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-60edeaef29,DZA,Q18,interoperabilitylaw,same,fact,agrees,,DZA-010,
+unegov-6429059a0b,DZA,Q29,localgov,partial,nothing,,,,answer says the strategy does not explicitly outline local coordination
+unegov-f13ebb2b0f,DZA,Q19,opendatapolicy,same,nothing,,,,bare yes naming no law or policy
+unegov-68d8b7e73b,DZA,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-04b9b7cea1,DZA,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-6ed68d5832,DZA,Q39,regionalpolicy,partial,nothing,,,,"strategy alignment to AU strategy, not a part taken in an African body"
+unegov-509d29aa81,DZA,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-b65eb1d9cf,EGY,Q11,accesstoinformationlaw,same,nothing,,,,"constitution article and a data-exchange draft, not an access law; draft bill held as EGY-001"
+unegov-7e3c4853a1,EGY,Q22,aiabuse,partial,nothing,,,,"a charter and a strategy, no legal effect stated"
+unegov-368f0cbb51,EGY,Q23,aiabuse,theirs-broader,nothing,,,,"general data-protection and cybercrime laws, AI not stated"
+unegov-cebe8200f1,EGY,Q37,aigovernment,theirs-broader,read-before,,,,"reading list 521, already read for this indicator"
+unegov-8f78035946,EGY,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-12aeda88f9,EGY,Q20,ailaw,theirs-broader,nothing,,,,AI council decree and a proposed framework only; linked cloud policy sets no AI rule
+unegov-a23eb61d66,EGY,Q38,aistrategy,same,nothing,,,,held as EGY-017
+unegov-fe60d1e9a2,EGY,Q15,authentication,partial,nothing,,,,"a law on e-signatures, no service"
+unegov-cc716b2883,EGY,Q49,broadbandstrategy,partial,nothing,,,,"fibre and Decent Life rollout measures, no broadband plan stated"
+unegov-fd2e9e4e67,EGY,Q16,businesspayments,partial,nothing,,,,"a procurement law and a portal mandate, no system in service stated; EGY-001 holds the platform as not yet operational"
+unegov-4f4444b812,EGY,Q13,cybersecuritylaw,same,nothing,,,,held as EGY-007
+unegov-95835b0329,EGY,Q33,dataexchange,partial,nothing,,,,held as EGY-001
+unegov-8d0cb3c771,EGY,Q30,datagovernance,same,fact,up,gov.policy--data-governance-policy no evidence>2,EGY-001;EGY-002,
+unegov-710cab979c,EGY,Q12,dataprotectionlaw,same,nothing,,,,held as EGY-013
+unegov-831efa078a,EGY,Q47,digitaldivides,partial,nothing,,,,not assessed by the study
+unegov-e730e13d70,EGY,Q54,digitaldivides,partial,nothing,,,,held as EGY-001
+unegov-f1ae49dc00,EGY,Q14,digitalidlaw,same,nothing,,,,"fintech biometric rules under Law 5 of 2022, not a national identity law"
+unegov-2a04bbc214,EGY,Q31,digitalidlaw,partial,nothing,,,,"a strategy and the data protection law, not a national identity law"
+unegov-e6b62f86fa,EGY,Q43,digitalskills,same,fact,agrees,,EGY-011,
+unegov-c2ac10f972,EGY,Q44,digitalskills,partial,nothing,,,,civil servants only
+unegov-9471d8d410,EGY,Q46,digitalskills,partial,nothing,,,,"counts of trainees, not a measured share of people with skills"
+unegov-8f071ed8d8,EGY,Q24,digitalstrategy,same,nothing,,,,held as EGY-002
+unegov-56c44d4ce5,EGY,Q25,digitalstrategy,partial,nothing,,,,names three-year and ten-year ICT strategies with no end year for the national strategy; the yearbook states no period
+unegov-6e1226987a,EGY,Q27,digitalstrategy,partial,nothing,,,,"alignment with Vision 2030, not an aspect"
+unegov-5dbe2437b7,EGY,Q3,digitalstrategy,partial,nothing,,,,"describes the ministry's role, states no aspect value not held (EGY-004)"
+unegov-741572c1f8,EGY,Q42,digitalstrategy,partial,nothing,,,,"state-wide performance monitoring systems, not published reporting on the strategy"
+unegov-8371f71795,EGY,Q35,disabilityaccess,partial,nothing,,,,generic inclusion answer; the yearbook's own facts are recorded
+unegov-fc845eb074,EGY,Q50,disabilityaccess,partial,nothing,,,,held as EGY-005
+unegov-c9cc4800f1,EGY,Q26,domesticfinancing,partial,fact,agrees,,EGY-010,
+unegov-7b9611a12c,EGY,Q1,egovservices,same,nothing,,,,no answer given
+unegov-1ea8187116,EGY,Q2,egovservices,partial,fact,agrees,,EGY-028,
+unegov-f7cb91d740,EGY,Q36,egovservices,partial,read-before,,,,"reading list 195, already read for this indicator"
+unegov-45e6984a47,EGY,Q57,egovservices,partial,read-before,,,,"reading list 195, already read for this indicator"
+unegov-d6b0b53209,EGY,Q48,eparticipation,same,nothing,,,,held as EGY-002
+unegov-218ae8e700,EGY,Q51,eparticipation,partial,nothing,,,,"accessibility and social protection, not assessed"
+unegov-9e644f8e52,EGY,Q56,feedbackportals,partial,nothing,,,,held as EGY-006
+unegov-07c1199697,EGY,Q59,feedbackportals,partial,nothing,,,,held as EGY-004
+unegov-82b8798652,EGY,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-b567f5dfc1,EGY,Q18,interoperabilitylaw,same,nothing,,,,held as EGY-003
+unegov-f6d1be91e8,EGY,Q29,localgov,partial,nothing,,,,answer states no local government connection
+unegov-fd5543994c,EGY,Q19,opendatapolicy,same,nothing,,,,held as EGY-001
+unegov-1a3a704014,EGY,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-7ff79599df,EGY,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-01a6d700e3,EGY,Q39,regionalpolicy,partial,nothing,,,,alignment to global frameworks; no African body named
+unegov-8f5edbae43,EGY,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-b6e04a81d0,ETH,Q11,accesstoinformationlaw,same,nothing,,,,held as ETH-001 and ETH-011
+unegov-6a965c7493,ETH,Q22,aiabuse,partial,nothing,,,,"a policy of directions, not a rule"
+unegov-4b5c2c1b4e,ETH,Q23,aiabuse,theirs-broader,nothing,,,,"general data-protection law, AI not stated"
+unegov-e82088f903,ETH,Q37,aigovernment,theirs-broader,nothing,,,,"a strategy outlining planned AI applications is not AI in service, under way or rules"
+unegov-d673ee879d,ETH,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-b74c9e5bf6,ETH,Q20,ailaw,theirs-broader,nothing,,,,"an AI policy, not a binding rule"
+unegov-d7195cc6cb,ETH,Q38,aistrategy,same,nothing,,,,held as ETH-004
+unegov-8a243e65cf,ETH,Q15,authentication,partial,nothing,,,,"a law on e-signatures, no service"
+unegov-d65c4e803e,ETH,Q49,broadbandstrategy,partial,nothing,,,,"digital skills and ID measures, no broadband plan stated"
+unegov-67db3329df,ETH,Q16,businesspayments,partial,fact,agrees,,ETH-014,
+unegov-7cb57871b6,ETH,Q13,cybersecuritylaw,same,nothing,,,,held as ETH-007
+unegov-8ca947b9c3,ETH,Q33,dataexchange,partial,nothing,,,,"strategy reference to registries, no platform stated"
+unegov-d68209858c,ETH,Q30,datagovernance,same,nothing,,,,held as ETH-002
+unegov-54f0053ef6,ETH,Q12,dataprotectionlaw,same,nothing,,,,held as ETH-006
+unegov-b74576969d,ETH,Q47,digitaldivides,partial,nothing,,,,not assessed by the study
+unegov-02b5b63488,ETH,Q54,digitaldivides,partial,nothing,,,,"a framework principle, no programme"
+unegov-f499030472,ETH,Q14,digitalidlaw,same,nothing,,,,held as ETH-001
+unegov-4f5a7c29fa,ETH,Q31,digitalidlaw,partial,nothing,,,,held as ETH-001
+unegov-41471616f8,ETH,Q43,digitalskills,same,nothing,,,,held as ETH-014
+unegov-d54bb2753d,ETH,Q44,digitalskills,partial,nothing,,,,held as ETH-014
+unegov-ac5ea018a2,ETH,Q46,digitalskills,partial,nothing,,,,"a programme dashboard, not a measured share of people with skills"
+unegov-242d883522,ETH,Q24,digitalstrategy,same,nothing,,,,"a digital government strategy is class government, not assessed"
+unegov-4da9b0e462,ETH,Q25,digitalstrategy,partial,nothing,,,,"five-year period of the digital government strategy, class government"
+unegov-fbe0dce639,ETH,Q27,digitalstrategy,partial,nothing,,,,"alignment with development plans, not an aspect"
+unegov-d60dc360c0,ETH,Q3,digitalstrategy,partial,nothing,,,,"names a ministry, states no strategy aspect"
+unegov-c97063c01f,ETH,Q42,digitalstrategy,partial,nothing,,,,"an internal-only monitoring tool, nothing published"
+unegov-31739c9645,ETH,Q35,disabilityaccess,partial,fact,up,include.access--inclusion-of-persons-with-disabilities unplaced>2,ETH-004,
+unegov-9b4f886a38,ETH,Q50,disabilityaccess,partial,nothing,,,,"a social-affairs letter service, not accessibility"
+unegov-c3d317cee3,ETH,Q26,domesticfinancing,partial,nothing,,,,a database's no
+unegov-47959ff005,ETH,Q1,egovservices,same,nothing,,,,home pages of government sites
+unegov-1d2e4aaf7f,ETH,Q2,egovservices,partial,nothing,,,,"portal links only, held as ETH-002"
+unegov-df3ff175ac,ETH,Q36,egovservices,partial,nothing,,,,"an 80%-by-2030 target in a strategy, no service launched; services held as ETH-002"
+unegov-a8e0dfbf99,ETH,Q57,egovservices,partial,fact,up,dpi.govtech--e-government-services 4>5,ETH-012,
+unegov-0a2e9318eb,ETH,Q48,eparticipation,same,nothing,,,,"strategy plans a government e-portal, no consultation channel stated"
+unegov-62bd9eaa61,ETH,Q51,eparticipation,partial,nothing,,,,"disability proclamation and refugee inclusion, not assessed"
+unegov-2e993e6789,ETH,Q56,feedbackportals,partial,nothing,,,,policy-voice answer names no complaints channel the study assesses
+unegov-d1bce9a128,ETH,Q59,feedbackportals,partial,nothing,,,,user satisfaction is not an aspect of this study
+unegov-10d7a09c0a,ETH,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-212e6fdc25,ETH,Q18,interoperabilitylaw,same,nothing,,,,"data protection and e-transactions laws, not a sharing law"
+unegov-f61d0d0db2,ETH,Q29,localgov,partial,nothing,,,,"interoperability across regional and local governments, no office connection"
+unegov-7d00b7acac,ETH,Q19,opendatapolicy,same,nothing,,,,held as ETH-001
+unegov-689a3955ad,ETH,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-f0180e96f4,ETH,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-eb5d724830,ETH,Q39,regionalpolicy,partial,nothing,,,,"alignment to WSIS and UN agendas, no African body"
+unegov-ee285bb772,ETH,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-342a58dea0,GHA,Q11,accesstoinformationlaw,same,nothing,,,,held as GHA-001
+unegov-21c784004a,GHA,Q22,aiabuse,partial,nothing,,,,"a strategy, not a rule"
+unegov-f999cb661c,GHA,Q23,aiabuse,theirs-broader,nothing,,,,"general data-protection law, AI not stated"
+unegov-97b1cc28ee,GHA,Q37,aigovernment,theirs-broader,nothing,,,,"a strategy's mention of emerging technology is not AI in service, under way or rules"
+unegov-cbf2a05923,GHA,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-580b718b9f,GHA,Q20,ailaw,theirs-broader,nothing,,,,"a policy, not a binding rule"
+unegov-3a90b17357,GHA,Q38,aistrategy,same,nothing,,,,held as GHA-005
+unegov-a0f7076f10,GHA,Q15,authentication,partial,nothing,,,,"a law on e-signatures, no service"
+unegov-a2f276e91a,GHA,Q49,broadbandstrategy,partial,nothing,,,,"blank answer fields, states nothing on a plan"
+unegov-31c0699581,GHA,Q16,businesspayments,partial,nothing,,,,a procurement law with no system named
+unegov-4df1ea0f0c,GHA,Q13,cybersecuritylaw,same,nothing,,,,held as GHA-003
+unegov-69e2d7138b,GHA,Q33,dataexchange,partial,nothing,,,,"a policy name, no platform stated"
+unegov-6984c3c803,GHA,Q30,datagovernance,same,nothing,,,,a database's no
+unegov-f83d978fba,GHA,Q12,dataprotectionlaw,same,nothing,,,,held as GHA-016
+unegov-dd44b94bc6,GHA,Q47,digitaldivides,partial,nothing,,,,names only a policy
+unegov-9fbce3e67f,GHA,Q54,digitaldivides,partial,nothing,,,,"names only a policy, no programme"
+unegov-3f9ef9b218,GHA,Q14,digitalidlaw,same,nothing,,,,held as GHA-001
+unegov-d6df04b145,GHA,Q31,digitalidlaw,partial,nothing,,,,"names a policy, not a law, bill or rules"
+unegov-6d0c5ea746,GHA,Q43,digitalskills,same,nothing,,,,"a bare yes, every detail field blank"
+unegov-62f8daa55c,GHA,Q44,digitalskills,partial,nothing,,,,"a bare yes, every detail field blank"
+unegov-45f4eaa675,GHA,Q46,digitalskills,partial,nothing,,,,"names a policy's monitoring strategy, no measured share"
+unegov-d49d402f03,GHA,Q24,digitalstrategy,same,nothing,,,,held as GHA-002
+unegov-7a07977cf6,GHA,Q25,digitalstrategy,partial,nothing,,,,"'until needed' for an unnamed e-government strategy, and GHA-005 holds the policy's period"
+unegov-5c70ca88ee,GHA,Q27,digitalstrategy,partial,nothing,,,,"alignment with the development strategy, not an aspect"
+unegov-058351bb49,GHA,Q3,digitalstrategy,partial,nothing,,,,"names a ministry and agency, states no strategy aspect"
+unegov-837381fb81,GHA,Q42,digitalstrategy,partial,nothing,,,,"names the policy as its own monitor, no reporting stated"
+unegov-f5ea912515,GHA,Q35,disabilityaccess,partial,nothing,,,,"bare policy name, no disability content"
+unegov-a0d0f8bed9,GHA,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-049147129f,GHA,Q26,domesticfinancing,partial,nothing,,,,"names only the Ghana Digital Acceleration Project, a donor-financed project; no state money stated"
+unegov-bc1476ae31,GHA,Q1,egovservices,same,nothing,,,,"names only, no description; Ghana.gov held as GHA-002"
+unegov-3072a21435,GHA,Q2,egovservices,partial,nothing,,,,portal names only
+unegov-e7309c8f6c,GHA,Q36,egovservices,partial,nothing,,,,"a policy named, no percentage or service stated"
+unegov-35c369cdbc,GHA,Q57,egovservices,partial,nothing,,,,"analytics collected, no published figure"
+unegov-3df46a5cd3,GHA,Q48,eparticipation,same,nothing,,,,"names a policy only, states nothing on online participation"
+unegov-3cb512b013,GHA,Q51,eparticipation,partial,nothing,,,,a database's no
+unegov-abf6c9081f,GHA,Q56,feedbackportals,partial,nothing,,,,a database's no
+unegov-f531a46089,GHA,Q59,feedbackportals,partial,nothing,,,,user satisfaction is not an aspect of this study
+unegov-429921084f,GHA,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-0b59a5f07d,GHA,Q18,interoperabilitylaw,same,nothing,,,,held as GHA-002
+unegov-60f96717a1,GHA,Q29,localgov,partial,nothing,,,,"names a policy only, no local office connection"
+unegov-7c70ce6a65,GHA,Q19,opendatapolicy,same,nothing,,,,held as GHA-002
+unegov-bf3d4fbda0,GHA,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-64dd60e69a,GHA,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-3105f36a7a,GHA,Q39,regionalpolicy,partial,nothing,,,,bare yes naming a national policy
+unegov-430b9c8c3b,GHA,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-32f4870531,GIN,Q11,accesstoinformationlaw,same,nothing,,,,"a telecommunications law, not an access law; Guinea's law held as GIN-001"
+unegov-9a0fbaf884,GIN,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-92a8bfcdb7,GIN,Q23,aiabuse,theirs-broader,nothing,,,,a database's no
+unegov-1e1ecf8132,GIN,Q37,aigovernment,theirs-broader,nothing,,,,a database's no
+unegov-79d26946e4,GIN,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-0fca593ed6,GIN,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-f9b58df65e,GIN,Q38,aistrategy,same,nothing,,,,a database's no
+unegov-38a9c7683d,GIN,Q15,authentication,partial,nothing,,,,"legislation in progress, no service"
+unegov-fb8900b524,GIN,Q49,broadbandstrategy,partial,nothing,,,,"blank answer fields, states nothing on a plan"
+unegov-294a3dac0b,GIN,Q16,businesspayments,partial,nothing,,,,a procurement law with no system named
+unegov-c1428ebc91,GIN,Q13,cybersecuritylaw,same,nothing,,,,held as GIN-003
+unegov-219c4e8a3d,GIN,Q33,dataexchange,partial,nothing,,,,a bare yes
+unegov-bd00f1cb30,GIN,Q30,datagovernance,same,nothing,,,,a database's no
+unegov-448fbd1b2c,GIN,Q12,dataprotectionlaw,same,nothing,,,,held as GIN-003
+unegov-e99bd1b6df,GIN,Q47,digitaldivides,partial,nothing,,,,a database's no
+unegov-74d4fe02cf,GIN,Q54,digitaldivides,partial,nothing,,,,a database's no
+unegov-b0ffb04130,GIN,Q14,digitalidlaw,same,nothing,,,,a database's no
+unegov-b71c6aabce,GIN,Q31,digitalidlaw,partial,nothing,,,,a database's no
+unegov-83adcda66f,GIN,Q43,digitalskills,same,nothing,,,,a database's no
+unegov-9eaef0762d,GIN,Q44,digitalskills,partial,nothing,,,,a database's no
+unegov-759e457e05,GIN,Q46,digitalskills,partial,nothing,,,,a database's no
+unegov-e11a253ee3,GIN,Q24,digitalstrategy,same,read-before,,,,"reading list 28, already read for this indicator"
+unegov-6d9915eb0c,GIN,Q25,digitalstrategy,partial,nothing,,,,"five-year cycle of an unnamed e-government strategy, no end year"
+unegov-eb28d06e12,GIN,Q27,digitalstrategy,partial,nothing,,,,"alignment with the development plan, not an aspect"
+unegov-bcf9bd96ee,GIN,Q3,digitalstrategy,partial,nothing,,,,"names a ministry and agency, states no strategy aspect"
+unegov-82624752c1,GIN,Q42,digitalstrategy,partial,nothing,,,,a database's no
+unegov-e6c5d47152,GIN,Q35,disabilityaccess,partial,nothing,,,,a database's no
+unegov-d143397073,GIN,Q50,disabilityaccess,partial,nothing,,,,disability field blank
+unegov-612daca852,GIN,Q26,domesticfinancing,partial,fact,agrees,,GIN-005,
+unegov-83fa7a9f25,GIN,Q1,egovservices,same,nothing,,,,"a link only, portal held as GIN-006"
+unegov-333bea38c4,GIN,Q2,egovservices,partial,nothing,,,,portal links only
+unegov-5af8e5a1c1,GIN,Q36,egovservices,partial,nothing,,,,"the strategy sets no percentage of services online, and a target is not assessed"
+unegov-d487ba52df,GIN,Q57,egovservices,partial,nothing,,,,a database's no
+unegov-ab0c573996,GIN,Q48,eparticipation,same,nothing,,,,a database's no
+unegov-a54071d90d,GIN,Q51,eparticipation,partial,nothing,,,,a database's no
+unegov-c535cd90bb,GIN,Q56,feedbackportals,partial,nothing,,,,a database's no
+unegov-8667b82a98,GIN,Q59,feedbackportals,partial,nothing,,,,a database's no
+unegov-8deab735ad,GIN,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-7e25e7b53e,GIN,Q18,interoperabilitylaw,same,nothing,,,,a database's no
+unegov-395b62543b,GIN,Q29,localgov,partial,nothing,,,,a bare yes with no statement
+unegov-2b6b16397f,GIN,Q19,opendatapolicy,same,nothing,,,,a database's no
+unegov-5ea2f6639f,GIN,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-1bee5c695b,GIN,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-a174eef247,GIN,Q39,regionalpolicy,partial,nothing,,,,a database's no
+unegov-44a555afca,GIN,Q45,stemgraduates,partial,nothing,,,,a database's no
+unegov-ba1dbded30,GMB,Q11,accesstoinformationlaw,same,nothing,,,,held as GMB-005
+unegov-ee6b753e94,GMB,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-b39787386c,GMB,Q23,aiabuse,theirs-broader,nothing,,,,"data-protection and cybercrime bills, AI not stated"
+unegov-b002bb0408,GMB,Q37,aigovernment,theirs-broader,nothing,,,,"a strategy's mention of emerging technology is not AI in service, under way or rules"
+unegov-18c5677733,GMB,Q6,aigovernment,partial,nothing,,,,national AI officer is not an aspect the study assesses
+unegov-8fe2c84b7f,GMB,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-f8b63f7597,GMB,Q38,aistrategy,same,nothing,,,,a database's no
+unegov-1e92debc64,GMB,Q15,authentication,partial,nothing,,,,"a law, no service"
+unegov-8e993bdbd3,GMB,Q49,broadbandstrategy,partial,read-before,,,,"reading list 2, already read for this indicator"
+unegov-1c0de80874,GMB,Q16,businesspayments,partial,nothing,,,,"regulations for an e-GP system, none stated as built or in service"
+unegov-c06bdaaf66,GMB,Q13,cybersecuritylaw,same,nothing,,,,held as GMB-002 and GMB-008
+unegov-2e1ff5849b,GMB,Q33,dataexchange,partial,nothing,,,,"the answer only links a masterplan and a draft policy, stating no platform"
+unegov-e766992058,GMB,Q30,datagovernance,same,nothing,,,,"link is an e-government strategy, not a data policy"
+unegov-99bd1a0574,GMB,Q12,dataprotectionlaw,same,nothing,,,,"held as GMB-018, superseded by GMB-010"
+unegov-f5b93d1abc,GMB,Q47,digitaldivides,partial,nothing,,,,not assessed by the study
+unegov-6729aad9a9,GMB,Q54,digitaldivides,partial,nothing,,,,"policies listed, project link is a third-party platform"
+unegov-f2e153cf8e,GMB,Q14,digitalidlaw,same,nothing,,,,a database's no
+unegov-7562520c30,GMB,Q31,digitalidlaw,partial,nothing,,,,"a strategy's goals, not a law, bill or rules"
+unegov-d3719b316e,GMB,Q43,digitalskills,same,nothing,,,,"a link to a strategy document, no stated training for the public"
+unegov-2da163b849,GMB,Q44,digitalskills,partial,nothing,,,,held as GMB-003
+unegov-d45f7c28fc,GMB,Q46,digitalskills,partial,nothing,,,,"a feasibility study, not a measured share"
+unegov-aafe10f40f,GMB,Q24,digitalstrategy,same,nothing,,,,"an e-government strategy and roadmap are class government, not assessed"
+unegov-dcf414175d,GMB,Q25,digitalstrategy,partial,nothing,,,,"four-year cycle of the e-government strategy, class government"
+unegov-12894478c9,GMB,Q27,digitalstrategy,partial,nothing,,,,"alignment with the development plan, not an aspect"
+unegov-ea107f9111,GMB,Q3,digitalstrategy,partial,nothing,,,,"names a ministry and agency, states no strategy aspect"
+unegov-42feeca4b2,GMB,Q42,digitalstrategy,partial,nothing,,,,"a national monitoring system, not reporting on the digital strategy"
+unegov-d54a040400,GMB,Q35,disabilityaccess,partial,fact,held,include.access--inclusion-of-persons-with-disabilities 2>2,GMB-002,
+unegov-80441269ed,GMB,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-9200d2a4a2,GMB,Q26,domesticfinancing,partial,read-before,,,,"reading list 6, already read for this indicator"
+unegov-87d4ccb115,GMB,Q2,egovservices,partial,nothing,,,,"portal links only, the e-services link a development site"
+unegov-64b6c7df32,GMB,Q36,egovservices,partial,nothing,,,,"strategy links only, no figure"
+unegov-78056e5753,GMB,Q57,egovservices,partial,nothing,,,,a database's no
+unegov-c748ca17d3,GMB,Q48,eparticipation,same,nothing,,,,"a link to a strategy document, states nothing on online participation"
+unegov-afc6793e14,GMB,Q51,eparticipation,partial,nothing,,,,a database's no
+unegov-4dfd411af7,GMB,Q56,feedbackportals,partial,nothing,,,,a database's no
+unegov-5134675145,GMB,Q59,feedbackportals,partial,nothing,,,,a database's no
+unegov-6f370404e0,GMB,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-721fb37a58,GMB,Q18,interoperabilitylaw,same,nothing,,,,"a policy and general acts, not a sharing law"
+unegov-894300f272,GMB,Q29,localgov,partial,nothing,,,,held as GMB-007 (the strategy it links)
+unegov-5b7337edd7,GMB,Q19,opendatapolicy,same,nothing,,,,held as GMB-001
+unegov-10a7068591,GMB,Q52,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-eaecdc9897,GMB,Q53,publicconsultation,partial,nothing,,,,not a consultation on a named digital law or policy
+unegov-ba8de03776,GMB,Q39,regionalpolicy,partial,nothing,,,,"link is the national strategy, no regional body stated"
+unegov-050585861f,GMB,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-888e6fbb52,GNB,Q11,accesstoinformationlaw,same,nothing,,,,no answer given
+unegov-9637ec9575,GNB,Q22,aiabuse,partial,nothing,,,,no answer given
+unegov-7b15771610,GNB,Q23,aiabuse,theirs-broader,nothing,,,,no answer given
+unegov-d9bb044702,GNB,Q37,aigovernment,theirs-broader,nothing,,,,"blank answer, not an aspect assessed"
+unegov-cb0c276f8f,GNB,Q6,aigovernment,partial,nothing,,,,"blank answer, and a CAIO is not an aspect assessed"
+unegov-db7c3f6ed8,GNB,Q20,ailaw,theirs-broader,nothing,,,,"no answer given, all fields blank"
+unegov-3e10f93272,GNB,Q38,aistrategy,same,nothing,,,,no answer given
+unegov-53ef3e0fa4,GNB,Q15,authentication,partial,nothing,,,,blank answer
+unegov-9e74095b7c,GNB,Q49,broadbandstrategy,partial,nothing,,,,no answer and blank fields
+unegov-ce19c3ce2f,GNB,Q16,businesspayments,partial,nothing,,,,no answer given
+unegov-91aae6e09f,GNB,Q13,cybersecuritylaw,same,nothing,,,,no answer given
+unegov-92a9cb1b45,GNB,Q33,dataexchange,partial,nothing,,,,no answer given
+unegov-e8272ae05c,GNB,Q30,datagovernance,same,nothing,,,,no answer given
+unegov-7b5c273a5f,GNB,Q12,dataprotectionlaw,same,nothing,,,,no answer given
+unegov-b72ccf33fe,GNB,Q47,digitaldivides,partial,nothing,,,,no answer given
+unegov-dbd85faac0,GNB,Q54,digitaldivides,partial,nothing,,,,no answer given
+unegov-f83fb9ac51,GNB,Q14,digitalidlaw,same,nothing,,,,no answer given
+unegov-626ef654f5,GNB,Q31,digitalidlaw,partial,nothing,,,,strategy is not assessed by this study
+unegov-35a01662e5,GNB,Q43,digitalskills,same,nothing,,,,blank answer
+unegov-5352d83948,GNB,Q44,digitalskills,partial,nothing,,,,blank answer
+unegov-c0fb89d8f0,GNB,Q46,digitalskills,partial,nothing,,,,blank answer
+unegov-89d51470ea,GNB,Q24,digitalstrategy,same,nothing,,,,held as GNB-005
+unegov-10223bf837,GNB,Q25,digitalstrategy,partial,nothing,,,,held as GNB-006
+unegov-ee1e4d7244,GNB,Q27,digitalstrategy,partial,nothing,,,,no answer given
+unegov-69b7167b41,GNB,Q3,digitalstrategy,partial,nothing,,,,"e-government agency, not a body mandated for the strategy"
+unegov-5de7a54040,GNB,Q42,digitalstrategy,partial,nothing,,,,answer is a questionnaire section heading
+unegov-4dd8ba781c,GNB,Q35,disabilityaccess,partial,nothing,,,,no answer given
+unegov-c12cae5d88,GNB,Q50,disabilityaccess,partial,nothing,,,,no answer given
+unegov-219b9a40bb,GNB,Q26,domesticfinancing,partial,nothing,,,,no answer given
+unegov-56cda40bb0,GNB,Q1,egovservices,same,nothing,,,,"a database's no (no portal, planned for 2026)"
+unegov-d49b2c3530,GNB,Q2,egovservices,partial,nothing,,,,all N/A
+unegov-c4ef206626,GNB,Q36,egovservices,partial,nothing,,,,blank answer
+unegov-7adef7eba4,GNB,Q57,egovservices,partial,nothing,,,,blank answer
+unegov-b48b3385b4,GNB,Q48,eparticipation,same,nothing,,,,blank answer
+unegov-2359562418,GNB,Q51,eparticipation,partial,nothing,,,,blank answer
+unegov-b304d3d131,GNB,Q56,feedbackportals,partial,nothing,,,,"no answer, not assessed"
+unegov-5ece6f7d89,GNB,Q59,feedbackportals,partial,nothing,,,,"no answer, not assessed"
+unegov-a0fc0a2e84,GNB,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-3327ee1fab,GNB,Q18,interoperabilitylaw,same,nothing,,,,no answer given
+unegov-8a905b5167,GNB,Q29,localgov,partial,nothing,,,,no answer given
+unegov-426604a15d,GNB,Q19,opendatapolicy,same,nothing,,,,no answer given
+unegov-3e994c271f,GNB,Q52,publicconsultation,partial,nothing,,,,"participatory budgeting, not a digital law or policy"
+unegov-00fed6a241,GNB,Q53,publicconsultation,partial,nothing,,,,blank answer
+unegov-2f16055cd6,GNB,Q39,regionalpolicy,partial,nothing,,,,bare yes naming no body
+unegov-29d04b70e0,GNB,Q45,stemgraduates,partial,nothing,,,,no answer given; AI and STEM skills measures not assessed
+unegov-2337c62244,LBR,Q11,accesstoinformationlaw,same,nothing,,,,held as LBR-001
+unegov-18bd04c8e7,LBR,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-a4d3bad7ce,LBR,Q23,aiabuse,theirs-broader,nothing,,,,a database's no
+unegov-782a77f88f,LBR,Q37,aigovernment,theirs-broader,nothing,,,,"a database's no on e-government strategy content, not an aspect assessed"
+unegov-c0c61a3087,LBR,Q6,aigovernment,partial,nothing,,,,a CAIO is not an aspect assessed
+unegov-d170c0dc62,LBR,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-2de116975a,LBR,Q38,aistrategy,same,nothing,,,,a database's no
+unegov-32bc8f1c11,LBR,Q15,authentication,partial,nothing,,,,"a law on e-signatures, no service"
+unegov-a3ffedbb1d,LBR,Q49,broadbandstrategy,partial,nothing,,,,names no plan
+unegov-248d1024df,LBR,Q16,businesspayments,partial,nothing,,,,"a bare yes on legislation, no system named"
+unegov-3cb8e44afb,LBR,Q13,cybersecuritylaw,same,nothing,,,,a database's no; contradicted by LBR-031
+unegov-9f869d1ef1,LBR,Q33,dataexchange,partial,nothing,,,,a database's no
+unegov-b389a4b5e5,LBR,Q30,datagovernance,same,nothing,,,,a database's no
+unegov-ec6ed08953,LBR,Q12,dataprotectionlaw,same,nothing,,,,a database's no
+unegov-7fa15790d1,LBR,Q47,digitaldivides,partial,nothing,,,,"an inclusion policy, not a rural connectivity programme; programme held as LBR-001"
+unegov-9c2cc3ead7,LBR,Q54,digitaldivides,partial,nothing,,,,held as LBR-003
+unegov-1f65e8f415,LBR,Q14,digitalidlaw,same,nothing,,,,a database's no
+unegov-2584f44d1c,LBR,Q31,digitalidlaw,partial,nothing,,,,strategy is not assessed by this study
+unegov-885d5c34f7,LBR,Q43,digitalskills,same,nothing,,,,a database's no
+unegov-c7baeab7ea,LBR,Q44,digitalskills,partial,nothing,,,,held as LBR-009
+unegov-970e8234de,LBR,Q46,digitalskills,partial,nothing,,,,"states no programme, count or share"
+unegov-f9127838e9,LBR,Q24,digitalstrategy,same,nothing,,,,a government-class e-government strategy whose period ended in 2018
+unegov-f7ba523677,LBR,Q25,digitalstrategy,partial,nothing,,,,no option selected
+unegov-a1504871bd,LBR,Q27,digitalstrategy,partial,nothing,,,,a database's no
+unegov-3c90183053,LBR,Q3,digitalstrategy,partial,nothing,,,,"e-government offices, not a body mandated for the strategy"
+unegov-9e1c1542f2,LBR,Q42,digitalstrategy,partial,nothing,,,,a database's no
+unegov-745407bca1,LBR,Q35,disabilityaccess,partial,nothing,,,,a database's no
+unegov-311be35d2e,LBR,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-5e4506b18b,LBR,Q26,domesticfinancing,partial,nothing,,,,a database's no
+unegov-14c4f61753,LBR,Q1,egovservices,same,nothing,,,,held as LBR-001
+unegov-32ba7387cc,LBR,Q2,egovservices,partial,nothing,,,,"link list, eliberia held as LBR-001"
+unegov-7ff54150af,LBR,Q36,egovservices,partial,nothing,,,,"a 2014-2018 strategy target, not a service online"
+unegov-e7b3853d9b,LBR,Q57,egovservices,partial,nothing,,,,a yes with no figure
+unegov-608d2a0a68,LBR,Q48,eparticipation,same,nothing,,,,a database's no
+unegov-42a62f52d5,LBR,Q51,eparticipation,partial,fact,up,include.access--citizen-participation-in-policy unplaced>2,LBR-003,
+unegov-c6cae25845,LBR,Q56,feedbackportals,partial,nothing,,,,not assessed (public voice in policy decisions)
+unegov-2eb00deedb,LBR,Q59,feedbackportals,partial,nothing,,,,a database's no
+unegov-06082bd120,LBR,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-05719f9571,LBR,Q18,interoperabilitylaw,same,nothing,,,,a database's no
+unegov-2906c9488a,LBR,Q29,localgov,partial,nothing,,,,a database's no
+unegov-fb313f5bdd,LBR,Q19,opendatapolicy,same,nothing,,,,a database's no
+unegov-065d4c5dd1,LBR,Q52,publicconsultation,partial,nothing,,,,"participatory budgeting, not a digital law or policy"
+unegov-5cd782e37f,LBR,Q53,publicconsultation,partial,nothing,,,,"co-creation of public services, not a digital law or policy"
+unegov-90396d678d,LBR,Q39,regionalpolicy,partial,nothing,,,,"alignment to unnamed guidelines, no African body"
+unegov-43d4452676,LBR,Q45,stemgraduates,partial,nothing,,,,a database's no
+unegov-e1845185ac,MAR,Q11,accesstoinformationlaw,same,read-before,,,,"reading list 1, already read for this indicator"
+unegov-188aaf5ef7,MAR,Q22,aiabuse,partial,nothing,,,,"a UNESCO recommendation and readiness report, no rule in force or designated authority stated"
+unegov-79cd25d469,MAR,Q23,aiabuse,theirs-broader,nothing,,,,"the listed laws are audiovisual and constitutional, none stated to address AI; HACA's AI role is held as MAR-013"
+unegov-3729316cd7,MAR,Q37,aigovernment,theirs-broader,nothing,,,,"a strategy's AI lever names no system, rules or register"
+unegov-7d3b40d2e0,MAR,Q6,aigovernment,partial,nothing,,,,a CAIO post is not an aspect assessed
+unegov-2a2b32432e,MAR,Q20,ailaw,theirs-broader,nothing,,,,"UNESCO ethics recommendation and readiness report, not binding"
+unegov-c1f21e4c6a,MAR,Q38,aistrategy,same,nothing,,,,held as MAR-001
+unegov-2a18e54acd,MAR,Q15,authentication,partial,nothing,,,,"a law on trust services, no service"
+unegov-34f5f505ac,MAR,Q49,broadbandstrategy,partial,nothing,,,,names no broadband plan; plan held in MAR-003
+unegov-0a1fcd4611,MAR,Q16,businesspayments,partial,nothing,,,,held as MAR-003
+unegov-76cdcf10ad,MAR,Q13,cybersecuritylaw,same,nothing,,,,held as MAR-001
+unegov-4c4e4b700a,MAR,Q33,dataexchange,partial,nothing,,,,held as MAR-001
+unegov-a2d63bd3f5,MAR,Q30,datagovernance,same,nothing,,,,"describes administrative simplification law and interoperability platform, no data policy stated"
+unegov-12d8157e16,MAR,Q12,dataprotectionlaw,same,nothing,,,,held as MAR-001
+unegov-c6c306b6ae,MAR,Q47,digitaldivides,partial,nothing,,,,held as MAR-007
+unegov-5cebfd8bf7,MAR,Q54,digitaldivides,partial,nothing,,,,held as MAR-002
+unegov-e0d787aff3,MAR,Q14,digitalidlaw,same,fact,agrees,,MAR-003;MAR-004,
+unegov-b763f54eba,MAR,Q31,digitalidlaw,partial,nothing,,,,the brochure states no identity law or eID content; strategy not assessed
+unegov-5620fa2fe0,MAR,Q43,digitalskills,same,nothing,,,,the document states none of it
+unegov-30d7e723b9,MAR,Q44,digitalskills,partial,nothing,,,,the document states none of it
+unegov-f663be72e8,MAR,Q46,digitalskills,partial,fact,agrees,,MAR-010,
+unegov-71d3bf148b,MAR,Q24,digitalstrategy,same,fact,agrees,,MAR-064;MAR-065,
+unegov-dab681f4e0,MAR,Q25,digitalstrategy,partial,nothing,,,,no option selected
+unegov-43361d8d17,MAR,Q27,digitalstrategy,partial,nothing,,,,alignment with a development plan is not an aspect of the study
+unegov-47d40d519b,MAR,Q3,digitalstrategy,partial,nothing,,,,"list of digital and regulatory bodies, not a body mandated for the strategy"
+unegov-47fd717de2,MAR,Q42,digitalstrategy,partial,fact,agrees,,MAR-072,
+unegov-b5f9fca007,MAR,Q35,disabilityaccess,partial,fact,agrees,,MAR-008,
+unegov-664b070927,MAR,Q50,disabilityaccess,partial,nothing,,,,"lists e-services for groups, not accessibility of them"
+unegov-9dc3b05273,MAR,Q26,domesticfinancing,partial,nothing,,,,primary companion page states no digital budget figures
+unegov-d82e1668ad,MAR,Q1,egovservices,same,nothing,,,,held as MAR-005
+unegov-bbac9cdc93,MAR,Q36,egovservices,partial,nothing,,,,"a programme target, not a service online"
+unegov-ba10babc73,MAR,Q57,egovservices,partial,nothing,,,,"monitoring tools, no figure; 600+ services held as MAR-014"
+unegov-9deaa394ed,MAR,Q48,eparticipation,same,nothing,,,,held as MAR-002
+unegov-453d2b1fb0,MAR,Q51,eparticipation,partial,nothing,,,,"complaint and service-feedback channels, not consultation on drafts"
+unegov-00ae461acf,MAR,Q56,feedbackportals,partial,nothing,,,,not assessed (public voice in policy decisions)
+unegov-8ed1078ed3,MAR,Q59,feedbackportals,partial,fact,agrees,,MAR-014,
+unegov-6c47975f5c,MAR,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-8436784d67,MAR,Q18,interoperabilitylaw,same,fact,held,gov.legislate--legislation-enabling-data-interoperability 2>2,MAR-010;MAR-011,
+unegov-286db8cb88,MAR,Q29,localgov,partial,nothing,,,,the strategy brochure states nothing on local government office connection
+unegov-e221ea86e0,MAR,Q19,opendatapolicy,same,nothing,,,,held as MAR-013
+unegov-f1db7846e5,MAR,Q52,publicconsultation,partial,nothing,,,,"participatory budgeting, not a digital law or policy"
+unegov-3767d1dbc5,MAR,Q53,publicconsultation,partial,nothing,,,,"link is a call for edtech startups, not a consultation on a digital law or policy"
+unegov-44908f723f,MAR,Q39,regionalpolicy,partial,nothing,,,,OECD 2018 review passages state nothing on African regional cooperation
+unegov-f695562d28,MAR,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-95b3efe8f3,MUS,Q11,accesstoinformationlaw,same,nothing,,,,"the link is a programme announcing a future act, not a law; absence held as MUS-003"
+unegov-fcdead7251,MUS,Q22,aiabuse,partial,fact,up,tech.ai--control-of-ai-abuse 3>4,MUS-004;MUS-005,
+unegov-c11620adf9,MUS,Q23,aiabuse,theirs-broader,nothing,,,,held as MUS-001
+unegov-9698b5802b,MUS,Q37,aigovernment,theirs-broader,read-before,,,,"reading list 319, already read for this indicator"
+unegov-18c416ee80,MUS,Q6,aigovernment,partial,nothing,,,,a CAIO post is not an aspect assessed
+unegov-a6e4081a8c,MUS,Q20,ailaw,theirs-broader,nothing,,,,"Act creates an advisory council, names no AI and sets no rule"
+unegov-d71b244597,MUS,Q38,aistrategy,same,nothing,,,,held as MUS-018
+unegov-d96feb8bf0,MUS,Q15,authentication,partial,nothing,,,,held as MUS-008
+unegov-217347bdc2,MUS,Q49,broadbandstrategy,partial,nothing,,,,free Wi-Fi sites are not a national broadband plan
+unegov-0ed49753f8,MUS,Q16,businesspayments,partial,fact,agrees,,MUS-009,
+unegov-b7ce4a7ab9,MUS,Q13,cybersecuritylaw,same,nothing,,,,held as MUS-003
+unegov-a942d9ce45,MUS,Q33,dataexchange,partial,nothing,,,,a strategy recommendation; the Info Highway platform is held as MUS-001
+unegov-c072e1a9c5,MUS,Q30,datagovernance,same,nothing,,,,held as MUS-001
+unegov-eb4bd2e730,MUS,Q12,dataprotectionlaw,same,nothing,,,,held as MUS-041
+unegov-ed2b1b41f9,MUS,Q47,digitaldivides,partial,nothing,,,,"digital inclusion and skills, not rural connectivity"
+unegov-f1ba19dbd3,MUS,Q54,digitaldivides,partial,nothing,,,,"digital skills and service-access measures, not rural connectivity; programme held as MUS-001"
+unegov-4dc04ba162,MUS,Q14,digitalidlaw,same,fact,agrees,,MUS-005,
+unegov-ec7acefe12,MUS,Q31,digitalidlaw,partial,nothing,,,,strategy is not assessed by this study
+unegov-ea08708b66,MUS,Q43,digitalskills,same,fact,agrees,,MUS-009,
+unegov-ffe43bcda5,MUS,Q44,digitalskills,partial,nothing,,,,the document is a tax chatbot advertisement
+unegov-714e3b7e5b,MUS,Q46,digitalskills,partial,nothing,,,,"surveys of skills needs and STEM interest, no measured share"
+unegov-02aaa83d59,MUS,Q24,digitalstrategy,same,nothing,,,,"a government-class strategy, not the national one"
+unegov-166bbd04d2,MUS,Q25,digitalstrategy,partial,nothing,,,,held as MUS-017
+unegov-1809e7198b,MUS,Q27,digitalstrategy,partial,nothing,,,,alignment with a development plan is not an aspect of the study
+unegov-1512db682a,MUS,Q3,digitalstrategy,partial,nothing,,,,"e-government ministry and bureau, not a body mandated for the strategy"
+unegov-3288d0c5a1,MUS,Q42,digitalstrategy,partial,nothing,,,,"a 2018 project list, not progress against a national strategy"
+unegov-7ee06188ee,MUS,Q35,disabilityaccess,partial,fact,agrees,,MUS-009,
+unegov-37378f33e4,MUS,Q50,disabilityaccess,partial,nothing,,,,"financial assistance e-services, no accessibility"
+unegov-028b6217da,MUS,Q26,domesticfinancing,partial,fact,agrees,,MUS-006,
+unegov-af77974601,MUS,Q1,egovservices,same,nothing,,,,this document does not state the national portal
+unegov-4754235663,MUS,Q2,egovservices,partial,nothing,,,,this document does not state the service portals
+unegov-5464ed8051,MUS,Q36,egovservices,partial,nothing,,,,"a strategy aim to digitalise all services, not a service online; the portal is carried by another fact only as going online"
+unegov-44f0783d0a,MUS,Q57,egovservices,partial,nothing,,,,"the document gives survey findings but no users, applications or transactions through the national portal"
+unegov-9a79553ba5,MUS,Q48,eparticipation,same,nothing,,,,"held as MUS-001 (child online safety consultation via MAIA); the strategy text is no aspect, the portal handles complaints"
+unegov-2266b23f42,MUS,Q51,eparticipation,partial,fact,agrees,,MUS-005,
+unegov-5b590ffb58,MUS,Q56,feedbackportals,partial,nothing,,,,held as MUS-003
+unegov-f4935b3e61,MUS,Q59,feedbackportals,partial,nothing,,,,held as MUS-001
+unegov-d2010832d0,MUS,Q58,gendergap,partial,nothing,,,,not assessed by this study (no gap figure)
+unegov-8388dedc49,MUS,Q18,interoperabilitylaw,same,nothing,,,,"the primary states only a 2002 standards framework, no law or decree"
+unegov-e9da415eef,MUS,Q29,localgov,partial,nothing,,,,the strategy passages state no local government office connection
+unegov-789820e289,MUS,Q19,opendatapolicy,same,nothing,,,,held as MUS-001
+unegov-0f3c272f38,MUS,Q52,publicconsultation,partial,nothing,,,,"participatory budgeting, not a digital law or policy"
+unegov-311c0fc472,MUS,Q53,publicconsultation,partial,fact,agrees,,MUS-006,
+unegov-fe33389f06,MUS,Q39,regionalpolicy,partial,nothing,,,,"strategy follows OECD recommendation, no African body"
+unegov-de83fd6eaf,MUS,Q45,stemgraduates,partial,nothing,,,,AI and STEM skills measures not assessed
+unegov-62484f56ba,NAM,Q11,accesstoinformationlaw,same,read-before,,,,"reading list 3, already read for this indicator"
+unegov-5820253bc5,NAM,Q22,aiabuse,partial,nothing,,,,held as NAM-004
+unegov-519ac1bf02,NAM,Q23,aiabuse,theirs-broader,nothing,,,,held as NAM-004
+unegov-f3d71693a7,NAM,Q37,aigovernment,theirs-broader,nothing,,,,a database's no
+unegov-fc2a117be4,NAM,Q6,aigovernment,partial,nothing,,,,"a database's no on a CAIO post, not an aspect assessed"
+unegov-27285a5fef,NAM,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-8c0f92a339,NAM,Q38,aistrategy,same,nothing,,,,"a digital strategy, not an AI strategy; AI named in it does not count"
+unegov-8ad6fc07a0,NAM,Q15,authentication,partial,nothing,,,,"a law, not a service the study assesses"
+unegov-315ff9d5bc,NAM,Q49,broadbandstrategy,partial,nothing,,,,held as NAM-001
+unegov-9e052e4073,NAM,Q16,businesspayments,partial,nothing,,,,a procurement law with no system named
+unegov-67ee2e9fdb,NAM,Q13,cybersecuritylaw,same,nothing,,,,"a strategy, an e-transactions act and bank rules, not a cybercrime law"
+unegov-01d3fd6ccd,NAM,Q33,dataexchange,partial,nothing,,,,a database's no
+unegov-cb65a98624,NAM,Q30,datagovernance,same,nothing,,,,"link is a 2014-2018 e-government plan, no data policy named"
+unegov-dd2ef42f21,NAM,Q12,dataprotectionlaw,same,nothing,,,,held as NAM-004
+unegov-961e17f473,NAM,Q47,digitaldivides,partial,nothing,,,,"a strategy named, nothing stated"
+unegov-e8c28f8b58,NAM,Q54,digitaldivides,partial,nothing,,,,held as NAM-001
+unegov-99db59abbe,NAM,Q14,digitalidlaw,same,nothing,,,,"electronic transactions law, not an identity law"
+unegov-4b1c833332,NAM,Q31,digitalidlaw,partial,nothing,,,,strategy is not assessed by this study
+unegov-21b982db9b,NAM,Q43,digitalskills,same,fact,agrees,,NAM-009,
+unegov-c048c95853,NAM,Q44,digitalskills,partial,nothing,,,,held as NAM-005
+unegov-984860e5a0,NAM,Q46,digitalskills,partial,nothing,,,,"completion counts of a programme, no measured share"
+unegov-7e06a9e185,NAM,Q24,digitalstrategy,same,nothing,,,,"government-class instruments, not the national strategy"
+unegov-465efddba4,NAM,Q25,digitalstrategy,partial,nothing,,,,"cycle of the e-government strategy, not the national one"
+unegov-2582d4262a,NAM,Q27,digitalstrategy,partial,nothing,,,,alignment with a development plan is not an aspect of the study
+unegov-1c64199a15,NAM,Q3,digitalstrategy,partial,nothing,,,,"e-government office, not a body mandated for the strategy"
+unegov-4e7469daf6,NAM,Q42,digitalstrategy,partial,nothing,,,,"assessment tools named, no strategy reporting stated"
+unegov-ed74570769,NAM,Q35,disabilityaccess,partial,nothing,,,,a database's no
+unegov-d59d4c59ce,NAM,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-9ce6af274e,NAM,Q26,domesticfinancing,partial,fact,agrees,,NAM-024,
+unegov-290d21a7e6,NAM,Q1,egovservices,same,nothing,,,,a home page link
+unegov-1c23b69894,NAM,Q2,egovservices,partial,nothing,,,,"link list, mostly a home page and other bodies' sites"
+unegov-eb3aa64890,NAM,Q36,egovservices,partial,nothing,,,,a database's no on a strategy target
+unegov-749f4ca72a,NAM,Q57,egovservices,partial,nothing,,,,a yes with no figure
+unegov-88c835c91d,NAM,Q48,eparticipation,same,nothing,,,,"a digital inclusion strategy, not e-participation"
+unegov-3e3e17c3a3,NAM,Q51,eparticipation,partial,nothing,,,,a database's no
+unegov-31cecf1840,NAM,Q56,feedbackportals,partial,nothing,,,,not assessed (public voice in policy decisions)
+unegov-3cb3a85cb0,NAM,Q59,feedbackportals,partial,nothing,,,,"university research link, not a feedback channel"
+unegov-d73d75d202,NAM,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-1e09e3e635,NAM,Q18,interoperabilitylaw,same,nothing,,,,a database's no
+unegov-7ccca8507d,NAM,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-a526ffab30,NAM,Q19,opendatapolicy,same,nothing,,,,answer says no dedicated open data law; lists access to information and other laws
+unegov-03c7652c5b,NAM,Q52,publicconsultation,partial,nothing,,,,"participatory budgeting, not a digital law or policy"
+unegov-bd0660deaa,NAM,Q53,publicconsultation,partial,nothing,,,,"co-creation of public services, not a digital law or policy"
+unegov-bd6c64d986,NAM,Q39,regionalpolicy,partial,nothing,,,,a database's no
+unegov-ab7782930c,NAM,Q45,stemgraduates,partial,nothing,,,,a database's no
+unegov-51e9fb6633,NGA,Q11,accesstoinformationlaw,same,nothing,,,,held as NGA-001
+unegov-31ad048612,NGA,Q22,aiabuse,partial,nothing,,,,"the link is a draft strategy, not a law or regulation in force"
+unegov-bd58780149,NGA,Q23,aiabuse,theirs-broader,nothing,,,,held as NGA-003
+unegov-98aaaa6499,NGA,Q37,aigovernment,theirs-broader,nothing,,,,"the link is a blockchain policy, not AI in administration"
+unegov-1279ea8133,NGA,Q6,aigovernment,partial,nothing,,,,"a database's no on a CAIO post, not an aspect assessed"
+unegov-c640b7bfcd,NGA,Q20,ailaw,theirs-broader,nothing,,,,"AI links are a strategy, not a binding rule"
+unegov-f982a9483e,NGA,Q38,aistrategy,same,nothing,,,,"a digital economy policy, not an AI strategy; AI named in it does not count"
+unegov-1569251b50,NGA,Q15,authentication,partial,nothing,,,,"a draft regulation, no service stated"
+unegov-bb83c5791d,NGA,Q49,broadbandstrategy,partial,fact,agrees,,NGA-018,
+unegov-b388f94b52,NGA,Q16,businesspayments,partial,nothing,,,,"the link is the 2007 Act, which states no e-procurement system"
+unegov-e6f5a57313,NGA,Q13,cybersecuritylaw,same,read-before,,,,"reading list 87, already read for this indicator"
+unegov-e81d130e62,NGA,Q33,dataexchange,partial,nothing,,,,"link is a data protection act, no exchange platform"
+unegov-8a266da764,NGA,Q30,datagovernance,same,nothing,,,,held as NGA-002
+unegov-97d4e84de6,NGA,Q12,dataprotectionlaw,same,nothing,,,,held as NGA-006
+unegov-4054ea8fc8,NGA,Q47,digitaldivides,partial,nothing,,,,"digital literacy framework, not rural connectivity"
+unegov-5c1f4b300d,NGA,Q54,digitaldivides,partial,nothing,,,,"the link is a regulations page, not the thing asked about"
+unegov-d5b50a6695,NGA,Q14,digitalidlaw,same,nothing,,,,held as NGA-026
+unegov-1902dbcd8f,NGA,Q31,digitalidlaw,partial,nothing,,,,"SIM registration policy, not assessed"
+unegov-5c486ec559,NGA,Q43,digitalskills,same,nothing,,,,"the link is SRAP 2.0, read as document 325"
+unegov-2e079948d3,NGA,Q44,digitalskills,partial,fact,agrees,,NGA-028,
+unegov-a4296bc143,NGA,Q46,digitalskills,partial,nothing,,,,"the document sets a 70 per cent target, no measured share"
+unegov-161c42c017,NGA,Q24,digitalstrategy,same,nothing,,,,a government-class master plan; the national strategy is held as NGA-013
+unegov-3f2ce2dc92,NGA,Q25,digitalstrategy,partial,nothing,,,,no option selected
+unegov-dcf49b3647,NGA,Q27,digitalstrategy,partial,read-before,,,,"reading list 161, already read for this indicator"
+unegov-128a83161b,NGA,Q3,digitalstrategy,partial,nothing,,,,"e-government bodies, mandate held as NGA-024"
+unegov-4c5e8a595f,NGA,Q42,digitalstrategy,partial,nothing,,,,"the link is an agency's own plan, not a monitoring mechanism for the national strategy"
+unegov-0f35da7cb5,NGA,Q35,disabilityaccess,partial,nothing,,,,bare yes with a link only
+unegov-708f47cdfd,NGA,Q50,disabilityaccess,partial,nothing,,,,"links to agencies, no accessibility statement"
+unegov-6341137747,NGA,Q26,domesticfinancing,partial,fact,agrees,,NGA-009,
+unegov-d75b5e224e,NGA,Q1,egovservices,same,nothing,,,,link list; the Government Service Portal is held as NGA-004
+unegov-c5229ab73e,NGA,Q2,egovservices,partial,nothing,,,,link list; services.gov.ng held as NGA-004
+unegov-1d6d7d3b5b,NGA,Q36,egovservices,partial,nothing,,,,the plan states no percentage of services to digitise
+unegov-6e95937fd0,NGA,Q57,egovservices,partial,nothing,,,,a yes whose links are a statistics office and agency sites
+unegov-b37be537d1,NGA,Q48,eparticipation,same,nothing,,,,"the link is a digital literacy framework, not an e-participation policy"
+unegov-58101f934a,NGA,Q51,eparticipation,partial,nothing,,,,"complaints platform and agency home pages, not consultation on drafts"
+unegov-2bf7398c61,NGA,Q56,feedbackportals,partial,nothing,,,,"agency home pages, not a feedback channel"
+unegov-84edcbf1c4,NGA,Q59,feedbackportals,partial,nothing,,,,held as NGA-006
+unegov-3067c68efe,NGA,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-9bdfac4d99,NGA,Q18,interoperabilitylaw,same,nothing,,,,"Ne-GIF is a NITDA framework marked recommended, not shown as a decree or regulation"
+unegov-b0a07d455b,NGA,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-7a2e799bb7,NGA,Q19,opendatapolicy,same,nothing,,,,held as NGA-001
+unegov-3e4126aa17,NGA,Q52,publicconsultation,partial,nothing,,,,"participatory budgeting, not a digital law or policy"
+unegov-8a137fadaf,NGA,Q53,publicconsultation,partial,nothing,,,,"link is a regulations page, not a consultation held"
+unegov-c34cffdda1,NGA,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to AU/UN goals is not an aspect; SRAP 2.0 states only intended AfCFTA trade support
+unegov-357c10ddde,NGA,Q45,stemgraduates,partial,nothing,,,,"not an aspect of this study: AI and STEM skills measure, no graduate share or research network"
+unegov-a81b9e8758,RWA,Q11,accesstoinformationlaw,same,nothing,,,,held as RWA-001
+unegov-da947b2685,RWA,Q22,aiabuse,partial,nothing,,,,"a Cabinet policy, not a rule in force; RWA-003 says no binding AI obligation"
+unegov-dc595c5964,RWA,Q23,aiabuse,theirs-broader,nothing,,,,no answer given
+unegov-f221283287,RWA,Q37,aigovernment,theirs-broader,nothing,,,,"a link to a national AI policy, not an aspect assessed"
+unegov-a94ddd7632,RWA,Q6,aigovernment,partial,nothing,,,,a CAIO post is not an aspect assessed
+unegov-025c1808c2,RWA,Q20,ailaw,theirs-broader,nothing,,,,"held as RWA-001 (AI policy only, no binding rule)"
+unegov-f3d845f5ac,RWA,Q38,aistrategy,same,nothing,,,,held as RWA-001
+unegov-1f963de4f9,RWA,Q15,authentication,partial,nothing,,,,"laws and regulations, not a service the study assesses"
+unegov-4bbed0f8aa,RWA,Q49,broadbandstrategy,partial,nothing,,,,names no plan
+unegov-ce1c038428,RWA,Q16,businesspayments,partial,nothing,,,,held as RWA-002
+unegov-46e7436f43,RWA,Q13,cybersecuritylaw,same,nothing,,,,held as RWA-003
+unegov-a03efb49cf,RWA,Q33,dataexchange,partial,nothing,,,,"once-only principle and policy frameworks, no platform stated; platform held as RWA-009"
+unegov-f923e2841c,RWA,Q30,datagovernance,same,nothing,,,,held as RWA-001
+unegov-42a4dc917c,RWA,Q12,dataprotectionlaw,same,nothing,,,,held as RWA-007
+unegov-e4fca61b99,RWA,Q47,digitaldivides,partial,nothing,,,,"bare yes, nothing stated"
+unegov-5a8e9cd85a,RWA,Q54,digitaldivides,partial,nothing,,,,held as RWA-002
+unegov-6e1d0b3444,RWA,Q14,digitalidlaw,same,fact,agrees,,RWA-007,
+unegov-cf2dac4e53,RWA,Q31,digitalidlaw,partial,nothing,,,,strategy is not assessed by this study
+unegov-6af650b774,RWA,Q43,digitalskills,same,fact,agrees,,RWA-014,
+unegov-374914c8ea,RWA,Q44,digitalskills,partial,nothing,,,,civil servant and school-club training only; the Digital Ambassadors are held as RWA-003
+unegov-f53e6d76bb,RWA,Q46,digitalskills,partial,nothing,,,,"states no programme, count or share"
+unegov-0ec928977d,RWA,Q24,digitalstrategy,same,nothing,,,,"the answer is an undescribed file link, no strategy named"
+unegov-484eed3801,RWA,Q25,digitalstrategy,partial,nothing,,,,no option selected
+unegov-8453f3892e,RWA,Q27,digitalstrategy,partial,nothing,,,,alignment with a development plan is not an aspect of the study
+unegov-bf2df066e3,RWA,Q3,digitalstrategy,partial,nothing,,,,"e-government authority, not a body mandated for the strategy"
+unegov-1de07285eb,RWA,Q42,digitalstrategy,partial,nothing,,,,"a 2016 skills policy and portal usage figures, not reporting against a national strategy"
+unegov-39f149e696,RWA,Q35,disabilityaccess,partial,nothing,,,,bare yes with no detail
+unegov-b91a14d01a,RWA,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-228bbf7ede,RWA,Q26,domesticfinancing,partial,nothing,,,,held as RWA-002
+unegov-05a9d66b4d,RWA,Q1,egovservices,same,nothing,,,,portal list; Irembo held as RWA-001
+unegov-ce852863c6,RWA,Q2,egovservices,partial,nothing,,,,link list; the facts written come from the UNDP document itself
+unegov-a4caea2b0f,RWA,Q36,egovservices,partial,nothing,,,,blank answer
+unegov-3253bcec5c,RWA,Q57,egovservices,partial,fact,agrees,,RWA-020;RWA-021,
+unegov-ff63f1c198,RWA,Q48,eparticipation,same,nothing,,,,"no policy stated, only an index rank"
+unegov-54b91cfd5b,RWA,Q51,eparticipation,partial,nothing,,,,blank answer
+unegov-8b9840d26d,RWA,Q56,feedbackportals,partial,nothing,,,,not assessed (public voice in policy decisions)
+unegov-10e358a7d8,RWA,Q59,feedbackportals,partial,nothing,,,,"a governance scorecard link, not a feedback channel"
+unegov-0f900b1fdb,RWA,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-15de48bbc0,RWA,Q18,interoperabilitylaw,same,nothing,,,,"a data protection law, which does not count"
+unegov-9580f93aec,RWA,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-e513c74fbf,RWA,Q19,opendatapolicy,same,nothing,,,,"answer describes interoperability, not open data legislation"
+unegov-e38abc3ffd,RWA,Q52,publicconsultation,partial,nothing,,,,"participatory budgeting, not a digital law or policy"
+unegov-199bc960c7,RWA,Q53,publicconsultation,partial,nothing,,,,"co-creation of public services, not a digital law or policy"
+unegov-93b9ebbe4c,RWA,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to AU/UN frameworks is not an aspect
+unegov-3e46dac1c1,RWA,Q45,stemgraduates,partial,nothing,,,,"a bare yes, not an aspect of this study"
+unegov-4f395fc60e,SEN,Q11,accesstoinformationlaw,same,nothing,,,,held as SEN-004
+unegov-9cbeb944a1,SEN,Q22,aiabuse,partial,nothing,,,,held as SEN-006
+unegov-480739cabf,SEN,Q23,aiabuse,theirs-broader,nothing,,,,held as SEN-003
+unegov-74b7db6710,SEN,Q37,aigovernment,theirs-broader,nothing,,,,a national AI strategy adoption is not an aspect assessed
+unegov-4531c9e765,SEN,Q6,aigovernment,partial,nothing,,,,a CAIO post is not an aspect assessed
+unegov-6b57877dc5,SEN,Q20,ailaw,theirs-broader,nothing,,,,"AI link is a strategy, not a binding rule"
+unegov-af3f18f6b9,SEN,Q38,aistrategy,same,fact,held,gov.policy--ai-strategy 2>2,SEN-009,
+unegov-eeb7325b4f,SEN,Q15,authentication,partial,nothing,,,,"laws listed, no service stated"
+unegov-7e890e5959,SEN,Q49,broadbandstrategy,partial,nothing,,,,names no broadband plan
+unegov-731d30bc36,SEN,Q16,businesspayments,partial,nothing,,,,"the link is an electronic communications code and a press code, not e-procurement"
+unegov-b91b1b8bf9,SEN,Q13,cybersecuritylaw,same,nothing,,,,held as SEN-004
+unegov-c3d9342111,SEN,Q33,dataexchange,partial,nothing,,,,"a once-only principle answer, not an exchange platform; strategy text names no exchange platform"
+unegov-78383c085f,SEN,Q30,datagovernance,same,nothing,,,,held as SEN-008
+unegov-ad10a7dc7b,SEN,Q12,dataprotectionlaw,same,nothing,,,,held as SEN-016
+unegov-6bc2bb909a,SEN,Q47,digitaldivides,partial,nothing,,,,"digital skills training, not rural connectivity"
+unegov-4356fe1271,SEN,Q54,digitaldivides,partial,nothing,,,,held as SEN-005
+unegov-132fbbb37f,SEN,Q14,digitalidlaw,same,nothing,,,,the answer itself says no text defines a national digital identity
+unegov-64624e7f86,SEN,Q31,digitalidlaw,partial,nothing,,,,strategy is not assessed by this study
+unegov-97ce44d9df,SEN,Q43,digitalskills,same,nothing,,,,the document states none of it
+unegov-28b43e50fd,SEN,Q44,digitalskills,partial,nothing,,,,the document states none of it
+unegov-6005811047,SEN,Q46,digitalskills,partial,nothing,,,,the document states none of it
+unegov-56bb64c1ff,SEN,Q24,digitalstrategy,same,nothing,,,,held as SEN-050
+unegov-a3c633f5e6,SEN,Q25,digitalstrategy,partial,nothing,,,,held as SEN-058
+unegov-8652f3f817,SEN,Q27,digitalstrategy,partial,nothing,,,,alignment with a development plan is not an aspect of the study
+unegov-7ef5cad289,SEN,Q3,digitalstrategy,partial,nothing,,,,"e-government company, not the body the strategy mandates (held as SEN-120)"
+unegov-d98e497458,SEN,Q42,digitalstrategy,partial,nothing,,,,"the planning ministry's general duties, not tied to the strategy"
+unegov-9304fd54ab,SEN,Q35,disabilityaccess,partial,nothing,,,,answer names no inclusion or accessibility action
+unegov-6a628b9949,SEN,Q50,disabilityaccess,partial,nothing,,,,"lists general e-service programmes, none for disability"
+unegov-aeab64daa4,SEN,Q26,domesticfinancing,partial,nothing,,,,held as SEN-001
+unegov-81b0f66549,SEN,Q1,egovservices,same,nothing,,,,link list; senegalservices.sn held as SEN-005
+unegov-fba72e176d,SEN,Q2,egovservices,partial,nothing,,,,link list; senegalservices.sn held as SEN-005
+unegov-c8bd4764cb,SEN,Q36,egovservices,partial,nothing,,,,"a strategy answer naming no percentage, not a service online"
+unegov-a5cf1c1e32,SEN,Q57,egovservices,partial,nothing,,,,"a statistics office survey link, no portal use figure"
+unegov-49446d57f3,SEN,Q48,eparticipation,same,nothing,,,,"digital skills training, not e-participation"
+unegov-b90a9d3ec4,SEN,Q51,eparticipation,partial,nothing,,,,"digital strategy programmes, no e-participation measure"
+unegov-4e511b2c63,SEN,Q56,feedbackportals,partial,nothing,,,,"a list of laws, not assessed"
+unegov-cb888a6f08,SEN,Q59,feedbackportals,partial,nothing,,,,"a statistics survey link, not a feedback channel"
+unegov-ba3986ee87,SEN,Q58,gendergap,partial,nothing,,,,"link is a statistics office survey, held as SEN-001"
+unegov-edabf6893e,SEN,Q18,interoperabilitylaw,same,nothing,,,,the decree creates a digital governance committee and says nothing on data sharing between bodies
+unegov-5111c3d884,SEN,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-15d308e839,SEN,Q19,opendatapolicy,same,nothing,,,,"names a data strategy and unrelated laws, no open data rule stated"
+unegov-297f6ddfb3,SEN,Q52,publicconsultation,partial,nothing,,,,blank answer
+unegov-c2e69ce37a,SEN,Q53,publicconsultation,partial,nothing,,,,"co-creation of public services, not a digital law or policy"
+unegov-fa27264dca,SEN,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to regional guidelines is not an aspect
+unegov-361a2cf654,SEN,Q45,stemgraduates,partial,nothing,,,,"not an aspect of this study: skills programmes, no graduate share or research network"
+unegov-daaab43911,SYC,Q11,accesstoinformationlaw,same,nothing,,,,held as SYC-001
+unegov-3361d88aec,SYC,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-cf39dfb4d7,SYC,Q23,aiabuse,theirs-broader,fact,held,tech.ai--control-of-ai-abuse 2>2,SYC-003,
+unegov-a7d839d581,SYC,Q37,aigovernment,theirs-broader,nothing,,,,a database's no
+unegov-baddfe7acd,SYC,Q6,aigovernment,partial,nothing,,,,a database's no
+unegov-083fcc0d72,SYC,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-db53d2e7c7,SYC,Q38,aistrategy,same,nothing,,,,a database's no
+unegov-f489964d5e,SYC,Q15,authentication,partial,nothing,,,,"a law, not a service the study assesses"
+unegov-b9580f9ad5,SYC,Q49,broadbandstrategy,partial,nothing,,,,"a student laptop scheme, not a broadband plan"
+unegov-a566545328,SYC,Q16,businesspayments,partial,nothing,,,,a database's no
+unegov-c554c2e2e7,SYC,Q13,cybersecuritylaw,same,read-before,,,,"reading list 3, already read for this indicator"
+unegov-73244869c0,SYC,Q33,dataexchange,partial,nothing,,,,a database's no
+unegov-cd1ad4cf47,SYC,Q30,datagovernance,same,nothing,,,,a database's no
+unegov-b8ab60e064,SYC,Q12,dataprotectionlaw,same,read-before,,,,"reading list 8, already read for this indicator"
+unegov-7be3b65e8b,SYC,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-c192b7e419,SYC,Q54,digitaldivides,partial,nothing,,,,a database's no
+unegov-16e7f8f3fb,SYC,Q14,digitalidlaw,same,nothing,,,,a database's no
+unegov-6f3870037d,SYC,Q31,digitalidlaw,partial,nothing,,,,"strategy action, no law stated"
+unegov-e1fb487414,SYC,Q43,digitalskills,same,nothing,,,,held as SYC-001
+unegov-e5a8148813,SYC,Q44,digitalskills,partial,nothing,,,,"measures named are for government employees, not the public"
+unegov-4babaeee4d,SYC,Q46,digitalskills,partial,nothing,,,,a database's no
+unegov-6b7f1ffda5,SYC,Q24,digitalstrategy,same,nothing,,,,"e-government strategy is government class, named with no description"
+unegov-f914e50f08,SYC,Q25,digitalstrategy,partial,nothing,,,,the period question carries no answer
+unegov-4d5516ff8a,SYC,Q27,digitalstrategy,partial,nothing,,,,alignment with the development strategy is not an aspect
+unegov-a7d41cd33b,SYC,Q3,digitalstrategy,partial,nothing,,,,"names the e-government authority, a government-class matter"
+unegov-725bdf1667,SYC,Q42,digitalstrategy,partial,nothing,,,,"an e-government monitoring tool, no report on the strategy stated"
+unegov-ef4ae728ef,SYC,Q35,disabilityaccess,partial,nothing,,,,a database's no
+unegov-0e27c05eac,SYC,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-337e2524ae,SYC,Q26,domesticfinancing,partial,nothing,,,,a database's no
+unegov-09ef262d09,SYC,Q1,egovservices,same,nothing,,,,held as SYC-001
+unegov-9c67f84b87,SYC,Q2,egovservices,partial,nothing,,,,held as SYC-002
+unegov-25604fbfba,SYC,Q36,egovservices,partial,nothing,,,,"percentage target, not assessed"
+unegov-04a0cddceb,SYC,Q57,egovservices,partial,nothing,,,,"internal monitoring, no figure published"
+unegov-bf54394fc2,SYC,Q48,eparticipation,same,nothing,,,,"national policy question, not an aspect the study holds"
+unegov-e9069a4923,SYC,Q51,eparticipation,partial,nothing,,,,"vulnerable-groups measure, not an aspect the study holds"
+unegov-e2461d1433,SYC,Q56,feedbackportals,partial,nothing,,,,a database's no
+unegov-da6eea8d7b,SYC,Q59,feedbackportals,partial,nothing,,,,a database's no
+unegov-b9a6295ad2,SYC,Q58,gendergap,partial,nothing,,,,a database's no
+unegov-1a4c65f808,SYC,Q18,interoperabilitylaw,same,fact,agrees,,,
+unegov-fd5b6fcd8b,SYC,Q29,localgov,partial,nothing,,,,a database's no
+unegov-632f86b8c0,SYC,Q19,opendatapolicy,same,nothing,,,,a database's no
+unegov-c0d53bded4,SYC,Q52,publicconsultation,partial,nothing,,,,"budget consultation, not a digital law or policy"
+unegov-1e6e0c33cf,SYC,Q53,publicconsultation,partial,nothing,,,,"public-service co-creation, not assessed"
+unegov-c50fc232b8,SYC,Q39,regionalpolicy,partial,nothing,,,,a database's no
+unegov-ac806a911f,SYC,Q45,stemgraduates,partial,nothing,,,,not an aspect of this study: school STEM programme
+unegov-964be974d3,TCD,Q11,accesstoinformationlaw,same,nothing,,,,a database's no
+unegov-890e83797c,TCD,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-703f9e0d56,TCD,Q23,aiabuse,theirs-broader,nothing,,,,a database's no
+unegov-1a4d690615,TCD,Q37,aigovernment,theirs-broader,nothing,,,,a database's no
+unegov-28ae722c59,TCD,Q6,aigovernment,partial,nothing,,,,a database's no
+unegov-948226cc23,TCD,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-ab101ab1cf,TCD,Q38,aistrategy,same,nothing,,,,a database's no
+unegov-ecc346deef,TCD,Q15,authentication,partial,nothing,,,,a database's no
+unegov-c38405d158,TCD,Q49,broadbandstrategy,partial,nothing,,,,"a rural connectivity component of a digital project, no plan named"
+unegov-17a09197a6,TCD,Q16,businesspayments,partial,fact,up,dpi.pay--b2b-and-b2g-functionality unplaced>2,TCD-002,
+unegov-40af46c4a8,TCD,Q13,cybersecuritylaw,same,nothing,,,,held as TCD-001
+unegov-14f26c231b,TCD,Q33,dataexchange,partial,nothing,,,,a database's no
+unegov-e0395abe12,TCD,Q30,datagovernance,same,nothing,,,,a database's no
+unegov-f594361916,TCD,Q12,dataprotectionlaw,same,nothing,,,,held as TCD-008
+unegov-adc9fc4743,TCD,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-d5f5d661fa,TCD,Q54,digitaldivides,partial,nothing,,,,held as TCD-002
+unegov-cd6daaeaf1,TCD,Q14,digitalidlaw,same,nothing,,,,a database's no
+unegov-9a6f4ca19b,TCD,Q31,digitalidlaw,partial,nothing,,,,a database's no
+unegov-b432951a9e,TCD,Q43,digitalskills,same,fact,agrees,,TCD-007,
+unegov-616810f961,TCD,Q44,digitalskills,partial,nothing,,,,a database's no
+unegov-ee8eb5bff5,TCD,Q46,digitalskills,partial,nothing,,,,a database's no
+unegov-014c55ba9a,TCD,Q24,digitalstrategy,same,nothing,,,,a no on an e-government strategy is not a national-class fact
+unegov-5a783b2908,TCD,Q25,digitalstrategy,partial,nothing,,,,the period question carries no answer
+unegov-10ca2beaaf,TCD,Q27,digitalstrategy,partial,nothing,,,,alignment with the development strategy is not an aspect
+unegov-65a5481be9,TCD,Q3,digitalstrategy,partial,nothing,,,,"names the e-government agency, a government-class matter"
+unegov-5f82e39deb,TCD,Q42,digitalstrategy,partial,nothing,,,,"a no on e-government monitoring, not on the strategy"
+unegov-b6e5af05fe,TCD,Q35,disabilityaccess,partial,nothing,,,,a database's no
+unegov-f3282cdbe6,TCD,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-214c08edd0,TCD,Q26,domesticfinancing,partial,nothing,,,,a database's no
+unegov-7b100080c6,TCD,Q1,egovservices,same,nothing,,,,contradicted by TCD-002
+unegov-1a974a1576,TCD,Q2,egovservices,partial,nothing,,,,"a ministry portal link, no service stated"
+unegov-de95c4afcc,TCD,Q36,egovservices,partial,nothing,,,,a database's no
+unegov-7da573f891,TCD,Q57,egovservices,partial,nothing,,,,a database's no
+unegov-7527831de5,TCD,Q48,eparticipation,same,nothing,,,,"national policy question, not an aspect the study holds"
+unegov-4fb6ebfe55,TCD,Q51,eparticipation,partial,nothing,,,,"bare yes, names no system"
+unegov-b3880c1d82,TCD,Q56,feedbackportals,partial,nothing,,,,a database's no
+unegov-71a5803387,TCD,Q59,feedbackportals,partial,nothing,,,,a database's no
+unegov-a2838fa2b9,TCD,Q58,gendergap,partial,nothing,,,,a database's no
+unegov-951c0ab468,TCD,Q18,interoperabilitylaw,same,fact,agrees,,,
+unegov-e740a534e8,TCD,Q29,localgov,partial,nothing,,,,a database's no
+unegov-e01e355e70,TCD,Q19,opendatapolicy,same,nothing,,,,a database's no
+unegov-7361fd1281,TCD,Q52,publicconsultation,partial,nothing,,,,a database's no
+unegov-ef2c510930,TCD,Q53,publicconsultation,partial,nothing,,,,a database's no
+unegov-e1e82c88b9,TCD,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to ITU/AU guidelines is not an aspect
+unegov-dcf51158f8,TCD,Q45,stemgraduates,partial,nothing,,,,a database's no
+unegov-45740447cc,TGO,Q11,accesstoinformationlaw,same,nothing,,,,held as TGO-002
+unegov-00e7b89371,TGO,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-979ce89203,TGO,Q23,aiabuse,theirs-broader,nothing,,,,"general data protection or cyber law, not AI-specific"
+unegov-d96f07b38a,TGO,Q37,aigovernment,theirs-broader,fact,agrees,,TGO-007,
+unegov-ccaafd3575,TGO,Q6,aigovernment,partial,nothing,,,,a chief AI officer post is not an aspect the study holds
+unegov-fe9810aacc,TGO,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-6acf9066a9,TGO,Q38,aistrategy,same,nothing,,,,held as TGO-008
+unegov-96b9db6c3d,TGO,Q15,authentication,partial,nothing,,,,"a law, not a service in use"
+unegov-dd310b0f8f,TGO,Q49,broadbandstrategy,partial,fact,up,gov.policy--broadband-strategy no evidence>2,TGO-001,
+unegov-87f5cf1c98,TGO,Q16,businesspayments,partial,nothing,,,,a database's no
+unegov-5b92435fb2,TGO,Q13,cybersecuritylaw,same,nothing,,,,held as TGO-003
+unegov-09d4782d0a,TGO,Q33,dataexchange,partial,nothing,,,,"link is an architecture principles draft, no exchange platform in service stated"
+unegov-2ae2ca0a2b,TGO,Q30,datagovernance,same,nothing,,,,"link is a tender notice for a digital strategy, no data policy named"
+unegov-6944c26a59,TGO,Q12,dataprotectionlaw,same,nothing,,,,held as TGO-033
+unegov-381923c41c,TGO,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-5920142a85,TGO,Q54,digitaldivides,partial,fact,up,include.divides--bridging-of-digital-divides unplaced>2,TGO-002,
+unegov-f7f56d12e1,TGO,Q14,digitalidlaw,same,fact,agrees,,TGO-010;TGO-011,
+unegov-8683edce80,TGO,Q31,digitalidlaw,partial,nothing,,,,"strategy reference, no law stated"
+unegov-f98e26c8ff,TGO,Q43,digitalskills,same,fact,agrees,,TGO-008,
+unegov-ef60b5825c,TGO,Q44,digitalskills,partial,nothing,,,,held as TGO-002 (D-CLIC); the rest is for IT professionals and civil servants
+unegov-1df60a33ba,TGO,Q46,digitalskills,partial,nothing,,,,monitoring of programmes is not an aspect the study assesses
+unegov-dcd15eb2e2,TGO,Q24,digitalstrategy,same,fact,held,gov.policy--digital-transformation-strategy 2>2,TGO-036,
+unegov-f4126135f0,TGO,Q25,digitalstrategy,partial,nothing,,,,the period question carries no answer
+unegov-9aaf709015,TGO,Q27,digitalstrategy,partial,nothing,,,,alignment with the development roadmap is not an aspect
+unegov-08a451ceb2,TGO,Q3,digitalstrategy,partial,nothing,,,,held as TGO-010
+unegov-c074368df1,TGO,Q42,digitalstrategy,partial,nothing,,,,"e-government monitoring mechanisms, no published results against the strategy stated"
+unegov-d092580c8a,TGO,Q35,disabilityaccess,partial,nothing,,,,"inclusion of all citizens, no disability or accessibility content"
+unegov-5ce1f02d8e,TGO,Q50,disabilityaccess,partial,nothing,,,,a database's no
+unegov-aeb9145438,TGO,Q26,domesticfinancing,partial,fact,agrees,,TGO-002,
+unegov-b0112b1ee3,TGO,Q1,egovservices,same,nothing,,,,held as TGO-012
+unegov-6103b6d845,TGO,Q2,egovservices,partial,nothing,,,,held as TGO-012
+unegov-afe2125d15,TGO,Q36,egovservices,partial,nothing,,,,"percentage target, not assessed"
+unegov-6970699c97,TGO,Q57,egovservices,partial,nothing,,,,"sandbox link and internal report, no figure stated"
+unegov-d15edeb7f5,TGO,Q48,eparticipation,same,nothing,,,,"national policy question, not an aspect the study holds"
+unegov-d362380651,TGO,Q51,eparticipation,partial,nothing,,,,"vulnerable-groups measure, not an aspect the study holds"
+unegov-23818be14c,TGO,Q56,feedbackportals,partial,nothing,,,,answer cites no complaints channel; the cited GIZ sheet names Bureaux du Citoyen and no digital channel
+unegov-7edf584e44,TGO,Q59,feedbackportals,partial,nothing,,,,a database's no
+unegov-1dae4004cc,TGO,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-1255c3aede,TGO,Q18,interoperabilitylaw,same,nothing,,,,"the draft law on digital transformation is said only to take data governance into account, not data sharing between public bodies"
+unegov-b576be752e,TGO,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-48786d87e6,TGO,Q19,opendatapolicy,same,nothing,,,,"a draft digital transformation law on data governance, not open data"
+unegov-1047aa16da,TGO,Q52,publicconsultation,partial,nothing,,,,"budget participation, not a digital law or policy"
+unegov-c0b38d9ff1,TGO,Q53,publicconsultation,partial,nothing,,,,"public-service co-creation, not assessed"
+unegov-979641cb17,TGO,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to regional guidelines is not an aspect
+unegov-59557898c6,TGO,Q45,stemgraduates,partial,nothing,,,,not an aspect of this study: AI training sessions
+unegov-ec0de64fc1,TUN,Q11,accesstoinformationlaw,same,nothing,,,,held as TUN-001
+unegov-a0847f8ed3,TUN,Q22,aiabuse,partial,nothing,,,,"answer is X, no statement"
+unegov-bf05faefad,TUN,Q23,aiabuse,theirs-broader,nothing,,,,"link is a general cybercrime decree-law, not AI-specific"
+unegov-00e9045a47,TUN,Q37,aigovernment,theirs-broader,fact,agrees,,TUN-008,
+unegov-4ebcf20f5b,TUN,Q6,aigovernment,partial,nothing,,,,a chief AI officer post is not an aspect the study holds
+unegov-39e9390f7c,TUN,Q20,ailaw,theirs-broader,nothing,,,,"an IP policy in preparation, not a binding AI rule; draft held as TUN-002"
+unegov-38b16700c2,TUN,Q38,aistrategy,same,nothing,,,,held as TUN-009
+unegov-a83f52c37c,TUN,Q15,authentication,partial,nothing,,,,"laws and decrees, not a service the study assesses"
+unegov-56fe3f36a5,TUN,Q49,broadbandstrategy,partial,nothing,,,,"link is a regulator's commercial-offers decision, not a plan"
+unegov-6c8811a27b,TUN,Q16,businesspayments,partial,nothing,,,,held as TUN-001
+unegov-c7a8612886,TUN,Q13,cybersecuritylaw,same,nothing,,,,held as TUN-001
+unegov-be513415fd,TUN,Q33,dataexchange,partial,nothing,,,,once-only decree mentions an interoperability platform without stating it in service in 2020; platform held as TUN-001
+unegov-42400ba9ce,TUN,Q30,datagovernance,same,nothing,,,,"states legal frameworks and plan measures, no data policy adopted"
+unegov-be32b23cac,TUN,Q12,dataprotectionlaw,same,nothing,,,,held as TUN-018
+unegov-1dbe48fb50,TUN,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-5d454f2cbf,TUN,Q54,digitaldivides,partial,nothing,,,,held as TUN-002
+unegov-8738bec33a,TUN,Q14,digitalidlaw,same,fact,agrees,,TUN-007;TUN-008,
+unegov-fc4d2d10c8,TUN,Q31,digitalidlaw,partial,fact,agrees,,TUN-007;TUN-008,
+unegov-dcc01be7fa,TUN,Q43,digitalskills,same,fact,up,capacity.literacy--digital-literacy-general-population unplaced>2,TUN-002,
+unegov-6353d960ff,TUN,Q44,digitalskills,partial,nothing,,,,"measures listed are a connectivity plan, a schools portal and a privately run project"
+unegov-df6306fb36,TUN,Q46,digitalskills,partial,nothing,,,,the link is a UNDP index report whose passages state no skills share; progress tracking is not assessed
+unegov-89f31ec96e,TUN,Q24,digitalstrategy,same,nothing,,,,held as TUN-006
+unegov-5762a7df93,TUN,Q25,digitalstrategy,partial,nothing,,,,held as TUN-004
+unegov-06b1546dac,TUN,Q27,digitalstrategy,partial,nothing,,,,held as TUN-004; alignment with the development plan is not an aspect
+unegov-0af951d2d0,TUN,Q3,digitalstrategy,partial,nothing,,,,"names the e-government authority, a government-class matter"
+unegov-ce9f153069,TUN,Q42,digitalstrategy,partial,nothing,,,,held as TUN-008
+unegov-1f317e18e4,TUN,Q35,disabilityaccess,partial,fact,held,include.access--inclusion-of-persons-with-disabilities 2>2,TUN-002,
+unegov-9ca3169d80,TUN,Q50,disabilityaccess,partial,fact,held,include.access--inclusion-of-persons-with-disabilities 2>2,TUN-003,
+unegov-395abcd273,TUN,Q26,domesticfinancing,partial,nothing,,,,held as TUN-001
+unegov-23a3959a71,TUN,Q1,egovservices,same,nothing,,,,"portal name only, count carried by unegov-6cea14f740"
+unegov-81f451194e,TUN,Q2,egovservices,partial,nothing,,,,held as TUN-004
+unegov-6cea14f740,TUN,Q36,egovservices,partial,fact,agrees,,TUN-020,
+unegov-05ee313632,TUN,Q57,egovservices,partial,nothing,,,,"citizen assessment platform, not usage figures"
+unegov-7f7ba7918f,TUN,Q48,eparticipation,same,nothing,,,,"a planned commitment, not an adopted online system; portal held as TUN-002"
+unegov-6f5381eff1,TUN,Q51,eparticipation,partial,nothing,,,,"no answer given, blank template"
+unegov-eda41a61b7,TUN,Q56,feedbackportals,partial,nothing,,,,held as TUN-001
+unegov-c9ac823579,TUN,Q59,feedbackportals,partial,nothing,,,,"user-satisfaction measurement, not assessed"
+unegov-73ca05e522,TUN,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-484dead8de,TUN,Q18,interoperabilitylaw,same,nothing,,,,held as TUN-001
+unegov-db27f47a9e,TUN,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-8ee66e226f,TUN,Q19,opendatapolicy,same,nothing,,,,the law cited is an access to information law
+unegov-285a45c58f,TUN,Q52,publicconsultation,partial,nothing,,,,no answer given
+unegov-4275dc61af,TUN,Q53,publicconsultation,partial,nothing,,,,"public-service co-creation, links to a portal and OGP, no named digital law or policy"
+unegov-8e0f612577,TUN,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to AU/UN guidelines is not an aspect
+unegov-132214d749,TUN,Q45,stemgraduates,partial,nothing,,,,not an aspect of this study: AI and STEM skills agreements
+unegov-63987c23fc,TZA,Q11,accesstoinformationlaw,same,nothing,,,,link is a regulator page of a Cybercrimes Act; law held as TZA-001
+unegov-948f1349b0,TZA,Q22,aiabuse,partial,nothing,,,,"link is a data protection regulation, not AI; PDPA held as TZA-001"
+unegov-70265c2ded,TZA,Q23,aiabuse,theirs-broader,nothing,,,,"general data protection or cyber law, not AI-specific"
+unegov-e04a6f6c01,TZA,Q37,aigovernment,theirs-broader,nothing,,,,"a pointer to strategy sections, no stated AI use"
+unegov-2facc5a133,TZA,Q6,aigovernment,partial,nothing,,,,a chief AI officer post is not an aspect the study holds
+unegov-640806a235,TZA,Q20,ailaw,theirs-broader,nothing,,,,"AI link is a draft policy document, not a binding rule"
+unegov-35490a4728,TZA,Q38,aistrategy,same,nothing,,,,bare link to an unnamed PDF; no strategy stated
+unegov-472ab1614e,TZA,Q15,authentication,partial,nothing,,,,"laws listed, not a service the study assesses"
+unegov-4f067a848d,TZA,Q49,broadbandstrategy,partial,nothing,,,,"links are an e-government strategy and a publications page, no broadband plan stated"
+unegov-dff06fd298,TZA,Q16,businesspayments,partial,nothing,,,,held as TZA-001
+unegov-dbeabe68b9,TZA,Q13,cybersecuritylaw,same,nothing,,,,held as TZA-001
+unegov-644d26e49c,TZA,Q33,dataexchange,partial,nothing,,,,"link is a national ICT policy document, no platform stated; platform held as TZA-001"
+unegov-62223e6fc5,TZA,Q30,datagovernance,same,nothing,,,,"link is an e-government strategy, no data policy named"
+unegov-b853814244,TZA,Q12,dataprotectionlaw,same,nothing,,,,held as TZA-028
+unegov-f7ed14e210,TZA,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-b9a13886b9,TZA,Q54,digitaldivides,partial,nothing,,,,link is the fund home page; programme held as TZA-004
+unegov-ec949d35df,TZA,Q14,digitalidlaw,same,nothing,,,,held as TZA-001
+unegov-17351dff75,TZA,Q31,digitalidlaw,partial,nothing,,,,"strategy reference, no law stated"
+unegov-905d89943e,TZA,Q43,digitalskills,same,nothing,,,,"page references only, no programme stated"
+unegov-9f306bf2e3,TZA,Q44,digitalskills,partial,nothing,,,,"page references only, no programme stated"
+unegov-e192f0fb54,TZA,Q46,digitalskills,partial,nothing,,,,"page references only, and progress tracking is not assessed"
+unegov-e8e64fe958,TZA,Q24,digitalstrategy,same,nothing,,,,"the e-government strategy is government class, not assessed"
+unegov-4b77324371,TZA,Q25,digitalstrategy,partial,nothing,,,,the period question carries no answer
+unegov-ef32ff2a01,TZA,Q27,digitalstrategy,partial,nothing,,,,alignment of a government-class strategy with the development plan
+unegov-db772e8ee9,TZA,Q3,digitalstrategy,partial,nothing,,,,"names the e-government authority, a government-class matter"
+unegov-91a0a3eeff,TZA,Q42,digitalstrategy,partial,nothing,,,,monitoring section of a government-class strategy
+unegov-63140ac398,TZA,Q35,disabilityaccess,partial,nothing,,,,"strategy section cited by link only, no disability content"
+unegov-c46920d587,TZA,Q50,disabilityaccess,partial,nothing,,,,"general jobs and social portals listed, delivery already held as TZA-003"
+unegov-35dc210f85,TZA,Q26,domesticfinancing,partial,fact,agrees,,TZA-022,
+unegov-c0f3e30014,TZA,Q1,egovservices,same,nothing,,,,link is the e-GA authority home page
+unegov-0e4af98d0b,TZA,Q2,egovservices,partial,nothing,,,,"links only, no service stated"
+unegov-264d7363dd,TZA,Q36,egovservices,partial,nothing,,,,"percentage target, not assessed"
+unegov-b6d35cf363,TZA,Q57,egovservices,partial,nothing,,,,a survey link
+unegov-d911ee5d20,TZA,Q48,eparticipation,same,nothing,,,,"national policy question, not an aspect the study holds"
+unegov-eff79185b9,TZA,Q51,eparticipation,partial,nothing,,,,"eMrejesho is a complaints and feedback channel, not policy consultation"
+unegov-34ea8ce9a5,TZA,Q56,feedbackportals,partial,nothing,,,,held as TZA-003
+unegov-c06a68e77d,TZA,Q59,feedbackportals,partial,nothing,,,,"user-satisfaction measurement, not assessed"
+unegov-e8c4f99710,TZA,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-bfd0784d6d,TZA,Q18,interoperabilitylaw,same,nothing,,,,held as TZA-001
+unegov-55dfa01102,TZA,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-bb36a2fa71,TZA,Q19,opendatapolicy,same,nothing,,,,"cited texts are data sharing guidelines and data protection notice, not open data"
+unegov-60c01f3977,TZA,Q52,publicconsultation,partial,nothing,,,,"links are a complaints portal and a survey site, not a digital law consultation"
+unegov-3335454f62,TZA,Q53,publicconsultation,partial,nothing,,,,"links are a feedback portal, not a digital law consultation"
+unegov-d0d291fe7e,TZA,Q39,regionalpolicy,partial,nothing,,,,"a yes whose link is only a strategy document, no adoption or use stated"
+unegov-73622a2492,TZA,Q45,stemgraduates,partial,nothing,,,,"not an aspect of this study: AI and STEM skills measure, links only"
+unegov-d1978aff96,UGA,Q11,accesstoinformationlaw,same,read-before,,,,"reading list 3, already read for this indicator"
+unegov-5ba825fc1c,UGA,Q22,aiabuse,partial,nothing,,,,a database's no
+unegov-29bb6f76ee,UGA,Q23,aiabuse,theirs-broader,nothing,,,,"general data protection or cyber law, not AI-specific"
+unegov-03667b7be9,UGA,Q37,aigovernment,theirs-broader,nothing,,,,"a link to a digital strategy, no stated AI use"
+unegov-fad9feea9a,UGA,Q6,aigovernment,partial,nothing,,,,a database's no
+unegov-7a1c71e1e1,UGA,Q20,ailaw,theirs-broader,nothing,,,,a database's no
+unegov-1028c154ef,UGA,Q38,aistrategy,same,nothing,,,,a database's no
+unegov-c93ecf0d67,UGA,Q15,authentication,partial,nothing,,,,"laws listed, not a service the study assesses"
+unegov-f6c6f86ad8,UGA,Q49,broadbandstrategy,partial,fact,agrees,,UGA-004,
+unegov-ca6162cf44,UGA,Q16,businesspayments,partial,nothing,,,,held as UGA-001
+unegov-219870dd05,UGA,Q13,cybersecuritylaw,same,nothing,,,,held as UGA-002
+unegov-03bf1e5524,UGA,Q33,dataexchange,partial,nothing,,,,"link is a digital strategy document, no platform stated; platform held as UGA-001"
+unegov-9c56e8991e,UGA,Q30,datagovernance,same,nothing,,,,"link is a digital strategy, no data policy named"
+unegov-b6a0f37568,UGA,Q12,dataprotectionlaw,same,nothing,,,,held as UGA-027
+unegov-c07b64c4f2,UGA,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-12ee7408b1,UGA,Q54,digitaldivides,partial,fact,agrees,,UGA-011,
+unegov-20981c953d,UGA,Q14,digitalidlaw,same,nothing,,,,"e-transactions and e-signature laws, not an identity law"
+unegov-2b85e808e1,UGA,Q31,digitalidlaw,partial,nothing,,,,"strategy reference, no law stated"
+unegov-a494582e08,UGA,Q43,digitalskills,same,fact,agrees,,UGA-015,
+unegov-68b4873281,UGA,Q44,digitalskills,partial,fact,agrees,,UGA-014,
+unegov-fecbcc8acf,UGA,Q46,digitalskills,partial,nothing,,,,link is a ministry digital-agenda page and progress tracking is not assessed
+unegov-29fe2da0bc,UGA,Q24,digitalstrategy,same,nothing,,,,"a digital government strategy, government class"
+unegov-d79216c366,UGA,Q25,digitalstrategy,partial,nothing,,,,the period question carries no answer
+unegov-af1b30e917,UGA,Q27,digitalstrategy,partial,nothing,,,,alignment with a development plan is not an aspect
+unegov-8b8df60929,UGA,Q3,digitalstrategy,partial,nothing,,,,"names the e-government authorities, a government-class matter"
+unegov-11a9346fc9,UGA,Q42,digitalstrategy,partial,nothing,,,,"monitoring of the national development plan, not of a digital strategy"
+unegov-2f67cb6897,UGA,Q35,disabilityaccess,partial,nothing,,,,"strategy cited by link only, no disability content"
+unegov-74bcbe3d48,UGA,Q50,disabilityaccess,partial,nothing,,,,people with disabilities line left blank
+unegov-6ad265f790,UGA,Q26,domesticfinancing,partial,nothing,,,,"the primary is a companion page holding citation only, stating no figures"
+unegov-772a6511f8,UGA,Q1,egovservices,same,nothing,,,,a home page link
+unegov-11a268b850,UGA,Q2,egovservices,partial,nothing,,,,held as UGA-002
+unegov-63e0fd61a6,UGA,Q36,egovservices,partial,nothing,,,,"percentage target, not assessed"
+unegov-0cb2d7e4ba,UGA,Q57,egovservices,partial,nothing,,,,"household survey, not portal usage"
+unegov-72427c0885,UGA,Q48,eparticipation,same,nothing,,,,"link is a ministry digital-agenda page, not an e-participation strategy"
+unegov-71559520ab,UGA,Q51,eparticipation,partial,nothing,,,,"GCIC is a service-feedback contact centre, not policy consultation"
+unegov-30c8d6ca9d,UGA,Q56,feedbackportals,partial,nothing,,,,"budget-participation and hotline links, not a complaints channel the study assesses"
+unegov-d7fa49662b,UGA,Q59,feedbackportals,partial,nothing,,,,"national IT survey satisfaction, not assessed"
+unegov-f2d6f6a1d5,UGA,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-9e3635ec64,UGA,Q18,interoperabilitylaw,same,nothing,,,,"data protection law, which does not count; sharing regulations held as UGA-001"
+unegov-c659328bb4,UGA,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-2c3e414b53,UGA,Q19,opendatapolicy,same,nothing,,,,"cited regulations are e-government and national data bank rules, not open data"
+unegov-dae25780c0,UGA,Q52,publicconsultation,partial,nothing,,,,"budget consultation, not a digital law or policy"
+unegov-3595eeff6f,UGA,Q53,publicconsultation,partial,nothing,,,,a bare yes with no detail
+unegov-87494bb5f7,UGA,Q39,regionalpolicy,partial,nothing,,,,"a yes whose link is only a strategy document, no adoption or use stated"
+unegov-e3327aecf8,UGA,Q45,stemgraduates,partial,nothing,,,,not an aspect of this study: links to a strategy report and a STEM site
+unegov-7fbc8c3b3d,ZAF,Q11,accesstoinformationlaw,same,nothing,,,,held as ZAF-002
+unegov-3acb9acf57,ZAF,Q22,aiabuse,partial,nothing,,,,"link is a policy framework, not a rule in force"
+unegov-611bb0fdec,ZAF,Q23,aiabuse,theirs-broader,nothing,,,,"general laws, held as ZAF-006"
+unegov-369a688696,ZAF,Q37,aigovernment,theirs-broader,nothing,,,,the strategy passages read state nothing on AI in administration
+unegov-042736f6e3,ZAF,Q6,aigovernment,partial,nothing,,,,a chief AI officer post is not an aspect the study holds
+unegov-a43ed1d21d,ZAF,Q20,ailaw,theirs-broader,nothing,,,,"lists policies and general laws, no AI-specific binding rule"
+unegov-256b73a3b9,ZAF,Q38,aistrategy,same,nothing,,,,held as ZAF-016
+unegov-a9850323b4,ZAF,Q15,authentication,partial,nothing,,,,"a law, not a service the study assesses"
+unegov-d0fab17dec,ZAF,Q49,broadbandstrategy,partial,fact,agrees,,ZAF-008,
+unegov-fff1223031,ZAF,Q16,businesspayments,partial,nothing,,,,"the link is the 2024 Act, which names no e-procurement system"
+unegov-fec30cffa9,ZAF,Q13,cybersecuritylaw,same,read-before,,,,"reading list 4, already read for this indicator"
+unegov-5d894c8a29,ZAF,Q33,dataexchange,partial,nothing,,,,"links are strategy documents, none states an exchange platform"
+unegov-617960132d,ZAF,Q30,datagovernance,same,nothing,,,,held as ZAF-001
+unegov-2db15a0764,ZAF,Q12,dataprotectionlaw,same,nothing,,,,held as ZAF-015
+unegov-e4501632ab,ZAF,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-92abc04b98,ZAF,Q54,digitaldivides,partial,nothing,,,,held as ZAF-005
+unegov-48f3c8eb07,ZAF,Q14,digitalidlaw,same,fact,up,gov.legislate--legislation-covering-digital-id 3>4,ZAF-014;ZAF-015,
+unegov-b7f331b58b,ZAF,Q31,digitalidlaw,partial,nothing,,,,"strategy reference, no law stated"
+unegov-2c1c74de4e,ZAF,Q43,digitalskills,same,nothing,,,,link is a public-sector framework for civil servants; the national strategy is held as ZAF-013
+unegov-e9c908f8be,ZAF,Q44,digitalskills,partial,nothing,,,,link is a public-sector framework for civil servants; programmes are held as ZAF-009
+unegov-136f2bbbc1,ZAF,Q46,digitalskills,partial,fact,agrees,,ZAF-019;ZAF-020,
+unegov-a252913597,ZAF,Q24,digitalstrategy,same,nothing,,,,"the national e-government strategy is government class, not assessed"
+unegov-3eb593f16f,ZAF,Q25,digitalstrategy,partial,nothing,,,,the period question carries no answer
+unegov-2599e791c8,ZAF,Q27,digitalstrategy,partial,nothing,,,,alignment with a development plan is not an aspect
+unegov-a98c385f95,ZAF,Q3,digitalstrategy,partial,nothing,,,,"names the e-government authorities, a government-class matter"
+unegov-2c5b677092,ZAF,Q42,digitalstrategy,partial,nothing,,,,a development plan's monitoring is not reporting on a digital strategy
+unegov-d686fbf589,ZAF,Q35,disabilityaccess,partial,fact,agrees,,ZAF-007,
+unegov-c8fe2427f2,ZAF,Q50,disabilityaccess,partial,nothing,,,,"general agency portals listed, delivery already held as ZAF-003"
+unegov-a8c4162257,ZAF,Q26,domesticfinancing,partial,nothing,,,,held as ZAF-006
+unegov-32b3baa16c,ZAF,Q1,egovservices,same,nothing,,,,held as ZAF-003
+unegov-ee13c87c16,ZAF,Q2,egovservices,partial,nothing,,,,held as ZAF-003
+unegov-a8f5a5be1f,ZAF,Q36,egovservices,partial,read-before,,,,"reading list 203, already read for this indicator"
+unegov-a899ec9619,ZAF,Q57,egovservices,partial,nothing,,,,held as ZAF-007
+unegov-ca505c077f,ZAF,Q48,eparticipation,same,nothing,,,,policy brief and e-voting document are not an aspect the study holds
+unegov-4ba53eb6d4,ZAF,Q51,eparticipation,partial,nothing,,,,"special-votes registration link, not an online consultation"
+unegov-60fa99e11d,ZAF,Q56,feedbackportals,partial,nothing,,,,"constitution and participation model links, not assessed"
+unegov-7e64dbe7c7,ZAF,Q59,feedbackportals,partial,nothing,,,,"e-services login statistics link, not assessed"
+unegov-7abb41bb8d,ZAF,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-89d9543806,ZAF,Q18,interoperabilitylaw,same,nothing,,,,"a policy and a framework, not a law or decree on public bodies sharing data"
+unegov-199d01fd3e,ZAF,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-3892d65094,ZAF,Q19,opendatapolicy,same,fact,agrees,,ZAF-002,
+unegov-bcc3718434,ZAF,Q52,publicconsultation,partial,nothing,,,,"link is a list of budget laws, not a participatory budgeting mechanism or digital law consultation"
+unegov-f47b3fb294,ZAF,Q53,publicconsultation,partial,nothing,,,,"links are the constitution, a parliament participation model and NEDLAC, not a named digital law or policy consultation"
+unegov-baed40b22f,ZAF,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to AU/UN guidelines is not an aspect; the 2017 notice states no regional cooperation
+unegov-326134f634,ZAF,Q45,stemgraduates,partial,nothing,,,,"not an aspect of this study: skills programmes, no graduate share or research network"
+unegov-ffecb38e58,ZMB,Q11,accesstoinformationlaw,same,nothing,,,,held as ZMB-001
+unegov-35b195a04e,ZMB,Q22,aiabuse,partial,nothing,,,,"a strategy, not a rule"
+unegov-a93fdf924e,ZMB,Q23,aiabuse,theirs-broader,nothing,,,,"general data protection or cyber law, not AI-specific"
+unegov-d763b199fe,ZMB,Q37,aigovernment,theirs-broader,nothing,,,,"lists digital ID, e-signatures and cloud, no AI use stated"
+unegov-bc1892e347,ZMB,Q6,aigovernment,partial,nothing,,,,no answer given
+unegov-3008bfbeaa,ZMB,Q20,ailaw,theirs-broader,nothing,,,,"AI link is a strategy, not a binding rule"
+unegov-6bb894f8b1,ZMB,Q38,aistrategy,same,nothing,,,,held as ZMB-008
+unegov-1172882e76,ZMB,Q15,authentication,partial,nothing,,,,"a law, not a service the study assesses"
+unegov-a61014b212,ZMB,Q49,broadbandstrategy,partial,nothing,,,,"government network and satellite kits, no plan named"
+unegov-f68a467712,ZMB,Q16,businesspayments,partial,nothing,,,,held as ZMB-002
+unegov-c208e2a1e1,ZMB,Q13,cybersecuritylaw,same,nothing,,,,held as ZMB-003
+unegov-fd16162882,ZMB,Q33,dataexchange,partial,nothing,,,,"once-only principle in a plan, no platform stated; platform held as ZMB-001"
+unegov-caafd5aae8,ZMB,Q30,datagovernance,same,nothing,,,,"states alignment with data protection and cyber laws, no data policy named"
+unegov-5dea040793,ZMB,Q12,dataprotectionlaw,same,nothing,,,,held as ZMB-019
+unegov-558e486a4e,ZMB,Q47,digitaldivides,partial,nothing,,,,a digital inclusion policy is not an aspect of this study
+unegov-d4d6cd556e,ZMB,Q54,digitaldivides,partial,nothing,,,,held as ZMB-004
+unegov-fdd3ee49a8,ZMB,Q14,digitalidlaw,same,nothing,,,,a database's no
+unegov-c7c0803bc4,ZMB,Q31,digitalidlaw,partial,nothing,,,,"strategy reference, no law stated"
+unegov-bd113d340a,ZMB,Q43,digitalskills,same,fact,agrees,,ZMB-009;ZMB-010,
+unegov-1961f6c1b9,ZMB,Q44,digitalskills,partial,fact,agrees,,ZMB-011,
+unegov-c74f16d7bc,ZMB,Q46,digitalskills,partial,nothing,,,,monitoring frameworks are not an aspect the study assesses
+unegov-124ed4d05b,ZMB,Q24,digitalstrategy,same,nothing,,,,"the NeGP is government class, not assessed"
+unegov-bd848fa4d2,ZMB,Q25,digitalstrategy,partial,nothing,,,,the period question carries no answer
+unegov-cd47f96017,ZMB,Q27,digitalstrategy,partial,nothing,,,,alignment of a government-class plan with the development plan
+unegov-c58a36b013,ZMB,Q3,digitalstrategy,partial,nothing,,,,"names the e-government authority, a government-class matter"
+unegov-0a0d9b79f9,ZMB,Q42,digitalstrategy,partial,nothing,,,,"monitoring of a government-class plan, not of the national strategy"
+unegov-c12712b317,ZMB,Q35,disabilityaccess,partial,nothing,,,,"all citizens and marginalised groups, no disability or accessibility content"
+unegov-5e40f3e769,ZMB,Q50,disabilityaccess,partial,nothing,,,,"general social protection platforms, none named for persons with disabilities"
+unegov-8030288328,ZMB,Q26,domesticfinancing,partial,nothing,,,,contradicted by ZMB-005
+unegov-f6e07df3cb,ZMB,Q1,egovservices,same,nothing,,,,held as ZMB-001
+unegov-257f9b1c48,ZMB,Q2,egovservices,partial,nothing,,,,held as ZMB-001
+unegov-1008752c4a,ZMB,Q36,egovservices,partial,nothing,,,,"plan with no percentage, not assessed"
+unegov-7731facd00,ZMB,Q57,egovservices,partial,nothing,,,,"oversight mandate, no figure published"
+unegov-c7cf6fdf52,ZMB,Q48,eparticipation,same,nothing,,,,"national policy question, not an aspect the study holds"
+unegov-ed169e9913,ZMB,Q51,eparticipation,partial,nothing,,,,"offline CDF community participation, no online system named"
+unegov-3e0e4e763a,ZMB,Q56,feedbackportals,partial,nothing,,,,"policy-participation publication, not assessed"
+unegov-69c2187b86,ZMB,Q59,feedbackportals,partial,nothing,,,,held as ZMB-001
+unegov-b0c9f464ea,ZMB,Q58,gendergap,partial,nothing,,,,"study assesses the internet-use gender gap figure, not gender-disaggregated usage data"
+unegov-8f787e77a4,ZMB,Q18,interoperabilitylaw,same,nothing,,,,"data protection law, which does not count; e-government law held as ZMB-002"
+unegov-0ba34d3bfb,ZMB,Q29,localgov,partial,nothing,,,,"asks about e-government strategy alignment with local strategies, not the connection of local government offices"
+unegov-0fc51d06e6,ZMB,Q19,opendatapolicy,same,nothing,,,,the law cited is an access to information act
+unegov-8dd21b0752,ZMB,Q52,publicconsultation,partial,nothing,,,,"budget participation, not a digital law or policy"
+unegov-59a94f8b4c,ZMB,Q53,publicconsultation,partial,nothing,,,,"general decentralisation planning, not a named digital law or policy"
+unegov-d5ead38aed,ZMB,Q39,regionalpolicy,partial,nothing,,,,strategy alignment to regional frameworks is not an aspect
+unegov-e5664b55fd,ZMB,Q45,stemgraduates,partial,nothing,,,,not an aspect of this study: AI and STEM strategies
