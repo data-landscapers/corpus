@@ -1,12 +1,12 @@
 ---
 title: Botswana: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: BWA
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 239
+sources_cited: 243
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -207,7 +207,7 @@ Botswana's national public key infrastructure is [incomplete and non-operational
 
 [In September 2026 the bankers' association launched a national electronic know-your-customer project letting banks verify customers against the national citizen database](https://www.businesstechafrica.co.za/article/botswana-launches-national-ekyc-project-to-make-bank-verification-easier). No go-live date, data-protection arrangement or statutory basis has been found for it. [The Digital Services Act, 2025 establishes a Digital Services Authority and places data inventory, information resource management and information security duties on government bodies](http://www.bocra.org.bw/sites/default/files/sites/default/files/documents/digital_services_ACT.pdf).
 
-[In 2024 Botswana had no well-defined location addressing system](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [The addressing component of the LAPCAS land programme, run with Sweden's mapping authority, has never been implemented](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [Responsibility for addresses and road names rests with local government](https://www.ajol.info/index.php/sajg/article/view/272275/257074).
+[In 2024 Botswana had no well-defined location addressing system](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [The addressing component of the LAPCAS land programme, run with Sweden's mapping authority, has never been implemented](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [Responsibility for addresses and road names rests with local government](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [On 7 December 2026 the Ministry of Lands and Agriculture signed a memorandum with Korea's interior ministry to modernise the address system, including advice on legal reform](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131542).
 
 ### Digital Identity and CRVS
 <!-- dpi.id -->
@@ -283,7 +283,7 @@ That is roughly eight and a half times the entire ICT envelope in the same progr
 
 [In September 2026 the communications minister told Kanye District Council that the Digital Services Act requires all services to be offered online by November 2027](https://dailynews.gov.bw/news-detail/93395). [He said council services such as refuse collection and hawkers' licence applications should be offered online](https://dailynews.gov.bw/news-detail/93395). [He asked the council to budget for applications on the government cloud](https://dailynews.gov.bw/news-detail/93395).
 
-[In 2024 street naming and addressing sat with local government, and Botswana had no well-defined location addressing system](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [The national addressing component of the LAPCAS land programme was never implemented](https://www.ajol.info/index.php/sajg/article/view/272275/257074).
+[In 2024 street naming and addressing sat with local government, and Botswana had no well-defined location addressing system](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [The national addressing component of the LAPCAS land programme was never implemented](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [On 7 December 2026 the national Ministry of Lands and Agriculture signed a memorandum with Korea to modernise the country's address system](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131542).
 
 [The Local Government Act, 2012 gives citizens a statutory channel into local development planning through district, urban, village and ward Development Committees](https://www.cofc.gov.bw/wp-content/uploads/2025/06/LOCAL-GOVERNMENT-ACT-18-OF-2012-1.pdf). [The Digital Services Act, 2025 sets digital-service duties for every public body](http://www.bocra.org.bw/sites/default/files/sites/default/files/documents/digital_services_ACT.pdf).
 
@@ -393,7 +393,7 @@ Botswana ranked [87th of 139 economies in WIPO's Global Innovation Index 2025](h
 
 [Statistics Botswana released 72 of the 102 outputs it planned for 2024/25](https://www.statsbots.org.bw/sites/default/files/documents/Statistics%20Botswana%20Annual%20Report%202024-25.pdf). [Most of the missing outputs were social indicators held back by late administrative data from ministries](https://www.statsbots.org.bw/sites/default/files/documents/Statistics%20Botswana%20Annual%20Report%202024-25.pdf). [Its development budget was P110.7 million, against P206.1 million sought](https://www.statsbots.org.bw/sites/default/files/documents/Statistics%20Botswana%20Annual%20Report%202024-25.pdf).
 
-[As at January 2025 the National Statistical System was moving from paper-based to electronic collection and building interoperability across government](https://blogs.worldbank.org/en/opendata/botswana-confronts-data-challenges-head-on-in-transition-to-digi). [The work runs under the 'Power of Data' plan, which the country joined in September 2023](https://blogs.worldbank.org/en/opendata/botswana-confronts-data-challenges-head-on-in-transition-to-digi).
+[As at January 2025 the National Statistical System was moving from paper-based to electronic collection and building interoperability across government](https://blogs.worldbank.org/en/opendata/botswana-confronts-data-challenges-head-on-in-transition-to-digi). [The work runs under the 'Power of Data' plan, which the country joined in September 2023](https://blogs.worldbank.org/en/opendata/botswana-confronts-data-challenges-head-on-in-transition-to-digi). [In October 2026 Botswana's team, which had reached data-access agreements with its mobile operators, set a 12-month plan to produce official statistics from mobile phone data](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of).
 
 ### Open data
 <!-- data.open -->
@@ -410,6 +410,8 @@ Botswana ranked [87th of 139 economies in WIPO's Global Innovation Index 2025](h
 <!-- data.geospatial -->
 
 [On 21 December 2023 China handed the Department of Meteorological Services a P31 million mobile station that receives and processes meteorological satellite data](https://guardiansun.co.bw/news/china-helps-botswana-fight-climate-change/news). [The Chinese supplier had trained the department's staff on site, and by the handover they could run it without help](https://guardiansun.co.bw/news/china-helps-botswana-fight-climate-change/news). [The government said it would be used to monitor drought, fire points, land surface temperature and aerosols](https://guardiansun.co.bw/news/china-helps-botswana-fight-climate-change/news). [The department then ran 32 automatic weather stations and about 600 rainfall stations, a network the environment ministry's permanent secretary called inadequate](https://guardiansun.co.bw/news/china-helps-botswana-fight-climate-change/news). No later account of the station's use had been found as at December 2026.
+
+[By October 2019 the Department of Meteorological Services' agro-met office was issuing a monthly Agrometeorological Bulletin, then in its fifth volume](https://www.gov.bw/sites/default/files/2020-03/Agromet_Bulletin_October_2019.pdf). [In May 2025 the Ministry of Lands and Agriculture's Agriculture Sector Policy committed government to using data from BOTSAT-1, the national satellite launched on 15 March 2025, in crop monitoring and early warning](https://faolex.fao.org/docs/pdf/bot248013.pdf). [The policy also provides for a National Agricultural Data Observatory and a mobile platform for weather, market and extension information](https://faolex.fao.org/docs/pdf/bot248013.pdf). No implementation report for either had been found as at December 2026.
 
 ## Geopolitics
 
