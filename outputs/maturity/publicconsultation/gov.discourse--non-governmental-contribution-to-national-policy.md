@@ -23,10 +23,10 @@ The African Charter on Democracy, Elections and Governance, Articles 12, 27 and 
 | 5 Mature | 0 |
 | 4 Operating | 2 |
 | 3 Established | 8 |
-| 2 Nascent | 35 |
+| 2 Nascent | 36 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
-| No evidence | 7 |
+| No evidence | 6 |
 
 ## Countries
 
@@ -114,6 +114,12 @@ The telecommunications ministry put its draft artificial intelligence law out fo
 
 - Angola's telecommunications ministry (MINTTICS) put its draft Proposta de Lei sobre a Inteligencia Artificial out for public consultation on its consultation portal, which on 2026-08-27 showed 18 contributions from companies, 18 from specialists and 5 from the general public (the page is undated, so the date is the retrieval date) ([source, 2026-08-27](https://consultapublica.minttics.gov.ao/)).
 - MINTTICS official Hecdiantro Mena said the National Artificial Intelligence Plan, a named AI policy, is in public consultation ([source, 2026-07-14](https://www.menosfios.com/governo-reforca-estrategias-para-o-uso-das-tecnologias/)).
+
+### Benin: 2 Nascent
+
+Civil society and others reviewed draft open government commitments, including digital ones, in November 2026; no published account of their views is known.
+
+- The Budget Directorate General says round tables in Cotonou on 2-6 November 2026, with civil society, the private sector, administration and partners (293 cumulative participants), reviewed 15 draft commitments for the first Open Government Partnership National Action Plan, three of them on access to information and digital governance ([source, 2026-11-06](https://budgetbenin.bj/benin-des-tables-rondes-thematiques-pour-co-construire-le-premier-plan-daction-national-du-partenariat-pour-un-gouvernement-ouvert-pgo/)).
 
 ### Botswana: 2 Nascent
 
@@ -344,12 +350,6 @@ A rights group says the cybercrime law amendments of 2025 were approved without 
 A 2026 workshop validated the digital strategies with funders and the firm that drafted them; no outside participant is named, so no stage is set.
 
 Not established: The only consultation found is the August 2026 validation workshop on the government's digital transformation strategies, attended by the minister, the World Bank-backed project and Orange Centrafrique, which with Sofrecom carried out the studies; no participant outside government, its funders and its contractors is named.
-
-### Benin: No evidence
-
-Nothing found shows people outside government were asked about a digital law or policy, or that they were not, so no stage is set.
-
-Not established: Nothing found says people outside government were asked for their views on a digital law or policy, or that they were not.
 
 ### Equatorial Guinea: No evidence
 
