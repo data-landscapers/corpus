@@ -21,8 +21,8 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 5 |
-| 4 Operating | 9 |
-| 3 Established | 24 |
+| 4 Operating | 10 |
+| 3 Established | 23 |
 | 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -67,6 +67,13 @@ A technology park's GPU system served about 30 startups by 2024, and GPU cloud w
 
 - Novation City in Sousse deployed Tunisia's first NVIDIA DGX system in February 2024, according to its chief innovation officer quoted by NVIDIA ([source, 2024-02](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
 - NVIDIA says the Novation City DGX system has empowered about 30 startups across the continent, and that the hub gives AI startups and researchers access to DGX infrastructure ([source, 2024-09-17](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
+
+### Egypt: 4 Operating
+
+The ICT ministry's AI centre had 68 GPUs in 2024; no source found reports their use by others.
+
+- An MCIT adviser's slides state that the Applied Innovation Center has a set of 68 GPUs, a high-performance computer of 0.1 PFLOP established in 2021 ([source, 2024-08](https://www.ctc-n.org/sites/default/files/2024-09/Session%204_1_Egypt%20National%20AI%20Strategy%20%28Updated%29.pdf)).
+- The MCIT Applied Innovation Center built homegrown AI applications including the Karnak LLM, Loghat and Bel Masry, the minister said ([source, 2026-09](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
 
 ### Kenya: 4 Operating
 
@@ -193,13 +200,6 @@ AI software built by the education ministry was in service in 2025; no GPUs or A
 An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
 
 - La Nation reports that HOOM, an AI-based education application conceived and developed by Djiboutians, is already used by more than 4,500 terminale pupils, about 57% of the year group, and includes the KékéBot teaching assistant ([source, 2026-09-03](https://www.lanation.dj/intelligence-artificielle-les-acteurs-dun-ecosysteme-en-construction/)).
-
-### Egypt: 3 Established
-
-An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
-
-- The MCIT Applied Innovation Center built homegrown AI applications including the Karnak LLM, Loghat and Bel Masry, the minister said ([source, 2026-09](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
-- Egypt's ICT minister said engineers and researchers at the ministry's Applied Innovation Center developed Karnak, the first national Arabic large language model, which according to international evaluation platforms tops Arabic models in the 30 and 40 billion parameter classes ([source, 2026-08-24](https://gate.ahram.org.eg/News/5894042.aspx)).
 
 ### Eritrea: 3 Established
 

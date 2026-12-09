@@ -114,6 +114,8 @@ EGY,National AI Centre,EGY,other,,,,2026-11-24-egy-alwafd-data-exchange-ai
 EGY,Cassava AI and Vodafone Business AI data centre and AI Factory,Egypt,localai,Nvidia,Cassava AI; Vodafone Business,,2026-11-17-egy-youm7-hendy-cassava-vodafone-ai-data-centre-tcs
 EGY,Aurai Box,Egypt,localai,Aurai Box,Link Datacenter,,2026-12-07-egy-cubic-link-datacenter-sovereign-ai-financial-services
 EGY,Karnak,EGY,localai,Arabic large language model,,,2026-12-07-egy-mcit-microsoft-huawei-data-centre-talks-gitex
+EGY,Egyptian-accent Arabic speech recognition,Egypt,localai,,Applied Innovation Center,,2024-08-01-egy-mcit-national-ai-strategy-update-africa-nde-forum-nairobi
+EGY,Karnak,EGY,localai,Arabic large language model,,,2026-12-07-egy-mcit-gitex-microsoft-huawei-officials
 ERI,Dahlak LMs,Eritrea,localai,research.geezlab.com,GeezLab (GLaRe),,2026-01-01-eri-geezlab-glare-eritrean-language-ai-research
 ERI,Tigrigna speech to text,Eritrea,localai,speech recognition model,EIT Mai-Nefhi graduates,,2021-11-06-eri-shabait-tigrigna-speech-to-text-ai
 ERI,DESTA-1B,DESTA-1B,localai,Hugging Face,mewaeltsegay,,2026-01-01-eri-desta-1b-dedicated-eritrean-semitic-text-autoregressor
@@ -155,6 +157,7 @@ GHA,AI computing center,Ghana,localai,,Government of Ghana,,2026-04-28-gha-ghana
 GHA,ghana-speech,Ghana,localai,Hugging Face,Ghana NLP,,2026-08-19-gha-introducing-ghana-speech-2-247-hours-of-speech-data-for-42-ghanaian-la
 GHA,National AI compute centre,Ghana,localai,,Government of Ghana,,2026-11-29-ghana-plans-300m-national-ai-compute-centre
 GHA,national AI computer centre,"$250 million investment announced to establish it; no builder, funder or site named",localai,,,,2026-12-03-gha-is-ghana-ready-for-an-artificial-intelligence-driven-healthc
+GHA,Proposed computing centre (USD 250 million),Ghana,other,,,,2026-12-08-gha-ghana-ai-ambition-ready-to-govern-it
 GIN,projet de supercalculateur,Guinea,localai,,Cite des sciences et de l'innovation de Guinee,,2025-05-01-gin-lelynx-dounia-supercalculateur-ia
 GIN,Nma Xui,Guinée,localai,,,,2024-03-16-gin-le360-nma-xui-ia-langues-locales
 GIN,224 N'Lambé API,Guinea,localai,translation API,224 N'Lambé,,2026-09-10-gin-224-n-lambe-api-l-infrastructure-linguistique-pour-les-technologies-gu
@@ -189,6 +192,9 @@ KEN,CAD4TB,"AI product used for TB screening, no local development stated",other
 KEN,Machine learning tax assessment model,KEN,localai,,Government of Kenya,,2025-11-08-ken-explainer-how-kra-will-use-ai-tools-to-validate-taxes-detect-fraudulen
 KEN,Malaica AI tools,Kenya,other,Malaica,Malaica,,2026-12-07-ken-malaica-maternal-ehealth
 KEN,local-language AI models,Kenya,localai,,G42 and Microsoft,,2026-12-07-tza-g42-openai-ai-safety-sovereignty-gitex
+KEN,national AI data centres outside Nairobi,Kenya,localai,,,,2026-12-08-ken-mt-kenya-ai-infrastructure-hub-opinion
+KEN,AI innovation centre (KSh140M),Kenya,other,,Meru University,,2026-12-08-ken-mt-kenya-ai-infrastructure-hub-opinion
+KEN,COPERNICUS4GEOGLAM AI crop type model,Kenya,other,,COPERNICUS4GEOGLAM team,,2024-01-01-ken-ksa-and-geoglam-group-on-earth-observations-global-agricultural-monito
 LBR,CJ Lewis,Liberia,localai,Liblaw,Liblaw,,2026-08-03-liblaw-cj-lewis-legal-ai-liberia
 LBR,Palava Innovations platform,Liberia,localai,"mobile app, SMS/USSD","Palava Innovations, Inc",,2026-04-27-lbr-ai-powered-digital-health-education-civic-empowerment-platform-for-lib
 LBY,LIBIGPT,Libya,localai,generative AI model,Smart Co for Technology Projects and Artificial Intelligence,,2025-10-28-libigpt-first-generative-ai-launched-libyaherald
@@ -231,6 +237,11 @@ MAR,Sovereign AI Factory,Morocco,other,,Nexus Core Systems Morocco,,2026-10-27-m
 MAR,"First national open-source language model, covering Amazigh",MAR,localai,,,,2026-12-07-mar-ai-bill-announced-for-2027
 MAR,Sovereign AI platform for public administrations,MAR,other,national infrastructure,,,2026-12-07-mar-ai-bill-announced-for-2027
 MAR,local language models for Darija and Amazigh,MAR,localai,,Ministry of Digital Transition and Administration Reform,,2026-12-06-mar-hespress-algorithm-power-digital-sovereignty-opinion
+MAR,Voxtral,Morocco,localai,,Ministry with Mistral,,2026-12-06-mar-telquel-national-open-source-llm-2027
+MAR,Advanced computing and AI platform (36 MW target),Morocco,localai,,Nexus Core Systems,,2026-12-06-mar-telquel-national-open-source-llm-2027
+MAR,National open-source language model,نموذج لغوي وطني مفتوح المصدر,localai,open source,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
+MAR,Sovereign AI platform for public administrations,منصة سيادية للذكاء الاصطناعي,localai,national infrastructure,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
+MAR,Digital Innovation Lab,MAR,other,,Al Akhawayn University,,2026-12-08-mar-al-akhawayn-cyber-clinic-africa
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
 MLI,Centre d'intelligence artificielle et de robotique,Mali,other,,,,2026-09-28-mli-ai-robotics-centre-sovereignty-diallo
 MLI,Centre d'Intelligence Artificielle et Robotique du Mali,Mali,other,,,,2026-07-06-mali-discours-dialogue-mondial-gouvernance-ia
@@ -243,6 +254,7 @@ MLI,RobotsMali / MALIBA-AI speech recognition,Mali,localai,,Local initiatives,,2
 MLI,Wuya (Tuwindi),Mali,other,,Tuwindi,,2026-10-23-mli-intelligence-artificielle-et-souverainete-numerique-le-mali-face-aux-d
 MLI,RobotsMali AI4D Lab,Mali,other,,,,2024-09-30-iati-xm-dac-301-2-110475-001-robotsmali-ai4d-lab
 MLI,Map Action,Mali,localai,AI algorithms for an environmental reporting app,Map Action,,2025-01-08-mli-community-generated-data-in-mali-boosts-climate-action-and-accountabil
+MLI,DSSR-Bot IA,Mali,other,"WhatsApp, Messenger",Sira Sojourner Touré,,2026-12-08-mli-malijet-ia-sante-des-jeunes-sira-sojourner-toure
 MOZ,UEM Centro de Dados,Mozambique,other,,Universidade Eduardo Mondlane,,2026-08-03-oeconomico-uem-centro-de-dados-banco-mundial
 MOZ,ATDI-Huawei MoU on AI,Mozambique,other,,"ATDI, IP",,2026-04-23-moz-mznews-atdi-huawei-ai-mou
 MRT,Open Data Mauritania NLP Hub,Mauritania,localai,GitHub,MWiML,,2026-05-16-github-mwiml-open-data-mauritania-nlp-langues-nationales
@@ -256,6 +268,7 @@ MUS,AIRegistry.mu,Mauritius,other,web directory,Mauritius Telecom,,2026-07-12-ma
 MUS,myt AI Cloud,Mauritius,localai,multi-model AI API with OpenAI-compatible endpoint,Mauritius Telecom,,2026-08-01-mus-myt-ai-cloud-and-the-shape-of-a-sovereign-platform
 MUS,Rose-Belle data centre GPUs,Mauritius,localai,NVIDIA H200 and B300 GPUs,Mauritius Telecom,Tier IV,2026-12-04-mus-lexpress-mauritius-telecom-ceo-bridging-africa-asia-rs20bn
 MUS,AI virtual tutor,tuteur virtuel utilisant l'IA,localai,,Mauritius Telecom,secondary schools (planned),2026-12-07-mus-mt-ceo-africa-digital-single-market-ai
+MUS,Emtel GPT,Emtel GPT,localai,ai.emtel.com,Emtel,,2026-12-08-mus-emtel-gpt-maac-hub
 MWI,UNDP country-hosted AI compute,Malawi,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 MWI,MlimiVoice Malawi,Malawi,localai,,AGRA,,2026-08-14-gates-foundation-xaf-2026-lingua-africa
 MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,localai,forecast-in-a-box at DCCMS,"MET Norway with DCCMS, implemented via WMO",,2025-07-01-mwi-crews-ai-ew4all-pilot-note
@@ -271,6 +284,7 @@ NAM,National Artificial Intelligence Institute,Namibia,other,,Government of Nami
 NAM,Axon AI,Namibia,localai,AI laboratory diagnostics,Axon AI startup,,2025-08-28-nam-ai-innovations-take-centre-stage-at-seedr-namibia-demo-day
 NAM,Okaluli,Namibia,localai,generative AI education tools,Okaluli startup,,2025-08-28-nam-ai-innovations-take-centre-stage-at-seedr-namibia-demo-day
 NAM,National Data Centre,National Data Centre,localai,,government,,2026-11-16-nam-huawei-khaire-digital-scholarship-launch
+NAM,SISMaT,NAM,localai,machine learning on Earth Observation data,Namibia University of Science and Technology,,2026-09-04-nam-nust-sismat-eo-maize-irrigation-yield-forecasting
 NER,Rayuwa,Niger,localai,Android app (Play Store),Agence de Developpement Numerique (ADN),,2025-08-29-ner-adn-rayuwa-ai-platform-training
 NER,Illimi,Niger,localai,toll-free voice (IVR) with a cloud LLM,National Agency for Legal and Judicial Assistance (ANAJJ),,2025-11-01-ner-a-voice-first-ai-service-for-people-centred-justice-in-niger
 NER,Edu Niger,Niger,other,digital library with an AI research assistant,Université Abdou Moumouni (FAST-UAM),,2026-12-07-ner-innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliothe
@@ -308,6 +322,7 @@ RWA,Miss Baza,Miss Baza voice AI companion,other,"Google Gemini, dial 845",MTN R
 RWA,GFPP AI for Economic Transformation in Rwanda preparation grant,Rwanda,localai,GPU compute with co-location and cloud and AI model services,Rwanda AI Agency (RAIA),,2026-10-01-rwa-simplified-stakeholder-engagement-plan-sep-final
 RWA,Kinyarwanda AI-ready text and speech datasets,Rwanda,localai,secure digital repository and metadata catalogue,Rwanda Cultural Heritage Academy with UNDP Rwanda,,2026-08-18-rwa-national-language-data-governance-and-digitization-undp-rwa-00409
 RWA,Yali Labs Kinyarwanda LLM,Rwanda,localai,,Yali Labs,,2026-02-23-rwa-why-rwanda-s-ai-innovators-are-struggling-to-scale
+RWA,Geospatial Hub (Geo-Hub),Rwanda,other,,Rwanda Space Agency,,2025-12-19-rwa-ai-powered-portal-to-monitor-farms-detect-climate
 SDN,Sudan-MM,Sudan,localai,Hugging Face,IndabaX Sudan,,2025-01-01-sdn-huggingface-indabax-sudan-mm-dataset
 SDN,Sudanese Arabic three-resource suite,Sudan,localai,,Sudan University of Science and Technology,,2026-01-01-sdn-ijcst-sudanese-arabic-three-resource-suite
 SDN,Shared central AI laboratory,Sudan,localai,offline in-country compute,"Data and Artificial Intelligence Authority, Ministry of Digital Transformation and Communications",,2026-11-19-sdn-suna-data-ai-authority-shared-ai-lab
@@ -329,6 +344,7 @@ SEN,Kallaama,Kallaama,localai,speech dataset,,,2026-09-06-sen-ia-au-senegal-le-p
 SEN,Cite du savoir supercomputer,supercalculateur,other,"about 320 teraflops, 21 TB storage; GPUs not stated",,,2026-09-06-sen-ia-au-senegal-le-pari-de-la-souverainete
 SEN,Senegal AI Factory,Senegal AI Factory,other,"presented August 2026; no budget, power or timetable public",government,,2026-09-06-sen-ia-au-senegal-le-pari-de-la-souverainete
 SEN,AI for community-based surveillance of zoonotic diseases,SEN,localai,,"LASAP, Université Cheikh Anta Diop",,2025-02-04-sen-sante-lancement-au-senegal-dune-ia-pour-la-surveillance-des-zoonoses
+SEN,SAED AI models for recession-crop area estimation,Senegal,localai,,SAED,,2025-08-24-sen-aps-saed-decrue-matam-ia-teledetection
 SLE,"Krio language model, Darli AI and Krio AI Agronomist",Sierra Leone,other,IVR and WhatsApp,Farmerline Group,,2024-07-01-sle-farmerline-mocti-mou-krio-language-model
 SLE,AI-EVA,Sierra Leone,localai,voice assistant,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
 SLE,AfroGPT,Sierra Leone,localai,offline language model,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
@@ -363,6 +379,7 @@ TGO,GPU server,Togo,localai,Lomé Data Centre,Togo AI Lab (donated by UNDP),,202
 TGO,Voix du Togo,Togo,localai,,Government of Togo,,2026-11-05-tgo-ia-jusqua-262-millions-de-dollars-de-gain-potentiel-pour-le-togo
 TGO,Togo Data Lab,Togo,other,,,,2025-10-29-tgo-grit-lome-fait-vibrer-la-tech-africaine
 TGO,Voix du Togo,Togo,localai,online contribution platform,Ministry of Public Service Efficiency and Digital Transformation,,2026-10-13-tgo-intelligence-artificielle-le-togo-prepare-des-modeles-adaptes-aux-lang
+TGO,Tɔ'nam,Togo,other,Service Public,,,2026-12-08-tgo-demarches-administratives-tnam-un-assistant-intelligent-au-service-des-usag
 TUN,"Supercalculateur HPC, Centre de Calcul El Khawarizmi",Tunisia,localai,"SOHO/ZTE/DSHELL installation, Chinese donation",Centre de Calcul El Khawarizmi,national,2026-07-23-inauguration-premier-supercalculateur-hpc-cck-el-khawarizmi
 TUN,Centre de calcul El Khawarizmi (CCK) HPC system,Tunisia,localai,,"Centre de calcul El Khawarizmi, hosted at the university",,2026-07-24-tun-tunisie-le-centre-de-calcul-el-khawarizmi-se-dote-d-un-supercalculateu
 TUN,DataXion Cloud GPU NVIDIA L40S,Tunisia,localai,"NVIDIA L40S, Tier IV datacentre",DataXion,Tier IV (stated),2026-04-01-tun-le-premier-cloud-gpu-nvidia-l40s-en-tunisie-dedie-a-l-ia
@@ -385,6 +402,9 @@ TZA,Kiswahili large language model,Tanzania,localai,,,,2026-12-03-tza-guardian-r
 TZA,Jamii Large Language Model,TZA,localai,Jamii digital ecosystem,,,2026-12-07-tza-east-africa-digital-systems-cross-border-trade
 TZA,Jamii LLM,Jamii LLM,localai,,Government of Tanzania,,2026-12-07-tza-mazana-ict-ai-east-africa-digital-leaders-forum
 TZA,Jamii LLM,Tanzania,localai,Jamii LLM,,,2026-12-07-xea-respondents-eac-two-digital-strategies
+TZA,National Artificial Intelligence Node,TZA,other,,University of Dodoma,,2026-12-06-tza-tanzania-appoints-university-of-dodoma-as-national-artificial-intelligence
+TZA,Jamii Large Language Model,Tanzania,localai,,,,2026-12-08-tza-foreign-investment-backs-digital-economy-ambitions
+TZA,Jamii LLM,Tanzania,localai,Jamii Stack,,,2026-12-08-xea-eac-digital-ai-strategies-release
 UGA,openScopes AIDDiA,Uganda,localai,,Mbarara University of Science and Technology,,2026-09-23-zaf-uct-r101m-ai-microscopy-africa
 UGA,Sunflower,Uganda,localai,Alibaba Qwen 3,Ernest Mwebaze,,2026-08-07-asiae-chinese-open-source-ai-africa-developers
 UGA,Makerere AI Health Lab,Uganda,localai,,Makerere University,,2026-09-15-cipit-ai-east-africa-public-sector-regulatory-preparedness

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "3",
+      "stage": "4",
       "build": "inservice",
-      "compute": "",
+      "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-006;EGY-002",
-      "gaps": "No source found names a site where GPUs or AI accelerators are installed and running.",
-      "note": "Stage 4c 2026-12-08: a vendor launch offers a GPU platform that can run on dedicated equipment hosted in Egypt (EGY-027); no installation or user is shown, so not 4.",
-      "as_at": "2026-12-08"
+      "stage_sources": "EGY-030;EGY-006",
+      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named or counted users.",
+      "note": "Ministry slides of August 2024 say the Applied Innovation Center has 68 GPUs in a high-performance computer set up in 2021, and Karnak is in service. Providing that computing to researchers and startups is stated as an aim only.",
+      "as_at": "2026-12-09"
     }
   ]
 }

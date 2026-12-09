@@ -107,3 +107,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-30,MRT,tech.ai--development-of-national-regional-ai-systems,ruling,3,2,MRT-003;MRT-002,Bill's ruling 175: a dataset or model counts only if built in the country; the one held is not shown to be.
 2026-11-30,LSO,tech.ai--development-of-national-regional-ai-systems,ruling,3,2,LSO-009;LSO-001;LSO-003,Bill's ruling 175: a dataset or model counts only if built in the country; the one held is not shown to be.
 2026-12-08,EGY,tech.ai--development-of-national-regional-ai-systems,fact,3,3,EGY-006;EGY-002,A launched platform with GPU infrastructure does not show an installation in service; the stage is unchanged.
+2026-12-09,EGY,tech.ai--development-of-national-regional-ai-systems,fact,3,4,EGY-030;EGY-006,"Ministry adviser's slides of August 2024 arrived, saying the Applied Innovation Center has 68 GPUs in a high-performance computer set up in 2021, so AI computing is in service."
