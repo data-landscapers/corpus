@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: SDN
-ledger_rows: 29
+ledger_rows: 30
 not_held: 5
-record: 3c769bef6231
+record: 2db678d08454
 ---
 
 # News, Nov – Dec 2026
@@ -183,6 +183,8 @@ Proparco announced on 9 November 2026 a EUR 600,000 investment in Cashi, a finte
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -197,6 +199,22 @@ Proparco announced on 9 November 2026 a EUR 600,000 investment in Cashi, a finte
 **[تفاصيل الزيادة الجديدة على باقات الإنترنت](https://rtmediasd.net/2026/11/09/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%a7%d9%84%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d8%a8%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%86/)** — ارتي ميديا, 9 November 2026
 
 Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet bundle prices in Sudan. The companies cite the rising dollar and the cost of fuel for towers. Zain's 100 GB bundle went from 68,900 to 115,000 pounds, up 67%, and its 300 GB bundle from 93,000 to 137,000, up 47%. Zain increases range from 44% to 130%.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax and customs data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الدولة بالمالية يوجه بتوسيع المظلة الضريبية والاستفادة من التحول الرقمي استعداداً لموازنة 2027](https://omdertimes.com/?p=177111)** — Omder Times, 8 December 2026
+
+Baladna platform and e-invoicing to widen tax base for 2027; dedicated tax-and-customs data centre awaited.
 
 </div>
 
