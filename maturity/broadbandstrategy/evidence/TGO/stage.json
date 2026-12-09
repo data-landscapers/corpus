@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "plan",
-      "stage": "no evidence",
-      "standing": "",
+      "stage": "2",
+      "standing": "ended",
       "delivery": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found names a national broadband plan, or says there is none.",
-      "note": "Counted from the four questions by study-ladder-broadbandstrategy.py.",
-      "as_at": "2026-10-13"
+      "stage_sources": "TGO-001",
+      "gaps": "No successor to the Togo Digital 2025 Strategy is on record, and no money or figures tied to its broadband targets are held.",
+      "note": "The government cited the Togo Digital 2025 Strategy's fibre and 4G targets to the UN E-Government Survey (2026), and the strategy's period ran to 2025. With no successor on record, the last plan has ended, so stage 2.",
+      "as_at": "2026-12-09"
     }
   ]
 }

@@ -23,10 +23,10 @@ The Broadband Commission's first target is a funded national broadband plan in e
 | 5 Mature | 1 |
 | 4 Operating | 2 |
 | 3 Established | 32 |
-| 2 Nascent | 12 |
+| 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 6 |
+| No evidence | 5 |
 
 ## Countries
 
@@ -330,6 +330,12 @@ Senegal's ministry presented guidelines for a national broadband plan in 2017; n
 
 - A ministry slide deck presents the guidelines of the Plan national haut/très haut débit, tied to Sénégal Numérique 2025, with objectives, an infrastructure diagnosis and proposed investments; it does not state that the plan was adopted, and its year 2017 is the published field, inferred ([source, 2017](https://www.itu.int/dms_pub/itu-d/oth/07/0d/D070D0000040001PDFE.pdf)).
 
+### Togo: 2 Nascent
+
+Togo Digital 2025 set fibre and 4G targets and its period has ended; no successor plan is on record.
+
+- The government told the UN E-Government Survey (2026) that the Togo Digital 2025 Strategy sets out to extend the fibre network to 350,000 households, businesses, schools, health centres and government agencies and to make 4G available everywhere; the strategy's period, as its name gives it, ran to 2025, and the answer names no successor ([source, 2025](https://ekap.desa.un.org/DataCenter/Countries)).
+
 ### Eritrea: Unplaced
 
 A 2019 listing shows no national broadband plan; nothing newer is known, so no stage is set.
@@ -361,12 +367,6 @@ Nothing found names a national broadband plan or says there is none, so no stage
 Not established: Nothing found names a national broadband plan, or says there is none.
 
 ### Sudan: No evidence
-
-Nothing found names a national broadband plan or says there is none, so no stage is set.
-
-Not established: Nothing found names a national broadband plan, or says there is none.
-
-### Togo: No evidence
 
 Nothing found names a national broadband plan or says there is none, so no stage is set.
 
