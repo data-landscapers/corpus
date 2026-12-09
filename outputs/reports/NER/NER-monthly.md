@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: NER
-ledger_rows: 16
+ledger_rows: 18
 not_held: 1
-record: 925f0b20bf97
+record: 37d271e96750
 ---
 
 # News, Nov – Dec 2026
@@ -155,8 +155,48 @@ Summarised under [Data protection](#data-protection).
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Niger Telecoms turnaround plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté numérique et modernisation des télécoms : Le Ministre Hamani Kargné en visite d’inspection au siège et dans les installations techniques de Niger Télécoms](https://mcnti.gouv.ne/souverainete-numerique-et-modernisation-des-telecoms-le-ministre-hamani-kargne-en-visite-dinspection-au-siege-et-dans-les-installations-techniques-de-niger-telecoms/)** — Ministère de la Communication et des Nouvelles Technologies de l'Information (Niger), 3 December 2026
+
+Ministry visit, 3 December 2026; five priorities for the state operator, from core-network upgrade to data sovereignty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Niger Weighs Revival of State Telecom Operator That Has Lost Over a Quarter of Mobile Customers](https://www.ecofinagency.com/news-digital/0712-61550-niger-weighs-revival-of-state-telecom-operator-that-has-lost-over-a-quarter-of-mobile-customers)** — Ecofin Agency, 7 December 2026
+
+State operator down to 5% of mobile, 3% of mobile internet (2025); turnaround plan ordered; Zamani merger stalled.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Sahara fibre link with Chad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optique au Tchad : Face aux limites de qualité de service chez Camtel, N’Djamena se tourne vers le Niger](https://leconomie.info/article/fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-ndjamena-se-tourne-vers-le-niger)** — L’Economie, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+559 km DTS leg as a route around Cameroon transit; works ran from May 2023; six provinces still unconnected.
+
+</div>
+
+</div>
 
 ### Cybersecurity
 
