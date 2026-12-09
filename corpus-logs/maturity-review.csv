@@ -64,7 +64,7 @@ idcoverage,coverage,dpi.id--registration-of-entire-population,2026-11-06,52,63,8
 idfrombirth,frombirth,dpi.id--digital-id-from-birth,2026-11-07,12,63,76,,0
 idmaintenance,maintenance,dpi.id--national-maintenance-of-id-and-credentials-systems,2026-11-07,12,63,123,,0
 idregisters,registers,dpi.id--use-by-other-systems,2026-11-07,12,63,108,,0
-idrobustness,robustness,dpi.id--robustness-of-system,2026-11-08,18,66.6,108,,4
+idrobustness,robustness,dpi.id--robustness-of-system,2026-12-09,11,84.2,102,95,0
 idverification,use,dpi.exchange--use-of-digital-id-in-other-systems,2026-11-08,18,66.6,93,,0
 internationalbandwidth,routes,infra.connect--international-internet-bandwidth,2026-11-09,16,68,168,85,0
 internationalstandards,international,gov.standards--adoption-of-international-standards,2026-11-09,16,68,52,93,0

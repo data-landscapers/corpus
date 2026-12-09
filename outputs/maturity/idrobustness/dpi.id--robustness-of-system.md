@@ -1,6 +1,6 @@
 # Robustness of system: robustness of system
 
-*As at 2026-11-08.*
+*As at 2026-12-09.*
 
 ## The norm
 
@@ -13,7 +13,7 @@ The African Union's interoperability framework asks that a national ID system ha
 | 1 Absent | A source from the past three years says there is no national ID system, or only a paper one with no unique number. |
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
-| 4 Biometric checks | Yes to 3 |
+| 4 Biometric checks | Yes to 3, and a law in force sets up the ID |
 | 5 Certified | Yes to 4 and 5 |
 
 ## Countries by stage
@@ -21,8 +21,8 @@ The African Union's interoperability framework asks that a national ID system ha
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 13 |
-| 3 Established | 39 |
+| 4 Operating | 12 |
+| 3 Established | 40 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -72,13 +72,6 @@ The national ID system checked people by biometrics in 2026; no certification or
 
 - The government says the system combines a national identity register with biometric technology to reduce duplicate identities and fraud ([source, 2026-08-28](https://foroyaa.net/gambians-welcome-biometric-id-rollout/)).
 - The Gambia began issuing ID cards following biometric deduplication by Innovatrics, through a 2009 partnership with Pristine Consulting, per Biometric Update ([source, 2009](https://www.biometricupdate.com/202409/details-of-the-gambias-national-id-card-contract-plan-emerge)).
-
-### Guinea-Bissau: 4 Operating
-
-The national ID system checked people by biometrics in 2024; no certification or audit is known.
-
-- Semlex says the identity card system is based on biometric enrolment and a deduplication system that assigns a unique identity number ([source, 2024-07-01](https://www.semlex.com/en/2024/07/01/nouveau-centre-denrolement-a-bissau/)).
-- Semlex says Guinea-Bissau's identity card system issues a unique identity number to each citizen through biometric enrolment, with cards delivered in 48 hours in the capital and 7 days elsewhere ([source, 2024-07-01](https://www.semlex.com/en/2024/07/01/nouveau-centre-denrolement-a-bissau/)).
 
 ### Nigeria: 4 Operating
 
@@ -232,6 +225,13 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 
 - Enrolment centres of the biometric civil status reform are operating in Guinea, with MGG as the state's technical partner, and users are being enrolled for biometric documents, which the authorities announced as free, per MGG ([source, 2026-07](https://www.infosbruts.com/etat-civil-biometrique-en-guinee-mgg-denonce-des-pratiques-de-racket-et-appelle-a-une-reaction-des-autorites/)).
 - ID Tech Wire reports that biometric national ID card enrolment, free for first-time applicants aged 16 and over, began in Sanoyah commune on MOSIP and TECH5 infrastructure ([source, 2026-03-02](https://idtechwire.com/guinea-launches-biometric-birth-certificates-in-sanoyah-in-civil-registry-modernization-push)).
+
+### Guinea-Bissau: 3 Established
+
+The national ID system checked people by biometrics in 2024, but no law in force for it is found.
+
+- Semlex says the identity card system is based on biometric enrolment and a deduplication system that assigns a unique identity number ([source, 2024-07-01](https://www.semlex.com/en/2024/07/01/nouveau-centre-denrolement-a-bissau/)).
+- Semlex says Guinea-Bissau's identity card system issues a unique identity number to each citizen through biometric enrolment, with cards delivered in 48 hours in the capital and 7 days elsewhere ([source, 2024-07-01](https://www.semlex.com/en/2024/07/01/nouveau-centre-denrolement-a-bissau/)).
 
 ### Kenya: 3 Established
 

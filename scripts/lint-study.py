@@ -253,10 +253,6 @@ LADDER_HELD = {
     ("interoperabilitylaw", "GIN"): "a law for one sector places nothing (rebuild of 2026-11-10)",
     ("interoperabilitylaw", "MUS"): "a law for one sector places nothing (rebuild of 2026-11-10)",
     ("paymentslaw", "SOM"): "message 35: a provider licensing regime answers question 3",
-    ("idrobustness", "COG"): "Bill, message 198: stage 4 needs a law in force for the ID",
-    ("idrobustness", "KEN"): "Bill, message 198: stage 4 needs a law in force for the ID",
-    ("idrobustness", "MDG"): "Bill, message 198: stage 4 needs a law in force for the ID",
-    ("idrobustness", "NER"): "Bill, message 198: stage 4 needs a law in force for the ID",
 }
 
 

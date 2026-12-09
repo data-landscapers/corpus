@@ -91,10 +91,10 @@
     "A source from the past three years says there is no national ID system, or only a paper one with no unique number.",
     "A national ID system is procured, being built or piloted, or is ready and waiting on its law.",
     "The national ID system is in service, issuing each person a unique number or credential.",
-    "The system checks fingerprints, face or iris to stop one person enrolling twice.",
+    "The system checks fingerprints, face or iris to stop one person enrolling twice, and a law in force sets up the ID.",
     "A source from the past three years reports a security certification, a published audit or a level of assurance set for the system, and the ID is held by all or nearly all the population."
    ],
-   "criteria_of": "80f7341e3d36"
+   "criteria_of": "4b01f768ab04"
   }
  ],
  "classes": [
@@ -145,9 +145,10 @@
   }
  ],
  "flags": [],
- "searched": "2026-11-08",
+ "searched": "2026-12-09",
+ "ladder_rewritten": "2026-12-09",
  "ladder": {
   "counter": "own",
-  "why": "A bespoke rule in scripts/study-ladder-idrobustness.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
+  "why": "Stays code (R172): question 5 is named by row and rung 4 reads the identity law study's stage, neither of which the question-and-aspect form holds."
  }
 }

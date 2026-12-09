@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "robustness",
-      "stage": "4",
+      "stage": "3",
       "system": "inservice",
       "biometric": "checked",
       "assurance": "",
       "cap": "",
       "flags": "",
       "stage_sources": "GNB-007;GNB-006",
-      "gaps": "No source found since October 2023 reports a certification, audit or assurance level for the system.",
-      "note": "Stage 4: in July 2024 Semlex said the identity card system assigns each citizen a unique number through biometric enrolment and a deduplication system. No certification, audit or assurance level is held, so stage 5 is not met.",
-      "as_at": "2026-11-08"
+      "gaps": "No law in force is found that sets up the national ID system.",
+      "note": "Stage 3: the identity card system deduplicates biometric enrolment (Semlex, July 2024), but no law in force for the ID is found, so stage 4 is not met (message 198).",
+      "as_at": "2026-12-09"
     }
   ]
 }

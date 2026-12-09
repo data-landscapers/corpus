@@ -105,3 +105,57 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-01,KEN,dpi.id--robustness-of-system,ruling,4,3,KEN-019;KEN-017;KEN-005,Bill's ruling 198: legislation is essential to be robust; no law in force for the ID
 2026-12-01,MDG,dpi.id--robustness-of-system,ruling,4,3,MDG-008;MDG-015,Bill's ruling 198: legislation is essential to be robust; no law in force for the ID
 2026-12-01,NER,dpi.id--robustness-of-system,ruling,4,3,NER-025;NER-002,Bill's ruling 198: legislation is essential to be robust; no law in force for the ID
+2026-12-09,AGO,dpi.id--robustness-of-system,ladder,3,3,AGO-004;AGO-010,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,BDI,dpi.id--robustness-of-system,ladder,2,2,BDI-002;BDI-007;BDI-001,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 2.
+2026-12-09,BEN,dpi.id--robustness-of-system,ladder,3,3,BEN-002;BEN-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,BFA,dpi.id--robustness-of-system,ladder,4,4,BFA-003;BFA-005;BFA-006,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,BWA,dpi.id--robustness-of-system,ladder,3,3,BWA-008;BWA-001,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,CAF,dpi.id--robustness-of-system,ladder,3,3,CAF-001;CAF-004,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,CIV,dpi.id--robustness-of-system,ladder,3,3,CIV-003;CIV-004,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,CMR,dpi.id--robustness-of-system,ladder,3,3,CMR-001;CMR-005,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,COD,dpi.id--robustness-of-system,ladder,2,2,COD-012;COD-005;COD-010;COD-004,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 2.
+2026-12-09,COG,dpi.id--robustness-of-system,ladder,3,3,COG-006;COG-005,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,COM,dpi.id--robustness-of-system,ladder,3,3,COM-001;COM-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,CPV,dpi.id--robustness-of-system,ladder,3,3,CPV-001;CPV-005,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,DJI,dpi.id--robustness-of-system,ladder,4,4,DJI-002,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,DZA,dpi.id--robustness-of-system,ladder,4,4,DZA-012;DZA-010,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,EGY,dpi.id--robustness-of-system,ladder,3,3,EGY-003;EGY-002,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,ERI,dpi.id--robustness-of-system,ladder,3,3,ERI-005;ERI-002;ERI-004,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,ETH,dpi.id--robustness-of-system,ladder,4,4,ETH-030;ETH-029,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,GAB,dpi.id--robustness-of-system,ladder,3,3,GAB-001;GAB-002,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,GHA,dpi.id--robustness-of-system,ladder,3,3,GHA-004;GHA-007,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,GIN,dpi.id--robustness-of-system,ladder,3,3,GIN-001;GIN-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,GMB,dpi.id--robustness-of-system,ladder,4,4,GMB-010;GMB-018,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,GNB,dpi.id--robustness-of-system,ladder,4,3,GNB-007;GNB-006,"Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). No law for the ID is found, so 4 to 3."
+2026-12-09,GNQ,dpi.id--robustness-of-system,ladder,3,3,GNQ-001,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,KEN,dpi.id--robustness-of-system,ladder,3,3,KEN-019;KEN-017;KEN-005,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,LBR,dpi.id--robustness-of-system,ladder,3,3,LBR-029;LBR-008;LBR-005,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,LBY,dpi.id--robustness-of-system,ladder,3,3,LBY-010;LBY-012;LBY-006,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,LSO,dpi.id--robustness-of-system,ladder,3,3,LSO-010;LSO-009,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,MAR,dpi.id--robustness-of-system,ladder,3,3,MAR-014;MAR-004,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,MDG,dpi.id--robustness-of-system,ladder,3,3,MDG-008;MDG-015,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,MLI,dpi.id--robustness-of-system,ladder,3,3,MLI-001;MLI-002,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,MOZ,dpi.id--robustness-of-system,ladder,3,3,MOZ-004;MOZ-001,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,MRT,dpi.id--robustness-of-system,ladder,3,3,MRT-001;MRT-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,MUS,dpi.id--robustness-of-system,ladder,3,3,MUS-005;MUS-004,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,MWI,dpi.id--robustness-of-system,ladder,3,3,MWI-003;MWI-004,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,NAM,dpi.id--robustness-of-system,ladder,3,3,NAM-004;NAM-006,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,NER,dpi.id--robustness-of-system,ladder,3,3,NER-025;NER-002,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,NGA,dpi.id--robustness-of-system,ladder,4,4,NGA-023;NGA-037;NGA-022,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,RWA,dpi.id--robustness-of-system,ladder,3,3,RWA-008;RWA-009,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,SDN,dpi.id--robustness-of-system,ladder,3,3,SDN-012;SDN-015;SDN-006,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,SEN,dpi.id--robustness-of-system,ladder,3,3,SEN-001;SEN-006,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,SLE,dpi.id--robustness-of-system,ladder,3,3,SLE-001;SLE-018,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,SOM,dpi.id--robustness-of-system,ladder,4,4,SOM-010;SOM-015,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,SSD,dpi.id--robustness-of-system,ladder,3,3,SSD-002;SSD-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,STP,dpi.id--robustness-of-system,ladder,3,3,STP-004;STP-005,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,SWZ,dpi.id--robustness-of-system,ladder,3,3,SWZ-002;SWZ-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,SYC,dpi.id--robustness-of-system,ladder,3,3,SYC-008;SYC-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,TCD,dpi.id--robustness-of-system,ladder,4,4,TCD-004;TCD-007;TCD-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,TGO,dpi.id--robustness-of-system,ladder,4,4,TGO-012;TGO-011,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,TUN,dpi.id--robustness-of-system,ladder,3,3,TUN-003;TUN-006,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,TZA,dpi.id--robustness-of-system,ladder,4,4,TZA-002,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,UGA,dpi.id--robustness-of-system,ladder,4,4,UGA-006,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,ZAF,dpi.id--robustness-of-system,ladder,4,4,ZAF-004;ZAF-028,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
+2026-12-09,ZMB,dpi.id--robustness-of-system,ladder,3,3,ZMB-004;ZMB-010,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-09,ZWE,dpi.id--robustness-of-system,ladder,3,3,ZWE-002;ZWE-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.

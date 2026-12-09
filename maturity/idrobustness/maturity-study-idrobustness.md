@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-idrobustness.md — the national ID system and how sound it is, in five questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-12-09
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -43,13 +43,13 @@ Asked in order. Each is answered with a date and a link.
 | 1 Absent | A source from the past three years says there is no national ID system, or only a paper one with no unique number. |
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
-| 4 Biometric checks | Yes to 3 |
+| 4 Biometric checks | Yes to 3, and a law in force sets up the ID |
 | 5 Certified | Yes to 4 and 5 |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **Settled as worded** *(Bill, 2026-10-23)*: a minister's statement that an audit was done is not a published audit, so it is no yes to question 4. `study.json` holds this as three aspects: `system` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `biometric` (`checked`) for 3 and `assurance` (`certified`) for 4.
 
 - **Rung 5 needs the whole population** *(Bill, 2026-11-09, message 108)*: the certified or audited ID must also be issued to all or nearly all the population, which question 5 asks. A count with no share, a share of enrolments, a target or a right to enrol does not answer it, and nor does a credential launched or in trials; question 5 is read from the text of the `system` facts and has no aspect of its own. So a level of assurance set for a digital-ID layer counts only where that layer itself reaches the whole population, and a yes to 4 without a yes to 5 answers no earlier question: Libya and Sudan fall to 3, and Nigeria, 121 million numbers issued with no share stated, to 4.
-- **Stage 4 needs a law in force for the ID** *(Bill, 2026-12-01, message 198: legislation is essential to be robust)*: where the identity law study (`digitalidlaw`) stands below 3, a system with biometric checks stays at 3. Congo, Kenya, Madagascar and Niger fall to 3; their cells are held by hand in `lint-study.py`'s `LADDER_HELD`.
+- **Stage 4 needs a law in force for the ID** *(Bill, 2026-12-01, message 198: legislation is essential to be robust)*. It is a yes where the identity law study (`digitalidlaw`) stands at 3 or higher, read from its `assessment.csv`. A bill, a draft, a decree or order alone, a law not shown promulgated, or no law found is a no, and a system with biometric checks then stays at 3. Rung 5 needs rung 4, so it needs the law too. *(Worded into the rung at the rewrite of 2026-12-09; the ruling is unchanged.)*
 
 ## 4. The norm
 
@@ -71,6 +71,8 @@ The African Union's interoperability framework asks that a national ID system ha
 - [x] **D1. Read**, 2026-10-16: the batch's shared calls and this study's own, Sonnet drafters; 468 facts after the parent's corrections (`corrections.csv`).
 - [x] **D2. Staged** as at 2026-09-30: 2 at 5, 10 at 4, 39 at 3, 2 at 2; unplaced 0, no evidence 1. Every cell is a first pass; no second drafter.
 - [x] **D3. Written, rendered and linted**, by `study-first-write.py`; on the soft-launch map. Reported to Bill.
+
+**Ladder rewritten** 2026-12-09 (R185, four rulings): rung 4 now words message 198; Guinea-Bissau, with no law found, 4 to 3; agreement 19 of 20.
 
 **Decided in the run**: Removed: Mauritius's rule requiring an audit every three years, which is not an audit on record.
 
