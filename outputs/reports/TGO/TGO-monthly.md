@@ -3,9 +3,9 @@ title: Togo — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: TGO
-ledger_rows: 34
+ledger_rows: 36
 not_held: 14
-record: 034c30abff76
+record: c73a227543c1
 ---
 
 # News, Nov – Dec 2026
@@ -190,6 +190,28 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and broadband subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatoire du marché des communications électroniques, tableau de bord au 3eme trimestre 2026](https://arcep.tg/wp-content/uploads/2026/12/Obs-marches_T3-2026.pdf)** — ARCEP Togo, 7 December 2026
+
+Regulator's Q3 2026 dashboard: 10.8m mobile lines (121.9%), 5.89m mobile broadband, mobile revenue FCFA 53.3bn.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Narrows Gap With Canalbox in Fiber Broadband Market](https://www.togofirst.com/en/telecom/0812-20892-yas-narrows-gap-with-canalbox-in-fiber-broadband-market)** — Togo First, 8 December 2026
+
+ARCEP Q3 2026: Canalbox 86,052 vs Yas 65,545 (57/43); +14.2% year on year; 7.86% household penetration.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -353,6 +375,20 @@ BCEAO said on 5 November 2026 that its PI-SPI instant payment platform had proce
 **[Catherine Savery (DG de Mixx Togo) : « Dans cinq ans, Mixx sera une super-app, la référence des services financiers au Togo »](https://www.togofirst.com/fr/finance/0911-20585-catherine-savery-dg-de-mixx-togo-dans-cinq-ans-mixx-sera-une-super-app-la-reference-des-services-financiers-au-togo)** — Togo First, 9 November 2026
 
 Mixx Togo had 3.12 million accounts at the end of June 2026, 56% of the mobile money market. Since 2 November 2026 interoperable transfers in Togo run through the BCEAO's PI-SPI. They are free to senders up to CFAF 8,000 a day. Mixx is now a licensed e-money issuer.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money subscribers and transaction value</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Observatoire du marché des communications électroniques, tableau de bord au 3eme trimestre 2026](https://arcep.tg/wp-content/uploads/2026/12/Obs-marches_T3-2026.pdf)** — ARCEP Togo, 7 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
