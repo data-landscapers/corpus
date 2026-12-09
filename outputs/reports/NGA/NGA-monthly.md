@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-09
 period: 2026-11-01 to 2026-12-09
 place: NGA
-ledger_rows: 136
+ledger_rows: 141
 not_held: 8
-record: b372d33a69fd
+record: 01072623d454
 ---
 
 # News, Nov – Dec 2026
@@ -256,6 +256,22 @@ ThisDay reports that journalist Daniel Ojukwu collapsed at his arraignment in Ab
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Court Admits Investigative Journalists, Ojukwu, Soyombo to N10m Bail Each](https://www.thisdaylive.com/2026/12/09/court-admits-investigative-journalists-ojukwu-soyombo-to-n10m-bail-each/)** — ThisDay, 9 December 2026
+
+N10m bail each with a gag on press briefings and posts; AGF seeks talks; trial resumes 23 Feb 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Erisco Foods: Court adjourns cybercrime case against critic for judgment](https://www.vanguardngr.com/2026/12/erisco-foods-court-adjourns-cybercrime-case-against-critic-for-judgment/)** — Vanguard, 9 December 2026
+
+Judgment set for 22 Jan 2027; charged May 2024 over a Facebook review of tomato paste; no-case plea dismissed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -363,6 +379,20 @@ The Nigeria Data Protection Commission held a Regulatory Sandbox Co-Creation Wor
 **[French Embassy backs NDPC regulatory sandbox to drive responsible digital innovation in Nigeria](https://businessday.ng/bd-weekender/article/french-embassy-backs-ndpc-regulatory-sandbox-to-drive-responsible-digital-innovation-in-nigeria/)** — BusinessDay NG, 5 December 2026
 
 The French Embassy and the Nigeria Data Protection Commission held a workshop in Lagos on 30 November 2026 to design a data protection regulatory sandbox. An Expertise France specialist led it, drawing on European Union and CNIL practice.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United States-Nigeria health Data Sharing Agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+12 of 17 AFGHS data-sharing deals give the US access to privileged health systems; five allow individual records.
 
 </div>
 
@@ -481,6 +511,14 @@ Nigeria's Communications Commission urged buyers to check a phone on its Device 
 **[Nigeria’s new phone checker flags 1.75 million fake devices](https://techcabal.com/2026/11/30/phone-checker-flags-1-75m-fake-devices/)** — TechCabal, 30 November 2026
 
 Nigeria's NCC Device Checker has flagged about 1.75 million fake or cloned phones since going live on 7 October 2026, the regulator said on 27 November 2026. It is a national IMEI database checked against GSMA records. It targets counterfeit, illegally imported and stolen handsets.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why NCC’s Device Checker could make life difficult for phone thieves, fake phone dealers](https://www.vanguardngr.com/2026/12/why-nccs-device-checker-could-make-life-difficult-for-phone-thieves-fake-phone-dealers/)** — Vanguard, 9 December 2026
+
+3.5m device-SIM connections restricted 1-24 Nov 2026; 149 of 874 onboarded importers licensed; 'not surveillance'.
 
 </div>
 
@@ -872,6 +910,14 @@ The African Development Bank is recruiting a junior consultant in Abidjan to coo
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[FG begins South-West rollout of 90,000km fibre optic project](https://punchng.com/fg-begins-south-west-rollout-of-90000km-fibre-optic-project/)** — Punch, 9 December 2026
+
+Southwest-zone groundbreaking at Odeda, Ogun State; route towards Dugbe, Ibadan, linking Abeokuta and Lagos.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1094,6 +1140,20 @@ Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos Smart Health Information Platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos deploys AI, digital health records to track disease and workplace hazards](https://www.vanguardngr.com/2026/12/lagos-deploys-ai-digital-health-records-to-track-disease-and-workplace-hazards/)** — Vanguard, 8 December 2026
+
+Smart Health Information Platform near fifth year, almost half of public facilities digitised; AI for workplace health.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1119,6 +1179,14 @@ NIMC's Identity Crime Enforcement Unit arrested suspected illegal NIN enrolment 
 **[Nigeria sets December 31 deadline for airlines to adopt V-Pass biometric checks](https://www.biometricupdate.com/202611/nigeria-sets-december-31-deadline-for-airlines-to-adopt-v-pass-biometric-checks)** — Biometric Update, 17 November 2026
 
 Nigeria's aviation ministry unveiled the V-Pass facial-verification system, linked to the national identity number, for domestic flights in Lagos on 16 November 2026. Airlines have until 31 December 2026 to integrate it. Verxid delivers it under a concession with FAAN, starting at the Lagos and Abuja domestic terminals. From 1 January 2027, passengers without a valid number are to be denied boarding.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
+
+NITDA DG Inuwa: FAAN never sought mandatory IT clearance; letter to follow before NIN boarding rule of 1 Jan 2027.
 
 </div>
 
@@ -1620,6 +1688,34 @@ Nigeria's agriculture minister inaugurated a joint technical committee on digita
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hybrid Digital Health Information System in Ondo primary health centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Solar-Powered Digital Health System Transforms Patient Record Management in 50 Health Centre in Ondo](https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/)** — ThisDay, 9 December 2026
+
+Hy-DHIS tablets in Akure North, Akoko North-East, Owo; 1,930 patients, 2,763 records; SEforALL-funded, MoH-endorsed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Blood Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond the Gift of Blood: How NBSA Is Building a Digitally Connected and Sustainable Blood Transfusion System in Nigeria](https://www.thisdaylive.com/2026/12/09/beyond-the-gift-of-blood-how-nbsa-is-building-a-digitally-connected-and-sustainable-blood-transfusion-system-in-nigeria/)** — ThisDay, 9 December 2026
+
+National Blood Management System live since June 2026 with Galaxy Backbone; 371,827 units collected in 2024.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1743,6 +1839,20 @@ Nigeria's National Information Technology Development Agency has introduced an a
 **[Plateau killings expose eight-month delay in Tinubu’s 5,000 AI camera promise](https://businessday.ng/technology/article/plateau-killings-expose-eight-month-delay-in-tinubus-5000-ai-camera-promise/)** — BusinessDay (Nigeria), 7 December 2026
 
 Communications minister Bosun Tijani said on 6 December 2026 that procurement of AI-enabled surveillance cameras for Plateau State was at its final stage, with funding available. The President ordered more than 5,000 cameras on 2 April. Tijani said implementation was planned to start before the end of 2026, but disclosed no cost or contractors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CBN Service Suite</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN rolls out digital service platform for 57 govt agencies](https://punchng.com/cbn-rolls-out-digital-service-platform-for-57-govt-agencies/)** — The Punch, 9 December 2026
+
+57 high-volume MDAs onboarded 8 Dec 2026; 29,482 bank requests handled since March; MDA 360 mandate platform to follow.
 
 </div>
 
