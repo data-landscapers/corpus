@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: CIV
-ledger_rows: 47
+ledger_rows: 49
 not_held: 9
-record: a6f4a7d8e58b
+record: 930132b5afdf
 ---
 
 # News, Nov – Dec 2026
@@ -161,6 +161,20 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 **[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidency of the African media regulators' network (RIARC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[12ᵉ CIRCAF : Pascal Brou AKA passe le flambeau du RIARC à Halimé Assadya Ali](https://news.abidjan.net/articles/750316/12-circaf-pascal-brou-aka-passe-le-flambeau-du-riarc-a-halime-assadya-ali)** — Abidjan.net, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Adopted recommendations: African-language moderation, minors' protection, platform transparency, AI framing.
 
 </div>
 
@@ -777,6 +791,20 @@ Côte d'Ivoire opened a Digital Farmer School at the INP-HB technopole in Yamous
 **[PJGouv 2026–2030 : Numérique, transports, entrepreneuriat… Les grands chantiers de l’emploi des jeunes dévoilés](https://www.lemeridien.ci/pjgouv-2026-2030-numerique-transports-entrepreneuriat-les-grands-chantiers-de-lemploi-des-jeunes-devoiles/)** — Le Méridien, 1 December 2026
 
 Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap of 18 projects, reported on 1 December 2026. It includes 16 innovation centres with start-up clinics and training in AI and cybersecurity. The target is 1,000 digital projects in 2027-2029, yielding about 500 firms still active at end-2031 and 4,000 jobs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI training for Court of Audit magistrates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cour des comptes : 56 magistrats formés à l’intelligence artificielle pour moderniser le contrôle des finances publiques](https://www.akwabanews.ci/economie/cour-des-comptes-56-magistrats-formes-a-lintelligence-artificielle-pour-moderniser-le-controle-des-finances-publiques/)** — AkwabaNews, 7 December 2026
+
+56 magistrates, 7-11 December 2026, Yamoussoukro; specialised audit sessions from 2027; internal AI-use rules urged.
 
 </div>
 
