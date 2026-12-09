@@ -1,12 +1,12 @@
 ---
 title: Sierra Leone: status report
-compiled: 2026-12-07
+compiled: 2026-12-09
 place: SLE
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 10
-sources_cited: 259
+sources_cited: 260
 sections_written: 39
 not_established: 2
 acquire_lines: 48
@@ -214,7 +214,7 @@ Civil registration is the country's strongest public administration measure in t
 ### Sectoral management information systems
 <!-- dpi.mis -->
 
-[In mid-2025 more than 1,500 health facilities filed weekly disease-surveillance reports through the DHIS2-based eIDSR system, at submission rates around 85%](https://www.afro.who.int/countries/sierra-leone/news/sierra-leone-sustains-digital-health-gains-through-nationwide-health-facility-device-troubleshooting). [Rural primary healthcare units record the care itself on paper](https://www.afro.who.int/countries/sierra-leone/news/sierra-leone-sustains-digital-health-gains-through-nationwide-health-facility-device-troubleshooting). [The Digital Health Roadmap 2024-2026 records electronic medical records only in isolated donor-supported pilots in a few districts](https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf). [It and the National Health Compact set extension to all facilities as a 2030 target](https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf). [A National Health Information Hub was launched in January 2026](https://sierraloaded.sl/health/npha-advances-digital-mortality-system/). [In December 2025 the World Bank recorded that systems handling sensitive data such as child protection are not linked to the national ID and still rely on paper](https://blogs.worldbank.org/en/africacan/unlocking-opportunity-how-digital-id-can-transform-lives-in-sierra-leone).
+[In mid-2025 more than 1,500 health facilities filed weekly disease-surveillance reports through the DHIS2-based eIDSR system, at submission rates around 85%](https://www.afro.who.int/countries/sierra-leone/news/sierra-leone-sustains-digital-health-gains-through-nationwide-health-facility-device-troubleshooting). [Rural primary healthcare units record the care itself on paper](https://www.afro.who.int/countries/sierra-leone/news/sierra-leone-sustains-digital-health-gains-through-nationwide-health-facility-device-troubleshooting). [The Digital Health Roadmap 2024-2026 records electronic medical records only in isolated donor-supported pilots in a few districts](https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf). [It and the National Health Compact set extension to all facilities as a 2030 target](https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf). [A National Health Information Hub was launched in January 2026](https://sierraloaded.sl/health/npha-advances-digital-mortality-system/). [On 7 December 2026 the Allied Health Professions Council launched a mandatory online platform to register, license and verify practitioners](https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/). [In December 2025 the World Bank recorded that systems handling sensitive data such as child protection are not linked to the national ID and still rely on paper](https://blogs.worldbank.org/en/africacan/unlocking-opportunity-how-digital-id-can-transform-lives-in-sierra-leone).
 
 [The 2022 Annual School Census report records rural primary schools keeping attendance and enrolment on paper, digitised afterwards by visiting enumerators](https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf). [In November 2026 the EU committed EUR 2 million over two years, through WFP, to monitoring data for the national school feeding programme](https://www.wfp.org/news/eu-and-wfp-support-strengthened-data-systems-sierra-leones-school-feeding-programme). [The local education management system LoMEMIS is among the systems awaiting a service bus that does not yet exist](https://wbgeprocure-rfxnow.worldbank.org/rfxnow/waffle/upload/advertisementAttachment/603116/file.html). [The Integrated Tax Administration System is deployed nationwide as the taxpayer register](https://portal.nra.gov.sl/).
 
