@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: COD
-ledger_rows: 41
+ledger_rows: 43
 not_held: 6
-record: babe8fdc988b
+record: ddf223be757b
 ---
 
 # News, Nov – Dec 2026
@@ -630,6 +630,20 @@ On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi rider
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kinshasa electronic payment counters for city taxes and fees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kinshasa : le gouvernement provincial instaure le paiement électronique des impôts et taxes](https://7sur7.cd/2026/12/08/kinshasa-le-gouvernement-provincial-instaure-le-paiement-electronique-des-impots-et)** — 7sur7.cd, 8 December 2026
+
+Mobile money and cards at counters in 24 communes; e-receipt equal to paper under provincial edict 005.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -754,6 +768,8 @@ The Kadea training programme reported on 9 November 2026 that 19,073 Congolese w
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -783,6 +799,22 @@ Expertise France opened recruitment on 30 November 2026 for a transport data ana
 **[Données Ouvertes — Émissions GES de la RDC | MNV RDC](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)** — Ministère de l'Environnement et Développement durable, République démocratique du Congo, 1 November 2026
 
 The Democratic Republic of the Congo's environment ministry runs an open data page for its greenhouse gas inventory. The data covers 2000-2016, under a CC-BY 4.0 licence. It is offered as CSV and through a REST API that needs no key. It holds 1,027 records across 26 provinces, with the NDC 3.0 series.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CropScope satellite crop monitoring and E-Voucher input distribution (FAO, Kwamouth)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Agriculture : lancement d’un atelier consacré aux outils numériques développés par une entreprise nipponne](https://acp.cd/economie/agriculture-lancement-dun-atelier-consacre-aux-outils-numeriques-developpes-par-une-entreprise-nipponne/)** — ACP, 1 December 2026
+
+FAO and Japan launch NEC CropScope satellite monitoring and E-Voucher training; 200 households in Kwamouth.
 
 </div>
 
