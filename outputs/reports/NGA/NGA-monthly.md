@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-09
+period: 2026-11-01 to 2026-12-09
 place: NGA
-ledger_rows: 130
+ledger_rows: 136
 not_held: 8
-record: f60d6feae982
+record: 5a0ff06c8659
 ---
 
 # News, Nov – Dec 2026
@@ -536,6 +536,20 @@ ThisDay reports that the Nigerian Communications Commission has published busine
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigerian Design System (national web design standards)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG Launches Nigerian Design System to Make Government Digital Services Simpler and More Consistent](https://fmcide.gov.ng/fg-launches-nigerian-design-system-to-make-government-digital-services-simpler-and-more-consistent/)** — Federal Ministry of Communications, Innovation and Digital Economy, 7 December 2026
+
+Abuja launch 7 Dec 2026; Government Web Quality Index, AI site directory, WordPress and React starter kits.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -575,6 +589,36 @@ The Nigeria AI Governance Forum launched at Abuja Tech Week on 24 November 2026.
 **[Home-grown Technology is Key to Building Trust in AI-Driven Future, NITDA Tells Stakeholders](https://nitda.gov.ng/home-grown-technology-is-key-to-building-trust-in-ai-driven-future-nitda-tells-stakeholders/10009/)** — National Information Technology Development Agency (NITDA), 3 December 2026
 
 At the opening of the Nigeria Internet Governance Forum 2026 in Abuja, the NITDA director general, Kashifu Inuwa Abdullahi, called for investment in indigenous technology and responsible innovation. His goodwill message, read by an agency director, said public trust in an AI-driven future depends on both. The forum's theme was trust in the age of intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ebonyi State police petition against eight social-media critics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ebonyi Govt Petitions Police To Arrest Eight Citizens Over Criticism, Social Media Posts Against Governor Nwifuru](https://saharareporters.com/2026/12/07/ebonyi-govt-petitions-police-arrest-eight-citizens-over-criticism-social-media-posts)** — Sahara Reporters, 7 December 2026
+
+Ebonyi State's government asked police to arrest and prosecute eight named people, among others, over criticism of the governor and other officials, largely on Facebook. The petition, dated 10 September 2026 and reported on 7 December, cites the amended Cybercrimes Act and the Criminal Code. Former human rights commission chairman Chidi Odinkalu criticised it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SERAP gives Ebonyi governor 48 hours to withdraw petition against eight citizens over social media posts](https://serap-nigeria.org/serap-gives-ebonyi-governor-48-hours-to-withdraw-petition-against-eight-citizens-over-social-media-posts/)** — Socio-Economic Rights and Accountability Project (SERAP), 7 December 2026
+
+Open letter text: cybercrime, defamation and fake-news allegations; sharers and reposters also targeted.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SERAP gives Nwifuru 48 hours to withdraw petition against social media critics](https://www.premiumtimesng.com/news/top-news/930927-serap-gives-nwifuru-48-hours-to-withdraw-petition-against-social-media-critics.html)** — Premium Times, 8 December 2026
+
+Open letter of 7 Dec 2026 on petition against eight critics; AGF and IGP copied; legal action threatened.
 
 </div>
 
@@ -804,6 +848,30 @@ Vice President Kashim Shettima performed the groundbreaking for Project BRIDGE i
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[After Katsina trenches open, Project BRIDGE moves South to Owerri](https://businessday.ng/technology/article/after-katsina-trenches-open-project-bridge-moves-south-to-owerri/)** — BusinessDay, 6 December 2026
+
+Naze ceremony; Imo graduate skills scheme; AfDB $200m, EBRD $100m, EU about €22m; $1.2bn private capital sought.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Project BRIDGE: Abuja joins nationwide rollout of Nigeria's 90,000km fibre network](https://fmcide.gov.ng/project-bridge-abuja-joins-nationwide-rollout-of-nigerias-90000km-fibre-network/)** — Federal Ministry of Communications, Innovation and Digital Economy (Nigeria), 7 December 2026
+
+Dutse-Bwari ceremony 7 Dec 2026; Bauchi next; $1.6bn requirement; 30,000 km fibre held vs 120,000 km needed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EOI - Knowledge Exchange Coordinator (D-VIBE) - PITD](https://www.afdb.org/en/consultants/eoi-knowledge-exchange-coordinator-vibe-pitd-99246)** — African Development Bank, 8 December 2026
+
+MCDF backs BRIDGE PIU capacity building; backbone 35,000 km to 125,000 km; EOI closes 15 Dec 2026.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -865,6 +933,20 @@ Lagos State set a target on 3 December 2026 to double the technology sector's co
 **[NCC scraps 70% spectrum sale tax ahead of year-end deadline, easing path for Mafab-MTN 5G deal](https://businessday.ng/technology/article/ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path-for-mafab-mtn-5g-deal/)** — BusinessDay (Nigeria), 5 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN acquisition of IHS Towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026: The year Africa’s two telecoms giants went shopping](https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026)** — TechCabal, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+IHS Towers buyout, Safaricom control, Maziv fibre, MoMo carve-out: infrastructure and fintech consolidation.
 
 </div>
 
@@ -1640,6 +1722,20 @@ NIMASA said it will introduce the Maritime Electronic Management System. Its con
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Automated .gov.ng domain registration portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA launches automated portal to secure government websites](https://von.gov.ng/nitda-launches-automated-portal-to-secure-government-websites/)** — Voice of Nigeria, 7 December 2026
+
+Stakeholder workshop in Abuja; digitised registration and verification against impersonation sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Plateau State AI surveillance cameras (5,000)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1891,6 +1987,20 @@ Nigeria commissioned the Ambassador Babagana Kingibe Innovation Hub in Maiduguri
 **[Google commits $600,000 to map online risks facing Nigerian teenagers - Businessday NG](https://businessday.ng/technology/article/google-commits-600000-to-map-online-risks-facing-nigerian-teenagers/)** — BusinessDay NG, 11 November 2026
 
 Google.org committed US$600,000 to the TechSocietal Development Foundation for Nigeria's first nationwide study of teenagers' online risks, Businessday reported on 11 November 2026. The sum is US$550,000 in funding and US$50,000 in Ad Grants. The study will survey 2,000 adolescents and train 5,000 teachers, alongside a child online-safety pilot in four states.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PDS-FAST digital skills assessment pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Skills to Opportunity: Aligning Digital Skills Development with Nigeria's Future Workforce](https://www.worldbank.org/en/news/feature/2026/12/08/aligning-digital-skills-nigeria-future-workforce-mastercard-fdn)** — World Bank, 8 December 2026
+
+Edo GenAI tutoring pilot gains; Edo Innovation Hub skills baseline; teacher digital competency framework.
 
 </div>
 
@@ -2255,6 +2365,20 @@ Nigeria's communications regulator lists the licensed ground segment operators f
 **[Internet Service Provider Data](https://www.ncc.gov.ng/market-data-reports/internet-service-provider-data)** — Nigerian Communications Commission, 13 November 2026
 
 Nigeria's communications regulator lists subscribers for each internet service provider. For the second quarter of 2026, Spectranet shows 111,384 and Starlink 98,642. The page also carries third quarter 2026 fibre figures, led by MTN with 242,916.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CropWatch satellite crop monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIGERIA CROPWATCH | JULY–SEPTEMBER 2026](https://www.linkedin.com/posts/esther-shupel-ibrahim-phd-05152b40_nigeria-cropwatch-julyseptember-2026-activity-7527671690990907392-MmWG)** — Esther Shupel Ibrahim (LinkedIn), 15 November 2026
+
+44% rainfall deficit, 1.5°C above 15-year mean; Sahel Savannah rainfall down 73%; humid south 18–27% above average.
 
 </div>
 
