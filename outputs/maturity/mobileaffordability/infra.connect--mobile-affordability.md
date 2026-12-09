@@ -22,8 +22,8 @@ The African Union's Digital Transformation Strategy 2020–2030 asks that access
 |---|---|
 | 5 Mature | 3 |
 | 4 Operating | 10 |
-| 3 Established | 16 |
-| 2 Nascent | 14 |
+| 3 Established | 17 |
+| 2 Nascent | 13 |
 | 1 Absent | 9 |
 | Unplaced | 1 |
 | No evidence | 1 |
@@ -205,6 +205,12 @@ In 2025, 5 GB of mobile data for a month cost 3.18 per cent of average monthly i
 
 - The cheapest 30-day mobile data plan of at least 5 GB from the largest operator in Zambia cost 3.18 per cent of average monthly income in 2025, on the International Telecommunication Union's price figures ([source, 2025](https://www.itu.int/en/ITU-D/Statistics/Pages/ICTprices/default.aspx)).
 
+### Zimbabwe: 3 Established
+
+In December 2026 the cheapest month of about 5 GB cost 3.5 per cent of average income, by Techzim; official later figures are not known.
+
+- Techzim calculates that the cheapest 30-day bundle of around 5GB, NetOne's at $7, is 3.5% of average monthly income (Econet's at $9 is 4.5%), using World Bank income per person of about $2,400 a year in 2024 ([source, 2026-12-08](https://www.techzim.co.zw/2026/12/government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data-than-ever-but-fewer-of-us-are-online/)).
+
 ### Benin: 2 Nascent
 
 In 2026, 5 GB of mobile data for a month cost 6.29 per cent of average monthly income, on operators' monthly bundles.
@@ -282,12 +288,6 @@ In November 2026 a month of mobile data cost 7.89 per cent of average monthly in
 In 2025, 5 GB of mobile data for a month cost 9.46 per cent of average monthly income, on international price figures.
 
 - The cheapest 30-day mobile data plan of at least 5 GB from the largest operator in Togo cost 9.46 per cent of average monthly income in 2025, on the International Telecommunication Union's price figures ([source, 2025](https://www.itu.int/en/ITU-D/Statistics/Pages/ICTprices/default.aspx)).
-
-### Zimbabwe: 2 Nascent
-
-In 2024 a month of mobile data cost 5.87 per cent of average income, on the regulator's April tariff; no source found reports later prices.
-
-- The Herald reports that Potraz announced a mobile data tariff of ZiG 0.0928 per megabyte in April 2024, equal to ZiG 92.8 per gigabyte at 1,000 MB ([source, 2024-04](https://www.heraldonline.co.zw/debate-over-new-data-prices/)).
 
 ### Burundi: 1 Absent
 

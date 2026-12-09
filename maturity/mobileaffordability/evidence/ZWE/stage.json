@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "price",
-      "stage": "2",
-      "cost": "price:ZWG:92.8:1",
+      "stage": "3",
+      "cost": "share:3.5",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-003",
-      "gaps": "The newest figure, 5.87 per cent for 2024, is above 5 per cent.",
-      "note": "Counted from the four questions by study-ladder-mobileaffordability.py.",
-      "as_at": "2026-10-17"
+      "stage_sources": "ZWE-006",
+      "gaps": "The newest figure, 3.5 per cent for 2026, is above 2 per cent.",
+      "note": "Techzim set the cheapest 30-day bundle of around 5 GB at 3.5 to 4.5 per cent of average monthly income in December 2026, 5 per cent or less on either operator and not above 2.",
+      "as_at": "2026-12-09"
     }
   ]
 }
