@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: ETH
-ledger_rows: 40
+ledger_rows: 44
 not_held: 5
-record: c054b7920e6a
+record: c9df59617bd6
 ---
 
 # News, Nov – Dec 2026
@@ -386,6 +386,20 @@ The heads of Djibouti's port community system operator DPCS and the Ethio-Djibou
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OpenTena health information exchange (Medrafa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopian Healthtech Startup Medrafa Digitises 200+ Pharmacies, Records 678,533 Medicines Dispensed](https://techparley.com/ethiopian-healthtech-startup-medrafa-digitises-200-pharmacies-records-678533-medicines-dispensed/)** — Techparley Africa, 9 December 2026
+
+200+ pharmacies, 678,533 medicines dispensed to August 2026; open-source OpenTena exchange; Red Cross tender.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -544,6 +558,20 @@ Ethiopia's Accounting and Auditing Board is moving professional licence renewals
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Development Bank of Ethiopia loan origination system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Germany’s KfW Moves to Overhaul Ethiopia’s DBE Credit System amid IMF Reforms](https://www.thereporterethiopia.com/53946/)** — The Reporter Ethiopia, 10 December 2026
+
+Consultants sought to redesign credit processes, new loan origination system and impact framework; budget undisclosed.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -615,6 +643,34 @@ Ethiopia's Agricultural Transformation Institute has enrolled nearly one million
 </nav>
 
 ### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa University AI models in eight Ethiopian languages</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[በኢትዮጵያ የተጀመረው ሰው ሠራሽ አስተውሎት በ 8 አገር በቀል ቋንቋዎች የማሰልጠን ሥራ](https://www.bbc.com/amharic/articles/cmn8en5nyql6o)** — BBC News አማርኛ, 6 November 2026
+
+Addis Ababa University trains AI in eight languages incl. Ge'ez, Oromo, Afar, Somali; iCog successor's 550h Amharic.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Leyu speech dataset (Giro Solutions, formerly iCog)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[በኢትዮጵያ የተጀመረው ሰው ሠራሽ አስተውሎት በ 8 አገር በቀል ቋንቋዎች የማሰልጠን ሥራ](https://www.bbc.com/amharic/articles/cmn8en5nyql6o)** — BBC News አማርኛ, 6 November 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
