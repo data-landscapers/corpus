@@ -1,12 +1,12 @@
 ---
 title: Mauritania: status report
-compiled: 2026-12-09
+compiled: 2026-12-10
 place: MRT
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 7
-sources_cited: 234
+sources_cited: 237
 sections_written: 39
 not_established: 1
 acquire_lines: 39
@@ -189,7 +189,7 @@ On 18 December 2025 [the police chief said 62 police, gendarmerie and customs st
 
 In January 2026 [the regulator issued formal notices to Mattel, Mauritel and Chinguitel over their failure to complete biometric identification of SIM cards](https://www.ecofinagency.com/news-digital/1601-51999-mauritania-steps-up-pressure-on-telecom-operators-over-biometric-identification). [Biometric identification against the national register is a legal precondition for selling or activating a SIM card](https://www.ecofinagency.com/news-digital/1601-51999-mauritania-steps-up-pressure-on-telecom-operators-over-biometric-identification). [The regulator had ordered unidentified SIMs deactivated in October 2023](https://www.ecofinagency.com/news-digital/1601-51999-mauritania-steps-up-pressure-on-telecom-operators-over-biometric-identification).
 
-[SIGPTS, the register launched in 2020 and run by ANRPTS, had enrolled the great majority of the population by May 2025](https://www.biometricupdate.com/202505/african-nations-making-digital-id-gains-in-the-face-of-common-challenges). [On 18 June 2026 the interior minister told parliament that more than 5.1 million people were on the national register](https://www.essadek.info/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-5-1-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d9%85%d8%b3%d8%ac%d9%84-%d8%a8%d8%a7%d9%84%d8%b3%d8%ac%d9%84-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a/). He gave no coverage rate. [Enrolment met protests from 2011 under the banner « Touche pas à ma nationalité », over claims that it excluded citizens](https://doi.org/10.3917/polaf.152.0077) (2019).
+[SIGPTS, the register launched in 2020 and run by ANRPTS, had enrolled the great majority of the population by May 2025](https://www.biometricupdate.com/202505/african-nations-making-digital-id-gains-in-the-face-of-common-challenges). [On 18 June 2026 the interior minister told parliament that more than 5.1 million people were on the national register](https://www.essadek.info/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-5-1-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d9%85%d8%b3%d8%ac%d9%84-%d8%a8%d8%a7%d9%84%d8%b3%d8%ac%d9%84-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a/). [On leaving office in October 2026 he put enrolment above 95% of citizens](https://al-hodhod.net/archives/140143), giving no denominator. [Enrolment met protests from 2011 under the banner « Touche pas à ma nationalité », over claims that it excluded citizens](https://doi.org/10.3917/polaf.152.0077) (2019).
 
 [Décret n° 2021-138 of 3 August 2021 governs the identity card](https://citizenshiprightsafrica.org/wp-content/uploads/2022/12/Mauritanie-Decret-2021-138-du-03-aout-2021-carte-nationale-didentite.pdf), a secure chip document and the official proof of identity and nationality. [It is voluntary from age six and compulsory from sixteen for anyone holding a National Identification Number](https://citizenshiprightsafrica.org/wp-content/uploads/2022/12/Mauritanie-Decret-2021-138-du-03-aout-2021-carte-nationale-didentite.pdf). [Fingerprints are captured for the national biometric register](https://tech5.ai/mauritania-digital-id-undp-funding/), and [the card is not issued free of charge](https://www.ecoi.net/en/document/1187051.html).
 
@@ -310,7 +310,7 @@ On 13 August 2026 [the minister delegate to the interior minister presented the 
 ### Research institutions
 <!-- capacity.research -->
 
-In March 2024 [the think tank Mauritanie Perspectives ran a workshop on digitalisation and citizenship under a Global Development Network project](https://initiativesnews.com/mp-planche-sur-la-digitalisation-et-le-renforcement-de-la-citoyennete-en-mauritanie/). [In December 2025 it was one of two Mauritanian teams in a six-country review of digital and governance research priorities](https://www.gdn.int/contribuer-%C3%A0-la-d%C3%A9finition-de-priorit%C3%A9s-sur-le-num%C3%A9rique-et-la-gouvernance-depuis-et-pour-l%E2%80%99afrique). [In July 2025 the legal research centre CMERJES and the Max Planck Foundation held a workshop for judges and scholars on AI and procedural justice](https://www.mpfpr.de/2025/07/28/workshop-on-innovating-the-rule-of-law-in-the-age-of-ai-in-nouakchott-mauritania/). [In January 2026 the Mabda research centre held a roundtable on AI in education and employability](https://www.rimnow.net/w/?q=ar%2Fnode%2F30244). No public research institution working on digital, data or statistical questions had been found as at November 2026. Nor had a national research programme on them.
+In March 2024 [the think tank Mauritanie Perspectives ran a workshop on digitalisation and citizenship under a Global Development Network project](https://initiativesnews.com/mp-planche-sur-la-digitalisation-et-le-renforcement-de-la-citoyennete-en-mauritanie/). [In December 2025 it was one of two Mauritanian teams in a six-country review of digital and governance research priorities](https://www.gdn.int/contribuer-%C3%A0-la-d%C3%A9finition-de-priorit%C3%A9s-sur-le-num%C3%A9rique-et-la-gouvernance-depuis-et-pour-l%E2%80%99afrique). [In July 2025 the legal research centre CMERJES and the Max Planck Foundation held a workshop for judges and scholars on AI and procedural justice](https://www.mpfpr.de/2025/07/28/workshop-on-innovating-the-rule-of-law-in-the-age-of-ai-in-nouakchott-mauritania/). [In January 2026 the Mabda research centre held a roundtable on AI in education and employability](https://www.rimnow.net/w/?q=ar%2Fnode%2F30244). [Since June 2019 the University of Nouakchott has run a 324-teraflop GPU computing centre, financed by the central bank and the telecoms regulator with machines donated by the University of Strasbourg](https://mtnima.gov.mr/wp-content/uploads/2024/05/Rapport-Phase-2-Etat-des-lieux-Clean-1.pdf) (2024). [On 19 August 2026 the higher-education minister accredited URSIA, the SupNum engineering school's research unit on AI, data and cybersecurity, which runs two NVIDIA DGX Spark stations](https://supnum.mr/habilitation-ursia/). No national research programme on digital or data questions had been found as at November 2026.
 
 ## Inclusion
 
