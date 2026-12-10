@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: RWA
-ledger_rows: 32
+ledger_rows: 35
 not_held: 7
-record: ecc91de13ca8
+record: ae3ccaef78a1
 ---
 
 # News, Nov – Dec 2026
@@ -518,10 +518,26 @@ The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI use among young Rwandans (African Youth Survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Urubyiruko rwo mu Rwanda ku isonga muri Afurika mu gukoresha AI](https://igihe.com/ikoranabuhanga/article/urubyiruko-rwo-mu-rwanda-ku-isonga-muri-afurika-mu-gukoresha-ai)** — IGIHE, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+African Youth Survey 2026: 57% of Rwandan youth use AI daily, 75% fear it will cut jobs; 16-country poll.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -590,6 +606,22 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 
 </div>
 
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Space education and AI research memorandum with the University of Rwanda and STAR.VISION</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda Space Agency, University of Rwanda and STAR.VISION partner to advance space education and AI research](https://techreviewafrica.com/news/8761/rwanda-space-agency-university-of-rwanda-and-starvision-partner-to-advance-space-education-and-ai-research)** — Tech Review Africa, 10 December 2026
+
+Tripartite MoU: satellite Earth-observation data, training and joint on-orbit AI research for students.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -607,6 +639,20 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 **[New digital platform targets better livelihoods for Rwanda’s small cross-border traders](https://www.newtimes.co.rw/article/41052/news/featured/new-digital-platform-targets-better-livelihoods-for-rwandas-small-cross-border-traders)** — The New Times, 8 December 2026
 
 The International Organization for Migration launched Umupaka Trade in Kigali on 3 December 2026 for small cross-border traders in Rwanda. It offers market prices, exchange rates, weather and border procedures. It is available by USSD code and WhatsApp, and reaches basic phones without internet access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Rwanda and Samsung 250 smartphone access memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Rwanda Partners With Samsung 250 to Boost 4G Adoption](https://techafricanews.com/2026/12/10/airtel-rwanda-partners-with-samsung-250-to-boost-4g-adoption/)** — Tech Africa News, 10 December 2026
+
+MoU with authorised Samsung distributor to widen smartphone access and push 4G uptake; no prices or volumes.
 
 </div>
 
