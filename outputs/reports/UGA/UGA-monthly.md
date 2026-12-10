@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: UGA
-ledger_rows: 65
+ledger_rows: 68
 not_held: 10
-record: ee72744af1ac
+record: 07f0efe00177
 ---
 
 # News, Nov – Dec 2026
@@ -402,6 +402,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">NIRA disaster-recovery and business-continuity site</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Report of the Public Accounts Committee (Commissions, Statutory Authorities and State Enterprises) on the Report of the Auditor General on the Audited Accounts of the National Identification and Registration Authority for the Audit Year Ended December 2025](https://www.parliamentwatch.ug/media/OSASE1-26__Report_on_NIRA_Audited_Accounts_for_2025.pdf)** — Parliament of Uganda, 1 November 2026
+
+COSASE on NIRA's FY2025 audit: 17m awaiting cards, 4.3m without NINs, MOSIP migration at 40%, no disaster-recovery site.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National identification number and the taxpayer number</p>
 
 <div class="bulletin-item" markdown="1">
@@ -614,6 +628,28 @@ Pesapal joined the Interswitch switching network in Uganda, announced on 24 Nove
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">JUMO mobile-money loan securitisation vehicle, IFC-backed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[50930 - DCM JUMO ABS PROGRAM (Summary of Investment Information)](https://disclosures.ifc.org/project-detail/SII/50930/dcm-jumo-abs-program)** — International Finance Corporation, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Proposed up to US$14m: Ghana US$5m senior and US$5m mezzanine, Uganda US$4m mezzanine; board 15 Jan 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s JUMO taps $14 million IFC backing to unlock $200 million in African mobile loans](https://shore.africa/2026/12/10/jumo-taps-14m-ifc-backing-to-unlock-200m/)** — Shore Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Proposed up to US$14m: Ghana SPV US$10m, Uganda mezzanine US$4m; board date 15 Jan 2027; target 6.5m loans.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Airtel Quick Loan</p>
 
 <div class="bulletin-item" markdown="1">
@@ -651,6 +687,14 @@ MTN Mobile Money Uganda launched cross-border merchant payments on 8 December 20
 **[Procurement consultancy - Upgrade of the Uganda Land Information Management Solution (UGNLIS) Using Blockchain and Artificial Intelligence](https://tenderpilotug.com/t/egp-417927332)** — TenderPilot (e-GP notice by Ministry of Lands, Housing and Urban Development, Uganda), 2 November 2026
 
 Uganda's Ministry of Lands, Housing and Urban Development is tendering consultancy to supervise an upgrade of its land information system. The upgrade adopts blockchain and AI; the notice, published 2 November 2026, closes on 2 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt adopts blockchain, AI to combat land-sale fraud](https://www.parliament.go.ug/index.php/news/4793/govt-adopts-blockchain-ai-combat-land-sale-fraud)** — Parliament of Uganda, 10 December 2026
+
+US$36m consultancy approval and Shs212bn appraisal for blockchain-based land registry; Alpha X L.L.C-FZ engaged.
 
 </div>
 
@@ -739,6 +783,20 @@ Uganda's Ministry of Foreign Affairs launched the Integrated Foreign Affairs Sys
 **[Uganda Digitises Diplomatic Services to Improve Assistance to Citizens Abroad](https://nilepost.co.ug/news/393210/uganda-digitises-diplomatic-services-to-improve-assistance-to-citizens-abroad)** — Nile Post, 7 December 2026
 
 Uganda's Ministry of Foreign Affairs is rolling out E-Balozi, Nile Post reported on 7 December 2026. The system puts consular, legal-service and diplomatic-protocol requests online. It has been piloted in five diplomatic missions, with plans to extend it to all 39.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital grievance platform for cross-border traders (STRIDE Uganda)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Firm to design, develop & pilot of a Digital Grievance platform](https://www.ungm.org/Public/Notice/325249)** — United Nations Global Marketplace (UNDP Uganda), 9 December 2026
+
+RFP UNDP-UGA-00624, deadline 21 Dec 2026; SMS/USSD case register for cross-border traders under STRIDE Uganda.
 
 </div>
 
