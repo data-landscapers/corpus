@@ -15,6 +15,7 @@ One line a file or folder, read by `scripts/inventory.py` as its purpose (R168).
 - `dataset-updates.csv`: every change to a curated dataset, record by record.
 - `deleted-editions.csv`: every edition pruned, with what superseded it.
 - `external-disagreements.csv`: cells where an external register and Corpus's evidence disagree (R186).
+- `external-tally-unegov.csv`: the UN E-Government Survey claims counted from extraction to their effect on the maturity cells, written by `external-tally.py`.
 - `fy2027-discovery.csv`: whether each country's 2027 budget has been published, and where.
 - `link-check.csv`: every outbound source link, its state and its archive copy.
 - `link-dead/`: each day's newly dead links, for repair.
