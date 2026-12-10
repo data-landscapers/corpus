@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: MAR
-ledger_rows: 62
+ledger_rows: 64
 not_held: 13
-record: 0386794a1d90
+record: 022d99296c99
 ---
 
 # News, Nov – Dec 2026
@@ -191,6 +191,20 @@ The Global Privacy Assembly adopted a resolution on privacy-enhancing technologi
 **[Camions d’hydrocarbures : la CNDP encadre les caméras embarquées](https://telquel.ma/instant-t/2026/12/08/camions-dhydrocarbures-la-cndp-encadre-les-cameras-embarquees_2021905/)** — TelQuel, 8 December 2026
 
 Morocco's data protection commission, CNDP, has set conditions for cameras in fuel trucks. They exclude sound and live viewing, and limit artificial intelligence to detecting fatigue. Operators need prior authorisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection deliberation on cameras in public-transport vehicles</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CNDP publie une délibération relative aux conditions et modalités d’utilisation des caméras embarquées dans les camions destinés au transport de marchandises sensibles et dangereuses](https://www.cndp.ma/la-cndp-publie-une-deliberation-relative-aux-conditions-et-modalites-dutilisation-des-cameras-embarquees-dans-les-camions-destines-au-transport-de-marchandises-sensibles-et-dangereuses/)** — CNDP, 8 December 2026
+
+CNDP's own notice: deliberation of 23 Oct 2026 under law 09-08; public-transport camera rules next, with Interior, DGSN.
 
 </div>
 
@@ -478,6 +492,14 @@ Construction began on an AI computing campus at Nouaceur on 25 November 2026. Th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Nexus Core Systems and Aleria Announce Strategic AI Partnership and Minimum 80 MW Offtake Plan in Morocco](https://presswire.com/release/nexus-core-systems-and-aleria-announce-strategic-ai-partnership-and-minimum-80-mw-offtake-plan-in-morocco/)** — Nexus Core Systems (PRESSWIRE), 9 December 2026
+
+Aleria takes 50% of first three phases; 160 MW campus, strategic status July 2026, ONEE grid for 90 MW signed.
+
+</div>
+
 </div>
 
 ### Cybersecurity
@@ -519,6 +541,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Cybersécurité au Maroc : 15 centres de surveillance en préparation, la loi en cours de révision](https://lematin.ma/nation/cybersecurite-15-centres-de-surveillance-prevus-la-loi-en-revision/376014)** — Le Matin, 16 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Security authority directive on post-quantum cryptography</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Infrastructures vitales : comment le Maroc se prépare à fonctionner même sous cyberattaque](https://medias24.com/2026/12/10/infrastructures-vitales-comment-le-maroc-se-prepare-a-fonctionner-meme-sous-cyberattaque-1801111/)** — Médias24, 10 December 2026
+
+Post-quantum migration directive issued; 15 sectors targeted; law 05-20 duties on vital infrastructure and telcos.
 
 </div>
 
