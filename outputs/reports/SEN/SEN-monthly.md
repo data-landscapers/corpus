@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: SEN
-ledger_rows: 62
+ledger_rows: 66
 not_held: 2
-record: f15dab6ca0bc
+record: e7a0cf2021ce
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,20 @@ record: f15dab6ca0bc
 **[RESTIC warns of delays in Senegal’s data strategy](https://www.socialnetlink.org/2026/11/27/restic-senegal-national-data-strategy-delays/)** — Socialnetlink, 27 November 2026
 
 Senegal's ICT business grouping RESTIC called in November 2026 for an urgent review of the National Data Strategy 2023-2028. It says the data-governance authority, the data-sharing platform, data-centre upgrades and data repatriation are behind schedule. It also says no framework law on sovereign data or data-centre regulation exists. It names no missed milestone.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
+
+Phase 1 covers secure data exchange, social-protection and finance services; phase 2 adds business, tax filings.
 
 </div>
 
@@ -159,6 +173,20 @@ Senegal's data protection authority, the CDP, opened the second workshop on its 
 **[Sénégal: Ousmane Thiongane, président de la CDP du pays — « Notre démarche repose sur un triptyque : prévenir par l'information, contrôler la conformité, puis corriger ou sanctionner »](https://fr.allafrica.com/stories/202612030410.html)** — Le Journal de l'Economie Sénégalaise (via allAfrica), 3 December 2026
 
 Ousmane Thiongane, president of Senegal's data-protection commission (CDP), gave an interview on the commission's approach. He describes its work as awareness-raising, compliance checks and sanctions under the 2008 data-protection law. He also addresses AI, mobile money and online lending applications, and co-operation with financial regulators including the BCEAO.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI systems authorised by the data protection commission</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale](https://www.socialnetlink.org/2026/12/09/saltis-2026-maram-kaire-plateforme-ia-geospatiale-supercalculateur/)** — Socialnetlink, 9 December 2026
+
+ASES pitches shared satellite-supercomputer-cloud platform; CDP authorised 20+ AI systems in 2026; 4G at 97%.
 
 </div>
 
@@ -526,6 +554,20 @@ Senegal's shippers' council, COSEC, and the customs service are setting up a joi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National interoperability platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -553,6 +595,14 @@ The head of Senegal's civil registration agency, ANEC, said on 5 December 2026 t
 **[Modernisation de l’état civil: Moussa Bala Fofana annonce la généralisation du processus](https://lesoleil.sn/societe/modernisation-de-letat-civil-moussa-bala-fofana-annonce-la-generalisation-du-processus/)** — Le Soleil, 7 December 2026
 
 Senegal's local government minister launched the fourth national civil registration week at Khombole on 5 December 2026. He reported nearly 20 million records indexed in the national civil status register and 400 equipped registration centres. He said the next challenge is to extend modernisation across the whole country.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Etat civil : des concertations nationales pour un système moderne et sécurisé](https://aps.sn/etat-civil-des-concertations-nationales-pour-un-systeme-moderne-et-securise/)** — Agence de Presse Sénégalaise, 10 December 2026
+
+Two-day national consultations open 10 Dec 2026; workshops on legal reform and fraud, full digitalisation, funding.
 
 </div>
 
@@ -998,6 +1048,20 @@ The German agency GIZ launched a four-year regional programme on reliable inform
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency frameworks for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
+
+</div>
+
+</div>
+
 ### Training and skills
 
 <div class="monthly-story" markdown="1">
@@ -1155,6 +1219,14 @@ Senegal's inter-institutional geomatics coordination group met Canada's ambassad
 **[Alibaba Brings Cloud and AI to the First Youth Olympic Games in Africa](https://www.alibabagroup.com/en-US/document-2054013976894767104)** — Alibaba Group, 2 November 2026
 
 Summarised under [Data Storage](#data-storage).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale](https://www.socialnetlink.org/2026/12/09/saltis-2026-maram-kaire-plateforme-ia-geospatiale-supercalculateur/)** — Socialnetlink, 9 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
