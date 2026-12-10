@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: COD
-ledger_rows: 45
+ledger_rows: 48
 not_held: 6
-record: a4c7c383b1d1
+record: 4b3249bd29f3
 ---
 
 # News, Nov – Dec 2026
@@ -53,6 +53,20 @@ record: a4c7c383b1d1
 **[Du 03 au 05 novembre 2026 : l’ARPTC travaille d’arrache-pied pour doter le Code du Numérique des mesures d’application](https://lequotidienrdc.com/du-03-au-05-novembre-2026-larptc-travaille-darrache-pied-pour-doter-le-code-du-numerique-des-mesures-dapplication/)** — Le Quotidien RDC, 4 November 2026
 
 DR Congo's digital economy minister opened a review of seven draft cybersecurity orders under the Code du numérique on 3 November 2026. The regulator ARPTC said a diagnostic report and a 2026-2030 digital governance framework are validated. Sixty-three minimum requirements await validation; a government SOC and national CSIRT are still being designed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consultant en Infrastructures Numériques,données, IA et analyse territoriale](https://www.ungm.org/Public/Notice/325136)** — United Nations Global Marketplace (UNDP DRC), 8 December 2026
+
+Call UNDP-COD-01414: 30-day national consultancy on data, AI and infrastructure for the PNN 2026-2030; closes 14 Dec.
 
 </div>
 
@@ -246,6 +260,14 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : Augustin Kibassa Maliba lance les travaux du Comité national de pilotage du réseau de diffusion de contenus publics (CNP-CDN)](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6ImdLVjZrWnZ3OHhUL3ZOSmFJMEhSL3c9PSIsInZhbHVlIjoibHZJUmxKL2ppeFU0b3piTWN4UFlnQT09IiwibWFjIjoiNmZmNDIyMWQ0ZmM1ZjNiNmEyNGNiYzEyZTVmMDU0YzRiZmQ3NDU2ZTRhZWI5M2IxYjNkZjc5MDQ0N2UyZGY5MCIsInRhZyI6IiJ9)** — Ministère de l’Économie numérique (RDC), 10 December 2026
+
+Committee installed 10 Dec; three working groups to deliver audit, governance scheme, budget and roadmap.
+
+</div>
+
 </div>
 
 ### Cybersecurity
@@ -313,6 +335,20 @@ The DRC's electronic-certification authority, ANCE, signed a memorandum of under
 **[Économie numérique : l'ANCE fait de RDC-PASS une autorité d'enregistrement principale et une autorité de certification subordonnée dans la chaîne de confiance numérique](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6Ii9NTGxFSThGSzNraThLVnp3WlptTUE9PSIsInZhbHVlIjoiQ2RaSWR6WFpDYjVmN3ppYjNqc3hMUT09IiwibWFjIjoiNDE4MGQ3MjcwYTU3ZWJhMjYxZDU3NDdkYzNiYjY4NmRjZTIzYTRjZmZkNGY1YzBmZmQ2MWMyMWY4NmI2MTUyOSIsInRhZyI6IiJ9)** — Ministère de l'Économie numérique (RDC), 4 December 2026
 
 The DRC's electronic-certification authority ANCE signed an agreement in Kinshasa on 3 December 2026 naming Tridentity RDC, operator of the RDC-PASS platform, as principal registration authority and subordinate certification authority. ANCE keeps exclusive power to set the rules.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National One Health health-data sharing framework and operating procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Renforcement de la surveillance multisectorielle des maladies : la FAO organise un atelier sur l’élaboration d’un référentiel pour le partage des données sanitaires et des procédures opérationnelles](https://www.lareferenceplus.cd/renforcement-de-la-surveillance-multisectorielle-des-maladies-la-fao-organise-un-atelier-sur-lelaboration-dun-referentiel-pour-le-partage-des-donnees-sanitaires-et-des-procedures-o/)** — La Référence Plus, 8 December 2026
+
+Kola workshop 8-12 Dec drafts a national health-data sharing framework and SOPs; Pandemic Fund project, five provinces.
 
 </div>
 
@@ -470,6 +506,14 @@ The DR Congo's TRANSFORME project unit invited bids on 20 November 2026 for a GU
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le gouvernement annonce la création d’entreprise de manière entièrement numérisée](https://infos.cd/actualite/societe/rdc-le-gouvernement-annonce-la-creation-dentreprise-de-maniere-entierement-numerisee/66961/)** — Infos.CD, 9 December 2026
+
+Minister Kalumba, 8 Dec: online company creation nationwide; TRANSFORME 2027 plan of 221 activities validated.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -539,6 +583,20 @@ The DR Congo Ministry of Health announced on 8 November 2026 that the Etoile Ble
 **[Santé : la CNSS engage 1,5 million $ pour digitaliser la gestion de ses centres](https://bankable.africa/en/actualites/2111-4050-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-centres)** — Bankable, 21 November 2026
 
 The Democratic Republic of the Congo's social security fund, the CNSS, provisionally selected Nazounki Global Medical Network. The contract is worth USD 1.499 million to supply management software for its health centres. The public procurement regulator published the minutes on 20 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated water, energy and ecosystems database (WEEN project)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC – Climat : la GIZ et le MEDD-NEC lancent la mise en place d’une base de données pour mieux gérer l’eau, l’énergie et les écosystèmes](https://medd.gouv.cd/rdc-climat-la-giz-et-le-medd-nec-lancent-la-mise-en-place-dune-base-de-donnees-pour-mieux-gerer-leau-lenergie-et-les-ecosystemes/)** — Ministère de l’Environnement (MEDD-NEC), 9 December 2026
+
+WEEN nexus project: integrated water, energy and ecosystems database, Maniema pilot; IKI-funded; methodology validated.
 
 </div>
 
