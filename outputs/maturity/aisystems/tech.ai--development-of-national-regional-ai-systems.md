@@ -250,7 +250,7 @@ An AI model or dataset built in the country was in service in 2025; AI computing
 
 An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
 
-- Goobo Labs of Mogadishu released whisper-som-small, a Somali speech-recognition checkpoint fine-tuned on 320 hours of Somali audio from its SomNLP-STT-Corpus, reporting 11.4% word error rate on its own radio test set ([source, 2026-05-27](https://www.goobolabs.so/blog/whisper-som-small)).
+- Goobo Labs of Mogadishu released whisper-som-small, a Somali speech-recognition checkpoint fine-tuned from OpenAI's Whisper-small, reporting 11.4% word error rate on its own radio test set ([source, 2026-05-27](https://www.goobolabs.so/blog/whisper-som-small)).
 
 ### Sudan: 3 Established
 
