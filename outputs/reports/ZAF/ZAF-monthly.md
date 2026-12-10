@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: ZAF
-ledger_rows: 108
+ledger_rows: 120
 not_held: 14
-record: 159ecd0425be
+record: 257eab342dae
 ---
 
 # News, Nov – Dec 2026
@@ -202,6 +202,20 @@ Araxi said the Competition Tribunal is set to hear the case against Meta in May 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Compliance Procedure Manual Regulations, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA reviews the Compliance Procedure Manual Regulations](https://www.icasa.org.za/news/2026/icasa-reviews-the-compliance-procedure-manual-regulations)** — ICASA, 8 December 2026
+
+Draft 2026 rules to replace 2011 regulations; standardised digital reporting for telecoms, broadcast, postal.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -227,6 +241,14 @@ South Africa's Information Regulator told ITWeb on 19 November 2026 that it is s
 **[Media Statement: Justice Committee Recommends Three Candidates for Appointment to Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-justice-committee-recommends-three-candidates-appointment-information-regulator)** — Parliament of South Africa, 1 December 2026
 
 Parliament's justice committee recommended three candidates for the Information Regulator on 1 December 2026. It proposed Adv Lebogang Stroom as chairperson. The terms of three members expired on 30 November. The National Assembly must now resolve to recommend the candidates to the President.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Assembly Recommends Advocate Lebogang Stroom to Chair Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-national-assembly-recommends-advocate-lebogang-stroom-chair-information-regulator)** — Parliament of the Republic of South Africa, 8 December 2026
+
+NA vote sends Stroom, Hlongwa, Lefothane to the President; Tlakula's term ended 30 November 2026.
 
 </div>
 
@@ -332,6 +354,20 @@ The Financial Sector Conduct Authority, the Prudential Authority and the South A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prudential Authority data management and risk principles</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discussion Paper: Data Management and Risk](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/prudential-communication---data-management-/Discussion%20Paper_Data%20Management%20and%20Risk.pdf)** — South African Reserve Bank, Prudential Authority, 9 December 2026
+
+Eight principles on data governance, quality, protection and reporting for SA banks, insurers, market infrastructures.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -403,6 +439,34 @@ The UK Foreign, Commonwealth and Development Office reports in its IATI file a c
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UK International Science Partnerships Fund pledge for bilateral research</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK offers SA £27-million for research, nothing earmarked for AI](https://techcentral.co.za/uk-south-africa-research-funding-ai-pledge/289244/)** — TechCentral, 8 December 2026
+
+Up to GBP 27m for research via International Science Partnerships Fund; AI cooperation pledged without money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maziv senior debt refinancing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maziv secures R20bn to refinance debt](https://www.itweb.co.za/article/maziv-secures-r20bn-to-refinance-debt/Gb3BwMWaGOWv2k6V)** — ITWeb South Africa, 10 December 2026
+
+Vumatel and DFA parent lines up R34bn long-dated capacity, R14bn uncommitted; RMB and Standard Bank lead arrangers.
 
 </div>
 
@@ -674,6 +738,56 @@ South Africa's communications regulator ICASA announced new universal service ob
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Connectivity Holdings acquisition of WIOCC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WIOCC: South Africa clears proposed acquisition without conditions](https://bifinances.com/en/actualites/wiocc-digital-connectivity-south-africa-clearance-december-2026)** — BiFinances, 10 December 2026
+
+Competition Commission clears Digital Connectivity Holdings' takeover of WIOCC, statement of 9 December; no price.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN acquisition of IHS Holding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN gets regulatory green light to acquire tower firm IHS](https://www.connectingafrica.com/regulation/mtn-gets-regulatory-green-light-to-acquire-tower-firm-ihs)** — Connecting Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Tribunal approval received 9 December 2026 for the US$2.2bn buyout of IHS minorities; EV about US$6.2bn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom Southern Gauteng network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom Invests R844 Million in Southern Gauteng Network Expansion](https://techafricanews.com/2026/12/10/vodacom-invests-844-million-southern-gauteng-network-expansion/)** — Tech Africa News, 10 December 2026
+
+82 new and 216 modernised sites, 128 more 5G sites; 797 vandalism incidents year to date in the region.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom — Southern Gauteng network infrastructure investment, 2026](https://techafricanews.com/2026/12/10/vodacom-invests-844-million-southern-gauteng-network-expansion/)** — Vodacom, 10 December 2026
+
+R844.3m self-funded this financial year in Southern Gauteng; 82 new and 216 modernised sites.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -741,6 +855,20 @@ Berkshire Partners announced on 3 December 2026 that it has completed the sale o
 **[Huge Joburg data centre plan sparks opposition as residents fear infrastructure strain](https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/)** — Daily Maverick, 6 December 2026
 
 Six schools, residents, a church and the group Foxglove objected on 14 October 2026 to an application for a 42,723m² data centre at Chartwell, north of Johannesburg. It forms part of a 57,523m² campus needing a 120 MVA electricity allocation. The city said on 6 December that the application will go to its Municipal Planning Tribunal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">JNB11 data centre ownership, Waterfall City</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Octotel backer AIIM buys hyperscale data centre in Johannesburg](https://techcentral.co.za/octotel-aiim-hyperscale-data-centre/289415/)** — TechCentral, 10 December 2026
+
+Ideas Fund buys Vantage's 16MW JNB11, closed 30 November, price undisclosed; launches Nodara platform.
 
 </div>
 
@@ -924,6 +1052,14 @@ Transnet Port Terminals said on 8 December 2026 that all its container terminals
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Transnet Port Terminals fully resumes operations after cyber threat](https://www.sanews.gov.za/south-africa/transnet-port-terminals-fully-resumes-operations-after-cyber-threat)** — SAnews, 10 December 2026
+
+Navis back across all container terminals 8 December; about 85% capacity; outside specialists probing entry point.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1095,6 +1231,20 @@ Vodacom South Africa and Absa Group have announced a partnership to co-develop c
 **[National Payment System Framework and Strategy: Vision Update](https://www.resbank.co.za/en/home/publications/publication-detail-pages/other-publications/2026/nps-vision-update)** — South African Reserve Bank, 26 November 2026
 
 The South African Reserve Bank updated its National Payment System Framework and Strategy on 26 November 2026. It sets three years of priorities under five pillars. Of 106 Vision 2025 actions, 53 are complete, 44 in progress, 2 on hold and 7 cancelled. It names five trends to watch, including tokenisation and agentic AI, and expects a new vision in 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GoTyme Bank crypto-asset services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GoTyme Bank eyes crypto, digital asset rollout in 2027](https://www.itweb.co.za/article/gotyme-bank-eyes-crypto-digital-asset-rollout-in-2027/KBpdgvpmVwm7LEew)** — ITWeb South Africa, 10 December 2026
+
+FSCA authorises crypto-asset intermediary services; gold, stablecoins and ten coins in-app, R30 to R50,000, 2% fee.
 
 </div>
 
@@ -1356,6 +1506,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SITA and Microsoft collaboration agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SITA and Microsoft South Africa Team Up to Build Secure, Connected Digital Government](https://techfinancials.co.za/2026/12/09/sita-and-microsoft-south-africa-team-up-to-build-secure-connected-digital-government/)** — TechFinancials, 9 December 2026
+
+Microsoft cloud inside SITA's data centre explored; marketplace access, skills; SITA keeps control of data.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1569,6 +1733,28 @@ The South African Revenue Service advertised a tender on 4 December 2026 for a l
 **[Private hospitals look to AI to ease pressure](https://www.timeslive.co.za/news/business/2026-12-05-private-hospitals-look-to-ai-to-ease-pressure/)** — TimesLIVE (Sunday Times), 5 December 2026
 
 Netcare said in December 2026 that more than 1,000 of its clinicians use AI to take consultation notes. The South African hospital group is also building seven models to predict patient outcomes. It reports R881m in savings and avoided costs since 2022, against R670m invested.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Policy Compass AI research assistant for policymakers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From AI ambition to action](https://www.su.ac.za/en/news/ai-ambition-action)** — Stellenbosch University, 9 December 2026
+
+AI tool to test policy claims against public data, prototype 2027; ten student teams with Presidency DSU.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)** — Google Research (The Keyword), 9 December 2026
+
+Two-year Google Research partnership and living lab in Pretoria; public data only, traceable findings.
 
 </div>
 
@@ -1847,6 +2033,20 @@ Young innovators from UniPods in South Africa, Rwanda, Malawi, Zambia and Togo a
 **[From learning to earning: MTN SA Foundation celebrates 743 digital skills graduates](https://www.itweb.co.za/article/from-learning-to-earning-mtn-sa-foundation-celebrates-743-digital-skills-graduates/O2rQGMAE1LWMd1ea)** — ITWeb South Africa, 8 December 2026
 
 The MTN SA Foundation reported that 743 unemployed young people graduated from its six-month digital skills programme in 2026. Training covered AI, cybersecurity, data analytics and systems development. The programme has reached more than 2,500 young people since 2023.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Students Think Innovation programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[From AI ambition to action](https://www.su.ac.za/en/news/ai-ambition-action)** — Stellenbosch University, 9 December 2026
+
+Summarised under [AI](#ai).
 
 </div>
 
