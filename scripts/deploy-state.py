@@ -71,6 +71,12 @@ NO_RUN_GRACE_MIN = 3
 # A commit this fresh may simply not be pushed yet: a runbook commits, then pushes a minute later,
 # and a poll tick between the two raised a stuck block for ten minutes (block 204, 2026-12-01).
 NO_PUSH_GRACE_MIN = 15
+# A cycle commits for an hour or more and pushes at its end, so while one holds its claim an
+# unpushed commit is pending, not stuck: on 9 December a 22:26 compile commit raised block 217
+# at 22:50 and the cycle's own push cleared it at 23:10. The claim is the trigger's state file,
+# live for its LIVE_HOURS (`osint-cycle-ready.py`).
+CYCLE_STATE = os.path.join(ROOT, "corpus-logs", ".osint-cycle-seen")
+CYCLE_LIVE_HOURS = 8
 MAX_ATTEMPTS = 5
 # Minutes to wait after attempt N fails before re-running it (index N-1): attempts land at
 # about +15, +45, +105 and +225 minutes, which outlasts the stalls seen so far.
@@ -102,6 +108,20 @@ def site_commit() -> tuple[str, dt.datetime]:
         raise CannotTell(f"git log found no commit touching {PATHS[0]}/")
     sha, when = out.stdout.split()
     return sha, dt.datetime.fromisoformat(when)
+
+
+def cycle_running() -> bool:
+    """True while a cycle holds a claim it has not reported done, younger than its live hours."""
+    try:
+        with open(CYCLE_STATE, encoding="utf-8") as fh:
+            st = json.load(fh)
+        claimed, done = st.get("claimed") or "", st.get("done") or ""
+        if not claimed or (done and done >= claimed):
+            return False
+        since = dt.datetime.strptime(st.get("claimed_at") or "", "%Y-%m-%d %H:%M")
+        return dt.datetime.now() - since < dt.timedelta(hours=CYCLE_LIVE_HOURS)
+    except (OSError, ValueError, TypeError):
+        return False
 
 
 def pushed(sha: str) -> bool:
@@ -157,13 +177,15 @@ def minutes(delta: dt.timedelta) -> str:
 
 
 def judge(covering: list[dict], is_pushed: bool, committed: dt.datetime,
-          now: dt.datetime) -> tuple[str, str, dict | None]:
+          now: dt.datetime, cycle: bool = False) -> tuple[str, str, dict | None]:
     """(state, reason, the run it was judged on) from the covering runs, newest first."""
     for run in covering:
         if run["status"] == "completed" and run["conclusion"] == "success":
             return DEPLOYED, f"run {run['id']} succeeded", run
     if not is_pushed and now - committed < dt.timedelta(minutes=NO_PUSH_GRACE_MIN):
         return PENDING, "committed, not pushed yet", None
+    if not is_pushed and cycle:
+        return PENDING, "committed, not pushed yet; a cycle is running and pushes at its end", None
     if not is_pushed:
         return STUCK, "the commit is not on the remote - `git push`", None
     if not covering:
@@ -184,7 +206,7 @@ def state(token: str = "") -> tuple[str, str, dict | None, str]:
     sha, committed = site_commit()
     covering = [r for r in runs(token) if covers(r["head_sha"], sha)]
     now = dt.datetime.now(dt.timezone.utc)
-    return (*judge(covering, pushed(sha), committed, now), sha)
+    return (*judge(covering, pushed(sha), committed, now, cycle_running()), sha)
 
 
 # --------------------------------------------------------------------------- the fix

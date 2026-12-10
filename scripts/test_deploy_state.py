@@ -86,6 +86,8 @@ check("an unpushed commit past the grace is stuck",
       judged([], is_pushed=False, commit_mins=ds.NO_PUSH_GRACE_MIN + 1), ds.STUCK)
 check("and says to push", "git push" in ds.judge(
       [], False, NOW - dt.timedelta(minutes=ds.NO_PUSH_GRACE_MIN + 1), NOW)[1], True)
+check("an unpushed commit while a cycle runs is pending", ds.judge(
+      [], False, NOW - dt.timedelta(minutes=90), NOW, True)[0], ds.PENDING)
 
 print("\ncovering")
 real_git = ds.git

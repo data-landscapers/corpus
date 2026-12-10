@@ -12,8 +12,13 @@ never-prompt-bill). This hook denies both before the check runs; a denial is an 
 reads and works past, so nothing waits.
 
 **Allowed**: `rm`, `rmdir`, `rd`, `del`, `erase`, `unlink`, `Remove-Item` and its aliases on
-literal paths that are relative, or under `C:\CORPUS`, `C:\CORPUS\manage` or Claude's temp
-tree (`%TEMP%\claude`). Everything else that deletes is refused with a reason saying so.
+literal paths that resolve under `C:\CORPUS`, `C:\CORPUS\manage` or Claude's temp tree
+(`%TEMP%\claude`). Everything else that deletes is refused with a reason saying so.
+
+**A relative path is resolved, not trusted** *(2026-12-10)*: against the session's cwd and any
+`cd` earlier in the same command, and a `..` in it is refused outright. On 9 December a
+paragraph-writer ran a relative delete through `..` after a `cd` into the scratchpad at 23:18;
+the hook passed it as relative, Claude Code asked, and the agent waited all night.
 
 Exit 0 always; the decision is the JSON on stdout.
 """
@@ -54,7 +59,11 @@ def absolute(p: str) -> bool:
     return bool(re.match(r"^([a-zA-Z]:|/|\\\\|~)", p))
 
 
-def why(command: str) -> str | None:
+CD = {"cd", "pushd", "set-location", "sl", "chdir"}
+
+
+def why(command: str, cwd: str = "") -> str | None:
+    here = cwd or os.getcwd()   # None once a `cd` goes somewhere this cannot follow
     for seg in re.split(r"\|\||&&|[;|\n]", command):
         try:
             words = shlex.split(seg, posix=True)
@@ -62,6 +71,15 @@ def why(command: str) -> str | None:
             words = seg.split()
         while words and words[0] in ("sudo", "command", "builtin", "&"):
             words = words[1:]
+        if words and words[0].lower() in CD:
+            args = [w for w in words[1:] if not w.startswith("-")]
+            if not args or DYNAMIC.search(args[0]):
+                here = None
+            elif absolute(args[0]):
+                here = norm(args[0])
+            elif here is not None:
+                here = os.path.normpath(os.path.join(here, args[0].replace("/", "\\")))
+            continue
         if not words or os.path.basename(words[0]).lower() not in VERBS:
             continue
         raw = seg.split(None, 1)[1] if len(seg.split(None, 1)) > 1 else ""
@@ -72,7 +90,16 @@ def why(command: str) -> str | None:
         for w in words[1:]:
             if w.startswith("-") and not absolute(w):
                 continue
-            if absolute(w) and not inside(w):
+            if not absolute(w):
+                if ".." in re.split(r"[\\/]", w):
+                    return (f"`{seg.strip()}` deletes through `..`, which Claude Code stops to ask "
+                            "about even in bypass mode, and an unattended run would wait for Bill. "
+                            "Use the absolute literal path, or leave the file: scratch is cleared anyway.")
+                if here is None or not inside(os.path.join(here, w)):
+                    return (f"`{seg.strip()}` deletes a relative path after a `cd` out of C:\\CORPUS, "
+                            "the share and the scratchpad, which Claude Code stops to ask about even in "
+                            "bypass mode. Use the absolute literal path, or leave the file.")
+            elif not inside(w):
                 return (f"`{seg.strip()}` deletes outside C:\\CORPUS, the share and the scratchpad, "
                         "which Claude Code stops to ask about even in bypass mode, and an "
                         "unattended run would wait for Bill. Leave it, and work in the scratchpad.")
@@ -85,7 +112,7 @@ def main() -> int:
     except ValueError:
         return 0
     command = (event.get("tool_input") or {}).get("command") or ""
-    reason = why(command)
+    reason = why(command, event.get("cwd") or "")
     if reason:
         print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse",
                                                  "permissionDecision": "deny",

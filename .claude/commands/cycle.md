@@ -14,6 +14,8 @@ Then work the oldest open job in `C:\CORPUS\corpus-manage\corpus-housekeeping.md
 one, once. Then, alone, run `CYCLE.md` step 8 (Research's index build) — skipped until now so
 it runs last, and after it step 9.
 
-Before standing down, check `C:\CORPUS\manage` for uncommitted work, commit it naming
+Before standing down, stop with `TaskStop` every sub-agent of this session that has not
+reported: one left running can sit at a prompt all night (9 December, a paragraph-writer from
+23:18). Then check `C:\CORPUS\corpus-manage` for uncommitted work, commit it naming
 OSINT in the subject if the work is OSINT's, and push immediately. End on the output of
 `python scripts/corpus-status.py`. Bill closes the tab.
