@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: MRT
-ledger_rows: 28
+ledger_rows: 31
 not_held: 3
-record: e7b8e14505d6
+record: e27c3082fc5c
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: e7b8e14505d6
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -208,6 +210,28 @@ Mauritania's regulator ARE and the operator Chinguitel renewed their universal-a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+2,632 km Algerian section done; Algeria-Niger at 100 Gbit/s since 6 Oct; six countries invited to join committee.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria-Niger link live since 6 Oct; Niger-Chad provisional acceptance 2 Dec; Niger and Mali ministers attend.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -384,6 +408,28 @@ Mauritania renewed its Microsoft licence contract by direct award for three year
 
 </div>
 
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diwan municipal information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة التحول الرقمي تدشن فضاءً رقمياً ببلدية كيفة لتعزيز ولوج المواطنين إلى الخدمات الإلكترونية](https://mtnima.gov.mr/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d8%aa%d8%af%d8%b4%d9%86-%d9%81%d8%b6%d8%a7%d8%a1%d9%8b-%d8%b1%d9%82%d9%85%d9%8a%d8%a7%d9%8b/)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration, 9 December 2026
+
+Ministry account of Kiffa digital space; Diwan municipal information system to digitise services and archives.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -545,6 +591,20 @@ Mauritania's digital transformation ministry opened a GIZ-supported digital spac
 **[Atelier de présentation des résultats de l’Enquête par grappes à indicateurs multiples (MICS) 2026](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209034-Atelier-de-pr%C3%A9sentation-des-r%C3%A9sultats-de-l%E2%80%99Enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-mul)** — Agence Mauritanienne d'Information (AMI), 9 December 2026
 
 Mauritania's statistics agency released results of its seventh Multiple Indicator Cluster Survey on 9 December 2026. The 2026 fieldwork covered about 13,702 households, with World Bank finance and UNICEF technical support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SUSTAIN national platform for monitoring the growth strategy and the SDGs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لعيون: الأمين العام لوزارة التحول الرقمي وعصرنة الإدارة يفتتح ورشة تكوينية حول الأدوات المبتكرة والذكية لجمع البيانات](https://mtnima.gov.mr/%d9%84%d8%b9%d9%8a%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82/)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration, 10 December 2026
+
+ATNIMA–UNDP SUSTAIN platform to track SCAPP and SDGs; regional data-collection training in Aioun, 10 Dec 2026.
 
 </div>
 
