@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: SLE
-ledger_rows: 38
+ledger_rows: 39
 not_held: 4
-record: 0eae5fa414aa
+record: e406dc29ee01
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 0eae5fa414aa
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -157,6 +159,28 @@ The African Development Bank approved a $750,000 seed grant, with technical assi
 **[African Development Bank Backs Sierra Leone’s bid to host regional data embassy with $750,000 grant](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-backs-sierra-leones-bid-98898)** — African Development Bank, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund to study whether Sierra Leone can host the ECOWAS Regional Data Embassy. The grant was announced at the West Africa Integration and Investment Summit in Lungi, 16-18 November 2026. ECOWAS heads of state have approved the initiative. Regional technical consultations are set for late November 2026.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SALONE Public Resource Management for Jobs and Growth programme (World Bank P514789)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SALONE Public Resource Management for Jobs and Growth PforR: Environmental and Social Commitment Plan](https://mof.gov.sl/wp-content/uploads/2026/12/SALONE-Public-Resource-Management-for-Job-and-Growth-Environmental-and-Social-Committment-Plan-ESCP-8Dec2026.pdf)** — Ministry of Finance, Sierra Leone, 8 December 2026
+
+World Bank IDA safeguards plan, 8 Dec 2026; e-GP rollout to apply data-protection and cybersecurity safeguards.
 
 </div>
 
@@ -471,6 +495,30 @@ Sierra Leone's Directorate of Science, Technology and Innovation and the Sierra 
 **[500 Firms Join Sierra Leone’s E-Procurement Drive](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/)** — Awoko Newspaper SL, 30 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chief Minister Launches e-Procurement System, Urges African Unity on Reforms](https://awokonewspapersl.com/chief-minister-launches-e-procurement-system-urges-african-unity-on-reforms/)** — Awoko Newspaper SL, 9 December 2026
+
+e-GP launched after 15-agency pilot; MAPS assessment presented; World Bank PforR to fund nationwide rollout.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Launches Digital Procurement System, e-GP, to Strengthen Transparency in Public Spending](https://sierraloaded.sl/local/sierra-leone-digital-procurement-system-e-gp/)** — Sierraloaded, 10 December 2026
+
+Launched 8 Dec 2026 after 15-agency pilot; MAPS assessment presented; World Bank PforR to fund national rollout.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone’s Chief Minister David Moinina Sengeh Launches Electronic Procurement Portal](https://truthmedia.sl/sierra-leones-chief-minister-david-moinina-sengeh-launches-electronic-procurement-portal/)** — Truth Media, 10 December 2026
+
+eGP traced to 2021 DSTI-MIT GovLab challenge grant; NPPA Act amendments before Parliament.
 
 </div>
 
