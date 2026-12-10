@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: BFA
-ledger_rows: 38
+ledger_rows: 40
 not_held: 6
-record: 28c7a9beca2d
+record: 9cd846a845a7
 ---
 
 # News, Nov – Dec 2026
@@ -520,6 +520,28 @@ Burkina Faso's justice ministry reviewed its work to 31 October 2026 at a sector
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Trois plateformes numériques lancées pour moderniser la justice](https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/)** — Burkina24, 9 December 2026
+
+Online auctions of seized assets, online referral to investigating judges, administrative-court e-filing; 9 Dec 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Construction ministry online platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation de l'administration: Le ministère de la Construction de la Patrie lance trois nouvelles plateformes numériques](https://burkina24.com/2026/12/10/digitalisation-de-ladministration-le-ministere-de-la-construction-de-la-patrie-lance-trois-nouvelles-plateformes-numeriques/)** — Burkina24, 10 December 2026
+
+Construction acts, professional approvals, illegal-building complaints online from 10 Dec 2026; ministry total now five.
+
+</div>
+
 </div>
 
 ## Digitalisation
@@ -767,6 +789,20 @@ Burkina Faso's government gave notice of withdrawal from the Extractive Industri
 **[Retrait du Burkina de l'ITIE : Un nouveau cap pour la transparence dans le secteur extractif, selon Jonas Hien](https://lefaso.net/spip.php?article151345)** — leFaso.net, 8 December 2026
 
 Jonas Hien of the NGO ORCADE backs Burkina Faso's withdrawal from the Extractive Industries Transparency Initiative, notified on 3 December 2026. In an opinion article, he argues that the new national secretariat for extractive transparency can investigate and analyse more widely. He traces the dispute to the country's 2023 validation, scored at 75.5 out of 100.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Data Inventory score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données statistiques ouvertes : Le Burkina Faso premier en Afrique et 9e au rang mondial du classement ODIN 2026](https://lefaso.net/spip.php?article151402=)** — LeFaso.net, 10 December 2026
+
+Score 84/100, 9th of 197; Morocco and Senegal joint second in Africa on 82; Open Data Watch data as of 9 Dec 2026.
 
 </div>
 
