@@ -1,3 +1,7 @@
+## 10 December 2026
+
+- In the non-state finance download, a deal shared by several countries is now credited to its region, and a new `shared_with` column names every country it covers. Totals count each shared deal once, and a country's file shows when its amount is shared.
+
 ## 8 December 2026
 
 - Who's Who now lists the writer of a guest column or opinion piece as *Contributing author*, not *Journalist*. Only the outlet's own reporting is listed under *Journalist*.

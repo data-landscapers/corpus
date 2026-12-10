@@ -321,7 +321,10 @@ NS_HEADER = ["recipient", "year", "start_year", "end_year", "published_date", "f
              "scope", "scope_basis", "status",
              "title", "description",
              "beneficiary_type", "recipient_organisation", "original_amount",
-             "project_id", "iati_activity_id", "url", "financier_slug", "deal_id", "record"]
+             "project_id", "iati_activity_id", "url", "financier_slug", "deal_id", "record",
+             # The deal's other places: its amount is shared with them, not this place's alone
+             # (housekeeping 250). Empty for a one-place deal; last, so older readers are unmoved.
+             "shared_with"]
 
 
 def published_date(r):
@@ -428,7 +431,27 @@ def _ns_row(r, country, lab):
             dewiki(r["title"]), dewiki(section(r["body"], "Description")),
             T.get("Beneficiary type", ""), recip_org(T), original_amount(T),
             T.get("Project ID", ""), T.get("IATI activity ID", ""),
-            r["url"], fm_get(fm, "financier_slug"), r["deal_id"], r["fn"][:-3]]
+            r["url"], fm_get(fm, "financier_slug"), r["deal_id"], r["fn"][:-3],
+            ";".join(p for p in r.get("places", []) if p != country)]
+
+
+def _regions() -> dict[str, str]:
+    """ISO-3 -> its region code, from `lookups/countries.csv`."""
+    with open(os.path.join("lookups", "countries.csv"), encoding="utf-8-sig", newline="") as f:
+        return {r["iso-3"]: r.get("Region", "") for r in csv.DictReader(f)}
+
+
+def deal_recipient(places: list[str], regions: dict[str, str]) -> str:
+    """The one `recipient` a deal takes in the all-countries file (housekeeping 250): its own
+    place if it has one; else the region it names; else the region its countries share; else
+    Africa. One row a deal, so the file's totals count each amount once."""
+    if len(places) == 1:
+        return places[0]
+    named = [p for p in places if p.startswith("X")]
+    if named:
+        return named[0]
+    shared = {regions.get(p, "") for p in places}
+    return shared.pop() if len(shared) == 1 and "" not in shared else "XAF"
 
 def csv_nonstate(ns, lab, iso3, path):
     with open(path, "w", newline="", encoding="utf-8-sig") as f:   # BOM for Excel
@@ -436,18 +459,22 @@ def csv_nonstate(ns, lab, iso3, path):
         for r in sorted(ns, key=lambda x: x["published"], reverse=True):
             w.writerow(_ns_row(r, iso3, lab))
 
-def csv_nonstate_all(by_place, lab, path):
-    """One combined file, one row per deal (deduped by record). `recipient` is
-    the record's own place — each deal is tagged to exactly one place (country or, for
-    multi-country deals, a region), so this is a clean partition with no double-count."""
+def csv_nonstate_all(by_place, lab, path, regions=None):
+    """One combined file, one row per deal (deduped by record), so no amount is counted twice.
+    `recipient` is the deal's place, or for a deal naming several (43 on 2026-12-09) the
+    region `deal_recipient` gives; `shared_with` lists the places it names."""
+    regions = _regions() if regions is None else regions
     seen = {}
     for iso3, bucket in by_place.items():
         for r in bucket["ns"]:
-            seen.setdefault(r["fn"], (r, iso3))   # a deal lives under exactly one place
+            if r["fn"] not in seen:
+                seen[r["fn"]] = (r, deal_recipient(r.get("places") or [iso3], regions))
     with open(path, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f); w.writerow(NS_HEADER)
         for r, iso3 in sorted(seen.values(), key=lambda x: (x[0]["published"] or ""), reverse=True):
-            w.writerow(_ns_row(r, iso3, lab))
+            row = _ns_row(r, iso3, lab)
+            row[-1] = ";".join(p for p in r.get("places", []) if len(r["places"]) > 1)
+            w.writerow(row)
     return len(seen)
 
 def csv_budget(dom, iso3, path):
@@ -555,7 +582,7 @@ def scan_all():
                    origin=fm_get(fm, "finance_origin"), published=fm_get(fm, "published"),
                    topics=[vault_lib.renamed_topic(x.strip()) for x in tm.group(1).split(",")] if tm else [],
                    url=(fm_get(fm, "url") or "").split()[0] if (fm_get(fm, "url") or "").split() else "", title=fm_get(fm, "title"),
-                   deal_id=fm_get(fm, "deal_id"), currency=fm_get(fm, "currency"))
+                   deal_id=fm_get(fm, "deal_id"), currency=fm_get(fm, "currency"), places=places)
         for pl in places:
             b = by_place.setdefault(pl, {"ns": [], "dom": []})
             b["ns" if rec["origin"] == "non-state" else "dom"].append(rec)
