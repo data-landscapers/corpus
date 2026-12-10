@@ -50,16 +50,16 @@ Asked in order. Each is answered with a date and a link.
 | 5 Mature | Yes to all four: and the government is barred from cutting the internet |
 
 - **A block still in force inside the twelve months counts, wherever the act of blocking fell** *(settled as worded, Bill, 2026-10-23)*.
-- **A cut inside the twelve months places a country at stage 1 whatever else is held.** The row as it stands puts Uganda and Tanzania at stage 2.
+- **A cut inside the twelve months places a country at stage 1 whatever else is held.**
 - **A cut in one province, a slowed service, and a cut for school examinations are cuts.**
 - **A cut confined to exam buildings, the rest of the country connected, is not a cut** *(Bill, 2026-10-31, messages-for-bill 52)*.
 - **A no to question 2 stops the count whatever comes after it.** **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: a later yes answers no earlier question.
 - **Cuts and punishments count for twelve months; every other answer for three years.**
 - **A cut or a punishment dated only to a year that began before the twelve months places nothing**: the year does not show it inside them. *(Added in the run.)*
 - **A cut the source puts down to no one's order places nothing**, and is noted. *(Added in the run.)*
-- **A law that punishes speech places nothing until someone is charged under it**, and is noted. The row as it stands places Angola and Zimbabwe on such a law, and Mauritius on a ministry's warning.
-- **A power to block places nothing until it is used.** The row as it stands places Mozambique on a decree since voided.
-- **A consultation and an access-to-information law place nothing here.** The row as it stands separates stage 1 from 2 by the law, and puts Cabo Verde, Namibia, São Tomé and Príncipe and Seychelles at stage 3 on consultations.
+- **A law that punishes speech places nothing until someone is charged under it**, and is noted.
+- **A power to block places nothing until it is used.**
+- **A consultation and an access-to-information law place nothing here.**
 - **A score or rank on an index places nothing**, and is noted. A monitor's count of people held or of cuts is a fact and does.
 - **A ruling by a regional court against the country is a yes to question 3 or 4 only where the source says the government acted on it.**
 - **An arrest for fraud, a threat of violence or an image of abuse is not punishment for speech.** Where the source does not say what the person said, it is noted and is not a no.

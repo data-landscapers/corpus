@@ -14,7 +14,7 @@ status: run 2026-10-13 on Bill's word; staged as at 2026-09-30, written, rendere
 
 **The law that gives a person the right to ask a public body for the information it holds, and obliges the body to answer**, whatever it is called: an access to information act, a right to information or freedom of information law, a law on access to administrative documents, an ordinance with the force of law, or the part of a wider law or code that does that job.
 
-The study redraws `gov.legislate--access-to-information-legislation`, which as at 2026-08-31 puts one country at stage 4, 25 at stage 3, 13 at stage 2 and five at stage 1, none at 5, and leaves ten unplaced. It touches no other row.
+The study redraws `gov.legislate--access-to-information-legislation`. It touches no other row.
 
 | Sub-indicator | Indicator text | Id |
 |---|---|---|
@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is there an access to information law, or a draft of one? | A bill or draft published, validated, out for consultation, before cabinet or parliament, or passed, or a law made. A law only announced, planned or called for is not a yes |
 | 2 | Is that law in force? | A law, ordinance or decree with the force of law in force that gives a right to ask public bodies for information. A bill or draft is not a yes |
 | 3 | Has it been put to work: rules made under it, or the body that oversees it set up? | A dated decree, regulation or order made under the law; or the information commission or commissioner the law provides for appointed; or an existing body the law names, such as an ombudsman or a human rights commission, reported as having taken up the job |
-| 4 | Has it been applied in the last three years? | A decision, order or penalty under the law, by a court or by an oversight body still in place, dated and naming the request or the body it ruled on; or figures of requests or complaints from the oversight body's own report or the government's official return, as §3 sets out |
+| 4 | Has it been applied in the last three years? | A dated decision on a named request or body, or the oversight body's own figures: *What answers question 4*, §3 |
 
 ## 3. The ladders
 
@@ -56,30 +56,22 @@ Asked in order. Each is answered with a date and a link.
 - **A law promulgated but not yet in effect is a yes to question 2**, and the summary gives the date it starts. One passed by parliament and not yet promulgated is a yes to question 1 only.
 - **A body that also protects personal data counts only for what a source says it did under the access to information law.** A data protection ruling is not a yes to question 4.
 - **A budget voted to the commission shows it is set up**, a yes to question 3 and no more.
-- **A penalty the oversight body imposes under the law is the law applied** *(added in the run, for Ghana)*.
-- **An oversight body reported as existing is a yes to question 3 only**, and so is a rule made under the law: question 4 asks for the law operating *(Bill, 2026-11-16, message 130)*.
-- **Training, an awareness week, a call for applications, or information officers named is not a yes to question 4.** The question asks for a decision, a penalty or published figures.
-- **A request reported as refused or ignored, with no decision on it, is noted and is not a yes to question 4.**
 - **A UNESCO survey return that names no law answers neither question 2 nor 3, nor does one naming an oversight body other than the law's own** *(Bill, 2026-12-08, message 214)*: Cameroon stays at 2, Niger 3, Guinea 3, Somalia 2.
 - **What the law covers is taken from what a source says of it**, never from reading its text for the purpose.
 - **How good the law is is not judged.** A reported criticism is noted.
-- **Changes from the row as it stands.** Its stages 4 and 5 ask for several things together and for the model law met, which no one story can state.
 
 `study.json` holds this as two aspects: `standing` (`in-force`, `draft`, `none`) for questions 1 and 2, and `reach` (`applied`, `rules`, `none`) for 3 and 4.
 
-- **Only the body's own figures** *(Bill, messages 154 and 156)*: a count spoken at an event does not answer question 4, nor do appeals to a body since closed.
+**What answers question 4** *(rewritten 2026-12-07, R185)*: the law applied in the three years to the as-at, shown one of two ways.
 
-**What answers question 4** *(rewritten 2026-12-07, R185: agreement 95%, 6 rulings, all on this rung)*: the law applied in the three years to the as-at, shown one of two ways.
-
-- **A decision**: an order, finding or penalty under the law, by a court or by the oversight body, dated, and naming the request it ruled on or the public body it ruled against. Any source may report it. A statement that the body issues orders or has handled complaints, with none dated or named, is not a decision.
-- **Figures**: a count of requests, appeals or complaints for a stated period, from the oversight body's own report or the government's official return, such as its answer to UNESCO's SDG 16.10.2 survey. A count spoken at an event, a training or an interview is not.
+- **A decision**: an order, finding or penalty under the law (Ghana's, in the run), by a court or by the oversight body, dated, and naming the request it ruled on or the public body it ruled against. Any source may report it. A statement that the body issues orders or has handled complaints, with none dated or named, is not a decision.
+- **Figures** *(Bill, messages 154 and 156)*: a count of requests, appeals or complaints for a stated period, from the oversight body's own report or the government's official return, such as its answer to UNESCO's SDG 16.10.2 survey. A count spoken at an event, a training or an interview is not.
 - **The body must still be in place at the as-at**: a closed body's decisions and figures no longer show the law applied. A court's decision stands on its own.
-- A rule, guideline or form made under the law, a budget, training, or the body merely existing answers question 3 only.
-- **Zimbabwe moved 5 to 4 on the rewrite**: MISA Zimbabwe's chairperson said the Media Commission has issued release orders, with no order dated or request named.
+- A rule, guideline or form made under the law, a budget, or the body merely existing answers question 3 only *(Bill, 2026-11-16, message 130)*. Training, an awareness week, a call for applications, information officers named, or a request refused or ignored with no decision on it answers nothing.
 
 ## 4. The norm
 
-The African Commission's Declaration of Principles on Freedom of Expression and Access to Information (2019) sets out a right of access, a duty to publish and an independent oversight body set up by law, and its Model Law on Access to Information (2013) is the template. This study asks whether a law exists, is in force, has been put to work and has been applied; it does not measure the law against either.
+The African Commission's Declaration of Principles on Freedom of Expression and Access to Information (2019) sets out a right of access, a duty to publish and an independent oversight body set up by law, and its Model Law on Access to Information (2013) is the template. This study does not measure the law against either.
 
 ## 5. What the run reads
 
@@ -94,17 +86,10 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 
 - [x] **D0 to D5 done 2026-10-13**: 103 calls, 136 facts, staged as at 2026-09-30, agreement 20 of 20, reported to Bill.
 
-**Decided in the run**:
+**Decided in the run**: Namibia stage 5 on regulations for choosing its commissioner, the Act's start date not held; Tunisia's stalled oversight body a yes to question 3; South Sudan stage 4 on its commission alone; Chad unplaced on a statement of no law dated January 2023. Today's stages: `assessment.csv`. Tokens about 36 million, ceiling 45 million.
 
-- **Namibia is stage 5 on regulations for choosing its commissioner**, the Act's start date not held; the summary says so.
-- **A commission reported as existing was valued `rules` and dated to the story**; the ladder script asks for `applied`, and the parent revalued five rows that are a rule made or a penalty.
-- **Mali is stage 3**: its one source says the right sits in several laws and no single law exists.
-- **Tunisia's stalled oversight body is a yes to question 3. South Sudan is stage 4 on its commission alone.**
-- **Chad is unplaced**: its statement of no law is dated January 2023.
-- **Laws held only as long texts were not opened.** Today's stages: `assessment.csv`.
-- **Tokens: about 36 million at the map**, ceiling 45 million.
 - [x] **Rulings 154, 156 applied** 2026-11-30: TUN and GMB 5 to 4.
-- [x] **Rung 5 rewritten** 2026-12-07 (R185): 54 cells restaged `--kind ladder`, ZWE 5 to 4.
+- [x] **Rung 5 rewritten** 2026-12-07 (R185): 54 cells restaged `--kind ladder`; ZWE 5 to 4, its release orders undated and unnamed.
 
 ## Boundary
 
