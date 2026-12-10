@@ -1,12 +1,12 @@
 ---
 title: Gabon: status report
-compiled: 2026-12-09
+compiled: 2026-12-10
 place: GAB
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 266
+sources_cited: 269
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -140,6 +140,8 @@ In June 2025 [the head of state formalised a convention with the US firm Cybasti
 ### Energy
 <!-- infra.energy -->
 
+In March 2026 [the government put the Libreville region's electricity deficit at about 220 MW, a limit on energy-intensive digital infrastructure](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center). [A ministerial mission to Washington sought financing for 200 MW of new generation, which the government treats as a prerequisite for the planned national AI data centre](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center).
+
 [Frequent outages and regular load shedding in the capital drew public anger in 2025](https://www.ecofinagency.com/news-industry/0411-50115-public-anger-grows-in-gabon-s-capital-over-ongoing-power-outages). [In 2023, 94.1% of the population had access to electricity](https://tradingeconomics.com/gabon/access-to-electricity-percent-of-population-wb-data.html). [Access to energy is one of Gabon's ten best-scoring governance indicators, at 91.2 of 100 and 7th of 54 African states in 2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-ga.pdf).
 
 [Electricity reached 99.2% of the urban population in 2023 but only 29.0% of the rural population](https://data.worldbank.org/indicator/EG.ELC.ACCS.UR.ZS?locations=GA). [Residential electricity cost about US$0.214 per kilowatt hour in December 2025](https://www.globalpetrolprices.com/Gabon/electricity_prices/). [At that price a benchmark 100 kWh month cost roughly 3% of income per head](https://www.globalpetrolprices.com/Gabon/electricity_prices/) (December 2025).
@@ -259,7 +261,7 @@ In 2023 rural electricity access was far below the [near-universal urban rate](h
 ### AI
 <!-- tech.ai -->
 
-[Moov Africa Gabon Telecom presented MIA on 21 August 2026, an assistant that answers spoken questions for anyone dialling 333](https://fr.infosgabon.com/gabon-mia-lintelligence-artificielle-sans-internet/). [It works from an ordinary phone, with no smartphone or internet connection needed](https://fr.infosgabon.com/gabon-mia-lintelligence-artificielle-sans-internet/). [The government launched Missamou on 15 July 2025, a Facebook Messenger assistant answering questions on official news, public services and administrative procedures](https://www.wearetech.africa/fr/fils/actualites/tech/le-gabon-lance-missamou-une-ia-conversationnelle-pour-moderniser-l-administration). [In August 2026 two officials of the forward-planning directorate were trained in Lusaka in using generative AI tools to monitor and report on the African Union's Agenda 2063](https://agpgabon.ga/gabon-planification-la-dgpro-se-forme-a-lia-pour-ameliorer-le-suivi-de-lagenda-2063/).
+[Moov Africa Gabon Telecom presented MIA on 21 August 2026, an assistant that answers spoken questions for anyone dialling 333](https://fr.infosgabon.com/gabon-mia-lintelligence-artificielle-sans-internet/). [It works from an ordinary phone, with no smartphone or internet connection needed](https://fr.infosgabon.com/gabon-mia-lintelligence-artificielle-sans-internet/). [The government launched Missamou on 15 July 2025, a Facebook Messenger assistant answering questions on official news, public services and administrative procedures](https://www.wearetech.africa/fr/fils/actualites/tech/le-gabon-lance-missamou-une-ia-conversationnelle-pour-moderniser-l-administration). [In August 2026 two officials of the forward-planning directorate were trained in Lusaka in using generative AI tools to monitor and report on the African Union's Agenda 2063](https://agpgabon.ga/gabon-planification-la-dgpro-se-forme-a-lia-pour-ameliorer-le-suivi-de-lagenda-2063/). [On 7 October 2026 the start-up ZAIA Technologie presented Obone AI, a platform translating French and English into Fang in writing and speech, as soon to be available](https://gabonsoir.com/culture/article/obone-ai-une-intelligence-artificielle-gabonaise-pour). [In November 2026 the Gabonese Scientific Committee for AI Research showed it at a Francophonie workshop on language diversity in AI models](https://diplomatie.gouv.ga/diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif/).
 
 [Preparatory work for a national AI strategy closed in Libreville on 30 September 2026 with 22 challenges and 36 recommendations](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/). [They came from six working groups supported by the UN development programme](https://www.gabonreview.com/22-defis-36-recommandations-la-feuille-de-route-de-lia-gabonaise-prend-forme/). [In October 2026 a provisional UNDP AI landscape assessment presented to the workshop scored Gabon 1.9 of 5, and 1.7 on regulation and ethics](https://techies.ga/article/strategie-nationale-ia-ce-quil-faut-retenir-de-latelier-de-co-creation). [On 27 November 2026 the digital economy ministry and UNDP set the adoption timetable for the resulting 2026-2030 strategy](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/). [Review by experts and administrations and a consultation of the private sector are to follow](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/). No adopted text has been found.
 
