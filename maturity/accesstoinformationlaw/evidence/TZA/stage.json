@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "3",
+      "stage": "4",
       "standing": "in-force",
-      "reach": "",
+      "reach": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-001",
-      "gaps": "No source found names rules made under the law or says its oversight body is set up.",
+      "stage_sources": "TZA-005;TZA-002",
+      "gaps": "No source found dates a decision, order or penalty on a request, published figures of requests, or a rule made under the law, in the last three years.",
       "note": "Counted from the four questions by study-ladder-accesstoinformationlaw.py.",
-      "as_at": "2026-12-07"
+      "as_at": "2026-12-10"
     }
   ]
 }

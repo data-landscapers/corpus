@@ -4,7 +4,7 @@
 
 ## The norm
 
-The African Commission's Declaration of Principles on Freedom of Expression and Access to Information (2019) sets out a right of access, a duty to publish and an independent oversight body set up by law, and its Model Law on Access to Information (2013) is the template. This study asks whether a law exists, is in force, has been put to work and has been applied; it does not measure the law against either.
+The African Commission's Declaration of Principles on Freedom of Expression and Access to Information (2019) sets out a right of access, a duty to publish and an independent oversight body set up by law, and its Model Law on Access to Information (2013) is the template. This study does not measure the law against either.
 
 ## The ladder
 
@@ -21,8 +21,8 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 11 |
-| 4 Operating | 12 |
-| 3 Established | 9 |
+| 4 Operating | 13 |
+| 3 Established | 8 |
 | 2 Nascent | 14 |
 | 1 Absent | 6 |
 | Unplaced | 0 |
@@ -177,6 +177,13 @@ South Sudan's 2013 access to information law is in force and its Information Com
 - This document is the text of the Right of Access to Information Act, 2013 (Act No. 65), which came into force on the President's assent; it gives a right of access to information held by public bodies and sets up an Information Commissioner ([source, 2013](https://faolex.fao.org/docs/pdf/ssd182371.pdf)).
 - The Ministry of Information, Communication Technology and Postal Services reported on 4 September 2025 that its leadership estimated a budget for the operations of the Access to Information Commission, which it calls a parastatal facing operating challenges; the amount was not given and the budget is estimated, not voted ([source, 2025-09-04](https://mictps.gov.ss/moictps-settles-usaf-information-commission-operation-challenges/)).
 
+### Tanzania: 4 Operating
+
+Tanzania's 2016 Access to Information Act has been in force since July 2017, with regulations made under it that December; no decision is reported.
+
+- Tanzania's Access to Information Regulations, 2017 (Government Notice No. 507, published 29 December 2017) were made under section 20 of the Access to Information Act, 2016; they set publication schemes, proactive release of budgets, accounts and contracts, and a request form ([source, 2017-12-29](https://media.tanzlii.org/media/legislation/322840/source_file/eca04a17c90b7c57/tz-act-gn-2017-507-publication-document.pdf)).
+- Civil society at an LHRC workshop discuss amending the Access to Information Act of 2016, whose section 5(1) gives every person the right to access information ([source, 2025-06-04](https://www.therespondents.co.tz/2025/06/tanzanias-access-to-information-and-ngo.html)).
+
 ### Togo: 4 Operating
 
 Togo's 2016 law on access to public information is in force with an implementing decree of 2017; nothing done under it since is known.
@@ -256,12 +263,6 @@ Sudan's Right to Access Information Law of 2015 is in force; a November 2025 opi
 
 - The National Information Center's WSIS Forum presentation lists the right of access to information law among the acts governing and regulating ICT in Sudan, with no year given; the document gives no date for the statement, so the published date is used ([source, 2016-05-02](https://www.itu.int/net4/wsis/forum/2016/Content/AgendaFiles/document/14d93639-cc47-4322-b464-5d97518a6653/NIC_SUDAN.pdf)).
 - This document is the text of the Right to Access Information Law of 2015, ratified by the National Assembly on 27 January 2015 and signed by the President on 22 February 2015, effective from signing ([source, 2015-02-22](https://cyrilla.org/api/files/1566991640451x872tchicz.pdf)).
-
-### Tanzania: 3 Established
-
-Tanzania's 2016 Access to Information Act has been in force since July 2017; no source found reports rules made under it.
-
-- The document is the text of Tanzania's Access to Information Act, 2016 (Chapter 149), assented to on 23 September 2016, gazetted on 30 September 2016 and commenced on 1 July 2017 by the Access to Information (Date of Commencement) Notice, 2017; it gives every citizen a right to request information from public bodies and applies to Mainland Tanzania only ([source, 2016](https://tanzlii.org/akn/tz/act/2016/6/eng@2016-09-30)).
 
 ### Burundi: 2 Nascent
 

@@ -109,3 +109,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-08,NER,gov.legislate--access-to-information-legislation,fact,3,3,NER-001;NER-002,The UNESCO survey return does not show the implementing rules or a named oversight body; the stage is unchanged.
 2026-12-08,GIN,gov.legislate--access-to-information-legislation,fact,3,3,GIN-001,The UNESCO survey return does not show the commission the law creates at work; the stage is unchanged.
 2026-12-08,SOM,gov.legislate--access-to-information-legislation,fact,2,2,SOM-001;SOM-002,"The UNESCO survey return names the Statistics Law, not a general access law; the stage is unchanged."
+2026-12-10,TZA,gov.legislate--access-to-information-legislation,fact,3,4,TZA-005;TZA-002,"Tanzania's Access to Information Regulations, 2017 (Government Notice No. 507), made under section 20 of the 2016 Act, show rules made under the law."
