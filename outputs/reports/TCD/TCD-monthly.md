@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: TCD
-ledger_rows: 28
+ledger_rows: 30
 not_held: 23
-record: 688690d518fa
+record: 349151ba5ca1
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 688690d518fa
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Regional collaboration
@@ -92,10 +94,28 @@ Chad's regulator ARCEP opened its 16th national quality-of-service audit of Airt
 
 </div>
 
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet shutdown in Lac province</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bol : la restriction de l’internet bouleverse le quotidien de la population](https://hirondelle-tchad.org/bol-la-restriction-de-linternet-bouleverse-le-quotidien-de-la-population/)** — Studio Hirondelle Tchad, 8 December 2026
+
+Security-justified internet restriction in Lac province disrupts daily life in Bol; Internet Society urges balance.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technical-capacity">Technical Capacity</a>
 </nav>
 
 ### Connectivity
@@ -151,6 +171,22 @@ Summarised under [Connectivity](#connectivity).
 **[TIC : Le Tchad se connecte à la fibre optique dorsale transsaharienne](https://www.ndjamenaactu.com/2026/12/02/tic-le-tchad-se-connecte-a-la-fibre-optique-dorsale-transsaharienne/)** — N'Djaména Actu, 2 December 2026
 
 Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbone at Ngouri, in Lac province, on 2 December 2026. The section links Chad to Niger and serves Massaguet, Massakory, Ngouri, Bol, Liwa, Rig-Rig and Daboua. It was financed with EUR 28.907 million from the European Union and the African Development Bank.
+
+</div>
+
+</div>
+
+### Technical Capacity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competitive recruitment of 95 technology specialists for the administration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : recrutement de 95 spécialistes en technologies pour moderniser son administration](https://www.alwihdainfo.com/tchad-recrutement-de-95-specialistes-en-technologies-pour-moderniser-son-administration/)** — Alwihda Info, 10 December 2026
+
+95 posts by exam: Water 25, Telecoms 25, Finance 21, Mines 20, government secretariat 4; Bac+3 to Bac+5.
 
 </div>
 
