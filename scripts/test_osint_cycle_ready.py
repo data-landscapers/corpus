@@ -32,10 +32,12 @@ from __future__ import annotations
 import importlib.util
 import io
 import json
+import os
 import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from contextlib import redirect_stdout
 from pathlib import Path
 
@@ -137,8 +139,13 @@ CASES: list[tuple[str, str | None, dict | None, list[str], int]] = [
         manifest(rotation=False), None, [], 2,
     ),
     (
-        "prose in the file, no JSON",
-        "This file is the rotation, and today it is only prose.\n", None, [], 2,
+        # Older than MIDCOPY_HOURS: a write that stopped, not one still landing.
+        "prose in the file, no JSON, hours old",
+        "This file is the rotation, and today it is only prose.\n", None, ["@old"], 2,
+    ),
+    (
+        "prose in the file, no JSON, just written: waits for the write to land",
+        "This file is the rotation, and today it is only prose.\n", None, [], 1,
     ),
 ]
 
@@ -164,7 +171,11 @@ def run() -> int:
                 if state is not None:
                     Path(cr.STATE).write_text(json.dumps(state), encoding="utf-8")
                 for fname in touch:
-                    (tmp / fname).write_text("", encoding="utf-8")
+                    if fname == "@old":  # age the manifest past the mid-copy wait
+                        aged = time.time() - (cr.MIDCOPY_HOURS + 1) * 3600
+                        os.utime(osint_lib.MANIFEST, (aged, aged))
+                    else:
+                        (tmp / fname).write_text("", encoding="utf-8")
 
                 sys.argv = ["osint-cycle-ready.py"]
                 buf = io.StringIO()
@@ -285,7 +296,6 @@ def run() -> int:
         # sentinel is a dead build and is repaired, and uncommitted work is committed first.
         tmp = Path(tempfile.mkdtemp(prefix="cycle-trigger-test-"))
         try:
-            import os, time
             cr.MIRROR = str(tmp)
             osint_lib.MANIFEST = str(tmp / "cycle-manifest.json")
             cr.STATE = str(tmp / ".osint-cycle-seen")
