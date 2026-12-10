@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: DJI
-ledger_rows: 24
+ledger_rows: 27
 not_held: 10
-record: fc6c8c6f98d7
+record: b4c1812eaf86
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: fc6c8c6f98d7
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -358,6 +360,34 @@ Djibouti's Ministry of Labour signed an MoU with Azerbaijan's ASAN Service in Ba
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital legal-notices and public-procurement bulletins (BALO and BOAMP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2e édition du Forum africain des journaux officiels : Un rendez-vous, une réflexion, une nouvelle ère pour la révolution numérique du droit africain](https://www.lanation.dj/2e-edition-du-forum-africain-des-journaux-officiels-un-rendez-vous-une-reflexion-une-nouvelle-ere-pour-la-revolution-numerique-du-droit-africain/)** — La Nation (Djibouti), 10 December 2026
+
+Theme: official gazettes in the AI era; 16-17 Dec at Palais du Peuple; BALO and BOAMP bulletins being digitised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eNation digital platform of the state daily La Nation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le quotidien La Nation prépare sa mue numérique et exhume ses archives](https://www.adi.dj/article/139190)** — Agence Djiboutienne d'Information (ADI), 10 December 2026
+
+Beta on ANSIE pre-production; eight archive years 1954-1968 digitised; search, subscriptions, online payment planned.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -425,6 +455,28 @@ The steering committee of Djibouti's E-Skills project met for the first time on 
 **[Le chef de l’Etat préside les travaux de la 17e séance du Conseil des ministres](https://www.adi.dj/article/139179)** — Agence Djiboutienne d’Information, 8 December 2026
 
 Djibouti's cabinet heard that the second African Official Gazettes Forum will meet there on 16 and 17 December 2026. Its themes include digitisation, artificial intelligence and the security of official publications. The disability agency also plans biometric enrolment of persons with disabilities in 2027.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#open-data">Open data</a>
+</nav>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Journal officiel published online</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le quotidien La Nation prépare sa mue numérique et exhume ses archives](https://www.adi.dj/article/139190)** — Agence Djiboutienne d'Information (ADI), 10 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
