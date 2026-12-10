@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: XAF
-ledger_rows: 126
+ledger_rows: 132
 not_held: 3
-record: 3348558758ad
+record: ed0458eaa7a3
 ---
 
 # News, Nov – Dec 2026
@@ -314,6 +314,20 @@ COMESA urged member states to align their digital policies and regulations at a 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Space Agency-RASCOM memorandum on satellite communications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Space Agency Partners With RASCOM to Advance Satellite Communications Across Africa](https://techafricanews.com/2026/12/10/african-space-agency-rascom-satellite-communications-africa/)** — Tech Africa News, 10 December 2026
+
+MoU signed 10 Dec 2026 at Accra summit; GEO, MEO and LEO coordination, shared ground gateways, RASCOM Academy training.
+
+</div>
+
+</div>
+
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
@@ -593,6 +607,44 @@ Smart Africa and the Digital Impact Alliance launched the AI Leaders Collective 
 **[Smart Africa and Digital Impact Alliance launch the AI Leaders Collective to turn Africa’s AI priorities into action](https://smartafrica.org/smart-africa-and-digital-impact-alliance-launch-the-ai-leaders-collective-to-turn-africas-ai-priorities-into-action/)** — Smart Africa, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI use among young Africans (African Youth Survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Youth Survey 2026: Africa's Gen Z - Work. Life. Technology.](https://zbek.sharepoint.com/sites/Zebek/Shared%20Documents/ZEBEK%20Clients/ICHIKOWITZ%20shared%20folder/AFRICA%20YOUTH%20SURVEY/2026%20Report/October%202026%20Report/AYS2026%20-%202026%20Report%20II%20-%20Embargoed%20to%2003%20December%202026/African%20Youth%20Survey%202026%20-%20Report%202%20-%20Embargoed.pdf)** — Ichikowitz Family Foundation, 3 December 2026
+
+4,901 face-to-face interviews, ages 18-24, 16 countries: AI use, jobs, news trust and emigration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’IA séduit 63 % des jeunes Africains, sans dissiper leurs craintes pour l’emploi (Enquête)](https://www.agenceecofin.com/ecofin-pro/0812-144195-l-ia-seduit-63-des-jeunes-africains-sans-dissiper-leurs-craintes-pour-l-emploi-enquete)** — Agence Ecofin, 8 December 2026
+
+Survey released 3 Dec 2026; 76% of youth have regular private internet access, under half in Togo, Chad, Congo, Burkina.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa’s AI revolution deepens digital divide among young people – Survey](https://guardian.ng/news/world/africa/africas-ai-revolution-deepens-digital-divide-among-young-people-survey/)** — The Guardian (Nigeria), 9 December 2026
+
+4,901 respondents aged 18-24 in 16 countries; daily AI use 57% Rwanda to 13% Congo; 46% say AI makes jobs harder to find.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Urubyiruko rwo mu Rwanda ku isonga muri Afurika mu gukoresha AI](https://igihe.com/ikoranabuhanga/article/urubyiruko-rwo-mu-rwanda-ku-isonga-muri-afurika-mu-gukoresha-ai)** — IGIHE, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+African Youth Survey 2026: 57% of Rwandan youth use AI daily, 75% fear it will cut jobs; 16-country poll.
 
 </div>
 
@@ -1198,6 +1250,20 @@ The Economic Commission for Africa has published a handbook on central bank digi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Absa-TerraPay cross-border wallet payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Absa taps TerraPay for global payments](https://www.itweb.africa/article/absa-taps-terrapay-for-global-payments/KPNG878NAaJq4mwD)** — ITWeb Africa, 10 December 2026
+
+Phased rollout across Absa's 12 markets from 2027; Xend wallet interoperability for cross-border payments.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1421,6 +1487,14 @@ Summarised under [National statistics](#national-statistics).
 **[2026: The year Africa’s two telecoms giants went shopping](https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026)** — TechCabal, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed to buy the rest of IHS Towers, a deal still awaiting completion. Vodacom took control of Safaricom, although a court challenge to the Kenyan government's share sale continues on appeal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN gets regulatory green light to acquire tower firm IHS](https://www.connectingafrica.com/regulation/mtn-gets-regulatory-green-light-to-acquire-tower-firm-ihs)** — Connecting Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Tribunal approval received 9 December 2026 for the US$2.2bn buyout of IHS minorities; EV about US$6.2bn.
 
 </div>
 
@@ -1653,6 +1727,20 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[Maroc : une formation à Rabat pour le renforcement des Centres nationaux africains de riposte aux incidents cyber](https://mafrique.ma/2026/12/07/maroc-rabat-abrite-dune-formation-pour-le-renforcement-des-centres-nationaux-africains-de-riposte-aux-incidents-cyber/)** — Mafrique, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 Morocco's information systems security directorate opened a training programme in Rabat on 7 December 2026 for representatives of more than 20 African countries. It aims to strengthen national incident response and security operations centres. Partners are the African Network of Cybersecurity Authorities and the German agency GIZ.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency frameworks for teachers and students (UNESCO and KIX Africa 21)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
 
 </div>
 
@@ -2069,6 +2157,34 @@ African startups raised US$281 million in November 2026, according to Africa: Th
 **[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 The Assistive Technologies for Disability Trust and the Judith Neilson Foundation have launched a US$500,000 pilot fund. It will invest in up to five early-stage African startups building digital solutions for disabled people, with technical assistance alongside the money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African start-up funding on the TechCabal Insights tally</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African startups raise $3.28 billion in 11 months](https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/)** — TechCabal, 10 December 2026
+
+USD 3.28bn across 539 deals Jan-Nov 2026, up 1.2%; Nov USD 255m; 128 M&A deals, double 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mergers and acquisitions in the digital economy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[African startups raise $3.28 billion in 11 months](https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/)** — TechCabal, 10 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
