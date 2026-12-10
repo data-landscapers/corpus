@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: GHA
-ledger_rows: 92
+ledger_rows: 99
 not_held: 9
-record: 0fc20cff2772
+record: 67dd56e23989
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,20 @@ record: 0fc20cff2772
 **[Ghana calls for stronger digital infrastructure resilience at ITU PP-26](https://www.citinewsroom.com/2026/11/ghana-calls-for-stronger-digital-infrastructure-resilience-at-itu-pp-26/)** — Citi Newsroom, 11 November 2026
 
 Ghana's proposed Dig Once Policy is before Cabinet, minister Samuel Nartey George told an ITU session in Doha. Citi Newsroom reported the remarks on 11 November 2026. A National Emergency Telecommunications Plan is being developed. Ghana proposed an ITU Programme of Action on Resilience with timelines and measurable indicators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National EdTech Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Foundations to Transformation: Building Resilient Digital Learning Systems in Ghana](https://www.worldbank.org/en/news/feature/2026/12/10/building-resilient-digital-learning-systems-in-ghana-mastercard-fdn)** — World Bank, 10 December 2026
+
+National EdTech Strategy led by CENDLOS, still to be costed; EdTech Readiness Index findings; US$300m STARR-J, June 2026.
 
 </div>
 
@@ -405,6 +419,20 @@ Summarised under [Connectivity](#connectivity).
 **[MTN Ghana builds 500 new network sites to improve service quality](https://www.ghanabusinessnews.com/2026/12/08/mtn-ghana-builds-500-new-network-sites-to-improve-service-quality/)** — Ghana Business News, 8 December 2026
 
 MTN Ghana's chief technology officer says the company is building 500 network sites in 2026, up from 50 the year before. He also said MTN holds a 5G licence. It is awaiting announcements and regulatory arrangements from the ministry and the regulator before deployment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Ghana nationwide network disruption, 9 December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Ghana to face Parliament over December 9 network disruption](https://www.citinewsroom.com/2026/12/mtn-ghana-to-face-parliament-over-december-9-network-disruption/)** — Citi Newsroom, 10 December 2026
+
+Communications Committee calls MTN and NCA for 11 Dec; cyberattack or fibre cut not yet established.
 
 </div>
 
@@ -1020,6 +1048,28 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">JUMO mobile-money loan securitisation vehicle, IFC-backed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[50930 - DCM JUMO ABS PROGRAM (Summary of Investment Information)](https://disclosures.ifc.org/project-detail/SII/50930/dcm-jumo-abs-program)** — International Finance Corporation, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Proposed up to US$14m: Ghana US$5m senior and US$5m mezzanine, Uganda US$4m mezzanine; board 15 Jan 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s JUMO taps $14 million IFC backing to unlock $200 million in African mobile loans](https://shore.africa/2026/12/10/jumo-taps-14m-ifc-backing-to-unlock-200m/)** — Shore Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+Proposed up to US$14m: Ghana SPV US$10m, Uganda mezzanine US$4m; board date 15 Jan 2027; target 6.5m loans.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Guidelines on Operations of Electronic Payment Channels</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1027,6 +1077,20 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 **[Address mobile money payment surcharges – CUTS to BoG](https://www.myjoyonline.com/address-mobile-money-payment-surcharges-cuts-to-bog/)** — MyJoyOnline, 8 December 2026
 
 CUTS International Accra wants the Bank of Ghana to investigate merchants who surcharge mobile money payments by 1% to 2%. It says the Bank's electronic payment guidelines bar surcharges. It asks for clarity on how they apply to mobile money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN capital development fund SME digital-records-to-credit pathway (RFP UNCDF-00734)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Selection of a firm/organization to provide a digital business solution to SMEs](https://www.ungm.org/Public/Notice/325313)** — United Nations Global Marketplace (UNCDF), 9 December 2026
+
+RFP UNCDF-00734: SME digital records turned into credit profiles for regulated lenders; bids close 29 Dec 2026.
 
 </div>
 
@@ -1220,6 +1284,20 @@ Ghana's Trade Minister, Elizabeth Ofosu-Adjare, launched the National Non-Tariff
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Conformity Assessment Programme (Ghana Standards Authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GSA launches digital platform to combat counterfeit goods](https://gna.org.gh/2026/12/gsa-launches-digital-platform-to-combat-counterfeit-goods/)** — Ghana News Agency, 10 December 2026
+
+National Digital Conformity Assessment Programme: scan-to-verify certification, free to consumers, launched 9 Dec 2026.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1291,6 +1369,14 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Google Africa applied AI lab</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A year at the Accra AI Community Centre and our first Applied AI Lab Demo Day](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/a-year-at-the-accra-ai-community-centre-and-our-first-applied-ai-lab-demo-day/)** — Google Africa Blog, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Google's own account: 205 events, 131 host organisations, 11,144 visitors; ten Applied AI Lab startups named.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1409,6 +1495,34 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 **[Ghana Urges Girls-In-ICT Beneficiaries to Build and Commercialise Digital Solutions](https://techafricanews.com/2026/12/08/ghana-urges-girls-in-ict-beneficiaries-to-build-and-commercialise-digital-solutions/)** — Tech Africa News, 8 December 2026
 
 Ghana's communications minister closed the 2026 Girls-in-ICT programme in the Oti Region on 7 December and urged participants to build and sell digital products. Of 1,000 girls who took part, the 100 best performers received laptops. A further 100 teachers were trained.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Experience AI schools programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Experience AI to equip Ghanaian teachers, learners with digital skills](https://gna.org.gh/2026/12/experience-ai-to-equip-ghanaian-teachers-learners-with-digital-skills/)** — Ghana News Agency, 10 December 2026
+
+Raspberry Pi Foundation and Google DeepMind AI curriculum, delivered by STEMAIDE Africa with GES and GI-KACE.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">STARR-J secondary education project: digital skills and education data</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[From Foundations to Transformation: Building Resilient Digital Learning Systems in Ghana](https://www.worldbank.org/en/news/feature/2026/12/10/building-resilient-digital-learning-systems-in-ghana-mastercard-fdn)** — World Bank, 10 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
