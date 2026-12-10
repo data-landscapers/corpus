@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: GAB
-ledger_rows: 33
-not_held: 11
-record: 5639c19d6dea
+ledger_rows: 35
+not_held: 10
+record: 904b791b09e8
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 5639c19d6dea
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -416,6 +418,14 @@ Gabon's civil-service minister, Laurence Ndong, met the World Bank's representat
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Digitalisation de l'Administration publique : Le Gouvernement accélère la mise en œuvre du SIGRH et mise sur les jeunes talents gabonais](https://fonction-publique.gouv.ga/digitalisation-de-ladministration-publique-le-gouvernement-accelere-la-mise-en-oeuvre-du-sigrh-et-mise-sur-les-jeunes-talents-gabonais/)** — Ministère de la Fonction publique (Gabon), 10 December 2026
+
+World Bank-funded HR system due live in 2027; hackathon for 200 young Gabonese to recruit 12 IT staff.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -506,13 +516,69 @@ Zipline, a US company, has proposed drone delivery of blood, vaccines and medici
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gabon | Transformation numérique : Zipline à la rencontre des acteurs institutionnels pour explorer de nouvelles solutions technologiques](https://economie-numerique.gouv.ga/gabon-transformation-numerique-zipline-a-la-rencontre-des-acteurs-institutionnels-pour-explorer-de-nouvelles-solutions-technologiques/)** — Ministère de l'Économie numérique (Gabon), 10 December 2026
+
+Ministry release: Zipline met digital economy and health ministers and APDPVP; Transport ministry and ANAC next.
+
+</div>
+
+</div>
+
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+</nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Obone AI Fang-language translation platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DIPLOMATIE CULTURELLE : OBONE AI valorise la langue fang à l’OIF](https://diplomatie.gouv.ga/diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif/)** — Ministère des Affaires Etrangeres et de la Coopération, Chargé de l'Intégration et de la Diaspora, 9 November 2026
+
+CSGR-IA shows its Fang-language AI at the OIF workshop on language diversity in AI models, 4-6 November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon's Melba Orlie Nzang Meyo Develops AI Interpreter for Fang Language Speakers](https://www.wearetech.africa/en/fils-uk/tech-stars/gabons-melba-orlie-nzang-meyo-develops-ai-interpreter-for-fang-language-speakers)** — We are Tech, 18 November 2026
+
+Profile of ZAIA's founder: Obone AI launched 2025, Andakia's Wolof assistant co-founded 2024, CSGR-IA chaired.
+
+</div>
+
 </div>
 
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National online-safety awareness campaign with Meta, Google and TikTok</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gouvernance numérique : le Gabon renforce le dialogue avec Meta sur la protection des utilisateurs et l'économie des plateformes](https://economie-numerique.gouv.ga/gouvernance-numerique-le-gabon-renforce-le-dialogue-avec-meta-sur-la-protection-des-utilisateurs-et-leconomie-des-plateformes/)** — Ministère de l'Économie numérique (Gabon), 10 December 2026
+
+Minister Doumba met Meta 9 December; HAC-ANINF reporting workshop; Meta, Google, TikTok campaign planned Q1 2027.
+
+</div>
+
+</div>
 
 ### Training and skills
 
