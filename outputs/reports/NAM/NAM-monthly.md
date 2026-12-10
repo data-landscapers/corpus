@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: NAM
-ledger_rows: 44
+ledger_rows: 46
 not_held: 8
-record: 867dfaa6b3af
+record: 98bc25eb762a
 ---
 
 # News, Nov – Dec 2026
@@ -330,6 +330,14 @@ Namibia's MTC has moved remote mobile sites from older satellite links to a low-
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTC adds satellite capacity through Q-KON](https://www.itweb.africa/article/mtc-adds-satellite-capacity-through-q-kon/rW1xL75nky9MRk6m)** — ITWeb Africa, 10 December 2026
+
+35 rural tower sites moved to Twoobii-OneWeb LEO backhaul; up to 2 Gbps total capacity; Q-KON's first MNO contract.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -479,6 +487,20 @@ Namibia's business registrar BIPA and the financial regulator NAMFISA signed an 
 **[Namibia's Data Protection Bill to advance in Parliament in February](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)** — The Brief (Namibia), 2 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pension fund and revenue agency system interface</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GIPF and NamRA to develop secure digital interface for pension and tax data](https://technews.com.na/2026/12/09/gipf-and-namra-to-develop-secure-digital-interface-for-pension-and-tax-data/)** — TechNews Namibia, 9 December 2026
+
+MoU for pension-tax system link; no cost, timeline or data-protection measures disclosed.
 
 </div>
 
@@ -642,6 +664,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -655,6 +679,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Namibia Could Gain US$219 Million from AI, but Youth Face Readiness Challenges - Namibia Daily News](https://namibiadailynews.info/namibia-could-gain-us219-million-from-ai-but-youth-face-readiness-challenges/)** — Namibia Daily News, 10 November 2026
 
 The Ayre Think Tank's 2026 Commonwealth Youth AI Readiness Index ranks Namibia 36th of 56 countries, with 42.7 out of 100, Namibia Daily News reported on 10 November 2026. The index estimates AI could add US$219m to GDP over ten years in a moderate scenario. It records youth unemployment of 47% and electricity access of 59.3%.
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications regulator's annual innovation competition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nam Innovators Reveal Themselves to CRAN](https://www.thevillager.com.na/national/2026/nam-innovators-reveal-themselves-to-cran/)** — The Villager, 8 December 2026
+
+247 entries to CRAN's 2026 competition, up from 110; ten finalists pitch in Windhoek on 11 Dec 2026.
 
 </div>
 
