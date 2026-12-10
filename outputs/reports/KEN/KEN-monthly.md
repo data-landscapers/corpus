@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: KEN
-ledger_rows: 135
+ledger_rows: 143
 not_held: 5
-record: 65cc713e67c0
+record: 01494a7f723e
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 65cc713e67c0
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -47,6 +49,22 @@ record: 65cc713e67c0
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Access to Information Policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya to fast-track access to public information- PS Isaboke](https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
+
+PS proposes shortening the 21-day response limit, 48 hours for life-and-health requests.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -420,6 +438,20 @@ Kenya's High Court nullified the health cooperation framework and the data shari
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed digital intelligence unit for online monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How online monitoring, WhatsApp prosecution and sound cannons are raising fears over free speech](https://peopledaily.digital/news/how-online-monitoring-whatsapp-prosecution-and-sound-cannons-are-raising-fears-over-free-speech)** — People Daily (Kenya), 9 December 2026
+
+Kenya rated Repressed (2026); WhatsApp cyberbullying charge, proposed digital intelligence unit, sound cannons.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -469,6 +501,20 @@ Lawyers at Bowmans, writing in CIO Africa on 12 November 2026, warn that Kenya's
 **[Governing AI in Kenya's Banking Sector: Inside CBK's Draft Guidance Notes on Artificial Intelligence](https://cipit.strathmore.edu/governing-ai-in-kenyas-banking-sector-inside-cbks-draft-guidance-notes-on-artificial-intelligence/)** — CIPIT, Strathmore University, 18 November 2026
 
 Linda Omondi of CIPIT analysed the Central Bank of Kenya's draft AI guidance for banks, issued for comment on 10 September 2026. The draft makes boards answerable for AI and requires CBK approval before deployment. Omondi faults its exclusion of payment service providers and a consent rule at odds with the Data Protection Act.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Minimum features and technical specifications for imported mobile devices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Life-Saving Cell Broadcast Warnings Still Fail to Reach African Phones](https://techafricanews.com/2026/12/10/cell-broadcast-africa-public-warning-system/)** — Tech Africa News, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+No African licensing rulebook for alerts; Kenya plan costed USD 3.7m capex, still SMS in Oct 2026; stale cell-ID maps.
 
 </div>
 
@@ -748,6 +794,14 @@ Cabinet Secretary Davis Chirchir set out Kenya's infrastructure plans on 7 Decem
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Steps Up Digital Infrastructure Drive to Unlock Youth Jobs and Innovation](https://www.ca.go.ke/kenya-steps-digital-infrastructure-drive-unlock-youth-jobs-and-innovation)** — Communications Authority of Kenya, 9 December 2026
+
+Since 2022: 40,798 km fibre of 100,000 target; 6,237 hotspots; 26,847 services digitised, up from 353.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -820,6 +874,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National cell-broadcast public warning system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Why Life-Saving Cell Broadcast Warnings Still Fail to Reach African Phones](https://techafricanews.com/2026/12/10/cell-broadcast-africa-public-warning-system/)** — Tech Africa News, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -859,6 +927,28 @@ Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-c
 **[Kenya in talks to share East Africa digital Infrastructure](https://www.semafor.com/article/12/09/2026/kenya-in-talks-to-share-east-africa-digital-infrastructure)** — Semafor, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Kenya's ICT minister told Semafor the country is in advanced talks with East African Community partners on sharing digital infrastructure. Kenya wants its own "data embassies" in neighbouring states as early as 2027. Six private firms are also in talks on data centres with their own green power.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exclusive: Kenya is discussing data-centre partnerships with six companies as power constraints shape investment plans](https://techtrendske.co.ke/2026/12/10/kenya-data-centre-investment/)** — TechTrendsKE, 10 December 2026
+
+Six unnamed firms, some bringing own green power; Olkaria project stalled; Kenyan data embassy in Uganda floated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Microsoft-G42 Olkaria data centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Exclusive: Kenya is discussing data-centre partnerships with six companies as power constraints shape investment plans](https://techtrendske.co.ke/2026/12/10/kenya-data-centre-investment/)** — TechTrendsKE, 10 December 2026
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -1702,6 +1792,14 @@ Principal Secretary John Tanui said on 6 December 2026 that three NTSA services 
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya Steps Up Digital Infrastructure Drive to Unlock Youth Jobs and Innovation](https://www.ca.go.ke/kenya-steps-digital-infrastructure-drive-unlock-youth-jobs-and-innovation)** — Communications Authority of Kenya, 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1741,6 +1839,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[NTSA turns to cameras, social media to hunt traffic offenders](https://nation.africa/kenya/news/ntsa-turns-to-cameras-social-media-to-hunt-traffic-offenders-11242020)** — Daily Nation, 7 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications Authority revenue assurance system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MPs must stop mobile money snooping system](https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/mps-must-stop-mobile-money-snooping-system-11246020)** — Business Daily, 10 December 2026
+
+CA system built by INMOBILES would mirror call records and M-Pesa ledgers to CA servers; go-live mid-2027.
 
 </div>
 
@@ -2088,6 +2200,20 @@ The chief executive of Konza Technopolis writes that the Kenyan smart city's fir
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agrails embedded climate insurance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La start-up kényane Agrails lève 3,2 millions $ pour l’assurance climatique intégrée](https://www.wearetech.africa/fr/fils/breves/breves-simple/la-start-up-kenyane-agrails-leve-3-2-millions-pour-lassurance-climatique-integree)** — wearetech.africa, 10 December 2026
+
+USD 3.2m seed; weather and satellite data trigger automatic mobile-money payouts to farmers.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -2167,6 +2293,20 @@ Summarised under [Connectivity](#connectivity).
 **[Let us not only embrace AI, but also be ready for its risks](https://nation.africa/kenya/blogs-opinion/blogs/let-us-not-only-embrace-ai-but-also-be-ready-for-its-risks-11242350)** — Daily Nation, 7 December 2026
 
 Kenya's Defence Principal Secretary, Patrick Mariru, argues in an opinion article that the country should adopt AI while preparing for its risks. He calls for wide AI literacy, personal care over digital safety and clear institutional rules with human oversight. He notes an ambition to give 20,000 public officials digital and AI skills by 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ajira Digital Programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya Steps Up Digital Infrastructure Drive to Unlock Youth Jobs and Innovation](https://www.ca.go.ke/kenya-steps-digital-infrastructure-drive-unlock-youth-jobs-and-innovation)** — Communications Authority of Kenya, 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
