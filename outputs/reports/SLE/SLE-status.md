@@ -1,12 +1,12 @@
 ---
 title: Sierra Leone: status report
-compiled: 2026-12-09
+compiled: 2026-12-10
 place: SLE
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 10
-sources_cited: 260
+sources_cited: 261
 sections_written: 39
 not_established: 2
 acquire_lines: 48
@@ -114,7 +114,7 @@ The state's own money is 88.6% of the digital lines of the 2026 estimates, NLe63
 [UNICEF and the Islamic Development Bank are connecting 523 schools under Giga Phase 2, the bank taking 403 and UNICEF 120](https://web.archive.org/web/20240301100723/https://www.dsti.gov.sl/general-procurement-notice-digital-connectivity-in-schools/). [A UNICEF pilot had connected 42 schools by July 2024](https://mocti.gov.sl/sierra-leone-sends-tech-team-to-advance-global-educational-connectivity/). [An African Development Bank facility for digital interoperability across the West African Monetary Zone does not size Sierra Leone's part](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-Z1-H00-098).
 
 <!-- derived -->
-Forty-eight digital-sector commitments are on record for Sierra Leone as at November 2026, starting from 2015 with windows out to 2033 and worth about USD 319 million in all. By instrument (November 2026), 40 grants are worth about USD 50 million, three concessional loans about USD 105 million and two MIGA guarantees cover USD 112 million of private investment. An operator's self-funded network upgrade accounts for USD 50 million, its self-funded Bo data centre carries no dollar amount, and one USD 2 million payment has no instrument recorded (November 2026). Over a third of the November 2026 total is guarantee cover rather than money flowing in, and three of the 48 are approved or in pipeline, not yet under way. Connectivity takes much the largest share as at November 2026, about USD 251 million across eight commitments, with land registries next at about USD 21 million and every other subsector far behind. MIGA is the largest source by value as at November 2026, ahead of the World Bank at about USD 86 million across three operations.
+Forty-nine digital-sector commitments are on record for Sierra Leone as at December 2026, starting from 2015 with windows out to 2033 and worth about USD 314 million in all. By instrument (December 2026), 41 grants are worth about USD 50 million, three concessional loans about USD 101 million and two MIGA guarantees cover USD 111 million of private investment. An operator's self-funded network upgrade accounts for USD 50 million, its self-funded Bo data centre carries no dollar amount, and one USD 2 million payment has no instrument recorded (December 2026). Over a third of the December 2026 total is guarantee cover rather than money flowing in, and three of the 49 are approved or in pipeline, not yet under way. Connectivity takes much the largest share as at December 2026, about USD 247 million across eight commitments, with land registries next at about USD 21 million and every other subsector far behind. MIGA is the largest source by value as at December 2026, ahead of the World Bank at about USD 86 million across three operations.
 
 ## ICT Infrastructure
 
@@ -227,7 +227,7 @@ Civil registration is the country's strongest public administration measure in t
 
 [Parliament ratified a 15-year build-operate-transfer concession for an online business registration system in May 2026](https://sierraloaded.sl/news/parliament-online-business-registration/). [The President launched the National Investment Board's platform on 10 November 2026, with 66 services from incorporation to annual returns](https://www.ecofinagency.com/news-digital/1111-60716-sierra-leone-digitizes-business-registration-as-75-of-firms-remain-unregistered). [He pledged that complete applications would be processed within 24 hours, and related services within seven days](https://www.sierraleonemonitor.com/bio-launches-online-business-registration/). [Registration draws on identity data, and the board must report on performance within 90 days](https://www.ecofinagency.com/news-digital/1111-60716-sierra-leone-digitizes-business-registration-as-75-of-firms-remain-unregistered). The Office of the Administrator and Registrar-General offers an [online business-name search on a register that is only partially digitised](https://oarg.gov.sl/business-register/). Passports, work and residence permits, driving licences and vehicle registration are [gated on the identity number](https://ncra.gov.sl/passports-work-resident-permits-now-tied-to-nin/).
 
-[The electronic government procurement platform's supplier registration module was live by January 2026, hosted in the Ministry of Finance data centre](https://sierraloaded.sl/news/nppa-inspects-e-gp-data-center-finance/). [The FY2027 budget said in November 2026 that more than 500 firms had registered](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/). [It plans extension to all ministries, agencies and local councils in 2027](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/).
+[The electronic government procurement platform's supplier registration module was live by January 2026, hosted in the Ministry of Finance data centre](https://sierraloaded.sl/news/nppa-inspects-e-gp-data-center-finance/). [The FY2027 budget said in November 2026 that more than 500 firms had registered](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/). [Launched on 8 December 2026 after a 15-agency pilot, it is to go nationwide with World Bank funding](https://sierraloaded.sl/local/sierra-leone-digital-procurement-system-e-gp/).
 
 [In October 2026 ministries were shown a platform to hold ministerial performance contracts, targets and quarterly progress reports in one reporting system](https://sierraleoneconcordtimes.com/chief-minister-digitises-ministerial-performance-to-strengthen-accountability/). [It awaits validation, testing and implementation](https://sierraleoneconcordtimes.com/chief-minister-digitises-ministerial-performance-to-strengthen-accountability/). Government digital solutions go through a [Digital Service Compliance review](https://mocti.gov.sl/digital-service-compliance/) run by the Ministry of Communication, Technology and Innovation.
 
