@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: MOZ
-ledger_rows: 49
+ledger_rows: 51
 not_held: 15
-record: 1b89b9f35c4b
+record: ac2c93fafda9
 ---
 
 # News, Nov – Dec 2026
@@ -255,6 +255,20 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accession to the Council of Europe Convention on Cybercrime (Budapest Convention)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique prepara adesão à Convenção de Budapeste para reforçar o combate aos crimes cibernéticos](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)** — INTIC (Mozambique), 9 December 2026
+
+Accession due 2027 after Laws 13/2026 and 14/2026; GLACY-e steering committee 9 Dec; data protection bill in Assembly.
 
 </div>
 
@@ -575,6 +589,20 @@ Mozambique had digitised about 4.7 million of 5 million planned birth records by
 **[Mozambique: Registries and Notary Services' online portal offers criminal record certificates, vehicle and company registration services](https://clubofmozambique.com/news/mozambique-registries-and-notary-services-online-portal-offers-criminal-record-certificates-vehicle-and-company-registration-services/)** — Club of Mozambique, 30 November 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single Register of Agricultural Producers (CUPA) and producer number (NUIPA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo testa plataforma para cadastro de produtores agrários em Moçambique](https://noticias.mmo.co.mz/2026/12/governo-testa-plataforma-para-cadastro-de-produtores-agrarios-em-mocambique.html)** — MMO Notícias, 8 December 2026
+
+CUPA test in Niassa from November 2026: 96 extension workers, 20,600 producers targeted, NUIPA producer ID with CEDSIF.
 
 </div>
 
