@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: MWI
-ledger_rows: 45
+ledger_rows: 48
 not_held: 28
-record: 7721a3a22c5b
+record: cdc65dbfe1bb
 ---
 
 # News, Nov – Dec 2026
@@ -73,6 +73,20 @@ The Malawi Police Service launched its 2026-2031 Strategic Development Plan in L
 **[MACRA Develops New Regulatory Framework to Tackle Online Audiovisual Piracy](https://techafricanews.com/2026/11/18/malawi-develops-new-regulatory-framework-to-tackle-online-audiovisual-piracy/)** — Tech Africa News, 18 November 2026
 
 Malawi's regulator MACRA has begun work on a framework against online audiovisual piracy, based on blocking by IP address, URL and domain name. It follows a stakeholder meeting held with technical help from MultiChoice and CANAL+, and a task force has been set up to refine it. No draft has been published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI-driven growth could hit 4 percent](https://times.mw/ai-driven-growth-could-hit-4-percent/)** — The Times, 9 December 2026
+
+Minister: UNDP-backed AI policy in preparation, legal framework to follow; TNM claims 4% growth from AI by 2030.
 
 </div>
 
@@ -580,6 +594,20 @@ Malawi's Minister of Foreign Affairs, George Chaponda, said on 2 December 2026 t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority Authorised Economic Operator portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MRA launches online portal for trusted traders to tackle delays](https://www.nyasatimes.com/mra-launches-online-portal-for-trusted-traders-to-tackle-delays/)** — Nyasa Times, 9 December 2026
+
+Online AEO applications and tracking; fewer inspections and priority clearance for compliant traders.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -821,6 +849,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[Reports](https://mera.mw/reports-presentations/)** — Malawi Energy Regulatory Authority, 8 November 2026
 
 The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel import data and other documents. The newest item, dated 8 November 2026, is guidelines for reporting fuel malpractice and for rewards. The page also lists the 2024-2025 fuel imports report from April 2026 and the 2024/25 annual report from February 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chichewa Speech Corpus</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mzuzu University lecturer releases Chichewa speech corpus on Hugging Face](https://ict.mzuni.ac.mw/2026/11/30/mzuzu-university-lecturer-releases-chichewa-speech-corpus-on-hugging-face/)** — Mzuzu University, Department of ICT, 30 November 2026
+
+40 hours of read Chichewa speech, 5,658 utterances; non-commercial research access on request.
 
 </div>
 
