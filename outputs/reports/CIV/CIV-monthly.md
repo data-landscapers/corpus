@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: CIV
-ledger_rows: 51
+ledger_rows: 56
 not_held: 9
-record: 9a79d3c6e557
+record: 303d9602b1a9
 ---
 
 # News, Nov – Dec 2026
@@ -339,6 +339,8 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technical-capacity">Technical Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -367,6 +369,22 @@ Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agenc
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+### Technical Capacity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supercomputer at the national computing centre (CNCCI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle : sous-exploité depuis 2018, le supercalculateur ivoirien à 7 milliards de FCFA est-il déjà dépassé ?](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)** — Connection Ivoirienne, 27 November 2026
+
+FCFA 7bn French-Treasury-loan machine still 322.56 TFLOPS as in 2018; utilisation 18% in Dec 2022; audit urged.
 
 </div>
 
@@ -597,6 +615,20 @@ UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run l
 **[Surveillance des aires protégées : la Côte d'Ivoire mise sur l'intelligence artificielle pour protéger ses parcs et réserves](https://www.environnement.gouv.ci/actualite/surveillance-des-aires-protegees-la-cote-divoire-mise-sur-lintelligence-artificielle-pour-proteger-ses-parcs-et-reserves-678)** — Ministère de l'Environnement et de la Transition Écologique, 1 December 2026
 
 Côte d'Ivoire's parks agency signed an agreement in December 2026 with Althoum Group and SupPlant for AI monitoring of protected areas. The programme is valued at about FCFA 9.64 billion and starts with a pilot in Comoé National Park.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FIRCA and Deloitte agricultural AI partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Le FIRCA et Deloitte signent un partenariat, avec l’IA agricole en première ligne](https://www.aip.ci/cote-divoire-aip-le-firca-et-deloitte-signent-un-partenariat-avec-lia-agricole-en-premiere-ligne/)** — AIP, 8 December 2026
+
+Signed 8 Dec 2026 in Abidjan; AI training for farm value-chain actors; no budget or projects named.
 
 </div>
 
@@ -833,6 +865,48 @@ Cote d'Ivoire's digital ministry presented a 2026-2030 youth-employment roadmap 
 **[Cour des comptes : 56 magistrats formés à l’intelligence artificielle pour moderniser le contrôle des finances publiques](https://www.akwabanews.ci/economie/cour-des-comptes-56-magistrats-formes-a-lintelligence-artificielle-pour-moderniser-le-controle-des-finances-publiques/)** — AkwabaNews, 7 December 2026
 
 Côte d'Ivoire's Court of Accounts began a five-day course in Yamoussoukro on 7 December 2026 to train 56 magistrates to use AI in auditing public finances. Specialised sessions are to follow from 2027. The court's president called for internal usage rules and protection of confidential data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency frameworks for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA youth culture, sports and digital capacity project at the CSCTICAO centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[코트디부아르 한코협력센터 청년 문화스포츠디지털 역량강화사업 예비조사 전문가 모집 재공고 안내](https://www.koica.go.kr/bbs/koica_kr/292/391803/artclView.do)** — Korea International Cooperation Agency (KOICA), 9 December 2026
+
+Planned 2028-2031, USD 7.2m provisional; IT/AI training and youth start-ups at Abidjan centre; re-call for one expert.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DigiGreen & Agri project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Agriculture et numérique : le projet DigiGreen & Agri mise sur la formation des jeunes pour transformer le secteur agricole](https://www.aip.ci/cote-divoire-aip-agriculture-et-numerique-le-projet-digigreen-agri-mise-sur-la-formation-des-jeunes-pour-transformer-le-secteur-agricole/)** — AIP, 10 December 2026
+
+Closed 9 Dec 2026; ~2,900 trained, 772 placed in work, 20 start-ups get EUR 25,000 seed each.
 
 </div>
 
