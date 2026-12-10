@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: CMR
-ledger_rows: 47
+ledger_rows: 49
 not_held: 4
-record: 36046c22e3d6
+record: 499395b73196
 ---
 
 # News, Nov – Dec 2026
@@ -413,6 +413,14 @@ Camtel announced on 16 November 2026 the launch of BB4, the three-year fourth ph
 **[Netzwerkinfrastruktur und Backupverbindung | Ausschreibungsmeldung | Kamerun | Telekommunikations-, Navigationstechnik](https://www.gtai.de/de/trade/kamerun/ausschreibungen-projekte/netzwerkinfrastruktur-und-backupverbindung-1951644)** — Germany Trade & Invest (GTAI), 17 November 2026
 
 Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender under Cameroon's tax-administration information-system programme was cancelled. The tender covered LAN and SD-WAN equipment and satellite links for the tax directorate's data centres and branches. No bid met the minimum requirements for either lot.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d’appel d’offres international restreint n°00011/AOIR/MINFI/DGI/CCCM-AG/CIPM-MINFI/2026 : liaisons d’interconnexion de secours des sites de la DGI](https://armp.cm/details?id_publication=66002&type_publication=AO)** — Agence de Régulation des Marchés Publics (Cameroun), 8 December 2026
+
+Bids due 7 Jan 2027; five firms shortlisted across two lots; bid bonds EUR 10,000 and EUR 6,000; 11-month delivery.
 
 </div>
 
@@ -869,8 +877,40 @@ Douala's urban community launched an online platform for urban-planning applicat
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CamSpoken spoken-language dataset (LAB 237)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dataset Card for CamSpoken](https://huggingface.co/datasets/lab-237/camspoken)** — LAB 237, 1 November 2026
+
+Pilot spoken NLI set for Cameroon Pidgin and Camfranglais; 228 single-speaker samples from LAB 237, non-commercial.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National catalogue of AI actors (Intelligence Artificielle Cameroun)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovation numérique: L’expertise locale valorisée](https://www.cameroon-tribune.cm/article.html/83353/fr.html/innovation-numerique-l-expertise-locale-valorisee)** — Cameroon Tribune, 8 December 2026
+
+National register of AI researchers, developers and start-ups; CAIA 2027 awards open; JCIA set for 27-28 April 2027.
+
+</div>
+
+</div>
 
 ### Innovation ecosystem
 
