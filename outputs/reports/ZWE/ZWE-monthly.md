@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: ZWE
-ledger_rows: 48
+ledger_rows: 55
 not_held: 5
-record: 026f48f77710
+record: 4ece45a239b3
 ---
 
 # News, Nov – Dec 2026
@@ -245,6 +245,14 @@ Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovat
 **[Cabinet establishes committee to tackle high data prices](https://hurumende.com/cabinet-establishes-committee-to-tackle-high-data-prices/)** — Hurumende, 1 December 2026
 
 Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to investigate the high cost of mobile data. Operators cite a reported 35 percent tax burden.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabinet committee to probe high data costs](https://www.heraldonline.co.zw/cabinet-committee-to-probe-high-data-costs/)** — The Herald (Zimbabwe), 10 December 2026
+
+Finance minister Ncube to chair data-cost committee; airtime and data excise raised ZiG3.39bn in January-September 2026.
 
 </div>
 
@@ -660,6 +668,8 @@ Summarised under [Connectivity](#connectivity).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 </nav>
 
 ### AI
@@ -695,6 +705,78 @@ Zimbabwe's Home Affairs Minister Kazembe Kazembe told the National Assembly that
 **[MP begs Government to waive traffic fines, cites AI system errors](https://www.newzimbabwe.com/mp-begs-government-to-waive-traffic-fines-cites-ai-system-errors/)** — NewZimbabwe, 22 November 2026
 
 Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-powered Smart Traffic Management System, citing errors and more than six million violations since June 2026. Leader of Government Business Ziyambi Ziyambi refused. He said unpaid fines are collected when drivers pass tollgates or renew vehicle licences at ZINARA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI model exchange (CAIMEx)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zim launches AI institute to drive nation’s digital ambitions, accelerate AI adoption](https://dailynews.co.zw/zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai-adoption/)** — DailyNews (Zimbabwe), 9 December 2026
+
+ZAI launched 9 December; local compute live 7 December at 15,000 hours a month; 100-model exchange; Shona-Ndebele lab.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial-intelligence compute siting</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zim launches AI institute to drive nation’s digital ambitions, accelerate AI adoption](https://dailynews.co.zw/zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai-adoption/)** — DailyNews (Zimbabwe), 9 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zimbabwe AI Language Lab</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zim launches AI institute to drive nation’s digital ambitions, accelerate AI adoption](https://dailynews.co.zw/zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai-adoption/)** — DailyNews (Zimbabwe), 9 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zimbabwe Artificial Intelligence Institute (ZAI)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zim launches AI institute to drive nation’s digital ambitions, accelerate AI adoption](https://dailynews.co.zw/zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai-adoption/)** — DailyNews (Zimbabwe), 9 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Largest operator's share of active mobile subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Econet Zimbabwe dominance draws political scrutiny](https://www.itweb.africa/article/econet-zimbabwe-dominance-draws-political-scrutiny/lwrKx73Y61Lqmg1o)** — ITWeb Africa, 10 December 2026
+
+Econet holds 73.75% of active mobile subscriptions per its 2026 annual report; 95 new 5G sites; no formal directive yet.
 
 </div>
 
@@ -745,6 +827,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[‘Digitalised economy by 2030’](https://www.heraldonline.co.zw/digitalised-economy-by-2030/)** — The Herald (Zimbabwe), 7 December 2026
 
 Zimbabwe's ICT minister said the government is aiming for a fully digitalised economy by 2030. She cited the recently launched national AI strategy and a shift from imported software and hardware to domestic solutions. The government is also expanding skills training, innovation support and digital infrastructure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zimbabwe AI Academy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zim launches AI institute to drive nation’s digital ambitions, accelerate AI adoption](https://dailynews.co.zw/zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai-adoption/)** — DailyNews (Zimbabwe), 9 December 2026
+
+Summarised under [AI](#ai).
 
 </div>
 
@@ -805,6 +901,20 @@ Summarised under [Connectivity](#connectivity).
 **[Government says data is just too expensive. Zimbabweans are using more data than ever, but fewer of us are online](https://www.techzim.co.zw/2026/12/government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data-than-ever-but-fewer-of-us-are-online/)** — Techzim, 8 December 2026
 
 Zimbabwe's ICT minister said mobile data use reached a record in the second quarter of 2026 while active internet subscriptions fell. She blamed the cost of data and smartphones. Techzim's own comparison finds data dearer than in Nigeria, Zambia and South Africa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Special excise duty on airtime and mobile data</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cabinet committee to probe high data costs](https://www.heraldonline.co.zw/cabinet-committee-to-probe-high-data-costs/)** — The Herald (Zimbabwe), 10 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
