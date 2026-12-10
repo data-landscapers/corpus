@@ -1,12 +1,12 @@
 ---
 title: Congo: status report
-compiled: 2026-12-09
+compiled: 2026-12-10
 place: COG
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 224
+sources_cited: 226
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -266,7 +266,7 @@ In October 2025 [3G service was commissioned in rural localities across six depa
 
 [In September 2025 a joint laboratory with China's CAICT was announced for CARIA, the African AI research centre](https://techafricanews.com/2025/09/18/congo-showcases-digital-infrastructure-gains-and-ai-ambitions-in-xiamen/). [In April 2026 Russian financing for its third and fourth phases was awaiting final validation](https://techafricanews.com/2026/04/21/congo-and-russia-strengthen-digital-and-ai-cooperation-during-high-level-meeting/). It runs through a debt conversion with Sberbank. [In September 2024 the small-business directorate opened an AI information platform to public testing](https://www.linkedin.com/feed/update/urn:li:activity:7243556420925759490). [In November 2026 the digital minister told the ITU his ministry uses AI agents in daily administration](https://pp.itu.int/2026/en/itu_policy_statements/congo-rep-of-the/). No system or vendor has been named. [On 25 November 2026 the Council of Ministers heard that Congo had signed the founding convention of the World Artificial Intelligence Cooperation Organization](https://sgg.cg/ccm/compte-rendu-cm-25-novembre-2026.pdf). [It noted the steps needed to host the organisation's African seat in Congo](https://sgg.cg/ccm/compte-rendu-cm-25-novembre-2026.pdf).
 
-[In July 2026 a local firm on the MALOBA project published a Llama model fine-tuned for Lingala](https://huggingface.co/Congo-digital-service/Llama-3.1-8B-Instruct-Lingala-QLoRA-merged-v2). It works with UNDP and the digital ministry. [In August it added 884 image-text pairs for reading printed and handwritten Lingala](https://huggingface.co/datasets/Congo-digital-service/dataset-qwen-vl-lingala-qlora-vf).
+[In July 2026 a local firm on the MALOBA project published a Llama model fine-tuned for Lingala](https://huggingface.co/Congo-digital-service/Llama-3.1-8B-Instruct-Lingala-QLoRA-merged-v2). It works with UNDP and the digital ministry. [In August it added 884 image-text pairs for reading printed and handwritten Lingala](https://huggingface.co/datasets/Congo-digital-service/dataset-qwen-vl-lingala-qlora-vf). [By September 2026 it had published a gated Lingala speech corpus of 58.1 hours, drawn from Radio Rurale broadcasts](https://huggingface.co/datasets/Congo-digital-service/audios-lingala-annotatees-v3.2). [On 30 September 2026 it was commissioning an access point serving five Lingala models, by key on request](https://maloba.congo-digital.com/en/actualites/maloba-dans-lobai).
 
 ### ICT Industry
 <!-- tech.industry -->
