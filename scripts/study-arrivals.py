@@ -38,6 +38,9 @@ drafter writes, so `study-profile.py --merge` takes it, and closes an arrival wh
 no fact as `nothing`. An arrival with a fact stays open for its cell to be reassessed and
 closed `fact` or `reassessed`. A facts file already there is left alone.
 
+**An answer older than `calls.json` is an earlier night's** (housekeeping 244): `fan` skips it
+and names it, so a drafter that never wrote its file is not read as answered by a namesake.
+
 Exit: 0 done, 1 `fan` found an answer it could not read, 2 a file is wrong.
 """
 from __future__ import annotations
@@ -331,12 +334,16 @@ def classed(sid: str, systems: list[dict]) -> list[dict]:
 def fan(today: dt.date) -> int:
     path = os.path.join(BATCH, "calls.json")
     calls = json.load(open(path, encoding="utf-8"))
-    bad, written, empty, dropped = [], 0, collections.Counter(), []
+    planned = os.path.getmtime(path)
+    bad, written, empty, dropped, stale = [], 0, collections.Counter(), [], []
     shut = collections.defaultdict(dict)
     for c in calls:
         for st in c["stories"]:
             ans = os.path.join(BATCH, st["key"] + ".json")
             if not os.path.exists(ans):
+                continue
+            if os.path.getmtime(ans) < planned:
+                stale.append(st["key"])
                 continue
             try:
                 raw = open(ans, "rb").read()
@@ -373,6 +380,9 @@ def fan(today: dt.date) -> int:
         study_lib.write_csv(os.path.join(BATCH, "dropped.csv"), DROPPED_FIELDS, dropped)
     for b in bad:
         print(f"study-arrivals: unreadable answer {b}")
+    if stale:
+        print(f"study-arrivals: {len(stale)} answers older than calls.json skipped as an earlier "
+              f"night's: {', '.join(stale[:10])}{' ...' if len(stale) > 10 else ''}")
     print(f"study-arrivals: {len(dropped)} facts off their study's lists set aside in dropped.csv")
     print(f"study-arrivals: fan - {written} facts files written, {sum(empty.values())} arrivals closed "
           f"`nothing`")
