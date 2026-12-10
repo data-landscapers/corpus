@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: GIN
-ledger_rows: 19
+ledger_rows: 21
 not_held: 2
-record: 12c5d44237cb
+record: b3fcd13a38ae
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 12c5d44237cb
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -51,6 +53,14 @@ Guinea's communication, digital economy and innovation ministry validated its na
 **[Souveraineté numérique : la Guinée pose les bases de sa gouvernance des données](https://www.africaguinee.com/souverainete-numerique-la-guinee-pose-les-bases-de-sa-gouvernance-des-donnees/)** — Africa Guinée, 1 December 2026
 
 Guinea's Ministry of Communication, Telecommunications and Digital Economy held a technical validation workshop in Conakry on 30 November 2026 on the draft national data governance strategy. The strategy looks to 2030 and rests on seven pillars. These include legal framework, data protection, cybersecurity, interoperability and open data. Participants came from government, the private sector, civil society and universities.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gouvernance numérique et obligation de résultats : Fana Soumah fixe les priorités de son département](https://wondima.com/gouvernance-numerique-et-obligation-de-resultats-fana-soumah-fixe-les-priorites-de-son-departement/)** — Wondima, 9 December 2026
+
+Validated data governance strategy formally handed to the minister, 7 Dec 2026; WARDIP and ITU PP-26 debriefs.
 
 </div>
 
@@ -296,6 +306,14 @@ Guinea's national police have started to digitise fixed traffic fines and introd
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Le DG de la police nationale prévient ses agents : « Aucun racket ne saurait être toléré dans vos rangs »](https://www.visionguinee.info/le-dg-de-la-police-nationale-previent-ses-agents-aucun-racket-ne-saurait-etre-tolere-dans-vos-rangs/)** — VisionGuinee.info, 9 December 2026
+
+Traffic fines paid by Orange Money straight to the Treasury account; police chief warns against extortion.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -336,6 +354,20 @@ Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yewtin Pular translator (Sindain)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yewtin est en ligne](https://fr.linkedin.com/posts/sindain_yewtin-sindain-guin%C3%A9e-activity-7531912581846839296-mF2S)** — Sindain, 27 November 2026
+
+Free Pular-French-English AI translator launched; Pular voice in validation; Maninka and Soussou next.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -355,6 +387,28 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 **[Conakry : Le ministre Fana Soumah lance le programme E-Gate](https://agpguinee.com/conakry-le-ministre-fana-soumah-lance-le-programme-e-gate/)** — Agence Guinéenne de Presse, 2 December 2026
 
 Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce programme in Conakry on 1 December 2026. It aims to bring Guinean small businesses onto platforms including Alibaba.com and Jumia and to train entrepreneurs. The minister, Fana Soumah, first received a World Bank delegation.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour market information system (SIMT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marché de l’emploi : la Guinée veut bâtir un système d’information intégré pour mieux anticiper les besoins du marché](https://www.africaguinee.com/marche-de-lemploi-la-guinee-veut-batir-un-systeme-dinformation-integre-pour-mieux-anticiper-les-besoins-du-marche/)** — Africaguinee.com, 9 December 2026
+
+ILO-backed diagnostic of the labour market information system up for validation, 9-11 Dec 2026; five priorities.
 
 </div>
 
