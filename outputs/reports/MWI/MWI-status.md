@@ -1,12 +1,12 @@
 ---
 title: Malawi: status report
-compiled: 2026-12-09
+compiled: 2026-12-10
 place: MWI
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 281
+sources_cited: 282
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -254,7 +254,7 @@ In December 2025 [farmers across 14 districts were entering their details into f
 ### AI
 <!-- tech.ai -->
 
-[No artificial intelligence was in use in Malawi's citizen-facing government service and feedback channels](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) in 2025. A first national AI strategy [went into regional consultation in September 2025](https://itweb.africa/article/malawi-initiates-dialogue-on-ai-strategy/WnpNgq21aa2MVrGd). It [reached a validation workshop in February 2026](https://cajnewsafrica.com/2026/02/20/malawi-validates-ai-strategy-digital-transformation-policy/) alongside a draft digital transformation strategy. No adopted text of either had been found as at August 2026.
+[No artificial intelligence was in use in Malawi's citizen-facing government service and feedback channels](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset) in 2025. A first national AI strategy [went into regional consultation in September 2025](https://itweb.africa/article/malawi-initiates-dialogue-on-ai-strategy/WnpNgq21aa2MVrGd). It [reached a validation workshop in February 2026](https://cajnewsafrica.com/2026/02/20/malawi-validates-ai-strategy-digital-transformation-policy/) alongside a draft digital transformation strategy. No adopted text of either had been found as at August 2026. In December 2026 the information and digitisation minister [said the government was still preparing an AI policy with UNDP support, with a legal framework to follow](https://times.mw/ai-driven-growth-could-hit-4-percent/).
 
 In 2026 [the National Data Centre that carries the government's data exchange was being upgraded to an AI-ready state under the World Bank-funded Digital Malawi Acceleration Project](https://digmap.pppc.mw/dmap-accelerates-digital-transformation-as-government-eyes-ai-driven-public-service-delivery/). [The Ministry of ICT has run AI training for Principal Secretaries](https://digmap.pppc.mw/dmap-accelerates-digital-transformation-as-government-eyes-ai-driven-public-service-delivery/). [No AI capability runs in the exchange itself](https://digmap.pppc.mw/dmap-accelerates-digital-transformation-as-government-eyes-ai-driven-public-service-delivery/).
 
