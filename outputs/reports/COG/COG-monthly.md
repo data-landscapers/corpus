@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: COG
-ledger_rows: 22
+ledger_rows: 24
 not_held: 6
-record: 922a1c7dc5a7
+record: 31b6628006b8
 ---
 
 # News, Nov – Dec 2026
@@ -304,6 +304,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National register of traders (RNC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
+
+Five PROCEDIS platforms: traders' register, trade counter, product traceability, price watch, e-inspection; no date.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -359,6 +373,20 @@ A task force steering committee in Congo met on 8 December 2026 to prepare the f
 **[Digitalisation de l’administration : le e-visa annoncé pour début 2027](https://www.adiac-congo.com/node/172733)** — Les Dépêches de Brazzaville, 9 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PROCEDIS trade platforms (trade counter, product traceability, e-Observation, e-Inspection)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 
