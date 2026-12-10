@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: DZA
-ledger_rows: 40
+ledger_rows: 41
 not_held: 6
-record: ca28748f344b
+record: 9582d6de3921
 ---
 
 # News, Nov – Dec 2026
@@ -205,6 +205,36 @@ The US chargé d'affaires met Algeria's posts and telecommunications minister on
 **[Algérie : mise en service officielle du protocole Internet de nouvelle génération IPv6](https://algerie-eco.com/2026/12/08/algerie-mise-en-service-officielle-du-protocole-internet-de-nouvelle-generation-ipv6/)** — Algerie Eco, 8 December 2026
 
 Algeria's post and telecommunications ministry has announced that IPv6 is officially in service. It will run alongside IPv4 during a gradual transition, and most users will not need to do anything.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone and its liaison committee (CLDT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+2,632 km Algerian section done; Algeria-Niger at 100 Gbit/s since 6 Oct; six countries invited to join committee.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria-Niger link live since 6 Oct; Niger-Chad provisional acceptance 2 Dec; Niger and Mali ministers attend.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali–Algérie : la fibre optique au cœur de la coopération numérique](https://fr.apanews.net/technologies/mali-algerie-la-fibre-optique-au-coeur-de-la-cooperation-numerique/)** — APAnews, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Ag Ilyène and Zerrouki meet 9 Dec 2026 on fibre interconnection; Trans-Saharan backbone ministerial opens in Algiers.
 
 </div>
 
