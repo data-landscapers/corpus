@@ -251,8 +251,10 @@ def merge(study: dict, iso: str, readlist: list[dict], files: dict[str, dict],
     Systems rows come only from the documents taken now, so a row an earlier run pruned stays
     pruned. The fourth value is the slugs taken now and their `read`, for `merged.csv`."""
     listed = {str(r["n"]): r for r in readlist if r.get("kind") == "raw"}
-    held = {(r["source_slug"], r["sub_indicator"], r["aspect"], r["value"], r["as_of"])
-            for r in existing}
+    # `system` is part of the key: one document giving one value for three named systems on one
+    # date is three facts, and a question that counts systems needs all three (housekeeping 239).
+    held = {(r["source_slug"], r["sub_indicator"], r["aspect"], r["value"], r["as_of"],
+             (r.get("system") or "").strip()) for r in existing}
     # `also_assessed` names further classes a sub-indicator stages (the censuses study's surveys).
     sub_class = {s["key"]: [s["class"], *s.get("also_assessed", [])] for s in study["sub_indicators"]}
     merged = merged or {}
@@ -324,7 +326,7 @@ def merge(study: dict, iso: str, readlist: list[dict], files: dict[str, dict],
                                 f"only `{'`, `'.join(sub_class[sub])}` systems are assessed there")
                 continue
             key = (src["slug"], *(str(f.get(k, "") or "").strip()
-                                  for k in ("sub_indicator", "aspect", "value", "as_of")))
+                                  for k in ("sub_indicator", "aspect", "value", "as_of", "system")))
             if key in held:
                 continue
             held.add(key)
