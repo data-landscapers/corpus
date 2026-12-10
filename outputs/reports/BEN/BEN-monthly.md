@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: BEN
-ledger_rows: 58
+ledger_rows: 60
 not_held: 5
-record: 423fa9183c93
+record: 499fe96df96a
 ---
 
 # News, Nov – Dec 2026
@@ -134,9 +134,25 @@ Benin's telecoms and postal regulator ARCEP created four standing committees at 
 
 <div class="bulletin-item" markdown="1">
 
+**[Décision DCC 26-053 du 12 novembre 2026](https://courconstitutionnelle.bj/files/decisions/DCC26-053_12_novembre_2026.pdf)** — Cour constitutionnelle du Bénin, 12 November 2026
+
+Challenge to Article 550 inadmissible: whole Digital Code held constitutional in 2018; request registered 31 Oct 2024.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Bénin : l’article 550 du Code du numérique contesté devant la Cour constitutionnelle](https://beninwebtv.bj/benin-article-550-code-numerique-conteste-cour-constitutionnelle/)** — Bénin Web TV, 13 November 2026
 
 A challenge to Article 550 of the digital code was on the Constitutional Court's roll on 12 November 2026. The article covers online harassment and false information about a person. The case was filed almost 23 months earlier; no ruling is reported.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique](https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/)** — Bénin Web TV, 10 December 2026
+
+Decision DCC 26-053 of 12 Nov 2026 rests on 2018 conformity ruling DCC 18-079; no fresh review on the merits.
 
 </div>
 
@@ -786,6 +802,14 @@ The minister announced on 18 November 2026 that the project is now open source. 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[695 hours of Fongbe speech. 2,420 contributors. All 12 departments of Benin. One open dataset, already downloaded 1,200+ times.](https://www.linkedin.com/feed/update/urn:li:activity:7533886686876061697)** — Kevin Degila (LinkedIn), 2 December 2026
+
+695 h of Fongbe speech, 2,420 contributors; 342 h on Hugging Face under CC BY-SA 4.0; Zindi ASR challenge.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -870,6 +894,20 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Access suspension of foreign digital platforms for tax default</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : les plateformes numériques étrangères risquent une suspension pour manquement fiscal](https://beninwebtv.bj/benin-les-plateformes-numeriques-etrangeres-risquent-une-suspension-pour-manquement-fiscal/)** — Bénin Web TV, 9 December 2026
+
+Access suspended after 30 days' unremedied notice; platforms collect VAT on non-resident services; from 1 Jan 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">VAT and customs exemption for approved local e-commerce</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -937,6 +975,20 @@ Benin signed a memorandum with the Sino-North Africa Education Innovation Associ
 **[IA : le Bénin s'appuie sur la Chine pour renforcer les compétences de sa jeunesse](https://www.wearetech.africa/fr/fils/actualites/tech/ia-le-benin-sappuie-sur-la-chine-pour-renforcer-les-competences-de-sa-jeunesse)** — We Are Tech Africa, 16 November 2026
 
 Benin was named the first pilot country of a UNESCO-backed AI initiative at a China-Africa education forum in Wuhan on 11 November 2026. Its higher-education ministry also signed a memorandum with the Sino-North Africa Education Innovation Association to link Beninese institutions with Chinese universities, training centres and firms. No timetable or number of beneficiaries was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency framework for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
 
 </div>
 
