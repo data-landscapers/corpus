@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: LBY
-ledger_rows: 25
+ledger_rows: 29
 not_held: 3
-record: f484c91b717b
+record: c859e96524f3
 ---
 
 # News, Nov – Dec 2026
@@ -85,6 +85,8 @@ The ITU Plenipotentiary Conference in Doha elected 13 African countries to the I
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -113,6 +115,30 @@ A Tunisia-Libya forum on 5G was held in Tunis on 2 and 3 December 2026. Speakers
 **[Medusa Project’s submarine cable landing operations enter execution phase](https://libyaherald.com/2026/12/medusa-projects-submarine-cable-landing-operations-enter-execution-phase/)** — Libya Herald, 7 December 2026
 
 Libya's LITC said on 7 December 2026 that a Medusa cable vessel had been authorised to leave Tripoli the previous day to begin landing operations off Misrata. The work follows the shore-end landing at Benghazi in October 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[O3 Group invests nearly $1 billion in Libya digital network buildout](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)** — Reuters (via OE Digital Energy News), 10 December 2026
+
+About US$980m invested in three years; Medusa commercial launch Q2 2027; targets 30-40% of Libya's telecoms market.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">O3 Group Tier III data centre, Benghazi</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[O3 Group invests nearly $1 billion in Libya digital network buildout](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)** — Reuters (via OE Digital Energy News), 10 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -226,6 +252,34 @@ Libya's Ministry of Economy and Trade announced on 14 November 2026 a pilot of o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic commercial registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مكاتب السجل التجاري تسجل 48,598 معاملة إلكترونية خلال 11 شهراً من 2026](https://lana.gov.ly/post.php?id=371850&lang=ar)** — وكالة الأنباء الليبية (وال), 9 December 2026
+
+Jan-Nov 2026: 11,286 incorporations, 28,828 renewals, 6,941 amendments; e-system installed in 22 registry offices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Driving-licence and vehicle-registration systems, Tripoli</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير أمن طرابلس يفتتح المرافق المطوّرة بقسم التراخيص ويدشّن منظومات التحول الرقمي](https://lana.gov.ly/post.php?id=371909&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
+
+Tripoli licensing office upgraded 10 Dec 2026: systems for driving-licence issue and renewal and vehicle registration.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -323,6 +377,20 @@ Libya's Competition and Anti-Monopoly Council has launched a form on its website
 **[Libyan Ministry of Justice workshop discusses use of electronic tags for pretrial detainees](https://libyaherald.com/2026/12/libyan-ministry-of-justice-workshop-discusses-use-of-electronic-tags-for-pretrial-detainees/)** — Libya Herald, 8 December 2026
 
 Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on electronic ankle tags as an alternative to pretrial detention. Participants discussed whether tagging would reduce time in custody and ease prison overcrowding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Droosi e-learning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[القريو يشهد إطلاق المرحلة التجريبية لمنصة «دروسي» ضمن مشروع التعليم الإلكتروني](https://lana.gov.ly/post.php?id=371911&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
+
+Education ministry (GNU) pilots Droosi e-learning platform, 10 Dec 2026; content downloads once for offline use.
 
 </div>
 
