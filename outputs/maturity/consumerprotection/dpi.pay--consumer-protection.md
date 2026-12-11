@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 | Stage | Countries |
 |---|---|
 | 5 Mature | 11 |
-| 4 Operating | 9 |
-| 3 Established | 12 |
+| 4 Operating | 10 |
+| 3 Established | 11 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
 | Unplaced | 9 |
@@ -140,6 +140,13 @@ The central bank's consumer protection division handled financial complaints in 
 
 - The Central Bank of Lesotho's Financial Consumer Protection Division handles and resolves financial complaints, and the bank plans to train its staff in complaints data analysis ([source, 2026-02](https://newsdayonline.co.ls/cbl-tightens-financial-customer-protection-efforts/)).
 
+### Namibia: 4 Operating
+
+The central bank's complaints system took financial complaints in 2026; no enforcement or complaint figures for digital finance are known.
+
+- The Bank of Namibia's PSD-1 determination, effective 6 January 2026, carries user protection requirements for payment service providers (paragraphs 10.4 and 16 in its arrangement of paragraphs) ([source, 2026-01-06](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/31/313b4ab5-b138-45d3-b526-28959686db96.pdf)).
+- Proto says the ConsumerConnect system, operated by the Bank of Namibia and the Communications Regulatory Authority of Namibia, handles complaint intake and consumer protection workflows, and that its new Oshiwambo voice support widens access to financial consumer recourse and scam reporting ([source, 2026-02](https://proto.cx/resource/ongiini-proto-voice-ai-agents-now-speak-oshiwambo/)).
+
 ### Rwanda: 4 Operating
 
 A body took complaints about digital financial services in 2026; enforcement is not reported.
@@ -215,12 +222,6 @@ Consumer-protection rules for digital finance were in force in 2026; no source f
 Central bank rules capping fees on some electronic payments came into force in November 2026; no source found says a body takes complaints.
 
 - APAnews reports that new BCEAO tariff provisions in force since 2 November 2026 cap the fees charged on certain electronic payment operations ([source, 2026-11-02](https://fr.apanews.net/technologies/mali-sama-money-ouvre-la-reception-des-paiements-instantanes-de-luemoa/)).
-
-### Namibia: 3 Established
-
-Consumer-protection rules for digital finance were in force in 2026; no source found reports a complaints body.
-
-- The Bank of Namibia's PSD-1 determination, effective 6 January 2026, carries user protection requirements for payment service providers (paragraphs 10.4 and 16 in its arrangement of paragraphs) ([source, 2026-01-06](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/31/313b4ab5-b138-45d3-b526-28959686db96.pdf)).
 
 ### South Sudan: 3 Established
 
