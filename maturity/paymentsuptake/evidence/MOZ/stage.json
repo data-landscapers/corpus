@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "2",
-      "share": "quarter",
+      "stage": "3",
+      "share": "half",
       "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MOZ-001",
-      "gaps": "No share of adults holding either a bank or an electronic money account has been found, so 53% is not shown; the Findex fieldwork left out Cabo Delgado and some districts.",
-      "note": "The Banco de Moçambique report, citing Global Findex 2025, puts adults with an electronic money account at 46% and with a bank account at 25%. The overlap is not given, so the share holding either is not shown to reach 53%.",
-      "as_at": "2026-11-12"
+      "stage_sources": "MOZ-002",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 54.4% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

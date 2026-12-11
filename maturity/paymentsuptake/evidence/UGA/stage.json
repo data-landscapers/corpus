@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-002",
-      "gaps": "No survey found since November 2023 puts adults with an account at 79% or more.",
-      "note": "Global Findex 2025 puts Ugandan adults with a financial account at 73% in 2024, over half and newer than FinScope 2023. Nothing puts it at 79% or more.",
-      "as_at": "2026-11-12"
+      "stage_sources": "UGA-004",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 72.8% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

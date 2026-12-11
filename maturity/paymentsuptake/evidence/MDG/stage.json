@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-001",
-      "gaps": "No survey found since November 2023 puts adults with an account at 26% or more.",
-      "note": "Global Findex 2025, cited by AfricaNenda in November 2025, puts adults with a formal account at 24%, under a quarter. That dated survey share is what stage 1 needs.",
-      "as_at": "2026-11-12"
+      "stage_sources": "MDG-003",
+      "gaps": "Nothing found since 2023 puts adults with an account at 26% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 24.5% in 2024, under a quarter.",
+      "as_at": "2026-12-11"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "2",
-      "share": "quarter",
+      "stage": "unplaced",
+      "share": "",
       "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-003;AGO-002",
-      "gaps": "The 31.54% is the central bank's banking rate for the whole population and is not attributed to a survey; nothing found puts adults with an account at 53% or more.",
-      "note": "The central bank's 2024 report puts the population with a bank account at 31.54%, a quarter or more; not attributed to a survey, staged on it as the ladder is read now. Nothing found puts the share above half.",
-      "as_at": "2026-11-12"
+      "stage_sources": "",
+      "gaps": "No survey since 2023 gives a share of adults with an account. FinScope Angola 2022 found 36%; the 2024 rate of 31.54% is the central bank's own and no survey stands behind it.",
+      "note": "The only survey held predates the three-year window. The later banking rates are not a survey of people, so no rung is set.",
+      "as_at": "2026-12-11"
     }
   ]
 }

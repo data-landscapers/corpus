@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "4",
+      "stage": "5",
       "share": "half",
       "target": "target",
-      "payments": "",
+      "payments": "payments",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-002",
-      "gaps": "No survey found since November 2023 puts adults who made or received a digital payment at 79% or more.",
-      "note": "The 2024 FinAccess Household Survey puts adults with an active formal account at 84.8%, four in five or more. No survey found gives the share paying digitally.",
-      "as_at": "2026-11-12"
+      "stage_sources": "KEN-007",
+      "gaps": "",
+      "note": "Global Findex 2025 puts adults with an account at 90.1% and adults paying digitally at 89.3% in 2024, both four in five or more.",
+      "as_at": "2026-12-11"
     }
   ]
 }

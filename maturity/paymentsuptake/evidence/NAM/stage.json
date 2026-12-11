@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-002;NAM-001",
-      "gaps": "Neither survey gives the share holding a bank or smart card account together, so 79% is not shown; no survey found gives the share paying digitally.",
-      "note": "The Namibia Statistics Agency's 2025 survey puts adults with a bank account at 75.6%, and Global Findex 2025 puts adults with an account at 73%. Both are over half and short of 79%.",
-      "as_at": "2026-11-12"
+      "stage_sources": "NAM-003",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 72.9% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

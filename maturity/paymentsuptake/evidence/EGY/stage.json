@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-004",
-      "gaps": "The central bank's 79% for June 2026 counts people with active accounts and is not a survey; the newest survey, Global Findex for 2024, puts adults with an account at 43%.",
-      "note": "Global Findex 2025 puts Egyptian adults with a formal account at 43% in 2024, a quarter or more; as with Morocco, the survey stands over the central bank's account-based 79%. It is under half.",
-      "as_at": "2026-11-12"
+      "stage_sources": "EGY-006",
+      "gaps": "Nothing found puts adults with an account at 53% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 43.1% in 2024, a quarter or more and under half.",
+      "as_at": "2026-12-11"
     }
   ]
 }

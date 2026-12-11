@@ -1,0 +1,2 @@
+row_id,iso3,sub_indicator,aspect,value,fact,as_of,date_precision,system,class,source_slug,url
+BDI-001,BDI,uptake,share,half,"The 2024 national financial inclusion survey (ENIF) of the Banque de la République du Burundi and the statistics institute finds 63.7% of adults using a transaction account, a bank or mobile wallet, in 2024.",2024,year,ENIF 2024,survey,2025-06-01-burundi-enquete-nationale-inclusion-financiere-enif-2024,https://www.brb.bi/sites/default/files/2025-09/ENIF_RAPPORT_FINAL%202025.pdf

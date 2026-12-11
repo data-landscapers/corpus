@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "4",
+      "stage": "5",
       "share": "half",
       "target": "target",
-      "payments": "",
+      "payments": "payments",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-002;GHA-003",
-      "gaps": "No survey found since November 2023 puts adults who made or received a digital payment at 79% or more.",
-      "note": "The Bank of Ghana's governor said in November 2026 that recent global surveys put adults with an account at about 81%, and the deputy finance minister cited Global Findex 2025 at above 80%. No survey found gives the share paying digitally.",
-      "as_at": "2026-11-12"
+      "stage_sources": "GHA-010",
+      "gaps": "",
+      "note": "Global Findex 2025 puts adults with an account at 81.2% and adults paying digitally at 80.4% in 2024, both four in five or more.",
+      "as_at": "2026-12-11"
     }
   ]
 }

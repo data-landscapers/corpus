@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "4",
-      "share": "half",
-      "target": "target",
+      "stage": "unplaced",
+      "share": "",
+      "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNB-002;GNB-001",
-      "gaps": "The 79.5% is the BCEAO's overall access rate and is not attributed to a survey. No survey found since November 2023 puts adults who made or received a digital payment at 79% or more.",
-      "note": "The BCEAO puts the overall access rate to financial services at 79.5% at the end of 2025, four in five or more; not attributed to a survey, staged on it as the ladder is read now, as Senegal's is. No survey gives the share paying digitally.",
-      "as_at": "2026-11-12"
+      "stage_sources": "",
+      "gaps": "No survey share of adults with an account has been found. The 79.5% for 2025 is the BCEAO's access rate.",
+      "note": "The BCEAO's access rate is not a survey of people, so no rung is set.",
+      "as_at": "2026-12-11"
     }
   ]
 }

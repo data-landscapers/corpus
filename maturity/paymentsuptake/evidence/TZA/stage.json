@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-002",
-      "gaps": "No survey found since November 2023 puts adults with a bank or mobile money account at 79% or more.",
-      "note": "FinScope Tanzania 2023 puts mobile money adoption at 72%, over half. Nothing found puts account holding at 79% or more.",
-      "as_at": "2026-11-12"
+      "stage_sources": "TZA-003",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 59.8% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

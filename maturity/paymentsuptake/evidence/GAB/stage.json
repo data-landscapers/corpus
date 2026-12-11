@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-002",
-      "gaps": "No survey puts account holding at four in five adults, or gives the share paying digitally. The GSMA's 62% names no survey, and a Findex 2025 report leaves about 46% with a bank account.",
-      "note": "The newest figure, the GSMA's of October 2026, puts adults with a mobile money account at 62%, over half. Nothing puts account holding at 79% or more, so not stage 4.",
-      "as_at": "2026-10-30"
+      "stage_sources": "GAB-004",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 68.2% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

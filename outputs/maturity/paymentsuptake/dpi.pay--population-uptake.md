@@ -1,6 +1,6 @@
 # Population uptake: population uptake
 
-*As at 2026-11-12.*
+*As at 2026-12-11.*
 
 ## The norm
 
@@ -10,8 +10,8 @@ The World Bank's Global Findex 2025 puts account ownership at 79% of adults worl
 
 | Stage | Answers |
 |---|---|
-| 1 Under a quarter | A survey from the past three years puts adults with a bank or mobile money account below 26%. |
-| 2 A quarter | Yes to 1 |
+| 1 Under a quarter | A survey of people from the past three years puts adults with a bank or mobile money account below 26%. |
+| 2 A quarter | Yes to 1: a survey of people, not a rate counted from providers' accounts |
 | 3 Over half | Yes to 2 |
 | 4 Four in five | Yes to 3 |
 | 5 Four in five paying | Yes to 4 |
@@ -20,50 +20,33 @@ The World Bank's Global Findex 2025 puts account ownership at 79% of adults worl
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 0 |
-| 4 Operating | 9 |
-| 3 Established | 10 |
-| 2 Nascent | 12 |
-| 1 Absent | 1 |
-| Unplaced | 8 |
-| No evidence | 14 |
+| 5 Mature | 2 |
+| 4 Operating | 4 |
+| 3 Established | 17 |
+| 2 Nascent | 18 |
+| 1 Absent | 3 |
+| Unplaced | 6 |
+| No evidence | 4 |
 
 ## Countries
 
-### Burkina Faso: 4 Operating
+### Ghana: 5 Mature
 
-The national financial inclusion agency put use of financial services at 81.8% at the end of 2025; the share paying digitally has not been found.
+Global Findex found 81.2% of adults with an account and 80.4% paying digitally in 2024.
 
-- The director of ANPFI says the overall rate of use of financial services passed the 75% first-strategy target at 79.04% in 2023 and stood at 81.8% at end-2025 ([source, 2025-12](https://lefaso.net/spip.php?article150583=)).
-- The director of ANPFI says Burkina Faso's overall rate of use of financial services was 79.04% in 2023 and 81.8% at end-2025 ([source, 2025-12](https://lefaso.net/spip.php?article150583=)).
-- C'Finance reports expert Corinne Nikièma giving Burkina Faso's overall financial inclusion rate at 79.7% at end 2024, half of those included via e-money ([source, 2024](https://cfinance.news/article/inclusion-financiere-avec-797-a-fin-2024-le-burkina-en-avance-de-61-points-sur-le-taux-global-de-luemoa/)).
+- The World Bank's Global Findex 2025 finds 80.4% of adults in Ghana made or received a digital payment in the past year, in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
-### Cape Verde: 4 Operating
+### Kenya: 5 Mature
 
-The central bank put residents holding a current or payment account at 85.6% in 2025; the share paying digitally has not been found.
+Global Findex found 90.1% of adults with an account and 89.3% paying digitally in 2024.
 
-- Expresso das Ilhas, reporting the Banco de Cabo Verde's 2025 payment system report, says 85.6% of resident people held a current or payment account at the end of 2025, against 81.5% in 2024 ([source, 2025](https://expressodasilhas.cv/economia/2026/09/25/mais-cabo-verdianos-com-contas-bancarias-e-maior-uso-de-pagamentos-digitais/104797)).
-- Expresso das Ilhas, reporting the Banco de Cabo Verde's 2025 payment system report, says 85.6% of resident people held a current or payment account at the end of 2025, against 81.5% in 2024 ([source, 2025](https://expressodasilhas.cv/economia/2026/09/25/mais-cabo-verdianos-com-contas-bancarias-e-maior-uso-de-pagamentos-digitais/104797)).
+- The World Bank's Global Findex 2025 finds 89.3% of adults in Kenya made or received a digital payment in the past year, in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
-### Ghana: 4 Operating
+### Mauritius: 4 Operating
 
-Global Findex 2025 put adults with a financial account above 80%; the share paying digitally was not found.
+Global Findex found 89.6% of adults with an account and 64.0% paying digitally in 2024.
 
-- Governor Asiama says recent global surveys indicate approximately 81 per cent of Ghanaian adults own a financial account ([source, 2026-11-02](https://www.bog.gov.gh/wp-content/uploads/2026/11/Opening-Remarks-by-Governor-Dr-Johnson-Pandit-Asiama-at-the-11th-Meeting-of-the-Payment-Systems-Advisory-Committee-PSAC-021126.pdf)).
-- Citi Newsroom reports that the World Bank's Global Findex 2025 puts Ghana's adult financial account ownership above 80%, as cited by the Deputy Minister of Finance ([source, 2025](https://www.citinewsroom.com/2026/11/financial-inclusion-expands-but-economic-well-being-remains-low-at-22/)).
-
-### Guinea-Bissau: 4 Operating
-
-The regional central bank put access to financial services at 79.5% at the end of 2025; the share paying digitally has not been found.
-
-- The BCEAO national director said the overall access rate to financial services in Guinea-Bissau reached 79.5% at end-2025 ([source, 2025-12](https://www.odemocratagb.com/?p=59036)).
-- The BCEAO national director said the overall access rate to financial services in Guinea-Bissau rose from 20.5% in 2018 to 79.5% at end-2025, largely through electronic money ([source, 2025-12](https://www.odemocratagb.com/?p=59036)).
-
-### Kenya: 4 Operating
-
-A 2024 central bank survey found 84.8% of adults with a formal account; the share paying digitally was not found.
-
-- The Central Bank of Kenya's 2024 FinAccess Household Survey puts formal financial access (an active account in own name with a formal provider, covering banks, mobile money, SACCOs and other formal providers) at 84.8 percent of adults ([source, 2024](https://www.centralbank.go.ke/wp-content/uploads/2024/12/2024-FINACCESS-HOUSEHOLD-SURVEY-MAIN-REPORT.pdf)).
+- The World Bank's Global Findex 2025 finds 89.6% of adults in Mauritius with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Nigeria: 4 Operating
 
@@ -72,61 +55,83 @@ A 2026 government household survey put adults holding financial accounts at 86.5
 - The same report puts adults holding financial accounts at 86.5 per cent, above four in five; the document says accounts, not bank or mobile money accounts specifically ([source, 2026-11-11](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)).
 - NITDA's Nigeria Tech Outlook Report 2026, from a survey of 2,147 households, says 86.5 per cent of Nigerian adults hold financial accounts ([source, 2026-11-11](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)).
 
-### Senegal: 4 Operating
-
-The central bank put adults with an account at 83.3% in 2023; the share paying digitally was not found.
-
-- BCEAO's national director says Senegal's financial inclusion rate, the share of adults holding a bank, postal, treasury, microfinance or e-money account, reached 83.3% in 2023 ([source, 2023](https://www.orbit.sn/le-taux-dinclusion-financiere-du-senegal-est-superieur-a-la-moyenne-de-la-zone-uemoa-selon-le-directeur-national-de-la-bceao/)).
-
 ### Somalia: 4 Operating
 
-A 2026 national survey put mobile money reach at 87% of adults; the share paying digitally has not been found.
+A 2026 national survey found 87% of adults using mobile money; the share paying digitally has not been found.
 
-- The Somalia Financial Access Survey Report SOM-FAS2026, as described by an opinion writer, says mobile money reach extends to 87 percent of the adult population ([source, 2026](https://www.dawan.africa/news/opinionsomalias-financial-inclusion-story-beyond-access-to-economic-resilience)).
-- The Somalia Financial Access Survey Report SOM-FAS2026, as described by an opinion writer, says mobile money reach extends to 87 percent of the adult population ([source, 2026](https://www.dawan.africa/news/opinionsomalias-financial-inclusion-story-beyond-access-to-economic-resilience)).
+- The Somalia Financial Access Survey 2026 finds 87% of adults using mobile money ([source, 2026](https://centralbank.gov.so/wp-content/uploads/2026/08/Somalia-Financial-Access-Survey-Report-2026.pdf)).
 
 ### South Africa: 4 Operating
 
-FinScope surveys of 2024 and 2025 put adults with a bank account at 89%; the share paying digitally was not found.
+Global Findex found 81.1% of adults with an account and 67.2% paying digitally in 2024.
 
-- ASAPP, citing FinMark Trust FinScope surveys of 2024 and 2025, says 89% of South African adults have a bank account ([source, 2025](https://marketingspread.co.za/payment-challengers-move-from-consultation-to-action-with-proposals-for-sas-payments-future-2/)).
+- The World Bank's Global Findex 2025 finds 81.1% of adults in South Africa with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Botswana: 3 Established
 
-FinScope found 75% of Batswana used mobile money in 2024; whether four in five adults hold an account was not found.
+Global Findex found 61.4% of adults with an account and 56.9% paying digitally in 2024.
 
-- FinScope 2024 found that 75% of Batswana use mobile money, per TechCabal ([source, 2024](https://techcabal.com/2026/09/16/botswana-future-of-banking-not-start-with-bank/)).
+- The World Bank's Global Findex 2025 finds 61.4% of adults in Botswana with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Burundi: 3 Established
+
+A 2024 national survey found 63.7% of adults with a bank or mobile money account; the share paying digitally has not been found.
+
+- The 2024 national financial inclusion survey (ENIF) of the Banque de la République du Burundi and the statistics institute finds 63.7% of adults using a transaction account, a bank or mobile wallet, in 2024 ([source, 2024](https://www.brb.bi/sites/default/files/2025-09/ENIF_RAPPORT_FINAL%202025.pdf)).
 
 ### Cameroon: 3 Established
 
-Global Findex put adults with an account at 61% in 2024; no survey found puts the share at four in five.
+Global Findex found 60.9% of adults with an account and 59.6% paying digitally in 2024.
 
-- The World Bank's Global Findex puts account ownership at a financial institution or mobile money provider among Cameroonian adults at 60.87 percent in 2024 ([source, 2024](https://data.worldbank.org/indicator/FX.OWN.TOTL.ZS?locations=CM)).
+- The World Bank's Global Findex 2025 finds 60.9% of adults in Cameroon with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Congo: 3 Established
+
+Global Findex found 55.6% of adults with an account and 54.2% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 55.6% of adults in Congo with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Cote d'Ivoire: 3 Established
 
-Global Findex put adults with an account at 58% in 2024; no survey found puts the share at four in five.
+Global Findex found 57.6% of adults with an account and 56.5% paying digitally in 2024.
 
-- World Bank Global Findex puts Cote d'Ivoire's financial inclusion rate at 58% in 2024, up from 41% in 2017 ([source, 2024](https://www.ecofinagency.com/news-finances/0910-59598-cote-d-ivoire-seeks-to-diversify-fintech-sector-beyond-digital-payments)).
+- The World Bank's Global Findex 2025 finds 57.6% of adults in Cote d'Ivoire with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Eswatini: 3 Established
 
-Global Findex 2025 put adults with an account at 63%; no survey found puts the share at four in five.
+Global Findex found 65.1% of adults with an account and 61.2% paying digitally in 2024.
 
-- The World Bank's Global Findex 2025 report puts 63 per cent of adults in Eswatini with an account at a financial institution or a mobile money provider ([source, 2025](https://web.archive.org/web/20250823213531/https://www.times.co.sz/business/readmore.php?bhsadjgfoh=Mobile+money+drives+financial+inclusion+growth&yiphi=435&bvhdgsj=Business+and+Economy)).
+- The World Bank's Global Findex 2025 finds 65.1% of adults in Eswatini with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Gabon: 3 Established
 
-The GSMA put adults with a mobile money account at 62% in 2026; whether four in five hold an account is not known.
+Global Findex found 68.2% of adults with an account and 66.5% paying digitally in 2024.
 
-- GSMA's October 2026 report on Gabon says 62% of adults hold a mobile money account; the document does not name the underlying survey ([source, 2026-10](https://www.gsma.com/newsroom/all-documents/gsma-calls-for-more-affordable-smartphones-as-over-half-of-gabons-population-remains-off-mobile-internet-despite-network-coverage/)).
+- The World Bank's Global Findex 2025 finds 68.2% of adults in Gabon with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Lesotho: 3 Established
+
+Global Findex found 61.6% of adults with an account and 58.4% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 61.6% of adults in Lesotho with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Mali: 3 Established
+
+Global Findex found 54.7% of adults with an account and 51.8% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 54.7% of adults in Mali with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Mozambique: 3 Established
+
+Global Findex found 54.4% of adults with an account and 50.5% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 54.4% of adults in Mozambique with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Namibia: 3 Established
 
-A 2025 national survey found 75.6% of adults with a bank account; no survey found puts account holding at four in five.
+Global Findex found 72.9% of adults with an account and 67.6% paying digitally in 2024.
 
-- The Namibia Statistics Agency's 2025 Namibia Financial Inclusion Survey (fieldwork October-November 2025) finds 75.6 percent of adults aged 15 and over hold a bank account, with 18.3 percent holding a smart card account ([source, 2025](https://nsa.org.na/wp-content/uploads/2026/07/2025-Namibia-Financial-Inclusion-Survey-Report.web_.pdf)).
-- World Bank lead economist Leora Klapper says 73% of Namibian adults now own a financial account, citing Global Findex 2025 figures as reported by The Brief ([source, 2025-10-22](https://thebrief.com.na/2025/10/most-namibians-struggle-to-access-emergency-funds-world-bank/)).
+- The World Bank's Global Findex 2025 finds 72.9% of adults in Namibia with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Rwanda: 3 Established
 
@@ -135,80 +140,119 @@ In 2024 a national survey found 77% of adults with a registered mobile money acc
 - MINECOFIN, launching the FinScope 2024 survey, says the share of adults holding registered mobile money accounts rose from 60% in 2020 to 77% in 2024, with 22% banked ([source, 2024](https://www.minecofin.gov.rw/news-detail/96-of-rwandans-are-financially-included-finscope-survey-2024)).
 - FinScope reports that 73% of Rwandan adults use services such as mobile money (KT Press, reporting FinScope; survey year not given) ([source, 2025-12-09](https://www.ktpress.rw/2025/12/new-survey-reveals-consumer-digital-fraud-risks-in-rwanda/)).
 
+### Senegal: 3 Established
+
+Global Findex found 76.5% of adults with an account and 73.5% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 76.5% of adults in Senegal with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
 ### Tanzania: 3 Established
 
-FinScope put mobile money adoption at 72% in 2023; no survey found puts account holding at four in five.
+Global Findex found 59.8% of adults with an account and 57.1% paying digitally in 2024.
 
-- The FinScope Tanzania 2023 survey showed mobile money adoption at 72% in 2023, up from 60% in 2017 ([source, 2023](https://www.thecitizen.co.tz/tanzania/news/national/mobile-money-surge-fuels-cashless-growth-5578364)).
+- The World Bank's Global Findex 2025 finds 59.8% of adults in Tanzania with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Togo: 3 Established
+
+Global Findex found 57.4% of adults with an account and 53.1% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 57.4% of adults in Togo with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Uganda: 3 Established
 
-Global Findex put Ugandan adults with an account at 73% in 2024; no survey has been found that puts it at four in five.
+Global Findex found 72.8% of adults with an account and 70.6% paying digitally in 2024.
 
-- FSD Uganda, quoting the Global Findex 2025 report, says 73 percent of adults in Uganda have a financial account ([source, 2025](https://fsduganda.or.ug/connected-but-not-included/)).
+- The World Bank's Global Findex 2025 finds 72.8% of adults in Uganda with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Zambia: 3 Established
 
-FinScope found 76.2% using mobile money in 2025; whether its 80.1% inclusion rate means four in five hold an account was not found.
+Global Findex found 72.7% of adults with an account and 71.2% paying digitally in 2024.
 
-- Bank of Zambia figures from the 2025 FinScope survey show mobile money usage at 76.2% in Zambia, and financial inclusion at 80.1% up from 69.4% in 2020 ([source, 2025](https://www.itweb.co.za/article/from-rails-to-routine/dgp45vaB8nQ7X9l8)).
+- The World Bank's Global Findex 2025 finds 72.7% of adults in Zambia with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Algeria: 2 Nascent
 
-Global Findex put Algerian adults with an account at 35% in 2024; no survey has been found that puts it above half.
+Global Findex found 35.3% of adults with an account and 13.1% paying digitally in 2024.
 
-- Maghreb Emergent, reporting a Global Findex presentation by Dr Mohamed Amine Kessouri, puts Algerian adult bank or mobile account ownership at 35.3% in 2024 ([source, 2024](https://maghrebemergent.news/fr/les-chiffres-lattestent-lepargne-dort-un-potentiel-inexploite/)).
-- La Voix de l'Algerie, citing The Global Findex Data 2025, reports financial inclusion in Algeria at 35 per cent of adults, against a world average of 79 per cent; the same report puts adults making or receiving digital payments at 13 per cent ([source, 2025](https://lavoiedalgerie.dz/selon-global-findex-2025-le-numerique-ouvre-de-nouvelles-perspectives-pour-la-finance-en-algerie/2025/12/00/)).
-- The Findex-based study reports bank account ownership in Algeria at 35% in 2024, a decline ([source, 2024](https://journals.univ-msila.dz/index.php/jorfa/article/view/10489)).
+- The World Bank's Global Findex 2025 finds 35.3% of adults in Algeria with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
-### Angola: 2 Nascent
+### Benin: 2 Nascent
 
-The central bank put the population with a bank account at 31.54% in 2024; no survey since 2023 has been found.
+Global Findex found 51.8% of adults with an account and 47.7% paying digitally in 2024.
 
-- Diario dos Negocios, citing the BNA's 2024 report, says 31.54% of the population had at least one bank account in 2024 ([source, 2024](https://diariodosnegocios.com/inclusao-financeira-angola-desafios-bancarizacao-2024/)).
-- AFI reports that Angola's minister said only 31% of the country's population has bank accounts ([source, 2025-12](https://afi-global.org/news/angolas-national-financial-inclusion-strategy-aims-to-boost-economic-and-social-development/)).
+- The World Bank's Global Findex 2025 finds 51.8% of adults in Benin with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Burkina Faso: 2 Nascent
+
+Global Findex found 51.4% of adults with an account and 48.4% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 51.4% of adults in Burkina Faso with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Comoros: 2 Nascent
+
+Global Findex found 45.5% of adults with an account and 28.3% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 45.5% of adults in Comoros with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### DR Congo: 2 Nascent
+
+Global Findex found 39.2% of adults with an account and 37.1% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 39.2% of adults in DR Congo with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Egypt: 2 Nascent
 
-Global Findex put Egyptian adults with a formal account at 43% in 2024; the central bank's higher 79% counts accounts, not survey respondents.
+Global Findex found 43.1% of adults with an account and 36.3% paying digitally in 2024.
 
-- Al Borsa News, relaying the World Bank's Global Findex 2025, says 43% of Egyptian adults hold a formal financial account ([source, 2024](https://www.alborsaanews.com/2025/07/21/1902282)).
+- The World Bank's Global Findex 2025 finds 43.1% of adults in Egypt with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Ethiopia: 2 Nascent
 
-Global Findex put adults with an account at 49% in 2024; no survey found puts the share above half.
+Global Findex found 48.8% of adults with an account and 20.7% paying digitally in 2024.
 
-- The paper, citing Global Findex data, says account ownership among Ethiopian adults rose from 22% in 2014 and 35% in 2017 to 49% in 2024 ([source, 2024](https://doi.org/10.51244/ijrsi.2025.1210000333)).
+- The World Bank's Global Findex 2025 finds 48.8% of adults in Ethiopia with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Gambia: 2 Nascent
+
+Global Findex found 38.2% of adults with an account and 27.7% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 38.2% of adults in Gambia with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Guinea: 2 Nascent
 
-The central bank put the account access rate at nearly 36% in 2024; no survey share of adults has been found.
+Global Findex found 36.0% of adults with an account and 31.8% paying digitally in 2024.
 
-- The BCRG says the account access rate rose from 4% in 2011 to nearly 36% in 2024, as reported by Africa Guinee ([source, 2024](https://www.africaguinee.com/inclusion-financiere-la-bcrg-realigne-sa-strategie-nationale-sur-les-ambitions-de-simandou-2040/)).
+- The World Bank's Global Findex 2025 finds 36.0% of adults in Guinea with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Liberia: 2 Nascent
 
-Global Findex put account ownership at 52% in 2024, the finance minister said; no survey found puts it above half.
+Global Findex found 52.2% of adults with an account and 50.2% paying digitally in 2024.
 
-- Finance Minister Ngafuan, citing the World Bank Global Findex, says Liberia reached 52 percent account ownership by 2024 ([source, 2024](https://www.thenewdawnliberia.com/liberia-expands-digital-finance/)).
+- The World Bank's Global Findex 2025 finds 52.2% of adults in Liberia with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Libya: 2 Nascent
+
+Global Findex found 33.1% of adults with an account and 23.5% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 33.1% of adults in Libya with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Malawi: 2 Nascent
 
-Global Findex put adults with an account at 50% in 2024; a 2023 FinScope survey found 69% using mobile money.
+Global Findex found 50.4% of adults with an account and 48.9% paying digitally in 2024.
 
-- The World Bank's Global Findex 2025 report indicates that 50 percent of Malawian adults had a financial account in 2024, as reported by the Bankers Association of Malawi's chief executive ([source, 2024](https://mwnation.com/banks-respond-to-digital-services-demand-bam/)).
+- The World Bank's Global Findex 2025 finds 50.4% of adults in Malawi with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Mauritania: 2 Nascent
+
+Global Findex found 27.3% of adults with an account and 24.4% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 27.3% of adults in Mauritania with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Morocco: 2 Nascent
 
-The Findex survey put adults with an account at 44% in 2024; the central bank's higher 58% is a count, not a survey.
+Global Findex found 44.4% of adults with an account and 32.0% paying digitally in 2024.
 
-- Bank Al-Maghrib's 2024 financial-inclusion report cites the Global Findex 2024 survey: 44% of Moroccan adults hold a bank or payment account, up from 29% in 2017 ([source, 2024](https://www.bkam.ma/content/download/844040/9139542/Rapport%20annuel%20sur%20l'Inclusion%20financière%202024.pdf)).
-
-### Mozambique: 2 Nascent
-
-Global Findex put adults with a mobile money account at 46% in 2024; the share holding any account was not found.
-
-- The Banco de Moçambique report, citing the World Bank Global Findex Database 2025 (face-to-face survey in Mozambique 15 October to 16 December 2024, excluding Cabo Delgado and some districts, 11% of the population), says 46% of adults hold an electronic money account and 25% a traditional bank account ([source, 2024-12](https://www.bancomoc.mz/media/nvelycjp/relatorio-inclusao-finaceira-maio031025pt-f.pdf)).
+- The World Bank's Global Findex 2025 finds 44.4% of adults in Morocco with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Sao Tome and Principe: 2 Nascent
 
@@ -218,28 +262,52 @@ A 2025 central bank survey put adults with a bank account at 38%; the share with
 
 ### Sierra Leone: 2 Nascent
 
-About 29% of adults held a bank or mobile money account by 2025; no source found says whether more do now.
+Global Findex found 38.6% of adults with an account and 36.7% paying digitally in 2024.
 
-- The WTO trade policy review summary says only about 29% of adults in Sierra Leone have an account with a formal financial institution or mobile money provider; it gives no date, so the summary's publication date is used ([source, 2025](https://www.wto.org/english/tratop_e/tpr_e/s470_sum_e.pdf)).
+- The World Bank's Global Findex 2025 finds 38.6% of adults in Sierra Leone with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+- UNCDF's national digital and financial literacy baseline survey, published October 2025, finds 32.9% of adults hold a bank or mobile money account ([source, 2025](https://www.uncdf.org/article/8994/national-digital-financial-literacy-baseline-survey-sierra-leone)).
 
 ### Tunisia: 2 Nascent
 
-Global Findex put Tunisian adults with an account at 37.8% in 2024; no survey has been found that puts it above half.
+Global Findex found 37.8% of adults with an account and 23.7% paying digitally in 2024.
 
-- Challenges TN, citing Global Findex, says 37.8 per cent of Tunisian adults held an account with a financial institution or mobile money service in 2024 ([source, 2024](https://www.challenges.tn/economie/bancarisation-en-tunisie-moins-de-comptes-plus-dagences-quel-cap/)).
-- Tunisie Numerique, citing the World Bank, says 37% of Tunisians held a financial account in 2024, 29% of women and 32% of low-income people ([source, 2024](https://www.tunisienumerique.com/inclusion-financiere-mondiale-un-record-historique-de-titulaires-de-comptes-bancaires/)).
+- The World Bank's Global Findex 2025 finds 37.8% of adults in Tunisia with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Zimbabwe: 2 Nascent
+
+Global Findex found 49.5% of adults with an account and 46.7% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 49.5% of adults in Zimbabwe with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Chad: 1 Absent
+
+Global Findex found 20.9% of adults with an account and 18.0% paying digitally in 2024.
+
+- The World Bank's Global Findex 2025 finds 20.9% of adults in Chad with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
 ### Madagascar: 1 Absent
 
-Global Findex 2025 put adults with a formal account at 24%; no survey found puts the share at a quarter or more.
+Global Findex found 24.5% of adults with an account and 21.7% paying digitally in 2024.
 
-- The AfricaNenda SIIPS 2025 Madagascar consumer deck cites Global Findex 2025 as putting the share of adults owning a formal account at 24% (22% used digital payments in the past year) ([source, 2025-11](https://africanenda.org/wp-content/uploads/Consumer-Deck_Madagascar_SIIPS-2025_compressed.pdf)).
+- The World Bank's Global Findex 2025 finds 24.5% of adults in Madagascar with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
 
-### DR Congo: Unplaced
+### Niger: 1 Absent
 
-Global Findex put formal account ownership at nearly 39% in 2022; nothing found since 2023 updates it, so no stage is set.
+Global Findex found 14.8% of adults with an account and 12.3% paying digitally in 2024.
 
-Not established: The newest figure found, Global Findex for 2022 at nearly 39%, is older than three years; no survey since November 2023 gives a share of adults with an account.
+- The World Bank's Global Findex 2025 finds 14.8% of adults in Niger with an account in 2024 ([source, 2024](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819)).
+
+### Angola: Unplaced
+
+The newest survey found, FinScope 2022, predates the three-year window; later banking rates are not from a survey, so no stage is set.
+
+Not established: No survey since 2023 gives a share of adults with an account. FinScope Angola 2022 found 36%; the 2024 rate of 31.54% is the central bank's own and no survey stands behind it.
+
+### Cape Verde: Unplaced
+
+The central bank's 85.6% account rate for 2025 is not from a survey, so no stage is set.
+
+Not established: No survey share of adults with an account has been found. The 85.6% for 2025 comes from the central bank's payment system report.
 
 ### Djibouti: Unplaced
 
@@ -247,17 +315,11 @@ Nothing found since 2023 names a survey share of adults with an account, so no s
 
 Not established: No survey share of adults with an account has been found: the only figure is the central bank governor's 36% of the population with bank account access (November 2024), not attributed to a survey and not limited to adults.
 
-### Gambia: Unplaced
+### Guinea-Bissau: Unplaced
 
-In 2025 a national survey counted 82% of adults formally served, but no survey gives adults with an account, so no stage is set.
+The BCEAO's 79.5% access rate for 2025 is not from a survey, so no stage is set.
 
-Not established: Nothing found since October 2023 gives a survey share of adults with an account; FinScope 2025's 82% with access to formal financial services is an inclusion share.
-
-### Mauritius: Unplaced
-
-A 2021 report put adults with a bank account at 90%; nothing found since 2023 updates it, so no stage is set.
-
-Not established: The newest figure found, a 2021 COMESA report of 90% of adults with a bank account, is older than three years; no survey since November 2023 gives a share.
+Not established: No survey share of adults with an account has been found. The 79.5% for 2025 is the BCEAO's access rate.
 
 ### South Sudan: Unplaced
 
@@ -271,49 +333,7 @@ A 2021 FinScope survey found 15% of adults banked; nothing found since 2023 upda
 
 Not established: The newest survey found, FinScope 2021, is older than three years; no survey since November 2023 gives a share of adults with an account.
 
-### Togo: Unplaced
-
-A 2022 Afrobarometer survey found 78% of adults with a mobile money account; nothing found since 2023 updates it, so no stage is set.
-
-Not established: The newest survey found, Afrobarometer's of March 2022, is older than three years; no survey since November 2023 gives a share of adults with an account.
-
-### Zimbabwe: Unplaced
-
-A 2022 FinScope survey found 70% of adults with an account; nothing found since 2023 updates it, so no stage is set.
-
-Not established: The newest survey found, FinScope Zimbabwe 2022, is older than three years; no survey since November 2023 gives a share of adults with an account.
-
-### Benin: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Burundi: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
 ### Central African Republic: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Chad: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Comoros: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Congo: No evidence
 
 Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
 
@@ -326,36 +346,6 @@ Nothing found names a survey share of adults with an account or says there is no
 Not established: Nothing found gives a survey share of adults with an account.
 
 ### Eritrea: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Lesotho: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Libya: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Mali: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Mauritania: No evidence
-
-Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
-
-Not established: Nothing found gives a survey share of adults with an account.
-
-### Niger: No evidence
 
 Nothing found names a survey share of adults with an account or says there is none, so no stage is set.
 

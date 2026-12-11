@@ -2,12 +2,12 @@
 
 ## Population uptake
 
-**Adults with an account.** [The WTO's 2025 trade policy review summary says only about 29% of adults in Sierra Leone have an account](<https://www.wto.org/english/tratop_e/tpr_e/s470_sum_e.pdf>). The account may be with a formal financial institution or a mobile money provider. The figure counts bank and mobile money accounts together. It is a share of adults rather than a count of accounts. It puts Sierra Leone above a quarter of adults but well below half.
+**Adults with an account.** In October 2025 UNCDF published a national digital and financial literacy baseline survey. It [found 32.9% of adults holding a bank or mobile money account](<https://www.uncdf.org/article/8994/national-digital-financial-literacy-baseline-survey-sierra-leone>), with 15.7% holding a bank account. The World Bank's Global Findex 2025 [found 38.6% of adults with an account in 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>).
 
-**Account target met.** No survey held puts adults with an account at 79% or more. The nearest fact found is [the WTO summary's figure of about 29% of adults with an account](<https://www.wto.org/english/tratop_e/tpr_e/s470_sum_e.pdf>), short of four in five by some fifty points.
+**Account target met.** [The survey's 38.6% for 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>) is short of four in five adults. The survey asked people aged 15 and over about the accounts they hold.
 
-**Paying digitally.** No survey found gives the share of adults who made or received a digital payment in the past year. The nearest fact found is [the WTO summary's account figure](<https://www.wto.org/english/tratop_e/tpr_e/s470_sum_e.pdf>). It says who holds an account and nothing of payments made or received.
+**Paying digitally.** The same survey [found 36.7% of adults made or received a digital payment in the past year](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>), short of four in five. The World Bank published these figures in 2025 in its country tables, from a survey run in 2024 among people aged 15 and over.
 
 ***Also on file***. None found.
 
-***Not found***. The 29% figure names no survey and no year. Nothing found puts adults with an account at over half, or gives the share paying digitally.
+***Not found***. No survey found puts account holding at four in five adults, or digital payments at that level.

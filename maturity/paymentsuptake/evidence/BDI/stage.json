@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "no evidence",
-      "share": "",
+      "stage": "3",
+      "share": "half",
       "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found gives a survey share of adults with an account.",
-      "note": "No row on population uptake has been found, so no stage is set.",
-      "as_at": "2026-11-12"
+      "stage_sources": "BDI-001",
+      "gaps": "Nothing found puts adults with an account at 79% or more, or gives the share paying digitally.",
+      "note": "The 2024 national inclusion survey finds 63.7% of adults with a bank or mobile money account, over half. It is under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

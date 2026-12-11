@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-003;DZA-002;DZA-001",
-      "gaps": "No survey found since November 2023 puts adults with an account at 53% or more.",
-      "note": "Global Findex puts Algerian adults with an account at 35% in 2024, a quarter or more. It is under half.",
-      "as_at": "2026-11-12"
+      "stage_sources": "DZA-005",
+      "gaps": "Nothing found puts adults with an account at 53% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 35.3% in 2024, a quarter or more and under half.",
+      "as_at": "2026-12-11"
     }
   ]
 }

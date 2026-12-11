@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-004",
-      "gaps": "No survey found puts adults with an account at 53% or more; the central bank's 58% counts residents with an active bank account from banks' reporting, not a survey.",
-      "note": "Bank Al-Maghrib's 2024 report cites the Global Findex 2024 survey at 44% of adults with an account, a quarter or more. Its own 58% counts residents with an active bank account against the adult population, which is not a survey.",
-      "as_at": "2026-11-12"
+      "stage_sources": "MAR-005",
+      "gaps": "Nothing found puts adults with an account at 53% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 44.4% in 2024, a quarter or more and under half.",
+      "as_at": "2026-12-11"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "no evidence",
-      "share": "",
+      "stage": "3",
+      "share": "half",
       "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found gives a survey share of adults with an account.",
-      "note": "No row on population uptake has been found, so no stage is set.",
-      "as_at": "2026-11-12"
+      "stage_sources": "MLI-001",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 54.7% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

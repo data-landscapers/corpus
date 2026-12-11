@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "unplaced",
-      "share": "",
+      "stage": "2",
+      "share": "quarter",
       "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "The newest figure found, Global Findex for 2022 at nearly 39%, is older than three years; no survey since November 2023 gives a share of adults with an account.",
-      "note": "Global Findex put formal account ownership at nearly 39% in 2022, before the three-year window. Nothing newer sets a rung.",
-      "as_at": "2026-11-12"
+      "stage_sources": "COD-002",
+      "gaps": "Nothing found puts adults with an account at 53% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 39.2% in 2024, a quarter or more and under half.",
+      "as_at": "2026-12-11"
     }
   ]
 }

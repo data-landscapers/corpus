@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "4",
+      "stage": "3",
       "share": "half",
-      "target": "target",
+      "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-002",
-      "gaps": "The 83.3% is not attributed to a survey; no survey found puts adults who made or received a digital payment at 79% or more.",
-      "note": "The BCEAO puts adults holding a bank, postal, treasury, microfinance or e-money account at 83.3% in 2023, four in five or more. The figure is not attributed to a survey; staged on it as the ladder is read now.",
-      "as_at": "2026-11-12"
+      "stage_sources": "SEN-004",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 76.5% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

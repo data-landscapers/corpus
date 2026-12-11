@@ -2,12 +2,12 @@
 
 ## Population uptake
 
-**Adults with an account.** The GSMA's [October 2026 report on Gabon](<https://www.gsma.com/newsroom/all-documents/gsma-calls-for-more-affordable-smartphones-as-over-half-of-gabons-population-remains-off-mobile-internet-despite-network-coverage/>) says 62% of adults hold a mobile money account. It does not name the survey behind the figure. An earlier report put [about 54% of adults unbanked](<https://www.biometricupdate.com/202512/gabon-pens-deal-with-uncdf-to-accelerate-financial-inclusion>) in the World Bank's Global Findex 2025. That leaves about 46% with a bank account.
+**Adults with an account.** The World Bank's Global Findex 2025 [found 68.2% of adults with an account in 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>). It put accounts at a bank or similar institution at 24.8% and mobile money accounts at 61.6%. A [UNCDF survey of 2025 found 54% holding a formal financial account](<https://www.uncdf.org/fr/article/9244/recherche-sur-les-comptences-financires-et-numriques>).
 
-**Account target met.** No survey puts adults with an account at 79% or more. The nearest fact found is the [GSMA's figure of 62%](<https://www.gsma.com/newsroom/all-documents/gsma-calls-for-more-affordable-smartphones-as-over-half-of-gabons-population-remains-off-mobile-internet-despite-network-coverage/>) for mobile money accounts alone, before bank accounts are counted.
+**Account target met.** [The survey's 68.2% for 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>) is short of four in five adults. The survey asked people aged 15 and over about the accounts they hold.
 
-**Paying digitally.** No survey puts the share of adults who made or received a digital payment in the past year. The [GSMA report](<https://www.gsma.com/newsroom/all-documents/gsma-calls-for-more-affordable-smartphones-as-over-half-of-gabons-population-remains-off-mobile-internet-despite-network-coverage/>) calls mobile money accounts a base for wider everyday digital payments.
+**Paying digitally.** The same survey [found 66.5% of adults made or received a digital payment in the past year](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>), short of four in five. The World Bank published these figures in 2025 in its country tables, from a survey run in 2024 among people aged 15 and over.
 
 ***Also on file***. None found.
 
-***Not found***. No survey puts account holding at four in five adults, or gives the share paying digitally.
+***Not found***. No survey found puts account holding at four in five adults, or digital payments at that level.

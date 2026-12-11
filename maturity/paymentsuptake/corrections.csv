@@ -21,3 +21,22 @@ NGA,005,share,quarter,classed other,"messages-for-bill 131 (no): EFInA's formal 
 NGA,006,share,half,classed other,"messages-for-bill 131 (no): EFInA's formal financial inclusion share is an inclusion share, not adults with an account; NITDA's 86.5% holding accounts (NGA-009, NGA-010) and Findex's 63% (NGA-007) stand"
 NGA,008,share,half,classed other,"messages-for-bill 131 (no): EFInA's formal financial inclusion share is an inclusion share, not adults with an account; NITDA's 86.5% holding accounts (NGA-009, NGA-010) and Findex's 63% (NGA-007) stand"
 NGA,011,share,half,classed other,"messages-for-bill 131 (no): EFInA's 2026 formal financial inclusion share, cited by AfriGO, is an inclusion share, not adults with an account; NITDA's 86.5% holding accounts (NGA-009, NGA-010) stands"
+AGO,002,share,quarter,classed other,R185 ladder rewrite 2026-12-11: the source ties the share to no survey
+AGO,003,share,quarter,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+BFA,001,share,half,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+BFA,002,target,target,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+BFA,003,share,half,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+BFA,004,target,target,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+CPV,001,share,half,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+CPV,002,target,target,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+GAB,002,share,half,classed other,R185 ladder rewrite 2026-12-11: the source ties the share to no survey
+GIN,001,share,quarter,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+GNB,001,share,half,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+GNB,002,target,target,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+SEN,001,share,half,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+SEN,002,target,target,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+SEN,003,share,half,classed other,"R185 ladder rewrite 2026-12-11: a rate compiled from providers' returns, not a survey of people"
+SLE,001,share,quarter,classed other,R185 ladder rewrite 2026-12-11: the source ties the share to no survey
+SOM,001,share,quarter,classed other,R185 ladder rewrite 2026-12-11: banks alone under a quarter says nothing of adults holding either account
+SOM,002,share,half,classed other,"R185 ladder rewrite 2026-12-11: the source gives the reach of mobile money infrastructure, not adults holding an account"
+SOM,003,target,target,classed other,"R185 ladder rewrite 2026-12-11: the source gives the reach of mobile money infrastructure, not adults holding an account"

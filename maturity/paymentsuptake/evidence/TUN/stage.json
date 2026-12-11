@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-002;TUN-003",
-      "gaps": "No survey found since November 2023 puts adults with an account at 53% or more.",
-      "note": "Global Findex puts Tunisian adults with an account at 37.8% in 2024, a quarter or more. It is under half.",
-      "as_at": "2026-11-12"
+      "stage_sources": "TUN-005",
+      "gaps": "Nothing found puts adults with an account at 53% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 37.8% in 2024, a quarter or more and under half.",
+      "as_at": "2026-12-11"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-002",
-      "gaps": "The 80.1% inclusion rate is not shown to count only bank or mobile money accounts; no survey found puts account holding at 79% or more.",
-      "note": "FinScope 2025 puts mobile money use at 76.2%, over half. Its 80.1% financial inclusion rate is not shown to be account holding, so not stage 4.",
-      "as_at": "2026-11-12"
+      "stage_sources": "ZMB-004",
+      "gaps": "Nothing found puts adults with an account at 79% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 72.7% in 2024, over half and under four in five.",
+      "as_at": "2026-12-11"
     }
   ]
 }

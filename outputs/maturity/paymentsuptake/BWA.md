@@ -2,12 +2,12 @@
 
 ## Population uptake
 
-**Adults with an account.** [FinScope's 2024 survey found that 75% of Batswana use mobile money, TechCabal reported in September 2026](<https://techcabal.com/2026/09/16/botswana-future-of-banking-not-start-with-bank/>). A mobile money account counts towards the frame's measure. FinScope is a survey of people, run by FinMark Trust.
+**Adults with an account.** [FinScope's 2024 survey found that 75% of Batswana use mobile money, TechCabal reported in September 2026](<https://techcabal.com/2026/09/16/botswana-future-of-banking-not-start-with-bank/>). A mobile money account counts towards the frame's measure. FinScope is a survey of people, run by FinMark Trust. The World Bank's Global Findex 2025 [found 61.4% of adults with an account in 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>).
 
-**Account target met.** [The 75% using mobile money](<https://techcabal.com/2026/09/16/botswana-future-of-banking-not-start-with-bank/>) falls short of four in five. No survey found gives the share of adults holding either a bank or a mobile money account. Three in four Batswana use mobile money on [FinScope's 2024 figure](<https://techcabal.com/2026/09/16/botswana-future-of-banking-not-start-with-bank/>). Four in five would need about four points more.
+**Account target met.** [The survey's 61.4% for 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>) is short of four in five adults. The survey asked people aged 15 and over about the accounts they hold.
 
-**Paying digitally.** No survey found gives the share of adults in Botswana who made or received a digital payment. The nearest fact found is [FinScope's 75% using mobile money](<https://techcabal.com/2026/09/16/botswana-future-of-banking-not-start-with-bank/>). FinScope's figure counts use of mobile money, not the share of adults who made or received a digital payment in the past year.
+**Paying digitally.** The same survey [found 56.9% of adults made or received a digital payment in the past year](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>), short of four in five. The World Bank published these figures in 2025 in its country tables, from a survey run in 2024 among people aged 15 and over.
 
 ***Also on file***. None found.
 
-***Not found***. No survey found puts adults with a bank or mobile money account at 79% or more. No survey found gives the share of adults who made or received a digital payment.
+***Not found***. No survey found puts account holding at four in five adults, or digital payments at that level.

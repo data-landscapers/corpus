@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-paymentsuptake.md — how many adults hold an account and pay digitally, in four questions
-last_reviewed: 2026-10-16
+last_reviewed: 2026-12-11
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -28,10 +28,19 @@ Asked in order. Each is answered with a date and a link.
 
 | # | Question | A yes is |
 |---|---|---|
-| 1 | Does a quarter of adults hold an account? | A survey from the last three years puts adults with a bank or mobile money account at 26% or more |
-| 2 | Do over half hold one? | A survey from the last three years puts adults with an account at 53% or more |
-| 3 | Do four in five hold one? | A survey from the last three years puts adults with an account at 79% or more |
-| 4 | Do four in five pay digitally? | A survey from the last three years puts adults who made or received a digital payment in the past year at 79% or more |
+| 1 | Does a quarter of adults hold an account? | A survey of people from the last three years puts adults with a bank or mobile money account at 26% or more |
+| 2 | Do over half hold one? | A survey of people from the last three years puts adults with a bank or mobile money account at 53% or more |
+| 3 | Do four in five hold one? | A survey of people from the last three years puts adults with a bank or mobile money account at 79% or more |
+| 4 | Do four in five pay digitally? | A survey of people from the last three years puts adults who made or received a digital payment in the past year at 79% or more |
+
+**What counts as a survey's share** *(rewritten 2026-12-11, R185; the reading that split was a rate no survey stood behind)*:
+
+- **A survey of people**: Global Findex, FinScope, FinAccess, a demand-side or household survey of a central bank, statistics agency or other body. The source names the survey, or says surveys gave the figure; who relays it does not matter. A figure defined as adults holding an account counts, whatever it is called.
+- **Not a survey, and classed `other`**: a banking rate, account-access, usage or inclusion rate compiled from providers' returns (the BCEAO's rates, a central bank's account count or payment system report), and a share its source ties to no survey.
+- **Not an account**: a formal-inclusion or access-to-services share, and the *reach* or coverage of a service.
+- **A survey's share of adults using mobile money** counts as holding a mobile money account.
+- **One account type alone** (bank, or mobile money) is a floor: it can answer a yes, never show *under a quarter* or that a higher line is missed.
+- **Where surveys of the same year disagree**, a financial access survey (Global Findex, FinScope, a demand-side survey) stands over the account-ownership question of a general survey such as Afrobarometer, which stands only where no other is held.
 
 ## 3. The ladders
 
@@ -39,8 +48,8 @@ Asked in order. Each is answered with a date and a link.
 
 | Stage | Answers |
 |---|---|
-| 1 Under a quarter | A survey from the past three years puts adults with a bank or mobile money account below 26%. |
-| 2 A quarter | Yes to 1 |
+| 1 Under a quarter | A survey of people from the past three years puts adults with a bank or mobile money account below 26%. |
+| 2 A quarter | Yes to 1: a survey of people, not a rate counted from providers' accounts |
 | 3 Over half | Yes to 2 |
 | 4 Four in five | Yes to 3 |
 | 5 Four in five paying | Yes to 4 |

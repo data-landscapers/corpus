@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "uptake",
-      "stage": "unplaced",
-      "share": "",
+      "stage": "2",
+      "share": "quarter",
       "target": "",
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 gives a survey share of adults with an account; FinScope 2025's 82% with access to formal financial services is an inclusion share.",
-      "note": "Restaged under messages-for-bill 131 (no): a FinScope formal-inclusion share does not count as adults with an account, and GMB-001 and GMB-002 are the only rows, so no rung is set.",
-      "as_at": "2026-11-16"
+      "stage_sources": "GMB-003",
+      "gaps": "Nothing found puts adults with an account at 53% or more.",
+      "note": "Global Findex 2025 puts adults with an account at 38.2% in 2024, a quarter or more and under half.",
+      "as_at": "2026-12-11"
     }
   ]
 }

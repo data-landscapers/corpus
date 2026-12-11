@@ -2,12 +2,12 @@
 
 ## Population uptake
 
-**Adults with an account.** In July 2026 the central bank [put the account access rate at nearly 36% in 2024, up from 4% in 2011](<https://www.africaguinee.com/inclusion-financiere-la-bcrg-realigne-sa-strategie-nationale-sur-les-ambitions-de-simandou-2040/>). Its first deputy governor gave the figure at a meeting of central banks in Luanda.
+**Adults with an account.** The World Bank's Global Findex 2025 [found 36.0% of adults with an account in 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>). It put accounts at a bank or similar institution at 16.9% and mobile money accounts at 25.8%. The figure counts people who report an account in their own name or shared, or who used mobile money themselves.
 
-**Account target met.** [The 2024 rate of nearly 36%](<https://www.africaguinee.com/inclusion-financiere-la-bcrg-realigne-sa-strategie-nationale-sur-les-ambitions-de-simandou-2040/>) is well short of four in five. The central bank said the rate alone does not show the real level of inclusion. It does not say the figure comes from a survey. The central bank is [revising its national financial inclusion strategy](<https://www.africaguinee.com/inclusion-financiere-la-bcrg-realigne-sa-strategie-nationale-sur-les-ambitions-de-simandou-2040/>), Africa Guinée reported.
+**Account target met.** [The survey's 36.0% for 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>) is short of four in five adults. The survey asked people aged 15 and over about the accounts they hold.
 
-**Paying digitally.** No survey found gives the share of adults who made or received a digital payment. The nearest fact found is [the central bank’s account access rate of nearly 36%](<https://www.africaguinee.com/inclusion-financiere-la-bcrg-realigne-sa-strategie-nationale-sur-les-ambitions-de-simandou-2040/>).
+**Paying digitally.** The same survey [found 31.8% of adults made or received a digital payment in the past year](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>), short of four in five.
 
 ***Also on file***. None found.
 
-***Not found***. No survey share of adults with an account has been found. No survey found gives the share of adults who made or received a digital payment.
+***Not found***. No survey found puts account holding at four in five adults, or digital payments at that level.

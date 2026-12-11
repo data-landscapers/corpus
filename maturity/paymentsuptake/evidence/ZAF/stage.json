@@ -9,10 +9,10 @@
       "payments": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-003",
-      "gaps": "No survey found since November 2023 puts adults who made or received a digital payment at 79% or more.",
-      "note": "ASAPP, citing FinScope surveys of 2024 and 2025, puts South African adults with a bank account at 89%, four in five or more. No survey found gives the share paying digitally.",
-      "as_at": "2026-11-12"
+      "stage_sources": "ZAF-009",
+      "gaps": "Findex puts adults paying digitally at 67.2% in 2024, under 79%.",
+      "note": "Global Findex 2025 puts adults with an account at 81.1% in 2024, four in five or more. Digital payments, at 67.2%, fall short.",
+      "as_at": "2026-12-11"
     }
   ]
 }
