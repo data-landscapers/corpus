@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CIV,displaced,registration,coverage,documented,2026-06,CIV-001;CIV-003,CIV-002=underway;CIV-004=underway,
-CIV,displaced,access,coverage,,,,,nothing found
+CIV,displaced,registration,coverage,documented,2026-06,CIV-001;CIV-003,CIV-002=underway;CIV-004=underway;CIV-005=underway,
+CIV,displaced,access,coverage,open,2024-05-24,CIV-006,,
 CIV,displaced,counted,coverage,,,,,nothing found
