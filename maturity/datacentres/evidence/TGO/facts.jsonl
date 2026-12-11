@@ -38,3 +38,4 @@
 {"n": 136, "slug": "2026-12-04-ner-identification-biometrique-le-niger-etudie-le-modele-e-id-du-togo", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 137, "slug": "2026-12-04-xaf-who-governs-ai-in-africa", "facts": [], "systems": [], "note": "No data centre for hire named."}
 {"n": 138, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "Only company counts; no data centre stated."}
+{"n": 144, "slug": "2026-11-10-tgo-politique-de-protection-des-donnees", "facts": [], "systems": [{"system": "centre de données national", "country_label": "Togo", "class": "datacentre", "platform": "", "owner": "", "tiers": ""}], "note": "A national data centre hosts ANID's data, but the document does not say it rents to others, its Tier or any cloud region."}
