@@ -71,3 +71,6 @@
 {"n": 311, "slug": "2026-01-23-mar-switch-al-maghrib-swam-et-paytic-annoncent-un-partenariat-strategique", "facts": [], "systems": [], "note": "Document states nothing the study asks for Morocco."}
 {"n": 312, "slug": "2024-09-20-mar-mmsp-digital-startups-offer-brochure", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
 {"n": 319, "slug": "2026-12-08-mar-hespress-grocers-resist-digital-payment", "facts": [], "systems": [], "note": "Tax concerns of merchants only; no electronic payment of taxes."}
+{"n": 321, "slug": "2026-12-10-mar-dgi-einvoicing-platform-awaits-decree", "facts": [], "systems": [{"system": "plateforme nationale de facturation électronique", "country_label": "Morocco", "class": "other", "platform": "invoice validation, no tax payment stated", "owner": "Direction générale des impôts (DGI)", "tiers": ""}], "note": "E-invoice validation platform awaiting its decree; nothing on electronic payment of taxes, duties or fees."}
+{"n": 322, "slug": "2026-01-07-mar-n-one-et-onecloud-annoncent-la-mise-en-service-dinfrastructures-gpu-au", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
+{"n": 323, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}

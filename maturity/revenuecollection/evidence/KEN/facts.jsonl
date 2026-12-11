@@ -147,3 +147,6 @@
 {"n": 1058, "slug": "2026-12-07-ken-safaricom-mpesa-credit-payments-strategy", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}
 {"n": 1059, "slug": "2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness", "facts": [], "systems": [], "note": "No electronic tax payment stated."}
 {"n": 1060, "slug": "2026-12-07-xaf-opinion-afcfta-digital-trade-failed-payment-redress", "facts": [], "systems": [], "note": "Nothing on taxes, duties or fees."}
+{"n": 1062, "slug": "2026-12-10-ken-kisero-revenue-assurance-system-surveillance-opinion", "facts": [], "systems": [{"system": "Revenue Assurance System", "country_label": "Kenya", "class": "other", "platform": "INMOBILES FZCO", "owner": "Communications Authority of Kenya", "tiers": ""}], "note": "The Revenue Assurance System monitors operators for tax assurance; it is not electronic payment of taxes or fees."}
+{"n": 1063, "slug": "2026-12-10-ken-agrails-leve-3-2-millions-pour-l-assurance-climatique", "facts": [], "systems": [], "note": "No payment of taxes, duties or fees is mentioned."}
+{"n": 1064, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}

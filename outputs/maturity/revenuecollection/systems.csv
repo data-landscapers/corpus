@@ -157,6 +157,7 @@ GIN,Tresor Pay,Guinea,revenue,"mobile phone, e-money services",Ministry of Econo
 GIN,eTax,Guinea,revenue,online tax platform,government,,2026-05-18-gin-la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administra
 GIN,JUDICALEX platform of the Tribunal de commerce de Conakry,Guinea,revenue,,Tribunal de commerce de Conakry; built by JUDICALEX,,2026-03-05-gin-modernisation-et-performances-le-tribunal-de-commerce-de-conakry-sous
 GIN,Paiement électronique des contraventions,Guinea,revenue,,Police nationale,,2026-12-08-gin-police-digitalisation-paiement-contraventions
+GIN,dispositif de paiement électronique des contraventions,GIN,revenue,Orange Money,Direction générale de la police nationale,,2026-12-09-gin-police-contraventions-orange-money-tresor
 GMB,SUTURA,GMB,revenue,,Nifty ICT Solutions with GAMPOST,,2026-07-20-gambia-accountant-general-sutura-digital-revenue-collection
 GMB,Accountant General integrated digital payment system,GMB,revenue,,Office of the Accountant General,,2026-07-20-gambia-accountant-general-sutura-digital-revenue-collection
 GMB,Yonna Wallet,Gambia,revenue,mobile wallet app,Yonna Group,,2026-03-02 Gambia Gov't payments now digitalised live on Yonna Wallet app
@@ -183,6 +184,7 @@ KEN,Integrated county revenue management system,Planned county own-source revenu
 KEN,eTIMS,eTIMS,other,,Kenya Revenue Authority,,2026-05-07-ken-kra-to-link-real-time-tax-systems-to-m-pesa-for-easier-compliance
 KEN,eCitizen,eCitizen,revenue,,Government of Kenya,,2026-11-27-ken-high-court-orders-banks-agencies-to-preserve-ecitizen-records-in-sh9-4-billion-p
 KEN,eCitizen,KEN,revenue,eCitizen,,,2026-12-04-ken-digital-sovereignty-security-priority-op-ed
+KEN,Revenue Assurance System,Kenya,other,INMOBILES FZCO,Communications Authority of Kenya,,2026-12-10-ken-kisero-revenue-assurance-system-surveillance-opinion
 LBR,DIGIGOV Liberia e-payment solution,Liberia,revenue,,Liberia Revenue Authority,,2026-09-27-african-development-bank-lbr-2026-digigov-completion-report
 LBR,Integrated Orange Mobile Money Platform,Liberia,revenue,LITAS,Liberia Revenue Authority,,2025-07-23-lra-orange-ecobank-integrated-mobile-money-tax-platform
 LBR,LITAS,Liberia,revenue,,Liberia Revenue Authority,,2025-07-23-lra-orange-ecobank-integrated-mobile-money-tax-platform
@@ -192,6 +194,7 @@ LBR,LITAS,Liberia,other,,Liberia Revenue Authority,,2026-04-15-lbr-lra-hosts-fir
 LBR,LRA online payment system,LRA online payment system,revenue,,Liberia Revenue Authority,,2026-11-16-lbr-mme-trains-certifies-geologists-mining-consultancy-firms-on-licensing
 LBR,National Switch,Liberia,revenue,,,,2026-12-07-lbr-freeport-congestion-customs-digital-payments
 LBR,PayLiberia,proposed platform for payments for government services,other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
+LBR,National Transit Authority cashless transit cards,LBR,other,transit card,National Transit Authority,,2026-12-08-lbr-nta-cashless-transit-cards
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-lby-cbl-governor-banks-moamalat-liquidity-epayment
 LBY,e-payment,Libya,other,,Central Bank of Libya,,2026-01-20-cbl-epayment-2025-up-186pc-389bn-libyaherald
@@ -224,6 +227,7 @@ MAR,Electronic payment of fines,Morocco,revenue,,Ministry of Justice,,2024-07-15
 MAR,SIMPL,Morocco,other,web,DGI,,2026-07-04-mar-impots-91-4-des-recettes-fiscales-encaissees-par-telepaiement-en-2025
 MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay International,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
+MAR,plateforme nationale de facturation électronique,Morocco,other,"invoice validation, no tax payment stated",Direction générale des impôts (DGI),,2026-12-10-mar-dgi-einvoicing-platform-awaits-decree
 MDG,SAFI (Système d'Administration Fiscale Intégré),Madagascar,revenue,,Tax administration (DGI),,2025-09-19-safi-mise-en-production-moov-mg
 MDG,e-Facturation,Madagascar,other,central tax-administration platform with API links to approved third-party systems,Tax administration,pilot with large enterprises first,2025-08-08-e-facturation-numerique-2424-mg
 MDG,SIGRNF,Madagascar,revenue,mobile banking and mobile money,Ministere de l'Economie et des Finances,,2025-05-09-sigrnf-lancement-mef-gov-mg
@@ -246,6 +250,7 @@ MLI,TresorPay,Mali,revenue,,Ministry of Economy and Finance,,2026-11-16-mli-tres
 MLI,ANASER Ticketing Management System,ANASER fees,revenue,,ANASER,,2025-09-17-mli-mali-administration-publique-six-solutions-digitales-pour-un-mali-mode
 MLI,Digital payment in public services (decree 2024-0429/PT-RM),Commune IV civil-status centres,revenue,Mobile money and Treasury payment terminal,Tresor public,,2026-11-26-mli-paiements-numeriques-en-commune-iv-des-avancees-des-centres-encore-a-la-pei
 MLI,TRESORPAY,Mali,revenue,,,District of Bamako communes,2026-12-09-mli-lessor-tresorpay-civil-registry-revenue
+MLI,TresorPay,TresorPay,revenue,tablets,Ministère de l'Économie et des Finances,civil status centres in Bamako District and Kati,2026-12-08-mli-matd-tresorpay-civil-registry-training
 MOZ,M-Pesa,MOZ,other,,Vodacom Mozambique,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,Adianta-La,MOZ,other,M-Pesa,Maximo Microbanco,,2026-09-04-techreviewafrica-mpesa-maximo-cedsif-credit-mozambique
 MOZ,e-Tributacao,Mozambique,revenue,,Autoridade Tributaria,,2016-05-01-moz-imf-fad-iva-administracao-tributaria
@@ -291,6 +296,7 @@ NER,PAPSS,Niger,other,Pan-African Payment and Settlement System,PAPSS,"Extended 
 NER,GUCE-Niger,Guichet Unique du Commerce Exterieur,revenue,Webb Fontaine Single Window,Government of Niger,,2026-09-09-ner-niger-is-transforming-foreign-trade-procedures-with-webb-single-window
 NER,SONIBANK electronic customs payment,Niger,revenue,SONIBANK,Direction Generale des Douanes,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,Guichet unique automobile (GUAN),GUAN,revenue,,SONILOGA S.A.,,2026-11-13-ner-actuniger-soniloga-amana-guan-paiement-numerique
+NER,"Airtel Money, NITA, AMANA Transfert d'argent",Niger,revenue,,,,2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di
 NGA,PAPSS,Pan-African Payment and Settlement System,other,,,,2026-09-23-papss-remita-super-app
 NGA,Remita,Remita,other,Remita rails,Remita,,2026-09-23-papss-remita-super-app
 NGA,TaxPro Max,TaxPro Max,revenue,,FIRS,,2025-04-30-nga-etn-firs-banks-close-accounts-taxpro-max

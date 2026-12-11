@@ -91,3 +91,5 @@
 {"n": 419, "slug": "2026-12-07-zmb-bankers-finger-cybersecurity-as-biggest-threat-to-zambias-banking-sector", "facts": [], "systems": [], "note": "Electronic payment of taxes, duties or fees is not mentioned."}
 {"n": 420, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "No electronic payment of taxes, duties or fees mentioned."}
 {"n": 424, "slug": "2026-12-08-zmb-five-bills-vat-einvoicing-mobile-money-levy", "facts": [], "systems": [{"system": "electronic invoicing system", "country_label": "Zambia", "class": "other", "platform": "VAT e-invoicing", "owner": "", "tiers": ""}], "note": "E-invoicing is not electronic payment of a tax."}
+{"n": 426, "slug": "2026-12-10-zmb-veep-launches-smart-market-programme", "facts": [], "systems": [], "note": "Electronic tax services are mentioned without any statement of electronic payment."}
+{"n": 427, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}

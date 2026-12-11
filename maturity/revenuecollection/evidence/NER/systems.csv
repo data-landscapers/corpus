@@ -6,3 +6,4 @@ NER,PAPSS,Niger,other,Pan-African Payment and Settlement System,PAPSS,"Extended 
 NER,GUCE-Niger,Guichet Unique du Commerce Exterieur,revenue,Webb Fontaine Single Window,Government of Niger,,2026-09-09-ner-niger-is-transforming-foreign-trade-procedures-with-webb-single-window
 NER,SONIBANK electronic customs payment,Niger,revenue,SONIBANK,Direction Generale des Douanes,,2026-03-31-ner-point-de-presse-a-la-direction-generale-des-douanes-les-operations-de
 NER,Guichet unique automobile (GUAN),GUAN,revenue,,SONILOGA S.A.,,2026-11-13-ner-actuniger-soniloga-amana-guan-paiement-numerique
+NER,"Airtel Money, NITA, AMANA Transfert d'argent",Niger,revenue,,,,2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di
