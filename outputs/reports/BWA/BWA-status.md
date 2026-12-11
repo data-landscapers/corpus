@@ -1,12 +1,12 @@
 ---
 title: Botswana: status report
-compiled: 2026-12-09
+compiled: 2026-12-11
 place: BWA
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 244
+sources_cited: 246
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -319,6 +319,8 @@ That is roughly eight and a half times the entire ICT envelope in the same progr
 [In July 2026 Mascom opened its Tier III data centre to outside customers](https://businessweekly.co.bw/companies-markets/mascoms-strategic-shift-from-internal-need-to-market-opportunity). [In October 2025 the state wholesaler BoFiNet was inviting businesses to sign up to its Block 8 Digital Delta facility](https://www.mmegi.bw/business/bofinets-new-data-centre-boosts-digitisation/news). [It launched the site in November 2025 as a Tier III certified carrier-neutral facility](https://www.connectingafrica.com/data-centers/botswana-launches-tier-iii-certified-carrier-neutral-data-center). [In May 2026 Liquid Intelligent Technologies, part of Cassava, extended its cloud and cybersecurity portfolio into the country](https://itweb.africa/article/liquid-expands-service-portfolio-in-botswana/KzQenqjypOmMZd2r).
 
 [In August 2026 BTC, the state-owned incumbent, targeted October 2026 for a 5G launch, behind Mascom and Orange, both live since 2022](https://www.itweb.africa/article/btc-steps-into-botswanas-5g-race/KWEBbvyLb2RqmRjO). [BoFiNet's revenue fell in the year to 31 March 2025](https://www.bofinet.co.bw/uploads/571/01M07F2TQ2HE6M06GD31SSDFZG.pdf), and [the company changed chief executive in March 2026](https://www.connectingafrica.com/data-centers/botswana-s-bofinet-appoints-new-ceo). [Its international gateway upgrade, completed in April 2025, was routed through citizen-owned contractors and framed as skills transfer](https://techafricanews.com/2025/04/17/bofinet-entrusts-p100m-internet-gateway-upgrade-to-citizen-owned-companies/).
+
+[BTC's interim results for the six months to September 2026 showed 857,258 mobile subscribers, up 33%, and an 18% market share, against 15% a year earlier](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news). [In the six months to September 2026 its profit before tax fell 44% on a year earlier, from P148.4 million to P83 million, and the board declared no interim dividend](https://businessweekly.co.bw/companies-markets/btc-suspends-interim-dividend-despite-p63-7m-profit). [Its chief executive blamed the absence of mobile number portability for an uneven market](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news). [The government had judged portability not feasible in 2021, and BOCRA's tender for a regulatory impact assessment of it closed on 14 January 2026](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news). No outcome of that assessment had been found as at December 2026.
 
 [In 2023 economic diversification was Botswana's worst-ranked measure in the Ibrahim Index's Foundations for Economic Opportunity category, at 47.0 out of 100](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf). [That placed it 42nd of 54 African states, down 0.8 points over 2014-2023](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-bw.pdf). [In 2023 recurrent monthly power interruptions affected most firms](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Botswana-2023.pdf).
 
