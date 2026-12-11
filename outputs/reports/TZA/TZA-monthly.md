@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: TZA
-ledger_rows: 57
+ledger_rows: 60
 not_held: 4
-record: 489e6c503b39
+record: 53a7e47d383d
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: 489e6c503b39
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -912,6 +914,20 @@ Tanzania's communications minister, Beng'i Mazana Issa, opened the East Africa D
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Government Internal Audit Management Information System (GIA-MIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GIA-MIS technology sparks Tanzania’s success in proper management of public funds](https://dailynews.co.tz/gia-mis-technology-sparks-tanzanias-success-in-proper-management-of-public-funds/)** — Daily News, 8 December 2026
+
+112 internal auditors from 61 public institutions begin five-day GIA-MIS training in Morogoro.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Jamii Wallet citizen wallet (JamiiPocket)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1094,6 +1110,20 @@ Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tech Knowledge Hub IT professional training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
+
+EUR 20,000 grant committed for training IT professionals in Tanzania, 2026.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -1143,6 +1173,28 @@ Afrobarometer published Dispatch 1251 on 18 November 2026, using its 2024 survey
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+</nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar statistics office partnership with the Zanzibar Research Centre (ZRCP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanzibar launches five-year plan to use data to tackle development challenges](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-launches-five-year-plan-to-use-data-to-tackle-development-challenges-11245820)** — The Citizen, 10 December 2026
+
+OCGS-ZRCP partnership renewed 10 Dec 2026; five priority areas incl. digital economy and e-commerce.
 
 </div>
 
