@@ -9,6 +9,7 @@ AGO,Projecto de Infra-estruturas Digitais Publicas (plataforma de interoperabili
 AGO,interoperabilidade da Administração Pública,Public administration interoperability channel (PADA),exchange,,Executive,,2026-10-23-ago-pr-autoriza-mais-70-milhoes-de-dolares-para-a-transformacao-digital-do
 AGO,API.GOV.AO WSO2,Angola,exchange,WSO2,,,2025-12-18-worldbank-govtech-dataset-dec2025
 AGO,SEPE,Angola,exchange,ESB,Public,,2026-11-06-dpi-map-2026-11-12
+AGO,Plataforma de Interoperabilidade da Administração Pública,Angola,exchange,,,,2024-07-31-decreto-presidencial-178-24-agenda-de-transicao-digital-governo-ao-27
 BDI,National data exchange layer,Burundi,exchange,,"Government of Burundi, financed by World Bank Digital Foundations Project",,2022-05-31-world-bank-burundi-digital-foundations-project-pad
 BDI,Interoperability platform,Burundi,exchange,,"Government of Burundi, financed by World Bank Digital Foundations Project",,2022-05-31-world-bank-burundi-digital-foundations-project-pad
 BDI,Isoko platform,Burundi,other,,,,2022-05-31-world-bank-burundi-digital-foundations-project-pad
@@ -171,6 +172,7 @@ EGY,Comprehensive National Data System,Egypt,other,,Cabinet / IDSC,,2026-11-18-e
 EGY,Libya-Egypt labour ministries electronic link,Egypt,other,,Ministry of Labour,,2026-11-19-lby-libya-egypt-labour-ministries-electronic-link
 EGY,digital hub,Egypt,exchange,,,,2026-11-23-egy-aboheshima-senate-ai-economy-study-data-governance
 EGY,Comprehensive National Data System,Egypt,exchange,six platforms,"Prime Minister's office, committee chaired by the Information and Decision Support Center",,2026-11-27-egy-egypts-comprehensive-national-data-system-how-will-it-integrate-govern
+EGY,Government digital switch (G2G),المحول الرقمي الحكومي (G2G),exchange,G2G,,,2026-06-27-egy-mohesr-digital-transformation-fy-2025-2026
 ERI,ASYCUDA World,Eritrea,other,UNCTAD ASYCUDA World,Government of Eritrea (customs),,2026-01-08 Eritrea launches ASYCUDA World digital customs system
 ETH,national data exchange platform,Ethiopia,exchange,,Government of Ethiopia,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill
 ETH,MESOB,Ethiopia,other,,Federal MESOB service,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill
@@ -268,6 +270,7 @@ MAR,GISRE,Morocco,exchange,GISRE,ADD,,2025-04-13-mar-add-silence-on-digitalise
 MAR,plateforme numérique commune d'interconnexion,Morocco,exchange,,Ministry of Digital Transition,,2024-01-16-mar-administration-numerique-170-000-operations-rsu-sont-enregistrees-quot
 MAR,CMR-mutuelles secure data exchange platform,Morocco,exchange,secure digital platform,"CMR with MGEN, MGPAP and OMFAM",,2026-11-26-mar-protection-sociale-la-cmr-et-trois-mutuelles-sallient-pour-simplifier-les-d
 MAR,plateforme nationale d'échange de données entre administrations,MAR,exchange,,,,2026-12-07-mar-lematin-proximity-digital-service-points
+MAR,plateforme nationale de facturation électronique,Morocco,other,national e-invoicing clearance platform between firms and the tax directorate,Direction générale des impôts (DGI),,2026-12-10-mar-dgi-einvoicing-platform-awaits-decree
 MDG,Rahaka,Madagascar,exchange,X-Road,UGD (Unite de gouvernance digitale),,2026-04-29-newsmada-rahaka-interoperability-platform-launch
 MDG,national interoperability platform,Madagascar,exchange,X-Road (or equivalent) required of bidders,"Digital Governance Unit (UGD), PRODIGY project",,2025-08-28 Madagascar seeks firm to expand digital interoperability platform
 MDG,Orinasa interoperable ecosystem,Madagascar,exchange,,Digital Governance Unit (UGD),,2022-11-14-ugd-cadre-interoperabilite
@@ -318,6 +321,7 @@ MRT,integrated government digital platform for qualification and classification 
 MRT,WAPIS,Mauritania,other,police data system,"National Security (DGSN), Ministry of Interior",,2025-12-18-ami-dgsn-wapis-62-mahatta-farliya-shurta-darak-jamarik
 MUS,InfoHighway,Mauritius,exchange,"Publish and subscribe service platform with portal, web services and bulk transfer, hosted at the Government Online Centre on the Government Intranet","Ministry of Information Technology, Communication and Innovation (project owner); Central Informatics Bureau (project management)",,2016-08-01-infohighway-data-sharing-platform
 MUS,Infohighway,Mauritius,exchange,X-Road,E-Government Task Force,,2026-11-06-dpi-map-2026-11-12
+MUS,Info Highway - Secure Data Sharing Platform,Mauritius,exchange,,,,2018-12-19-mus-cib-digital-government-transformation-strategy-2018-2022
 MWI,National Data Exchange Platform (Boma Lathu),Malawi,exchange,,Ministry of ICT,,2026-06-11-government-data-sharing-regulation-boma-lathu-itweb
 MWI,Enterprise Service Bus,Malawi,exchange,,Department of e-Government,,2026-01-13-ict-sector-2025-implementation-woes-times
 MWI,Malawi Health Care Information System (MAHIS),Malawi,other,,Ministry of Health and Sanitation,,2026-09-04-malawi-mahis-digital-health-records-pilot
@@ -352,6 +356,7 @@ NAM,ASYCUDA,Namibia,other,,Namibia Revenue Agency,,2024-02-01-namra-bipa-explore
 NAM,NamX,Namibia,exchange,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 NAM,NamX,Namibia,exchange,UXP,Ministry of Information and Communication Technology,,2026-11-06-dpi-map-2026-11-12
 NAM,National Data Exchange Platform,National Data Exchange Platform,exchange,,Namibia Statistics Agency,,2023-12-01-nam-administrative-data-experience-in-namibia
+NAM,GIPF-NamRA secure digital interface,secure digital interface,other,,GIPF and NamRA,,2026-12-09-nam-gipf-namra-data-interface-mou
 NER,national interoperability layer based on OpenFn,Niger,other,OpenFn,Directorate of e-Health with Data.FI Project,,2026-08-13-datafi-linkedin-niger-dhis2-interoperabilite
 NER,Registre National de la Population (RNP),Niger,other,World Bank WURI project,ANEI,to be interoperable with civil status and nationality registers,2026-07-27-lesahel-wuri-niger-restructure-identification-universelle
 NER,cadre d'interopérabilité et d'échanges sécurisés de données (WURI-Niger Component 3),Niger,exchange,,Ministère de l'Intérieur (WURI-Niger project),,2024-01-01-lesahel-wuri-niger-presentation-projet
@@ -379,6 +384,7 @@ NGA,Nigerian Data Exchange (NGDX),Nigeria,other,,NITDA,,2026-06-13-nga-thisdayli
 NGA,Nigeria Data Exchange (NGDX),Nigeria,exchange,,NITDA,,2025-09-18-nga-fg-to-begin-implementation-of-digital-public-infrastructure-data-excha
 NGA,NGEA (Nigeria Government Enterprise Architecture),Nigeria,exchange,API Gateway,NGEA Governing Committee,,2026-11-06-dpi-map-2026-11-12
 NGA,Centralised Interior Management and Authentication System (CIMAS),Nigeria,other,home-grown,Ministry of Interior,,2026-12-01-nga-fg-deploys-digital-security-net-links-interior-agencies-in-historic
+NGA,Lagos State Smart Health Information Platform (SHIP),Nigeria,other,SHIP,Lagos State government,state,2026-12-08-nga-lagos-ai-digital-health-records-ship
 RWA,National Data Sharing Platform (DSP),Rwanda,exchange,"to be built on APIs, metadata structures and standard data formats; cloud or hybrid infrastructure",Ministry of ICT and Innovation; implemented by RISA,,2025-09-27-data-sharing-platform-2026-newtimes
 RWA,Data Sharing Platform,Rwanda,exchange,,RISA oversees infrastructure and platforms used for data sharing,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
 RWA,Shared Government Data Hub,Rwanda,exchange,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -430,6 +436,8 @@ SEN,National Interoperability Framework for Health Information Systems (CISIS),S
 SEN,Connect-AMO,Plateforme d'interopérabilité de l'Assurance maladie obligatoire,other,,ICAMO,,2026-12-07-sen-connect-amo-interoperability-platform
 SEN,GAINDE,manifeste GAINDE,other,,,,2026-12-07-sen-cosec-douanes-electronic-data-cooperation
 SEN,BESC,Bordereau électronique de suivi des cargaisons,other,,,,2026-12-07-sen-cosec-douanes-electronic-data-cooperation
+SEN,National Interoperability Platform (PINS),National Interoperability Platform (PINS),exchange,,,,2026-12-10-sen-pins-coordination-committee-phase-two
+SEN,Connect-AMO,Sénégal,other,"Sector data exchange platform for compulsory health insurance (IPM, care providers, regulators), launched 7 December 2026",ICAMO,,2026-12-08-sen-connect-amo-l-icamo-num-rise-les-changes-de-l-amo
 SLE,national Data Exchange Layer (X-Road based),Sierra Leone,exchange,X-Road,Ministry of Finance,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,Government Service Bus prototype,Sierra Leone,exchange,X-Road or another open-source platform,Ministry of Finance,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,Government Service Bus,Sierra Leone,exchange,,,,2026-05-20-sierra-leone-mof-reoi-municipal-property-tax-system-bo-koidu
