@@ -1,6 +1,6 @@
 ---
 name: paragraph-writer
-description: "Opus step-up for MATURITY-UPDATE step 9: writes one packet of maturity paragraphs under paragraph-brief.md. Published prose; one packet a call."
+description: "Opus step-up for MATURITY-UPDATE step 9: writes the maturity paragraphs for the packets its task names (about 15 cells a call) under paragraph-brief.md. Published prose."
 model: opus
 ---
 

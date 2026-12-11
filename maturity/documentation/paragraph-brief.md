@@ -12,13 +12,13 @@ Bill ruled the shape on 26 November 2026 (R153). **He raised the length to 60 to
 
 ## What you are given
 
-`scripts/maturity-paragraph.py packet` gives one JSON file per study. Each cell carries the country, the indicator, the stage, the next stage's test, the moves of the last twelve months, `gaps`, and `section`. The section is the cell's evidence page, with every fact and link you may use. Write `{ "ISO3|indicator_id": "paragraph", ... }` for every cell to `{study}.out.json` beside it. `maturity-paragraph.py apply` keeps what passes.
+`scripts/maturity-paragraph.py packet` gives a JSON file a study. Each cell carries the country, the indicator, the stage, the next stage's test, the moves of the last twelve months, `gaps`, and `section`. The section is the cell's evidence page, with every fact and link you may use. Your task may name several packets: do each in turn. Write `{ "ISO3|indicator_id": "paragraph", ... }` for every cell to `{study}.out.json` beside it. `maturity-paragraph.py apply` keeps what passes.
 
 ## The shape
 
 The paragraph is one block of 60 to 130 words with no line breaks. It has three parts, in this order.
 
-1. **What exists, dated and linked.** Open on the instrument, body or system, with its date and a link. Name it in full the first time. Say who did what, and when.
+1. **What exists, dated and linked.** Open on the instrument, body or system, with its date and a link. Name it in full first. Say who did what, and when.
 2. **What changed in the last twelve months.** Give each change with its date and link. A change states the dated position it changed from, under the sheet's no-history rule. Where nothing changed, write *No change has been found in the last twelve months.* A source in the window that only cites the instrument is not a change: write *it was cited and not changed*. The words *twelve months* appear in every paragraph.
 3. **What has not been found, said as what the next stage would need.** Name what was looked for and not found. End on one sentence of the form *{Next stage} would need {the test in `next`, in plain words}*, naming the next stage.
 

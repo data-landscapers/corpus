@@ -31,8 +31,8 @@ opened: 2026-12-11
 
 | Lever | Saves a night | Whose call |
 |---|---|---|
-| Ingest Phase A on Sonnet, not Opus | ~3 | Bill: the step-up is his of 2026-12-05 |
-| Less context per Opus agent: batched paragraph packets, tighter stage 4 and ingest briefs | ~1.5–2.5 | CC: housekeeping 261 |
+| Ingest Phase A on Sonnet, with Opus re-judging its drops | ~2 | **Done** *(Bill, 2026-12-11)*: the trial failed on false drops, so they are checked |
+| Fewer calls per Opus agent: batched paragraph packets, three small units a report call, few-call briefs | ~1.5–2.5 | **Done**; measured by housekeeping 261 |
 | Even the Day 1 / Day 2 sweep lists | 0 on average, ±4 a night | CC: it flattens the peaks only |
 
-The input side of the bill is context, not writing. Input took 74% of ingest's cost, 79% of stage 4's and 72% of the paragraph writers'. The second lever alone brings the mean to about 13–14, and with the first it comes to about 10–11.
+The input side of the bill is context, not writing. Input took 74% of ingest's cost, 79% of stage 4's and 72% of the paragraph writers'. Together they bring the 15.7 mean to about 11–12. Calls matter more than reading: a stage 4 writer starts on 39k of context and re-reads all of it on every one of a median 33 turns.

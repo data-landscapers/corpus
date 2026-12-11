@@ -11,7 +11,9 @@ last_reviewed: 2026-10-03
 
 ## The update, per unit
 
-**Stage 4 is written on Opus** *(Bill, 2026-11-30)*: a parent not on Opus hands each unit to the `report-writer` agent, one unit a call; a parent on Opus may run it itself.
+**Stage 4 is written on Opus** *(Bill, 2026-11-30)*: a parent not on Opus hands each unit to the `report-writer` agent, one unit a call, or three units of five new slugs or fewer; a parent on Opus may run it itself.
+
+**Work in few calls** *(housekeeping 261)*: every call re-reads the whole context, so a unit costs its turns. Read the new slugs' lines and facets in one call, the bodies needed in one more, and write the ledger in one script. Open `report-layer.md` only at the section a decision needs, and no script's source.
 
 `documentation/report-layer.md` is the spec. This stage reads only the sources the ledger has **not** yet considered — a set difference over slugs, so **an item already considered is never reopened** (striking its line from the unit's `considered.txt` is the only way to undo a mark). The work order (from `--all`, or `rebuild.py --scan`) lists each initialised unit and its unconsidered count. For **each** unit:
 
