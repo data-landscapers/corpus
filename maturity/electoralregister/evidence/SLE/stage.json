@@ -6,13 +6,13 @@
       "stage": "unplaced",
       "roll": "",
       "checked": "",
-      "linked": "",
+      "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "No source since October 2023 says how the voters' roll is held; the facts held are older.",
-      "note": "Reassessed 2026-11-03: the facts on the civil-register link and the digital roll date from 2022 and June 2023, outside the three years.",
-      "as_at": "2026-11-03"
+      "gaps": "No source since October 2023 says how the voters' roll is held, so the 2024 statement that voter data come from the civil register places no rung.",
+      "note": "The registration authority said in August 2024 that voter data are sourced from the civil registration system, but no source in the window shows a digital roll in service, and a later yes answers no earlier question.",
+      "as_at": "2026-12-11"
     }
   ]
 }

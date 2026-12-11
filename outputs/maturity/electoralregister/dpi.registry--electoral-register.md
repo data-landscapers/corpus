@@ -363,9 +363,9 @@ Not established: No source found since October 2023 says a digital or biometric 
 
 ### Sierra Leone: Unplaced
 
-Nothing found since 2023 names a digital voters' roll, so no stage is set.
+Voter data came from the civil register, an official said in 2024; how the roll is held is not known, so no stage is set.
 
-Not established: No source since October 2023 says how the voters' roll is held; the facts held are older.
+Not established: No source since October 2023 says how the voters' roll is held, so the 2024 statement that voter data come from the civil register places no rung.
 
 ### Equatorial Guinea: No evidence
 

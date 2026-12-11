@@ -23,3 +23,4 @@ GHA,007,linked,linked,removed,An ID card named as the primary source for the vot
 MWI,012,linked,linked,removed,An ID card required to register is not a link to the register
 MWI,013,linked,linked,removed,An ID card as the sole proof of eligibility is not a link to the register
 MWI,014,linked,linked,removed,An ID card required to register is not a link to the register
+MWI,016,linked,linked,removed,"Stage 4c: an ID number needed to register, with card holders' stand-in verification, is not a roll drawn from or checked against the register, as MWI-014"

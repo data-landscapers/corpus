@@ -27,6 +27,9 @@ COD,fichier électoral (RFE 2022),DRC,electoral,,CENI,,2026-03-15-actualite-non-
 COD,fichier électoral,DRC,electoral,,CENI,,2026-02-19-ceni-transmet-fichier-electoral-onip-actualite
 COD,CENI mobile app,DR Congo,electoral,mobile app,CENI,,2023-12-02-cod-une-application-mobile-mise-a-jour-pour-consulter-les-electeurs
 COD,CENI electoral file,DR Congo,electoral,,CENI,,2026-09-16-cod-rdc-l-identification-de-masse-de-la-population-annoncee-pour-mi-decemb
+COD,fichier de la population ville de Kinshasa,République démocratique du Congo,other,,ville de Kinshasa,"city, commune",2026-08-10-acp-kasa-vubu-agents-communaux-digitalisation-recensement
+COD,fichier électoral 2022,COD,electoral,,CENI,,2026-02-19-cod-rdc-la-ceni-remet-le-fichier-electoral-2022-a-lonip-pour-lancer-la-con
+COD,registre de la population de Kinshasa,République démocratique du Congo,other,,Kinshasa provincial authorities,"provincial, commune",2025-11-04-radiookapi-debut-digitalisation-registre-population-kinshasa
 COG,NIU (numero d'identification unique),Congo,other,,police data collection section,,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb
 COG,liste électorale,Congo,electoral,manual lists,Ministère de l'intérieur et de la décentralisation,,2025-09-04-cog-horizonafricain-revision-listes-electorales
 COG,listes electorales provisoires,Congo,electoral,posted lists,"DGAE, Ministry of the Interior",,2025-12-11-cog-presidentielle-2026-des-listes-electorales-provisoires-deja-disponible
@@ -127,6 +130,7 @@ MWI,NRB biometric registration kits,Malawi,other,,National Registration Bureau,,
 MWI,MEC biometric voter registration,Malawi,electoral,Smartmatic devices,Malawi Electoral Commission,,2024-08-06-mwi-malawi-insists-id-card-compulsory-for-scheduled-biometric-voter-regist
 MWI,*2509# register verification,Malawi,electoral,,Malawi Electoral Commission,,2026-06-30-mwi-30-june-2026-by-election-and-fresh-election
 MWI,electronic voters' register and biometric voter identification devices,Malawi,electoral,,Malawi Electoral Commission,,2025-06-07-mwi-mec-outlines-election-preparations-nomination-process-and-new-tech
+MWI,biometric voter registration,Malawi,electoral,,Malawi Electoral Commission,,2024-11-25-mwi-malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-re
 NAM,Provisional Voters' Register,Namibia,electoral,central server with Automatic Fingerprint Identification System (AFIS),Electoral Commission of Namibia,,2024-08-05-well-done-majority-of-namibians-registered-to-vote
 NAM,Voter Registration Kit (VRK) and voters roll,Namibia,electoral,central server with fingerprint matching,Electoral Commission of Namibia,,2024-01-01-faq-electoral-commission-of-namibia
 NAM,Afis,Namibia,electoral,automated fingerprint information system,Electoral Commission of Namibia,,2024-10-01-nam-electoral-commission-of-namibia-removes-over-15-500-duplicate-names-fr
@@ -178,6 +182,7 @@ STP,plataforma de recenseamento automático,Sao Tome and Principe,electoral,,CEN
 STP,SIVIKA,STP,other,app,Comissao Eleitoral Nacional,,2026-09-25-stp-cen-anuncia-aumento-do-numero-de-eleitores-mas-reclama-pela-logistica
 STP,Recenseamento eleitoral automático,São Tomé e Príncipe,electoral,,CEN,,2026-06-06-stp-eleicoes-26-pelo-menos-142-298-eleitores-inscritos-para-as-eleicoes-pr
 STP,Plataforma de recenseamento eleitoral automatico,Sao Tome and Principe,electoral,University of Aveiro platform,Comissao Eleitoral Nacional,,2026-04-30-stp-prese-press-note-results-automatic-voter-registration
+STP,PReSE automatic voter registration platform,plataforma tecnológica para o recenseamento automático,electoral,developed by Universidade de Aveiro,,,2026-04-29-stp-cerca-de-3-500-eleitores-atualizam-bi-gratuitamente-para-garantir-a-pa
 SWZ,EBC biometric voter registration,Eswatini,electoral,biometric capture,Elections and Boundaries Commission,,2026-09-12-swz-eswatinipositivenews-imbali-biometric-voter-registration
 SWZ,Continuous Voter Registration,Eswatini,electoral,computers and biometric capture,Elections and Boundaries Commission,,2026-09-11-swz-positivenews-biometric-voter-registration
 SWZ,Optimal Mark Recognition (OMR) System,Eswatini,electoral,OMR,Elections and Boundaries Commission,,2026-08-29-ebc-electoral-process
