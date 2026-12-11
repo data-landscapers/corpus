@@ -1,11 +1,11 @@
 ---
 title: Eritrea — News, Nov – Dec 2026
-compiled: 2026-12-03
-period: 2026-11-01 to 2026-12-03
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: ERI
-ledger_rows: 2
+ledger_rows: 3
 not_held: 21
-record: 9574c56de19c
+record: 6241c155b8d1
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 9574c56de19c
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Sectoral management information systems
@@ -35,6 +37,22 @@ record: 9574c56de19c
 **[Integrating Skills for Digitalized Future to improve Healthcare Service](https://shabait.com/2026/11/04/integrating-skills-for-digitalized-future-to-improve-healthcare-service/)** — Eritrea Ministry of Information (Shabait), 4 November 2026
 
 Shabait, the Eritrean information ministry's outlet, published an interview on 4 November 2026 with pharmacist Nuru Abdu Ahmed and computer engineer Bilal Adem Shelogay. The two have developed an Android application for healthcare and describe it and their plans. Ahmed works on the national formulary at the Ministry of Health.
+
+</div>
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online government services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pressemitteilung](https://konsulat-eritrea.de/)** — Generalkonsulat des Staates Eritrea – Frankfurt am Main, 7 December 2026
+
+Frankfurt notices, Nov-Dec 2026: ID card now a prerequisite for passports at 18+; 2% services online since 1 August.
 
 </div>
 
