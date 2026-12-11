@@ -47,7 +47,7 @@ A firm's registration number served the tax authority and social security too in
 
 Firms register online and new companies got a tax PIN automatically in 2025; a register of owners covers some companies, not known for all.
 
-- New companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically, and a fixed error in commencement dates affected those cases ([source, 2025-06](https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
+- New companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically, and a fixed error in commencement dates affected those cases ([source, 2025-06](https://web.archive.org/web/20250716094524/https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
 - Kenyans.co.ke reports the Business Registration Service launched its BRS Version II online portal on eCitizen on 16 February 2026 for company changes, and digital downloadable certificates have replaced physical ones ([source, 2026-02-16](https://www.kenyans.co.ke/news/120891-huduma-kenya-clarifies-end-physical-business-certificates-after-ecitizen-integration)).
 
 ### Rwanda: 4 Operating

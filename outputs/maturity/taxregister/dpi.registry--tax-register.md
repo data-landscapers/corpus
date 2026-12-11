@@ -118,7 +118,7 @@ The tax number was issued on computer and with company registration in 2026; no 
 Taxpayers were registered on computer in 2025 and companies get a taxpayer number at business registration; no source found ties it to national ID.
 
 - The Kenya Revenue Authority's November/December 2025 release notes describe the iTax Taxpayer Registration Module in service, with PIN application, PIN checker, profile amendment and obligation registration online, via the portal, M-Service app and USSD ([source, 2025-12](https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf)).
-- Companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically ([source, 2025-06](https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
+- Companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically ([source, 2025-06](https://web.archive.org/web/20250716094524/https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
 
 ### Mauritania: 4 Operating
 
