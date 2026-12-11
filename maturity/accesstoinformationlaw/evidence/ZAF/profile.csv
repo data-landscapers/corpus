@@ -1,3 +1,3 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-ZAF,law,standing,coverage,in-force,2026-12-09,ZAF-001;ZAF-002;ZAF-004;ZAF-006;ZAF-008;ZAF-009;ZAF-011;ZAF-012;ZAF-013;ZAF-015;ZAF-017;ZAF-019;ZAF-021;ZAF-024;ZAF-026;ZAF-028;ZAF-030,,
-ZAF,law,reach,coverage,applied,2026-11-16,ZAF-003;ZAF-018;ZAF-027,ZAF-031=rules;ZAF-010=rules;ZAF-025=rules;ZAF-022=rules;ZAF-014=rules;ZAF-016=rules;ZAF-029=rules;ZAF-005=rules;ZAF-023=rules;ZAF-007=rules;ZAF-020=rules,
+ZAF,law,standing,coverage,in-force,2026-12-09,ZAF-001;ZAF-002;ZAF-004;ZAF-006;ZAF-008;ZAF-009;ZAF-011;ZAF-012;ZAF-013;ZAF-015;ZAF-017;ZAF-019;ZAF-021;ZAF-024;ZAF-026;ZAF-028;ZAF-030;ZAF-032,,
+ZAF,law,reach,coverage,applied,2026-11-16,ZAF-003;ZAF-018;ZAF-027,ZAF-031=rules;ZAF-033=rules;ZAF-010=rules;ZAF-025=rules;ZAF-022=rules;ZAF-014=rules;ZAF-016=rules;ZAF-029=rules;ZAF-005=rules;ZAF-023=rules;ZAF-007=rules;ZAF-020=rules,
