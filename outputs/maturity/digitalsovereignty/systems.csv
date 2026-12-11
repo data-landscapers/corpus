@@ -49,6 +49,7 @@ COD,ANCY (Agence nationale de la cybersécurité),COD,other,,state,,2026-07-31-d
 COD,Registre Social Unique (RSU) / MIS-DRC (SIG RDC),Registre Social Unique,other,MIS-DRC web server and Android app,"MINAS, UTG-RSU",,2026-07-19-cod-minas-registre-social-unique
 COD,sovereign data centre,sovereign data centre (Kinshasa extension zone),sovereignty,,state,,2026-10-20-cod-cooperation-rdc-russie-s-e-augustin-kibassa-maliba-mobilise-des-parten
 COD,GovNet,Democratic Republic of the Congo,other,central hub in Kinshasa,UG PTN,,2026-06-02-cod-connectivite-des-batiments-administratifs-de-gouvernorats-et-de-145-te
+COD,Réseau national de diffusion de contenus publics,COD,sovereignty,content delivery network,government,,2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics
 COG,Datacenter national,Congo,sovereignty,TIER III+ data centre,"Government of Congo, financed mainly by AfDB",,2026-02-12-congo-datacenter-national-operationnel-mai-2026
 COG,Datacenter national,Congo,sovereignty,"data centre, Bacongo, Brazzaville","Government of Congo, cofinanced by AfDB",,2025-08-06-datacenter-national-inaugure-novembre-ldb
 COG,Datacenter national,Congo,sovereignty,"data centre, Bacongo, Brazzaville","Government of Congo, financed by AfDB",,2025-03-01-adiac-datacenter-national-siege-inaugure-novembre-80pc
@@ -154,6 +155,7 @@ MAR,Sovereign AI platform for public administrations,MAR,sovereignty,national in
 MAR,Sovereign AI platform for public administrations,منصة سيادية للذكاء الاصطناعي,sovereignty,national infrastructure,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
 MAR,Plateforme souveraine d'intelligence artificielle,Maroc,sovereignty,,,,2026-12-08-mar-le360-five-measures-digital-administration
 MDG,Projet de loi n° 052/2026 sur les communications électroniques et les infrastructures,Madagascar,other,,,,2026-12-07-mdg-midi-electronic-communications-bill-andrianantoanina
+MDG,Bill 052/2026 on electronic communications and digital infrastructure,Madagascar,other,,Government of Madagascar,,2026-12-09-mdg-lexpress-electronic-communications-bill-052-2026
 MLI,"National Data Centre (Tier III, Bamako)",National Data Centre,other,,"Ministry of Communication, Digital Economy and Administrative Modernization","state strategic data, e-administration, public digital services",2026-02-02 Mali unveils modern Tier III data centre
 MLI,National Data Centre (Bamako),Centre de données national / National Data Centre,other,,"Government of Mali (Ministry of Communication, Digital Economy and Administrative Modernization)",,2026-02-02 Mali unveils modern Tier III data centre
 MLI,National Data Centre,MLI,other,,,Tier III (stated),2026-02-02 Mali unveils modern Tier III data centre
@@ -273,6 +275,7 @@ SLE,ECOWAS Regional Data Embassy Initiative,Sierra Leone,sovereignty,,ECOWAS,,20
 SOM,Government Data and Cybersecurity Center,Somaliland,sovereignty,government data centre (under construction),Ministry of Information and Communication Technology,,2025-10-20-taiwanicdf-somaliland-government-data-center
 SOM,S-Road,Somaliland,other,e-governance system,,,2025-10-20-taiwanicdf-somaliland-government-data-center
 SSD,National Data Centre,South Sudan,sovereignty,,"Ministry of Information, Communication Technology, and Postal Services",,2026-09-15-ssd-radiotamazuj-oped-china-ai-path-digital-divide
+SSD,Junub Academy,South Sudan,other,,,,2026-12-09-ssd-one-nation-one-digital-classroom-south-sudan-expands-access-to-educati
 SWZ,National Data Centre,National Data Centre,other,,Royal Science and Technology Park (RSTP),central government,2026-09-24-swz-times-national-data-centre-incident
 SWZ,National Data Centre,National Data Centre (NDC),other,,Royal Science and Technology Park (RSTP),,2026-09-24-swz-times-national-data-centre-incident
 SYC,Travizory,Seychelles,other,,Department of Immigration and Civil Status,,2026-09-03-syc-travizory-commission-of-inquiry-opens
@@ -303,6 +306,7 @@ ZAF,SITA Beta data centre,South Africa,other,,SITA (state agency),,2026-02-24-dc
 ZAF,National integrated government data centre (proposed),South Africa,other,,"proposed, under SITA",,2026-02-24-dcdt-pccdt-data-centre-service-acquisition-presentation
 ZAF,"Hyperscaler regions (Google, Microsoft South Africa North/West, AWS Cape Town, Huawei Cloud)",South Africa,other,,,,2026-02-24-dcdt-pccdt-data-centre-service-acquisition-presentation
 ZAF,Draft National Policy on Data and Cloud,Draft National Policy on Data and Cloud,other,,Department of Communications and Digital Technologies,national government,2025-01-01 South African Digital Sovereignty at the Crossroad of Securitization and Development (Chapter 4) - Digital Sovereignty in the BRICS Countries
+ZAF,SITA-Microsoft South Africa strategic collaboration agreement,strategic collaboration agreement,sovereignty,Microsoft cloud (being explored),SITA,,2026-12-09-zaf-sita-microsoft-collaboration-agreement
 ZMB,Zambia National Data Centre (ZNDC),Zambia National Data Centre,other,,Government of Zambia,government; banks and mobile providers as paying tenants,2019-01-01-zmb-parliament-ministerial-statement-smart-zambia
 ZWE,Zimbabwe Centre for High Performance Computing (ZCHPC) data center,Zimbabwe,other,"national HPC / supercomputer, University of Zimbabwe, Zimbabwe Science Park 1","ZCHPC, custodian of the national HPC infrastructure (University of Zimbabwe); owner not stated beyond that",,2025-08-15-developzim-zchpc-hpc-phase-2-commissioned
 ZWE,National Data Centre,Zimbabwe,sovereignty,"government data centre, Harare, commissioned 2021 with Inspur Group and Sino-Zimbabwe",Government of Zimbabwe,Tier 4 upgrade planned,2026-09-17-zwe-thisisafrica-passport-database-sovereignty
