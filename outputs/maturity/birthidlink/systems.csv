@@ -52,6 +52,8 @@ CIV,RNPP,Côte d'Ivoire,other,,ONECI,,2024-07-15-civ-cote-d-ivoire-le-numerique-
 CIV,City Web,Côte d'Ivoire,other,,ONECI,,2024-07-15-civ-cote-d-ivoire-le-numerique-au-service-de-la-securite-et-la-fiabilite-d
 CIV,CNI / NNI,Côte d'Ivoire,other,,ONECI,,2024-07-15-civ-cote-d-ivoire-le-numerique-au-service-de-la-securite-et-la-fiabilite-d
 CIV,ONECI,Cote d'Ivoire,crvslink,CityWeb,ONECI,,2026-05-01-civ-deploiement-a-linternational-loneci-connecte-madrid-au-registre-nation
+CIV,City Web - RNPP link,CIV,crvslink,City Web,ONECI,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
+CIV,ONECI,Côte d'Ivoire,crvslink,,ONECI,,2025-01-30-civ-ago-christian-kodia-comment-loneci-utilise-lintelligence-artificielle
 CMR,BUNEC civil registration digital system,Cameroon,other,,BUNEC,,2026-01-12-councils-begin-issuance-digital-birth-certificates-biometricupdate
 CMR,New generation national ID card,Cameroon,other,Augentic,DGSN,"national ID, residence, refugee and disability cards",2025-03-05-issuance-of-new-national-id-card-takes-off-biometricupdate
 CMR,BUNEC civil registration digital system,Cameroon,other,,BUNEC,,2026-01-13 Cameroon intros digital system for civil documents
@@ -62,6 +64,7 @@ COD,RDC-Pass,COD,other,,Ministry of Digital Economy,,2026-09-17-wearetech-rdc-pa
 COD,RDC-Pass,DR Congo,other,,Ministry of Digital Economy,,2026-09-16-cod-7sur7-rdc-pass-formation-50-premiers-agents-enregistrement
 COD,Fichier general de la population (FGP),RDC,other,,ONIP,,2024-08-11-cod-acp-etat-civil-communication-onip-fgp
 COD,Système national d'identification de la population (SNIP),COD,crvslink,,ONIP,,2026-12-04-cod-onip-le-lancement-des-operations-didentification-nationale-confirme-po
+COD,Fichier général de la population (FGP),COD,crvslink,,ONIP,,2026-12-09-cod-carte-identite-onip-souverainete-donnees
 COG,SIFEC,Congo,other,,ACSI,,2026-09-23-cog-adiac-sifec-etat-civil-operationnalisation
 COG,SIFEC,Congo,other,,ACSI,,2026-02-20-cog-sifec-cloture-recommandations-mfbpp
 COG,SIFEC,Congo,other,,ACSI,,2026-02-18-cog-sifec-validation-etat-civil-mfbpp
@@ -121,6 +124,8 @@ GNB,Integrated Civil Registry System (SIREC),Guinea-Bissau,other,,,,2026-04-01-u
 GNB,Sistema Integrado de Registo e Estatisticas do Cidadao,Guinea-Bissau,other,,,,2025-09-04-gnb-unicef-nascer-com-identidade-registo-nascimento-saude
 GNB,Sistema Integrado de Identificação Nacional,Guinea-Bissau,other,,Ministry of Justice (DGICRAN),,"2025-06-01 Guinea-Bissau to digitize civil identification, registry and notary services"
 GNQ,DIP (personal identity document),Equatorial Guinea,other,,,,2024-03-15 The Executive invites parents to register children in the Civil Registry and adults over 18 to obtain the DIP
+GNQ,Registro Civil Nacional,Guinea Ecuatorial,other,,,,2024-03-17-gnq-el-ejecutivo-invita-a-los-padres-a-inscribir-a-sus-hijos-en-el-registr
+GNQ,Documento de identidad personal (DIP),Guinea Ecuatorial,other,,,,2024-03-17-gnq-el-ejecutivo-invita-a-los-padres-a-inscribir-a-sus-hijos-en-el-registr
 KEN,IPRS (Integrated Population Registration System),Kenya,other,,Civil Registration Services,,2026-07-18-kenya-crvs-national-id-integration-egmrg
 KEN,Maisha Namba,Kenya,other,,Ministry of Interior,"UPI at birth, national ID at 18",2025-02-25-birth-registration-reforms-automatic-id-biometricupdate
 KEN,Unique Personal Identifier (UPI),Kenya,other,,State Department for Immigration and Citizen Services,,2026-10-06-ken-kenyans-e-notification-birth-registration-sha-hospitals
@@ -165,6 +170,7 @@ MDG,Izaho Tokana,Madagascar,other,,"CNECI, Ministry of the Interior and Decentra
 MLI,NINA,Mali,other,,,,2026-09-16-dpi-map-mali-country-profile
 MLI,RAVEC / NINA biometric file,RAVEC (administered by ANSAEC),other,,ANSAEC,,2025-05-01-mli-id4africa-dnec-identite-juridique-progres
 MLI,ANSAEC civil status database,Mali,crvslink,,ANSAEC / Ministry of Territorial Administration and Decentralisation,,2025-01-01-mli-agence-nationale-de-securisation-des-actes-d-etat-civil
+MLI,Répertoire national d'Identification des Personnes (RNIP),Mali,crvslink,,ANSAEC,,2025-02-14-mli-ordonnance-n2025-009-pt-rm-du-14-fevrier-2025-portant-creation-de-l-ag
 MOZ,e-SIRCEV,MOZ,other,,Direccao Nacional dos Registos e Notariado,,2024-01-01-e-sircev-portal
 MOZ,e-SIRCEV,Mozambique,other,,Ministry of Justice,,2024-01-01-mozambique-crvs-law-policy-summary
 MOZ,Bilhete de Identidade (BI),Mozambique,other,,,,2026-07-28-mozambique-free-id-and-birth-certificate-issuance-extended-2027
@@ -193,6 +199,7 @@ MWI,National Registration and Identification System (NRIS),Malawi,other,,Nationa
 MWI,Centralised Civil Registration and Vital Statistics System (CRVS),Malawi CRVS,other,,National Registration Bureau,,2024-11-06-mwi-egpaf-value-of-a-birth-certificate
 MWI,National Registration and Identification System (NRIS),Malawi,other,,National Registration Bureau,,2025-03-10-mwi-times-nrb-targets-8000-children
 MWI,CRVS project through the National Registration Bureau (PEPFAR),Malawi,other,,National Registration Bureau,,2024-01-01-crs-302-2024001640-2024-global-aids-scaling-up-and-improving-quality-of-ci
+MWI,integrated Nzika registration application,Malawi,crvslink,Nzika,Government of Malawi,health facilities,2026-10-09-mwi-speech-for-dr-chika-charles-aniekwe-transforming-civil-registration-in
 NAM,e-ID card,Namibia,other,,"Ministry of Home Affairs, Immigration, Safety and Security",,2026-07-29-namibian-home-affairs-clarifies-eid-costs
 NAM,e-ID,Namibia,other,,Ministry of Home Affairs,,2026-09-16-nam-nampa-government-targets-legal-identity-for-all-by-2030
 NAM,National Population Registration System (NPRS),Namibia,other,,Ministry of Home Affairs,,2026-07-18-namibia-crvs-social-protection-integration-san-outreach
@@ -230,11 +237,14 @@ SDN,SudaPass,Sudan,other,,Ministry of Telecommunications and Digital Transformat
 SDN,National number (General Administration of Civil Registry),Sudan,other,,General Administration of Civil Registry,,2024-12-02-cbos-national-number-bank-account-circular
 SDN,"Civil registry system (national number, birth and death certificates)",Sudan,other,"NADRA registration software, German hardware",Sudan Police,,2024-08-26-sdn-awalalnahar-police-spokesman-civil-registry-fingerprint-systems-recovered
 SDN,National number (الرقم الوطني),SDN,other,,,,2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum
+SDN,السجل المدني (Civil Registry),Sudan,crvslink,,Ministry of Interior,,2024-11-07-sdn-alhilb-civil-registry-120-million-records-recovered
 SEN,Sama Etat Civil / LGEC,Senegal,other,,ANEC,,2026-08-05-senegal-civil-registration-digitalization-anec
 SLE,National Identification Number (NIN),Sierra Leone,other,,NCRA,,2026-08-12-sierra-leone-ncra-crvs-decade-investment-call
 SLE,National Biometric Identity Management System / NIN,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,National Identification Number and National ID card,SLE,other,,NCRA,,2026-09-18-sle-calabash-ncra-identity-day-inmates
 SLE,"Integrated Civil Registration, Vital Statistics and Identity Management System",Sierra Leone,crvslink,eCRVS,NCRA,,2026-08-17-sle-93-of-sierra-leone-registered-with-unique-nins
+SLE,NCRA Civil Registration and Identity System,CRVS and Identity System,crvslink,,National Civil Registration Authority,,2024-08-20-sle-press-statement-by-the-director-general-national-civil-registration-au
+SLE,National Civil Registration Authority (NCRA),SLE,crvslink,,NCRA,,2024-10-24-sle-ncra-restores-national-automated-biometric-identification-system-servi
 SOM,OpenCRVS Unified Digital Civil Registration System,Somalia,other,OpenCRVS,,,2026-01-16 OpenCRVS Somalia Unified Digital Civil Registration System
 SOM,Unified Digital Civil Registration Service,Somalia,other,,"Ministry of Interior, Federal Affairs and Reconciliation",19 pilot districts,2025-08-11 Somalia pilots 19-district digital civil registry
 SOM,CRMVS,Somalia,other,NADRA-supplied,NIRA,,2025-01-14-somalia-civil-registration-overhaul
@@ -289,6 +299,7 @@ ZAF,National Population Register,South Africa,other,,Department of Home Affairs,
 ZAF,HANIS,South Africa,other,,Department of Home Affairs,,2026-09-23-timeslive-za-home-affairs-id-theft-cases
 ZAF,ABIS,South Africa,other,,Department of Home Affairs,,2026-09-23-timeslive-za-home-affairs-id-theft-cases
 ZAF,Intelligent Population Register,South Africa,crvslink,proposed upgrade of the National Population Register,Department of Home Affairs,,2025-12-12-zaf-minister-leon-schreiber-invites-public-comment-on-the-draft-revised-wh
+ZAF,National Population Register,ZAF,crvslink,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
 ZMB,Foundational Digital ID and CRVS core modules,Zambia,other,,Smart Zambia Institute,,2025-09-09-zambia-dzap-early-market-engagement
 ZMB,Integrated National Registration Information System (INRIS),Zambia,other,,"Department of National Registration, Passport and Citizenship",,2026-09-03-zmb-lavushimanda-digital-civil-registration
 ZMB,Integrated National Registration Information System (INRIS),Zambia,other,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
