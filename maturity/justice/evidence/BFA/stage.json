@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "justice",
-      "stage": "2",
-      "cases": "underway",
-      "filing": "",
+      "stage": "4",
+      "cases": "inservice",
+      "filing": "online",
       "public": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BFA-001",
-      "gaps": "No source found since November 2023 says a court case management system is in service in any court.",
-      "note": "A 2025-2027 project to digitise the criminal and administrative judicial chains has a development team at work (BFA-001), so a system is being built. Nothing says it is in service.",
-      "as_at": "2026-11-11"
+      "stage_sources": "BFA-002;BFA-003",
+      "gaps": "No source found says court decisions are published online or that the public can look up a case's status.",
+      "note": "Platforms for the criminal chain and the administrative courts were put into service on 9 December 2026 (BFA-002) and take filings online (BFA-003). Follow-up is described for those who file, not a public look-up, so not 5.",
+      "as_at": "2026-12-11"
     }
   ]
 }

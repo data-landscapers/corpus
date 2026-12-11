@@ -13,3 +13,5 @@
 {"n": 42, "slug": "2026-06-01-mwi-malawi-launches-upgraded-national-child-protection-system", "facts": [], "systems": [], "note": "Child protection MIS is not a court case management system."}
 {"n": 43, "slug": "2026-05-22-mwi-malawi-unveils-digital-spsis-to-transform-agricultural-trade", "facts": [], "systems": [{"system": "SPSIS", "country_label": "Malawi", "class": "other", "platform": "", "owner": "Ministry of Agriculture", "tiers": ""}], "note": "SPS certificate system for agriculture; not a core, customs, health, justice or tax system."}
 {"n": 46, "slug": "2026-07-30-mwi-transforming-education-data-systems-in-malawi-udi-implements-a-dhis2-b", "facts": [], "systems": [], "note": "Document concerns education, not courts."}
+{"n": 49, "slug": "2026-12-08-mwi-35pc-civil-servants-unpaid-hcm", "facts": [], "systems": [], "note": "No court case management system stated."}
+{"n": 50, "slug": "2026-12-07-mwi-hcm-payroll-delay-december-promise", "facts": [], "systems": [], "note": "No court case management system stated."}

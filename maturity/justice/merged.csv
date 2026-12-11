@@ -1,5 +1,6 @@
 iso3,source_slug,read,merged_on
 AGO,2025-01-08-ago-opais-tribunais-digitalizacao-processos,,2026-10-19
+AGO,2025-07-21-ago-minsa-14-hospitais-do-nivel-central-ja-integram-sistemas-de-ia,,2026-12-11
 BDI,2026-10-05-wearetech-burundi-e-justice-connectivite,,2026-10-19
 BDI,2026-10-06-bdi-burunditimes-e-justice-online-complaints,,2026-10-19
 BEN,2021-03-09-ben-acotonou-tribunal-commerce-cotonou-plateforme,,2026-10-19
@@ -10,11 +11,15 @@ BEN,2026-03-03-ben-iaso-georegistre-carte-sanitaire,,2026-10-20
 BEN,2026-03-09-ben-dgb-solde-sigrhp,,2026-10-20
 BEN,2026-11-08-ben-justice-au-benin-les-etats-unis-mobilisent-2-3-millions-de-dollars-pou,,2026-11-12
 BFA,2025-06-24-bfa-mtdpce-dematerialisation-chaine-penale,,2026-10-19
+BFA,2026-12-06-bfa-justice-casem-e-permis-anagrasc-platforms,,2026-12-11
+BFA,2026-12-09-bfa-justice-three-platforms-launch,,2026-12-11
 BWA,2025-05-18-bwa-specialised-commercial-courts-in-offing,,2026-11-12
 BWA,2026-03-16-industrial-court-deploys-new-strategy-to-eradicate-case-backlog,,2026-10-19
 BWA,2026-05-13-bwa-paper-shortage-crisis-hits-courts,,2026-11-12
+BWA,2026-11-06-bwa-botswana-tax-agency-issues-public-notice-on-vat-system-improvements-fo,,2026-12-11
 CAF,2026-09-30-caf-la-cour-penale-speciale-accelere-la-modernisation-de-sa-gestion-docume,,2026-11-12
 CAF,2026-10-08-caf-un-centre-de-donnees-criminelles-pour-renforcer-la-lutte-contre-la-cri,,2026-11-12
+CIV,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f,,2026-12-11
 CIV,2024-07-02-civ-loi-2024-351-modifiant-code-urbanisme-domaine-foncier-urbain,,2026-11-25
 CIV,2024-07-16-civ-le-dg-de-l-oneci-echange-avec-la-presse-nationale,,2026-11-11
 CIV,2025-02-03-e-justice-platform-wearetech,,2026-10-19
@@ -22,6 +27,7 @@ CIV,2025-06-19 Ivory Coast strengthens e-services with digital nationality certi
 CIV,2025-06-26-civ-digitalisation-des-actes-de-justice-la-plateforme-e-justice-ci-desorma,,2026-11-12
 CIV,2025-06-27-e-justice-ci-plateforme-tribunal-abidjan-fratmat,,2026-10-19
 CIV,2026-02-10-civ-cote-d-ivoire-le-delai-de-delivrance-de-la-carte-nationale-d-identite,,2026-11-11
+CIV,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de,,2026-12-11
 CIV,2026-04-17-e-justice-ci-atelier-sensibilisation-fratmat,,2026-10-19
 CIV,2026-04-20-civ-16-nouvelles-juridictions-connectees-a-la-plateforme-e-justice-ci,,2026-11-12
 CIV,2026-04-20-e-justice-ci-16-juridictions-fratmat,,2026-10-19
@@ -41,6 +47,7 @@ COD,2026-11-10-cod-nation-digitale-2030-a-kinshasa-les-dsi-de-l-etat-s-imposent,
 CPV,2024-03-28-cpv-bo-lei-38-x-2024-sij,,2026-10-19
 CPV,2026-10-29-cpv-parlamento-governo-aponta-aceleracao-da-transicao-digital-dos-processo,,2026-10-30
 DJI,2025-07-15-undp-djibouti-2024-annual-report,,2026-10-19
+DJI,2026-12-10-dji-la-nation-enation-plateforme-archives,,2026-12-11
 DZA,2025-11-10-dza-reforme-judiciaire-la-numerisation-au-cur-de-la-modernisation-de-la-ju,,2026-11-12
 DZA,2025-12-18-dza-justice-numerique-l-echange-electronique-des-documents-et-le-paiement,,2026-11-12
 DZA,2026-09-22-dza-lejourdalgerie-guichet-electronique-cours-appel-conseil-etat,,2026-10-19
@@ -51,11 +58,16 @@ EGY,2026-11-08-egy-council-of-state-expands-e-litigation-pilot,,2026-11-12
 ERI,2001-05-29-eri-undp-terminal-eval-moj-capacity,,2026-10-19
 ETH,2024-10-08-eth-insa-e-invoice-system,,2026-10-19
 ETH,2025-07-19-eth-addisfortune-ecourt-ethiopia,,2026-10-19
+ETH,2026-01-06-eth-customs-commission-to-enhance-use-of-technologies-under-digital-ethiop,,2026-12-11
+ETH,2026-01-14-eth-gambella-university-launches-ifmis,,2026-12-11
+ETH,2026-07-17-eth-nbe-account-numbers-issued-through-customs-esw,,2026-12-11
+ETH,2026-07-20-eth-audit-finds-ministry-used-just-16-of-q1-budget-as-audit-exposes-tax-co,,2026-12-11
 ETH,2026-11-04-eth-oromia-supreme-court-partners-ethiopian-ai-institute-to-modernise-judicial-servi,,2026-11-06
 GAB,2024-07-09-gab-lunion-tribunaux-sans-internet,,2026-10-19
 GAB,2025-12-04-gab-undp-atelier-digitalisation-actes-judiciaires,,2026-10-19
 GAB,2026-01-13-gab-bema-une-solution-numerique-pour-mettre-fin-a-la-lenteur-judiciaire-ga,,2026-11-12
 GAB,2026-03-09-gab-gabonmailinfos-copil-projet-justice,,2026-10-19
+GAB,2026-12-06-gab-bracelet-electronique-surveillance-peines,,2026-12-11
 GHA,2025-02-19-gha-e-justice-ghana-s-judiciary-leverages-dpi-to-enhance-justice-delivery,,2026-11-12
 GHA,2025-06-04-gha-chraj-appeals-for-government-support-to-complete-case-management-syste,,2026-11-05
 GHA,2025-12-01-ghana-ejustice-system-underdelivering,,2026-10-19
@@ -66,9 +78,11 @@ GHA,2026-11-24-gha-health-minister-directs-integration-of-dhims-and-ghims-to-uni
 GHA,2026-11-28-gha-supreme-court-and-court-of-appeal-go-paperless-on-2-january,,2026-11-30
 GIN,2025-02-09-gin-guinee-la-digitalisation-de-la-justice-franchit-une-nouvelle-etape-a-n,,2026-11-12
 GIN,2025-11-14-gin-communique-de-presse-conakry-14-novembre-2025,,2026-10-26
+GIN,2025-11-27-formation-casier-judiciaire-central-kindia,,2026-12-11
 GIN,2026-03-04-gin-judicalex-ministre-visite-tribunal-commerce,,2026-10-19
 GIN,2026-05-14-gin-justice-l-ogdh-alerte-sur-les-failles-persistantes-de-la-chaine-penale,,2026-11-12
 GIN,2026-10-05-gin-ucep-attribution-informatisation-tcc,,2026-10-20
+GIN,2026-12-04-gin-lerevelateur224-casier-judiciaire-numerique-kindia,,2026-12-11
 GMB,2024-06-19-gmb-igp-spells-out-his-vision-for-the-police-force,,2026-11-12
 GMB,2024-08-23-gmb-thepoint-judiciary-usaid-case-management-pilot,,2026-10-19
 GMB,2025-01-01-dhis2-education-gambia-implementation,,2026-11-05
@@ -104,6 +118,8 @@ LBR,2026-10-31-iati-xm-dac-41114-output-01003119-nga-timbuktoo-fintech,,2026-11-
 LBR,2026-10-31-iati-xm-dac-41301-766203-rwanda-fruit-tree-digital-monitoring,,2026-11-11
 LBR,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa,,2026-11-30
 LBR,2026-11-17-lbr-moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment,,2026-11-21
+LBR,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services,,2026-12-11
+LBR,2026-12-10-lbr-unfpa-emr-equipment-careysburg,,2026-12-11
 LBY,2024-01-01-lby-national-comprehensive-health-care-programme-and-health-number-system,,2026-10-19
 LBY,2024-04-02-lby-afdb-gpn-si-ifmis,,2026-10-19
 LBY,2024-07-29-libyaobserver-education-ministry-emis-unicef,,2026-10-19
@@ -150,6 +166,7 @@ MUS,2024-11-01-mus-cib-list-of-operational-systems,,2026-11-11
 MUS,2025-03-05-mus-undp-digital-health-architecture-blueprint,,2026-10-19
 MUS,2025-10-22-mus-judiciary-e-judiciary-home-notices,,2026-10-19
 MUS,2026-10-27-mus-dossier-m-dical-num-rique-e-health-plus-de-150-000-patients-d-j-enregi,,2026-11-05
+MUS,2026-11-29-mus-civil-service-digitisation-deadline,,2026-12-11
 MWI,2024-02-02-mwi-major-information-communications-technology-ict-and-digitilization-dev,,2026-11-12
 MWI,2024-04-01-e-court-launch-malawi-judiciary,,2026-10-19
 MWI,2024-09-20-mwi-govt-advocates-for-improved-digital-service-delivery,,2026-10-26
@@ -165,6 +182,8 @@ MWI,2026-07-30-mwi-transforming-education-data-systems-in-malawi-udi-implements-
 MWI,2026-08-13-mwi-mra-hails-automation-of-cargo-clearance,,2026-10-29
 MWI,2026-10-12-mwi-mra-ataf-tax-administration-data-improvements,,2026-11-06
 MWI,2026-10-29-mwi-how-can-education-systems-build-education-data-systems-that-enable-bet,,2026-11-06
+MWI,2026-12-07-mwi-hcm-payroll-delay-december-promise,,2026-12-11
+MWI,2026-12-08-mwi-35pc-civil-servants-unpaid-hcm,,2026-12-11
 NAM,2017-09-29-nam-gazette-supreme-court-rules-e-justice,,2026-10-19
 NAM,2018-04-11-nam-nacm-namibia-ejustice-nomination,,2026-10-19
 NAM,2024-05-31-nam-know-your-civil-servant-leveraging-technology-for-effective-policing,,2026-11-12
@@ -196,6 +215,7 @@ SDN,2016-03-12-sdn-sudantribune-hawsabat-qada,,2026-10-19
 SDN,2016-12-25-sdn-intelligentcio-al-taqnyah-sudan-judiciary,,2026-10-19
 SDN,2024-07-18-sdn-atar-courts-destroyed-records-lost-no-e-archive,,2026-11-12
 SDN,2026-08-04-sdn-suna-judiciary-digital-transformation-contract,,2026-10-19
+SEN,2023-12-26-sen-douanes-senegalaises-lancement-le-1er-janvier-2024-de-la-dematerialisa,,2026-12-11
 SEN,2025-04-28-sen-digitalisation-du-systeme-de-sante-le-gouvernement-engage-six-projets,,2026-11-21
 SEN,2025-07-24-projet-pilote-e-justice-dakar,,2026-10-19
 SEN,2025-08-24-sen-tresor-public-vers-un-systeme-integre-de-gestion-financiere-et-comptab,,2026-10-29
@@ -210,6 +230,7 @@ SEN,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wi
 SEN,2026-10-06-sen-rts-tgi-pikine-ia-archives-judiciaires,,2026-10-19
 SEN,2026-10-10-sen-leral-pikine-guediawaye-archives-pilot-review-ebad,,2026-10-19
 SEN,2026-11-06-sen-senegal-633-equipements-pour-la-justice-numerique,,2026-11-12
+SEN,2026-12-08-sen-hopital-matlaboul-fawzeyni-touba-dossier-patient-informatise,,2026-12-11
 SLE,2017-10-31-sle-unsl-justice-goes-mobile-case-app,,2026-10-19
 SLE,2024-07-01-sle-undp-annual-report-justice-app,,2026-10-19
 SLE,2024-07-05-sle-interpol-supports-sierra-leone-police-with-100-new-crime-data-workstat,,2026-11-21
@@ -218,8 +239,11 @@ SLE,2025-01-01-sierra-leone-s-justice-sector-embraces-digital-transformation,,20
 SLE,2025-03-27-sle-judiciary-e-justice-sector-project,,2026-10-19
 SLE,2025-04-06-sle-sierraeye-chief-justice-kamanda-vision,,2026-10-19
 SLE,2026-11-09-sle-eu-wfp-school-feeding-data,,2026-11-11
+SLE,2026-12-08-sle-ahpc-digital-regulatory-platform,,2026-12-11
 SOM,2025-10-10-somalia-iecms-launch-goobjoog,,2026-10-19
+SOM,2025-11-26-somalia-serp-isr-taxpayer-registration,,2026-12-11
 SOM,2026-02-06-som-somali-police-to-implement-integrated-system-for-enhanced-crime-coordi,,2026-11-13
+SOM,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms,,2026-12-11
 SSD,2025-06-04-ssd-eyeradio-chief-justice-reform-agenda,,2026-10-19
 SSD,2025-12-06-ssd-canh-sat-viet-nam-thiet-ke-thanh-cong-he-thong-quan-ly-toi-pham-tai-na,,2026-11-13
 STP,2024-01-01-stp-em-powered-by-openimis-the-island-nation-sao-tome-and-principe-is-effe,,2026-11-06
@@ -247,6 +271,7 @@ SYC,2026-10-19-syc-seychelles-targets-2027-start-for-digital-system-to-modernise
 TCD,2024-01-01-tcd-projet-d-appui-au-renforcement-des-institutions-de-la-chaine-penale-20,,2026-11-12
 TCD,2025-02-14-tcd-unesco-outils-gestion-enseignants-sahel,,2026-10-19
 TCD,2025-10-23-tribuneechos-e-justice-tchad-plateforme-echange-numerique,,2026-10-19
+TCD,2026-02-03-tcd-economie-la-douane-tchadienne-face-aux-enjeux-de-la-modernisation,,2026-12-11
 TCD,2026-10-29-tcd-conseil-des-ministres-fonction-publique-justice-et-transports-au-menu,,2026-11-05
 TCD,2026-10-30-tcd-lendjampost-education-nationale-le-numerique-pour-mieux-gerer-les-agents,,2026-11-05
 TCD,2026-11-09-tcd-chad-health-digital-committee-reorganised,,2026-11-12

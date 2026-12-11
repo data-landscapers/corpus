@@ -87,3 +87,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-12,MRT,dpi.mis--justice,fact,no evidence,2,MRT-001,Ministries digitising the criminal and commercial justice chains (Feb 2025): a system being built
 2026-11-12,SDN,dpi.mis--justice,fact,unplaced,1,SDN-003,Former prosecutor and judge say courts keep paper registers and no scanned files (Jul 2024): dated statement of absence
 2026-11-30,GHA,dpi.mis--justice,fact,4,4,GHA-003;GHA-004;GHA-006,"On 22 November 2026 Ghana's Judicial Service began piloting new court software ahead of paperless filing at the Supreme Court and Court of Appeal from January 2027; lawyers already file online, and the public still cannot look cases up, so the stage is unchanged."
+2026-12-11,BFA,dpi.mis--justice,fact,2,4,BFA-002;BFA-003,"Platforms for criminal and administrative court cases, with online filing, were put into service on 9 December 2026."

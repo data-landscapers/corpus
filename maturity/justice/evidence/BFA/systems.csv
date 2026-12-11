@@ -1,2 +1,6 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 BFA,Dématérialisation de la chaîne pénale,Dématérialisation de la chaîne pénale,justice,,Ministère de la Justice,,2025-06-24-bfa-mtdpce-dematerialisation-chaine-penale
+BFA,e-permis de communiquer,Burkina Faso,other,,Ministère de la Justice,seven courts and prisons,2026-12-06-bfa-justice-casem-e-permis-anagrasc-platforms
+BFA,ANAGRASC-Déclaration immobilière,Burkina Faso,other,,,,2026-12-06-bfa-justice-casem-e-permis-anagrasc-platforms
+BFA,justice-administrative.gov.bf,BFA,justice,web,Ministry of Justice,administrative tribunals; administrative appeal courts,2026-12-09-bfa-justice-three-platforms-launch
+BFA,justice-penal.gov.bf,BFA,justice,web,Ministry of Justice,investigation and trial,2026-12-09-bfa-justice-three-platforms-launch

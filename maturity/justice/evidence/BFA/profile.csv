@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-BFA,justice,cases,coverage,underway,2025-06-24,BFA-001,,
-BFA,justice,filing,coverage,,,,,nothing held
-BFA,justice,public,coverage,,,,,nothing held
+BFA,justice,cases,coverage,inservice,2026-12-09,BFA-002,BFA-001=underway,
+BFA,justice,filing,coverage,online,2026-12-09,BFA-003,,
+BFA,justice,public,coverage,,,,,nothing found

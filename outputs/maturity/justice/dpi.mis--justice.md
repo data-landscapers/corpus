@@ -21,9 +21,9 @@ The African Commission's Fair Trial Principles ask for systems recording proceed
 | Stage | Countries |
 |---|---|
 | 5 Mature | 7 |
-| 4 Operating | 6 |
+| 4 Operating | 7 |
 | 3 Established | 8 |
-| 2 Nascent | 21 |
+| 2 Nascent | 20 |
 | 1 Absent | 1 |
 | Unplaced | 4 |
 | No evidence | 7 |
@@ -80,6 +80,13 @@ The higher courts ran an electronic case system in 2026, with online filing and 
 
 - The Minister says IECMS incorporates case tracking for litigants, and the JSC says court users can monitor cases electronically ([source, 2026-09-26](https://www.heraldonline.co.zw/electronic-case-management-system-iecms-brings-justice-closer-to-gweru-residents/)).
 - The Minister of State for Midlands and the JSC say IECMS includes electronic filing so litigants and legal practitioners can file documents electronically, with e-filing offices and internet hubs set up to help users ([source, 2026-09-26](https://www.heraldonline.co.zw/electronic-case-management-system-iecms-brings-justice-closer-to-gweru-residents/)).
+
+### Burkina Faso: 4 Operating
+
+Courts gained case platforms with online filing in December 2026; whether the public can look up cases is not known.
+
+- The justice ministry's secretary general said the platforms put into service on 9 December 2026 include an investigation and trial module for the criminal chain and case management for the administrative tribunals and administrative appeal courts ([source, 2026-12-09](https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/)).
+- Burkina24 reports that the platforms launched on 9 December 2026 let citizens refer matters online to the investigating judge and file claims with the administrative tribunals ([source, 2026-12-09](https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/)).
 
 ### Egypt: 4 Operating
 
@@ -193,12 +200,6 @@ Botswana's court case system was not working in March 2026, and the Industrial C
 
 - Minister of Justice Nelson Ramaotwana told Parliament in the 2026/27 budget debate that the Industrial Court had developed an electronic Case Management System to digitise operations, with a soft launch planned within Q1 2026/27 after procurement of necessary software ([source, 2026-03-16](https://allafrica.com/stories/202603170027.html)).
 - The Botswana Gazette reports the Ministry of Justice and Correctional Services told the Committee of Supply in March 2026 that the Case Management System, designed for case registration and status checks, had not been operational due to system errors ([source, 2026-03](https://www.thegazette.news/news/paper-shortage-crisis-hits-courts/)).
-
-### Burkina Faso: 2 Nascent
-
-A project to digitise criminal and administrative court cases was under way in 2025; none in service is on record.
-
-- The digital transition ministry says a 2025-2027 project to digitise the criminal and administrative chains of judicial procedure is under way under PACT DIGITAL, with a development team operational and first works in progress ([source, 2025-06-24](https://www.mdenp.gov.bf/details?cHash=c0bdd7c3c4556fca9f1b0e43d15a0137&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=974)).
 
 ### Burundi: 2 Nascent
 

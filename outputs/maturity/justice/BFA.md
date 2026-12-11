@@ -2,12 +2,12 @@
 
 ## Justice
 
-**Case management in service.** Burkina Faso is building a system for criminal and administrative cases. [The digital transition ministry said in June 2025](<https://www.mdenp.gov.bf/details?cHash=c0bdd7c3c4556fca9f1b0e43d15a0137&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=974>) that a 2025-2027 project to digitise both judicial chains is under way. It runs under PACT DIGITAL. A development team is at work and the first works are in progress. No source says it is in service in any court.
+**Case management in service.** [On 9 December 2026 the justice ministry put into service platforms for the criminal chain and the administrative courts](<https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/>). The criminal side has an investigation and trial module. The administrative side manages cases for the tribunals and appeal courts. [In June 2025 the digital transition ministry had described a 2025-2027 project to digitise both chains](<https://www.mdenp.gov.bf/details?cHash=c0bdd7c3c4556fca9f1b0e43d15a0137&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=974>).
 
-**Online filing.** No source since November 2023 says cases can be filed online. The nearest fact is [the 2025-2027 digitisation project](<https://www.mdenp.gov.bf/details?cHash=c0bdd7c3c4556fca9f1b0e43d15a0137&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=974>). The project covers both the criminal chain and the administrative chain of judicial procedure.
+**Online filing.** [The new platforms let citizens refer matters online to the investigating judge and file claims with the administrative tribunals](<https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/>). Burkina24 reported this at the launch on 9 December 2026. No figure for filings made online has been found.
 
-**Open online.** No source since November 2023 says judgments or case status are online. The nearest fact is [the same project](<https://www.mdenp.gov.bf/details?cHash=c0bdd7c3c4556fca9f1b0e43d15a0137&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=974>). The digital transition ministry reported it in June 2025, with first works in progress.
+**Open online.** No source since November 2023 says court decisions are published online or that the public can look up a case. The nearest fact: [the administrative platform launched in December 2026 is to let users follow their proceedings](<https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/>).
 
 ***Also on file***. None found.
 
-***Not found***. No source found since November 2023 says a court case management system is in service in any court.
+***Not found***. No source found says court decisions are published online or that the public can look up a case's status.
