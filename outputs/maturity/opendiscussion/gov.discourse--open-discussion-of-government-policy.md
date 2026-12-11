@@ -240,9 +240,10 @@ In October 2025 Cameroon restricted internet access during its presidential elec
 
 ### Chad: 1 Absent
 
-Internet access in Lac province has been cut since October 2024 and was still limited in September 2026; no source found says who ordered it.
+Internet access in Lac province, cut since 2024, was still restricted in December 2026, with the authorities citing security.
 
 - A citizen's open letter to the president, reported 2026-09-10, says internet connectivity in Chad's Lac province has been heavily limited for nearly two years on security grounds and was still limited at that date; the source does not name the body that ordered it and gives no end date. As_of is the report's published date ([source, 2026-09-10](https://www.toumaiwebmedias.com/lac-un-citoyen-appelle-a-un-reexamen-de-la-connectivite-internet/)).
+- Studio Hirondelle Tchad reports that internet connection in Lac province is restricted, disrupting work and access to information in Bol, with authorities citing security reasons ([source, 2026-12-08](https://hirondelle-tchad.org/bol-la-restriction-de-linternet-bouleverse-le-quotidien-de-la-population/)).
 
 ### Congo: 1 Absent
 
