@@ -59,6 +59,12 @@ BFA,ATI platform,Burkina Faso,eservices,ati.gov.bf,Ministry of Digital Transitio
 BFA,Sereya,Sereya,eservices,fasomebo.gov.bf,ANPTIC,,2026-12-03-bfa-burkina-les-donateurs-de-faso-mebo-peuvent-desormais-suivre-en-ligne-l
 BFA,e-permis de communiquer,Burkina Faso,other,,Ministère de la Justice,seven courts and prisons,2026-12-06-bfa-justice-casem-e-permis-anagrasc-platforms
 BFA,ANAGRASC-Déclaration immobilière,Burkina Faso,other,,,,2026-12-06-bfa-justice-casem-e-permis-anagrasc-platforms
+BFA,plateforme nationale de délivrance des actes de construction,plateforme nationale de délivrance des actes de construction,eservices,,Ministère de la Construction de la Patrie,,2026-12-10-bfa-construction-ministry-three-platforms
+BFA,plateforme de délivrance des agréments,plateforme de délivrance des agréments,eservices,,Ministère de la Construction de la Patrie,,2026-12-10-bfa-construction-ministry-three-platforms
+BFA,justice-administrative.gov.bf,BFA,eservices,web,Ministry of Justice,,2026-12-09-bfa-justice-three-platforms-launch
+BFA,justice-penal.gov.bf,BFA,eservices,web,Ministry of Justice,,2026-12-09-bfa-justice-three-platforms-launch
+BFA,e-Vente ANAGRASC,BFA,eservices,web,ANAGRASC,,2026-12-09-bfa-justice-three-platforms-launch
+BFA,e-Casier judiciaire,BFA,eservices,web,Ministry of Justice,,2026-12-09-bfa-justice-three-platforms-launch
 BWA,1Gov1Citizen,Botswana,eservices,integrated e-services platform,Government of Botswana,national,2026-02-10-botswana-doubles-down-on-digital-transformation-2026-budget
 BWA,National Digital Identification System,Botswana,other,,Government of Botswana,national,2026-02-10-botswana-doubles-down-on-digital-transformation-2026-budget
 BWA,1Gov,Botswana,eservices,,Ministry of Communications and Innovation (digital team),,2025-12-02-bwa-case-study-botswana-1gov-platform-assessment
@@ -117,6 +123,8 @@ COG,E-Gouv platform,Congo,other,,PATN (World Bank-financed project),,2026-11-21-
 COG,Portail des services publics,Portail national des services publics,eservices,built by ADDINN,Agence de developpement de l'economie numerique; PATN (World Bank financed),,2024-09-16-cog-congo-vers-la-mise-en-place-dun-portail-national-de-services-publics
 COG,plateforme e-Gov,COG,eservices,,Government of Congo,,2026-12-09-cog-digitalisation-de-ladministration-le-e-visa-annonce-pour-deb
 COG,Portail e-gov (planned from 1 January 2027),COG,other,,Government of Congo,,2026-12-09-cog-makosso-cybersecurity-by-design-egov
+COG,national public services portal,COG,eservices,,"Ministry of Posts, Telecommunications and the Digital Economy",,2026-12-10-congo-outlines-2027-digital-transformation-priorities-including-nation
+COG,e-Gov platform,plateforme e-Gov,eservices,e-Gov,state,,2026-12-09-cog-aci-nze-egov-platform-cyber-capacity
 COM,plateforme d'administration numérique (portail gouvernemental),Comoros,eservices,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
 COM,e-Bourse,Comoros,eservices,,ANADEN,,2025-06-01-com-anaden-realisations-numeriques-data-center-e-msomo-padec
 COM,e-Msomo,Comoros,other,,ANADEN,,2025-06-01-com-anaden-realisations-numeriques-data-center-e-msomo-padec
@@ -137,6 +145,11 @@ DJI,egouv.dj,Djibouti,eservices,www.egouv.dj,Government of Djibouti,,2023-08-06-
 DJI,Plateforme des marches publics,Plateforme des marches publics,other,,ANSIE,,2025-06-30-dji-un-ansie-assistant-virtuel-marches-publics
 DJI,eConstruction Permit,Djibouti,eservices,DIGIT,DATUH,,2024-09-30-dji-digital-leaders-spotlight-djibouti
 DJI,eCabinet,Djibouti,other,WebWare,Prime Minister's Office,,2024-09-30-dji-digital-leaders-spotlight-djibouti
+DJI,Journal officiel numérique,DJI,other,,,,2026-12-10-dji-forum-journaux-officiels-ia-preview
+DJI,Bulletin des annonces légales obligatoires (BALO),DJI,other,,,,2026-12-10-dji-forum-journaux-officiels-ia-preview
+DJI,Bulletin officiel des annonces de marchés publics (BOAMP),DJI,other,,,,2026-12-10-dji-forum-journaux-officiels-ia-preview
+DJI,eNation,eNation,other,,La Nation (state daily),,2026-12-10-dji-la-nation-enation-plateforme-archives
+DJI,Journal officiel online,Journal officiel,other,,Secrétariat général du gouvernement,,2026-12-10-dji-la-nation-enation-plateforme-archives
 DZA,البوابة الوطنية للخدمات الحكومية الرقمية,National portal of digital government services,eservices,,High Commission for Digitalisation,,2026-08-23-echorouk-algeria-takwin-service-national-digital-services-portal
 DZA,Dzair Digital Services,National portal of digital government services,eservices,,High Commission for Digitalisation,,2026-07-29-elhiwar-hcn-green-number-3017-dzair-digital-services
 DZA,Bawabatak,Bawabatak,other,,,,2025-01-07-digital-projects-public-services--telecomreviewafrica
@@ -198,7 +211,10 @@ EGY,Digital Visa-on-Arrival System,Egypt,eservices,"website, mobile app, airport
 EGY,Visa-on-Arrival System,Egypt,eservices,"website, mobile app, airport kiosks",Ministry of Tourism and Antiquities,,2026-11-30-egy-egypt-sets-airport-rollout-dates-for-new-digital-visa-system
 EGY,Digital Egypt Platform,Egypt,eservices,"digital.gov.eg; Digital Egypt app (iOS, Android)",Ministry of Communications and Information Technology,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 EGY,Real-estate tax mobile app and website,EGY,other,mobile app and website,Real Estate Tax Authority,,2026-12-09-egy-youm7-mof-4-million-property-units-registered-online
+EGY,Digital Egypt (مصر الرقمية),Egypt,eservices,Digital Egypt,Ministry of Communications and Information Technology,,2026-12-10-egy-youm7-digital-egypt-three-labour-services
+EGY,Real estate tax mobile app and Real Estate Tax Authority website,EGY,eservices,mobile app and web,Ministry of Finance / Real Estate Tax Authority,,2026-12-09-egy-mof-property-tax-app-4m-units
 ERI,Consular Affairs Processing System (CAPS),Eritrea,eservices,,Ministry of Foreign Affairs,,2024-09-24-eri-embassy-us-launch-caps-online-consular
+ERI,Consular Affairs Processing System (CAPS) online portal,Eritrea,eservices,CAPS,"Consulate General of Eritrea, Frankfurt",consular,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,National Rural Land Administration Information System (NRLAIS),ETH,other,,Ministry of Agriculture,,2024-05-30-moa-e-services-nrlais
 ETH,Fayda,Ethiopia,other,MOSIP,National ID Program Ethiopia (NIDP),,2026-01-01-eth-nidp-mosip-inclusive-identity-at-scale
 ETH,Ethiopian e-Services portal,Ethiopia,eservices,web portal,Ministry of Communications and Information Technology,,2020-08-11-eth-addisinsight-molsa-joins-eservices
@@ -236,6 +252,7 @@ GAB,Baana,Gabon,eservices,ars.cppf.ga,CPPF,,2026-11-17-gab-gabon-prestations-fam
 GAB,SIGRH,Gabon,other,,Ministry of the Civil Service,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
 GAB,e-Fonction publique portal,Gabon,other,,Ministry of the Civil Service,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
 GAB,GECOP 2.0,Gabon,eservices,,Conseil gabonais des chargeurs,,2026-09-07-cybersecurite-le-gouvernement-appelle-a-une-vigilance-accrue-face-aux-cybermenac
+GAB,SIGRH,Système Intégré de Gestion des Ressources Humaines (SIGRH),other,,Ministère de la Fonction Publique et du Renforcement des Capacités,,2026-12-10-gab-sigrh-hackathon-fonction-publique
 GHA,Interior Ministry online digital services portal,Ghana,eservices,,Ministry of the Interior,,2025-12-11-interior-ministry-digital-services-portal-graphic
 GHA,Ghana.gov portal,Ghana,eservices,,,,2024-01-01-ghana-digital-economy-policy-and-strategy
 GHA,e-Payment portal,Ghana,eservices,,,,2024-01-01-ghana-digital-economy-policy-and-strategy
@@ -412,6 +429,7 @@ MRT,Online judicial records,Mauritania,eservices,,Ministry of Justice,,2025-10-2
 MRT,Khidmati,Mauritania,eservices,web,Ministry of Digital Transformation,,2026-11-27-mrt-digital-zakat-platform-khidmati
 MRT,Khidmati,Khidmati national public services platform,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-03-mrt-lancement-d-un-portail-numerique-dedie-au-secteur-du-travail-offrant-hu
 MRT,Khidmati,Mauritania,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-02-mrt-khidmati-public-service-labour-portal-launch
+MRT,Diwan,ديوان (Diwan),other,,Ministry of Digital Transformation and Modernisation of Administration,communes,2026-12-09-mrt-kiffa-digital-space-ministry
 MUS,Corporate and Business Registration Department online services portal,Mauritius,eservices,companies.govmu.org,"Corporate and Business Registration Department, Ministry of Finance",national,2026-01-01-corporate-and-business-registration-department-online-services-portal
 MUS,MRA e-Services,Mauritius,eservices,mra.mu,Mauritius Revenue Authority,national,2025-01-01-simplified-vat-registration-mra-e-services
 MUS,InfoHighway,Mauritius,other,Service Oriented Architecture publish-and-subscribe platform at the Government Online Centre,"Ministry of Technology, Communication and Innovation",national,2024-01-01-infohighway-leaflet-v12
@@ -491,6 +509,7 @@ RWA,KUBAKA,Rwanda,eservices,kubaka.gov.rw,Ministry of Infrastructure,,2025-04-29
 RWA,Irembo,Rwanda,eservices,,,,2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi
 RWA,Irembo,Rwanda,eservices,,RISA,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 RWA,Irembo,Rwanda,eservices,,Government of Rwanda,,2024-03-01-rwa-undp-leveraging-digitalisation-transformational-governance
+RWA,IremboGov,Rwanda,eservices,IremboGov,,,2026-12-10-rwa-how-rwanda-could-benefit-from-a-2-48bn-regional-digital-push
 SDN,Baldna,Sudan,eservices,Baldna platform,Ministry of Digital Transformation and Communications,,2026-10-01-sdn-alghad-baladna-new-commercial-legal-services-investment
 SDN,Baldna,Sudan,eservices,Baldna platform,Ministry of Digital Transformation and Communications,,2026-01-01-baldna-e-government-services
 SDN,"Ministry of Culture, Information, Tourism and Antiquities website",ministry website,eservices,,"Ministry of Culture, Information, Tourism and Antiquities",,2026-10-17-sdn-alawdanews-culture-ministry-website-launch-opinion
@@ -527,6 +546,9 @@ SLE,Online Business Registration System (OBRS),Online Business Registration Syst
 SLE,Online Business Registration System (OBRS),Online Business Registration System,eservices,,National Investment Board,,2026-11-11-sle-online-business-registration-launch
 SLE,WanGov,Sierra Leone,eservices,,DSTI,,2025-05-01-sle-building-language-ai-for-sierra-leone-s-indigenous-languages-kuma-rese
 SLE,Digital Unified E-Resident and Work Permit System,Sierra Leone,eservices,,"Ministry of Employment, Labour and Social Security",,2025-05-16-sle-government-of-sierra-leone-to-introduce-new-digital-unified-e-resident
+SLE,Electronic Government Procurement (e-GP) System,e-GP,other,,National Public Procurement Authority,,2026-12-10-sle-sierra-leone-launches-digital-procurement-system-e-gp-to-strengthen-tr
+SLE,Electronic Government Procurement (eGP) Portal,eGP,other,,National Public Procurement Authority,,2026-12-10-sle-sierra-leone-s-chief-minister-david-moinina-sengeh-launches-electronic
+SLE,Electronic Government Procurement System (e-GP),e-GP,other,,National Public Procurement Authority,,2026-12-09-sle-e-gp-launch-appn-general-assembly
 SOM,Content Management System (CMS),Somalia,eservices,Typo3,Ministry of Communication and Technology,,2024-09-29-som-govstack-digital-leaders-spotlight-somalia
 SOM,High School Records (HSR),Somalia,eservices,Joget,Ministry of Education,,2024-09-29-som-govstack-digital-leaders-spotlight-somalia
 SOM,Halmeel unified digital government services platform,Halmeel,other,,Unified Public Service Delivery Center (Halmeel),,2026-10-19-som-biometricupdate-halmeel-unified-platform-national-id
@@ -609,6 +631,8 @@ TGO,OTR TVM,Togo,other,mobile app and web,OTR,,2023-12-18-tgo-otr-la-creation-du
 TGO,Portail national des services publics,Portail national des services publics,eservices,,Government of Togo,,2026-11-26-tgo-urbanisme-deux-nouvelles-demarches-accessibles-en-ligne
 TGO,Togocham,Togocham,other,online platform,CCI-Togo,,2026-11-27-tgo-commerce-exterieur-les-demandes-d-attestation-et-de-certificat-d-origi
 TGO,www.service-public.gouv.tg,Togo,other,www.service-public.gouv.tg,,,2024-11-01-tgo-unesco-sdg-16-10-2-survey-response-2024
+TGO,CNSS online platform (service.cnss.tg),Togo,eservices,Lick Soft,Caisse nationale de sécurité sociale,,2026-12-09-tgo-togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriqu
+TGO,CRT proof-of-life portal,Togo,eservices,Lick Soft,Caisse de retraites du Togo,,2026-12-09-tgo-togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriqu
 TUN,E-Bawaba,Tunisia,eservices,,,,2026-03-09-telecomreviewafrica-north-africa-digital-generation
 TUN,Madrassati,Tunisia,other,,Ministry of Education,primary,2023-12-01-tun-cnte-strategie-ministere-education-transformation-numerique
 TUN,EduservPlus,Tunisia,other,,Ministry of Education,preparatory and secondary,2023-12-01-tun-cnte-strategie-ministere-education-transformation-numerique
@@ -662,6 +686,7 @@ UGA,Electronic Court Case Management Information System (ECCMIS),ECCMIS,eservice
 UGA,UGOV,Uganda,other,integrated platform (in design),NITA-U,,2025-11-21-uga-nita-u-drives-digital-transformation-with-new-government-service-integ
 UGA,URSB Connect,URSB Connect app 2026,eservices,mobile app,URSB,,2026-11-05-uga-ursb-launches-mobile-app-for-business-registration-services
 UGA,E-Balozi (Integrated Foreign Affairs System),E-Balozi,other,Integrated Foreign Affairs System,Ministry of Foreign Affairs,,2026-12-05-uga-foreign-affairs-e-balozi
+UGA,Digital Grievance and Legal Information Platform,Digital Grievance and Legal Information Platform (SMS/USSD),other,SMS/USSD with web case management,"Ministry of Trade, Industry and Cooperatives",,2026-12-09-uga-undp-rfp-digital-grievance-platform-trade-disputes
 ZAF,SITA e-Services (35 digital products),ZAF,eservices,,State IT Agency (SITA),national,2026-10-05-question-to-the-minister-of-communications-and-digital-techn
 ZAF,Gauteng e-Panic Button app,ZAF,other,app,Gauteng Department of e-Government,provincial,2026-09-29-zaf-citizen-gauteng-e-panic-button-app-data-breach
 ZAF,e-Indigent Register,ZAF,other,,Gauteng Department of e-Government,municipal,2026-09-07-gauteng-egovernment-annual-report
