@@ -12,6 +12,7 @@ AGO,Conecta Angola,Conecta Angola,other,,,,2026-07-02-startup-do-moxico-licenca-
 AGO,AngoSat-2,ANGOSAT-2,satellite,,GGPEN / state space authorities,"startups, ISPs, telecom operators",2025-12-23-angola-launches-commercial-access-to-angosat-2
 AGO,Conecta,Projecto Conecta,other,AngoSat 2,MINTTICS,interior populations,2025-01-20-ago-opais-angola-online-141-postos-de-acesso-a-internet
 AGO,Twoobii OneWeb,Angola,satellite,Eutelsat OneWeb LEO,Q-KON with SISTEC,"enterprise, financial sector, government, defence",2026-10-14-ago-cajnews-q-kon-sistec-twoobii-oneweb-pop-luanda
+AGO,Conecta Angola Comercial,Angola,satellite,ANGOSAT-2,MINTTICS,,2026-12-10-ago-conecta-angola-146-sites-2027
 BDI,Starlink,Starlink,satellite,LEO satellite,SpaceX,,2025-09-10-unreliable-connectivity-impacts-burundi-citizens
 BDI,Starlink,Starlink,satellite,,SpaceX,,2026-07-17-starlink-launches-27th-african-country-ivory-coast
 BDI,Starlink,Starlink,satellite,LEO satellite,SpaceX,,2026-06-29-starlink-africa-availability-costs-performance
@@ -50,6 +51,7 @@ BWA,Starlink,Botswana,satellite,low-orbit satellite,,150 Mbps at about USD 48 a 
 BWA,Starlink,Botswana,satellite,low-orbit satellite,Starlink,,2025-05-13-bwa-how-bofinet-plans-to-transform-botswana-into-southern-africa-s-interne
 BWA,Starlink,Botswana,satellite,LEO satellite,Starlink,,2024-08-30-bwa-starlink-sets-up-shop-market-trembles
 BWA,Starlink,Botswana,satellite,LEO satellite,Starlink,,2024-08-28-bwa-starlink-launches-in-botswana-three-months-after-securing-licence
+BWA,Starlink,BWA,satellite,satellite,Starlink,,2026-12-10-bwa-btc-peschel-mobile-number-portability
 CAF,Starlink,Starlink CAR,satellite,,,,2026-09-16-caf-arcep-observatoire-marches-communications-electroniques-s1-2026
 CAF,Starlink,Starlink CAR,satellite,,,,2026-08-14-car-arcep-starlink-illegal-isp-crackdown
 CAF,Starlink,Starlink CAR,satellite,,,,2026-04-29-car-suspends-starlink-roaming-kits-sia
@@ -264,6 +266,7 @@ GNQ,Starlink,Starlink,satellite,,SpaceX,,2026-07-17-starlink-launches-27th-afric
 GNQ,Starlink,Starlink,satellite,,SpaceX,,2026-06-29-starlink-africa-availability-costs-performance
 GNQ,Starlink,Starlink,other,,,"health centres (proposed 19Labs telemedicine pilot, pending site visits)",2026-07-21-alianzas-estrategicas-ee-uu-sistema-nacional-salud
 GNQ,Starlink,Equatorial Guinea,satellite,low-orbit satellite,Starlink,,2024-08-01-gnq-keepiton-las-autoridades-de-guinea-ecuatorial-deben-poner-fin-al-bloqu
+GNQ,Starlink,Equatorial Guinea,other,,,,2026-09-23-gnq-what-happens-when-ai-doesnt-know-your-community
 KEN,Starlink,Starlink Internet Services Kenya,satellite,,SpaceX (Starlink Internet Services Kenya),,2026-09-19-ken-techtrendske-fixed-broadband-growth
 KEN,Starlink,Starlink Internet Services Kenya,satellite,,SpaceX (Starlink Internet Services Kenya),,2026-08-20-tan-satellite-internet-layer-africa
 KEN,Amazon Kuiper / Leo,Amazon Kuiper Kenya Limited,satellite,,Amazon,,2026-08-20-tan-satellite-internet-layer-africa
@@ -334,6 +337,7 @@ LBR,Starlink,Liberia,satellite,,Starlink,,2026-03-03-lbr-lta-pledges-lasting-imp
 LBR,Starlink,Liberia,satellite,low-orbit,SpaceX,$40-50 per month,2025-10-02-lbr-after-starlink-liberia-now-seeks-amazon-satellite-internet-entry
 LBR,Starlink,Starlink,satellite,low-orbit satellite,Starlink,,2025-09-29-lbr-u-s-diplomat-engages-lta-on-expanding-telecom-investment
 LBR,Starlink,Liberia,satellite,LEO satellite,SpaceX,,2025-01-10-lbr-starlink-goes-live-in-liberia
+LBR,Starlink,Starlink Standard internet kit,other,Starlink,,,2026-12-10-lbr-unfpa-emr-equipment-careysburg
 LBY,Starlink,Starlink,satellite,,SpaceX,,2026-09-13-lby-spaceinafrica-starlink-libya-market-entry-on-hold
 LBY,OneWeb,Eutelsat OneWeb,satellite,,Eutelsat,,2026-09-13-lby-spaceinafrica-starlink-libya-market-entry-on-hold
 LBY,Amazon Leo,Amazon Leo (Kuiper),other,,Amazon,,2026-09-13-lby-spaceinafrica-starlink-libya-market-entry-on-hold
@@ -464,6 +468,8 @@ NAM,Paratus Yursat Adapt,Namibia,satellite,VSAT,Paratus Namibia,,2025-12-02-nam-
 NAM,Eutelsat OneWeb,Namibia,satellite,LEO satellite,Eutelsat,Business Broadband,2026-03-10-nam-a-new-era-of-connectivity-q-kon-s-partners-secure-leo-licenses-to-laun
 NAM,Starlink,Namibia,satellite,low-orbit satellite,Starlink Internet Services Namibia (Pty) Ltd,,2026-03-23-nam-government-gazette-of-the-republic-of-namibia-no-8872
 NAM,Starlink,Namibia,satellite,LEO satellite,,,2026-12-07-xaf-africas-telecom-industry-faces-growing-pressure-as-satellite-internet
+NAM,Twoobii-OneWeb Smart Satellite Services,NAM,other,Eutelsat OneWeb LEO,Q-KON,,2026-12-09-nam-mtc-oneweb-leo-satellite-backhaul
+NAM,Twoobii-OneWeb Smart Satellite Services (MTC mobile backhaul),NAM,other,Eutelsat OneWeb LEO,Q-KON,,2026-12-10-nam-mtc-adds-satellite-capacity-through-q-kon
 NER,Starlink by Airtel,Starlink by Airtel,satellite,,Airtel Niger / SpaceX,,2026-01-18-airtel-niger-starlink-by-airtel-launch-actuniger
 NER,Starlink,Starlink,satellite,,SpaceX,,2025-09-09-arcep-crackdown-pirate-starlink-wifi-zones-actuniger
 NER,Starlink,Starlink,satellite,,SpaceX; distributor NINETEC,,2025-05-06-ninetec-nine-starlink-kit-distribution-lesahel
@@ -779,6 +785,7 @@ ZMB,Government Starlink kits,Government Starlink kits,other,Starlink,Government 
 ZMB,SZI Starlink partnership,SZI Starlink partnership,other,Starlink,Smart Zambia Institute,"government, unserved areas",2023-01-01-review-of-operations-and-management-of-smart-zambia-national-assembly
 ZMB,MTN direct-to-cell satellite trials,ZMB,other,,MTN Group,,2026-07-28-mtn-asante-leo-satellites-device-affordability-licence-passporting
 ZMB,Starlink kits for health facilities,"Starlink kits, 751 health facilities",other,Starlink,Smart Zambia Institute,,2026-11-12-zambia-deploys-751-starlink-kits-to-health-facilities-with-undp-suppor
+ZMB,Starlink,ZMB,other,donated kits for child care facilities,,,2026-12-09-zambia-44-starlink-kits-child-care-facilities
 ZWE,Starlink,Starlink,satellite,,SpaceX,,2026-06-29-govt-debt-to-telone-doubles
 ZWE,Starlink,Starlink,satellite,,SpaceX,,"2026-05-26 Africa risks losing billions to satellite internet operators, report says"
 ZWE,Starlink,Starlink,satellite,,SpaceX,,2026-05-19-over-50pc-fixed-broadband-now-wireless

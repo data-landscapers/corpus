@@ -29,3 +29,4 @@
 {"n": 58, "slug": "2025-01-01-bocra-approves-reduced-data-prices-orange-botswana", "facts": [], "systems": [], "note": "Mobile data price tables only; nothing on satellite broadband."}
 {"n": 59, "slug": "2024-01-01-bocra-annual-report-2024", "facts": [], "systems": [], "note": "States only four satellite radio communications licences; no satellite broadband provider, sale or subscriber count is stated."}
 {"n": 61, "slug": "2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure", "facts": [], "systems": [], "note": "The document states nothing on satellite broadband."}
+{"n": 63, "slug": "2026-12-10-bwa-btc-peschel-mobile-number-portability", "facts": [], "systems": [{"system": "Starlink", "country_label": "BWA", "class": "satellite", "platform": "satellite", "owner": "Starlink", "tiers": ""}], "note": "Mentions only a recently announced BTC partnership with Starlink for countrywide coverage; no licence or satellite broadband sale is stated."}
