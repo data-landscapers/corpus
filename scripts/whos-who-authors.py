@@ -19,6 +19,7 @@ country; `whos-who-orgs.py` and `whos-who-people.py` read them beside the cache.
   `agency`; *Author* for every other kind, shown as *Contributing author* (`W.AUTHOR_SHOWN`). The publication is `publications.csv`'s name for
   the source's registrable domain, its slug `slugify(publication)` (so an outlet already
   tagged as an entity is the same body), its place the row's `country`.
+- **Wire copy** whose catalogue `publisher` ends *(Xinhua)* is placed at Xinhua.
 - **Repositories and platforms.** A copy on `doi.org`, PubMed Central or the like is placed
   at the journal the catalogue's `publisher` names (`journal`); a post on LinkedIn or Medium
   gets no default row, since *Author* there reads as staff.
@@ -197,7 +198,7 @@ def build(dry: bool = False) -> int:
     # the country that keeps the bare slug (the entity tag); the others take their country in
     # the slug (claim audit 2026-12-07, f8802fcbb0). Only true namesakes: one outlet with
     # domains in several countries (Bizcommunity) stays one body.
-    namesakes = {"The Citizen": "TZA", "Daily Nation": "KEN"}
+    namesakes = {"The Citizen": "TZA", "Daily Nation": "KEN", "The Star": "KEN"}
     roles = roles_in_raw()
     drops, rows, pieces = collections.Counter(), [], []
     for url, item in cat.items():
@@ -249,6 +250,10 @@ def build(dry: bool = False) -> int:
                 if not outlet:
                     drops["repository copy with no journal named"] += 1
                     continue
+            # A wire story carried by an outlet, *The Star (Xinhua)*: its bylines are the
+            # wire's, not the outlet's (claim audit 2026-12-11, 4b107b7906).
+            if (item.get("publisher") or "").endswith("(Xinhua)"):
+                outlet, place = "Xinhua", "CHN"
             pos = "Journalist" if pub["kind"] in JOURNALIST_KINDS else "Author"
             home = namesakes.get(outlet)
             slug = W.EV.slugify(f"{outlet} {place}" if home and place and place != home else outlet)
