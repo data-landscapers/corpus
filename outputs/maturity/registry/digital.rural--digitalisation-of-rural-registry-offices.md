@@ -426,12 +426,13 @@ Births are registered online at 242 equipped health facilities, as of March 2026
 
 ### Sudan: 3 Established
 
-Births are registered in a national electronic registry, with one local office named in 2026; no source says how many offices enter records, and where,.
+Births and deaths are held in a national electronic registry, with one office named in 2026; how many offices enter records is not known.
 
 - The civil registry centre of South Gezira locality (Al-Hosh office) announced it had issued an electronic birth certificate, drawn up at the office on 17 May 2026, for a child born in August 2023, as reported by Al-Nawrs News; the report does not say how the underlying record is made or held ([source, 2026-05-17](https://alnawrs.com/212689)).
 - One local office is named as issuing an electronic birth certificate on 17 May 2026: the Al-Hosh office of the South Gezira locality civil registry centre, serving the locality and its surrounding rural villages; no total of offices is given (Al-Nawrs News) ([source, 2026-05-17](https://alnawrs.com/212689)).
 - Landinfo states that a child's birth is registered in the civil registry, the centralised electronic registry introduced in 2011, and that the birth certificate carries machine-written information and a QR code; officials of the General Directorate told the Norwegian Embassy in 2021 that hand-written certificates are no longer issued. Deaths are not covered in the held excerpt ([source, 2021](https://landinfo.no/wp-content/uploads/2023/03/Report-Sudan-Civil-Registration-ID-documents-and-passports-03032023.pdf)).
 - Landinfo describes a centralised electronic civil registry that in 2011 replaced hand-written, decentralised registers, in which registration is possible at any civil registry office in the country and births are registered on application at a civil registry office against a paper notice of birth; it does not spell out at which desk the birth entry is keyed, and gives no date beyond its own, so its publication date is used ([source, 2023-03-03](https://landinfo.no/wp-content/uploads/2023/03/Report-Sudan-Civil-Registration-ID-documents-and-passports-03032023.pdf)).
+- The Civil Registry's IT director says its database follows citizens from birth to death and grows with births and deaths ([source, 2024-11-07](https://alhilbnews.net/2024/11/07/%D8%A7%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-120-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D9%86-%D8%A7/)).
 
 ### Tanzania: 3 Established
 
