@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: LBR
-ledger_rows: 38
+ledger_rows: 39
 not_held: 6
-record: 4603ccf9adaf
+record: fbe4714320c2
 ---
 
 # News, Nov – Dec 2026
@@ -388,6 +388,20 @@ Liberia's Customs Commissioner says digital customs payments through the Nationa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Transit Authority cashless fare cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nat’l Transit Authority to Introduce Cashless Payment](https://elbcnews.com/2026/12/08/natl-transit-authority-to-introduce-cashless-payment/)** — Liberia Broadcasting System, 8 December 2026
+
+Transit cards tied to each registered rider's personal details; vendors being recruited at bus stations nationwide.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -399,6 +413,14 @@ Liberia's Customs Commissioner says digital customs payments through the Nationa
 **[MOH, Sand Technologies Assess Digital Health Progress Ahead of December EMR Deployment](http://moh.gov.lr/news/2026/moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment/)** — Ministry of Health, Republic of Liberia, 17 November 2026
 
 Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 November 2026. It reviewed facility readiness for electronic medical records, planned for December 2026, and expansion of the National Health Intelligence Center. The ministry said Liberia must keep ownership of its digital health infrastructure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNFPA Donates ICT Equipment, Starlink Internet to MOH](https://www.womenvoicesnewspaper.org/unfpa-donates-ict-equipment-starlink-internet-to-moh/)** — Women Voices Newspaper, 10 December 2026
+
+UNFPA kit for an EMR system at Careysburg Health Center, handed over 8 Dec 2026; server, Starlink, DHIS2 reporting.
 
 </div>
 
