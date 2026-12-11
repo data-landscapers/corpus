@@ -23,3 +23,7 @@
 {"n": 107, "slug": "2026-06-08-nga-ecowas-advances-digital-integration-agenda-with-a-pan-african-roaming", "facts": [], "systems": [], "note": "Document names no national exchange point, consultation, shared infrastructure or legal text for this country; the Lagos workshop is ECOWAS-wide and Sierra Leone appears only as a speaker."}
 {"n": 109, "slug": "2026-12-02-nga-techcabal-nigeria-begins-1-6bn-fibre-rollout-katsina", "facts": [], "systems": [], "note": "No internet exchange point stated."}
 {"n": 110, "slug": "2026-12-02-nga-techcabal-nigeria-broadband-penetration-hits-60", "facts": [], "systems": [], "note": "Nothing on exchange points."}
+{"n": 111, "slug": "2026-12-05-nga-akamai-makes-quiet-entry-into-nigeria-with-lagos-data-centre-deploymen", "facts": [], "systems": [{"system": "Akamai Point of Presence at Digital Realty's Lagos data centre (reported, unannounced)", "country_label": "Nigeria", "class": "other", "platform": "Akamai", "owner": "Akamai", "tiers": ""}], "note": "No exchange point in Nigeria is named; the reported Akamai presence is in a data centre, not at an exchange."}
+{"n": 112, "slug": "2026-12-07-nga-project-bridge-abuja-rollout", "facts": [], "systems": [], "note": "Names no internet exchange point."}
+{"n": 113, "slug": "2026-12-09-nga-project-bridge-southwest-rollout-ogun", "facts": [], "systems": [], "note": "Nothing on exchange points."}
+{"n": 114, "slug": "2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking", "facts": [], "systems": [], "note": "No exchange point is mentioned."}

@@ -90,6 +90,7 @@ CIV,2026-08-25-raxio-civ1-data-centre-cote-divoire,,2026-10-19
 CIV,2026-08-27-digitalmag-5g-adoption-pays-africains-gsma,,2026-10-26
 CIV,2026-10-14-civ-aip-decret-liberation-frequences-5g,,2026-10-26
 CIV,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+CIV,2026-12-09-civ-aigf-5g-deployment-conditions,,2026-12-11
 CMR,2024-08-20-xca-central-africa-s-improved-peering-landscape-can-benefit-from-local-con,,2026-11-05
 CMR,2024-08-22-tcd-another-outage-shows-challenges-facing-chad-s-internet-infrastructure,,2026-11-10
 CMR,2024-09-11-st-digital-dla01-douala-dc-oix-2-certification-datacenterpost,,2026-10-19
@@ -134,12 +135,15 @@ COD,2026-11-04-cod-telecoms-kinshasa-concentre-plus-de-19-millions-dabonnements-
 COD,2026-11-09-cod-wacs-cable-repairs-enter-critical-phase,,2026-11-12
 COD,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 COD,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
+COD,2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics,,2026-12-11
 COG,2022-01-01-cgix-portail-web-point-echange-internet-congo,,2026-10-19
 COG,2024-08-20-xca-central-africa-s-improved-peering-landscape-can-benefit-from-local-con,,2026-11-05
 COG,2024-08-30-cog-le-secteur-du-numerique-au-congo-brazzaville,,2026-11-07
+COG,2024-11-21-cog-6e-edition-du-forum-ambition-africa-table-ronde-sur-lintelligence-arti,,2026-12-11
 COG,2026-02-18-cog-arpce-apres-la-panne-du-wacs-operateurs-congolais-cable-2africa,,2026-11-12
 COG,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 COG,2026-07-01-gab-l-arcep-gabon-a-lagos-pour-l-integration-numerique-africaine-cap-sur-l,,2026-11-30
+COG,2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension,,2026-12-11
 COG,2026-10-17-cog-aci-arpce-livre-blanc-indicateurs-marche,,2026-10-26
 COG,2026-11-01-cog-ixp-tracker-congo,,2026-11-05
 COG,2026-11-09-cod-wacs-cable-repairs-enter-critical-phase,,2026-11-12
@@ -163,6 +167,7 @@ CPV,2026-11-01-cvtelecom-ceo-cabos-ciberseguranca,,2026-11-05
 CPV,2026-11-11-cpv-cvtelecom-restabelece-servicos-de-telecomunicacoes-no-fogo-brava-sal-e-boa-vista,,2026-11-15
 CPV,2026-11-11-inforpress-fogo-telecoms-internet-outage,,2026-11-15
 CPV,2026-11-19-xaf-isoc-pulse-beyond-ixp-counts,,2026-11-21
+CPV,2026-12-09-cpv-sao-nicolau-ficou-cerca-de-dez-horas-sem-rede-movel-e-intern,,2026-12-11
 DJI,2024-05-01-dji-vers-un-hub-numerique-mondial,,2026-11-12
 DJI,2024-09-12-dji-the-wingu-group-s-partnership-with-ams-ix-in-djibouti-is-now-live-as-t,,2026-11-05
 DJI,2025-01-01-dji-dgtresor-intelligence-artificielle-djibouti,,2026-10-19
@@ -179,6 +184,7 @@ DZA,2026-06-08-tun-ecofin-algeria-tunisia-submarine-cable,,2026-10-19
 DZA,2026-06-09 Beyond the Homepage Measuring What It Really Takes to Keep Web Traffic Local,,2026-10-19
 DZA,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 DZA,2026-10-11-dza-fibre-optique-en-lalgerie-4-millions-de-foyers-raccordes,,2026-11-07
+DZA,2026-12-08-dza-ipv6-mise-en-service-officielle,,2026-12-11
 EGY,2007-07-21-gpx-global-systems-inc-launches-neutral-middle-east-internet-exchange-meix-in-ca,,2026-10-19
 EGY,2024-05-22 AWS adds a CloudFront edge location in Cairo,,2026-10-19
 EGY,2026-06-09 Beyond the Homepage Measuring What It Really Takes to Keep Web Traffic Local,,2026-10-19
@@ -190,6 +196,7 @@ EGY,2026-10-28-egy-the-ntra-issues-order-to-double-egypts-base-internet-package-
 EGY,2026-11-02-egy-6-million-new-lines-and-fiber-optics-doubled-ntra-unveils-egypts-inter,,2026-11-09
 EGY,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 EGY,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
+EGY,2026-12-05-egy-telecom-egypt-first-subsea-cable-landing-sharm-el-sheikh,,2026-12-11
 ERI,2023-12-01-itu-digital-development-dashboard-eritrea,,2026-11-10
 ERI,2026-01-01-isoc-pulse-ixp-tracker-eritrea,,2026-10-19
 ERI,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
@@ -225,6 +232,8 @@ GAB,2026-10-29-gab-gsma-calls-for-more-affordable-smartphones-gabon-off-mobile-i
 GAB,2026-10-30-xaf-au-ministers-digital-strategies-to-delivery,,2026-11-01
 GAB,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 GAB,2026-11-16-gab-gabon-fiber-lambarene-mouila,,2026-11-21
+GAB,2026-12-07-gab-canal-telecom-gabon-fibre-bilan-2026,,2026-12-11
+GAB,2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance,,2026-12-11
 GHA,2019-09-25-mainone-mdxi-accra-appolonia-tier-iii-data-centre,,2026-10-19
 GHA,2021-06-21-mainone-data-centre-opens,,2026-10-19
 GHA,2024-02-08-gha-bayobab-2africa-lands-ghana-nigeria,,2026-10-19
@@ -243,6 +252,7 @@ GHA,2026-10-30-xaf-au-ministers-digital-strategies-to-delivery,,2026-11-01
 GHA,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 GHA,2026-11-23-gha-gispa-pushes-policy-reforms-to-boost-digital-infrastructure,,2026-11-29
 GHA,2026-11-24-gha-mahama-to-launch-ghanas-5g-network-before-end-of-2026-sam-george,,2026-11-29
+GHA,2026-12-08-gha-mtn-500-new-network-sites,,2026-12-11
 GIN,2018-01-01-ixp-guinee-objet-et-missions,,2026-10-19
 GIN,2025-08-11-tgo-csquared-west-africa-cross-border-backbone,,2026-10-19
 GIN,2025-08-13-gin-atelier-de-restitution-de-l-etude-de-faisabilite-pour-l-adressage-et-l,,2026-11-29
@@ -323,6 +333,8 @@ LBY,2026-08-21-pch-report-on-internet-exchange-point-locations,,2026-10-19
 LBY,2026-10-20-medusa-submarine-cable-system-completes-shore-end-installation-in-liby,,2026-10-26
 LBY,2026-10-28-lby-lana-communications-authority-afrinic-delegation-internet-infrastructure,,2026-10-29
 LBY,2026-10-29-libya-afrinic-engagement-day-2026,,2026-11-01
+LBY,2026-12-07-lby-medusa-cable-landing-misrata,,2026-12-11
+LBY,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre,,2026-12-11
 LSO,2011-01-01-lca-annual-report-2010-11,,2026-10-19
 LSO,2026-02-02-thereporter-lixp-revamp,,2026-10-19
 LSO,2026-05-13-peeringdb-lixp-record,,2026-10-19
@@ -353,6 +365,7 @@ MDG,2026-10-16-gsma-madagascar-digital-reforms-africa-spectrum-policy,,2026-10-1
 MDG,2026-10-17-mdg-midi-smartphone-47pct-taxes-gsma-report,,2026-11-05
 MDG,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 MDG,2026-11-12-acces-a-internet-madagascar-veut-reduire-la-fracture-numerique,,2026-11-15
+MDG,2026-12-10-mdg-artec-interconnection-fee-reform,,2026-12-11
 MLI,2017-10-24-mali-decret-2017-0872-comite-pilotage-point-echange-internet,,2026-10-19
 MLI,2024-01-01-mli-afribone-a-propos-solar-data-center,,2026-10-19
 MLI,2025-01-01-mli-isoc-mali-publications,,2026-10-19
@@ -363,6 +376,7 @@ MLI,2026-09-03-ecowas-sigtel-regional-fiber-infrastructure,,2026-10-19
 MLI,2026-11-01-mli-ixp-tracker-mali,,2026-11-05
 MLI,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 MLI,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
+MLI,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited,,2026-12-11
 MOZ,2021-10-25-digital-realty-expands-coverage-and-capacity-of-platformdigital-across-africa,,2026-10-19
 MOZ,2024-07-23-moz-2024-east-africa-submarine-cable-outage-report,,2026-11-10
 MOZ,2025-05-13-moz-icolo-s-peering-environment-expands-in-maputo-with-the-entry-of-mozamb,,2026-11-05
@@ -379,6 +393,7 @@ MOZ,2026-11-01-moz-ixp-tracker-mozambique,,2026-11-05
 MOZ,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 MOZ,2026-11-19-xaf-isoc-pulse-beyond-ixp-counts,,2026-11-21
 MOZ,2026-12-02-mozambique-launches-system-to-audit-mobile-tariffs,,2026-12-04
+MOZ,2026-12-07-moz-intic-digital-civic-space-debate,,2026-12-11
 MRT,2014-06-16-mauritanie-warcip-rapport-faisabilite-point-echange-internet-ixp,,2026-10-19
 MRT,2025-01-01-mrt-catalogue-d-interconnexion-2025-2026-bu-wac,,2026-11-10
 MRT,2025-05-08-mrt-the-president-of-the-republic-supervises-the-inauguration-of-the-nouak,,2026-10-26
@@ -402,6 +417,9 @@ MUS,2026-11-01-mus-ixp-tracker-maurice,,2026-11-05
 MUS,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 MUS,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
 MUS,2026-11-19-xaf-isoc-pulse-beyond-ixp-counts,,2026-11-21
+MUS,2026-12-07-mus-maac-cable-unveiled-mauritius-telecom-emtel-google,,2026-12-11
+MUS,2026-12-08-mus-gis-maac-commercial-agreement,,2026-12-11
+MUS,2026-12-08-mus-lexpress-maac-cable-details,,2026-12-11
 MWI,2023-10-01-mwi-digital-inclusivity-and-affordability-case-of-malawi-universal-service,,2026-10-19
 MWI,2024-01-08-ben-promouvoir-une-afrique-numerique-renforcer-les-points-d-echange-intern,,2026-11-05
 MWI,2024-04-01-mwi-mispa-presentation-at-itu-macra-cost-models-workshop,,2026-11-05
@@ -440,6 +458,7 @@ NER,2026-07-21-ner-developingtelecoms-arcep-5g-spectrum-consultation,,2026-10-26
 NER,2026-07-22-maroc-telecom-rapport-financier-semestriel-2026,,2026-10-19
 NER,2026-08-22-ner-projet-hub-de-peering-federe,,2026-11-15
 NER,2026-09-04-niger-mobile-network-quality-complaints,,2026-11-09
+NER,2026-12-10-dza-radio-algerie-dorsale-transsaharienne-cldt,,2026-12-11
 NGA,2021-07-07-nga-techafrica-interxion-medallion-nigeria-entry,,2026-10-19
 NGA,2021-10-25-digital-realty-expands-coverage-and-capacity-of-platformdigital-across-africa,,2026-10-19
 NGA,2024-05-01-rack-centre-spec-sheet,,2026-10-19
@@ -465,6 +484,10 @@ NGA,2026-11-08-nga-nigeria-s-internet-capacity-expands-as-data-centre-links-hit-
 NGA,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 NGA,2026-12-02-nga-techcabal-nigeria-begins-1-6bn-fibre-rollout-katsina,,2026-12-04
 NGA,2026-12-02-nga-techcabal-nigeria-broadband-penetration-hits-60,,2026-12-04
+NGA,2026-12-05-nga-akamai-makes-quiet-entry-into-nigeria-with-lagos-data-centre-deploymen,,2026-12-11
+NGA,2026-12-07-nga-project-bridge-abuja-rollout,,2026-12-11
+NGA,2026-12-09-nga-project-bridge-southwest-rollout-ogun,,2026-12-11
+NGA,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking,,2026-12-11
 RWA,2014-02-01-rinex-terms-and-policies,,2026-10-19
 RWA,2024-01-08-ben-promouvoir-une-afrique-numerique-renforcer-les-points-d-echange-intern,,2026-11-05
 RWA,2024-05-23-rwa-google-umoja-connectivity-africa,,2026-10-19
@@ -492,6 +515,7 @@ SDN,2026-08-01-ixp-tracker-sixp,,2026-10-19
 SDN,2026-10-27-accessnow-noexamshutdown-one-step-forward-another-step-back,,2026-11-01
 SDN,2026-11-09-sdn-zain-sudani-mtn-internet-bundle-price-increase,,2026-11-12
 SDN,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
+SDN,2026-12-08-sdn-sudanplatform-net-150731,,2026-12-11
 SEN,2025-03-26-senum-sonatel-partnership,,2026-10-19
 SEN,2025-08-11-tgo-csquared-west-africa-cross-border-backbone,,2026-10-19
 SEN,2025-09-01-gnb-wacren-connects-six-new-countries-and-sets-foundation-for-climate-prog,,2026-11-09
@@ -534,6 +558,7 @@ SSD,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 SSD,2026-08-01-ixp-tracker-sixp,,2026-10-19
 SSD,2026-11-03-bayobab-east-west-fibre-south-sudan,,2026-11-05
 SSD,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
+SSD,2026-12-08-mtn-south-sudan-5-million-customers,,2026-12-11
 STP,2026-01-01-sao-tome-isoc-pulse-ixp-tracker,,2026-10-19
 STP,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 STP,2026-09-18-internet-society-pulse-sao-tome-and-principe-internet-resilience,,2026-10-19

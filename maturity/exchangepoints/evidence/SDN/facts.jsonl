@@ -9,3 +9,4 @@
 {"n": 29, "slug": "2024-08-22-tcd-another-outage-shows-challenges-facing-chad-s-internet-infrastructure", "facts": [], "systems": [], "note": "Names no exchange point."}
 {"n": 30, "slug": "2024-03-12-tcd-chad-s-recent-outages-highlight-resiliency-gaps", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "Internet Society Pulse says Sudan has one internet exchange point.", "as_of": "2024-03-12", "date_precision": "day", "system": "Sudan IXP", "class": "exchange"}], "systems": [], "note": ""}
 {"n": 32, "slug": "2026-11-09-sdn-zain-sudani-mtn-internet-bundle-price-increase", "facts": [], "systems": [], "note": "Document is about bundle prices; says nothing on exchange points."}
+{"n": 38, "slug": "2026-12-08-sdn-sudanplatform-net-150731", "facts": [], "systems": [], "note": "Reports an operator outage for lack of fuel; nothing on an exchange point."}

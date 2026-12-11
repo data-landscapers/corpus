@@ -10,3 +10,4 @@
 {"n": 31, "slug": "2024-01-20-mdg-telecommunications-un-troisieme-operateur-autorise-a-deployer-la-fibre", "facts": [], "systems": [], "note": "Nothing stated on this."}
 {"n": 34, "slug": "2026-11-09-xaf-af-ix-african-ixp-list", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "The African IXP Association's undated list of exchange points, retrieved 2026-11-09, names for Madagascar: MGIX, Antananarivo.", "as_of": "2026-11-09", "date_precision": "day", "system": "MGIX", "class": "exchange"}], "systems": [], "note": ""}
 {"n": 37, "slug": "2026-11-12-acces-a-internet-madagascar-veut-reduire-la-fracture-numerique", "facts": [], "systems": [], "note": "Nothing on exchange points."}
+{"n": 43, "slug": "2026-12-10-mdg-artec-interconnection-fee-reform", "facts": [], "systems": [], "note": "Covers voice call termination fees between operators; no internet exchange point is mentioned."}

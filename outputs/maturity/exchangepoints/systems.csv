@@ -54,8 +54,10 @@ COD,GOMIX,Goma,exchange,,ISPA-DRC,,2024-02-08-cod-how-ixps-helped-reshape-the-in
 COD,KINIX,DR Congo,exchange,internet exchange point,ISPA-DRC,national,2024-08-01-cod-ispa-drc-s-cache-fill-cost-sharing-model
 COD,LUBIX,DR Congo,exchange,internet exchange point,ISPA-DRC,regional,2024-08-01-cod-ispa-drc-s-cache-fill-cost-sharing-model
 COD,GOMIX,DR Congo,exchange,internet exchange point,ISPA-DRC,regional,2024-08-01-cod-ispa-drc-s-cache-fill-cost-sharing-model
+COD,"Points d'échange Internet de Kinshasa, Lubumbashi et Goma",COD,exchange,internet exchange point,"private sector, with ISPA-RDC",,2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics
 COG,CGIX,Congo Internet eXchange Point,exchange,,ARPCE with Airtel and MTN on its board,operators,2022-01-01-cgix-portail-web-point-echange-internet-congo
 COG,Congo IXP,Congo,exchange,internet exchange point,,national,2026-11-01-cog-ixp-tracker-congo
+COG,CGIX,point d'echange CGIX,exchange,,,,2026-09-24-cog-les-politiques-numeriques-de-la-republique-du-congo-face-aux-dimension
 COM,Moroni IXP,IXP à Moroni,exchange,,Comores Câbles,Comores Telecom; Yas Comores,2026-01-01-comores-cables-technologies
 COM,IXP (planned),IXP,other,,Comores Câbles,,2025-09-08-com-comores-cables-angola-cables-atelier-retaj
 CPV,CV-IXP,Associação Cabo Verde Internet Exchange Point,exchange,Ethernet,Cabo Verde Internet Exchange Point (association),,2022-11-29-pch-cv-ixp-associacao-cabo-verde-internet-exchange-point
@@ -199,6 +201,7 @@ NGA,IXPN,Internet Exchange Point of Nigeria,exchange,,,,2026-07-06-nga-nigeria-s
 NGA,IXPN,Nigeria,exchange,,Internet Exchange Point of Nigeria,,2026-11-04-nga-nigeria-targets-90-local-internet-traffic-regional-hub-power
 NGA,IXPN,Nigeria,exchange,,IXPN,,2026-11-08-nga-nigeria-s-internet-capacity-expands-as-data-centre-links-hit-1tbps
 NGA,Lagos GXP,Nigeria,exchange,global exchange point,,,2025-10-17-zaf-wacren-lagos-cape-town-ren-interconnection-zaoxi
+NGA,"Akamai Point of Presence at Digital Realty's Lagos data centre (reported, unannounced)",Nigeria,other,Akamai,Akamai,,2026-12-05-nga-akamai-makes-quiet-entry-into-nigeria-with-lagos-data-centre-deploymen
 RWA,RINEX,RINEX (Rwanda Internet Exchange Point),exchange,,RICTA,,2026-06-04-gewape-cloud-group-rinex-connection-announcement
 RWA,RINEX,RINEX (Rwanda Internet Exchange Point),exchange,,RICTA,,2014-02-01-rinex-terms-and-policies
 RWA,RINEX,Rwanda Internet Exchange,exchange,,,,2026-07-13-isoc-local-peering-africa

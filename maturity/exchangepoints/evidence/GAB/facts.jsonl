@@ -18,3 +18,5 @@
 {"n": 57, "slug": "2026-11-09-xaf-af-ix-african-ixp-list", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "The African IXP Association's undated list of exchange points, retrieved 2026-11-09, names for Gabon: GAB-IX, Libreville.", "as_of": "2026-11-09", "date_precision": "day", "system": "GAB-IX", "class": "exchange"}], "systems": [], "note": ""}
 {"n": 60, "slug": "2026-07-01-gab-l-arcep-gabon-a-lagos-pour-l-integration-numerique-africaine-cap-sur-l", "facts": [], "systems": [], "note": "Only advocacy for national IXPs; no Gabon exchange point stated in service."}
 {"n": 62, "slug": "2026-11-16-gab-gabon-fiber-lambarene-mouila", "facts": [], "systems": [], "note": "Nothing on exchange points."}
+{"n": 66, "slug": "2026-12-07-gab-canal-telecom-gabon-fibre-bilan-2026", "facts": [], "systems": [], "note": "Nothing on an exchange point; the document covers an access provider's fibre to homes and businesses."}
+{"n": 67, "slug": "2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance", "facts": [], "systems": [], "note": "No internet exchange point is mentioned."}
