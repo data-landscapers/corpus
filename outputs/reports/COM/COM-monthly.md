@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-08
-period: 2026-11-01 to 2026-12-08
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: COM
-ledger_rows: 10
+ledger_rows: 12
 not_held: 22
-record: 51b8012376ff
+record: 9ddbe83a0999
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 51b8012376ff
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -43,6 +45,42 @@ record: 51b8012376ff
 **[Transformation numérique I L’Anaden et le Pnud lancent l’évaluation de l’état de préparation des Comores](https://alwatwan.net/societe/transformation-num%C3%A9rique-i-l%E2%80%99anaden-et-le-pnud-lancent-l%E2%80%99%C3%A9valuation-de-l%E2%80%99%C3%A9tat-de-pr%C3%A9paration-des-comores.html)** — Al-Watwan, 23 November 2026
 
 Comoros' national digital development agency, Anaden, and UNDP launched a Digital Readiness Assessment in Moroni on 19 November 2026. The assessment covers five pillars: population, connectivity, government, regulatory framework and the economy. Its stated purpose is to identify gaps and priorities so that the government, development partners and the private sector can direct digital investment.
+
+</div>
+
+</div>
+
+## ICT Infrastructure
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+</nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas Comores international roaming</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yas Comores a fêté ses dix ans !](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/yas-comores-a-f%C3%AAt%C3%A9-ses-dix-ans-!-.html)** — La Gazette des Comores, 10 December 2026
+
+Five launches at 10th anniversary: online eSIM via MVola, France roaming with Free, Orange, SFR; Ankiba stock tool.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yas Comores online eSIM</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Yas Comores a fêté ses dix ans !](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/yas-comores-a-f%C3%AAt%C3%A9-ses-dix-ans-!-.html)** — La Gazette des Comores, 10 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
