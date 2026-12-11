@@ -8,7 +8,7 @@
 
 **Text.** [ANP](<https://anp.ne/le-niger-entend-se-doter-dune-politique-nationale-de-developpement-du-numerique-2026-2035/>) reports the text was submitted to the workshop participants for validation on 11 March 2026.
 
-**Period.** The minister gives the policy as running [2026 to 2035](<https://www.lesahel.org/entretien-exclusif-sur-la-rtn-le-ministre-m-adji-ali-salatou-edifie-lopinion-nationale-sur-les-actions-de-son-departement-ministeriel/>), and the earlier policy covered 2021 to 2030.
+**Period.** The minister gives the policy as running [2026 to 2035](<https://www.lesahel.org/entretien-exclusif-sur-la-rtn-le-ministre-m-adji-ali-salatou-edifie-lopinion-nationale-sur-les-actions-de-son-departement-ministeriel/>), and the earlier policy covered 2021 to 2030. [A December 2026 notice from the information society agency refers to implementing the 2026-2035 policy](<https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00486329>).
 
 **Delivery plan.** The policy comes with a [Plan d'Action Sectoriel 2026-2030](<https://www.lesahel.org/atelier-sur-la-politique-nationale-de-developpement-du-numerique-2026-2035-pour-un-document-strategique-refletant-les-aspirations-et-les-priorites-du-niger/>) whose planned actions the workshop was to enrich.
 
