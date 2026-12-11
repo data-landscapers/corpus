@@ -1,6 +1,6 @@
 ---
 title: Somalia: status report
-compiled: 2026-12-09
+compiled: 2026-12-11
 place: SOM
 region: XEA
 built_by: STATUS-INIT
@@ -94,7 +94,7 @@ The treasury's operating budget carries 15.4% of the digital lines of the 2026 a
 <!-- finance.new -->
 
 <!-- derived -->
-No other institution comes close to the World Bank: six of the 33 digital-sector commitments on record are its own, about USD 250 million of the roughly USD 300 million on record, around 83 per cent (November 2026). The 33 started between 2015 and 2026 and run to 2030. They comprise 27 grants, four concessional loans and two technical assistance operations, with no equity or guarantees; all four loans are the World Bank's (November 2026). European financiers hold eight of the 33 but only about USD 31 million of the value (November 2026). Statistical capacity is the largest destination by number, taking 12, ahead of geospatial data, government systems and sectoral management systems with four each.
+No other institution comes close to the World Bank: six of the 34 digital-sector commitments on record are its own, about USD 250 million of the roughly USD 300 million on record, around 83 per cent (December 2026). The 34 started between 2015 and 2026 and run to 2030. They comprise 28 grants, four concessional loans and two technical assistance operations, with no equity or guarantees; all four loans are the World Bank's (December 2026). European financiers hold eight of the 34 but only about USD 31 million of the value (December 2026). Statistical capacity is the largest destination by number, taking 12, ahead of geospatial data, government systems and sectoral management systems with four each.
 
 [The World Bank approved the SCALED-UP credit of USD 31 million in March 2019](https://projects.worldbank.org/en/projects-operations/project-detail/P168115). [It added USD 70 million in June 2021](https://projects.worldbank.org/en/projects-operations/project-detail/P174769). [The project runs to 2026 across digital skills, financial services and job creation](https://projects.worldbank.org/en/projects-operations/project-detail/P168115). [Digital ID is a major pillar of the World Bank's SPRING initiative, a programme of over USD 100 million](https://www.biometricupdate.com/202512/somalia-digital-id-major-pillar-of-world-bank-funded-spring-initiative) (December 2025). [Somalia and South Sudan are the two sovereign borrowers under the USD 162 million Eastern Africa Regional Digital Integration Project, approved in May 2023](https://projects.worldbank.org/en/projects-operations/project-detail/P176181). [A USD 50 million public financial management project, closed in 2023, rolled IFMIS out across the federal government, Puntland and Somaliland](https://projects.worldbank.org/en/projects-operations/project-detail/P151492). What it spent on the systems themselves has not been found. [A USD 15 million trust-funded grant, closed in 2023, built the telecom policy and regulatory environment](https://d-portal.org/p?aid=XI-IATI-WBTF-P152358).
 
@@ -356,7 +356,7 @@ Across the 23 categories assessed in 2024 the mean score is 3.7 out of 10, the w
 <!-- geopol.eu -->
 
 <!-- derived -->
-European public financiers are among the more frequent funders of Somalia's digital sector and among the least consequential. Eight of the 33 commitments on record are European — the European Union, Sweden's Sida and the UK's FCDO — and between them they account for only about USD 31 million, a fraction of the World Bank's (November 2026).
+European public financiers are among the more frequent funders of Somalia's digital sector and among the least consequential. Eight of the 34 commitments on record are European — the European Union, Sweden's Sida and the UK's FCDO — and between them they account for only about USD 31 million, a fraction of the World Bank's (December 2026).
 
 [In 2024 the European Union committed EUR 4.5 million, about USD 5 million, to the ICT Support to the Security, Justice, Governance and Accountability Project](https://d-portal.org/ctrack.html#view=act&aid=XI-IATI-EC_INTPA-2024-PC-28075). [It supplies IT and office equipment to security and justice institutions at federal level and in two to three member states](https://d-portal.org/ctrack.html#view=act&aid=XI-IATI-EC_INTPA-2024-PC-28075). [It runs to 2028](https://d-portal.org/ctrack.html#view=act&aid=XI-IATI-EC_INTPA-2024-PC-28075).
 
