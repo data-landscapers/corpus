@@ -67,3 +67,4 @@
 {"n": 295, "slug": "2026-12-07-lbr-freeport-congestion-customs-digital-payments", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
 {"n": 299, "slug": "2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop", "facts": [], "systems": [{"system": "PayLiberia", "country_label": "proposed platform for payments for government services", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "PayLiberia is a hackathon proposal for payments to government, not payments to people."}
 {"n": 300, "slug": "2026-12-08-lbr-lra-tax-exemptions-digital-revenue-systems", "facts": [], "systems": [], "note": "No government payment to people stated."}
+{"n": 302, "slug": "2026-12-08-lbr-nta-cashless-transit-cards", "facts": [], "systems": [], "note": "Payments from passengers to a transit authority, not government payments to people."}
