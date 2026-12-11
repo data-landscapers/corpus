@@ -85,6 +85,7 @@ ETH,Sentinel For Wheat Rust Disease (SEN4RUST),Ethiopia,agrisat,"SkySat, Pleiade
 ETH,Disease Early Warning Advisory System-Wheat (DEWAS),Ethiopia,other,,,,2026-10-28-eth-the-capability-of-very-high-resolution-satellite-imagery-for-plot-leve
 ETH,National Rangeland Health Monitoring System (NRMS),Ethiopia,agrisat,digital satellite-based platform with ground truth data; ATI 8028 digital platform as a channel,Agricultural Transformation Institute (ATI),zone and region (Borana Zone; Afar and Dire Dawa ready for deployment),2026-05-09-eth-workshop-on-national-rangeland-health-monitoring-system-nrms-validatio
 ETH,"water and pasture monitoring, forecasting, and early warning system",Ethiopia,agrisat,,,,2025-04-24-eth-from-satellites-to-soil-turning-drought-warnings-into-action-in-ethiop
+ETH,ET-RSS2,Ethiopia,other,Earth-observation satellite,Ethiopian Space Science and Geospatial Institute,,2026-12-09-ethiopia-et-rss2-satellite-assembly-china
 GAB,AGEOS,Gabon,other,,AGEOS,,2026-01-30-arcep-ga-ageos-partenariat-donnees-satellitaires
 GAB,AGEOS,Gabon,other,,AGEOS,,2025-10-28-ageos-lasac-memorandum-cooperation-spatiale
 GAB,AGEOS,Gabon,agrisat,satellite reception station and geoportal,AGEOS,,2017-10-24-gab-ageos-comifac-observation-spatiale
@@ -119,6 +120,7 @@ KEN,Kenya Livestock Insurance Program,KLIP,agrisat,NDVI index,State Department f
 KEN,Drought Early Warning System,NDMA DEWS,agrisat,,National Drought Management Authority,,2025-08-29-ken-drought-information
 KEN,KSA county land use land cover map pilot,Kenya,agrisat,,Kenya Space Agency,county,2024-01-01-ken-ksa-and-geoglam-group-on-earth-observations-global-agricultural-monito
 KEN,Kenya Agricultural Observatory Platform (KAOP),Kenya Agricultural Observatory Platform,agrisat,KAOP,"Kenya Space Agency, KALRO and Ministry of Agriculture",,2025-12-14-ken-open-source-platform-boosting-farmers-resilience-to-climate-change
+KEN,Agrails,Kenya,other,embedded climate insurance using weather and satellite data,Agrails (private start-up),,2026-12-10-ken-agrails-leve-3-2-millions-pour-l-assurance-climatique
 LBR,Automated Decision Management System (ADMS),Liberia,agrisat,centralized platform,Environmental Protection Agency (Liberia CIS Project),,2026-04-06-liberia-epa-reoi-automated-decision-management-system-climate-services
 LBR,Agrometeorological Dekadal Bulletin,Agrometeorological Dekadal Bulletin,agrisat,meteoliberia.com,Liberia Meteorological Service,,2026-05-01-lbr-agrometeorological-dekadal-bulletin-1st-dekad-may-2026
 LBR,EPA early warning system,early warning system,agrisat,satellite technology provided by the United States; dedicated website,Environmental Protection Agency,,2026-11-27-lbr-liberia-agriculture-minister-epa-boss-warn-of-food-production-decline
@@ -230,6 +232,7 @@ RWA,"Digital Earth Africa NDVI analysis, Rwimbogo",Rwimbogo Landsat NDVI study,a
 RWA,National Data Program (Rwanda Space Agency with Planet Labs),Rwanda,agrisat,Planet Labs satellite imagery,Rwanda Space Agency,,2026-12-01-rwa-rwanda-strengthens-use-of-satellite-data
 RWA,Smart Irrigation Application,Rwanda,agrisat,GeoHub Project,Rwanda Space Agency,,2026-12-08-rwa-space-agency-smart-irrigation-application
 RWA,Geospatial Hub (Geo-Hub),Rwanda,agrisat,,Rwanda Space Agency,,2025-12-19-rwa-ai-powered-portal-to-monitor-farms-detect-climate
+RWA,Smart Irrigation Application,Rwanda,agrisat,,Rwanda Space Agency,,2026-12-10-rwanda-space-agency-unveils-smart-irrigation-application-to-support-cl
 SDN,FAO remote sensing assessment of cultivated cropland in the Sudan,Sudan,agrisat,remote sensing (Sentinel-2 and high-resolution imagery named for related Gezira report),FAO,,2025-01-01-fao-remote-sensing-cultivated-cropland-sudan-2024
 SDN,Digital investment map,Sudan,other,,National Investment Authority with Sudanese Survey Authority,,2026-10-13-sdn-investment-map-digital-governance
 SDN,Giga Project Connect,Sudan,other,,Giga (UNICEF and ITU),,2026-08-10-omdena-giga-unicef-sudan-ai-school-detection
@@ -253,6 +256,9 @@ SEN,Pastoral Early Warning System,SEN,agrisat,Copernicus Land Monitoring Service
 SEN,SAED remote-sensing programme,Senegal,agrisat,,SAED,,2025-08-24-sen-aps-saed-decrue-matam-ia-teledetection
 SEN,CSE fodder biomass monitoring,Senegal,agrisat,,Centre de Suivi Ecologique,,2025-10-03-sen-luisa-cse-monitoring-environmental-change
 SEN,LUISA HANPP,Senegal,agrisat,HANPP platform,LUISA project (European Space Agency funded),,2025-10-03-sen-luisa-cse-monitoring-environmental-change
+SEN,Tolbi,Senegal,other,satellite imagery to voice advice,Tolbi (company),,2026-12-09-google-accra-ai-community-centre-first-year
+SEN,Agri Watch / smart agriculture platform,SEN,agrisat,,ASES,,2026-12-09-sen-saltis-2026-ases-geospatial-ai-platform-cdp-ai-authorisations
+SEN,Tolbi,Senegal,other,satellite imagery to voice guidance,Tolbi (company),,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day
 SLE,Coordination and Visualization Platform (CVP),Sierra Leone,other,,DSTI and Catholic Relief Services,,2026-06-30-dsti-crs-geospatial-data-mou
 SLE,Multi-Hazard Impact-based Forecasting and Early Warning and Early Action System,Sierra Leone,other,,,,2026-06-10-sierra-leone-gcf-sap033-climate-information-systems-faa-effective
 SLE,GeoApp/EADPAD,Sierra Leone,other,"ArcGIS Pro, tablets, satellite imagery",Statistics Sierra Leone,,2026-10-07-sle-sierraloaded-stats-sl-census-digital-systems-deployed
