@@ -151,3 +151,15 @@
 {"n": 825, "slug": "2026-12-01-nga-nrc-tender-digital-identity-verification-platform-project-participants", "facts": [], "systems": [], "note": "The tender is an NGO platform to verify aid project participants; it states nothing about the national ID system, registers, or refugee registration."}
 {"n": 826, "slug": "2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue", "facts": [], "systems": [], "note": "NIN verification in a maritime module is planned only; no register keyed on the number is stated."}
 {"n": 827, "slug": "2026-12-05-nga-french-embassy-backs-ndpc-regulatory-sandbox-to-drive-responsible-digital-innova", "facts": [], "systems": [], "note": "No register keyed on the ID number stated."}
+{"n": 831, "slug": "2026-12-07-nga-nimc-pki-january-2027-rollout", "facts": [], "systems": [], "note": "Names no public register keyed on the ID number."}
+{"n": 835, "slug": "2026-12-07-nga-nitda-gov-ng-registration-portal", "facts": [], "systems": [], "note": "Nothing on public registers keyed on the national ID number."}
+{"n": 836, "slug": "2026-12-07-xgl-ndjop-digital-power-asymmetries-ai", "facts": [], "systems": [], "note": "Abstract only; names only SIM linkage, which the study excludes."}
+{"n": 842, "slug": "2026-12-08-nga-nimc-three-iso-standards-identity-data", "facts": [], "systems": [], "note": "No register keyed on the number."}
+{"n": 843, "slug": "2026-12-09-nga-agn-mtn-nollywood-ai-actors-digital-rights", "facts": [], "systems": [], "note": "Nothing on registers using the ID number."}
+{"n": 844, "slug": "2026-12-09-nga-ncc-device-checker-fake-imeis", "facts": [], "systems": [], "note": "A device IMEI database is not a register keyed on the national ID."}
+{"n": 845, "slug": "2026-12-09-nga-nitda-faan-vpass-biometric-clearance", "facts": [], "systems": [], "note": "No public register keyed on the number."}
+{"n": 847, "slug": "2026-12-09-nga-nimc-secures-triple-iso-certification-strengthens-nigeria-s-digital-id", "facts": [], "systems": [], "note": "No public register keyed on the ID number is named."}
+{"n": 848, "slug": "2026-11-11-nga-nimc-says-certified-agents-boosting-nin-enrolment-nationwide", "facts": [], "systems": [], "note": "Names no public register keyed on the NIN."}
+{"n": 849, "slug": "2026-06-14-nga-nimc-dismisses-claims-nigeria-lacks-functional-national-identity-datab", "facts": [], "systems": [], "note": "Agency use of the NIN for verification and a general claim of database harmonisation; no public register named as keyed on the number."}
+{"n": 850, "slug": "2026-12-10-nga-nass-digital-economy-bill-march-2027", "facts": [], "systems": [], "note": "vPASS is a passenger verification platform, not a public register keyed on the ID number."}
+{"n": 851, "slug": "2026-12-10-nga-nitda-ngea-negif-validation-workshop", "facts": [], "systems": [], "note": "Checks against NIMC, CAC and revenue records are a planned model; no register is stated as keyed on the ID number."}

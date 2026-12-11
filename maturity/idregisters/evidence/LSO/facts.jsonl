@@ -41,3 +41,7 @@
 {"n": 125, "slug": "2025-01-01-lso-identity-in-finance-a-case-study-of-the-kingdom-of-lesotho", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 135, "slug": "2024-08-09-lso-linking-civil-registration-to-vital-statistics-and-legal-identity-syst", "facts": [], "systems": [], "note": "No other register keyed on the number is named."}
 {"n": 177, "slug": "2025-10-01-lso-aapam-lesotho-digital-transformation-case-study", "facts": [{"sub_indicator": "registers", "aspect": "register", "value": "inservice", "fact": "The AAPAM case study says the government payroll system (Oracle EBS HRMIS) is integrated with other systems including NICR, the national identity and civil register system.", "as_of": "2025-10", "date_precision": "month", "system": "HRMIS (Oracle EBS) integrated with NICR", "class": "register"}], "systems": [], "note": ""}
+{"n": 179, "slug": "2026-12-06-xsa-chiwenga-child-online-protection-maseru", "facts": [], "systems": [], "note": "No register use of the ID number stated."}
+{"n": 183, "slug": "2025-05-20-lso-home-affairs-on-id-emergency-mode", "facts": [], "systems": [], "note": "No public register is said to use the national ID number."}
+{"n": 184, "slug": "2024-10-11-lso-qachas-nek-residents-navigate-the-id-renewal-maze", "facts": [], "systems": [], "note": "No other register's use of the ID number is mentioned."}
+{"n": 185, "slug": "2024-11-08-lso-minister-seeks-more-time-to-implement-digital-ids", "facts": [], "systems": [], "note": "Names no public register keyed on the national ID number."}

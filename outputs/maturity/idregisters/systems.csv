@@ -113,6 +113,7 @@ MWI,National ID (National Registration Bureau),Malawi,other,,National Registrati
 MWI,National Registration and Identification System,Malawi,other,,National Registration Bureau,,2025-09-04-nrb-strategic-plan-2025-2030-launch
 MWI,National Registration and Identification System (NRIS),Malawi,other,,National Registration Bureau,,2026-07-13-mwi-undp-digital-innovation-egovernment-recognition
 MWI,National ID,Malawi,other,,National Registration Bureau,,2026-02-04 10 years of a fruitful partnership with the Government of Malawi on civil registration
+MWI,voter register,Malawi,register,,Malawi Electoral Commission,,2024-11-25-mwi-malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-re
 NAM,National Population Registration System (NPRS),Namibia,register,,Ministry of Home Affairs,,2026-07-18-namibia-crvs-social-protection-integration-san-outreach
 NAM,e-ID,Namibia,other,,Ministry of Home Affairs,,2026-09-16-nam-nampa-government-targets-legal-identity-for-all-by-2030
 NAM,e-ID card,Namibia,other,,"Ministry of Home Affairs, Immigration, Safety and Security",,2026-07-29-namibian-home-affairs-clarifies-eid-costs
@@ -135,6 +136,7 @@ RWA,Single Digital ID (SDID),Rwanda,other,,National Identification Agency (NIDA)
 RWA,IPPIS,IPPIS Rwanda,register,,,,2026-10-16-rwa-ippis-developer-api
 SDN,SIM registration linked to national ID numbers,Sudan,other,,TPRA with Ministry of Interior civil registry,,2024-11-01-sdn-national-institutional-integration
 SDN,Bayan,Sudan,other,civil service personnel platform,Ministry of Human Resources and Social Welfare,,2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government
+SDN,KoBo count and registration of West Kordofan displaced people,SDN,other,KoBo,West Kordofan Humanitarian Aid Commission,,2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum
 SLE,National Biometric Identity Management System / NIN,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,National Identification Number and National ID card,SLE,other,,NCRA,,2026-09-18-sle-calabash-ncra-identity-day-inmates
 SOM,National Identification and Registration Authority identity number,Somalia,other,,National Identification and Registration Authority,,2026-09-09-som-somalidigest-nira-id-behind-every-social-media-account
@@ -150,12 +152,14 @@ STP,Bilhete de Identidade,Sao Tome and Principe,other,,Direcao-Geral dos Registo
 STP,SIGA,Sao Tome and Principe,other,,DGRN,,2025-09-01-prese-nota-imprensa-recenseamento-eleitoral-automatico-interoperabilidade
 STP,Bilhete de Identidade,Sao Tome and Principe,other,,DGRN,,2025-09-01-prese-nota-imprensa-recenseamento-eleitoral-automatico-interoperabilidade
 STP,cartao de identidade unica,Sao Tome e Principe,register,MOSIP (pilot),Direcao dos Registos e Notariado,,2024-09-28-stp-telanon-cartao-identidade-unica
+STP,PReSE automatic voter registration platform,recenseamento automático,register,developed by Universidade de Aveiro,,,2026-04-29-stp-cerca-de-3-500-eleitores-atualizam-bi-gratuitamente-para-garantir-a-pa
 SWZ,Population Register (NPR),Eswatini,other,,,,2025-06-28-digital-eswatini-project-pid
 TGO,MOSIP-based digital ID,Togo,other,MOSIP,,,2026-05-28 Why decentralized digital identity looks different in every country
 TGO,RSPM,Togo,other,,,,2025-04-07-tgo-id4africa-rsia-inter-administration-data-exchange
 TGO,data-use hub,Togo,other,,ANID with Ministry of Digital Economy,,2023-12-07-crs-4-2023afd00779-2023-fid-un-pole-d-utilisation-des-donnees-numeriques-p
 TGO,eID Togo,eID Togo,other,,ANID,,2025-09-25-tgo-recensement-biometrique-des-fonctionnaires-et-agents-de-l-etat
 TGO,RSPM,Togo,other,,,,2026-03-25-tgo-wb-wuri-phase-2-restructuring-paper-res01578
+TGO,Registre social des personnes et des ménages (RSPM),Togo,register,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
 TUN,National Health Identifier (INS),Tunisia,other,,Ministry of Health,,2026-07-23-tunisia-finalizes-sahetna-digital-health-portal-national-id
 TUN,Mobile ID,Tunisia,other,,,,2026-06-26-techafricanews-mobile-id-mandatory-investors
 TUN,Carte nationale d'identité (chip card),Tunisia,other,,Ministry of the Interior specialized services,,2024-03-11-loi-organique-2024-22-carte-identite-nationale
