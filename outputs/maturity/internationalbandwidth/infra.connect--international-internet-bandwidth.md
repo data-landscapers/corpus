@@ -22,8 +22,8 @@ The African Union's Digital Transformation Strategy 2020–2030 asks every membe
 |---|---|
 | 5 Mature | 11 |
 | 4 Operating | 10 |
-| 3 Established | 22 |
-| 2 Nascent | 9 |
+| 3 Established | 23 |
+| 2 Nascent | 8 |
 | 1 Absent | 1 |
 | Unplaced | 0 |
 | No evidence | 1 |
@@ -283,6 +283,12 @@ Two independent fibre routes abroad by 2025; no cable of more than 100 Tbps is k
 
 - Orange Liberia's chairman, who is also CEO of the Cable Consortium of Liberia, said its fibre link to Cote d'Ivoire let Liberia keep 100% of its international internet traffic during a four-day ACE cable outage, the link connecting to six other undersea cables via Cote d'Ivoire ([source, 2025-05](https://www.liberianobserver.com/news/orange-liberia-celebrates-completion-of-ace-fiber-rerouting/article_7e13b2a8-da30-46a6-8b9b-68f96d819ff1.html)).
 
+### Libya: 3 Established
+
+Two ageing sea cables landing at Tripoli and Derna carried traffic in 2026; no high-capacity cable is in service.
+
+- Reuters reports that Libya relies in part on ageing submarine cables, including a connection between Tripoli and Italy and another between Derna and Crete, which O3 chairman Faisal Gergab said were respectively past its operational lifespan and destabilised ([source, 2026-12-10](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)).
+
 ### Malawi: 3 Established
 
 Two independent fibre routes abroad by 2025; no cable of more than 100 Tbps is known to carry its traffic.
@@ -357,12 +363,6 @@ One submarine cable is Guinea-Bissau's only fibre route abroad in 2024; no secon
 - Agence Ecofin reports Guinea-Bissau connected in March 2023 to its first international submarine fibre-optic cable, Africa Coast to Europe (ACE); landing station not named, international connectivity said to be confined to the coast ([source, 2023-03](https://www.agenceecofin.com/actualites-numerique/2908-131059-deploiement-de-la-fibre-optique-la-guinee-bissau-veut-apprendre-du-tchad)).
 - Digital Watch Observatory says the infrastructure linking Guinea-Bissau to the ACE submarine cable was inaugurated in March 2023 ([source, 2023-03](https://dig.watch/countries/guinea-bissau)).
 - ECOWAS says the six countries of the Amilcar Cabral project currently have only one landing station ([source, 2024-06-14](https://www.ecowas.int/4th-meeting-of-the-ecowas-ministerial-steering-committee-for-the-amilcar-cabral-submarine-telecom-cable-project/)).
-
-### Libya: 2 Nascent
-
-One fibre route abroad in service by 2025; no second route is known.
-
-- The Medusa submarine cable (8,700 km, linking Libya to Mediterranean countries) was inaugurated on 10 May 2025 at Misrata, per state holding company LPTIC as reported by Libya Herald; Libya United International Company (LUIC) signed the connection contract in November 2023 ([source, 2025-05-10](https://libyaherald.com/2025/05/medusa-submarine-cable-project-linking-libya-with-europe-inaugurated)).
 
 ### Mauritania: 2 Nascent
 

@@ -1,16 +1,17 @@
 {
- "iso3": "LBY",
- "cells": [
-  {
-   "sub_indicator": "routes",
-   "stage": "2",
-   "routes": "one",
-   "access": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBY-001",
-   "gaps": "No source found names a second international fibre route in service.",
-   "note": "Counted from the four questions by study-ladder-internationalbandwidth.py."
-  }
- ]
+  "iso3": "LBY",
+  "cells": [
+    {
+      "sub_indicator": "routes",
+      "stage": "3",
+      "routes": "independent",
+      "access": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBY-004",
+      "gaps": "No source found says a cable of more than 100 Tbps carries Libya's traffic. The Medusa cable's commercial launch is due in the second quarter of 2027.",
+      "note": "Libya relies in part on two submarine cables landing at Tripoli and Derna, so two independent routes are in service, though both are ageing. No high-capacity cable carries its traffic, so not 4.",
+      "as_at": "2026-12-11"
+    }
+  ]
 }

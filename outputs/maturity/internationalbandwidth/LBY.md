@@ -2,10 +2,10 @@
 
 ## Fibre routes to the rest of the world
 
-**One route, two, and two independent.** [The Medusa submarine cable (8,700 km, linking Libya to Mediterranean countries) was inaugurated on 10 May 2025 at Misrata](<https://libyaherald.com/2025/05/medusa-submarine-cable-project-linking-libya-with-europe-inaugurated>). [This is per state holding company LPTIC, as reported by Libya Herald](<https://libyaherald.com/2025/05/medusa-submarine-cable-project-linking-libya-with-europe-inaugurated>). [Libya United International Company (LUIC) signed the connection contract in November 2023](<https://libyaherald.com/2025/05/medusa-submarine-cable-project-linking-libya-with-europe-inaugurated>). These place one international fibre route in service. A second route in service is not stated.
+**One route, two, and two independent.** [Libya relies in part on ageing submarine cables, including one between Tripoli and Italy and another between Derna and Crete](<https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout>), Reuters reported in December 2026. The chairman of the Libyan firm O3 said the Tripoli cable was past its operating life. He said the Derna link had been destabilised by earthquakes, fishing and the 2023 flood. [O3 expects the new Medusa cable to be in commercial service in the second quarter of 2027](<https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout>).
 
-**Capacity sold to other operators.** Nothing found says other operators buy capacity on [these routes](<https://libyaherald.com/2025/05/medusa-submarine-cable-project-linking-libya-with-europe-inaugurated>), or that they run on open-access or wholesale terms. Capacity counts as sold where operators other than the owner buy it at the landing station or on the cable. It also counts as sold where the station or the cable runs on open-access or regulated wholesale terms.
+**Capacity sold to other operators.** Nothing found says other operators buy capacity on [these two cables](<https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout>), or that they run on open-access or regulated wholesale terms.
 
 ***Also on file***. None found.
 
-***Not found***. No source found names a second international fibre route in service.
+***Not found***. No source found says a high-capacity cable carries Libya's traffic, or that capacity is sold to other operators.

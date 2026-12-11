@@ -54,3 +54,5 @@ GNB,005,routes,one,removed,Stage 4c: repeats the ACE connection already held
 TCD,013,routes,one,removed,Stage 4c: repeats the route through Cameroon to the submarine cable already held
 CPV,005,routes,one,removed,"Stage 4c: an opinion column naming submarine cables in the plural does not state one route"
 NER,007,routes,independent,revalued: one,"connections through neighbours, none named, are not two routes each stated in service, as NER-005; stage 4c 2026-12-09"
+LBY,001,routes,one,removed,"Stage 4c 2026-12-11: a May 2025 inauguration ceremony; Reuters of 10 December 2026 has Medusa's commercial launch in the second quarter of 2027, so it is not yet in service"
+LBY,002,routes,one,removed,Stage 4c 2026-12-11: the same inauguration; Medusa is not yet in service
