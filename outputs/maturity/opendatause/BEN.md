@@ -8,4 +8,4 @@
 
 ***Also on file***. [Open Data change-management technical assistance project (ASSI)](<https://www.expertisefrance.fr/fr/projets/benin-open-data>). [Portail national de données ouvertes](<https://opendatatoolkit.worldbank.org/content/dam/sites/data/odk/documents/odra-benin.pdf>). [AfDB data portal (INStaD datasets)](<https://opendatatoolkit.worldbank.org/content/dam/sites/data/odk/documents/odra-benin.pdf>). [UXP Directory (Benin national data-exchange dashboard)](<https://statistiques.xroad.bj/>).
 
-***Not found***. No source found states an open licence for the budget, statistics or SDG data.
+***Not found***. No source found shows four or more public bodies publishing data for download in the last two years. None states an open licence for the budget, statistics or SDG data.

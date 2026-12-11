@@ -1,6 +1,6 @@
 # Use of open data: use of open data
 
-*As at 2026-12-11.*
+*As at 2026-11-29.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The African Union's Data Policy Framework (2022) asks states to open government 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 7 |
+| 5 Mature | 6 |
+| 4 Operating | 8 |
 | 3 Established | 5 |
 | 2 Nascent | 30 |
 | 1 Absent | 0 |
@@ -29,15 +29,6 @@ The African Union's Data Policy Framework (2022) asks states to open government 
 | No evidence | 5 |
 
 ## Countries
-
-### Benin: 5 Mature
-
-Many public bodies published data, and a government speech dataset was openly licensed in 2026; other data's licences are not known.
-
-- Kevin Degila reports that the Government of Benin's J'aime ma langue Fongbe speech data, announced as open source by the Minister of Digital Transformation and Innovation, is free to download on Hugging Face under CC BY-SA 4.0, with 342 hours available now ([source, 2026-12-02](https://www.linkedin.com/feed/update/urn:li:activity:7533886686876061697)).
-- The SIG ODD download page lists export files for 2024 data from 23 ministries and bodies, including the national statistics institute, and from 77 communes ([source, 2024](https://www.sigodd.gouv.bj/fr/download)).
-- The document says the Direction generale du Budget (Ministry of Economy and Finance) runs a public, unauthenticated open-data API at opendata.budgetbenin.bj serving budget classification data (113 aggregates, held extract 5,351 rows across seven datasets, covering 2008-2024 and some 2025); the date is the document's published date, 2026-07-25, when it was retrieved ([source, 2026-07-25](https://backdata.budgetbenin.bj/public/api/agregats)).
-- INStaD, Benin's statistics institute, runs the Open Data portal of the national statistical system, which a July 2025 workshop prepared to migrate to the SDMX 2.0 version ([source, 2025-07](https://www.instad.bj/actualites/731-diffusion-des-donnees-statistiques-au-benin-l-instad-et-la-commission-de-l-uemoa-se-donnent-la-main-pour-la-migration-vers-la-nouvelle-version-du-portail-open-data)).
 
 ### Burkina Faso: 5 Mature
 
@@ -95,6 +86,14 @@ Data from 23 ministries was on the national geoportal in 2025, and the open data
 - INSEED reports that in April 2026 a national workshop in Lome trained about thirty statistical-system staff to migrate datasets from Togo's existing Open Data Portal 1.0 to ODP 2.0, the national open data platform for INSEED and sector ministries; no dataset count or licence is stated ([source, 2026-04](https://web.archive.org/web/20260503042449/https://inseed.tg/atelier-national-de-formation-sur-la-modelisation-sdmx-et-la-mise-en-place-dune-plateforme-odp2-0-au-profit-des-points-focaux-du-togo)).
 - The article states the Geoportail centralises data from 23 ministries and more than 550 administrative units, drawn from a 2021-2022 collection under the PRISE project; the article is dated 2025-01-08 and gives no date for the figure, so that date is used ([source, 2025-01-08](https://lavoixdelanation.tg/index.php/2025/01/08/democratisation-de-lacces-aux-donnees-publiques-au-togo/)).
 - CIOMAG reports the Ministry of Digital Economy launched the geoportail.gouv.tg government geoportal on 6 May 2025 with an open-data version, geodata.gouv.tg, for the public, researchers and investors; no open licence is mentioned ([source, 2025-05-06](https://cio-mag.com/au-togo-le-ministere-de-leconomie-numerique-lance-une-plateforme-geoportail/)).
+
+### Benin: 4 Operating
+
+Several public bodies published data, and a government speech dataset was openly licensed in 2026; four recent publishers are not shown.
+
+- Kevin Degila reports that the Government of Benin's J'aime ma langue Fongbe speech data, announced as open source by the Minister of Digital Transformation and Innovation, is free to download on Hugging Face under CC BY-SA 4.0, with 342 hours available now ([source, 2026-12-02](https://www.linkedin.com/feed/update/urn:li:activity:7533886686876061697)).
+- The SIG ODD download page lists export files for 2024 data from 23 ministries and bodies, including the national statistics institute, and from 77 communes ([source, 2024](https://www.sigodd.gouv.bj/fr/download)).
+- The document says the Direction generale du Budget (Ministry of Economy and Finance) runs a public, unauthenticated open-data API at opendata.budgetbenin.bj serving budget classification data (113 aggregates, held extract 5,351 rows across seven datasets, covering 2008-2024 and some 2025); the date is the document's published date, 2026-07-25, when it was retrieved ([source, 2026-07-25](https://backdata.budgetbenin.bj/public/api/agregats)).
 
 ### Central African Republic: 4 Operating
 
