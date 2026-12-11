@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: NER
-ledger_rows: 18
+ledger_rows: 19
 not_held: 1
-record: e4410741a411
+record: f2202b8b5e74
 ---
 
 # News, Nov – Dec 2026
@@ -209,6 +209,20 @@ Chad provisionally accepted 559 km of Trans-Saharan fibre on 2 December 2026, op
 **[Cybersécurité : le Niger sollicite l’expérience du Burkina Faso pour son SOC national](https://www.wearetech.africa/fr/fils/actualites/tech/cybersecurite-le-niger-sollicite-l-experience-du-burkina-faso-pour-son-soc-national)** — wearetech.africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
 A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the communications ministry, visited Burkina Faso's information-security agency ANSSI-BF from 2 to 6 November 2026. The study mission prepares Niger's national Security Operations Centre. Niger's government created its Centre national de cybersécurité by decree in October 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National strategy for protecting critical digital infrastructure 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recrutement d’un cabinet chargé de l’élaboration de la stratégie nationale de la protection des infrastructures critiques numériques 2027-2031](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00486329)** — World Bank (ANSI / PVI), 8 December 2026
+
+Firm sought for 2027-2031 strategy, action plan and draft ordinance; World Bank credit 6688-NE; bids close 23 Dec 2026.
 
 </div>
 
