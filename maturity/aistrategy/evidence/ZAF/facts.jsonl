@@ -84,3 +84,5 @@
 {"n": 255, "slug": "2026-12-08-xgl-unu-ai-governance-ladder", "facts": [], "systems": [], "note": "Mentions only the African Union's Continental AI Strategy, nothing on a South African strategy."}
 {"n": 256, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "No fact: nothing in the document states a national AI strategy standing.", "claims": {"unegov-256b73a3b9": "nothing: held as ZAF-016"}}
 {"n": 260, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No national AI strategy stated for this country."}
+{"n": 262, "slug": "2026-12-10-ai-spots-ai-in-financial-regulators-ai-discussion-paper", "facts": [], "systems": [], "note": "A National AI Policy Framework is mentioned in passing, with no statement of its drafting, adoption or implementation."}
+{"n": 263, "slug": "2026-12-09-zaf-su-presidency-google-policy-compass-students-think-innovation", "facts": [], "systems": [], "note": "The President's 20 November call for a national AI action plan within 90 days is an intention; no drafting or task force is stated."}

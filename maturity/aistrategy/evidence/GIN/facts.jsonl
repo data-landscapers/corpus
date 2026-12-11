@@ -18,3 +18,5 @@
 {"n": 60, "slug": "2026-11-16-gin-guinea-introduces-restrictions-on-ai-use-in-election-media-coverage", "facts": [], "systems": [{"system": "HAC Decision N° 046/HAC/P/2026", "country_label": "Guinea", "class": "other", "platform": "", "owner": "Haute Autorité de la Communication", "tiers": ""}], "note": "Document covers a media regulator's election rule on AI use, not a national AI strategy."}
 {"n": 61, "slug": "2026-02-12-gin-improving-tb-detection-in-guinea-how-chrs-macenta-uses-ai-to-strengthe", "facts": [], "systems": [], "note": "No government AI strategy mentioned; only a hospital's use of CAD4TB."}
 {"n": 63, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "A database's no is not a fact.", "claims": {"unegov-f9b58df65e": "nothing: a database's no"}}
+{"n": 64, "slug": "2026-11-27-gin-yewtin-est-en-ligne", "facts": [], "systems": [], "note": "No government AI strategy or policy is mentioned."}
+{"n": 65, "slug": "2026-07-09-gin-den-ai-soussou-tts-in-preparation-pular-models-published", "facts": [], "systems": [], "note": "No national AI strategy is mentioned."}
