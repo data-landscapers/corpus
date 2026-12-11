@@ -85,6 +85,7 @@ EGY,Unified payroll tax system,Egypt,taxsystem,ETA website,Egyptian Tax Authorit
 EGY,Egyptian Tax Authority e-filing system,Egypt,taxsystem,,Egyptian Tax Authority,,2020-08-01-egy-enterprise-eta-e-filing-second-phase-1q2021
 EGY,ITMAS,Egypt,taxsystem,,ETA,,2025-12-18-worldbank-govtech-dataset-dec2025
 EGY,Real-estate tax mobile app and website,EGY,taxsystem,mobile app and website,Real Estate Tax Authority,,2026-12-09-egy-youm7-mof-4-million-property-units-registered-online
+EGY,Real estate tax mobile app and Real Estate Tax Authority website,EGY,taxsystem,mobile app and web,Ministry of Finance / Real Estate Tax Authority,national,2026-12-09-egy-mof-property-tax-app-4m-units
 ERI,ERITAS,Eritrea,other,,Inland Revenue Department,,2019-05-01-eri-afdb-estap-tax-administration-appraisal
 ERI,EriTAS,Eritrea,taxsystem,COTS,Ministry of Finance,,2025-05-19-eri-implementation-progress-and-results-report-strengthening-tax-administr
 ETH,Integrated Tax Administration System (ITAS),ETH,taxsystem,,Ministry of Revenue,,2026-10-08-eth-getchereta-mor-itas-chief-architect-reoi
@@ -205,6 +206,7 @@ NAM,Integrated Tax Administration System,Namibia,taxsystem,,Namibia Revenue Agen
 NAM,Integrated Tax Administration System (ITAS),Namibia,other,CSS-CA Technology,Ministry of Finance,,2026-04-14-nam-namibia-wallows-in-digital-sovereignty-illusion
 NAM,ITAS - Integrated Tax Administration System,Namibia,taxsystem,,Namibia Revenue Agency,,2025-12-18-worldbank-govtech-dataset-dec2025
 NAM,ITAS,Namibia,other,,Namibia Revenue Agency,,2026-04-23-nam-namra-registers-over-1-million-taxpayers
+NAM,Integrated Tax Administration System (ITAS),ITAS,other,,Namibia Revenue Agency (NamRA),,2026-12-09-nam-gipf-namra-data-interface-mou
 NER,e-SECeF,NER,other,online certified e-invoicing platform,Direction Generale des Impots,,2024-02-15-ner-lesahel-e-secef-sensibilisation-dgi
 NER,e-SISIC,e-SISIC,taxsystem,,Direction Generale des Impots,,2021-06-14-ner-finances-lancement-e-sisic
 NER,AFP,Niger,,professional tax application,Direction Générale des Impôts,,2025-12-18-worldbank-govtech-dataset-dec2025
