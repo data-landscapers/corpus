@@ -117,6 +117,9 @@ NGA,Device Management System (DMS),Device Management System,other,,Nigerian Comm
 NGA,Device Management System (DMS),Device Management System,other,,Nigerian Communications Commission,national,2026-09-09-vanguard-ncc-device-management-system-user-data-privacy
 NGA,Central Equipment Identity Register (CEIR),Central Equipment Identity Register,other,,Nigerian Communications Commission,national,2026-09-09-vanguard-ncc-device-management-system-user-data-privacy
 NGA,NDIAF Assurance Certification,NDIAF Assurance Certification,other,Digital Regulatory Platform (DRP),NITDA,"certified providers (integrated digital infrastructure, cloud infrastructure, cloud service, service integration); public institutions as users",2026-08-04-nitda-national-digital-infrastructure-assurance-framework-2026
+NGA,Nigerian Design System,Nigerian Design System (NDS),other,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-07-nga-nigerian-design-system-launch
+NGA,National Teacher Digital Competency Framework,national standards for teachers' digital competencies,other,,,,2026-12-08-nga-world-bank-mastercard-fdn-digital-skills-future-workforce
+NGA,NCC Device Checker,Device Checker,other,,Nigerian Communications Commission,,2026-12-09-nga-ncc-device-checker-fake-imeis
 RWA,Rwanda Standards Board (RSB),RSB,body,,Government of Rwanda,,2026-03-06-rsb-mutual-recognition-arrangements-aconoq-saz-2026
 RWA,Rwanda Standards Board (RSB),RSB,body,,Government of Rwanda,,2026-09-03-zabs-rsb-technical-cooperation-agreement
 RWA,Rwanda Standards Board (RSB),RSB,body,,Government of Rwanda,,2024-01-01-koica-rwa-sisic-standardisation-ict-2024-strengthening-rwanda-industrial-standardisation-ict-capacity
@@ -146,6 +149,7 @@ SWZ,Eswatini Standards Authority,Eswatini Standards Authority (SWASA/ESWASA),bod
 SWZ,Eswatini Standards Authority,Eswatini,body,,,,2026-11-02-swz-eswatini-standards-authority-and-aice-africa-launch-ai-safety-and-standards
 SWZ,Ingelo Local Certification Scheme,Eswatini,other,,Eswatini Standards Authority,,2025-05-28-swz-from-opportunity-to-impact
 SWZ,Eswatini Standards Authority (ESWASA),Eswatini,body,,,,2026-07-16-swz-every-household-set-to-get-recognised-address-as-eswatini-rolls-out-na
+SWZ,Eswatini Standards Authority (ESWASA),Eswatini,body,,,,2026-12-09-swz-eswatini-seeks-bigger-role-in-global-innovation
 SYC,Seychelles Bureau of Standards,Seychelles Bureau of Standards,body,,Government of Seychelles,,2025-09-29-gazette-64-sbs-board-appointment
 SYC,Seychelles Bureau of Standards,Seychelles Bureau of Standards,body,,Government of Seychelles,,2025-09-15-sadcas-seychelles-mass-calibration-accreditation
 SYC,Seychelles Bureau of Standards,Seychelles Bureau of Standards,body,,Government of Seychelles,,2014-03-31-seychelles-bureau-of-standards-act-2014
@@ -165,6 +169,7 @@ TUN,"DataXion datacenter certifications (ISO 27001:22, PCI DSS v4.0, Uptime Tier
 TUN,INNORPI,Institut National de la Normalisation et de la Propriete Industrielle,body,,,,2025-12-18-lncsm-libya-tunisia-mutual-recognition-task-force-20th-meeting
 TUN,INNORPI,Institut National de la Normalisation et de la Propriete Industrielle,body,,,,2026-05-25-tunisie-innorpi-officiel-normalisation-441
 TUN,n-Cloud certification,Tunisia,other,,,,2026-04-01-tun-le-premier-cloud-gpu-nvidia-l40s-en-tunisie-dedie-a-l-ia
+TUN,INNORPI,Tunisia,body,,Ministry of Industry,,2026-12-01-tunisia-egypt-electronic-link-conformity-certificates-exchange
 TZA,Tanzania Bureau of Standards,TBS,body,,Tanzania Bureau of Standards,,2025-10-01-tbs-compulsory-standards-list-october-2025
 TZA,Tanzania Bureau of Standards,TBS,body,,Tanzania Bureau of Standards,,2026-10-09-tza-dailynews-tcra-digital-inclusion-pwds-assistive-tech
 TZA,Tanzania Bureau of Standards,Tanzania,body,,"Ministry of Investment, Industry and Trade",,2025-02-14-tza-tbs-draft-standards-stakeholder-comments
@@ -175,6 +180,7 @@ UGA,Uganda National Bureau of Standards,UNBS,body,,"Ministry of Trade, Industry 
 UGA,CIMS (Certification Information Management System),CIMS,other,,UNBS,national,2025-09-01-unbs-annual-report-fy2024-25
 UGA,LIMS (Laboratory Information Management System),LIMS,other,,UNBS,national,2025-09-01-unbs-annual-report-fy2024-25
 UGA,UNBS E-Portal,E-Portal,other,,UNBS,national,2025-09-01-unbs-annual-report-fy2024-25
+UGA,ISO/IEC 27001:2022 certification of the Insurance Training College,ISO/IEC 27001:2022,other,,Insurance Training College,,2026-12-08-uga-ugandas-itc-becomes-first-training-college-in-africa-to-attain-iso-iec-2700
 ZAF,South African Bureau of Standards,SABS,body,,"South African Bureau of Standards (Board acting under the Standards Act, 2008)",national,2026-04-17-sabs-standards-matters-gazette-54520
 ZMB,Zambia Bureau of Standards (ZABS),Zambia Bureau of Standards,body,,"Government of Zambia (Ministry of Commerce, Trade and Industry named as the technical-regulations ministry)",national,2026-09-03-zabs-rsb-technical-cooperation-agreement
 ZMB,Zambia Bureau of Standards (ZABS),Zambia Bureau of Standards,body,,ZABS,national,2026-08-29-zabs-standards-development
