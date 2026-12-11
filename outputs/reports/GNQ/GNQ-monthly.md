@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: GNQ
-ledger_rows: 20
+ledger_rows: 21
 not_held: 6
-record: 988c5210de6c
+record: 2c6fcb4dec27
 ---
 
 # News, Nov – Dec 2026
@@ -351,6 +351,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[El Primer Ministro recibe al Grupo Shimco, interesado en impulsar proyectos de inversión sanitaria](https://www.guineaecuatorialpress.com/noticias/el_primer_ministro_recibe_al_grupo_shimco_interesado_en_impulsar_proyectos_de_inversion_sanitaria)** — Oficina de Información y Prensa de Guinea Ecuatorial, 8 December 2026
 
 Russia's Grupo Shimco proposed a central road-traffic control system, with cameras and traffic lights on one platform, to Equatorial Guinea's prime minister. It offered to finance the first phase itself and also proposed digitised regulation of the entertainment industry for tax compliance. No agreement has been reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated fiscal system proposal (Afitech)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[El Primer Ministro recibe a Afitech para examinar un proyecto de modernización fiscal y transformación digital de la Administración](https://www.guineaecuatorialpress.com/noticias/el_primer_ministro_recibe_a_afitech_para_examinar_un_proyecto_de_modernizacion_fiscal_y_transformacion_digital_de_la_administracion)** — Oficina de Información y Prensa de Guinea Ecuatorial, 10 December 2026
+
+Afitech pitches integrated fiscal system linking finance, civil service, public works and treasury.
 
 </div>
 
