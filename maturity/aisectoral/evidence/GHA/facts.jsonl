@@ -161,3 +161,8 @@
 {"n": 592, "slug": "2026-12-09-google-accra-ai-community-centre-first-year", "facts": [], "systems": [], "note": "No public body using an AI tool is stated."}
 {"n": 593, "slug": "2026-12-08-gha-smart-classroom-block-navasco", "facts": [], "systems": [], "note": "Planned AI laboratories in senior high schools are for learning; no AI tool in a public body's sector work."}
 {"n": 594, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
+{"n": 598, "slug": "2026-12-10-gha-experience-ai-launch-gikace", "facts": [], "systems": [{"system": "Experience AI", "country_label": "Ghana", "class": "other", "platform": "", "owner": "Raspberry Pi Foundation; Google DeepMind; STEMAIDE Africa", "tiers": ""}], "note": "A programme teaching AI to teachers and learners, not an AI tool working inside a public sector system."}
+{"n": 599, "slug": "2026-12-10-gha-gsa-digital-conformity-assessment-platform", "facts": [], "systems": [], "note": "No AI tool in a public sector system is described."}
+{"n": 600, "slug": "2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day", "facts": [], "systems": [], "note": "No public body's AI tool stated."}
+{"n": 601, "slug": "2026-07-24-gha-university-of-ghana-upgrades-computing-facility-to-boost-climate-resea", "facts": [], "systems": [], "note": "No AI tool in a public sector system is stated, only research computing."}
+{"n": 602, "slug": "2026-12-09-xaf-africas-ai-revolution-deepens-digital-divide-among-young-people-survey", "facts": [], "systems": [], "note": "No AI tool in a public sector system stated."}
