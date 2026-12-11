@@ -135,6 +135,9 @@ BWA,BotswanaPost mobile money,Botswana,retail,,BotswanaPost,,2025-03-13-mobile-m
 BWA,Absa MobiTap,Botswana,other,,Absa Bank Botswana,,2026-08-09-botswana-absa-taxi-cashless-payment-financing
 BWA,Mukuru Wallet,Botswana,retail,Mukuru,Mukuru,,2026-11-26-bwa-mukuru-partners-paypal-to-enable-direct-withdrawals-to-wallets-in-botswana
 BWA,National Retail Payment Switch (NRPS),Botswana,retail,,,,2026-12-07-bwa-interoperability-instant-payments-bank-of-botswana
+BWA,Smega,BWA,retail,mobile money,Botswana Telecommunications Corporation,,2026-12-10-bwa-btc-interim-results-dividend-suspended
+BWA,Smega,BWA,retail,mobile money,Botswana Telecommunications Corporation,,2026-12-10-bwa-btc-peschel-mobile-number-portability
+BWA,National Retail Payments Switch,Botswana,retail,,,,2026-12-09-bwa-bank-of-botswana-payments-switch-revenue-digitalisation
 CAF,Telecel Money,Central African Republic,retail,,Telecel Centrafrique,,2026-08-07-central-african-republic-telecel-enerca-digitise-electricity-bill-payment
 CAF,Orange mobile money,Central African Republic,retail,,Orange,,2026-07-28-car-batangafo-month-without-orange-network
 CAF,Orange Money,CAF,retail,,Orange Centrafrique,,2026-07-03-orange-webb-fontaine-paiement-redevance-dpi
@@ -569,6 +572,7 @@ GIN,Switch National Monetique et Digital (GuiM),Guinea,retail,national switch,BC
 GIN,Switch National Monétique et Digital,Guinea,retail,,Guinéenne de Monétique (GuiM) / BCRG,,2025-01-01-gin-la-banque-centrale-de-la-republique-de-guinee-lance-le-switch-monetiqu
 GIN,Switch National Monétique et Digital,Guinée,retail,national switch,Guinéenne de Monétique (GuiM) with BCRG,,2025-01-13-gin-communique-de-presse-lancement-du-switch-national-monetique-et-digital
 GIN,NimbaPay,Guinea,retail,Mojaloop,La Guineenne de Monetique,,2026-11-30-nimbapay-guinea-instant-payment-mojaloop
+GIN,Orange Money,GIN,retail,mobile money,,,2026-12-09-gin-police-contraventions-orange-money-tresor
 GMB,BANTABA 2.0,The Gambia,retail,Mojaloop,Gamswitch,,"2025-12-15 Gambia launches BANTABA 2.0, first real-time interoperable payment system"
 GMB,Wave,Gambia,retail,,Wave Gambia,,2025-06-20-wave-gambia-gtsc-digital-payment-partnership-thepoint
 GMB,Gamswitch,Gambia,retail,"RTGS, ACH",Central Bank of The Gambia,,2024-10-01-dpi-map-gambia-country-profile
@@ -670,6 +674,7 @@ KEN,mobile money,Kenya,retail,,,,2026-12-08-ken-mt-kenya-ai-infrastructure-hub-o
 KEN,M-Pesa,Kenya,retail,M-Pesa,Safaricom,,2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026
 KEN,M-Pesa,Kenya,retail,M-Pesa,Safaricom,,2026-12-07-ken-safaricom-mpesa-credit-payments-strategy
 KEN,Pesalink,Kenya,other,,,,2026-12-07-xaf-opinion-afcfta-digital-trade-failed-payment-redress
+KEN,M-Pesa,Kenya,retail,,,,2026-12-10-ken-kisero-revenue-assurance-system-surveillance-opinion
 LBR,Inclusive Instant Payment System,Liberia,retail,instant payment,Central Bank of Liberia,Lonestar MTN Mobile Money; Orange Money Liberia,2026-10-01-liberian-observer-liberia-instant-payment-system-5-3m-transactions
 LBR,Inclusive Instant Payment System (IIPS),Liberia,retail,Mojaloop,Central Bank of Liberia,,2026-09-26-lbr-finance-minister-washington-diaspora-payments
 LBR,National Electronic Payment Switch,Liberia,retail,,Government of Liberia,planned,2026-09-26-lbr-finance-minister-washington-diaspora-payments
@@ -698,6 +703,7 @@ LBR,Pay-Na-Na (Inclusive Instant Payment System),Liberia,retail,Mojaloop,Central
 LBR,Vita Money,Liberia,retail,mobile money,Vita Business Line Incorporated,,2026-06-17-lbr-lta-licenses-liberian-owned-firm-to-launch-mobile-money-services-pavin
 LBR,National Switch,Liberia,other,,,,2026-12-07-lbr-freeport-congestion-customs-digital-payments
 LBR,Pay Na-Na,national instant payment system (pilot launch about a year earlier),other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
+LBR,National Transit Authority cashless transit cards,LBR,other,transit card,National Transit Authority,,2026-12-08-lbr-nta-cashless-transit-cards
 LBY,OnePay - Mini Pay,Libya,retail,Masrafi Plus app,Jumhouria Bank,,2026-01-15-jumhuria-first-petrol-station-epayment-libyaherald
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-lby-cbl-governor-banks-moamalat-liquidity-epayment
@@ -970,6 +976,8 @@ NER,Bank2Wallet,Niger,retail,MyBOA to AMANA account,BOA-NIGER and AMANA Transfer
 NER,Post eMoney,Niger,retail,NIGER POSTE branch network,NIGER POSTE,,2026-09-22-ner-post-emoney-niger-poste-simplifie-vos-paiements-au-quotidien
 NER,Airtel Money Niger,Niger,retail,,Airtel Money Niger,,2026-06-29-ner-listes-des-etablissements-agrees-de-l-umoa-niger
 NER,CCP Mobile,Niger,retail,mobile app aggregator,Niger Poste,,2023-12-23-ner-ccp-mobile-une-plateforme-de-transactions-financieres-mise-au-point-pa
+NER,Airtel Money,Niger,retail,,,,2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di
+NER,Airtel Money,Airtel Money,retail,,,,2026-09-07-ner-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-t
 NGA,National Payment Stack,NGA,retail,ISO 20022 payment rail,NIBSS,"banks, microfinance banks, fintechs, mobile money operators, PSPs",2026-09-30-nibss-national-payment-stack-hits-100m-transactions
 NGA,Nigeria Instant Payments (NIP),Nigeria,retail,instant payment system,NIBSS,,2025-12-23-siips-nigeria-instant-payments-2tn
 NGA,SmartCash Nigeria,Nigeria,retail,,Airtel Networks Limited,,2026-10-06-techcabal-airtel-money-ipo-nigeria-smartcash
@@ -1065,6 +1073,7 @@ SDN,NIPS,Sudan,retail,ISO 20022,Central Bank of Sudan,,2026-11-23-sdn-nips-sudan
 SDN,National Instant Payment System (NIPS),Sudan,retail,,Central Bank of Sudan,,2026-11-23-sdn-sudan-central-bank-plans-national-instant-payment-platform-to-curb-cash-
 SDN,National Instant Payment System (NIPS),Sudan,retail,,Central Bank of Sudan,,2026-11-28-sdn-nips-a-new-payments-infrastructure-and-a-test-of-sudan-s-digital-trans
 SDN,Cashi,Sudan,retail,mobile wallet (MyCashi),Cashi,,2026-10-06-sdn-understanding-ebs-how-it-powers-wallet-top-ups-for-cashi-users-in-suda
+SDN,Bankak,SDN,other,Android and iPhone app,Bank of Khartoum,,2026-12-10-sdn-sudanexpress-com-bankak-app-new-update-features
 SEN,PI-SPI,Senegal,retail,instant payment,BCEAO,banks; e-money institutions; payment institutions,2026-10-01-sen-agenceecofin-wave-rejoint-pi-spi
 SEN,Wave,Senegal,retail,mobile money,Wave Digital Finance,,2026-10-01-sen-agenceecofin-wave-rejoint-pi-spi
 SEN,Orange Money,Senegal,retail,mobile,Orange Finances Mobiles Sénégal,,2024-09-30-bceao-liste-emetteurs-monnaie-electronique-umoa
@@ -1158,6 +1167,7 @@ SOM,EVC Plus,Somalia,retail,mobile money,Hormuud Telecom,,2026-05-15-som-soomaal
 SOM,mobile money,Somalia,retail,,,,2026-12-02-som-somali-banks-handle-2-4bn-as-mobile-money-hits-13bn-conference-hears
 SOM,mobile money,Somalia,retail,,six licensed providers,,2026-03-10-som-mobile-money-service-providers-play-an-important-role-in-facilitating
 SOM,Somalia Instant Payment System (SIPS),Somalia,retail,SIPS,Somali Payment Switch (Central Bank of Somalia and commercial banks),,2025-05-11-som-revolutionizing-financial-transactions-an-exclusive-interview-with-the
+SOM,Somalia Instant Payment System,SIPS,retail,,Central Bank of Somalia,,2025-04-02-som-somalia-capacity-advancement-livelihoods-and-entrepreneurship-through
 SSD,Sarafa,South Sudan,other,iOS app,Sarafa,,2026-03-30-sarafa-is-now-live-on-the-app-store
 SSD,National Payment System,South Sudan,other,,Bank of South Sudan,,2026-08-26-uk-south-sudan-fintech-cooperation-itweb
 SSD,MTN MoMo,South Sudan,retail,mobile money,MTN,,2026-08-24-mtn-momo-south-sudan-digital-finance-skills
@@ -1457,3 +1467,4 @@ ZWE,Smile Pay,Zimbabwe,retail,payment gateway,ZB Bank,,2025-05-15-zwe-zb-bank-un
 ZWE,EcoCash,Zimbabwe,retail,,Econet Wireless Zimbabwe,,2024-11-18-zwe-mtn-momo-and-ecocash-team-up-to-offer-effortless-direct-cash-transfers
 ZWE,EcoCash,Zimbabwe,retail,mobile money,EcoCash,,2024-11-12-zwe-ecocash-is-now-integrated-with-all-banks-in-zimbabwe-it-s-a-bank-to-wa
 ZWE,EcoCash,ZWE,retail,mobile money,Econet Wireless,,2026-12-09-zwe-zanu-pf-threatens-action-against-econet
+ZWE,EcoCash,Zimbabwe,retail,mobile money,Econet,,2026-12-10-zwe-econet-dominance-draws-political-scrutiny
