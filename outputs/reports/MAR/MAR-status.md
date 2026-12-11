@@ -1,6 +1,6 @@
 ---
 title: Morocco: status report
-compiled: 2026-12-10
+compiled: 2026-12-11
 place: MAR
 region: XNA
 built_by: STATUS-INIT
@@ -98,7 +98,7 @@ The next external window is [the World Bank's US$250 million programme, approved
 [In June 2026 the ministry signed the JAZARI-ROOT memorandum with Orange Morocco at the GenZ AI Summit](https://techafricanews.com/2026/06/05/morocco-signs-ai-partnership-with-orange-morocco-to-advance-digital-transformation/). [On 17 July 2026 it signed a memorandum with Capgemini Maroc on AI skills in administrations, universities and research centres](https://www.wearetech.africa/fr/fils/actualites/tech/intelligence-artificielle-le-maroc-renforce-son-ecosysteme-avec-lappui-de-capgemini). [In September 2025 it agreed with the data-protection authority CNDP to build a national responsible-AI platform on Moroccan language models](https://en.hespress.com/120542-morocco-signs-deal-to-develop-responsible-ai-platform.html). [In May 2026 Morocco signed a statement of intent with Ghana](https://techafricanews.com/2026/05/11/morocco-and-ghana-sign-statement-of-intent-to-advance-digital-transformation-and-public-sector-reform/), and [in April 2026 an agreement with Gabon on digital skills](https://techafricanews.com/2026/04/13/new-morocco-and-gabon-agreement-focuses-on-digital-skills-and-capacity-building/). [In April 2025 Vodafone Business and Maroc Telecom signed a memorandum on joint enterprise digital services](https://itweb.africa/article/vodafone-maroc-telecom-sign-digital-services-deal/P3gQ2qGAn5W7nRD1). [In April 2026 Orange Maroc renewed its partnership with Ericsson](https://techafricanews.com/2026/04/08/orange-maroc-and-ericsson-strengthen-collaboration-on-africas-digital-transformation/).
 
 <!-- derived -->
-The Nexus memorandum is the largest single digital commitment on record for Morocco of any kind, public or private (2026). Across the 83 non-state commitments on record the instruments are mixed: six World Bank loans, 72 grants, one memorandum carrying private investment, one technical-assistance measure, one equity stake and two operations whose instrument is not stated (December 2026).
+The Nexus memorandum is the largest single digital commitment on record for Morocco of any kind, public or private (2026). Across the 82 non-state commitments on record the instruments are mixed: six World Bank loans, 72 grants, one memorandum carrying private investment, one technical-assistance measure, one equity stake and one World Bank operation whose instrument is not stated (December 2026).
 
 ### New investments
 <!-- finance.new -->
@@ -110,7 +110,7 @@ The Nexus memorandum is the largest single digital commitment on record for Moro
 [In February 2026 the African Development Bank's merchant-payments grant of XDR 370,023.73 was at pipeline stage](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-MA-H00-032). [It funds an acquisition fund for electronic-payment acceptance, aimed at women merchants and at reducing cash](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-MA-H00-032). [Its InsurTech, Inclusion and Innovation grant of XDR 371,714.70 (USD 510,000) carries USD 170,000 of counterpart funding from the supervisor ACAPS](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-MA-H00-029). [That programme was launched with ACAPS in September 2026, to run until early 2027](https://canal212.ma/en/insurtech-maroc-bad-insurtech-bad-appuie-programme-moderniser-assurance-maroc/).
 
 <!-- derived -->
-Eighty-three distinct non-state digital commitments to Morocco are on record, starting between 2015 and 2026 on windows running to 2028, from 31 financiers (December 2026). The World Bank leads on public money, with eight of the 83 and about US$1.6 billion; the Korea International Cooperation Agency leads on count, with 21 small grants (December 2026). Training and skills takes the most commitments, 21 of the 83, thirteen of them Korean grants; digital payments and fintech takes eight, four of them the World Bank's inclusion policy loans (December 2026).
+Eighty-two distinct non-state digital commitments to Morocco are on record, starting between 2015 and 2026 on windows running to 2028, from 31 financiers (December 2026). The World Bank leads on public money, with seven of the 82 and about US$1.6 billion; the Korea International Cooperation Agency leads on count, with 21 small grants (December 2026). Training and skills takes the most commitments, 21 of the 82, thirteen of them Korean grants; digital payments and fintech takes eight, four of them the World Bank's inclusion policy loans (December 2026).
 
 ## ICT Infrastructure
 
