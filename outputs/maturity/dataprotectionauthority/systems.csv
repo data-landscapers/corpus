@@ -307,6 +307,7 @@ MAR,CNDP,Morocco,authority,,Commission Nationale de Controle de la Protection de
 MAR,CNDP,Maroc,authority,,,,2026-11-14-fnh-maroc-intelligence-artificielle-jusqu-ou
 MAR,CNDP,Commission nationale de contrôle de la protection des données à caractère personnel,authority,,,,2026-01-20-mar-la-cnpd-du-cap-vert-et-la-cndp-maroc-signent-une-convention-dadhesion
 MAR,National Commission for the Control of Personal Data Protection (CNDP),MAR,authority,,,,2026-12-06-mar-hespress-algorithm-power-digital-sovereignty-opinion
+MAR,CNDP,Commission Nationale de contrôle de la protection des Données à caractère Personnel,authority,,,,2026-12-08-mar-cndp-dashcam-deliberation-788bis
 MDG,Loi n° 2014-038 sur la protection des données à caractère personnel,Loi n° 2014-038,other,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2026-03-27-ugd-rapport-annuel-confidentialite-protection-donnees
 MDG,Commission Malagasy de l'Informatique et des Libertés (CMIL),CMIL,authority,,,,2025-08-06-cmil-operationalisation
@@ -490,6 +491,7 @@ NGA,Nigeria Data Protection Commission (NDPC),Nigeria,authority,,,,2026-11-30-ng
 NGA,NDPC,Nigeria,authority,,,,2026-12-01-nigeria-data-protection-commission-holds-regulatory-sandbox-workshop-t
 NGA,Nigeria Data Protection Commission (NDPC),Nigeria Data Protection Commission,authority,,Government of Nigeria,,2026-12-01-ndpc-warns-against-biometric-data-exposure
 NGA,Nigeria Data Protection Commission (NDPC),Nigeria,other,,,,2026-12-02-nga-voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on
+NGA,Nigeria Data Protection Commission,NGA,other,,,,2026-12-10-nga-tgov-brief-national-ai-observatory
 RWA,Data Protection Act,Data Protection Act (introduced 15 October 2021),other,,,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,authority,,NCSA,,2026-01-26-year-of-accountability-data-controllers-newtimes
 RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,authority,,,,2025-07-25-rwa-cloud-storage-under-rwanda-s-data-protection-law-what-you-need-to-know
@@ -589,6 +591,7 @@ TGO,IPDCP,Personal Data Protection Authority,authority,,State of Togo,,2026-09-2
 TGO,IPDCP,Togo,authority,,,,2026-10-20-tgo-mdias-et-protection-des-donnes-personnelles-lipdcp-et-la-harc-renforce
 TGO,Instance de protection des donnees a caractere personnel (IPDCP),Togo,authority,,state,,2026-10-29-tgo-journee-nationale-de-la-protection-des-donnees-personnelles-le-togo-mi
 TGO,IPDCP,Togo,authority,,,,2025-07-01-tgo-communique-lancement-du-processus-de-declaration-des-dispositifs-de-vi
+TGO,IPDCP,Togo,authority,,,,2026-11-10-tgo-politique-de-protection-des-donnees
 TUN,Instance nationale de protection des données personnelles (INPDP),Instance nationale de protection des données personnelles,authority,,State (supervisory authority under organic law 63 of 2004),national,2026-10-04-tun-businessnews-forum-chawki-gaddes-donnees-personnelles-mineurs
 TUN,Registre de l'identifiant unique citoyen,Registre de l'identifiant unique citoyen,other,,"Ministry of Local Affairs, management unit; Centre national de l'informatique for technical tasks","central, regional and local administrations, public enterprises, local authorities, independent bodies, judicial bodies, private bodies running a public service",2020-05-15-tunisie-decret-2020-312-identifiant-unique-citoyen
 TUN,National Authority for the Protection of Personal Data (INPDP),Tunisia,authority,,,,2026-10-07-tun-gdpr-tunisian-law-and-ai-obligations-in-2026
@@ -629,6 +632,7 @@ UGA,Personal Data Protection Office (PDPO),Uganda,authority,,state,,2026-10-29-u
 UGA,Personal Data Protection Office,Personal Data Protection Office,authority,,NITA-U,,2026-11-04-uga-minister-gives-colleague-ultimatum-on-ubos-chief-s-conduct
 UGA,Personal Data Protection Office,Personal Data Protection Office (PDPO),authority,,,,2026-11-26-uga-eight-government-agencies-fail-data-protection-audit
 UGA,Personal Data Protection Office,Uganda,authority,,Government of Uganda,,2026-11-26-uga-eight-government-institutions-fail-data-protection-audit
+UGA,Personal Data Protection Office,Uganda,authority,,,,2025-06-26-uga-over-450-000-share-identical-names-birthdates-says-nira
 ZAF,Protection of Personal Information Act (POPIA),POPIA,other,,Information Regulator (enforcer),,2026-09-17-itweb-co-za-inforeg-ai-regulatory-complexities
 ZAF,Information Regulator,InfoReg,authority,,Information Regulator,,2026-09-17-itweb-co-za-inforeg-ai-regulatory-complexities
 ZAF,Promotion of Access to Information Act (PAIA),PAIA,other,,Information Regulator (enforcer),,2026-09-17-itweb-co-za-inforeg-ai-regulatory-complexities
@@ -677,6 +681,7 @@ ZAF,Information Regulator,South Africa,authority,,,,2026-12-07-nam-africas-healt
 ZAF,Information Regulator,South Africa,authority,,,,2026-12-07-zaf-south-africa-threat-level-high
 ZAF,Information Regulator,South Africa,authority,,,,2026-12-09-zaf-information-regulator-data-breach-spike-statement
 ZAF,Information Regulator,South Africa,authority,,Information Regulator,,2026-12-09-inforeg-ai-threats-data-leaks
+ZAF,Information Regulator,ZAF,authority,,,,2026-12-08-zaf-national-assembly-recommends-advocate-lebogang-stroom-to-chair-information
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-compliance-system
 ZMB,Data Protection Act No. 3 of 2021,Data Protection Act No. 3 of 2021,other,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
 ZMB,Data Protection Commission of Zambia,Data Protection Commission (DPC),authority,,,,2026-08-10-zambia-dzap-data-protection-guidelines-consultancy
