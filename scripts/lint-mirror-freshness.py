@@ -60,7 +60,7 @@ RUN_LOG = os.path.join(ROOT, "corpus-manage", "corpus-log.md")
 MIRROR_RE = re.compile(r"^-\s+\*\*(\d{4}-\d{2}-\d{2} \d{2}:\d{2})\*\*\s*-\s*(\S+)\s*-\s*(.*)$")
 # `2026-09-17 12:50 · **RENDER** · ...`, and the plain lower-case form lines carried
 # before 2026-09-17 — the job is matched with or without the stars, in either case.
-RUN_RE = re.compile(r"^(\d{4}-\d{2}-\d{2} \d{2}:\d{2})(?: \([^)]*\))?(?: \[[^\]]*\])?\s+·\s+(?:\*\*)?(\w[\w-]*)(?:\*\*)?\s+·")
+RUN_RE = re.compile(r"^(?:\([^)]*\) )?(\d{4}-\d{2}-\d{2} \d{2}:\d{2})(?: \([^)]*\))?(?: \[[^\]]*\])?\s+·\s+(?:\*\*)?(\w[\w-]*)(?:\*\*)?\s+·")
 
 DEFAULT_MAX_AGE_HOURS = 72
 

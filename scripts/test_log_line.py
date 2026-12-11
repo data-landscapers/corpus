@@ -16,6 +16,7 @@ from __future__ import annotations
 import datetime as dt
 import importlib.util
 import io
+import re
 import sys
 import tempfile
 from contextlib import redirect_stdout
@@ -71,7 +72,12 @@ def entry(lines: list[str], stamp: str) -> str:
     """The line carrying `stamp`. Back-dated entries no longer land at the top: the
     insert keeps the file newest-first, so a case using `--at` has to name what it
     wrote rather than assume position 0."""
-    return next(l for l in lines if l.startswith(stamp))
+    return next(l for l in lines if bare(l).startswith(stamp))
+
+
+def bare(line: str) -> str:
+    """The line without its leading `(12%) ` usage, which leads since 2026-12-11."""
+    return re.sub(r"^\([^)]*\) ", "", line)
 
 
 def stamped(minutes_ago: int) -> str:
@@ -178,7 +184,7 @@ with tempfile.TemporaryDirectory() as td:
     rc, out, lines = run(tmp, ["build", "x - ok", "--at", stamped(-180)])
     check("a forward --at exits 1", rc, 1)
     check("and says why", "ahead of the clock" in out, True)
-    check("nothing was written", any(l.startswith("2026-08-27") for l in lines), False)
+    check("nothing was written", any(bare(l).startswith("2026-08-27") for l in lines), False)
     rc, out, _ = run(tmp, ["--start", "build", "--at", stamped(-180)])
     check("a forward --start --at exits 1", rc, 1)
     check("the stamp was not taken", Path(ll.stamp_path("build")).exists(), False)
@@ -198,7 +204,7 @@ with tempfile.TemporaryDirectory() as td:
         rc, _, lines = run(t2, ["build", "oldest of all - ok", "--at", "2026-08-15 08:00"])
         check("older than every entry goes to the bottom",
               [l for l in lines if l.strip()][-1].split(" · ")[3], "oldest of all - ok")
-        stamps = [l.split(" · ")[0] for l in lines if " · " in l]
+        stamps = [bare(l).split(" · ")[0] for l in lines if " · " in l]
         check("the file reads newest-first throughout", stamps, sorted(stamps, reverse=True))
 
     print("the log keeps a month, and the newest line of every job")
@@ -230,7 +236,7 @@ with tempfile.TemporaryDirectory() as td:
               [l.split(" · ")[0] for l in lines[1:3]], ["  ↳ compiles", "  ↳ close"])
         check("the marks are consumed", Path(ss.path("build")).exists(), False)
         lines = [l for l in lines if l]
-        lines[0] = "2026-06-01 10:00" + lines[0][16:]
+        lines[0] = "2026-06-01 10:00" + bare(lines[0])[16:]
         lines.insert(0, "2026-08-16 10:00 · build · 1m · today - ok")
         ll.prune(lines, -1)
         check("a pruned line's sub-lines go with it", any("↳" in l for l in lines), False)

@@ -54,7 +54,7 @@ the share's `bill-notes.md`. A cap nobody counts drifts, so this one is counted 
 at the door.
 
 **The weekly usage rides after the time, in brackets** *(Bill, 2026-12-04)*:
-`2026-12-04 02:58 (12%) [Opus 5.5] · **INDEX** · …`, the model in square brackets
+`(12%) 2026-12-04 02:58 [Opus 5.5] · **INDEX** · …`, the model in square brackets
 from the session's transcript *(Bill, 2026-12-04)*, `[script]` when no session wrote it. It is read live from the endpoint `usage-log.py`
 reads, whole percent of the account's week, when the line is written (an `--at` line too);
 an unreadable endpoint writes `(n/a)` and never stops the run. Lines before 2026-12-04
@@ -111,7 +111,7 @@ PASS_RE = re.compile(r"^\w[\w-]*$")
 # A date-only stamp is normalised to that day's last minute rather than its first: an
 # unclocked line is written at the end of the work it describes, which is where the four
 # already sat relative to their own day.
-ENTRY_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?)(?: \([^)]*\))?(?: \[[^\]]*\])? · ")
+ENTRY_RE = re.compile(r"^(?:\([^)]*\) )?(\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?)(?: \([^)]*\))?(?: \[[^\]]*\])? · ")
 
 
 def entry_stamp(text: str) -> str:
@@ -139,7 +139,7 @@ def stage_spend():
     spec.loader.exec_module(mod)
     mod.LOGS = LOGS  # a test's scratch corpus-logs/, never the live marks
     return mod
-JOB_RE = re.compile(r"^\S+(?: \d{2}:\d{2})?(?: \([^)]*\))?(?: \[[^\]]*\])? · (?:\*\*)?(.+?)(?:\*\*)? · ")
+JOB_RE = re.compile(r"^(?:\([^)]*\) )?\S+(?: \d{2}:\d{2})?(?: \([^)]*\))?(?: \[[^\]]*\])? · (?:\*\*)?(.+?)(?:\*\*)? · ")
 
 
 def week_usage() -> str:
@@ -447,8 +447,8 @@ def main() -> int:
 
     # The job name is written bold and upper-case so a run stands out on a skim
     # (Bill, 2026-09-17); readers match it case-insensitively with or without the stars.
-    entry = "{:%Y-%m-%d %H:%M} {} {} · **{}** · {} · {}".format(
-        when, week_usage(), session_model(), args.job.upper(), took, args.message.strip())
+    entry = "{} {:%Y-%m-%d %H:%M} {} · **{}** · {} · {}".format(
+        week_usage(), when, session_model(), args.job.upper(), took, args.message.strip())
     where = insert_at(lines, at, when)
     try:
         subs = [] if args.at else stage_spend().sublines(args.job)
