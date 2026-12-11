@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: SWZ
-ledger_rows: 20
+ledger_rows: 23
 not_held: 3
-record: 43f0b5090268
+record: ea030da59697
 ---
 
 # News, Nov – Dec 2026
@@ -347,6 +347,8 @@ Summarised under [Data Storage](#data-storage).
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -361,6 +363,22 @@ Summarised under [Data Storage](#data-storage).
 **[Eswatini risks missing E1.2bn AI economic opportunity – study](https://times.co.sz/47905/business/eswatini-risks-e1-2bn-ai-economic-opportunity-study/)** — Times of Eswatini, 6 November 2026
 
 The Ayre Index, launched at the Commonwealth Heads of Government Meeting and reported on 6 November 2026, ranks Eswatini 52nd of 56 countries. It scores 36.9 out of 100 against a benchmark of 53. The study puts the AI opportunity at about E1.23 billion over a decade. It records youth unemployment of 52.6%, the highest of the 56.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT sector output growth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini economy grows 6.5% as ICT sector surges 55.6%](https://apanews.net/eswatini-economy-grows-6-5-as-ict-sector-surges-55-6/)** — APAnews, 8 December 2026
+
+Q2 2026 GDP up 6.5% y/y, ICT up 55.6%; figures from the Ministry of Economic Planning's Quarterly Economic Bulletin.
 
 </div>
 
@@ -386,6 +404,8 @@ UNDP, the University of Eswatini and the communications regulator ESCCOM present
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -399,6 +419,36 @@ UNDP, the University of Eswatini and the communications regulator ESCCOM present
 **[UAE-FUNDED CODERS ESWATINI TARGETS 300 000 EMASWATI – ICT MINISTER - Eswatini Positive News](https://eswatinipositivenews.online/uae-funded-coders-eswatini-targets-300-000-emaswati-ict-minister/)** — Eswatini Positive News, 25 November 2026
 
 Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Coders Eswatini Programme to the Ministry of Education and Training, as reported on 25 November 2026. ICT minister Savannah Maziya asked that teachers be the main beneficiaries of the courses in AI, data science, programming and Android development. The programme targets 300,000 emaSwati.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Research and Innovation Fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini seeks bigger role in global innovation](https://eswatinipositivenews.online/eswatini-seeks-bigger-role-in-global-innovation/)** — Eswatini Positive News, 9 December 2026
+
+Revised STI Policy 2027-2031, research council and fund, national AI strategy and AI testing lab in preparation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Research Council</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Eswatini seeks bigger role in global innovation](https://eswatinipositivenews.online/eswatini-seeks-bigger-role-in-global-innovation/)** — Eswatini Positive News, 9 December 2026
+
+Summarised under [Research institutions](#research-institutions).
 
 </div>
 
