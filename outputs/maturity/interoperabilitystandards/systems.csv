@@ -19,6 +19,7 @@ CMR,CEMAC interoperable payment QR Code,QR Code de paiement interoperable,other,
 COD,Architecture d'Entreprise en santé numérique,Architecture d'Entreprise en santé numérique,other,,ANICNS,,2026-06-16-rdc-homologation-sih-anicns-congoquotidien
 COD,Registre National des SIH Homologués,Registre National des SIH Homologués,other,,ANICNS,"public, private and faith-based health facilities",2026-06-16-rdc-homologation-sih-anicns-congoquotidien
 COG,GIMACPAY,GIMACPAY,other,,GIMAC,"banks, microfinance institutions, mobile-money operators",2026-07-30-cemac-gimac-norme-qr-code-interoperable
+COG,Référentiel général de sécurité des systèmes d'information,RGSSI,other,,ANSSI,,2026-12-07-cog-cybersecurity-week-anssi-cadre-juridique
 CPV,Autentika,Autentika,other,,IMIJ (Justice Ministry),civil registration and national identity,2026-05-19-crvs-id-reforms-birth-registration-biometricupdate
 CPV,PDEX,Cabo Verde,other,,NOSi,,2026-01-01-cabo-verde-pdex-plataforma-interoperabilidade-do-estado
 DJI,Cadre d'Interopérabilité de Djibouti (CID),Cadre d'Interopérabilité de Djibouti,other,,ANSIE,public administration bodies,2022-01-01-cadre-interoperabilite-djibouti-cid
@@ -72,6 +73,7 @@ MDG,X-ROAD Security Server,X-ROAD SS,,X-Road,,,2022-11-01-ugd-cadre-interoperabi
 MLI,Interconnexion des systemes informatiques douaniers Mali-Cote d'Ivoire,interconnexion des systemes douaniers,other,,Direction generale des Douanes,national customs,2026-08-13-mali-customs-interconnection-cote-divoire-pilot
 MLI,Single window,single-window system,other,,,,2026-08-07-mali-trade-facilitation-customs-interconnection
 MOZ,Plataforma Comum de Comunicação de Dados do Governo e de Interoperabilidade (Plataforma Tecnológica de Interoperabilidade),Plataforma de Interoperabilidade de Governo Electrónico,other,,INAGE manages it; INTIC specifies it,"all public administration institutions (central and local State bodies, local authorities)",2017-12-01-regulamento-quadro-interoperabilidade-governo-electronico-decreto-67-2017
+MOZ,Plataforma do Cadastro Único de Produtores Agrários (CUPA),CUPA,other,,"Ministério da Agricultura, Ambiente e Pescas",,2026-12-08-moz-cupa-farmer-registry-test
 MUS,Digital Service Framework,Digital Service Framework (DSF),other,,Ministries/Departments (no lead institution named),"all digital services developed, procured or maintained by ministries and departments",2026-09-01-gis-mauritius-digital-service-framework
 MWI,Labour Market Information System (LMIS),LMIS,other,,"Ministry of Labour, Skills and Innovation","central (MoLSI, TEVETA, NSO, e-Government Directorate)",2026-04-17-ilo-malawi-labour-market-information-system
 MWI,central bank-led eKYC platform (building or operating),,other,,central bank,,2026-06-18-finmark-trust-cross-border-dpi-sadc
@@ -93,6 +95,7 @@ NGA,Nigeria Government Enterprise Architecture (NGEA),NGEA,other,,NITDA (hosted 
 NGA,Nigeria Government Enterprise Architecture (NGEA),NGEA,other,,NITDA (hosted by Galaxy Backbone),"federal: NIMC, Customs, Immigration, NITDA pilots",2026-04-07 NITDA Assumes Control Of NGEA Infrastructure
 NGA,Nigerian Digital Trustmark Initiative,Digital Trustmark,other,,NITDA,,2025-10-10-nitda-digital-trustmark-initiative
 NGA,ADAPT (Africa Digital Access and Public Infrastructure for Trade),ADAPT,other,,AfCFTA Secretariat,national (Nigeria pilot),2026-05-26-nigeria-kenya-morocco-afcfta-adapt
+NGA,Nigerian e-Government Interoperability Framework (Ne-GIF),Ne-GIF,other,,NITDA,,2026-12-10-nga-nitda-ngea-negif-validation-workshop
 RWA,Data Sharing Technology Platform,Data Sharing Platform,other,,RISA,government institutions,2025-10-27 Introduction to the Rwanda National Data Sharing Policy
 RWA,National Data Sharing Platform,Data Sharing Platform (DSP),other,,RISA,government agencies and private actors,2025-09-27-data-sharing-platform-2026-newtimes
 RWA,Data Sharing Platform,Data Sharing Platform,other,,Rwanda Information Society Authority (RISA),public institutions,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -160,6 +163,7 @@ UGA,National Information Security Framework (NISF) 2026,NISF,other,,Ministry of 
 UGA,Ndaga Muntu national ID registry,Ndaga Muntu,other,MOSIP,NIRA,,2026-03-02 IriTech provides iris biometrics for Uganda's upgraded registration kits
 UGA,Uganda National Land Information System (UgNLIS),UgNLIS,other,,"Ministry of Lands, Housing and Urban Development",22 Ministry Zonal Offices,2024-01-01-uganda-national-land-information-system
 UGA,UgHub,UgHub,other,,NITA-U,"MDAs including URA and the Judiciary, planned link to UgNLIS",2024-01-01-uganda-national-land-information-system
+UGA,National e-Government standards,national e-Government standards,other,,NITA-U,,2026-12-09-uga-undp-rfp-digital-grievance-platform-trade-disputes
 ZAF,Minimum Interoperability Standards,Minimum Interoperability Standards,standards,,,,2026-07-31-sa-operation-vulindlela-q1-2026-progress-report
 ZAF,Government-Wide Enterprise Architecture,Government-Wide Enterprise Architecture,other,,,,2026-07-31-sa-operation-vulindlela-q1-2026-progress-report
 ZAF,MzansiXchange,MzansiXchange,other,,National Treasury,national,2026-07-31-sa-operation-vulindlela-q1-2026-progress-report
@@ -177,3 +181,4 @@ ZWE,Enterprise Bus,Enterprise Bus,,,,,2024-09-13-zimra-public-notice-69-tarms-re
 ZWE,ASYCUDA,ASYCUDA,,,,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,FDMS,Fiscalisation Data Management System,other,,ZIMRA,national,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,Impilo,Impilo EHR,other,,Ministry of Health and Child Care,"provincial, facility",2025-11-14-ehr-impilo-coverage-matabeleland-south
+ZWE,National Health Data Warehouse (NHDWH),Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics
