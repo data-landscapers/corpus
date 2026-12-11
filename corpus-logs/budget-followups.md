@@ -24,11 +24,6 @@ One line per country, worst first, written on 2026-10-02 from checks A to C of t
 - **CMR** — votes recorded for FY2024 to FY2026 (12, 1 and 1 with lines); the rest are `not read`, the bill printing each chapter's programmes and nothing finer, so the statistics institute and the treasury, tax and procurement bodies stay invisible. The ministries' performance volumes (PAP) would settle it; asked of OSINT in the note of 2026-10-25. Five functions are absent.
 - **MAR** — FY2026 is unread, 0 of 37 votes: the 2026 morasse is the only line-level volume and is not to be had (notes-for-osint 197; finances.gov.ma unreachable). FY2024 and FY2025 are read, 37 of 37 each.
 
-## Left by the claim audit, 2026-12-09
-
-- **BWA FY2024, `bwa-2024-0400-0411`.** `appropriated` 107,058,580 is read from the Estimates volume's "Estimate 2024-25" column. Check it against the Appropriation Act or restate the stage; look at the sibling rows from the same volume.
-- **LBR FY2025, `lbr-2025-107-0400`.** `proposed` 188,150 cites the approved budget book. Confirm the draft prints it, or clear `proposed`; look at the sibling rows.
-
 ## Queued by the budget poll
 
 One BUDGET-EXTRACT sitting a line (R106). `budget-watch.py followups` writes them; delete a line in the commit that settles it.
