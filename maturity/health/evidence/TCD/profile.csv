@@ -5,7 +5,7 @@ TCD,hmis,digitised,coverage,district,2024-08,TCD-010;TCD-017;TCD-024;TCD-026,,
 TCD,hmis,last12,qualifier,advancing,2025,TCD-015;TCD-021,,
 TCD,hmis,clinics,coverage,none,2018,TCD-027,TCD-020=not-published;TCD-012=not-published;TCD-025=not-published,
 TCD,emr,governance,qualifier,owner:vendor,2026-08-13,TCD-002,TCD-004=owner:ministry,"not stated: plan, finance"
-TCD,emr,tiers,coverage,,,,,nothing held
-TCD,emr,digitised,coverage,,,,,nothing held
+TCD,emr,tiers,coverage,,,,,nothing found
+TCD,emr,digitised,coverage,,,,,nothing found
 TCD,emr,last12,qualifier,advancing,2026-08-13,TCD-001;TCD-003,,
-TCD,emr,clinics,coverage,,,,,nothing held
+TCD,emr,clinics,coverage,,,,,nothing found

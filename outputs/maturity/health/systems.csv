@@ -931,6 +931,8 @@ LBR,Community Based Information System,CBIS,community,,Ministry of Health,"Commu
 LBR,DHIS2 (national system),DHIS2,hmis,DHIS2,,"856 facilities, public and private, in 93 health districts of 15 counties; reports collected by County Health Teams for entry",2022-06-01-lbr-liberia-national-and-county-coverage-on-reproductive-maternal-newborn
 LBR,Master Facility List,MFL,exchange,,,964 health facilities listed,2022-06-01-lbr-liberia-national-and-county-coverage-on-reproductive-maternal-newborn
 LBR,Electronic Medical Record (EMR) systems,Liberia,emr,,Ministry of Health / Sand Technologies,,2026-11-17-lbr-moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment
+LBR,Electronic Medical Records (EMR) system,Electronic Medical Records system at Careysburg Health Center,emr,,Ministry of Health,T3,2026-12-10-lbr-unfpa-emr-equipment-careysburg
+LBR,DHIS2,District Health Information Software 2 (DHIS2),hmis,DHIS2,Ministry of Health,,2026-12-10-lbr-unfpa-emr-equipment-careysburg
 LBY,Unified electronic system of the National Diabetes Authority,المنظومة الإلكترونية الموحدة,tracker,,National Diabetes Authority,"diabetes and endocrinology centres, with data integration between the centres and the Authority",2026-05-03-alhaya-alwataniya-limarad-alsukari-almanzuma-alilktruniya-almuwahhada
 LBY,DHIS2,DHIS2,hmis,DHIS2,,adopted nationally 2018; piloted in limited primary health care centres (e.g. 6 sites); aggregate reporting and surveillance,2026-03-31 Africa we have a data problem
 LBY,DHIS2,regional Health Information System (DHIS2),hmis,DHIS2,"Ministry of Health, with the Centre for Health Information and Documentation; WHO technical support",use at national and regional levels; data entry called for from all health institutions,2025-11-07-libya-who-national-digital-health-system
@@ -1502,6 +1504,7 @@ SDN,Hospital Management System (HMS),Sudan HMS,emr,,Ministry of Health; Ministry
 SDN,Facility Information System,Sudan,emr,,Ministry of Health with Ministry of Communications and Digital Transformation,,2026-07-29-sdn-almajd-230-e-health-services-digital-health-strategy
 SDN,DHIS2,SDN,hmis,DHIS2,Ministry of Health,,2026-12-04-sdn-health-ministry-dhis2-electronic-reporting-north-darfur
 SDN,DHIS2 maternal and perinatal death surveillance and response (MPDSR),نظام المعلومات الصحية الإلكتروني (DHIS2),single-function,DHIS2,,,2026-12-07-sdn-gezira-dhis2-maternal-death-surveillance-training
+SDN,Electronic epidemiological reporting system (النظام الإلكتروني للتبليغ الوبائي),"Gedaref State electronic epidemic reporting, in preparation, WHO-supported",single-function,,Gedaref State Ministry of Health,,2026-12-10-sdn-www-suna-sd-posts-sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham
 SEN,dossier patient informatisé,dossier patient informatisé,emr,,,,2026-09-08-sen-leral-abdoulaye-ba-ia-outil-concret-dpg
 SEN,ANACoD3,outil d'analyse de la mortalité et des causes de décès (ANACoD3),single-function,ANACoD3 (WHO),"Ministère de la Santé et de l'Hygiène publique, Direction de la planification, de la recherche et des statistiques (DPRS)",,2026-07-24-lesoleil-anacod3-donnees-mortalite
 SEN,EHR (as named in the Stratégie Nationale de Santé Numérique),,emr,,CSSDOS named as lead unit for the strategy,,2026-07-23-ictworks-african-national-digital-health-strategies-2026

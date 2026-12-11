@@ -7,5 +7,5 @@ BFA,hmis,clinics,coverage,not-published,2024,BFA-025;BFA-030,,
 BFA,emr,governance,qualifier,owner:ministry;plan:current;finance:donor,2025,BFA-001;BFA-017;BFA-038,BFA-019=owner:ministry;BFA-036=owner:partner;BFA-037=plan:none,
 BFA,emr,tiers,coverage,T1;T2,2025,BFA-016;BFA-018;BFA-035,,
 BFA,emr,digitised,coverage,paper,2023,BFA-034,,
-BFA,emr,last12,qualifier,,,,,nothing held
-BFA,emr,clinics,coverage,,,,,nothing held
+BFA,emr,last12,qualifier,,,,,nothing found
+BFA,emr,clinics,coverage,,,,,nothing found
