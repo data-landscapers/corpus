@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "2",
-      "access": "published",
-      "breadth": "",
+      "stage": "5",
+      "access": "licensed",
+      "breadth": "many",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-001",
-      "gaps": "No source found since October 2023 states an open licence for the data.",
-      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 2: data is published for download, but no open licence is on record, and each step must be met.",
-      "as_at": "2026-11-29"
+      "stage_sources": "BEN-006;BEN-005;BEN-001;BEN-002",
+      "gaps": "No source found states an open licence for the budget, statistics or SDG data.",
+      "note": "The government's Fongbe speech data is published under CC BY-SA 4.0 (BEN-006), and the budget directorate, statistics institute and many ministries publish data for download (BEN-001, BEN-002, BEN-005). Stage 5 is the top rung.",
+      "as_at": "2026-12-11"
     }
   ]
 }

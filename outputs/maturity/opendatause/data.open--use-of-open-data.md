@@ -1,6 +1,6 @@
 # Use of open data: use of open data
 
-*As at 2026-11-29.*
+*As at 2026-12-11.*
 
 ## The norm
 
@@ -20,15 +20,24 @@ The African Union's Data Policy Framework (2022) asks states to open government 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 6 |
+| 5 Mature | 7 |
 | 4 Operating | 7 |
 | 3 Established | 5 |
-| 2 Nascent | 31 |
+| 2 Nascent | 30 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 5 |
 
 ## Countries
+
+### Benin: 5 Mature
+
+Many public bodies published data, and a government speech dataset was openly licensed in 2026; other data's licences are not known.
+
+- Kevin Degila reports that the Government of Benin's J'aime ma langue Fongbe speech data, announced as open source by the Minister of Digital Transformation and Innovation, is free to download on Hugging Face under CC BY-SA 4.0, with 342 hours available now ([source, 2026-12-02](https://www.linkedin.com/feed/update/urn:li:activity:7533886686876061697)).
+- The SIG ODD download page lists export files for 2024 data from 23 ministries and bodies, including the national statistics institute, and from 77 communes ([source, 2024](https://www.sigodd.gouv.bj/fr/download)).
+- The document says the Direction generale du Budget (Ministry of Economy and Finance) runs a public, unauthenticated open-data API at opendata.budgetbenin.bj serving budget classification data (113 aggregates, held extract 5,351 rows across seven datasets, covering 2008-2024 and some 2025); the date is the document's published date, 2026-07-25, when it was retrieved ([source, 2026-07-25](https://backdata.budgetbenin.bj/public/api/agregats)).
+- INStaD, Benin's statistics institute, runs the Open Data portal of the national statistical system, which a July 2025 workshop prepared to migrate to the SDMX 2.0 version ([source, 2025-07](https://www.instad.bj/actualites/731-diffusion-des-donnees-statistiques-au-benin-l-instad-et-la-commission-de-l-uemoa-se-donnent-la-main-pour-la-migration-vers-la-nouvelle-version-du-portail-open-data)).
 
 ### Burkina Faso: 5 Mature
 
@@ -185,12 +194,6 @@ Government data was published for download on the Portal do Censo 2024 in 2026; 
 
 - Angola's statistics office INE launched the Portal do Censo 2024 and the 'INE Angola' mobile app, which give access to census indicators, tables and maps and to statistics in PDF and Excel formats, open to any user with internet access ([source, 2026-07-02](https://angop.ao/noticias/politica/ine-lanca-portal-do-censo-2024-e-aplicacao-movel/)).
 - INE states the definitive 2024 census results are also available on the INE portal (ine.gov.ao); the document is dated 2025-11-20 ([source, 2025-11-20](https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf)).
-
-### Benin: 2 Nascent
-
-Government data was published for download on a government site in 2026; no open licence is on record.
-
-- The document says the Direction generale du Budget (Ministry of Economy and Finance) runs a public, unauthenticated open-data API at opendata.budgetbenin.bj serving budget classification data (113 aggregates, held extract 5,351 rows across seven datasets, covering 2008-2024 and some 2025); the date is the document's published date, 2026-07-25, when it was retrieved ([source, 2026-07-25](https://backdata.budgetbenin.bj/public/api/agregats)).
 
 ### Botswana: 2 Nascent
 
