@@ -20,3 +20,5 @@
 {"n": 52, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-9993c28756": "nothing: a database's no"}}
 {"n": 53, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; both claims are a no.", "claims": {"dpimap-34ed56a286": "nothing: a database's no", "dpimap-39b2edc91f": "nothing: a database's no"}}
 {"n": 71, "slug": "2023-12-23-ner-ccp-mobile-une-plateforme-de-transactions-financieres-mise-au-point-pa", "facts": [], "systems": [], "note": "KYC is mentioned with no link to the national ID."}
+{"n": 74, "slug": "2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di", "facts": [], "systems": [], "note": "No other system is said to check people against the ID."}
+{"n": 75, "slug": "2026-09-07-ner-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-t", "facts": [], "systems": [], "note": "No other system checking people against the ID is mentioned."}

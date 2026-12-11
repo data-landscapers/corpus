@@ -6,13 +6,13 @@
       "stage": "3",
       "use": "inservice",
       "sectors": "",
-      "usage": "",
+      "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-005;DZA-007",
-      "gaps": "No source found since October 2023 shows services in two or more sectors checking against the ID; the banks' KYC rows do not name the national ID register.",
-      "note": "Public bodies connected to the NIN system obtain identity data electronically (2025), and the Sports Ministry's WADHIFATI platform identifies users through the national digital identity (2026). Bank KYC is not shown to check the register, so not 4.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found since October 2023 shows services in two or more sectors checking against the ID: the banks' KYC rows do not name the national ID register, and the 56 interconnected sectors and bodies (DZA-009) are not named or described as checking people.",
+      "note": "Stage 4c: public bodies connected to the NIN system obtain identity data electronically (2025) and the WADHIFATI platform identifies users through the national digital identity (2026). The count of 56 interconnected bodies does not show two sectors checking people, so not 4.",
+      "as_at": "2026-12-11"
     }
   ]
 }

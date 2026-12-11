@@ -254,6 +254,7 @@ GHA,Mechanized Payroll System,Mechanized Payroll System,relying,,Controller and 
 GHA,SIM card re-registration,Ghana,relying,,National Communications Authority,,2026-02-26-gha-moc-keynote-national-data-protection-conference-2026
 GHA,NIA verification platform,Ghana,relying,,National Identification Authority,,2026-11-02-gha-nia-to-begin-enforcement-of-biometric-verification-regulations-on-nov-3-ghana-ne
 GHA,SIM (Numbering Resources) Registration,Ghana,relying,,National Communications Authority,,2026-03-01-gha-electronic-communications-numbering-resources-registration-faqs
+GHA,NIA identity verification platform,Ghana,relying,,National Identification Authority,,2026-03-21-gha-identity-before-connectivity-why-ghanas-sim-registration-will-succeed
 GIN,Registre national des personnes physiques (RNPP),Guinea,other,,ONECI and DGE under MATD,,2026-09-18-gin-guinee114-atelier-extension-rnpp
 GIN,plateforme de vérification et de validation de l'identité,Guinea,other,,ONECI and DGE under MATD,,2026-09-18-gin-guinee114-atelier-extension-rnpp
 GIN,plateforme nationale de certification de l'identité des détenteurs de cartes SIM et utilisateurs des services/produits de télécommunications,Guinea,other,,,,2026-06-22-decret-2026-0161-plateforme-certification-identite-sim
@@ -486,6 +487,7 @@ MWI,National Registration Bureau verification service,Malawi,relying,,National R
 MWI,National biometric SIM card registration,Malawi,relying,,MACRA,,2026-01-19-mwi-malawi-moves-to-curb-mobile-fraud
 MWI,Nzika digital ID wallet,Malawi,other,digital wallet,National Registration Bureau,,2026-09-18-malawi-drops-id-card-expiry-date-policy-as-digital-wallet-launches
 MWI,Nzika Digital ID Wallet,Nzika Digital ID Wallet,relying,,National Registration Bureau,,2026-11-09-mwi-malawi-s-nzika-digital-id-bounced-at-the-bank
+MWI,digital ID verification,Malawi,relying,,National Registration Bureau,,2024-11-25-mwi-malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-re
 NAM,Electronic identity (E-ID) card,Namibia,other,,"Ministry of Home Affairs, Immigration, Safety and Security; Office of the Prime Minister",,2026-07-25-namibia-electronic-id-rollout-september-2026
 NAM,Social grants identity verification,Namibia,relying,,,,2026-07-25-namibia-electronic-id-rollout-september-2026
 NAM,Electronic signature and certification service regime,Namibia,other,,Ministry of Information and Communication Technology,,2025-12-19-namibia-electronic-signature-regulations-gazette-8814
@@ -597,6 +599,7 @@ NGA,NIMC multipurpose national identity card,Nigeria,other,,NIMC,,2026-11-21-nga
 NGA,NIMC identity-linked credit card,Nigeria,relying,,NIMC with participating financial institutions,,2026-12-01-fg-links-digital-identity-to-consumer-credit-drive
 NGA,SIM–National Identification Number linkage,Nigeria,other,,,,2026-12-07-xgl-ndjop-digital-power-asymmetries-ai
 NGA,v-Pass,NGA,relying,VERXID Technologies,FAAN,,2026-12-09-nga-nitda-faan-vpass-biometric-clearance
+NGA,NIMC Verification and Authentication Services,NGA,relying,National Identity Database,NIMC,,2026-06-14-nga-nimc-dismisses-claims-nigeria-lacks-functional-national-identity-datab
 RWA,Single Digital ID (SDID) authentication system,Rwanda,other,Irembo account and digital wallet,NIDA,,2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,Biometric SIM card registration and verification,Rwanda,relying,NIDA database,RURA; telecom operators,,"2024-09-17 Rwanda conducts pilot to implement biometric SIM registration, verification"
 RWA,SIM card registration (RURA Regulation 18/2024),Rwanda,relying,national-ID database,RURA,,2024-08-09 Regulation Governing SIM Card Registration in Rwanda (RURA No.18-2024)
@@ -660,6 +663,7 @@ SLE,Electronic Know Your Customer Service (eKYC),Sierra Leone,relying,,National 
 SLE,NIN-SIM integration,SLE,relying,,"NCRA, NatCA and mobile network operators",,2025-08-20-sle-to-fast-track-nin-integration-with-telecom-services-ncra-natca-sign-mo
 SLE,NIN-SIM integration,NIN-SIM integration,relying,,National Communications Authority,,2026-10-23-sle-natca-boss-intensifies-nationwide-ninsim-integration-campaign-ahead-of-november
 SLE,NIN-SIM integration,Sierra Leone,relying,NCRA national ID database accessed by mobile operators,NCRA with NaTCA,,2025-08-20-sle-ncra-natca-and-mobile-operators-sign-landmark-mou-for-nin-sim-integrat
+SLE,Public/Civil Service payroll,payroll,relying,,"Accountant General's Department, Ministry of Finance",,2024-08-20-sle-press-statement-by-the-director-general-national-civil-registration-au
 SOM,High School Certificate System (HSC),Somalia,relying,GovStack building blocks,Government of Somalia,,2026-05-29-somalia-govstack-high-school-certificate-system
 SOM,eAqoonsi / NIRA digital ID,Somalia,other,,NIRA,,2026-05-29-somalia-govstack-high-school-certificate-system
 SOM,Commercial bank account opening and KYC (CBS eKYC regulation),Somalia,relying,,Central Bank of Somalia with commercial banks,,2025-07-29-somalia-cbs-kyc-id-verification-banking
@@ -727,6 +731,7 @@ TGO,Identification systématique et obligatoire des abonnés (SIM registration),
 TGO,NIU / carte d'identification unique,Togo,other,,Agence Nationale d'Identification (ANID),,2025-04-23-togo-jo-decret-2024-071-identification-abonnes
 TGO,Registre social des personnes et des ménages,Togo,other,,Ministère de l'Economie Numérique et de la Transformation Digitale,,2024-09-30-togo-jo-arrete-007-acces-partage-donnees-rspm
 TGO,e-ID Togo (NIU),Togo,other,,ANID,,2025-01-01-anid-togo-e-id-enrolment-steps-benefits
+TGO,Service de vérification d'identité,Togo,relying,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
 TUN,E-Houwiya,Tunisia,relying,mobile ID,Ministry of Communication Technologies,,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
 TUN,E-Bawaba,Tunisia,relying,government portal,,,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
 TUN,E-CNAM,Tunisia,relying,government portal,,,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
@@ -825,6 +830,8 @@ ZAF,Home Affairs live ID lookups,South Africa,relying,API to national population
 ZAF,Online Verification Service / API Digital Gateway,South Africa,relying,API gateway,Department of Home Affairs,,2026-03-09-zaf-home-affairs-on-first-bank-branches-go-live-under-new-digital-partners
 ZAF,ICASA Numbering Plan biometric verification,South Africa,relying,Department of Home Affairs records,ICASA / mobile licensees,,2026-11-29-your-face-for-a-sim-card-icasa-s-biometric-verification-proposal
 ZAF,Biometric Identity Verification,South Africa,other,"SARS eFiling, SARS MobiApp, SARS branch kiosks",South African Revenue Service,,2026-12-07-zaf-sars-facial-biometric-verification-next-phase
+ZAF,National Population Register verification services,ZAF,relying,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
+ZAF,"Immigration, asylum and refugee application systems",ZAF,relying,HANIS via Biometric Secure Gateway,Department of Home Affairs,,2026-07-21-zaf-question-nw3745-to-the-minister-of-home-affairs
 ZMB,FISP e-Voucher,Zambia,relying,,Ministry of Agriculture,,2026-01-28-zambia-fisp-e-voucher-pdu
 ZMB,ZamPortal,Zambia,other,,Smart Zambia Institute,,2025-10-30-zambia-ethiopia-digital-id-cooperation-wb-blog
 ZMB,SIM card registration,Zambia,other,,,,2025-04-11 Zambia commences nationwide mobile campaign for issuance of 3.5M ID documents

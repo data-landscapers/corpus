@@ -28,3 +28,5 @@ ZAF,Home Affairs live ID lookups,South Africa,relying,API to national population
 ZAF,Online Verification Service / API Digital Gateway,South Africa,relying,API gateway,Department of Home Affairs,,2026-03-09-zaf-home-affairs-on-first-bank-branches-go-live-under-new-digital-partners
 ZAF,ICASA Numbering Plan biometric verification,South Africa,relying,Department of Home Affairs records,ICASA / mobile licensees,,2026-11-29-your-face-for-a-sim-card-icasa-s-biometric-verification-proposal
 ZAF,Biometric Identity Verification,South Africa,other,"SARS eFiling, SARS MobiApp, SARS branch kiosks",South African Revenue Service,,2026-12-07-zaf-sars-facial-biometric-verification-next-phase
+ZAF,National Population Register verification services,ZAF,relying,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
+ZAF,"Immigration, asylum and refugee application systems",ZAF,relying,HANIS via Biometric Secure Gateway,Department of Home Affairs,,2026-07-21-zaf-question-nw3745-to-the-minister-of-home-affairs
