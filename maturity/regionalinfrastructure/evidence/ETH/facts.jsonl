@@ -30,3 +30,4 @@
 {"n": 75, "slug": "2026-11-30-fintechbits-ethswitch-interoperability", "facts": [], "systems": [], "note": "Payment switch and PAPSS only; no shared links, exchanges or storage stated."}
 {"n": 76, "slug": "2026-11-28-addisfortune-seven-banks-queue-papss", "facts": [], "systems": [], "note": "PAPSS is a payments system, not a link, exchange point or data storage."}
 {"n": 77, "slug": "2026-11-27-eth-papss-sets-80-000-birr-transaction-limit-on-incoming-payments-to-ethio", "facts": [], "systems": [{"system": "PAPSS", "country_label": "Ethiopia", "class": "other", "platform": "", "owner": "Afreximbank", "tiers": ""}], "note": "PAPSS is a payments system, not a link, exchange point or data storage."}
+{"n": 80, "slug": "2026-09-10-eth-amn-fayda-pilots-zambia-mozambique-burundi", "facts": [], "systems": [], "note": "Only an identity technology pilot abroad; no shared link, exchange or data storage."}

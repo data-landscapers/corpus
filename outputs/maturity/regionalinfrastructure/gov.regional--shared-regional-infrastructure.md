@@ -143,6 +143,7 @@ Mali's backbone was joined to Senegal's in October 2026 and works within the reg
 
 - SENUM SA (Senegal) and SMTD-SA (Mali) inaugurated the interconnection of their national fibre-optic backbones at the Kidira-Diboli border bridge on Monday 2026-10-05, described by a speaker as the putting into service of the infrastructure; no capacity or traffic figure is given ([source, 2026-10-05](https://aps.sn/bakel-inauguration-de-linterconnexion-des-backbones-du-senegal-et-du-mali/)).
 - The ROA-BN chairman, who heads Mali's Societe malienne de transmission, said the network is operational and Mali is connected to Cote d'Ivoire, Guinea and Senegal ([source, 2025-11-10](https://guineematin.com/2025/11/11/connectivite-regionale-le-siege-du-reseau-ouest-africain-des-backbones-ouvert-a-conakry/)).
+- Maghreb Emergent reports that Mali, a partner in the trans-Saharan fibre project, has completed its connection towards Mauritania ([source, 2026-12-10](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)).
 
 ### Mauritania: 4 Operating
 

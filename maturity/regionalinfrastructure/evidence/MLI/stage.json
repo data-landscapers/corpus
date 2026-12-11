@@ -4,14 +4,14 @@
     {
       "sub_indicator": "shared",
       "stage": "4",
-      "built": "agreed",
+      "built": "building",
       "service": "link",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-002;MLI-005",
+      "stage_sources": "MLI-002;MLI-005;MLI-006",
       "gaps": "Only one kind of shared infrastructure is on record in service: no second among cross-border links, a shared traffic exchange and shared data storage.",
-      "note": "Counted from the four questions by study-ladder-regionalinfrastructure.py.",
-      "as_at": "2026-11-08"
+      "note": "Stage 4: a link in service answers the first three questions, and Mali has also completed its trans-Saharan connection towards Mauritania. No second kind of shared infrastructure is on record in service.",
+      "as_at": "2026-12-11"
     }
   ]
 }
