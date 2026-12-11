@@ -8,3 +8,6 @@ CIV,003,maintenance,national,removed,"Housekeeping 73: ONECI's budget paying for
 COD,003,operation,transfer,removed,"Housekeeping 73: ONIP's March 2024 plan to run the population file is superseded by the May 2024 report of the IDEMIA/Afritech consortium managing it under its 20-year contract (COD-001); no transfer is shown under way since"
 LSO,002,operation,supplier,classed other,"Housekeeping 73: Pangea's maintenance contract ended in December 2024, so the row no longer shows a supplier running the system and answers no question; a foreign supplier replacing another is not a national yes either (Bill, 2026-11-11, message 105)"
 MRT,002,maintenance,national,removed,"Housekeeping 73: a maintenance outage the agency announced does not show its own staff maintain the system, as with Eswatini's upgrades"
+SDN,006,maintenance,national,removed,Stage 4c 2026-12-11: officers and specialists restoring records after war damage does not say the authority's own staff maintain and upgrade the system
+CAF,001,operation,supplier,classed other,"Stage 4c 2026-12-11: card production by a foreign company does not say it builds, hosts and runs the system with no national capacity"
+COM,004,operation,national,classed other,Stage 4c 2026-12-11: police issuance on Anjouan alone does not carry the country

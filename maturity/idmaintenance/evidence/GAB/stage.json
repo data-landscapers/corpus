@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "no evidence",
-      "operation": "",
+      "stage": "3",
+      "operation": "national",
       "maintenance": "",
       "ownership": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says who operates the national ID system.",
-      "note": "No row on who runs or maintains the national ID system is held.",
-      "as_at": "2026-11-07"
+      "stage_sources": "GAB-001",
+      "gaps": "No source found says national staff or a national company maintain and upgrade the system beyond ANINF's key infrastructure, or that the state owns its code.",
+      "note": "ANINF, a state agency, supervised and carried out the electronic ID card operation in April 2024 and issued the first personal identification numbers. Nothing says who maintains the system, so not 4.",
+      "as_at": "2026-12-11"
     }
   ]
 }

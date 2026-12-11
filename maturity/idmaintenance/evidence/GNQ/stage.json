@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GNQ-001",
-      "gaps": "No source found says national staff maintain the system or the foreign contract has ended.",
-      "note": "CNEDOGE runs the ID system day to day. Nothing says its own staff maintain and upgrade it.",
-      "as_at": "2026-11-07"
+      "gaps": "No source found says national staff maintain the system or the foreign contract has ended; the supplier held a maintenance contract in September 2025 (GNQ-002).",
+      "note": "CNEDOGE runs the ID system day to day. Its technicians trained in September 2025 at the Slovenian supplier that holds the maintenance contract (GNQ-002), so its own staff are not shown to maintain the system.",
+      "as_at": "2026-12-11"
     }
   ]
 }

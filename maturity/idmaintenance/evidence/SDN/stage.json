@@ -9,10 +9,10 @@
       "ownership": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SDN-001",
-      "gaps": "No source found says national staff maintain SudaPass. Its terms give the code's rights to the authority and/or its licensed entities, which does not show the state owns it.",
-      "note": "The National Electronic Authentication Authority manages SudaPass day to day. Lowered from 5: the terms-of-use clause shares the code's rights with licensed entities, so it does not show state ownership.",
-      "as_at": "2026-11-07"
+      "stage_sources": "SDN-005;SDN-001",
+      "gaps": "No source found says the authority's own staff maintain and upgrade the system; restoring records after war damage does not say so. SudaPass terms give the code's rights to the authority and/or its licensed entities, which does not show the state owns it.",
+      "note": "The civil registry restored its database and resumed registration by November 2026, and the authentication authority manages SudaPass. Nothing says their own staff maintain and upgrade the systems, so not 4.",
+      "as_at": "2026-12-11"
     }
   ]
 }

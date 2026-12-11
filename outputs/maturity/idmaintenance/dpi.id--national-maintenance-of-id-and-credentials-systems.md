@@ -22,11 +22,11 @@ The African Union's interoperability framework asks that countries own and opera
 |---|---|
 | 5 Mature | 7 |
 | 4 Operating | 3 |
-| 3 Established | 30 |
+| 3 Established | 32 |
 | 2 Nascent | 7 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 6 |
+| No evidence | 4 |
 
 ## Countries
 
@@ -170,7 +170,7 @@ The national authority ran the ID system day to day in 2026; no source found say
 
 ### Equatorial Guinea: 3 Established
 
-The national authority ran the ID system day to day in 2024; no source found says who maintains it.
+The national authority ran the ID system in 2024; a Slovenian supplier held its maintenance contract in 2025.
 
 - CNEDOGE, an autonomous public entity attached to the Ministry of National Security, issues the biometric national identity document (DIP) and installs, controls and manages the issuing and verifying devices nationwide ([source, 2024](https://www.hayderechoenguinea.com/noticias/sociedad/sobre-el-funcionamiento-del-centro-nacional-de-emision-de-documentos-oficia)).
 
@@ -180,6 +180,12 @@ The national authority ran the ID system day to day in 2026; no source found say
 
 - The Ministry of Home Affairs spokesperson says Chief Codes are updated in the ministry's own system before a replacement ID card is applied for ([source, 2026-08](https://eswatinipositivenews.online/home-affairs-ministry-urges-emaswati-to-verify-chief-codes-2/)).
 - The Ministry of Home Affairs says national ID card production and issuance are taking place at ten service centres after a suspension for technical upgrades of the production system ([source, 2026-02-23](https://times.co.sz/31079/news/id-card-services-resume-in-boost-for-citizens/)).
+
+### Gabon: 3 Established
+
+The state digital infrastructure agency ran the new electronic ID card operation in 2024; who maintains the system is not known.
+
+- ANINF states that its agents issued the President's personal identification number and that it supervises and implements the CNIE operation, securing the card with its own public key infrastructure, in a process the Ministry of Interior and Security launched on 3 April 2024 ([source, 2024-04-15](https://aninf.ga/cnie-le-president-de-la-republique-obtient-son-numero-didentification-personnel-nip/)).
 
 ### Gambia: 3 Established
 
@@ -199,6 +205,13 @@ The national authority ran the ID system day to day in 2026; no source found say
 The national authority ran the ID card system day to day in 2026; no source found says who maintains it.
 
 - The National Registration Bureau produces identity cards at its Nairobi headquarters, taking three weeks to a month before cards return to the county (county registration officer) ([source, 2026-10-02](https://www.vividvoicenews.com/2026/10/03/bungoma-id-registration-hampered-by-staff-vehicle-and-equipment-shortages/)).
+
+### Lesotho: 3 Established
+
+The national civil registry office processed applications and printed ID cards in 2025; who maintains the system is not known.
+
+- Public Eye reports that Lesotho's National Identity and Civil Registry Office processes national ID applications and prints the cards at its branches, though in May 2025 it limited service in Qacha's Nek to emergency cases and a government employee blamed a shortage of card materials ([source, 2025-05-20](https://publiceyenews.com/2025/05/20/home-affairs-on-id-emergency-mode/)).
+- The Lesotho News Agency reports that the Department of National Identity and Civil Registration resumed its services on 30 September 2024, its director saying ID applicants, renewing or applying for the first time, numbered around 150 a day after a stoppage caused by the departure of 58 unpaid temporary workers ([source, 2024-09-30](https://www.lena.gov.ls/qachas-nek-residents-navigate-the-id-renewal-maze/)).
 
 ### Liberia: 3 Established
 
@@ -290,8 +303,9 @@ The national authority ran the ID system day to day in 2026; no source found say
 
 ### Sudan: 3 Established
 
-The national authority ran the digital ID platform day to day in 2026; no source found says who maintains it.
+The civil registry restored its database and resumed registration in 2026; who maintains the system is not known.
 
+- The General Administration of the Civil Registry says its database is fully restored after war damage, allowing it to continue services and resume registration ([source, 2026-11-16](https://sudanow-magazine.net/page.php?Id=2229&subId=31)).
 - The National Electronic Authentication Authority manages the platform, can suspend or terminate the service for cyber security or maintenance, and takes monitoring and enforcement action ([source, 2026-05-21](https://sudapass.gov.sd/terms?lang=en)).
 
 ### Togo: 3 Established
@@ -354,11 +368,11 @@ A move to national operation of the ID system was under way in 2026.
 - SZI National Coordinator Percy Chinyama says the system is being implemented by Zambians in a home-grown approach, with an international system integrator being sought to provide additional expertise, and open standards so Zambia is not locked in ([source, 2026-03-24](https://www.biometricupdate.com/202603/zambia-looking-for-mosip-system-integrator-to-support-digital-id-project)).
 - The Smart Zambia Institute has begun engaging an international partner to strengthen local capacity; its coordinator says the system will be developed by Zambians with the partner's technical support ([source, 2026-03-22](https://znbc.co.zm/?p=11892)).
 
-### Lesotho: Unplaced
+### Central African Republic: Unplaced
 
-The foreign supplier's contract ended in 2024 and a new company took over; who runs the system is not known, so no stage is set.
+A foreign company produced the identity cards in 2024; who runs the system as a whole is not known, so no stage is set.
 
-Not established: Pangea's maintenance contract ended in December 2024 and a new company took over; nothing says who that is or who runs the system now.
+Not established: A Lebanese company, Almadina, was charged with producing the identity cards in September 2024 (CAF-001); no source says it builds, hosts and runs the whole system with no national capacity, or that a national authority runs it.
 
 ### Burundi: No evidence
 
@@ -366,19 +380,7 @@ Nothing found names who operates the national ID system or says there is none, s
 
 Not established: Nothing found says who operates the national ID system.
 
-### Central African Republic: No evidence
-
-Nothing found names who operates the national ID system or says there is none, so no stage is set.
-
-Not established: Nothing found says who operates the national ID system.
-
 ### Eritrea: No evidence
-
-Nothing found names who operates the national ID system or says there is none, so no stage is set.
-
-Not established: Nothing found says who operates the national ID system.
-
-### Gabon: No evidence
 
 Nothing found names who operates the national ID system or says there is none, so no stage is set.
 

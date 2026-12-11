@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "unplaced",
-      "operation": "",
+      "stage": "3",
+      "operation": "national",
       "maintenance": "",
       "ownership": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Pangea's maintenance contract ended in December 2024 and a new company took over; nothing says who that is or who runs the system now.",
-      "note": "Moved from 1: the supplier's contract ended in December 2024, so it no longer shows a supplier running the system. Nothing names the new operator.",
-      "as_at": "2026-11-07"
+      "stage_sources": "LSO-003;LSO-004",
+      "gaps": "No source found says national staff or a national company maintain and upgrade the system; Pangea's maintenance contract ended in December 2024 and a new company was to take over (LSO-002). No source found says the state owns the code.",
+      "note": "The national identity and civil registry office takes applications and prints the cards at its branches (May 2025). Nothing says its own staff or a national company maintain the system, so not 4.",
+      "as_at": "2026-12-11"
     }
   ]
 }
