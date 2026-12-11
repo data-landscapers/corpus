@@ -78,6 +78,7 @@ BWA,2026-08-17-newsandall-bofinet-agm-digital-delta-data-centre,,2026-10-19
 BWA,2026-10-14-ifc-53707-wiocc-vii-debt-summary-of-investment,,2026-10-19
 BWA,2026-10-15-shore-africa-ifc-proposes-35m-loan-wiocc,,2026-10-19
 BWA,2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure,,2026-12-08
+BWA,2026-12-09-bwa-paratus-home-internet-three-towns,,2026-12-11
 CAF,2017-01-01-afdb-caf-001-central-african-republic---central-africa,,2026-10-19
 CAF,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic,,2026-10-19
 CAF,2023-02-08-afdb-inauguration-dorsale-optique-nationale-rca,,2026-10-19
@@ -212,6 +213,9 @@ DZA,2026-10-01-dza-lasentinelle-gigacity-2026-alger-premiere-ville-africaine,,20
 DZA,2026-10-11-dza-fibre-optique-en-lalgerie-4-millions-de-foyers-raccordes,,2026-11-05
 DZA,2026-10-12-dza-agence-ecofin-fibre-optique-4-millions-abonnements,,2026-10-19
 DZA,2026-10-29-dza-numerisation-du-secteur-de-la-sante-plus-de-2-355-structures-raccordee,,2026-11-01
+DZA,2026-12-10-dza-radio-algerie-dorsale-transsaharienne-cldt,,2026-12-11
+DZA,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited,,2026-12-11
+DZA,2026-12-10-mli-algeria-fibre-cooperation-apa,,2026-12-11
 EGY,2005-10-01-egy-mcit-egypts-information-society-fourth-edition,,2026-11-11
 EGY,2013-02-18-egy-mcit-national-ict-strategy-2012-2017,,2026-11-11
 EGY,2024-11-11-egy-telecom-egypt-and-vodafone-egypt-strengthen-strategic-partnership-with,,2026-11-05
@@ -424,6 +428,7 @@ MDG,2025-12-05-orange-fibre-tana-mahajanga-2424,,2026-10-19
 MDG,2026-10-16-gsma-madagascar-digital-reforms-africa-spectrum-policy,,2026-10-19
 MDG,2026-10-17-mdg-midi-smartphone-47pct-taxes-gsma-report,,2026-11-05
 MDG,2026-11-12-acces-a-internet-madagascar-veut-reduire-la-fracture-numerique,,2026-11-13
+MDG,2026-12-10-mdg-artec-interconnection-fee-reform,,2026-12-11
 MLI,2022-01-01-eand-reg-transafrican-cable-2022-maroc-telecom-transafrican-terrestrial-fibre-cable,,2026-10-19
 MLI,2024-07-03-gin-guinea-and-mali-agree-to-interconnect-fibre-networks,,2026-11-10
 MLI,2024-09-04-mli-devtelecoms-guinea-mali-fibre-interconnection,,2026-10-19
@@ -436,6 +441,7 @@ MLI,2026-07-23-malitel-adsl-ftth,,2026-10-19
 MLI,2026-08-01-mli-semaine-du-numerique-2026-le-mali-adopte-une-feuille-de-route-ambitieu,,2026-11-28
 MLI,2026-08-03-mali-semaine-du-numerique-recommandations-souverainete,,2026-10-19
 MLI,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
+MLI,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited,,2026-12-11
 MOZ,2020-01-01-eximbank-cn-moz-002-modernization-and-expansion-of-the-national,,2026-10-19
 MOZ,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic,,2026-10-19
 MOZ,2024-01-01-incm-relatorio-regulacao-comunicacoes-2024,,2026-11-11
@@ -463,6 +469,8 @@ MRT,2025-12-16-ami-inauguration-siege-sndin-reseau-fibre-1760-km,,2026-10-19
 MRT,2026-02-01-wardip-mauritanie-plan-previsionnel-passation-marches-2026,,2026-10-19
 MRT,2026-03-13-mtnima-wardip-plan-passation-marches-2026-actualisation-1,,2026-10-19
 MRT,2026-05-01-mrt-moov-mauritel-director-general-speech-world-telecommunication-day,,2026-11-12
+MRT,2026-12-10-dza-radio-algerie-dorsale-transsaharienne-cldt,,2026-12-11
+MRT,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited,,2026-12-11
 MUS,2018-12-17-digital-mauritius-2030-strategic-plan,,2026-10-19
 MUS,2025-07-16-hyperscale-data-hub-data-centres-telecomreviewafrica,,2026-10-19
 MUS,2025-12-05-ifc-wiocc-group-2025-wiocc-vi-sustainability-linked-loan,,2026-10-19
@@ -525,6 +533,7 @@ NER,2026-08-10-niger-china-eximbank-national-backbone-loan-aiddata,,2026-10-19
 NER,2026-08-13-nigeria-and-burkina-faso-explore-project-bridge-to-cut-internet-costs-by-50,,2026-11-13
 NER,2026-08-28-actuniger-niamey-alger-projets-integration-africaine,,2026-10-19
 NER,2026-09-04-niger-mobile-network-quality-complaints,,2026-11-09
+NER,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited,,2026-12-11
 NGA,2019-06-03-galaxy-backbone-mandate,,2026-10-19
 NGA,2021-06-01-nga-ncc-guidelines-co-location-infrastructure-sharing-2021,,2026-11-11
 NGA,2022-09-07-dcd-galaxy-backbone-kano-tier-iv-data-centre,,2026-10-19
@@ -612,7 +621,10 @@ NGA,2026-12-07-nga-nigerian-design-system-launch,,2026-12-09
 NGA,2026-12-07-nga-project-bridge-abuja-rollout,,2026-12-09
 NGA,2026-12-07-nga-project-bridge-imo-groundbreaking,,2026-12-08
 NGA,2026-12-08-nga-afdb-eoi-dvibe-knowledge-coordinator,,2026-12-09
+NGA,2026-12-09-nga-fmcide-project-bridge-ogun-invitation,,2026-12-11
+NGA,2026-12-09-nga-ogun-abiodun-6000km-state-fibre-programme,,2026-12-11
 NGA,2026-12-09-nga-project-bridge-southwest-rollout-ogun,,2026-12-09
+NGA,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking,,2026-12-11
 RWA,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012,,2026-10-19
 RWA,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic,,2026-10-19
 RWA,2023-11-09-uga-ministerial-meeting-for-the-ict-infrastructure-development-9th-novembe,,2026-11-09
@@ -633,6 +645,7 @@ SDN,2026-08-29-sudatel-fy2025-results,,2026-10-19
 SDN,2026-09-09-sdn-horizon-advances-through-pre-commercialisation-workshop-in-addis-ababa,,2026-11-09
 SDN,2026-10-27-accessnow-noexamshutdown-one-step-forward-another-step-back,,2026-11-01
 SDN,2026-11-09-sdn-zain-sudani-mtn-internet-bundle-price-increase,,2026-11-12
+SDN,2026-12-08-sdn-sudanplatform-net-150731,,2026-12-11
 SEN,2025-01-01-senum-transformation-digitale-administration,,2026-10-19
 SEN,2025-05-06-sen-phase-3-and-sonatel-unveils-3-500km-terrestrial-fibre-route,,2026-11-10
 SEN,2025-05-08-sen-phase3-and-sonatel-launch-lagos-dakar-terrestrial-fibre-route,,2026-11-10
@@ -647,6 +660,7 @@ SEN,2026-10-13-lesoleil-session-parlementaire-2026-2027-cinq-commissions-denquet
 SEN,2026-11-06-senum-and-univers-telecom-group-sign-strategic-partnership-to-accelera,,2026-11-07
 SEN,2026-11-10-africa-technology-policy-tracker-2026-11-10,,2026-11-11
 SEN,2026-11-16-passant-project-dismissals-and-audit-at-senum-sa,,2026-11-21
+SEN,2026-12-09-sen-saltis-2026-ases-geospatial-ai-platform-cdp-ai-authorisations,,2026-12-11
 SLE,2019-01-01-eximbank-cn-sle-001-china-eximbank-provides-rmb-207-million,,2026-10-19
 SLE,2024-09-05-lbr-sierraloaded-natca-terrestrial-fibre-mou,,2026-10-19
 SLE,2024-10-01-sle-africa-regional-forum-on-data-governance-and-digital-government,,2026-11-11
@@ -722,6 +736,7 @@ TCD,2026-11-11-southwood-chad-landlocked-one-international-fibre-exit,,2026-11-1
 TCD,2026-11-11-tcd-chad-pp-26-policy-statement,,2026-11-13
 TCD,2026-11-13-camerpress-tchad-nigeria-banque-mondiale-fibre,,2026-11-21
 TCD,2026-12-02-tcd-ndjamenaactu-tcd-fibre-transsaharienne,,2026-12-02
+TCD,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited,,2026-12-11
 TGO,2020-12-23-tgo-arcep-decret-2020-116-deploiement-fibre-optique,,2026-10-19
 TGO,2021-01-15-tgo-rtg-deploiement-systematique-fibre-optique,,2026-10-19
 TGO,2023-02-20-togo-specifications-tic-administrations-acces-internet,,2026-10-19
@@ -880,3 +895,4 @@ ZWE,2026-12-01-zwe-cabinet-establishes-committee-to-tackle-high-data-prices,,202
 ZWE,2026-12-03-zwe-herald-cabinet-approves-national-ai-charter,,2026-12-08
 ZWE,2026-12-07-zwe-mavetera-broadband-every-household-atu-day,,2026-12-08
 ZWE,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty,,2026-12-08
+ZWE,2026-12-10-zwe-cabinet-committee-to-probe-high-data-costs,,2026-12-11

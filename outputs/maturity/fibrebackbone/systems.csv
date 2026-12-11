@@ -66,6 +66,7 @@ BWA,Delta Digital Data Centre,Tier III National Data Centre,other,,government,,2
 BWA,ICT Roadmap 2030,ICT Roadmap 2030 (prioritises nationwide broadband expansion and fibre connectivity; a plan),other,,Ministry of Communications and Innovation,,2026-03-09-bwa-ict-roadmap-2030-digital-services-act-in-force
 BWA,National ICT Backbone,National ICT Backbone,backbone,,BoFiNet,,2024-03-14-bwa-more-funds-for-ict-infrastructure-segokgo
 BWA,BoFiNet national fibre network,Botswana,backbone,fibre,BoFiNet (state-owned),,2025-05-13-bwa-how-bofinet-plans-to-transform-botswana-into-southern-africa-s-interne
+BWA,Paratus Botswana fibre backbone,fibre backbone,other,,Paratus Botswana,,2026-12-09-bwa-paratus-home-internet-three-towns
 CAF,"Central African Backbone (CAB), CAR component",Dorsale optique nationale de la RCA,backbone,,"Government of CAR, financed by EU and AfDB",,2023-02-08-afdb-inauguration-dorsale-optique-nationale-rca
 CAF,"Central African Backbone (CAB), CAR component",CAB - CAR Component,backbone,,"Government of CAR, financed by EU and AfDB",,2017-01-01-afdb-caf-001-central-african-republic---central-africa
 CAF,Project East2West,East2West,other,,Bayobab (MTN) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
@@ -151,6 +152,7 @@ DZA,National 400G WDM project,,backbone,Huawei 400G WDM optical transmission,Alg
 DZA,Algerie Telecom fibre network,Algeria,backbone,fibre,Algerie Telecom,,2026-10-11-dza-fibre-optique-en-lalgerie-4-millions-de-foyers-raccordes
 DZA,Algerie Telecom national fibre backbone,Algeria,backbone,fibre,Algerie Telecom,,2026-01-01-dza-hichem-andaloussi-p-dg-du-groupe-algerie-telecom-a-alger-16-lalgerie-f
 DZA,Algerie Telecom fibre network,Algeria,backbone,,Algerie Telecom,,2024-11-20-dza-linterconnexion-et-ses-enjeux-dans-les-tic-en-algerie
+DZA,Dorsale transsaharienne à fibre optique,DZA,other,,,,2026-12-10-mli-algeria-fibre-cooperation-apa
 EGY,FTTR (Fiber-to-the-Room),FTTR,other,Huawei,Telecom Egypt (WE),home,2026-05-24-telecom-egypt-huawei-fttr-launch-ahram
 EGY,Telecom Egypt fibre optic network,Egypt,backbone,,Telecom Egypt,,2024-11-11-egy-telecom-egypt-and-vodafone-egypt-strengthen-strategic-partnership-with
 ERI,EriTel landline and mobile network,EriTel,other,,EriTel (state operator),,2026-05-19 Eritrea substantial investment in communication service expansion
@@ -402,6 +404,10 @@ NGA,Digital Value Chain Infrastructure for Boosting Employment (D-VIBE) / Projec
 NGA,Project BRIDGE,Project BRIDGE,backbone,,Bridge Open Access Limited,,2026-12-07-nga-project-bridge-abuja-rollout
 NGA,Building Resilient Digital Infrastructure for Growth (Project BRIDGE),Nigeria,backbone,,Bridge Open Access Limited (public-private; private majority expected),national,2026-12-06-nga-businessday-project-bridge-owerri
 NGA,Project Bridge,Project Bridge Open Access Fibre Optic Network,backbone,fibre,Federal Government,national,2026-12-09-nga-project-bridge-southwest-rollout-ogun
+NGA,Project BRIDGE,Project BRIDGE,backbone,,"Federal Ministry of Communications, Innovation and Digital Economy",national,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking
+NGA,Project BRIDGE,Nigeria,backbone,open-access fibre,Federal Government,national,2026-12-09-nga-ogun-abiodun-6000km-state-fibre-programme
+NGA,"Ogun State broadband and fibre-optic expansion programme (about 6,000 km)",Nigeria,other,fibre,Ogun State Government,state,2026-12-09-nga-ogun-abiodun-6000km-state-fibre-programme
+NGA,Project BRIDGE,NGA,backbone,fibre-optic cable,,,2026-12-09-nga-fmcide-project-bridge-ogun-invitation
 RWA,Project East2West,East2West,other,terrestrial fibre (dark fibre and active capacity),Bayobab (MTN GlobalConnect) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 RWA,National Backbone Optic Fiber,National Backbone Optic Fiber,backbone,,Government of Rwanda; managed and operated by a designated company under an SLA with RDB,central and local government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
 RWA,National Data Center,NDC,other,,"Government of Rwanda, run by a selected managing company",government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
@@ -418,6 +424,7 @@ SEN,Praia-Dakar submarine cable,Câble sous-marin Praia-Dakar,other,,Sénégal N
 SEN,National backbone,"Senegal national backbone, capacity being strengthened under PRODAP",backbone,,SENUM,,2026-11-06-senum-and-univers-telecom-group-sign-strategic-partnership-to-accelera
 SEN,Lagos-Dakar terrestrial route,Senegal,other,cross-border fibre,Phase3 Telecom with Sonatel,,2025-05-08-sen-phase3-and-sonatel-launch-lagos-dakar-terrestrial-fibre-route
 SEN,PASSANT,Senegal,other,fibre,SENUM SA,,2026-11-16-passant-project-dismissals-and-audit-at-senum-sa
+SEN,National backbone,SEN,backbone,,,,2026-12-09-sen-saltis-2026-ases-geospatial-ai-platform-cdp-ai-authorisations
 SLE,National Fibre Optic Backbone Infrastructure Project Phase 2,National Fibre Optic Backbone Infrastructure Project,backbone,Huawei (EPC contractor),"Sierra Leone Cable Company Limited (SALCAB), state-owned",,2019-01-01-eximbank-cn-sle-001-china-eximbank-provides-rmb-207-million
 SLE,national fiber backbone (NFB),national fiber backbone,backbone,,,,2026-05-05-sierra-leone-400m-telecom-usage-gap
 SLE,National Data Centre (NatCA HQ),National Data Centre,other,,NatCA / MoCTI,,2026-04-17-natca-hq-national-data-centre
