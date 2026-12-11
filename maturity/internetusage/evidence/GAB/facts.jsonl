@@ -21,3 +21,4 @@
 {"n": 95, "slug": "2026-12-07-gab-canal-telecom-gabon-fibre-bilan-2026", "facts": [], "systems": [], "note": "No share of the population using the internet; only premises reached by one provider."}
 {"n": 96, "slug": "2026-12-05-gab-otsetse-ondo-ndong-incarceration-reseaux-sociaux", "facts": [], "systems": [], "note": "Gives no share of the population using the internet."}
 {"n": 97, "slug": "2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance", "facts": [], "systems": [{"system": "ARCEP Gabon Observatoire des marchés", "country_label": "2,416,952 internet subscriptions, Q2 2026", "class": "other", "platform": "", "owner": "ARCEP Gabon", "tiers": ""}], "note": "Only subscription counts are given, not a share of people using the internet."}
+{"n": 100, "slug": "2026-12-10-gab-apdpvp-meta-protection-donnees", "facts": [], "systems": [], "note": "Gives no figure for the share of people who use the internet."}

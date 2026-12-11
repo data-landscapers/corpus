@@ -11,3 +11,4 @@
 {"n": 66, "slug": "2024-11-21-ner-decret-2024-728-licence-starlink-niger-sarlu", "facts": [], "systems": [], "note": "No usage share stated."}
 {"n": 79, "slug": "2025-11-01-ner-a-voice-first-ai-service-for-people-centred-justice-in-niger", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "estimate:23", "fact": "HiiL's slide deck gives Niger's internet penetration as around 23 per cent, citing World Bank data, with no year stated.", "as_of": "2025-11", "date_precision": "month", "system": "", "class": "use"}], "systems": [], "note": ""}
 {"n": 83, "slug": "2026-12-08-tcd-fibre-optique-au-tchad-face-aux-limites-de-qualite-de-service-chez-camtel-n", "facts": [], "systems": [], "note": "No figure for internet use in Niger."}
+{"n": 86, "slug": "2026-12-10-dza-radio-algerie-dorsale-transsaharienne-cldt", "facts": [], "systems": [], "note": "No internet usage figure is given."}
