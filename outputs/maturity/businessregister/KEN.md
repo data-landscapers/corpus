@@ -6,7 +6,7 @@
 
 **Shared number.** Registration gives a firm its tax number. In June 2025 the Kenya Revenue Authority said [new companies registered through the Business Registration Service on eCitizen are issued tax PINs automatically](<https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf>). No source found since October 2023 says the same number serves social security.
 
-**Beneficial owners.** [The Business Registration Service's partners page, as captured in June 2026, lists an online Beneficial Ownership Information Register for private companies](<https://web.archive.org/web/20260611134850/https://brs.go.ke/development-partners/>). [It lists the register as operational](<https://web.archive.org/web/20260611134850/https://brs.go.ke/development-partners/>). The register was built with German development cooperation (GIZ) support.
+**Beneficial owners.** [The Business Registration Service's partners page, as captured in June 2026, lists an online Beneficial Ownership Information Register for private companies](<https://web.archive.org/web/20260611134850/https://brs.go.ke/development-partners/>). [It lists the register as operational](<https://web.archive.org/web/20260611134850/https://brs.go.ke/development-partners/>). The register was built with German development cooperation (GIZ) support. [A Dutch-funded programme with the service says compliance with ownership reporting remains low](<https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260001709>).
 
 ***Also on file***. [E-Colateral Registry (MPSR)](<https://web.archive.org/web/20260713154444/https://brs.go.ke/>); [Hire Purchase Registry](<https://web.archive.org/web/20260713154444/https://brs.go.ke/>).
 

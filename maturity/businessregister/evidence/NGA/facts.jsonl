@@ -22,3 +22,5 @@
 {"n": 106, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Names no business register."}
 {"n": 107, "slug": "2026-12-01-xaf-siips-2027-rfp-ws1-consent-based-data-exchange-landscape", "facts": [], "systems": [], "note": "Request for proposals for a research study; the only Nigeria statement is that open banking go-live was deferred, which this study does not ask."}
 {"n": 110, "slug": "2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue", "facts": [], "systems": [{"system": "MEMS digital registry", "country_label": "Nigeria", "class": "other", "platform": "MEMS", "owner": "NIMASA", "tiers": ""}], "note": "A maritime-sector registry only, not the company register."}
+{"n": 113, "slug": "2026-12-09-nga-cbn-data-localisation-deadline-offshore-vendors", "facts": [], "systems": [], "note": "Beneficial-ownership disclosure is within the payment system circular, not the business register."}
+{"n": 114, "slug": "2026-12-09-xaf-clea-canada-msb-registration", "facts": [], "systems": [], "note": "Nothing on a Nigerian business register."}
