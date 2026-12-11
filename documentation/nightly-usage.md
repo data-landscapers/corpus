@@ -1,0 +1,38 @@
+---
+reader: cc
+type: reference
+title: Where a night's usage goes
+opened: 2026-12-11
+---
+
+# Where a night's usage goes
+
+**The target is 11 points of the week a night, both sides together** *(Bill, 2026-12-05)*. The week of 7 to 10 December averaged 15.7. `python scripts/night-spend.py` prices both projects' transcripts at list rates. It reads $20–22 a point against `corpus-manage/usage.csv` on every night from 5 to 10 December, so its split can be trusted to about a point.
+
+## The four nights, in points
+
+| Kind of work | 7 Dec | 8 Dec | 9 Dec | 10 Dec | Mean |
+|---|---|---|---|---|---|
+| OSINT ingest slices (Opus) | 6.2 | 7.3 | 3.8 | 7.1 | 6.1 |
+| Corpus stage 4 report writers (Opus) | 3.1 | 5.0 | 2.7 | 3.9 | 3.7 |
+| Corpus maturity rebuild, one study | 2.0 | 1.7 | 1.6 | 1.5 | 1.7 |
+| Corpus maturity 4c and paragraphs | 0.4 | 0.9 | 0.5 | 2.1 | 1.0 |
+| OSINT sweeps | 0.2 | 2.5 | 0.1 | 0.2 | 0.8 |
+| Everything else | 2.1 | 2.8 | 1.7 | 1.6 | 2.1 |
+| **Night** | 14.0 | 20.2 | 10.4 | 18.2 | 15.7 |
+
+**Ingest volume drives the night.** The sweep alternates Day 1 and Day 2. Day 2 nights ingested 784 and 550 items and cost 19–20 points, while Day 1 nights ingested 225–345 and cost 10–14. Stage 4 follows ingest, because a unit is rewritten when its sources move: on 10 December all 58 units were rewritten at about $1.40 each on Opus.
+
+**The log lines could not show this.** Each reading was one whole percent, written at the end of a run, and nested runs (BUDGET-EXTRACT inside BUILD) overlapped. So the BUDGET-EXTRACT line read as 7 points when it cost under 0.1. Since 2026-12-11 every line carries `(start→end%)`. The BUILD sub-lines were also misfiled that night: `scope` took stage 4's 1h18m because its mark came late, and BUILD.md now says to mark in order.
+
+## The levers
+
+**Tune by model choice and efficiency, never by skipping work; stage 4 stays on Opus** *(Bill, 2026-12-05 and 2026-12-07)*. So the rebuild study and stage 4's model are not levers.
+
+| Lever | Saves a night | Whose call |
+|---|---|---|
+| Ingest Phase A on Sonnet, not Opus | ~3 | Bill: the step-up is his of 2026-12-05 |
+| Less context per Opus agent: batched paragraph packets, tighter stage 4 and ingest briefs | ~1.5–2.5 | CC: housekeeping 261 |
+| Even the Day 1 / Day 2 sweep lists | 0 on average, ±4 a night | CC: it flattens the peaks only |
+
+The input side of the bill is context, not writing. Input took 74% of ingest's cost, 79% of stage 4's and 72% of the paragraph writers'. The second lever alone brings the mean to about 13–14, and with the first it comes to about 10–11.

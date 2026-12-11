@@ -36,7 +36,7 @@ import json
 import os
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))  # through .workroot too
 LOGS = os.path.join(ROOT, "corpus-logs")
 PROJECTS = os.path.join(os.path.expanduser("~"), ".claude", "projects")
 STALE = dt.timedelta(hours=18)
@@ -65,12 +65,12 @@ def week() -> float | None:
         return None
 
 
-def write_mark(job: str, stage: str, reset: bool = False) -> None:
+def write_mark(job: str, stage: str, reset: bool = False, week_now: float | None = None) -> None:
     os.makedirs(LOGS, exist_ok=True)
     # Only the start and the close are read: the split comes from the transcripts, and the
     # endpoint answers 429 to a run that asks too often.
     row = {"stage": stage, "utc": now_utc().isoformat(timespec="seconds"),
-           "week": week() if reset else None,
+           "week": (week_now if week_now is not None else week()) if reset else None,
            "session": os.environ.get("CLAUDE_CODE_SESSION_ID", "")}
     with open(path(job), "w" if reset else "a", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(row) + "\n")

@@ -19,6 +19,8 @@ opened: 2026-09-20
 
 ## Before you start
 
+`python scripts/log-line.py --start budget-extract`, so the line carries what the sitting cost (a cycle's step 3a takes one for all its sittings).
+
 1. **Pick the country-year and check what is already there.** `corpus-logs/budget-followups.md` lists the sittings already owed; take from it first. `corpus-logs/budget-extract.csv` is the record of what has been *read*. A row carrying `origin_record` was **migrated** from OSINT's records, not read: a year of migrated rows is a placeholder — **replace it whole**, do not amend it. `python scripts/budget_source.py` prints how many rows are short of the full schema, per country: that is the queue. A year with no migrated rows is finished work and is re-read only to correct it.
 2. **Find the document OSINT holds for it.** `outputs/catalogue/catalogue-internal.csv` carries the slug, title and URL of every held document — filter on the country and look for the budget volume, the appropriation act, the gazette or the execution report. A budget document is usually a **companion source page** (`…-companion`), which is the page the line-item records cite; it names the instrument, the scope, the currency and the scale in its body.
 3. **Get the bytes.** OSINT's copy lives in the mirror's `budget-archive/`, and **Corpus reads it there**. `lookups/artefact-md5-index.csv` maps each record to its artefact path, md5 and size. Where OSINT does not hold the document, fetch the publisher's copy from the companion's `url:` into `budgets/.documents/` (gitignored) and say so in `notes`. **Where neither exists, stop.** Register a housekeeping job naming the document and take the next one. Do not extract from a summary of a document.

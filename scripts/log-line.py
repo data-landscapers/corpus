@@ -53,12 +53,14 @@ happened — detail belongs in git, and anything owed a decision in
 the share's `bill-notes.md`. A cap nobody counts drifts, so this one is counted here,
 at the door.
 
-**The weekly usage rides after the time, in brackets** *(Bill, 2026-12-04)*:
-`(12%) 2026-12-04 02:58 [Opus 5.5] · **INDEX** · …`, the model in square brackets
-from the session's transcript *(Bill, 2026-12-04)*, `[script]` when no session wrote it. It is read live from the endpoint `usage-log.py`
-reads, whole percent of the account's week, when the line is written (an `--at` line too);
-an unreadable endpoint writes `(n/a)` and never stops the run. Lines before 2026-12-04
-carry none and are not backfilled.
+**The line opens with the week's usage at the run's start and at its end** *(Bill, 2026-12-11)*:
+`(8→16%) 2026-12-04 02:58 [Opus 5.5] · **BUILD** · …`, so what one run cost is the difference.
+The start is read at `--start` and kept in the stamp file; a run that took no stamp writes
+`(?→16%)`, as it writes `unclocked`, so a lapse shows. Both are whole percent of the account's
+week from the endpoint `usage-log.py` reads; an unreadable one is `?`, and never stops the run.
+A line nested in another run (BUDGET-EXTRACT inside BUILD) is counted in both: lines do not sum.
+The model rides in square brackets from the session's transcript *(Bill, 2026-12-04)*, `[script]`
+when no session wrote it. Lines before 2026-12-11 carry one reading only, `(12%)`.
 
 **A run that marks its stages gets one sub-line a stage under its line** *(Bill, 2026-12-08)*:
 `--start` also stamps `scripts/stage-spend.py`'s file, a runbook calls `stage-spend.py --mark
@@ -86,7 +88,9 @@ import re
 import subprocess
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# realpath: a sub-agent runs `scripts/` through `.workroot`'s junction, and its stamp must land
+# where the parent's closing call reads it (REBUILD logged `unclocked` on 2026-12-10 for that).
+ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 RUN_LOG = os.path.join(ROOT, "corpus-manage", "corpus-log.md")
 LOGS = os.path.join(ROOT, "corpus-logs")
 MARKER = "<!-- newest first: a new entry goes directly below this line -->"
@@ -142,8 +146,8 @@ def stage_spend():
 JOB_RE = re.compile(r"^(?:\([^)]*\) )?\S+(?: \d{2}:\d{2})?(?: \([^)]*\))?(?: \[[^\]]*\])? · (?:\*\*)?(.+?)(?:\*\*)? · ")
 
 
-def week_usage() -> str:
-    """`(12%)`, the account's weekly usage now, or `(n/a)`; never raises."""
+def week_now() -> float | None:
+    """The account's weekly usage now, whole percent, or None; never raises."""
     try:
         import importlib.util
         spec = importlib.util.spec_from_file_location(
@@ -153,7 +157,22 @@ def week_usage() -> str:
         week = mod.reading()[0]
     except Exception:  # noqa: BLE001 — a log line is never lost to a usage reading
         week = None
-    return "(n/a)" if week is None else f"({week:.0f}%)"
+    return week
+
+
+def usage_span(start: float | None, end: float | None) -> str:
+    """`(8→16%)`: the week's usage when the run started and when its line was written."""
+    show = lambda w: "?" if w is None else f"{w:.0f}"  # noqa: E731
+    return f"({show(start)}→{show(end)}%)"
+
+
+def start_week(job: str) -> float | None:
+    """The reading `--start` kept in the stamp file's second line, or None."""
+    try:
+        lines = io.open(stamp_path(job), encoding="utf-8").read().split("\n")
+        return float(lines[1].split()[1]) if lines[1].startswith("week ") else None
+    except (OSError, IndexError, ValueError):
+        return None
 
 def session_model() -> str:
     """`[Opus 5.5]`: the model of this Claude Code session's newest reply, read from its transcript
@@ -281,7 +300,7 @@ def resolve_took(args, when: dt.datetime):
     else:
         path = stamp_path(args.job)
         if os.path.exists(path):
-            raw = io.open(path, encoding="utf-8").read().strip()
+            raw = io.open(path, encoding="utf-8").read().strip().split("\n")[0].strip()
             try:
                 began = dt.datetime.strptime(raw, STAMP_FMT)
                 stamp = path
@@ -388,11 +407,14 @@ def main() -> int:
             if refuse_future(began, "--at"):
                 return 1
         os.makedirs(LOGS, exist_ok=True)
+        week = None if args.at else week_now()  # a back-dated start has no reading of its own
         with io.open(stamp_path(args.job), "w", encoding="utf-8", newline="\n") as fh:
             fh.write(began.strftime(STAMP_FMT) + "\n")
+            if week is not None:
+                fh.write(f"week {week:.1f}\n")
         if not args.at:
             try:
-                stage_spend().write_mark(args.job, "start", reset=True)
+                stage_spend().write_mark(args.job, "start", reset=True, week_now=week)
             except Exception as exc:  # noqa: BLE001 — the breakdown never stops a run
                 print(f"log-line: stage marks not started ({exc})")
         print(f"log-line: {args.job} run started {began:%Y-%m-%d %H:%M} - the closing "
@@ -447,8 +469,9 @@ def main() -> int:
 
     # The job name is written bold and upper-case so a run stands out on a skim
     # (Bill, 2026-09-17); readers match it case-insensitively with or without the stars.
+    began_week = None if args.since or args.took else start_week(args.job)
     entry = "{} {:%Y-%m-%d %H:%M} {} · **{}** · {} · {}".format(
-        week_usage(), when, session_model(), args.job.upper(), took, args.message.strip())
+        usage_span(began_week, week_now()), when, session_model(), args.job.upper(), took, args.message.strip())
     where = insert_at(lines, at, when)
     try:
         subs = [] if args.at else stage_spend().sublines(args.job)

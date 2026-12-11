@@ -241,6 +241,24 @@ with tempfile.TemporaryDirectory() as td:
         ll.prune(lines, -1)
         check("a pruned line's sub-lines go with it", any("↳" in l for l in lines), False)
 
+    print("the line opens with the usage at the run's start and at its end")
+    with tempfile.TemporaryDirectory() as td5:
+        t5 = Path(td5)
+        real = ll.week_now
+        try:
+            ll.week_now = lambda: 8.0
+            run(t5, ["--start", "render"])
+            ll.week_now = lambda: 16.0
+            _, _, lines = run(t5, ["render", "spanned - ok"])
+            check("a started run reads start to end", lines[0].split(" ")[0], "(8→16%)")
+            _, _, lines = run(t5, ["index", "no stamp - ok"])
+            check("an unstarted run says so", lines[0].split(" ")[0], "(?→16%)")
+            ll.week_now = lambda: None
+            _, _, lines = run(t5, ["index", "no endpoint - ok"])
+            check("an unreadable endpoint is ?", lines[0].split(" ")[0], "(?→?%)")
+        finally:
+            ll.week_now = real
+
     print("--start refuses a message; the closing call requires one")
     rc, out, _ = run(tmp, ["--start", "build", "message here"])
     check("--start with a message exits 1", rc, 1)
