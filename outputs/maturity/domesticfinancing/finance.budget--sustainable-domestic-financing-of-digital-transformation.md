@@ -21,8 +21,8 @@ Agenda 2063, Goal 20, asks that Africa take full responsibility for financing it
 | Stage | Countries |
 |---|---|
 | 5 Mature | 6 |
-| 4 Operating | 5 |
-| 3 Established | 19 |
+| 4 Operating | 6 |
+| 3 Established | 18 |
 | 2 Nascent | 22 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -82,6 +82,14 @@ In 2026/27 the ICT ministry's budget rises to 144.7 billion shillings and a levy
 - ATC Uganda paid UGX 20.9 billion to the Uganda Communications Commission as its statutory 2% of gross annual revenue under the Uganda Communications Act, 2013, to finance UCUSAF; the UCC Executive Director said half goes to the Consolidated Fund and half is retained by UCC for UCUSAF; no event date is given, so the document's published date is used ([source, 2026-08-05](https://techafricanews.com/2026/08/05/atc-uganda-contributes-ugx-20-9-billion-to-advance-digital-inclusion/)).
 - The Ministry of ICT and National Guidance vote total (GoU, excluding arrears) is UGX 144.696 billion for FY2026/27 against an approved UGX 105.963 billion for FY2025/26, which is higher; both figures are the ministry's own and external financing is zero in both years ([source, 2026](https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/Ministry%20of%20ICT%20and%20National%20Guidance_26.pdf)).
 
+### Angola: 4 Operating
+
+Digital budget lines rose for 2026 and a levy-fed fund paid for connectivity; what was spent is not known.
+
+- Budget tables: the 3 digital line(s) held in both 2025 and 2026 total 9,912,523,594 AOA for 2026, higher than the same lines for 2025, +0.6 per cent; 52 lines are held for 2026. Dated by the budget document ([source, 2025-12-19](https://cms.minfin.gov.ao/api/assets/portal-minfin/c5bb7353-28e6-4b09-9251-b8108ddbf6f9/)).
+- Portal de T.I. says the Conecta Angola satellite connectivity project is financed by FADCOM, with support from Angola Telecom and INFOSI ([source, 2026-12-10](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)).
+- FADCOM, the public fund fed by contributions equal to 1 per cent from electronic communications operators, said in April 2024 it is financing the Cogumelo internet project in Ucua, an investment of about ten million kwanzas ([source, 2024-04](https://fadcom.gov.ao/noticia/FUNDO+DE+APOIO+AO+DESENVOLVIMENTO+DAS+COMUNICA%C3%87%C3%95ES+ANUNCIA+LAN%C3%87AMENTO+DE+INTERNET+NO+%C3%9ACUA)).
+
 ### Burundi: 4 Operating
 
 Burundi's 2026/27 budget raised its digital lines 7.3% and a universal service fund paid for connectivity projects; no source found reports actual spending.
@@ -119,13 +127,6 @@ Zimbabwe's ICT budget rises for 2027 and a universal service fund pays for conne
 - Minister Mavetera said the government is addressing connectivity challenges through the Universal Service Fund administered by POTRAZ, which supports rural base stations, school and clinic connectivity and Community Information Centres ([source, 2026-12-07](https://zimbanews.co.zw/min-mavetera-calls-for-affordable-broadband-in-every-african-household/)).
 - The document states that the government allocated ZiG1.029 billion to the ICT Ministry in the 2027 national budget; it gives no date for the budget, so its published date is used ([source, 2026-11-29](https://www.newziana.co.zw/zimbabwes-ai-strategy-building-the-framework-as-the-charter-sets-the-rules/)).
 - The document gives the ICT ministry's Vote 23 budget as ZiG763.5 million for 2026 (Budget Statement para 527) against a ZiG741 million allocation for 2025 (Budget Statement Table 21), so the later year is higher by about 3 percent in nominal ZiG ([source, 2025-11-27](https://www.veritaszim.net/sites/veritas_d/files/Appropriation%20Act%202026%2C%20Act%20No.%206%20of%202025.pdf)).
-
-### Angola: 3 Established
-
-Angola's digital budget lines rose 0.6% in 2026, though its communications programme fell 30.5%; no fund is known.
-
-- Budget tables: the 3 digital line(s) held in both 2025 and 2026 total 9,912,523,594 AOA for 2026, higher than the same lines for 2025, +0.6 per cent; 52 lines are held for 2026. Dated by the budget document ([source, 2025-12-19](https://cms.minfin.gov.ao/api/assets/portal-minfin/c5bb7353-28e6-4b09-9251-b8108ddbf6f9/)).
-- The OGE 2026 proposal puts the same programme at Kz 159.2 billion (about USD 172.6 million), including Kz 107.8 billion for 4G expansion and Kz 70.5 billion for the cybersecurity index; the document gives no date for the proposal and is published 2025-01-01 by its record, as_of is the budget year 2026 ([source, 2026](https://pti.ao/governo-corta-quase-50-da-verba-para-o-programa-de-expansao-de-internet-4g/)).
 
 ### Cameroon: 3 Established
 

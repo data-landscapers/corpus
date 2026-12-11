@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "financing",
-      "stage": "3",
+      "stage": "4",
       "budget": "rose",
-      "commitment": "",
+      "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-016;AGO-012",
-      "gaps": "No source from the last three years has the government both saying digital transformation must be paid for from the country's own resources and acting on it: no fund, levy or assigned tax is shown created, collecting or paying.",
-      "note": "Reassessed under Bill's ruling of 2026-11-03 (messages-for-bill 64: only the whole ministry's budget sets question 2): the 30.5% fall is one programme's, and the budget tables' digital lines held in both years rose 0.6% for 2026 (AGO-016). No fund or levy is shown acting, so 3.",
-      "as_at": "2026-11-03"
+      "stage_sources": "AGO-016;AGO-020;AGO-017",
+      "gaps": "No budget execution report, settlement law, audited accounts or fund account from 2024 gives the amount spent on a digital ministry, agency or programme.",
+      "note": "Stage 4: the digital lines held for both years rose for 2026, and the telecommunications fund FADCOM, fed by an operators' levy, is paying for the Conecta Angola satellite project. Nothing publishes what was spent, so not 5.",
+      "as_at": "2026-12-11"
     }
   ]
 }
