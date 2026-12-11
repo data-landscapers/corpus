@@ -1,12 +1,12 @@
 ---
 title: Central African Republic: status report
-compiled: 2026-12-06
+compiled: 2026-12-11
 place: CAF
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-26
 intersections_read: 6
-sources_cited: 178
+sources_cited: 181
 sections_written: 39
 not_established: 1
 acquire_lines: 27
@@ -265,6 +265,8 @@ Of the five citizen- or business-facing portals the 2025 index assesses — publ
 
 [In 2024 MSF installed an AI-assisted chest X-ray screening device at Batangafo hospital with the health authorities](https://www.msf.ch/nos-actualites/articles/republique-centrafricaine-lia-au-service-du-depistage-tuberculose). [In 2025 it detected 90 of the 203 tuberculosis cases found in the zone](https://www.msf.ch/nos-actualites/articles/republique-centrafricaine-lia-au-service-du-depistage-tuberculose). [An AI model built with the national tuberculosis programme mapped likely hotspots across Bangui on 100-metre grids](https://theunion.org/news/mapping-tb-with-ai-brings-new-hope-for-surveillance-in-low-resource-settings) (2025). [In August 2024 the Institut Pasteur de Bangui presented MEDICINE, a four-year project pairing AI diagnostic aids with rapid tests for childhood fever](https://www.afrique-sur7.fr/diagnostic-de-la-fievre-infantile-lintelligence-artificielle-descend-dans-larene-en-centrafrique).
 
+[In May 2026 MEYNG published SangoAI, a translation system for Sango built on a 581-entry verified lexicon](https://huggingface.co/blog/MEYNG/sangoai). [The same month SPJ Labs announced RCA Langues, an initiative to collect voice data in Sango and some thirty other languages for speech recognition and synthesis](https://fr.linkedin.com/posts/spjlabs_rcalangues-s%C3%A4ng%C3%B6langues-swmrca-activity-7462202836089724930-6rbd).
+
 ### ICT Industry
 <!-- tech.industry -->
 
@@ -309,7 +311,7 @@ Of the five citizen- or business-facing portals the 2025 index assesses — publ
 
 [In 2024 the World Bank recorded that refugees aged twelve and over are entitled to a refugee identity card under a 1968 decree](https://thedocs.worldbank.org/en/doc/6e08e3de56af95a203769a1f4f1e7c17-0610062024/original/2024-Technical-Report-UNLOCKING-THE-ECONOMIC-POWER-OF-REFUGEES-IN-CENTRAL-AFRICA.pdf). [A bank or mobile money account cannot be opened without an identity card, passport or driving licence](https://thedocs.worldbank.org/en/doc/6e08e3de56af95a203769a1f4f1e7c17-0610062024/original/2024-Technical-Report-UNLOCKING-THE-ECONOMIC-POWER-OF-REFUGEES-IN-CENTRAL-AFRICA.pdf), [and fewer than 5% of refugees hold a national identity card](https://thedocs.worldbank.org/en/doc/6e08e3de56af95a203769a1f4f1e7c17-0610062024/original/2024-Technical-Report-UNLOCKING-THE-ECONOMIC-POWER-OF-REFUGEES-IN-CENTRAL-AFRICA.pdf) (2024). [UNHCR reported 37,389 Sudanese refugees registered in the second quarter of 2026](https://data.unhcr.org/en/documents/download/123755). [Registration is card-based through WFP, and a complaints and feedback system logged 535 complaints at the Korsi centre alone](https://data.unhcr.org/en/documents/download/123755).
 
-[In October 2023 enrolment missions worked town by town, capturing photographs and fingerprints locally while the cards were printed in Bangui](https://www.radiondekeluka.org/41205-centrafrique-la-delivrance-de-la-carte-nationale-d-identite-facilitee-pour-les-habitants-de-bossangoa). [A mission reached Birao in December 2025](https://www.journaldebangui.com/rca-carte-nationale-didentite-la-societe-al-madina-deploie-sa-mission-a-birao). [The April 2025 strategic diagnostic recommends more enrolment centres, decentralised processing and a minimum service standard for issuance](https://oubanguimedias.com/2025/04/18/rca-le-gouvernement-valide-le-rapport-strategique-sur-lidentite-digitale-et-letat-civil-en-centrafrique/).
+[In October 2023 enrolment missions worked town by town, capturing photographs and fingerprints locally while the cards were printed in Bangui](https://www.radiondekeluka.org/41205-centrafrique-la-delivrance-de-la-carte-nationale-d-identite-facilitee-pour-les-habitants-de-bossangoa). [In June 2025 applicants enrolled at a Berberati mission in September 2024 were still waiting for their cards](https://corbeaunews-centrafrique.org/centrafrique-les-cartes-nationales-didentite-un-calvaire-pour-les-citoyens-des-provinces/). [At provincial checkpoints the receipt issued in place of the card was often refused and payment demanded](https://corbeaunews-centrafrique.org/centrafrique-les-cartes-nationales-didentite-un-calvaire-pour-les-citoyens-des-provinces/). [A mission reached Birao in December 2025](https://www.journaldebangui.com/rca-carte-nationale-didentite-la-societe-al-madina-deploie-sa-mission-a-birao). [The April 2025 strategic diagnostic recommends more enrolment centres, decentralised processing and a minimum service standard for issuance](https://oubanguimedias.com/2025/04/18/rca-le-gouvernement-valide-le-rapport-strategique-sur-lidentite-digitale-et-letat-civil-en-centrafrique/).
 
 [In 2025 the tax portal was the only citizen-facing government platform assessed as offering universal or omnichannel access](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [In 2020 information and communication largely remained inaccessible to people with disabilities, for want of sign-language interpreters and braille documents](https://upjournals.up.ac.za/index.php/adry/article/view/515).
 
