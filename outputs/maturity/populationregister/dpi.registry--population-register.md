@@ -21,12 +21,12 @@ The African Union's Digital Transformation Strategy puts an electronic populatio
 | Stage | Countries |
 |---|---|
 | 5 Mature | 8 |
-| 4 Operating | 2 |
-| 3 Established | 11 |
-| 2 Nascent | 6 |
+| 4 Operating | 3 |
+| 3 Established | 12 |
+| 2 Nascent | 7 |
 | 1 Absent | 0 |
 | Unplaced | 3 |
-| No evidence | 24 |
+| No evidence | 21 |
 
 ## Countries
 
@@ -99,6 +99,13 @@ The population register held over 5.1 million citizens in 2026 and enrols childr
 - A magistrates' club official refers to civil-status facts recorded in the population register, which the national population register and secure documents agency runs ([source, 2025-03](https://ami.mr/fr/archives/267622)).
 - The interior minister told the National Assembly that the Registre national de la population grew from 3.4 million registered citizens in 2019 to over 5.1 million, with enrolment now a permanent public service ([source, 2026-06-18](https://kassataya.com/ministre-de-linterieur-lenrolement-de-la-population-est-devenu-un-service-public-permanent-qui-garantit-le-droit-de-tous-les-citoyens-a-lenregistrement/)).
 
+### Sudan: 4 Operating
+
+The civil registry database, which records births and deaths, was restored and serving in 2026; no system is known to draw on it.
+
+- Sudanow reports that the Civil Registry has fully recovered its database despite war damage in Khartoum, Al Jazirah and Sennar states, and continues to serve citizens ([source, 2026-11-16](https://sudanow-magazine.net/page.php?Id=2229&subId=31)).
+- The Civil Registry's IT director says the registry is a continuing project whose database grows with births and deaths ([source, 2024-11-07](https://alhilbnews.net/2024/11/07/%D8%A7%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-120-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D9%86-%D8%A7/)).
+
 ### Burkina Faso: 3 Established
 
 Mass enrolment into the population register began in 2026; whether births or deaths are entered in it is not known.
@@ -123,6 +130,12 @@ A population register was in service in 2026; no source found reports updating f
 Home Affairs maintained a National Population Register in 2026; whether births and deaths are entered in it is not known.
 
 - Lesotho's Principal Secretary of Home Affairs said the Ministry of Home Affairs holds sole responsibility for maintaining the National Population Register and issuing legal identity documents ([source, 2026-05-29](https://www.gov.ls/elections/the-iec-has-launched-its-civic-and-voter-education-strategy-and-voter-registration-programme/)).
+
+### Malawi: 3 Established
+
+A biometric national registry was in service in 2024; whether births and deaths are entered in it is not known.
+
+- Biometric Update reports that Malawi has established a biometric national registry, which the National Registration Bureau runs on a central server ([source, 2024-11-25](https://www.biometricupdate.com/202411/malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-registration)).
 
 ### Mali: 3 Established
 
@@ -182,6 +195,12 @@ The general population file was still being built in 2025, with Kinshasa digitis
 - ONIP, created in 2011, was entrusted with building the general population file (fichier général de la population), and a 2022 decree organised identification and census operations, per BBC News Afrique ([source, 2024-05-14](https://www.bbc.com/afrique/articles/cy633p6ezq1o)).
 - Radio Okapi reports that Kinshasa's provincial Interior Minister launched on 4 November 2025 a project to digitise the Kinshasa population register, with census agents collecting household data into a compilation server, supported by UNICEF among partners ([source, 2025-11-04](https://www.radiookapi.net/2025/11/04/actualite/politique/debut-du-projet-de-digitalisation-de-registre-de-la-population-de)).
 - Belgium (Brussels) funded a USD 43,262 pilot project in 2024 to give the commune of Kintambo in Kinshasa a digital, secured population register linked to the Ville-Province ([source, 2024](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=BEL.COD.1000.._T._T.C.Q._T..&pd=2024%2C2024&to[TIME_PERIOD]=false)).
+
+### Gabon: 2 Nascent
+
+Enrolment into a biometric register of persons opened in 2024; whether it is in service is not known.
+
+- ANINF reports that 28,095 attestations of enrolment in the biometric register of natural persons had been delivered, 23,493 enrolments made through monnip.ga and 4,601 at collection centres ([source, 2024-04-15](https://aninf.ga/cnie-le-president-de-la-republique-obtient-son-numero-didentification-personnel-nip/)).
 
 ### Guinea: 2 Nascent
 
@@ -276,12 +295,6 @@ Nothing found names a population register or says there is none, so no stage is 
 
 Not established: Nothing found names a population register, or says there is none.
 
-### Gabon: No evidence
-
-Nothing found names a population register or says there is none, so no stage is set.
-
-Not established: Nothing found names a population register, or says there is none.
-
 ### Gambia: No evidence
 
 Nothing found names a population register or says there is none, so no stage is set.
@@ -301,12 +314,6 @@ Nothing found names a population register or says there is none, so no stage is 
 Not established: Nothing found names a population register, or says there is none.
 
 ### Libya: No evidence
-
-Nothing found names a population register or says there is none, so no stage is set.
-
-Not established: Nothing found names a population register, or says there is none.
-
-### Malawi: No evidence
 
 Nothing found names a population register or says there is none, so no stage is set.
 
@@ -337,12 +344,6 @@ Nothing found names a population register or says there is none, so no stage is 
 Not established: Nothing found names a population register, or says there is none.
 
 ### South Sudan: No evidence
-
-Nothing found names a population register or says there is none, so no stage is set.
-
-Not established: Nothing found names a population register, or says there is none.
-
-### Sudan: No evidence
 
 Nothing found names a population register or says there is none, so no stage is set.
 

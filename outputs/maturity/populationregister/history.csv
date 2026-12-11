@@ -61,3 +61,6 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-13,SWZ,dpi.registry--population-register,fact,4,4,SWZ-001;SWZ-002,"Housekeeping 73, ruling 114: SWZ-001's source split, the register in service (SWZ-001) answering question 2 and births and deaths entered in it (SWZ-002) question 3. Stays 4."
 2026-11-15,MUS,dpi.registry--population-register,fact,no evidence,3,MUS-001,"PRB 2024 report: Civil Status Division monitors the Central Population Database of everyone registered; register in service, stage 3"
 2026-11-22,MRT,dpi.registry--population-register,fact,4,4,MRT-004;MRT-003;MRT-001,"The Budget directorate set 31 January 2027 for retirees to enrol in the register or lose their pension (Kassataya, 2026-11-20): a deadline, not records taken by another system; stays 4"
+2026-12-11,GAB,dpi.registry--population-register,fact,no evidence,2,GAB-001,"Enrolment into a biometric register of natural persons, launched in April 2024, shows a register under way."
+2026-12-11,MWI,dpi.registry--population-register,fact,no evidence,3,MWI-001,A report that the National Registration Bureau runs a biometric national registry shows a register in service.
+2026-12-11,SDN,dpi.registry--population-register,fact,no evidence,4,SDN-001;SDN-004,The civil registry's restored database and its director's account that it grows with births and deaths place the country at stage 4.

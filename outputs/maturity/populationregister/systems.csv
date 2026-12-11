@@ -40,10 +40,15 @@ CIV,City Web,Côte d'Ivoire,other,,ONECI,,2024-07-15-civ-cote-d-ivoire-le-numeri
 CIV,CNI / NNI,Côte d'Ivoire,other,,ONECI,,2024-07-15-civ-cote-d-ivoire-le-numerique-au-service-de-la-securite-et-la-fiabilite-d
 CIV,RNPP,Cote d'Ivoire,population,,ONECI,,2026-10-27-civ-cote-d-ivoire-le-logiciel-national-d-etat-civil-deploye-la-connectivit
 CIV,Registre national des personnes physiques (RNPP),Cote d'Ivoire,population,,ONECI,,2026-05-01-civ-deploiement-a-linternational-loneci-connecte-madrid-au-registre-nation
+CIV,RNPP,Registre national des personnes physiques,population,,ONECI,,2026-06-25-civ-africa-pay-id-expo-2026-les-defis-de-lidentite-numerique-expliques-par
+CIV,Registre national des personnes physiques (RNPP),CIV,population,,,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
+CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,population,,ONECI,,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de
+CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,population,,ONECI,,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f
 COD,registre de la population de Kinshasa,RD Congo (Kinshasa province),population,compilation server,"Ville-province de Kinshasa, provincial Interior Ministry",provincial,2025-11-04-radiookapi-debut-digitalisation-registre-population-kinshasa
 COD,Fichier general de la population (FGP),RDC,other,,ONIP,,2024-08-11-cod-acp-etat-civil-communication-onip-fgp
 COD,"Digital population register, commune of Kintambo (pilot)",DR Congo,population,,Commune de Kintambo,commune; Ville-Province de Kinshasa,2024-01-01-crs-2-2024009283-2024-projet-pilote-de-digitalisation-du-registre-de-la
 COD,national population register,COD,population,,ONIP,,2026-12-08-cod-margins-id-group-15-year-identity-contract
+COD,fichier général de la population,COD,population,,ONIP,,2026-02-19-cod-rdc-la-ceni-remet-le-fichier-electoral-2022-a-lonip-pour-lancer-la-con
 COM,Système d'Information Foncier,"Comoros land information system, in preparation",other,,Cellule de Cartographie,,2026-04-14-com-un-moment-historique-pour-les-comores-au-rcmrd-nairobi
 CPV,SNIAC,Sistema Nacional de Identificação e Autenticação Civil,population,central civil identification database with PKI,Conselho de Gestão (coordinated by the registry and identification ministry),,2013-09-17-cpv-bo-lei-43-viii-2013-sniac
 DJI,Registre national des personnes physiques,Djibouti,population,,Direction générale de la Population et de la Famille,,2026-07-23-lanation-carte-nationale-identite-biometrique
@@ -51,8 +56,10 @@ DJI,Registre National des Personnes Physiques (RNPP) / NNI,Djibouti,population,"
 DZA,Registre national automatisé de l'état civil,Algeria,population,commune databases linked by secure broadband network,Ministry of the Interior and Local Authorities,,2014-02-17-dza-dknews-registre-national-etat-civil-automatise
 DZA,Registre national de l'Etat civil,Algeria,population,,Ministry of Interior,,2024-01-18-dza-lnr-merad-registre-national-etat-civil
 DZA,unified national civil-status database,Algeria,population,,Ministry of Justice,,2025-05-20-dza-lavoiedalgerie-reforme-etat-civil-numerisation
+DZA,registre national automatisé de l'état civil,Algeria,population,,Ministry of Interior,national,2025-12-28-dza-algerie-quels-sont-les-grands-chantiers-du-ministere-de-linterieur-en
 EGY,National citizen database,Egypt,population,,"Civil Status Authority, Ministry of Interior",,2020-12-26-egy-almasryalyoum-qanun-ahwal-madaniya
 GAB,e.CNSS,Gabon,other,e.cnss.ga,CNSS,,2026-09-17-gab-gabonclic-cnss-revolution-numerique-service-public
+GAB,Registre biométrique des personnes physiques,Biometric register of natural persons,population,,,,2024-04-15-gab-cnie-le-president-de-la-republique-obtient-son-numero-d-identification
 GIN,Registre national des personnes physiques (RNPP),RNPP,population,,ONECI and DGE under MATD,,2026-09-18-gin-guinee114-atelier-extension-rnpp
 GIN,registre national des personnes physiques,Guinea,population,,ONECI,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national d'identite (RNPP),Guinee,population,,ONECI,,2026-07-25-mediaguinee-oneci-ng-tech-rnpp
@@ -104,7 +111,9 @@ MRT,population register,Mauritania,population,,National Agency for the Populatio
 MRT,Registre biométrique national (ANRPTS),MRT,other,,Agence Nationale du Registre des Populations et des Titres Sécurisés,,2023-11-21-mrt-procedures-enrolement-enfant-rnp
 MRT,Registre national des populations,Mauritania,population,,,,2026-11-20-mrt-mauritanie-quand-la-modernisation-administrative-devient-une-menace-sociale
 MRT,Houwiyeti,Mauritania,other,application,,,2026-11-20-mrt-mauritanie-quand-la-modernisation-administrative-devient-une-menace-sociale
+MRT,National population register (السجل الوطني للسكان),Mauritania,population,,,,2026-10-12-mrt-former-interior-minister-population-register-over-95-percent
 MUS,Central Population Database,Mauritius,population,,Civil Status Division,,2024-01-01-mus-civil-status-division
+MWI,biometric national registry,Malawi,population,,National Registration Bureau,,2024-11-25-mwi-malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-re
 NAM,National Population Registration System (NPRS),Namibia,population,,Ministry of Home Affairs,,2026-07-18-namibia-crvs-social-protection-integration-san-outreach
 NAM,National Population Registration System (NPRS / e-NPRS),Namibia,population,,"Ministry of Home Affairs, Immigration, Safety and Security",,2023-11-23-namibia-mhaiss-annual-report-2019-2020-ebirth-nprs
 NAM,National Population Register System,Namibia,population,,Ministry of Home Affairs,,2023-12-15-nam-92-000-birth-certificates-issued-for-2023
@@ -116,6 +125,8 @@ NER,Registre National de la Population (RNP),Niger,population,,ANEI,,2026-07-27-
 NER,RNP,Registre National de la Population,population,,ANEI,,2026-09-03-niger-diffa-tour-etat-civil-anei-rnp
 NER,Registre National de la Population (RNP),Niger,population,,Ministry of the Interior; Agence nationale de l'enregistrement et d'identification des personnes physiques,,2026-08-28-anp-agadez-atelier-reformes-etat-civil-identification
 RWA,National Population Registry,Rwanda,population,,,,2026-06-03-rwanda-integrated-civil-registration-system-launch
+SDN,Civil Registry database,Sudan,population,,General Administration of the Civil Registry,,2026-11-16-sdn-tales-of-return-civil-registry-recovers-its-entire-database-despite-wa
+SDN,السجل المدني (Civil Registry),Sudan,population,,Ministry of Interior,,2024-11-07-sdn-alhilb-civil-registry-120-million-records-recovered
 SEN,Registre national de l'État civil,Senegal,other,,Agence nationale de l'état civil,national,2026-12-07-sen-modernisation-de-letat-civil-generalisation-du-processus
 SLE,national population registry,Sierra Leone,population,,NCRA,,2024-01-11-sle-sierra-leone-urges-citizens-to-obtain-biometric-id-cards-for-security
 SOM,Biometric Registration and Verification (BRaVe),Somalia,other,,government with IOM and WFP,,2025-06-13-som-371-000-households-in-somalia-find-respite-from-drought
@@ -123,6 +134,7 @@ SWZ,National Population Registry,Eswatini,population,,Ministry of Home Affairs,,
 SYC,National Population Database,Seychelles,population,,"Civil Status Division, Department of Immigration and Civil Status",,2026-01-01-ics-civil-status-division
 SYC,National Population Database (NPD),SYC,population,,,,2025-03-01-syc-dict-development-of-the-land-valuation-system-lvs
 TCD,registre national biométrique des populations,Chad,population,,ANATS,,2026-03-10-atpe-finances-anats-protocole-consultation-donnees
+TGO,base nationale d'identification,Togo,other,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
 TUN,Registre National Unifié de la Population,Tunisia,population,,INS / Ministry of the Interior,,2025-07-16-unfpa-atelier-registre-national-population
 TUN,Registre national des entreprises,Tunisia,other,,,,2026-08-15-tunisia-conseil-ministeriel-restreint-interoperabilite-tunisienumerique
 TUN,Registre national de l'identifiant de santé,Tunisia,other,,,,2026-08-15-tunisia-conseil-ministeriel-restreint-interoperabilite-tunisienumerique
@@ -158,6 +170,8 @@ ZAF,National Population Register,South Africa,population,,Department of Home Aff
 ZAF,Intelligent Population Register,South Africa,population,,Department of Home Affairs,,2026-02-23-zaf-home-affairs-eta-machine-learning-reforms
 ZAF,National Population Register,South Africa,population,IBM System Z mainframe,Department of Home Affairs; operated by SITA,,2024-01-04-zaf-south-africa-s-home-affairs-taken-offline-by-mainframe-failure
 ZAF,Population Register,South Africa,population,,Department of Home Affairs,,2026-12-04-zaf-gov-za-home-affairs-smart-id-naturalised-citizens-rollout
+ZAF,National Population Register,ZAF,population,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
+ZAF,Population Register,ZAF,population,,Department of Home Affairs,,2026-07-21-zaf-question-nw3745-to-the-minister-of-home-affairs
 ZWE,national population registry,Zimbabwe,population,,Registrar-General,,2025-07-15 Zimbabwe looks forward to digital ID rollout after population registry reform
 ZWE,Zimbabwe Population Registry System (ZPRS),ZWE,population,,Civil Registry Department,,2023-11-12-zwe-herald-issuance-of-id-cards-going-on-smoothly-rg
 ZWE,Zimbabwe Population Registry System (ZPRS),Zimbabwe,population,,Civil Registry Department,,2024-06-16-zwe-passport-id-applications-go-online

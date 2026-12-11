@@ -1,17 +1,18 @@
 {
- "iso3": "GAB",
- "cells": [
-  {
-   "sub_indicator": "population",
-   "stage": "no evidence",
-   "register": "",
-   "vital": "",
-   "used": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a population register, or says there is none.",
-   "note": "First pass: counted from the four questions by study-ladder-populationregister.py."
-  }
- ]
+  "iso3": "GAB",
+  "cells": [
+    {
+      "sub_indicator": "population",
+      "stage": "2",
+      "register": "underway",
+      "vital": "",
+      "used": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GAB-001",
+      "gaps": "No source found says the biometric register of natural persons is in service; April 2024 marks the launch of enrolment.",
+      "note": "Stage 2 because enrolment into a biometric register of natural persons opened in April 2024 in an operation that aims to create a single identification system. Nothing says the register is yet in service.",
+      "as_at": "2026-12-11"
+    }
+  ]
 }

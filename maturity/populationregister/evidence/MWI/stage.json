@@ -1,17 +1,18 @@
 {
- "iso3": "MWI",
- "cells": [
-  {
-   "sub_indicator": "population",
-   "stage": "no evidence",
-   "register": "",
-   "vital": "",
-   "used": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a population register, or says there is none.",
-   "note": "First pass: counted from the four questions by study-ladder-populationregister.py."
-  }
- ]
+  "iso3": "MWI",
+  "cells": [
+    {
+      "sub_indicator": "population",
+      "stage": "3",
+      "register": "inservice",
+      "vital": "",
+      "used": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MWI-001",
+      "gaps": "No source found since October 2023 says births or deaths are entered in the national registry, or that other systems take records from it.",
+      "note": "Stage 3: the National Registration Bureau runs a biometric national registry on a central server (November 2024). Nothing says births or deaths are entered in it.",
+      "as_at": "2026-12-11"
+    }
+  ]
 }

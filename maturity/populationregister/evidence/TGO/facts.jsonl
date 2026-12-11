@@ -5,3 +5,4 @@
 {"n": 46, "slug": "2026-11-07-tgo-conseil-des-ministres-du-06-novembre-2026", "facts": [], "systems": [], "note": "Nothing stated on a population register."}
 {"n": 47, "slug": "2024-08-09-lso-linking-civil-registration-to-vital-statistics-and-legal-identity-syst", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 48, "slug": "2025-10-29-tgo-grit-lome-fait-vibrer-la-tech-africaine", "facts": [], "systems": [], "note": "The document says nothing about a population register."}
+{"n": 61, "slug": "2026-11-10-tgo-politique-de-protection-des-donnees", "facts": [], "systems": [{"system": "base nationale d'identification", "country_label": "Togo", "class": "other", "platform": "", "owner": "ANID", "tiers": ""}], "note": "A national identification database is described, but the document does not say it serves as the register of the population."}

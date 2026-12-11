@@ -11,3 +11,5 @@ GIN,009,register,inservice,revalued: register:underway,"Housekeeping 73: 9,010,1
 GIN,011,register,inservice,revalued: register:underway,"Housekeeping 73: nearly 10 million people is a census figure; in July 2026 the register was still to be set up (GIN-010)"
 MRT,003,register,inservice,revalued: vital:updated,"Housekeeping 73: a magistrates' official confirming civil-status facts are recorded in the population register says vital events are entered in it, as the cell reads it"
 TCD,004,vital,updated,removed,"Housekeeping 73: births a campaign collects that will be entered in the register is an intention; no source says births or deaths are entered now"
+SDN,002,used,source,removed,Stage 4c 2026-12-11: a feature writer's general remark that institutions rely on the database names no register or service taking records from it
+GAB,001,register,inservice,revalued: underway,"Stage 4c 2026-12-11: the April 2024 account marks the launch of enrolment, in an operation that aims to create the identification system"

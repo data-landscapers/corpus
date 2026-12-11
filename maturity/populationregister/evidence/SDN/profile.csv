@@ -1,0 +1,4 @@
+iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
+SDN,population,register,coverage,inservice,2026-11-16,SDN-001;SDN-003,,
+SDN,population,vital,coverage,updated,2024-11-07,SDN-004,,
+SDN,population,used,coverage,source,2026-11-16,SDN-002,,
