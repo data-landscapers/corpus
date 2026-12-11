@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: GMB
-ledger_rows: 20
+ledger_rows: 21
 not_held: 2
-record: 42029a427cb0
+record: c4e5d488d8c3
 ---
 
 # News, Nov – Dec 2026
@@ -99,12 +99,30 @@ The African Development Bank posted an expression of interest on 6 November 2026
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Identity Management System (GAM ID)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Price of Being a Citizen: GID Issues Ten-Year ID Cards Without an Operational Error-Correction System](https://www.askanwi.com/feature-publications/the-price-of-being-a-citizen-gid-issues-ten-year-id-cards-without-an-operational-error-correction-system)** — Askanwi, 10 December 2026
+
+Immigration PRO confirms correction feature not rolled out, expected early to mid-December 2026.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
@@ -281,6 +299,14 @@ Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undis
 **[Sonatel-Comium Deal – Ministry Oversteps Boundaries in Useless Rebuke of the Media](https://gambiaj.com/i-t/telecoms/sonatel-comium-deal-ministry-oversteps-boundaries-in-useless-rebuke-of-the-media/)** — The Gambia Journal, 8 December 2026
 
 The Gambia's communications ministry said Sonatel's acquisition of a 35 per cent stake in Comium Gambia has not been approved and has no legal effect. The transfer remains under regulatory review. The Gambia Journal criticises the ministry for rebuking media that reported the companies' own announcement.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comium Gambia confirms completion of Sonatel Group’s 35% minority investment](https://thepoint.gm/africa/gambia/headlines/comium-gambia-confirms-completion-of-sonatel-groups-35-minority-investment)** — Comium Gambia (advertorial in The Point), 10 December 2026
+
+Says transfers stamped and registered, below 50% approval threshold; 100% bid under review since December 2025.
 
 </div>
 
