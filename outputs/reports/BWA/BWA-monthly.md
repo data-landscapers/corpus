@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: BWA
 ledger_rows: 37
 not_held: 4
-record: be7ae68dd8b0
+record: 541eb1471397
 ---
 
 # News, Nov – Dec 2026
@@ -68,7 +68,7 @@ Botswana opened validation of its draft National Data Policy and National Data S
 
 **[The BTC’s plan for domination](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news)** — Mmegi, 10 December 2026
 
-Mobile subscribers up 33% to 857,258; CEO blames absent number portability, stalled at BOCRA since January 2026.
+Botswana Telecommunications Corporation reported 857,258 mobile subscribers at September 2026, up 33%, while pre-tax profit fell 44%. Its chief executive said the absence of mobile number portability leaves the market uneven.
 
 </div>
 
@@ -268,7 +268,7 @@ BoFiNet's chief executive, Geoffrey Seleka, told Mmegi on 3 December 2026 that t
 
 **[Paratus Botswana extends uncapped internet beyond Gaborone](https://meatechwatch.com/paratus-botswana-takes-uncapped-internet-to-three-towns-near-gaborone/)** — MEA Tech Watch, 9 December 2026
 
-Mankgodi, Mochudi, Kopong added; no prices or speeds published; more areas promised H1 2027.
+Paratus Botswana announced in December 2026 that its uncapped home internet now reaches Mankgodi, Mochudi and Kopong, outside Gaborone. It published no speeds, prices or household numbers.
 
 </div>
 
@@ -456,7 +456,7 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 
 **[BTC Suspends Interim Dividend Despite P63.7m Profit](https://businessweekly.co.bw/companies-markets/btc-suspends-interim-dividend-despite-p63-7m-profit)** — The Business Weekly & Review, 10 December 2026
 
-No interim dividend; cash down P127.3m to P116.6m after P274m capex; Smega revenue up 60%.
+Botswana Telecommunications Corporation will pay no interim dividend despite a P63.7 million after-tax profit for the six months to September 2026. The board is preserving cash after heavy network investment, and cash fell from P243.9 million to P116.6 million.
 
 </div>
 

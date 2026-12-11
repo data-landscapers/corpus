@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: MOZ
 ledger_rows: 51
 not_held: 15
-record: ac2c93fafda9
+record: 99654c8e5874
 ---
 
 # News, Nov – Dec 2026
@@ -268,7 +268,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[Moçambique prepara adesão à Convenção de Budapeste para reforçar o combate aos crimes cibernéticos](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)** — INTIC (Mozambique), 9 December 2026
 
-Accession due 2027 after Laws 13/2026 and 14/2026; GLACY-e steering committee 9 Dec; data protection bill in Assembly.
+Mozambique expects to complete accession to the Budapest Convention on Cybercrime in 2027, its ICT institute INTIC said on 9 December 2026. National laws on cybersecurity and cybercrime came into force in September.
 
 </div>
 
@@ -602,7 +602,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Governo testa plataforma para cadastro de produtores agrários em Moçambique](https://noticias.mmo.co.mz/2026/12/governo-testa-plataforma-para-cadastro-de-produtores-agrarios-em-mocambique.html)** — MMO Notícias, 8 December 2026
 
-CUPA test in Niassa from November 2026: 96 extension workers, 20,600 producers targeted, NUIPA producer ID with CEDSIF.
+Mozambique began testing a single register of agricultural producers in Niassa province in November 2026. The test trained 96 extension workers and aims to register 20,600 producers, each with a unique identification number. The government says the results will guide national expansion.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: BDI
 ledger_rows: 22
 not_held: 6
-record: fe68b1688cde
+record: af03ae6ebde9
 ---
 
 # News, Nov – Dec 2026
@@ -358,7 +358,7 @@ KIT Digital Innovation Hub in Burundi said 13 startups from Shark Tank Burundi h
 
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: BFA
 ledger_rows: 40
 not_held: 6
-record: 9cd846a845a7
+record: ee2cf307ab5a
 ---
 
 # News, Nov – Dec 2026
@@ -524,7 +524,7 @@ Burkina Faso's justice ministry reviewed its work to 31 October 2026 at a sector
 
 **[Burkina Faso : Trois plateformes numériques lancées pour moderniser la justice](https://burkina24.com/2026/12/09/burkina-faso-trois-plateformes-numeriques-lancees-pour-moderniser-la-justice/)** — Burkina24, 9 December 2026
 
-Online auctions of seized assets, online referral to investigating judges, administrative-court e-filing; 9 Dec 2026.
+Burkina Faso's justice ministry launched three online platforms on 9 December 2026. They auction seized and confiscated assets, let citizens refer matters to an investigating judge, and take filings to the administrative courts. User details are checked before accounts are activated.
 
 </div>
 
@@ -538,7 +538,7 @@ Online auctions of seized assets, online referral to investigating judges, admin
 
 **[Digitalisation de l'administration: Le ministère de la Construction de la Patrie lance trois nouvelles plateformes numériques](https://burkina24.com/2026/12/10/digitalisation-de-ladministration-le-ministere-de-la-construction-de-la-patrie-lance-trois-nouvelles-plateformes-numeriques/)** — Burkina24, 10 December 2026
 
-Construction acts, professional approvals, illegal-building complaints online from 10 Dec 2026; ministry total now five.
+Burkina Faso's Ministry of Construction de la Patrie launched three online platforms on 10 December 2026. They handle construction permits and related acts, professional approvals, and complaints about illegal building.
 
 </div>
 
@@ -802,7 +802,7 @@ Jonas Hien of the NGO ORCADE backs Burkina Faso's withdrawal from the Extractive
 
 **[Données statistiques ouvertes : Le Burkina Faso premier en Afrique et 9e au rang mondial du classement ODIN 2026](https://lefaso.net/spip.php?article151402=)** — LeFaso.net, 10 December 2026
 
-Score 84/100, 9th of 197; Morocco and Senegal joint second in Africa on 82; Open Data Watch data as of 9 Dec 2026.
+Burkina Faso ranks first in Africa and ninth of 197 countries in the 2026 Open Data Inventory, with 84 points out of 100. Morocco and Senegal share second place in Africa with 82.
 
 </div>
 

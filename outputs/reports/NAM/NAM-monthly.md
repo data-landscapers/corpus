@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: NAM
 ledger_rows: 46
 not_held: 8
-record: 98bc25eb762a
+record: 9f045dd57171
 ---
 
 # News, Nov – Dec 2026
@@ -334,7 +334,7 @@ Namibia's MTC has moved remote mobile sites from older satellite links to a low-
 
 **[MTC adds satellite capacity through Q-KON](https://www.itweb.africa/article/mtc-adds-satellite-capacity-through-q-kon/rW1xL75nky9MRk6m)** — ITWeb Africa, 10 December 2026
 
-35 rural tower sites moved to Twoobii-OneWeb LEO backhaul; up to 2 Gbps total capacity; Q-KON's first MNO contract.
+Namibia's mobile operator MTC is moving backhaul at 35 rural sites to OneWeb low-Earth orbit satellite capacity, with Q-KON and Oblixx. Q-KON says the links deliver up to 100 Mbps per site.
 
 </div>
 
@@ -500,7 +500,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[GIPF and NamRA to develop secure digital interface for pension and tax data](https://technews.com.na/2026/12/09/gipf-and-namra-to-develop-secure-digital-interface-for-pension-and-tax-data/)** — TechNews Namibia, 9 December 2026
 
-MoU for pension-tax system link; no cost, timeline or data-protection measures disclosed.
+Namibia's government pension fund and revenue agency agreed on 9 December 2026 to build a secure link between their systems. It will replace manual exchange of tax and pension records; no cost, timeline or data protection measures were disclosed.
 
 </div>
 
@@ -694,7 +694,7 @@ The Ayre Think Tank's 2026 Commonwealth Youth AI Readiness Index ranks Namibia 3
 
 **[Nam Innovators Reveal Themselves to CRAN](https://www.thevillager.com.na/national/2026/nam-innovators-reveal-themselves-to-cran/)** — The Villager, 8 December 2026
 
-247 entries to CRAN's 2026 competition, up from 110; ten finalists pitch in Windhoek on 11 Dec 2026.
+Namibia's communications regulator, CRAN, received 247 entries for its 2026 innovation competition, up from 110 the year before. It doubled the number of finalists to ten, who were due to pitch in Windhoek on 11 December 2026.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: ERI
 ledger_rows: 3
 not_held: 21
-record: 6241c155b8d1
+record: d2a8ff1ed8c0
 ---
 
 # News, Nov – Dec 2026
@@ -52,7 +52,7 @@ Shabait, the Eritrean information ministry's outlet, published an interview on 4
 
 **[Pressemitteilung](https://konsulat-eritrea.de/)** — Generalkonsulat des Staates Eritrea – Frankfurt am Main, 7 December 2026
 
-Frankfurt notices, Nov-Dec 2026: ID card now a prerequisite for passports at 18+; 2% services online since 1 August.
+Eritrea's consulate in Frankfurt has issued notices on using its online portal for consular services. Citizens over 18 need an Eritrean identity card to hold a passport, and a new card takes up to four months. The 2 per cent tax service has been online since 1 August 2026.
 
 </div>
 

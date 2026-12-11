@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: LBY
 ledger_rows: 29
 not_held: 3
-record: c859e96524f3
+record: c801dc4ac847
 ---
 
 # News, Nov – Dec 2026
@@ -122,7 +122,7 @@ Libya's LITC said on 7 December 2026 that a Medusa cable vessel had been authori
 
 **[O3 Group invests nearly $1 billion in Libya digital network buildout](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)** — Reuters (via OE Digital Energy News), 10 December 2026
 
-About US$980m invested in three years; Medusa commercial launch Q2 2027; targets 30-40% of Libya's telecoms market.
+O3 Group's chairman said the company has invested about US$980 million in three years in Libyan infrastructure, including the Medusa cable. Trials at a Benghazi data centre were due in December 2026, and the cable's commercial launch in mid-2027.
 
 </div>
 
@@ -260,7 +260,7 @@ Libya's Ministry of Economy and Trade announced on 14 November 2026 a pilot of o
 
 **[مكاتب السجل التجاري تسجل 48,598 معاملة إلكترونية خلال 11 شهراً من 2026](https://lana.gov.ly/post.php?id=371850&lang=ar)** — وكالة الأنباء الليبية (وال), 9 December 2026
 
-Jan-Nov 2026: 11,286 incorporations, 28,828 renewals, 6,941 amendments; e-system installed in 22 registry offices.
+Libya's commercial registry offices recorded 48,598 electronic transactions from January to November 2026, including 11,286 incorporations. The system was installed in 22 offices by 30 November.
 
 </div>
 
@@ -274,7 +274,7 @@ Jan-Nov 2026: 11,286 incorporations, 28,828 renewals, 6,941 amendments; e-system
 
 **[مدير أمن طرابلس يفتتح المرافق المطوّرة بقسم التراخيص ويدشّن منظومات التحول الرقمي](https://lana.gov.ly/post.php?id=371909&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
 
-Tripoli licensing office upgraded 10 Dec 2026: systems for driving-licence issue and renewal and vehicle registration.
+Tripoli's security directorate opened upgraded licensing offices on 10 December 2026. New systems there handle the issue and renewal of driving licences and the registration of vehicles.
 
 </div>
 
@@ -390,7 +390,7 @@ Libya's Tripoli-based Justice Ministry held a workshop on 6 December 2026 on ele
 
 **[القريو يشهد إطلاق المرحلة التجريبية لمنصة «دروسي» ضمن مشروع التعليم الإلكتروني](https://lana.gov.ly/post.php?id=371911&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
 
-Education ministry (GNU) pilots Droosi e-learning platform, 10 Dec 2026; content downloads once for offline use.
+The education ministry of Libya's Government of National Unity launched a pilot of the Droosi e-learning platform on 10 December 2026. Content can be downloaded once and used without a continuous internet connection.
 
 </div>
 

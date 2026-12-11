@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: SWZ
 ledger_rows: 23
 not_held: 3
-record: ea030da59697
+record: d9dac98e64d7
 ---
 
 # News, Nov – Dec 2026
@@ -378,7 +378,7 @@ The Ayre Index, launched at the Commonwealth Heads of Government Meeting and rep
 
 **[Eswatini economy grows 6.5% as ICT sector surges 55.6%](https://apanews.net/eswatini-economy-grows-6-5-as-ict-sector-surges-55-6/)** — APAnews, 8 December 2026
 
-Q2 2026 GDP up 6.5% y/y, ICT up 55.6%; figures from the Ministry of Economic Planning's Quarterly Economic Bulletin.
+Eswatini's ICT activity grew by 55.6% year on year in the second quarter of 2026, while the whole economy grew by 6.5%. The figures come from the economic planning ministry's quarterly bulletin.
 
 </div>
 
@@ -434,7 +434,7 @@ Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Code
 
 **[Eswatini seeks bigger role in global innovation](https://eswatinipositivenews.online/eswatini-seeks-bigger-role-in-global-innovation/)** — Eswatini Positive News, 9 December 2026
 
-Revised STI Policy 2027-2031, research council and fund, national AI strategy and AI testing lab in preparation.
+Eswatini's ICT ministry says it is preparing a National AI Strategy, a revised science and innovation policy for 2027-2031 and a research and innovation fund. An AI safety and standards testing laboratory is also planned.
 
 </div>
 

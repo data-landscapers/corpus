@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: MRT
 ledger_rows: 31
 not_held: 3
-record: e27c3082fc5c
+record: ade55ccd695f
 ---
 
 # News, Nov – Dec 2026
@@ -218,7 +218,7 @@ Mauritania's regulator ARE and the operator Chinguitel renewed their universal-a
 
 **[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-2,632 km Algerian section done; Algeria-Niger at 100 Gbit/s since 6 Oct; six countries invited to join committee.
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
 
 </div>
 
@@ -226,7 +226,7 @@ Mauritania's regulator ARE and the operator Chinguitel renewed their universal-a
 
 **[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Algeria-Niger link live since 6 Oct; Niger-Chad provisional acceptance 2 Dec; Niger and Mali ministers attend.
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
 
 </div>
 
@@ -424,7 +424,7 @@ Mauritania renewed its Microsoft licence contract by direct award for three year
 
 **[وزارة التحول الرقمي تدشن فضاءً رقمياً ببلدية كيفة لتعزيز ولوج المواطنين إلى الخدمات الإلكترونية](https://mtnima.gov.mr/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d8%aa%d8%af%d8%b4%d9%86-%d9%81%d8%b6%d8%a7%d8%a1%d9%8b-%d8%b1%d9%82%d9%85%d9%8a%d8%a7%d9%8b/)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration, 9 December 2026
 
-Ministry account of Kiffa digital space; Diwan municipal information system to digitise services and archives.
+Mauritania's digital transformation ministry has opened a digital centre in Kiffa where residents can use online public services. Trained staff will help users, particularly those less familiar with technology.
 
 </div>
 
@@ -604,7 +604,7 @@ Mauritania's statistics agency released results of its seventh Multiple Indicato
 
 **[لعيون: الأمين العام لوزارة التحول الرقمي وعصرنة الإدارة يفتتح ورشة تكوينية حول الأدوات المبتكرة والذكية لجمع البيانات](https://mtnima.gov.mr/%d9%84%d8%b9%d9%8a%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82/)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration, 10 December 2026
 
-ATNIMA–UNDP SUSTAIN platform to track SCAPP and SDGs; regional data-collection training in Aioun, 10 Dec 2026.
+Mauritania's digital transformation ministry and UNDP opened a regional training on digital data collection in Aioun on 10 December 2026. It supports monitoring of the national growth strategy and the Sustainable Development Goals. A national platform for that monitoring is planned.
 
 </div>
 

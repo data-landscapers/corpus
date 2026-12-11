@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: COG
 ledger_rows: 24
 not_held: 6
-record: 31b6628006b8
+record: ef8d1737db1b
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
 
-Five PROCEDIS platforms: traders' register, trade counter, product traceability, price watch, e-inspection; no date.
+Congo's trade ministry set out plans on 8 December 2026 for five digital platforms, including a traders' register, an import-export counter and price monitoring. No date was given for them to start operating.
 
 </div>
 

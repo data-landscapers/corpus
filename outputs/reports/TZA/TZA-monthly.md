@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: TZA
 ledger_rows: 60
 not_held: 4
-record: 53a7e47d383d
+record: 12eab2279dfc
 ---
 
 # News, Nov – Dec 2026
@@ -920,7 +920,7 @@ Tanzania's communications minister, Beng'i Mazana Issa, opened the East Africa D
 
 **[GIA-MIS technology sparks Tanzania’s success in proper management of public funds](https://dailynews.co.tz/gia-mis-technology-sparks-tanzanias-success-in-proper-management-of-public-funds/)** — Daily News, 8 December 2026
 
-112 internal auditors from 61 public institutions begin five-day GIA-MIS training in Morogoro.
+Tanzania is training 112 internal auditors from 61 public institutions to use its Government Internal Audit Management Information System. Auditors use the system to prepare audit plans and carry out the stages of an audit.
 
 </div>
 
@@ -1118,7 +1118,7 @@ Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania
 
 **[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
 
-EUR 20,000 grant committed for training IT professionals in Tanzania, 2026.
+The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals through Tech Knowledge Hub Tanzania. It runs from 2026 to 2027. The hub aims to graduate 75 professionals a year without needing further grants.
 
 </div>
 
@@ -1194,7 +1194,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[Zanzibar launches five-year plan to use data to tackle development challenges](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-launches-five-year-plan-to-use-data-to-tackle-development-challenges-11245820)** — The Citizen, 10 December 2026
 
-OCGS-ZRCP partnership renewed 10 Dec 2026; five priority areas incl. digital economy and e-commerce.
+Zanzibar's statistics office renewed a five-year partnership with ZRCP on 10 December 2026 to apply official statistics to policy. The digital economy and e-commerce are among five priority areas.
 
 </div>
 

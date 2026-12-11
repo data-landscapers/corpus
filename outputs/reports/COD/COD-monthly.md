@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: COD
 ledger_rows: 48
 not_held: 6
-record: 4b3249bd29f3
+record: f630d5e6154a
 ---
 
 # News, Nov – Dec 2026
@@ -66,7 +66,7 @@ DR Congo's digital economy minister opened a review of seven draft cybersecurity
 
 **[Consultant en Infrastructures Numériques,données, IA et analyse territoriale](https://www.ungm.org/Public/Notice/325136)** — United Nations Global Marketplace (UNDP DRC), 8 December 2026
 
-Call UNDP-COD-01414: 30-day national consultancy on data, AI and infrastructure for the PNN 2026-2030; closes 14 Dec.
+UNDP is recruiting a Congolese consultant on digital infrastructure, data and AI for the Democratic Republic of the Congo. The 30-day assignment supports a national diagnostic and the drafting of a National Digital Plan for 2026-2030.
 
 </div>
 
@@ -264,7 +264,7 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 
 **[Économie numérique : Augustin Kibassa Maliba lance les travaux du Comité national de pilotage du réseau de diffusion de contenus publics (CNP-CDN)](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6ImdLVjZrWnZ3OHhUL3ZOSmFJMEhSL3c9PSIsInZhbHVlIjoibHZJUmxKL2ppeFU0b3piTWN4UFlnQT09IiwibWFjIjoiNmZmNDIyMWQ0ZmM1ZjNiNmEyNGNiYzEyZTVmMDU0YzRiZmQ3NDU2ZTRhZWI5M2IxYjNkZjc5MDQ0N2UyZGY5MCIsInRhZyI6IiJ9)** — Ministère de l’Économie numérique (RDC), 10 December 2026
 
-Committee installed 10 Dec; three working groups to deliver audit, governance scheme, budget and roadmap.
+DR Congo's digital economy minister installed a steering committee for a national public content delivery network on 10 December 2026. Working groups are to produce an infrastructure audit, a governance scheme, a budget estimate and a roadmap.
 
 </div>
 
@@ -348,7 +348,7 @@ The DRC's electronic-certification authority ANCE signed an agreement in Kinshas
 
 **[Renforcement de la surveillance multisectorielle des maladies : la FAO organise un atelier sur l’élaboration d’un référentiel pour le partage des données sanitaires et des procédures opérationnelles](https://www.lareferenceplus.cd/renforcement-de-la-surveillance-multisectorielle-des-maladies-la-fao-organise-un-atelier-sur-lelaboration-dun-referentiel-pour-le-partage-des-donnees-sanitaires-et-des-procedures-o/)** — La Référence Plus, 8 December 2026
 
-Kola workshop 8-12 Dec drafts a national health-data sharing framework and SOPs; Pandemic Fund project, five provinces.
+FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026 to draft a national framework for sharing health data in the Democratic Republic of the Congo. It will also draft operating procedures for work across sectors under the One Health approach.
 
 </div>
 
@@ -510,7 +510,7 @@ The DR Congo's TRANSFORME project unit invited bids on 20 November 2026 for a GU
 
 **[RDC : le gouvernement annonce la création d’entreprise de manière entièrement numérisée](https://infos.cd/actualite/societe/rdc-le-gouvernement-annonce-la-creation-dentreprise-de-maniere-entierement-numerisee/66961/)** — Infos.CD, 9 December 2026
 
-Minister Kalumba, 8 Dec: online company creation nationwide; TRANSFORME 2027 plan of 221 activities validated.
+DR Congo's entrepreneurship minister said on 8 December 2026 that companies can now be created entirely online from anywhere in the country. He spoke at a meeting that approved the TRANSFORME project's 2027 work plan and budget.
 
 </div>
 
@@ -596,7 +596,7 @@ The Democratic Republic of the Congo's social security fund, the CNSS, provision
 
 **[RDC – Climat : la GIZ et le MEDD-NEC lancent la mise en place d’une base de données pour mieux gérer l’eau, l’énergie et les écosystèmes](https://medd.gouv.cd/rdc-climat-la-giz-et-le-medd-nec-lancent-la-mise-en-place-dune-base-de-donnees-pour-mieux-gerer-leau-lenergie-et-les-ecosystemes/)** — Ministère de l’Environnement (MEDD-NEC), 9 December 2026
 
-WEEN nexus project: integrated water, energy and ecosystems database, Maniema pilot; IKI-funded; methodology validated.
+Germany's GIZ and Congolese ministries held a workshop on 8 December 2026 on the method for building a shared database on water, energy and ecosystems. Maniema is to be the pilot province.
 
 </div>
 

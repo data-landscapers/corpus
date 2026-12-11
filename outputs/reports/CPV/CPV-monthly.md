@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: CPV
 ledger_rows: 25
 not_held: 21
-record: 2d59d9e5cceb
+record: 23771e14a8f5
 ---
 
 # News, Nov – Dec 2026
@@ -334,7 +334,7 @@ Cabo Verde's General Labour Inspectorate launched an online portal and case-mana
 
 **[Projeto ORAL reúne 947 mil frases para pôr inteligência artificial a falar cabo-verdiano](https://www.unicv.edu.cv/pt/nots-geral/6177-projeto-oral-reune-947-mil-frases-para-por-inteligencia-artificial-a-falar-cabo-verdiano)** — Universidade de Cabo Verde, 3 December 2026
 
-947,000 sentences, 79 hours of Santiago and São Vicente speech; Kriolu-Portuguese translation, speech and chatbot models.
+The University of Cabo Verde and ISCTE of Lisbon presented translation and speech-recognition models for Cabo Verdean Creole on 3 December 2026. Their ORAL project, co-funded by the Organisation of Ibero-American States, gathered about 947,000 sentences and 79 hours of recordings.
 
 </div>
 
@@ -348,7 +348,7 @@ Cabo Verde's General Labour Inspectorate launched an online portal and case-mana
 
 **[RTC: Modernização digital e descentralização entre as prioridades estratégicas para 2026-2029](https://www.inforpress.cv/en/rtc-modernizacao-digital-e-descentralizacao-entre-as-prioridades-estrategicas-para-2026-2029)** — Inforpress, 9 December 2026
 
-Deliberation 01/2026 of 7 Dec; AI charter with human oversight and data protection; cybersecurity; board selection.
+The council overseeing Cabo Verde's public broadcaster RTC adopted guidelines for 2026-2029 on 7 December 2026. They call for an AI charter covering human oversight, source verification, data protection and copyright, as well as stronger cybersecurity.
 
 </div>
 

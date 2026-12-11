@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: TCD
 ledger_rows: 30
 not_held: 23
-record: 349151ba5ca1
+record: e5f0f79eb015
 ---
 
 # News, Nov – Dec 2026
@@ -104,7 +104,7 @@ Chad's regulator ARCEP opened its 16th national quality-of-service audit of Airt
 
 **[Bol : la restriction de l’internet bouleverse le quotidien de la population](https://hirondelle-tchad.org/bol-la-restriction-de-linternet-bouleverse-le-quotidien-de-la-population/)** — Studio Hirondelle Tchad, 8 December 2026
 
-Security-justified internet restriction in Lac province disrupts daily life in Bol; Internet Society urges balance.
+Internet restrictions in Chad's Lac province are disrupting work and access to information in Bol, Studio Hirondelle Tchad reported in December 2026. The authorities give security reasons. The Internet Society says security needs must be reconciled with people's right to internet access.
 
 </div>
 
@@ -186,7 +186,7 @@ Chad provisionally accepted its 559 km section of the Trans-Saharan fibre backbo
 
 **[Tchad : recrutement de 95 spécialistes en technologies pour moderniser son administration](https://www.alwihdainfo.com/tchad-recrutement-de-95-specialistes-en-technologies-pour-moderniser-son-administration/)** — Alwihda Info, 10 December 2026
 
-95 posts by exam: Water 25, Telecoms 25, Finance 21, Mines 20, government secretariat 4; Bac+3 to Bac+5.
+Chad's finance law authorises the recruitment of 95 technology specialists by competitive examination by 2027. The posts go to the water, telecommunications, finance and mines ministries and the government secretariat. Exam dates have not been announced.
 
 </div>
 

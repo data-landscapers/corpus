@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: ZMB
 ledger_rows: 43
 not_held: 27
-record: cc4b9d1ebb59
+record: 420a19f92fed
 ---
 
 # News, Nov – Dec 2026
@@ -716,7 +716,7 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 
 **[VEEP launches Smart-Market programme](https://www.lusakatimes.com/2026/12/10/veep-launches-smart-market-programme/)** — Lusaka Times, 10 December 2026
 
-Five-year Smart Zambia and NetOne Foundation scheme for 100,000 traders; 500+ enrolled in Chongwe, Monze, Soweto.
+Zambia's Vice-President launched a five-year programme to train 100,000 informal traders in digital payments, record-keeping and e-government services. Smart Zambia Institute runs it with NetOne Foundation.
 
 </div>
 

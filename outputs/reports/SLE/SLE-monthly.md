@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: SLE
 ledger_rows: 39
 not_held: 4
-record: e406dc29ee01
+record: cff03f195249
 ---
 
 # News, Nov – Dec 2026
@@ -180,7 +180,7 @@ The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund t
 
 **[SALONE Public Resource Management for Jobs and Growth PforR: Environmental and Social Commitment Plan](https://mof.gov.sl/wp-content/uploads/2026/12/SALONE-Public-Resource-Management-for-Job-and-Growth-Environmental-and-Social-Committment-Plan-ESCP-8Dec2026.pdf)** — Ministry of Finance, Sierra Leone, 8 December 2026
 
-World Bank IDA safeguards plan, 8 Dec 2026; e-GP rollout to apply data-protection and cybersecurity safeguards.
+Sierra Leone's finance ministry has published environmental and social commitments for a World Bank-financed programme on public resource management. The plan, dated 8 December 2026, covers the rollout of electronic government procurement. It requires data protection and cybersecurity safeguards, with attention to accessibility and outreach.
 
 </div>
 
@@ -502,7 +502,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Chief Minister Launches e-Procurement System, Urges African Unity on Reforms](https://awokonewspapersl.com/chief-minister-launches-e-procurement-system-urges-african-unity-on-reforms/)** — Awoko Newspaper SL, 9 December 2026
 
-e-GP launched after 15-agency pilot; MAPS assessment presented; World Bank PforR to fund nationwide rollout.
+Sierra Leone launched its electronic government procurement system in Freetown in December 2026, after a pilot with 15 agencies. The World Bank said it would support the national rollout through a results-based financing programme.
 
 </div>
 
@@ -510,7 +510,7 @@ e-GP launched after 15-agency pilot; MAPS assessment presented; World Bank PforR
 
 **[Sierra Leone Launches Digital Procurement System, e-GP, to Strengthen Transparency in Public Spending](https://sierraloaded.sl/local/sierra-leone-digital-procurement-system-e-gp/)** — Sierraloaded, 10 December 2026
 
-Launched 8 Dec 2026 after 15-agency pilot; MAPS assessment presented; World Bank PforR to fund national rollout.
+Sierra Leone launched its electronic government procurement system on 8 December 2026, after a pilot in 15 agencies. The World Bank said it would fund the national rollout through a new results-based operation.
 
 </div>
 
@@ -518,7 +518,7 @@ Launched 8 Dec 2026 after 15-agency pilot; MAPS assessment presented; World Bank
 
 **[Sierra Leone’s Chief Minister David Moinina Sengeh Launches Electronic Procurement Portal](https://truthmedia.sl/sierra-leones-chief-minister-david-moinina-sengeh-launches-electronic-procurement-portal/)** — Truth Media, 10 December 2026
 
-eGP traced to 2021 DSTI-MIT GovLab challenge grant; NPPA Act amendments before Parliament.
+Sierra Leone launched an electronic government procurement portal in Freetown, accessible through the National Public Procurement Authority. Chief Minister David Moinina Sengeh also said amendments to the authority's act are before Parliament.
 
 </div>
 

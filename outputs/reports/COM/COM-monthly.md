@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: COM
 ledger_rows: 12
 not_held: 22
-record: 9ddbe83a0999
+record: 76f5ed3c6a4d
 ---
 
 # News, Nov – Dec 2026
@@ -66,7 +66,7 @@ Comoros' national digital development agency, Anaden, and UNDP launched a Digita
 
 **[Yas Comores a fêté ses dix ans !](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/yas-comores-a-f%C3%AAt%C3%A9-ses-dix-ans-!-.html)** — La Gazette des Comores, 10 December 2026
 
-Five launches at 10th anniversary: online eSIM via MVola, France roaming with Free, Orange, SFR; Ankiba stock tool.
+Yas Comores, formerly Telma, marked ten years of operation by launching five digital services on 9 December 2026. They include an online eSIM for the diaspora, roaming in France and a stock management tool for traders.
 
 </div>
 

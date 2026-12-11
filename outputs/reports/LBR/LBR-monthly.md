@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: LBR
 ledger_rows: 39
 not_held: 6
-record: fbe4714320c2
+record: 5dd733b4b514
 ---
 
 # News, Nov – Dec 2026
@@ -396,7 +396,7 @@ Liberia's Customs Commissioner says digital customs payments through the Nationa
 
 **[Nat’l Transit Authority to Introduce Cashless Payment](https://elbcnews.com/2026/12/08/natl-transit-authority-to-introduce-cashless-payment/)** — Liberia Broadcasting System, 8 December 2026
 
-Transit cards tied to each registered rider's personal details; vendors being recruited at bus stations nationwide.
+Liberia's National Transit Authority announced cashless fares paid with transit cards linked to each registered user's personal information. It has begun recruiting vendors to sell the cards at bus stations and terminals.
 
 </div>
 
@@ -420,7 +420,7 @@ Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 N
 
 **[UNFPA Donates ICT Equipment, Starlink Internet to MOH](https://www.womenvoicesnewspaper.org/unfpa-donates-ict-equipment-starlink-internet-to-moh/)** — Women Voices Newspaper, 10 December 2026
 
-UNFPA kit for an EMR system at Careysburg Health Center, handed over 8 Dec 2026; server, Starlink, DHIS2 reporting.
+UNFPA gave Liberia's health ministry computer equipment and a Starlink kit on 8 December 2026. They will support electronic medical records at Careysburg Health Center, with a local server and DHIS2 reporting.
 
 </div>
 

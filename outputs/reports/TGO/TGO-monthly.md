@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: TGO
 ledger_rows: 43
 not_held: 13
-record: fed62e2edef3
+record: caabb3598e9e
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
 
-ANID's v1.0 policy, in force 10 Nov 2026: biometrics held in Togo for life, paid verification for banks and telcos.
+Togo's identification agency, ANID, published a data protection policy in force from 10 November 2026. Identity and biometric data are hosted in Togo and kept for the person's lifetime. Banks, telecoms operators and other approved bodies may be charged for identity checks made with the person's consent.
 
 </div>
 
@@ -282,7 +282,7 @@ Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on
 
 **[Cybersécurité : le Togo lance mFIN-CERT.tg, premier centre sectoriel dédié à la microfinance en Afrique](https://togo24.tg/2026/12/09/cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-la-microfinance-en-afrique/)** — Togo 24, 9 December 2026
 
-ANCy and Cyber Defense Africa set 10 Dec 2026 launch of a microfinance CERT: threat watch, alerts, incident response.
+Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for the launch of mFIN-CERT.tg, an incident response centre for microfinance. It is to monitor threats, send alerts and help institutions deal with attacks.
 
 </div>
 
@@ -556,7 +556,7 @@ Togo's Chamber of Commerce and Industry will take applications for the attestati
 
 **[Togo : à la FIL, la CNSS, l’INAM et la CRT présentent leurs plateformes numériques](https://levisionnaire.tg/togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriques/)** — Le Visionnaire, 9 December 2026
 
-Lick Soft platforms: CNSS online registration, INAM self-employed cover at FCFA 10,000/month, CRT remote proof-of-life.
+Togo's social security, health insurance and pension funds showed their online services at the Lomé International Fair on 9 December 2026. These include online registration and a remote proof-of-life check for pensioners using facial recognition with human review.
 
 </div>
 
@@ -642,7 +642,7 @@ Togo opened a call on 20 November 2026 for local developers to list software on 
 
 **[Togo urges greater adoption of local technology solutions as startups create more than 300 jobs](https://techreviewafrica.com/news/8768/togo-urges-greater-adoption-of-local-technology-solutions-as-startups-create-more-than-300-jobs)** — Tech Review Africa, 10 December 2026
 
-TogoTech founding start-ups report 300+ direct jobs; Cina Lawson asks state, banks and insurers to buy local tech.
+Togo's digital minister, Cina Lawson, said the founding start-ups of TogoTech had created more than 300 direct jobs. She asked the state to become a reference client for local technology firms.
 
 </div>
 

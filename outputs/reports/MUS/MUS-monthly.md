@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: MUS
 ledger_rows: 38
 not_held: 7
-record: b10b5cd45fbc
+record: 7e13eda366dc
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ Mauritius's land transport minister told the National Assembly that a ministeria
 
 **[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
 
-Cybercrime Division under clauses 6 and 8; 6,264 incidents 1 Jan to 7 Dec 2026; judicial sign-off on data access.
+Mauritius's ICT minister told the National Assembly that the National Crime Agency bills would create a Cybercrime Division within the agency. He said some 6,264 cyber incidents had been reported between 1 January and 7 December 2026.
 
 </div>
 
@@ -322,7 +322,7 @@ Mauritius will open Cyber@86999, an ICT ministry unit for reporting cybercrime a
 
 **[Cyber@86999 : une nouvelle plateforme pour accompagner les victimes de cybercriminalité](https://topfm.mu/actualites/fb-caption-cyber86999-une-nouvelle-plateforme-pour-accompagner-les-victimes-de-cybercriminalite)** — Top FM, 10 December 2026
 
-6,254 cybercrime complaints in 2026, about 200 above 2025; hotline 9am–5pm; psychological support for victims.
+Mauritius launched Cyber@86999 on 10 December 2026 for reporting cybercrime and giving victims psychological support. The line is open from 9am to 5pm. The technology minister said 6,254 complaints had been recorded in 2026, nearly 200 more than in 2025.
 
 </div>
 
@@ -330,7 +330,7 @@ Mauritius will open Cyber@86999, an ICT ministry unit for reporting cybercrime a
 
 **[Cybercriminalité : une nouvelle plateforme pour signaler les incidents et aider les victimes](https://defimedia.info/cybercriminalite-une-nouvelle-plateforme-pour-signaler-les-incidents-et-aider-les-victimes)** — Defimedia, 10 December 2026
 
-Replaces MAUCORS+; reporting hotline launched at CERT-MU headquarters, 10 Dec 2026, President attending.
+Mauritius launched Cyber@86999, a cybercrime reporting platform and hotline that replaces MAUCORS+, on 10 December 2026. The ICT ministry counts 6,254 cybercrime complaints so far in 2026.
 
 </div>
 
@@ -602,7 +602,7 @@ An AI expert at Mauritius's technology ministry, Ruben Ramdhony, describes the f
 
 **[Classé 8e dans l’Ayre Index 2026 - Intelligence artificielle : comment le pays prépare ses jeunes aux métiers de demain](https://defimedia.info/classe-8e-dans-layre-index-2026-intelligence-artificielle-comment-le-pays-prepare-ses-jeunes-aux)** — Defimedia, 10 December 2026
 
-Ranked 8th, 64.4/100 (2026); Digital Proficiency Course free for Grades 7–9 and Rodrigues; online AI courses planned.
+Mauritius will extend its certified Digital Proficiency Course to Rodrigues and add it, free, to compulsory computing lessons in Grades 7 to 9. The ICT ministry said online AI courses for young people in Rodrigues are also in preparation.
 
 </div>
 

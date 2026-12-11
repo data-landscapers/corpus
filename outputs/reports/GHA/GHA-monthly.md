@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: GHA
 ledger_rows: 99
 not_held: 9
-record: 67dd56e23989
+record: 4b1ddd43f633
 ---
 
 # News, Nov – Dec 2026
@@ -70,7 +70,7 @@ Ghana's proposed Dig Once Policy is before Cabinet, minister Samuel Nartey Georg
 
 **[From Foundations to Transformation: Building Resilient Digital Learning Systems in Ghana](https://www.worldbank.org/en/news/feature/2026/12/10/building-resilient-digital-learning-systems-in-ghana-mastercard-fdn)** — World Bank, 10 December 2026
 
-National EdTech Strategy led by CENDLOS, still to be costed; EdTech Readiness Index findings; US$300m STARR-J, June 2026.
+The World Bank says Ghana's National EdTech Strategy has still to be costed and validated. A unit to coordinate the agencies involved is being set up.
 
 </div>
 
@@ -432,7 +432,7 @@ MTN Ghana's chief technology officer says the company is building 500 network si
 
 **[MTN Ghana to face Parliament over December 9 network disruption](https://www.citinewsroom.com/2026/12/mtn-ghana-to-face-parliament-over-december-9-network-disruption/)** — Citi Newsroom, 10 December 2026
 
-Communications Committee calls MTN and NCA for 11 Dec; cyberattack or fibre cut not yet established.
+Ghana's parliamentary communications committee has summoned MTN Ghana and the communications regulator over a nationwide MTN disruption on 9 December 2026. Its chairman said the next day that the cause had not been established.
 
 </div>
 
@@ -1054,7 +1054,7 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 
 **[50930 - DCM JUMO ABS PROGRAM (Summary of Investment Information)](https://disclosures.ifc.org/project-detail/SII/50930/dcm-jumo-abs-program)** — International Finance Corporation, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Proposed up to US$14m: Ghana US$5m senior and US$5m mezzanine, Uganda US$4m mezzanine; board 15 Jan 2027.
+IFC disclosed on 7 December 2026 a proposed investment of up to US$14 million in JUMO's securitisation programmes for mobile money loans. Up to US$10 million would go to Ghana and US$4 million to Uganda. Board consideration is projected for 15 January 2027.
 
 </div>
 
@@ -1062,7 +1062,7 @@ Proposed up to US$14m: Ghana US$5m senior and US$5m mezzanine, Uganda US$4m mezz
 
 **[South Africa’s JUMO taps $14 million IFC backing to unlock $200 million in African mobile loans](https://shore.africa/2026/12/10/jumo-taps-14m-ifc-backing-to-unlock-200m/)** — Shore Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
-Proposed up to US$14m: Ghana SPV US$10m, Uganda mezzanine US$4m; board date 15 Jan 2027; target 6.5m loans.
+IFC's proposed US$14 million for JUMO's mobile loan securitisations in Ghana and Uganda is expected to support up to US$200 million in lending. IFC disclosed the plan on 7 December 2026, with board approval slated for January 2027.
 
 </div>
 
@@ -1090,7 +1090,7 @@ CUTS International Accra wants the Bank of Ghana to investigate merchants who su
 
 **[Selection of a firm/organization to provide a digital business solution to SMEs](https://www.ungm.org/Public/Notice/325313)** — United Nations Global Marketplace (UNCDF), 9 December 2026
 
-RFP UNCDF-00734: SME digital records turned into credit profiles for regulated lenders; bids close 29 Dec 2026.
+UNCDF issued a request for proposals on 9 December 2026 for a firm to help small businesses in Ghana adopt digital tools. The records these generate are to support credit assessment by regulated lenders. Bids close at the end of December.
 
 </div>
 
@@ -1292,7 +1292,7 @@ Ghana's Trade Minister, Elizabeth Ofosu-Adjare, launched the National Non-Tariff
 
 **[GSA launches digital platform to combat counterfeit goods](https://gna.org.gh/2026/12/gsa-launches-digital-platform-to-combat-counterfeit-goods/)** — Ghana News Agency, 10 December 2026
 
-National Digital Conformity Assessment Programme: scan-to-verify certification, free to consumers, launched 9 Dec 2026.
+The Ghana Standards Authority launched a digital product verification programme on 9 December 2026. Consumers can scan goods free to check certification and report suspect items. Manufacturers that subscribe pay a fee.
 
 </div>
 
@@ -1374,7 +1374,7 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 
 **[A year at the Accra AI Community Centre and our first Applied AI Lab Demo Day](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/a-year-at-the-accra-ai-community-centre-and-our-first-applied-ai-lab-demo-day/)** — Google Africa Blog, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Google's own account: 205 events, 131 host organisations, 11,144 visitors; ten Applied AI Lab startups named.
+Google marked the first anniversary of its Accra AI Community Centre, reporting 205 events and 11,144 visitors. Ten start-ups from its first Africa Applied AI Lab cohort presented to investors the same day.
 
 </div>
 
@@ -1508,7 +1508,7 @@ Ghana's communications minister closed the 2026 Girls-in-ICT programme in the Ot
 
 **[Experience AI to equip Ghanaian teachers, learners with digital skills](https://gna.org.gh/2026/12/experience-ai-to-equip-ghanaian-teachers-learners-with-digital-skills/)** — Ghana News Agency, 10 December 2026
 
-Raspberry Pi Foundation and Google DeepMind AI curriculum, delivered by STEMAIDE Africa with GES and GI-KACE.
+Experience AI, a schools programme from the Raspberry Pi Foundation and Google DeepMind, has been launched in Ghana. STEMAIDE Africa will deliver it with the Ghana Education Service to train teachers and pupils.
 
 </div>
 

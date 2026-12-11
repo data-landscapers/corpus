@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: KEN
 ledger_rows: 143
 not_held: 5
-record: 01494a7f723e
+record: 45e425ef8f0c
 ---
 
 # News, Nov – Dec 2026
@@ -60,7 +60,7 @@ record: 01494a7f723e
 
 **[Kenya to fast-track access to public information- PS Isaboke](https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
 
-PS proposes shortening the 21-day response limit, 48 hours for life-and-health requests.
+Kenya has launched an Access to Information Policy, the Kenya News Agency reported on 9 December 2026. Broadcasting Principal Secretary Stephen Isaboke proposed shortening the law's 21-day response period and answering requests on life and health within 48 hours.
 
 </div>
 
@@ -446,7 +446,7 @@ Kenya's High Court nullified the health cooperation framework and the data shari
 
 **[How online monitoring, WhatsApp prosecution and sound cannons are raising fears over free speech](https://peopledaily.digital/news/how-online-monitoring-whatsapp-prosecution-and-sound-cannons-are-raising-fears-over-free-speech)** — People Daily (Kenya), 9 December 2026
 
-Kenya rated Repressed (2026); WhatsApp cyberbullying charge, proposed digital intelligence unit, sound cannons.
+CIVICUS's 2026 report rates Kenya's civic space as repressed. It cites a journalist charged with cyberbullying over a WhatsApp message and a proposal for a unit to monitor online activity. It also documents sound cannons used during protests in June 2026.
 
 </div>
 
@@ -514,7 +514,7 @@ Linda Omondi of CIPIT analysed the Central Bank of Kenya's draft AI guidance for
 
 **[Why Life-Saving Cell Broadcast Warnings Still Fail to Reach African Phones](https://techafricanews.com/2026/12/10/cell-broadcast-africa-public-warning-system/)** — Tech Africa News, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-No African licensing rulebook for alerts; Kenya plan costed USD 3.7m capex, still SMS in Oct 2026; stale cell-ID maps.
+TechAfrica News reports that almost no African country runs cell broadcast as a national warning system. It blames unfinished licensing rules and out-of-date records of mast locations. Kenya has designed a system, but its alerts still went by SMS in October 2026.
 
 </div>
 
@@ -798,7 +798,7 @@ Cabinet Secretary Davis Chirchir set out Kenya's infrastructure plans on 7 Decem
 
 **[Kenya Steps Up Digital Infrastructure Drive to Unlock Youth Jobs and Innovation](https://www.ca.go.ke/kenya-steps-digital-infrastructure-drive-unlock-youth-jobs-and-innovation)** — Communications Authority of Kenya, 9 December 2026
 
-Since 2022: 40,798 km fibre of 100,000 target; 6,237 hotspots; 26,847 services digitised, up from 353.
+Kenya has added 40,798 km of fibre since 2022, against a target of 100,000 km, broadcasting and telecommunications principal secretary Stephen Isaboke said. He also reported 26,847 public services fully or partly digitised, up from 353 in 2022.
 
 </div>
 
@@ -934,7 +934,7 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 
 **[Exclusive: Kenya is discussing data-centre partnerships with six companies as power constraints shape investment plans](https://techtrendske.co.ke/2026/12/10/kenya-data-centre-investment/)** — TechTrendsKE, 10 December 2026
 
-Six unnamed firms, some bringing own green power; Olkaria project stalled; Kenyan data embassy in Uganda floated.
+Kenya is discussing data centre partnerships with about six unnamed companies, its ICT minister said in December 2026. Some could bring their own renewable power. He said the proposed Microsoft and G42 project at Olkaria had met power and site problems.
 
 </div>
 
@@ -1852,7 +1852,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[MPs must stop mobile money snooping system](https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/mps-must-stop-mobile-money-snooping-system-11246020)** — Business Daily, 10 December 2026
 
-CA system built by INMOBILES would mirror call records and M-Pesa ledgers to CA servers; go-live mid-2027.
+An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assurance system contracted by the Communications Authority. The writer says it would collect call records and mobile money transactions on every subscriber, breaching constitutional privacy rights and data protection law.
 
 </div>
 
@@ -2208,7 +2208,7 @@ The chief executive of Konza Technopolis writes that the Kenyan smart city's fir
 
 **[La start-up kényane Agrails lève 3,2 millions $ pour l’assurance climatique intégrée](https://www.wearetech.africa/fr/fils/breves/breves-simple/la-start-up-kenyane-agrails-leve-3-2-millions-pour-lassurance-climatique-integree)** — wearetech.africa, 10 December 2026
 
-USD 3.2m seed; weather and satellite data trigger automatic mobile-money payouts to farmers.
+Kenyan start-up Agrails has raised US$3.2 million in seed funding for climate insurance built into other services. It uses weather and satellite data to trigger mobile money payments to farmers and informal workers.
 
 </div>
 

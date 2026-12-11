@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: GIN
 ledger_rows: 21
 not_held: 2
-record: b3fcd13a38ae
+record: 08195d40bbef
 ---
 
 # News, Nov – Dec 2026
@@ -60,7 +60,7 @@ Guinea's Ministry of Communication, Telecommunications and Digital Economy held 
 
 **[Gouvernance numérique et obligation de résultats : Fana Soumah fixe les priorités de son département](https://wondima.com/gouvernance-numerique-et-obligation-de-resultats-fana-soumah-fixe-les-priorites-de-son-departement/)** — Wondima, 9 December 2026
 
-Validated data governance strategy formally handed to the minister, 7 Dec 2026; WARDIP and ITU PP-26 debriefs.
+Guinea's national data governance strategy was formally handed to the digital economy minister, Fana Soumah, on 7 December 2026. It had been validated at a workshop in Conakry the previous week.
 
 </div>
 
@@ -310,7 +310,7 @@ Guinea's national police have started to digitise fixed traffic fines and introd
 
 **[Le DG de la police nationale prévient ses agents : « Aucun racket ne saurait être toléré dans vos rangs »](https://www.visionguinee.info/le-dg-de-la-police-nationale-previent-ses-agents-aucun-racket-ne-saurait-etre-tolere-dans-vos-rangs/)** — VisionGuinee.info, 9 December 2026
 
-Traffic fines paid by Orange Money straight to the Treasury account; police chief warns against extortion.
+Guinea's police have trained officers to handle traffic fines paid electronically through Orange Money, with the money going to the public treasury. The system is intended to end direct payments between drivers and officers.
 
 </div>
 
@@ -362,7 +362,7 @@ Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed 
 
 **[Yewtin est en ligne](https://fr.linkedin.com/posts/sindain_yewtin-sindain-guin%C3%A9e-activity-7531912581846839296-mF2S)** — Sindain, 27 November 2026
 
-Free Pular-French-English AI translator launched; Pular voice in validation; Maninka and Soussou next.
+The Sindain team launched Yewtin, a free AI translation tool between Pular, French and English, in November 2026. A Pular voice feature is still being validated, and the team says other Guinean languages will follow.
 
 </div>
 
@@ -408,7 +408,7 @@ Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce pr
 
 **[Marché de l’emploi : la Guinée veut bâtir un système d’information intégré pour mieux anticiper les besoins du marché](https://www.africaguinee.com/marche-de-lemploi-la-guinee-veut-batir-un-systeme-dinformation-integre-pour-mieux-anticiper-les-besoins-du-marche/)** — Africaguinee.com, 9 December 2026
 
-ILO-backed diagnostic of the labour market information system up for validation, 9-11 Dec 2026; five priorities.
+Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnostic study for an integrated labour market information system. The national labour market office cited scattered data, weak coordination and irregular collection as current problems.
 
 </div>
 

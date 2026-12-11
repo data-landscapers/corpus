@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: GAB
 ledger_rows: 35
 not_held: 10
-record: 904b791b09e8
+record: c81daa3e064f
 ---
 
 # News, Nov – Dec 2026
@@ -422,7 +422,7 @@ Gabon's civil-service minister, Laurence Ndong, met the World Bank's representat
 
 **[Digitalisation de l'Administration publique : Le Gouvernement accélère la mise en œuvre du SIGRH et mise sur les jeunes talents gabonais](https://fonction-publique.gouv.ga/digitalisation-de-ladministration-publique-le-gouvernement-accelere-la-mise-en-oeuvre-du-sigrh-et-mise-sur-les-jeunes-talents-gabonais/)** — Ministère de la Fonction publique (Gabon), 10 December 2026
 
-World Bank-funded HR system due live in 2027; hackathon for 200 young Gabonese to recruit 12 IT staff.
+Gabon's civil service and digital economy ministers set 2027 for the World Bank-funded public service human resources system to go live. A planned hackathon is to recruit 12 IT staff from 200 young candidates.
 
 </div>
 
@@ -520,7 +520,7 @@ Zipline, a US company, has proposed drone delivery of blood, vaccines and medici
 
 **[Gabon | Transformation numérique : Zipline à la rencontre des acteurs institutionnels pour explorer de nouvelles solutions technologiques](https://economie-numerique.gouv.ga/gabon-transformation-numerique-zipline-a-la-rencontre-des-acteurs-institutionnels-pour-explorer-de-nouvelles-solutions-technologiques/)** — Ministère de l'Économie numérique (Gabon), 10 December 2026
 
-Ministry release: Zipline met digital economy and health ministers and APDPVP; Transport ministry and ANAC next.
+Gabon's digital economy ministry is hosting an exploratory visit by Zipline, a company that delivers health supplies by drone. On the first day it met the digital economy and health ministers and the data protection authority.
 
 </div>
 
@@ -542,7 +542,7 @@ Ministry release: Zipline met digital economy and health ministers and APDPVP; T
 
 **[DIPLOMATIE CULTURELLE : OBONE AI valorise la langue fang à l’OIF](https://diplomatie.gouv.ga/diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif/)** — Ministère des Affaires Etrangeres et de la Coopération, Chargé de l'Intégration et de la Diaspora, 9 November 2026
 
-CSGR-IA shows its Fang-language AI at the OIF workshop on language diversity in AI models, 4-6 November 2026.
+Gabon presented OBONE AI at an OIF workshop on language models in November 2026. The tool understands and answers in Fang. Backed by the Gabonese Scientific Committee for AI Research, it translates French and English content.
 
 </div>
 
@@ -550,7 +550,7 @@ CSGR-IA shows its Fang-language AI at the OIF workshop on language diversity in 
 
 **[Gabon's Melba Orlie Nzang Meyo Develops AI Interpreter for Fang Language Speakers](https://www.wearetech.africa/en/fils-uk/tech-stars/gabons-melba-orlie-nzang-meyo-develops-ai-interpreter-for-fang-language-speakers)** — We are Tech, 18 November 2026
 
-Profile of ZAIA's founder: Obone AI launched 2025, Andakia's Wolof assistant co-founded 2024, CSGR-IA chaired.
+Gabonese start-up ZAIA offers Obone AI, which translates between French, English and Fang in text and speech. Melba Orlie Nzang Meyo founded the company. The tool, launched in 2025, is meant to help Fang speakers reach health, education and government information.
 
 </div>
 
@@ -574,7 +574,7 @@ Profile of ZAIA's founder: Obone AI launched 2025, Andakia's Wolof assistant co-
 
 **[Gouvernance numérique : le Gabon renforce le dialogue avec Meta sur la protection des utilisateurs et l'économie des plateformes](https://economie-numerique.gouv.ga/gouvernance-numerique-le-gabon-renforce-le-dialogue-avec-meta-sur-la-protection-des-utilisateurs-et-leconomie-des-plateformes/)** — Ministère de l'Économie numérique (Gabon), 10 December 2026
 
-Minister Doumba met Meta 9 December; HAC-ANINF reporting workshop; Meta, Google, TikTok campaign planned Q1 2027.
+Gabon's digital economy minister received a Meta delegation in Libreville on 9 December 2026. They discussed earnings for local content creators and user safety on social media, especially for children.
 
 </div>
 

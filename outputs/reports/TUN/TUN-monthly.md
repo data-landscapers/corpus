@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: TUN
 ledger_rows: 60
 not_held: 4
-record: e53e237bd9b4
+record: 0d88411313e6
 ---
 
 # News, Nov – Dec 2026
@@ -266,7 +266,7 @@ Tunisia's frequency agency reported in November 2026 that public exposure to ele
 
 **[KPI Clés post Lancement de la 5G, Octobre 2026](https://www.intt.tn/upload/files/KPI%20Cl%C3%A9s%20Post%20Lancement%205G%20Octobre%20%202026.pdf)** — Instance Nationale des Télécommunications, 7 December 2026
 
-456,224 FWA subscriptions in Oct 2026; operator split, data use per line and three-operator revenue.
+Tunisia had 456,224 fixed-wireless access subscriptions in October 2026, against 160,967 a year earlier, according to the regulator INT. Ooredoo held 42% of them, Orange 31% and Tunisie Telecom 27%.
 
 </div>
 
@@ -694,7 +694,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[En Tunisie, le numérique au service du contrôle des établissements privés de placement à l’étranger](https://www.ilo.org/fr/resource/actualites/en-tunisie-le-numerique-au-service-du-controle-des-etablissements-prives-de)** — Organisation internationale du Travail, 8 December 2026
 
-33 inspectors trained 12-14 Oct 2026 on overseas-placement agency platform and personal-data checks.
+Thirty-three people, including employment ministry inspectors, trained in Tunis in October 2026 on a platform that monitors private overseas recruitment agencies. The ILO-supported workshop also covered protection of job applicants' personal data.
 
 </div>
 

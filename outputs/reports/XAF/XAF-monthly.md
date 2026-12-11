@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: XAF
 ledger_rows: 132
 not_held: 3
-record: ed0458eaa7a3
+record: 8fd621770006
 ---
 
 # News, Nov – Dec 2026
@@ -322,7 +322,7 @@ COMESA urged member states to align their digital policies and regulations at a 
 
 **[African Space Agency Partners With RASCOM to Advance Satellite Communications Across Africa](https://techafricanews.com/2026/12/10/african-space-agency-rascom-satellite-communications-africa/)** — Tech Africa News, 10 December 2026
 
-MoU signed 10 Dec 2026 at Accra summit; GEO, MEO and LEO coordination, shared ground gateways, RASCOM Academy training.
+The African Space Agency and the satellite organisation RASCOM signed a memorandum in Accra on 10 December 2026. It covers coordination of satellite infrastructure and ground gateways, support for national strategies, and joint training.
 
 </div>
 
@@ -620,7 +620,7 @@ Summarised under [AI](#ai).
 
 **[African Youth Survey 2026: Africa's Gen Z - Work. Life. Technology.](https://zbek.sharepoint.com/sites/Zebek/Shared%20Documents/ZEBEK%20Clients/ICHIKOWITZ%20shared%20folder/AFRICA%20YOUTH%20SURVEY/2026%20Report/October%202026%20Report/AYS2026%20-%202026%20Report%20II%20-%20Embargoed%20to%2003%20December%202026/African%20Youth%20Survey%202026%20-%20Report%202%20-%20Embargoed.pdf)** — Ichikowitz Family Foundation, 3 December 2026
 
-4,901 face-to-face interviews, ages 18-24, 16 countries: AI use, jobs, news trust and emigration.
+The Ichikowitz Family Foundation's 2026 survey covered 16 African countries. It interviewed 4,901 people aged 18 to 24 face to face. Some 76% report regular, private internet access, and 63% use AI tools at least a few times a month.
 
 </div>
 
@@ -628,7 +628,7 @@ Summarised under [AI](#ai).
 
 **[L’IA séduit 63 % des jeunes Africains, sans dissiper leurs craintes pour l’emploi (Enquête)](https://www.agenceecofin.com/ecofin-pro/0812-144195-l-ia-seduit-63-des-jeunes-africains-sans-dissiper-leurs-craintes-pour-l-emploi-enquete)** — Agence Ecofin, 8 December 2026
 
-Survey released 3 Dec 2026; 76% of youth have regular private internet access, under half in Togo, Chad, Congo, Burkina.
+A survey of 4,901 people aged 18 to 24 in 16 African countries found that 63% use AI tools at least a few times a month. The Ichikowitz Family Foundation published it on 3 December 2026. Some 46% expect AI to make jobs harder to get.
 
 </div>
 
@@ -636,7 +636,7 @@ Survey released 3 Dec 2026; 76% of youth have regular private internet access, u
 
 **[Africa’s AI revolution deepens digital divide among young people – Survey](https://guardian.ng/news/world/africa/africas-ai-revolution-deepens-digital-divide-among-young-people-survey/)** — The Guardian (Nigeria), 9 December 2026
 
-4,901 respondents aged 18-24 in 16 countries; daily AI use 57% Rwanda to 13% Congo; 46% say AI makes jobs harder to find.
+The African Youth Survey 2026 interviewed 4,901 people aged 18 to 24 in 16 countries. Daily AI use ranged from 57 per cent in Rwanda to 13 per cent in Congo-Brazzaville. Across the sample, 35 per cent use AI every day.
 
 </div>
 
@@ -644,7 +644,7 @@ Survey released 3 Dec 2026; 76% of youth have regular private internet access, u
 
 **[Urubyiruko rwo mu Rwanda ku isonga muri Afurika mu gukoresha AI](https://igihe.com/ikoranabuhanga/article/urubyiruko-rwo-mu-rwanda-ku-isonga-muri-afurika-mu-gukoresha-ai)** — IGIHE, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-African Youth Survey 2026: 57% of Rwandan youth use AI daily, 75% fear it will cut jobs; 16-country poll.
+The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI daily, the highest of 16 countries polled. Some 75 per cent of those asked in Rwanda think AI will make jobs harder to find.
 
 </div>
 
@@ -1258,7 +1258,7 @@ The Economic Commission for Africa has published a handbook on central bank digi
 
 **[Absa taps TerraPay for global payments](https://www.itweb.africa/article/absa-taps-terrapay-for-global-payments/KPNG878NAaJq4mwD)** — ITWeb Africa, 10 December 2026
 
-Phased rollout across Absa's 12 markets from 2027; Xend wallet interoperability for cross-border payments.
+Absa announced a partnership with TerraPay for cross-border payments, including payments between mobile wallets. Rollout across its 12 African markets is to be phased from 2027.
 
 </div>
 
@@ -1494,7 +1494,7 @@ A TechCabal review of 2026 examines acquisitions by MTN and Vodacom. MTN agreed 
 
 **[MTN gets regulatory green light to acquire tower firm IHS](https://www.connectingafrica.com/regulation/mtn-gets-regulatory-green-light-to-acquire-tower-firm-ihs)** — Connecting Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Tribunal approval received 9 December 2026 for the US$2.2bn buyout of IHS minorities; EV about US$6.2bn.
+South Africa's Competition Tribunal approved MTN's US$2.2 billion purchase of the rest of the tower company IHS, MTN said. The approval was received on 9 December 2026. MTN announced the deal in February to take full ownership.
 
 </div>
 
@@ -1740,7 +1740,7 @@ Morocco's information systems security directorate opened a training programme i
 
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
 
 </div>
 
@@ -2170,7 +2170,7 @@ The Assistive Technologies for Disability Trust and the Judith Neilson Foundatio
 
 **[African startups raise $3.28 billion in 11 months](https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/)** — TechCabal, 10 December 2026
 
-USD 3.28bn across 539 deals Jan-Nov 2026, up 1.2%; Nov USD 255m; 128 M&A deals, double 2025.
+African start-ups raised US$3.28 billion in the first 11 months of 2026, 1.2% more than a year earlier, TechCabal Insights reports. The number of deals fell from 553 to 539.
 
 </div>
 

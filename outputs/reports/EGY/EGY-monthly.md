@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: EGY
 ledger_rows: 92
 not_held: 28
-record: c0c0da082218
+record: 51b9b5b095ab
 ---
 
 # News, Nov – Dec 2026
@@ -466,7 +466,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Planning Minister, eFinance discuss digital solutions to support priority sectors, startups](https://sis.gov.eg/en/media-center/news/planning-minister-efinance-discuss-digital-solutions-to-support-priority-sectors-startups/)** — State Information Service (Egypt), 10 December 2026
 
-eFinance to help update Sharek project-tracking app and spatial map; 2029 strategy includes digital sovereignty.
+Egypt's planning minister discussed with eFinance how digital tools could support priority sectors and start-ups. Topics included data on Sharek, an application for monitoring public investment projects, and an interactive map of those projects.
 
 </div>
 
@@ -480,7 +480,7 @@ eFinance to help update Sharek project-tracking app and spatial map; 2029 strate
 
 **[Governments across MENA weaponize authoritarian practices to entrench grip on power](https://www.amnesty.org/en/latest/news/2026/12/mena-governments-weaponize-authoritarian-practices-to-entrench-their-grip-on-power/)** — Amnesty International, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
-Year-end review: Mada Masr closure, Matsada'ash detentions, Tunisian and Algerian crackdowns on online expression.
+Amnesty International's review of 2026 reports deepening repression across the Middle East and North Africa, including internet shutdowns and surveillance. In Egypt, it says, staff of the fact-checking site Matsada'ash were detained. A court ordered the news outlet Mada Masr closed in October.
 
 </div>
 
@@ -628,7 +628,7 @@ Telecom Egypt completed landings of its Sharm El Sheikh to Ras Ghareb subsea cab
 
 **[President El-Sisi Meets Vodafone Group Chief Executive](https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news10122026-1/)** — Presidency of the Arab Republic of Egypt, 10 December 2026
 
-Vodafone Group plans EGP 160bn over three years plus USD 1bn in data centres; digital exports to reach USD 1bn.
+Vodafone Group told President El-Sisi on 10 December 2026 that it plans to invest about EGP 160 billion in Egypt over three years. It also plans US$1 billion for data centres, Egypt's Presidency said.
 
 </div>
 
@@ -1162,7 +1162,7 @@ Egypt's finance ministry said 4 million property units had been registered onlin
 
 **[وزير المالية: «شكرًا للمواطنين اللى وثقوا فينا».. وبادروا وسجلوا وحداتهم العقارية عبر «الموبايل أبلكيشن»](https://mof.gov.eg/ar/media/press-releases/news-98)** — Ministry of Finance (Egypt), 9 December 2026
 
-One e-declaration for all units; 25% residential, 10% non-residential discount from 2027; exemption below EGP 8m.
+Egypt's finance ministry said 4 million property units had been registered online for real-estate tax by 9 December 2026, ahead of a 31 December deadline. Its tax app has added English, identity document scanning and an AI assistant.
 
 </div>
 
@@ -1176,7 +1176,7 @@ One e-declaration for all units; 25% residential, 10% non-residential discount f
 
 **[كل ما تريد معرفته عن الخدمات الجديدة بمنصة مصر الرقمية](https://www.youm7.com/story/2026/12/10/%D9%83%D9%84-%D9%85%D8%A7-%D8%AA%D8%B1%D9%8A%D8%AF-%D9%85%D8%B9%D8%B1%D9%81%D8%AA%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7650051)** — Youm7, 10 December 2026
 
-Skill-level certificates, craft-practice cards and occupation changes in work records now online, with Labour ministry.
+The Digital Egypt platform now offers three more labour ministry services. Workers can obtain skill-level certificates and craft practice cards, and change the occupation shown on their work registration. This brings the ministry's services on the platform to six.
 
 </div>
 
@@ -1586,7 +1586,7 @@ Egypt's ICT ministry and the Egypt Public Libraries Fund signed a three-year ren
 
 **[وزارة الاتصالات وأكاديمية السويدي الفنية توقعان مذكرة تفاهم لتعزيز التنمية المجتمعية الرقمية](https://mcit.gov.eg/ar/Media_Center/Latest_News/News/121711)** — Ministry of Communications and Information Technology (Egypt), 9 December 2026
 
-Targets 5,000 e-learners, 4,000 youth, 1,000 persons with disabilities; 40 content developers, 200 trainers.
+Egypt's ICT ministry has signed a memorandum with the Elsewedy Technical Academy on digital training. It targets about 5,000 e-learners, 4,000 young people in digital skills and 1,000 persons with disabilities.
 
 </div>
 
@@ -1622,7 +1622,7 @@ Egypt's communications ministry joined a UN Population Fund workshop on 3 Decemb
 
 **[Foreign Ministry: Launch of "Madrasetak Fi Masr" Platform for Egyptians Abroad](https://www.cairo.gov.eg/en/news/2026/december/8/516b1dab51c74d15b11cca74d7eb6538)** — Cairo Governorate Portal, 8 December 2026
 
-Online lessons on the national curriculum, Grade 4 to 11, for pupils abroad; with the education ministry.
+Egypt's foreign and education ministries have launched an online lessons platform for Egyptian pupils living abroad. It covers the national curriculum from Grade 4 to Grade 11.
 
 </div>
 

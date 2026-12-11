@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: MAR
 ledger_rows: 64
 not_held: 13
-record: 022d99296c99
+record: b3726b3d973f
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ Morocco's data protection commission, CNDP, has set conditions for cameras in fu
 
 **[La CNDP publie une délibération relative aux conditions et modalités d’utilisation des caméras embarquées dans les camions destinés au transport de marchandises sensibles et dangereuses](https://www.cndp.ma/la-cndp-publie-une-deliberation-relative-aux-conditions-et-modalites-dutilisation-des-cameras-embarquees-dans-les-camions-destines-au-transport-de-marchandises-sensibles-et-dangereuses/)** — CNDP, 8 December 2026
 
-CNDP's own notice: deliberation of 23 Oct 2026 under law 09-08; public-transport camera rules next, with Interior, DGSN.
+Morocco's data protection commission, the CNDP, has published rules on cameras in lorries carrying sensitive or dangerous goods. The deliberation, dated 23 October 2026, covers how footage is recorded, kept and accessed. The commission is preparing another on cameras in public transport.
 
 </div>
 
@@ -496,7 +496,7 @@ Construction began on an AI computing campus at Nouaceur on 25 November 2026. Th
 
 **[Nexus Core Systems and Aleria Announce Strategic AI Partnership and Minimum 80 MW Offtake Plan in Morocco](https://presswire.com/release/nexus-core-systems-and-aleria-announce-strategic-ai-partnership-and-minimum-80-mw-offtake-plan-in-morocco/)** — Nexus Core Systems (PRESSWIRE), 9 December 2026
 
-Aleria takes 50% of first three phases; 160 MW campus, strategic status July 2026, ONEE grid for 90 MW signed.
+Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facility in Nouaceur, near Casablanca. The companies announced the deal on 9 December 2026. The campus is planned at 160 MW, with grid connection agreements signed for 90 MW.
 
 </div>
 
@@ -554,7 +554,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Infrastructures vitales : comment le Maroc se prépare à fonctionner même sous cyberattaque](https://medias24.com/2026/12/10/infrastructures-vitales-comment-le-maroc-se-prepare-a-fonctionner-meme-sous-cyberattaque-1801111/)** — Médias24, 10 December 2026
 
-Post-quantum migration directive issued; 15 sectors targeted; law 05-20 duties on vital infrastructure and telcos.
+Morocco's cybersecurity agency, DGSSI, has issued a directive on moving to post-quantum cryptography, an official said in Rabat on 10 December 2026. He said the agency has identified 15 sectors for tailored support.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: RWA
 ledger_rows: 35
 not_held: 7
-record: ae3ccaef78a1
+record: d38c18ce1ef7
 ---
 
 # News, Nov – Dec 2026
@@ -526,7 +526,7 @@ The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 
 
 **[Urubyiruko rwo mu Rwanda ku isonga muri Afurika mu gukoresha AI](https://igihe.com/ikoranabuhanga/article/urubyiruko-rwo-mu-rwanda-ku-isonga-muri-afurika-mu-gukoresha-ai)** — IGIHE, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-African Youth Survey 2026: 57% of Rwandan youth use AI daily, 75% fear it will cut jobs; 16-country poll.
+The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI daily, the highest of 16 countries polled. Some 75 per cent of those asked in Rwanda think AI will make jobs harder to find.
 
 </div>
 
@@ -616,7 +616,7 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 
 **[Rwanda Space Agency, University of Rwanda and STAR.VISION partner to advance space education and AI research](https://techreviewafrica.com/news/8761/rwanda-space-agency-university-of-rwanda-and-starvision-partner-to-advance-space-education-and-ai-research)** — Tech Review Africa, 10 December 2026
 
-Tripartite MoU: satellite Earth-observation data, training and joint on-orbit AI research for students.
+The Rwanda Space Agency, the University of Rwanda and STAR.VISION Aerospace signed an agreement on space education and AI research. Students and researchers are to get Earth observation data, simulation tools and training.
 
 </div>
 
@@ -652,7 +652,7 @@ The International Organization for Migration launched Umupaka Trade in Kigali on
 
 **[Airtel Rwanda Partners With Samsung 250 to Boost 4G Adoption](https://techafricanews.com/2026/12/10/airtel-rwanda-partners-with-samsung-250-to-boost-4g-adoption/)** — Tech Africa News, 10 December 2026
 
-MoU with authorised Samsung distributor to widen smartphone access and push 4G uptake; no prices or volumes.
+Airtel Rwanda has signed an agreement with Samsung 250, an authorised distributor, to widen access to smartphones and increase 4G use. No prices, volumes or financing terms were given.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: UGA
 ledger_rows: 68
 not_held: 10
-record: 07f0efe00177
+record: 698613bb8b3f
 ---
 
 # News, Nov – Dec 2026
@@ -408,7 +408,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Report of the Public Accounts Committee (Commissions, Statutory Authorities and State Enterprises) on the Report of the Auditor General on the Audited Accounts of the National Identification and Registration Authority for the Audit Year Ended December 2025](https://www.parliamentwatch.ug/media/OSASE1-26__Report_on_NIRA_Audited_Accounts_for_2025.pdf)** — Parliament of Uganda, 1 November 2026
 
-COSASE on NIRA's FY2025 audit: 17m awaiting cards, 4.3m without NINs, MOSIP migration at 40%, no disaster-recovery site.
+Uganda's parliamentary accounts committee reported in November 2026 on the identification authority's 2025 audit. The Auditor General had found about 17 million applicants still without cards in October 2025, and 4.3 million new applicants without identity numbers. The authority has no disaster-recovery site, and its move to the MOSIP platform stood at 40 per cent.
 
 </div>
 
@@ -634,7 +634,7 @@ Pesapal joined the Interswitch switching network in Uganda, announced on 24 Nove
 
 **[50930 - DCM JUMO ABS PROGRAM (Summary of Investment Information)](https://disclosures.ifc.org/project-detail/SII/50930/dcm-jumo-abs-program)** — International Finance Corporation, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Proposed up to US$14m: Ghana US$5m senior and US$5m mezzanine, Uganda US$4m mezzanine; board 15 Jan 2027.
+IFC disclosed on 7 December 2026 a proposed investment of up to US$14 million in JUMO's securitisation programmes for mobile money loans. Up to US$10 million would go to Ghana and US$4 million to Uganda. Board consideration is projected for 15 January 2027.
 
 </div>
 
@@ -642,7 +642,7 @@ Proposed up to US$14m: Ghana US$5m senior and US$5m mezzanine, Uganda US$4m mezz
 
 **[South Africa’s JUMO taps $14 million IFC backing to unlock $200 million in African mobile loans](https://shore.africa/2026/12/10/jumo-taps-14m-ifc-backing-to-unlock-200m/)** — Shore Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Proposed up to US$14m: Ghana SPV US$10m, Uganda mezzanine US$4m; board date 15 Jan 2027; target 6.5m loans.
+IFC's proposed US$14 million for JUMO's mobile loan securitisations in Ghana and Uganda is expected to support up to US$200 million in lending. IFC disclosed the plan on 7 December 2026, with board approval slated for January 2027.
 
 </div>
 
@@ -694,7 +694,7 @@ Uganda's Ministry of Lands, Housing and Urban Development is tendering consultan
 
 **[Govt adopts blockchain, AI to combat land-sale fraud](https://www.parliament.go.ug/index.php/news/4793/govt-adopts-blockchain-ai-combat-land-sale-fraud)** — Parliament of Uganda, 10 December 2026
 
-US$36m consultancy approval and Shs212bn appraisal for blockchain-based land registry; Alpha X L.L.C-FZ engaged.
+Uganda's lands ministry told Parliament on 10 December 2026 that it has begun moving land transactions to a blockchain-based information system supported by AI. It is working with Alpha X on a digital land registry. It reported financial approval for US$36 million in consultancy fees.
 
 </div>
 
@@ -796,7 +796,7 @@ Uganda's Ministry of Foreign Affairs is rolling out E-Balozi, Nile Post reported
 
 **[Firm to design, develop & pilot of a Digital Grievance platform](https://www.ungm.org/Public/Notice/325249)** — United Nations Global Marketplace (UNDP Uganda), 9 December 2026
 
-RFP UNDP-UGA-00624, deadline 21 Dec 2026; SMS/USSD case register for cross-border traders under STRIDE Uganda.
+UNDP is seeking a firm to build and pilot an SMS and USSD platform in Uganda for reporting and tracking trade disputes. The work allows 13 weeks for development and piloting, followed by 12 months of support.
 
 </div>
 

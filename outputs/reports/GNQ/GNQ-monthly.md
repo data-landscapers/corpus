@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: GNQ
 ledger_rows: 21
 not_held: 6
-record: 2c6fcb4dec27
+record: 1c9607701230
 ---
 
 # News, Nov – Dec 2026
@@ -364,7 +364,7 @@ Russia's Grupo Shimco proposed a central road-traffic control system, with camer
 
 **[El Primer Ministro recibe a Afitech para examinar un proyecto de modernización fiscal y transformación digital de la Administración](https://www.guineaecuatorialpress.com/noticias/el_primer_ministro_recibe_a_afitech_para_examinar_un_proyecto_de_modernizacion_fiscal_y_transformacion_digital_de_la_administracion)** — Oficina de Información y Prensa de Guinea Ecuatorial, 10 December 2026
 
-Afitech pitches integrated fiscal system linking finance, civil service, public works and treasury.
+French firm Afitech has proposed an integrated tax system to Equatorial Guinea that would link government departments and track revenue and spending. The two sides agreed to hold a technical meeting with the vice-minister responsible for taxes.
 
 </div>
 

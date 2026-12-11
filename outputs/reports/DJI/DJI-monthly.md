@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: DJI
 ledger_rows: 27
 not_held: 10
-record: b4c1812eaf86
+record: b9e282bdeae9
 ---
 
 # News, Nov – Dec 2026
@@ -368,7 +368,7 @@ Djibouti's Ministry of Labour signed an MoU with Azerbaijan's ASAN Service in Ba
 
 **[2e édition du Forum africain des journaux officiels : Un rendez-vous, une réflexion, une nouvelle ère pour la révolution numérique du droit africain](https://www.lanation.dj/2e-edition-du-forum-africain-des-journaux-officiels-un-rendez-vous-une-reflexion-une-nouvelle-ere-pour-la-revolution-numerique-du-droit-africain/)** — La Nation (Djibouti), 10 December 2026
 
-Theme: official gazettes in the AI era; 16-17 Dec at Palais du Peuple; BALO and BOAMP bulletins being digitised.
+Djibouti will host the second African Forum of Official Gazettes on 16 and 17 December 2026. Its theme is official gazettes in the age of artificial intelligence, including the reliability and legal standing of published texts.
 
 </div>
 
@@ -382,7 +382,7 @@ Theme: official gazettes in the AI era; 16-17 Dec at Palais du Peuple; BALO and 
 
 **[Le quotidien La Nation prépare sa mue numérique et exhume ses archives](https://www.adi.dj/article/139190)** — Agence Djiboutienne d'Information (ADI), 10 December 2026
 
-Beta on ANSIE pre-production; eight archive years 1954-1968 digitised; search, subscriptions, online payment planned.
+Djibouti's state daily La Nation is testing eNation, a digital platform for the paper and its archives. Eight years of issues between 1954 and 1968 have been digitised, and the test version still awaits approval.
 
 </div>
 

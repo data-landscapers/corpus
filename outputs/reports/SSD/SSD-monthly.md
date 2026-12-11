@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: SSD
 ledger_rows: 20
 not_held: 9
-record: f666e85dc186
+record: abcdcd3259f1
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ MTN South Sudan says it has reached five million customers. The operator said it
 
 **[NCA validates national spectrum management and 5G strategy](https://ssbc.gov.ss/blog-detail.php?id=1117)** — South Sudan Broadcasting Corporation, 8 December 2026
 
-NCA stakeholder validation forum to finalise strategy begun July 2026; text unpublished.
+South Sudan's National Communication Authority held a forum with stakeholders to finalise a national spectrum management and 5G strategy. Work on it began five months earlier, and the text has not been published.
 
 </div>
 
@@ -172,7 +172,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 **[China promises to provide Ministry of Justice with well-equipped cybercrimes lab](https://ssbc.gov.ss/news-detail.php?cat=news&id=1119)** — South Sudan Broadcasting Corporation, 8 December 2026
 
-Ambassador Ma Qiang pledges cybercrimes lab and training in China to Ministry of Justice; no value given.
+China's ambassador to South Sudan has pledged a cybercrime laboratory to the Ministry of Justice and offered training in China. He asked the ministry to set out its requirements in writing. No value or timetable was given.
 
 </div>
 
@@ -308,7 +308,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[One Nation, One Digital Classroom: South Sudan expands access to education through mobile technology](http://mogei.gov.ss/news_details?title=99)** — Ministry of General Education and Instruction, South Sudan, 9 December 2026
 
-Zain joins MTN zero-rating Junub Academy; Digitel to host platform locally; USSD access for feature phones.
+South Sudan's education and ICT ministries signed an agreement with MTN, Zain and Digitel on digital schooling. Zain joins MTN in making the Junub Academy learning platform free of data charges, and Digitel will host it in a local data centre.
 
 </div>
 

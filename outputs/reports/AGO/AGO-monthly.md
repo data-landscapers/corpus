@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: AGO
 ledger_rows: 23
 not_held: 6
-record: 8e1ea67754ca
+record: c64337d8dd3a
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent.
 
 **[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
 
-100 new sites on 46 active; about 795,760 beneficiaries; TV White Space expansion and C-to-Ku-band migration.
+Angola plans to raise the number of active Conecta Angola satellite sites from 46 to 146 by 2027, according to a finance ministry report of October 2026. The sites would reach an estimated 795,760 people.
 
 </div>
 
@@ -310,7 +310,7 @@ Angola's national director of mineral resources said the software and data centr
 
 **[Consultas online chegam a dois hospitais públicos de Luanda: veja como fazer a marcação](https://beedigital.co.ao/consultas-online-chegam-a-dois-hospitais-publicos-de-luanda-veja-como-fazer-a-marcacao/)** — Bee Digital Angola, 8 December 2026
 
-Cajueiros web-form requests live; Luanda General staff in training; bookings need hospital confirmation.
+Two public hospitals in Luanda are introducing online requests for outpatient appointments. Cajueiros General Hospital takes them through a web form, and the hospital then confirms. Luanda General Hospital began training staff on its management system on 5 December 2026.
 
 </div>
 

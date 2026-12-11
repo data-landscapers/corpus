@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: ETH
 ledger_rows: 44
 not_held: 5
-record: c9df59617bd6
+record: 6668eb91825f
 ---
 
 # News, Nov – Dec 2026
@@ -394,7 +394,7 @@ The heads of Djibouti's port community system operator DPCS and the Ethio-Djibou
 
 **[Ethiopian Healthtech Startup Medrafa Digitises 200+ Pharmacies, Records 678,533 Medicines Dispensed](https://techparley.com/ethiopian-healthtech-startup-medrafa-digitises-200-pharmacies-records-678533-medicines-dispensed/)** — Techparley Africa, 9 December 2026
 
-200+ pharmacies, 678,533 medicines dispensed to August 2026; open-source OpenTena exchange; Red Cross tender.
+Ethiopian start-up Medrafa says more than 200 community pharmacies use its management software, which had recorded 678,533 medicines dispensed by the end of August 2026. It is also developing OpenTena, an open-source platform for exchanging health information.
 
 </div>
 
@@ -566,7 +566,7 @@ Ethiopia's Accounting and Auditing Board is moving professional licence renewals
 
 **[Germany’s KfW Moves to Overhaul Ethiopia’s DBE Credit System amid IMF Reforms](https://www.thereporterethiopia.com/53946/)** — The Reporter Ethiopia, 10 December 2026
 
-Consultants sought to redesign credit processes, new loan origination system and impact framework; budget undisclosed.
+Germany's KfW is recruiting consultants to redesign credit processes at the Development Bank of Ethiopia and build a new loan origination system. The Reporter said on 10 December 2026 that the budget has not been disclosed.
 
 </div>
 
@@ -652,7 +652,7 @@ Ethiopia's Agricultural Transformation Institute has enrolled nearly one million
 
 **[በኢትዮጵያ የተጀመረው ሰው ሠራሽ አስተውሎት በ 8 አገር በቀል ቋንቋዎች የማሰልጠን ሥራ](https://www.bbc.com/amharic/articles/cmn8en5nyql6o)** — BBC News አማርኛ, 6 November 2026
 
-Addis Ababa University trains AI in eight languages incl. Ge'ez, Oromo, Afar, Somali; iCog successor's 550h Amharic.
+Addis Ababa University is training AI models in eight Ethiopian languages, including Amharic, Oromo, Tigrinya, Somali and Ge'ez, BBC Amharic reported in November 2026. A separate project, Leyu, says it has gathered more than 500 hours of Amharic speech.
 
 </div>
 

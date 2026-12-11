@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: NER
 ledger_rows: 19
 not_held: 1
-record: f2202b8b5e74
+record: 32070859f0ee
 ---
 
 # News, Nov – Dec 2026
@@ -222,7 +222,7 @@ A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the com
 
 **[Recrutement d’un cabinet chargé de l’élaboration de la stratégie nationale de la protection des infrastructures critiques numériques 2027-2031](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00486329)** — World Bank (ANSI / PVI), 8 December 2026
 
-Firm sought for 2027-2031 strategy, action plan and draft ordinance; World Bank credit 6688-NE; bids close 23 Dec 2026.
+Niger's information systems agency, ANSI, is seeking firms to draft a 2027-2031 strategy for protecting critical digital infrastructure. The work includes a national map and a draft ordinance, with expressions of interest due by 23 December 2026.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: CIV
 ledger_rows: 56
 not_held: 9
-record: 303d9602b1a9
+record: ab21db176e84
 ---
 
 # News, Nov – Dec 2026
@@ -384,7 +384,7 @@ Summarised under [New investments](#new-investments).
 
 **[Intelligence artificielle : sous-exploité depuis 2018, le supercalculateur ivoirien à 7 milliards de FCFA est-il déjà dépassé ?](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)** — Connection Ivoirienne, 27 November 2026
 
-FCFA 7bn French-Treasury-loan machine still 322.56 TFLOPS as in 2018; utilisation 18% in Dec 2022; audit urged.
+Côte d'Ivoire's supercomputer, installed in 2018 at a cost of about 7 billion CFA francs, still has the 322.56 teraflops announced then. Its director put utilisation at 18 per cent in December 2022. Connectionivoirienne asks what the investment has produced for researchers and companies.
 
 </div>
 
@@ -628,7 +628,7 @@ Côte d'Ivoire's parks agency signed an agreement in December 2026 with Althoum 
 
 **[Côte d’Ivoire-AIP/ Le FIRCA et Deloitte signent un partenariat, avec l’IA agricole en première ligne](https://www.aip.ci/cote-divoire-aip-le-firca-et-deloitte-signent-un-partenariat-avec-lia-agricole-en-premiere-ligne/)** — AIP, 8 December 2026
 
-Signed 8 Dec 2026 in Abidjan; AI training for farm value-chain actors; no budget or projects named.
+Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partnership with Deloitte on 8 December 2026 on responsible use of AI in farm value chains. It includes training, but no budget or named projects were announced.
 
 </div>
 
@@ -878,7 +878,7 @@ Côte d'Ivoire's Court of Accounts began a five-day course in Yamoussoukro on 7 
 
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
 
 </div>
 
@@ -892,7 +892,7 @@ ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks f
 
 **[코트디부아르 한코협력센터 청년 문화스포츠디지털 역량강화사업 예비조사 전문가 모집 재공고 안내](https://www.koica.go.kr/bbs/koica_kr/292/391803/artclView.do)** — Korea International Cooperation Agency (KOICA), 9 December 2026
 
-Planned 2028-2031, USD 7.2m provisional; IT/AI training and youth start-ups at Abidjan centre; re-call for one expert.
+Korea's aid agency KOICA is recruiting an expert to study a proposed youth project in Abidjan. The 2028-2031 project covers culture, sport and digital skills, including IT and AI training. Its provisional budget is US$7.2 million.
 
 </div>
 
@@ -906,7 +906,7 @@ Planned 2028-2031, USD 7.2m provisional; IT/AI training and youth start-ups at A
 
 **[Côte d’Ivoire-AIP/ Agriculture et numérique : le projet DigiGreen & Agri mise sur la formation des jeunes pour transformer le secteur agricole](https://www.aip.ci/cote-divoire-aip-agriculture-et-numerique-le-projet-digigreen-agri-mise-sur-la-formation-des-jeunes-pour-transformer-le-secteur-agricole/)** — AIP, 10 December 2026
 
-Closed 9 Dec 2026; ~2,900 trained, 772 placed in work, 20 start-ups get EUR 25,000 seed each.
+Côte d'Ivoire's DigiGreen & Agri project closed on 9 December 2026 after training about 2,900 people in digital and farming skills. It placed 772 in work against a target of 800 and supported 115 start-ups.
 
 </div>
 

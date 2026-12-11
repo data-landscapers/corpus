@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-11
 place: GMB
 ledger_rows: 21
 not_held: 2
-record: c4e5d488d8c3
+record: e829991754fa
 ---
 
 # News, Nov – Dec 2026
@@ -118,7 +118,7 @@ The African Development Bank posted an expression of interest on 6 November 2026
 
 **[The Price of Being a Citizen: GID Issues Ten-Year ID Cards Without an Operational Error-Correction System](https://www.askanwi.com/feature-publications/the-price-of-being-a-citizen-gid-issues-ten-year-id-cards-without-an-operational-error-correction-system)** — Askanwi, 10 December 2026
 
-Immigration PRO confirms correction feature not rolled out, expected early to mid-December 2026.
+The Gambia Immigration Department confirmed that its new national ID system could not yet correct errors, leaving holders of misprinted ten-year cards waiting about two months. It expected the function in early to mid-December 2026.
 
 </div>
 
@@ -306,7 +306,7 @@ The Gambia's communications ministry said Sonatel's acquisition of a 35 per cent
 
 **[Comium Gambia confirms completion of Sonatel Group’s 35% minority investment](https://thepoint.gm/africa/gambia/headlines/comium-gambia-confirms-completion-of-sonatel-groups-35-minority-investment)** — Comium Gambia (advertorial in The Point), 10 December 2026
 
-Says transfers stamped and registered, below 50% approval threshold; 100% bid under review since December 2025.
+Comium Gambia said in a paid statement that Sonatel has completed its purchase of a 35 per cent stake. It argues that no prior regulatory approval was needed, in response to a communications ministry statement of 8 December 2026. Sonatel's bid for the whole company remains under review.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: BEN
 ledger_rows: 60
 not_held: 5
-record: 499fe96df96a
+record: 3583329849da
 ---
 
 # News, Nov – Dec 2026
@@ -136,7 +136,7 @@ Benin's telecoms and postal regulator ARCEP created four standing committees at 
 
 **[Décision DCC 26-053 du 12 novembre 2026](https://courconstitutionnelle.bj/files/decisions/DCC26-053_12_novembre_2026.pdf)** — Cour constitutionnelle du Bénin, 12 November 2026
 
-Challenge to Article 550 inadmissible: whole Digital Code held constitutional in 2018; request registered 31 Oct 2024.
+Benin's Constitutional Court ruled on 12 November 2026 that a challenge to Article 550 of the Digital Code was inadmissible. The petitioner said the article restricted online expression. The court held that it had already declared the whole law constitutional in March 2018.
 
 </div>
 
@@ -152,7 +152,7 @@ A challenge to Article 550 of the digital code was on the Constitutional Court's
 
 **[Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique](https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/)** — Bénin Web TV, 10 December 2026
 
-Decision DCC 26-053 of 12 Nov 2026 rests on 2018 conformity ruling DCC 18-079; no fresh review on the merits.
+Benin's Constitutional Court ruled inadmissible a challenge to Article 550 of the Digital Code, which the applicant said restricts free expression. The 12 November 2026 decision relies on the court's 2018 ruling that the whole code is constitutional. It did not re-examine the complaint.
 
 </div>
 
@@ -806,7 +806,7 @@ The minister announced on 18 November 2026 that the project is now open source. 
 
 **[695 hours of Fongbe speech. 2,420 contributors. All 12 departments of Benin. One open dataset, already downloaded 1,200+ times.](https://www.linkedin.com/feed/update/urn:li:activity:7533886686876061697)** — Kevin Degila (LinkedIn), 2 December 2026
 
-695 h of Fongbe speech, 2,420 contributors; 342 h on Hugging Face under CC BY-SA 4.0; Zindi ASR challenge.
+Benin's J'aime ma langue project has collected 695 hours of Fongbe speech from 2,420 contributors across all 12 departments. A first 342 hours are free on Hugging Face under a CC BY-SA 4.0 licence. A competition to build lightweight Fongbe speech recognition closes on 13 December.
 
 </div>
 
@@ -900,7 +900,7 @@ The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce pr
 
 **[Bénin : les plateformes numériques étrangères risquent une suspension pour manquement fiscal](https://beninwebtv.bj/benin-les-plateformes-numeriques-etrangeres-risquent-une-suspension-pour-manquement-fiscal/)** — Bénin Web TV, 9 December 2026
 
-Access suspended after 30 days' unremedied notice; platforms collect VAT on non-resident services; from 1 Jan 2027.
+Benin's 2027 finance law allows access to foreign digital platforms to be suspended over unsettled taxes. Platforms have 30 days from formal notice to comply. From 1 January 2027, operators are also liable for VAT on non-resident services.
 
 </div>
 
@@ -988,7 +988,7 @@ Benin was named the first pilot country of a UNESCO-backed AI initiative at a Ch
 
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
 
 </div>
 

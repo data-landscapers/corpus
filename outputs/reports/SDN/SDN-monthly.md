@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: SDN
 ledger_rows: 39
 not_held: 5
-record: 54a2708f87c9
+record: 6b1dcbaa87cc
 ---
 
 # News, Nov – Dec 2026
@@ -240,7 +240,7 @@ Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet 
 
 **[انقطاع خدمات الاتصالات والإنترنت من «سوداني» في مناطق واسعة بالسودان](https://sudanplatform.net/150731)** — Sudan Platform, 8 December 2026
 
-Fuel shortage idles towers; Sudani voice and internet down across wide areas, no states or duration given.
+Sudani's telephone and internet services went down across wide areas of Sudan for lack of fuel to run its towers, it was reported on 8 December 2026. The report names no states and gives no duration.
 
 </div>
 
@@ -316,7 +316,7 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 
 **[مدير السجل المدني بالإنابة يبحث مع شركة مولباور ألالمانية تسريع تطوير البطاقة الشخصية](https://almasarnews.com/39227-2/)** — المسار نيوز, 16 November 2026
 
-Acting registry chief reviews Mühlbauer and CDS progress on smart personal ID card upgrade, Nov 2026.
+Sudan's acting civil registry director met the German company Mühlbauer and representatives of CDS about upgrading the smart personal identity card. The meeting reviewed progress and the company's plan, and discussed how to speed up the work.
 
 </div>
 
@@ -358,7 +358,7 @@ Sudan's news agency reported on 1 December 2026 that over 70% of residents in so
 
 **[Sudanhorizon Opens the File on SIM Card Powers of Attorney](https://sudanhorizon.com/sudanhorizon-opens-the-file-on-sim-card-powers-of-attorney-an-understanding-between-the-sudanese-bar-association-and-the-telecommunications-regulatory-authority-companies-deny-receiving-any-decision/)** — Sudanhorizon, 9 December 2026
 
-TPRA letter 523/2026 barred lawyer-notarised SIM proxies; Bar reports 2 Dec deal, operators await written notice.
+Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to restore lawyer-notarised powers of attorney for SIM card transactions, which the regulator revoked in August. An operator source said on 9 December that no written decision had reached companies.
 
 </div>
 
@@ -410,7 +410,7 @@ More than 50 Bank of Khartoum customers in Kordofan say thieves took money throu
 
 **[أبرز مميزات التحديث الجديد لتطبيق بنكك من بنك الخرطوم](https://sudanexpress.com/bankak-app-new-update-features/)** — Sudan Express, 10 December 2026
 
-Users can amend personal and bank data in-app without a branch visit; screenshot blocking added.
+Bank of Khartoum has updated its Bankak app so customers can amend personal and bank details without visiting a branch. The new version also blocks screenshots inside the app.
 
 </div>
 
@@ -470,7 +470,7 @@ Sudan's General Directorate of Civil Registry says its engineers have restored t
 
 **[Tales of Return Civil Registry Recovers Its Entire Database Despite War Destruction](https://sudanow-magazine.net/page.php?Id=2229&subId=31)** — Sudanow Magazine, 16 November 2026
 
-Registry review of NINs promised; claim of 2 million NINs issued to foreigners denied; online child registration.
+Sudan's Civil Registry says it has restored its whole database after war damage to its facilities in Khartoum, Al Jazirah and Sennar, Sudanow reported in November 2026. Electronic applications to register young children have begun, both in Sudan and abroad.
 
 </div>
 
@@ -528,7 +528,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[صحة القضارف تتجه للتحول الإلكتروني في نظام التبليغ الوبائي بمراكز الترصد بالولاية](https://www.suna.sd/posts/sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham-altblygh-alobayy-bmrakz-altrsd-balolay)** — Sudan News Agency (SUNA), 10 December 2026
 
-Gedaref moves epidemic reporting from paper to electronic; WHO-backed training for 132 centres in 12 localities.
+Sudan's Gedaref State has begun moving epidemic reporting from paper to an electronic system. Staff from 132 reporting centres are receiving WHO-supported training, along with computers and tablets.
 
 </div>
 
@@ -630,7 +630,7 @@ The health ministry of Sudan's Gedaref State announced a new directorate for dig
 
 **[وزارة مالية الخرطوم توقع عقداً مع بنك أمدرمان الوطني للانضمام إلى منظومة «إيصالي» للتحصيل الإلكتروني](https://abagnews.com/archives/42280)** — Abag News, 8 December 2026
 
-Khartoum State finance ministry adds Omdurman National Bank to Isali e-collection; second bank after Bank of Nile.
+Khartoum State's finance ministry has signed Omdurman National Bank up to Isali, the government electronic collection system. Residents will be able to pay licence, land, waste and permit fees through the bank's app and branches. It is the second bank to join, after Bank of Nile.
 
 </div>
 
@@ -644,7 +644,7 @@ Khartoum State finance ministry adds Omdurman National Bank to Isali e-collectio
 
 **[حكومة الخرطوم تقرر إيقاف التراسل الورقي واعتماد النظام الإلكتروني مطلع العام المقبل](https://almasarnews.com/59006-2/)** — Al Masar News, 10 December 2026
 
-State secretary-general's decision: networked correspondence and e-archiving in all state units from early 2027.
+Khartoum State's secretary-general has ordered all state units to stop paper correspondence from the start of 2027. Networked messaging and electronic archiving are to replace it.
 
 </div>
 

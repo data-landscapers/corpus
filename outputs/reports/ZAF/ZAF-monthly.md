@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: ZAF
 ledger_rows: 120
 not_held: 14
-record: 257eab342dae
+record: fcd9adc0806f
 ---
 
 # News, Nov – Dec 2026
@@ -210,7 +210,7 @@ Araxi said the Competition Tribunal is set to hear the case against Meta in May 
 
 **[ICASA reviews the Compliance Procedure Manual Regulations](https://www.icasa.org.za/news/2026/icasa-reviews-the-compliance-procedure-manual-regulations)** — ICASA, 8 December 2026
 
-Draft 2026 rules to replace 2011 regulations; standardised digital reporting for telecoms, broadcast, postal.
+South Africa's communications regulator, ICASA, published draft compliance procedure regulations on 8 December 2026 to replace those of 2011. They cover licensee reporting in telecoms, broadcasting and post, with comments due within 30 working days of gazetting.
 
 </div>
 
@@ -248,7 +248,7 @@ Parliament's justice committee recommended three candidates for the Information 
 
 **[National Assembly Recommends Advocate Lebogang Stroom to Chair Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-national-assembly-recommends-advocate-lebogang-stroom-chair-information-regulator)** — Parliament of the Republic of South Africa, 8 December 2026
 
-NA vote sends Stroom, Hlongwa, Lefothane to the President; Tlakula's term ended 30 November 2026.
+South Africa's National Assembly recommended Lebogang Stroom to chair the Information Regulator on 8 December 2026, with two other members. The President makes the appointments. The previous chair, Pansy Tlakula, ended her second term on 30 November.
 
 </div>
 
@@ -362,7 +362,7 @@ The Financial Sector Conduct Authority, the Prudential Authority and the South A
 
 **[Discussion Paper: Data Management and Risk](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/prudential-communication---data-management-/Discussion%20Paper_Data%20Management%20and%20Risk.pdf)** — South African Reserve Bank, Prudential Authority, 9 December 2026
 
-Eight principles on data governance, quality, protection and reporting for SA banks, insurers, market infrastructures.
+South Africa's Prudential Authority issued a discussion paper on 9 December 2026 proposing eight principles for managing data and data risk. They would apply to the banks, insurers and market infrastructures it supervises. Comments are due by 15 February 2027.
 
 </div>
 
@@ -452,7 +452,7 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 
 **[UK offers SA £27-million for research, nothing earmarked for AI](https://techcentral.co.za/uk-south-africa-research-funding-ai-pledge/289244/)** — TechCentral, 8 December 2026
 
-Up to GBP 27m for research via International Science Partnerships Fund; AI cooperation pledged without money.
+The United Kingdom and South Africa pledged up to £27 million for joint research in a statement of 4 December 2026. It set out no money, programme or timetable for cooperation on AI, TechCentral reported.
 
 </div>
 
@@ -466,7 +466,7 @@ Up to GBP 27m for research via International Science Partnerships Fund; AI coope
 
 **[Maziv secures R20bn to refinance debt](https://www.itweb.co.za/article/maziv-secures-r20bn-to-refinance-debt/Gb3BwMWaGOWv2k6V)** — ITWeb South Africa, 10 December 2026
 
-Vumatel and DFA parent lines up R34bn long-dated capacity, R14bn uncommitted; RMB and Standard Bank lead arrangers.
+Maziv, parent of Vumatel and Dark Fibre Africa, has secured R20 billion of committed funding to refinance its senior debt. A further R14 billion is uncommitted, and RMB and Standard Bank arranged the deal.
 
 </div>
 
@@ -746,7 +746,7 @@ South Africa's communications regulator ICASA announced new universal service ob
 
 **[WIOCC: South Africa clears proposed acquisition without conditions](https://bifinances.com/en/actualites/wiocc-digital-connectivity-south-africa-clearance-december-2026)** — BiFinances, 10 December 2026
 
-Competition Commission clears Digital Connectivity Holdings' takeover of WIOCC, statement of 9 December; no price.
+South Africa's Competition Commission has cleared Digital Connectivity Holdings' proposed purchase of WIOCC without conditions. WIOCC's local business includes Open Access Data Centres SA, and no price was disclosed.
 
 </div>
 
@@ -760,7 +760,7 @@ Competition Commission clears Digital Connectivity Holdings' takeover of WIOCC, 
 
 **[MTN gets regulatory green light to acquire tower firm IHS](https://www.connectingafrica.com/regulation/mtn-gets-regulatory-green-light-to-acquire-tower-firm-ihs)** — Connecting Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Tribunal approval received 9 December 2026 for the US$2.2bn buyout of IHS minorities; EV about US$6.2bn.
+South Africa's Competition Tribunal approved MTN's US$2.2 billion purchase of the rest of the tower company IHS, MTN said. The approval was received on 9 December 2026. MTN announced the deal in February to take full ownership.
 
 </div>
 
@@ -774,7 +774,7 @@ Tribunal approval received 9 December 2026 for the US$2.2bn buyout of IHS minori
 
 **[Vodacom Invests R844 Million in Southern Gauteng Network Expansion](https://techafricanews.com/2026/12/10/vodacom-invests-844-million-southern-gauteng-network-expansion/)** — Tech Africa News, 10 December 2026
 
-82 new and 216 modernised sites, 128 more 5G sites; 797 vandalism incidents year to date in the region.
+Vodacom says it is investing R844.3 million in its Southern Gauteng network this financial year. The programme includes 82 new sites, upgrades to existing ones, wider 5G coverage and backup power.
 
 </div>
 
@@ -782,7 +782,7 @@ Tribunal approval received 9 December 2026 for the US$2.2bn buyout of IHS minori
 
 **[Vodacom — Southern Gauteng network infrastructure investment, 2026](https://techafricanews.com/2026/12/10/vodacom-invests-844-million-southern-gauteng-network-expansion/)** — Vodacom, 10 December 2026
 
-R844.3m self-funded this financial year in Southern Gauteng; 82 new and 216 modernised sites.
+Vodacom says it is investing R844.3 million of its own funds in its Southern Gauteng network this financial year. The programme includes 82 new sites, upgrades to 216 existing ones and wider 4G and 5G coverage.
 
 </div>
 
@@ -868,7 +868,7 @@ Six schools, residents, a church and the group Foxglove objected on 14 October 2
 
 **[Octotel backer AIIM buys hyperscale data centre in Johannesburg](https://techcentral.co.za/octotel-aiim-hyperscale-data-centre/289415/)** — TechCentral, 10 December 2026
 
-Ideas Fund buys Vantage's 16MW JNB11, closed 30 November, price undisclosed; launches Nodara platform.
+A fund managed by AIIM has bought JNB11, a 16MW data centre in Johannesburg, from Vantage Data Centers, in a deal closed on 30 November 2026. The price was not disclosed, and one unnamed hyperscaler leases the whole facility.
 
 </div>
 
@@ -1056,7 +1056,7 @@ Transnet Port Terminals said on 8 December 2026 that all its container terminals
 
 **[Transnet Port Terminals fully resumes operations after cyber threat](https://www.sanews.gov.za/south-africa/transnet-port-terminals-fully-resumes-operations-after-cyber-threat)** — SAnews, 10 December 2026
 
-Navis back across all container terminals 8 December; about 85% capacity; outside specialists probing entry point.
+Transnet Port Terminals says its container terminals have resumed operations after a cyber threat forced a system shutdown, and that no data was compromised. The Transport Department put capacity at about 85%, and the investigation continues.
 
 </div>
 
@@ -1244,7 +1244,7 @@ The South African Reserve Bank updated its National Payment System Framework and
 
 **[GoTyme Bank eyes crypto, digital asset rollout in 2027](https://www.itweb.co.za/article/gotyme-bank-eyes-crypto-digital-asset-rollout-in-2027/KBpdgvpmVwm7LEew)** — ITWeb South Africa, 10 December 2026
 
-FSCA authorises crypto-asset intermediary services; gold, stablecoins and ten coins in-app, R30 to R50,000, 2% fee.
+South Africa's GoTyme Bank plans to offer gold, stablecoins and cryptocurrencies in its app in early 2027. The plan follows authorisation from the Financial Sector Conduct Authority. Customers will not at first be able to send or receive the assets.
 
 </div>
 
@@ -1514,7 +1514,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[SITA and Microsoft South Africa Team Up to Build Secure, Connected Digital Government](https://techfinancials.co.za/2026/12/09/sita-and-microsoft-south-africa-team-up-to-build-secure-connected-digital-government/)** — TechFinancials, 9 December 2026
 
-Microsoft cloud inside SITA's data centre explored; marketplace access, skills; SITA keeps control of data.
+South Africa's State Information Technology Agency and Microsoft announced a collaboration agreement in December 2026. They will explore running Microsoft cloud capability inside the agency's own data centre for approved government work. The agreement also covers staff skills and the agency's technology marketplace.
 
 </div>
 
@@ -1746,7 +1746,7 @@ Netcare said in December 2026 that more than 1,000 of its clinicians use AI to t
 
 **[From AI ambition to action](https://www.su.ac.za/en/news/ai-ambition-action)** — Stellenbosch University, 9 December 2026
 
-AI tool to test policy claims against public data, prototype 2027; ten student teams with Presidency DSU.
+South Africa's Presidency, Google and Stellenbosch University announced two AI projects in December 2026. One is an assistant to test economic claims in policy documents against public data. In the other, ten student teams will build tools for government digital services.
 
 </div>
 
@@ -1754,7 +1754,7 @@ AI tool to test policy claims against public data, prototype 2027; ten student t
 
 **[We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)** — Google Research (The Keyword), 9 December 2026
 
-Two-year Google Research partnership and living lab in Pretoria; public data only, traceable findings.
+Google Research is working with South Africa's Presidency and Stellenbosch University on Policy Compass. The early-stage AI research assistant for policymakers will be tested on real cases over two years. It uses public data only, and people make the decisions.
 
 </div>
 

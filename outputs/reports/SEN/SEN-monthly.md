@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: SEN
 ledger_rows: 66
 not_held: 2
-record: e7a0cf2021ce
+record: 000b0c5fa4e9
 ---
 
 # News, Nov – Dec 2026
@@ -70,7 +70,7 @@ Senegal's ICT business grouping RESTIC called in November 2026 for an urgent rev
 
 **[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
 
-Phase 1 covers secure data exchange, social-protection and finance services; phase 2 adds business, tax filings.
+Senegal's coordination committee for the National Interoperability Platform met to consolidate the first phase and prepare the second. Phase one starts services in social protection and public finances. Phase two is to add business registration and tax and social wage declarations.
 
 </div>
 
@@ -186,7 +186,7 @@ Ousmane Thiongane, president of Senegal's data-protection commission (CDP), gave
 
 **[SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale](https://www.socialnetlink.org/2026/12/09/saltis-2026-maram-kaire-plateforme-ia-geospatiale-supercalculateur/)** — Socialnetlink, 9 December 2026
 
-ASES pitches shared satellite-supercomputer-cloud platform; CDP authorised 20+ AI systems in 2026; 4G at 97%.
+The head of Senegal's space studies agency proposed a national geospatial AI platform at a Dakar conference. It would pool satellite data, the state supercomputer and public cloud. The data protection commission told the conference it had authorised more than 20 AI systems this year.
 
 </div>
 
@@ -602,7 +602,7 @@ Senegal's local government minister launched the fourth national civil registrat
 
 **[Etat civil : des concertations nationales pour un système moderne et sécurisé](https://aps.sn/etat-civil-des-concertations-nationales-pour-un-systeme-moderne-et-securise/)** — Agence de Presse Sénégalaise, 10 December 2026
 
-Two-day national consultations open 10 Dec 2026; workshops on legal reform and fraud, full digitalisation, funding.
+Senegal opened two days of national consultations on civil registration in Dakar on 10 December 2026. They address digitisation and problems including fragmented governance, document fraud and a legal framework not suited to digital records.
 
 </div>
 
@@ -1056,7 +1056,7 @@ The German agency GIZ launched a four-year regional programme on reliable inform
 
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
 
 </div>
 

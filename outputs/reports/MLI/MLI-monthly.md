@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: MLI
 ledger_rows: 31
 not_held: 1
-record: 05500d26b9f7
+record: 71ffaefbbb48
 ---
 
 # News, Nov – Dec 2026
@@ -176,7 +176,7 @@ Internet Society Pulse lists one active internet exchange point in Mali in Novem
 
 **[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-2,632 km Algerian section done; Algeria-Niger at 100 Gbit/s since 6 Oct; six countries invited to join committee.
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
 
 </div>
 
@@ -184,7 +184,7 @@ Internet Society Pulse lists one active internet exchange point in Mali in Novem
 
 **[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Algeria-Niger link live since 6 Oct; Niger-Chad provisional acceptance 2 Dec; Niger and Mali ministers attend.
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
 
 </div>
 
@@ -192,7 +192,7 @@ Algeria-Niger link live since 6 Oct; Niger-Chad provisional acceptance 2 Dec; Ni
 
 **[Mali–Algérie : la fibre optique au cœur de la coopération numérique](https://fr.apanews.net/technologies/mali-algerie-la-fibre-optique-au-coeur-de-la-cooperation-numerique/)** — APAnews, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
-Ag Ilyène and Zerrouki meet 9 Dec 2026 on fibre interconnection; Trans-Saharan backbone ministerial opens in Algiers.
+The Malian and Algerian ministers responsible for telecommunications met in Algiers on 9 December 2026 to discuss closer cooperation. Their talks covered infrastructure, including fibre links between North Africa and the Sahel, training and digital use.
 
 </div>
 

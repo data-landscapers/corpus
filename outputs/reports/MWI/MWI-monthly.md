@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: MWI
 ledger_rows: 48
 not_held: 28
-record: cdc65dbfe1bb
+record: 1b370d72ed93
 ---
 
 # News, Nov – Dec 2026
@@ -86,7 +86,7 @@ Malawi's regulator MACRA has begun work on a framework against online audiovisua
 
 **[AI-driven growth could hit 4 percent](https://times.mw/ai-driven-growth-could-hit-4-percent/)** — The Times, 9 December 2026
 
-Minister: UNDP-backed AI policy in preparation, legal framework to follow; TNM claims 4% growth from AI by 2030.
+Malawi's information minister said the government is preparing an AI policy with UNDP support. A legal framework is to follow. At the same summit, TNM's chief executive said AI could raise economic growth by up to 4 per cent by 2030.
 
 </div>
 
@@ -602,7 +602,7 @@ Malawi's Minister of Foreign Affairs, George Chaponda, said on 2 December 2026 t
 
 **[MRA launches online portal for trusted traders to tackle delays](https://www.nyasatimes.com/mra-launches-online-portal-for-trusted-traders-to-tackle-delays/)** — Nyasa Times, 9 December 2026
 
-Online AEO applications and tracking; fewer inspections and priority clearance for compliant traders.
+The Malawi Revenue Authority launched a portal on 8 December 2026 where businesses can apply for Authorised Economic Operator status and track applications. Approved traders get fewer inspections and priority clearance.
 
 </div>
 
@@ -862,7 +862,7 @@ The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel
 
 **[Mzuzu University lecturer releases Chichewa speech corpus on Hugging Face](https://ict.mzuni.ac.mw/2026/11/30/mzuzu-university-lecturer-releases-chichewa-speech-corpus-on-hugging-face/)** — Mzuzu University, Department of ICT, 30 November 2026
 
-40 hours of read Chichewa speech, 5,658 utterances; non-commercial research access on request.
+Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugging Face, pairing recorded speech with text. Researchers can request access for approved non-commercial work on speech synthesis and recognition.
 
 </div>
 

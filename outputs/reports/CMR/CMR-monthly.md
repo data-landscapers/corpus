@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: CMR
 ledger_rows: 49
 not_held: 4
-record: 499395b73196
+record: 7674b0c9c627
 ---
 
 # News, Nov – Dec 2026
@@ -420,7 +420,7 @@ Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender und
 
 **[Avis d’appel d’offres international restreint n°00011/AOIR/MINFI/DGI/CCCM-AG/CIPM-MINFI/2026 : liaisons d’interconnexion de secours des sites de la DGI](https://armp.cm/details?id_publication=66002&type_publication=AO)** — Agence de Régulation des Marchés Publics (Cameroun), 8 December 2026
 
-Bids due 7 Jan 2027; five firms shortlisted across two lots; bid bonds EUR 10,000 and EUR 6,000; 11-month delivery.
+Cameroon's finance ministry has invited shortlisted firms to bid on networks for tax directorate sites. The work covers local networks and backup satellite links, paid from a KfW loan. Bids are due on 7 January 2027 and no contract value is published.
 
 </div>
 
@@ -892,7 +892,7 @@ Douala's urban community launched an online platform for urban-planning applicat
 
 **[Dataset Card for CamSpoken](https://huggingface.co/datasets/lab-237/camspoken)** — LAB 237, 1 November 2026
 
-Pilot spoken NLI set for Cameroon Pidgin and Camfranglais; 228 single-speaker samples from LAB 237, non-commercial.
+LAB 237, an independent AI research lab in Cameroon, has published CamSpoken, a spoken-language dataset on Hugging Face. Version 1.0 holds 228 pilot examples for testing language inference in Cameroon Pidgin English and Camfranglais, licensed for non-commercial research.
 
 </div>
 
@@ -906,7 +906,7 @@ Pilot spoken NLI set for Cameroon Pidgin and Camfranglais; 228 single-speaker sa
 
 **[Innovation numérique: L’expertise locale valorisée](https://www.cameroon-tribune.cm/article.html/83353/fr.html/innovation-numerique-l-expertise-locale-valorisee)** — Cameroon Tribune, 8 December 2026
 
-National register of AI researchers, developers and start-ups; CAIA 2027 awards open; JCIA set for 27-28 April 2027.
+The association Intelligence Artificielle Cameroun launched a national catalogue of AI researchers, developers and start-ups in Yaoundé on 3 December 2026. It also opened applications for the Cameroon Artificial Intelligence Awards 2027.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: ZWE
 ledger_rows: 55
 not_held: 5
-record: 4ece45a239b3
+record: 9f570db4efda
 ---
 
 # News, Nov – Dec 2026
@@ -252,7 +252,7 @@ Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to 
 
 **[Cabinet committee to probe high data costs](https://www.heraldonline.co.zw/cabinet-committee-to-probe-high-data-costs/)** — The Herald (Zimbabwe), 10 December 2026
 
-Finance minister Ncube to chair data-cost committee; airtime and data excise raised ZiG3.39bn in January-September 2026.
+Zimbabwe's President has set up a Cabinet committee to examine why mobile and broadband data is expensive. The finance minister, who chairs it, said it will look at levies, regulatory fees and operators' costs.
 
 </div>
 
@@ -718,7 +718,7 @@ Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-
 
 **[Zim launches AI institute to drive nation’s digital ambitions, accelerate AI adoption](https://dailynews.co.zw/zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai-adoption/)** — DailyNews (Zimbabwe), 9 December 2026
 
-ZAI launched 9 December; local compute live 7 December at 15,000 hours a month; 100-model exchange; Shona-Ndebele lab.
+Zimbabwe launched an AI institute on 9 December 2026 to carry out its 2026-2030 AI strategy and AI charter. The not-for-profit centre has a locally hosted computing platform and a Shona and Ndebele language lab.
 
 </div>
 
@@ -776,7 +776,7 @@ Summarised under [AI](#ai).
 
 **[Econet Zimbabwe dominance draws political scrutiny](https://www.itweb.africa/article/econet-zimbabwe-dominance-draws-political-scrutiny/lwrKx73Y61Lqmg1o)** — ITWeb Africa, 10 December 2026
 
-Econet holds 73.75% of active mobile subscriptions per its 2026 annual report; 95 new 5G sites; no formal directive yet.
+The spokesperson of Zimbabwe's ruling ZANU PF has threatened intervention over Econet's dominance of mobile telecoms and criticised its EcoCash service. He set out no regulatory change or enforcement step. Econet reports a 73.75% share of active mobile subscriptions.
 
 </div>
 

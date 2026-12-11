@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-10
-period: 2026-11-01 to 2026-12-10
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: NGA
 ledger_rows: 148
 not_held: 8
-record: bb8adb5f58b1
+record: 0411191ee13f
 ---
 
 # News, Nov – Dec 2026
@@ -146,7 +146,7 @@ TechCabal reported on 6 November 2026 that Nigeria is reviewing its cybersecurit
 
 **[NASS to pass Digital Economy Bill in March, backs data infrastructure](https://guardian.ng/business-services/nass-to-pass-digital-economy-bill-in-march-backs-data-infrastructure/)** — The Guardian (Nigeria), 10 December 2026
 
-House ICT chair: bill passed by end-March 2027, ministry overlap resolved; NITDA report: 19% use health-tech.
+The chair of Nigeria's House committee on digital technology said the Digital Economy Bill will pass before the end of March 2027. He said overlaps between the information and digital economy ministries had been resolved.
 
 </div>
 
@@ -494,7 +494,7 @@ Nigeria's communications ministry proposed a shared West African protocol to pro
 
 **[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
 
-2,632 km Algerian section done; Algeria-Niger at 100 Gbit/s since 6 Oct; six countries invited to join committee.
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
 
 </div>
 
@@ -502,7 +502,7 @@ Nigeria's communications ministry proposed a shared West African protocol to pro
 
 **[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
 
-Algeria-Niger link live since 6 Oct; Niger-Chad provisional acceptance 2 Dec; Niger and Mali ministers attend.
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
 
 </div>
 
@@ -626,7 +626,7 @@ Nigeria launched a design system for government websites and digital services in
 
 **[NITDA Moves to Unify Government Digital Systems, Eliminate Duplication](https://von.gov.ng/nitda-moves-to-unify-government-digital-systems-eliminate-duplication/)** — Voice of Nigeria, 10 December 2026
 
-NGEA and Ne-GIF validated; e-Government Master Plan 2.0 (2026-2030) with KOICA, NGDX data exchange.
+Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise architecture and an interoperability framework. The communications ministry also presented an e-government master plan for 2026 to 2030, which would connect agencies through shared cloud and data exchange.
 
 </div>
 
@@ -958,7 +958,7 @@ The African Development Bank is recruiting a junior consultant in Abidjan to coo
 
 **[Abiodun hails Tinubu over 90,000KM fibre project, highlights Ogun's 6,000KM expansion](https://guardian.ng/technology/abiodun-hails-tinubu-over-90000km-fibre-project-highlights-oguns-6000km-expansion/)** — The Guardian (Nigeria), 9 December 2026
 
-Ogun governor cites c.6,000 km state fibre programme; other rollout sites Katsina, Bauchi, Imo, Akwa Ibom and FCT.
+Ogun State governor Dapo Abiodun said his government has begun a broadband programme of about 6,000 km of fibre. He spoke at the launch of the South-West phase of Nigeria's federal 90,000 km Project BRIDGE.
 
 </div>
 
@@ -974,7 +974,7 @@ Nigeria broke ground on 9 December 2026 on the South-West section of Project Bri
 
 **[FG commences laying of 90,000km fibre-optic connectivity project in Bauchi](https://guardian.ng/news/fg-commences-laying-of-90000km-fibre-optic-connectivity-project-in-bauchi/)** — The Guardian (Nigeria), 10 December 2026
 
-North-East phase opens in Bauchi; region holds 2,336 km of fibre for 32m people; 117 towers procured.
+Work began in Bauchi on the North-East phase of Nigeria's Project BRIDGE fibre programme. Communications minister Bosun Tijani said the region has about 2,336 km of fibre, and announced 117 towers procured for unserved communities in Bauchi.
 
 </div>
 
@@ -1132,7 +1132,7 @@ INFRAGORA Global Capital named Lagos Free Zone as the first site for its AFRIDAT
 
 **[CBN to banks, Fintechs: Data localisation's Jan. 1 deadline sacrosanct](https://dailytrust.com/cbn-to-banks-fintechs-data-localisations-jan-1-deadline-sacrosanct/)** — Daily Trust, 9 December 2026
 
-No extension, sanctions threatened; 85% of Nigeria's IT workload hosted offshore; top-10 bank IT spend N177.91bn Q1 2026.
+The Central Bank of Nigeria said in December 2026 that its 1 January 2027 data localisation deadline will not be extended, and warned of sanctions. It said over 85 per cent of the country's IT workload is hosted on public cloud abroad. Microsoft had cautioned against blanket localisation rules.
 
 </div>
 
@@ -1400,7 +1400,7 @@ Nigeria's identity commission, NIMC, said its public key infrastructure will be 
 
 **[NIMC Secures Triple ISO Certification, Strengthens Nigeria's Digital ID System](https://nationalperiscope.com/2026/12/09/nimc-secures-triple-iso-certification-strengthens-nigerias-digital-id-system/)** — National Periscope, 9 December 2026
 
-ISO/IEC 27001:2022, ISO 22301:2019 and ISO/IEC 27701:2019 certified by MSECB; first integrated IMS in Nigeria.
+Nigeria's National Identity Management Commission says it has gained certification to three ISO standards, covering information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
 
 </div>
 
@@ -1630,7 +1630,7 @@ NIBSS said its National Payment Stack had processed 258 million transactions wor
 
 **[Luno Secures SEC Licence to Operate as Digital Assets Exchange in Nigeria](https://techafricanews.com/2026/12/10/luno-secures-sec-licence-digital-assets-exchange-nigeria/)** — Tech Africa News, 10 December 2026
 
-Registration effective 7 Dec 2026 after SEC incubation programme; Luno claims first global exchange through the process.
+Nigeria's Securities and Exchange Commission has registered Luno as a digital assets exchange, effective 7 December 2026. Luno says it believes it is the first global exchange to complete the process.
 
 </div>
 
@@ -2654,7 +2654,7 @@ Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS E
 
 **[NiMet signs MoU with GeoSphere Austria to strengthen hydrometeorological cooperation in Africa](https://techreviewafrica.com/news/8754/nimet-signs-mou-with-geosphere-austria-to-strengthen-hydrometeorological-cooperation-in-africa)** — Tech Review Africa, 10 December 2026
 
-Signed in Vienna at SOFF meeting; observation networks, data management, nowcasting, early warning.
+The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation memorandum in Vienna in December 2026. It covers early warning services, technical exchange and training.
 
 </div>
 
