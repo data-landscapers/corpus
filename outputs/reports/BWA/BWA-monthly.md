@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: BWA
-ledger_rows: 32
+ledger_rows: 37
 not_held: 4
-record: 0ec4fe4e7a0f
+record: be7ae68dd8b0
 ---
 
 # News, Nov – Dec 2026
@@ -31,6 +31,8 @@ record: 0ec4fe4e7a0f
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
@@ -51,6 +53,22 @@ record: 0ec4fe4e7a0f
 **[Botswana moves to establish National Data Exchange Hub](https://dailynews.gov.bw/news-detail/94332)** — Botswana Press Agency (BOPA) / Daily News, 26 November 2026
 
 Botswana opened validation of its draft National Data Policy and National Data Strategy 2027-2032 in Gaborone on 25 November 2026. An assistant minister said a National Data Exchange Hub would let institutions find, verify and share data. He asked institutions to appoint chief data officers.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile number portability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The BTC’s plan for domination](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news)** — Mmegi, 10 December 2026
+
+Mobile subscribers up 33% to 857,258; CEO blames absent number portability, stalled at BOCRA since January 2026.
 
 </div>
 
@@ -242,6 +260,20 @@ BoFiNet's chief executive, Geoffrey Seleka, told Mmegi on 3 December 2026 that t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paratus uncapped home internet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paratus Botswana extends uncapped internet beyond Gaborone](https://meatechwatch.com/paratus-botswana-takes-uncapped-internet-to-three-towns-near-gaborone/)** — MEA Tech Watch, 9 December 2026
+
+Mankgodi, Mochudi, Kopong added; no prices or speeds published; more areas promised H1 2027.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -416,6 +448,28 @@ Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana c
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smega mobile money (BTC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BTC Suspends Interim Dividend Despite P63.7m Profit](https://businessweekly.co.bw/companies-markets/btc-suspends-interim-dividend-despite-p63-7m-profit)** — The Business Weekly & Review, 10 December 2026
+
+No interim dividend; cash down P127.3m to P116.6m after P274m capex; Smega revenue up 60%.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The BTC’s plan for domination](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news)** — Mmegi, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -549,6 +603,50 @@ Amini released Soma-1X Lite, an open-weight model with two billion parameters th
 **[BTCL seeks to open shareholding to foreign investors?](https://www.sundaystandard.info/btcl-seeks-to-open-shareholding-to-foreign-investors/)** — Sunday Standard, 7 December 2026
 
 Botswana Telecommunications Corporation could soon ask shareholders to consider removing the rule limiting ownership and trading of its shares to citizens, Sunday Standard reported on 7 December 2026. The change would open the listed stock to foreign investors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BTC mobile subscribers and market share</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[BTC Suspends Interim Dividend Despite P63.7m Profit](https://businessweekly.co.bw/companies-markets/btc-suspends-interim-dividend-despite-p63-7m-profit)** — The Business Weekly & Review, 10 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The BTC’s plan for domination](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news)** — Mmegi, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BTCL profit before tax</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[BTC Suspends Interim Dividend Despite P63.7m Profit](https://businessweekly.co.bw/companies-markets/btc-suspends-interim-dividend-despite-p63-7m-profit)** — The Business Weekly & Review, 10 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The BTC’s plan for domination](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news)** — Mmegi, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
