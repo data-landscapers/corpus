@@ -17,3 +17,5 @@
 {"n": 71, "slug": "2026-11-09-equatorial-guinea-sigef-biometric-civil-servant-register", "facts": [], "systems": [], "note": "Nothing on ID numbers at birth."}
 {"n": 78, "slug": "2026-11-12-gnq-ejecutivo-aprueba-modernizacion-cnedoge", "facts": [], "systems": [], "note": "Nothing on numbers at birth."}
 {"n": 93, "slug": "2026-09-07-cmr-beac-lays-foundation-for-interoperable-payments-across-central-africa", "facts": [], "systems": [], "note": "Nothing on ID at birth."}
+{"n": 98, "slug": "2025-09-17-gnq-una-delegacion-de-administradores-y-tecnicos-de-cnedoge-asiste-a-un-cu", "facts": [], "systems": [], "note": "No number given at birth is mentioned."}
+{"n": 99, "slug": "2024-03-17-gnq-el-ejecutivo-invita-a-los-padres-a-inscribir-a-sus-hijos-en-el-registr", "facts": [], "systems": [{"system": "Documento de identidad personal (DIP)", "country_label": "Guinea Ecuatorial", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Says the DIP is mandatory from age 18; states nothing about a number given at birth or whether a birth creates an identity record."}
