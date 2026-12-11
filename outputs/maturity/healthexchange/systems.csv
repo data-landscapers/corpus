@@ -110,6 +110,7 @@ ERI,DHIS2,Eritrea,other,DHIS2,Ministry of Health,"national, with remote zones an
 ETH,multi-tenant electronic medical records pilot,Ethiopia,exchange,,,,2026-03-04 Ethiopia's approach to use cases shows how to ground data governance in real-world priorities
 ETH,Fayda national digital ID,Ethiopia,other,,,,2026-03-04 Ethiopia's approach to use cases shows how to ground data governance in real-world priorities
 ETH,Interoperability Highway,Ethiopia,exchange,,Ministry of Health,,2026-02-01-eth-scope-of-work-february-2026
+ETH,OpenTena,OpenTena,exchange,open-source,Medrafa,,2026-12-09-eth-medrafa-pharmacies-opentena-health-exchange
 GAB,DHIS2 Tracker,Gabon,exchange,DHIS2,"Ministry of Health, with WHO technical support",health establishments to national DHIS2,2026-06-18-gabon-premier-pays-afrique-francophone-dhis2-tracker
 GAB,National DHIS2,Gabon,other,DHIS2,,national,2026-06-18-gabon-premier-pays-afrique-francophone-dhis2-tracker
 GAB,Système d'Information de Santé (SIS),Gabon,exchange,,Ministry of Health,,2025-10-25-gab-sante-connectee-le-gabon-adopte-l-identifiant-unique-et-le-dossier-med
@@ -179,6 +180,8 @@ LSO,Hospital-based EMR,Lesotho,other,,Ministry of Health,16 public hospitals,202
 LSO,eRegister integration with national DHIS2,Lesotho,exchange,,Ministry of Health,,2025-05-12-bmc-healthcare-workers-perceptions-emr-mafeteng-lesotho
 MAR,MOHIM (Morocco Health Interoperability and Maturity Lab) / CI-SIS Morocco,Morocco,other,"HL7 FHIR, DICOM, SNOMED CT profiles; IHE Gazelle test suite","Center for e-Health Innovation (CIeS), Mohammed V University, with the Ministry of Health and Social Protection",,2026-05-14-mohim-project-interoperability-digital-health-africa
 MAR,DHIS2,Morocco,other,DHIS2 (PostgreSQL database),Ministere de la Sante et de la Protection Sociale (MSPS),national,2026-08-10-morocco-dhis2-health-data-audit
+MAR,CNIE 2.0 Trusted Third-Party Identity Verification,Morocco,other,,DGSN,,2024-12-24-barlamane-dgsn-recap-cnie-2-0
+MAR,Jisr,Morocco,other,,ADD,,2024-02-09-mar-lavieeco-plateforme-jisr-55-millions-operations
 MDG,mTOMADY,Madagascar,exchange,,mTOMADY,,2025-10-07-mtomady-dhis2-interoperability
 MDG,DHIS2,Madagascar,other,DHIS2,Ministry of Public Health,national,2025-10-07-mtomady-dhis2-interoperability
 MDG,DHIS2 Tracker,Madagascar,other,DHIS2,Ministry of Public Health,"20 basic health centres and 54 private vaccination sites, Antananarivo-Renivohitra district",2026-08-01-who-dhis2-tracker-pilot-vaccination
@@ -297,6 +300,8 @@ SEN,SEN-CSU platform,Senegal,other,,SEN-CSU (Agence sénégalaise de la Couvertu
 SEN,SENUM national portal / Espaces Sénégal Services,Senegal,other,,Sénégal Numérique SA (SENUM SA),,2026-07-24-senum-sa-sen-csu-partenariat-couverture-maladie
 SEN,SEN-CSU services,Senegal,other,,SEN-CSU (Agence sénégalaise de la Couverture Sanitaire Universelle),,2026-07-22-senum-sen-csu-convention
 SEN,Espaces Sénégal Services network,Senegal,other,,Sénégal Numérique S.A. (SENUM S.A.),,2026-07-22-senum-sen-csu-convention
+SEN,National Interoperability Framework for Health Information Systems (CISIS),Senegal,other,,Ministry of Health and Public Hygiene (CSSDOS),,2026-12-04-sen-senegal-adopts-national-framework-to-link-digital-health-systems
+SEN,cadre national d'interopérabilité des systèmes d'information de santé,Sénégal,other,,Ministère de la Santé et de l'Hygiène publique,,2026-12-06-sen-cisis-health-interoperability-framework
 SLE,Health Information Hub,Sierra Leone,exchange,,Ministry of Health,national,2026-01-20-sierra-leone-moh-launches-health-information-hub
 SLE,DHIS2,Sierra Leone,other,DHIS2,,,2026-01-20-sierra-leone-moh-launches-health-information-hub
 SLE,DHIS2,Sierra Leone,other,DHIS2,,,2024-01-01-sierra-leone-national-digital-health-roadmap-2024-2026
