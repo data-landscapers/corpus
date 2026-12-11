@@ -206,6 +206,7 @@ COG,Agence nationale de sécurité des systèmes d'information,ANSSI,response,,s
 COG,Security operations centre (SOC),"centre opérationnel de sécurité (SOC), planned",other,,Government,,2026-12-09-cog-nze-soc-and-national-cert-plan
 COG,National CERT,"centre national de réponse aux incidents de cybersécurité (Cert), planned",other,,Government,,2026-12-09-cog-nze-soc-and-national-cert-plan
 COG,Agence nationale de sécurité des systèmes d'information (ANSSI),ANSSI,response,,,,2026-12-09-cog-makosso-cybersecurity-by-design-egov
+COG,Agence nationale de la sécurité des systèmes d'information (Anssi),Anssi,response,,state,,2026-12-09-cog-aci-nze-egov-platform-cyber-capacity
 COM,Direction Nationale de la Cybersecurite (ANADEN),Comoros,response,,ANADEN,national,2021-11-04-ancs-about-direction-nationale-cybersecurite
 COM,Portail National de Cybersécurité,ANADEN,other,web portal,ANADEN,,2024-05-15-com-presentation-officielle-du-portail-national-de-la-cybersecurite
 CPV,CSIRT RTPE,Cabo Verde,response,,"NOSi, E.P.E.",,2025-10-31 Cabo Verde launches national SOC and CSIRT
@@ -515,6 +516,7 @@ MAR,DGSSI,DGSSI,other,,,,2026-12-07-mar-dgssi-anca-cert-soc-programme-rabat-lema
 MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),DGSSI,other,,,,2026-12-08-mar-add-sensitive-systems-homologation-tender
 MAR,Direction Générale de la Sécurité des Systèmes d'Information (DGSSI),DGSSI,other,,,,2026-12-07-xaf-rabat-african-csirt-training-opening
 MAR,General Directorate of Information Systems Security (DGSSI),DGSSI,other,,,,2026-12-07-xwa-ecowas-women-in-cybersecurity-initiative-rabat
+MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),DGSSI,response,,,,2026-12-10-mar-dgssi-critical-infrastructure-resilience
 MDG,CIRT (national Computer Incident Response Team),Madagascar,response,,,,2025-12-19-ecofin-madagascar-cybersecurity-strategy-groundwork
 MDG,CIRT (Computer Incident Response Team),Madagascar,response,,,,2025-12-16-madagascar-launches-drafting-national-cybersecurity-strategy
 MDG,CIRT,Madagascar,response,,,,2025-12-15-cybersecurite-strategie-nationale-midi
@@ -556,6 +558,7 @@ MOZ,CERT do Governo,Centro de Emergência de Resposta a Incidentes Computacionai
 MOZ,Equipa Nacional de Resposta a Incidentes de Segurança Cibernética,National Cybersecurity Incident Response Team (proposed),other,,,,2026-04-23-moz-cibercidadaos-posicionamento-leis-seguranca-e-crimes-ciberneticos
 MOZ,CSIRT Nacional (nCSIRT.mz),"INTIC, IP (Autoridade Nacional de Segurança Cibernética)",response,,"INTIC, IP",,2026-12-08-moz-intic-sim3-csirt-capacity
 MOZ,nCSIRT.MZ,CSIRT national,response,,INTIC,,2026-12-09-moz-intic-csirt-gap-assessment-mission
+MOZ,CSIRT Nacional,National CSIRT (INTIC),response,,INTIC,,2026-12-09-moz-intic-budapest-convention-accession-2027
 MRT,CSIRT national and SOC RIAD (tendered),MRT,response,,"WARDIP-Mauritanie project unit, Ministry of Digital Transformation",,2026-10-09-mrt-wardip-csirt-soc-riad-tender
 MRT,CSIRT national and SOC RIAD (tendered),MRT,response,,"WARDIP-Mauritanie project unit, Ministry of Digital Transformation",,2025-09-01-wardip-appel-offres-csirt-national-soc-riad-additif-2
 MRT,Planned national CERT/CSIRT,MRT,response,,,,2026-06-30-national-cloud-launch-ecofin
@@ -593,6 +596,12 @@ MUS,Computer Emergency Response Team of Mauritius,CERT-MU,response,,Ministry of 
 MUS,National Cybersecurity Committee,NCC,response,,Prime Minister appoints chair,,2026-07-01-mus-cybersecurite-une-nouvelle-reglementation-pour-proteger-les-infrastruc
 MUS,CERT-MU,Computer Emergency Response Team of Mauritius,response,,,,2026-11-15-mus-defimedia-microsoft-365-outage-digital-dependence
 MUS,Cyber@86999,Cyber@86999,other,"National platform for reporting cybercrime and assisting victims, replacing MAUCORS+ from 10 December 2026","Ministry of Information Technology, Communication and Innovation",,2026-12-04-mus-conseil-des-ministres-cyber-86999-remplace-maucors-des-le-10-decembre
+MUS,CERT-MU,CERT-MU,response,,,,2026-12-10-mus-ramtohul-national-crime-agency-cyber-division
+MUS,Mauritius Cybercrime Online Reporting System (MAUCORS),MAUCORS,other,,,,2026-12-10-mus-ramtohul-national-crime-agency-cyber-division
+MUS,CERT-MU,CERT-MU,response,,,,2026-12-10-mus-cyber86999-platform-launch
+MUS,Cyber@86999,Cyber@86999,other,,,,2026-12-10-mus-cyber86999-platform-launch
+MUS,CERT-MU,CERT-MU,response,,,,2026-12-10-mus-cyber86999-victim-support-topfm
+MUS,Cyber@86999,Cyber@86999,other,,,,2026-12-10-mus-cyber86999-victim-support-topfm
 MWI,Malawi Computer Emergency Response Team (MwCERT),MwCERT,response,,MACRA,,2026-03-26-world-bank-cybersecurity-data-protection-support-techafricanews
 MWI,Malawi CERT (MCERT),Malawi CERT,response,,Malawi Communications Regulatory Authority,,2016-11-04-malawi-electronic-transactions-and-cyber-security-act
 MWI,Malawi national CIRT,Malawi national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
@@ -681,6 +690,7 @@ RWA,Rw-CSIRT,Cyber Security Incident Response Team,response,,,"operational since
 RWA,National Cyber Investigation Center,National Cyber Investigation Center,other,,Rwanda National Police,"police cybercrime centre, from 2015",2017-11-01-rwa-minict-ict-sector-strategic-plan-2018-2024
 RWA,Rw-CERT/CSIRT,Computer Emergency and Security Incident Response Team (Rw-CERT/CSIRT),response,,,planned as a cyber security project of the 2011-2015 ICT plan,2011-01-01-rwa-nici-iii-national-ict-strategy-and-plan-2015
 RWA,National Cyber Security Authority (NCSA),Rwanda,response,,Government of Rwanda,,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto
+RWA,national cybersecurity authority,national cybersecurity authority,response,,,,2026-12-08-igihe-ai-can-find-software-weaknesses-rwanda-fintech-boss
 SDN,Sudanese Cybersecurity Authority,Sudan,response,,Government of Sudan,,2026-01-22-sudan-cybersecurity-authority-launched
 SDN,Sudan-CERT,Sudan,response,,Telecommunications and Post Regulatory Authority,,2025-12-19-sudan-cert-training-workshop
 SDN,SUDAPASS,Sudan,other,,Sudanese Cybersecurity Authority,,2026-08-29-sudan-sudapass-platform-page
@@ -825,6 +835,8 @@ TGO,ANCy (National Cybersecurity Agency),ANCy,response,,,,2026-11-11-tgo-togo-ra
 TGO,CERT.tg,CERT.tg,response,,,,2026-11-11-tgo-togo-rallies-digital-sector-against-cyber-threats-at-inaugural-cyber-arena
 TGO,ANCy,Togo,response,,State,,2026-11-20-tgo-cybersecurite-le-togo-organise-son-premier-grand-rendez-vous
 TGO,Agence Nationale de la Cybersecurite (ANCy),ANCy,response,,Togo,,2026-12-02-tgo-ancy-tgo-cyber-arena
+TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-09-tgo-cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-l
+TGO,Agence Nationale de la Cybersécurité (ANCy),ANCy,other,,,,2026-12-09-tgo-cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-l
 TUN,ANSI,ANSI,response,,,,2026-08-07-tunisia-cyberattacks-ransomware-surge-economiste-maghrebin
 TUN,ANCS,ANCS,response,,,,2026-09-29-tun-challenges-cybersecurite-deux-circulaires
 TUN,ANCS,ANCS,response,,,,2026-09-22-tun-cybersecurite-circulaire-entreprises-publiques
@@ -876,6 +888,7 @@ ZAF,ECS-CSIRT,RSA Government Electronic Communications Security Computer Securit
 ZAF,Cybersecurity Response Committee,JCPS Cybersecurity Response Committee,other,,State Security Agency,to be established; policy and coordination body,2015-12-04-zaf-ssa-national-cybersecurity-policy-framework-gazette-39475
 ZAF,Cybersecurity Hub,Cybersecurity Hub,response,,,a CSIRT pooling public and private threat information,2021-04-01-zaf-dcdt-draft-national-policy-on-data-and-cloud
 ZAF,Navis terminal operating system,Navis,other,Navis,Transnet Port Terminals,,2026-12-07-zaf-transnet-begins-restoring-port-operations
+ZAF,Transnet cybersecurity capabilities,South Africa,other,,Transnet,,2026-12-10-zaf-transnet-port-terminals-fully-resumes-operations-after-cyber-threat
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-08-22-zambiamonitor-zcsa-hate-speech-cyberbullying-warning
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-08-20-lusakatimes-zcsa-new-offices-cyber-incident-response
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-07-30-zambia-ai-driven-human-trafficking-cyber-agency
