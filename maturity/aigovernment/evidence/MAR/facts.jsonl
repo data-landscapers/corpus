@@ -163,3 +163,7 @@
 {"n": 451, "slug": "2024-09-20-mar-mmsp-outsourcing-digital-export-offer-brochure", "facts": [], "systems": [], "note": "States no government body's pilot or use of AI for its own work or services."}
 {"n": 452, "slug": "2026-12-08-xaf-microsoft-cautions-data-localisation", "facts": [], "systems": [], "note": "No government use of AI, or rules or register for it, is stated for the country."}
 {"n": 454, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Survey line names a ministerial post for AI, not a system, rules or register.", "claims": {"unegov-7d3b40d2e0": "nothing: a CAIO post is not an aspect assessed"}}
+{"n": 463, "slug": "2026-12-10-mar-rahhou-us-ambassador-sovereign-cloud", "facts": [], "systems": [], "note": "Talks on digital transformation and superintelligence; no AI system in or under way in a government body is stated."}
+{"n": 464, "slug": "2026-12-10-mar-tribune-ai-banking-regulation", "facts": [], "systems": [], "note": "No government body's use of AI or rules for it is stated; a dedicated AI ministry and its budget are not a use."}
+{"n": 465, "slug": "2026-01-07-mar-n-one-et-onecloud-annoncent-la-mise-en-service-dinfrastructures-gpu-au", "facts": [], "systems": [], "note": "The offer targets public administrations, but no government body is said to use or test an AI system."}
+{"n": 466, "slug": "2025-01-01-mar-un-cluster-ia-au-sein-de-linpt", "facts": [], "systems": [], "note": "A research and teaching cluster, not AI used in public administration."}

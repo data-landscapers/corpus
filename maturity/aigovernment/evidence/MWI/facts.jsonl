@@ -51,3 +51,9 @@
 {"n": 211, "slug": "2026-12-09-mwi-namalomba-forex-power-constraints-ai", "facts": [], "systems": [], "note": "No government use of AI stated."}
 {"n": 212, "slug": "2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans", "facts": [], "systems": [], "note": "No government body's use of AI is stated; the system is a company's."}
 {"n": 213, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No government AI use stated."}
+{"n": 216, "slug": "2026-12-09-mwi-ai-summit-growth-policy", "facts": [], "systems": [], "note": "No government body's use, pilot or tender of an AI system is stated."}
+{"n": 217, "slug": "2026-12-10-mwi-mubas-idt4m-data-management-training", "facts": [], "systems": [], "note": "A training course only; no AI system tendered, piloted or used by a government body for its work."}
+{"n": 218, "slug": "2026-09-25-zmb-nigerian-startup-challenges-expensive-foreign-ai-compute-with-gpus-bel", "facts": [], "systems": [], "note": "Government AI use cases are counted across the platform with no country or body named."}
+{"n": 219, "slug": "2026-06-24-mwi-malawi-government-stakeholders-convene-at-unipod-to-shape-ai-solutions", "facts": [], "systems": [{"system": "AI for Public Good Challenge", "country_label": "AI for Public Good Challenge", "class": "other", "platform": "", "owner": "UniPod Malawi, supported by UNDP", "tiers": ""}], "note": "Use cases are only being identified and student prototypes are to come; no government body is said to have tendered, piloted or be testing an AI system."}
+{"n": 220, "slug": "2024-01-01-mwi-mwidsrqa1-0-malawi-integrated-disease-surveillance-and-response-questi", "facts": [], "systems": [], "note": "No government body using an AI system."}
+{"n": 221, "slug": "2026-04-22-zaf-africa-s-readiness-to-adopt-hpc-cloud-and-quantum", "facts": [], "systems": [], "note": "No government use of AI stated."}

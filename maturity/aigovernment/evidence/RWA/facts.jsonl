@@ -95,3 +95,11 @@
 {"n": 436, "slug": "2026-12-09-rwa-ai-training-200-tvet-teachers", "facts": [], "systems": [], "note": "Education-sector training and tools; no AI system in administration."}
 {"n": 437, "slug": "2026-12-08-rwa-ai-health-assistant-afu-draws-interest", "facts": [], "systems": [], "note": "A foreign product demonstration; no government user."}
 {"n": 438, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No government AI use stated."}
+{"n": 443, "slug": "2026-03-25-rwa-rwanda-s-tunga-ai-project-releases-open-source-kinyarwanda-ai-models-a", "facts": [], "systems": [{"system": "Tunga Agricultural Chatbot", "country_label": "Rwanda", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Agriculture Ministry is a partner in the chatbot initiative, but the document does not say the chatbot is tendered, piloted, tested or in service."}
+{"n": 444, "slug": "2026-12-10-rwanda-space-agency-university-of-rwanda-and-star-vision-partner-to-ad", "facts": [], "systems": [], "note": "A research and education MoU; no government AI system tendered, piloted or in use for administration."}
+{"n": 445, "slug": "2026-12-08-igihe-ai-can-find-software-weaknesses-rwanda-fintech-boss", "facts": [], "systems": [], "note": "No government body's use of AI is stated."}
+{"n": 446, "slug": "2026-09-25-zmb-nigerian-startup-challenges-expensive-foreign-ai-compute-with-gpus-bel", "facts": [], "systems": [], "note": "Government AI use cases are counted across the platform with no country or body named."}
+{"n": 447, "slug": "2026-09-16-rwa-new-ai-lab-expands-research-opportunities-at-university-of-rwanda", "facts": [], "systems": [], "note": "A university lab for students; no government body's use of AI is stated."}
+{"n": 448, "slug": "2026-12-09-xaf-africas-ai-revolution-deepens-digital-divide-among-young-people-survey", "facts": [], "systems": [], "note": "No government use of AI stated."}
+{"n": 449, "slug": "2026-12-08-xaf-ai-education-human-connection-competency-frameworks", "facts": [], "systems": [], "note": "No government body's use of AI is stated."}
+{"n": 450, "slug": "2026-12-08-xaf-lia-seduit-63-des-jeunes-africains-sans-dissiper-leurs-craintes-pour-lemplo", "facts": [], "systems": [], "note": "No government use of AI is stated."}

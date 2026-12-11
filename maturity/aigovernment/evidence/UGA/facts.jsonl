@@ -91,3 +91,7 @@
 {"n": 416, "slug": "2026-12-09-google-accra-ai-community-centre-first-year", "facts": [], "systems": [], "note": "No government use of AI is stated."}
 {"n": 417, "slug": "2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness", "facts": [], "systems": [], "note": "No government AI use stated."}
 {"n": 418, "slug": "2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa", "facts": [], "systems": [], "note": "No government AI use stated."}
+{"n": 423, "slug": "2026-12-10-uga-govt-adopts-blockchain-ai-to-combat-land-sale-fraud", "facts": [], "systems": [{"system": "National Land Information System (NLIS)", "country_label": "Blockchain-based National Land Information System supported by AI", "class": "other", "platform": "blockchain and AI", "owner": "Ministry of Lands, Housing and Urban Development", "tiers": ""}], "note": "The only AI named is inside the land sector's management system, not general administration."}
+{"n": 424, "slug": "2026-12-10-uga-ishiimwe-urges-government-institutions-to-strengthen-cybersecurity", "facts": [], "systems": [], "note": "No government use of AI is stated."}
+{"n": 425, "slug": "2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day", "facts": [], "systems": [], "note": "No government body's use of AI stated."}
+{"n": 426, "slug": "2026-06-02-iati-us-ein-941655673-2026-06803-gra-xaf-un-global-pulse-uganda", "facts": [], "systems": [], "note": "A grant to a UN innovation lab; no Ugandan government body's use of AI is stated."}
