@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: BDI
-ledger_rows: 21
+ledger_rows: 22
 not_held: 6
-record: e837918f1d8d
+record: fe68b1688cde
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: e837918f1d8d
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -335,6 +337,28 @@ SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in 
 **[Turning Entrepreneurial Potential into Lasting Impact.](https://www.linkedin.com/posts/kit-digital-innovation-hub_icanzotech-kithub-sharktankburundi-activity-7525403169837883392-1SXg)** — KIT- Digital Innovation HUB, 9 November 2026
 
 KIT Digital Innovation Hub in Burundi said 13 startups from Shark Tank Burundi have entered incubation under its ICANZO TECH programme, supported by LM International. The startups work in fintech, agritech, health and other sectors. The hub has visited and interviewed them to assess their needs before training and follow-up.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency framework for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+ADEA joins commission launched 4 Dec 2026; UNESCO-KIX AI competency frameworks for Benin, Burundi, CIV, Senegal.
 
 </div>
 
