@@ -12,6 +12,7 @@ COG,"Congo national data centre (Brazzaville, Bacongo)",Congo,datacentre,,State 
 DZA,Centre national des services numériques,Algérie,datacentre,"sovereign cloud, Algiers (Mohammadia) mirrored with Blida",state,Tier III Design,2026-07-07-dza-jeune-independant-centre-national-services-numeriques
 DZA,Mohammadia Data Center,Algeria,datacentre,,Haut-commissariat a la numerisation,Tier III Design,2026-02-23-dza-le-mohammadia-datacenter-obtient-la-certification-tier-iii-design-une
 EGY,ADC Egypt,Egypt,other,,"Vodafone Business, Elsewedy Electric, Cassava Technologies",,2026-11-21-egy-national-data-centre-strategy-consultancy
+EGY,GPX Egypt,Egypt,datacentre,,GPX Egypt (being acquired by Raya Data Center),,2026-11-29-raya-holding-egy-2026-gpx-egypt-acquisition
 ETH,Ethio Telecom Gola Sefer modular data center,Ethiopia,datacentre,"Huawei modular Tier III, five PODs",ethio telecom,Tier III,2021-05-22-samena-ethio-telecom-huawei-tier-iii-modular-data-center-gola-sefer
 ETH,Raxio,Ethiopia,datacentre,,Raxio,,2026-06-23 Africa's Data Centre Boom Where The New Facilities Are Being Built
 ETH,Bitdeer Oromia bitcoin-mining site,Ethiopia,other,,Bitdeer Technologies Group,,2026-01-12 Bitdeer completes 40 MW Oromia bitcoin-mining site in Ethiopia
@@ -33,11 +34,13 @@ KEN,Olkaria EcoCLOUD Data Centre,Kenya,datacentre,,"KenGen / KoTDA (KenGen Smart
 KEN,Africa Data Centres Nairobi NB01,Kenya,datacentre,,Africa Data Centres,Uptime Institute Tier III design,2021-02-11-africa-data-centres-nbo1-nairobi-data-sheet
 KEN,Microsoft and G42 Naivasha data centre (planned),Kenya,datacentre,,Microsoft and G42,,2026-09-17-techtrends-africa-green-data-centre-solar-server-farms
 KEN,Konza National Data Centre (KNDC),Kenya,datacentre,Konza Cloud Platform,Konza Technopolis Development Authority (KoTDA),Uptime Institute Tier III Design and Construction,2026-04-13-konza-cloud-expansion-transaction-advisory-addendum-iii
+KEN,Microsoft-G42 Olkaria data-centre project,Kenya,datacentre,,Microsoft and G42,,2026-12-10-ken-data-centre-partnerships-power-kabogo
 MAR,Inwi Technopolis Rabat data centre,MAR,datacentre,,Inwi,,2025-12-10-vertiv-inwi-technopolis-rabat-cooling-case-study
 MAR,Inwi Marrakech data centre,MAR,datacentre,,Inwi,,2025-12-10-vertiv-inwi-technopolis-rabat-cooling-case-study
 MAR,Inwi Settat data centre,MAR,datacentre,,Inwi,,2025-12-10-vertiv-inwi-technopolis-rabat-cooling-case-study
 MAR,Nexus Core Systems Nouaceur AI campus,"Nexus Core Systems, Nouaceur",datacentre,,Nexus Core Systems,,2026-11-25-mar-nexus-core-systems-annonce-le-debut-des-travaux-de-sa-plateforme-d-ia
 MAR,Nouaceur data centre,Nouaceur data centre,datacentre,,Nexus Core Systems,,2026-11-26-mar-data-centers-leldorado-sous-conditions
+MAR,"Nexus Core Systems AI factory, Nouaceur",Morocco,datacentre,,Nexus Core Systems,,2026-12-09-mar-nexus-core-aleria-80mw-nouaceur-ai-factory
 MOZ,Raxio Mozambique (MZ1),Mozambique,datacentre,,Raxio Group,Tier III certified,2026-08-08-raxio-mozambique-mz1-data-centre-specification
 MUS,Mauritius Telecom data centre facilities,Mauritius,datacentre,,Mauritius Telecom,,2025-07-01-xalam-mauritius-data-center-market-briefing
 MUS,Emtel data centre facilities,Mauritius,datacentre,,Emtel,,2025-07-01-xalam-mauritius-data-center-market-briefing
@@ -81,6 +84,7 @@ RWA,Africa Data Centres Kigali,Rwanda,datacentre,,Africa Data Centres (Cassava T
 SEN,PAIX Dakar,Senegal,datacentre,,PAIX Data Centres,,2026-06-23 Africa's Data Centre Boom Where The New Facilities Are Being Built
 TGO,Lomé Data Center,Togo,datacentre,,Lomé Data Centre,Tier III+,2025-09-24-lome-data-centre-home-page-en
 TGO,Lomé Data Centre,Togo,datacentre,,,,2026-01-01-tgo-ldc-infrastructure
+TGO,centre de données national,Togo,datacentre,,,,2026-11-10-tgo-politique-de-protection-des-donnees
 TZA,Raxio,Tanzania,datacentre,,Raxio,,2026-06-23 Africa's Data Centre Boom Where The New Facilities Are Being Built
 UGA,Raxio,Uganda,datacentre,,Raxio,,2026-01-01-xalam-uganda-data-center-market-briefing
 UGA,Synectics AI cluster next to a hydropower site,Uganda,other,,Synectics,,2026-01-01-xalam-uganda-data-center-market-briefing
