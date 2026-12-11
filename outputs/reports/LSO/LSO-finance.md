@@ -1,6 +1,6 @@
 ---
 title: Lesotho: finance
-compiled: 2026-12-05
+compiled: 2026-12-11
 place: LSO
 ---
 
@@ -62,6 +62,6 @@ place: LSO
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/LSO/finance.html">Full table &mdash; 39 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/LSO/finance.html">Full table &mdash; 39 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/LSO/LSO-nonstate.csv" download>&darr; Download CSV</a>
 </div>

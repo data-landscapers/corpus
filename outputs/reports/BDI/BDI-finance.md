@@ -1,6 +1,6 @@
 ---
 title: Burundi: finance
-compiled: 2026-11-29
+compiled: 2026-12-11
 place: BDI
 ---
 
@@ -70,6 +70,6 @@ place: BDI
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/BDI/finance.html">Full table &mdash; 50 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/BDI/finance.html">Full table &mdash; 50 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/BDI/BDI-nonstate.csv" download>&darr; Download CSV</a>
 </div>

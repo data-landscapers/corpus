@@ -1,6 +1,6 @@
 ---
 title: Rwanda: finance
-compiled: 2026-12-06
+compiled: 2026-12-11
 place: RWA
 ---
 
@@ -103,6 +103,6 @@ place: RWA
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 184 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/RWA/finance.html">Full table &mdash; 184 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/RWA/RWA-nonstate.csv" download>&darr; Download CSV</a>
 </div>

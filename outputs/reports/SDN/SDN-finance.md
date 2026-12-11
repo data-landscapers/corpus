@@ -1,6 +1,6 @@
 ---
 title: Sudan: finance
-compiled: 2026-11-29
+compiled: 2026-12-11
 place: SDN
 ---
 
@@ -43,6 +43,6 @@ place: SDN
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SDN/finance.html">Full table &mdash; 14 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SDN/finance.html">Full table &mdash; 14 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SDN/SDN-nonstate.csv" download>&darr; Download CSV</a>
 </div>

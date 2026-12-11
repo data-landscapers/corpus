@@ -1,6 +1,6 @@
 ---
 title: Egypt: finance
-compiled: 2026-12-03
+compiled: 2026-12-11
 place: EGY
 ---
 
@@ -84,6 +84,6 @@ place: EGY
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/finance.html">Full table &mdash; 91 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/EGY/finance.html">Full table &mdash; 91 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/EGY/EGY-nonstate.csv" download>&darr; Download CSV</a>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: Kenya: finance
-compiled: 2026-12-09
+compiled: 2026-12-11
 place: KEN
 ---
 
@@ -11,7 +11,7 @@ place: KEN
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">156</td><td class="num">23</td><td class="num">419</td><td class="num">98</td><td class="num">2,118</td><td class="num">180</td><td class="num total">2,995</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">378</td><td class="num">50</td><td class="num zero"></td><td class="num">3</td><td class="num">153</td><td class="num">2</td><td class="num total">587</td></tr>
-<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">101</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">33</td><td class="num">297</td><td class="num">48</td><td class="num total">481</td></tr>
+<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">101</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">33</td><td class="num">297</td><td class="num">48</td><td class="num total">482</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">105</td><td class="num">5</td><td class="num">3</td><td class="num">22</td><td class="num">195</td><td class="num">18</td><td class="num total">349</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">3</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">77</td><td class="num">123</td><td class="num">139</td><td class="num total">343</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">84</td><td class="num">5</td><td class="num zero"></td><td class="num">9</td><td class="num">31</td><td class="num">8</td><td class="num total">137</td></tr>
@@ -36,10 +36,10 @@ place: KEN
 <tr><th scope="row">Research institutions</th><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">340</td><td class="num">3,012</td><td class="num">481</td><td class="num total">5,538</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">340</td><td class="num">3,012</td><td class="num">482</td><td class="num total">5,539</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/all-finance.html">Full table &mdash; 518 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/all-finance.html">Full table &mdash; 519 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/KEN/KEN-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -80,7 +80,7 @@ place: KEN
 <tbody>
 <tr><th scope="row">Connectivity</th><td class="num">156</td><td class="num">23</td><td class="num">419</td><td class="num">12</td><td class="num">2,100</td><td class="num">143</td><td class="num total">2,853</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">378</td><td class="num">50</td><td class="num zero"></td><td class="num zero"></td><td class="num">147</td><td class="num zero"></td><td class="num total">575</td></tr>
-<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">101</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">235</td><td class="num zero"></td><td class="num total">341</td></tr>
+<tr><th scope="row">Other GovTech and e-Gov</th><td class="num">101</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">235</td><td class="num">1</td><td class="num total">342</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">105</td><td class="num">5</td><td class="num">3</td><td class="num">7</td><td class="num">175</td><td class="num zero"></td><td class="num total">296</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">31</td><td class="num zero"></td><td class="num">65</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">96</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">84</td><td class="num">5</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">90</td></tr>
@@ -105,10 +105,10 @@ place: KEN
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">74</td><td class="num">2,680</td><td class="num">163</td><td class="num total">4,622</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">1,017</td><td class="num">151</td><td class="num">536</td><td class="num">74</td><td class="num">2,680</td><td class="num">164</td><td class="num total">4,623</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/finance.html">Full table &mdash; 360 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/KEN/finance.html">Full table &mdash; 361 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/KEN/KEN-nonstate.csv" download>&darr; Download CSV</a>
 </div>

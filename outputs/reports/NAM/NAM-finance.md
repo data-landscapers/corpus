@@ -1,6 +1,6 @@
 ---
 title: Namibia: finance
-compiled: 2026-12-05
+compiled: 2026-12-11
 place: NAM
 ---
 
@@ -79,6 +79,6 @@ place: NAM
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/NAM/finance.html">Full table &mdash; 34 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/NAM/finance.html">Full table &mdash; 34 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/NAM/NAM-nonstate.csv" download>&darr; Download CSV</a>
 </div>

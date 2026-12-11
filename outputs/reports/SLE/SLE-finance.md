@@ -1,6 +1,6 @@
 ---
 title: Sierra Leone: finance
-compiled: 2026-11-29
+compiled: 2026-12-11
 place: SLE
 ---
 
@@ -30,7 +30,7 @@ place: SLE
 <tfoot><tr><th scope="row">All topics</th><td class="num">154</td><td class="num">72</td><td class="num">9</td><td class="num">24</td><td class="num">73</td><td class="num">53</td><td class="num">16</td><td class="num total">401</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SLE/all-finance.html">Full table &mdash; 253 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SLE/all-finance.html">Full table &mdash; 254 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SLE/SLE-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -74,7 +74,7 @@ place: SLE
 <tr><th scope="row">Training and skills</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">9</td><td class="num zero"></td><td class="num zero"></td><td class="num total">9</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">1</td><td class="num zero"></td><td class="num">8</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">8</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">7</td></tr>
-<tr><th scope="row">National statistics</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">3</td></tr>
+<tr><th scope="row">National statistics</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">3</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">3</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num total">1</td></tr>
@@ -88,6 +88,6 @@ place: SLE
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SLE/finance.html">Full table &mdash; 48 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SLE/finance.html">Full table &mdash; 49 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SLE/SLE-nonstate.csv" download>&darr; Download CSV</a>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: Cameroon: finance
-compiled: 2026-12-06
+compiled: 2026-12-11
 place: CMR
 ---
 
@@ -81,6 +81,6 @@ place: CMR
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/finance.html">Full table &mdash; 125 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CMR/finance.html">Full table &mdash; 125 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CMR/CMR-nonstate.csv" download>&darr; Download CSV</a>
 </div>

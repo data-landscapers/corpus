@@ -1,6 +1,6 @@
 ---
 title: Central African Republic: finance
-compiled: 2026-11-29
+compiled: 2026-12-11
 place: CAF
 ---
 
@@ -73,6 +73,6 @@ place: CAF
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/CAF/finance.html">Full table &mdash; 22 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/CAF/finance.html">Full table &mdash; 22 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/CAF/CAF-nonstate.csv" download>&darr; Download CSV</a>
 </div>

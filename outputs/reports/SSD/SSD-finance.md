@@ -1,6 +1,6 @@
 ---
 title: South Sudan: finance
-compiled: 2026-11-29
+compiled: 2026-12-11
 place: SSD
 ---
 
@@ -72,6 +72,6 @@ place: SSD
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/SSD/finance.html">Full table &mdash; 26 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/SSD/finance.html">Full table &mdash; 26 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/SSD/SSD-nonstate.csv" download>&darr; Download CSV</a>
 </div>

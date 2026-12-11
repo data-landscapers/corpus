@@ -1,6 +1,6 @@
 ---
 title: Comoros: finance
-compiled: 2026-11-29
+compiled: 2026-12-11
 place: COM
 ---
 
@@ -58,6 +58,6 @@ place: COM
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/COM/finance.html">Full table &mdash; 15 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/COM/finance.html">Full table &mdash; 15 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/COM/COM-nonstate.csv" download>&darr; Download CSV</a>
 </div>

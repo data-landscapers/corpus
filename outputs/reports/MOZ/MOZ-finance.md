@@ -1,6 +1,6 @@
 ---
 title: Mozambique: finance
-compiled: 2026-12-09
+compiled: 2026-12-11
 place: MOZ
 ---
 
@@ -96,6 +96,6 @@ place: MOZ
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MOZ/finance.html">Full table &mdash; 157 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MOZ/finance.html">Full table &mdash; 157 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MOZ/MOZ-nonstate.csv" download>&darr; Download CSV</a>
 </div>

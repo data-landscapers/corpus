@@ -1,6 +1,6 @@
 ---
 title: Benin: finance
-compiled: 2026-12-09
+compiled: 2026-12-11
 place: BEN
 ---
 
@@ -85,6 +85,6 @@ place: BEN
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/BEN/finance.html">Full table &mdash; 56 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/BEN/finance.html">Full table &mdash; 56 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/BEN/BEN-nonstate.csv" download>&darr; Download CSV</a>
 </div>

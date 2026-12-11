@@ -1,6 +1,6 @@
 ---
 title: Angola: finance
-compiled: 2026-11-29
+compiled: 2026-12-11
 place: AGO
 ---
 
@@ -86,6 +86,6 @@ place: AGO
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/AGO/finance.html">Full table &mdash; 46 commitments, all 27 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/AGO/finance.html">Full table &mdash; 46 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/AGO/AGO-nonstate.csv" download>&darr; Download CSV</a>
 </div>
