@@ -96,3 +96,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-15,NAM,dpi.id--authentication,fact,3,3,NAM-001;NAM-003;NAM-005,"ICT ministry said in November 2026 it is ready to launch a PKI, against the August launch on file; grants verification holds stage 3"
 2026-11-26,MLI,dpi.id--authentication,fact,1,2,MLI-005,Participants at Mali's Semaine du Numérique in August 2026 validated the progressive rollout of the first public services based on electronic signature: an authentication service is under way.
 2026-12-09,TZA,dpi.id--authentication,fact,4,4,TZA-008;TZA-002,"The Citizen reported the launch of JamiiPocket, a phone wallet for documents including national identity cards. Tanzania's stage does not change: no source says people use it to prove who they are online."
+2026-12-11,MOZ,dpi.id--authentication,fact,4,4,MOZ-027;MOZ-029;MOZ-028,INTIC said in December 2026 that more than 42 public and private bodies use the national certification and e-signature services.

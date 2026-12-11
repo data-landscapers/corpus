@@ -100,3 +100,4 @@
 {"n": 578, "slug": "2026-04-29-eight-remanded-over-ugx-6-billion-finance-trust-bank-cyber-fraud", "facts": [], "systems": [], "note": "No national authentication service stated."}
 {"n": 581, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "A law or regulation on digital signature states no authentication service authorised, piloted or in use.", "claims": {"unegov-c93ecf0d67": "nothing: laws listed, not a service the study assesses"}}
 {"n": 588, "slug": "2026-12-08-uga-nira-refugees-surrender-national-ids", "facts": [], "systems": [], "note": "No electronic identity check is stated."}
+{"n": 591, "slug": "2025-06-26-uga-over-450-000-share-identical-names-birthdates-says-nira", "facts": [], "systems": [], "note": "Biometrics are described as a safeguard for unique records; no service confirming a person's identity to others is stated."}

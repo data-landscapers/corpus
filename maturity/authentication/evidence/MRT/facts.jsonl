@@ -26,3 +26,4 @@
 {"n": 161, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "claims": {"dpimap-701a99301c": "nothing: a database's no", "dpimap-b2be935133": "nothing: a database's no"}, "note": "DPI Map lines give only a 'No' for authentication; a database's no is never a fact."}
 {"n": 174, "slug": "2026-02-21-mrt-taqadoumy-emr-national-id-electronic-payment", "facts": [], "systems": [], "note": "Nothing on an authentication service."}
 {"n": 190, "slug": "2026-02-10-mrt-mauritania-fintech", "facts": [], "systems": [], "note": "Nothing on authentication services."}
+{"n": 199, "slug": "2026-10-12-mrt-former-interior-minister-population-register-over-95-percent", "facts": [], "systems": [{"system": "Huwiyati (هويتي) app", "country_label": "Mauritania", "class": "other", "platform": "electronic application", "owner": "", "tiers": ""}], "note": "The Huwiyati app is named among new electronic applications, but nothing says it confirms who a person is."}

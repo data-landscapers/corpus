@@ -52,3 +52,4 @@
 {"n": 251, "slug": "2026-12-02-unicef-nam-2026-kunene-schools-ict-equipment", "facts": [], "systems": [], "note": "Document reports an in-kind ICT equipment donation to schools; it states nothing the study asks."}
 {"n": 252, "slug": "2025-04-02-nam-namibias-e-money-transactions-surge-to-n-43-7-billion-in-2024", "facts": [], "systems": [], "note": "The document states nothing this study asks about Namibia."}
 {"n": 253, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "A law or regulation on digital signature states no authentication service authorised, piloted or in use.", "claims": {"unegov-8ad6fc07a0": "nothing: a law, not a service the study assesses"}}
+{"n": 258, "slug": "2026-12-07-nam-home-affairs-urges-citizens-to-collect-the-backlog-of-unclaimed-id-car", "facts": [], "systems": [], "note": "Covers uncollected ID cards only; no electronic authentication service is mentioned."}

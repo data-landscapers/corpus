@@ -189,10 +189,11 @@ Authentication was used across services in 2026; no source found reports remote 
 
 ### Mozambique: 4 Operating
 
-Authentication was used across services in 2025; no source found reports remote proof of identity by a digital ID.
+Authentication was used across services in 2026; no source found reports remote proof of identity by a digital ID.
 
-- The article says the SCDM covers public and private institutions, with the Attorney General's Office, the Ministry of Education and Culture and Eduardo Mondlane University newly joined, and more than 500 institutions signing documents through it ([source, 2025-11-13](https://www.oeconomico.com/governo-reforca-estrategia-de-digitalizacao-com-500-assinaturas-electronicas-e-expansao-da-infra-estrutura-tecnologica/)).
-- Minister Americo Muchanga said the Mozambique Digital Certification System (SCDM), launched in 2023, has 500 active digital signatures ([source, 2025-11-13](https://www.oeconomico.com/governo-reforca-estrategia-de-digitalizacao-com-500-assinaturas-electronicas-e-expansao-da-infra-estrutura-tecnologica/)).
+- INTIC states that more than 42 public and private entities already use SCDM certification and electronic signature services, among them the national printing office, the Administrative Court, the communications regulator and the Ministry of Education and Culture ([source, 2026-12-10](https://intic.gov.mz/a-seguranca-das-assinaturas-electronicas-num-mundo-em-transformacao/)).
+- INTIC's chair said the Root Certification Authority has enabled electronic signatures on more than 5,000 documents in more than 40 public and private institutions ([source, 2026-12-09](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)).
+- INTIC's chair said Mozambique's Root Certification Authority has been established and has already enabled the electronic signing of more than 5,000 documents ([source, 2026-12-09](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)).
 
 ### Rwanda: 4 Operating
 
