@@ -21,8 +21,8 @@ The African Union's interoperability framework asks that a national ID system ha
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 12 |
-| 3 Established | 40 |
+| 4 Operating | 15 |
+| 3 Established | 37 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -53,6 +53,13 @@ The national ID system issued each number after biometric deduplication in 2026;
 - SIGPTS assigns a unique National Identification Number to registered individuals after enrolment and deduplication, per We are Tech ([source, 2026-09-24](https://www.wearetech.africa/en/fils-uk/news/tech/chad-n-djamena-launches-civil-registry-digitization-drive)).
 - The system launched in 2020 able to deduplicate biometrics against a database of 15 million people within 10 seconds, per ChadInfos ([source, 2020](https://www.biometricupdate.com/202505/chad-issues-biometric-ids-to-thousands-of-refugees-with-idemia-tech-unhcrs-help)).
 
+### Cote d'Ivoire: 4 Operating
+
+The national ID system checked people by biometrics in 2026; no certification or audit is known.
+
+- The article reports that the new biometric system identifies each person uniquely, so that people who had used several identities now find themselves in conflict with it ([source, 2026-06-23](https://digitalmag.ci/africa-pay-id-expo-2026-les-defis-de-lidentite-numerique-expliques-par-le-dg-de-loneci/)).
+- ONECI's director general said a unique national identification number (NNI) has been assigned to 11 million people, of a population the article puts at about 30 million ([source, 2026-06-23](https://digitalmag.ci/africa-pay-id-expo-2026-les-defis-de-lidentite-numerique-expliques-par-le-dg-de-loneci/)).
+
 ### Djibouti: 4 Operating
 
 The national ID system checked people by biometrics in 2026; no certification or audit is known.
@@ -73,6 +80,13 @@ The national ID system checked people by biometrics in 2026; no certification or
 - The government says the system combines a national identity register with biometric technology to reduce duplicate identities and fraud ([source, 2026-08-28](https://foroyaa.net/gambians-welcome-biometric-id-rollout/)).
 - The Gambia began issuing ID cards following biometric deduplication by Innovatrics, through a 2009 partnership with Pristine Consulting, per Biometric Update ([source, 2009](https://www.biometricupdate.com/202409/details-of-the-gambias-national-id-card-contract-plan-emerge)).
 
+### Malawi: 4 Operating
+
+The national ID system checked new records by face and fingerprint in 2024; no certification or audit is known.
+
+- The National Registration Bureau says face and fingerprint biometrics are captured and a central server automatically checks each new record for uniqueness against existing biometrics before an ID number is assigned ([source, 2024-11-21](https://www.biometricupdate.com/202411/malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-registration)).
+- The National Registration Bureau says its system assigns a unique national ID number to each registrant, within 24 hours of completed registration, and national ID cards are then printed and distributed ([source, 2024-11-21](https://www.biometricupdate.com/202411/malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-registration)).
+
 ### Nigeria: 4 Operating
 
 Nigeria issued 121 million ID numbers by 2026 after biometric de-duplication, with its security certified; no source shows the whole population holds one.
@@ -80,6 +94,13 @@ Nigeria issued 121 million ID numbers by 2026 after biometric de-duplication, wi
 - The World Bank paper says the 121 million NINs were generated following biometric and demographic validation and de-duplication ([source, 2026-09-14](https://www.biometricupdate.com/202611/nigeria-seeks-digital-id-project-extension-to-roll-out-mosip-based-infrastructure)).
 - The NIMC DG says biometric verification, fingerprints and facial recognition, flags duplicate enrolments at the front end and invalidates them ([source, 2026-07-12](https://www.channelstv.com/2026/07/12/tinubu-has-given-nimc-until-end-of-2026-to-enrol-every-nigerian-dg/)).
 - A World Bank restructuring paper records about 121 million NINs successfully generated as of 14 September 2026, out of about 145 million enrolments ([source, 2026-09-14](https://www.biometricupdate.com/202611/nigeria-seeks-digital-id-project-extension-to-roll-out-mosip-based-infrastructure)).
+
+### Rwanda: 4 Operating
+
+The national ID system stopped double enrolment by fingerprint in 2025; no certification or audit is known.
+
+- NIDA official Dieudonne Manago Kayihura said the system uses fingerprints and names to catch people enrolling in two sectors, and NIDA reports that more than 20,000 have been stopped from holding two IDs ([source, 2025-08-20](https://umusarenews.com/2025/08/20/indangamuntu-zikoranabuhanga-abasaga-ibihumbi-20-bamaze-kugaragaraho-amayeri-yo-gushaka-ebyiri/)).
+- Umusare News reports that more than nine million Rwandans have obtained a national ID from the National Identification Agency (NIDA) ([source, 2025-08-20](https://umusarenews.com/2025/08/20/indangamuntu-zikoranabuhanga-abasaga-ibihumbi-20-bamaze-kugaragaraho-amayeri-yo-gushaka-ebyiri/)).
 
 ### Somalia: 4 Operating
 
@@ -169,13 +190,6 @@ The national ID system checked people by biometrics in 2026 but rests on no law 
 
 - The ministry says enrolment in the new NIU takes iris and fingerprint data in person, and the finance minister says the aim is to limit duplicates and fraud ([source, 2025-10-23](https://www.finances.gouv.cg/en/node/4803)).
 - The finance ministry says the modernised biometric NIU launched in August 2020 is issued to residents from age 6, with a database of over 600,000 natural persons, and card production relaunched in September 2025 ([source, 2025-10-23](https://www.finances.gouv.cg/en/node/4803)).
-
-### Cote d'Ivoire: 3 Established
-
-The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
-
-- ONECI manages the RNPP and assigns the national identification number, per the PARAE coordinator ([source, 2026-10-05](https://www.aip.ci/cote-divoire-aip-le-gouvernement-mise-sur-le-parae-pour-renforcer-la-confiance-dans-les-services-publics-numeriques/)).
-- ONECI enrols applicants and issues the national identity card, with a stamp bought online, enrolment at an approved centre and a notification to collect the produced card ([source, 2026-08-03](https://www.linfodrome.com/societe/124119-grand-bassam-le-calvaire-des-demandeurs-de-la-carte-nationale-d-identite)).
 
 ### Egypt: 3 Established
 
@@ -271,13 +285,6 @@ The national ID system checked people by biometrics in 2026 but rests on no law 
 - The World Bank says teams collect fingerprints and iris scans, and identity is confirmed against a de-duplicated biometric database ([source, 2026-06-10](https://www.worldbank.org/en/news/feature/2026/07/01/no-longer-invisible-unlocking-legal-identity-for-millions-in-madagascar)).
 - The programme captures fingerprints, facial recognition and iris scans to ensure the uniqueness of each record and eliminate duplicate identities, TechAfrica News reports ([source, 2026-01-27](https://techafricanews.com/2026/01/30/national-biometric-enrolment-begins-paving-way-for-digital-inclusion-in-madagascar/)).
 
-### Malawi: 3 Established
-
-The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
-
-- Malawi's national identity system contains information on more than 13.5 million registered people, including names, photographs and fingerprints, per current reporting cited by the column ([source, 2026-09](https://www.maravipost.com/malawis-digital-id-must-earn-public-trust/)).
-- More than 13.5 million Malawians are registered in the national ID system, with fingerprints and faces captured at registration, per Malawi24 ([source, 2026-09-26](https://malawi24.com/2026/09/26/nzika-wallet-controversy-who-holds-the-keys-to-malawis-multibillion-digital-identity/)).
-
 ### Mali: 3 Established
 
 The national ID system was issuing unique numbers in 2025; no source found reports biometric checks.
@@ -327,13 +334,6 @@ The national ID system checked people by biometrics in 2026 but rests on no law 
 - Enrolment captures fingerprints, face, voice and iris to build a digital model that the authorities say prevents identity theft and guarantees each citizen's uniqueness ([source, 2026-04-25](https://anp.ne/niger-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-niamey/)).
 - Niger opened enrolment for the biometric national identity card CNIB AES in Agadez, collecting fingerprints and biometrics locally and sending files to Niamey for printing, with a five-year validity, per the Journal du Niger ([source, 2026-09-15](https://www.journalduniger.com/agadez-lancement-enrolement-carte-identite-biometrique-cnib-aes/)).
 
-### Rwanda: 3 Established
-
-The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
-
-- NIDA's director general referred to the current physical ID cards, which are to be phased out in June 2027 ([source, 2026-08](https://www.newtimes.co.rw/article/38236/news/rwanda/enrollment-for-digital-id-surpasses-8-million---nida)).
-- The FY2026/27 Finance Law appropriates RWF 2 287 611 846 for MINICT programme B9 National Identification, including RWF 1 245 513 610 for Identity Card Production and Distribution and RWF 925 913 239 for National ID System Infrastructure and Security ([source, 2026-06-30](https://www.minecofin.gov.rw/fileadmin/user_upload/Minecofin/Publications/REPORTS/National_Budget/Annual_State_Finance_Laws/2026_to_2027_Original_Annual_Finance_Law/2026-2027_Original_Annual_Finance_Law.pdf)).
-
 ### Sao Tome and Principe: 3 Established
 
 The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
@@ -357,10 +357,11 @@ The national ID system was issuing unique numbers in 2024; no source found repor
 
 ### Sierra Leone: 3 Established
 
-The biometric national ID system was issuing unique numbers in 2026; no source found says biometrics stop one person enrolling twice.
+The national ID system deduplicated registrants by biometrics in 2024, but no law setting up the ID is known.
 
 - The NCRA's National Biometric Identity Management System has registered about 93 per cent of the population, each assigned a unique NIN, per the Director-General ([source, 2026-08-05](https://sierraloaded.sl/news/ncra-urges-identity-approach-sierra-leones/)).
 - NCRA's Director-General says each person is assigned a unique NIN that is never duplicated, reassigned or reused, and NCRA issues ICAO- and ECOWAS-compliant multipurpose biometric identity cards ([source, 2026-08-17](https://sierraleoneconcordtimes.com/93-of-sierra-leone-registered-with-unique-nins-2/)).
+- The Automated Biometric Identification System (ABIS) engine, part of the National Identification Management System, performs biometric deduplication and assigns National Identification Numbers to new registrants, and NCRA announced its restoration after maintenance ([source, 2024-10-24](https://www.sierraleonemonitor.com/ncra-restores-national-automated-biometric-identification-system-services/)).
 
 ### South Sudan: 3 Established
 

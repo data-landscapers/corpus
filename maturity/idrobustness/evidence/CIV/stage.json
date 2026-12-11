@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "robustness",
-      "stage": "3",
+      "stage": "4",
       "system": "inservice",
-      "biometric": "",
+      "biometric": "checked",
       "assurance": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-003;CIV-004",
-      "gaps": "No source found since October 2023 says the system checks people by biometrics.",
-      "note": "Stage 3: in 2026 ONECI manages the RNPP, assigns the national identification number and issues the card. No source shows biometrics checked to stop one person enrolling twice, so stage 4 is not met.",
-      "as_at": "2026-12-09"
+      "stage_sources": "CIV-024;CIV-023",
+      "gaps": "No source found since October 2023 reports a certification, audit or assurance level for the system.",
+      "note": "Stage 4: in June 2026 ONECI's director general described a biometric identity system that identifies each person uniquely and now catches people who had used several identities, and the identity law stands. No certification, audit or assurance level is held, so stage 5 is not met.",
+      "as_at": "2026-12-11"
     }
   ]
 }

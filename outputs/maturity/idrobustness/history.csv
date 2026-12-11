@@ -159,3 +159,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-09,ZAF,dpi.id--robustness-of-system,ladder,4,4,ZAF-004;ZAF-028,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 4.
 2026-12-09,ZMB,dpi.id--robustness-of-system,ladder,3,3,ZMB-004;ZMB-010,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
 2026-12-09,ZWE,dpi.id--robustness-of-system,ladder,3,3,ZWE-002;ZWE-003,Ladder rewritten 2026-12-09: stage 4 now names the law in force (ruling 198). Stays 3.
+2026-12-11,CIV,dpi.id--robustness-of-system,fact,3,4,CIV-024;CIV-023,A June 2026 account of ONECI's director general says the biometric system identifies each person once and catches people who had used several identities; the identity law is in force.
+2026-12-11,MWI,dpi.id--robustness-of-system,fact,3,4,MWI-031;MWI-030,The National Registration Bureau's November 2024 statement says new records are checked against held face and fingerprint data before an ID number is assigned.
+2026-12-11,RWA,dpi.id--robustness-of-system,fact,3,4,RWA-027;RWA-026,"NIDA said in August 2025 that fingerprint matching had stopped more than 20,000 people holding two national IDs; the identity law is in force."
+2026-12-11,SLE,dpi.id--robustness-of-system,fact,3,3,SLE-001;SLE-018;SLE-023,"The NCRA's October 2024 notice says its biometric system deduplicates registrants; no law in force for the ID is found, so the stage stays."
