@@ -1,17 +1,18 @@
 {
- "iso3": "SYC",
- "cells": [
-  {
-   "sub_indicator": "private",
-   "stage": "2",
-   "money": "committed",
-   "home": "",
-   "state": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SYC-001",
-   "gaps": "Only one amount is held from 2024 on, so no source found says whether private money came in more than one year.",
-   "note": "Counted from the four questions by study-ladder-nonstatefinance.py."
-  }
- ]
+  "iso3": "SYC",
+  "cells": [
+    {
+      "sub_indicator": "private",
+      "stage": "3",
+      "money": "committed",
+      "home": "",
+      "state": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SYC-001;SYC-005",
+      "gaps": "No source from 2024 on names an amount put in by a bank, pension fund, insurer, investor or company of the country itself, or raised on the country's own market.",
+      "note": "Stage 4c: a 2025 funding round and TechCabal's 2026 startup total put private money in two years; none is shown raised in Seychelles, so not 4.",
+      "as_at": "2026-12-11"
+    }
+  ]
 }

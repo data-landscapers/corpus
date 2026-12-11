@@ -8,3 +8,4 @@
 {"n": 54, "slug": "2026-03-02-tcd-vision-strategique-du-patn", "facts": [], "systems": [], "note": "A PPP model is intended, but no private amount or signed deal is stated."}
 {"n": 62, "slug": "2025-08-22-tcd-tchad-l-universite-de-n-djamena-lance-son-premier-incubateur-pour-jeun", "facts": [], "systems": [], "note": "No private money stated."}
 {"n": 71, "slug": "2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation", "facts": [], "systems": [], "note": "Not stated."}
+{"n": 78, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [{"sub_indicator": "private", "aspect": "money", "value": "committed", "fact": "TechCabal Insights reports that startups in Chad raised $100,000 from January to November 2026.", "as_of": "2026-11", "date_precision": "month", "system": "Startup funding", "class": "private"}], "systems": [], "note": ""}

@@ -9,10 +9,10 @@
       "state": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-001",
-      "gaps": "Only one amount is held from 2024 on, so no source found says whether private money came in more than one year.",
-      "note": "Counted from the four questions by study-ladder-nonstatefinance.py.",
-      "as_at": "2026-11-12"
+      "stage_sources": "SWZ-001;SWZ-002",
+      "gaps": "Every amount held from 2024 on was signed or started in the same year.",
+      "note": "Stage 4c: the Swoop round of April 2026 and TechCabal's January to November total both fall in 2026, so question 2 stays unmet.",
+      "as_at": "2026-12-11"
     }
   ]
 }

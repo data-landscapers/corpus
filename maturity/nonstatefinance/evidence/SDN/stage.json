@@ -1,17 +1,18 @@
 {
- "iso3": "SDN",
- "cells": [
-  {
-   "sub_indicator": "private",
-   "stage": "no evidence",
-   "money": "",
-   "home": "",
-   "state": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names private money put into a digital business in the country, or says there is none.",
-   "note": "Counted from the four questions by study-ladder-nonstatefinance.py."
-  }
- ]
+  "iso3": "SDN",
+  "cells": [
+    {
+      "sub_indicator": "private",
+      "stage": "2",
+      "money": "committed",
+      "home": "",
+      "state": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SDN-001",
+      "gaps": "Only one amount is held from 2024 on, so no source found says whether private money came in more than one year.",
+      "note": "Stage 4c: TechCabal Insights counts $664,000 raised by startups in January to November 2026, so private money has been put in; only one year is held, so not 3.",
+      "as_at": "2026-12-11"
+    }
+  ]
 }

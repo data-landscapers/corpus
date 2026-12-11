@@ -78,3 +78,6 @@
 {"n": 332, "slug": "2026-12-08-zuri-health-exit", "facts": [], "systems": [], "note": "The only investment amounts are from 2022, before the 2024 window; the buyback from 2025 returns money to investors and puts no new money in."}
 {"n": 337, "slug": "2026-12-09-ken-semafor-shared-east-africa-data-centres-talks", "facts": [], "systems": [], "note": "Talks and an unrealised project only; no amount signed or started."}
 {"n": 338, "slug": "2026-12-09-google-accra-ai-community-centre-first-year", "facts": [], "systems": [], "note": "No amount is named for Kenya."}
+{"n": 342, "slug": "2026-12-10-ken-data-centre-partnerships-power-kabogo", "facts": [], "systems": [], "note": "Partnership talks with about six unnamed companies carry no amount and nothing is signed."}
+{"n": 343, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [{"sub_indicator": "private", "aspect": "money", "value": "committed", "fact": "TechCabal Insights reports that startups in Kenya raised $327 million from January to November 2026.", "as_of": "2026-11", "date_precision": "month", "system": "Startup funding", "class": "private"}], "systems": [], "note": ""}
+{"n": 344, "slug": "2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day", "facts": [], "systems": [], "note": "No amount of money stated."}

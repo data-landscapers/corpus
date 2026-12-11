@@ -22,11 +22,11 @@ Agenda 2063, Goal 20, asks that Africa pay for its own development and that its 
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 9 |
-| 3 Established | 15 |
-| 2 Nascent | 19 |
+| 3 Established | 16 |
+| 2 Nascent | 20 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 10 |
+| No evidence | 8 |
 
 ## Countries
 
@@ -184,6 +184,13 @@ Private money went into Senegalese digital businesses in 2024 to 2026, but no am
 - US company Cybastion announced in Washington a $300 million investment to support Senegal's digital ecosystem, with no instrument, projects or timetable given; announcement date taken from the article's publication date, 2026-09-14 ([source, 2026-09-14](https://lesoleil.sn/actualites/economie/transformation-numerique-cybastion-annonce-un-investissement-de-300-millions-de-dollars-au-senegal/)).
 - Finance tables: British International Investment committed USD 32 million (Commercial Loan, Active) to Wave Mobile Money S.A., starting 2025: Wave Mobile Money — Debt Investment (Mobile Money Platform West Africa) ([source, 2025](https://www.bii.co.uk/en/our-impact/investment/wave-mobile-money-sa-investment-01/)).
 
+### Seychelles: 3 Established
+
+Private money reached Seychelles startups in 2025 and 2026; no source found reports money raised inside Seychelles.
+
+- Daba Finance reports Fusepay, a Seychelles-founded fintech, closed a $350,000 pre-seed round in August 2025 backed by Hustle Fund, Everywhere Ventures, First Check Ventures, Startup Istanbul and an angel investor; the document does not say where the investors are based ([source, 2025-08](https://dabafinance.com/en/news/fusepay-rolls-out-b2b-payments-platform)).
+- TechCabal Insights reports that startups in Seychelles raised $40 million from January to November 2026 ([source, 2026-11](https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/)).
+
 ### South Sudan: 3 Established
 
 Finnfund put USD 10 million into a telecom energy company across 2024 and 2025; no source found reports money raised inside the country.
@@ -230,6 +237,12 @@ Lumitel put about USD 5.6 million into a rural 4G contract in 2026; no source fo
 
 - SETIC says Viettel Burundi (Lumitel, a subsidiary of Vietnam's Viettel group) signed a USD 10 million contract with the PAFEN project to extend rural 4G, 56 per cent (about USD 5.6 million) financed by Lumitel itself; the page has no date, so its published date (proxy) is used ([source, 2026-03-03](https://web.archive.org/web/20260312220429/https://setic.gov.bi/connectivite-numerique-haut-debit-4g-en-milieu-rural/)).
 
+### Chad: 2 Nascent
+
+Startups raised $100,000 in 2026, as counted by TechCabal Insights; no source found shows private money in another year.
+
+- TechCabal Insights reports that startups in Chad raised $100,000 from January to November 2026 ([source, 2026-11](https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/)).
+
 ### Comoros: 2 Nascent
 
 The IFC lent EUR 25 million to a telecom firm in 2025; no source found reports money raised at home and in public projects.
@@ -244,9 +257,10 @@ Wingu Africa put USD 20 million into a Djibouti data centre in 2024; no source f
 
 ### Eswatini: 2 Nascent
 
-The startup Swoop raised USD 7.3 million in seed funding in 2026; no source found says whether money came in other years.
+Eswatini startups raised private money in 2026; no source found says whether money came in other years.
 
 - WeeTracker reports that Eswatini-based food delivery startup Swoop raised USD 7.3 million in seed funding backed by Long Journey, Variant, Version One and others, to expand into Nigeria ([source, 2026-04-24](https://weetracker.com/2026/04/24/swoop-7-3m-seed-nigeria-food-delivery-expansion/)).
+- TechCabal Insights reports that startups in Eswatini raised $7 million from January to November 2026 ([source, 2026-11](https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/)).
 
 ### Gabon: 2 Nascent
 
@@ -302,17 +316,17 @@ Private investors put in USD 44 million and USD 11.2 million in 2025; no source 
 
 - Finance tables: British International Investment committed USD 44 million (Equity, Active) to Paradigm Tower Ventures / Paradigm Infrastructure, starting 2025: Paradigm Tower Ventures — Investment (Shared Telecom Infrastructure) ([source, 2025](https://www.bii.co.uk/en/our-impact/investment/paradigm-tower-ventures-investment-01/)).
 
-### Seychelles: 2 Nascent
-
-A Seychelles fintech raised a $350,000 pre-seed round in August 2025; no source found says whether private money came in other years.
-
-- Daba Finance reports Fusepay, a Seychelles-founded fintech, closed a $350,000 pre-seed round in August 2025 backed by Hustle Fund, Everywhere Ventures, First Check Ventures, Startup Istanbul and an angel investor; the document does not say where the investors are based ([source, 2025-08](https://dabafinance.com/en/news/fusepay-rolls-out-b2b-payments-platform)).
-
 ### Sierra Leone: 2 Nascent
 
 Orange Sierra Leone committed USD 50 million in 2025; no source found says whether other private money came in.
 
 - Finance tables: Orange Sierra Leone committed USD 50 million (Self Funded, Active) to Orange Sierra Leone, starting 2025: Orange Sierra Leone's $50 million network modernisation to 4G/5G readiness ([source, 2025](https://mocti.gov.sl/orange-sierra-leone-expands-coverage-with-launch-of-new-network-site-in-mathonkra-tonkolili-district/)).
+
+### Sudan: 2 Nascent
+
+Startups raised $664,000 in 2026, as counted by TechCabal Insights; no source found shows private money in another year.
+
+- TechCabal Insights reports that startups in Sudan raised $664,000 from January to November 2026 ([source, 2026-11](https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/)).
 
 ### Uganda: 2 Nascent
 
@@ -350,12 +364,6 @@ No private money put into a digital business in the country is known for 2024 or
 
 Not established: Nothing found names private money put into a digital business in the country, or says there is none.
 
-### Chad: No evidence
-
-No private money put into a digital business in Chad has been found, and no source says whether any exists, so no stage is set.
-
-Not established: Nothing found names private money put into a digital business in the country, or says there is none.
-
 ### Equatorial Guinea: No evidence
 
 No private money put into a digital business is known, and none is known to be absent, so no stage is set.
@@ -383,11 +391,5 @@ Not established: Nothing found names private money put into a digital business i
 ### Somalia: No evidence
 
 Nothing is known of private money put into a digital business in Somalia, or of there being none, so no stage is set.
-
-Not established: Nothing found names private money put into a digital business in the country, or says there is none.
-
-### Sudan: No evidence
-
-No private money put into a digital business in Sudan is named, and no source found says whether any exists, so no stage is set.
 
 Not established: Nothing found names private money put into a digital business in the country, or says there is none.
