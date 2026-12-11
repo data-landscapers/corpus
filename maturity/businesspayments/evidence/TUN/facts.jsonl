@@ -59,3 +59,5 @@
 {"n": 242, "slug": "2026-12-03-tun-businessnews-souverainete-numerique-infrastructures-critiques", "facts": [], "systems": [], "note": "Opinion piece on interdependence and resilience; states no fact the study asks for Tunisia."}
 {"n": 244, "slug": "2025-01-01-tun-paiements-en-chiffres-en-tunisie-au-30-09-2025-bulletin-n14", "facts": [], "systems": [], "note": "The bulletin states nothing on public e-procurement."}
 {"n": 247, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [{"system": "TUNEPS", "country_label": "Tunisia", "class": "procurement", "platform": "", "owner": "", "tiers": ""}], "note": "Database record states no fact the study's aspects can hold.", "claims": {"unegov-6c8811a27b": "nothing: held as TUN-001"}}
+{"n": 253, "slug": "2026-12-08-tun-www-radionationale-tn-ecommerce-strategy-2027-2031", "facts": [], "systems": [], "note": "E-commerce sales and strategy only; nothing on government e-procurement."}
+{"n": 254, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [], "systems": [], "note": "Startup funding tally; nothing on e-procurement."}
