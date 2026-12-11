@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: SSD
-ledger_rows: 17
+ledger_rows: 20
 not_held: 9
-record: d7baf6c5d261
+record: f666e85dc186
 ---
 
 # News, Nov – Dec 2026
@@ -108,6 +108,20 @@ MTN South Sudan says it has reached five million customers. The operator said it
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Spectrum Management and 5G Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA validates national spectrum management and 5G strategy](https://ssbc.gov.ss/blog-detail.php?id=1117)** — South Sudan Broadcasting Corporation, 8 December 2026
+
+NCA stakeholder validation forum to finalise strategy begun July 2026; text unpublished.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Mobile network coverage, all technologies</p>
 
 <div class="bulletin-item" markdown="1">
@@ -145,6 +159,20 @@ The Bank of South Sudan and the National Communication Authority signed an updat
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Justice ministry cybercrimes laboratory (Chinese pledge)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[China promises to provide Ministry of Justice with well-equipped cybercrimes lab](https://ssbc.gov.ss/news-detail.php?cat=news&id=1119)** — South Sudan Broadcasting Corporation, 8 December 2026
+
+Ambassador Ma Qiang pledges cybercrimes lab and training in China to Ministry of Justice; no value given.
 
 </div>
 
@@ -267,6 +295,20 @@ The East African Community launched its regional digital transformation and AI s
 **[South Sudan faces digital readiness test as EAC launches regional AI strategy](https://informereastafrica.com/index.php/east-africa/south-sudan-faces-digital-readiness-test-as-eac-launches-regional-ai-strategy)** — Informer East Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Junub Academy e-learning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One Nation, One Digital Classroom: South Sudan expands access to education through mobile technology](http://mogei.gov.ss/news_details?title=99)** — Ministry of General Education and Instruction, South Sudan, 9 December 2026
+
+Zain joins MTN zero-rating Junub Academy; Digitel to host platform locally; USSD access for feature phones.
 
 </div>
 
