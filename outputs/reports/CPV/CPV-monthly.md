@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: CPV
-ledger_rows: 23
+ledger_rows: 25
 not_held: 21
-record: 3f4474eaee7f
+record: 2d59d9e5cceb
 ---
 
 # News, Nov – Dec 2026
@@ -321,6 +321,34 @@ Cabo Verde's telecommunications and digital economy directorate and the UNDP hel
 **[ILO supports digital transformation of Cabo Verde's General Labour Inspectorate](https://www.ilo.org/resource/article/ilo-supports-digital-transformation-cabo-verde%E2%80%99s-general-labour)** — International Labour Organization, 19 November 2026
 
 Cabo Verde's General Labour Inspectorate launched an online portal and case-management system in Praia on 3 November 2026. Workers can file complaints and track cases, and an AI assistant answers questions in Kriolu. The tools were developed with ILO support under the Luxembourg-funded Form@Empresa project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ORAL Cape Verdean Creole language models project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projeto ORAL reúne 947 mil frases para pôr inteligência artificial a falar cabo-verdiano](https://www.unicv.edu.cv/pt/nots-geral/6177-projeto-oral-reune-947-mil-frases-para-por-inteligencia-artificial-a-falar-cabo-verdiano)** — Universidade de Cabo Verde, 3 December 2026
+
+947,000 sentences, 79 hours of Santiago and São Vicente speech; Kriolu-Portuguese translation, speech and chatbot models.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RTC artificial-intelligence charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RTC: Modernização digital e descentralização entre as prioridades estratégicas para 2026-2029](https://www.inforpress.cv/en/rtc-modernizacao-digital-e-descentralizacao-entre-as-prioridades-estrategicas-para-2026-2029)** — Inforpress, 9 December 2026
+
+Deliberation 01/2026 of 7 Dec; AI charter with human oversight and data protection; cybersecurity; board selection.
 
 </div>
 
