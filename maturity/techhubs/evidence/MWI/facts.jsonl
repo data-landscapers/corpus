@@ -25,3 +25,4 @@
 {"n": 155, "slug": "2026-12-01-gates-foundation-chikava-siips-keynote-inclusive-digital-payments", "facts": [], "systems": [], "note": "Only a hypothetical example."}
 {"n": 157, "slug": "2025-01-01-mwi-promotion-of-digital-literacy-rights-and-inclusion-mw0018", "facts": [{"sub_indicator": "hub", "aspect": "hubs", "value": "underway", "fact": "The OGP commitment page says tech hubs trained 19,000 women and youth in digital skills, with no startup programme or cohort described.", "as_of": "2025", "date_precision": "year", "system": "tech hubs", "class": "hub"}], "systems": [], "note": ""}
 {"n": 160, "slug": "2026-12-04-xaf-who-governs-ai-in-africa", "facts": [], "systems": [], "note": "Not named."}
+{"n": 162, "slug": "2026-09-25-zmb-nigerian-startup-challenges-expensive-foreign-ai-compute-with-gpus-bel", "facts": [], "systems": [], "note": "The Africa GPU Hub is a cloud compute service, not an incubator or technology park."}

@@ -82,3 +82,10 @@
 {"n": 538, "slug": "2026-12-09-ken-semafor-shared-east-africa-data-centres-talks", "facts": [], "systems": [], "note": "Nothing on technology hubs."}
 {"n": 539, "slug": "2026-12-08-ken-capitalfm-nairobi-un-igf-delegates-expected", "facts": [], "systems": [], "note": "No hub, incubator or technology park is stated."}
 {"n": 540, "slug": "2026-12-07-xaf-pida-digital-infrastructure-ministers-eca-data-centres", "facts": [], "systems": [], "note": "Kenya is not named."}
+{"n": 544, "slug": "2026-12-10-ken-agrails-leve-3-2-millions-pour-l-assurance-climatique", "facts": [], "systems": [], "note": "No hub, incubator or park programme is described; investors are only named."}
+{"n": 545, "slug": "2026-09-25-zmb-nigerian-startup-challenges-expensive-foreign-ai-compute-with-gpus-bel", "facts": [], "systems": [], "note": "The Africa GPU Hub is a cloud compute service, not an incubator or technology park."}
+{"n": 546, "slug": "2026-12-10-xaf-african-startups-raise-3-28-billion-in-11-months", "facts": [], "systems": [], "note": "No hub, incubator or technology park named."}
+{"n": 547, "slug": "2026-12-09-ken-ca-isaboke-jamhuri-fibre-wifi-digitised-services", "facts": [], "systems": [{"system": "Konza Technopolis", "country_label": "KEN", "class": "hub", "platform": "", "owner": "", "tiers": ""}], "note": "Calls Konza Technopolis and other innovation hubs pillars of the ecosystem, and counts 520 digital inclusion hubs, but states no startup programme, cities, park tenants or construction."}
+{"n": 548, "slug": "2026-11-27-ken-kenya-needs-its-own-ai-models-data-centres-and-energy-ndemo-says", "facts": [], "systems": [], "note": "No hub, incubator or technology park mentioned."}
+{"n": 549, "slug": "2026-09-10-ken-today-undp-kenya-and-the-technopolis-development-authority-signed-a-le", "facts": [], "systems": [], "note": "No hub with a startup cohort or technology park with tenants is stated; the AI Accelerator names no startups."}
+{"n": 550, "slug": "2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day", "facts": [], "systems": [], "note": "No hub or park in Kenya stated."}
