@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: AGO
-ledger_rows: 20
+ledger_rows: 23
 not_held: 6
-record: 5253e43da4fe
+record: 8e1ea67754ca
 ---
 
 # News, Nov – Dec 2026
@@ -101,6 +101,20 @@ Africell is preparing a satellite services company with Angola's government and 
 **[Angola: Le MINTTICS explique les raisons de la réduction du budget alloué à l'expansion du haut débit](https://fr.allafrica.com/stories/202611190280.html)** — Angola Press Agency via allAfrica, 19 November 2026
 
 Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent. Telecoms minister Mário Oliveira told National Assembly committees on 18 November 2026 that the cut reflects progress. He cited more than 3,000 km of fibre installed and nearly 1,000 km rehabilitated. The last-mile phase is under way.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Projecto Conecta</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
+
+100 new sites on 46 active; about 795,760 beneficiaries; TV White Space expansion and C-to-Ku-band migration.
 
 </div>
 
@@ -290,6 +304,20 @@ Angola's national director of mineral resources said the software and data centr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Online outpatient appointment requests at Luanda public hospitals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consultas online chegam a dois hospitais públicos de Luanda: veja como fazer a marcação](https://beedigital.co.ao/consultas-online-chegam-a-dois-hospitais-publicos-de-luanda-veja-como-fazer-a-marcacao/)** — Bee Digital Angola, 8 December 2026
+
+Cajueiros web-form requests live; Luanda General staff in training; bookings need hospital confirmation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Single window for remote public services (Decreto Presidencial n.º 196/22)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -381,6 +409,20 @@ Angola's 2027 budget proposal would raise its Angola Online free internet points
 **[Angola seeks stronger technology, investment ties with Qatar: Minister](https://thepeninsulaqatar.com/article/10/11/2026/angola-seeks-stronger-technology-investment-ties-with-qatar-minister)** — The Peninsula Qatar, 10 November 2026
 
 Angola's minister Mário Oliveira invited Qatari investors into Angola's technology sector in November 2026. He spoke in an interview at the ITU Plenipotentiary Conference in Doha, The Peninsula reported. He said the Conecta Angola programme involves 71 small internet service providers, and ANGOSAT-2 serves Mozambique, Namibia, Zambia and South Africa. He added that the SADC Shared Satellite Programme, led by Angola, has secured eight ITU orbital positions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Conecta Angola satellite connectivity points</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
