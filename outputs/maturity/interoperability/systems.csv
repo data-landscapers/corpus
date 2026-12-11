@@ -71,6 +71,7 @@ COD,Fichier général de la population,Fichier général de la population,other,
 COD,Biometric civil service registry (ENCORE),ENCORE,other,,Ministry of Civil Service and COREF,national,2025-07-21-dr-congo-public-service-waste-biometric-id-registry-biometricupdate
 COD,DRCPass,DRCPass,other,,,,2025-07-21-dr-congo-public-service-waste-biometric-id-registry-biometricupdate
 COD,Enterprise architecture and interoperability framework for government services (to be designed),Democratic Republic of Congo,other,,"Ministry of Post, Telecommunications and Digital Affairs",,2026-10-28-democratic-republic-of-congo-seeks-consultancy-for-500-million-digital-prog
+COD,Cadre national de partage des données sanitaires,COD,other,,,,2026-12-08-cod-fao-une-sante-partage-donnees-sanitaires
 COG,Architecture Numérique Nationale,Architecture Numérique Nationale (DPI),framework,,"Ministry of Posts, Telecommunications and Digital Economy",public and private information systems,2026-09-02-mpten-architecture-numerique-nationale-digital-public-infrastructure-dpi
 COG,plateforme d'échange de données entre les administrations,inter-administration data exchange platform,other,,"Ministry of Posts, Telecommunications and Digital Economy",national administrations,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,Fouta,Fouta (switch monétique national),other,,"Ministère des Finances, du Budget et du Portefeuille public","national (taxpayers, Treasury, tax and customs administrations)",2026-08-03-leconomie-congo-paiement-impots-taxes-en-ligne
@@ -277,6 +278,7 @@ MOZ,Interoperability Framework for Electronic Government Systems (Decree 67/2017
 MOZ,Quadro de Interoperabilidade do Governo Electronico (Decreto 67/2017),Mozambique,framework,,INTIC,,2025-10-14-moz-interoperabilidade-dos-sistemas-do-governo-electronico-e-fundamental-p
 MOZ,X-Road,X-Road,other,X-Road,,,2026-11-26-moz-governo-quer-abandonar-sistemas-digitais-isolados-e-apostar-em-infra-estrut
 MOZ,Quadro de Interoperabilidade de Governo Electrónico,Mozambique,framework,,Council of Ministers,,2026-12-02-moz-intic-interoperability-framework-regulation-approved
+MOZ,Plataforma do Cadastro Único de Produtores Agrários (CUPA),CUPA,other,,"Ministério da Agricultura, Ambiente e Pescas",,2026-12-08-moz-cupa-farmer-registry-test
 MRT,National government cloud (السحابة الحكومية الوطنية),السحابة الحكومية الوطنية,other,,Ministry of Digital Transformation,national,2026-09-28-mrt-elilam-digital-infrastructure-standards-training
 MRT,National design system (النظام الوطني للتصميم),النظام الوطني للتصميم,other,,Ministry of Digital Transformation,"ministry, to be extended to other sectors",2026-09-28-mrt-elilam-digital-infrastructure-standards-training
 MRT,Digital-Y,Digital-Y,other,,"MTNIMA with GIZ (Germany), EUR 4m, launched January 2025",national,2026-03-27-public-digital-services-standards-framework-techafricanews
@@ -331,6 +333,7 @@ NGA,Draft technical standards for DPI (NITDA),Technical Standards for Deployment
 NGA,Nigerian Digital Public Infrastructure Centre (Ng-DPIC),Ng-DPIC,other,,NITDA,,2025-04-15-nitda-draft-dpi-technical-standards
 NGA,Nigeria e-Government Interoperability Framework (Ne-GIF),Nigeria,framework,,National Information Technology Development Agency (NITDA),,2019-08-01-nga-nitda-ne-gif-interoperability-framework
 NGA,Nigeria e-Government Interoperability Framework (Ne-GIF),Nigeria,framework,,National Information Technology Development Agency (NITDA),,2019-03-01-nga-nitda-nigerian-government-enterprise-architecture-v1
+NGA,Nigeria Data Exchange (NGDX),NGDX,other,NGDX,,,2026-12-10-nga-nitda-ngea-negif-validation-workshop
 RWA,Rwanda Government-wide Enterprise Architecture Framework (RGEA),"Government of Rwanda Enterprise Architecture Framework, Version 2.1",other,TOGAF customised,Rwanda Information Society Authority (RISA),,2026-08-06-risa-government-of-rwanda-enterprise-architecture-framework-v2-1
 RWA,National Population Registry (NPR),National Population Registry,other,,NIDA,"Seven integration points with agencies including MINALOC, LODA, City of Kigali, RLMUA, RURA, RDB, MIFOTRA","2019-10-01 E-Government Systems Interoperability Challenges - Public Sector in Rwanda (Mugumya, MSc thesis)"
 RWA,National Data Sharing Policy,National Data Sharing Policy,framework,,Ministry of ICT and Innovation (policy ownership),public institutions,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -374,6 +377,8 @@ SEN,National Interoperability Framework for Health Information Systems (CISIS),S
 SEN,Connect-AMO,Plateforme d'interopérabilité de l'Assurance maladie obligatoire,other,,ICAMO,,2026-12-07-sen-connect-amo-interoperability-platform
 SEN,cadre national d'interopérabilité des systèmes d'information de santé,Sénégal,other,,Ministère de la Santé et de l'Hygiène publique,,2026-12-06-sen-cisis-health-interoperability-framework
 SEN,architecture d'entreprise gouvernementale (AEG),AEG,framework,,État du Sénégal,,2025-03-05-sen-jo-7812-decret-2025-383-gouvnum
+SEN,Cadre national d'interopérabilité des systèmes d'information de santé (CISIS),Sénégal,other,"Health sector interoperability framework, first report presented",Ministère de la Santé,,2026-12-08-sen-connect-amo-l-icamo-num-rise-les-changes-de-l-amo
+SEN,Connect-AMO,Sénégal,other,Health insurance data exchange platform,ICAMO,,2026-12-08-sen-connect-amo-l-icamo-num-rise-les-changes-de-l-amo
 SLE,Government Service Bus (GSB) prototype,Government Service Bus,other,"open-source, e.g. X-Road",Ministry of Finance (hosted in MoF Data Center),"central government PFM systems (IFMIS, ITAS, ASYCUDA, MPTS, PFM Smart, e-GP, AMIS, LoMEMIS, CRVS)",2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,PFM interoperability framework / Interoperability Roadmap for Public Financial Management Systems,PFM interoperability framework,other,,MoF PFM interoperability working group,PFM systems only,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,Government Enterprise Architecture Framework,Government Enterprise Architecture Framework,framework,,"Ministry of Communication, Technology and Innovation (MoCTI)",MDAs,2025-10-31-sierra-leone-mocti-enterprise-architecture-training
