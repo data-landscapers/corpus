@@ -9,3 +9,4 @@ UGA,148,authorities,share:1%,withdrawn,"sub-county administrations are sub-offic
 UGA,76,authorities,equipped:36.3%,withdrawn,"districts reached by the backbone, not offices connected (L3)"
 UGA,84,authorities,equipped:50%,withdrawn,"network coverage of the country, not offices connected (L3)"
 MOZ,65,authorities,count:32,withdrawn,"districts in which GovNet Plus connected 88 institutions, not local government offices connected (L3)"
+DZA,032,governance,plan:current,removed,"Stage 4c: the strategy naming the network is given no period, and the 2025-2026 sector plan is not said to hold it, so it is not a current plan"
