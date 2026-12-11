@@ -1,16 +1,20 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: infra.capacity
-places: BDI; GHA; KEN; ZAF
-record: 4433d2c211e5
+places: BDI; TCD; CIV; GHA; KEN; ZAF
+record: 889e973b53c5
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -30,6 +34,38 @@ record: 4433d2c211e5
 **[Burundi : Le nouveau Système Intégré de Gestion des Finances publiques installé](https://www.digitalbusiness.africa/burundi-le-nouveau-systeme-integre-de-gestion-des-finances-publiques-installe/)** — Digital Business Africa, 18 November 2026
 
 Burundi's finance ministry validated the installation of a new integrated public financial management system on 17 November 2026. It replaces SIGEFI. The SNDI MediaBox consortium is delivering it over 18 months, aligned with the World Bank-financed PAFEN project.
+
+</div>
+
+</div>
+
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competitive recruitment of 95 technology specialists for the administration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : recrutement de 95 spécialistes en technologies pour moderniser son administration](https://www.alwihdainfo.com/tchad-recrutement-de-95-specialistes-en-technologies-pour-moderniser-son-administration/)** — Alwihda Info, 10 December 2026
+
+Chad's finance law authorises the recruitment of 95 technology specialists by competitive examination by 2027. The posts go to the water, telecommunications, finance and mines ministries and the government secretariat. Exam dates have not been announced.
+
+</div>
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supercomputer at the national computing centre (CNCCI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle : sous-exploité depuis 2018, le supercalculateur ivoirien à 7 milliards de FCFA est-il déjà dépassé ?](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)** — Connection Ivoirienne, 27 November 2026
+
+Côte d'Ivoire's supercomputer, installed in 2018 at a cost of about 7 billion CFA francs, still has the 322.56 teraflops announced then. Its director put utilisation at 18 per cent in December 2022. Connectionivoirienne asks what the investment has produced for researchers and companies.
 
 </div>
 

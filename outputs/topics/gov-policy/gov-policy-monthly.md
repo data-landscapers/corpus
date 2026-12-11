@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: gov.policy
-places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; LSO; LBR; MDG; MWI; MRT; MAR; MOZ; NAM; NER; NGA; SEN; SYC; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: c1a90f75e7bc
+places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; MDG; MWI; MRT; MAR; MOZ; NAM; NER; NGA; SEN; SYC; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 34e88c89a1de
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: c1a90f75e7bc
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -341,6 +343,20 @@ DR Congo's digital economy minister opened a review of seven draft cybersecurity
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Consultant en Infrastructures Numériques,données, IA et analyse territoriale](https://www.ungm.org/Public/Notice/325136)** — United Nations Global Marketplace (UNDP DRC), 8 December 2026
+
+UNDP is recruiting a Congolese consultant on digital infrastructure, data and AI for the Democratic Republic of the Congo. The 30-day assignment supports a national diagnostic and the drafting of a National Digital Plan for 2026-2030.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -479,6 +495,20 @@ Ghana's proposed Dig Once Policy is before Cabinet, minister Samuel Nartey Georg
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National EdTech Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From Foundations to Transformation: Building Resilient Digital Learning Systems in Ghana](https://www.worldbank.org/en/news/feature/2026/12/10/building-resilient-digital-learning-systems-in-ghana-mastercard-fdn)** — World Bank, 10 December 2026
+
+The World Bank says Ghana's National EdTech Strategy has still to be costed and validated. A unit to coordinate the agencies involved is being set up.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -498,6 +528,30 @@ Guinea's communication, digital economy and innovation ministry validated its na
 **[Souveraineté numérique : la Guinée pose les bases de sa gouvernance des données](https://www.africaguinee.com/souverainete-numerique-la-guinee-pose-les-bases-de-sa-gouvernance-des-donnees/)** — Africa Guinée, 1 December 2026
 
 Guinea's Ministry of Communication, Telecommunications and Digital Economy held a technical validation workshop in Conakry on 30 November 2026 on the draft national data governance strategy. The strategy looks to 2030 and rests on seven pillars. These include legal framework, data protection, cybersecurity, interoperability and open data. Participants came from government, the private sector, civil society and universities.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gouvernance numérique et obligation de résultats : Fana Soumah fixe les priorités de son département](https://wondima.com/gouvernance-numerique-et-obligation-de-resultats-fana-soumah-fixe-les-priorites-de-son-departement/)** — Wondima, 9 December 2026
+
+Guinea's national data governance strategy was formally handed to the digital economy minister, Fana Soumah, on 7 December 2026. It had been validated at a workshop in Conakry the previous week.
+
+</div>
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Access to Information Policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya to fast-track access to public information- PS Isaboke](https://www.kenyanews.go.ke/kenya-to-fast-track-access-to-public-information-ps-isaboke/)** — Kenya News Agency, 9 December 2026
+
+Kenya has launched an Access to Information Policy, the Kenya News Agency reported on 9 December 2026. Broadcasting Principal Secretary Stephen Isaboke proposed shortening the law's 21-day response period and answering requests on life and health within 48 hours.
 
 </div>
 
@@ -854,6 +908,20 @@ KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the comm
 **[RESTIC warns of delays in Senegal’s data strategy](https://www.socialnetlink.org/2026/11/27/restic-senegal-national-data-strategy-delays/)** — Socialnetlink, 27 November 2026
 
 Senegal's ICT business grouping RESTIC called in November 2026 for an urgent review of the National Data Strategy 2023-2028. It says the data-governance authority, the data-sharing platform, data-centre upgrades and data repatriation are behind schedule. It also says no framework law on sovereign data or data-centre regulation exists. It names no missed milestone.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal advances National Interoperability Platform to strengthen digital public services](https://techreviewafrica.com/news/8745/senegal-advances-national-interoperability-platform-to-strengthen-digital-public-services)** — Tech Review Africa, 10 December 2026
+
+Senegal's coordination committee for the National Interoperability Platform met to consolidate the first phase and prepare the second. Phase one starts services in social protection and public finances. Phase two is to add business registration and tax and social wage declarations.
 
 </div>
 

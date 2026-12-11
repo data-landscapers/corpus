@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: infra.store
 places: DZA; AGO; BWA; BFA; CMR; EGY; SWZ; ETH; GHA; KEN; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: fa75c5c9b444
+record: 8cd179eadc44
 ---
 
 # News, Nov – Dec 2026
@@ -342,6 +342,7 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 
 </div>
 
+
 </div>
 
 ## Mauritius
@@ -379,6 +380,14 @@ Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 Decemb
 **[Nexus Core Systems annonce le début des travaux de sa plateforme d'IA](https://telquel.ma/instant-t/2026/11/25/nexus-core-systems-annonce-le-debut-des-travaux-de-sa-plateforme-dia_2019760/)** — Telquel, 25 November 2026
 
 Construction began on an AI computing campus at Nouaceur on 25 November 2026. The first 20 MW are due in the third quarter of 2027, and 180 MW by 2028. The investment is 12 billion dirhams. In April the first phase was planned at 36 MW.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nexus Core Systems and Aleria Announce Strategic AI Partnership and Minimum 80 MW Offtake Plan in Morocco](https://presswire.com/release/nexus-core-systems-and-aleria-announce-strategic-ai-partnership-and-minimum-80-mw-offtake-plan-in-morocco/)** — Nexus Core Systems (PRESSWIRE), 9 December 2026
+
+Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facility in Nouaceur, near Casablanca. The companies announced the deal on 9 December 2026. The campus is planned at 160 MW, with grid connection agreements signed for 90 MW.
 
 </div>
 
@@ -447,6 +456,20 @@ Nigeria and Togo signed an agreement in Lagos on 26 November 2026 to develop int
 **[INFRAGORA picks Lagos Free Zone as site for $1bn data center](https://businessday.ng/news/article/infragora-picks-lagos-free-zone-as-site-for-1bn-data-center/)** — BusinessDay NG, 29 November 2026
 
 INFRAGORA Global Capital named Lagos Free Zone as the first site for its AFRIDATA Nigeria data centre, under non-binding heads of terms reported on 29 November 2026. It puts the full build, with a second campus in Asaba, at USD 650 million to 1 billion and up to 100 MW. First capacity is targeted for 2028. Equity amounts and financing sources were not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Share of IT workload hosted on public cloud outside Nigeria</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN to banks, Fintechs: Data localisation's Jan. 1 deadline sacrosanct](https://dailytrust.com/cbn-to-banks-fintechs-data-localisations-jan-1-deadline-sacrosanct/)** — Daily Trust, 9 December 2026
+
+The Central Bank of Nigeria said in December 2026 that its 1 January 2027 data localisation deadline will not be extended, and warned of sanctions. It said over 85 per cent of the country's IT workload is hosted on public cloud abroad. Microsoft had cautioned against blanket localisation rules.
 
 </div>
 
@@ -587,6 +610,20 @@ Berkshire Partners announced on 3 December 2026 that it has completed the sale o
 **[Huge Joburg data centre plan sparks opposition as residents fear infrastructure strain](https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/)** — Daily Maverick, 6 December 2026
 
 Six schools, residents, a church and the group Foxglove objected on 14 October 2026 to an application for a 42,723m² data centre at Chartwell, north of Johannesburg. It forms part of a 57,523m² campus needing a 120 MVA electricity allocation. The city said on 6 December that the application will go to its Municipal Planning Tribunal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">JNB11 data centre ownership, Waterfall City</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Octotel backer AIIM buys hyperscale data centre in Johannesburg](https://techcentral.co.za/octotel-aiim-hyperscale-data-centre/289415/)** — TechCentral, 10 December 2026
+
+A fund managed by AIIM has bought JNB11, a 16MW data centre in Johannesburg, from Vantage Data Centers, in a deal closed on 30 November 2026. The price was not disclosed, and one unnamed hyperscaler leases the whole facility.
 
 </div>
 

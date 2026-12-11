@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: dpi.mis
 places: DZA; BEN; BWA; CMR; TCD; COM; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MRT; MAR; MOZ; NGA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 4dfb727bb2c8
+record: 9ccf5a7fa23f
 ---
 
 # News, Nov – Dec 2026
@@ -288,6 +288,20 @@ The DR Congo Ministry of Health announced on 8 November 2026 that the Etoile Ble
 **[Santé : la CNSS engage 1,5 million $ pour digitaliser la gestion de ses centres](https://bankable.africa/en/actualites/2111-4050-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-centres)** — Bankable, 21 November 2026
 
 The Democratic Republic of the Congo's social security fund, the CNSS, provisionally selected Nazounki Global Medical Network. The contract is worth USD 1.499 million to supply management software for its health centres. The public procurement regulator published the minutes on 20 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated water, energy and ecosystems database (WEEN project)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC – Climat : la GIZ et le MEDD-NEC lancent la mise en place d’une base de données pour mieux gérer l’eau, l’énergie et les écosystèmes](https://medd.gouv.cd/rdc-climat-la-giz-et-le-medd-nec-lancent-la-mise-en-place-dune-base-de-donnees-pour-mieux-gerer-leau-lenergie-et-les-ecosystemes/)** — Ministère de l’Environnement (MEDD-NEC), 9 December 2026
+
+Germany's GIZ and Congolese ministries held a workshop on 8 December 2026 on the method for building a shared database on water, energy and ecosystems. Maniema is to be the pilot province.
 
 </div>
 
@@ -652,6 +666,14 @@ Kenya's High Court has suspended enforcement of notices tied to a state digital 
 **[MOH, Sand Technologies Assess Digital Health Progress Ahead of December EMR Deployment](http://moh.gov.lr/news/2026/moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment/)** — Ministry of Health, Republic of Liberia, 17 November 2026
 
 Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 November 2026. It reviewed facility readiness for electronic medical records, planned for December 2026, and expansion of the National Health Intelligence Center. The ministry said Liberia must keep ownership of its digital health infrastructure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNFPA Donates ICT Equipment, Starlink Internet to MOH](https://www.womenvoicesnewspaper.org/unfpa-donates-ict-equipment-starlink-internet-to-moh/)** — Women Voices Newspaper, 10 December 2026
+
+UNFPA gave Liberia's health ministry computer equipment and a Starlink kit on 8 December 2026. They will support electronic medical records at Careysburg Health Center, with a local server and DHIS2 reporting.
 
 </div>
 
@@ -1141,6 +1163,21 @@ South Sudan's finance ministry said on 1 December 2026 that its financial manage
 **[ديوان الضرائب يعلن انتهاء التعامل بالفاتورة الورقية وبداية التعامل بالفاتورة الإلكترونية](https://www.suna.sd/posts/dyoan-aldrayb-yaaln-anthaaa-altaaaml-balfator-alorky-obday-altaaaml-balfator-alalktrony)** — Sudan News Agency (SUNA), 15 November 2026
 
 Sudan's Taxation Chamber ended paper invoices on 15 November 2026, after a three-month grace period, and made the electronic invoice mandatory in private-sector dealings with government at federal and state level. Registration runs through the Baladna platform. An offline mode covers areas without network coverage.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic epidemic-surveillance reporting</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[صحة القضارف تتجه للتحول الإلكتروني في نظام التبليغ الوبائي بمراكز الترصد بالولاية](https://www.suna.sd/posts/sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham-altblygh-alobayy-bmrakz-altrsd-balolay)** — Sudan News Agency (SUNA), 10 December 2026
+
+Sudan's Gedaref State has begun moving epidemic reporting from paper to an electronic system. Staff from 132 reporting centres are receiving WHO-supported training, along with computers and tablets.
 
 </div>
 

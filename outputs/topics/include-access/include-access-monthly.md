@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: include.access
-places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 4602e82803d9
+places: AGO; BEN; BFA; CPV; TCD; CIV; DJI; EGY; ETH; GAB; GHA; KEN; LBY; MWI; MLI; MRT; MOZ; NGA; RWA; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 02da72de0f44
 ---
 
 # News, Nov – Dec 2026
@@ -23,6 +23,8 @@ record: 4602e82803d9
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -206,6 +208,22 @@ The national universal service agency ANSUT launched Côte d'Ivoire's subsidised
 **[Le chef de l’Etat préside les travaux de la 17e séance du Conseil des ministres](https://www.adi.dj/article/139179)** — Agence Djiboutienne d’Information, 8 December 2026
 
 Djibouti's cabinet heard that the second African Official Gazettes Forum will meet there on 16 and 17 December 2026. Its themes include digitisation, artificial intelligence and the security of official publications. The disability agency also plans biometric enrolment of persons with disabilities in 2027.
+
+</div>
+
+</div>
+
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Madrasetak Fi Masr online lessons platform for Egyptians abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Foreign Ministry: Launch of "Madrasetak Fi Masr" Platform for Egyptians Abroad](https://www.cairo.gov.eg/en/news/2026/december/8/516b1dab51c74d15b11cca74d7eb6538)** — Cairo Governorate Portal, 8 December 2026
+
+Egypt's foreign and education ministries have launched an online lessons platform for Egyptian pupils living abroad. It covers the national curriculum from Grade 4 to Grade 11.
 
 </div>
 
@@ -510,6 +528,20 @@ Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Sto
 **[New digital platform targets better livelihoods for Rwanda’s small cross-border traders](https://www.newtimes.co.rw/article/41052/news/featured/new-digital-platform-targets-better-livelihoods-for-rwandas-small-cross-border-traders)** — The New Times, 8 December 2026
 
 The International Organization for Migration launched Umupaka Trade in Kigali on 3 December 2026 for small cross-border traders in Rwanda. It offers market prices, exchange rates, weather and border procedures. It is available by USSD code and WhatsApp, and reaches basic phones without internet access.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Rwanda and Samsung 250 smartphone access memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Rwanda Partners With Samsung 250 to Boost 4G Adoption](https://techafricanews.com/2026/12/10/airtel-rwanda-partners-with-samsung-250-to-boost-4g-adoption/)** — Tech Africa News, 10 December 2026
+
+Airtel Rwanda has signed an agreement with Samsung 250, an authorised distributor, to widen access to smartphones and increase 4G use. No prices, volumes or financing terms were given.
 
 </div>
 

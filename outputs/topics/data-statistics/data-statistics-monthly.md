@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: data.statistics
-places: DZA; AGO; BWA; BFA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TUN; UGA; ZMB; ZWE
-record: 89286581bd31
+places: DZA; AGO; BWA; BFA; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GIN; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 52309baf7f35
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 89286581bd31
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
@@ -61,6 +63,8 @@ record: 89286581bd31
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -323,6 +327,22 @@ International expert Alain Brilleau held a second mission at Gabon's statistics 
 
 </div>
 
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour market information system (SIMT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marché de l’emploi : la Guinée veut bâtir un système d’information intégré pour mieux anticiper les besoins du marché](https://www.africaguinee.com/marche-de-lemploi-la-guinee-veut-batir-un-systeme-dinformation-integre-pour-mieux-anticiper-les-besoins-du-marche/)** — Africaguinee.com, 9 December 2026
+
+Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnostic study for an integrated labour market information system. The national labour market office cited scattered data, weak coordination and irregular collection as current problems.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -412,6 +432,20 @@ FAO reported on 3 November 2026 that Mali published results of its 2023–24 agr
 **[Atelier de présentation des résultats de l’Enquête par grappes à indicateurs multiples (MICS) 2026](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209034-Atelier-de-pr%C3%A9sentation-des-r%C3%A9sultats-de-l%E2%80%99Enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-mul)** — Agence Mauritanienne d'Information (AMI), 9 December 2026
 
 Mauritania's statistics agency released results of its seventh Multiple Indicator Cluster Survey on 9 December 2026. The 2026 fieldwork covered about 13,702 households, with World Bank finance and UNICEF technical support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SUSTAIN national platform for monitoring the growth strategy and the SDGs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لعيون: الأمين العام لوزارة التحول الرقمي وعصرنة الإدارة يفتتح ورشة تكوينية حول الأدوات المبتكرة والذكية لجمع البيانات](https://mtnima.gov.mr/%d9%84%d8%b9%d9%8a%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82/)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration, 10 December 2026
+
+Mauritania's digital transformation ministry and UNDP opened a regional training on digital data collection in Aioun on 10 December 2026. It supports monitoring of the national growth strategy and the Sustainable Development Goals. A national platform for that monitoring is planned.
 
 </div>
 
@@ -636,6 +670,22 @@ The opposition All Peoples Congress census technical committee released a monito
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zanzibar statistics office partnership with the Zanzibar Research Centre (ZRCP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zanzibar launches five-year plan to use data to tackle development challenges](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-launches-five-year-plan-to-use-data-to-tackle-development-challenges-11245820)** — The Citizen, 10 December 2026
+
+Zanzibar's statistics office renewed a five-year partnership with ZRCP on 10 December 2026 to apply official statistics to policy. The digital economy and e-commerce are among five priority areas.
 
 </div>
 

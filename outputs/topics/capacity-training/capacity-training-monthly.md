@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; ZMB; ZWE
-record: 38ef1e52226b
+places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; ZMB; ZWE
+record: bbd350f0c2bb
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 38ef1e52226b
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -147,6 +149,20 @@ Benin was named the first pilot country of a UNESCO-backed AI initiative at a Ch
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency framework for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
+
+</div>
+
+</div>
+
 ## Burkina Faso
 
 <div class="monthly-story" markdown="1">
@@ -158,6 +174,22 @@ Benin was named the first pilot country of a UNESCO-backed AI initiative at a Ch
 **[Burkina/Économie : La DGI renforce les capacités de ses agents pour accélérer sa digitalisation](https://lefaso.net/spip.php?article150547)** — leFaso.net, 5 November 2026
 
 Burkina Faso's tax directorate began training more than 400 agents on 4 November 2026 in three digital systems: e-filing, certified e-invoicing and the online cadastre. Sessions are held in four cities. The DISMEFIP project, co-funded by Swiss cooperation and the government, pays for it.
+
+</div>
+
+</div>
+
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency framework for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
 
 </div>
 
@@ -255,6 +287,48 @@ Côte d'Ivoire's Court of Accounts began a five-day course in Yamoussoukro on 7 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency frameworks for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KOICA youth culture, sports and digital capacity project at the CSCTICAO centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[코트디부아르 한코협력센터 청년 문화스포츠디지털 역량강화사업 예비조사 전문가 모집 재공고 안내](https://www.koica.go.kr/bbs/koica_kr/292/391803/artclView.do)** — Korea International Cooperation Agency (KOICA), 9 December 2026
+
+Korea's aid agency KOICA is recruiting an expert to study a proposed youth project in Abidjan. The 2028-2031 project covers culture, sport and digital skills, including IT and AI training. Its provisional budget is US$7.2 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DigiGreen & Agri project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Agriculture et numérique : le projet DigiGreen & Agri mise sur la formation des jeunes pour transformer le secteur agricole](https://www.aip.ci/cote-divoire-aip-agriculture-et-numerique-le-projet-digigreen-agri-mise-sur-la-formation-des-jeunes-pour-transformer-le-secteur-agricole/)** — AIP, 10 December 2026
+
+Côte d'Ivoire's DigiGreen & Agri project closed on 9 December 2026 after training about 2,900 people in digital and farming skills. It placed 772 in work against a target of 800 and supported 115 start-ups.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -340,6 +414,20 @@ Egypt's Ministry of Youth and Sports signed an agreement with Etisalat Misr and 
 **[وزارة الاتصالات وصندوق مكتبات مصر العامة يوقعان مذكرة تفاهم لتعزيز التنمية الرقمية](https://www.youm7.com/story/2026/12/9/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%85%D9%83%D8%AA%D8%A8%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2/7648641)** — Youm7, 9 December 2026
 
 Egypt's ICT ministry and the Egypt Public Libraries Fund signed a three-year renewable agreement on 2 December 2026. Library branches will host digital skills, e-learning and digital citizenship programmes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications ministry and Elsewedy Technical Academy digital development memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الاتصالات وأكاديمية السويدي الفنية توقعان مذكرة تفاهم لتعزيز التنمية المجتمعية الرقمية](https://mcit.gov.eg/ar/Media_Center/Latest_News/News/121711)** — Ministry of Communications and Information Technology (Egypt), 9 December 2026
+
+Egypt's ICT ministry has signed a memorandum with the Elsewedy Technical Academy on digital training. It targets about 5,000 e-learners, 4,000 young people in digital skills and 1,000 persons with disabilities.
 
 </div>
 
@@ -474,6 +562,20 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 **[Ghana Urges Girls-In-ICT Beneficiaries to Build and Commercialise Digital Solutions](https://techafricanews.com/2026/12/08/ghana-urges-girls-in-ict-beneficiaries-to-build-and-commercialise-digital-solutions/)** — Tech Africa News, 8 December 2026
 
 Ghana's communications minister closed the 2026 Girls-in-ICT programme in the Oti Region on 7 December and urged participants to build and sell digital products. Of 1,000 girls who took part, the 100 best performers received laptops. A further 100 teachers were trained.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Experience AI schools programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Experience AI to equip Ghanaian teachers, learners with digital skills](https://gna.org.gh/2026/12/experience-ai-to-equip-ghanaian-teachers-learners-with-digital-skills/)** — Ghana News Agency, 10 December 2026
+
+Experience AI, a schools programme from the Raspberry Pi Foundation and Google DeepMind, has been launched in Ghana. STEMAIDE Africa will deliver it with the Ghana Education Service to train teachers and pupils.
 
 </div>
 
@@ -1277,6 +1379,20 @@ Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tech Knowledge Hub IT professional training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
+
+The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals through Tech Knowledge Hub Tanzania. It runs from 2026 to 2027. The hub aims to graduate 75 professionals a year without needing further grants.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1342,6 +1458,20 @@ Mulungushi University and Communication University of Zhejiang launched an AI Co
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Markets for Digital Economy programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[VEEP launches Smart-Market programme](https://www.lusakatimes.com/2026/12/10/veep-launches-smart-market-programme/)** — Lusaka Times, 10 December 2026
+
+Zambia's Vice-President launched a five-year programme to train 100,000 informal traders in digital payments, record-keeping and e-government services. Smart Zambia Institute runs it with NetOne Foundation.
 
 </div>
 

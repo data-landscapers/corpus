@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: dpi.exchange
 places: DZA; BDI; CMR; TCD; CIV; DJI; COD; EGY; ETH; GAB; GHA; LSO; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TGO; TUN; ZMB; ZWE
-record: c55470a76f1a
+record: e6c26b0a485a
 ---
 
 # News, Nov – Dec 2026
@@ -287,6 +287,20 @@ The DRC's electronic-certification authority ANCE signed an agreement in Kinshas
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National One Health health-data sharing framework and operating procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Renforcement de la surveillance multisectorielle des maladies : la FAO organise un atelier sur l’élaboration d’un référentiel pour le partage des données sanitaires et des procédures opérationnelles](https://www.lareferenceplus.cd/renforcement-de-la-surveillance-multisectorielle-des-maladies-la-fao-organise-un-atelier-sur-lelaboration-dun-referentiel-pour-le-partage-des-donnees-sanitaires-et-des-procedures-o/)** — La Référence Plus, 8 December 2026
+
+FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026 to draft a national framework for sharing health data in the Democratic Republic of the Congo. It will also draft operating procedures for work across sectors under the One Health approach.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -358,6 +372,20 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 **[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
 
 The heads of Djibouti's port community system operator DPCS and the Ethio-Djibouti Railway met in Djibouti and discussed a system-to-system connection between the two. It would cover real-time train tracking, electronic manifests and digital exchange of freight documents. The agency ADI reported the meeting on 4 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OpenTena health information exchange (Medrafa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopian Healthtech Startup Medrafa Digitises 200+ Pharmacies, Records 678,533 Medicines Dispensed](https://techparley.com/ethiopian-healthtech-startup-medrafa-digitises-200-pharmacies-records-678533-medicines-dispensed/)** — Techparley Africa, 9 December 2026
+
+Ethiopian start-up Medrafa says more than 200 community pharmacies use its management software, which had recorded 678,533 medicines dispensed by the end of August 2026. It is also developing OpenTena, an open-source platform for exchanging health information.
 
 </div>
 
@@ -538,6 +566,21 @@ The Namibia Revenue Agency signed a customs data agreement with Russia in Moscow
 **[BIPA, NAMFISA sign MoU](https://observer24.com.na/bipa-namfisa-sign-mou/)** — Windhoek Observer, 18 November 2026
 
 Namibia's business registrar BIPA and the financial regulator NAMFISA signed an MoU on cooperation and information sharing, reported on 18 November 2026. It covers exchange of data, including beneficial ownership information, overseen by a Joint Working Committee. The two will explore real-time data exchange between their systems.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pension fund and revenue agency system interface</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GIPF and NamRA to develop secure digital interface for pension and tax data](https://technews.com.na/2026/12/09/gipf-and-namra-to-develop-secure-digital-interface-for-pension-and-tax-data/)** — TechNews Namibia, 9 December 2026
+
+Namibia's government pension fund and revenue agency agreed on 9 December 2026 to build a secure link between their systems. It will replace manual exchange of tax and pension records; no cost, timeline or data protection measures were disclosed.
 
 </div>
 

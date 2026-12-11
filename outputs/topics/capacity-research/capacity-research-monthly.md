@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: capacity.research
-places: BFA; CAF; ETH; KEN; MWI; MRT; NER; ZAF; UGA
-record: b0b4fa6ef854
+places: BFA; CAF; ETH; KEN; MWI; MRT; NER; RWA; ZAF; UGA
+record: fb9c79e99def
 ---
 
 # News, Nov – Dec 2026
@@ -23,6 +23,8 @@ record: b0b4fa6ef854
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#niger">Niger</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -136,6 +138,22 @@ The University of Nouakchott and the operator Moov Mauritel signed a framework p
 **[Innovation technologique : L’Université Abdou Moumouni lance la bibliothèque numérique Edu Niger](https://www.lesahel.org/innovation-technologique-luniversite-abdou-moumouni-lance-la-bibliotheque-numerique-edu-niger/)** — Le Sahel, 7 December 2026
 
 Niger's Université Abdou Moumouni launched Edu Niger on 5 December 2026, a national digital library built by its mathematics and computing department. It offers theses, dissertations and past baccalauréat papers for offline reading in the app, with an AI research assistant. Content in national languages is planned.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Space education and AI research memorandum with the University of Rwanda and STAR.VISION</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda Space Agency, University of Rwanda and STAR.VISION partner to advance space education and AI research](https://techreviewafrica.com/news/8761/rwanda-space-agency-university-of-rwanda-and-starvision-partner-to-advance-space-education-and-ai-research)** — Tech Review Africa, 10 December 2026
+
+The Rwanda Space Agency, the University of Rwanda and STAR.VISION Aerospace signed an agreement on space education and AI research. Students and researchers are to get Earth observation data, simulation tools and training.
 
 </div>
 

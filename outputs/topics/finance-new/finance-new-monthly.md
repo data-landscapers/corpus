@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: finance.new
-places: DZA; BEN; BFA; COG; CIV; DJI; COD; EGY; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; ZAF; SDN; TZA
-record: 9d12224403f9
+places: DZA; BEN; BFA; COG; CIV; DJI; COD; EGY; ETH; GMB; MWI; MLI; MRT; MAR; MOZ; RWA; SEN; SLE; ZAF; SDN; TZA
+record: d0046dd4b711
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 9d12224403f9
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -527,6 +529,22 @@ Startup Medias analysed on 4 December 2026 the financing still needed for Senega
 
 </div>
 
+## Sierra Leone
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SALONE Public Resource Management for Jobs and Growth programme (World Bank P514789)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SALONE Public Resource Management for Jobs and Growth PforR: Environmental and Social Commitment Plan](https://mof.gov.sl/wp-content/uploads/2026/12/SALONE-Public-Resource-Management-for-Job-and-Growth-Environmental-and-Social-Committment-Plan-ESCP-8Dec2026.pdf)** — Ministry of Finance, Sierra Leone, 8 December 2026
+
+Sierra Leone's finance ministry has published environmental and social commitments for a World Bank-financed programme on public resource management. The plan, dated 8 December 2026, covers the rollout of electronic government procurement. It requires data protection and cybersecurity safeguards, with attention to accessibility and outreach.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -566,6 +584,34 @@ The UK Foreign, Commonwealth and Development Office reports in its IATI file a c
 **[EU and EIB Back Vodafone with €433 Million to Expand Digital Connectivity Across Africa](https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa)** — European Investment Bank, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 The European Investment Bank announced on 1 December 2026 a EUR 433 million package for Vodafone. It is made up of a EUR 350 million EIB loan and an EUR 83 million European Commission grant. It funds mobile and fixed network expansion in Egypt, Ethiopia, Mozambique, South Africa and Tanzania. The expansion is for more than 65 million customers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UK International Science Partnerships Fund pledge for bilateral research</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK offers SA £27-million for research, nothing earmarked for AI](https://techcentral.co.za/uk-south-africa-research-funding-ai-pledge/289244/)** — TechCentral, 8 December 2026
+
+The United Kingdom and South Africa pledged up to £27 million for joint research in a statement of 4 December 2026. It set out no money, programme or timetable for cooperation on AI, TechCentral reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Maziv senior debt refinancing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maziv secures R20bn to refinance debt](https://www.itweb.co.za/article/maziv-secures-r20bn-to-refinance-debt/Gb3BwMWaGOWv2k6V)** — ITWeb South Africa, 10 December 2026
+
+Maziv, parent of Vumatel and Dark Fibre Africa, has secured R20 billion of committed funding to refinance its senior debt. A further R14 billion is uncommitted, and RMB and Standard Bank arranged the deal.
 
 </div>
 

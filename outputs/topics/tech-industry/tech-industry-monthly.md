@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: tech.industry
-places: BEN; BWA; CPV; EGY; GNQ; GMB; GIN; KEN; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB
-record: cb40ca77c7da
+places: BEN; BWA; CPV; EGY; GNQ; SWZ; GMB; GIN; KEN; MAR; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: f339053fca05
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: cb40ca77c7da
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -39,6 +41,8 @@ record: cb40ca77c7da
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Benin
@@ -52,6 +56,20 @@ record: cb40ca77c7da
 **[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Access suspension of foreign digital platforms for tax default</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : les plateformes numériques étrangères risquent une suspension pour manquement fiscal](https://beninwebtv.bj/benin-les-plateformes-numeriques-etrangeres-risquent-une-suspension-pour-manquement-fiscal/)** — Bénin Web TV, 9 December 2026
+
+Benin's 2027 finance law allows access to foreign digital platforms to be suspended over unsettled taxes. Platforms have 30 days from formal notice to comply. From 1 January 2027, operators are also liable for VAT on non-resident services.
 
 </div>
 
@@ -185,6 +203,22 @@ Equatorial Guinea's national airline, CEIBA Intercontinental, has moved reservat
 
 </div>
 
+## Eswatini
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT sector output growth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini economy grows 6.5% as ICT sector surges 55.6%](https://apanews.net/eswatini-economy-grows-6-5-as-ict-sector-surges-55-6/)** — APAnews, 8 December 2026
+
+Eswatini's ICT activity grew by 55.6% year on year in the second quarter of 2026, while the whole economy grew by 6.5%. The figures come from the economic planning ministry's quarterly bulletin.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -234,6 +268,14 @@ Sonatel has agreed with Monty Group to acquire 35% of Comium Gambia for an undis
 **[Sonatel-Comium Deal – Ministry Oversteps Boundaries in Useless Rebuke of the Media](https://gambiaj.com/i-t/telecoms/sonatel-comium-deal-ministry-oversteps-boundaries-in-useless-rebuke-of-the-media/)** — The Gambia Journal, 8 December 2026
 
 The Gambia's communications ministry said Sonatel's acquisition of a 35 per cent stake in Comium Gambia has not been approved and has no legal effect. The transfer remains under regulatory review. The Gambia Journal criticises the ministry for rebuking media that reported the companies' own announcement.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comium Gambia confirms completion of Sonatel Group’s 35% minority investment](https://thepoint.gm/africa/gambia/headlines/comium-gambia-confirms-completion-of-sonatel-groups-35-minority-investment)** — Comium Gambia (advertorial in The Point), 10 December 2026
+
+Comium Gambia said in a paid statement that Sonatel has completed its purchase of a 35 per cent stake. It argues that no prior regulatory approval was needed, in response to a communications ministry statement of 8 December 2026. Sonatel's bid for the whole company remains under review.
 
 </div>
 
@@ -441,6 +483,22 @@ Tunisia's telecom operators and internet providers earned 334.1 million dinars i
 **[Government Backs MSME Digitalisation Drive](https://www.lusakatimes.com/2026/11/25/government-backs-msme-digitalisation-drive/)** — Lusaka Times, 25 November 2026
 
 Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, spoke at the 2026 Infratel MSME Digital Open Day, reported on 25 November 2026. Infratel and the fintech Probase presented Startup ERP, a tiered business system. Its invoicing meets Zambia Revenue Authority requirements, with a one-month trial. The minister urged lenders to design finance for digitally run small firms.
+
+</div>
+
+</div>
+
+## Zimbabwe
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Largest operator's share of active mobile subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Econet Zimbabwe dominance draws political scrutiny](https://www.itweb.africa/article/econet-zimbabwe-dominance-draws-political-scrutiny/lwrKx73Y61Lqmg1o)** — ITWeb Africa, 10 December 2026
+
+The spokesperson of Zimbabwe's ruling ZANU PF has threatened intervention over Econet's dominance of mobile telecoms and criticised its EcoCash service. He set out no regulatory change or enforcement step. Econet reports a 73.75% share of active mobile subscriptions.
 
 </div>
 

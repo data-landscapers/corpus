@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: gov.legislate
-places: DZA; BEN; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: b25cc268c146
+places: DZA; BEN; BWA; CMR; CPV; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: 6afabb5e4120
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: b25cc268c146
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -105,9 +107,25 @@ Al Jazair Al Youm reported, citing sources, that Algerian authorities have draft
 
 <div class="bulletin-item" markdown="1">
 
+**[Décision DCC 26-053 du 12 novembre 2026](https://courconstitutionnelle.bj/files/decisions/DCC26-053_12_novembre_2026.pdf)** — Cour constitutionnelle du Bénin, 12 November 2026
+
+Benin's Constitutional Court ruled on 12 November 2026 that a challenge to Article 550 of the Digital Code was inadmissible. The petitioner said the article restricted online expression. The court held that it had already declared the whole law constitutional in March 2018.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Bénin : l’article 550 du Code du numérique contesté devant la Cour constitutionnelle](https://beninwebtv.bj/benin-article-550-code-numerique-conteste-cour-constitutionnelle/)** — Bénin Web TV, 13 November 2026
 
 A challenge to Article 550 of the digital code was on the Constitutional Court's roll on 12 November 2026. The article covers online harassment and false information about a person. The case was filed almost 23 months earlier; no ruling is reported.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique](https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/)** — Bénin Web TV, 10 December 2026
+
+Benin's Constitutional Court ruled inadmissible a challenge to Article 550 of the Digital Code, which the applicant said restricts free expression. The 12 November 2026 decision relies on the court's 2018 ruling that the whole code is constitutional. It did not re-examine the complaint.
 
 </div>
 
@@ -150,6 +168,22 @@ Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An a
 **[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
 
 Benin's National Assembly unanimously adopted the 2027 finance law on 8 December 2026, balanced at 4,757.029 billion CFA francs. It provides for a national social benefits platform and extends the GSM levy to all electronic communications. Approved local e-commerce orders up to 300,000 CFA francs are exempt from VAT and customs duty.
+
+</div>
+
+</div>
+
+## Botswana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile number portability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The BTC’s plan for domination](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news)** — Mmegi, 10 December 2026
+
+Botswana Telecommunications Corporation reported 857,258 mobile subscribers at September 2026, up 33%, while pre-tax profit fell 44%. Its chief executive said the absence of mobile number portability leaves the market uneven.
 
 </div>
 
@@ -902,6 +936,20 @@ Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Voice call termination fee cut (ARTEC decision of 30 November 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Madagascar’s Telecom Fee Reform Offers No Guarantee of Lower Call Prices](https://www.ecofinagency.com/news-digital/1012-61682-madagascar-s-telecom-fee-reform-offers-no-guarantee-of-lower-call-prices)** — Ecofin Agency, 10 December 2026
+
+Madagascar's telecoms regulator will cut the voice termination fee from 1.25 to 0.40 ariary a second on 1 January 2027. The fee falls to zero on 1 July. The reform does not guarantee that customers will pay less for calls.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -913,6 +961,20 @@ Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on 
 **[MACRA Develops New Regulatory Framework to Tackle Online Audiovisual Piracy](https://techafricanews.com/2026/11/18/malawi-develops-new-regulatory-framework-to-tackle-online-audiovisual-piracy/)** — Tech Africa News, 18 November 2026
 
 Malawi's regulator MACRA has begun work on a framework against online audiovisual piracy, based on blocking by IP address, URL and domain name. It follows a stakeholder meeting held with technical help from MultiChoice and CANAL+, and a task force has been set up to refine it. No draft has been published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI-driven growth could hit 4 percent](https://times.mw/ai-driven-growth-could-hit-4-percent/)** — The Times, 9 December 2026
+
+Malawi's information minister said the government is preparing an AI policy with UNDP support. A legal framework is to follow. At the same summit, TNM's chief executive said AI could raise economic growth by up to 4 per cent by 2030.
 
 </div>
 
@@ -958,6 +1020,20 @@ Mauritius's information technology ministry launched the AI4AI national learning
 **[PQs l Transport : Rs 150 millions pour moderniser les autobus, les taxis en ligne encadrés](https://lexpress.mu/s/transport-rs-150-millions-pour-moderniser-les-autobus-les-taxis-en-ligne-encadres-565623)** — L'Express (Maurice), 9 December 2026
 
 Mauritius's land transport minister told the National Assembly that a ministerial committee will soon recommend rules for taxi-booking platforms. The platforms would need a licence from the National Land Transport Authority. Fares, insurance, passenger safety, tax and drivers' conditions are under review.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Crime Agency Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
+
+Mauritius's ICT minister told the National Assembly that the National Crime Agency bills would create a Cybercrime Division within the agency. He said some 6,264 cyber incidents had been reported between 1 January and 7 December 2026.
 
 </div>
 
@@ -1173,6 +1249,14 @@ A bill before Nigeria's House of Representatives, sponsored by Lanre Okunlola, w
 **[Nigeria is rewriting its cyber laws, but can it secure its systems against hackers?](https://techcabal.com/2026/11/06/nigeria-is-rewriting-its-cyber-laws/)** — TechCabal, 6 November 2026
 
 TechCabal reported on 6 November 2026 that Nigeria is reviewing its cybersecurity laws. It is considering a national cybersecurity architecture with baseline standards. It says the Cybercrimes Act of 2015 was amended in February 2024 and the 2021 national strategy is due for review. A House committee chair gave January to June 2027 as the expected enactment window for the bills.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NASS to pass Digital Economy Bill in March, backs data infrastructure](https://guardian.ng/business-services/nass-to-pass-digital-economy-bill-in-march-backs-data-infrastructure/)** — The Guardian (Nigeria), 10 December 2026
+
+The chair of Nigeria's House committee on digital technology said the Digital Economy Bill will pass before the end of March 2027. He said overlaps between the information and digital economy ministries had been resolved.
 
 </div>
 
@@ -1609,6 +1693,20 @@ Draft SARS rules would require crypto providers to report each transaction by So
 **[Araxi will take Meta on to the bitter end](https://www.itweb.co.za/article/araxi-will-take-meta-on-to-the-bitter-end/DZQ58MV8WROvzXy2)** — ITWeb South Africa, 8 December 2026
 
 Araxi said the Competition Tribunal is set to hear the case against Meta in May 2027. The Competition Commission is prosecuting Meta for trying to remove the GovChat citizen-government service from the WhatsApp Business API. GovChat has ceased operations, and Araxi said it may also claim damages in the High Court.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Compliance Procedure Manual Regulations, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASA reviews the Compliance Procedure Manual Regulations](https://www.icasa.org.za/news/2026/icasa-reviews-the-compliance-procedure-manual-regulations)** — ICASA, 8 December 2026
+
+South Africa's communications regulator, ICASA, published draft compliance procedure regulations on 8 December 2026 to replace those of 2011. They cover licensee reporting in telecoms, broadcasting and post, with comments due within 30 working days of gazetting.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: gov.protect
-places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TUN; UGA
-record: 1c20c46ebdeb
+places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA
+record: dfb4a881526f
 ---
 
 # News, Nov – Dec 2026
@@ -65,6 +65,8 @@ record: 1c20c46ebdeb
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -659,6 +661,20 @@ Kenya's High Court nullified the health cooperation framework and the data shari
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Proposed digital intelligence unit for online monitoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How online monitoring, WhatsApp prosecution and sound cannons are raising fears over free speech](https://peopledaily.digital/news/how-online-monitoring-whatsapp-prosecution-and-sound-cannons-are-raising-fears-over-free-speech)** — People Daily (Kenya), 9 December 2026
+
+CIVICUS's 2026 report rates Kenya's civic space as repressed. It cites a journalist charged with cyberbullying over a WhatsApp message and a proposal for a unit to monitor online activity. It also documents sound cannons used during protests in June 2026.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -792,6 +808,20 @@ The Global Privacy Assembly adopted a resolution on privacy-enhancing technologi
 **[Camions d’hydrocarbures : la CNDP encadre les caméras embarquées](https://telquel.ma/instant-t/2026/12/08/camions-dhydrocarbures-la-cndp-encadre-les-cameras-embarquees_2021905/)** — TelQuel, 8 December 2026
 
 Morocco's data protection commission, CNDP, has set conditions for cameras in fuel trucks. They exclude sound and live viewing, and limit artificial intelligence to detecting fatigue. Operators need prior authorisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection deliberation on cameras in public-transport vehicles</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CNDP publie une délibération relative aux conditions et modalités d’utilisation des caméras embarquées dans les camions destinés au transport de marchandises sensibles et dangereuses](https://www.cndp.ma/la-cndp-publie-une-deliberation-relative-aux-conditions-et-modalites-dutilisation-des-cameras-embarquees-dans-les-camions-destines-au-transport-de-marchandises-sensibles-et-dangereuses/)** — CNDP, 8 December 2026
+
+Morocco's data protection commission, the CNDP, has published rules on cameras in lorries carrying sensitive or dangerous goods. The deliberation, dated 23 October 2026, covers how footage is recorded, kept and accessed. The commission is preparing another on cameras in public transport.
 
 </div>
 
@@ -1013,6 +1043,20 @@ Ousmane Thiongane, president of Senegal's data-protection commission (CDP), gave
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI systems authorised by the data protection commission</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SALTIS 2026 : Maram Kairé veut une plateforme IA géospatiale](https://www.socialnetlink.org/2026/12/09/saltis-2026-maram-kaire-plateforme-ia-geospatiale-supercalculateur/)** — Socialnetlink, 9 December 2026
+
+The head of Senegal's space studies agency proposed a national geospatial AI platform at a Dakar conference. It would pool satellite data, the state supercomputer and public cloud. The data protection commission told the conference it had authorised more than 20 AI systems this year.
+
+</div>
+
+</div>
+
 ## Sierra Leone
 
 <div class="monthly-story" markdown="1">
@@ -1088,6 +1132,14 @@ Parliament's justice committee recommended three candidates for the Information 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[National Assembly Recommends Advocate Lebogang Stroom to Chair Information Regulator](https://www.parliament.gov.za/press-releases/media-statement-national-assembly-recommends-advocate-lebogang-stroom-chair-information-regulator)** — Parliament of the Republic of South Africa, 8 December 2026
+
+South Africa's National Assembly recommended Lebogang Stroom to chair the Information Regulator on 8 December 2026, with two other members. The President makes the appointments. The previous chair, Pansy Tlakula, ended her second term on 30 November.
+
+</div>
+
 </div>
 
 ## Tanzania
@@ -1101,6 +1153,22 @@ Parliament's justice committee recommended three candidates for the Information 
 **[Tanzania strengthens personal data protection to support investment climate](https://www.therespondents.co.tz/2026/11/tanzania-strengthens-personal-data.html)** — The Respondent, 3 November 2026
 
 Tanzania's Personal Data Protection Commission reports that by October 2026 more than 15,000 institutions had registered with it. It had received over 445 complaints and issued 121 permits to transfer data abroad. The commission was set up on 1 May 2023 under the 2022 data protection act.
+
+</div>
+
+</div>
+
+## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity agency's data-protection policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
+
+Togo's identification agency, ANID, published a data protection policy in force from 10 November 2026. Identity and biometric data are hosted in Togo and kept for the person's lifetime. Banks, telecoms operators and other approved bodies may be charged for identity checks made with the person's consent.
 
 </div>
 

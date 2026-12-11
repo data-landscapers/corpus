@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: tech.innovate
-places: BEN; BFA; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NGA; SEN; SLE; ZAF; TGO; TUN
-record: 03ddc5a5164e
+places: BEN; BFA; BDI; CMR; CPV; COM; CIV; COD; EGY; SWZ; ETH; GMB; GHA; KEN; MWI; MRT; MUS; NAM; NGA; SEN; SLE; ZAF; TGO; TUN
+record: 378aabe95b4c
 ---
 
 # News, Nov – Dec 2026
@@ -43,6 +43,8 @@ record: 03ddc5a5164e
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -495,6 +497,20 @@ The chief executive of Konza Technopolis writes that the Kenyan smart city's fir
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agrails embedded climate insurance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La start-up kényane Agrails lève 3,2 millions $ pour l’assurance climatique intégrée](https://www.wearetech.africa/fr/fils/breves/breves-simple/la-start-up-kenyane-agrails-leve-3-2-millions-pour-lassurance-climatique-integree)** — wearetech.africa, 10 December 2026
+
+Kenyan start-up Agrails has raised US$3.2 million in seed funding for climate insurance built into other services. It uses weather and satellite data to trigger mobile money payments to farmers and informal workers.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -538,6 +554,22 @@ The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 
 **[La Turbine Innovation Challenge 2026: Seven Start-ups Present Their Solutions](https://platformafrica.com/2026/11/04/la-turbine-innovation-challenge-2026-seven-start-ups-present-their-solutions/)** — Platform Africa, 4 November 2026
 
 La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Challenge on artificial intelligence and sustainable innovation from 17 September. Seven startups were to pitch to a jury at a final event on 12 November 2026. The two-month programme gave them mentoring and support.
+
+</div>
+
+</div>
+
+## Namibia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications regulator's annual innovation competition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nam Innovators Reveal Themselves to CRAN](https://www.thevillager.com.na/national/2026/nam-innovators-reveal-themselves-to-cran/)** — The Villager, 8 December 2026
+
+Namibia's communications regulator, CRAN, received 247 entries for its 2026 innovation competition, up from 110 the year before. It doubled the number of finalists to ten, who were due to pitch in Windhoek on 11 December 2026.
 
 </div>
 
@@ -716,6 +748,20 @@ The Visa Africa Fintech Accelerator's sixth cohort, 21 start-ups from nine count
 **[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
 
 Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TogoTech national digital start-up association</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo urges greater adoption of local technology solutions as startups create more than 300 jobs](https://techreviewafrica.com/news/8768/togo-urges-greater-adoption-of-local-technology-solutions-as-startups-create-more-than-300-jobs)** — Tech Review Africa, 10 December 2026
+
+Togo's digital minister, Cina Lawson, said the founding start-ups of TogoTech had created more than 300 direct jobs. She asked the state to become a reference client for local technology firms.
 
 </div>
 

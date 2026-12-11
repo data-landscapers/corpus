@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: data.geospatial
 places: DZA; BDI; COD; EGY; ETH; KEN; LBR; LBY; MLI; MUS; MAR; NAM; NGA; RWA; SEN; SYC; SSD; TUN
-record: ae6cfaf37651
+record: e219a090300e
 ---
 
 # News, Nov – Dec 2026
@@ -330,6 +330,20 @@ ECOWAS convened a technical meeting in Abuja from 18 to 20 November 2026 to vali
 **[NASRDA backs ECOWAS plans for West Africa’s first regional Earth observation satellite](https://www.techreviewafrica.com/news/8400/nasrda-backs-ecowas-plans-for-west-africas-first-regional-earth-observation-satellite)** — Tech Review Africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS Earth observation satellite, after an ECOWAS technical experts' meeting, reported on 19 November 2026. Its director-general linked the project to data sovereignty, disaster response, agriculture and environmental monitoring. No decision or figure was reported, and the meeting date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NiMet-GeoSphere Austria hydrometeorological cooperation memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NiMet signs MoU with GeoSphere Austria to strengthen hydrometeorological cooperation in Africa](https://techreviewafrica.com/news/8754/nimet-signs-mou-with-geosphere-austria-to-strengthen-hydrometeorological-cooperation-in-africa)** — Tech Review Africa, 10 December 2026
+
+The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation memorandum in Vienna in December 2026. It covers early warning services, technical exchange and training.
 
 </div>
 

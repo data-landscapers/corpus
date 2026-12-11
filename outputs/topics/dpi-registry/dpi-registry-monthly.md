@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: dpi.registry
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COD; SWZ; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
-record: d2862dfdd8d3
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; COD; SWZ; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SSD; SDN; TGO; UGA; ZWE
+record: 733e03567ee8
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: d2862dfdd8d3
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -321,6 +323,22 @@ Comoros extended its postal code system to Mohéli on 2 December 2026, presentin
 
 </div>
 
+## Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National register of traders (RNC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo Expands Digital Monitoring to New Areas of Commercial Activity](https://www.ecofinagency.com/news-digital/1012-61698-congo-expands-digital-monitoring-to-new-areas-of-commercial-activity)** — Ecofin Agency, 10 December 2026
+
+Congo's trade ministry set out plans on 8 December 2026 for five digital platforms, including a traders' register, an import-export counter and price monitoring. No date was given for them to start operating.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -346,6 +364,14 @@ The DR Congo's tax directorate told foreign digital service providers on 5 Novem
 **[Fourniture, déploiement et mise en service d’un système intégré de Plateforme GUCE 2.0 pour le Guichet Unique de Création d'Entreprises (World Bank procurement notice OP00482702, Invitation for Bids)](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00482702)** — World Bank, 20 November 2026
 
 The DR Congo's TRANSFORME project unit invited bids on 20 November 2026 for a GUCE 2.0 platform, a one-stop shop for registering businesses. The World Bank finances it. Bidders need a turnover of USD 2.2 million, and bids are due on 6 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le gouvernement annonce la création d’entreprise de manière entièrement numérisée](https://infos.cd/actualite/societe/rdc-le-gouvernement-annonce-la-creation-dentreprise-de-maniere-entierement-numerisee/66961/)** — Infos.CD, 9 December 2026
+
+DR Congo's entrepreneurship minister said on 8 December 2026 that companies can now be created entirely online from anywhere in the country. He spoke at a meeting that approved the TRANSFORME project's 2027 work plan and budget.
 
 </div>
 
@@ -605,6 +631,34 @@ Libya's Ministry of Economy and Trade announced on 14 November 2026 a pilot of o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic commercial registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مكاتب السجل التجاري تسجل 48,598 معاملة إلكترونية خلال 11 شهراً من 2026](https://lana.gov.ly/post.php?id=371850&lang=ar)** — وكالة الأنباء الليبية (وال), 9 December 2026
+
+Libya's commercial registry offices recorded 48,598 electronic transactions from January to November 2026, including 11,286 incorporations. The system was installed in 22 offices by 30 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Driving-licence and vehicle-registration systems, Tripoli</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير أمن طرابلس يفتتح المرافق المطوّرة بقسم التراخيص ويدشّن منظومات التحول الرقمي](https://lana.gov.ly/post.php?id=371909&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
+
+Tripoli's security directorate opened upgraded licensing offices on 10 December 2026. New systems there handle the issue and renewal of driving licences and the registration of vehicles.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -752,6 +806,21 @@ Mozambique's road-transport institute INATRO and digital-transformation agency A
 **[Moçambique já digitalizou 4,7 milhões de assentos de nascimento](https://aimnews.org/2026/11/30/mocambique-ja-digitalizou-47-milhoes-de-assentos-de-nascimento/)** — Agência de Informação de Moçambique (AIM), 30 November 2026
 
 Mozambique had digitised about 4.7 million of 5 million planned birth records by 30 November 2026. A director of Bravantic Moçambique gave the figure in Maputo. An AI system extracts about 32 fields from each record, and Ministry of Justice teams check the results. Digitisation began in July 2026. The registries and notary modernisation project is due to finish in February 2027.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single Register of Agricultural Producers (CUPA) and producer number (NUIPA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governo testa plataforma para cadastro de produtores agrários em Moçambique](https://noticias.mmo.co.mz/2026/12/governo-testa-plataforma-para-cadastro-de-produtores-agrarios-em-mocambique.html)** — MMO Notícias, 8 December 2026
+
+Mozambique began testing a single register of agricultural producers in Niassa province in November 2026. The test trained 96 extension workers and aims to register 20,600 producers, each with a unique identification number. The government says the results will guide national expansion.
 
 </div>
 
@@ -957,6 +1026,14 @@ Sudan's General Directorate of Civil Registry says its engineers have restored t
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Tales of Return Civil Registry Recovers Its Entire Database Despite War Destruction](https://sudanow-magazine.net/page.php?Id=2229&subId=31)** — Sudanow Magazine, 16 November 2026
+
+Sudan's Civil Registry says it has restored its whole database after war damage to its facilities in Khartoum, Al Jazirah and Sennar, Sudanow reported in November 2026. Electronic applications to register young children have begun, both in Sudan and abroad.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1000,6 +1077,14 @@ A workshop in Lomé on 18 and 19 November 2026 evaluated the 2024 to 2027 cooper
 **[Procurement consultancy - Upgrade of the Uganda Land Information Management Solution (UGNLIS) Using Blockchain and Artificial Intelligence](https://tenderpilotug.com/t/egp-417927332)** — TenderPilot (e-GP notice by Ministry of Lands, Housing and Urban Development, Uganda), 2 November 2026
 
 Uganda's Ministry of Lands, Housing and Urban Development is tendering consultancy to supervise an upgrade of its land information system. The upgrade adopts blockchain and AI; the notice, published 2 November 2026, closes on 2 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt adopts blockchain, AI to combat land-sale fraud](https://www.parliament.go.ug/index.php/news/4793/govt-adopts-blockchain-ai-combat-land-sale-fraud)** — Parliament of Uganda, 10 December 2026
+
+Uganda's lands ministry told Parliament on 10 December 2026 that it has begun moving land transactions to a blockchain-based information system supported by AI. It is working with Alpha X on a digital land registry. It reported financial approval for US$36 million in consultancy fees.
 
 </div>
 

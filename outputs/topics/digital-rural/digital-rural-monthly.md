@@ -1,10 +1,10 @@
 ---
 title: Rural digital data capture — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: digital.rural
 places: BDI; ETH; GAB; MOZ; NGA; TZA; UGA; ZMB; ZWE
-record: 70a6cbfb76c3
+record: 4ae2690162ad
 ---
 
 # News, Nov – Dec 2026
@@ -80,6 +80,14 @@ Gabon's data protection authority heard the drone delivery firm Zipline on 8 Dec
 **[Santé : Bientôt des médicaments livrés par drones au Gabon ?](https://www.gabonreview.com/sante-bientot-des-medicaments-livres-par-drones-au-gabon/)** — GabonReview, 9 December 2026
 
 Zipline, a US company, has proposed drone delivery of blood, vaccines and medicines in Gabon. It met the digital economy minister on 8 December 2026. The government sees a health benefit but wants costs examined, as about 90% live in towns.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon | Transformation numérique : Zipline à la rencontre des acteurs institutionnels pour explorer de nouvelles solutions technologiques](https://economie-numerique.gouv.ga/gabon-transformation-numerique-zipline-a-la-rencontre-des-acteurs-institutionnels-pour-explorer-de-nouvelles-solutions-technologiques/)** — Ministère de l'Économie numérique (Gabon), 10 December 2026
+
+Gabon's digital economy ministry is hosting an exploratory visit by Zipline, a company that delivers health supplies by drone. On the first day it met the digital economy and health ministers and the data protection authority.
 
 </div>
 

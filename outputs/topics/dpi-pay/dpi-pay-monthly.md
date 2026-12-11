@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 811d794eea98
+record: 89e0c7ebc6bd
 ---
 
 # News, Nov – Dec 2026
@@ -338,6 +338,21 @@ The Bank of Botswana governor launched a revised Code of Good Banking Conduct an
 Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana can now move PayPal balances into a Mukuru Wallet. The service is aimed at freelancers and others paid from abroad. The wallet can be linked to a Mukuru Card. The 2024 FinScope survey cited found 94% of adults use financial products, and about four in ten have no bank account.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smega mobile money (BTC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BTC Suspends Interim Dividend Despite P63.7m Profit](https://businessweekly.co.bw/companies-markets/btc-suspends-interim-dividend-despite-p63-7m-profit)** — The Business Weekly & Review, 10 December 2026
+
+Botswana Telecommunications Corporation will pay no interim dividend despite a P63.7 million after-tax profit for the six months to September 2026. The board is preserving cash after heavy network investment, and cash fell from P243.9 million to P116.6 million.
+
+</div>
+
 
 </div>
 
@@ -1174,6 +1189,28 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">JUMO mobile-money loan securitisation vehicle, IFC-backed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[50930 - DCM JUMO ABS PROGRAM (Summary of Investment Information)](https://disclosures.ifc.org/project-detail/SII/50930/dcm-jumo-abs-program)** — International Finance Corporation, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+IFC disclosed on 7 December 2026 a proposed investment of up to US$14 million in JUMO's securitisation programmes for mobile money loans. Up to US$10 million would go to Ghana and US$4 million to Uganda. Board consideration is projected for 15 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s JUMO taps $14 million IFC backing to unlock $200 million in African mobile loans](https://shore.africa/2026/12/10/jumo-taps-14m-ifc-backing-to-unlock-200m/)** — Shore Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
+
+IFC's proposed US$14 million for JUMO's mobile loan securitisations in Ghana and Uganda is expected to support up to US$200 million in lending. IFC disclosed the plan on 7 December 2026, with board approval slated for January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Guidelines on Operations of Electronic Payment Channels</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1181,6 +1218,20 @@ The Electricity Company of Ghana apologised on 3 December 2026 after a system fa
 **[Address mobile money payment surcharges – CUTS to BoG](https://www.myjoyonline.com/address-mobile-money-payment-surcharges-cuts-to-bog/)** — MyJoyOnline, 8 December 2026
 
 CUTS International Accra wants the Bank of Ghana to investigate merchants who surcharge mobile money payments by 1% to 2%. It says the Bank's electronic payment guidelines bar surcharges. It asks for clarity on how they apply to mobile money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN capital development fund SME digital-records-to-credit pathway (RFP UNCDF-00734)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Selection of a firm/organization to provide a digital business solution to SMEs](https://www.ungm.org/Public/Notice/325313)** — United Nations Global Marketplace (UNCDF), 9 December 2026
+
+UNCDF issued a request for proposals on 9 December 2026 for a firm to help small businesses in Ghana adopt digital tools. The records these generate are to support credit assessment by regulated lenders. Bids close at the end of December.
 
 </div>
 
@@ -1545,6 +1596,20 @@ The Central Bank of Liberia said on 2 December 2026 that its instant payment sys
 **[Freeport Of Monrovia Congestion Crisis: Paying Twice As APMT’s Monopoly, Silted Channels And Slow Customs Are Pushing Up The Cost Of Goods For Liberians](https://frontpageafricaonline.com/freeport-of-monrovia-congestion-crisis-paying-twice-as-apmts-monopoly-silted-channels-and-slow-customs-are-pushing-up-the-cost-of-goods-for-liberians/)** — FrontPage Africa, 7 December 2026
 
 Liberia's Customs Commissioner says digital customs payments through the National Switch will start on 1 January 2027. The revenue authority's head acknowledged that no containers are scanned at the Freeport of Monrovia. He told a Senate hearing the scanner has not been installed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Transit Authority cashless fare cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nat’l Transit Authority to Introduce Cashless Payment](https://elbcnews.com/2026/12/08/natl-transit-authority-to-introduce-cashless-payment/)** — Liberia Broadcasting System, 8 December 2026
+
+Liberia's National Transit Authority announced cashless fares paid with transit cards linked to each registered user's personal information. It has begun recruiting vendors to sell the cards at bus stations and terminals.
 
 </div>
 
@@ -2154,6 +2219,20 @@ NIBSS said its National Payment Stack had processed 258 million transactions wor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Securities regulator accelerated regulatory incubation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Luno Secures SEC Licence to Operate as Digital Assets Exchange in Nigeria](https://techafricanews.com/2026/12/10/luno-secures-sec-licence-digital-assets-exchange-nigeria/)** — Tech Africa News, 10 December 2026
+
+Nigeria's Securities and Exchange Commission has registered Luno as a digital assets exchange, effective 7 December 2026. Luno says it believes it is the first global exchange to complete the process.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2422,6 +2501,20 @@ The South African Reserve Bank updated its National Payment System Framework and
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GoTyme Bank crypto-asset services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GoTyme Bank eyes crypto, digital asset rollout in 2027](https://www.itweb.co.za/article/gotyme-bank-eyes-crypto-digital-asset-rollout-in-2027/KBpdgvpmVwm7LEew)** — ITWeb South Africa, 10 December 2026
+
+South Africa's GoTyme Bank plans to offer gold, stablecoins and cryptocurrencies in its app in early 2027. The plan follows authorisation from the Financial Sector Conduct Authority. Customers will not at first be able to send or receive the assets.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2485,6 +2578,14 @@ The Central Bank of Sudan's director general of policies spoke to Sudan Horizon 
 **[Sudan traders ‘missing millions’ as hackers target Bankak app](https://www.dabangasudan.org/en/all-news/article/sudan-traders-missing-millions-as-hackers-target-bankak-app)** — Dabanga Radio TV Online, 12 November 2026
 
 More than 50 Bank of Khartoum customers in Kordofan say thieves took money through the Bankak app, Radio Dabanga reported on 12 November 2026. The Dar Hamar Emergency Rooms put losses at SDG 18-45 million each, from thefts on 14 October and 3 November. The group accuses the bank of not freezing accounts and is preparing legal action.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[أبرز مميزات التحديث الجديد لتطبيق بنكك من بنك الخرطوم](https://sudanexpress.com/bankak-app-new-update-features/)** — Sudan Express, 10 December 2026
+
+Bank of Khartoum has updated its Bankak app so customers can amend personal and bank details without visiting a branch. The new version also blocks screenshots inside the app.
 
 </div>
 
@@ -2729,6 +2830,28 @@ Bank of Uganda data reported on 20 November 2026 show 62.12 million registered m
 **[Interswitch and Pesapal Expand Payment Interoperability and Verve Card Acceptance in Uganda](https://www.pesapal.com/blog/interswitch-and-pesapal-expand-payment-interoperability-and-verve-card-acceptance-in-uganda)** — Pesapal, 24 November 2026
 
 Pesapal joined the Interswitch switching network in Uganda, announced on 24 November 2026. Its card transactions now route locally to more than 19 banks and non-banks on Interswitch. Over 4,900 merchant locations can accept Verve cards, including those issued in Nigeria, Kenya and the Gambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">JUMO mobile-money loan securitisation vehicle, IFC-backed</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[50930 - DCM JUMO ABS PROGRAM (Summary of Investment Information)](https://disclosures.ifc.org/project-detail/SII/50930/dcm-jumo-abs-program)** — International Finance Corporation, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+IFC disclosed on 7 December 2026 a proposed investment of up to US$14 million in JUMO's securitisation programmes for mobile money loans. Up to US$10 million would go to Ghana and US$4 million to Uganda. Board consideration is projected for 15 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s JUMO taps $14 million IFC backing to unlock $200 million in African mobile loans](https://shore.africa/2026/12/10/jumo-taps-14m-ifc-backing-to-unlock-200m/)** — Shore Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+IFC's proposed US$14 million for JUMO's mobile loan securitisations in Ghana and Uganda is expected to support up to US$200 million in lending. IFC disclosed the plan on 7 December 2026, with board approval slated for January 2027.
 
 </div>
 

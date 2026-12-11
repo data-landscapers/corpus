@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: infra.cybersec
 places: DZA; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GHA; KEN; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; ZWE
-record: 11ab1f3d387a
+record: e2db0372231c
 ---
 
 # News, Nov – Dec 2026
@@ -740,6 +740,20 @@ Madagascar's economy and finance ministry suspended general internet access on h
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on the Ministry of Economy and Finance, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CYBERSÉCURITÉ – Le ministère de l’Économie et des Finances dit prendre des mesures pour se protéger d’une cyberattaque dont il se dit victime](https://www.2424.mg/cybersecurite-le-ministere-de-leconomie-et-des-finances-dit-prendre-des-mesures-pour-se-proteger-dune-cyberattaque-dont-il-se-dit-victime)** — 2424.mg, 10 December 2026
+
+Madagascar's Ministry of Economy and Finance confirmed a cyberattack on 10 December 2026. It said the threat had been contained and public services were not interrupted.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -815,6 +829,22 @@ Mauritius will open Cyber@86999, an ICT ministry unit for reporting cybercrime a
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cyber@86999 : une nouvelle plateforme pour accompagner les victimes de cybercriminalité](https://topfm.mu/actualites/fb-caption-cyber86999-une-nouvelle-plateforme-pour-accompagner-les-victimes-de-cybercriminalite)** — Top FM, 10 December 2026
+
+Mauritius launched Cyber@86999 on 10 December 2026 for reporting cybercrime and giving victims psychological support. The line is open from 9am to 5pm. The technology minister said 6,254 complaints had been recorded in 2026, nearly 200 more than in 2025.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité : une nouvelle plateforme pour signaler les incidents et aider les victimes](https://defimedia.info/cybercriminalite-une-nouvelle-plateforme-pour-signaler-les-incidents-et-aider-les-victimes)** — Defimedia, 10 December 2026
+
+Mauritius launched Cyber@86999, a cybercrime reporting platform and hotline that replaces MAUCORS+, on 10 December 2026. The ICT ministry counts 6,254 cybercrime complaints so far in 2026.
+
+</div>
+
 </div>
 
 ## Morocco
@@ -828,6 +858,22 @@ Mauritius will open Cyber@86999, an ICT ministry unit for reporting cybercrime a
 **[المغرب يرصد "ثغرات سيبرانية حرجة" ويعزز حماية المنصات الرقمية](https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%b5%d8%af-%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a%d8%a9-%d8%ad%d8%b1%d8%ac%d8%a9-%d9%88%d9%8a%d8%b9%d8%b2%d8%b2-1839739.html)** — Hespress, 14 November 2026
 
 Morocco's information systems security directorate (DGSSI) has begun cyber-maturity assessments of banks, transport and energy. Minister Delegate Abdeltif Loudiyi told a parliamentary committee on 14 November 2026 that it audited 24 ministries and strategic bodies in 2026. An urgent review covered 144 online platforms of 45 bodies. Some systems were suspended until their flaws were fixed.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Security authority directive on post-quantum cryptography</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Infrastructures vitales : comment le Maroc se prépare à fonctionner même sous cyberattaque](https://medias24.com/2026/12/10/infrastructures-vitales-comment-le-maroc-se-prepare-a-fonctionner-meme-sous-cyberattaque-1801111/)** — Médias24, 10 December 2026
+
+Morocco's cybersecurity agency, DGSSI, has issued a directive on moving to post-quantum cryptography, an official said in Rabat on 10 December 2026. He said the agency has identified 15 sectors for tailored support.
 
 </div>
 
@@ -902,6 +948,20 @@ FIRST, the global incident-response forum, published an interview on 4 December 
 **[Cybersécurité : le Niger sollicite l’expérience du Burkina Faso pour son SOC national](https://www.wearetech.africa/fr/fils/actualites/tech/cybersecurite-le-niger-sollicite-l-experience-du-burkina-faso-pour-son-soc-national)** — wearetech.africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
 A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the communications ministry, visited Burkina Faso's information-security agency ANSSI-BF from 2 to 6 November 2026. The study mission prepares Niger's national Security Operations Centre. Niger's government created its Centre national de cybersécurité by decree in October 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National strategy for protecting critical digital infrastructure 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recrutement d’un cabinet chargé de l’élaboration de la stratégie nationale de la protection des infrastructures critiques numériques 2027-2031](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00486329)** — World Bank (ANSI / PVI), 8 December 2026
+
+Niger's information systems agency, ANSI, is seeking firms to draft a 2027-2031 strategy for protecting critical digital infrastructure. The work includes a national map and a draft ordinance, with expressions of interest due by 23 December 2026.
 
 </div>
 
@@ -1119,6 +1179,14 @@ Transnet Port Terminals said on 8 December 2026 that all its container terminals
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Transnet Port Terminals fully resumes operations after cyber threat](https://www.sanews.gov.za/south-africa/transnet-port-terminals-fully-resumes-operations-after-cyber-threat)** — SAnews, 10 December 2026
+
+Transnet Port Terminals says its container terminals have resumed operations after a cyber threat forced a system shutdown, and that no data was compromised. The Transport Department put capacity at about 85%, and the investigation continues.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1160,6 +1228,20 @@ The Bank of South Sudan and the National Communication Authority signed an updat
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Justice ministry cybercrimes laboratory (Chinese pledge)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[China promises to provide Ministry of Justice with well-equipped cybercrimes lab](https://ssbc.gov.ss/news-detail.php?cat=news&id=1119)** — South Sudan Broadcasting Corporation, 8 December 2026
+
+China's ambassador to South Sudan has pledged a cybercrime laboratory to the Ministry of Justice and offered training in China. He asked the ministry to set out its requirements in writing. No value or timetable was given.
 
 </div>
 
@@ -1231,6 +1313,20 @@ Togo's national cybersecurity agency, ANCy, held the first Togo Cyber Arena in L
 **[Togo Cyber Arena 2026 : Lomé pose les bases d'un écosystème numérique de confiance](https://ancy.gouv.tg/togo-cyber-arena-2026-lome-pose-les-bases-dun-ecosysteme-numerique-de-confiance/)** — Agence nationale de la cybersécurité (ANCy), 2 December 2026
 
 Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on 19 and 20 November 2026. It drew over 1,200 participants against 600 expected. 130 trainees received cybersecurity certification and a fourth national capture-the-flag final was played. The event becomes annual under the National Cybersecurity Strategy 2024-2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">mFIN-CERT.tg microfinance incident-response centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : le Togo lance mFIN-CERT.tg, premier centre sectoriel dédié à la microfinance en Afrique](https://togo24.tg/2026/12/09/cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-la-microfinance-en-afrique/)** — Togo 24, 9 December 2026
+
+Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for the launch of mFIN-CERT.tg, an incident response centre for microfinance. It is to monitor threats, send alerts and help institutions deal with attacks.
 
 </div>
 

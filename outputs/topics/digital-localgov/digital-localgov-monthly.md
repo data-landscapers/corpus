@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: digital.localgov
-places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MAR; NGA; SOM; ZAF; SDN; UGA
-record: d13c689a2461
+places: AGO; BEN; BFA; CMR; TCD; COM; COD; ETH; GAB; KEN; MWI; MLI; MRT; MAR; NGA; SOM; ZAF; SDN; UGA
+record: 5605120d5835
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: d13c689a2461
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -356,6 +358,22 @@ L'Essor reports on the TresorPay platform for collecting civil registry revenue 
 
 </div>
 
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diwan municipal information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة التحول الرقمي تدشن فضاءً رقمياً ببلدية كيفة لتعزيز ولوج المواطنين إلى الخدمات الإلكترونية](https://mtnima.gov.mr/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d8%aa%d8%af%d8%b4%d9%86-%d9%81%d8%b6%d8%a7%d8%a1%d9%8b-%d8%b1%d9%82%d9%85%d9%8a%d8%a7%d9%8b/)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration, 9 December 2026
+
+Mauritania's digital transformation ministry has opened a digital centre in Kiffa where residents can use online public services. Trained staff will help users, particularly those less familiar with technology.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -557,6 +575,34 @@ Gauteng's roads department is piloting traffic lights with steerable cameras, mi
 **[Gedaref announces a digitalisation and AI directorate in its Health Ministry](https://www.suna.sd/posts/alkdarf-thtfy-balyom-alaaalmy-llhnds-altby-otaaln-mylad-adar-alrkmn-oalthkaaa-alastnaaay-505)** — Sudan News Agency (SUNA), 3 December 2026
 
 The health ministry of Sudan's Gedaref State announced a new directorate for digitalisation and artificial intelligence on 3 December 2026. Its director general said it would apply technology to diagnosis, treatment and the management of health facilities. He spoke at an event for World Biomedical Engineering Day.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Esali electronic collection system in state governments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة مالية الخرطوم توقع عقداً مع بنك أمدرمان الوطني للانضمام إلى منظومة «إيصالي» للتحصيل الإلكتروني](https://abagnews.com/archives/42280)** — Abag News, 8 December 2026
+
+Khartoum State's finance ministry has signed Omdurman National Bank up to Isali, the government electronic collection system. Residents will be able to pay licence, land, waste and permit fees through the bank's app and branches. It is the second bank to join, after Bank of Nile.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Khartoum State networked correspondence and electronic archiving</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حكومة الخرطوم تقرر إيقاف التراسل الورقي واعتماد النظام الإلكتروني مطلع العام المقبل](https://almasarnews.com/59006-2/)** — Al Masar News, 10 December 2026
+
+Khartoum State's secretary-general has ordered all state units to stop paper correspondence from the start of 2027. Networked messaging and electronic archiving are to replace it.
 
 </div>
 

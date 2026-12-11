@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 455b9bc065eb
+record: ab60a7dcbef3
 ---
 
 # News, Nov – Dec 2026
@@ -135,6 +135,36 @@ Algeria's post and telecommunications ministry has announced that IPv6 is offici
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone and its liaison committee (CLDT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali–Algérie : la fibre optique au cœur de la coopération numérique](https://fr.apanews.net/technologies/mali-algerie-la-fibre-optique-au-coeur-de-la-cooperation-numerique/)** — APAnews, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+The Malian and Algerian ministers responsible for telecommunications met in Algiers on 9 December 2026 to discuss closer cooperation. Their talks covered infrastructure, including fibre links between North Africa and the Sahel, training and digital use.
+
+</div>
+
+</div>
+
 ## Angola
 
 <div class="monthly-story" markdown="1">
@@ -160,6 +190,20 @@ Africell is preparing a satellite services company with Angola's government and 
 **[Angola: Le MINTTICS explique les raisons de la réduction du budget alloué à l'expansion du haut débit](https://fr.allafrica.com/stories/202611190280.html)** — Angola Press Agency via allAfrica, 19 November 2026
 
 Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent. Telecoms minister Mário Oliveira told National Assembly committees on 18 November 2026 that the cut reflects progress. He cited more than 3,000 km of fibre installed and nearly 1,000 km rehabilitated. The last-mile phase is under way.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Projecto Conecta</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
+
+Angola plans to raise the number of active Conecta Angola satellite sites from 46 to 146 by 2027, according to a finance ministry report of October 2026. The sites would reach an estimated 795,760 people.
 
 </div>
 
@@ -228,6 +272,20 @@ Botswana Telecommunications Corporation and Starlink plan to launch a satellite-
 **[Digital Delta Data Centre strengthens digital infrastructure](https://www.mmegi.bw/ampArticle/124907)** — Mmegi Online, 3 December 2026
 
 BoFiNet's chief executive, Geoffrey Seleka, told Mmegi on 3 December 2026 that the Digital Delta Data Centre is about 25% occupied. The Tier III facility is designed for 400 racks. An internet exchange point proof of concept launched in October has about seven providers peering. Phase 2 and a second site outside Gaborone are planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paratus uncapped home internet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Paratus Botswana extends uncapped internet beyond Gaborone](https://meatechwatch.com/paratus-botswana-takes-uncapped-internet-to-three-towns-near-gaborone/)** — MEA Tech Watch, 9 December 2026
+
+Paratus Botswana announced in December 2026 that its uncapped home internet now reaches Mankgodi, Mochudi and Kopong, outside Gaborone. It published no speeds, prices or household numbers.
 
 </div>
 
@@ -326,6 +384,14 @@ Camtel announced on 16 November 2026 the launch of BB4, the three-year fourth ph
 **[Netzwerkinfrastruktur und Backupverbindung | Ausschreibungsmeldung | Kamerun | Telekommunikations-, Navigationstechnik](https://www.gtai.de/de/trade/kamerun/ausschreibungen-projekte/netzwerkinfrastruktur-und-backupverbindung-1951644)** — Germany Trade & Invest (GTAI), 17 November 2026
 
 Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender under Cameroon's tax-administration information-system programme was cancelled. The tender covered LAN and SD-WAN equipment and satellite links for the tax directorate's data centres and branches. No bid met the minimum requirements for either lot.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d’appel d’offres international restreint n°00011/AOIR/MINFI/DGI/CCCM-AG/CIPM-MINFI/2026 : liaisons d’interconnexion de secours des sites de la DGI](https://armp.cm/details?id_publication=66002&type_publication=AO)** — Agence de Régulation des Marchés Publics (Cameroun), 8 December 2026
+
+Cameroon's finance ministry has invited shortlisted firms to bid on networks for tax directorate sites. The work covers local networks and backup satellite links, paid from a KfW loan. Bids are due on 7 January 2027 and no contract value is published.
 
 </div>
 
@@ -563,6 +629,14 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : Augustin Kibassa Maliba lance les travaux du Comité national de pilotage du réseau de diffusion de contenus publics (CNP-CDN)](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6ImdLVjZrWnZ3OHhUL3ZOSmFJMEhSL3c9PSIsInZhbHVlIjoibHZJUmxKL2ppeFU0b3piTWN4UFlnQT09IiwibWFjIjoiNmZmNDIyMWQ0ZmM1ZjNiNmEyNGNiYzEyZTVmMDU0YzRiZmQ3NDU2ZTRhZWI5M2IxYjNkZjc5MDQ0N2UyZGY5MCIsInRhZyI6IiJ9)** — Ministère de l’Économie numérique (RDC), 10 December 2026
+
+DR Congo's digital economy minister installed a steering committee for a national public content delivery network on 10 December 2026. Working groups are to produce an infrastructure audit, a governance scheme, a budget estimate and a roadmap.
+
+</div>
+
 </div>
 
 ## Egypt
@@ -626,6 +700,20 @@ Telecom Egypt has landed a Red Sea submarine cable of about 200 km linking Sharm
 **[Telecom Egypt Expands Its Subsea Network Across Sinai with First-Ever Cable Landing in Sharm El Sheikh](https://ir.te.eg/en/CorporateNews/PressRelease/10249/Telecom-Egypt-Expands-Its-Subsea-Network-Across-Sinai-with-First-Ever-Cable-Landing-in-Sharm-El-Sheikh)** — Telecom Egypt, 5 December 2026
 
 Telecom Egypt completed landings of its Sharm El Sheikh to Ras Ghareb subsea cable on 5 December 2026. The cable is about 200 km long and is the first at the new Sharm El Sheikh landing point.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodafone Group three-year investment plan for Egypt</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President El-Sisi Meets Vodafone Group Chief Executive](https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news10122026-1/)** — Presidency of the Arab Republic of Egypt, 10 December 2026
+
+Vodafone Group told President El-Sisi on 10 December 2026 that it plans to invest about EGP 160 billion in Egypt over three years. It also plans US$1 billion for data centres, Egypt's Presidency said.
 
 </div>
 
@@ -757,6 +845,20 @@ Canal+ Telecom Gabon said on 4 December 2026 that its fibre network reaches over
 **[MTN Ghana builds 500 new network sites to improve service quality](https://www.ghanabusinessnews.com/2026/12/08/mtn-ghana-builds-500-new-network-sites-to-improve-service-quality/)** — Ghana Business News, 8 December 2026
 
 MTN Ghana's chief technology officer says the company is building 500 network sites in 2026, up from 50 the year before. He also said MTN holds a 5G licence. It is awaiting announcements and regulatory arrangements from the ministry and the regulator before deployment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Ghana nationwide network disruption, 9 December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Ghana to face Parliament over December 9 network disruption](https://www.citinewsroom.com/2026/12/mtn-ghana-to-face-parliament-over-december-9-network-disruption/)** — Citi Newsroom, 10 December 2026
+
+Ghana's parliamentary communications committee has summoned MTN Ghana and the communications regulator over a nationwide MTN disruption on 9 December 2026. Its chairman said the next day that the cause had not been established.
 
 </div>
 
@@ -975,6 +1077,14 @@ Cabinet Secretary Davis Chirchir set out Kenya's infrastructure plans on 7 Decem
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Steps Up Digital Infrastructure Drive to Unlock Youth Jobs and Innovation](https://www.ca.go.ke/kenya-steps-digital-infrastructure-drive-unlock-youth-jobs-and-innovation)** — Communications Authority of Kenya, 9 December 2026
+
+Kenya has added 40,798 km of fibre since 2022, against a target of 100,000 km, broadcasting and telecommunications principal secretary Stephen Isaboke said. He also reported 26,847 public services fully or partly digitised, up from 353 in 2022.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1076,6 +1186,14 @@ A Tunisia-Libya forum on 5G was held in Tunis on 2 and 3 December 2026. Speakers
 **[Medusa Project’s submarine cable landing operations enter execution phase](https://libyaherald.com/2026/12/medusa-projects-submarine-cable-landing-operations-enter-execution-phase/)** — Libya Herald, 7 December 2026
 
 Libya's LITC said on 7 December 2026 that a Medusa cable vessel had been authorised to leave Tripoli the previous day to begin landing operations off Misrata. The work follows the shore-end landing at Benghazi in October 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[O3 Group invests nearly $1 billion in Libya digital network buildout](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)** — Reuters (via OE Digital Energy News), 10 December 2026
+
+O3 Group's chairman said the company has invested about US$980 million in three years in Libyan infrastructure, including the Medusa cable. Trials at a Benghazi data centre were due in December 2026, and the cable's commercial launch in mid-2027.
 
 </div>
 
@@ -1241,6 +1359,36 @@ Internet Society Pulse lists one active internet exchange point in Mali in Novem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan Backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali–Algérie : la fibre optique au cœur de la coopération numérique](https://fr.apanews.net/technologies/mali-algerie-la-fibre-optique-au-coeur-de-la-cooperation-numerique/)** — APAnews, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
+
+The Malian and Algerian ministers responsible for telecommunications met in Algiers on 9 December 2026 to discuss closer cooperation. Their talks covered infrastructure, including fibre links between North Africa and the Sahel, training and digital use.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -1288,6 +1436,28 @@ Mattel launched commercial 5G in Mauritania on 9 November 2026, starting in Noua
 **[Chinguitel et l'Autorité de Régulation renouvellent l'accord d'accès universel pour le grand Nord mauritanien](https://lequotidien.mr/?p=43393)** — Le Quotidien de Nouakchott, 20 November 2026
 
 Mauritania's regulator ARE and the operator Chinguitel renewed their universal-access agreement for the far north on 19 November 2026. It covers the Zouerate, Bir Moghrein and Ain Ben Tili border axis. The terms and duration have not been published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
 
 </div>
 
@@ -1524,6 +1694,14 @@ MTC is discussing possible fibre collaboration with the power utility NamPower. 
 **[MTC Enhances Namibia’s Mobile Network with Twoobii-OneWeb LEO Satellite Backhaul](https://spacewatchafrica.com/mtc-enhances-namibias-mobile-network-with-twoobii-oneweb-leo-satellite-backhaul/)** — Space Watch Africa, 9 December 2026
 
 Namibia's MTC has moved remote mobile sites from older satellite links to a low-Earth-orbit service using OneWeb. The supplier, Q-KON, reports speeds of 100 Mbps per site and latency below 50 milliseconds.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTC adds satellite capacity through Q-KON](https://www.itweb.africa/article/mtc-adds-satellite-capacity-through-q-kon/rW1xL75nky9MRk6m)** — ITWeb Africa, 10 December 2026
+
+Namibia's mobile operator MTC is moving backhaul at 35 rural sites to OneWeb low-Earth orbit satellite capacity, with Q-KON and Oblixx. Q-KON says the links deliver up to 100 Mbps per site.
 
 </div>
 
@@ -1799,11 +1977,20 @@ The African Development Bank is recruiting a junior consultant in Abidjan to coo
 
 <div class="bulletin-item" markdown="1">
 
+**[Abiodun hails Tinubu over 90,000KM fibre project, highlights Ogun's 6,000KM expansion](https://guardian.ng/technology/abiodun-hails-tinubu-over-90000km-fibre-project-highlights-oguns-6000km-expansion/)** — The Guardian (Nigeria), 9 December 2026
+
+Ogun State governor Dapo Abiodun said his government has begun a broadband programme of about 6,000 km of fibre. He spoke at the launch of the South-West phase of Nigeria's federal 90,000 km Project BRIDGE.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[FG begins South-West rollout of 90,000km fibre optic project](https://punchng.com/fg-begins-south-west-rollout-of-90000km-fibre-optic-project/)** — Punch, 9 December 2026
 
 Nigeria broke ground on 9 December 2026 on the South-West section of Project Bridge, at Odeda in Ogun State. The project is a planned 90,000 km open-access fibre network.
 
 </div>
+
 
 </div>
 
@@ -2230,6 +2417,56 @@ South Africa's communications regulator ICASA announced new universal service ob
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Connectivity Holdings acquisition of WIOCC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WIOCC: South Africa clears proposed acquisition without conditions](https://bifinances.com/en/actualites/wiocc-digital-connectivity-south-africa-clearance-december-2026)** — BiFinances, 10 December 2026
+
+South Africa's Competition Commission has cleared Digital Connectivity Holdings' proposed purchase of WIOCC without conditions. WIOCC's local business includes Open Access Data Centres SA, and no price was disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN acquisition of IHS Holding</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN gets regulatory green light to acquire tower firm IHS](https://www.connectingafrica.com/regulation/mtn-gets-regulatory-green-light-to-acquire-tower-firm-ihs)** — Connecting Africa, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+South Africa's Competition Tribunal approved MTN's US$2.2 billion purchase of the rest of the tower company IHS, MTN said. The approval was received on 9 December 2026. MTN announced the deal in February to take full ownership.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom Southern Gauteng network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom Invests R844 Million in Southern Gauteng Network Expansion](https://techafricanews.com/2026/12/10/vodacom-invests-844-million-southern-gauteng-network-expansion/)** — Tech Africa News, 10 December 2026
+
+Vodacom says it is investing R844.3 million in its Southern Gauteng network this financial year. The programme includes 82 new sites, upgrades to existing ones, wider 5G coverage and backup power.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodacom — Southern Gauteng network infrastructure investment, 2026](https://techafricanews.com/2026/12/10/vodacom-invests-844-million-southern-gauteng-network-expansion/)** — Vodacom, 10 December 2026
+
+Vodacom says it is investing R844.3 million of its own funds in its Southern Gauteng network this financial year. The programme includes 82 new sites, upgrades to 216 existing ones and wider 4G and 5G coverage.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2262,6 +2499,20 @@ MTN South Sudan says it has reached five million customers. The operator said it
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Spectrum Management and 5G Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA validates national spectrum management and 5G strategy](https://ssbc.gov.ss/blog-detail.php?id=1117)** — South Sudan Broadcasting Corporation, 8 December 2026
+
+South Sudan's National Communication Authority held a forum with stakeholders to finalise a national spectrum management and 5G strategy. Work on it began five months earlier, and the text has not been published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Mobile network coverage, all technologies</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2285,6 +2536,20 @@ The East African Community's new digital and AI strategies raise questions about
 **[تفاصيل الزيادة الجديدة على باقات الإنترنت](https://rtmediasd.net/2026/11/09/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%a7%d9%84%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d8%a8%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%86/)** — ارتي ميديا, 9 November 2026
 
 Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet bundle prices in Sudan. The companies cite the rising dollar and the cost of fuel for towers. Zain's 100 GB bundle went from 68,900 to 115,000 pounds, up 67%, and its 300 GB bundle from 93,000 to 137,000, up 47%. Zain increases range from 44% to 130%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Conflict-related telecommunications blackouts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[انقطاع خدمات الاتصالات والإنترنت من «سوداني» في مناطق واسعة بالسودان](https://sudanplatform.net/150731)** — Sudan Platform, 8 December 2026
+
+Sudani's telephone and internet services went down across wide areas of Sudan for lack of fuel to run its towers, it was reported on 8 December 2026. The report names no states and gives no duration.
 
 </div>
 
@@ -2486,6 +2751,14 @@ Tunisia's frequency agency reported in November 2026 that public exposure to ele
 
 <div class="bulletin-item" markdown="1">
 
+**[KPI Clés post Lancement de la 5G, Octobre 2026](https://www.intt.tn/upload/files/KPI%20Cl%C3%A9s%20Post%20Lancement%205G%20Octobre%20%202026.pdf)** — Instance Nationale des Télécommunications, 7 December 2026
+
+Tunisia had 456,224 fixed-wireless access subscriptions in October 2026, against 160,967 a year earlier, according to the regulator INT. Ooredoo held 42% of them, Orange 31% and Tunisie Telecom 27%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Les abonnements à l'internet fixe 5G en hausse de 183,4 %](https://www.mosaiquefm.net/fr/national-tunisie/1539586/les-abonnements-a-l-internet-fixe-5g-en-hausse-de-183-4)** — Mosaique FM, 7 December 2026
 
 Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, up 183.4% from 160,967 a year earlier, according to the regulator, INT. The total was 9,425 in February 2025.
@@ -2607,6 +2880,14 @@ Zambia's technology minister, Felix Mutati, told Parliament in December 2026 tha
 **[Cabinet establishes committee to tackle high data prices](https://hurumende.com/cabinet-establishes-committee-to-tackle-high-data-prices/)** — Hurumende, 1 December 2026
 
 Zimbabwe's Cabinet approved an interministerial committee on 1 December 2026 to investigate the high cost of mobile data. Operators cite a reported 35 percent tax burden.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabinet committee to probe high data costs](https://www.heraldonline.co.zw/cabinet-committee-to-probe-high-data-costs/)** — The Herald (Zimbabwe), 10 December 2026
+
+Zimbabwe's President has set up a Cabinet committee to examine why mobile and broadband data is expensive. The finance minister, who chairs it, said it will look at levies, regulatory fees and operators' costs.
 
 </div>
 

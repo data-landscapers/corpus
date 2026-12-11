@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 5a5074e970bf
+places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LBR; MDG; MWI; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
+record: a2e5c79358b1
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: 5a5074e970bf
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -396,6 +398,22 @@ Gabon's interior minister said a World Bank loan will fund a biometric register 
 
 </div>
 
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Identity Management System (GAM ID)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Price of Being a Citizen: GID Issues Ten-Year ID Cards Without an Operational Error-Correction System](https://www.askanwi.com/feature-publications/the-price-of-being-a-citizen-gid-issues-ten-year-id-cards-without-an-operational-error-correction-system)** — Askanwi, 10 December 2026
+
+The Gambia Immigration Department confirmed that its new national ID system could not yet correct errors, leaving holders of misprinted ten-year cards waiting about two months. It expected the function in early to mid-December 2026.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -745,6 +763,20 @@ Nigeria's identity commission, NIMC, said its public key infrastructure will be 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity commission ISO certification (ISO/IEC 27001, ISO 22301, ISO/IEC 27701)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NIMC Secures Triple ISO Certification, Strengthens Nigeria's Digital ID System](https://nationalperiscope.com/2026/12/09/nimc-secures-triple-iso-certification-strengthens-nigerias-digital-id-system/)** — National Periscope, 9 December 2026
+
+Nigeria's National Identity Management Commission says it has gained certification to three ISO standards, covering information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -799,6 +831,14 @@ The head of Senegal's civil registration agency, ANEC, said on 5 December 2026 t
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[Etat civil : des concertations nationales pour un système moderne et sécurisé](https://aps.sn/etat-civil-des-concertations-nationales-pour-un-systeme-moderne-et-securise/)** — Agence de Presse Sénégalaise, 10 December 2026
+
+Senegal opened two days of national consultations on civil registration in Dakar on 10 December 2026. They address digitisation and problems including fragmented governance, document fraud and a legal framework not suited to digital records.
+
+</div>
 
 </div>
 
@@ -947,6 +987,20 @@ The South African Revenue Service began the next phase of facial biometric ident
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Smart identity card upgrade (Mühlbauer)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير السجل المدني بالإنابة يبحث مع شركة مولباور ألالمانية تسريع تطوير البطاقة الشخصية](https://almasarnews.com/39227-2/)** — المسار نيوز, 16 November 2026
+
+Sudan's acting civil registry director met the German company Mühlbauer and representatives of CDS about upgrading the smart personal identity card. The meeting reviewed progress and the company's plan, and discussed how to speed up the work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">E-passport production centre, Sudanese embassy in Doha</p>
 
 <div class="bulletin-item" markdown="1">
@@ -968,6 +1022,20 @@ Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre
 **[أكثر من 70% من سكان بعض المناطق يفتقرون للأوراق الثبوتية](https://www.suna.sd/posts/orsh-mshtrk-bksla-hol-alhoy-oalhmay-alagtmaaay)** — Sudan News Agency (SUNA), 1 December 2026
 
 Sudan's news agency reported on 1 December 2026 that over 70% of residents in some villages of Kassala State lack identity documents such as birth certificates or a national number. A survey found 300 mothers without identification.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lawyer-notarised powers of attorney for SIM-card transactions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sudanhorizon Opens the File on SIM Card Powers of Attorney](https://sudanhorizon.com/sudanhorizon-opens-the-file-on-sim-card-powers-of-attorney-an-understanding-between-the-sudanese-bar-association-and-the-telecommunications-regulatory-authority-companies-deny-receiving-any-decision/)** — Sudanhorizon, 9 December 2026
+
+Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to restore lawyer-notarised powers of attorney for SIM card transactions, which the regulator revoked in August. An operator source said on 9 December that no written decision had reached companies.
 
 </div>
 
@@ -1045,6 +1113,20 @@ The Council of the EU's PRADO register lists Tunisia's national identity card as
 </div>
 
 ## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NIRA disaster-recovery and business-continuity site</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Report of the Public Accounts Committee (Commissions, Statutory Authorities and State Enterprises) on the Report of the Auditor General on the Audited Accounts of the National Identification and Registration Authority for the Audit Year Ended December 2025](https://www.parliamentwatch.ug/media/OSASE1-26__Report_on_NIRA_Audited_Accounts_for_2025.pdf)** — Parliament of Uganda, 1 November 2026
+
+Uganda's parliamentary accounts committee reported in November 2026 on the identification authority's 2025 audit. The Auditor General had found about 17 million applicants still without cards in October 2025, and 4.3 million new applicants without identity numbers. The authority has no disaster-recovery site, and its move to the MOSIP platform stood at 40 per cent.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

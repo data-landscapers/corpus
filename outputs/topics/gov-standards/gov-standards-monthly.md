@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; CIV; DJI; EGY; SWZ; GHA; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TUN; UGA; ZMB
-record: 315f04cc22af
+record: 331da4890eec
 ---
 
 # News, Nov – Dec 2026
@@ -325,6 +325,20 @@ Linda Omondi of CIPIT analysed the Central Bank of Kenya's draft AI guidance for
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Minimum features and technical specifications for imported mobile devices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Life-Saving Cell Broadcast Warnings Still Fail to Reach African Phones](https://techafricanews.com/2026/12/10/cell-broadcast-africa-public-warning-system/)** — Tech Africa News, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+TechAfrica News reports that almost no African country runs cell broadcast as a national warning system. It blames unfinished licensing rules and out-of-date records of mast locations. Kenya has designed a system, but its alerts still went by SMS in October 2026.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -483,6 +497,20 @@ Nigeria launched a design system for government websites and digital services in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria e-Government Interoperability Framework (Ne-GIF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Moves to Unify Government Digital Systems, Eliminate Duplication](https://von.gov.ng/nitda-moves-to-unify-government-digital-systems-eliminate-duplication/)** — Voice of Nigeria, 10 December 2026
+
+Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise architecture and an interoperability framework. The communications ministry also presented an e-government master plan for 2026 to 2030, which would connect agencies through shared cloud and data exchange.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -548,6 +576,20 @@ The South African Reserve Bank, the Financial Sector Conduct Authority and the P
 **[Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release)** — South African Reserve Bank, 1 December 2026
 
 The Financial Sector Conduct Authority, the Prudential Authority and the South African Reserve Bank published a discussion paper on AI governance in the financial sector on 1 December 2026. It sets out eleven considerations, including a three-tier risk classification. Written comment is due by 26 February 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prudential Authority data management and risk principles</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discussion Paper: Data Management and Risk](https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/communication/2026/prudential-communication---data-management-/Discussion%20Paper_Data%20Management%20and%20Risk.pdf)** — South African Reserve Bank, Prudential Authority, 9 December 2026
+
+South Africa's Prudential Authority issued a discussion paper on 9 December 2026 proposing eight principles for managing data and data risk. They would apply to the banks, insurers and market infrastructures it supervises. Comments are due by 15 February 2027.
 
 </div>
 

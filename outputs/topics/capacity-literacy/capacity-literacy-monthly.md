@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: capacity.literacy
-places: BFA; CIV; COD; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
-record: a9c89b14c658
+places: BFA; CIV; COD; GAB; GMB; GHA; KEN; LBR; MWI; MUS; MOZ; NGA; SEN; SLE; SDN; TGO; UGA
+record: 572f9b30420b
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: a9c89b14c658
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -137,6 +139,22 @@ Côte d'Ivoire's universal service agency, ANSUT, handed over digital innovation
 **[Haut-Katanga : une classe mobile pour rapprocher les jeunes des métiers d’avenir](https://open.enabel.be/en/update/id/3814)** — Enabel (Open.Enabel), 11 November 2026
 
 Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digital classroom, Njia ya Ujuzi, to provincial authorities in Lubumbashi, Enabel reported on 11 November 2026. The truck carries computers and an internet connection under the Edubase project. It will travel the Lobito corridor offering digital-skills training, ICB certification preparation and solar-technology courses.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National online-safety awareness campaign with Meta, Google and TikTok</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gouvernance numérique : le Gabon renforce le dialogue avec Meta sur la protection des utilisateurs et l'économie des plateformes](https://economie-numerique.gouv.ga/gouvernance-numerique-le-gabon-renforce-le-dialogue-avec-meta-sur-la-protection-des-utilisateurs-et-leconomie-des-plateformes/)** — Ministère de l'Économie numérique (Gabon), 10 December 2026
+
+Gabon's digital economy minister received a Meta delegation in Libreville on 9 December 2026. They discussed earnings for local content creators and user safety on social media, especially for children.
 
 </div>
 
@@ -270,6 +288,20 @@ An AI expert at Mauritius's technology ministry, Ruben Ramdhony, describes the f
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Proficiency Course (Certificate in Digital Proficiency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Classé 8e dans l’Ayre Index 2026 - Intelligence artificielle : comment le pays prépare ses jeunes aux métiers de demain](https://defimedia.info/classe-8e-dans-layre-index-2026-intelligence-artificielle-comment-le-pays-prepare-ses-jeunes-aux)** — Defimedia, 10 December 2026
+
+Mauritius will extend its certified Digital Proficiency Course to Rodrigues and add it, free, to compulsory computing lessons in Grades 7 to 9. The ICT ministry said online AI courses for young people in Rodrigues are also in preparation.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -335,6 +367,20 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 **[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI competency frameworks for teachers and students</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: gov.discourse
-places: BWA; BFA; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
-record: 2d817239b69a
+places: BWA; BFA; TCD; CIV; EGY; ETH; GAB; GMB; GHA; KEN; MWI; MAR; NGA; RWA; SEN; SSD; TZA; ZMB; ZWE
+record: aebaede3194f
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: 2d817239b69a
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -79,6 +81,22 @@ Members of Burkina Faso's new communication and data protection regulator, ARCOD
 
 </div>
 
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet shutdown in Lac province</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bol : la restriction de l’internet bouleverse le quotidien de la population](https://hirondelle-tchad.org/bol-la-restriction-de-linternet-bouleverse-le-quotidien-de-la-population/)** — Studio Hirondelle Tchad, 8 December 2026
+
+Internet restrictions in Chad's Lac province are disrupting work and access to information in Bol, Studio Hirondelle Tchad reported in December 2026. The authorities give security reasons. The Internet Society says security needs must be reconciled with people's right to internet access.
+
+</div>
+
+</div>
+
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
@@ -106,6 +124,35 @@ Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21
 **[رئيس مجلس الدولة: التوسع في التقاضي الإلكتروني يستهدف تحقيق عدالة إدارية ناجزة](https://www.youm7.com/story/2026/11/8/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%B9%D8%AF%D8%A7%D9%84%D8%A9/7610749)** — اليوم السابع, 8 November 2026
 
 Mahmoud Ibrahim Abu al-Dahab, president of Egypt's Council of State, said on 8 November 2026 that the electronic litigation pilot is widening. It will now cover the administrative court for education and its annexes, and the disciplinary court for health. The announcement came during a session of the administrative judiciary court's ninth circuit.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sharek app and interactive map of public investment projects</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Planning Minister, eFinance discuss digital solutions to support priority sectors, startups](https://sis.gov.eg/en/media-center/news/planning-minister-efinance-discuss-digital-solutions-to-support-priority-sectors-startups/)** — State Information Service (Egypt), 10 December 2026
+
+Egypt's planning minister discussed with eFinance how digital tools could support priority sectors and start-ups. Topics included data on Sharek, an application for monitoring public investment projects, and an interactive map of those projects.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Website blocking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Governments across MENA weaponize authoritarian practices to entrench grip on power](https://www.amnesty.org/en/latest/news/2026/12/mena-governments-weaponize-authoritarian-practices-to-entrench-their-grip-on-power/)** — Amnesty International, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
+
+Amnesty International's review of 2026 reports deepening repression across the Middle East and North Africa, including internet shutdowns and surveillance. In Egypt, it says, staff of the fact-checking site Matsada'ash were detained. A court ordered the news outlet Mada Masr closed in October.
 
 </div>
 

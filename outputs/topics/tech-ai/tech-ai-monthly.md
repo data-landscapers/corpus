@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: tech.ai
-places: DZA; BEN; BWA; BFA; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e81e44f84feb
+places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 6e02b85a1118
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: e81e44f84feb
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -31,6 +33,8 @@ record: e81e44f84feb
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -118,6 +122,14 @@ The progress report covers a project to build voice services in Benin's language
 **[Benin opens up its "J'aime ma langue" AI project, with 1,000 hours of data in Fon, Dendi, Bariba and Yoruba](https://iconiqafrique.com/en/ia/benin-ia-jaime-ma-langue-open-source/)** — ICONIQ Afrique, 20 November 2026
 
 The minister announced on 18 November 2026 that the project is now open source. It has collected 1,000 hours of data in Fon, Dendi, Bariba and Yoruba. Developers and researchers are invited to extend these resources.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[695 hours of Fongbe speech. 2,420 contributors. All 12 departments of Benin. One open dataset, already downloaded 1,200+ times.](https://www.linkedin.com/feed/update/urn:li:activity:7533886686876061697)** — Kevin Degila (LinkedIn), 2 December 2026
+
+Benin's J'aime ma langue project has collected 695 hours of Fongbe speech from 2,420 contributors across all 12 departments. A first 342 hours are free on Hugging Face under a CC BY-SA 4.0 licence. A competition to build lightweight Fongbe speech recognition closes on 13 December.
 
 </div>
 
@@ -226,6 +238,36 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 
 </div>
 
+## Cameroon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CamSpoken spoken-language dataset (LAB 237)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dataset Card for CamSpoken](https://huggingface.co/datasets/lab-237/camspoken)** — LAB 237, 1 November 2026
+
+LAB 237, an independent AI research lab in Cameroon, has published CamSpoken, a spoken-language dataset on Hugging Face. Version 1.0 holds 228 pilot examples for testing language inference in Cameroon Pidgin English and Camfranglais, licensed for non-commercial research.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National catalogue of AI actors (Intelligence Artificielle Cameroun)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovation numérique: L’expertise locale valorisée](https://www.cameroon-tribune.cm/article.html/83353/fr.html/innovation-numerique-l-expertise-locale-valorisee)** — Cameroon Tribune, 8 December 2026
+
+The association Intelligence Artificielle Cameroun launched a national catalogue of AI researchers, developers and start-ups in Yaoundé on 3 December 2026. It also opened applications for the Cameroon Artificial Intelligence Awards 2027.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -251,6 +293,34 @@ Cabo Verde's telecommunications and digital economy directorate and the UNDP hel
 **[ILO supports digital transformation of Cabo Verde's General Labour Inspectorate](https://www.ilo.org/resource/article/ilo-supports-digital-transformation-cabo-verde%E2%80%99s-general-labour)** — International Labour Organization, 19 November 2026
 
 Cabo Verde's General Labour Inspectorate launched an online portal and case-management system in Praia on 3 November 2026. Workers can file complaints and track cases, and an AI assistant answers questions in Kriolu. The tools were developed with ILO support under the Luxembourg-funded Form@Empresa project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ORAL Cape Verdean Creole language models project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projeto ORAL reúne 947 mil frases para pôr inteligência artificial a falar cabo-verdiano](https://www.unicv.edu.cv/pt/nots-geral/6177-projeto-oral-reune-947-mil-frases-para-por-inteligencia-artificial-a-falar-cabo-verdiano)** — Universidade de Cabo Verde, 3 December 2026
+
+The University of Cabo Verde and ISCTE of Lisbon presented translation and speech-recognition models for Cabo Verdean Creole on 3 December 2026. Their ORAL project, co-funded by the Organisation of Ibero-American States, gathered about 947,000 sentences and 79 hours of recordings.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RTC artificial-intelligence charter</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RTC: Modernização digital e descentralização entre as prioridades estratégicas para 2026-2029](https://www.inforpress.cv/en/rtc-modernizacao-digital-e-descentralizacao-entre-as-prioridades-estrategicas-para-2026-2029)** — Inforpress, 9 December 2026
+
+The council overseeing Cabo Verde's public broadcaster RTC adopted guidelines for 2026-2029 on 7 December 2026. They call for an AI charter covering human oversight, source verification, data protection and copyright, as well as stronger cybersecurity.
 
 </div>
 
@@ -319,6 +389,20 @@ UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run l
 **[Surveillance des aires protégées : la Côte d'Ivoire mise sur l'intelligence artificielle pour protéger ses parcs et réserves](https://www.environnement.gouv.ci/actualite/surveillance-des-aires-protegees-la-cote-divoire-mise-sur-lintelligence-artificielle-pour-proteger-ses-parcs-et-reserves-678)** — Ministère de l'Environnement et de la Transition Écologique, 1 December 2026
 
 Côte d'Ivoire's parks agency signed an agreement in December 2026 with Althoum Group and SupPlant for AI monitoring of protected areas. The programme is valued at about FCFA 9.64 billion and starts with a pilot in Comoé National Park.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FIRCA and Deloitte agricultural AI partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Le FIRCA et Deloitte signent un partenariat, avec l’IA agricole en première ligne](https://www.aip.ci/cote-divoire-aip-le-firca-et-deloitte-signent-un-partenariat-avec-lia-agricole-en-premiere-ligne/)** — AIP, 8 December 2026
+
+Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partnership with Deloitte on 8 December 2026 on responsible use of AI in farm value chains. It includes training, but no budget or named projects were announced.
 
 </div>
 
@@ -559,6 +643,30 @@ Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven Af
 
 </div>
 
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Obone AI Fang-language translation platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DIPLOMATIE CULTURELLE : OBONE AI valorise la langue fang à l’OIF](https://diplomatie.gouv.ga/diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif/)** — Ministère des Affaires Etrangeres et de la Coopération, Chargé de l'Intégration et de la Diaspora, 9 November 2026
+
+Gabon presented OBONE AI at an OIF workshop on language models in November 2026. The tool understands and answers in Fang. Backed by the Gabonese Scientific Committee for AI Research, it translates French and English content.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gabon's Melba Orlie Nzang Meyo Develops AI Interpreter for Fang Language Speakers](https://www.wearetech.africa/en/fils-uk/tech-stars/gabons-melba-orlie-nzang-meyo-develops-ai-interpreter-for-fang-language-speakers)** — We are Tech, 18 November 2026
+
+Gabonese start-up ZAIA offers Obone AI, which translates between French, English and Fang in text and speech. Melba Orlie Nzang Meyo founded the company. The tool, launched in 2025, is meant to help Fang speakers reach health, education and government information.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -625,6 +733,14 @@ The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Se
 
 <div class="bulletin-item" markdown="1">
 
+**[A year at the Accra AI Community Centre and our first Applied AI Lab Demo Day](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/a-year-at-the-accra-ai-community-centre-and-our-first-applied-ai-lab-demo-day/)** — Google Africa Blog, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Google marked the first anniversary of its Accra AI Community Centre, reporting 205 events and 11,144 visitors. Ten start-ups from its first Africa Applied AI Lab cohort presented to investors the same day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Google's Accra AI Hub reaches more than 11,000 people in first year as ten African AI startups pitch investors in Ghana](https://techreviewafrica.com/news/8739/googles-accra-ai-hub-reaches-more-than-11000-people-in-first-year-as-ten-african-ai-startups-pitch-investors-in-ghana)** — Tech Review Africa, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Google said its AI Community Centre in Accra received more than 11,000 visitors in its first year. The centre also hosted the first demonstration day of Google's African applied AI lab, with ten start-ups.
@@ -644,6 +760,20 @@ Google said its AI Community Centre in Accra received more than 11,000 visitors 
 **[Guinea Introduces Restrictions on AI Use in Election Media Coverage](https://apva.africa/guinea-introduces-restrictions-on-ai-use-in-election-media-coverage/)** — APVA, 16 November 2026
 
 Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed election coverage rules on 6 November 2026. They bar irresponsible use of AI to distort information or manipulate candidates' statements. The rules cover the regional polls of 29 November and senatorial elections of 20 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Yewtin Pular translator (Sindain)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yewtin est en ligne](https://fr.linkedin.com/posts/sindain_yewtin-sindain-guin%C3%A9e-activity-7531912581846839296-mF2S)** — Sindain, 27 November 2026
+
+The Sindain team launched Yewtin, a free AI translation tool between Pular, French and English, in November 2026. A Pular voice feature is still being validated, and the team says other Guinean languages will follow.
 
 </div>
 
@@ -1167,6 +1297,20 @@ The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI use among young Rwandans (African Youth Survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Urubyiruko rwo mu Rwanda ku isonga muri Afurika mu gukoresha AI](https://igihe.com/ikoranabuhanga/article/urubyiruko-rwo-mu-rwanda-ku-isonga-muri-afurika-mu-gukoresha-ai)** — IGIHE, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI daily, the highest of 16 countries polled. Some 75 per cent of those asked in Rwanda think AI will make jobs harder to find.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -1414,6 +1558,28 @@ Netcare said in December 2026 that more than 1,000 of its clinicians use AI to t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Policy Compass AI research assistant for policymakers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From AI ambition to action](https://www.su.ac.za/en/news/ai-ambition-action)** — Stellenbosch University, 9 December 2026
+
+South Africa's Presidency, Google and Stellenbosch University announced two AI projects in December 2026. One is an assistant to test economic claims in policy documents against public data. In the other, ten student teams will build tools for government digital services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)** — Google Research (The Keyword), 9 December 2026
+
+Google Research is working with South Africa's Presidency and Stellenbosch University on Policy Compass. The early-stage AI research assistant for policymakers will be tested on real cases over two years. It uses public data only, and people make the decisions.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1428,6 +1594,20 @@ The East African Community launched its regional digital transformation and AI s
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Junub Academy e-learning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One Nation, One Digital Classroom: South Sudan expands access to education through mobile technology](http://mogei.gov.ss/news_details?title=99)** — Ministry of General Education and Instruction, South Sudan, 9 December 2026
+
+South Sudan's education and ICT ministries signed an agreement with MTN, Zain and Digitel on digital schooling. Zain joins MTN in making the Junub Academy learning platform free of data charges, and Digitel will host it in a local data centre.
+
+</div>
 
 </div>
 

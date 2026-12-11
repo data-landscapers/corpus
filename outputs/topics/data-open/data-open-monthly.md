@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 subject: data.open
 places: BWA; BFA; CAF; TCD; COD; GNB; KEN; LBY; MWI; MUS; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: d428fecd86d9
+record: 7bb54b4141d7
 ---
 
 # News, Nov – Dec 2026
@@ -94,6 +94,20 @@ Burkina Faso's government gave notice of withdrawal from the Extractive Industri
 **[Retrait du Burkina de l'ITIE : Un nouveau cap pour la transparence dans le secteur extractif, selon Jonas Hien](https://lefaso.net/spip.php?article151345)** — leFaso.net, 8 December 2026
 
 Jonas Hien of the NGO ORCADE backs Burkina Faso's withdrawal from the Extractive Industries Transparency Initiative, notified on 3 December 2026. In an opinion article, he argues that the new national secretariat for extractive transparency can investigate and analyse more widely. He traces the dispute to the country's 2023 validation, scored at 75.5 out of 100.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Data Inventory score</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données statistiques ouvertes : Le Burkina Faso premier en Afrique et 9e au rang mondial du classement ODIN 2026](https://lefaso.net/spip.php?article151402=)** — LeFaso.net, 10 December 2026
+
+Burkina Faso ranks first in Africa and ninth of 197 countries in the 2026 Open Data Inventory, with 84 points out of 100. Morocco and Senegal share second place in Africa with 82.
 
 </div>
 
@@ -214,6 +228,20 @@ Libya's General Information Authority took part in the second Libyan Permanent E
 **[Reports](https://mera.mw/reports-presentations/)** — Malawi Energy Regulatory Authority, 8 November 2026
 
 The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel import data and other documents. The newest item, dated 8 November 2026, is guidelines for reporting fuel malpractice and for rewards. The page also lists the 2024-2025 fuel imports report from April 2026 and the 2024/25 annual report from February 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chichewa Speech Corpus</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mzuzu University lecturer releases Chichewa speech corpus on Hugging Face](https://ict.mzuni.ac.mw/2026/11/30/mzuzu-university-lecturer-releases-chichewa-speech-corpus-on-hugging-face/)** — Mzuzu University, Department of ICT, 30 November 2026
+
+Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugging Face, pairing recorded speech with text. Researchers can request access for approved non-commercial work on speech synthesis and recognition.
 
 </div>
 
