@@ -50,3 +50,9 @@
 {"n": 222, "slug": "2025-03-27-som-shortcut-to-a-brighter-future-how-technology-is-transforming-education", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 223, "slug": "2026-02-17 Somalia cleared to adopt and print EAC e-Passport", "facts": [], "systems": [], "note": "Document gives no national ID enrolment count or share."}
 {"n": 224, "slug": "2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 229, "slug": "2026-11-29-som-nira-unhcr-national-identification-returnees-displaced", "facts": [], "systems": [], "note": "document gives no enrolment count or share"}
+{"n": 230, "slug": "2026-11-30-som-interior-minister-visits-halmeel-centre-integrated-service", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 232, "slug": "2026-12-04-som-biometricupdate-oshen-labs-ndts-academic-credential-verification", "facts": [], "systems": [], "note": "About two million enrolled is given with no population share, so no rung is answered."}
+{"n": 233, "slug": "2026-12-03-xaf-undp-sdg-blockchain-accelerator-third-cohort", "facts": [], "systems": [], "note": "Not stated."}
+{"n": 235, "slug": "2025-05-11-som-revolutionizing-financial-transactions-an-exclusive-interview-with-the", "facts": [], "systems": [], "note": "No enrolment figure."}
+{"n": 243, "slug": "2025-04-02-som-somalia-capacity-advancement-livelihoods-and-entrepreneurship-through", "facts": [{"sub_indicator": "coverage", "aspect": "share", "value": "below", "fact": "The World Bank counts 134,373 people who had received a unique ID number (24% female), against a project target of 3,000,000; it gives no population share.", "as_of": "2025-03-18", "date_precision": "day", "system": "digital ID", "class": "idsystem"}], "systems": [], "note": ""}

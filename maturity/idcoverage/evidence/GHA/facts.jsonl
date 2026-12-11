@@ -95,3 +95,14 @@
 {"n": 479, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 480, "slug": "2026-11-28-eth-biometric-identity-in-africa-faces-4-key-risks-study-warns", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 481, "slug": "2026-10-01-google-xss-2026-indie-games-fund-for-africa", "facts": [], "systems": [], "note": "Grant record for game studios; nothing on this topic."}
+{"n": 485, "slug": "2026-11-29-africas-digital-id-revolution-mass-surveillance", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 486, "slug": "2026-12-01-ghana-digital-bills-15-reforms-head-to-parliament", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 490, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Gives no ID enrolment count or share."}
+{"n": 492, "slug": "2026-12-02-xaf-biometricupdate-experts-shared-standards-africa-dpi", "facts": [], "systems": [], "note": "The document states nothing on this for the country."}
+{"n": 496, "slug": "2026-12-04-gha-ghana-nigeria-prosecutors-train-to-tackle-ai-generated-digit", "facts": [], "systems": [], "note": "No national ID enrolment or birth registration figure."}
+{"n": 498, "slug": "2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade", "facts": [], "systems": [], "note": "No ID coverage figure."}
+{"n": 504, "slug": "2026-12-09-gha-nia-gazette-ghana-card-name-change", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 505, "slug": "2026-12-09-gha-cyber-resilience-age-of-ai-awudu", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 506, "slug": "2026-12-08-cod-margins-id-group-15-year-identity-contract", "facts": [], "systems": [], "note": "Only an adults-only share (over 92 per cent), which the study does not take."}
+{"n": 507, "slug": "2026-12-07-xaf-pida-digital-infrastructure-ministers-eca-data-centres", "facts": [], "systems": [], "note": "No ID enrolment figure."}
+{"n": 509, "slug": "2026-03-21-gha-identity-before-connectivity-why-ghanas-sim-registration-will-succeed", "facts": [{"sub_indicator": "coverage", "aspect": "share", "value": "twothirds", "fact": "The NIA's Executive Secretary states that more than 19 million Ghanaians aged 15 and above are enrolled on the National Identity Register, which he says represents over 90% of the population; the count covers no one under 15.", "as_of": "2026-03-21", "date_precision": "day", "system": "Ghana Card", "class": "idsystem"}], "systems": [{"system": "Ghana Card", "country_label": "Ghana", "class": "idsystem", "platform": "", "owner": "National Identification Authority", "tiers": ""}], "note": ""}

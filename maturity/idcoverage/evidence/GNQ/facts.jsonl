@@ -5,3 +5,5 @@
 {"n": 45, "slug": "2026-11-09-equatorial-guinea-sigef-biometric-civil-servant-register", "facts": [], "systems": [], "note": "No national ID enrolment count stated."}
 {"n": 50, "slug": "2026-11-12-gnq-ejecutivo-aprueba-modernizacion-cnedoge", "facts": [], "systems": [], "note": "No enrolment figure stated."}
 {"n": 64, "slug": "2026-09-07-cmr-beac-lays-foundation-for-interoperable-payments-across-central-africa", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 68, "slug": "2025-09-17-gnq-una-delegacion-de-administradores-y-tecnicos-de-cnedoge-asiste-a-un-cu", "facts": [], "systems": [], "note": "No count or share of people enrolled is given."}
+{"n": 69, "slug": "2024-12-19-gnq-cnedoge-se-traslada-para-tramitar-documentos-personales-en-distritos-d", "facts": [], "systems": [{"system": "documento de identidad personal", "country_label": "GNQ", "class": "idsystem", "platform": "", "owner": "Centro Nacional de Emisión de Documentos Oficiales de Guinea Ecuatorial (CNEDOGE)", "tiers": ""}], "note": "No count or share of people enrolled, and no birth or death registration figure."}

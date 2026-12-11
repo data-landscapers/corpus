@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "coverage",
-      "stage": "no evidence",
-      "share": "",
+      "stage": "2",
+      "share": "third",
       "everyone": "",
       "births": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found counts the people holding a national ID.",
-      "note": "No row on this sub-indicator is held, so no stage is set.",
-      "as_at": "2026-11-06"
+      "stage_sources": "MOZ-001",
+      "gaps": "No source found since October 2023 counts two-thirds of the population or more holding a national ID. The 34% clears a third only narrowly and dates from June 2024.",
+      "note": "IOM's chief of mission said in June 2024 that 34% of citizens hold an identity card, which meets a third narrowly. Nothing counts two-thirds.",
+      "as_at": "2026-12-11"
     }
   ]
 }

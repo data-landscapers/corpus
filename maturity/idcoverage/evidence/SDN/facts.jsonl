@@ -34,3 +34,12 @@
 {"n": 123, "slug": "2026-07-29-sdn-suna-health-recovery-plan-endorsed-130-baladna-e-services", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 139, "slug": "2026-09-19-sdn-khartoum-moves-to-replace-foreign-street-names-with-sudanese-ones", "facts": [], "systems": [], "note": "Document states nothing on ID coverage."}
 {"n": 142, "slug": "2026-10-30-sdn-from-paper-files-to-platforms-can-sudan-build-a-digital-government", "facts": [], "systems": [], "note": "No enrolment count or share stated."}
+{"n": 146, "slug": "2026-11-30-sdn-sudan-pm-inaugurates-e-passport-centre-doha", "facts": [], "systems": [], "note": "document gives no enrolment count or share"}
+{"n": 147, "slug": "2026-12-01-sdn-kassala-over-70-percent-lack-identity-documents", "facts": [], "systems": [], "note": "The 70% figure is for some villages in one state, not a national share of people enrolled."}
+{"n": 149, "slug": "2026-12-05-sdn-sudan-and-the-transition-toward-a-digital-future", "facts": [], "systems": [], "note": "No enrolment count or share stated."}
+{"n": 151, "slug": "2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum", "facts": [], "systems": [{"system": "National number (الرقم الوطني)", "country_label": "SDN", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "No count or share of people holding a national number; the 4,179 figure is displaced people registered on day one."}
+{"n": 154, "slug": "2026-11-16-sdn-almasarnews-civil-registry-muhlbauer-smart-id-card", "facts": [], "systems": [], "note": "No count or share of people holding an ID."}
+{"n": 155, "slug": "2026-11-16-sdn-tales-of-return-civil-registry-recovers-its-entire-database-despite-wa", "facts": [], "systems": [], "note": "No count or share of people holding a National Identification Number is given."}
+{"n": 156, "slug": "2026-02-16-sdn-khartoum-stirs-back-to-life-as-police-ministries-and-id-services-resum", "facts": [], "systems": [], "note": "No count or share of people enrolled is given."}
+{"n": 157, "slug": "2026-12-10-sdn-uncertainty-over-fate-of-unupdated-bank-accounts-as-central-bank-deadl", "facts": [], "systems": [], "note": "No count or share of people holding a national ID; only loss of documents in the war is mentioned."}
+{"n": 158, "slug": "2026-12-09-sdn-sudanhorizon-opens-the-file-on-sim-card-powers-of-attorney", "facts": [], "systems": [], "note": "No count or share of people holding a national ID; the nearly 30 million figure is telecom subscribers."}

@@ -23,10 +23,10 @@ The African Union's Digital Transformation Strategy sets a target of 99.9% of pe
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 7 |
-| 2 Nascent | 9 |
+| 2 Nascent | 10 |
 | 1 Absent | 8 |
 | Unplaced | 2 |
-| No evidence | 28 |
+| No evidence | 27 |
 
 ## Countries
 
@@ -120,6 +120,12 @@ A third of the population or more held a national ID in 2026.
 
 - More than 13.5 million people are registered in the national ID system, which the ICT minister put at about 99 percent of citizens aged 16 and above; against the 22.2 million population held this is about 61 percent of the whole population (computed) ([source, 2026-09-16](https://malawi24.com/2026/09/26/nzika-wallet-controversy-who-holds-the-keys-to-malawis-multibillion-digital-identity/)).
 - The ICT Minister said the national ID system has over 13.5 million people registered, about 99 percent of citizens aged 16 and above; against the population of 22.2 million held (2025) that is about 61 percent of all ages ([source, 2026-09](https://mwnation.com/national-ids-to-last-a-lifetime/)).
+
+### Mozambique: 2 Nascent
+
+About 34% of citizens held an identity card in 2024; no count of two-thirds or more is known.
+
+- IOM's Chief of Mission in Mozambique, Laura Tomm-Bonde, said only 34% of Mozambican citizens hold an identity card (bilhete de identidade) ([source, 2024-06-11](https://aimnews.org/2024/06/11/apenas-34-por-cento-dos-mocambicanos-tem-acesso-a-bi/)).
 
 ### Nigeria: 2 Nascent
 
@@ -317,12 +323,6 @@ Nothing found names a count of people holding a national ID or says there is non
 Not established: Nothing found counts the people holding a national ID.
 
 ### Mauritius: No evidence
-
-Nothing found names a count of people holding a national ID or says there is none, so no stage is set.
-
-Not established: Nothing found counts the people holding a national ID.
-
-### Mozambique: No evidence
 
 Nothing found names a count of people holding a national ID or says there is none, so no stage is set.
 

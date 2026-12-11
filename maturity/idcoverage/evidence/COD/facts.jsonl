@@ -42,3 +42,14 @@
 {"n": 259, "slug": "2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 264, "slug": "2026-10-08-caf-gdf-participants-discuss-african-digital-sovereignty-experiences", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
 {"n": 265, "slug": "2026-01-01-ifc-cod-2026-bcc-national-switch-advisory", "facts": [], "systems": [], "note": "Nothing on ID coverage."}
+{"n": 271, "slug": "2026-12-02-cod-rdc-digital-nation-2030-qui-construit-reellement-le-numerique-congolai", "facts": [], "systems": [], "note": "Opinion piece on a business-platform tender and startup procurement quotas; states nothing this study asks."}
+{"n": 273, "slug": "2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale", "facts": [], "systems": [], "note": "Document states nothing this study asks for COD."}
+{"n": 274, "slug": "2026-12-04-cod-rdc-les-mesures-du-gouvernement-pour-la-reforme-du-systeme-fiscal", "facts": [], "systems": [], "note": "Document gives no national ID enrolment figure."}
+{"n": 275, "slug": "2026-12-04-cod-onip-le-lancement-des-operations-didentification-nationale-confirme-po", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
+{"n": 276, "slug": "2026-12-04-cod-economie-numerique-l-ance-fait-de-rdc-pass-une-autorite-d-enregistrement-princip", "facts": [], "systems": [], "note": "The document states nothing this study asks."}
+{"n": 277, "slug": "2026-12-05-cod-identification-nationale-operations-lancees-a-kinshasa-avant-extension-dans-tout", "facts": [], "systems": [], "note": "No enrolment count or share stated; operations not yet started."}
+{"n": 280, "slug": "2026-12-08-cod-margins-id-group-15-year-identity-contract", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 281, "slug": "2026-12-07-cod-christian-bosembe-que-ce-soit-des-faits-ou-pas-des-faits-qua", "facts": [], "systems": [], "note": "No identity enrolment figures."}
+{"n": 283, "slug": "2026-12-09-cod-carte-identite-onip-souverainete-donnees", "facts": [], "systems": [], "note": "No count of people enrolled; the 2022 voter file is a starting base that omits minors."}
+{"n": 284, "slug": "2026-02-19-cod-rdc-la-ceni-remet-le-fichier-electoral-2022-a-lonip-pour-lancer-la-con", "facts": [], "systems": [], "note": "No count or share of people enrolled in a national ID; only that no national ID card has been issued since 1986."}
+{"n": 285, "slug": "2025-03-08-cod-vers-une-identite-nationale-legale-et-accessible-pour-tous-les-congola", "facts": [], "systems": [{"system": "Carte d'Identité Nationale", "country_label": "Carte d'Identité Nationale", "class": "idsystem", "platform": "", "owner": "ONIP", "tiers": ""}], "note": "No count or share of people enrolled is given."}
