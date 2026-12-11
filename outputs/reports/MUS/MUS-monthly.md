@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: MUS
-ledger_rows: 35
+ledger_rows: 38
 not_held: 7
-record: 39cc9ab83b99
+record: b10b5cd45fbc
 ---
 
 # News, Nov – Dec 2026
@@ -101,6 +101,20 @@ Mauritius's information technology ministry launched the AI4AI national learning
 **[PQs l Transport : Rs 150 millions pour moderniser les autobus, les taxis en ligne encadrés](https://lexpress.mu/s/transport-rs-150-millions-pour-moderniser-les-autobus-les-taxis-en-ligne-encadres-565623)** — L'Express (Maurice), 9 December 2026
 
 Mauritius's land transport minister told the National Assembly that a ministerial committee will soon recommend rules for taxi-booking platforms. The platforms would need a licence from the National Land Transport Authority. Fares, insurance, passenger safety, tax and drivers' conditions are under review.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Crime Agency Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
+
+Cybercrime Division under clauses 6 and 8; 6,264 incidents 1 Jan to 7 Dec 2026; judicial sign-off on data access.
 
 </div>
 
@@ -282,6 +296,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -293,6 +315,36 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Conseil des ministres : Cyber@86999 remplace MAUCORS+ dès le 10 décembre](https://lexpress.mu/s/cyber-at-86999-remplace-maucors-des-le-10-decembre-565459)** — L'Express (Maurice), 4 December 2026
 
 Mauritius will open Cyber@86999, an ICT ministry unit for reporting cybercrime and helping victims, on 10 December 2026. It replaces the MAUCORS+ service and covers Mauritius and Rodrigues.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyber@86999 : une nouvelle plateforme pour accompagner les victimes de cybercriminalité](https://topfm.mu/actualites/fb-caption-cyber86999-une-nouvelle-plateforme-pour-accompagner-les-victimes-de-cybercriminalite)** — Top FM, 10 December 2026
+
+6,254 cybercrime complaints in 2026, about 200 above 2025; hotline 9am–5pm; psychological support for victims.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité : une nouvelle plateforme pour signaler les incidents et aider les victimes](https://defimedia.info/cybercriminalite-une-nouvelle-plateforme-pour-signaler-les-incidents-et-aider-les-victimes)** — Defimedia, 10 December 2026
+
+Replaces MAUCORS+; reporting hotline launched at CERT-MU headquarters, 10 Dec 2026, President attending.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Crime Agency Cybercrime Division</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -537,6 +589,20 @@ Mauritius launched a national AI learning portal, AI for All and Inclusion, on 3
 **[Interview : Ruben Ramdhony : «Intelizans artifisiel li pa enn lamod»](https://lexpress.mu/node/565470)** — L'Express (Maurice), 5 December 2026
 
 An AI expert at Mauritius's technology ministry, Ruben Ramdhony, describes the free AI4AI learning platform launched on 30 November 2026. Its foundation courses are in Mauritian Creole and run on a platform that Infosys provides at no charge. Twelve further courses are planned, mainly in English.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Proficiency Course (Certificate in Digital Proficiency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Classé 8e dans l’Ayre Index 2026 - Intelligence artificielle : comment le pays prépare ses jeunes aux métiers de demain](https://defimedia.info/classe-8e-dans-layre-index-2026-intelligence-artificielle-comment-le-pays-prepare-ses-jeunes-aux)** — Defimedia, 10 December 2026
+
+Ranked 8th, 64.4/100 (2026); Digital Proficiency Course free for Grades 7–9 and Rodrigues; online AI courses planned.
 
 </div>
 
