@@ -31,6 +31,7 @@ UNPLACED = "Nothing found since October 2023 says whether an AI tool is in servi
 
 SECTOR = {
     "AGO-002": "tax", "AGO-004": "tax", "AGO-006": "tax", "AGO-007": "customs", "AGO-008": "tax",
+    "KEN-027": "social protection", "MAR-028": "tax", "RWA-015": "health",
     "AGO-010": "mining;environment", "AGO-011": "mining;environment;agriculture",
     "BEN-005": "customs", "BFA-002": "health", "BWA-004": "health", "CAF-002": "health",
     "CIV-001": "tax", "CIV-002": "agriculture", "CIV-003": "health", "CIV-008": "tax",
