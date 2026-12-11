@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-10
+period: 2026-11-01 to 2026-12-10
 place: MDG
-ledger_rows: 29
+ledger_rows: 31
 not_held: 4
-record: 1d77e4680196
+record: 0b44efbee924
 ---
 
 # News, Nov – Dec 2026
@@ -152,6 +152,20 @@ Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Voice call termination fee cut (ARTEC decision of 30 November 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Madagascar’s Telecom Fee Reform Offers No Guarantee of Lower Call Prices](https://www.ecofinagency.com/news-digital/1012-61682-madagascar-s-telecom-fee-reform-offers-no-guarantee-of-lower-call-prices)** — Ecofin Agency, 10 December 2026
+
+Voice termination fee cut from 1.25 to 0.40 ariary/second on 1 Jan 2027, to zero on 1 Jul 2027; retail prices not bound.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -247,6 +261,20 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 **[Ministeran’ny toe-karena : Natsahatra vonjimaika ny fidirana internet](https://midi-madagasikara.mg/ministeranny-toe-karena-natsahatra-vonjimaika-ny-fidirana-internet/)** — Midi Madagasikara, 9 December 2026
 
 Madagascar's economy and finance ministry suspended general internet access on headquarters computers from 7 December 2026, citing rising cyberattacks. Email, intranet and business applications remain available, and no end date has been set.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on the Ministry of Economy and Finance, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CYBERSÉCURITÉ – Le ministère de l’Économie et des Finances dit prendre des mesures pour se protéger d’une cyberattaque dont il se dit victime](https://www.2424.mg/cybersecurite-le-ministere-de-leconomie-et-des-finances-dit-prendre-des-mesures-pour-se-proteger-dune-cyberattaque-dont-il-se-dit-victime)** — 2424.mg, 10 December 2026
+
+Ministry communiqué of 10 Dec 2026 says attack contained, no service interruption; breach claim attributed to 2bsy.
 
 </div>
 
