@@ -22,3 +22,4 @@
 {"n": 107, "slug": "2026-12-05-sdn-sudan-and-the-transition-toward-a-digital-future", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 108, "slug": "2026-12-08-sdn-tax-chamber-baladna-einvoicing-2027-budget", "facts": [], "systems": [{"system": "Tax and customs data centre", "country_label": "مركز بيانات خاص بالضرائب والجمارك", "class": "other", "platform": "", "owner": "state", "tiers": ""}], "note": "Only a tax and customs data centre still awaiting handover; no nationally owned data centre for hire or state hosting in one is stated."}
 {"n": 109, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No data centre or its ownership stated."}
+{"n": 112, "slug": "2024-11-07-sdn-alhilb-civil-registry-120-million-records-recovered", "facts": [], "systems": [], "note": "The rehosting of the Civil Registry names no data centre, owner or provider for hire."}

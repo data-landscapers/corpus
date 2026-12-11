@@ -15,3 +15,4 @@
 {"n": 65, "slug": "2026-02-27-lby-rawafed-strengthens-digital-backbone-of-libya-s-oil-and-gas-fields", "facts": [], "systems": [], "note": "No national-owned data centre for hire stated."}
 {"n": 75, "slug": "2026-12-04-lby-economistemaghrebin-forum-5g-tuniso-libyen", "facts": [], "systems": [], "note": "Document states nothing this study asks for this country."}
 {"n": 76, "slug": "2026-12-07-lby-medusa-cable-landing-misrata", "facts": [], "systems": [], "note": "No data centre is named; data centres appear only as something the cable would support."}
+{"n": 79, "slug": "2026-12-10-lby-o3-980m-medusa-benghazi-data-centre", "facts": [], "systems": [{"system": "O3 data centre in Benghazi", "country_label": "Libya", "class": "other", "platform": "", "owner": "O3 Group", "tiers": ""}], "note": "O3's Benghazi data centre is still being built, with trial operations due in December 2026; none is stated in service."}

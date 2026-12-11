@@ -16,3 +16,4 @@
 {"n": 107, "slug": "2026-09-22-lso-opening-remarks-by-the-right-honourable-prime-minister-samuel-ntsokoan", "facts": [], "systems": [], "note": "The government data centre is not said to be for hire."}
 {"n": 110, "slug": "2025-10-01-lso-aapam-lesotho-digital-transformation-case-study", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 112, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No data centre or its ownership stated."}
+{"n": 115, "slug": "2025-09-19-lso-lesotho-holds-first-national-science-technology-and-innovation-forum", "facts": [], "systems": [{"system": "Data Centre in Mohale's Hoek", "country_label": "LSO", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Mohale's Hoek data centre is not said to be for hire or to host the state's own data."}
