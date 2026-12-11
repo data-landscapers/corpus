@@ -6,6 +6,7 @@ AGO,Angola Digital Acceleration Project (PADA),Angola,ruralaccess,,Ministry of F
 AGO,FADCOM (Fundo de Apoio ao Desenvolvimento das Comunicacoes),Angola,ruralaccess,,Ministry of Telecommunications and Information Technologies,funded by 1 per cent of operator revenues,2024-04-22-ago-fadcom-anuncia-lancamento-de-internet-no-ucua
 AGO,Conecta Angola,Conecta Angola,ruralaccess,ANGOSAT-2,Government of Angola,,2026-11-10-ago-angola-seeks-stronger-technology-investment-ties-with-qatar
 AGO,Angola Online,Angola,other,free public wifi access points,INFOSI with FADCOM,182 points in 18 of 21 provinces,2026-11-25-ago-governo-preve-aumentar-para-391-os-pontos-de-acesso-gratuito-a-interne
+AGO,Conecta Angola,Angola,ruralaccess,ANGOSAT-2,MINTTICS,,2026-12-10-ago-conecta-angola-146-sites-2027
 BDI,universal service fund,Burundi,ruralaccess,,Government of Burundi,,2026-08-27-number-of-internet-users-in-burundi-is-low-says-arct
 BDI,Fonds de Service Universel des TIC (FSU),Burundi,other,,Government of Burundi,,2026-07-01-bdi-2026-fsu-connectivite-institutions
 BDI,PAFEN,Burundi,ruralaccess,,SETIC,,2026-05-05-onatel-5-9m-deal-digital-access-rural-burundi
@@ -214,6 +215,7 @@ NAM,Universal Service Fund (USF),Namibia,ruralaccess,,CRAN,,2026-04-17-nam-namib
 NAM,Universal Service Fund,Namibia,other,,CRAN,,2025-11-24-nam-mtc-telecom-win-universal-service-fund-bid
 NAM,Universal Access tower programme,Namibia,ruralaccess,,MICT,,2025-01-20-nam-n-120m-to-bridge-digital-divide
 NAM,Universal Service Fund,Namibia,other,,CRAN,,2026-04-15-nam-n-42-1m-boost-for-rural-networks-as-cran-advances-phase-ii-connectivit
+NAM,MTC LEO satellite backhaul for rural towers (Twoobii-OneWeb),NAM,other,Twoobii-OneWeb Smart Satellite Services,Mobile Telecommunications Limited (MTC),,2026-12-10-nam-mtc-adds-satellite-capacity-through-q-kon
 NER,Fonds d'accès universel,Niger,ruralaccess,,ANSI,,2025-10-13-ner-anp-comite-strategie-acces-universel
 NER,Smart Villages for rural growth and digital inclusion (P167543),Niger,ruralaccess,,Government of Niger with World Bank; operators Zamani and Niger Telecoms,,2025-08-28-worldbank-niger-smart-villages-isr-private-investment
 NER,Fonds d'accès universel,Universal Access Fund,ruralaccess,,ANSI,,2025-10-14-ner-le-niger-intensifie-ses-efforts-pour-generaliser-l-acces-aux-services
@@ -239,6 +241,8 @@ NGA,Project BRIDGE,NGA,ruralaccess,open-access terrestrial fibre network,"Bridge
 NGA,Digital Value Chain Infrastructure for Boosting Employment (D-VIBE) / Project BRIDGE,Nigeria,ruralaccess,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-08-nga-afdb-eoi-dvibe-knowledge-coordinator
 NGA,Building Resilient Digital Infrastructure for Growth (Project BRIDGE),Nigeria,ruralaccess,,Federal Government; Bridge Open Access Limited,,2026-12-06-nga-businessday-project-bridge-owerri
 NGA,Project Bridge,Project Bridge Open Access Fibre Optic Network,ruralaccess,fibre,Federal Government,national,2026-12-09-nga-project-bridge-southwest-rollout-ogun
+NGA,Project BRIDGE,Project BRIDGE,ruralaccess,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking
+NGA,Project BRIDGE,Nigeria,ruralaccess,open-access fibre,Federal Government,national,2026-12-09-nga-ogun-abiodun-6000km-state-fibre-programme
 RWA,Connect Rwanda,Rwanda,ruralaccess,,MINICT,phase 2,2024-03-19-rwa-rwanda-launches-connect-rwanda-program-phase-2-encourages-responsible
 SDN,Universal Service Fund,Sudan,ruralaccess,,TPRA,,2023-04-01-sdn-paradigm-londa-2022-sudan-universal-service
 SEN,FDSUT,SEN,other,,,,2026-09-11-sen-vibractu-starlink-fracture-numerique-sane
@@ -261,6 +265,7 @@ SSD,Universal Service and Access Fund,South Sudan,other,,"Ministry of Informatio
 SSD,Eastern Africa Regional Digital Integration Project (EARDIP),South Sudan,other,,EAC and IGAD,,2024-09-11-eac-igad-eardip-rollout-connectivity-access
 SSD,Universal Service and Access Fund,South Sudan,other,,USAF,,2025-07-09-ssd-mtn-south-sudan-expands-its-network-to-rural-abuyong
 SSD,MTN-UNHCR refugee connectivity partnership,South Sudan,other,,MTN South Sudan and UNHCR,,2026-12-01-ssd-mtn-unhcr-launch-partnership-digital-access-refugees-south-sudan
+SSD,Junub Academy,South Sudan,other,,,,2026-12-09-ssd-one-nation-one-digital-classroom-south-sudan-expands-access-to-educati
 STP,Government-Huawei MoU,Sao Tome and Principe,ruralaccess,,Government of Sao Tome and Principe,,2024-09-09-stp-governo-e-huawei-da-china-firmam-parceria-para-levar-internet-e-ilumin
 SWZ,Universal Access Service Fund,Eswatini,ruralaccess,,ESCCOM,,2026-08-06-eswatini-undp-macetjeni-ihub-digital-skills
 SWZ,Macetjeni iHub,Eswatini,ruralaccess,,Tofo Digital (manager),,2026-08-06-eswatini-undp-macetjeni-ihub-digital-skills
