@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-10-lbr-unfpa-emr-equipment-careysburg",
+ "facts": [],
+ "systems": [
+  {
+   "system": "DHIS2",
+   "country_label": "District Health Information Software 2 (DHIS2)",
+   "class": "hmis",
+   "platform": "DHIS2",
+   "owner": "Ministry of Health",
+   "tiers": ""
+  }
+ ],
+ "note": "DHIS2 is named only as a reporting platform the new Careysburg EMR is expected to help; no statement of its national service, a delivered link or a reporting rate."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-nam-gipf-namra-data-interface-mou",
+ "facts": [],
+ "systems": [
+  {
+   "system": "GIPF pension administration system",
+   "country_label": "pension administration system",
+   "class": "other",
+   "platform": "",
+   "owner": "Government Institutions Pension Fund (GIPF)",
+   "tiers": ""
+  }
+ ],
+ "note": "A planned link from the pension system to the tax system under an MoU; none exists and no build or contract is reported."
+}

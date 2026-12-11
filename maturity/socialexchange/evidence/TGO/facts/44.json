@@ -1,0 +1,15 @@
+{
+ "slug": "2026-11-10-tgo-politique-de-protection-des-donnees",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Registre social des personnes et des ménages (RSPM)",
+   "country_label": "Togo",
+   "class": "other",
+   "platform": "",
+   "owner": "ANID",
+   "tiers": ""
+  }
+ ],
+ "note": "The social registry is described, but no data exchange with the ID, a payment provider or a programme is stated."
+}

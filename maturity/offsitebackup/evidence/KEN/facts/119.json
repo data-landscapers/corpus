@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-10-ken-data-centre-partnerships-power-kabogo",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Data embassy in Uganda (proposed)",
+   "country_label": "Kenya",
+   "class": "other",
+   "platform": "",
+   "owner": "Government of Kenya",
+   "tiers": ""
+  }
+ ],
+ "note": "A data embassy in Uganda is only a concept; no backup site is in service."
+}

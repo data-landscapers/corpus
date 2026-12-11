@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-08-cmr-armp-aoir-dgi-liaisons-secours-kfw",
+ "facts": [],
+ "systems": [
+  {
+   "system": "DGI backup interconnection (satellite links)",
+   "country_label": "liaisons d'interconnexion de secours",
+   "class": "other",
+   "platform": "satellite",
+   "owner": "Direction Générale des Impôts",
+   "tiers": ""
+  }
+ ],
+ "note": "Tendered backup satellite links are connection redundancy, not a backup site in service."
+}

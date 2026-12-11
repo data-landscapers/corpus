@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-10-bfa-construction-ministry-three-platforms",
+ "facts": [],
+ "systems": [
+  {
+   "system": "plateforme de gestion des plaintes et des dénonciations relatives aux aménagements et aux constructions illégaux",
+   "country_label": "plateforme de gestion des plaintes et des dénonciations",
+   "class": "other",
+   "platform": "",
+   "owner": "Ministère de la Construction de la Patrie",
+   "tiers": ""
+  }
+ ],
+ "note": "The complaints platform takes reports of illegal building and development, not complaints about public services."
+}

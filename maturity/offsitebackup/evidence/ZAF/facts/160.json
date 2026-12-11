@@ -1,0 +1,15 @@
+{
+ "slug": "2026-04-22-zaf-africa-s-readiness-to-adopt-hpc-cloud-and-quantum",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Failover Service for SAWS",
+   "country_label": "South Africa",
+   "class": "other",
+   "platform": "Listed under the national supercomputing facility",
+   "owner": "Centre for High Performance Computing",
+   "tiers": ""
+  }
+ ],
+ "note": "A failover service for SAWS is listed in one line, with no place for either site and no clear statement that it is in service (the system listed is in installation)."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-moz-intic-budapest-convention-accession-2027",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Autoridade Certificadora Raiz de Moçambique",
+   "country_label": "Root Certification Authority of Mozambique",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Root certification authority and e-signature use reported, but no electronic transactions law, rules or accreditation under one is named."
+}
