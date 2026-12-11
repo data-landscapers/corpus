@@ -49,3 +49,5 @@
 {"n": 207, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Says nothing of government technical staff."}
 {"n": 210, "slug": "2026-12-04-tza-citizen-east-africa-ai-leadership-regional-strategy", "facts": [], "systems": [], "note": "Nothing on government staff running systems."}
 {"n": 213, "slug": "2026-12-07-tza-tcra-itu-giga-school-connectivity-co-design-workshop", "facts": [], "systems": [], "note": "eGA, TTCL and others attended a workshop; nothing on government staff building or running a system."}
+{"n": 219, "slug": "2026-12-08-tza-jamiipocket-digital-wallet-launch", "facts": [], "systems": [{"system": "JamiiPocket", "country_label": "JamiiPocket", "class": "other", "platform": "", "owner": "Ministry of Communication and Information Technology", "tiers": ""}], "note": "Implementation led under the ministry with outside funding and DigiLocker technical support; not stated as built by government staff."}
+{"n": 220, "slug": "2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness", "facts": [], "systems": [], "note": "Nothing on government technical staff."}

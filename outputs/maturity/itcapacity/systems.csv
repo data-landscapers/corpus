@@ -154,6 +154,7 @@ CPV,NOSi Local Digital Governance services,Cabo Verde,staff,,"NOSi, E.P.E.",,202
 CPV,VKonekta,VKonekta,staff,,NOSi,,2024-08-14-cpv-nosi-apresenta-vkonekta-a-nova-plataforma-de-comunicacao-voip-para-rtp
 CPV,Sistema de Informação da Justiça (SIJ),Cabo Verde,staff,,Ministry of Justice / NOSi,,2025-01-23-cpv-implementacao-do-sij-inicia-com-16-dias-de-atraso-nas-comarcas-da-prai
 CPV,SIRA,Sistema Integrado de Registro de Atendimento dos Imigrantes (SIRA),staff,,NOSi,,2025-07-25-cpv-projecto-coop4int-nosi-apresenta-plataforma-integrado-de-registro-de-a
+CPV,Sistema Banco do Tesouro (SBT),Sistema Banco do Tesouro,other,,Ministério das Finanças (Direção-Geral do Tesouro),,2026-12-07-cpv-mf-sistema-banco-do-tesouro
 DJI,ANSIE (Agence Nationale des Systèmes d'Information de l'État),Agence Nationale des Systèmes d'Information de l'État,other,,Government of Djibouti,,2026-03-26-dji-ansie-comptes-financiers-2024-companion
 DJI,ANSIE (Agence Nationale des Systèmes d'Information de l'État),Agence Nationale des Systèmes d'Information de l'État,other,,Government of Djibouti,,2025-06-16-dji-ansie-budget-previsionnel-2025-companion
 DJI,ANSIE (Agence Nationale des Systèmes d'Information de l'État),Agence Nationale des Systèmes d'Information de l'État,other,,Government of Djibouti,,2024-01-30-dji-ansie-budget-previsionnel-2024-companion
@@ -162,6 +163,7 @@ DJI,X-Road secure data exchange,Djibouti,other,X-Road,ANSIE,,2021-12-31-ega-publ
 DJI,ANSIE,Agence Nationale des Systemes d'Information de l'Etat,staff,,State,,2023-11-14-dji-presidence-cm-ansie-tarification
 DJI,ANSIE,DJI,staff,,State,,2025-01-14-dji-travaux-de-la-2ieme-seance-du-mardi-14-janvier-2025
 DJI,SydoniaWorld,SydoniaWorld (ASYCUDA World),staff,ASYCUDA World,Direction Générale des Douanes et Droits Indirects,,2024-12-17-dji-la-douane-djiboutienne-souveraine-de-son-destin-numerique
+DJI,eNation,eNation,staff,ANSIE pre-production environment,La Nation (state daily),,2026-12-10-dji-la-nation-enation-plateforme-archives
 DZA,Dzair Digital Services,Algeria,other,national digital services portal,Haut Commissariat a la Numerisation,,2026-09-19-dza-elmoudjahid-hcn-verification-documents-electroniques
 DZA,Electronic document verification mechanism,Algeria,staff,,Haut Commissariat a la Numerisation,,2026-09-19-dza-elmoudjahid-hcn-verification-documents-electroniques
 DZA,Dzair Digital Services,Algeria,other,national digital services portal (dzds.dz),Haut-Commissariat a la Numerisation,,2026-07-07-dza-aps-dzds-portail-national
@@ -235,6 +237,10 @@ GAB,Regulatour,Regulatour,other,"online portal for artisans, launch date unset",
 GAB,REGULATOUR,Gabon,other,,Ministry of Tourism and Crafts,,2026-11-29-gabon-regulatour-le-tourisme-et-lartisanat-passent-au-numerique
 GAB,e-solde,e-solde,staff,www.esolde.ga,Ministry of Public Accounts and Debt,,2025-04-09-gab-e-solde-un-acces-numerique-aux-donnees-salariales-des-agents-publics
 GAB,REGULATOUR,REGULATOUR,staff,,ANINF,national,2026-12-04-gab-regulatour-le-numrique-au-service-de-la-structuration-et-de-la-moderni
+GAB,SIGRH,SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des Capacités,,2026-12-10-gab-sigrh-hackathon-fonction-publique
+GAB,Système Intégré de Gestion des Ressources Humaines (SIGRH),SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des Capacités,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
+GAB,Système intégré de gestion des ressources humaines (SIGRH),SIGRH,other,,Ministère de la Fonction publique et du Renforcement des capacités,,2026-10-26-gab-fonction-publique-5-38-milliards-de-fcfa-pour-accelerer-la-modernisation-en-2027
+GAB,Infrastructure de Gestion de Clés Publiques (PKI),PKI of ANINF,staff,,ANINF,,2024-04-15-gab-cnie-le-president-de-la-republique-obtient-son-numero-d-identification
 GHA,Ghana Electronic Document Wallet (GEDW),Ghana Electronic Document Wallet Ecosystem,other,PKI-based digital credential layer,National Information Technology Agency (NITA),,2026-06-26-nita-gedw-stakeholder-engagement
 GHA,National Identification System,National Identification System (Ghana Card),staff,,National Identification Authority,,2025-09-21-nia-threatens-service-cut-gra-nhia-passport-debt
 GHA,National Identification System,"National Identification System (Ghana Card, National Identity Register)",staff,,National Identification Authority,,2021-10-05-nia-about-us-mandate-act-707
@@ -348,6 +354,7 @@ MUS,Price Monitoring and Control Application,Price Monitoring and Control Applic
 MUS,KaliteNet,KaliteNet,other,web and mobile app,ICTA,,2026-10-17-mus-a-crowdsourced-speed-test-can-map-mauritius-it-cannot-yet-speak-for-ev
 MUS,Government email (Twake Mail),Government Email Solution,other,Twake Mail,CISD,,2025-04-04-mus-cisd-enewsletter-issue-6
 MUS,Central Information Systems Division,Mauritius,staff,,Ministry of ICT,,2025-01-01-mus-cisd-milestones
+MUS,Mauritius Cybercrime Online Reporting System (MAUCORS),MAUCORS,other,,,,2026-12-10-mus-ramtohul-national-crime-agency-cyber-division
 MWI,ITAS II,Integrated Tax Administration System II,staff,,Malawi Revenue Authority,,2026-10-12-mwi-mra-ataf-tax-administration-data-improvements
 MWI,Government Wide Area Network (GWAN),GWAN,other,,"Department of eGovernment, Ministry of ICT",,2026-03-06-dmap-accelerates-digital-transformation-ai-public-service
 MWI,Bomalathu eServices Portal,Bomalathu eServices Portal,other,,"Government of Malawi, via DMAP",,2026-03-06-dmap-accelerates-digital-transformation-ai-public-service
@@ -403,6 +410,8 @@ NGA,Zamfara State House of Assembly automated chambers,Zamfara Assembly automate
 NGA,Federal Executive Council automated chambers,FEC automated chambers,other,,Galaxy Backbone,federal,2026-12-06-nga-gbb-automates-zamfara-assembly-chambers-to-boost-digital-governance
 NGA,Nigerian Design System,Nigerian Design System (NDS),other,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-12-07-nga-nigerian-design-system-launch
 NGA,Automated .gov.ng Domain Name Registration Portal,NGA,other,,NITDA,,2026-12-07-nga-nitda-gov-ng-registration-portal
+NGA,National Blood Management System (NBMS),NGA,other,,National Blood Service Agency,,2026-12-09-nga-nbsa-national-blood-management-system
+NGA,Bauchi State Human Resource Information System,Bauchi State Human Resource Information System,other,,Bauchi State Government,state,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking
 RWA,Irembo,Irembo,other,,,,2026-10-09-cybersecurity-rwandans-urged-to-protect-private-data
 RWA,Data Sharing Platform,Data Sharing Platform,other,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
 RWA,Shared Government Data Hub,Shared Government Data Hub,other,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -541,6 +550,7 @@ TZA,e-Office,e-Office,staff,,e-Government Agency (eGA),,2024-03-01-tza-mawasilia
 TZA,NeST,Tanzania,staff,,PPRA,,2026-05-11-tza-from-bureaucracy-to-bytes-digitalization-reshaping-tanzania-s-procurem
 TZA,Integrated Core Banking System (iCBS),Integrated Core Banking System (iCBS),staff,,Bank of Tanzania,,2025-07-31-tza-digital-financial-governance-in-tanzania-set-for-a-makeover
 TZA,TCRA CMS,Communications Systems Management (CMS) system,staff,,Tanzania Communications Regulatory Authority,,2025-03-05-tza-tcra-cak-and-kra-exchange-expertise-on-communication-systems
+TZA,JamiiPocket,JamiiPocket,other,,Ministry of Communication and Information Technology,,2026-12-08-tza-jamiipocket-digital-wallet-launch
 UGA,UGHub,UGHub,staff,,NITA-U,,2026-09-17-uga-newvision-nitau-ughub-ugpass-land-digital-signature
 UGA,UGPass,UGPass,staff,,NITA-U,,2026-09-17-uga-newvision-nitau-ughub-ugpass-land-digital-signature
 UGA,National Land Information System,National Land Information System,other,,"Ministry of Lands, Housing and Urban Development",,2026-09-17-uga-newvision-nitau-ughub-ugpass-land-digital-signature
@@ -596,6 +606,7 @@ UGA,eDocs+ (EDRMS),eDocs+,other,,Ministry of ICT and National Guidance,,2025-06-
 UGA,E-Balozi (Integrated Foreign Affairs System),E-Balozi,other,Integrated Foreign Affairs System,Ministry of Foreign Affairs,,2026-12-05-uga-foreign-affairs-e-balozi
 UGA,"Insurance Training College digital systems (student registration, payments, training and certification)",digital systems,other,,Insurance Training College,,2026-12-08-uga-ugandas-itc-becomes-first-training-college-in-africa-to-attain-iso-iec-2700
 UGA,Integrated Foreign Affairs System (IFAS),Integrated Foreign Affairs System (IFAS),other,,Ministry of Foreign Affairs,,2026-12-07-uga-hon-adonia-ayebare-launches-the-integrated-foreign-affairs-system-ifas-to-a
+UGA,e-Government shared infrastructure,shared infrastructure managed by NITA-U,other,,NITA-U,,2026-12-09-uga-undp-rfp-digital-grievance-platform-trade-disputes
 ZAF,Microsoft Sentinel TDR solution,Road Accident Fund,staff,Microsoft Sentinel,Road Accident Fund,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,SAPS incident management solution,SAPS,staff,,SAPS,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
 ZAF,Votaquotes e-procurement,Electoral Commission,other,,Electoral Commission,,2026-09-14-top-ict-tenders-sita-activity-surge-itweb
@@ -615,6 +626,7 @@ ZAF,SITA,State Information Technology Agency (SITA),staff,,Government of South A
 ZAF,Trusted Tour Operator Scheme portal,Trusted Tour Operator Scheme (TTOS) portal,staff,,Department of Home Affairs,,2025-02-11-zaf-dha-home-affairs-walks-the-talk-on-digital-transformation
 ZAF,"Persal, BAS and LOGIS",South Africa,staff,,SITA,,2024-11-21-zaf-question-nw1853-to-the-minister-in-the-presidency
 ZAF,SITA software-defined core network,SITA core network,other,,State Information Technology Agency (SITA),,2026-12-07-zaf-sita-limpopo-connexion-partnership
+ZAF,Marketplace of Marketplaces,SITA's Marketplace of Marketplaces,staff,,SITA,,2026-12-09-zaf-sita-microsoft-collaboration-agreement
 ZMB,Smart Office Management System,Smart Office Platform,staff,,Smart Zambia Institute,,2026-09-04-lusakatimes-smart-office-platform
 ZMB,Digital loan system for civil servants,,other,,Smart Zambia Institute,,2026-08-07-smart-zambia-and-amiz-explore-digital-loan-system-for-civil-servants
 ZMB,SMART Office Management System,SMART Office,staff,,SMART Zambia Institute,,2025-06-23-smart-office-system-rollout
