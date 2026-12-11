@@ -218,6 +218,7 @@ GAB,Vectis,Vectis,core,Involys (Morocco),Involys,,2026-07-14-gab-gabon-le-logici
 GAB,SIGFIP,Gabon,core,Treasury data centre,Ministry of Budget / ANINF,,2026-01-15-gab-le-gabon-reprend-la-main-sur-sa-souverainete-financiere-et-numerique
 GAB,eGabon-SIS,Gabon,other,,Ministry of Health,,2026-06-24-gab-egabon-sis-une-reussite-collective-portee-par-l-expertise-technique-na
 GAB,SIGRH,Gabon,other,,Ministry of the Civil Service,,2026-11-19-gab-gabon-digital-sigrh-midterm-review
+GAB,SIGRH,Système Intégré de Gestion des Ressources Humaines (SIGRH),other,,Ministère de la Fonction Publique et du Renforcement des Capacités,,2026-12-10-gab-sigrh-hackathon-fonction-publique
 GHA,Integrated Tax Administration System (ITAS),Integrated Tax Administration System (ITAS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Ghana Integrated Tax Management and Information System (GITMIS),Ghana Integrated Tax Management and Information System (GITMIS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Integrated Customs Management System (ICUMS),Integrated Customs Management System (ICUMS),other,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
@@ -465,6 +466,7 @@ NAM,Payroll Deduction Management System (PDMS),Namibia,other,web-based,Avril Pay
 NAM,Integrated Tax Administration System,Namibia,core,,Namibia Revenue Agency,,2025-04-22-nam-namra-sets-four-year-target-to-fully-digitize-services
 NAM,Integrated Tax Administration System (ITAS),Namibia,other,CSS-CA Technology,Ministry of Finance,,2026-04-14-nam-namibia-wallows-in-digital-sovereignty-illusion
 NAM,ITAS,Namibia,core,,Namibia Revenue Agency,,2026-04-23-nam-namra-registers-over-1-million-taxpayers
+NAM,Integrated Tax Administration System (ITAS),ITAS,core,,Namibia Revenue Agency (NamRA),,2026-12-09-nam-gipf-namra-data-interface-mou
 NER,SIGRHEP (Système Intégré de Gestion des Ressources Humaines de l'État et de la Paie),Niger,other,,"Ministry of Public Service, Labour and Employment",central,2026-07-29-lesahel-ccr-sigrhep-gestion-ressources-humaines-etat
 NER,SIGRHEP (Système Intégré de Gestion des Ressources Humaines de l'État et de la Paie),Niger,other,,"Ministry of Public Service, Labour and Employment",central,2026-07-27-niger-sigrhep-16500-agent-files-digitised-payroll
 NER,DUNE-RH,Niger education ministry HR platform,other,,Ministère de l'Éducation nationale,,2026-10-15-ner-wassika-men-plateformes-numeriques-dune-rh
@@ -490,6 +492,7 @@ NGA,Revenue Assurance and Central Disbursement Solutions,Revenue Assurance and C
 NGA,IPPIS,Nigeria,core,SoftAlliance and Resources platform,Office of the Accountant-General of the Federation,federal,2026-07-27-nga-fg-launches-digital-hr-system-ends-manual-staff-postings-across-civil
 NGA,GIFMIS,GIFMIS,core,,Office of the Accountant-General of the Federation,,2025-08-14-nga-2025-budget-ministries-in-dilemma-as-accountant-general-suspends-fund
 NGA,OAGF cash-planning portal,OAGF cash-planning portal,other,,Office of the Accountant-General of the Federation,,2025-08-14-nga-2025-budget-ministries-in-dilemma-as-accountant-general-suspends-fund
+NGA,Nigerian Government Enterprise Architecture (NGEA),NGEA,other,,NITDA,,2026-12-10-nga-nitda-ngea-negif-validation-workshop
 RWA,Irembo,Irembo public-services portal,other,,,,2026-08-31-wearetech-gabon-rwanda-digital-transformation
 RWA,Integrated Personnel and Payroll Information System (IPPIS),Rwanda,other,,"Rwanda Standards Board (site menu link, Employee Self-Service Portal)",,2026-03-06-rsb-mutual-recognition-arrangements-aconoq-saz-2026
 RWA,IFMIS,Rwanda,core,,Ministry of Finance and Economic Planning,across government,2018-10-23-wb-rwa-003-rwanda-public-finance-management-reform-project
@@ -683,6 +686,7 @@ TUN,Customs information system (modernisation),Tunisia,other,,Customs,,2026-08-1
 TUN,Health insurance information system (modernisation),Tunisia,other,,,,2026-08-15-tunisia-114-digital-transformation-projects-cabinet-review
 TUN,PFMIS,Public Financial Management Information System,other,,Ministry of Finance,,2024-08-05-tun-usembassy-fast-pfmis-project
 TUN,SINDA 2,SINDA 2,other,,Direction générale de la Douane,,2025-11-12-tun-lapresse-sinda-2-operationnel-2026
+TUN,identifiant fiscal en ligne,identifiant fiscal en ligne,other,,,,2026-02-28-tun-passeport-biometrique-identite-numerique-bulletin-n3-pourquoi-certains
 TZA,Government Assets Management Information System (GAMIS),GAMIS,other,,Ministry of Finance (Government Assets Management Department),central,2026-08-09-tanzania-gamis-public-asset-management-system
 TZA,MUSE,Government Payment System,core,,Ministry of Finance,,2025-02-27-tza-tanzania-leads-africa-in-debt-management-payment-systems-integration
 TZA,CS-Meridian,Debt Recording and Management System,other,Commonwealth Secretariat,Ministry of Finance,,2025-02-27-tza-tanzania-leads-africa-in-debt-management-payment-systems-integration
