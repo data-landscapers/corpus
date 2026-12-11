@@ -40,3 +40,9 @@ GNB,002,,,removed,"Bill's ruling 175, 2026-11-30: built in the country is not sh
 EGY,027,compute,compute,revalued: offered,Stage 4c 2026-12-08: a launched platform that can be deployed on hosted equipment; no installation or user shown
 AGO,004,build,inservice,revalued: underway,"Rebuild 2026-12-09, ladder rewrite: the source does not place GO4AI's hardware in Angola, so it is not computing in service in the country"
 SLE,006,build,inservice,revalued: underway,"Rebuild 2026-12-09: prototypes below production quality, with audio samples; open release and pilot use are stated as plans"
+NAM,244,build,inservice,removed,Stage 4c 2026-12-11 (build:inservice): voice models run by a firm whose base the source does not state; not shown built in Namibia
+TUN,291,compute,compute,removed,Stage 4c 2026-12-11 (compute:compute): the source names no GPU or accelerator; the in-service row stands
+TZA,376,compute,compute,removed,Stage 4c 2026-12-11 (compute:compute): the source names no GPU or accelerator; the in-service row stands
+GAB,189,build,inservice,revalued: underway,"Stage 4c 2026-12-11: a launch dated 2025, while the platform was presented on 7 October 2026 as available soon; no release is shown"
+GAB,191,build,inservice,revalued: underway,"Stage 4c 2026-12-11: a launch dated 2025, while the platform was presented on 7 October 2026 as available soon; no release is shown"
+TZA,375,shared,shared,removed,Stage 4c 2026-12-11 (shared:shared): the lab counts researchers without saying any came from outside the university that runs it

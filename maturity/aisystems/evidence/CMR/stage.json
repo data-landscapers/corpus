@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "3",
+      "stage": "4",
       "build": "inservice",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-003",
-      "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
-      "note": "GOV-AI runs on CENADI's national servers in Cameroon and is available through the nGomna app. GPU Cloud Africa's Douala servers are announced, not stated in service.",
-      "as_at": "2026-12-09"
+      "stage_sources": "CMR-008",
+      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
+      "note": "ST Digital's GPU Cloud Africa has been available in Cameroon since the second quarter of 2025, with AI infrastructure at its Douala data centre (CMR-008): AI computing in service. No user of it is named or counted, so not 5.",
+      "as_at": "2026-12-11"
     }
   ]
 }

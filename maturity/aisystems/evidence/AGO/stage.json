@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "2",
+      "stage": "3",
       "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-002;AGO-001",
-      "gaps": "No source found says an AI model or dataset built in Angola, or AI computing in the country, is in service: GO4AI's source does not say where its hardware is.",
-      "note": "Angola Telecom's AI factory and AGT's own AI system are under way (AGO-002, AGO-001). Angola Cables' GO4AI service (AGO-004) runs on the company's global infrastructure and the source places no hardware in Angola, so not 3.",
-      "as_at": "2026-12-09"
+      "stage_sources": "AGO-006",
+      "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
+      "note": "Tech By Tech built its own model in Angola and has used it for a released record (AGO-006): a model built in the country and in use. GO4AI's source places no hardware in Angola, so not 4.",
+      "as_at": "2026-12-11"
     }
   ]
 }

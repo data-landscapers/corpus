@@ -20,13 +20,13 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 5 |
-| 4 Operating | 10 |
-| 3 Established | 21 |
-| 2 Nascent | 15 |
+| 5 Mature | 6 |
+| 4 Operating | 14 |
+| 3 Established | 23 |
+| 2 Nascent | 9 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
-| No evidence | 3 |
+| No evidence | 2 |
 
 ## Countries
 
@@ -37,6 +37,13 @@ A university AI hub had GPUs in service and hosted 51 startup founders from 12 c
 - ENA reports that the AI UniPod, inaugurated on 16 February 2026 by EAII, UNDP and Addis Ababa University, is equipped with high-performance computing resources, and UNDP's Matthias Naab said its EDGE initiative provides high-performance GPUs there ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
 - UNDP's Matthias Naab said on 9 November 2026 that UNDP's EDGE initiative provides high-performance GPUs at the AI UniPod in Addis Ababa for innovators to build AI products ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
 - A 10-day residency at the AI UniPod opened on 9 November 2026 for 51 AI startup founders from 12 African countries, who use the UniPod's resources, ENA reports ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
+
+### Kenya: 5 Mature
+
+The research network's GPU cluster was free to researchers in 2026, with one university team named; no user count is known.
+
+- DeKUT's Data Science and AI Lab says the CHUI GPU cluster launched on 6 March 2026 has 12 servers and 24 GPU cards, cost USD 1 million partly funded by the EU's AfricaConnect3, and offers free GPU-as-a-service to researchers, who apply through the KENET portal ([source, 2026-03-06](https://dekut-dsail.github.io/Blogs/CHUI.html)).
+- Kenya Education Network states that a Technical University of Kenya research team, outside KENET, used KENET's GPU cluster for data processing and model training on its CarboAI project ([source, 2026-06-05](https://www.kenet.or.ke/content/how-ai-based-app-set-revolutionize-healthcare-africa-and-beyond)).
 
 ### Nigeria: 5 Mature
 
@@ -68,25 +75,52 @@ A technology park's GPU system served about 30 startups by 2024, and GPU cloud w
 - Novation City in Sousse deployed Tunisia's first NVIDIA DGX system in February 2024, according to its chief innovation officer quoted by NVIDIA ([source, 2024-02](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
 - NVIDIA says the Novation City DGX system has empowered about 30 startups across the continent, and that the hub gives AI startups and researchers access to DGX infrastructure ([source, 2024-09-17](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
 
+### Algeria: 4 Operating
+
+A company rented out GPUs from data centres in Algiers and Oran in 2026; no user of them is named.
+
+- IT Mag reports that Icosnet offers dedicated NVIDIA GPUs with Tensor Cores for AI training and inference as a rented cloud service from its data centres in Algiers and Oran ([source, 2026-04-27](https://www.itmag.dz/2026/04/27/icosnet-lance-gpu-as-a-service-br-lalgerie-entre-dans-lere-du-calcul-haute-performance/)).
+- Algérie Presse Service reports that an Arabic-language AI programming model designed by Mouissat Rabah Abderrahmane, a researcher at Kasdi-Merbah University of Ouargla, has been adopted by the Featherless-AI platform ([source, 2026-06-09](https://www.aps.dz/fr/algerie/education-et-technologie/mq6rlb9x-un-modele-d-ia-produit-de-l-universite-d-ouargla-adopte-par-une-plateforme-mondiale)).
+
+### Cameroon: 4 Operating
+
+GPU hosting for AI was available from a Douala data centre in 2025; no user of it is named.
+
+- News du Cameroun reports that ST Digital's GPU Cloud Africa, with NVIDIA GPU processors for AI applications, has been available in Cameroon since the second quarter of 2025, and the minister, visiting its Douala data centre, noted its dedicated AI infrastructure ([source, 2025-07-17](https://www.newsducamer.com/numerique-st-digital-un-operateur-prive-cite-en-exemple/)).
+
+### Cote d'Ivoire: 4 Operating
+
+A national supercomputer with GPU nodes was in place in 2026, little used when last measured in 2022; no outside user is named.
+
+- The CNCCI director says Côte d'Ivoire's supercomputer, in the country since June 2018, has 300 nodes including 12 hybrid GPU nodes and 288 CPU nodes, 8,064 cores and 1.6 petabytes of storage ([source, 2025-07-18](https://www.enseignement.gouv.ci/actualite/190)).
+- Connection Ivoirienne reports that the CNCCI supercomputer in Bingerville, in place since June 2018, has 300 nodes, 12 of them with GPUs, and a theoretical 322.56 teraflops, the figure still given in September 2026 ([source, 2026-09](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)).
+
 ### Egypt: 4 Operating
 
-The ICT ministry's AI centre had 68 GPUs in 2024; no source found reports their use by others.
+A ministry platform offered researchers free GPU time in 2026; how many were given access is not known.
 
 - An MCIT adviser's slides state that the Applied Innovation Center has a set of 68 GPUs, a high-performance computer of 0.1 PFLOP established in 2021 ([source, 2024-08](https://www.ctc-n.org/sites/default/files/2024-09/Session%204_1_Egypt%20National%20AI%20Strategy%20%28Updated%29.pdf)).
 - The MCIT Applied Innovation Center built homegrown AI applications including the Karnak LLM, Loghat and Bel Masry, the minister said ([source, 2026-09](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
 
-### Kenya: 4 Operating
+### Madagascar: 4 Operating
 
-AI computing was in service in the country in 2026; no source found reports its use by others.
+A company had compact AI computers at work in 2025; no outside user of them is known.
 
-- Atlancis Technologies says the NVIDIA GPU-powered Servernah AI factory is delivered and deployed at iXAfrica's NBOX1 data centre in Kenya, making GPUs locally accessible ([source, 2025-11-11](https://atlancis.com/atlancis-technologies-ai-infra/)).
-- iXAfrica's CEO Snehar Shah said the AI infrastructure deployment is 'now live for the market', and EverseTech demonstrated locally available GPU capacity at the 22.5 MW Nairobi data centre ([source, 2026-03-12](https://atlancis.com/servernah-cloud-launch/)).
+- Ingedata announced the arrival in Madagascar of its new NVIDIA DGX Spark units, each built on the GB10 Grace Blackwell superchip; an employee reports being in the first team working with the machine ([source, 2025-11-06](https://www.linkedin.com/posts/faliniaina-francki-andriatsilavo-41a577265_dgxspark-activity-7392128377274486785-d4mZ)).
+- Artifisialy announced that, with '100% Malagasy' talent, it released ABIDI v1, its first text-to-speech model for the Malagasy language, as a free public alpha ([source, 2025-11-04](https://www.linkedin.com/posts/tombo-andriamahatana_abidi-artifisialy-ttsmalagasy-activity-7391438735847936000-MWv_)).
 
 ### Malawi: 4 Operating
 
 AI computing was in service in the country in 2026; no source found reports its use by others.
 
 - UNDP's programme procured and deployed country-hosted GPU compute in Malawi ([source, 2026-09-17](https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use)).
+
+### Mauritania: 4 Operating
+
+A national institute's research unit had two AI computing stations in 2026; no outside user of them is known.
+
+- SupNum states that its research unit URSIA, one of whose two axes covers AI and data, relies on a computing platform of two NVIDIA DGX Spark stations ([source, 2026-10-31](https://supnum.mr/habilitation-ursia/)).
+- Mohamed Lamine Bewa of MauriAI, Nouakchott, states that the speech datasets Hassaniya Read Speech v1 and Hassaniya Speech Test v1 are publicly released on Hugging Face ([source, 2026-10-15](https://doi.org/10.5281/zenodo.23400929)).
 
 ### Mauritius: 4 Operating
 
@@ -131,6 +165,12 @@ AI computing was in service in the country in 2026; no source found reports its 
 
 - The Herald reports the National Information Access Centre at Zimbabwe Open University, Hatcliffe, opened with an Nvidia GPU-powered AI server that Minister Shava says enables practical AI training and advanced analytics ([source, 2026-03-20](https://www.heraldonline.co.zw/minister-shava-launches-ai-hub-at-zimbabwe-open-university/)).
 
+### Angola: 3 Established
+
+A music AI model built in Angola was in use in 2026; AI computing in the country is not known.
+
+- Tech By Tech says it developed its own AI model, customised in Angola and trained on traits of Angolan music, and used it to make the four-track EP "Humanos & Digitais", which it has released ([source, 2026-05](https://pti.ao/tech-by-tech-lanca-ep-humanos-digitais-e-demonstra-aplicacao-real-de-ia-na-industria-musical-angolana/)).
+
 ### Benin: 3 Established
 
 A government chatbot built in the country has been in service since 2023; no source found reports AI computing in service.
@@ -156,17 +196,17 @@ An AI model or dataset built in the country was in service in 2026; AI computing
 
 - Burundian company Hyphen Tech developed the AgriHyphen AI app, a machine-learning tool that recognises 37 diseases across seven crops and is in use by farmers, according to Global South World ([source, 2026-02](https://www.globalsouthworld.com/article/ai-app-helps-burundian-farmers-detect-crop-diseases-early-video)).
 
-### Cameroon: 3 Established
-
-An AI model or dataset built in the country was in service in 2025; AI computing is not on record.
-
-- The Direction Generale du Budget reports that GOV-AI runs only on local servers, hosted in Cameroon on CENADI's national infrastructure, and is available now through the nGomna app ([source, 2025-07-02](https://www.dgb.cm/gov-ai-lintelligence-artificielle-gouvernementale-en-vitrine-au-sago-2025/)).
-
 ### Cape Verde: 3 Established
 
 An AI model or dataset built in the country was in service in 2024; AI computing is not on record.
 
 - The Ministry of Finance says an AI application for financial and accounting management, developed by NOSi with the national company SINTAXY, was launched in Cabo Verde on 19 November 2024 ([source, 2024-11-19](https://www.mf.gov.cv/-/vice-primeiro-ministro-destaca-transforma%C3%A7%C3%A3o-digital-como-pilar-do-desenvolvimento-de-cabo-verde)).
+
+### Chad: 3 Established
+
+An AI pest-detection app built in Chad was launched in 2024; AI computing in the country is not known.
+
+- DPA reports that Théophile Dessenbe, a Chadian entomologist teaching at the University of N'Djamena, created PestControl+, a mobile app using AI and machine learning to detect and monitor crop pests, launched in August 2024 ([source, 2024-08](https://techs.tg/2025/02/09/tchad-une-application-permet-de-lutter-contre-les-ravageurs/)).
 
 ### Comoros: 3 Established
 
@@ -200,6 +240,12 @@ An AI model or dataset built in the country was in service in 2026; AI computing
 Open Tigrinya datasets for AI were published by 2026; no source found reports AI computing in the country.
 
 - GeezLab's GLaRe programme lists open Tigrinya datasets, including the TiNC24 NER corpus (200K+ words) and the TiPOSC24 part-of-speech corpus (118K+ tokens), both led by students at Mai Nefhi College of Engineering ([source, 2026](https://research.geezlab.com/)).
+
+### Eswatini: 3 Established
+
+A siSwati language model by AI Eswatini was public in 2026; AI computing in the country is not known.
+
+- A Hugging Face model card says AI Eswatini developed AfriBERTa-siSwati, a language model fine-tuned for siSwati on 114,839 English-siSwati sentence pairs, and published it there ([source, 2026](https://huggingface.co/AIEswatini/afriberta-siswati)).
 
 ### Ghana: 3 Established
 
@@ -264,49 +310,24 @@ An AI model or dataset built in the country was in service in 2026; AI computing
 
 - The article says Ugandan developer Ernest Mwebaze built the Sunflower language model, supporting 31 Ugandan indigenous languages on Alibaba's Qwen 3, and that it provides Ugandan farmers with weather information and crop guidance in local languages ([source, 2026-08-07](https://www.asiae.co.kr/en/article/2026080708231865765)).
 
-### Algeria: 2 Nascent
-
-A national AI model, dataset or computing facility was under way in 2026; none in service is on record.
-
-- An updated draft decree creating a National Research Center for Artificial Intelligence and Data was approved for further legal procedures, and the Data and Infrastructure Committee set 17 infrastructure and 14 data operations for 2026 to localize AI applications (DZWatch) ([source, 2026-09-22](https://dzwatch.dz/?p=79285)).
-- The ministry's coordination meeting decided to create a national research centre for AI and data and a multisectoral Algerian system for AI tools, with a commission on large language models ([source, 2026-09-08](https://www.mesrs.dz/fr/2026/09/le-ministre-de-lenseignement-superieur-et-de-la-recherche-scientifique-preside-la-premiere-reunion-de-coordination-consacree-a-la-mise-en-oeuvre-de-la-strategie-nationale-de-lintelli/)).
-
-### Angola: 2 Nascent
-
-An AI factory and a tax agency AI system were under way by 2026; no source places AI computing in service in Angola.
-
-- Angola Telecom and the Digital Africa Development Agency announced an investment programme, backed in its first phase by the Agence Francaise de Developpement, for an AI factory to be hosted in Angola Telecom data centres, with a proof of concept of Mistral AI models launched at ANGOTIC 2025 in Luanda on 12-14 June 2025 ([source, 2025-06-14](https://www.digitalafrica.ai/news/angotic2025-launch-of-ai)).
-- AGT says it is building its own in-house AI system trained on internally supplied data, with machine-learning tests since 2024 ([source, 2026-02-11](https://correiokianda.info/inteligencia-artificial-coloca-incumpridores-sob-analise-reforcada-da-agt/)).
-
 ### Central African Republic: 2 Nascent
 
 A national AI model, dataset or computing facility was under way in 2024; none built in the country is on record as in service.
 
 - Institut Pasteur de Bangui says its MEDICINE project will develop AI-based diagnostic aid tools for fever in under-fives, over four years from August 2024 ([source, 2024-08-01](https://www.afrique-sur7.fr/diagnostic-de-la-fievre-infantile-lintelligence-artificielle-descend-dans-larene-en-centrafrique)).
 
-### Chad: 2 Nascent
+### Equatorial Guinea: 2 Nascent
 
-A national AI model, dataset or computing facility was under way in 2026; none in service is on record.
+A university lecturer was building a Fang and Bubi dataset in 2026; no released model or AI computing is known.
 
-- Arrete 095/2026, signed 3 August 2026 by the higher education minister, creates the LIDIA AI research lab inside the CNRD to design and evaluate AI systems, with an annual CNRD budget line and open software and databases among its outputs ([source, 2026-08-03](https://atpe.td/intelligence-artificielle-le-tchad-cree-un-laboratoire-interdisciplinaire-de-recherche-au-cnrd/)).
-
-### Cote d'Ivoire: 2 Nascent
-
-A national AI model, dataset or computing facility was under way in 2026; none in service is on record.
-
-- Under the PARAE e-government loan, the AfDB finances an artificial intelligence hub and will equip Cote d'Ivoire with AI digital infrastructure, including high-performance computing and GPUs, per AfDB deputy director for West Africa Joseph Ribero ([source, 2026-08-10](https://digitalmag.ci/services-publics-financements-bad-des-projets-numeriques-en-cote-divoire-appels-doffres-et-avis-a-manifestation-dinteret/)).
-
-### Eswatini: 2 Nascent
-
-A national AI model, dataset or computing facility was under way in 2024; none in service is on record.
-
-- The Institute for AI of Serbia, Science and Technology Park Novi Sad, the Royal Science and Technology Park of Eswatini and the University of Eswatini signed an MoU whose key focus is developing language models and generative AI in siSwati ([source, 2024-10-19](https://ivi.ac.rs/en/news/memorandum-of-understanding-signed-between-serbia-and-eswatini-to-strengthen-cooperation-in-artificial-intelligence/)).
+- Fulbright Specialist Valerie Riggs writes that an engineering faculty member she met in Equatorial Guinea during her April 2026 visit to the Afro-American University of Central Africa was already building a Fang and Bubi vocabulary dataset ([source, 2026-04](https://www.baltimoreteachernetwork.org/newsletter/what-happens-when-ai-doesnt-know-your-community)).
 
 ### Gabon: 2 Nascent
 
-A Gabonese research committee was developing a Fang-language AI system in 2026; whether any model is released is not known.
+A Fang-language AI system was announced as coming soon in October 2026; whether it is released is not known.
 
 - The CSGR-IA, the Gabonese scientific committee on AI research, told the CESEC of its work developing Obone AI, described as the first Gabonese AI system able to process and answer in the Fang language; no release is stated ([source, 2026-07-07](https://www.csgria.ga/actualites/article/le-csgr-ia-recu-en-audience/)).
+- GabonSoir reports that Obone AI, a Gabonese platform led by Melba Orlie Nzang Meyo of ZAIA Technologie to understand, translate and voice Fang in writing and speech, was presented on 7 October 2026 and announced as available soon ([source, 2026-10-07](https://gabonsoir.com/culture/article/obone-ai-une-intelligence-artificielle-gabonaise-pour)).
 
 ### Gambia: 2 Nascent
 
@@ -322,19 +343,6 @@ Work on AI built in the country was under way in 2026; no model, dataset or AI c
 - Minister Moorosi says Phase One (2026 to 2027) of Lesotho's National Compute Roadmap is under way, anchored in the existing national data centre, to give public services and innovators AI capacity ([source, 2026-11](https://pp.itu.int/2026/en/itu_policy_statements/lesotho-2/)).
 - The National University of Lesotho is compiling a Sesotho word bank to train AI systems, in a follow-up meeting with UNDP and the Ministry of Information, Communications, Science, Technology and Innovation ([source, 2026-02-18](https://www.gov.ls/ict/sesotho-word-bank-being-compiled-to-train-artificial-intelligence-systems-in-lesotho/)).
 - A conference paper by authors at the National University of Lesotho and Botho University develops an AI diagnostic model for TB, HIV/AIDS and non-communicable diseases specific to Lesotho, reporting preliminary findings ([source, 2025-12-12](https://www.atlantis-press.com/proceedings/buirc-25/126018805)).
-
-### Madagascar: 2 Nascent
-
-A national AI model, dataset or computing facility was under way in 2025; none in service is on record.
-
-- LIAM, the Madagascar AI laboratory, states its project is to develop a Malagasy-language large language model to be accessible through an API ([source, 2025](https://liam-ai.org/projets/grand-modele-de-langage-malgache/)).
-
-### Mauritania: 2 Nascent
-
-Work on AI built in the country was under way in 2026; no model, dataset or AI computing in service is on record.
-
-- An arXiv report submitted 13 September 2026 introduces Enemray, a Hassaniya-centred language model trained on a newly assembled Hassaniya and Mauritanian corpus and evaluated against open and proprietary models; the abstract states no release ([source, 2026-09-13](https://arxiv.org/abs/2609.14829)).
-- Sahara Media reports the Mauritanian digital transformation ministry and the World Bank agreed to mobilise additional funds for data infrastructure and data sharing to widen AI use and develop intelligent systems under WARDIP ([source, 2026-06-09](https://saharamedias.net/257839/)).
 
 ### Namibia: 2 Nascent
 
@@ -362,12 +370,6 @@ A language model and speech prototypes were under way in 2025; no release or use
 A national AI model, dataset or computing facility was under way in 2025; none in service is on record.
 
 - Go Girl ICT Initiative, led by executive director Eva Yayi Mawa, is leading research under the YoGage AI project on Juba Arabic, and says dialectal variation and inconsistent pronunciation make it hard to standardize a training dataset ([source, 2025-06-20](https://www.eyeradio.org/ai-blind-spot-local-languages-fuel-hate-speech-in-south-sudan/)).
-
-### Equatorial Guinea: No evidence
-
-Nothing found names an AI model, dataset or computing facility or says there is none, so no stage is set.
-
-Not established: Nothing found says whether AI is built or hosted in the country.
 
 ### Guinea-Bissau: No evidence
 

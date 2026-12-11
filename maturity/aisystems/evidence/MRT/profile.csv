@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MRT,localai,build,coverage,inservice,2026-05-16,MRT-001,MRT-003=underway;MRT-002=underway,
-MRT,localai,compute,coverage,,,,,nothing found
+MRT,localai,build,coverage,inservice,2026-10-31,MRT-004;MRT-006,MRT-005=underway;MRT-003=underway;MRT-002=underway,
+MRT,localai,compute,coverage,compute,2026-10-31,MRT-007,,
 MRT,localai,shared,coverage,,,,,nothing found

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "2",
+      "stage": "3",
       "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TCD-001",
-      "gaps": "No source found since October 2023 says an AI model built in the country is released, a dataset made for AI is published, or AI computing is in service.",
-      "note": "Arrete 095/2026 creates the LIDIA lab within CNRD to design AI systems and publish open databases. Nothing built is stated released or in service.",
-      "as_at": "2026-12-09"
+      "stage_sources": "TCD-004",
+      "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
+      "note": "PestControl+, an app using machine learning built by a Chadian lecturer at the University of N'Djamena, was launched in August 2024 (TCD-004): AI built in the country and in use. National AI computing is only sought, so not 4.",
+      "as_at": "2026-12-11"
     }
   ]
 }

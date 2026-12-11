@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "4",
+      "stage": "5",
       "build": "inservice",
       "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-005;KEN-007",
-      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named or counted users.",
-      "note": "Servernah's NVIDIA GPU platform at iXAfrica's Nairobi data centre was deployed in November 2025 and live for the market in March 2026. No user of it is named or counted.",
-      "as_at": "2026-12-09"
+      "stage_sources": "KEN-038;KEN-036",
+      "gaps": "No count of the users of KENET's GPU cluster has been found; one outside user is named.",
+      "note": "KENET's CHUI GPU cluster, launched in March 2026, is free to researchers (KEN-038), and KENET names a Technical University of Kenya team that trained a model on its cluster (KEN-036). Stage 5 is the top rung.",
+      "as_at": "2026-12-11"
     }
   ]
 }

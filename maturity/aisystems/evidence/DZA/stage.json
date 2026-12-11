@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "2",
+      "stage": "4",
       "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-001;DZA-002",
-      "gaps": "No source found since October 2023 says an AI model built in the country is released, a dataset made for AI is published, or AI computing is in service.",
-      "note": "The ministry reports four language models, two completed and two under development, and a tax-law model due in four months. None is stated released or in use.",
-      "as_at": "2026-12-09"
+      "stage_sources": "DZA-019;DZA-017",
+      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
+      "note": "A University of Ouargla researcher's Arabic model has been taken up by an outside platform (DZA-017), and Icosnet launched dedicated NVIDIA GPUs for rent from data centres in Algiers and Oran (DZA-019). No user of that computing is named or counted, so not 5.",
+      "as_at": "2026-12-11"
     }
   ]
 }

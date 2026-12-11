@@ -2,3 +2,6 @@ iso3,system,country_label,class,platform,owner,tiers,sources
 MRT,Open Data Mauritania NLP Hub,Mauritania,localai,GitHub,MWiML,,2026-05-16-github-mwiml-open-data-mauritania-nlp-langues-nationales
 MRT,Enemray,Mauritania,localai,,,,2026-09-13-mrt-enemray-toward-capable-language-models-for-hassaniya
 MRT,Nouakchott Data Center,Mauritania,other,,state (national),Tier III,2025-05-08-mrt-the-president-of-the-republic-supervises-the-inauguration-of-the-nouak
+MRT,Hassaniya Read Speech v1; Hassaniya Speech Test v1,Mauritania,localai,Hugging Face,MauriAI,,2026-10-15-mrt-speech-recognition-for-hassaniya-arabic-adaptation-matched-baselines-a
+MRT,URSIA computing platform (two NVIDIA DGX Spark stations),MRT,localai,NVIDIA DGX Spark,SupNum,,2026-10-31-mrt-lunite-de-recherche-ursia-officiellement-habilitee
+MRT,Hassaniya machine translator and public chatbot,Mauritania,other,Fine-tuned MADLAD-400 3B,,,2026-10-25-mrt-make-it-work-then-make-it-better-building-a-hassaniya-machine-translat

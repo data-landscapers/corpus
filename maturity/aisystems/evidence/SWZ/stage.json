@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "2",
+      "stage": "3",
       "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-001",
-      "gaps": "No source found since October 2023 says an AI model built in the country is released, a dataset made for AI is published, or AI computing is in service.",
-      "note": "An MoU with Serbia's AI institute commits named partners to siSwati language models. Nothing built is stated released or in service.",
-      "as_at": "2026-12-09"
+      "stage_sources": "SWZ-002",
+      "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
+      "note": "AI Eswatini developed and published a siSwati language model (SWZ-002): a model built by an organisation of the country and released. No AI computing in the country has been found, so not 4.",
+      "as_at": "2026-12-11"
     }
   ]
 }

@@ -1,2 +1,8 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
+MDG,NVIDIA DGX Spark,MDG,localai,NVIDIA GB10 Grace Blackwell,Ingedata,,2025-11-06-mdg-ingedata-revolutionne-l-ia-a-madagascar-et-dans-l-ocean-indien
+MDG,ABIDI v1,MDG,localai,text-to-speech model,Artifisialy,,2025-11-04-mdg-lancement-dabidi-v1-alpha-publique
+MDG,Artifisialy,MDG,localai,Artifisialy,Artifisialy,,2026-08-27-mdg-ia-quel-avenir-pour-la-grande-ile
+MDG,Infoscribe AI data annotation,MDG,other,,Infoscribe AI,,2026-08-27-mdg-ia-quel-avenir-pour-la-grande-ile
+MDG,MadaIT-Lab AI projects,MDG,other,,MadaIT-Lab,,2026-08-27-mdg-ia-quel-avenir-pour-la-grande-ile
+MDG,Speech to text Malagasy,MDG,localai,,eTech Consulting,,2024-08-06-mdg-etech-consulting-developpe-linteraction-homme-machine-en-langue-malaga

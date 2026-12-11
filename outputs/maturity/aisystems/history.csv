@@ -163,3 +163,17 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-09,ZMB,tech.ai--development-of-national-regional-ai-systems,ladder,4,4,ZMB-002,Ladder rewritten: question 2 now says how a source shows AI was built or hosted in the country. Reread on the new wording; stage unchanged.
 2026-12-09,ZWE,tech.ai--development-of-national-regional-ai-systems,ladder,4,4,ZWE-005,Ladder rewritten: question 2 now says how a source shows AI was built or hosted in the country. Reread on the new wording; stage unchanged.
 2026-12-09,SLE,tech.ai--development-of-national-regional-ai-systems,ladder,3,2,SLE-006;SLE-002;SLE-001,"Ladder rewritten: in service means released or in use. DSTI's Kuma models are prototypes below production quality, with release and pilot use still planned."
+2026-12-11,AGO,tech.ai--development-of-national-regional-ai-systems,fact,2,3,AGO-006,"An Angolan company's own music model, built in the country, has been used for a released record: a home-built AI model in use."
+2026-12-11,CIV,tech.ai--development-of-national-regional-ai-systems,fact,2,4,CIV-016;CIV-014,"The national computing centre's supercomputer, with 12 GPU nodes, was shown to be in the country and in service."
+2026-12-11,CMR,tech.ai--development-of-national-regional-ai-systems,fact,3,4,CMR-008,GPU hosting for AI has been available from ST Digital's Douala data centre since 2025.
+2026-12-11,DZA,tech.ai--development-of-national-regional-ai-systems,fact,2,4,DZA-019;DZA-017,"A university researcher's Arabic model has been taken up by an outside platform, and a company rents out GPUs from data centres in Algiers and Oran."
+2026-12-11,GNQ,tech.ai--development-of-national-regional-ai-systems,fact,no evidence,2,GNQ-001,A university lecturer was reported building a Fang and Bubi vocabulary dataset in April 2026.
+2026-12-11,KEN,tech.ai--development-of-national-regional-ai-systems,fact,4,5,KEN-038;KEN-036,"The research network's GPU cluster is free to researchers, and a university team outside the network is named as having used it."
+2026-12-11,MDG,tech.ai--development-of-national-regional-ai-systems,fact,2,4,MDG-003;MDG-004,"A Malagasy speech model has been released, and a company has AI computing units at work in the country."
+2026-12-11,MRT,tech.ai--development-of-national-regional-ai-systems,fact,2,4,MRT-007;MRT-004,"Hassaniya speech datasets from Nouakchott have been published, and a research unit works on two AI computing stations."
+2026-12-11,SWZ,tech.ai--development-of-national-regional-ai-systems,fact,2,3,SWZ-002,AI Eswatini has published a siSwati language model that it developed.
+2026-12-11,TCD,tech.ai--development-of-national-regional-ai-systems,fact,2,3,TCD-004,An AI pest-detection app built by a Chadian lecturer was launched in August 2024.
+2026-12-11,EGY,tech.ai--development-of-national-regional-ai-systems,fact,4,4,EGY-030;EGY-006,"A ministry platform offering researchers GPU time was found; it counts applications, not users."
+2026-12-11,GAB,tech.ai--development-of-national-regional-ai-systems,fact,2,2,GAB-001;GAB-004,A ministry dates Obone AI's launch to 2025 and a later report calls it coming soon; no release is read.
+2026-12-11,TZA,tech.ai--development-of-national-regional-ai-systems,fact,4,4,TZA-006,A university lab counts 16 researchers using its infrastructure without saying any are from outside.
+2026-12-11,ZWE,tech.ai--development-of-national-regional-ai-systems,fact,4,4,ZWE-005,A national institute's computing platform went live in December 2026; no user is named.

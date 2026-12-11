@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-030;EGY-006",
-      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named or counted users.",
-      "note": "Ministry slides of August 2024 say the Applied Innovation Center has 68 GPUs in a high-performance computer set up in 2021, and Karnak is in service. Providing that computing to researchers and startups is stated as an aim only.",
-      "as_at": "2026-12-09"
+      "gaps": "MOHESR-HPC offers GPU time to eligible researchers and counts about 2,400 applications (EGY-033), but no source names or counts researchers given access.",
+      "note": "The Applied Innovation Center's GPUs and the higher education ministry's MOHESR-HPC are AI computing in service. MOHESR-HPC is open to researchers, but applications are not users, so not 5.",
+      "as_at": "2026-12-11"
     }
   ]
 }

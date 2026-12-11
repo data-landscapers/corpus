@@ -9,10 +9,10 @@
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-001",
-      "gaps": "No source found says a Gabonese AI model has been released, a dataset for AI published, or AI computing put in service. No facility with GPUs or AI accelerators has been found.",
-      "note": "The CSGR-IA, a scientific committee, is developing Obone AI, a model that processes and answers in Fang (GAB-001, July 2026): a model being built with a named builder, stage 2. No release is stated, so not stage 3.",
-      "as_at": "2026-12-09"
+      "stage_sources": "GAB-001;GAB-004",
+      "gaps": "Sources disagree on Obone AI: a ministry dates a launch to March 2025, and an October 2026 report says it is available soon. No facility with GPUs or AI accelerators has been found.",
+      "note": "Obone AI, a Fang-language system, was still being developed in July 2026 and was announced on 7 October 2026 as available soon (GAB-001, GAB-004). The foreign ministry's March 2025 launch date is not read as a release, so not 3.",
+      "as_at": "2026-12-11"
     }
   ]
 }

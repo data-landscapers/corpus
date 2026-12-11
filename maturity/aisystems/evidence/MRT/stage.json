@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "2",
+      "stage": "4",
       "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-003;MRT-002",
-      "gaps": "No source found since October 2023 says an AI model built in the country is released, a dataset made for AI and built in the country is published, or AI computing is in service.",
-      "note": "A Hassaniya language model was reported in September 2026 with no release stated, and AI data infrastructure is being funded under WARDIP: under way. The open NLP datasets published in May 2026 do not say where they were built, and a dataset counts only if built in the country (ruling 175).",
-      "as_at": "2026-12-09"
+      "stage_sources": "MRT-007;MRT-004",
+      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
+      "note": "MauriAI of Nouakchott has published Hassaniya speech datasets (MRT-004), and SupNum's research unit works on a platform of two NVIDIA DGX Spark stations (MRT-007). No outside user of it is named, so not 5.",
+      "as_at": "2026-12-11"
     }
   ]
 }

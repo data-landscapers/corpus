@@ -3,16 +3,17 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "no evidence",
+      "stage": "2",
       "build": "",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether AI is built or hosted in the country.",
-      "note": "No evidence row has been found on AI built or hosted in the country.",
-      "as_at": "2026-12-09"
+      "stage_sources": "GNQ-001",
+      "gaps": "No source found since October 2023 shows an AI model or dataset built in the country, or AI computing there, in service.",
+      "note": "A lecturer at the Afro-American University of Central Africa was building a Fang and Bubi vocabulary dataset in April 2026 (GNQ-001): a dataset under way. No release is stated, so not 3.",
+      "as_at": "2026-12-11",
+      "governance": ""
     }
   ]
 }
