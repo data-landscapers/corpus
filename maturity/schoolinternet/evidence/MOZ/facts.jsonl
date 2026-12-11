@@ -15,3 +15,6 @@
 {"n": 149, "slug": "2026-11-20-paradigm-initiative-child-online-protection-policies-africa", "facts": [], "systems": [], "note": "No school figure."}
 {"n": 161, "slug": "2026-01-01-iati-xi-iati-ec-intpa-2026-act-63473-mozambique-digital-skills-and-govnet-access", "facts": [], "systems": [], "note": "No school internet figure or curriculum statement."}
 {"n": 169, "slug": "2026-12-04-swz-esaccos-go-digital-to-protect-members-money", "facts": [], "systems": [], "note": "Conference report; states nothing the study asks."}
+{"n": 173, "slug": "2026-12-07-moz-incm-5g-4g-towers-rural-connectivity-targets", "facts": [], "systems": [], "note": "Nothing on internet in secondary schools or a compulsory computing subject."}
+{"n": 175, "slug": "2026-12-08-moz-intic-sim3-csirt-capacity", "facts": [], "systems": [], "note": "Nothing on secondary-school internet or a compulsory computing subject."}
+{"n": 178, "slug": "2026-01-01-moz-dondza-xitsonga-asr-wav2vec2", "facts": [], "systems": [], "note": "A model card for a Xitsonga speech recognition model; it states nothing about school internet or the secondary curriculum."}

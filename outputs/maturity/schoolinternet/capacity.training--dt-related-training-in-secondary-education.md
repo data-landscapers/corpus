@@ -1,6 +1,6 @@
 # DT-related training in secondary education: internet in secondary schools
 
-*As at 2026-11-13.*
+*As at 2026-12-11.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The AU Digital Education Strategy asks for half of institutions connected by 202
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 9 |
+| 5 Mature | 2 |
+| 4 Operating | 8 |
 | 3 Established | 3 |
 | 2 Nascent | 6 |
 | 1 Absent | 5 |
@@ -29,6 +29,13 @@ The AU Digital Education Strategy asks for half of institutions connected by 202
 | No evidence | 19 |
 
 ## Countries
+
+### Mauritius: 5 Mature
+
+All secondary schools had internet for teaching in 2024, and computing was compulsory in Grades 7 to 9 in 2026.
+
+- 100 per cent of secondary schools in Mauritius had internet for teaching in 2024, by UNESCO's SDG 4.a.1 series ([source, 2024](https://databrowser.uis.unesco.org/)).
+- The ICT minister's written parliamentary answer, as reported by Defimedia, says the Digital Proficiency Course will be introduced free into the compulsory computing curriculum for Grades 7, 8 and 9 pupils in Mauritius and Rodrigues ([source, 2026-12-10](https://defimedia.info/classe-8e-dans-layre-index-2026-intelligence-artificielle-comment-le-pays-prepare-ses-jeunes-aux)).
 
 ### Namibia: 5 Mature
 
@@ -48,12 +55,6 @@ In 2025, 61.2 per cent of secondary schools had internet for teaching.
 In 2023, 83.6 per cent of secondary schools had internet for teaching.
 
 - 83.6 per cent of secondary schools in Djibouti had internet for teaching in 2023, by UNESCO's SDG 4.a.1 series ([source, 2023](https://databrowser.uis.unesco.org/)).
-
-### Mauritius: 4 Operating
-
-In 2024, 100 per cent of secondary schools had internet for teaching.
-
-- 100 per cent of secondary schools in Mauritius had internet for teaching in 2024, by UNESCO's SDG 4.a.1 series ([source, 2024](https://databrowser.uis.unesco.org/)).
 
 ### Morocco: 4 Operating
 

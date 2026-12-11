@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "schools",
-      "stage": "4",
+      "stage": "5",
       "internet": "official:100",
-      "curriculum": "",
+      "curriculum": "compulsory",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-003",
-      "gaps": "No source found since October 2023 says digital literacy or computing is a compulsory subject in the national secondary curriculum.",
-      "note": "Rebuild: 100 per cent for 2024 (UNESCO series) is at or above 50, so stage 4. No row says digital literacy or computing is compulsory in the secondary curriculum, so not 5.",
-      "as_at": "2026-11-13"
+      "stage_sources": "MUS-003;MUS-004",
+      "gaps": "No source found says computing is compulsory above Grade 9.",
+      "note": "100 per cent of secondary schools had internet for teaching in 2024, and the ICT minister's written answer, reported in December 2026, refers to the compulsory computing curriculum of Grades 7 to 9. Both conditions of stage 5 are met.",
+      "as_at": "2026-12-11"
     }
   ]
 }
