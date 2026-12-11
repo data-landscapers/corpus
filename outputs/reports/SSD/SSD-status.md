@@ -1,12 +1,12 @@
 ---
 title: South Sudan: status report
-compiled: 2026-12-09
+compiled: 2026-12-11
 place: SSD
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 239
+sources_cited: 243
 sections_written: 39
 not_established: 2
 acquire_lines: 51
@@ -302,7 +302,7 @@ In 2024 [UNESCO set up the country's first media and information literacy centre
 
 In 2025 [South Sudan had no digital skills strategy, no digital skills programme for public servants, and no digital skills programme reaching citizens or schools](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
 
-In 2025 [at least three institutions offered computer science and information technology degrees](https://www.juba-university.com/school/school-of-computer-science-and-information-technology). [They are the University of Juba's school, established in 2009, Ayii University and Starford International University](https://www.juba-university.com/school/school-of-computer-science-and-information-technology). [Juba's Google Developer Group](https://developers.googleblog.com/google-developer-group-spotlight-a-conversation-with-gdg-juba-lead-kose/), profiled by Google in 2021, is one of the few organised technical communities.
+In 2025 [at least three institutions offered computer science and information technology degrees](https://www.juba-university.com/school/school-of-computer-science-and-information-technology). [They are the University of Juba's school, established in 2009, Ayii University and Starford International University](https://www.juba-university.com/school/school-of-computer-science-and-information-technology). [Juba's Google Developer Group](https://developers.googleblog.com/google-developer-group-spotlight-a-conversation-with-gdg-juba-lead-kose/), profiled by Google in 2021, is one of the few organised technical communities. [In April 2026 the National Communication Authority's first AI app-development bootcamp for young women ended, with 17 participants building prototype apps](https://andariya.com/post/silicon-resilience-inside-juba-s-first-all-female-ai-revolution-1). [IndabaX South Sudan's September 2026 machine-learning workshop drew 96 registrants, and 34 completed its hackathon on county food-security risk](https://www.sceniushub.com/post/indabax-south-sudan-2026-learning-building-and-showcasing-ai-in-juba).
 
 In August 2026 [Germany's development ministry funded an East African Community AI research and training network, with digital skills work for young people across partner states including South Sudan](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/eac-obtains-eur5m-for-ai-network-training-youths-2026-08-13-103440).
 
@@ -326,7 +326,7 @@ In 2024 [the civil registry operated mainly in towns and was not integrated, lea
 
 In 2025 [a national portal offered services that can be completed online, not only described](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [Account holding was the lowest recorded among Global Findex economies in 2021](https://www.worldbank.org/en/publication/globalfindex/brief/financial-inclusion-in-sub-saharan-africa-overview). [The economy was overwhelmingly cash and outside the banking system as at July 2025](https://www.onecitizendaily.com/index.php/2025/07/22/central-banks-push-for-mobile-money-as-legal-tender-triggers-mixed-reactions/). [The national instant payment system was still a roadmap in February 2025](https://africanenda.org/bank-of-south-sudan-launches-the-countrys-first-national-instant-payment-system/).
 
-[Phase one of the tariff exchange-rate adjustment took effect on 26 June 2026, adding about 70 SSP a minute to a 181 SSP baseline for a one-minute call](https://www.radiotamazuj.org/en/news/article/nca-adjusts-telecom-tariff-exchange-rate-to-avert-network-collapse). [MTN South Sudan, Zain South Sudan and Digitel implemented a second adjustment at midnight on 26 July 2026, and none of the three published the revised rates](https://www.eyeradio.org/you-will-pay-more-for-calls-data-from-tonight-as-second-tariff-adjustment-takes-effect/). Both followed [MTN's December 2025 tariff cut](https://techafricanews.com/2025/12/12/south-sudans-ict-ministry-commends-mtn-for-25-tariff-reduction-urges-further-cuts/). In August 2026 [1,400 teachers were trained in sign language, Braille and inclusive pedagogy](https://www.hi-deutschland-projekte.de/lnob/humanity-inclusion-launches-disability-inclusive-food-security-training-package-in-juba-wau-south-sudan/).
+[Phase one of the tariff exchange-rate adjustment took effect on 26 June 2026, adding about 70 SSP a minute to a 181 SSP baseline for a one-minute call](https://www.radiotamazuj.org/en/news/article/nca-adjusts-telecom-tariff-exchange-rate-to-avert-network-collapse). [MTN South Sudan, Zain South Sudan and Digitel implemented a second adjustment at midnight on 26 July 2026, and none of the three published the revised rates](https://www.eyeradio.org/you-will-pay-more-for-calls-data-from-tonight-as-second-tariff-adjustment-takes-effect/). Both followed [MTN's December 2025 tariff cut](https://techafricanews.com/2025/12/12/south-sudans-ict-ministry-commends-mtn-for-25-tariff-reduction-urges-further-cuts/). [The Junub Academy learning platform launched in June 2026 free of data charges on MTN's network only](https://radioyei.org/news/technology/data-free-junub-academy-brings-ai-supported-education-to-south-sudan/). [In December 2026 Zain joined under a memorandum with the education and ICT ministries, with access by smartphone or USSD and local hosting by Digitel](http://mogei.gov.ss/news_details?title=99). In August 2026 [1,400 teachers were trained in sign language, Braille and inclusive pedagogy](https://www.hi-deutschland-projekte.de/lnob/humanity-inclusion-launches-disability-inclusive-food-security-training-package-in-juba-wau-south-sudan/).
 
 ### Digital divides
 <!-- include.divides -->
