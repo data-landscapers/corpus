@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-11
+period: 2026-11-01 to 2026-12-11
 place: TGO
-ledger_rows: 36
-not_held: 14
-record: 5f7074db17d0
+ledger_rows: 43
+not_held: 13
+record: fed62e2edef3
 ---
 
 # News, Nov – Dec 2026
@@ -138,6 +138,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Identity agency's data-protection policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
+
+ANID's v1.0 policy, in force 10 Nov 2026: biometrics held in Togo for life, paid verification for banks and telcos.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Certification of data protection officers</p>
 
 <div class="bulletin-item" markdown="1">
@@ -260,6 +274,20 @@ Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">mFIN-CERT.tg microfinance incident-response centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : le Togo lance mFIN-CERT.tg, premier centre sectoriel dédié à la microfinance en Afrique](https://togo24.tg/2026/12/09/cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-la-microfinance-en-afrique/)** — Togo 24, 9 December 2026
+
+ANCy and Cyber Defense Africa set 10 Dec 2026 launch of a microfinance CERT: threat watch, alerts, incident response.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -307,6 +335,34 @@ Togo's territorial administration and health ministries met in Lomé on 4 Decemb
 </div>
 
 ### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data-protection authority's authorisation for biometric and identification-number processing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-ID online authentication service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -492,6 +548,20 @@ Togo's Chamber of Commerce and Industry will take applications for the attestati
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social security fund's online services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : à la FIL, la CNSS, l’INAM et la CRT présentent leurs plateformes numériques](https://levisionnaire.tg/togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriques/)** — Le Visionnaire, 9 December 2026
+
+Lick Soft platforms: CNSS online registration, INAM self-employed cover at FCFA 10,000/month, CRT remote proof-of-life.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -559,6 +629,20 @@ Togo has invited start-ups and developers to list locally built software on BoD-
 **[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
 
 Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TogoTech national digital start-up association</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo urges greater adoption of local technology solutions as startups create more than 300 jobs](https://techreviewafrica.com/news/8768/togo-urges-greater-adoption-of-local-technology-solutions-as-startups-create-more-than-300-jobs)** — Tech Review Africa, 10 December 2026
+
+TogoTech founding start-ups report 300+ direct jobs; Cina Lawson asks state, banks and insurers to buy local tech.
 
 </div>
 
@@ -658,6 +742,8 @@ Togo's reform and financial programmes secretariat keeps a library of 642 docume
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#china-activities">China activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
 
 ### China activities
@@ -671,6 +757,22 @@ Togo's reform and financial programmes secretariat keeps a library of 642 docume
 **[Estelle Komlan, Managing Director of Ecobank Togo: 'With CIPS, We Want to Make Payments to China Faster and Cheaper'](https://www.togofirst.com/en/banking/0211-20515-estelle-komlan-managing-director-of-ecobank-togo-with-cips-we-want-to-make-payments-to-china-faster-and-cheaper)** — Togo First, 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Ecobank signed an agreement with China's CIPS payment system in Beijing on 10 October 2026. The head of Ecobank Togo says the aim is direct access across its 34 African markets, with renminbi payments through fewer banks. Guinea has had indirect access via Bank of China since March 2026.
+
+</div>
+
+</div>
+
+### Digital sovereignty
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hosting location of the e-ID database</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
