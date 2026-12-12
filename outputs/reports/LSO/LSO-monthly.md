@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: LSO
-ledger_rows: 13
+ledger_rows: 14
 not_held: 4
-record: 13f674df020a
+record: 12b2fec9b57f
 ---
 
 # News, Nov – Dec 2026
@@ -194,6 +194,8 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 </nav>
 
 ### Data Exchange
@@ -253,6 +255,22 @@ Standard Lesotho Bank launched direct participation in China's Cross-Border Inte
 **[IEC moves to harmonise voters' roll](https://lestimes.com/?p=92095)** — Lesotho Times, 20 November 2026
 
 Lesotho's Independent Electoral Commission told Parliament's Law and Justice Committee that an independent audit of the voters' roll ran from 26 October to 16 November 2026. All 582,413 records submitted passed Ministry of Home Affairs verification of identity, age and eligibility. The audit reset 1,857 records to ineligible.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration Information and Data Analysis System (MIDAS) at points of entry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The 117th IOM Council Offered Lesotho a Platform to Advocate for Safe Legal Labour Migration, Stronger Borders and Protection for Basotho on the Move](https://www.gov.ls/security/the-117th-iom-council-offered-lesotho-a-platform-to-advocate-for-safe-legal-labour-migration-stronger-borders-and-protection-for-basotho-on-the-move/)** — Government of Lesotho, 11 December 2026
+
+Lesotho assesses 13 entry points ahead of phased MIDAS border-data system, with IOM and World Bank support.
 
 </div>
 
