@@ -21,8 +21,8 @@ The African Union's interoperability framework asks that a national ID system ha
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 15 |
-| 3 Established | 37 |
+| 4 Operating | 16 |
+| 3 Established | 36 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -36,6 +36,14 @@ The national ID system checked people by biometrics in 2026; no certification or
 
 - The Ministry of the Interior says delivery of identity and travel documents is conditional on fingerprint matching and that the issuance system is connected to AFIS for fingerprint identification ([source, 2026-05](https://id4africa.com/2026/files/T2-3-S3-4-Algeria-FINAL.pdf)).
 - The presentation says the NIN is tied to each person's biometric data to guarantee definitive uniqueness ([source, 2010](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-decentralisation-algeria.pdf)).
+
+### Benin: 4 Operating
+
+The national ID system issues unique numbers, and its register checks fingerprints and faces for duplicates at enrolment; no audit is reported.
+
+- WURI-Bénin's enrolment procedures say the government holds a perpetual licence for an ABIS that checks each new RNPP record's fingerprints and portrait for uniqueness at enrolment ([source, 2023-11-23](https://wuri.bj/t%C3%A9l%C3%A9charger/18/document/6835/l15-bonnes-pratiques-strategie-et-procedures-denregistrement-des-personnes-dans-le-rnpp_v1-1.pdf)).
+- WURI-Bénin's identification architecture says the system runs de-duplication checks so that the data enrolled are unique, with suspected duplicates matched by the ABIS sent for review ([source, 2024-01-17](https://wuri.bj/t%C3%A9l%C3%A9charger/18/document/6836/l14-processus-dauthentification-et-didentification-fid-v1-3_vf.pdf)).
+- ANIP says the biometric national identity card (CNIB) is issued, certifying identity from the holder's personal identification number, and renewal can now be started online ([source, 2026-09](https://beninwebtv.com/benin-la-carte-didentite-biometrique-peut-desormais-etre-renouvelee-en-ligne/)).
 
 ### Burkina Faso: 4 Operating
 
@@ -141,13 +149,6 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 
 - Angola's National Director of Registries and Notary Services Aristides Marques said 17,166,000 national identity cards (BI) have been issued at home and in the diaspora ([source, 2026-09-24](https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/)).
 - The Benguela justice delegation issued and delivered more than 4,000 Bilhetes de Identidade in 16 days in Egito Praia under the BI universalisation programme ([source, 2026-08-18](https://minjusdh.gov.ao/web/noticias/programa-de-universalizacao-do-bi-reforca-acesso-a-documentacao-em-egito-praia)).
-
-### Benin: 3 Established
-
-The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
-
-- ANIP says the biometric national identity card (CNIB) is issued, certifying identity from the holder's personal identification number, and renewal can now be started online ([source, 2026-09](https://beninwebtv.com/benin-la-carte-didentite-biometrique-peut-desormais-etre-renouvelee-en-ligne/)).
-- ANIP director Aristide Adjinacou refers to the Registre national des personnes physiques and the personal identification number (NPI), with parents already holding NPIs and the "C'est moi" card certificate accepted as a supporting document ([source, 2026-07-16](https://www.lanation.bj/actualites/aristide-adjinacou-directeur-general-de-lanip-nous-voulons-faire-de-chaque-maternite-une-veritable-porte-dentree-vers-lidentite-legale)).
 
 ### Botswana: 3 Established
 

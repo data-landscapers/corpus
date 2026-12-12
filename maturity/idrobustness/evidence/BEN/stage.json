@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "robustness",
-      "stage": "3",
+      "stage": "4",
       "system": "inservice",
-      "biometric": "",
+      "biometric": "checked",
       "assurance": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-002;BEN-003",
-      "gaps": "No source found since October 2023 says the system checks people by biometrics.",
-      "note": "Stage 3: in 2026 ANIP issues the biometric CNIB from each holder's personal identification number (NPI). No source shows biometrics checked to stop one person enrolling twice, so stage 4 is not met.",
-      "as_at": "2026-12-09"
+      "stage_sources": "BEN-026;BEN-027;BEN-002",
+      "gaps": "No source found since October 2023 reports a certification, audit or assurance level for the system.",
+      "note": "Stage 4: WURI-Bénin's procedures (November 2023, January 2024) say the RNPP's ABIS checks each new record's fingerprints and portrait for uniqueness, and the identity law study stands at 4. No published audit or assurance level is found.",
+      "as_at": "2026-12-12"
     }
   ]
 }
