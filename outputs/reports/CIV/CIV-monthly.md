@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: CIV
-ledger_rows: 60
+ledger_rows: 66
 not_held: 9
-record: 327ad2c16974
+record: ae5fc939a717
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 327ad2c16974
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -476,6 +478,20 @@ Police arrested 17 suspected members of a sextortion and cybercrime network in A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCOPE Africa port cybersecurity project (EU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+EU-funded SCOPE Africa: 22 port auditors certified, national and regional roadmaps drawn up; diagnostics from 2027.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -486,6 +502,8 @@ Police arrested 17 suspected members of a sextortion and cybercrime network in A
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -501,6 +519,20 @@ Police arrested 17 suspected members of a sextortion and cybercrime network in A
 **[Côte d'Ivoire-AIP/Commerce extérieur : le gouvernement digitalise la délivrance des autorisations d'exportation des produits vivriers](https://www.aip.ci/cote-divoire-aip-commerce-exterieur-le-gouvernement-digitalise-la-delivrance-des-autorisations-dexportation-des-produits-vivriers/)** — Agence Ivoirienne de Presse, 19 November 2026
 
 Côte d'Ivoire's trade ministry launched online issuance of prior export authorisations for food crops on 19 November 2026, through the GUCE CI single window. Requests rose from 245 in 2022 to 421 in 2025. Exported volumes rose from 3,230 to 10,413 tonnes over the same period.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CICMU health-claims data concentrator and MIRKA Lite electronic care form</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
+
+CMU number trial as sole patient ID from January 2027, mandatory July 2027; 27.4m enrolled at 6 Dec 2026.
 
 </div>
 
@@ -604,6 +636,36 @@ Côte d'Ivoire's ONECI announced a target of digitising 25 million civil-registr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal health coverage (CMU) biometric beneficiary register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal health insurance number as single patient identifier</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[La CNAM annonce une phase expérimentale du numéro CMU comme identifiant unique de santé de chaque patient à partir de janvier 2027](https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/)** — Agence Ivoirienne de Presse, 11 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -629,6 +691,50 @@ Côte d'Ivoire's Senate voted electronically for the first time on 5 November 20
 **[Administration touristique : Les opérateurs pourront désormais effectuer leurs démarches en ligne](https://www.linfodrome.com/societe/127482-administration-touristique-les-operateurs-pourront-desormais-effectuer-leurs-demarches-en-ligne)** — Linfodrome, 11 November 2026
 
 Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop shop for tourism operators on 10 November 2026. Operators can file and pay for administrative procedures online and track them against a 45-day maximum processing time. It is the first component of the tourism activity management system, piloted in four regional directorates (Linfodrome, 11 November 2026).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated road-transport administration centres (CGI) run by Quipux Afrique</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Une agence CGI Digital de nouvelle génération renforce l’offre de services aux usagers à Abobo](https://www.aip.ci/cote-divoire-aip-une-agence-cgi-digital-de-nouvelle-generation-renforce-loffre-de-services-aux-usagers-a-abobo/)** — Agence Ivoirienne de Presse, 10 December 2026
+
+422m CFA francs, 17 counters, 500-600 users a day; part of a programme worth over 1bn CFA francs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Quipux Afrique renforce l’accès aux services administratifs avec un CGI de nouvelle génération à Cocody Angré](https://www.aip.ci/cote-divoire-aip-transports-routiers-quipux-afrique-renforce-lacces-aux-services-administratifs-avec-un-cgi-de-nouvelle-generation-a-cocody-angre/)** — Agence Ivoirienne de Presse, 12 December 2026
+
+18 counters and self-service kiosks; Quipux counts 41 transport centres and will convert 10 more from 2027.
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commune de Bondoukou municipal application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Un applicatif numérique annoncé pour faciliter les démarches administratives des populations à Bondoukou](https://www.aip.ci/cote-divoire-aip-un-applicatif-numerique-annonce-pour-faciliter-les-demarches-administratives-des-populations-a-bondoukou/)** — Agence Ivoirienne de Presse, 12 December 2026
+
+Mayor plans app for birth extracts, e-payments to the Treasury, fault reports and trader tax tracking.
 
 </div>
 
