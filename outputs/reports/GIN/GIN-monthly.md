@@ -3,9 +3,9 @@ title: Guinea — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: GIN
-ledger_rows: 22
+ledger_rows: 24
 not_held: 2
-record: b265e98da748
+record: 9e1c8db5e48e
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: b265e98da748
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -68,6 +70,20 @@ Guinea's national data governance strategy was formally handed to the digital ec
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal sector reform: sector policy 2025-2029 and draft postal law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture de l’atelier de validation des livrables de la réforme du secteur postal](https://mceni.gov.gn/cloture-de-latelier-de-validation-des-livrables-de-la-reforme-du-secteur-postal/)** — Ministère de la Communication, de l’Economie Numérique et de l’Innovation (Guinée), 11 December 2026
+
+Guinea validates 11 postal reform deliverables, including a 2025-2029 sector policy and a draft postal law.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -79,6 +95,22 @@ Guinea's national data governance strategy was formally handed to the digital ec
 **[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
 
 Guinea's digital agency ANDE closed a four-day review of the national digital-trust framework on 20 November 2026. It announced a two-month mission to draft a three-year roadmap and a 100-day action plan on electronic signature, time-stamping and archiving. The facilitator reported no major flaws in the PKI and e-signature platforms and recommended a pilot.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecutions under the cybersecurity and data-protection law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Diffusion d’images intimes d’une artiste guinéenne sur les réseaux sociaux : le parquet de Kaloum annonce l’ouverture d’une enquête et saisit l’OPROGEM](https://www.africaguinee.com/diffusion-dimages-intimes-dune-artiste-guineenne-sur-les-reseaux-sociaux-le-parquet-de-kaloum-annonce-louverture-dune-enquete-et-saisit-loprogem/)** — Africaguinee.com, 11 December 2026
+
+Kaloum prosecutor opens inquiry into intimate images under Penal Code and 2016 data protection law.
 
 </div>
 
