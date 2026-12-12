@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: COD
-ledger_rows: 50
+ledger_rows: 52
 not_held: 6
-record: 5b6531e0e7eb
+record: c1069ee9a00d
 ---
 
 # News, Nov – Dec 2026
@@ -374,6 +374,20 @@ FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026. It will d
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DRC-Egypt port systems interconnection memoranda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Kinshasa, 10 Dec: port IT systems to be linked and traffic data shared; no ports or timetable named.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -385,6 +399,14 @@ FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026. It will d
 **[Économie numérique : l'ANCE fait de RDC-PASS une autorité d'enregistrement principale et une autorité de certification subordonnée dans la chaîne de confiance numérique](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6Ii9NTGxFSThGSzNraThLVnp3WlptTUE9PSIsInZhbHVlIjoiQ2RaSWR6WFpDYjVmN3ppYjNqc3hMUT09IiwibWFjIjoiNDE4MGQ3MjcwYTU3ZWJhMjYxZDU3NDdkYzNiYjY4NmRjZTIzYTRjZmZkNGY1YzBmZmQ2MWMyMWY4NmI2MTUyOSIsInRhZyI6IiJ9)** — Ministère de l'Économie numérique (RDC), 4 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Identification numérique : la ministre Marie Nyange Ndambo reçoit des agents de RDC-Pass](https://medd.gouv.cd/identification-numerique-la-ministre-marie-nyange-ndambo-recoit-des-agents-de-rdc-pass/)** — Ministère de l’Environnement, Développement durable et Nouvelle Économie du climat (RDC), 10 December 2026
+
+Minister enrolled 10 December; agents to cover cabinet, ministry staff and supervised bodies.
 
 </div>
 
@@ -451,6 +473,14 @@ The Central Bank of Congo published a notice on 23 November 2026 that it has lic
 **[RDC : discordances des effectifs, manque de fiabilité des bases de données et incohérences dans les listings de paie, les principales défaillances révélées par l’audit de l’état liquidatif de la paie des fonctionnaires](https://actualite.cd/2026/11/22/rdc-discordances-des-effectifs-manque-de-fiabilite-des-bases-de-donnees-et-incoherences)** — Actualite.cd, 22 November 2026
 
 Actualite.cd reported that an Inspection generale des finances audit of the DR Congo civil-service payroll was presented to the Council of Ministers on 20 November 2026. It found unreliable databases and mismatches between payroll statements and listings. President Tshisekedi ordered payroll files unified and duplicates removed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le Gouvernement veut mettre en place un système numérique centralisé pour la paie des agents publics](https://7sur7.cd/2026/12/10/rdc-le-gouvernement-veut-mettre-en-place-un-systeme-numerique-centralise-pour-la-paie)** — 7sur7.cd, 10 December 2026
+
+IGF puts one payroll platform, hiring to payment, before the prime minister after audit flagged irregularities.
 
 </div>
 
@@ -827,6 +857,20 @@ The Democratic Republic of the Congo's startup labelling committee, created by d
 **[Recrutement d'une Structure d'Appui à l'Ecosystème (SAE) chargée de la pré-incubation, de l'incubation et de l'accélération des startups - Programme « Akili Digital » Pilote Kinshasa](https://www.congoquotidien.com/2026/11/11/actualite-rdc-recrutement-sae-akili-digital/)** — Congo Quotidien, 11 November 2026
 
 DR Congo's digital transformation project unit, UG PTN, is recruiting a body to incubate and accelerate start-ups under the Akili Digital pilot in Kinshasa. An addendum of 10 November 2026 gives 25 points to knowledge of the Kinshasa ecosystem, Congo Quotidien reported. The World Bank finances the project under credit 7602-ZR, with AFD co-financing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RDC Connect national digital-ecosystem platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : les garanties et avantages d’une plateforme numérique présentés par une structure](https://acp.cd/business/rdc-les-garanties-et-avantages-dune-plateforme-numerique-presentes-par-une-structure/)** — Agence Congolaise de Presse, 11 December 2026
+
+ADN platform promises sovereign data storage, AI mentor matching and protection for unlaunched innovations.
 
 </div>
 
