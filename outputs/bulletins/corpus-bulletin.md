@@ -100,7 +100,7 @@ The GSMA published a white paper on the opportunities and risks of digital asset
 
 **[NITDA Unveils Key Findings on Nigeria’s Digital Economy at GITEX 2026](https://techafricanews.com/2026/12/11/nitda-nigeria-digital-economy-findings-gitex-2026/)** — Tech Africa News, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-NITDA presented findings of the Nigeria Tech Outlook Report 2026 at GITEX Global 2026. It built the report with the National Bureau of Statistics on 105 indicators. It reports that 86.5% of adults hold financial accounts. In the preceding three months, 12% accessed digital credit and 6.6% made an online purchase. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
+NITDA presented findings of the Nigeria Tech Outlook Report 2026 at GITEX Global 2026. It built the report with the National Bureau of Statistics on 105 indicators. It reports that 86.5% of adults hold financial accounts. In the preceding three months, 6.6% made an online purchase. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
 
 </div>
 
@@ -720,7 +720,7 @@ Anambra State's Smart Anambra portal now carries a payment guide pointing reside
 
 **[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Mukuru launched an Account and Card in South Africa on 11 December 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
+Mukuru launched an Account and Card in South Africa in September 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
 
 </div>
 
