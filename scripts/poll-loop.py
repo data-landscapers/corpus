@@ -185,12 +185,14 @@ def tick() -> tuple[str, bool]:
         _, closed = run("scripts/close-apps.py")
         if closed:
             note += f" · {closed.splitlines()[-1]}"
-        # A memory reading every 20 seconds until 07:00, detached, so the minute of a low-memory
-        # kill has one (housekeeping 240). A failure to start it is a note, never a stop.
+        # A memory reading every 20 seconds until 07:00, in its own hidden console, so the minute
+        # of a low-memory kill has one (housekeeping 240). A failure to start it is a note, never
+        # a stop. Never DETACHED_PROCESS (0x8): pwsh with no console exits at once and writes
+        # nothing, which is how no night was logged from 6 to 11 Dec 2026.
         try:
             subprocess.Popen(["pwsh", "-NoProfile", "-File", os.path.join(ROOT, "scripts", "memory-watch.ps1"),
                               "-Until", "07:00"], cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
-                             stderr=subprocess.DEVNULL, creationflags=0x00000008 | 0x08000000)
+                             stderr=subprocess.DEVNULL, creationflags=0x08000000 | 0x00000200)
         except OSError as exc:
             note += f" · memory watch not started: {exc}"
 
