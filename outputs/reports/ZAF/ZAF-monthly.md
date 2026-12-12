@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: ZAF
-ledger_rows: 125
+ledger_rows: 130
 not_held: 14
-record: abbb2147a000
+record: de171c5381c6
 ---
 
 # News, Nov – Dec 2026
@@ -816,6 +816,20 @@ MTN reported on 11 December 2026 that it has passed 75% of the universal access 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Free State network investment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN South Africa invests R300 million in Free State network infrastructure](https://techreviewafrica.com/news/8804/mtn-south-africa-invests-r300-million-in-free-state-network-infrastructure)** — Tech Review Africa, 12 December 2026
+
+About R300m on Free State networks and R43.1m on social and digital programmes in 2026; 37 schools connected.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -897,6 +911,20 @@ Six schools, residents, a church and the group Foxglove objected on 14 October 2
 **[Octotel backer AIIM buys hyperscale data centre in Johannesburg](https://techcentral.co.za/octotel-aiim-hyperscale-data-centre/289415/)** — TechCentral, 10 December 2026
 
 A fund managed by AIIM has bought JNB11, a 16MW data centre in Johannesburg, from Vantage Data Centers, in a deal closed on 30 November 2026. The price was not disclosed, and one unnamed hyperscaler leases the whole facility.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Microsoft 365 Copilot in-country processing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Microsoft's Copilot may be sending your data offshore](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/)** — TechCentral, 10 December 2026
+
+Claude on by default for most SA Copilot business customers; queries may be processed in the US, EU or elsewhere.
 
 </div>
 
@@ -1300,7 +1328,7 @@ Capitec clients can send money to 26 countries through the Capitec app, on the c
 
 **[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026
 
-Mukuru launched an Account and Card in South Africa on 11 December 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
+Mukuru launched an Account and Card in South Africa in September 2026. It extends the company's remittance business into everyday banking. Customers reach it through a community agent network, an app, WhatsApp and USSD. Monthly transactions can reach R150,000.
 
 </div>
 
@@ -1816,6 +1844,20 @@ Google Research is working with South Africa's Presidency and Stellenbosch Unive
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government engagement with OpenAI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President Ramaphosa meets with Sam Altman, Chief Executive Officer of OpenAI](https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai)** — The Presidency of the Republic of South Africa, 12 December 2026
+
+Virtual meeting with Sam Altman; working team to explore AI in public services and OpenAI Academy skills.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2103,6 +2145,42 @@ The MTN SA Foundation reported that 743 unemployed young people graduated from i
 **[From AI ambition to action](https://www.su.ac.za/en/news/ai-ambition-action)** — Stellenbosch University, 9 December 2026
 
 Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">W&RSETA cross-border e-commerce training in Zhejiang</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“一带一路”电商谷跨境电商人才培养项目在学校结业](https://www.zjiet.edu.cn/2026/1210/c3043a73097/page.htm)** — 浙江经贸职业技术学院, 10 December 2026
+
+One-year cross-border e-commerce course for South African students in Zhejiang closes with 7 December ceremony.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South African Students Celebrate E-Commerce Graduation in China](https://inner-city-gazette.com/south-african-students-celebrate-e-commerce-graduation-in-china/)** — Inner City Gazette, 12 December 2026
+
+19 South Africans graduate from Hangzhou e-commerce programme; W&RSETA chief executive attends.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">China-South Africa digital commerce industry-education alliance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[校长郭福春率团参加中国—南非数字商贸产教联盟成立大会](https://www.zjiet.edu.cn/2026/1211/c108a73130/page.htm)** — 浙江经贸职业技术学院, 11 December 2026
+
+Alliance unveiled with W&RSETA among organisers; Zhejiang college in talks on joint training of South Africans.
 
 </div>
 
