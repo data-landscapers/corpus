@@ -32,6 +32,8 @@ from __future__ import annotations
 import json, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
+from node_bin import NODE
+
 CORPUS = Path(__file__).resolve().parent.parent
 CAT = CORPUS / "site" / "catalogue"
 
@@ -157,7 +159,7 @@ BAKED = {"results": re.compile(r'<div id="results">(.*?)</div>\s*<noscript>', re
 
 
 def main() -> int:
-    if not shutil.which("node"):
+    if not NODE:
         print("test_catalogue_firstscreen: skipped — node is not on PATH")
         return 0
     missing = [f for f in ("index.html", "data/filter-index.json", "data/rows-000.json")
@@ -181,7 +183,7 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         harness = Path(tmp) / "firstscreen.js"
         harness.write_text(HARNESS, encoding="utf-8")
-        proc = subprocess.run(["node", str(harness), str(CAT)],
+        proc = subprocess.run([NODE, str(harness), str(CAT)],
                               capture_output=True, text=True, encoding="utf-8")
     if proc.returncode:
         print("test_catalogue_firstscreen: FAILED — the harness could not run the "

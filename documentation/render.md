@@ -63,7 +63,7 @@ The "commit anything outstanding" line runs **after** the gate: running it first
 
 **The first screen is written into the page**, so it shows results before anything is fetched and with JavaScript off. That markup is written by Python and redrawn by JavaScript, and the two have to agree. **The A–Z sort is decided at build time**: `coll()` ranks the titles and ships one integer per record, so a `#sort=az` link means the same thing for every reader, as `localeCompare` never did.
 
-**Two of the four tests need node**, and a renumbering of the row's fields is what gets made on a machine without it. A catalogue row is a positional array read in four places — `pack_rows` packs it, `row_html` draws it, `split` projects four fields into the chunks, `rowOf` puts it back — and a slot that shifts in three of them silently draws another record's URL under this title. `test_catalogue_rowshape.py` reads all four out of `catalogue.py` and compares the positions: the part of the node pass that always runs.
+**Two of the four tests need node**, found by `scripts/node_bin.py` on PATH or in the gitignored `.tools/node/`, and a renumbering of the row's fields is what gets made on a machine without it. A catalogue row is a positional array read in four places — `pack_rows` packs it, `row_html` draws it, `split` projects four fields into the chunks, `rowOf` puts it back — and a slot that shifts in three of them silently draws another record's URL under this title. `test_catalogue_rowshape.py` reads all four out of `catalogue.py` and compares the positions: the part of the node pass that always runs.
 
 ## The alert pages
 
@@ -71,7 +71,7 @@ The "commit anything outstanding" line runs **after** the gate: running it first
 
 - **`recent.json` is rewritten every render and is tracked**, like the catalogue's `data/` payload, because a `git push` has to be enough to make the alerts work.
 - **Nothing in it is unpublished**: its columns are a subset of `CSV_COLS` plus a hash of the URL, and `test_alerts.py` asserts that rather than trusting the loop.
-- **`test_alerts_worker.py` is the Worker's whole test suite and runs without Cloudflare.** `worker.js` is written in two halves with a marker line between them, and everything above it is pure and loads straight into a JavaScript engine. Node is preferred, Duktape (`dukpy`) is the fallback because node is not installed here; it skips with neither.
+- **`test_alerts_worker.py` is the Worker's whole test suite and runs without Cloudflare.** `worker.js` is written in two halves with a marker line between them, and everything above it is pure and loads straight into a JavaScript engine. Node is preferred, Duktape (`dukpy`) is the fallback; it skips with neither.
 
 The Turnstile site key is a constant in `alerts.py`; until the widget exists the build prints a line saying the form will not submit.
 

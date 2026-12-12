@@ -43,6 +43,8 @@ import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from node_bin import NODE
+
 CORPUS = Path(__file__).resolve().parent.parent
 WORKER = CORPUS / "workers" / "alerts" / "worker.js"
 MARKER = "// === PURE CORE ENDS HERE"
@@ -94,7 +96,7 @@ def node_runner(core: str):
         src = f"{core}\nprocess.stdout.write(JSON.stringify({expr}));"
         f = tmp.with_name("run.js")
         f.write_text(src, encoding="utf-8")
-        p = subprocess.run(["node", str(f)], capture_output=True, text=True,
+        p = subprocess.run([NODE, str(f)], capture_output=True, text=True,
                            encoding="utf-8")
         if p.returncode != 0:
             raise SystemExit(f"node: {p.stderr.strip()[:800]}")
@@ -112,7 +114,7 @@ def dukpy_runner(core: str):
 
 def engine():
     core = pure_core()
-    if shutil.which("node"):
+    if NODE:
         return "node", node_runner(core)
     try:
         import dukpy  # noqa: F401

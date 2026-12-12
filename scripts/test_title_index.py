@@ -35,15 +35,21 @@ from __future__ import annotations
 import json, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
+from node_bin import NODE
+
 CORPUS = Path(__file__).resolve().parent.parent
 CAT = CORPUS / "site" / "catalogue"
 RAW = CORPUS / "outputs" / "catalogue" / "raw-catalogue.json"
 DOC_IDS = CORPUS / "outputs" / "catalogue" / "doc-ids.csv"
-MANIFEST = CORPUS / "outputs" / "titles" / "manifest.json"
+# The shards as built. The render copies them into site/catalogue/titles/, r2-sync
+# uploads them and the local copies go, so site/ is empty by morning: reading there
+# reported every query lost (found 2026-12-12, first run since September).
+SHARDS = CORPUS / "outputs" / "titles"
+MANIFEST = SHARDS / "manifest.json"
 
 HARNESS = r"""
 const fs = require('fs');
-const [PAGE_DIR, RAW_JSON, DOC_IDS, MANIFEST] = process.argv.slice(2);
+const [PAGE_DIR, RAW_JSON, DOC_IDS, MANIFEST, SHARD_DIR] = process.argv.slice(2);
 const page = fs.readFileSync(PAGE_DIR + '/index.html', 'utf8');
 
 function grab(name){
@@ -75,7 +81,7 @@ const WINRESERVED = {con: 1, prn: 1, aux: 1, nul: 1};
 const SHARDS = {};
 function shardText(k){
   if (SHARDS[k] === undefined){
-    const f = PAGE_DIR + '/titles/' + (WINRESERVED[k] ? k + '-' : k) + '.txt';
+    const f = SHARD_DIR + '/' + (WINRESERVED[k] ? k + '-' : k) + '.txt';
     SHARDS[k] = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null;
   }
   return SHARDS[k];
@@ -167,11 +173,11 @@ process.stdout.write(JSON.stringify({
 
 
 def main() -> int:
-    if not shutil.which("node"):
+    if not NODE:
         print("test_title_index: skipped — node is not on PATH")
         return 0
     missing = [str(p) for p in (CAT / "index.html", CAT / "data" / "filter-index.json",
-                                CAT / "titles", RAW, DOC_IDS, MANIFEST) if not p.exists()]
+                                SHARDS, RAW, DOC_IDS, MANIFEST) if not p.exists()]
     if missing:
         print(f"test_title_index: skipped — run scripts/build-title-index.py and "
               f"scripts/catalogue.py first (no {', '.join(Path(m).name for m in missing)})")
@@ -180,8 +186,8 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         harness = Path(tmp) / "titleindex.js"
         harness.write_text(HARNESS, encoding="utf-8")
-        proc = subprocess.run(["node", "--max-old-space-size=4096", str(harness),
-                               str(CAT), str(RAW), str(DOC_IDS), str(MANIFEST)],
+        proc = subprocess.run([NODE, "--max-old-space-size=4096", str(harness),
+                               str(CAT), str(RAW), str(DOC_IDS), str(MANIFEST), str(SHARDS)],
                               capture_output=True, text=True, encoding="utf-8")
     if proc.returncode:
         print("test_title_index: FAILED — the harness could not run the page's own "

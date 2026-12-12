@@ -207,3 +207,6 @@ documentation/archived/osint-housekeeping-resolved.md
 # PDFs stay on this machine and in the mirror, and `external-claims.py fetch unegov` gets them
 # again (2026-12-08).
 reference/external/unegov/*/*.pdf
+
+# Portable Node for the node tests (scripts/node_bin.py); a binary, not this repo's.
+.tools/

@@ -41,6 +41,8 @@ from __future__ import annotations
 import json, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
+from node_bin import NODE
+
 CORPUS = Path(__file__).resolve().parent.parent
 CAT = CORPUS / "site" / "catalogue"
 RAW = CORPUS / "outputs" / "catalogue" / "raw-catalogue.json"
@@ -120,7 +122,7 @@ process.stdout.write(JSON.stringify(out));
 
 
 def main() -> int:
-    if not shutil.which("node"):
+    if not NODE:
         print("test_catalogue_export: skipped — node is not on PATH")
         return 0
     missing = [str(p) for p in (CAT / "index.html", CAT / "data" / "filter-index.json",
@@ -134,7 +136,7 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         harness = Path(tmp) / "parity.js"
         harness.write_text(HARNESS, encoding="utf-8")
-        proc = subprocess.run(["node", "--max-old-space-size=4096", str(harness),
+        proc = subprocess.run([NODE, "--max-old-space-size=4096", str(harness),
                                str(CAT), str(RAW)],
                               capture_output=True, text=True, encoding="utf-8")
     if proc.returncode:
