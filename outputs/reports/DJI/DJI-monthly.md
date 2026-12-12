@@ -262,7 +262,7 @@ Djibouti's customs administration and its partners are to review the consultatio
 
 <div class="bulletin-item" markdown="1">
 
-**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+**[Corridor Djibouti-Ethiopie : le port et le rail vont connecter leurs systèmes](https://web.archive.org/web/20261205024125/https://www.adi.dj/article/139169)** — Agence Djiboutienne d'Information, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
 
 The heads of Djibouti's port community system operator DPCS and the Ethio-Djibouti Railway met in Djibouti and discussed a system-to-system connection between the two. It would cover real-time train tracking, electronic manifests and digital exchange of freight documents. The agency ADI reported the meeting on 4 December 2026.
 
