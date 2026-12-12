@@ -3,9 +3,9 @@ title: Madagascar — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: MDG
-ledger_rows: 31
+ledger_rows: 33
 not_held: 4
-record: d51ddbc97c2f
+record: a8cd41a15de3
 ---
 
 # News, Nov – Dec 2026
@@ -108,6 +108,14 @@ Madagascar's government withdrew bill 040/2026 on electronic communications from
 
 <div class="bulletin-item" markdown="1">
 
+**[Projet de loi n°052/2026 du 30 novembre 2026 sur les communications électroniques et les infrastructures numériques (Madagascar), texte déposé](https://pub-7e0d3a35c1b949698a7ced344fa56252.r2.dev/textes/052/2026/PL-052-2026_PRINCIPAL_FR.pdf)** — Assemblée nationale de Madagascar, 30 November 2026
+
+150-article bill replacing the 2005 telecoms law: exclusive operator rights voided, six months to conform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Loi sur le numérique : Enjeux majeurs pour la 4e révolution industrielle](https://midi-madagasikara.mg/loi-sur-le-numerique-enjeux-majeurs-pour-la-4e-revolution-industrielle/)** — Midi Madagasikara, 3 December 2026
 
 Madagascar's Council of Ministers approved a revised bill on electronic communication and digital infrastructure around 1 December 2026. The government had withdrawn the earlier text from the National Assembly after the sector minister resigned. The bill would replace the 2005 law, and Midi Madagasikara notes that Madagascar ranks 184th of 193 countries for digital infrastructure.
@@ -122,6 +130,14 @@ The economist Jonah Andrianantoanina has urged Madagascar's deputies to give pri
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[PROJET DE LOI SUR LES COMMUNICATIONS ELECTRONIQUES : CONSECRATION DE LA CONCURRENCE ET DE L’INVESTISSEMENT](https://www.assemblee-nationale.mg/fr/article/projet-de-loi-sur-les-communications-electroniques-consecration-de-la-concurrence-et-de-linvestissement/)** — Assemblée nationale de Madagascar, 11 December 2026
+
+Deputies adopt bill 052/2026: limits on satellite-mobile licensing, wider in-country data copy duty.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -133,6 +149,14 @@ The economist Jonah Andrianantoanina has urged Madagascar's deputies to give pri
 **[TÉLÉCOMMUNICATIONS - Le gouvernement réexamine le projet de loi sur le numérique](https://www.lexpress.mg/2026/11/telecommunications-le-gouvernement.html)** — L’Express de Madagascar, 24 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[LUTTE CONTRE LA CYBERCRIMINALITÉ : UNE RÉFORME DU CADRE JURIDIQUE EN VIGUEUR](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-une-reforme-du-cadre-juridique-en-vigueur/)** — Assemblée nationale de Madagascar, 10 December 2026
+
+Deputies adopt bill 042/2026 replacing the 2014 cybercrime law and creating a digital investigation agency (APIN).
 
 </div>
 
@@ -211,6 +235,8 @@ Madagascar's National Assembly passed a bill on 8 December 2026 authorising rati
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -258,6 +284,22 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 
 </div>
 
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital readiness assessment of the electricity minigrid sub-sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Discours du Team Leader de l'unité croissance verte, inclusive et durable, représentant le PNUD à la cérémonie d’ouverture officielle de l’atelier Digital Readiness Assessment for Madagascar's Minigrids](https://www.undp.org/fr/madagascar/discours/discours-du-team-leader-de-lunite-croissance-verte-inclusive-et-durable-representant-le-pnud-la-ceremonie-douverture-officielle)** — UNDP Madagascar, 10 December 2026
+
+Madagascar opens digital readiness assessment of minigrids; UNDP aims at a 2026-2030 minigrid digitalisation strategy.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -283,6 +325,20 @@ Madagascar's economy and finance ministry suspended general internet access on h
 **[CYBERSÉCURITÉ – Le ministère de l’Économie et des Finances dit prendre des mesures pour se protéger d’une cyberattaque dont il se dit victime](https://www.2424.mg/cybersecurite-le-ministere-de-leconomie-et-des-finances-dit-prendre-des-mesures-pour-se-proteger-dune-cyberattaque-dont-il-se-dit-victime)** — 2424.mg, 10 December 2026
 
 Madagascar's Ministry of Economy and Finance confirmed a cyberattack on 10 December 2026. It said the threat had been contained and public services were not interrupted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Suspension of government platforms amid cyberattacks, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaques : plusieurs plateformes institutionnelles mises hors service](https://www.madagascar-tribune.com/Cyberattaques-plusieurs-plateformes-institutionnelles-mises-hors-service.html)** — Madagascar-Tribune, 12 December 2026
+
+Online passport applications go down; Prime Minister's office tells ministries to suspend affected systems.
 
 </div>
 
