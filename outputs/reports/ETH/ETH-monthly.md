@@ -3,9 +3,9 @@ title: Ethiopia — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: ETH
-ledger_rows: 46
+ledger_rows: 55
 not_held: 5
-record: ea2dedb9ddbf
+record: 64060fd6ad42
 ---
 
 # News, Nov – Dec 2026
@@ -45,6 +45,8 @@ record: ea2dedb9ddbf
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
@@ -59,6 +61,20 @@ record: ea2dedb9ddbf
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovation ministry five-year strategic framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia advances third earth-observation satellite as Minister outlines technology reforms](https://www.digitaleconomymag.com/2026/12/Ethiopia-advances-third-earth-bservatio-atellite-as-Minister-outlines-technology-reforms/)** — Digital Economy Magazine, 11 December 2026
+
+Ethiopian parliament's 9 December review: ET-RSS2 satellite, ministry reviews, e-signature services and device blocking.
 
 </div>
 
@@ -145,6 +161,22 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[CPHIA 2026 Opens with Focus on Health Sovereignty and Action](https://africacdc.org/news-item/cphia-2026-opens-with-focus-on-health-sovereignty-and-action/)** — Africa CDC, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Africa CDC and Ethiopia opened the Fifth International Conference on Public Health in Africa in Addis Ababa on 23 November 2026. It runs to 27 November. Ethiopia presented its African Union AI and Digital Health Championship, with a film on its electronic health records and AI work. An AU roadmap on maternal and child health for 2026-2030 was also launched.
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Type approval of imported devices</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ethiopia advances third earth-observation satellite as Minister outlines technology reforms](https://www.digitaleconomymag.com/2026/12/Ethiopia-advances-third-earth-bservatio-atellite-as-Minister-outlines-technology-reforms/)** — Digital Economy Magazine, 11 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -294,6 +326,14 @@ Ethio telecom has extended 4G LTE-Advanced service to 33 more towns in southern 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Ethio telecom extends 4G LTE-Advanced rollout to 12 more towns as national coverage target rises to 95%](https://techreviewafrica.com/news/8799/ethio-telecom-extends-4g-lte-advanced-rollout-to-12-more-towns-as-national-coverage-target-rises-to-95)** — Tech Review Africa, 12 December 2026
+
+Twelve more towns get LTE-Advanced; 2026/27 plan targets 95% 4G population and 54% geographic coverage.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -382,6 +422,22 @@ A WIRED investigation published on 10 December 2026 found security flaws in the 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Researcher's own disclosure: API flaws in Nigerian, Ethiopian, Zambian and Ghanaian border systems, since fixed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia Fixed Its E-Visa Flaw. Now It Has to Account for It.](https://informafrica.net/2026/12/12/ethiopia-evisa-flaw-accountability/)** — Inform Africa, 12 December 2026
+
+Analyst: Ethiopia's 2024 data law requires breach notice to the regulator within 72 hours; none publicly shown.
+
+</div>
+
 </div>
 
 ## DPI
@@ -392,6 +448,8 @@ A WIRED investigation published on 10 December 2026 found security flaws in the 
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -423,6 +481,36 @@ The heads of Djibouti's port community system operator DPCS and the Ethio-Djibou
 **[Ethiopian Healthtech Startup Medrafa Digitises 200+ Pharmacies, Records 678,533 Medicines Dispensed](https://techparley.com/ethiopian-healthtech-startup-medrafa-digitises-200-pharmacies-records-678533-medicines-dispensed/)** — Techparley Africa, 9 December 2026
 
 Ethiopian start-up Medrafa says more than 200 community pharmacies use its management software, which had recorded 678,533 medicines dispensed by the end of August 2026. It is also developing OpenTena, an open-source platform for exchanging health information.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch national switch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch Announces Annual Processing of 1.26 Trillion Birr in Interoperable Transactions](https://www.ena.et/web/eng/w/eng_10075250)** — Ethiopian News Agency, 11 December 2026
+
+1.26 trillion birr in interoperable transactions across 387 million; new five-year plan runs 2026/27 to 2030/31.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch Pre-Tax Profit Jumps 81% to ETB 2.57 Billion, but Half the Gain Came From Outside Its Core Business](https://www.stockmarket.et/ethswitch-pre-tax-profit-jumps-81-to-etb-2-57-billion-but-half-the-gain-came-from-outside-its-core-business/)** — StockMarket.et, 11 December 2026
+
+Other income up to ETB 921.6m, incl. FX gains and donor grants; switch carries about 4.7% of national transactions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[EthSwitch reports 72.5% profit growth, urges financial institutions to deepen interoperability](https://techreviewafrica.com/news/8803/ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-deepen-interoperability)** — Tech Review Africa, 12 December 2026
+
+P2P transfers 242.6m, up from 128.3m; profit 1.81bn birr; banks urged to drop bilateral arrangements.
 
 </div>
 
@@ -521,6 +609,100 @@ Addis Fortune reported on 28 November 2026 that PAPSS expects its first transact
 **[Abay Bank launches collateral-free digital loans, diaspora remittance app and Fayda-based remote account opening](https://www.fintechgate.net/259276)** — Fintech Gate, 5 December 2026
 
 Abay Bank of Ethiopia launched four digital services on 5 December 2026. They are remote account opening verified through the Fayda national digital ID, the Abay Derash collateral-free digital loan, the AbayRemit diaspora remittance app and a merchant portal. The merchant portal runs on EthSwitch's interoperable payment infrastructure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthioBirr Wallet</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch Announces Annual Processing of 1.26 Trillion Birr in Interoperable Transactions](https://www.ena.et/web/eng/w/eng_10075250)** — Ethiopian News Agency, 11 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthioPay national instant payment system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch Announces Annual Processing of 1.26 Trillion Birr in Interoperable Transactions](https://www.ena.et/web/eng/w/eng_10075250)** — Ethiopian News Agency, 11 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EthSwitch five-year strategic plan 2026/27 to 2030/31</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch Announces Annual Processing of 1.26 Trillion Birr in Interoperable Transactions](https://www.ena.et/web/eng/w/eng_10075250)** — Ethiopian News Agency, 11 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Payment Gateway</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch Announces Annual Processing of 1.26 Trillion Birr in Interoperable Transactions](https://www.ena.et/web/eng/w/eng_10075250)** — Ethiopian News Agency, 11 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch reports 72.5% profit growth, urges financial institutions to deepen interoperability](https://techreviewafrica.com/news/8803/ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-deepen-interoperability)** — Tech Review Africa, 12 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic card scheme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[EthSwitch reports 72.5% profit growth, urges financial institutions to deepen interoperability](https://techreviewafrica.com/news/8803/ethswitch-reports-72-5-profit-growth-urges-financial-institutions-to-deepen-interoperability)** — Tech Review Africa, 12 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital addressing system (eDAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[በከተሞች የዲጂታል አድራሻ ሥርዓትን ተግባራዊ በማድረግ የተሻለ አገልግሎት ለመስጠት እየተሰራ ነው](https://www.ena.et/web/amh/w/amh_10069212)** — Ethiopian News Agency (Amharic), 10 December 2026
+
+Arba Minch, Wolaita Sodo, Dilla and Jinka to get digital addresses under a 100-day plan.
 
 </div>
 
