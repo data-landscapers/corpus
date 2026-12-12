@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: ZWE
-ledger_rows: 55
+ledger_rows: 57
 not_held: 5
-record: 9f570db4efda
+record: 101ea0e75355
 ---
 
 # News, Nov – Dec 2026
@@ -111,6 +111,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
 
 Zimbabwe gazetted rules for virtual asset service providers on 20 November 2026. A business needs a securities commission licence in one of five classes, or approval as an issuer. The rules require notice of major cyber incidents within 24 hours, and give existing operators six months to apply.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finance Minister defends Finance Bill 2026, says govt cannot afford further tax cuts](https://www.newzimbabwe.com/finance-minister-defends-finance-bill-2026-says-govt-cannot-afford-further-tax-cuts/)** — NewZimbabwe, 10 December 2026
+
+Ncube at Second Reading: digital-economy tax measures, US$150 threshold held, IMTT cut cost US$120m.
 
 </div>
 
@@ -503,6 +517,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Wiremit is now Zimbabwe's first registered crypto company. What does that actually mean for you?](https://www.techzim.co.zw/2026/12/wiremit-is-now-zimbabwes-first-registered-crypto-company-what-does-that-actually-mean-for-you/)** — Techzim, 8 December 2026
 
 Zimbabwe's Financial Intelligence Unit registered Wiremit as the country's first virtual asset service provider on 15 October 2026. The registration is not an operating licence. Under rules issued in November, the licence comes from the securities commission.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EcoCash AI fraud-management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EcoCash deploys AI system to combat fraud, illegal forex trading](https://newsday.co.zw/article/ecocash-deploys-ai-system-to-combat-fraud-illegal-forex-trading)** — NewsDay, 11 December 2026
+
+EcoCash runs a GPU-based AI system monitoring transactions in real time for fraud and illegal forex dealing.
 
 </div>
 

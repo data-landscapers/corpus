@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: ZMB
-ledger_rows: 43
+ledger_rows: 45
 not_held: 27
-record: 420a19f92fed
+record: b6d465c2e0f5
 ---
 
 # News, Nov – Dec 2026
@@ -272,6 +272,8 @@ Zambia's 2027 budget proposal earmarks ZK367.8 million ($17.8 million) for digit
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -285,6 +287,22 @@ Zambia's 2027 budget proposal earmarks ZK367.8 million ($17.8 million) for digit
 **[We plan to upgrade all 2G sites countrywide to 4G - Mutati](https://diggers.news/local/2026/12/03/we-plan-to-upgrade-all-2g-sites-countrywide-to-4g-mutati/)** — News Diggers, 3 December 2026
 
 Zambia's technology minister, Felix Mutati, told Parliament in December 2026 that the government plans to upgrade all 2G sites to at least 4G through mobile operators. He said Zamtel is already upgrading more than 500 sites.
+
+</div>
+
+</div>
+
+### Cybersecurity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Security flaws in the immigration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
+
+WIRED: immigration flaws in six states incl. Ghana, Nigeria, Ethiopia, Zambia; 1.5m Ghana visa applications exposed.
 
 </div>
 
@@ -673,6 +691,28 @@ Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, s
 **[Government Trains Social Welfare Officers](https://www.lusakatimes.com/2026/12/01/government-trains-social-welfare-officers/)** — Lusaka Times, 1 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Manyinga district to conduct physical headcount exercise of SCT beneficiaries](https://www.lusakatimes.com/2026/12/11/manyinga-district-to-conduct-physical-headcount-exercise-of-sct-beneficiaries/)** — Lusaka Times, 11 December 2026
+
+Manyinga to headcount its 10,334 cash-transfer beneficiaries yearly; SIM and NRC mismatches block digital payouts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Africa Markets for All programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Launches Smart Africa Markets for All Programme to Empower Over 30,000 Citizens with Digital Skills](https://youthvillagezm.com/2026/12/zambia-launches-smart-africa-markets-for-all-programme-to-empower-over-30000-citizens-with-digital-skills/)** — Youth Village Zambia, 11 December 2026
+
+SAMA launched in Lusaka to train 30,000 market traders in digital and financial skills; 500 enrolled so far.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: SSD
 ledger_rows: 20
 not_held: 9
-record: abcdcd3259f1
+record: ded4adc027a7
 ---
 
 # News, Nov – Dec 2026
@@ -308,7 +308,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[One Nation, One Digital Classroom: South Sudan expands access to education through mobile technology](http://mogei.gov.ss/news_details?title=99)** — Ministry of General Education and Instruction, South Sudan, 9 December 2026
 
-South Sudan's education and ICT ministries signed an agreement with MTN, Zain and Digitel on digital schooling. Zain joins MTN in making the Junub Academy learning platform free of data charges, and Digitel will host it in a local data centre.
+South Sudan's education and ICT ministries signed an agreement with MTN, Zain and Digitel on digital schooling. Zain joins MTN in making the Junub Academy learning platform free of data charges. Digitel will host it in a local data centre.
 
 </div>
 

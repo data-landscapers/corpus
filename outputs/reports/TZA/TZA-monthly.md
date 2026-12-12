@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: TZA
-ledger_rows: 60
+ledger_rows: 61
 not_held: 4
-record: 12eab2279dfc
+record: 8661ca66c29a
 ---
 
 # News, Nov – Dec 2026
@@ -783,6 +783,20 @@ WHO's 2026 assessment gave Tanzania 93% for health information system maturity, 
 **[Attorney General launches digital systems and strategic documents toward the implementation of Vision 2050](https://www.oag.go.tz/news/attorney-general-launches-digital-systems-and-strategic-documents-toward-the-implementation-of-vision-2050)** — Office of the Attorney General (Tanzania), 27 November 2026
 
 Tanzania's Office of the Attorney General launched three items in Arusha on 26 November 2026. They are a Legal Sector Management Information System, an electronic library system and its 2026/27-2030/31 Strategic Plan. It also signed a memorandum of understanding with the Public Procurement Regulatory Authority. The memorandum covers oversight of public procurement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fingerprint identification for HIV care</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania expands fingerprint identification for HIV care to 3,271 facilities](https://www.biometricupdate.com/202612/tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facilities)** — Biometric Update, 10 December 2026
+
+Tanzania HIV fingerprint registry: 5 pilot sites (2022) to 3,271 facilities, 2m+ clients, 102,899 transfers (Oct 2026).
 
 </div>
 

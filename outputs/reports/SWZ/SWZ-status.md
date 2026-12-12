@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-11
+compiled: 2026-12-12
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 256
+sources_cited: 258
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -332,7 +332,7 @@ The combined target is about two fifths of the national population (October 2026
 
 [Equal access to public services scored 57.0 out of 100 in 2023, 11th of 54 African states and up 5.1 points over the decade](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sz.pdf). [In 2023 access to banking services scored 14.5 out of 100, 35th of 54, having moved 0.6 points in ten years](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sz.pdf).
 
-[In July 2026 the central bank governor said the headline inclusion figure of 87 per cent dates from the 2018 FinScope survey and measures access, not use](https://independentnews.co.sz/46654/business/cbe-launches-new-survey-to-gauge-state-of-financial-inclusion/). [On use, Global Findex put account ownership at 63 per cent in 2025, up from under half a decade earlier](https://web.archive.org/web/20250823213531/https://www.times.co.sz/business/readmore.php?bhsadjgfoh=Mobile+money+drives+financial+inclusion+growth&yiphi=435&bvhdgsj=Business+and+Economy).
+[In July 2026 the central bank governor said the headline inclusion figure of 87 per cent dates from the 2018 FinScope survey and measures access, not use](https://independentnews.co.sz/46654/business/cbe-launches-new-survey-to-gauge-state-of-financial-inclusion/). [On use, Global Findex put account ownership at 65.1% of adults in 2024, against 28.6% in 2011](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819). [In April and May 2025, 86.9% of adults personally held a mobile-money account and 60.3% a bank account](https://www.afrobarometer.org/wp-content/uploads/2025/11/R10-Summary-of-Results-Eswatini-Afrobarometer-28nov25.pdf).
 
 [Under fees effective from 2021, identity card enrolment is compulsory from 16 and free only in a three-month window](https://www.gov.sz/images/CORONA/moha-user-fees-effective-date.pdf). [In 2025 the elderly grant could not be collected without the card](https://www.gov.sz/index.php/departments-sp-767085135/social-welfare-department). [When card production stopped for five months, until February 2026, banking, employment and travel access was disrupted nationwide](https://independentnews.co.sz/41508/news/home-affairs-resumes-id-card-production/). [Birth registration has long been incomplete](https://www.pactworld.org/features/birth-registration-sets-eswatinis-children-success). [In 2023 public perception of how easy an identity document is to obtain was among the decade's most deteriorated measures](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-sz.pdf). [In 2025 refugee and non-Swazi documents were accepted by several banks and by MTN's mobile money under simplified checks](https://issuu.com/afi-global/docs/leveraging_digital_id_and_e-kyc_for_the_financial_/s/16368018).
 

@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: CIV
-ledger_rows: 56
+ledger_rows: 60
 not_held: 9
-record: ab21db176e84
+record: 622486348da2
 ---
 
 # News, Nov – Dec 2026
@@ -224,6 +224,20 @@ Côte d'Ivoire's frequency agency, AIGF, said on 8 December 2026 that 5G will go
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's permanent monitoring of the digital sector's environmental footprint</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Forum sur la normalisation des TICs : La Côte d'Ivoire veut peser dans l'élaboration des normes internationales](https://www.linfodrome.com/economie/128610-forum-sur-la-normalisation-des-tics-la-cote-d-ivoire-veut-peser-dans-l-elaboration-des-normes-internationales)** — Linfodrome, 10 December 2026
+
+Cote d'Ivoire 13th ICT standardisation forum; seeks national standards ecosystem; 41.4m mobile internet subs Sept 2026.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -374,6 +388,20 @@ Summarised under [New investments](#new-investments).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G commercial launch</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN Côte d’Ivoire, premier opérateur à lancer officiellement la 5G en Côte d’Ivoire](https://www.linfodrome.com/high-tech/128692-mtn-cote-d-ivoire-premier-operateur-a-lancer-officiellement-la-5g-en-cote-d-ivoire)** — Linfodrome, 11 December 2026
+
+MTN CI first to launch 5G officially, live in 19 cities, rollout widening in coming weeks.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -457,6 +485,8 @@ Police arrested 17 suspected members of a sextortion and cybercrime network in A
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -506,6 +536,20 @@ Cote d'Ivoire's civil registration and identification office, ONECI, now enrols 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identification office systems in embassies and consulates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Modernisation et digitalisation de l’état civil : L’ONECI attend 5 engagements des professionnels des médias](https://www.linfodrome.com/societe/128631-modernisation-et-digitalisation-de-l-etat-civil-l-oneci-attend-5-engagements-des-professionnels-des-medias)** — Linfodrome, 10 December 2026
+
+ONECI briefs journalists on civil-registry digitalisation: NNI, RNPP, interoperability; 17 consular districts covered.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -539,6 +583,22 @@ Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoi
 **[Ecobank, Mobile Money Fintech Ltd launch cross-border MoMo transfers between Ghana and Côte d’Ivoire](https://www.myjoyonline.com/ecobank-mobile-money-fintech-ltd-launch-cross-border-momo-transfers-between-ghana-and-cote-divoire/)** — MyJoyOnline, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service on Ecobank Rapid Transfer. Senders in Cote d'Ivoire can pay straight into Ghanaian MoMo wallets. The Bank of Ghana approved it, and more corridors are planned.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitisation of civil-status registers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : 25 millions d’actes d’état civil à numériser d’ici 2028](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028)** — wearetech.africa, 11 December 2026
+
+ONECI targets 25m civil records digitised by 2028; 3.8m done in pilot, feeding the national persons register.
 
 </div>
 

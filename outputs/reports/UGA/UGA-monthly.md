@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: UGA
-ledger_rows: 68
+ledger_rows: 73
 not_held: 10
-record: 698613bb8b3f
+record: 116940ec090f
 ---
 
 # News, Nov – Dec 2026
@@ -60,6 +60,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Transformation Roadmap 2023/24-2027/28</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
+
+National data centre at 99% capacity; sh88bn funding gap in FY2026-27 ICT priorities; UGHub links 168 institutions.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -93,6 +107,20 @@ Over 4,500 public Wi-Fi operators have sought community internet licences or age
 **[1,500 Wi-Fi hotspot operators agree to pay extra taxes](https://www.independent.co.ug/1500-wi-fi-hotspot-operators-agree-to-pay-extra-taxes/)** — The Independent, 6 December 2026
 
 A Ugandan parliamentary committee reported that about 1,500 of an estimated 4,000 public Wi-Fi hotspot operators had registered with the communications regulator. It recommended tiered licensing for small resellers and an independent check of a claimed Shs148 billion in lost tax. The ICT minister extended the amnesty to 12 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information and Communications Bill</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -267,6 +295,8 @@ NITA-U concluded a four-day workshop in November 2026 that trained district IT o
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -356,6 +386,22 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 
 </div>
 
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Data Centre service catalogue</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -389,6 +435,8 @@ Summarised under [Cybersecurity](#cybersecurity).
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -397,6 +445,22 @@ Summarised under [Cybersecurity](#cybersecurity).
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UGHub</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -897,6 +961,20 @@ Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledg
 **[Multistakeholder Talks Shape East Africa’s AI Governance Agenda](https://www.kictanet.or.ke/east-africa-ai-governance-multistakeholder-igf-2026/)** — KICTANet, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI and Emerging Technologies Strategy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[National Data Centre nears full capacity as ICT sector faces sh88b funding gap](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)** — New Vision, 11 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: MWI
-ledger_rows: 48
+ledger_rows: 49
 not_held: 28
-record: 1b370d72ed93
+record: d60dcc22ca57
 ---
 
 # News, Nov – Dec 2026
@@ -639,6 +639,20 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 </nav>
 
 ### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Collaborative: Health (AIC:H)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+AI Collaborative: Health, USD 40m, launched in Bangkok with Ghana and Malawi health ministries.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

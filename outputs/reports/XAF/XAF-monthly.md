@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: XAF
-ledger_rows: 132
+ledger_rows: 135
 not_held: 3
-record: 8fd621770006
+record: b03e886937e1
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: 8fd621770006
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Institutions and mandates">
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Regional collaboration
@@ -316,6 +318,20 @@ COMESA urged member states to align their digital policies and regulations at a 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Africa Council of Regulators (Smart Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L'ART partie prenante à la 16ᵉ réunion du Conseil africain des régulateurs](https://regulationartac.org/une-delegation-de-lagence-de-regulation-des-telecommunications-art-conduite-par-son-directeur-general-le-professeur-philemon-zoo-zame-prend-part-a-nairobi-au-kenya-les-10-et-11-decembre-2026/)** — ARTAC, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Cameroon ART at 16th African Regulators Council, Nairobi 10-11 Dec 2026; Guinea presidency 40 resolutions, 77% executed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">African Space Agency-RASCOM memorandum on satellite communications</p>
 
 <div class="bulletin-item" markdown="1">
@@ -323,6 +339,22 @@ COMESA urged member states to align their digital policies and regulations at a 
 **[African Space Agency Partners With RASCOM to Advance Satellite Communications Across Africa](https://techafricanews.com/2026/12/10/african-space-agency-rascom-satellite-communications-africa/)** — Tech Africa News, 10 December 2026
 
 The African Space Agency and the satellite organisation RASCOM signed a memorandum in Accra on 10 December 2026. It covers coordination of satellite infrastructure and ground gateways, support for national strategies, and joint training.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Youth support for a social-media ban for children (African Youth Survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African youth back social media ban for under-16s](https://www.itweb.co.za/article/african-youth-back-social-media-ban-for-under-16s/LPp6VMrBllOMDKQz)** — ITWeb South Africa, 11 December 2026
+
+African Youth Survey 2026: 60% of 4,901 respondents in 16 countries back a ban on social media for under-16s.
 
 </div>
 
@@ -855,6 +887,20 @@ African ICT ministers met in Libreville in October 2026. They asked states to sp
 **[Cisco, Airtel Africa unite in pan-African IoT push](https://www.itweb.africa/article/cisco-airtel-africa-unite-in-pan-african-iot-push/j5alrvQAXrGvpYQk)** — ITWeb Africa, 9 December 2026
 
 Airtel Africa and Cisco have announced a partnership to offer businesses connectivity for the internet of things. It starts in five markets and is to extend across Airtel's 14 countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Algeria Seeks to Expand Trans-Saharan Fiber Backbone Across Africa](https://www.ecofinagency.com/news-digital/1112-61738-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa)** — Ecofin Agency, 11 December 2026
+
+Algeria proposes continental Trans-Saharan Backbone; six more states invited to the Liaison Committee.
 
 </div>
 
@@ -1415,6 +1461,22 @@ Heads of national statistics offices at the tenth Statistical Commission for Afr
 **[African Union consultative meeting advances preparations for the next cycle of SHaSA](https://statafric.au.int/en/news/press-releases/2026-11-27/au-consultative-meeting-advances-preparations-next-cycle-shasa)** — African Union Institute for Statistics (STATAFRIC), 27 November 2026
 
 The African Union Institute for Statistics held a consultative meeting in Nairobi from 16 to 20 November 2026, reported on 27 November. It reviewed the Strategy for the Harmonisation of Statistics in Africa for 2017-2026 and gathered inputs for the next cycle. The press release records no adopted outcome.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[8th SHaSA 2 Executive Committee Meeting Concludes in Abuja with Key Decisions to Advance Statistical Harmonisation in Africa](https://statafric.au.int/en/news/press-releases/2026-12-10/8th-shasa-2-executive-committee-meeting-concludes-abuja)** — African Union Institute for Statistics (STATAFRIC), 10 December 2026
+
+SHaSA 2 extended to December 2027; STATAFRIC to design SHaSA 3 with AI and big-data priorities; new Bureau elected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[8th SHaSA 2 Executive Committee Meeting Concludes in Abuja with Key Decisions to Advance Statistical Harmonisation in Africa](https://statafric.au.int/en/news/press-releases/2026-12-10/8th-shasa-2-executive-committee-meeting-concludes-abuja)** — African Union Institute for Statistics (STATAFRIC), 10 December 2026
+
+SHaSA 2 Executive Committee, Abuja: strategy extended to Dec 2027, STATAFRIC to design SHaSA 3, AI training sought.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: MDG
 ledger_rows: 31
 not_held: 4
-record: c7432ef30eff
+record: 96871909bed5
 ---
 
 # News, Nov – Dec 2026
@@ -133,6 +133,14 @@ The economist Jonah Andrianantoanina has urged Madagascar's deputies to give pri
 **[TÉLÉCOMMUNICATIONS - Le gouvernement réexamine le projet de loi sur le numérique](https://www.lexpress.mg/2026/11/telecommunications-le-gouvernement.html)** — L’Express de Madagascar, 24 November 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[TECHNOLOGIE - La loi sur la cybercriminalité validée](https://www.lexpress.mg/2026/12/technologie-la-loi-sur-la.html)** — L'Express de Madagascar, 11 December 2026
+
+Madagascar deputies adopt cybercrime law replacing the 2014 act; creates UPIN; Constitutional Court review pending.
 
 </div>
 

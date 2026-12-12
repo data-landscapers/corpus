@@ -27,3 +27,5 @@ One line per country, worst first, written on 2026-10-02 from checks A to C of t
 ## Queued by the budget poll
 
 One BUDGET-EXTRACT sitting a line (R106). `budget-watch.py followups` writes them; delete a line in the commit that settles it.
+- **SOM FY2027** — budget-estimates adds proposed or appropriated: [[2026-11-08-som-appropriation-act-for-2027-submitted-to-parliament-companion]] (queued 2026-12-12).
+- **TCD FY2027** — appropriation-act adds appropriated: [[2026-12-07-tcd-loi-n-016-an-senat-2026-portant-loi-des-finances-pour-2027-companion]] (queued 2026-12-12).

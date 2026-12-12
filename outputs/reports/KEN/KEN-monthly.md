@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: KEN
-ledger_rows: 143
+ledger_rows: 145
 not_held: 5
-record: 45e425ef8f0c
+record: 2643d77d9f1c
 ---
 
 # News, Nov – Dec 2026
@@ -447,6 +447,34 @@ Kenya's High Court nullified the health cooperation framework and the data shari
 **[How online monitoring, WhatsApp prosecution and sound cannons are raising fears over free speech](https://peopledaily.digital/news/how-online-monitoring-whatsapp-prosecution-and-sound-cannons-are-raising-fears-over-free-speech)** — People Daily (Kenya), 9 December 2026
 
 CIVICUS's 2026 report rates Kenya's civic space as repressed. It cites a journalist charged with cyberbullying over a WhatsApp message and a proposal for a unit to monitor online activity. It also documents sound cannons used during protests in June 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Women experiencing online violence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Beyond Anecdotes: How Legal, Technical, and Judicial Actors Are Confronting TFGBV in Kenya](https://www.kictanet.or.ke/stakeholders-unite-to-end-online-gender-violence-kenya/)** — KICTANet, 10 December 2026
+
+KICTANet HerSpace roundtable, 10 Dec 2026; its research puts online violence at one in four Kenyan women aged 15-49.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gambling Control Act age-verification rules</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[KICTANet Warns Against Blanket Child Social Media Bans](https://www.kictanet.or.ke/kictanet-warns-against-blanket-child-social-media-bans/)** — KICTANet, 11 December 2026
+
+KICTANet Policy Brief 39: layered child online safety rules, no blanket bans; Online Safety Bill 2026 under review.
 
 </div>
 
@@ -1852,7 +1880,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[MPs must stop mobile money snooping system](https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/mps-must-stop-mobile-money-snooping-system-11246020)** — Business Daily, 10 December 2026
 
-An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assurance system contracted by the Communications Authority. The writer says it would collect call records and mobile money transactions on every subscriber, breaching constitutional privacy rights and data protection law.
+An opinion article of 10 December 2026 asks Kenya's MPs to stop a revenue assurance system contracted by the Communications Authority. The writer says it would collect call records and mobile money transactions on every subscriber. The writer says this would breach constitutional privacy rights and data protection law.
 
 </div>
 

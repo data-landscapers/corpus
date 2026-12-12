@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: MOZ
-ledger_rows: 51
+ledger_rows: 52
 not_held: 15
-record: 99654c8e5874
+record: 2268b53fa013
 ---
 
 # News, Nov – Dec 2026
@@ -869,6 +869,20 @@ Mozambique's ICT institute, INTIC, is attending a workshop in Rabat on maturity 
 **[INTIC reforça capacidades nacionais de Segurança Cibernética e a implementação do modelo SIM3](https://intic.gov.mz/intic-reforca-capacidades-nacionais-de-seguranca-cibernetica-e-consolida-o-posicionamento-de-mocambique-em-africa-na-implementacao-do-modelo-sim3/)** — INTIC (Mozambique), 8 December 2026
 
 Summarised under [Training and skills](#training-and-skills).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT institute and UniTiva University cybersecurity, data protection and AI memorandum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INTIC e UniTiva reforçam cooperação em cibersegurança, protecção de dados e inteligência artificial](https://intic.gov.mz/intic-e-unitiva-reforcam-cooperacao-em-ciberseguranca-proteccao-de-dados-e-inteligencia-artificial/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 11 December 2026
+
+INTIC-UniTiva MoU: training, cyber labs, digital-evidence skills for magistrates, ethical AI.
 
 </div>
 

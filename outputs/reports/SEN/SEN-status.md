@@ -1,12 +1,12 @@
 ---
 title: Senegal: status report
-compiled: 2026-12-10
+compiled: 2026-12-12
 place: SEN
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 13
-sources_cited: 359
+sources_cited: 360
 sections_written: 39
 not_established: 1
 acquire_lines: 49
@@ -200,7 +200,7 @@ On 5 February 2026 the Direction de l'Automatisation des Fichiers [suspended pro
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
 
-Senegal carried [the largest share of UEMOA's mobile-money transaction volume in 2024, 24.1 per cent, up from 22.7 per cent the year before](https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf). On value it was second, at [30.2 per cent against Côte d'Ivoire's 34.7 per cent](https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf) (2024). [In 2024, 76 per cent of adults held a mobile money account, on 14.65 million active accounts](https://www.ecofinagency.com/news/0812-51194-gsma-maps-the-reforms-required-for-senegal-s-digital-takeoff). The central bank's 2025 indicators, released in October 2026, [put the share of adults using a financial service at 88.04 per cent once multiple accounts are netted out](https://lesoleil.sn/actualites/economie/inclusion-financiere-le-senegal-parmi-les-pays-les-plus-avances-de-luemoa-en-2025/). [The figure across the union in 2025 was 76.06 per cent](https://lesoleil.sn/actualites/economie/inclusion-financiere-le-senegal-parmi-les-pays-les-plus-avances-de-luemoa-en-2025/).
+Senegal carried [the largest share of UEMOA's mobile-money transaction volume in 2024, 24.1 per cent, up from 22.7 per cent the year before](https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf). On value it was second, at [30.2 per cent against Côte d'Ivoire's 34.7 per cent](https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf) (2024). [In 2024, 76.5 per cent of adults held an account and 65.0 per cent a mobile money account, against 56.0 per cent with any account in 2021, on the World Bank's Global Findex](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819). [Active mobile money accounts numbered 14.65 million in 2024](https://www.ecofinagency.com/news/0812-51194-gsma-maps-the-reforms-required-for-senegal-s-digital-takeoff). The central bank's 2025 indicators, released in October 2026, [put the share of adults using a financial service at 88.04 per cent once multiple accounts are netted out](https://lesoleil.sn/actualites/economie/inclusion-financiere-le-senegal-parmi-les-pays-les-plus-avances-de-luemoa-en-2025/). [The figure across the union in 2025 was 76.06 per cent](https://lesoleil.sn/actualites/economie/inclusion-financiere-le-senegal-parmi-les-pays-les-plus-avances-de-luemoa-en-2025/).
 
 In 2025 the government [proposed a 0.5 per cent levy on mobile-money transfers, plus higher merchant charges](https://africa.businessinsider.com/local/markets/digitizing-public-payments-provide-solution-to-mobile-money-tax-reform-in-senegal/xpg0xch).
 

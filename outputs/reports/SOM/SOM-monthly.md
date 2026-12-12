@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-07
-period: 2026-11-01 to 2026-12-07
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: SOM
-ledger_rows: 23
+ledger_rows: 24
 not_held: 1
-record: 90fc3ddfe1e2
+record: 003307816f7d
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 90fc3ddfe1e2
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -121,6 +123,28 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 **[IGAD Strengthens Regional Digital Integration Through the Horn of Africa Digital Market Integration Project](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)** — IGAD, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 IGAD's steering committee for the Horn of Africa digital market project met in Mogadishu on 3 and 4 December 2026. It reviewed progress, an African Development Bank mid-term review and the 2027 work plan. The project covers Djibouti, Ethiopia, Somalia and South Sudan.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+</nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic budget appropriations for the digital sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appropriation Act for 2027 submitted to Parliament](https://mof.gov.so/storage/documents/2026/11/xihvtskp/Appropriation%20Act%20for%202027%20Submitted%20to%20Parlement.pdf)** — Ministry of Finance, Federal Government of Somalia, 8 November 2026
+
+Somalia FY2027 Appropriation Act (Act No. 00027/2026) as submitted to Parliament; US$ annexes by MDA.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: LBR
-ledger_rows: 39
+ledger_rows: 40
 not_held: 6
-record: 5dd733b4b514
+record: 33862b1c6966
 ---
 
 # News, Nov – Dec 2026
@@ -297,6 +297,14 @@ Liberia's House sent a $52 million biometric ID concession with Austria's OeSD I
 **[Liberia: OeSD Concession Faces Senate Scrutiny as Lawmakers Weigh House Rejection](https://frontpageafricaonline.com/liberia-oesd-concession-faces-senate-scrutiny-as-lawmakers-weigh-house-rejection/)** — FrontPage Africa, 4 December 2026
 
 Liberian Senate committees examined the national ID concession with OeSD International on 2 December 2026, after the House rejected it in November. Senators questioned the single-sourcing, a data-centre charge of about US$19 million and enrolment costs left to government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[House Makes U-Turn](https://www.liberianobserver.com/news/house-makes-u-turn/article_aa476732-a709-404e-99d7-e8c32313f273.html)** — Liberian Observer, 11 December 2026
+
+House reverses 18 Nov rejection; backs USD 52m OeSD ID concession 10 Dec 2026, Senate next.
 
 </div>
 
@@ -695,8 +703,26 @@ DataReportal published its Digital 2027 report for Liberia on 5 November 2026. I
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Road Fund Contract Management System (public contract portal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: Inside the Road Fund's Bid to Show Liberians Where Their Money Goes](https://frontpageafricaonline.com/liberia-inside-the-road-funds-bid-to-show-liberians-where-their-money-goes/)** — FrontPage Africa, 10 December 2026
+
+Liberia road fund portal: 206 contracts, US$250.6m, US$173.5m paid (8 Dec 2026); dataset downloadable to Excel.
+
+</div>
+
+</div>
 
 ### Geospatial data
 

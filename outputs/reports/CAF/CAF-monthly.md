@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-06
-period: 2026-11-01 to 2026-12-06
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: CAF
-ledger_rows: 6
+ledger_rows: 8
 not_held: 5
-record: f6e72b493382
+record: b7451fb2fac3
 ---
 
 # News, Nov – Dec 2026
@@ -141,6 +141,34 @@ The minister spoke at the ITU conference in Doha on 11 November 2026. He called 
 **[ICASEES : la Politique de diffusion des données et la procédure d’anonymisation soumises à la validation des acteurs du Système Statistique National](https://icasees.org/actualites/438-icasees-politique-de-diffusion-des-donnees-et-procedure-d-anonymisation-soumises-a-la-validation-du-ssn)** — Institut Centrafricain des Statistiques et des Études Économiques et Sociales (ICASEES), 24 November 2026
 
 The Central African Republic's statistics institute ICASEES sought validation of two draft data texts on 24-25 November 2026. A dissemination policy offers free aggregates and controlled access to microdata; a second text sets anonymisation rules. A ministerial instrument is to adopt them; the World Bank's HISWACA project funded the workshop.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National open government data portal or catalogue</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : l’Equipe Noyau Technique entre dans l’ODP 2.0 avec l’expert du Burkina Faso](https://icasees.org/actualites/448-icasees-equipe-noyau-odp2-expert-burkina-faso-jour3)** — ICASEES, 10 December 2026
+
+CAR statistics institute starts ODP 2.0 SDMX training, first step of national migration from ODP 1.0.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Data Inventory score</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICASEES : l’Equipe Noyau Technique entre dans l’ODP 2.0 avec l’expert du Burkina Faso](https://icasees.org/actualites/448-icasees-equipe-noyau-odp2-expert-burkina-faso-jour3)** — ICASEES, 10 December 2026
+
+Summarised under [Open data](#open-data).
 
 </div>
 

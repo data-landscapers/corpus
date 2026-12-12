@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: SYC
-ledger_rows: 16
+ledger_rows: 17
 not_held: 6
-record: dc3456a1054f
+record: 0f3f7bfa5d26
 ---
 
 # News, Nov – Dec 2026
@@ -143,6 +143,20 @@ Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It con
 **[Digital 2027: Seychelles](https://datareportal.com/reports/digital-2027-seychelles)** — DataReportal (Kepios), 5 November 2026
 
 DataReportal published its Digital 2027 report on Seychelles on 5 November 2026. It counts 119,000 internet users, 87.8% of the population, and 228,000 mobile connections, equal to 168% of the population, in late 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel satellite-to-mobile service with Starlink</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel Africa Expands Starlink Satellite-to-Mobile Service to Seychelles](https://techafricanews.com/2026/12/11/airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychelles/)** — Tech Africa News, 11 December 2026
+
+Commercial launch of Starlink direct-to-cell light-data service (messaging, maps, SMS) on Airtel Seychelles.
 
 </div>
 

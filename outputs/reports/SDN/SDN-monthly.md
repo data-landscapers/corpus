@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: SDN
-ledger_rows: 39
+ledger_rows: 40
 not_held: 5
-record: 6b1dcbaa87cc
+record: aff0088c171c
 ---
 
 # News, Nov – Dec 2026
@@ -292,6 +292,20 @@ Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National vulnerability reward platform (BugBounty.sd)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السودان يطلق أول منصة حكومية وطنية موحدة لمكافآت الثغرات الأمنية](https://www.suna.sd/posts/alsodan-ytlk-aol-mns-hkomy-otny-mohd-lmkafat-althghrat-alamny)** — Sudan News Agency (SUNA), 11 December 2026
+
+BugBounty.sd launched 11 Dec 2026 with vulnerability disclosure and bounty programmes, billed first on the continent.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -358,7 +372,7 @@ Sudan's news agency reported on 1 December 2026 that over 70% of residents in so
 
 **[Sudanhorizon Opens the File on SIM Card Powers of Attorney](https://sudanhorizon.com/sudanhorizon-opens-the-file-on-sim-card-powers-of-attorney-an-understanding-between-the-sudanese-bar-association-and-the-telecommunications-regulatory-authority-companies-deny-receiving-any-decision/)** — Sudanhorizon, 9 December 2026
 
-Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to restore lawyer-notarised powers of attorney for SIM card transactions, which the regulator revoked in August. An operator source said on 9 December that no written decision had reached companies.
+Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to restore lawyer-notarised powers of attorney for SIM card transactions. The regulator had revoked them in August. An operator source said on 9 December that no written decision had reached companies.
 
 </div>
 
@@ -470,7 +484,7 @@ Sudan's General Directorate of Civil Registry says its engineers have restored t
 
 **[Tales of Return Civil Registry Recovers Its Entire Database Despite War Destruction](https://sudanow-magazine.net/page.php?Id=2229&subId=31)** — Sudanow Magazine, 16 November 2026
 
-Sudan's Civil Registry says it has restored its whole database after war damage to its facilities in Khartoum, Al Jazirah and Sennar, Sudanow reported in November 2026. Electronic applications to register young children have begun, both in Sudan and abroad.
+Sudan's Civil Registry says it has restored its whole database, Sudanow reported in November 2026. War had damaged the registry's facilities in Khartoum, Al Jazirah and Sennar. Electronic applications to register young children have begun, both in Sudan and abroad.
 
 </div>
 

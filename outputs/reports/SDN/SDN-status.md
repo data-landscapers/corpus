@@ -1,12 +1,12 @@
 ---
 title: Sudan: status report
-compiled: 2026-12-10
+compiled: 2026-12-12
 place: SDN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 235
+sources_cited: 236
 sections_written: 39
 not_established: 3
 acquire_lines: 49
@@ -127,7 +127,7 @@ In August 2026 the [National Investment Authority described building its own web
 
 In May 2026 the [Cybersecurity Authority said SudaPass undergoes regular security review and testing](https://sudanevents.com/index.php/2026/05/29/sudanese-cybersecurity-authority-affirms-sudans-sovereignty-over-the-sudapas-platform-and-protection-of-citizens-data/). [Its encryption keys and digital certificates are administered by the National Authority for Digital Certification under approved controls](https://sudanevents.com/index.php/2026/05/29/sudanese-cybersecurity-authority-affirms-sudans-sovereignty-over-the-sudapas-platform-and-protection-of-citizens-data/). No independent audit of the platform has been published. Sudan sat in the [establishing tier of the ITU's Global Cybersecurity Index in 2024](https://statbase.org/data/sdn-global-cybersecurity-index/).
 
-The [cybersecurity, data and digital transformation authorities were created by prime-ministerial decree in November 2025](https://www.ecofinagency.com/news-digital/0711-50229-sudan-establishes-three-digital-authorities-to-advance-e-govt). [On 1 November 2026 the Council of Ministers approved a Cybersecurity Regulation Bill as a draft bill](https://suna.sd/posts/mgls-alozraaa-ydyn-alaaatdaaaat-almtkrr-aal-almnshat-alkhdmy-aabr-almsyrat-alty-tntlk-mn-dakhl-dol-athyobya). No text has been published. [No breach-notification obligation falls on payment service providers or any other data controller](https://dataprotection.africa/sudan/). [The prime minister formed a National Mechanism for Combating Information Crimes on 19 October 2026](https://www.suna.sd/posts/ryys-mgls-alozraaa-ysdr-krara-btshkyl-alaly-alotny-lmkafh-graym-almaalomaty-bryas-msaaad-alnayb-alaaam). [It is chaired by an assistant attorney-general and mandated to monitor what is published on media and social platforms](https://www.suna.sd/posts/ryys-mgls-alozraaa-ysdr-krara-btshkyl-alaly-alotny-lmkafh-graym-almaalomaty-bryas-msaaad-alnayb-alaaam).
+The [cybersecurity, data and digital transformation authorities were created by prime-ministerial decree in November 2025](https://www.ecofinagency.com/news-digital/0711-50229-sudan-establishes-three-digital-authorities-to-advance-e-govt). [On 1 November 2026 the Council of Ministers approved a Cybersecurity Regulation Bill as a draft bill](https://suna.sd/posts/mgls-alozraaa-ydyn-alaaatdaaaat-almtkrr-aal-almnshat-alkhdmy-aabr-almsyrat-alty-tntlk-mn-dakhl-dol-athyobya). No text has been published. [On 11 December 2026 the digital transformation ministry launched BugBounty.sd through its cybersecurity agency, a national platform for responsible disclosure and bug bounties open to government and private institutions](https://www.suna.sd/posts/alsodan-ytlk-aol-mns-hkomy-otny-mohd-lmkafat-althghrat-alamny). No participating institution or bounty paid has been published. [No breach-notification obligation falls on payment service providers or any other data controller](https://dataprotection.africa/sudan/). [The prime minister formed a National Mechanism for Combating Information Crimes on 19 October 2026](https://www.suna.sd/posts/ryys-mgls-alozraaa-ysdr-krara-btshkyl-alaly-alotny-lmkafh-graym-almaalomaty-bryas-msaaad-alnayb-alaaam). [It is chaired by an assistant attorney-general and mandated to monitor what is published on media and social platforms](https://www.suna.sd/posts/ryys-mgls-alozraaa-ysdr-krara-btshkyl-alaly-alotny-lmkafh-graym-almaalomaty-bryas-msaaad-alnayb-alaaam).
 
 ## DPI
 

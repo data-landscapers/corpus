@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: GHA
-ledger_rows: 99
+ledger_rows: 101
 not_held: 9
-record: 4b1ddd43f633
+record: 691f1b954917
 ---
 
 # News, Nov – Dec 2026
@@ -436,6 +436,22 @@ Ghana's parliamentary communications committee has summoned MTN Ghana and the co
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN outage was caused by a technical malfunction, not a cyberattack – Sam George](https://www.myjoyonline.com/mtn-outage-was-caused-by-a-technical-malfunction-not-a-cyberattack-sam-george/)** — MyJoyOnline, 11 December 2026
+
+HVAC failure pushed switch room above 60C at one of three MTN data centres; 2.8m Accra customers hit 9 Dec 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCA to inspect MTN data centre and assess network resilience after outage](https://www.myjoyonline.com/nca-to-inspect-mtn-data-centre-and-assess-network-resilience-after-outage/)** — MyJoyOnline, 11 December 2026
+
+NCA to inspect MTN data centre and test redundancy and disaster recovery; MTN must file incident report.
+
+</div>
+
 </div>
 
 ### Data Storage
@@ -671,6 +687,20 @@ Parts of Ghana's digital payment system were still offline on 2 December 2026, n
 **[University of Ghana reports cyberattack on MIS portal, warns students and staff against sharing PINs](https://www.myjoyonline.com/university-of-ghana-reports-cyberattack-on-mis-portal-warns-students-and-staff-against-sharing-pins/)** — MyJoyOnline, 3 December 2026
 
 The University of Ghana's IT Directorate reported an automated attack on its iEnabler self-service portal. The attack ran from 30 November to 2 December 2026. A small number of staff and student accounts were accessed. Some staff received unsolicited PIN emails. The directorate said it contained the attack on 2 December. It found no evidence that its servers were compromised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Immigration visa application platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana-linked cyber breach exposes passport details of world leaders, billionaires and royals](https://www.myjoyonline.com/ghana-linked-cyber-breach-exposes-passport-details-of-world-leaders-billionaires-and-royals/)** — MyJoyOnline, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+WIRED: immigration flaws in six states incl. Ghana, Nigeria, Ethiopia, Zambia; 1.5m Ghana visa applications exposed.
 
 </div>
 
@@ -1361,6 +1391,20 @@ AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI de
 **[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
 
 The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Security Authority, with WHO and UNDP support, has held community discussions in the Western Region in 2026. The topics were digital health literacy, digital rights and responsible AI use. The sessions are part of a project on using AI to improve health outcomes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Collaborative: Health (AIC:H)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+AI Collaborative: Health, USD 40m, launched in Bangkok with Ghana and Malawi health ministries.
 
 </div>
 

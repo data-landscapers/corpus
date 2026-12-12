@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: MAR
-ledger_rows: 64
+ledger_rows: 67
 not_held: 13
-record: b3726b3d973f
+record: 5060301fbccd
 ---
 
 # News, Nov – Dec 2026
@@ -100,6 +100,20 @@ Morocco's Court of Accounts recommended completing the telecommunications strate
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Court of Accounts findings on public bodies' information systems</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اختلالات نظم المعلومات في مؤسسات عمومية تحت "رادار قضاة الحسابات"](https://www.hespress.com/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84%d8%a7%d8%aa-%d9%86%d8%b8%d9%85-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%a4%d8%b3%d8%b3%d8%a7%d8%aa-%d8%b9%d9%85%d9%88%d9%85-1853381.html)** — Hespress, 10 December 2026
+
+Morocco Court of Audit 2025-26 report: IS governance and security gaps at six public bodies, missions 2020-2025.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -161,6 +175,20 @@ On 7 December 2026 Morocco's digital transition minister set out five priorities
 **[نموذج لغوي وطني ومنصة سيادية.. الحكومة تكشف خطتها لتقنين الذكاء الاصطناعي وحماية المعطيات](https://al3omk.com/1217587.html)** — Al3omk, 8 December 2026
 
 Morocco's AI minister told parliament in December 2026 that the government is working on a framework for governing artificial intelligence. Plans include a national open-source language model and a sovereign AI platform for public bodies. He also said adoption of draft law 12.24 on digital services still has to be completed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill 62.26 amending the Commercial Code (email address in the commercial register)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco moves to make email addresses mandatory in commercial register](https://en.hespress.com/150925-morocco-moves-to-make-email-addresses-mandatory-in-commercial-register.html)** — Hespress, 10 December 2026
+
+Morocco Bill 62.26: email mandatory and public in commercial register; OMPIC logged 109,644 new registrations in 2025.
 
 </div>
 
@@ -713,6 +741,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[مهنيو الصيد بالصويرة يرفضون الرقمنة](https://assabah.ma/968815.html)** — Assabah, 8 December 2026
 
 A union of artisanal fishing boat owners in Essaouira has protested against a new National Fisheries Office information system for wholesale fish auctions. The union says it has slowed sales. It blames a lack of equipment, technical infrastructure and trained staff.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National medicines observatory digital early-warning platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["منظومة رقمية" ترصد نقص الأدوية](https://www.hespress.com/%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d9%86%d9%82%d8%b5-%d8%a7%d9%84%d8%a3%d8%af%d9%88%d9%8a%d8%a9-1853498.html)** — Hespress, 10 December 2026
+
+Morocco digitises medicines observatory; CDG Incept tenders 12-week advisory for shortage early-warning platform.
 
 </div>
 

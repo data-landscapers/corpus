@@ -1,12 +1,12 @@
 ---
 title: Sao Tome and Principe: status report
-compiled: 2026-12-09
+compiled: 2026-12-12
 place: STP
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-19
 intersections_read: 8
-sources_cited: 226
+sources_cited: 227
 sections_written: 39
 not_established: 0
 acquire_lines: 33
@@ -195,7 +195,7 @@ In January 2026 [a DGRN mobile brigade began issuing the card free to every citi
 ### Digital Payments and Fintech
 <!-- dpi.pay -->
 
-In June 2025 the central bank [launched the country's first fintech sandbox, a five-phase incubator with cutting cash use as an explicit aim](https://rstp.st/2025/06/03/banco-central-lanca-iniciativa-sandbox-para-promover-inclusao-de-servicos-financeiros-digitais-em-stp/). In January 2025 it [eased licensing paperwork for payment institutions and bureaux de change for a further twelve months](https://rstp.st/2025/01/20/comunicado-banco-central-de-sao-tome-e-principe-bcstp/). [In the same month a private platform, São, launched agents, remittances, point-of-sale terminals, a mobile wallet and a prepaid card](https://www.telanon.info/economia/2025/01/05/46928/sao-redefinindo-a-inclusao-financeira-e-o-empoderamento-em-sao-tome-e-principe/). [Golfintech, licensed by the central bank in 2023, offers a mobile money wallet, Dobra Digital, though its users were still few](https://documents1.worldbank.org/curated/en/099011525173038960/pdf/P5007721ea99500841bb0713daa1980e758.pdf) (2025).
+In June 2025 the central bank [launched the country's first fintech sandbox, a five-phase incubator with cutting cash use as an explicit aim](https://rstp.st/2025/06/03/banco-central-lanca-iniciativa-sandbox-para-promover-inclusao-de-servicos-financeiros-digitais-em-stp/). In January 2025 it [eased licensing paperwork for payment institutions and bureaux de change for a further twelve months](https://rstp.st/2025/01/20/comunicado-banco-central-de-sao-tome-e-principe-bcstp/). [In the same month a private platform, São, launched agents, remittances, point-of-sale terminals, a mobile wallet and a prepaid card](https://www.telanon.info/economia/2025/01/05/46928/sao-redefinindo-a-inclusao-financeira-e-o-empoderamento-em-sao-tome-e-principe/). [Golfintech, licensed by the central bank in 2023, offers a mobile money wallet, Dobra Digital, though its users were still few](https://documents1.worldbank.org/curated/en/099011525173038960/pdf/P5007721ea99500841bb0713daa1980e758.pdf) (2025). [In an October 2024 survey 14.5% of adults personally owned a mobile money account, 19.0% of men against 10.0% of women](https://www.afrobarometer.org/wp-content/uploads/2025/08/Sao-Tome-summary-of-results-Afrobarometer-R10-bh-7aug25.pdf).
 
 [The central bank's 2025 survey puts the financial inclusion index at 0.41, against 0.24 in 2017, and the women's index at 0.34, against 0.18](https://afi-global.org/wp-content/uploads/2026/02/Relatorio_lado_da_procura-Final-PT.pdf). [The gender gap in bank accounts narrowed to 4.8 percentage points from 20](https://afi-global.org/wp-content/uploads/2026/02/Relatorio_lado_da_procura-Final-PT.pdf). [Account holding fell 0.6 points, which the bank links to the low income of the poorest 30 per cent of adults](https://afi-global.org/wp-content/uploads/2026/02/Relatorio_lado_da_procura-Final-PT.pdf) (2025). [The IIAG's access to banking services score fell 6.0 points over 2014-2023, to 20.0 out of 100](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-st.pdf).
 

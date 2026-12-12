@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: NGA
-ledger_rows: 148
+ledger_rows: 151
 not_held: 8
-record: 0411191ee13f
+record: eb0f2c87212c
 ---
 
 # News, Nov – Dec 2026
@@ -626,7 +626,21 @@ Nigeria launched a design system for government websites and digital services in
 
 **[NITDA Moves to Unify Government Digital Systems, Eliminate Duplication](https://von.gov.ng/nitda-moves-to-unify-government-digital-systems-eliminate-duplication/)** — Voice of Nigeria, 10 December 2026
 
-Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise architecture and an interoperability framework. The communications ministry also presented an e-government master plan for 2026 to 2030, which would connect agencies through shared cloud and data exchange.
+Nigeria's IT agency, NITDA, held a workshop to validate a government enterprise architecture and an interoperability framework. The communications ministry also presented an e-government master plan for 2026 to 2030. The plan would connect agencies through shared cloud and data exchange.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensing guidelines for Compliance Assurance Firms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Calls for Stronger Governance of Public Sector Technology Projects](https://nitda.gov.ng/nitda-calls-for-stronger-governance-of-public-sector-technology-projects/10024/)** — National Information Technology Development Agency (NITDA), 11 December 2026
+
+NITDA workshop day two: proposed licensing guidelines for Compliance Assurance Firms on federal IT projects.
 
 </div>
 
@@ -1400,7 +1414,7 @@ Nigeria's identity commission, NIMC, said its public key infrastructure will be 
 
 **[NIMC Secures Triple ISO Certification, Strengthens Nigeria's Digital ID System](https://nationalperiscope.com/2026/12/09/nimc-secures-triple-iso-certification-strengthens-nigerias-digital-id-system/)** — National Periscope, 9 December 2026
 
-Nigeria's National Identity Management Commission says it has gained certification to three ISO standards, covering information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
+Nigeria's National Identity Management Commission says it has gained certification to three ISO standards. They cover information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
 
 </div>
 
@@ -1631,6 +1645,14 @@ NIBSS said its National Payment Stack had processed 258 million transactions wor
 **[Luno Secures SEC Licence to Operate as Digital Assets Exchange in Nigeria](https://techafricanews.com/2026/12/10/luno-secures-sec-licence-digital-assets-exchange-nigeria/)** — Tech Africa News, 10 December 2026
 
 Nigeria's Securities and Exchange Commission has registered Luno as a digital assets exchange, effective 7 December 2026. Luno says it believes it is the first global exchange to complete the process.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SEC NIGERIA Grants Approvals To Digital Asset Exchanges And Other Virtual Asset Service Providers](https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/)** — Securities and Exchange Commission, Nigeria, 11 December 2026
+
+Full registration for Quidax, Luno and BC Access under the Investments and Securities Act 2025; circular of 10 Dec 2026.
 
 </div>
 
@@ -1974,6 +1996,20 @@ The Central Bank of Nigeria began adding 57 federal ministries and agencies to i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police Nationwide Transit E-Manifests (NTEM) system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Otti Backs Police Digital Transit System, Calls for Strong Data Protection](https://www.thisdaylive.com/2026/12/11/otti-backs-police-digital-transit-system-calls-for-strong-data-protection/)** — ThisDay, 11 December 2026
+
+Launch of the Police Nationwide Transit E-Manifests system in Abuja; Abia governor urges data-protection compliance.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -2145,6 +2181,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[From tonal markings to XML files: How Ubini is teaching machines to speak Edo language](https://techcabal.com/2026/11/17/ubini-teaching-machines-to-understand-edo/)** — TechCabal, 17 November 2026
 
 Ubini, a bootstrapped Nigerian company founded in 2024, is building a digital corpus of Edo oral histories, recipes and cultural heritage. It has interviewed about 20 people and transcribed more than 20 hours of recordings. The aim is machine-readable data for language technology. TechCabal notes that few of Africa's more than 2,000 languages have the digital resources needed for AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Court AI transcription pilot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI in Nigerian Courts: Can Technology Speed Up Justice?](https://techtrends.africa/ai-in-nigerian-courts/)** — TechTrends Africa, 11 December 2026
+
+Akwa Ibom court AI transcription pilot (March 2026); Court of Appeal backlog 31,618 appeals, down from 41,952.
 
 </div>
 

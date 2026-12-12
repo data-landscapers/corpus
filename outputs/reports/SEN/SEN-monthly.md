@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: SEN
-ledger_rows: 66
+ledger_rows: 67
 not_held: 2
-record: 000b0c5fa4e9
+record: 5e0e700a422e
 ---
 
 # News, Nov – Dec 2026
@@ -1043,6 +1043,20 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 **[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial education manual for women-led small businesses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’éducation financière demeure un défi au Sénégal, malgré ses ‘’progrès remarquables’’](https://aps.sn/leducation-financiere-demeure-un-defi-au-senegal-malgre-des-progres-importants-responsable/)** — APS, 7 December 2026
+
+Senegal account ownership 15% to 76% (2014-24) via e-money; financial-literacy manual for women-led SMEs validated.
 
 </div>
 

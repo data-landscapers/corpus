@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: LBY
 ledger_rows: 29
 not_held: 3
-record: c801dc4ac847
+record: 11c36f409e14
 ---
 
 # News, Nov – Dec 2026
@@ -123,6 +123,14 @@ Libya's LITC said on 7 December 2026 that a Medusa cable vessel had been authori
 **[O3 Group invests nearly $1 billion in Libya digital network buildout](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)** — Reuters (via OE Digital Energy News), 10 December 2026
 
 O3 Group's chairman said the company has invested about US$980 million in three years in Libyan infrastructure, including the Medusa cable. Trials at a Benghazi data centre were due in December 2026, and the cable's commercial launch in mid-2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[القابضة للاتصالات تعلن عن تدشين الكابل البحري الدولي (ميدوسا) رسمياً بمدينة مصراتة](https://lana.gov.ly/post.php?id=371972&lang=ar)** — Libyan News Agency (LANA), 11 December 2026
+
+Libya's Medusa cable officially inaugurated at Misrata 11 Dec 2026; 8,700 km, over 20 Tbps, fourth international system.
 
 </div>
 

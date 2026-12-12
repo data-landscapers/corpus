@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: MRT
-ledger_rows: 31
+ledger_rows: 32
 not_held: 3
-record: ade55ccd695f
+record: 1f560c1402c2
 ---
 
 # News, Nov – Dec 2026
@@ -403,6 +403,20 @@ Mauritania's digital transformation ministry published a final award notice on 4
 **[La Mauritanie renouvelle son contrat Microsoft : 6,19 millions de dollars](https://techrek.info/fr/contrat-mauritanie-microsoft-2026/)** — Tech Rek, 6 December 2026
 
 Mauritania renewed its Microsoft licence contract by direct award for three years at US$6.19 million excluding tax. The final award notice of 4 December 2026 does not state the number or types of licences. The country's first partnership agreement with Microsoft dates from 2003.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Oversight-body recommendations tracking platform (AN-ETAT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’AN-ETAT présente une plateforme de suivi des recommandations des organes de contrôle](https://lequotidien.mr/lan-etat-presente-une-plateforme-de-suivi-des-recommandations-des-organes-de-controle/)** — Le Quotidien de Nouakchott, 9 December 2026
+
+AN-ETAT platform tracks oversight-body recommendations with execution indicators; anti-corruption committee.
 
 </div>
 

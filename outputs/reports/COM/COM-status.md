@@ -1,12 +1,12 @@
 ---
 title: Comoros: status report
-compiled: 2026-12-11
+compiled: 2026-12-12
 place: COM
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-01
 intersections_read: 10
-sources_cited: 211
+sources_cited: 212
 sections_written: 39
 not_established: 1
 acquire_lines: 24
@@ -199,7 +199,7 @@ The World Bank [set out about US$5m of additional financing for the Comoros Sola
 
 [The central bank signed the PAPSS membership agreement in July 2024](https://www.afreximbank.com/central-bank-of-comoros-commencement-of-activities-for-the-implementation-of-papss-in-comoros/). [The June 2026 PAPSS coverage map still marks Comoros as live soon](https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf). [In June 2023 the Banque de Développement des Comores linked its Holo mobile-money service to Orange Money Europe, and named corridors to Senegal, Tanzania, Kenya and Madagascar](https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/money-banking,-la-bdc-diversifie-ses-partenaires-.html). [Since February 2024 MVola has received transfers from two European apps and sent to Senegal](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/transfert-d%E2%80%99argent-mvola-comores-lance-de-nouveaux-services-.html). [Sending the World Bank's smaller standard amount from France cost an average 4.83% in the first quarter of 2025](https://remittanceprices.worldbank.org/corridor/France/Comoros).
 
-[About 45% of Comorian adults held an account in 2024, helped by mobile-money providers being allowed to operate](https://thedocs.worldbank.org/en/doc/145df06f1b02813f508616d49c7d37d3-0050012026/original/Findex-Note-Arab-World.pdf). [Use of digital merchant payments rose significantly between 2021 and 2024](https://thedocs.worldbank.org/en/doc/145df06f1b02813f508616d49c7d37d3-0050012026/original/Findex-Note-Arab-World.pdf). [Access to Banking Services scored 4.5 out of 100 in the Ibrahim Index in 2023, 46th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-km.pdf). [The central bank coordinates the Stratégie Nationale d'Inclusion Financière 2025-2030](https://banque-comores.km/article/show/strategie-nationale-dinclusion-financiere-20252030).
+[About 45% of Comorian adults held an account in 2024, helped by mobile-money providers being allowed to operate](https://thedocs.worldbank.org/en/doc/145df06f1b02813f508616d49c7d37d3-0050012026/original/Findex-Note-Arab-World.pdf). [In Afrobarometer's 2025 survey, 38.6% of adults personally held a bank account and 59.3% a mobile-money account](https://www.afrobarometer.org/wp-content/uploads/2025/09/COM_R10-Resume-des-resultats-ka-bh-23aout25-Copy.pdf). [Use of digital merchant payments rose significantly between 2021 and 2024](https://thedocs.worldbank.org/en/doc/145df06f1b02813f508616d49c7d37d3-0050012026/original/Findex-Note-Arab-World.pdf). [Access to Banking Services scored 4.5 out of 100 in the Ibrahim Index in 2023, 46th of 54 African states](https://assets.iiag.online/2024/profiles/2024-IIAG-profile-km.pdf). [The central bank coordinates the Stratégie Nationale d'Inclusion Financière 2025-2030](https://banque-comores.km/article/show/strategie-nationale-dinclusion-financiere-20252030).
 
 ### Registries
 <!-- dpi.registry -->

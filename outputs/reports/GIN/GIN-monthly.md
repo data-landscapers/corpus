@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: GIN
-ledger_rows: 21
+ledger_rows: 22
 not_held: 2
-record: 08195d40bbef
+record: 638cd703e9d9
 ---
 
 # News, Nov – Dec 2026
@@ -32,6 +32,8 @@ record: 08195d40bbef
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -93,6 +95,22 @@ Guinea's digital agency ANDE closed a four-day review of the national digital-tr
 **[PP-26 : la Conférence de plénipotentiaires de l’UIT s’achève à Doha sur de nouvelles orientations pour le numérique](https://www.arpt.gov.gn/pp-26-la-conference-de-plenipotentiaires-de-luit-sacheve-a-doha-sur-de-nouvelles-orientations-pour-le-numerique/)** — Autorité de Régulation des Postes et Télécommunications (ARPT) Guinée, 1 December 2026
 
 Guinea's telecoms regulator ARPT said on 1 December 2026 that the Republic of Guinea signed the Final Acts of the ITU Plenipotentiary Conference, adopted at Doha on 27 November 2026. There were 158 signatories among 179 member states attending. ARPT cited provisions on infrastructure protection, digital inclusion and AI as relevant to the national sector.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication authority ban on the Bobluv social-media accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Contenus attentatoires à la vie privée : la HAC frappe deux comptes et ordonne leur blocage en Guinée](https://mediaguinee.com/2026/12/contenus-attentatoires-a-la-vie-privee-la-hac-frappe-deux-comptes-et-ordonne-leur-blocage-en-guinee/)** — Mediaguinee, 11 December 2026
+
+HAC bans activity of two social accounts for degrading content violating privacy; decision published 11 Dec 2026.
 
 </div>
 

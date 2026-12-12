@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: ZAF
-ledger_rows: 120
+ledger_rows: 125
 not_held: 14
-record: fcd9adc0806f
+record: 61ad21faf9fd
 ---
 
 # News, Nov – Dec 2026
@@ -788,6 +788,34 @@ Vodacom says it is investing R844.3 million of its own funds in its Southern Gau
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Openserve fibre-to-the-home take-up</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN’s Telkom Talks Put Openserve’s Fibre at the Centre](https://techafricanews.com/2026/12/11/mtns-telkom-talks-put-openserves-fibre-at-the-centre/)** — Tech Africa News, 11 December 2026
+
+Analysis of MTN-Telkom talks: Openserve fibre, state stakes and competition risk.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public service institutions connected under the 2022 spectrum-licence obligations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN reaches major milestone in connecting public service institutions](https://www.itweb.co.za/article/mtn-reaches-major-milestone-in-connecting-public-service-institutions/kLgB1MezQQRq59N4)** — ITWeb South Africa, 11 December 2026
+
+MTN: 5,363 of 7,166 public service sites connected; 80% by March 2027.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1245,6 +1273,34 @@ The South African Reserve Bank updated its National Payment System Framework and
 **[GoTyme Bank eyes crypto, digital asset rollout in 2027](https://www.itweb.co.za/article/gotyme-bank-eyes-crypto-digital-asset-rollout-in-2027/KBpdgvpmVwm7LEew)** — ITWeb South Africa, 10 December 2026
 
 South Africa's GoTyme Bank plans to offer gold, stablecoins and cryptocurrencies in its app in early 2027. The plan follows authorisation from the Financial Sector Conduct Authority. Customers will not at first be able to send or receive the assets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Capitec app cross-border transfers on Mama Money's network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SA's Capitec, Mama Money expand cross-border payments](https://www.connectingafrica.com/partnerships/sa-s-capitec-mama-money-expand-cross-border-payments)** — Connecting Africa, 11 December 2026
+
+Capitec app sends to 26 countries on Mama Money rails; 13 bank-to-bank.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mukuru Account and Card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mukuru Expands Into Everyday Banking With New Account and Card in South Africa](https://techafricanews.com/2026/12/11/mukuru-account-card-everyday-banking-south-africa/)** — Tech Africa News, 11 December 2026
+
+Mukuru Account and Card: remittance firm moves into everyday banking, R150,000 monthly limit.
 
 </div>
 
@@ -2141,6 +2197,20 @@ South Africa's communications regulator ICASA and the Internet Service Providers
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information Regulator and Statistics South Africa memorandum on data collaboration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MEDIA STATEMENT: Information Regulator and Stats SA join hands to advance data collaboration](https://www.statssa.gov.za/?p=20204)** — Statistics South Africa, 11 December 2026
+
+Five-year Information Regulator-Stats SA MoU on data collaboration signed 11 Dec 2026.
 
 </div>
 

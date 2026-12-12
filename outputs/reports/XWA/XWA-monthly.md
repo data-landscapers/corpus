@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-09
-period: 2026-11-01 to 2026-12-09
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: XWA
-ledger_rows: 40
+ledger_rows: 42
 not_held: 1
-record: 4d4bb39976e2
+record: af0fba1a0c0e
 ---
 
 # News, Nov – Dec 2026
@@ -320,6 +320,20 @@ The WAEMU Commission plans to hire consultants from early 2027 to study a satell
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trans-Saharan fibre-optic backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zerrouki: The Trans-Saharan Fiber Optic Backbone Project is Recording Tangible Progress](https://news.radioalgerie.dz/en/node/101183)** — Algerian Radio, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
+
+Liaison Committee ministerial in Algiers 10 Dec 2026: Algeria-Niger link live 6 Oct; Niger-Chad accepted 2 Dec.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -407,6 +421,20 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 **[ECOWAS targets operational counter-terrorism force by 2027](https://businessday.ng/news/article/ecowas-targets-operational-counter-terrorism-force-by-2027/)** — BusinessDay, 1 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional securities depository's SWIFT membership (DC/BR)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Dépositaire Central/Banque de Règlement (DC/BR) de l'UMOA rejoint le réseau SWIFT et s'ouvre aux dépositaires internationaux](https://www.africa-newsroom.com/press/the-depositaire-central--banque-de-reglement-dcbr-of-west-african-monetary-union-wamu-joins-the-swift-network-and-opens-up-to-international-central-depositories?lang=fr)** — APO Group (for DC/BR), 11 December 2026
+
+UMOA's DC/BR joins SWIFT, opening to international depositories.
 
 </div>
 

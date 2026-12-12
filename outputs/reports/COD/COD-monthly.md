@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: COD
-ledger_rows: 48
+ledger_rows: 50
 not_held: 6
-record: f630d5e6154a
+record: 28a58226a298
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: f630d5e6154a
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -207,6 +209,8 @@ The Democratic Republic of the Congo's Council of Ministers adopted a bill ratif
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -265,6 +269,22 @@ The Democratic Republic of the Congo's digital economy minister sought financing
 **[Économie numérique : Augustin Kibassa Maliba lance les travaux du Comité national de pilotage du réseau de diffusion de contenus publics (CNP-CDN)](https://www.economienumerique.gouv.cd/news-en-details/eyJpdiI6ImdLVjZrWnZ3OHhUL3ZOSmFJMEhSL3c9PSIsInZhbHVlIjoibHZJUmxKL2ppeFU0b3piTWN4UFlnQT09IiwibWFjIjoiNmZmNDIyMWQ0ZmM1ZjNiNmEyNGNiYzEyZTVmMDU0YzRiZmQ3NDU2ZTRhZWI5M2IxYjNkZjc5MDQ0N2UyZGY5MCIsInRhZyI6IiJ9)** — Ministère de l’Économie numérique (RDC), 10 December 2026
 
 DR Congo's digital economy minister installed a steering committee for a national public content delivery network on 10 December 2026. Working groups are to produce an infrastructure audit, a governance scheme, a budget estimate and a roadmap.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign government cloud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Économie numérique : Augustin Kibassa Maliba visite le centre de données Raxio à Limete - Actu7.cd](https://actu7.cd/2026/12/11/economie-numerique-augustin-kibassa-maliba-visite-le-centre-de-donnees-raxio-a-limete/)** — Actu7.cd, 11 December 2026
+
+Digital economy minister tours Raxio Kinshasa; sovereign-cloud space for state data announced.
 
 </div>
 
@@ -348,7 +368,7 @@ The DRC's electronic-certification authority ANCE signed an agreement in Kinshas
 
 **[Renforcement de la surveillance multisectorielle des maladies : la FAO organise un atelier sur l’élaboration d’un référentiel pour le partage des données sanitaires et des procédures opérationnelles](https://www.lareferenceplus.cd/renforcement-de-la-surveillance-multisectorielle-des-maladies-la-fao-organise-un-atelier-sur-lelaboration-dun-referentiel-pour-le-partage-des-donnees-sanitaires-et-des-procedures-o/)** — La Référence Plus, 8 December 2026
 
-FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026 to draft a national framework for sharing health data in the Democratic Republic of the Congo. It will also draft operating procedures for work across sectors under the One Health approach.
+FAO is holding a workshop in Mbanza-Ngungu from 8 to 12 December 2026. It will draft a national framework for sharing health data in the Democratic Republic of the Congo. It will also draft operating procedures for work across sectors under the One Health approach.
 
 </div>
 
@@ -847,6 +867,28 @@ Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digi
 **[Plus de 19.000 Congolais déjà formés au numérique](https://acp.cd/nation/plus-de-19-000-congolais-deja-formes-au-numerique/)** — ACP, 9 November 2026
 
 The Kadea training programme reported on 9 November 2026 that 19,073 Congolese were trained in digital trades in 2025 and 2026. Most took short courses. A further phase for 2027 to 2028 is planned with European Union support, focused on the Lobito Corridor.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Account ownership (Global Findex)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion financière, 39 % des adultes congolais ont un compte, loin de la moyenne africaine](https://lepoint.cd/inclusion-financiere-rdc-global-findex-2025-39-pourcent-comptes-mobile-money/)** — Lepoint.cd, 10 December 2026
+
+DRC account ownership 39.2% (2024) vs 58.2% sub-Saharan average; Kenya 90.1% (Global Findex 2025).
 
 </div>
 
