@@ -3,9 +3,9 @@ title: Zambia — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: ZMB
-ledger_rows: 45
+ledger_rows: 50
 not_held: 27
-record: fd13963d760c
+record: 5f7552e5f24a
 ---
 
 # News, Nov – Dec 2026
@@ -306,6 +306,14 @@ A WIRED investigation published on 10 December 2026 found security flaws in the 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Eaton Works, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Researcher's own disclosure: API flaws in Nigerian, Ethiopian, Zambian and Ghanaian border systems, since fixed.
+
+</div>
+
 </div>
 
 ## DPI
@@ -367,6 +375,20 @@ The African Tax Administration Forum and the Zambia Revenue Authority signed a M
 **[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consultancy for e-service integration, interoperability and data exchange</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Procurement Plan for Consultancy Services for the Integration, Interoperability and Data Exchange of Eservices (Smart Zambia Institute)](https://www.tendersontime.com/tenders-details/procurement-plan-consultancy-services-integration-interoperability-and-data-exchange-eservices-oper-928ff43/)** — TendersOnTime, 10 December 2026
+
+Self-financed consultancy for e-service integration and data exchange; aggregator notice, estimated deadline Feb 2027.
 
 </div>
 
@@ -502,6 +524,20 @@ Zambia's social services ministry received 44 Starlink kits from Both Ends Belie
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National health insurance integrated management information system (openIMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia strengthens access to healthcare through digital innovation](https://www.ilo.org/resource/article/zambia-strengthens-access-healthcare-through-digital-innovation)** — International Labour Organization, 11 December 2026
+
+openIMIS system to unify registration, claims and payments; 4.7 million members, about 8,000 claims a day.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -591,6 +627,34 @@ Zambia's transport minister, Charles Milupi, commissioned the Smart Office e-cor
 **[Zambia : Milupi Commissions Smart Office System At CAA](https://www.lusakatimes.com/2026/12/04/milupi-commissions-smart-office-system-at-caa/)** — Lusaka Times, 4 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Environmental Management Agency digital service platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZEMA GOES FULLY DIGITAL TO CUT DELAYS BOOST TRANSPARENCY](https://lusakastar.com/news/zema-goes-fully-digital-to-cut-delays-boost-transparency)** — Lusaka Star, 11 December 2026
+
+30 manual processes removed; services tied to the Government Service Bus, three weeks ahead of deadline.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Investment Attractiveness Dashboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia : Government Launches Zambia Investment Attractiveness Dashboard](https://www.lusakatimes.com/2026/12/11/government-launches-zambia-investment-attractiveness-dashboard/)** — Lusaka Times, 11 December 2026
+
+ZDA platform with International Trade Centre and EU support compares FDI competitiveness across COMESA and beyond.
 
 </div>
 
@@ -815,6 +879,20 @@ Expertise France opened recruitment on 30 November 2026 for a transport data ana
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sample Registration System with Vital Statistics and its verbal autopsy system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia launches digital system to uncover causes of community deaths](https://soundofafrica.rw/zambia-launches-digital-system-to-uncover-causes-of-community-deaths/)** — Sound of Africa, 11 December 2026
+
+Public mortality data from community surveillance in four provinces; CIDRZ built the architecture, Gates-backed.
 
 </div>
 
