@@ -58,6 +58,14 @@ title: Stage 5 check — verdicts on every stage 5 cell (housekeeping 120)
 
 **gridreliability** (7; 2026-12-12). Holds: all. The survey counts for MAR, SYC and TZA (2023) leave the window on 1 January 2027.
 
+**healthmis** (11), **ictproduction** (3), **idmaintenance** (7), **idregisters** (1), **idverification** (12), **interoperability** (1), **itcapacity** (18), **justice** (7), **landadmin** (5), **landregister** (4), **metsatellite** (5), **mobileaffordability** (3), **mobilepenetration** (3), **nationaldatacentres** (10), **opendatapolicy** (1), **opendatause** (6), **paymentsuptake** (2) (2026-12-12). Holds: all. healthmis rewards a published rate at any level: SSD's 62% completeness stands at 5 beside ZMB's 99%. metsatellite: BFA's certificate scope is already housekeeping 123's.
+
+**internationalbandwidth** (11; 2026-12-12). Holds: all but SOM. Thin: SOM. Its only open-access evidence is Hormuud's landing station, reported November 2022.
+
+**paymentslaw** (19; 2026-12-12). Holds under the wording, which tops out at a rule requiring providers to connect. That is the same paperwork shape as datagovernance and digitalidlaw. Thin: GHA, on a 2018 mandate that a news site reports without naming the rule.
+
+**populationregister** (8; 2026-12-12). Holds: BEN, DZA, KEN, NAM, TUN, ZAF, ZWE. Thin: CIV, on a convention signed in April 2026 to interconnect the social registry with ONECI, with no record shown drawn. DZA's count (2023) leaves the window on 1 January 2027.
+
 ## Wording proposed
 
 - **businesspayments**: question 3 shown by its own row (`must_show: [1, 2, 3]`); moves BEN, DJI, GHA, LBY, SEN, TUN 5 to 3. To Bill.
