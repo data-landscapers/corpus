@@ -22,3 +22,5 @@
 {"n": 99, "slug": "2026-11-01-papss-payments-network-coverage-november-2026", "facts": [], "systems": [], "note": "Document gives no account-ownership survey figure."}
 {"n": 100, "slug": "2026-09-07-cmr-beac-lays-foundation-for-interoperable-payments-across-central-africa", "facts": [], "systems": [], "note": "Only a regional inclusion target, no survey figure."}
 {"n": 107, "slug": "2025-04-23-gnq-bonafide-microbank-gimac-interoperability-linkedin", "facts": [], "systems": [], "note": "Document gives no survey share of adults with an account."}
+{"n": 108, "slug": "2026-12-07-gnq-rosa-money-withdrawal-difficulties-bata", "facts": [], "systems": [{"system": "Rosa Money", "country_label": "GNQ", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Reports cash withdrawal difficulties at Rosa Money agencies in Bata; no survey of adults holding accounts or paying digitally."}
+{"n": 109, "slug": "2025-03-14-gnq-guinea-ecuatorial-presenta-una-nueva-aplicacion-para-facilitar-las-tra", "facts": [], "systems": [], "note": "No survey figure on adults with accounts or making digital payments is given."}

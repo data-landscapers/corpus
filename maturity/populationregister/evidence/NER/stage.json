@@ -9,10 +9,10 @@
       "used": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-007;NER-008",
-      "gaps": "No source found since October 2023 says: is a population register in service.",
-      "note": "Stage 2 because the register is being built, its first enrolment phase in Niamey. Stage 3 needs the register in service, and no source says it is.",
-      "as_at": "2026-11-12"
+      "stage_sources": "NER-007;NER-008;NER-009",
+      "gaps": "No source found since October 2023 says a national population register is in service; the interim register is not stated to be one.",
+      "note": "Stage 2 because the register is being built: ANEI, set up in April 2026, holds an interim register and prepares the full register, and a first enrolment phase starts in Niamey. Stage 3 needs the register in service, and no source says the full register is.",
+      "as_at": "2026-12-12"
     }
   ]
 }

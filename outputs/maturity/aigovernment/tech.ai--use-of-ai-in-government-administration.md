@@ -68,7 +68,7 @@ AI is in service at Cape Verde's labour inspectorate and its elections commissio
 
 ### Egypt: 4 Operating
 
-AI was in service in several government bodies in 2026; a 2026 procurement guideline binds only through tenders, so no binding rules are shown.
+AI was in service in several bodies in 2026; a December 2026 report of a government AI-use policy names no issuer; rules are not known.
 
 - The same report counts more than 40 AI applications across government and banking ([source, 2026-06](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
 

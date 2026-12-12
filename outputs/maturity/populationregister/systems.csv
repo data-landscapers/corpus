@@ -44,6 +44,8 @@ CIV,RNPP,Registre national des personnes physiques,population,,ONECI,,2026-06-25
 CIV,Registre national des personnes physiques (RNPP),CIV,population,,,,2026-12-10-civ-oneci-etat-civil-cityweb-rnpp
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,population,,ONECI,,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,population,,ONECI,,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f
+CIV,RNPP,Cote d'Ivoire,population,,ONECI,,2026-12-11-civ-cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028
+CIV,Registre national des personnes physiques (RNPP),Côte d'Ivoire,population,,ONECI,,2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil
 COD,registre de la population de Kinshasa,RD Congo (Kinshasa province),population,compilation server,"Ville-province de Kinshasa, provincial Interior Ministry",provincial,2025-11-04-radiookapi-debut-digitalisation-registre-population-kinshasa
 COD,Fichier general de la population (FGP),RDC,other,,ONIP,,2024-08-11-cod-acp-etat-civil-communication-onip-fgp
 COD,"Digital population register, commune of Kintambo (pilot)",DR Congo,population,,Commune de Kintambo,commune; Ville-Province de Kinshasa,2024-01-01-crs-2-2024009283-2024-projet-pilote-de-digitalisation-du-registre-de-la
@@ -124,6 +126,7 @@ NER,Registre National de la Population (RNP),NER,population,,ANEI,,2026-08-11-ni
 NER,Registre National de la Population (RNP),Niger,population,,ANEI,,2026-07-27-lesahel-wuri-niger-restructure-identification-universelle
 NER,RNP,Registre National de la Population,population,,ANEI,,2026-09-03-niger-diffa-tour-etat-civil-anei-rnp
 NER,Registre National de la Population (RNP),Niger,population,,Ministry of the Interior; Agence nationale de l'enregistrement et d'identification des personnes physiques,,2026-08-28-anp-agadez-atelier-reformes-etat-civil-identification
+NER,interim population register,Niger,population,,ANEI (Ministry of the Interior),,2026-12-11-ner-niger-looks-to-togos-wuri-experience-as-it-builds-national-population
 RWA,National Population Registry,Rwanda,population,,,,2026-06-03-rwanda-integrated-civil-registration-system-launch
 SDN,Civil Registry database,Sudan,population,,General Administration of the Civil Registry,,2026-11-16-sdn-tales-of-return-civil-registry-recovers-its-entire-database-despite-wa
 SDN,السجل المدني (Civil Registry),Sudan,population,,Ministry of Interior,,2024-11-07-sdn-alhilb-civil-registry-120-million-records-recovered

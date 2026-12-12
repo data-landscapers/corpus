@@ -392,6 +392,7 @@ GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-08-gha
 GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,,,2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach
 GHA,Bank of Ghana emergency response team,round-the-clock emergency response team,other,,Bank of Ghana,,2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach
 GHA,Cyber Security Authority,GHA,response,,,,2026-12-09-gha-we-taught-the-machine-to-think
+GHA,Comité conjoint de cybersécurité (JCC),Ghana,response,,Ghana,,2026-12-11-civ-lutte-contre-la-cybercriminalite-dr-albert-antwi-boasiako-e-crime-bureau-comment-l-afrique-peut-verrouiller-ses-frontieres-numeriques
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -465,6 +466,7 @@ KEN,National Computer Incident Response Team-Coordination Centre,National Comput
 KEN,KE-CIRT/CC,KE-CIRT/CC,response,,Communications Authority of Kenya,,2026-11-23-ken-ca-acdf-push-for-stronger-cybersecurity-skills-and-regional-cooperation-in-
 KEN,National Cyber Security Agency,NCSA,response,,,,2026-11-23-ken-ca-acdf-push-for-stronger-cybersecurity-skills-and-regional-cooperation-in-
 KEN,National Cybersecurity Agency,National Cybersecurity Agency,response,,Government of Kenya,,2026-12-02-ken-kenya-eu-launch-phase-ii-digital-transformation-center
+KEN,KE-CIRT/CC,National Kenya Computer Incident Response Team Coordination Centre,other,,,,2026-12-10-ken-kictanet-beyond-anecdotes-tfgbv-kenya
 LBR,computer security incident response team (Cybaston Digital Fast Track),Liberia,response,,"Cybaston Institute of Technology, handover to Ministry of Posts and Telecommunications in September 2029",,2024-09-24-liberia-cybaston-five-year-digital-fast-track-agreement
 LBR,National Cybersecurity Strategy (2024-2029),Liberia,response,,Ministry of Posts and Telecommunications,,2026-03-01-liberia-national-data-governance-policy
 LBR,Liberia National CERT (proposed),Liberia,other,,,,2026-03-01-liberia-national-data-governance-policy
@@ -525,6 +527,7 @@ MDG,Centre de lutte contre la cybercriminalite (CLCC),MDG,other,,Ministry of Com
 MDG,CIRT,CIRT (Computer Incident Response Team),response,,Ministry of Digital Development,,2025-08-21-mdg-interview-with-hon-stephanie-delmotte-minister-of-digital-development
 MDG,CIRT-MG,Computer Incident Response Team Madagascar,response,,,,2026-11-03-mdg-madagascar-cyber-escroquerie-une-affaire-de-gros-sous
 MDG,"CIRT (planned, in DGU)",Madagascar,other,,DGU,,2023-12-21-mdg-implementation-status-and-results-report-digital-governance-and-identi
+MDG,Unite de protection et d'investigation numerique (Upin),Madagascar,other,,State,,2026-12-11-mdg-assemblee-adopte-loi-cybercriminalite-refonte
 MLI,Agence nationale de la Sécurité des Systèmes d'Information (ANSSI),ANSSI,response,,Government of Mali,national,2026-07-01-maliactuel-anssi-agence-cybersecurite-creee
 MLI,Agence nationale de la Sécurité des Systèmes d'Information (ANSSI),ANSSI,response,,Government of Mali,national,2026-06-10-mali-conseil-des-ministres-creation-anssi
 MLI,Pole national de lutte contre la cybercriminalite,Mali,other,,Ministry of Justice,,2026-05-21-lessor-cybercrime-chamber-operational
@@ -602,6 +605,8 @@ MUS,CERT-MU,CERT-MU,response,,,,2026-12-10-mus-cyber86999-platform-launch
 MUS,Cyber@86999,Cyber@86999,other,,,,2026-12-10-mus-cyber86999-platform-launch
 MUS,CERT-MU,CERT-MU,response,,,,2026-12-10-mus-cyber86999-victim-support-topfm
 MUS,Cyber@86999,Cyber@86999,other,,,,2026-12-10-mus-cyber86999-victim-support-topfm
+MUS,CERT-MU,Computer Emergency Response Team of Mauritius (CERTMU),response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-11-mus-cybercriminalite-face-au-harcelement-en-ligne-composez-le-86999
+MUS,Cyber@86999,Cyber@86999,other,86999 helpline,CERT-MU,,2026-12-11-mus-cybercriminalite-face-au-harcelement-en-ligne-composez-le-86999
 MWI,Malawi Computer Emergency Response Team (MwCERT),MwCERT,response,,MACRA,,2026-03-26-world-bank-cybersecurity-data-protection-support-techafricanews
 MWI,Malawi CERT (MCERT),Malawi CERT,response,,Malawi Communications Regulatory Authority,,2016-11-04-malawi-electronic-transactions-and-cyber-security-act
 MWI,Malawi national CIRT,Malawi national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
@@ -669,6 +674,7 @@ NGA,ngCERT,ngCERT,response,,,,2026-10-27-nga-ncc-tasks-telcos-defenses-against-a
 NGA,NCC-CSIRT,NCC-CSIRT,other,,Nigerian Communications Commission,,2026-10-27-nga-ncc-tasks-telcos-defenses-against-ai-cyberattacks
 NGA,ngCERT,Nigeria Computer Emergency Response Team (ngCERT),response,,Office of the National Security Adviser,,2024-07-18-nga-nigeria-s-digital-boom-threatened-as-fg-issues-33-alerts
 NGA,National CERT Coordination Center,National Computer Emergency Response Team (CERT) Coordination Center,response,,Office of the National Security Adviser,,2024-05-16-nga-cybercrimes-amendment-act-exposes-lapses-in-legislative-process
+NGA,Integrated Operations Centre,Nigeria Immigration Service,other,,Nigeria Immigration Service,,2026-12-11-nga-thisday-cyber-attacks-nigeria-immigration-passport-data-exposed
 RWA,Rw-CSIRT,Rwanda,response,,National Cyber Security Authority,,2022-06-30-rw-csirt-rfc-2350-profile
 RWA,Rw-CSIRT,Rwanda,response,,National Cyber Security Authority,,2026-08-05-rw-csirt-about
 RWA,National Cyber Security Authority,Rwanda,response,,,,2026-04-16-ncsa-application-software-security-directives-2026
@@ -706,6 +712,8 @@ SDN,Sudan-CERT,National Center for Cyber Incident Response (Sudan-CERT),response
 SDN,Sudanese Cybersecurity Authority,Sudanese Cybersecurity Authority,response,,Ministry of Digital Transformation and Communications,,2026-01-22-sdn-sudan-outlines-digital-transformation-pathway-at-arab-telecommunicatio
 SDN,Sudan CERT,Sudanese Computer Emergency Response Team,response,,TPRA,,2024-11-01-sdn-national-institutional-integration
 SDN,Sudanese Cybersecurity Authority,Sudanese Cybersecurity Authority,response,,Government of Sudan,,2026-07-20-sdn-sudan-privacy-gap-digital-transformation-data-protection
+SDN,Sudanese Cybersecurity Agency,Sudan Cybersecurity Agency,response,,Ministry of Digital Transformation and Communications,,2026-12-11-sdn-suna-bugbounty-sd-national-vulnerability-reward-platform
+SDN,BugBounty.sd,BugBounty.sd,other,web platform,Sudanese Cybersecurity Agency,,2026-12-11-sdn-suna-bugbounty-sd-national-vulnerability-reward-platform
 SEN,Autorité nationale de cybersécurité (provided for by the adopted bill),Autorité nationale de cybersécurité,response,,,national,2026-08-21-dcssi-protection-infrastructures-information-critiques
 SEN,CERT national (provided for by the adopted bill),CERT national,response,,,national,2026-08-21-dcssi-protection-infrastructures-information-critiques
 SEN,Direction générale du Chiffre et de la Sécurité des Systèmes d'Information (DCSSI),DCSSI,other,,,,2026-08-21-dcssi-protection-infrastructures-information-critiques

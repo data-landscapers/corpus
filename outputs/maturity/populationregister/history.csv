@@ -64,3 +64,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-11,GAB,dpi.registry--population-register,fact,no evidence,2,GAB-001,"Enrolment into a biometric register of natural persons, launched in April 2024, shows a register under way."
 2026-12-11,MWI,dpi.registry--population-register,fact,no evidence,3,MWI-001,A report that the National Registration Bureau runs a biometric national registry shows a register in service.
 2026-12-11,SDN,dpi.registry--population-register,fact,no evidence,4,SDN-001;SDN-004,The civil registry's restored database and its director's account that it grows with births and deaths place the country at stage 4.
+2026-12-12,NER,dpi.registry--population-register,fact,2,2,NER-007;NER-008;NER-009,"A December 2026 report says Niger's ANEI, created in April 2026, already has an interim register and is preparing a full national population register. The register is still being built, so the stage stays at 2."

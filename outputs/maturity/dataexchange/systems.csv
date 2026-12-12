@@ -449,6 +449,7 @@ SLE,Government Service Bus (GSB) based on X-Road,Sierra Leone,exchange,X-Road,,,
 SLE,ASYCUDA World,Sierra Leone,other,ASYCUDA World,National Revenue Authority,,2026-10-05-sle-jendema-border-prepares-for-asycuda-world-go-live
 SLE,Sierra Leone National Single Window (SLNSW),Sierra Leone,other,BOT single window,Government / Blueribbon Solutions SL,,2026-06-15-sle-parliament-ratifies-passes-merchant-shipping-act-2026
 SLE,farmer registry,Sierra Leone,other,,,,2026-12-03-sle-rfp-firm-for-agriculture-digital-public-infrastructure-dpi
+SLE,Online Business Registration System (OBRS),Sierra Leone,other,,,,2026-12-07-sle-fy2027-business-registration-system-integration
 SOM,Central data exchange platform (PFM),Somalia,exchange,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Federal Government of Somalia,,2026-08-10-somalia-auditor-general-fmis-systems-fragmentation
@@ -515,6 +516,8 @@ TUN,Plateforme nationale d'interoperabilite,Tunisia,exchange,,,,2024-03-19-tun-t
 TUN,Unified Exchange Platform - UXP,TUN,exchange,UXP,,,2026-11-06-dpi-map-2026-11-12
 TUN,national interoperability platform,Tunisia,exchange,,Ministry of Communication Technologies,,2026-11-18-tun-parliament-begins-examining-2027-communication-technologies-budget
 TUN,INNORPI-GOEIC electronic link,Tunisia,other,,INNORPI,,2026-12-01-tunisia-egypt-electronic-link-conformity-certificates-exchange
+TUN,National interoperability platform (phase 1),Tunisia,exchange,,Ministry of Communication Technologies,,2026-12-11-tun-conseil-ministeriel-transformation-numerique-administration
+TUN,National electronic single window for foreign trade,Tunisia,other,,Ministry of Trade and Export Development,,2026-11-17-tun-foreign-trade-ministry-simplifies-procedures-via-electronic-single-win
 TZA,GovESB (Government Enterprise Service Bus),Tanzania,exchange,,e-Government Authority,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GePG,Tanzania,other,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GovESB (e-GA),TZA,exchange,,e-Government Authority (e-GA),,2025-06-23-majaliwa-taasisi-umma-kujiunga-govesb
@@ -544,6 +547,7 @@ UGA,Government interoperability platform,Uganda,exchange,,NITA-U,,2026-07-02-uga
 UGA,UGhub,UGhub,exchange,UGhub,NITA-U,,2024-04-11-uga-trusted-data-exchange-is-key-to-driving-africa-s-digital-future-uganda
 UGA,Ughub,Uganda,exchange,,NITA-U,,2025-12-18-worldbank-govtech-dataset-dec2025
 UGA,UG Hub Systems Integration Platform,UGA,exchange,WSO2,National Information Technology Authority - Uganda,,2026-11-06-dpi-map-2026-11-12
+UGA,UGHub,Government Integration Platform,exchange,UGHub,Ministry of ICT and National Guidance,,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b
 ZAF,MzansiXchange,South Africa,exchange,X-Road,National Treasury,,2025-11-05-govt-data-exchange-estonia-xroad
 ZAF,MzansiXchange,South Africa,exchange,X-Road,National Treasury,,2025-11-04-ggf-south-africa-government-data-exchange-pilot
 ZAF,X-Road data exchange,South Africa,exchange,X-Road,"Digital Services Unit, Presidency; hosted by SITA",,2026-09-23-dailymaverick-zaf-govtech2026-dpi-estonia-2026

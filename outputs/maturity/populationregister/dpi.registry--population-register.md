@@ -228,6 +228,7 @@ A population register was under way in 2026; none in service is on record.
 
 - Niger's director general of territorial administration said on 2026-09-03 that the reforms include creating a National Population Register, to become a single interoperable referential, with a unique number for each person ([source, 2026-09-03](https://anp.ne/diffa-lancement-de-la-tournee-nationale-de-sensibilisation-sur-la-modernisation-de-letat-civil-et-lidentification/)).
 - Niger's Registre National de la Population is being constituted, centred on biometric enrolment of the population, with deconcentrated actors to carry out the registration operations, officials said at the Agadez workshop (ANP) ([source, 2026-08-28](https://anp.ne/ouverture-a-agadez-dun-atelier-de-sensibilisation-sur-les-reformes-en-matiere-de-letat-civil-et-didentification-des-personnes-au-niger/)).
+- Biometric Update reports that Niger's ANEI, created by decree in April 2026, already has an interim register and is preparing the move to a full national population register ([source, 2026-12-11](https://www.biometricupdate.com/202612/niger-looks-to-togos-wuri-experience-as-it-builds-national-population-register)).
 
 ### Burundi: Unplaced
 

@@ -383,6 +383,7 @@ NGA,National Payment Stack (NPS),Nigeria,other,NIBSS,NIBSS,,2026-12-04-nga-nibss
 NGA,Pan-African Payment and Settlement System (PAPSS),Nigeria,crossborder,,,,2026-12-02-nga-cbn-circular-categorisation-fx-authorised-dealers
 NGA,Pesa,Nigeria,crossborder,app and wallet,Pesa,,2026-12-07-pesa-cards-esims-savings-launch
 NGA,Clea,Nigeria,crossborder,stablecoin-powered infrastructure,Clea,,2026-12-09-xaf-clea-canada-msb-registration
+NGA,PAPSS,Nigeria,other,Pan-African Payment and Settlement System,Afreximbank,,2026-12-09-nga-firstbank-brings-papss-to-its-apps
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -527,6 +528,8 @@ ZAF,Real Time Clearing (RTC),South Africa,other,,,,2026-11-06-dpi-map-2026-11-12
 ZAF,TCIB,South Africa,crossborder,immediate cross-border payment scheme,BankservAfrica,,2024-11-07-lso-cross-border-payments-at-the-speed-of-a-local-eft
 ZAF,SADC-RTGS,South Africa,other,regional RTGS,SADC,,2026-01-01-zaf-powering-payments-reform
 ZAF,TCIB,South Africa,other,regional instant payment system,,,2026-01-01-zaf-powering-payments-reform
+ZAF,Mukuru Account and Card,South Africa,other,"app, WhatsApp, USSD, agents",Mukuru,,2026-12-11-zaf-mukuru-account-card-everyday-banking-south-africa
+ZAF,Capitec app on Mama Money cross-border rails,South Africa,crossborder,bank app on fintech payments network,Capitec; Mama Money,,2026-12-11-zaf-sa-s-capitec-mama-money-expand-cross-border-payments
 ZMB,CIPS,Cross-Border Interbank Payment System,crossborder,,China,,2026-09-23-zmb-rmb-payment-system-china-cips
 ZMB,SADC-RTGS,Zambia,crossborder,RTGS,South African Reserve Bank (operator),,2026-07-29-sadc-rtgs-currencies-centralbanking
 ZMB,TCIB,Zambia,other,SADC,SADC,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch

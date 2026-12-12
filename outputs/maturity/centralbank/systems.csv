@@ -284,6 +284,7 @@ GIN,PAPSS,Guinea,oversight,pan-African payment and settlement system,PAPSS,,2026
 GIN,Digital Wallet Guinee SA,Guinea,other,,Digital Wallet Guinee SA,,2024-12-01-gin-decision-portant-agrement-de-digital-wallet-guinee-sa-comme-etablissem
 GIN,Switch National Monétique et Digital,Guinée,oversight,national switch,Guinéenne de Monétique (GuiM) with BCRG,,2025-01-13-gin-communique-de-presse-lancement-du-switch-national-monetique-et-digital
 GIN,NimbaPay,Guinea,oversight,Mojaloop,La Guineenne de Monetique under BCRG supervision,,2026-11-30-nimbapay-guinea-instant-payment-mojaloop
+GIN,Switch national,Guinea,other,,BCRG,,2025-11-01-gin-la-bcrg-echange-avec-la-commission-des-finances-du-cnt-sur-letat-de-le
 GMB,BANTABA 2.0,The Gambia,oversight,Mojaloop,Gamswitch,,2026-02-23-gamswitch-iidia-gambia-launches-npsac-payment-systems-advisory-committee
 GMB,National Payment Systems Advisory Committee (NPSAC),The Gambia,other,,Central Bank of The Gambia,,2026-02-23-gamswitch-iidia-gambia-launches-npsac-payment-systems-advisory-committee
 GMB,PAPSS,Gambia,other,pan-African payment and settlement system,Pan-African Payment and Settlement System,,2026-04-01-papss-list-of-live-commercial-banks-april-2026
@@ -359,6 +360,7 @@ LBR,Pay Na-Na (Inclusive Instant Payment System),LBR,other,Mojaloop,Central Bank
 LBR,instant payment system,Liberia,oversight,,Central Bank of Liberia,,2026-12-02-lbr-elbc-cbl-instant-payment-system-volumes
 LBR,National Switch,Liberia,other,,,,2026-12-07-lbr-freeport-congestion-customs-digital-payments
 LBR,Pay Na-Na,national instant payment system (pilot launch about a year earlier),other,,,,2026-12-09-lbr-saamoi-local-expertise-digital-payments-mojaloop
+LBR,Pay Na-Na,Liberia,oversight,Mojaloop,Central Bank of Liberia,,2026-12-11-lbr-liberia-cbl-mojaloop-hackathon-local-payment-innovations
 LBY,LYPay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
@@ -518,6 +520,7 @@ NGA,PAPSS,Nigeria,other,,Afreximbank,,2025-10-22-nga-firstbank-integrates-papss-
 NGA,PAPSS,Nigeria,other,Pan-African Payment and Settlement System,PAPSS,,2025-08-13-nga-fidelity-bank-launches-papss-to-enhance-cross-border-payments
 NGA,National Payment Stack,Nigeria,oversight,ISO 20022 real-time payments,Central Bank of Nigeria,,2026-02-19-nga-digital-cross-border-payments-global-finance-and-economic-transformati
 NGA,CBN Service Suite,Nigeria,other,service-request portal,Central Bank of Nigeria,,2026-12-09-nga-cbn-service-suite-57-mdas
+NGA,PAPSS,Nigeria,other,Pan-African Payment and Settlement System,Afreximbank,,2026-12-09-nga-firstbank-brings-papss-to-its-apps
 RWA,RSwitch,Rwanda,other,,,,2026-08-29-eac-rwanda-tanzania-cybersecurity-instant-payments
 RWA,eKash,Rwanda,other,"open-source, AfricaNenda-supported",National Bank of Rwanda via RSwitch,,2026-07-27-rwanda-unifies-digital-payments-national-launch-ekash
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments

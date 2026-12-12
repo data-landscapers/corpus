@@ -4,7 +4,7 @@
 
 **Governance and finance.** The Vision for a Digital Uganda 2040 names a [Digital Transformation Program Working Group of heads of ministries, departments and agencies](<https://ict.go.ug/site/documents/digital-vision-uganda-2040.pdf>) to coordinate delivery. The Ministry of ICT and National Guidance leads. The Vision lists budget appropriations, concessional loans and grants as financing measures.
 
-**Standing.** The Ministry [published the Vision in September 2022](<https://ict.go.ug/site/documents/digital-vision-uganda-2040.pdf>) with a foreword by President Museveni. A newer Digital Transformation Roadmap was [launched by the Government on 17 August 2023](<http://digitalrightsalliance.africa/ugandas-digital-id-barrier-worsens-as-court-delivers-blow-to-access>).
+**Standing.** The Ministry [published the Vision in September 2022](<https://ict.go.ug/site/documents/digital-vision-uganda-2040.pdf>) with a foreword by President Museveni. A newer Digital Transformation Roadmap was [launched by the Government on 17 August 2023](<http://digitalrightsalliance.africa/ugandas-digital-id-barrier-worsens-as-court-delivers-blow-to-access>). In December 2026 the outgoing ICT permanent secretary [handed over a midterm review of the Roadmap](<https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026>); the document gives no adoption by cabinet.
 
 **Text.** The [Vision is published on the Ministry's site](<https://ict.go.ug/site/documents/digital-vision-uganda-2040.pdf>).
 

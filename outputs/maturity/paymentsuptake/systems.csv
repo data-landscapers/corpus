@@ -17,8 +17,10 @@ CMR,PAPSS,Cameroon,other,Pan-African Payment and Settlement System,PAPSS,"Extend
 CMR,Matricule Unique,Cameroon,other,school card platform (carte scolaire),Ministry of Secondary Education (MINESEC),,2024-08-01-cmr-matricule-unique-nouvelle-etape-de-la-digitalisation-de-l-enseignement
 COD,FlashApp,DRC,other,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,Wazzam,COD,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
+COD,Global Findex 2025,COD,survey,,World Bank,,2026-12-10-cod-inclusion-financiere-39-des-adultes-congolais-ont-un-compte-loin-de-la
 COG,DigiTransfer,Republic of Congo,other,Android and iOS app over Visa and Mastercard networks,DigiPay Group and Belmoney,,2026-05-28-belmoney-digipay-instant-transfer-app-wearetech
 COG,mobile money penetration,55.8%,other,,Arpce,,2026-10-17-cog-aci-arpce-livre-blanc-indicateurs-marche
+CPV,Sistema Banco do Tesouro,Cabo Verde,other,,Ministério das Finanças,,2026-12-07-cpv-mf-sistema-banco-do-tesouro
 DJI,PAPSS,Djibouti,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 DJI,D-Money,Djibouti,other,smartphone app,Djibouti Telecom,,2024-09-26-dji-d-money-lancement-nouvelle-plateforme
 EGY,Meeza,Egypt,other,national card scheme,CBE,,2025-11-17-cbe-meeza-instapay-wallets-inclusion-pafix-ahram
@@ -27,10 +29,12 @@ EGY,Meeza Digital,Egypt,other,mobile wallets,,,2025-11-17-cbe-meeza-instapay-wal
 EGY,Global Findex 2025,Egypt,survey,,World Bank,,2025-07-21-egy-world-bank-findex-43-of-egyptian-adults-hold-a-formal-account
 GAB,Mobile money accounts,"3,169,109 accounts in 2022",other,,,,2024-05-01-gab-mobile-money-au-gabon-tr3-arcep-gabon
 GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
+GAB,Mobile money,61.6% of adults used mobile money in 2024 (Global Findex),other,,,,2026-12-05-gab-inclusion-financiere-au-gabon-le-telephone-a-pris-de-vitesse-la-banque
 GMB,PAPSS,Gambia,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
 GMB,Gamswitch,Gambia,other,Mojaloop,,,2026-06-11-gmb-gambia-s-financial-inclusion-reaches-82-central-bank-targets-full-cove
 GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 GNB,PAPSS,Guinea-Bissau,other,Pan-African Payment and Settlement System,PAPSS,"Extended Network, inbound only",2026-06-01-papss-payments-network-coverage-june-2026
+GNQ,Rosa Money,GNQ,other,,,,2026-12-07-gnq-rosa-money-withdrawal-difficulties-bata
 KEN,FinAccess Household Survey,Kenya,survey,household survey of adults 18+,Central Bank of Kenya with KNBS and FSD Kenya,,2024-12-01-ken-cbk-2024-finaccess-household-survey
 KEN,M-PESA,Kenya,other,mobile money,Safaricom,,2024-12-01-ken-cbk-2024-finaccess-household-survey
 KEN,IPSL payment scheme,Kenya,other,Tazama,Integrated Payment Services Limited,,2024-11-27-iati-dac-1601-inv-076412-tazama-poc-ipsl-kenya
@@ -71,6 +75,7 @@ SEN,Max it,Senegal,other,,Sonatel,,2026-07-15-wearetech-sonatel-maxit-brt
 SEN,PI-SPI,PI-SPI,other,,BCEAO,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Orange Money,Orange Money,other,,Orange,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Wave,Wave,other,,Wave,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
+SEN,Global Findex,Senegal,survey,,World Bank,,2026-12-07-sen-leducation-financiere-demeure-un-defi-au-senegal-malgre-ses-progres-re
 SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
@@ -102,3 +107,4 @@ ZAF,ZARsc,South Africa,other,,,,2026-09-21-techcabal-local-stablecoins-use-case
 ZAF,FinScope Consumer South Africa 2025,South Africa,survey,,FinMark Trust,,2026-07-30-zaf-media-release-finscope-consumer-south-africa-2025
 ZMB,CIPS,Cross-Border Interbank Payment System,other,,China,,2026-09-23-zmb-rmb-payment-system-china-cips
 ZWE,FinScope Consumer Survey Zimbabwe 2022,Zimbabwe,survey,,Reserve Bank of Zimbabwe / FinMark Trust / ZimStat,,2022-12-01-zwe-finmark-finscope-consumer-2022-report
+ZWE,EcoCash,Zimbabwe,other,mobile money,Econet Wireless Zimbabwe,,2026-12-10-zwe-zimbabwe-must-stop-punishing-success-econet-is-not-the-enemy

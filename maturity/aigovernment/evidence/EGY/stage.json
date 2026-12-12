@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-002",
-      "gaps": "The procurement guideline (EGY-020, EGY-021) calls itself technical guidance that binds a contractor only through tender papers, so no binding rules or register for the government's own use of AI are shown.",
-      "note": "Stays at 4: the guideline adopted by the national AI council sets bidder rules, but it states it creates no obligation of its own and binds only where a tender includes it, so it does not meet the rung's rules.",
-      "as_at": "2026-11-24"
+      "gaps": "The procurement guideline (EGY-020, EGY-021) binds a contractor only through tender papers. Youm7 (EGY-024) reports a government AI-use policy but names no issuing body, so it is not shown to come from the central digital authority.",
+      "note": "Stays at 4: AI is in service in several bodies. The policy Youm7 reported covers government bodies' own use, but its issuer is not named, so the rules rung is not met.",
+      "as_at": "2026-12-12"
     }
   ]
 }

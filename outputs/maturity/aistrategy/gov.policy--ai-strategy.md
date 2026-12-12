@@ -311,8 +311,9 @@ Togo's government named a national AI strategy in 2026; no source found says whe
 
 ### Uganda: 2 Nascent
 
-Uganda was finalising a national AI strategy in 2026, due by the end of the financial year; it is not yet adopted.
+Uganda's national AI strategy had ministry top-management approval in December 2026 and awaits finalisation; it is not yet adopted.
 
+- The outgoing ICT permanent secretary said the National Artificial Intelligence and Emerging Technologies Strategy has been approved by the ministry's top management and awaits finalisation ([source, 2026-12-11](https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026)).
 - Nile Post reported that Uganda is developing an AI strategy, per Science, Technology and Innovation minister Jonard Asiimwe, and that it must be able to adapt to new technologies; no adoption is stated ([source, 2026-09-10](https://nilepost.co.ug/news/370019/uganda-targets-ai-sovereignty-minister-says)).
 
 ### Zambia: 2 Nascent

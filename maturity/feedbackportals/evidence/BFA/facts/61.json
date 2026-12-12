@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-10-bfa-burkina-trois-nouvelles-plateformes-numeriques-pour-simplifier-les-procedures-dans-le-secteur-de-la-construction",
+ "facts": [],
+ "systems": [
+  {
+   "system": "plaintes-dénonciations",
+   "country_label": "plaintes-dénonciations",
+   "class": "other",
+   "platform": "web platform",
+   "owner": "Ministry of Construction",
+   "tiers": ""
+  }
+ ],
+ "note": "The complaints platform takes reports of irregular buildings and unsafe sites, not complaints about public services, so it is not a feedback channel."
+}

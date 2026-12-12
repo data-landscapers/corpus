@@ -102,3 +102,5 @@
 {"n": 754, "slug": "2026-12-09-gha-we-taught-the-machine-to-think", "facts": [], "systems": [], "note": "Worldcoin is not the national ID system."}
 {"n": 755, "slug": "2026-12-07-xaf-pida-digital-infrastructure-ministers-eca-data-centres", "facts": [], "systems": [], "note": "Kenya is not named."}
 {"n": 759, "slug": "2026-12-10-ken-kisero-revenue-assurance-system-surveillance-opinion", "facts": [], "systems": [{"system": "Maisha Namba", "country_label": "Kenya", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "Only says in passing that courts paused Huduma Namba and Maisha Namba over data protection concerns, undated; nothing on present service, biometrics or assurance."}
+{"n": 761, "slug": "2026-12-11-ken-can-kenya-govern-the-ai-it-wants", "facts": [], "systems": [], "note": "The document says nothing about a national ID system."}
+{"n": 762, "slug": "2026-12-10-xaf-africanenda-africa-instant-payments-measuring-inclusion-not-just-speed", "facts": [], "systems": [], "note": "Document states nothing this study asks for Kenya."}

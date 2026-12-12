@@ -1,17 +1,18 @@
 {
- "iso3": "CMR",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "3",
-   "census": "taken",
-   "results": "",
-   "survey": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CMR-001",
-   "gaps": "No source found reports preliminary or final results of the census published.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "CMR",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "3",
+      "census": "taken",
+      "results": "",
+      "survey": "published",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CMR-001",
+      "gaps": "No source found reports preliminary or final results of the census published.",
+      "note": "Counted from the four questions. The ECAM5 household survey results were published on 30 April 2024 (CMR-011); a survey counts only above a published census, so the stage stays at counted.",
+      "as_at": "2026-12-12"
+    }
+  ]
 }

@@ -219,7 +219,7 @@ The PHC 2022 was counted in 2022; no results of it are known to be out.
 
 ### Cameroon: 3 Established
 
-The RGPH-4 was counted in 2026; no results of it are known to be out.
+The RGPH-4 was counted in 2026, with no results out; a household survey published results in 2024.
 
 - Counting for Cameroon's 4th general population and housing census, launched 24 April 2026 and coupled with the agriculture and livestock census, closed on 15 September 2026 with unofficial, unconsolidated coverage of about 75% (60% at 31 July), below the 90-95% standards ([source, 2026-09-15](https://fr.journalducameroun.com/cameroun-le-4e-recensement-general-de-la-population-et-de-lhabitat-sacheve/)).
 

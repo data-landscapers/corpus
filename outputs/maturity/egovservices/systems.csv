@@ -125,6 +125,7 @@ COG,plateforme e-Gov,COG,eservices,,Government of Congo,,2026-12-09-cog-digitali
 COG,Portail e-gov (planned from 1 January 2027),COG,other,,Government of Congo,,2026-12-09-cog-makosso-cybersecurity-by-design-egov
 COG,national public services portal,COG,eservices,,"Ministry of Posts, Telecommunications and the Digital Economy",,2026-12-10-congo-outlines-2027-digital-transformation-priorities-including-nation
 COG,e-Gov platform,plateforme e-Gov,eservices,e-Gov,state,,2026-12-09-cog-aci-nze-egov-platform-cyber-capacity
+COG,portail des services publics,Congo service portal,eservices,web portal,Task force for digitalisation of the administration,,2026-12-11-cog-congo-les-premiers-services-publics-en-ligne-attendus-des-janvier-2027
 COM,plateforme d'administration numérique (portail gouvernemental),Comoros,eservices,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
 COM,e-Bourse,Comoros,eservices,,ANADEN,,2025-06-01-com-anaden-realisations-numeriques-data-center-e-msomo-padec
 COM,e-Msomo,Comoros,other,,ANADEN,,2025-06-01-com-anaden-realisations-numeriques-data-center-e-msomo-padec
@@ -372,6 +373,7 @@ MAR,Mon Identite Numerique,Morocco,other,,,,2026-11-24-mar-pr-sentation-rabat-de
 MAR,Idarati,بوابة «إدارتي»,other,portal of administrative procedures,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
 MAR,Unified digital user account,حساب رقمي موحد للمرتفق,eservices,,government,,2026-12-08-mar-al3omk-ai-regulation-sovereign-platform
 MAR,Idarati,Morocco,eservices,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+MAR,PortNet national single window for foreign trade procedures,Morocco,other,PortNet,PortNet (National Ports Agency),,2026-12-10-mar-court-of-audit-information-systems-governance-findings
 MDG,Torolalana,Madagascar,eservices,portal,Unite de Gouvernance Digitale,,2024-05-15-mdg-ugd-torolalana-portal-releases
 MDG,Torolalana,Torolalana,eservices,"multi-channel portal (digital, telephone, post-office counter)","Digital Governance Unit, Ministry of Digital Development","digital channel, telephone channel, physical channel (Mahatoky)",2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
 MDG,Mahatoky,Mahatoky,eservices,agent-operated helpdesk in post offices,Digital Governance Unit with Paositra Malagasy,pilot in 4 post offices,2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
@@ -494,6 +496,7 @@ NGA,BVAS / IReV,Nigeria,other,,INEC,,2026-11-28-nga-2027-inec-tests-bvas-irev-in
 NGA,PenCas,Nigeria,eservices,,National Pension Commission,,2026-12-02-nga-pencom-launches-digital-platform-to-simplify-pension-transactions-voic
 NGA,Nigerian Design System,Nigerian Design System (NDS),other,,Federal Government of Nigeria,,2026-12-07-nga-nigerian-design-system-launch
 NGA,Automated .gov.ng Domain Name Registration Portal,NGA,other,,NITDA,,2026-12-07-nga-nitda-gov-ng-registration-portal
+NGA,Automated .gov.ng domain registration portal,NGA,other,,NITDA,,2026-12-11-nga-nitda-launches-automated-gov-ng-portal-to-strengthen-security-of-gover
 RWA,Irembo,Rwanda,eservices,online portal,Government of Rwanda with RwandaOnline Platform Ltd,national,2025-01-01-irembo-rwandan-government-e-service-portal
 RWA,Irembo,Rwanda,eservices,web and mobile,,,2026-09-04-internet-society-rwanda-digital-parenting-training-karongi
 RWA,IremboGov,IremboGov,eservices,,Irembo,,2025-05-27-gha-dial-adli-data-exchange-exemplars
@@ -549,6 +552,7 @@ SLE,Digital Unified E-Resident and Work Permit System,Sierra Leone,eservices,,"M
 SLE,Electronic Government Procurement (e-GP) System,e-GP,other,,National Public Procurement Authority,,2026-12-10-sle-sierra-leone-launches-digital-procurement-system-e-gp-to-strengthen-tr
 SLE,Electronic Government Procurement (eGP) Portal,eGP,other,,National Public Procurement Authority,,2026-12-10-sle-sierra-leone-s-chief-minister-david-moinina-sengeh-launches-electronic
 SLE,Electronic Government Procurement System (e-GP),e-GP,other,,National Public Procurement Authority,,2026-12-09-sle-e-gp-launch-appn-general-assembly
+SLE,eVisa platform,SLE,eservices,,Securiport,,2026-12-09-sle-securiport-immigration-control-final-audit-findings
 SOM,Content Management System (CMS),Somalia,eservices,Typo3,Ministry of Communication and Technology,,2024-09-29-som-govstack-digital-leaders-spotlight-somalia
 SOM,High School Records (HSR),Somalia,eservices,Joget,Ministry of Education,,2024-09-29-som-govstack-digital-leaders-spotlight-somalia
 SOM,Halmeel unified digital government services platform,Halmeel,other,,Unified Public Service Delivery Center (Halmeel),,2026-10-19-som-biometricupdate-halmeel-unified-platform-national-id
@@ -659,6 +663,8 @@ TUN,INSSPA digital platform,Tunisia,other,,INSSPA,,2026-11-24-tun-s-curit-alimen
 TUN,Khadamet,Khadamet,eservices,app,government,,2026-11-30-tun-realites-foyer-hors-ligne
 TUN,Sinda 2,Sinda 2,other,"customs information system, in development and testing",Tunisian Customs,national,2026-12-07-tun-douane-tunisienne-sinda-2-bodycams-et-services-en-ligne-le-grand-chantier-d
 TUN,Gov24 (tunisie.gov.tn),Tunisia,eservices,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+TUN,Unified portal for administrative services,Tunisia,eservices,,Ministry of Communication Technologies,,2026-12-11-tun-conseil-ministeriel-transformation-numerique-administration
+TUN,Tamir national building permit platform,Tunisia,eservices,,,,2026-12-11-tun-conseil-ministeriel-transformation-numerique-administration
 TZA,Ajira Portal,Tanzania,eservices,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,NeST,Tanzania,eservices,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GovESB,Tanzania,other,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
@@ -680,6 +686,7 @@ TZA,FCC Automation,Tanzania,other,web-based,Fair Competition Commission,,2026-11
 TZA,Tanzania Technology Stack (Jamii Stack),Tanzania,other,,Ministry of Communication and Information Technology,,2026-06-11-tza-wizara-ya-mawasiliano-yatoa-mafunzo-ya-kidigitali-kwa-vijana-kondoa
 TZA,Jamii App,Tanzania,eservices,Jamii Stack,,,2026-12-08-xea-eac-digital-ai-strategies-release
 TZA,JamiiPocket,JamiiPocket,other,,Ministry of Communication and Information Technology,,2026-12-08-tza-jamiipocket-digital-wallet-launch
+TZA,ZIPA online permit application system,Zanzibar,eservices,online system,Zanzibar Investment Promotion Authority,,2026-12-05-tza-zipa-permits-online-2027
 UGA,U-Learn Platform,Uganda,eservices,,NITA-U with Ministry of Education and Sports,,2026-08-12-uganda-launches-two-new-e-services-to-digitise-teacher-training-human-rights-cas
 UGA,Uganda Human Rights Commission Case Management System,Uganda,other,,Uganda Human Rights Commission,,2026-08-12-uganda-launches-two-new-e-services-to-digitise-teacher-training-human-rights-cas
 UGA,Electronic Court Case Management Information System (ECCMIS),ECCMIS,eservices,built in-house by Judiciary staff,Judiciary of Uganda,,2026-04-23-uga-nilepost-eccmis-training-42-courts
@@ -687,6 +694,7 @@ UGA,UGOV,Uganda,other,integrated platform (in design),NITA-U,,2025-11-21-uga-nit
 UGA,URSB Connect,URSB Connect app 2026,eservices,mobile app,URSB,,2026-11-05-uga-ursb-launches-mobile-app-for-business-registration-services
 UGA,E-Balozi (Integrated Foreign Affairs System),E-Balozi,other,Integrated Foreign Affairs System,Ministry of Foreign Affairs,,2026-12-05-uga-foreign-affairs-e-balozi
 UGA,Digital Grievance and Legal Information Platform,Digital Grievance and Legal Information Platform (SMS/USSD),other,SMS/USSD with web case management,"Ministry of Trade, Industry and Cooperatives",,2026-12-09-uga-undp-rfp-digital-grievance-platform-trade-disputes
+UGA,Integrated Foreign Affairs System (IFAS),Uganda,other,,Ministry of Foreign Affairs,,2026-12-07-uga-hon-adonia-ayebare-launches-the-integrated-foreign-affairs-system-ifas-to-a
 ZAF,SITA e-Services (35 digital products),ZAF,eservices,,State IT Agency (SITA),national,2026-10-05-question-to-the-minister-of-communications-and-digital-techn
 ZAF,Gauteng e-Panic Button app,ZAF,other,app,Gauteng Department of e-Government,provincial,2026-09-29-zaf-citizen-gauteng-e-panic-button-app-data-breach
 ZAF,e-Indigent Register,ZAF,other,,Gauteng Department of e-Government,municipal,2026-09-07-gauteng-egovernment-annual-report

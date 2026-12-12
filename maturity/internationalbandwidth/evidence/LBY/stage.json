@@ -8,10 +8,10 @@
       "access": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-004",
-      "gaps": "No source found says a cable of more than 100 Tbps carries Libya's traffic. The Medusa cable's commercial launch is due in the second quarter of 2027.",
-      "note": "Libya relies in part on two submarine cables landing at Tripoli and Derna, so two independent routes are in service, though both are ageing. No high-capacity cable carries its traffic, so not 4.",
-      "as_at": "2026-12-11"
+      "stage_sources": "LBY-004;LBY-005",
+      "gaps": "No source found says a cable of more than 100 Tbps design capacity carries Libya's traffic. Medusa was inaugurated on 11 December 2026 at over 20 Tbps, but O3 puts its commercial launch in the second quarter of 2027.",
+      "note": "Four international systems are named (LBY-005) at different stations, so two independent routes. Medusa's inauguration states no design capacity above 100 Tbps and no traffic yet, so not 4.",
+      "as_at": "2026-12-12"
     }
   ]
 }

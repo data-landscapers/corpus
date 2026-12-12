@@ -143,6 +143,7 @@ EGY,Karnak,EGY,localai,Arabic large language model,,,2026-12-07-egy-mcit-gitex-m
 EGY,MOHESR-HPC,Egypt,localai,GPU high-performance computing cluster,Ministry of Higher Education and Scientific Research,,2026-10-03-egy-egypt-opens-government-gpu-infrastructure-to-universities-to-power-ai
 EGY,Cloud computing platform for universities and research centres,منصة الحوسبة السحابية,localai,cloud computing,Ministry of Higher Education and Scientific Research with the Armed Forces Information Systems Department,,2026-06-27-egy-mohesr-digital-transformation-fy-2025-2026
 EGY,معمل الحواسب فائقة السرعة (Fayoum University high-speed computing lab),EGY,localai,,"Fayoum University, High Energy Physics Center",,2024-04-24-egy-fayoum-university-supercomputing-lab
+EGY,Cassava national AI Factory (Egypt),Egypt,localai,GPU-as-a-Service,Cassava Technologies with Vodafone Business,,2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry
 ERI,Dahlak LMs,Eritrea,localai,research.geezlab.com,GeezLab (GLaRe),,2026-01-01-eri-geezlab-glare-eritrean-language-ai-research
 ERI,Tigrigna speech to text,Eritrea,localai,speech recognition model,EIT Mai-Nefhi graduates,,2021-11-06-eri-shabait-tigrigna-speech-to-text-ai
 ERI,DESTA-1B,DESTA-1B,localai,Hugging Face,mewaeltsegay,,2026-01-01-eri-desta-1b-dedicated-eritrean-semitic-text-autoregressor
@@ -341,6 +342,7 @@ MUS,Rose-Belle data centre GPUs,Mauritius,localai,NVIDIA H200 and B300 GPUs,Maur
 MUS,AI virtual tutor,tuteur virtuel utilisant l'IA,localai,,Mauritius Telecom,secondary schools (planned),2026-12-07-mus-mt-ceo-africa-digital-single-market-ai
 MUS,Emtel GPT,Emtel GPT,localai,ai.emtel.com,Emtel,,2026-12-08-mus-emtel-gpt-maac-hub
 MUS,Neural machine translation system for Kreol Repiblik Moris and English (free online service and smartphone app),Mauritius,localai,"Transformer model trained on 50,000 parallel pairs",,,2024-01-01-mus-a-neural-machine-translation-system-for-kreol-repiblik-moris-and-engli
+MUS,Emtel local AI models,Mauritius,localai,,Emtel,,2026-12-10-mus-the-ai-frontier-l-afrique-appelee-a-produire-ses-propres-technologies
 MWI,UNDP country-hosted AI compute,Malawi,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 MWI,MlimiVoice Malawi,Malawi,localai,,AGRA,,2026-08-14-gates-foundation-xaf-2026-lingua-africa
 MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,localai,forecast-in-a-box at DCCMS,"MET Norway with DCCMS, implemented via WMO",,2025-07-01-mwi-crews-ai-ew4all-pilot-note
@@ -565,6 +567,7 @@ ZAF,CHPC GPU Cluster,South Africa,localai,30 NVIDIA V100 GPUs,Centre for High Pe
 ZAF,"National supercomputing facility, 4.017 PF system",South Africa,other,In installation; no AI accelerators stated,Centre for High Performance Computing,,2026-04-22-zaf-africa-s-readiness-to-adopt-hpc-cloud-and-quantum
 ZAF,UniCloud GPU-as-a-Service (GPUaaS),South Africa,localai,OADC facilities,UniCloud Africa,,2026-04-21-cod-uca-and-oadc-strengthens-digital-sovereignty-across-africa
 ZAF,Lengau (HPC Cluster) and its GPU cluster,South Africa,localai,30 NVIDIA V100 GPUs,Centre for High Performance Computing (CHPC),,2025-01-01-zaf-nicis-4-year-business-plan-overview
+ZAF,Cassava AI Factory (Cape Town),South Africa,localai,"GPU-as-a-Service, bare metal, PaaS, CAIMEx",Cassava Technologies,,2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry
 ZMB,UNDP country-hosted AI compute,Zambia,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZMB,AI/ML GPU-accelerated server platform,Zambia,localai,GPU-accelerated servers with 150TB storage engines,INFRATEL Corporation Limited,national,2026-06-01-infratel-150tb-storage-aiml-tender
 ZMB,"timbuktoo EDGE node, University of Zambia AI UniPod",Zambia,localai,sovereign AI compute node,"UNDP timbuktoo EDGE, University of Zambia",,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot
@@ -589,3 +592,4 @@ ZWE,AI Laboratory,Zimbabwe,other,,"Ministry of ICT, Postal and Courier Services"
 ZWE,Zimbabwe Artificial Intelligence Institute computing platform,Zimbabwe,localai,zai.co.zw,Zimbabwe Artificial Intelligence Institute,,2026-12-09-zwe-zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai
 ZWE,Zimbabwe AI Language Lab,Zimbabwe,localai,,Zimbabwe Artificial Intelligence Institute,,2026-12-09-zwe-zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai
 ZWE,CAIMEx,Zimbabwe,other,national AI model exchange with more than 100 models,Zimbabwe Artificial Intelligence Institute,,2026-12-09-zwe-zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai
+ZWE,AI fraud management system,Zimbabwe,other,GPU supercomputer,EcoCash,,2026-12-11-zwe-ecocash-deploys-ai-system-to-combat-fraud-illegal-forex-trading

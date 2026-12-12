@@ -91,6 +91,7 @@ CIV,2026-08-27-digitalmag-5g-adoption-pays-africains-gsma,,2026-10-26
 CIV,2026-10-14-civ-aip-decret-liberation-frequences-5g,,2026-10-26
 CIV,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 CIV,2026-12-09-civ-aigf-5g-deployment-conditions,,2026-12-11
+CIV,2026-12-11-civ-linfodrome-mtn-premier-operateur-5g-lancement,,2026-12-12
 CMR,2024-08-20-xca-central-africa-s-improved-peering-landscape-can-benefit-from-local-con,,2026-11-05
 CMR,2024-08-22-tcd-another-outage-shows-challenges-facing-chad-s-internet-infrastructure,,2026-11-10
 CMR,2024-09-11-st-digital-dla01-douala-dc-oix-2-certification-datacenterpost,,2026-10-19
@@ -136,6 +137,7 @@ COD,2026-11-09-cod-wacs-cable-repairs-enter-critical-phase,,2026-11-12
 COD,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 COD,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
 COD,2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics,,2026-12-11
+COD,2026-12-11-cod-conomie-numrique-augustin-kibassa-maliba-visite-le-centre-de-donnes-ra,,2026-12-12
 COG,2022-01-01-cgix-portail-web-point-echange-internet-congo,,2026-10-19
 COG,2024-08-20-xca-central-africa-s-improved-peering-landscape-can-benefit-from-local-con,,2026-11-05
 COG,2024-08-30-cog-le-secteur-du-numerique-au-congo-brazzaville,,2026-11-07
@@ -197,6 +199,7 @@ EGY,2026-11-02-egy-6-million-new-lines-and-fiber-optics-doubled-ntra-unveils-egy
 EGY,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 EGY,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
 EGY,2026-12-05-egy-telecom-egypt-first-subsea-cable-landing-sharm-el-sheikh,,2026-12-11
+EGY,2026-12-10-egy-presidency-vodafone-egp160bn-1bn-data-centres,,2026-12-12
 ERI,2023-12-01-itu-digital-development-dashboard-eritrea,,2026-11-10
 ERI,2026-01-01-isoc-pulse-ixp-tracker-eritrea,,2026-10-19
 ERI,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
@@ -540,6 +543,8 @@ SLE,2026-06-08-nga-ecowas-advances-digital-integration-agenda-with-a-pan-african
 SLE,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 SLE,2026-11-18-sle-libertyonlinetv-waiis-2026-outcomes,,2026-11-21
 SLE,2026-11-18-sle-national-cable-consortium-second-cable-sierratel-international,,2026-11-21
+SLE,2026-12-08-sle-natca-satellite-service-regulations-workshop,,2026-12-12
+SLE,2026-12-08-sle-telecom-operators-tariff-review-natca,,2026-12-12
 SOM,2019-09-28-soixp-peeringdb-record,,2026-10-19
 SOM,2024-02-07-som-waxa-uu-salka-ku-hayo-walaaca-laga-qabo-in-internetka-laga-jaro-soomaa,,2026-11-12
 SOM,2024-07-23-moz-2024-east-africa-submarine-cable-outage-report,,2026-11-10
@@ -572,6 +577,7 @@ SYC,2024-01-01-peeringdb-organisation-record-sey-ix,,2026-10-19
 SYC,2026-04-14-fred-internet-users-seychelles,,2026-11-12
 SYC,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 SYC,2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre,,2026-11-21
+SYC,2026-12-11-syc-airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychell,,2026-12-12
 TCD,2024-03-12-tcd-chad-s-recent-outages-highlight-resiliency-gaps,,2026-11-10
 TCD,2024-08-20-xca-central-africa-s-improved-peering-landscape-can-benefit-from-local-con,,2026-11-05
 TCD,2024-08-22-tcd-another-outage-shows-challenges-facing-chad-s-internet-infrastructure,,2026-11-10
@@ -599,6 +605,7 @@ TUN,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 TUN,2026-09-03-tunisie-ati-a-propos-tunixp,,2026-10-19
 TUN,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 TUN,2026-11-19-tun-alchourouk-76m-dinars-white-zones-copper-phase-out-2027,,2026-11-29
+TUN,2026-12-07-tun-int-kpi-post-5g-fwa-october-2026,,2026-12-12
 TZA,2024-07-23-moz-2024-east-africa-submarine-cable-outage-report,,2026-11-10
 TZA,2025-06-01-tza-wsis-20-country-report-tanzania,,2026-11-01
 TZA,2025-07-20-tza-dailynews-horohoro-fibre-redundancy-route,,2026-10-19
@@ -612,6 +619,8 @@ TZA,2026-11-01-tza-ixp-tracker-tanzania,,2026-11-05
 TZA,2026-11-09-xaf-af-ix-african-ixp-list,,2026-11-10
 TZA,2026-11-19-xaf-isoc-pulse-beyond-ixp-counts,,2026-11-21
 TZA,2026-11-30-smart-devices-drive-automation-in-tanzania,,2026-12-04
+TZA,2026-12-03-tza-zanzibar-seeks-to-cut-bureaucracy-with-digital-services,,2026-12-12
+TZA,2026-12-07-tza-tcra-itu-giga-school-connectivity-co-design-workshop,,2026-12-12
 UGA,2020-12-14-ventureburn-raxio-uganda-uptime-tier-iii-certification,,2026-10-19
 UGA,2024-05-23-rwa-google-umoja-connectivity-africa,,2026-10-19
 UGA,2024-07-23-moz-2024-east-africa-submarine-cable-outage-report,,2026-11-10

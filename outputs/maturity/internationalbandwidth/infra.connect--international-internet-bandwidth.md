@@ -285,9 +285,10 @@ Two independent fibre routes abroad by 2025; no cable of more than 100 Tbps is k
 
 ### Libya: 3 Established
 
-Two ageing sea cables landing at Tripoli and Derna carried traffic in 2026; no high-capacity cable is in service.
+Four international cables by December 2026, two ageing; Medusa inaugurated but not yet known to carry traffic or reach 100 Tbps.
 
 - Reuters reports that Libya relies in part on ageing submarine cables, including a connection between Tripoli and Italy and another between Derna and Crete, which O3 chairman Faisal Gergab said were respectively past its operational lifespan and destabilised ([source, 2026-12-10](https://energynews.oedigital.com/oil-gas/2026/12/10/o3-group-invests-nearly-1-billion-in-libya-digital-network-buildout)).
+- Libya's Holding Company for Telecommunications, as relayed by LANA, says the Medusa submarine cable was inaugurated at Zrayeq area, Misrata on 11 December 2026 as Libya's fourth international system, after Mazara-Tripoli, EIG (Tajoura) and Silphium (Derna-Chania), at over 20 Tbps ([source, 2026-12-11](https://lana.gov.ly/post.php?id=371972&lang=ar)).
 
 ### Malawi: 3 Established
 

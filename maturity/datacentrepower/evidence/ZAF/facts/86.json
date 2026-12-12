@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-09-zaf-cassava-interview-live-gpus-ahmed-el-beheiry",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Africa Data Centres",
+   "country_label": "South Africa",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Air-cooled GPUs in Africa Data Centres; no supply, PUE or water figure stated."
+}

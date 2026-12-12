@@ -82,3 +82,5 @@
 {"n": 311, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No law stated for the country by name."}
 {"n": 313, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Database claim already held in evidence.csv.", "claims": {"unegov-710cab979c": "nothing: held as EGY-013"}}
 {"n": 319, "slug": "2026-12-09-egy-youm7-draft-law-tax-information-exchange", "facts": [], "systems": [], "note": "Only tax-data confidentiality rules in a draft tax law; no general data protection law is mentioned."}
+{"n": 324, "slug": "2026-12-05-egy-mp-bill-amend-telecom-law-sim-identity", "facts": [], "systems": [], "note": "Bill amends the telecommunications law on SIM identity and operator liability; not this study's law."}
+{"n": 325, "slug": "2026-12-10-egy-ma-dawabit-al-istikhdam-al-masul-lil-dhaka-al-istinai-gov-egypt", "facts": [], "systems": [], "note": "The document is a staff-use policy for government AI tools and states nothing this study asks."}

@@ -10,6 +10,7 @@ AGO,2025-12-22-ago-falta-de-uniformizacao-do-sistema-informatico-de-saude-dificu
 AGO,2026-01-01-ago-asycuda-operational-launch-asy5,,2026-10-19
 AGO,2026-01-19-emis-resultados-operacionais-2025-multicaixa-stc-kwik-qr,,2026-10-19
 AGO,2026-02-28-ago-pagamentos-via-rupe-ja-valem-36-das-receitas-correntes-do-estado,,2026-11-15
+AGO,2026-05-28-ago-as-carteiras-digitais-nao-vieram-para-competir-com-os-bancos,,2026-12-12
 AGO,2026-05-31-ago-data-centers-em-angola-quais-tem-certificacao-internacional,,2026-11-01
 AGO,2026-06-29-ago-angop-agt-asy5-porto-luanda-ia,,2026-11-12
 AGO,2026-07-07-ago-fim-do-papel-agt-exige-via-digital-para-pagamento-de-impostos-e-reclam,,2026-11-15
@@ -28,6 +29,8 @@ AGO,2026-11-04-ago-agt-pretende-integrar-dois-milhoes-de-contribuintes-no-sistem
 AGO,2026-11-06-ago-governo-quer-cartoes-internacionais-aceites-em-toda-a-rede-de-pagament,,2026-11-11
 AGO,2026-11-26-ago-metade-dos-internautas-em-4-prov-ncias-de-angola-j-usa-aplicac-es-banc-rias-e-ca,,2026-11-28
 AGO,2026-11-27-ago-levantamento-sem-cartao-emis-revolta-usuarios,,2026-11-29
+AGO,2026-12-03-ago-sem-sistema-o-calcanhar-de-aquiles-da-digitalizacao-angolana,,2026-12-12
+AGO,2026-12-06-ago-facturacao-electronica-desafios-empresas,,2026-12-12
 BDI,2024-08-01-bdi-atelier-d-appropriation-et-de-revue-de-la-planification-des-activites,,2026-10-19
 BDI,2024-12-05-bdi-l-unesco-recherche-un-e-consultant-e-international-e-sige-burundi,,2026-11-12
 BDI,2025-01-23-bdi-au-burundi-la-digitalisation-pour-interconnecter-les-services-du-minis,,2026-11-21
@@ -47,6 +50,7 @@ BFA,2026-05-02-bfa-actualites-kix-seeds-burkina-faso,,2026-11-15
 BFA,2026-10-03-bfa-jeppc-2026-le-ministre-sana-presente-les-acquis-dans-la-modernisation,,2026-10-22
 BWA,2020-03-01-bwa-dailynews-basic-education-budget-emis,,2026-10-19
 BWA,2024-06-01-bwa-statsbots-secondary-schools-stats-brief-2022,,2026-10-19
+BWA,2026-11-06-bwa-botswana-tax-agency-issues-public-notice-on-vat-system-improvements-fo,,2026-12-12
 CAF,2024-11-15-caf-icasees-annuaire-statistique-fondamental1-2021-22,,2026-10-19
 CAF,2025-03-25-caf-worldbank-isr-care-p502128-seq2,,2026-10-19
 CAF,2025-09-01-caf-education-annuaire-statistique-2023-2024,,2026-11-28
@@ -64,6 +68,7 @@ CIV,2025-12-05-digitalisation-education-etude-reference-fratmat,,2026-10-19
 CIV,2026-02-02-securisation-personnes-biens-maillage-territoire-national,,2026-10-19
 CIV,2026-05-08-civ-cepe-bepc-bac-une-gestion-centralisee-et-securisee-des-examens-avec-la,,2026-11-04
 CIV,2026-08-25-c-te-d-ivoire-turns-to-digital-mapping-to-improve-school-planning,,2026-10-19
+CIV,2026-12-05-civ-education-nationale-menaet-formation-analyse-donnees-statistiques,,2026-12-12
 CMR,2024-06-06-cmr-emis-operationalization-new-it-hardware-for-the-nsi,,2026-11-03
 CMR,2024-06-06-cmr-statistical-yearbook-of-the-education-and-training-sector-in-cameroon,,2026-10-19
 CMR,2024-08-01-cmr-matricule-unique-nouvelle-etape-de-la-digitalisation-de-l-enseignement,,2026-11-04
@@ -74,6 +79,7 @@ CMR,2026-05-01-mwi-unlocking-data-newsletter-may-edition,,2026-11-15
 COD,2024-11-01-worldbank-restructuring-eesse-education-project,,2026-10-19
 COD,2025-03-01-cod-termes-de-reference-pour-le-recrutement-d-une-assistance-technique-pou,,2026-11-03
 COD,2026-05-12-au-iped-emis-self-assessment-drc,,2026-10-19
+COD,2026-09-01-cod-rapport-sur-la-mise-en-oeuvre-de-la-reforme-du-budget-programme-plf-20,,2026-12-12
 COD,2026-10-03-cod-rdc-lannuaire-statistique-scolaire-2023-2024-desormais-accessible-au-p,,2026-10-19
 COD,2026-10-19-cod-who-deploys-pdx-preparedness-intelligence-platform-in-the-democratic-re,,2026-10-22
 COD,2026-11-05-cod-ue-pnud-digitalisation-justice-recettes-judiciaires,,2026-11-06
@@ -117,10 +123,13 @@ ETH,2023-10-01-ethiopia-education-statistics-annual-abstract-2022-23,,2026-10-19
 ETH,2024-10-08-eth-insa-e-invoice-system,,2026-10-19
 ETH,2025-11-13-ethiopia-launches-dhis2-for-education,,2026-10-19
 ETH,2026-01-06-eth-customs-commission-to-enhance-use-of-technologies-under-digital-ethiop,,2026-12-02
+ETH,2026-01-14-eth-gambella-university-launches-ifmis,,2026-12-12
 ETH,2026-03-18-ethiopia-etol-additional-financing-program-paper,,2026-10-19
 ETH,2026-03-18-wb-eth-004-ethiopia-etol-additional-financing,,2026-10-19
 ETH,2026-07-17-eth-nbe-account-numbers-issued-through-customs-esw,,2026-12-02
+ETH,2026-07-20-eth-audit-finds-ministry-used-just-16-of-q1-budget-as-audit-exposes-tax-co,,2026-12-12
 ETH,2026-09-29-eth-ethiopia-expaning-digital-transformation-in-higher-education,,2026-10-22
+ETH,2026-12-06-eth-mor-set-to-launch-digital-excise-stamp-system-this-month,,2026-12-12
 GAB,2024-10-19-gab-lejdl-identification-nationale-apprenants-ina,,2026-10-19
 GAB,2025-08-09-gabon-school-health-sige-integration,,2026-10-19
 GHA,2024-01-01-ghana-moe-pmdv-dashboard-api-documentation,,2026-10-19
@@ -195,6 +204,8 @@ LBR,2026-10-31-iati-xm-dac-41114-output-01003119-nga-timbuktoo-fintech,,2026-11-
 LBR,2026-10-31-iati-xm-dac-41301-766203-rwanda-fruit-tree-digital-monitoring,,2026-11-11
 LBR,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa,,2026-11-30
 LBR,2026-11-17-lbr-moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment,,2026-11-21
+LBR,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services,,2026-12-12
+LBR,2026-12-10-lbr-unfpa-emr-equipment-careysburg,,2026-12-12
 LBY,2024-04-02-lby-afdb-gpn-si-ifmis,,2026-10-19
 LBY,2024-07-29-lby-moe-unicef-launch-openemis,,2026-11-04
 LBY,2024-07-29-libyaobserver-education-ministry-emis-unicef,,2026-10-19
@@ -275,6 +286,7 @@ NGA,2026-09-10-nga-newstimes-ncc-zero-rated-educational-platforms,,2026-10-19
 NGA,2026-09-10-nga-thisday-zero-rated-student-data-100mb-daily,,2026-10-19
 NGA,2026-09-11-thepointng-reactions-fg-free-daily-data-students,,2026-10-19
 NGA,2026-11-10-africa-technology-policy-tracker-2026-11-10,,2026-11-11
+NGA,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking,,2026-12-12
 RWA,2023-06-21-rwa-gpe-camis-sdms-unique-id,,2026-10-19
 RWA,2024-03-27-rwa-rwanda-open-for-business-the-it-investor-guidebook,,2026-11-11
 RWA,2025-06-23-rwa-student-research-spotlight-ayo-arowolo-bridging-education-and-technolo,,2026-11-03
@@ -312,9 +324,11 @@ SLE,2026-01-01-sierra-leone-mbsse-emis-education-management-information-system,,
 SLE,2026-04-07-sierra-leone-mbsse-dhis2-national-education-data-hub,,2026-10-19
 SLE,2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system,,2026-11-11
 SLE,2026-11-09-sle-eu-wfp-school-feeding-data,,2026-11-12
+SLE,2026-12-08-sle-ahpc-digital-regulatory-platform,,2026-12-12
 SOM,2023-11-01-somalia-joint-education-sector-review-2023,,2026-10-19
 SOM,2024-02-01-somalia-better-data-management-system-improving-education,,2026-10-19
 SOM,2025-03-27-som-shortcut-to-a-brighter-future-how-technology-is-transforming-education,,2026-11-28
+SOM,2025-04-02-som-somalia-capacity-advancement-livelihoods-and-entrepreneurship-through,,2026-12-12
 SOM,2025-07-01-som-terms-of-reference-tor-for-revision-and-expansion-of-the-education-man,,2026-11-15
 SOM,2025-09-01-somalia-education-human-capital-development-project-restructuring,,2026-10-19
 SOM,2025-10-01-somalia-worldbank-emis-tmis-financing-amendment,,2026-10-19
@@ -351,6 +365,7 @@ SYC,2025-09-15-syc-gazette-si72-e-filing-written-submissions,,2026-10-19
 SYC,2025-11-26-syc-judiciary-e-service-platform-launch,,2026-10-19
 SYC,2026-03-18-openemis-seychelles-golive,,2026-10-19
 SYC,2026-10-19-syc-seychelles-targets-2027-start-for-digital-system-to-modernise-public-service,,2026-10-19
+TCD,2023-12-08-tcd-les-fonctionnaires-peuvent-desormais-consulter-leurs-releves-de-salair,,2026-12-12
 TCD,2025-02-14-tcd-unesco-outils-gestion-enseignants-sahel,,2026-10-19
 TCD,2026-02-03-tcd-economie-la-douane-tchadienne-face-aux-enjeux-de-la-modernisation,,2026-12-02
 TCD,2026-03-23-unicef-innocenti-supporting-middle-tier-actors-chad-data,,2026-10-19
@@ -396,6 +411,7 @@ UGA,2026-06-09-newvision-emis-rules-mandatory-compliance,,2026-10-19
 UGA,2026-06-09-uga-concerns-grow-as-private-firm-retains-control-of-critical-education-da,,2026-10-19
 UGA,2026-10-17-uga-more-than-3mn-tax-records-await-nin-match-before-login-switch,,2026-10-19
 UGA,2026-11-10-uga-nin-is-tin,,2026-11-15
+UGA,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b,,2026-12-12
 ZAF,2024-04-01-zaf-theme-1-introduction-and-awareness-introduction-to-sa-sams-modernisati,,2026-11-15
 ZAF,2025-09-19-zaf-national-treasury-deploys-tech-to-terminate-ghost-workers,,2026-11-11
 ZAF,2025-11-05-zaf-learner-unit-record-information-and-tracking-system-data-2024,,2026-11-15

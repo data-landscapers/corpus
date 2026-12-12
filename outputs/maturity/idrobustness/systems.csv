@@ -124,6 +124,7 @@ CIV,NNI,Numéro national d'identification,idsystem,,ONECI,,2026-06-25-civ-africa
 CIV,National identification number (NNI),Côte d'Ivoire,idsystem,,ONECI,,2025-01-30-civ-ago-christian-kodia-comment-loneci-utilise-lintelligence-artificielle
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,idsystem,,ONECI,,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,idsystem,,ONECI,,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de
+CIV,Numéro national d'identification (NNI),Côte d'Ivoire,idsystem,,ONECI,,2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil
 CMR,Carte nationale d'identité,Cameroon,idsystem,,DGSN,,2026-07-27-cameroon-yaounde-5-national-id-cards-delivered
 CMR,Carte jeune biometrique,Cameroon,other,,MINJEC,,2026-09-15-cmr-journalducameroun-minjec-nera-pulse-carte-jeune-biometrique
 CMR,national digital ID,Cameroon,idsystem,,,,2026-06-11-student-digital-id-program-mtn-biometricupdate
@@ -410,6 +411,7 @@ LBR,National Identification Registry,Liberia,other,,NIR,,2026-11-18-lbr-biometri
 LBR,National Identification Registry biometric platform,Liberia,idsystem,Techno Brain,National Identification Registry,,2026-11-18-lbr-house-endorses-committees-report-rejecting-oesd-nir-concession-agreement
 LBR,National Identification Registry,Liberia,idsystem,,National Identification Registry,,2026-12-01-lbr-nir-documents-burkinabe-migrants
 LBR,biometric national identification concession,Liberia,idsystem,,National Identification Registry; OeSD International GmbH proposed as concessionaire,,2026-12-04-lbr-oesd-id-concession-faces-senate-scrutiny
+LBR,NIDCRVS,Liberia,idsystem,,OeSD International GmbH (proposed BOT concession),,2026-12-11-lbr-liberia-house-reverses-and-approves-52m-national-id-concession-oesd
 LBY,National Number (الرقم الوطني),Libya,idsystem,unified electronic civil status system,Civil Status Authority (مصلحة الأحوال المدنية),,2026-09-27-lby-alwasat-national-number-fraud-civil-registry
 LBY,National Number system,Libya,idsystem,,Civil Registry Authority,,2026-04-19-fake-national-numbers-for-sale-alwasat
 LBY,National Identification Number,Libya,idsystem,,Civil Registry Authority,,2026-01-02-attorney-general-civil-registry-id-fraud-crackdown-libyaherald
@@ -484,6 +486,7 @@ MLI,Carte nationale d'identite biometrique securisee (CNIBS),Mali,idsystem,enrol
 MLI,RAVEC,Mali,idsystem,Mali Kura Biometrie,Ministry of Territorial Administration and Decentralisation,,2024-02-16-mli-identification-un-nouveau-systeme-biometrique-lance-pour-la-souveraine
 MLI,NINA,Mali,idsystem,,,,2025-08-02-mli-identification-des-puces-orange-mali-stupefaction-et-coleres
 MLI,Répertoire national d'Identification des Personnes (RNIP),Mali,idsystem,,ANSAEC,,2025-02-14-mli-ordonnance-n2025-009-pt-rm-du-14-fevrier-2025-portant-creation-de-l-ag
+MLI,NINA,Mali,idsystem,,Ministry of Territorial Administration and Decentralisation,,2026-12-11-mli-administration-territoriale-digitalisation-etat-civil-nina
 MOZ,National identity card (DNIC),Mozambique,idsystem,,DNIC,,2026-07-27-mozambique-national-id-legal-framework-dnic
 MOZ,National Identity Card,Mozambique,idsystem,,Civil Identification (DNIC),,2026-06-03-cabinet-approves-new-id-card-regulations-clubofmozambique
 MOZ,National digital ID (EDGE),Mozambique,idsystem,,ATDI,,2026-09-28-moz-biometricupdate-citizen-portal-digital-id-shortlist
@@ -854,6 +857,7 @@ TZA,NIDA national ID system,Tanzania,idsystem,,NIDA,,2026-11-19-tza-tanzania-unv
 TZA,NIDA national ID,TZA,idsystem,,,,2026-11-12-xaf-africas-uncollected-national-id-cards-mass-issuance
 TZA,NIDA national ID,Tanzania,idsystem,,NIDA,,2026-11-22-zmb-tanzania-s-smart-id-puts-zambia-s-ageing-nrc-under-the-spotlight
 TZA,National eID card (NIDA),Tanzania,idsystem,EMPTECH,National Identification Authority (NIDA),,2026-11-30-tanzania-unveils-next-generation-national-eid-and-nida-wallet
+TZA,Biometric Registration Assistant (BRA) HIV fingerprint registry,Tanzania,other,BRA integrated with facility CTC2 databases,"Ministry of Health, National AIDS, STI and Hepatitis Program","3,271 health facilities",2026-12-10-tza-tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facil
 UGA,Uganda new national ID card,Uganda,idsystem,,NIRA,,2026-09-11-business-focus-nira-new-national-ids-fail-services
 UGA,National Identification Register / national ID card,UGA,idsystem,,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,NIRA national identity platform on MOSIP,Uganda,idsystem,MOSIP,NIRA,,2026-02-19-mosip-brownfield-sierra-leone-migration
@@ -925,6 +929,7 @@ ZAF,Home Affairs fingerprint database,Department of Home Affairs fingerprint dat
 ZAF,Electronic Travel Authorisation (ETA),ZAF,other,online authorisation with biometric check on arrival,Department of Home Affairs,national,2026-12-07-zaf-itweb-electronic-travel-authorisation-land-ports
 ZAF,Home Affairs National Identification System (HANIS),ZAF,idsystem,Automated Fingerprint Identification System; Biometric Secure Gateway,Department of Home Affairs,,2026-07-21-zaf-question-nw3745-to-the-minister-of-home-affairs
 ZAF,Smart ID Card and National Population Register,ZAF,idsystem,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
+ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,,2026-12-10-zaf-home-affairs-extends-smart-id-card-hours-this-festive-season
 ZMB,Integrated National Registration Information System (INRIS),Zambia,idsystem,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
 ZMB,MOSIP-based digital ID,Zambia,idsystem,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
 ZMB,INRIS,Zambia,idsystem,,"Department of National Registration, Passport and Citizenship",,2025-12-28 Over 1.3 Million Citizens Enrolled on INRIS

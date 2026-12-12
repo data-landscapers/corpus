@@ -188,3 +188,17 @@
 {"n": 1166, "slug": "2026-12-09-xaf-startups-africaines-le-secteur-de-la-fintech-rafle-71-des-fi", "facts": [], "systems": [], "note": "Start-up funding tally; nothing on cross-border payments."}
 {"n": 1167, "slug": "2026-12-09-nga-cbn-data-localisation-deadline-offshore-vendors", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 1168, "slug": "2026-12-09-nga-cbn-service-suite-57-mdas", "facts": [], "systems": [], "note": "No cross-border channel."}
+{"n": 1170, "slug": "2026-12-09-nga-cbn-to-banks-fintechs-data-localisation-s-jan-1-deadline-sacrosanct", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1173, "slug": "2026-11-05-nga-nigeria-is-building-for-the-ai-boom-customers-are-slower-to-arrive", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1174, "slug": "2026-09-28-iati-xi-iati-ebrd-56766-nga-predictus-digital-financial-services", "facts": [], "systems": [], "note": "No cross-border payment channel mentioned."}
+{"n": 1175, "slug": "2026-07-08-nga-telcables-launches-sovereign-ai-infrastructure-to-boost-nigeria-s-digi", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1176, "slug": "2026-04-21-cod-uca-and-oadc-strengthens-digital-sovereignty-across-africa", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1179, "slug": "2026-12-11-nga-sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virt", "facts": [], "systems": [], "note": "No cross-border payment corridor or regional system is stated."}
+{"n": 1180, "slug": "2026-12-09-nga-firstbank-brings-papss-to-its-apps", "facts": [{"sub_indicator": "crossborder", "aspect": "regional", "value": "regional", "fact": "Fintech Magazine Africa reports that FirstBank in Nigeria enabled PAPSS payments to other African countries from its three apps on 9 December 2026, with limits of the naira equivalent of $2,000 a month for individuals and $5,000 for corporates.", "as_of": "2026-12-09", "date_precision": "day", "system": "PAPSS", "class": "crossborder"}], "systems": [{"system": "PAPSS", "country_label": "Nigeria", "class": "other", "platform": "Pan-African Payment and Settlement System", "owner": "Afreximbank", "tiers": ""}], "note": ""}
+{"n": 1183, "slug": "2026-12-10-xaf-africanenda-africa-instant-payments-measuring-inclusion-not-just-speed", "facts": [], "systems": [], "note": "Document states nothing this study asks for Nigeria."}
+{"n": 1184, "slug": "2026-12-11-nga-bamboo-fintech-data-breach", "facts": [], "systems": [], "note": "No cross-border payment corridor or regional system stated."}
+{"n": 1185, "slug": "2026-12-11-nga-google-pay-s-launch-in-nigeria-set-to-amplify-contactless-payments", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1186, "slug": "2026-12-11-nga-nitda-nigeria-digital-economy-findings-gitex-2026", "facts": [], "systems": [], "note": "Nothing stated on cross-border payments."}
+{"n": 1187, "slug": "2026-12-11-nga-thisday-otti-backs-police-digital-transit-system-data-protection", "facts": [], "systems": [], "note": "The document states nothing this study asks for Nigeria."}
+{"n": 1188, "slug": "2026-12-10-nga-thisday-cbn-january-2027-payments-data-migration-irreversible", "facts": [], "systems": [], "note": "No cross-border channel stated."}
+{"n": 1189, "slug": "2026-01-01-nga-a2f-2026-dissemination-deck", "facts": [], "systems": [], "note": "The deck states nothing on cross-border payments."}

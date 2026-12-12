@@ -34,3 +34,7 @@
 {"n": 183, "slug": "2026-12-03-cpv-compras-nas-redes-sociais-facilidade-nos-pagamentos-contrasta-com-a-de", "facts": [], "systems": [], "note": "Only counts of active internet banking and Televinti4 accounts; no survey of adults."}
 {"n": 184, "slug": "2026-12-05-cpv-comunicado-do-banco-de-cabo-verde-sobre-incidente-de-segurana-na-rede", "facts": [], "systems": [], "note": "No survey figure on account ownership."}
 {"n": 185, "slug": "2026-02-16-cpv-sistema-de-transferencias-imediatas-e-inclusivas", "facts": [], "systems": [], "note": "Document reports the kick-off workshop of STII implementation (28 Jan 2026); a project under way, not a service or a stated mandate, licence, rule or figure."}
+{"n": 189, "slug": "2026-12-07-cpv-anacao-bcn-whatsapp-digital-account-opening", "facts": [], "systems": [], "note": "No survey figure on adults holding accounts."}
+{"n": 190, "slug": "2026-12-07-cpv-mf-sistema-banco-do-tesouro", "facts": [], "systems": [{"system": "Sistema Banco do Tesouro", "country_label": "Cabo Verde", "class": "other", "platform": "", "owner": "Ministério das Finanças", "tiers": ""}], "note": "A Treasury banking system for public institutions; no survey of adults' accounts or digital payments."}
+{"n": 191, "slug": "2026-12-09-cpv-bvc-lanca-nova-plataforma-de-investimento-em-titulos-da-divi", "facts": [], "systems": [], "note": "No survey figure."}
+{"n": 192, "slug": "2026-12-09-cpv-sao-nicolau-ficou-cerca-de-dez-horas-sem-rede-movel-e-intern", "facts": [], "systems": [], "note": "No survey figure on account holding."}

@@ -21,3 +21,4 @@
 {"n": 62, "slug": "2026-09-11-ssd-digital-rights-south-sudan", "facts": [], "systems": [], "note": "No shared infrastructure mentioned."}
 {"n": 64, "slug": "2026-12-05-ssd-south-sudanese-lawmakers-call-for-harmonized-eac-mobile-voice-and-data-tariffs", "facts": [], "systems": [], "note": "No shared infrastructure stated."}
 {"n": 65, "slug": "2026-12-08-ken-igad-advances-regional-digital-integration", "facts": [], "systems": [{"system": "Eldoret-Nadapal-Nakodok fibre corridor", "country_label": "South Sudan", "class": "other", "platform": "Kenyan fibre corridor towards South Sudan", "owner": "", "tiers": ""}], "note": "Kenya's corridor is described as running towards South Sudan, with no South Sudanese party, arrangement or service stated."}
+{"n": 66, "slug": "2026-12-11-xaf-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa", "facts": [], "systems": [], "note": "Named only as a possible onward route from Sudan."}

@@ -48,7 +48,7 @@ Four public bodies published data for download by 2026, the environment ministry
 
 ### Liberia: 5 Mature
 
-The statistics office put its data under an open licence in 2026, and five public bodies publish data for download.
+The statistics office put its data under an open licence in 2026, and six public bodies publish data for download.
 
 - LISGIS notice LISGIS/DG/ODL/2026/001, effective 8 June 2026, names CC BY 4.0 as its licence standard and grants a worldwide royalty-free licence to use and redistribute its data, including data on its open data portal, commercially and non-commercially with attribution ([source, 2026-06-08](https://liberia.opendataforafrica.org/atrwrfc)).
 - The EITI validation report says LEITI's online Data Portal has significantly improved the openness of extractive data, and that the LEITI Data Warehouse provides production and export data disaggregated by company; no dataset count or licence is stated. The date is the report's own (2026-07-23), as it describes the portal at work ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).

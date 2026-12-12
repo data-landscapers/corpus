@@ -2,7 +2,7 @@
 
 ## Population uptake
 
-**Adults with an account.** The World Bank's Global Findex 2025 [found 76.5% of adults with an account in 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>). It put accounts at a bank or similar institution at 48.0% and mobile money accounts at 66.9%. The figure counts people who report an account in their own name or shared, or who used mobile money themselves.
+**Adults with an account.** The World Bank's Global Findex 2025 [found 76.5% of adults with an account in 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>). It put accounts at a bank or similar institution at 48.0% and mobile money accounts at 66.9%. The figure counts people with an account, alone or shared, or who used mobile money. [A finance ministry official put it at 76% in December 2026](<https://aps.sn/leducation-financiere-demeure-un-defi-au-senegal-malgre-des-progres-importants-responsable/>).
 
 **Account target met.** [The survey's 76.5% for 2024](<https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf?ck=1793896819>) is short of four in five adults. The survey asked people aged 15 and over about the accounts they hold.
 

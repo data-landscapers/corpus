@@ -136,6 +136,7 @@ NGA,Nigeria Education Management Information System,Nigeria,emis,,Federal Minist
 NGA,Digital Nigeria Education Management Information System,Nigeria,emis,,Federal Ministry of Education,,2026-09-10-nga-thisday-zero-rated-student-data-100mb-daily
 NGA,Nigerian Education Repository Data Bank,Nigeria,other,,Federal Ministry of Education,,2026-09-09-nga-thestar-nysc-learner-identification-number-records-link
 NGA,EdoEMIS,Nigeria (Edo State),other,DHIS2,Edo State Ministry of Education,state,2025-05-30-dhis2-school-reporting-edo-state
+NGA,Bauchi State Education Management Information System,Education Management Information System,other,,Bauchi State Government,state,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking
 RWA,School Data Management System (SDMS),SDMS,emis,web-based,MINEDUC with UNICEF and GPE support,"school, district, ministry",2025-07-02-rwa-unicef-sdms-school-data-management
 RWA,SDMS,School Data Management System,emis,,,,2023-06-21-rwa-gpe-camis-sdms-unique-id
 RWA,CA-MIS,Comprehensive Assessment Management Information System,other,USSD and web,NESA,,2023-06-21-rwa-gpe-camis-sdms-unique-id
@@ -218,6 +219,7 @@ UGA,UNEB index number,Uganda,other,developed by SMS ONE Ltd,UNEB,,2024-10-03-uga
 UGA,District Health Information System platform used for EMIS,DHIS2 EMIS pilot,emis,District Health Information System,,,2023-12-31-iati-xm-dac-301-2-110313-001-empowering-districts-and-schools-with-data-a-digital-platfor
 UGA,EMIS,Education Management Information System,emis,web-based,Ministry of Education and Sports,,2024-10-19-uga-private-schools-on-the-spot-for-delayed-digital-registration
 UGA,EMIS (Education Management Information System),Uganda,emis,,Ministry of Education and Sports,,2025-12-12-uga-uict-graduates-600-as-leaders-push-for-a-digitally-skilled-uganda
+UGA,Education management information system,education management information system,emis,,,,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b
 ZAF,SA-SAMS (modernised),South Africa,emis,cloud-based,"Department of Basic Education (EMIS Directorate), delivered by NECT","school, district, provincial, national",2026-02-04-dbe-sa-sams-modernisation-uat
 ZAF,Learner Unit Record Information Tracking System (LURITS),South Africa,emis,,Department of Basic Education,national,2026-01-07-zaf-question-nw5625-to-the-minister-of-basic-education
 ZAF,LURITS,Learner Unit Record Information and Tracking System,emis,,Department of Basic Education,"national, fed by provincial systems and data warehouses",2025-12-19-zaf-question-to-the-minister-of-basic-education-nw7339

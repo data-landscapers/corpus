@@ -300,10 +300,11 @@ A link between the civil register and the ID system was under way in 2025.
 
 ### Liberia: 2 Nascent
 
-A link between the civil register and the ID system was under way in 2026.
+A link between the civil register and the ID system was under way in 2026; the House approved its contract in December, awaiting the Senate.
 
 - The Liberian Observer reports a proposed NIDCRVS concession with OeSD International GmbH, referred to a House joint committee on 2026-10-13, would integrate national identification with civil registration in one digital platform ([source, 2026-10-13](https://www.liberianobserver.com/politics/house-begins-review-of-boakai-s-proposed-national-digital-id-overhaul/article_0c964a7e-9e8c-4c1e-9e05-46bfae096890.html)).
 - Liberia's National Identification Registry executive director says it plans to link national ID with civil registration and vital statistics in one NID-CRVS system under a signed $54 million agreement with OSD that awaits parliamentary approval ([source, 2026-09-14](https://www.biometricupdate.com/202609/liberia-to-link-national-id-crvs-in-planned-infrastructure-upgrade)).
+- Liberia's House of Representatives voted unanimously on 2026-12-10 to approve a US$52 million build-operate-transfer concession with OeSD International for a National Identification, Civil Registration and Vital Statistics System integrating the three in one digital platform; the Senate has yet to concur ([source, 2026-12-10](https://www.liberianobserver.com/news/house-makes-u-turn/article_aa476732-a709-404e-99d7-e8c32313f273.html)).
 
 ### Madagascar: 2 Nascent
 

@@ -57,3 +57,12 @@
 {"n": 308, "slug": "2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour", "facts": [], "systems": [], "note": "No account-ownership survey figure."}
 {"n": 313, "slug": "2026-12-03-zwe-herald-cabinet-approves-national-ai-charter", "facts": [], "systems": [], "note": "No account survey figure."}
 {"n": 315, "slug": "2024-11-12-zwe-ecocash-is-now-integrated-with-all-banks-in-zimbabwe-it-s-a-bank-to-wa", "facts": [], "systems": [], "note": "No survey share of adults with an account given."}
+{"n": 317, "slug": "2026-12-07-zwe-mavetera-broadband-every-household-atu-day", "facts": [], "systems": [], "note": "No account ownership survey."}
+{"n": 318, "slug": "2026-12-08-zwe-government-says-data-is-just-too-expensive-zimbabweans-are-using-more-data", "facts": [], "systems": [], "note": "No survey figure on adults with accounts or making digital payments."}
+{"n": 319, "slug": "2026-12-08-zwe-wiremit-is-now-zimbabwe-s-first-registered-crypto-company-what-does-that-ac", "facts": [], "systems": [], "note": "No survey of account ownership or digital payment use is mentioned."}
+{"n": 321, "slug": "2026-12-09-zwe-zanu-pf-threatens-action-against-econet", "facts": [], "systems": [], "note": "No survey figure on account holding."}
+{"n": 323, "slug": "2026-12-10-zwe-cabinet-committee-to-probe-high-data-costs", "facts": [], "systems": [], "note": "No survey figure on account ownership or digital payment."}
+{"n": 324, "slug": "2026-12-10-zwe-econet-dominance-draws-political-scrutiny", "facts": [], "systems": [], "note": "No survey of adults with accounts; the 73.75% figure is Econet's share of mobile subscriptions."}
+{"n": 326, "slug": "2026-12-11-zwe-ecocash-deploys-ai-system-to-combat-fraud-illegal-forex-trading", "facts": [], "systems": [], "note": "No survey share of adults with an account."}
+{"n": 327, "slug": "2026-12-11-zwe-zimbabwe-to-remove-import-duty-on-mobile-devices", "facts": [], "systems": [], "note": "No account survey share."}
+{"n": 328, "slug": "2026-12-10-zwe-zimbabwe-must-stop-punishing-success-econet-is-not-the-enemy", "facts": [], "systems": [{"system": "EcoCash", "country_label": "Zimbabwe", "class": "other", "platform": "mobile money", "owner": "Econet Wireless Zimbabwe", "tiers": ""}], "note": "The 2017 figure of 6.7 million registered EcoCash users against roughly two million bank account holders is a count of accounts, not a survey of adults."}

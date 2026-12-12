@@ -5,3 +5,5 @@
 {"n": 49, "slug": "2024-08-26-xwa-five-questions-waemu-interoperable-instant-payment-system", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 55, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-153ee4cb1e": "nothing: national figure, study assesses rural access", "wdi-1f82300912": "nothing: urban figure, study assesses rural access"}}
 {"n": 59, "slug": "2025-12-12-tgo-energies-le-taux-d-electrification-national-passe-desormais-a-75", "facts": [], "systems": [], "note": "Gives rural access only as below 35 per cent, no figure to record."}
+{"n": 83, "slug": "2026-11-28-nga-nigeria-togo-target-50m-data-park-investment", "facts": [], "systems": [], "note": "No rural electricity access figure stated."}
+{"n": 86, "slug": "2026-12-06-xwa-ecowas-regulate-digital-service-providers-transposition", "facts": [], "systems": [], "note": "No rural access figure for the country; only a regional electricity access average of about 60%."}

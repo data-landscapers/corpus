@@ -50,3 +50,4 @@
 {"n": 271, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "No law stated for the country by name."}
 {"n": 272, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "Database claim already held in evidence.csv.", "claims": {"unegov-54f0053ef6": "nothing: held as ETH-006"}}
 {"n": 275, "slug": "2026-12-09-eth-medrafa-pharmacies-opentena-health-exchange", "facts": [], "systems": [], "note": "States nothing about an Ethiopian data protection law; only that countries differ in their data protection requirements."}
+{"n": 277, "slug": "2026-12-10-gha-ghana-linked-cyber-breach-passport-details-visa-systems", "facts": [], "systems": [], "note": "States nothing about a data protection law."}

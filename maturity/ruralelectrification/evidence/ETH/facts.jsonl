@@ -12,3 +12,4 @@
 {"n": 75, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-e6e654d079": "nothing: national figure, study assesses rural access", "wdi-6816206df7": "nothing: urban figure, study assesses rural access"}}
 {"n": 84, "slug": "2026-05-01-cod-access-to-electricity-who-remains-without-power", "facts": [], "systems": [], "note": "Says almost half of rural people have access, no figure."}
 {"n": 110, "slug": "2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa", "facts": [], "systems": [], "note": "Document is about South Africa."}
+{"n": 116, "slug": "2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services", "facts": [], "systems": [], "note": "Document covers Kenya only; nothing on Ethiopia."}

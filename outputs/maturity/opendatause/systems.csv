@@ -63,6 +63,8 @@ CAF,IMIS/REDATAM,IMIS/REDATAM,open,REDATAM,ICASEES,,2026-07-23-caf-icasees-le-di
 CAF,Portail National Open Data (ODP-RCA),ODP-RCA,open,,ICASEES,national,2026-07-14-caf-icasees-atelier-national-de-mise-a-jour-des-indicateurs-odin-et-d-actu
 CAF,Portail de données de la République centrafricaine (ICASEES),CAF,open,ODP/SDMX,ICASEES,,2026-12-01-caf-ebene-au-jour-du-68e-anniversaire-de-la-republique-la-rca-a-latelier-f
 CAF,car.opendataforafrica.org,car.opendataforafrica.org,open,AfDB Open Data Platform 1.0,ICASEES,,2026-12-09-xca-icasees-atelier-odp2-sdmx-cemac
+CAF,ODP 1.0,ODP 1.0 (ICASEES),open,ODP,ICASEES,,2026-12-10-caf-icasees-equipe-noyau-odp2-sdmx-formation-burkina-faso
+CAF,ODP 2.0,ODP 2.0 (planned migration),other,ODP 2.0,African Development Bank,,2026-12-10-caf-icasees-equipe-noyau-odp2-sdmx-formation-burkina-faso
 CIV,Géoportail d'urbanisme du Grand Abidjan,Géoportail du Grand Abidjan (no address given),other,geoportal,"Ministère de l'Urbanisme, du Logement et du Cadre de vie (with JICA)",,2026-06-11-geoportail-grand-abidjan-ville-intelligente-fratmat
 CIV,portail Open Data de la Côte d'Ivoire,portail open data,other,,,national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,"Engagement 6 : promotion de l'open data (hackathons, renforcement de capacités, campagne digitale)",Engagement 6 du PAN 2024-2026,other,,"CICG (responsible), June 2026 end",national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
@@ -198,6 +200,7 @@ LBR,LISGIS open data portal,https://liberia.opendataforafrica.org/,open,statisti
 LBR,Liberia Development Dashboard,Liberia MFDP (address not given),open,,Ministry of Finance and Development Planning,,2025-11-27-lbr-improving-development-outcomes-in-liberia-the-liberia-development-dash
 LBR,PPCC OCDS Portal,Liberia PPCC https://eprocurement.ppcc.gov.lr/ocds/report/home.action#/recordPackages,open,e-Government Procurement System,Public Procurement and Concessions Commission,,2025-08-01-lbr-liberia-public-procurement-and-concessions-commission-ppcc
 LBR,LACC accountability dashboard,Liberia,other,,Liberia Anti-Corruption Commission,,2026-11-12-lbr-lacc-anti-corruption-dashboard
+LBR,Contract Management System (cms.nrf.systems),"Liberia National Road Fund contract portal, cms.nrf.systems",open,web portal,National Road Fund,,2026-12-10-lbr-liberia-national-road-fund-public-contract-management-portal
 LBY,Open Data Platform,Open Data Platform,other,,General Information Authority (GIA),national,2026-02-16 Libya's GIA presents Government Data Governance vision at cloud-computing workshop
 LBY,Government Data Governance Policies,Government Data Governance Policies,other,,General Information Authority (GIA),national,2026-02-16 Libya's GIA presents Government Data Governance vision at cloud-computing workshop
 LBY,Open Government Data Platform,Open Government Data Platform (opendata.gia.gov.ly),other,,General Information Authority (GIA),national,2025-11-27-gia-open-government-data-platform-launch

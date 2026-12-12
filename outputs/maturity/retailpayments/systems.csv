@@ -232,6 +232,7 @@ CMR,GIMACPAY,Cameroon,retail,interoperable merchant payment,GIMAC,,2026-07-31-cm
 CMR,GIMACPAY,CEMAC (Cameroon),retail,,GIMAC,,2025-08-25-cmr-africanenda-gimac-building-an-inclusive-payment-ecosystem-in-central-a
 CMR,mobile money,Cameroun,retail,,,,2026-12-05-xca-beac-cemac-fintech-forum-douala-annonce
 CMR,Ecobank Mobile,Cameroon,other,FlyGate,Ecobank,,2026-12-08-cmr-transport-aerien-ethiopian-airlines-connecte-flygate-aux-can
+CMR,GIMACPAY,Cameroon,other,regional instant payment system,GIMAC,,2026-11-26-cmr-cemac-gimacpay-appele-a-renforcer-sa-gouvernance-pour-accelerer-les-pa
 COD,FlashApp,DRC,retail,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,MainMoney,COD,retail,Keyo palm biometrics,AI.Tech,,2026-05-11-mainmoney-palm-biometrics-financial-inclusion-drc-biometricupdate
 COD,MainMoney,DR Congo,retail,palm-vein payment terminal,MainMoney,,2026-04-30-mainmoney-palm-vein-lancement-actualite
@@ -1006,6 +1007,8 @@ NGA,NIBSS instant payment infrastructure,Nigeria,retail,,NIBSS,,2026-11-21-nga-n
 NGA,National Payment Stack (NPS),Nigeria,other,NIBSS,NIBSS,,2026-12-04-nga-nibss-payment-stack-processes-n13tn-in-258m-transactions
 NGA,MoMo Payment Service Bank,Nigeria,other,,MTN Nigeria,,2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026
 NGA,Y'ello Digital Financial Services,Nigeria,other,,MTN Nigeria,,2026-12-08-xaf-techcabal-mtn-vodacom-reshaped-telecoms-2026
+NGA,NIBSS Instant Payment (NIP),Nigeria,retail,,NIBSS,,2026-12-10-xaf-africanenda-africa-instant-payments-measuring-inclusion-not-just-speed
+NGA,Google Pay,Nigeria,other,NFC tap-to-pay wallet on Android and Wear OS,Google,"six banks: First Bank, GTBank, Providus, UBA, Wema, Zenith",2026-12-11-nga-google-pay-s-launch-in-nigeria-set-to-amplify-contactless-payments
 RWA,eKash,Rwanda,retail,National Instant Payment System,National Bank of Rwanda,,2026-10-09-bnr-moves-to-tackle-delayed-ekash-transfers
 RWA,eKash,Rwanda,retail,,National Bank of Rwanda,,2026-09-02-rwandas-new-ekash-payment-system-wins-praise-but-users-repor
 RWA,e-Kash,Rwanda,retail,common payment platform,,"banks, SACCOs, other financial service providers",2026-10-08-rwa-umunota-saccos-join-rwandas-e-kash-payment-system
@@ -1407,6 +1410,7 @@ ZAF,Real Time Clearing (RTC),South Africa,other,,,implemented per DPI Map,2026-1
 ZAF,MTN MoMo,South Africa,retail,mobile money,MTN South Africa,,2025-06-06-zaf-mtn-launches-momo-pay-for-informal-merchants
 ZAF,MTN MoMo,South Africa,retail,,MTN South Africa,,2024-05-03-zaf-q-a-with-bradwin-roper-inside-mtns-deal-with-payshap
 ZAF,PayShap,South Africa,retail,BankservAfrica,Payments Association of South Africa and BankservAfrica,,2024-05-03-zaf-q-a-with-bradwin-roper-inside-mtns-deal-with-payshap
+ZAF,Mukuru Account and Card,South Africa,other,"app, WhatsApp, USSD, agents","Mukuru, with Bank Zero as banking partner",,2026-12-11-zaf-mukuru-account-card-everyday-banking-south-africa
 ZMB,MTN MoMo,Zambia,retail,mobile money,MTN Zambia,,2026-09-17-itweb-africa-momo-fnb-zambia-atm-cash-out
 ZMB,MTN MoMo,Zambia,retail,New MoMo app,MTN Zambia,,2026-03-04-momo-payments-on-zanaco-pos-launch
 ZMB,Zanaco POS and ATM network,Zambia,other,,Zanaco,,2026-03-04-momo-payments-on-zanaco-pos-launch
@@ -1468,3 +1472,5 @@ ZWE,EcoCash,Zimbabwe,retail,,Econet Wireless Zimbabwe,,2024-11-18-zwe-mtn-momo-a
 ZWE,EcoCash,Zimbabwe,retail,mobile money,EcoCash,,2024-11-12-zwe-ecocash-is-now-integrated-with-all-banks-in-zimbabwe-it-s-a-bank-to-wa
 ZWE,EcoCash,ZWE,retail,mobile money,Econet Wireless,,2026-12-09-zwe-zanu-pf-threatens-action-against-econet
 ZWE,EcoCash,Zimbabwe,retail,mobile money,Econet,,2026-12-10-zwe-econet-dominance-draws-political-scrutiny
+ZWE,EcoCash,Zimbabwe,retail,,EcoCash,,2026-12-11-zwe-ecocash-deploys-ai-system-to-combat-fraud-illegal-forex-trading
+ZWE,EcoCash,Zimbabwe,retail,mobile money,Econet Wireless Zimbabwe,,2026-12-10-zwe-zimbabwe-must-stop-punishing-success-econet-is-not-the-enemy

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-10-caf-icasees-equipe-noyau-odp2-sdmx-formation-burkina-faso",
+ "facts": [],
+ "systems": [
+  {
+   "system": "ODP 2.0",
+   "country_label": "ODP 2.0 (SDMX-native open data platform, African Development Bank)",
+   "class": "other",
+   "platform": "ODP 2.0",
+   "owner": "African Development Bank",
+   "tiers": ""
+  }
+ ],
+ "note": "A migration action plan and training are stated, but no open data policy."
+}

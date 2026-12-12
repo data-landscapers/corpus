@@ -65,3 +65,5 @@
 {"n": 278, "slug": "2026-02-06-ner-bank-to-wallet-avec-amana-le-lancement", "facts": [], "systems": [], "note": "Document describes a domestic transfer only; no cross-border corridor."}
 {"n": 279, "slug": "2023-12-23-ner-ccp-mobile-une-plateforme-de-transactions-financieres-mise-au-point-pa", "facts": [], "systems": [], "note": "Diaspora top-ups by Visa or Mastercard name no corridor."}
 {"n": 281, "slug": "2026-12-08-visa-africa-fintech-accelerator-sixth-cohort", "facts": [], "systems": [], "note": "A start-up offering remittances is described with no named corridor in service."}
+{"n": 283, "slug": "2026-10-05-ner-tillaberi-lancement-officiel-de-lenrolement-pour-la-carte-nationale-di", "facts": [], "systems": [], "note": "Nothing on cross-border payments; the AES identity card is not a payment corridor."}
+{"n": 284, "slug": "2026-09-07-ner-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-t", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
