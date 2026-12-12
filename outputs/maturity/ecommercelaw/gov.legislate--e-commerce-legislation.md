@@ -1,6 +1,6 @@
 # E-commerce legislation: e-commerce law
 
-*As at 2026-11-02.*
+*As at 2026-09-30.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ Chapter I of the Malabo Convention sets rules for electronic commerce, contracts
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 16 |
+| 5 Mature | 3 |
+| 4 Operating | 17 |
 | 3 Established | 27 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
@@ -29,14 +29,6 @@ Chapter I of the Malabo Convention sets rules for electronic commerce, contracts
 | No evidence | 1 |
 
 ## Countries
-
-### Burundi: 5 Mature
-
-Burundi's 2024 communications code governs e-commerce, and in June 2026 the regulator ordered online sellers to declare conformity; no declaration received is known.
-
-- ARCT issued a communiqué on 26 June 2026 calling e-commerce platforms and merchant sites to declare conformity, with a procedures manual, a conformity checklist and a declaration form annexed; it reports no declaration received or penalty ([source, 2026-06-26](https://web.archive.org/web/20260729212203/https://arct.gov.bi/2026/06/26/appel-a-la-declaratio-n-de-conformite-des-plateformes-et-sites-marchands-de-commerce-electronique-au-burundi/)).
-- ARCT published national e-commerce ecosystem guidelines on 29 May 2026, drawn from the regulation in force, setting technical, operational and organisational standards for interoperability, transaction security and consumer protection ([source, 2026-05-29](https://arct.gov.bi/2026/05/29/lignes-directrices-de-lecosysteme-national-de-commerce-electronique-du-burundi/)).
-- ARCT states that e-commerce activity on Burundi's territory is subject to a prior conformity obligation, applying the provisions of the code des communications électroniques et postales ([source, 2026-06-26](https://web.archive.org/web/20260729212203/https://arct.gov.bi/2026/06/26/appel-a-la-declaratio-n-de-conformite-des-plateformes-et-sites-marchands-de-commerce-electronique-au-burundi/)).
 
 ### Morocco: 5 Mature
 
@@ -84,6 +76,14 @@ Burkina Faso's 2009 law on electronic services and transactions is in force with
 
 - The National Assembly adopted Law n°045-2009/AN on 10 November 2009 regulating electronic services and transactions (electronic signatures, electronic formalities, e-commerce contracts, trust service providers), and it was promulgated by Decree n°2009-824/PRES on 4 December 2009; the document gives no repeal ([source, 2009-12-04](https://www.ictpolicyafrica.org/api/documents/download?_id=5eb968597c7814001bc4bcbe)).
 - The article says FasoSign, launched on 15 September 2026, gives effect to law 045-2009 and its implementing decrees, which together give a digital signature the legal value of a handwritten one; it does not name the decrees ([source, 2026-09-15](https://cfinance.news/article/burkina-fasomodernisation-de-ladministration-publique-le-premier-ministre-lance-la-plateforme-fasosign-pour-boucler-la-boucle-de-la-dematerialisation/)).
+
+### Burundi: 4 Operating
+
+Burundi's 2024 communications code governs e-commerce, and the regulator issued rules under it in 2026; no licence, registration or penalty is known.
+
+- ARCT published national e-commerce ecosystem guidelines on 29 May 2026, drawn from the regulation in force, setting technical, operational and organisational standards for interoperability, transaction security and consumer protection ([source, 2026-05-29](https://arct.gov.bi/2026/05/29/lignes-directrices-de-lecosysteme-national-de-commerce-electronique-du-burundi/)).
+- ARCT issued a communiqué on 26 June 2026 calling e-commerce platforms and merchant sites to declare conformity, with a procedures manual, a conformity checklist and a declaration form annexed; it reports no declaration received or penalty ([source, 2026-06-26](https://web.archive.org/web/20260729212203/https://arct.gov.bi/2026/06/26/appel-a-la-declaratio-n-de-conformite-des-plateformes-et-sites-marchands-de-commerce-electronique-au-burundi/)).
+- ARCT states that e-commerce activity on Burundi's territory is subject to a prior conformity obligation, applying the provisions of the code des communications électroniques et postales ([source, 2026-06-26](https://web.archive.org/web/20260729212203/https://arct.gov.bi/2026/06/26/appel-a-la-declaratio-n-de-conformite-des-plateformes-et-sites-marchands-de-commerce-electronique-au-burundi/)).
 
 ### Cameroon: 4 Operating
 
