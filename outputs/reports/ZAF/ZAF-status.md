@@ -1,12 +1,12 @@
 ---
 title: South Africa: status report
-compiled: 2026-12-10
+compiled: 2026-12-12
 place: ZAF
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 12
-sources_cited: 374
+sources_cited: 375
 sections_written: 39
 not_established: 1
 acquire_lines: 49
@@ -452,6 +452,8 @@ India held no financing, infrastructure or platform position in South Africa's d
 In September 2026 [Home Affairs' plan for a state digital identity listed a certificate authority among the things it will build, without saying who would hold the keys](https://techcentral.co.za/south-africa-behind-neighbours-digital-id/286057/). [South Africa's existing trust layer for electronic signatures is delegated to three accredited commercial operators](https://techcentral.co.za/south-africa-behind-neighbours-digital-id/286057/).
 
 [The National Policy on Data and Cloud of May 2024 makes SITA the authority that sources data infrastructure and cloud services for government](https://www.gov.za/sites/default/files/gcis_document/202406/50741gen2533.pdf). [It requires government data to be stored in unified cloud-enabled data centres](https://www.gov.za/sites/default/files/gcis_document/202406/50741gen2533.pdf). In February 2026 [the communications department told Parliament that government data bearing on national security and sovereignty is to be stored only inside the country](http://www.ellipsis.co.za/wp-content/uploads/2024/11/260224_PCCDT_presentation_-_Data_Centres.pdf). [The President wrote in July 2026 that government is investing in its own cloud through the CSIR](https://mybroadband.co.za/news/cloud-hosting/656975-south-africa-building-its-own-cloud-infrastructure-says-ramaphosa.html).
+
+In November 2025 [Microsoft said South Africa would get in-country processing of Copilot interactions in 2026](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/). [Its list of countries due that processing by the end of 2026, updated in April 2026, omits South Africa](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/). [A white paper Microsoft co-wrote, launched in November 2026, says Copilot queries from South Africa may be processed in the US, the EU or elsewhere](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/). [It treats that processing of personal information as a cross-border transfer under section 72 of POPIA](https://techcentral.co.za/microsofts-copilot-data-offshore/289391/).
 
 In August 2026 [the skills authority financing a learner-management system for the post-school sector was advised that the university which built it owns the intellectual property](https://www.parliament.gov.za/news/dispute-over-intellectual-property-could-derail-leaner-management-system). [The authority is seeking co-ownership, and has warned that the lack of government-owned data centres exposes national data](https://www.parliament.gov.za/news/dispute-over-intellectual-property-could-derail-leaner-management-system). As at September 2026 nothing had been found on whether the state holds the source code for the national identity system. Nor had anything been found on whether it can exit its supplier contracts. No exit terms had been published for the police's Huawei cloud contract.
 
