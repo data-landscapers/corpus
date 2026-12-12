@@ -26,7 +26,7 @@ CATS = [
  ("C claim audit", r"_audit_|claim"),
  ("C datasets/whos-who/monthly/bulletin", r"DATASET|whos-who|monthly|bulletin|summaries"),
  ("C lint-prose", r"lint-prose"),
- ("O ingest slices", r"ingest|INGEST|slice"),
+ ("O ingest slices", r"(?i)ingest phase a|ingest's drop check"),  # not bare "slice": sweep slices say it too (housekeeping 261)
  ("O sweeps", r"sweep|SWEEP|brief-sweep"),
  ("O lint/wiki-sync", r"LINT|lint|WIKI-SYNC|wiki-sync|Phase B|rows to pages"),
  ("O acquire/reconcile", r"ACQUIRE|acquire|RECONCILE|reconcile"),
