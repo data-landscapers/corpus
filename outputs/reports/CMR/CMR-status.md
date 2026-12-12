@@ -1,12 +1,12 @@
 ---
 title: Cameroon: status report
-compiled: 2026-12-10
+compiled: 2026-12-12
 place: CMR
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 295
+sources_cited: 296
 sections_written: 39
 not_established: 1
 acquire_lines: 59
@@ -245,7 +245,7 @@ There is [no nationwide digital cadastre](https://www.mindcaf.gov.cm/fr/publicat
 <!-- digital.rural -->
 [In 2025 a study found civil and criminal records in Cameroon still managed on paper](https://ijnrd.org/papers/IJNRD2504292.pdf). The gendarmerie [counted 444 brigades and 160 posts in 2025](https://mindef.gov.cm/gendarmerie-nationale/en/presentation/).
 
-[In 2025 UNDP and the civil registration office BUNEC equipped civil status centres in the Far North with computers and biometric kits](https://www.undp.org/cameroon/stories/digitalizing-birth-certificates-where-technology-giving-every-child-name-and-future-0). Digital capture outside the cities is donor-built and bounded. [The 2020 digital health plan found most rural health staff without computer skills](https://extranet.who.int/cpcd/sites/default/files/public_file_repository/cmr_cameroon_digital-health-strategy_2020-2024.pdf). It plans to expand electronic medical records. [On 1 October 2026 the PATNUC programme handed four platforms to the agriculture ministry](https://leconomie.info/article/minette-libom-li-likeng-la-transformation-numerique-simpose-aujourdhui-comme-un-levier-de-modernisation-de-laction-publique). They include a soil-fertility map and an agro-pastoral statistics system. Field collection of soil samples began the same day. No user count is published.
+[In 2025 UNDP and the civil registration office BUNEC equipped civil status centres in the Far North with computers and biometric kits](https://www.undp.org/cameroon/stories/digitalizing-birth-certificates-where-technology-giving-every-child-name-and-future-0). Digital capture outside the cities is donor-built and bounded. [The 2020 digital health plan found most rural health staff without computer skills](https://extranet.who.int/cpcd/sites/default/files/public_file_repository/cmr_cameroon_digital-health-strategy_2020-2024.pdf). It plans to expand electronic medical records. [On 1 October 2026 the PATNUC programme handed four platforms to the agriculture ministry](https://leconomie.info/article/minette-libom-li-likeng-la-transformation-numerique-simpose-aujourdhui-comme-un-levier-de-modernisation-de-laction-publique). They include a soil-fertility map and an agro-pastoral statistics system. Field collection of soil samples began the same day. No user count is published. [On 9 December 2026 the cocoa and coffee council and the European Forest Institute launched the rollout of CamerTrace, which traces both crops from the plot, three weeks before the EU deforestation regulation applies](https://www.cameroon-tribune.cm/article.html/83431/en.html/filieres-cacao-cafe-un-outil-national-pour-securiser-les-exportations).
 
 [In 2025 PATNuC's rural component set a target of 328 unserved localities by 2028](https://www.businessincameroon.com/public-management/0911-15315-digital-divide-cameroon-aims-to-connect-328-rural-communities-by-2028). [In June 2026 it awarded the rural broadband equipment in eight lots to MTN Cameroon, Orange Cameroun and CAMTEL](https://armp.cm/details?id_publication=36008&type_publication=COMM). [On 13 November 2026 the telecommunications minister assessed a site at Campo Beach, one of nine in the Océan department](https://www.cameroon-tribune.cm/articles/12210/fr/acces-aux-services-numeriques-au-tour-de-campo-beach). [On 26 November 2026 the minister said 67 sites had been brought into service under the programme](https://www.businessincameroon.com/public-management/2611-17282-cameroon-urges-banks-fintechs-to-expand-digital-lending-beyond-mobile-payments). [Rural electricity access](https://tradingeconomics.com/cameroon/access-to-electricity-rural-percent-of-rural-population-wb-data.html) (2023) runs far below urban levels. So does [rural internet use](https://unctad.org/system/files/non-official-document/23_WG_ECDE_2023_Friday_PM_Cameroon_rev.pdf) (2022).
 
