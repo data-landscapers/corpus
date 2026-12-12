@@ -146,18 +146,54 @@ def stage_spend():
 JOB_RE = re.compile(r"^(?:\([^)]*\) )?\S+(?: \d{2}:\d{2})?(?: \([^)]*\))?(?: \[[^\]]*\])? · (?:\*\*)?(.+?)(?:\*\*)? · ")
 
 
+# The usage endpoint answers 429 after about four calls in quick succession, and a
+# cycle close writes a dozen lines in one minute: on 2026-12-12 every OSINT line from
+# 00:12 read `?` at its end. One reading is shared through this file by OSINT's
+# log-append.py and CORPUS's log-line.py: reused for USAGE_REUSE_S, and the fallback
+# for USAGE_STALE_S when a call fails.
+USAGE_CACHE = r"C:\CORPUS\corpus-logs\.usage-cache.json"   # gitignored in CORPUS
+USAGE_REUSE_S, USAGE_STALE_S = 120, 1800
+
+
+def _cached_week(read):
+    """`read()` -> percent or None, through USAGE_CACHE; never raises."""
+    import json
+    import time
+    now = time.time()
+    try:
+        with open(USAGE_CACHE, encoding="utf-8") as fh:
+            cached = json.load(fh)
+        age = now - float(cached["at"])
+    except (OSError, ValueError, KeyError, TypeError):
+        cached, age = None, -1.0
+    if cached and 0 <= age < USAGE_REUSE_S:
+        return cached.get("week")
+    try:
+        week = read()
+    except Exception:  # noqa: BLE001 — a log line is never lost to a usage reading
+        week = None
+    if week is not None:
+        try:
+            with open(USAGE_CACHE, "w", encoding="utf-8", newline="\n") as fh:
+                json.dump({"at": now, "week": week}, fh)
+        except OSError:
+            pass
+        return week
+    if cached and 0 <= age < USAGE_STALE_S:
+        return cached.get("week")
+    return None
+
+
 def week_now() -> float | None:
     """The account's weekly usage now, whole percent, or None; never raises."""
-    try:
+    def read():
         import importlib.util
         spec = importlib.util.spec_from_file_location(
             "usage_log", os.path.join(ROOT, "scripts", "usage-log.py"))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        week = mod.reading()[0]
-    except Exception:  # noqa: BLE001 — a log line is never lost to a usage reading
-        week = None
-    return week
+        return mod.reading()[0]
+    return _cached_week(read)
 
 
 def usage_span(start: float | None, end: float | None) -> str:

@@ -40,6 +40,7 @@ corpus-logs/.build-in-progress
 # Untracked for the same reason as the sentinel above: it is a fact about a run in flight
 # on this machine, not history, and the duration it produces is what gets kept.
 corpus-logs/.run-start-*
+corpus-logs/.usage-cache.json
 # stage-spend.py: a run's stage marks, consumed by its log line.
 corpus-logs/.stages-*
 
