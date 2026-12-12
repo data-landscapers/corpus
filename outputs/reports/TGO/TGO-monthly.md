@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: TGO
-ledger_rows: 43
-not_held: 13
-record: caabb3598e9e
+ledger_rows: 47
+not_held: 12
+record: 86337b3cb32d
 ---
 
 # News, Nov – Dec 2026
@@ -134,6 +134,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's authorisation of online audiovisual media</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : la HARC renforce l'encadrement des acteurs du numérique](https://techs.tg/2026/12/11/togo-la-harc-renforce-lencadrement-des-acteurs-du-numerique/)** — Techs Togo, 11 December 2026
+
+Online audiovisual media file by 18 December; authorisation conventions due at the 28-31 December 2026 session.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -226,6 +240,20 @@ Togo's home fibre subscriptions fell 1.2% in the third quarter of 2026 to 151,59
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile network population coverage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : le Lomé Data Center occupé à 45 %, le pari de la demande reste à gagner](https://startupmedias.africa/articles/togo-lome-data-center-occupe-45-pour-cent)** — Startup Medias, 10 December 2026
+
+Ministry's 1 December 2026 progress report puts occupancy at 45%, with no measurement date or unit.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -245,6 +273,20 @@ Nigeria and Togo signed a memorandum of understanding in Lagos on 26 November 20
 **[Nigeria, Togo Target $50m Data Parks To Retain West Africa's Digital Economy](https://leadership.ng/nigeria-togo-target-50m-data-parks-to-retain-west-africas-digital-economy/)** — Leadership, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Nigeria and Togo signed an agreement in Lagos on 26 November 2026 to develop interconnected data parks. The first phase is estimated at between $30 million and $50 million, with initial milestones targeted for the second quarter of 2027, subject to funding. The two governments plan a joint special purpose vehicle. The World Bank took part in the discussions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lome Data Centre capacity and utilisation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Togo : le Lomé Data Center occupé à 45 %, le pari de la demande reste à gagner](https://startupmedias.africa/articles/togo-lome-data-center-occupe-45-pour-cent)** — Startup Medias, 10 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -283,6 +325,14 @@ Togo's National Cybersecurity Agency held the first Togo Cyber Arena in Lomé on
 **[Cybersécurité : le Togo lance mFIN-CERT.tg, premier centre sectoriel dédié à la microfinance en Afrique](https://togo24.tg/2026/12/09/cybersecurite-le-togo-lance-mfin-cert-tg-premier-centre-sectoriel-dedie-a-la-microfinance-en-afrique/)** — Togo 24, 9 December 2026
 
 Togo's cybersecurity agency and Cyber Defense Africa set 10 December 2026 for the launch of mFIN-CERT.tg, an incident response centre for microfinance. It is to monitor threats, send alerts and help institutions deal with attacks.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : le Togo lance un CERT dédié à la microfinance](https://www.republiquetogolaise.tg/gouvernance-economique/1112-12585-cybersecurite-le-togo-lance-un-cert-dedie-a-la-microfinance)** — Togo Officiel (République Togolaise), 11 December 2026
+
+Launched 10 December 2026 by ANCy and Cyber Defense Africa; 4.8m microfinance beneficiaries at 30 September.
 
 </div>
 
@@ -697,6 +747,20 @@ Togo's education ministry reported that 1,000 young people have been trained in 
 **[Protection des données personnelles : 28 Correspondants certifiés par l’IPDCP - IPDCP](https://ipdcp.tg/protection-des-donnees-personnelles-28-correspondants-certifies-par-lipdcp/)** — IPDCP, 18 November 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gov-EdTech Innovation Challenge</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo selects nine startups for second phase of Gov-EdTech Innovation Challenge](https://techreviewafrica.com/news/8780/togo-selects-nine-startups-for-second-phase-of-gov-edtech-innovation-challenge)** — Tech Review Africa, 11 December 2026
+
+Nine startups build training prototypes for 20,000 officials; two-week Djanta Tech Hub bootcamp.
 
 </div>
 
