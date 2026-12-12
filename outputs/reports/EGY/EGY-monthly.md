@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: EGY
-ledger_rows: 92
+ledger_rows: 97
 not_held: 28
-record: 51b9b5b095ab
+record: 1a75b94fa754
 ---
 
 # News, Nov – Dec 2026
@@ -804,6 +804,20 @@ Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt-DRC port systems interconnection memoranda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La RDC et l’Égypte signent deux accords sur le transport maritime et les ports](https://congointer.info/2026/12/10/rdc-egypte-deux-accords-transport-maritime-ports/)** — Congo Inter, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Kinshasa, 10 Dec: port IT systems to be linked and traffic data shared; no ports or timetable named.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1038,6 +1052,14 @@ Egypt's remote general power-of-attorney service on the Digital Egypt platform c
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[وزيرا العدل والاتصالات يوقعان بروتوكولين لتطوير الشهر العقاري وإطلاق خدمات إلكترونية جديدة](https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84%D9%8A%D9%86-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/7652709)** — Youm7, 12 December 2026
+
+Power-of-attorney checks for 38 banks, 'My Properties' lookup, remote copies by digital ID; registry to link via GSB.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1177,6 +1199,34 @@ Egypt's finance ministry said 4 million property units had been registered onlin
 **[كل ما تريد معرفته عن الخدمات الجديدة بمنصة مصر الرقمية](https://www.youm7.com/story/2026/12/10/%D9%83%D9%84-%D9%85%D8%A7-%D8%AA%D8%B1%D9%8A%D8%AF-%D9%85%D8%B9%D8%B1%D9%81%D8%AA%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7650051)** — Youm7, 10 December 2026
 
 The Digital Egypt platform now offers three more labour ministry services. Workers can obtain skill-level certificates and craft practice cards, and change the occupation shown on their work registration. This brings the ministry's services on the platform to six.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital justice services system (justice ministry, communications ministry and Telecom Egypt)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزيرا العدل والاتصالات يوقعان بروتوكولين لتطوير الشهر العقاري وإطلاق خدمات إلكترونية جديدة](https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84%D9%8A%D9%86-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/7652709)** — Youm7, 12 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real estate registry automation protocol (justice and communications ministries)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزيرا العدل والاتصالات يوقعان بروتوكولين لتطوير الشهر العقاري وإطلاق خدمات إلكترونية جديدة](https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84%D9%8A%D9%86-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/7652709)** — Youm7, 12 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
@@ -1488,6 +1538,20 @@ Egypt's information technology development agency ITIDA launched the fifth round
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">develoPPP Ventures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Up to EUR 100,000 matched catalytic funding for start-ups in six countries; call closes 31 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">TradeTech sandbox and innovation hub</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1623,6 +1687,20 @@ Egypt's communications ministry joined a UN Population Fund workshop on 3 Decemb
 **[Foreign Ministry: Launch of "Madrasetak Fi Masr" Platform for Egyptians Abroad](https://www.cairo.gov.eg/en/news/2026/december/8/516b1dab51c74d15b11cca74d7eb6538)** — Cairo Governorate Portal, 8 December 2026
 
 Egypt's foreign and education ministries have launched an online lessons platform for Egyptian pupils living abroad. It covers the national curriculum from Grade 4 to Grade 11.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Instant Network Schools (Vodafone Foundation and education ministry)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Foundation signs five-year agreement to expand digital learning in 70 Egyptian schools](https://techreviewafrica.com/news/8769/vodafone-foundation-signs-five-year-agreement-to-expand-digital-learning-in-70-egyptian-schools)** — Tech Review Africa, 11 December 2026
+
+Five-year deal: Instant Network Schools in 70 schools for 78,000 students; ministry to take growing ownership.
 
 </div>
 
