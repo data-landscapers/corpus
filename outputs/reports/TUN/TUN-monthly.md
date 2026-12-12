@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: TUN
 ledger_rows: 60
 not_held: 4
-record: 0d88411313e6
+record: c9e9614d4629
 ---
 
 # News, Nov – Dec 2026
@@ -215,6 +215,14 @@ Tunisia's communication technologies minister presented a 2027 budget of TND 1.0
 **[Tunisie-Indonésie : la télémédecine et la fabrication de médicaments au cœur des discussions](https://www.lapresse.tn/2026/11/20/tunisie-indonesie-la-telemedecine-et-la-fabrication-de-medicaments-au-coeur-des-discussions/)** — La Presse de Tunisie, 20 November 2026
 
 Tunisia's health minister met Indonesia's ambassador on 20 November 2026 to discuss telemedicine, the digital hospital, health records, health AI, vaccines and medical devices. The two sides said they would continue preparing a memorandum of understanding. No agreement was signed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تونس وأندونيسيا توقعان مذكرة تفاهم لتعزيز التعاون في الصناعات الصيدلانية وإنتاج اللقاحات والصحة الرقمية](https://www.radiojeunes.tn/article/6b1d406cda2f5e5f98fc27bc/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%A3%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A7%D9%86%D9%8A%D8%A9_%D9%88%D8%A5%D9%86%D8%AA%D8%A7%D8%AC_%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%AD%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9)** — Radio Jeunes (Radio Tunisienne), 12 December 2026
+
+Health MoU signed in Tokyo, 12 December 2026, covering vaccines, pharmaceuticals, digital health; no sum stated.
 
 </div>
 
