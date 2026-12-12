@@ -3,9 +3,9 @@ title: Malawi — News, Nov – Dec 2026
 compiled: 2026-12-12
 period: 2026-11-01 to 2026-12-12
 place: MWI
-ledger_rows: 49
+ledger_rows: 52
 not_held: 28
-record: bd660e05ecdd
+record: f64f341345cf
 ---
 
 # News, Nov – Dec 2026
@@ -542,6 +542,20 @@ Over a third of Malawi's civil servants were still without November salaries on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Sector Reforms Information Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PSRIMS Public Portal | Malawi Public Sector Reform Progress](https://reforms.gov.mw/)** — Public Sector Reform Management Department, Malawi, 12 December 2026
+
+Overall reform progress 22.19%; 229 reform areas not reported; 33 approved reports public.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -603,6 +617,20 @@ Malawi's Minister of Foreign Affairs, George Chaponda, said on 2 December 2026 t
 **[MRA launches online portal for trusted traders to tackle delays](https://www.nyasatimes.com/mra-launches-online-portal-for-trusted-traders-to-tackle-delays/)** — Nyasa Times, 9 December 2026
 
 The Malawi Revenue Authority launched a portal on 8 December 2026 where businesses can apply for Authorised Economic Operator status and track applications. Approved traders get fewer inspections and priority clearance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi Public Sector Innovation Outlook 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi gets poor score on innovation ranking](https://mwnation.com/malawi-gets-poor-score-on-innovation-ranking/)** — Nation Online, 11 December 2026
+
+Public Sector Innovation Outlook 2026 presented 10 Dec; Malawi ranked 126 of 139 on Global Innovation Index 2026.
 
 </div>
 
@@ -701,6 +729,20 @@ Summarised under [AI](#ai).
 **[Govt probes billions spent on Mvera Smart City](https://malawi24.com/2026/12/02/govt-probes-billions-spent-on-mvera-smart-city/)** — Malawi24, 2 December 2026
 
 Malawi's government has commissioned a forensic audit of the Mvera Smart City project in Dowa, the ICT minister, Shadric Namalomba, said. He said no decision on its future will be taken until the audit is complete. The communications regulator, MACRA, puts preparatory spending at about K4.2 billion, and says 207.53 of a targeted 1,000 hectares have been acquired.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Global Innovation Index position</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Malawi gets poor score on innovation ranking](https://mwnation.com/malawi-gets-poor-score-on-innovation-ranking/)** — Nation Online, 11 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
