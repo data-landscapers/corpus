@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-11
-period: 2026-11-01 to 2026-12-11
+compiled: 2026-12-12
+period: 2026-11-01 to 2026-12-12
 place: BEN
-ledger_rows: 60
+ledger_rows: 65
 not_held: 5
-record: 3583329849da
+record: b626d610e7ab
 ---
 
 # News, Nov – Dec 2026
@@ -121,6 +121,50 @@ Benin's health minister Benjamin Hounkpatin set out a digital health roadmap at 
 **[Bénin : l'ARCEP crée quatre comités permanents pour renforcer la régulation](https://beninwebtv.bj/benin-arcep-quatre-comites-permanents-regulation/)** — Bénin Web TV, 1 December 2026
 
 Benin's telecoms and postal regulator ARCEP created four standing committees at its council session on 30 November 2026, announced on 1 December. They cover infrastructure and security, economic and postal matters, legal matters, and technology and innovation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National data strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Western Africa Regional Digital Integration Program - Series of Projects 2 (P500628): Procurement Plan, revised 9 December 2026](https://documents.worldbank.org/curated/en/099120926103512985/pdf/P500628-71e63052-0b96-460a-bba2-99413328f899.pdf)** — World Bank, 9 December 2026
+
+Benin's WARDIP2 tables list two new US$1.2m advisory missions, invitation due 6 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intelligence artificielle au Bénin : l’évaluation de la stratégie 2023-2027 programmée pour février 2027](https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/)** — Bénin Web TV, 12 December 2026
+
+AI strategy evaluation due February 2027; two national data strategy studies marked cancelled.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategic advisory missions on digital infrastructure and on digital and data governance</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Western Africa Regional Digital Integration Program - Series of Projects 2 (P500628): Procurement Plan, revised 9 December 2026](https://documents.worldbank.org/curated/en/099120926103512985/pdf/P500628-71e63052-0b96-460a-bba2-99413328f899.pdf)** — World Bank, 9 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérique au Bénin : deux missions de conseil estimées à 1,2 million de dollars chacune](https://beninwebtv.com/benin-wardip2-missions-conseil-infrastructures-gouvernance-numerique/)** — Bénin Web TV, 12 December 2026
+
+Two planned $1.2m advisory missions on digital infrastructure and data governance; signature due September 2027.
 
 </div>
 
@@ -576,6 +620,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wendiya Faaba apprenticeship tracking platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WENDIYA FAABA : Awaou Baco lance une plateforme numérique pour renforcer le suivi de 600 jeunes filles en apprentissage](https://pmepe.gouv.bj/article/140/wendiya-faaba-awaou-baco-lance-plateforme-numerique-renforcer-suivi-jeunes-filles-apprentissage)** — Ministère des PME et de la Promotion de l’Emploi (Bénin), 10 December 2026
+
+600 apprentice girls tracked by national ID number across 46 communes; World Bank-supported.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -876,6 +934,28 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mid-term evaluation of the national AI and big-data strategy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Western Africa Regional Digital Integration Program - Series of Projects 2 (P500628): Procurement Plan, revised 9 December 2026](https://documents.worldbank.org/curated/en/099120926103512985/pdf/P500628-71e63052-0b96-460a-bba2-99413328f899.pdf)** — World Bank, 9 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Intelligence artificielle au Bénin : l’évaluation de la stratégie 2023-2027 programmée pour février 2027](https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/)** — Bénin Web TV, 12 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1048,6 +1128,8 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#open-data">Open data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### Open data
@@ -1075,6 +1157,22 @@ Round tables in Cotonou in early November 2026 produced 15 draft commitments for
 **[Bénin : des tables rondes thématiques pour co-construire le premier Plan d’Action National du Partenariat pour un Gouvernement Ouvert (PGO)](https://budgetbenin.bj/benin-des-tables-rondes-thematiques-pour-co-construire-le-premier-plan-daction-national-du-partenariat-pour-un-gouvernement-ouvert-pgo/)** — Direction Générale du Budget (Bénin), 7 December 2026
 
 Summarised under [Open data](#open-data).
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National meteorological agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Image satellitaire](https://www.meteobenin.bj/image-satellitaire/)** — Météo-Bénin, 4 December 2026
+
+National weather service publishes Meteosat SEVIRI imagery, fire detection and blended rainfall estimates.
 
 </div>
 
